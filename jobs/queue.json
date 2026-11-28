@@ -373450,19 +373450,36 @@
           "at": "2026-11-28T22:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T22:10Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Verify the recorded evidence and correct the four end screens",
+      "remaining_action": "Inspecting PR826, checking CDP/locks, and running lint:package",
       "kind": "studio",
       "plain": "Check and fix the next-video links on four History of Science films",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-11-28T22:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR826 and run lint:package",
+          "Fresh-read four IDs and check layout clearance",
+          "Apply conditional end-screen edits and verify reloads",
+          "Run channel:audit and HOS checks",
+          "Commit corrected audit, receipts, and status records in PR",
+          "Post HOS desk report and complete J4053"
+        ]
+      },
+      "taskKeys": [
+        "HOS:001",
+        "HOS:004",
+        "HOS:008",
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
