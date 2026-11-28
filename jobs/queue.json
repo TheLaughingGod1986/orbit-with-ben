@@ -348905,6 +348905,11 @@
           "at": "2026-11-28T17:19Z",
           "by": "relay",
           "what": "condition verification queued: J4034"
+        },
+        {
+          "at": "2026-11-28T17:40Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-11-29T00:00:00Z"
         }
       ],
       "remaining_action": "Listen independently to both Shorts voiceovers, then rule and merge if passed",
@@ -348928,15 +348933,14 @@
       },
       "hold": {
         "type": "capability",
-        "condition": "Independent non-producer reviewer with demonstrated audio_input must directly hear both HOS 128 Shorts tight masters (S01_v03_tight including tenfold/joins, S02_v03b_tight). Verified 28 Nov 09:14-09:17Z (J3988): codex (elected Chief, UP, 08:45:50Z probe) and claudecode (UP, 08:50:52Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-28T12:50:00Z with no Mini audio_input probe; grok (UP) has no demonstrated audio_input. gemini has verified audio_input (08:45:34Z relay probe PASS 1.00 + 09:16Z direct read_file session probe) but authored J3671/HOS PR #797 and is barred by the non-producer guard. PR #797 (a855da7475, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 0 comments, zero media), all 5 script/NAS SHA-256 hashes, and HOS:128 status.json remain intact; zero new desk/thread rulings.",
-        "check_at": "2026-11-28T18:19:49+00:00",
+        "condition": "Independent non-producer reviewer with demonstrated audio_input must directly hear both HOS 128 Shorts tight masters (S01_v03_tight including tenfold/joins, S02_v03b_tight). Verified 28 Nov 17:37-17:39Z (J4034): codex (elected Chief, UP, 17:12:02Z probe) and claudecode (UP, 16:54:31Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-28T17:50:00Z with no Mini audio_input probe; grok (UP) has no demonstrated audio_input. gemini has verified audio_input (16:53:39Z relay probe PASS 1.00 + 17:39Z direct read_file session probe on NAS S01_v03_tight.mp3 recorded via chief_relay.py capabilities) but authored J3671/HOS PR #797 and is barred by the non-producer guard. PR #797 (a855da7475, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 0 comments, 0 reviews, 33 files, zero media), all 5 script/NAS SHA-256 hashes, and HOS:128 status.json remain intact; zero new desk/thread rulings.",
+        "check_at": "2026-11-29T00:00:00Z",
         "requires": [
           "audio_input"
         ],
-        "last_recheck": "J3988",
-        "checked_at": "2026-11-28T09:17:39+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4034"
+        "last_recheck": "J4034",
+        "checked_at": "2026-11-28T17:40:15+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
