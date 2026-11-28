@@ -349864,6 +349864,11 @@
           "at": "2026-11-28T17:06Z",
           "by": "relay",
           "what": "condition verification queued: J4032"
+        },
+        {
+          "at": "2026-11-28T17:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-28T21:00:00Z"
         }
       ],
       "remaining_action": "Verify RtEMDrfeKR8 in Studio 9224 after reload, set Related video to Public RqYjADxvJy8 before Sun 29 Nov 12:30Z, and update 003/status.json + UPLOADS.json",
@@ -349888,10 +349893,12 @@
         "WW2:003"
       ],
       "hold": {
-        "type": "public",
-        "condition": "Step 1 done: RtEMDrfeKR8 moved Private 2026-11-28T12:30:00Z -> 2026-11-29T12:30:00Z via Data API (verified 2026-11-26T12:43:16Z; ww2 PR #185 merged). Waiting for: (1) WW2:003 B-29 long RqYjADxvJy8 to go Public (Sat 28 Nov 2026 17:00Z) and (2) Ben to sign Field Order History Studio Chrome 9224 back into Google (signed out since 26 Nov 02:07Z reboot), so Step 2 can reload-verify RtEMDrfeKR8 in Studio 9224, link RqYjADxvJy8 as Related video before Sun 29 Nov 12:30Z (replacing deferred J3655 step), and update related_video in 003/status.json and UPLOADS.json",
-        "check_at": "2026-11-28T18:06:53+00:00",
-        "recheck_task": "J4032"
+        "type": "input",
+        "condition": "Condition (1) MET: RqYjADxvJy8 Public since 2026-11-28T17:00:16Z (Data API 17:08Z); RtEMDrfeKR8 still Private, publishAt 2026-11-29T12:30:00Z. Condition (2) NOT MET: Studio Chrome 9224 is now signed in to Google, but to the account holding Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog). Opening studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q gives 'Oops, you don't have permission to view this page' (28 Nov 17:10Z). Needs Ben to sign 9224 in to the Field Order History Google account (or add it) before Sun 29 Nov 12:30Z, so Step 2 can set Related video to RqYjADxvJy8, edit the description link, and update 003/status.json + UPLOADS.json",
+        "check_at": "2026-11-28T21:00:00Z",
+        "last_recheck": "J4032",
+        "checked_at": "2026-11-28T17:09:28+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
