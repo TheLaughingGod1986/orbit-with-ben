@@ -1,5 +1,5 @@
 {
-  "next_id": 4039,
+  "next_id": 4041,
   "jobs": [
     {
       "id": "J0001",
@@ -346912,6 +346912,11 @@
           "at": "2026-11-28T12:24Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-28T18:25:00Z"
+        },
+        {
+          "at": "2026-11-28T18:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J4039"
         }
       ],
       "remaining_action": "Obtain explicit submission approval or Chief reroute off Codex, then mint only row 63 take 3 (100 cr max, before 5 Dec)",
@@ -346939,10 +346944,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 2026-11-28T12:24Z (J3996): no new explicit user approval since 06:18Z across OWB #1353, HOS #694, OWB #219 or open PRs after Codex automatic approval review rejected live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Original Chief PASS gates (J3757 PR #792, J3759 #7180256469, J3979), clean scratch runner (/Volumes/MiniWork/scratch/J3760-hos @ 36b62703), dry-run --floor 3000 PASS (0 cr, balance 22600, headroom 21600 >= 3000, cutoff < 2026-12-05T00:00:00Z), and archived row 49 (b0b6c361..., 100/200 cr, keep false — never remint) remain intact. Note for elected Chief: under AGENTS.md Flow subscription spend inside written Chief rules needs no Ben sign-off; Chief may reopen and reroute J3760 off Codex to gemini or claudecode before 5 Dec 00:00Z, or await explicit approval.",
-        "check_at": "2026-11-28T18:25:00Z",
+        "check_at": "2026-11-28T19:33:36+00:00",
         "last_recheck": "J3996",
         "checked_at": "2026-11-28T12:24:22+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4039"
       }
     },
     {
@@ -372253,6 +372259,11 @@
           "at": "2026-11-28T18:19Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1439 (05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md and LEARNINGS.md Rule 38 evidence, head 5a5954a73e); worker cannot merge"
+        },
+        {
+          "at": "2026-11-28T18:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J4040"
         }
       ],
       "remaining_action": "Awaiting Chief review and merge of PR #1439",
@@ -372281,7 +372292,75 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-11-28T19:33:36+00:00",
+        "recheck_task": "J4040"
+      }
+    },
+    {
+      "id": "J4039",
+      "title": "Verify condition for J3760",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3760: Unmet at 2026-11-28T12:24Z (J3996): no new explicit user approval since 06:18Z across OWB #1353, HOS #694, OWB #219 or open PRs after Codex automatic approval review rejected live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Original Chief PASS gates (J3757 PR #792, J3759 #7180256469, J3979), clean scratch runner (/Volumes/MiniWork/scratch/J3760-hos @ 36b62703), dry-run --floor 3000 PASS (0 cr, balance 22600, headroom 21600 >= 3000, cutoff < 2026-12-05T00:00:00Z), and archived row 49 (b0b6c361..., 100/200 cr, keep false — never remint) remain intact. Note for elected Chief: under AGENTS.md Flow subscription spend inside written Chief rules needs no Ben sign-off; Chief may reopen and reroute J3760 off Codex to gemini or claudecode before 5 Dec 00:00Z, or await explicit approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3760 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T18:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T18:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain explicit submission approval or Chief reroute off Codex, then mint only row 63 take 3 (100 cr max, before 5 Dec)",
+      "kind": "review",
+      "recheck_of": "J3760",
+      "due": "2026-11-28T19:33:36+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4040",
+      "title": "Verify condition for J4038",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4038: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4038 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T18:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T18:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Awaiting Chief review and merge of PR #1439",
+      "kind": "review",
+      "recheck_of": "J4038",
+      "due": "2026-11-28T19:33:36+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
