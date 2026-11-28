@@ -368868,9 +368868,14 @@
           "at": "2026-11-28T14:45Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Matched upload receipts + measured SHA-256 for all 4 Shorts (YR4 v06 3e6803ba 19.37s, ISS v14 e9f2c533 18.40s, Equator v07 7d07deaf 22.97s [NOT v07_PHONE], Muons v06 5c85e443 22.20s [NOT 20.8s])"
+        },
+        {
+          "at": "2026-11-28T14:48Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified 100-pt YTA curves against exact runtimes (YR4 19.37s 5.81-6.00s, Muons 22.20s 4.22-4.44s w/ 1.08s silence, ISS 18.40s 0.74-0.92s, Equator 22.97s v07.mp4); recomputed mature >=48h cohort excluding 43.7h GbELka8Yu9U (3 judged this week / 6 judged 14d)"
         }
       ],
-      "remaining_action": "Verify YTA retention curves with exact file runtimes, YR4 steepest-drop content, and Equator/Muons opening fields",
+      "remaining_action": "Write one-page OWB_2026-11-28.md, provenance/cohort OWB_2026-11-28_APPENDIX.md, and update LEARNINGS.md (Learning 42 dropped + verified lab rows)",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -368886,9 +368891,9 @@
         "OWB:027"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-28T14:45Z",
+        "at": "2026-11-28T14:48Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1429 & check provenance",
@@ -368897,7 +368902,7 @@
           "Update audit, appendix, LEARNINGS & PR #1429",
           "Verify, push, park for Chief & report"
         ],
-        "note": "Matched upload receipts + measured SHA-256 for all 4 Shorts (YR4 v06 3e6803ba 19.37s, ISS v14 e9f2c533 18.40s, Equator v"
+        "note": "Verified 100-pt YTA curves against exact runtimes (YR4 19.37s 5.81-6.00s, Muons 22.20s 4.22-4.44s w/ 1.08s silence, ISS "
       }
     },
     {
