@@ -369410,9 +369410,14 @@
           "at": "2026-11-28T15:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T15:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Claude Code must review privacy, publish both code branches and open separate Chief-review pull requests",
+      "remaining_action": "Check whether OWB PR #1425 and HOS PR #822 are merged",
       "kind": "review",
       "recheck_of": "J3972",
       "due": "2026-11-28T16:00:27+00:00",
@@ -369430,8 +369435,11 @@
         "of": 3,
         "at": "2026-11-28T15:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3972 and its evidence",
+          "Check both PRs on GitHub",
+          "Update J3972 hold and finish"
+        ]
       }
     }
   ],
