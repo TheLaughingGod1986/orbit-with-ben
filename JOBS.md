@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3997 | mini | open | – | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J3998 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J3999 | mini | open (after J3998) | – | – | studio · J3998 approved series playlist fixes and direct Short state check |  |
+| J4000 | mini | open (after J3999) | – | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 
 Recently finished:
 
