@@ -373475,15 +373475,20 @@
           "at": "2026-11-28T22:25Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Post-Studio channel:audit PASS (80 videos, 0 errors; wiyfRnsTfTY private scheduled 2026-12-03 18:00 UK intact)."
+        },
+        {
+          "at": "2026-11-28T22:28Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Opened HOS PR #827 (a03949ea) with corrected J4052 audit, J4053 change record, sanitized receipts JSON, 8 JPG proof screenshots, and 4 production-status.md records; check_all.sh ALL CHECKS PASS."
         }
       ],
-      "remaining_action": "Writing corrected J4052 audit, J4053 sanitized receipts, screenshots, and production-status records in isolated worktree PR and running check_all.sh",
+      "remaining_action": "Posting HOS desk report, cross-linking PR #826, and completing J4053",
       "kind": "studio",
       "plain": "Check and fix the next-video links on four History of Science films",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-11-28T22:25Z",
+        "at": "2026-11-28T22:28Z",
         "by": "gemini",
         "plan": [
           "Inspect PR826 and run lint:package",
@@ -373493,7 +373498,7 @@
           "Commit corrected audit, receipts, and status records in PR",
           "Post HOS desk report and complete J4053"
         ],
-        "note": "Post-Studio channel:audit PASS (80 videos, 0 errors; wiyfRnsTfTY private scheduled 2026-12-03 18:00 UK intact)."
+        "note": "Opened HOS PR #827 (a03949ea) with corrected J4052 audit, J4053 change record, sanitized receipts JSON, 8 JPG proof scre"
       },
       "taskKeys": [
         "HOS:001",
