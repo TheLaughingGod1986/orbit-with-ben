@@ -101,11 +101,19 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4027 | mini | open (after J4026) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4037 | mini | claimed | gemini | 2026-11-28T18:22Z | studio · First-day check at 48 h: "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
 | J4038 | mini | open (after J4037) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
 
 Recently finished:
 
+- J4037 done: First-day check at 48 h: "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) ("Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) · History of Science · long · went live Thu 26 Nov 18:00 London
+At 48 h: views 2 · impressions 19 · click rate 0.0% · average viewed 38.0%
+
+Verdict: UNKNOWN
+  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
+  - By the next morning it had 0 views; the 4 before it had 0 (median).
+
+Do now
+  - Read it again from tomorrow morning's snapshot.)
 - J4036 done: Verify condition for J4013 (Condition re-verified satisfied: J4011 done (PR #1432 open); JPL SBDB/JPL 2017 reads already recorded by J4019. Reopen refused again (only the elected Chief may release a verified hold); J4013 hold re-recorded with evidence, recheck J4036, next check 29 Nov 00:30Z. Chief: release J4013 so its review can add the reads to PR #1434 and rule (still FIX on J4012 A-C). Lock deadline 5 Dec 23:59Z.)
 - J4035 done: First-day check at 6 h: "Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?" (MScK2CK2ZFg) (PR #1438 (macbook/J4035, 05_Analytics/owb/launch/MScK2CK2ZFg.json; open for Chief merge). Step 1: 0 faults (Public, Shorts tab, Restrictions/Notices empty, not Made for kids, SD+HD done, Related video "What Happened to Venus?" VBaYRPp85Sw, description matches package).
 
@@ -130,4 +138,3 @@ Carry forward
 - J4030 done: Correct remaining J4023 comparison and receipt claims (done)
 - J4025 done: Packaging panel (gemini): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs (done)
 - J4022 done: Verify condition for J4014 (Condition NOT met. J4014's predecessor J4011 is done and J4014's moving-video review is complete (PR #1435, head 243830c121), but it awaits Chief ratification: PR #1435 and PR #1433 (J4012 ESO credit ruling, head da50b841ea) are both OPEN and unmerged with no Chief comment; J4012 still blocked. J4014 kept blocked with a typed input hold (recheck J4022), next check 2026-11-28T22:00Z. Not reopened. No spend, upload, schedule or public change.)
-- J4021 done: Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (PR #1436 open (macbook/J4021, left unmerged for Chief). Completed 28 Nov 2026 OWB weekly thumbnail audit (137 uploads: 26 longs + 111 Shorts), 28d Studio Explore reach (6,322 impr, 2.72% CTR, 0.00% medians, 0 >=1k impr), Studio Test & Compare readback (8 finished NOT_ENOUGH_DATA draws T002/T019/T025/T030/T031/T034/T035/T036 + T004 superseded; T041-T043 confirmed running), 90d 5-channel competitor study + PATTERNS.md update, and 3 new NAS-verified B drafts + Round-2 Title Bs (T047 VBaYRPp85Sw VENUS LOST WATER sat=138.4, T048 55AEQwvs36g SATURN'S RING RAIN sat=164.1, T049 h8HGfyShEHI SUN RUNS LOW sat=126.0; all blk=4%, thumb_preview PASS). Queued Packaging Panel J4024-J4027 (owb-j4021-weekly-2026-11-28) and Chief review J4028. £0 spent; zero YouTube writes.)
