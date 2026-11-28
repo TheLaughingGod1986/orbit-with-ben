@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4031 | mini | open | – | – | review · Verify condition for J3756 |  |
 | J4033 | mini | open | – | – | review · Verify condition for J3781 |  |
+| J4034 | any | open | – | – | review · Verify condition for J3780 |  |
 
 Recently finished:
 
