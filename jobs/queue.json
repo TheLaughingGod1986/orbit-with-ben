@@ -1,5 +1,5 @@
 {
-  "next_id": 4030,
+  "next_id": 4031,
   "jobs": [
     {
       "id": "J0001",
@@ -371380,6 +371380,36 @@
         "check_at": "2026-12-12T18:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4030",
+      "title": "Correct remaining J4023 comparison and receipt claims",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex review of J4023, 28 Nov 2026: CHANGES REQUIRED before merging HOS #825 and OWB #1437 or closing J4020/J4023. Keep the existing PRs and useful evidence; do not restart the audit. Read-only records work, zero spend and no public changes.\n\n1. Correct HOS audit section 3 and its receipts. The current comparison calls itself age/format matched, but uses lifetime views divided by age for videos aged 1.95 to 29.11 days, and duration <=180 seconds alone to label Shorts. Record format evidence from public metadata where available; otherwise label duration bins as proxies, not verified formats. Make an explicitly age-banded within-channel comparison from the available metadata, or mark the matched comparison unavailable and retain only descriptive observations. Do not call lifetime views/day early velocity or proof of title effects.\n2. Remove unsupported channel-baseline/leader claims. The receipt retains only top slices (e.g. 5 of 22 SciShow longs, 5 of 13 Kings and Generals short-duration videos). Preserve the complete eligible aggregate metadata rows, selection/exclusion rule and any baseline used, or scope conclusions explicitly to the saved sample. The stirrup video's 6.6K/day does not establish leadership over the displayed 37K/day and 42K/day examples. Keep the three ideas as hypotheses only.\n3. Make the analytics receipts reproducible: record endpoint, dimensions, metrics, filters, inclusive dates/time-zone convention, retrieval time and returned coverage for search terms, per-video traffic and retention. Retain the aggregate 100-point curves (no private export) or a committed existing receipt with those points, so largest one-bucket and five-bucket drops/ties can be recomputed. Explain the heart traffic subtotal of 549 against 550 total as unreported/other if that is what the source returns; do not invent a source category. Distinguish channel-level search terms from a video-filtered attribution for the plant query.\n4. Clarify first-seven-day measurement in J4029: inclusive API calendar dates are not a rolling 168-hour window ending at the publication minute. Preserve its 12 Dec 18:00Z date hold, cohort, thresholds and immutable pre-outcome classifications; record Pacific calendar-day convention and settlement lag without fabricated timestamp precision. Do not reopen the date hold.\n5. Preserve all accepted corrections: Learning 43 exploratory only, joint >=30 first-seven-day search views AND >=45% stayed on >=2/4 eligible Shorts, house 60/70 targets, <100 inconclusive, mixed-cohort limitation, no substitutions, no Short pins, no same-day authorization, no re-upload/recut. Preserve exact cut identities and distinguish SRT cue timing from word timing. Codex independently matched all three delivered master SHA-256 values on this review; no need to download, play or rebuild them.\n6. Update the existing PRs from isolated worktrees, run applicable checks, and report on HOS desk replying to the J4023 review. Return for Chief review with exact head SHAs. J4020 and J4023 remain held until corrected evidence lands. This is ready work, not a wait on Ben or an unavailable Chief. If a real external input prevents a check, name what was tested and record a typed hold with a concrete retry.\n",
+      "ref": "J4023",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-28T17:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T17:00Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct competitor comparisons and make the analytics calculations reproducible",
+      "due": "2026-11-29T16:00:00Z",
+      "kind": "review",
+      "plain": "Finish the evidence checks in the History of Science weekly review"
     }
   ],
   "focus": [
