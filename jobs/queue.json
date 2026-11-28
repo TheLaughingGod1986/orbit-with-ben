@@ -370578,9 +370578,14 @@
           "at": "2026-11-28T20:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T20:34Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Script lock: J4013 was FIX, but J4042 (PR #1442) ruled v04 script KEEP for lock; v04 packaging text is locked; v05 (J4044) changes footage only. Dated Short has no OWB number, so no --films link."
         }
       ],
-      "remaining_action": "J4008: independent packaging panel for Geminids Short",
+      "remaining_action": "Write the packaging packet from v04 and queue the three critics",
       "due": "2026-12-07T12:00:00Z",
       "kind": "review",
       "plain": "Independent panel checks the Geminids Short title, cover and listing before approval",
@@ -370593,12 +370598,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-28T20:33Z",
+        "at": "2026-11-28T20:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check script lock and inputs",
+          "Write panel packet and queue panel",
+          "Report"
+        ],
+        "note": "Script lock: J4013 was FIX, but J4042 (PR #1442) ruled v04 script KEEP for lock; v04 packaging text is locked; v05 (J404"
       }
     },
     {
