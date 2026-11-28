@@ -371566,9 +371566,14 @@
           "at": "2026-11-28T17:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T17:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify RtEMDrfeKR8 in Studio 9224 after reload, set Related video to Public RqYjADxvJy8 before Sun 29 Nov 12:30Z, and update 003/status.json + UPLOADS.json",
+      "remaining_action": "Read J3790 history and check both conditions",
       "kind": "review",
       "recheck_of": "J3790",
       "mini_only": true,
@@ -371587,9 +371592,15 @@
         "of": 3,
         "at": "2026-11-28T17:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3790 history",
+          "Check public status and Studio 9224 sign-in",
+          "Reopen or re-wait J3790"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J4033",
