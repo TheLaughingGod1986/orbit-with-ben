@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3999 | mini | claimed | gemini | 2026-11-28T16:16Z | studio · J3998 approved series playlist fixes and direct Short state check |  |
 | J4000 | mini | open (after J3999) | – | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4001 | mini | open | – | – | review · Verify condition for J3023 |  |
-| J4002 | any | open | – | – | review · Verify condition for J3969 |  |
+| J4002 | mini | open | – | – | review · Verify condition for J3969 |  |
 
 Recently finished:
 
