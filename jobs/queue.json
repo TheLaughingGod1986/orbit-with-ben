@@ -370501,9 +370501,14 @@
           "at": "2026-11-28T16:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T16:08Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4018; starting verification of J3871 waiting condition (OWB #1425 and HOS #822)."
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for J3972 OWB/HOS scale-before-crop code PRs to be published, reviewed and merged before rechecking unchanged v04",
+      "remaining_action": "Inspect J3871, J3972 and related jobs, PRs and approval history",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-28T17:05:17+00:00",
@@ -370521,9 +370526,16 @@
         "of": 3,
         "at": "2026-11-28T16:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3871 and J3972 job/approval history",
+          "Verify OWB #1425, HOS #822 and related PR/queue states",
+          "Update J3871 wait/reopen state, report and finish J4018"
+        ],
+        "note": "Claimed J4018; starting verification of J3871 waiting condition (OWB #1425 and HOS #822)."
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
