@@ -372233,9 +372233,14 @@
           "at": "2026-11-28T18:12Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Extracted 3 source-proxy clips (0:00-0:40, 0:40-1:20, 8:19-8:59) via retention_autopsy.py clips --source-timeline"
+        },
+        {
+          "at": "2026-11-28T18:14Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Watched 4 extracted 40s clips (0:00-0:40, 0:40-1:20, 3:05-3:45, 8:19-8:59) with moving video + audio and recorded capabilities"
         }
       ],
-      "remaining_action": "Watching extracted 40s H.264+AAC watch clips with moving video and audio via read_file",
+      "remaining_action": "Writing 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md and updating 05_Analytics/LEARNINGS.md in a clean worktree",
       "due": "2026-11-29T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -372246,9 +372251,9 @@
       "autopsy": "YqCWYlv_LCY@48h",
       "plain": "Analyse why viewers stayed or left on \"Benjamin Franklin's Kite Experiment Explained\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-28T18:12Z",
+        "at": "2026-11-28T18:14Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI and funnel data",
@@ -372257,7 +372262,7 @@
           "Write autopsy report and learnings",
           "Commit, push PR and report"
         ],
-        "note": "Extracted 3 source-proxy clips (0:00-0:40, 0:40-1:20, 8:19-8:59) via retention_autopsy.py clips --source-timeline"
+        "note": "Watched 4 extracted 40s clips (0:00-0:40, 0:40-1:20, 3:05-3:45, 8:19-8:59) with moving video + audio and recorded capabi"
       },
       "taskKeys": [
         "HOS:008"
