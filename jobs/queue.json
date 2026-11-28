@@ -372218,9 +372218,14 @@
           "at": "2026-11-28T18:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T18:09Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4038 and ran retention_autopsy.py inspect"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on YqCWYlv_LCY, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md",
+      "remaining_action": "Inspecting RSI metrics, search research, Studio/Test & Compare status, and locating the uploaded master MP4 for HOS 008 (YqCWYlv_LCY)",
       "due": "2026-11-29T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -372232,12 +372237,21 @@
       "plain": "Analyse why viewers stayed or left on \"Benjamin Franklin's Kite Experiment Explained\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T18:08Z",
+        "of": 5,
+        "at": "2026-11-28T18:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI and funnel data",
+          "Cut 40s watch clips",
+          "Watch clips with video and audio",
+          "Write autopsy report and learnings",
+          "Commit, push PR and report"
+        ],
+        "note": "Claimed J4038 and ran retention_autopsy.py inspect"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
