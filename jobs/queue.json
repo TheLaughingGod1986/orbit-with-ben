@@ -1,5 +1,5 @@
 {
-  "next_id": 4017,
+  "next_id": 4018,
   "jobs": [
     {
       "id": "J0001",
@@ -352367,6 +352367,11 @@
           "at": "2026-11-28T08:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-28T16:00:00Z"
+        },
+        {
+          "at": "2026-11-28T16:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4017"
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -352391,10 +352396,11 @@
       "hold": {
         "type": "input",
         "condition": "HOS 009 apple Short not repaired and passed: J3874 ruled and J3965 (HOS PR816) merged, but J3871 still blocked with exact v04 picture FAIL on scale-before-crop and codec-rounded portrait contract; waits J3969/J3972 (HOS PR822 open, CI green, unmerged), then unchanged v04 gate rerun. Exact-version watch-and-listen review J3872 not started (needs audio_input + moving_video_input). PRs 811/814/820 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-28T16:00:00Z",
+        "check_at": "2026-11-28T17:00:17+00:00",
         "last_recheck": "J3986",
         "checked_at": "2026-11-28T08:08:04+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4017"
       }
     },
     {
@@ -370346,6 +370352,37 @@
         "note": "Pushed codex/j4012-geminids-rulings; opened PR #1433; merge left to elected Chief (rule change)"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1433"
+    },
+    {
+      "id": "J4017",
+      "title": "Verify condition for J3816",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3816: HOS 009 apple Short not repaired and passed: J3874 ruled and J3965 (HOS PR816) merged, but J3871 still blocked with exact v04 picture FAIL on scale-before-crop and codec-rounded portrait contract; waits J3969/J3972 (HOS PR822 open, CI green, unmerged), then unchanged v04 gate rerun. Exact-version watch-and-listen review J3872 not started (needs audio_input + moving_video_input). PRs 811/814/820 still draft. No Short PASS, UAT, upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3816 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T16:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the queued apple Short repair and capable review",
+      "kind": "review",
+      "recheck_of": "J3816",
+      "due": "2026-11-28T17:00:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

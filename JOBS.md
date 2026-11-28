@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4013 | mini | open (after J4011) | – | – | review · J4008: independent review of Geminids v03 and lock decision |  |
 | J4014 | mini | open (after J4011) | – | – | qa · J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut) |  |
 | J4015 | mini | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
+| J4017 | mini | open | – | – | review · Verify condition for J3816 |  |
 
 Recently finished:
 
