@@ -370241,9 +370241,14 @@
           "at": "2026-11-28T16:10Z",
           "by": "macbook",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-28T16:11Z",
+          "by": "macbook",
+          "what": "step 2 of 4 done: repo checks done"
         }
       ],
-      "remaining_action": "repo checks; web reads refused on this Mac",
+      "remaining_action": "write review; JPL reads refused here (no web)",
       "due": "2026-12-05T12:00:00Z",
       "kind": "review",
       "plain": "Check the Geminids v03 script fixes and decide whether the script can lock",
@@ -370256,16 +370261,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-28T16:10Z",
+        "at": "2026-11-28T16:11Z",
         "by": "macbook",
         "plan": [
           "read inputs",
           "repo checks (FIX 1-8, words, gate, rulings)",
           "JPL source reads",
           "ruling + PR"
-        ]
+        ],
+        "note": "repo checks done"
       }
     },
     {
