@@ -369927,9 +369927,14 @@
           "at": "2026-11-28T15:45Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Live API 15:42Z: 51 active (45 public, 6 scheduled), 0 paid-promotion flags (J3976 fix holds), chapters match J3975 on 10/10 longs, 0 MFK, 0 /go/, 0 broken internal links; channel:audit 80 videos 0 errors. Studio not reopened."
+        },
+        {
+          "at": "2026-11-28T15:46Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Fix list committed: HOS PR #824 (0030d47a), no live fixes"
         }
       ],
-      "remaining_action": "Write the fix list in the HOS repo and close the job",
+      "remaining_action": "Post reports and close the job",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -369941,9 +369946,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-28T15:45Z",
+        "at": "2026-11-28T15:46Z",
         "by": "claudecode",
         "plan": [
           "Pull live and scheduled HOS listings",
@@ -369952,7 +369957,7 @@
           "Write fix list in HOS repo",
           "Close or park for Chief"
         ],
-        "note": "Live API 15:42Z: 51 active (45 public, 6 scheduled), 0 paid-promotion flags (J3976 fix holds), chapters match J3975 on 1"
+        "note": "Fix list committed: HOS PR #824 (0030d47a), no live fixes"
       },
       "taskKeys": [
         "HOS:008",
