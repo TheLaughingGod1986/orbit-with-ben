@@ -371718,7 +371718,7 @@
     {
       "id": "J4034",
       "title": "Verify condition for J3780",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J3780: Independent non-producer reviewer with demonstrated audio_input must directly hear both HOS 128 Shorts tight masters (S01_v03_tight including tenfold/joins, S02_v03b_tight). Verified 28 Nov 09:14-09:17Z (J3988): codex (elected Chief, UP, 08:45:50Z probe) and claudecode (UP, 08:50:52Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-28T12:50:00Z with no Mini audio_input probe; grok (UP) has no demonstrated audio_input. gemini has verified audio_input (08:45:34Z relay probe PASS 1.00 + 09:16Z direct read_file session probe) but authored J3671/HOS PR #797 and is barred by the non-producer guard. PR #797 (a855da7475, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 0 comments, zero media), all 5 script/NAS SHA-256 hashes, and HOS:128 status.json remain intact; zero new desk/thread rulings.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3780 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -371738,6 +371738,11 @@
           "at": "2026-11-28T17:19Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-11-28T17:19Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-11-28T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Verify readiness: Listen independently to both Shorts voiceovers, then rule and merge if passed",
@@ -371747,7 +371752,15 @@
         "audio_input"
       ],
       "due": "2026-11-28T18:19:49+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
