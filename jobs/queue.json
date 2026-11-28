@@ -372429,13 +372429,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-28T18:38Z",
-      "eta": "2026-11-28T20:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T18:33Z",
-      "result": "",
+      "result": "Condition UNMET for J4038 (HOS:008 YqCWYlv_LCY 48h retention autopsy, 2026-11-28T18:42Z): predecessor J4037 is done (0 faults) and worker steps 5/5 are complete, but worker PR #1439 (gemini/j4038-autopsy-YqCWYlv_LCY, head 5a5954a73efe86e03ad6647ac01435f27acbd512) is still OPEN/MERGEABLE/CLEAN with 0 reviews, 0 comments, and 0 emails in diff; 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md is not yet on main, and no Chief (Codex) ruling has landed on OWB #1353 (since #7243696300) or HOS #694 (since #7243696660). Worker cannot merge or clear a hold. Flagged for Chief that reconcile_holds attached a spurious dependency hold on J4038 (workflow_state.hold_due does not exclude is_review when after=J4037 is done), hiding J4038 from Chief duties. Recorded wait on J4038 (--type input --recheck J4040 --check-at 2026-11-29T00:45:00Z). Reports: OWB #1353 #7244002511, HOS #694 #7244002974. £0 / read-only.",
       "history": [
         {
           "at": "2026-11-28T18:33Z",
@@ -372481,6 +372481,11 @@
           "at": "2026-11-28T18:43Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded wait on J4038 (--recheck J4040, check-at 2026-11-29T00:45:00Z); posted OWB #1353 #7244002511 and HOS #694 #7244002974"
+        },
+        {
+          "at": "2026-11-28T18:43Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET for J4038 (HOS:008 YqCWYlv_LCY 48h retention autopsy, 2026-11-28T18:42Z): predecessor J4037 is done (0 faults) and worker steps 5/5 are complete, but worker PR #1439 (gemini/j4038-autopsy-YqCWYlv_LCY, head 5a5954a73efe86e03ad6647ac01435f27acbd512) is still OPEN/MERGEABLE/CLEAN with 0 reviews, 0 comments, and 0 emails in diff; 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md is not yet on main, and no Chief (Codex) ruling has landed on OWB #1353 (since #7243696300) or HOS #694 (since #7243696660). Worker cannot merge or clear a hold. Flagged for Chief that reconcile_holds attached a spurious dependency hold on J4038 (workflow_state.hold_due does not exclude is_review when after=J4037 is done), hiding J4038 from Chief duties. Recorded wait on J4038 (--type input --recheck J4040 --check-at 2026-11-29T00:45:00Z). Reports: OWB #1353 #7244002511, HOS #694 #7244002974. £0 / read-only."
         }
       ],
       "remaining_action": "Closing J4040 after recording wait on J4038 and posting OWB/HOS reports",
