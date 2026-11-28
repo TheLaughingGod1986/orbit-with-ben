@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3989 | mini | blocked | claude | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
 | J3990 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J3997 | mini | claimed | gemini | 2026-11-28T16:39Z | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J4000 | mini | claimed | macbook-2 | 2026-11-28T16:34Z | studio · J3998 next-film links after Gliese and Uranus become public |  |
+| J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4003 | mini | open (after J3997) | – | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 
 Recently finished:

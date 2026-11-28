@@ -369064,13 +369064,13 @@
       "stage": "",
       "after": "J3999",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-11-28T14:34Z",
-      "eta": "2026-11-28T16:34Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T14:13Z",
-      "result": "",
+      "result": "Waiting for: F-jImX5h7ws (OWB 028 Gliese) must be Public in authenticated YouTube Data API (plus verified OWB 028 and PLOw2VKzGCOWU series playlist membership) before adding next-film link to Earth Spin 6bbbvfCx6zY. Evidence 2026-11-28T14:38-14:39Z (Orbit Studio CDP 9223, UC_esArsDKd3GJvOkeO0DUog) + 2026-11-28T06:40Z API snapshot: F-jImX5h7ws is Scheduled/private (publishAt 2026-11-29T18:00:00Z; note Studio Details playlist reads Select — check PLOw2VKzGCOWU via API at 29 Nov 18:05Z); oASsmqZfWU4 (OWB 033 Uranus, J2986) is Scheduled/private (publishAt 2026-12-09T18:00:00Z, playlist Real Worlds). After Gliese step, retain typed public hold until 2026-12-09T18:05:00Z for Uranus/Titan. No Studio edits, no publication changes, J2986 untouched.",
       "history": [
         {
           "at": "2026-11-28T14:13Z",
@@ -369091,9 +369091,19 @@
           "at": "2026-11-28T14:40Z",
           "by": "macbook-2",
           "what": "step 2 of 4 done: Verified live Orbit Studio CDP 9223 (14:38-14:39Z) + 28 Nov 06:40Z API snapshot: F-jImX5h7ws (028) & oASsmqZfWU4 (033) both Scheduled/private (not Public); Studio playlist on F-jImX5h7ws shows Select. No edits made."
+        },
+        {
+          "at": "2026-11-28T14:40Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: F-jImX5h7ws (OWB 028 Gliese) must be Public in authenticated YouTube Data API (plus verified OWB 028 and PLOw2VKzGCOWU series playlist membership) before adding next-film link to Earth Spin 6bbbvfCx6zY. Evidence 2026-11-28T14:38-14:39Z (Orbit Studio CDP 9223, UC_esArsDKd3GJvOkeO0DUog) + 2026-11-28T06:40Z API snapshot: F-jImX5h7ws is Scheduled/private (publishAt 2026-11-29T18:00:00Z; note Studio Details playlist reads Select — check PLOw2VKzGCOWU via API at 29 Nov 18:05Z); oASsmqZfWU4 (OWB 033 Uranus, J2986) is Scheduled/private (publishAt 2026-12-09T18:00:00Z, playlist Real Worlds). After Gliese step, retain typed public hold until 2026-12-09T18:05:00Z for Uranus/Titan. No Studio edits, no publication changes, J2986 untouched."
+        },
+        {
+          "at": "2026-11-28T14:40Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-11-29T18:05:00Z"
         }
       ],
-      "remaining_action": "Record typed public hold on J4000 for 2026-11-29T18:05:00Z first check",
+      "remaining_action": "Verify F-jImX5h7ws Public and PLOw2VKzGCOWU via API at 29 Nov 18:05Z for 6bbbvfCx6zY link, then hold for oASsmqZfWU4 Public at 9 Dec 18:05Z for T3cBBss1F60",
       "kind": "studio",
       "plain": "Connect Earth Spin and Titan to their next films once those films are public",
       "progress": {
@@ -369114,7 +369124,12 @@
         "OWB:028",
         "OWB:032",
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "public",
+        "condition": "F-jImX5h7ws (OWB 028 Gliese) must be Public in authenticated YouTube Data API (plus verified OWB 028 and PLOw2VKzGCOWU series playlist membership) before adding next-film link to Earth Spin 6bbbvfCx6zY. Evidence 2026-11-28T14:38-14:39Z (Orbit Studio CDP 9223, UC_esArsDKd3GJvOkeO0DUog) + 2026-11-28T06:40Z API snapshot: F-jImX5h7ws is Scheduled/private (publishAt 2026-11-29T18:00:00Z; note Studio Details playlist reads Select — check PLOw2VKzGCOWU via API at 29 Nov 18:05Z); oASsmqZfWU4 (OWB 033 Uranus, J2986) is Scheduled/private (publishAt 2026-12-09T18:00:00Z, playlist Real Worlds). After Gliese step, retain typed public hold until 2026-12-09T18:05:00Z for Uranus/Titan. No Studio edits, no publication changes, J2986 untouched.",
+        "check_at": "2026-11-29T18:05:00Z"
+      }
     },
     {
       "id": "J4001",
