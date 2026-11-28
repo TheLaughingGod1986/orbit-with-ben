@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4014 | mini | blocked | gemini | – | qa · J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut) |  |
 | J4015 | mini | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
 | J4020 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J4023 | mini | claimed | gemini | 2026-11-28T18:34Z | review · Finish HOS weekly audit evidence and apply J4020 ruling |  |
+| J4023 | mini | blocked | gemini | – | review · Finish HOS weekly audit evidence and apply J4020 ruling |  |
 | J4024 | mini | open | – | – | for codex · review · Packaging panel (codex): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4025 | mini | open | – | – | for gemini · review · Packaging panel (gemini): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4026 | mini | open | – | – | for cursor · review · Packaging panel (cursor): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
