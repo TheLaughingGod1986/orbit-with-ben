@@ -370312,9 +370312,14 @@
           "at": "2026-11-28T16:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T16:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Verified J4012 ruling authored by Chief Codex in PR #1433 (permits ESO review with full on-screen credit; awaiting Chief merge) and v03 draft in PR #1432"
         }
       ],
-      "remaining_action": "J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut)",
+      "remaining_action": "Verify ESO clip pages (4, 7, 8, 10) and PIA22185 download URLs",
       "due": "2026-12-05T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -370331,11 +370336,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T16:12Z",
+        "of": 5,
+        "at": "2026-11-28T16:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J4012 ruling and clip pages",
+          "Download candidate clips to scratch",
+          "Watch moving video and 9:16 crops",
+          "Write footage review and open PR",
+          "Park for Chief ratification and report"
+        ],
+        "note": "Verified J4012 ruling authored by Chief Codex in PR #1433 (permits ESO review with full on-screen credit; awaiting Chief"
       }
     },
     {
