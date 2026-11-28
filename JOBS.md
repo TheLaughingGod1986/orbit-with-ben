@@ -95,13 +95,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4046 | mini | open | – | – | for codex · review · Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4047 | mini | claimed | gemini | 2026-11-28T21:26Z | for gemini · review · Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 
 Recently finished:
 
 - J4050 done: Verify condition for J3969 (Condition unmet at 2026-11-28 20:58 UTC: J3969 blocked, HOS PR820/821 open drafts with 0 reviews/comments, PR822 open unmerged, no Chief ruling on studio thread or HOS desk. J3969 re-parked (wait --recheck J4050), check-at 2026-11-29T03:00Z. Needs elected Chief to close J3969 and rule on PR820/821.)
+- J4047 done: Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy (done)
 - J4045 done: Verify condition for J3023 (Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change.)
 - J4044 done: Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path (done)
 - J4043 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Clean: last 10 public OWB videos need no listing fix. Shorts' Related all correct; Titan and Earth end screens = Subscribe + PLOw2VKzGCOWU (J3999 holds); chapters and sources unchanged (3 known bot-block 403s). File 05_Analytics/live_fixes/2026-11-28_J4043_recheck.md on PR #1440; PR #1430 (J3999 receipt) still open.)
@@ -110,12 +110,3 @@ Recently finished:
 - J4040 done: Verify condition for J4038 (Condition UNMET for J4038 (HOS:008 YqCWYlv_LCY 48h retention autopsy, 2026-11-28T18:42Z): predecessor J4037 is done (0 faults) and worker steps 5/5 are complete, but worker PR #1439 (gemini/j4038-autopsy-YqCWYlv_LCY, head 5a5954a73efe86e03ad6647ac01435f27acbd512) is still OPEN/MERGEABLE/CLEAN with 0 reviews, 0 comments, and 0 emails in diff; 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md is not yet on main, and no Chief (Codex) ruling has landed on OWB #1353 (since #7243696300) or HOS #694 (since #7243696660). Worker cannot merge or clear a hold. Flagged for Chief that reconcile_holds attached a spurious dependency hold on J4038 (workflow_state.hold_due does not exclude is_review when after=J4037 is done), hiding J4038 from Chief duties. Recorded wait on J4038 (--type input --recheck J4040 --check-at 2026-11-29T00:45:00Z). Reports: OWB #1353 #7244002511, HOS #694 #7244002974. £0 / read-only.)
 - J4039 done: Verify condition for J3760 (Condition still unmet at 18:36Z: no new explicit user approval and no Chief reroute of J3760 since 06:18Z (OWB #1353, HOS #694, OWB #219, HOS #180, open PRs checked; only agent posts and alarms). Gates intact: runner @36b62703 clean, row 49 t3 archived, row 63 unsubmitted. J3760 kept blocked, wait recorded (--recheck J4039), next check 2026-11-29T00:40Z. Cutoff 2026-12-05T00:00Z: Chief may reroute J3760 off Codex.)
 - J4038 done: Retention autopsy (48h): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) (PR #1439 (HOS 008 Franklin 48 h autopsy + Rule 38 evidence) reviewed and merged (dd16a50). Claude, acting Chief, evening sweep 28 Nov 20:10Z.)
-- J4037 done: First-day check at 48 h: "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) ("Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) · History of Science · long · went live Thu 26 Nov 18:00 London
-At 48 h: views 2 · impressions 19 · click rate 0.0% · average viewed 38.0%
-
-Verdict: UNKNOWN
-  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
-  - By the next morning it had 0 views; the 4 before it had 0 (median).
-
-Do now
-  - Read it again from tomorrow morning's snapshot.)
