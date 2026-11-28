@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4013 | mini | blocked | macbook | – | review · J4008: independent review of Geminids v03 and lock decision |  |
 | J4014 | mini | claimed | gemini | 2026-11-28T18:12Z | qa · J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut) |  |
 | J4015 | mini | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
-| J4020 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J4020 | mini | claimed | claudecode | 2026-11-28T18:21Z | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4021 | mini | claimed | macbook-2 | 2026-11-28T19:18Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
