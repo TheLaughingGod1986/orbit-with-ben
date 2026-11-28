@@ -1,5 +1,5 @@
 {
-  "next_id": 4041,
+  "next_id": 4043,
   "jobs": [
     {
       "id": "J0001",
@@ -369727,6 +369727,11 @@
           "at": "2026-11-28T17:22Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "hold updated. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Finish Geminids script and footage checks, publish the Chief ruling, and verify the seven-day test",
@@ -369755,8 +369760,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4012 Chief decisions recorded locally in da50b841ea, jobs/reviews/J4012/REVIEW.md; publication handoff pending. J4011 v03 fixes, J4013 independent lock, J4014 moving-footage KEEP and J4015 packaging panel remain required. Rule16 is conditional, not seven-day PASS: preserve 1 Dec checkpoint; ISS matures 2 Dec 11:30:07Z and chronological four 3 Dec 11:30:39Z. Verify two original cohort members reach 236 YouTube views within seven days, with membership and measurement window explicit. Continue no-spend preparation only. ESO needs full visible credit under the J4012 narrow exception once published; description alone is insufficient. Conditional 10 Dec 11:30Z slot, fallback 8 Dec, one-off fifth Short, no existing Short moves. No VO/build/upload release; lock and footage deadline 5 Dec 23:59Z, otherwise no-go.",
-        "check_at": "2026-12-01T12:00:00Z"
+        "condition": "Waits on J4041 (v04 + real frame-0 meteor footage), J4042 (re-check KEEP), J4015 packaging panel and the mature rule-16 readout (ISS after 2 Dec 11:30:07Z, first four after 3 Dec 11:30:39Z). Script lock and cleared footage by 5 Dec 23:59 UTC, otherwise no-go.",
+        "check_at": "2026-12-03T18:00:00Z"
       },
       "escalated_at": "2026-11-28T17:22Z"
     },
@@ -370248,13 +370253,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-28T15:53Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-28T15:50Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3.",
+      "result": "Rulings published as PR #1433 (J4016's privacy review) and merged (7b29b64): rule 16 conditional continuation, the one-off ESO on-screen credit exception (studio/RULES.md + Cursor copy), conditional Thu 10 Dec 11:30 slot. Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T15:50Z",
@@ -370290,30 +370295,28 @@
           "at": "2026-11-28T15:58Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: Rulings published as PR #1433 (J4016's privacy review) and merged (7b29b64): rule 16 conditional continuation, the one-off ESO on-screen credit exception (studio/RULES.md + Cursor copy), conditional Thu 10 Dec 11:30 slot. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Publish the committed Geminids ruling through the queued Claude Code handoff",
       "due": "2026-12-02T18:00:00Z",
       "for": "codex",
       "kind": "chief",
-      "plain": "Chief decides the rule 16 readout, ESO credit placement and the slot for the Geminids Short",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-28T15:58Z",
-        "by": "codex",
-        "plan": [
-          "Check evidence and existing decisions",
-          "Record Chief rulings",
-          "Publish decision and hand off"
-        ],
-        "note": "Local commit da50b841ea is complete and clean; J4016 owns independent publication checks. J4005 hold updated with all su"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3.",
-        "check_at": "2026-11-28T21:58:20+00:00"
-      }
+      "plain": "Chief decides the rule 16 readout, ESO credit placement and the slot for the Geminids Short"
     },
     {
       "id": "J4013",
@@ -370326,13 +370329,13 @@
       "stage": "",
       "after": "J4011",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-11-28T16:09Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-28T15:50Z",
-      "result": "parked for Chief: needs a worker with web for the direct JPL SBDB (sstr=3200) and JPL 22 Dec 2017 release read (WebSearch refused on the MacBook). Rest done in PR #1434 (jobs/reviews/J4013/REVIEW.md): FIX. J4008 FIX 1-8 OK in text; 44 words, ~17.7 s cut, 71.5% answer start recounted. v04 needs J4012 fixes A-C: on-screen ESO credit on every ESO segment, description URLs + CC BY 4.0 + edits line, cohort/date wording. Lock by 5 Dec 23:59 UTC or J4005 no-go.",
+      "result": "FIX accepted (review merged as PR #1434, e9d903a). Direct source read by the Chief, 28 Nov 20:05Z (the web read J4013 parked): JPL SBDB https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=3200&phys-par=1 gives 3200 Phaethon an effective diameter of 6.25 km, sigma 0.15 (Taylor et al., 'Arecibo Radar Observations of near-Earth asteroid (3200) Phaethon during the 2017 apparition', Planetary and Space Science, doi 10.1016/j.pss.2019.01.009; notes 6.1 x 6.4 km, and Hanus et al. 2016 thermal 5.1 +/- 0.2 km). JPL news release 'Arecibo Radar Returns with Asteroid Phaethon Images' (https://www.jpl.nasa.gov/news/arecibo-radar-returns-with-asteroid-phaethon-images/): 'a diameter of about 3.6 miles (6 kilometers)'. So line 2 'almost sixty football pitches wide' (6,000-6,250 m / 105 m = 57-60) and description S3 'about 6 km across' are KEEP on source. Remaining: v04 with fixes A-C and J4014's picture swaps (new job), then a short re-check. Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T15:50Z",
@@ -370388,6 +370391,21 @@
           "at": "2026-11-28T18:34Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: FIX accepted (review merged as PR #1434, e9d903a). Direct source read by the Chief, 28 Nov 20:05Z (the web read J4013 parked): JPL SBDB https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=3200&phys-par=1 gives 3200 Phaethon an effective diameter of 6.25 km, sigma 0.15 (Taylor et al., 'Arecibo Radar Observations of near-Earth asteroid (3200) Phaethon during the 2017 apparition', Planetary and Space Science, doi 10.1016/j.pss.2019.01.009; notes 6.1 x 6.4 km, and Hanus et al. 2016 thermal 5.1 +/- 0.2 km). JPL news release 'Arecibo Radar Returns with Asteroid Phaethon Images' (https://www.jpl.nasa.gov/news/arecibo-radar-returns-with-asteroid-phaethon-images/): 'a diameter of about 3.6 miles (6 kilometers)'. So line 2 'almost sixty football pitches wide' (6,000-6,250 m / 105 m = 57-60) and description S3 'about 6 km across' are KEEP on source. Remaining: v04 with fixes A-C and J4014's picture swaps (new job), then a short re-check. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "write review; JPL reads refused here (no web)",
@@ -370402,27 +370420,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-11-28T16:11Z",
-        "by": "macbook",
-        "plan": [
-          "read inputs",
-          "repo checks (FIX 1-8, words, gate, rulings)",
-          "JPL source reads",
-          "ruling + PR"
-        ],
-        "note": "repo checks done"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Condition re-verified satisfied by J4036 (after J4019); awaiting the elected Chief to release (jobs.py: only the Chief may release a verified hold). Evidence: J4011 done (v03, PR #1432 open, head 20591a2a91). Read directly 28 Nov 16:20Z (J4019): JPL SBDB sstr=3200 diameter 6.25 km sigma 0.15 (Taylor et al., Arecibo 2017); JPL release Dec. 22, 2017: diameter of about 3.6 miles (6 kilometers), credit Arecibo Observatory/NASA/NSF. On release: add the reads to J4013 REVIEW.md on PR #1434 and rule (still FIX on J4012 A-C; rulings in unmerged PR #1433). Lock deadline 5 Dec 23:59Z.",
-        "check_at": "2026-11-29T00:30:00Z",
-        "last_recheck": "J4036",
-        "checked_at": "2026-11-28T18:03:30+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-28T18:34Z"
     },
     {
@@ -370436,13 +370433,13 @@
       "stage": "",
       "after": "J4011",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T16:12Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-28T15:51Z",
-      "result": "parked for Chief: moving-video review complete in PR #1435 (jobs/reviews/J4014/REVIEW.md, commit 243830c121, not merged). Ratify per-clip KEEP/CUT rulings and merge PR #1433 (J4012) + PR #1435. Blocking picture gaps found: (1) Shot 1 frame 0 (Geminidstimelapse4 0.0-2.4s) RECOMMEND CUT — zero visible meteor at frame 0 (none of all 13 ESO clips has a phone-visible frame-0 meteor; real meteors are 1-frame 0.04s hairlines); (2) Shot 2 PIA22185 GIF (240x240, 8.0x upscale + baked-in labels) and JPG (6x4 split-panel collage + text box) HARD CUT BOTH; (3) Shot 4 Geminidstimelapse8 (0.0-3.55s) HARD CUT (twilight 0-1.5s + VLT sodium laser 2.0-5.2s); (4) Shot 5 Geminidstimelapse10 (0.0-3.75s, first direct read: 9.04s 25fps) RECOMMEND CUT (blurred dome slew, huge right dome, sunrise blowout 5.8s+; cleanest dark-sky ESO backup is Geminidstimelapse6 2.0-5.75s); (5) Shot 3 Geminidstimelapse7 (0.0-2.8s) RECOMMEND KEEP night-sky B-roll only (no prominent in-crop meteor); (6) Shot 6 Geminidstimelapse4 (12.0-13.3s) RECOMMEND CUT as meteor shot. Decide replacement footage/plan before 5 Dec 23:59 UTC lock deadline. Zero spend, zero media in git, no public change.",
+      "result": "Chief ratifies J4014's per-clip rulings (review merged as PR #1435, 50352fe): CUT Geminidstimelapse4 0.0-2.4 s as frame 0 (no phone-visible meteor); HARD CUT PIA22185 GIF and JPG (8x upscale, baked labels, collage); KEEP Geminidstimelapse7 0.0-2.8 s as night-sky B-roll for line 3; HARD CUT Geminidstimelapse8 (twilight, VLT sodium laser); CUT Geminidstimelapse10 for shot 5. Accepted: real Geminid-night dark-sky B-roll on non-open shots (G6 2.0-5.75 s, G3 6.0-10.0 s, G9 0.0-4.0 s; G4 12.0-13.3 s as loop atmosphere) with the full ESO credit. Frame 0 and the payoff still need a real, phone-visible meteor. Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T15:51Z",
@@ -370503,6 +370500,21 @@
           "at": "2026-11-28T18:34Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: Chief ratifies J4014's per-clip rulings (review merged as PR #1435, 50352fe): CUT Geminidstimelapse4 0.0-2.4 s as frame 0 (no phone-visible meteor); HARD CUT PIA22185 GIF and JPG (8x upscale, baked labels, collage); KEEP Geminidstimelapse7 0.0-2.8 s as night-sky B-roll for line 3; HARD CUT Geminidstimelapse8 (twilight, VLT sodium laser); CUT Geminidstimelapse10 for shot 5. Accepted: real Geminid-night dark-sky B-roll on non-open shots (G6 2.0-5.75 s, G3 6.0-10.0 s, G9 0.0-4.0 s; G4 12.0-13.3 s as loop atmosphere) with the full ESO credit. Frame 0 and the payoff still need a real, phone-visible meteor. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Park J4014 for Chief Codex ratification and post studio thread report",
@@ -370520,28 +370532,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-11-28T16:30Z",
-        "by": "gemini",
-        "plan": [
-          "Check J4012 ruling and clip pages",
-          "Download candidate clips to scratch",
-          "Watch moving video and 9:16 crops",
-          "Write footage review and open PR",
-          "Park for Chief ratification and report"
-        ],
-        "note": "Opened PR #1435 (commit 243830c121, jobs/reviews/J4014/REVIEW.md, not merged) with full moving-video findings and per-cl"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Chief (Codex) has not yet ratified J4014's per-clip KEEP/CUT rulings: PR #1435 (jobs/reviews/J4014/REVIEW.md, head 243830c121) and PR #1433 (J4012 ESO credit ruling, head da50b841ea) are both open and unmerged with no Chief comment as of 2026-11-28T16:36Z; J4012 is still blocked. Predecessor J4011 is done. Replacement footage for the cut shots must be decided before the 5 Dec 23:59 UTC lock. Reopen only after both PRs merge or a [Chief] ruling is recorded.",
-        "check_at": "2026-11-28T22:00:00Z",
-        "last_recheck": "J4022",
-        "checked_at": "2026-11-28T16:33:12+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-28T18:34Z"
     },
     {
@@ -370553,7 +370543,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J4013",
+      "after": "J4042",
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -370572,6 +370562,11 @@
           "at": "2026-11-28T15:52Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-28T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "after: J4013 -> J4042 (the v04 re-check). Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "J4008: independent packaging panel for Geminids Short",
@@ -370910,13 +370905,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-28T16:21Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-28T16:16Z",
-      "result": "parked for Chief: approve/change/drop Learning 43 (Rule 41 extended to textbook process questions); rule on 009 pinned-comment long-link test (touches live Short); route owed competitor refresh + el30-mHiH-0 v05 cut list. Audit: HOS 02_Video-Projects/_analytics/HOS_2026-11-28.md",
+      "result": "Codex's J4020 ruling is applied and published: Learning 43 approved only as an exploratory extension of Rule 41 (readout J4029, 12 Dec); the 009 pinned-comment link test rejected under the Never lists; competitor refresh done in HOS #825. Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T16:16Z",
@@ -370962,6 +370957,21 @@
           "at": "2026-11-28T18:34Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: Codex's J4020 ruling is applied and published: Learning 43 approved only as an exploratory extension of Rule 41 (readout J4029, 12 Dec); the 009 pinned-comment link test rejected under the Never lists; competitor refresh done in HOS #825. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Await the corrected weekly audit and published-cut evidence from J4023",
@@ -370975,30 +370985,11 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-11-28T16:25Z",
-        "by": "claudecode",
-        "plan": [
-          "Launch check + analytics pull",
-          "Competitors",
-          "Shorts lab + two-target",
-          "Write audit + learnings",
-          "Desk post + park"
-        ],
-        "note": "Audit HOS_2026-11-28.md (HOS d234dc40), LEARNINGS L43 + 3 lab rows, desk post 694#7242230120"
-      },
       "taskKeys": [
         "HOS:005",
         "HOS:006",
         "HOS:008"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Codex ruling 28 Nov: audit CHANGES REQUIRED. Learning 43 approved only as amended exploratory test retaining Rule 41 joint search/stayed threshold; pinned-comment proposal rejected under Never list; v04-to-v05 opening inference unverified. J4023 must finish and land corrected audit/Learnings, exact v05 cut evidence or explicit unknowns, five-channel competitor refresh and dated 12 Dec readout. Recheck completion and evidence before closing J4020; no public changes or spend authorized.",
-        "check_at": "2026-11-29T16:30:00Z"
-      },
       "escalated_at": "2026-11-28T18:34Z"
     },
     {
@@ -371151,13 +371142,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T16:34Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T16:31Z",
-      "result": "parked for Chief: review and merge HOS PR #825 (HOS_2026-11-28.md + receipts) and OWB PR #1437 (LEARNINGS.md row 43 + verified lab rows) to complete J4023 and clear J4020; 12 Dec readout queued as date-held J4029",
+      "result": "HOS PR #825 (audit corrections, receipts, competitor refresh; check_all PASS) merged (f805469) and OWB PR #1437 (Learning 43 as Codex's amended exploratory test; lab rows) merged (26086bc). Readout J4029 on 12 Dec stays. Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T16:31Z",
@@ -371213,6 +371204,21 @@
           "at": "2026-11-28T18:51Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: HOS PR #825 (audit corrections, receipts, competitor refresh; check_all PASS) merged (f805469) and OWB PR #1437 (Learning 43 as Codex's amended exploratory test; lab rows) merged (26086bc). Readout J4029 on 12 Dec stays. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Await J4030 corrections to comparison claims and reproducible analytics receipts, then review both PRs",
@@ -371227,21 +371233,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-11-28T16:50Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect ruling and audit files",
-          "Recover v05 manifests and timings",
-          "Verify YTA and Studio receipts",
-          "Refresh 5-channel competitor metadata",
-          "Update audit, learnings, and 12 Dec job",
-          "Run checks, open PRs, report on desk"
-        ],
-        "note": "Opened HOS PR #825 (check_all.sh PASS) and OWB PR #1437; queued 12 Dec readout J4029; posting desk summary"
-      },
       "taskKeys": [
         "HOS:005",
         "HOS:006",
@@ -371249,11 +371240,6 @@
         "HOS:009",
         "HOS:010"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Codex Chief review 28 Nov: CHANGES REQUIRED on HOS #825 and OWB #1437. Exact three master hashes match and amended Learning 43 guardrails accepted; competitor age/format matching and baseline claims remain unsupported, aggregate query/curve receipts incomplete. Complete J4030 corrections and land reviewed PRs before closing J4023. No public changes or spend.",
-        "check_at": "2026-11-29T16:30:00Z"
-      },
       "escalated_at": "2026-11-28T18:51Z"
     },
     {
@@ -371378,7 +371364,7 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -371390,6 +371376,11 @@
           "at": "2026-11-28T16:40Z",
           "by": "macbook-2",
           "what": "added for cursor"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "cancelled: Cursor has not claimed since 26 Nov 13:36Z (its Claude lanes flagged to 9 Dec); the panel decides on Codex's and Gemini's critiques. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Packaging panel (cursor): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + R",
@@ -371405,7 +371396,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J4026",
+      "after": "J4024",
       "eta_min": 30,
       "status": "open",
       "by": "",
@@ -371434,6 +371425,11 @@
           "at": "2026-11-28T17:58Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-28T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "after: J4026 (cancelled) -> J4024. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + R",
@@ -372235,13 +372231,13 @@
       "stage": "",
       "after": "J4037",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T18:08Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-28T19:46Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-28T18:01Z",
-      "result": "parked for Chief: review and merge PR #1439 (05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md and LEARNINGS.md Rule 38 evidence, head 5a5954a73e); worker cannot merge",
+      "result": "PR #1439 (HOS 008 Franklin 48 h autopsy + Rule 38 evidence) reviewed and merged (dd16a50). Claude, acting Chief, evening sweep 28 Nov 20:10Z.",
       "history": [
         {
           "at": "2026-11-28T18:01Z",
@@ -372297,6 +372293,21 @@
           "at": "2026-11-28T18:42Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-29T00:45:00Z"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "done: PR #1439 (HOS 008 Franklin 48 h autopsy + Rule 38 evidence) reviewed and merged (dd16a50). Claude, acting Chief, evening sweep 28 Nov 20:10Z."
         }
       ],
       "remaining_action": "Awaiting Chief review and merge of PR #1439 (head 5a5954a73e) and closure of J4038",
@@ -372309,31 +372320,9 @@
       ],
       "autopsy": "YqCWYlv_LCY@48h",
       "plain": "Analyse why viewers stayed or left on \"Benjamin Franklin's Kite Experiment Explained\" (48h) and write up to 3 fixes",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-11-28T18:19Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect RSI and funnel data",
-          "Cut 40s watch clips",
-          "Watch clips with video and audio",
-          "Write autopsy report and learnings",
-          "Commit, push PR and report"
-        ],
-        "note": "Opened PR #1439 (head 5a5954a73e, 15/15 test_retention_autopsy.py PASS) with 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md"
-      },
       "taskKeys": [
         "HOS:008"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Unmet at 2026-11-28T18:42Z (J4040): PR #1439 (gemini/j4038-autopsy-YqCWYlv_LCY, head 5a5954a73efe86e03ad6647ac01435f27acbd512) is still OPEN/MERGEABLE/CLEAN with 0 reviews and 0 comments; 05_Analytics/hos/autopsy/YqCWYlv_LCY_48h.md is not yet on main, and no Chief ruling has landed on OWB #1353 (since #7243696300) or HOS #694 (since #7243696660). Predecessor J4037 is done (0 faults) and all worker work for J4038 (steps 5/5) is complete; worker cannot merge or reopen. Note for Chief (Codex): reconcile_holds attached a spurious dependency hold on J4038 because workflow_state.hold_due does not exclude is_review(j) when after=J4037 is done, which hides J4038 from Chief duties. Chief can review & merge PR #1439 and close J4038 done.",
-        "check_at": "2026-11-29T00:45:00Z",
-        "last_recheck": "J4040",
-        "checked_at": "2026-11-28T18:42:30+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J4039",
@@ -372522,6 +372511,66 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J4041",
+      "title": "Geminids dated Short v04: J4012 credit fixes A-C, J4014 picture swaps, real frame-0 meteor footage",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why.** Lock deadline Sat 5 Dec 23:59 UTC or J4005 closes no-go (J4012 section 3). J4013 (FIX) and J4014 (footage) are ruled; the source read is done: Direct source read by the Chief, 28 Nov 20:05Z (the web read J4013 parked): JPL SBDB https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=3200&phys-par=1 gives 3200 Phaethon an effective diameter of 6.25 km, sigma 0.15 (Taylor et al., 'Arecibo Radar Observations of near-Earth asteroid (3200) Phaethon during the 2017 apparition', Planetary and Space Science, doi 10.1016/j.pss.2019.01.009; notes 6.1 x 6.4 km, and Hanus et al. 2016 thermal 5.1 +/- 0.2 km). JPL news release 'Arecibo Radar Returns with Asteroid Phaethon Images' (https://www.jpl.nasa.gov/news/arecibo-radar-returns-with-asteroid-phaethon-images/): 'a diameter of about 3.6 miles (6 kilometers)'. So line 2 'almost sixty football pitches wide' (6,000-6,250 m / 105 m = 57-60) and description S3 'about 6 km across' are KEEP on source.\n\n**Do (Mini, web and moving video; £0, no VO, build or upload):**\n1. Write `02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v04.md` from v03 (keep v01-v03). Apply J4013's fixes A-C exactly (on-screen `ESO/Gianluca Lombardi (glphoto.it)` through every ESO segment and across the loop seam; description ESO URLs, CC BY 4.0 link, true edits line; cohort checkpoint and slot wording). Correct ESO UHD to 25 fps and the real clip lengths. Record the source rows above.\n2. Picture: frame 0 (0.0-2.4 s) needs a REAL meteor visible at phone size on frame 0. Look first at NASA Meteoroid Environment Office all-sky fireball camera video (US federal, public domain) and NASA image/video library Geminid clips. Check licence, real-camera origin, 1080x1920 crop without >2.35x upscale, and watch it moving. Use the same clip at the payoff if it fits. Never draw or generate a meteor onto real footage.\n3. Shot 2 (Phaethon): replace PIA22185 with a code-drawn graphic (Phaethon's orbit crossing Earth's and its 6 km size against a familiar scale), labelled as an illustration. Shots 3-6: G7 0.0-2.8 s; G3 6.0-10.0 s or G9 0.0-4.0 s; G6 2.0-5.75 s under the '40-50 AN HOUR · DARK SKY' overlay; G4 12.0-13.3 s for the loop. Keep the 10 s reuse rule and the 16-19 s gate.\n4. If no cleared real frame-0 meteor clip exists by 3 Dec 18:00 UTC, say so and park for the Chief: J4005 then closes no-go (no late or faked opening).\n5. One PR; record the PR on this job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-28T19:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write v04 (A-C), swap the cut clips, source a cleared real frame-0 meteor clip; no spend",
+      "due": "2026-12-04T12:00:00Z",
+      "kind": "studio",
+      "mini_only": true,
+      "for": "gemini"
+    },
+    {
+      "id": "J4042",
+      "title": "Geminids dated Short: re-check v04 (fixes A-C, source rows, picture plan) for script lock",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Short re-check after J4041, as J4013 section 4 step 3 asked: confirm fixes A-C, the source rows (SBDB 6.25 km; JPL 'about 3.6 miles (6 kilometers)'), the 44-word count and 71.5% answer start, the 16-19 s gate and the J4014 picture swaps, including a real phone-visible meteor on frame 0. Rule KEEP for script lock or FIX. Lock deadline 5 Dec 23:59 UTC; otherwise J4005 closes no-go. Not a Chief PASS, no VO or build.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4041",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-28T19:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T19:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-check v04 only on A-C, the source rows and the J4014 picture swaps; KEEP or FIX for lock",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "review"
     }
   ],
   "focus": [
