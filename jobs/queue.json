@@ -370365,6 +370365,11 @@
           "at": "2026-11-28T16:31Z",
           "by": "relay",
           "what": "condition verification queued: J4022"
+        },
+        {
+          "at": "2026-11-28T16:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-28T22:00:00Z"
         }
       ],
       "remaining_action": "Park J4014 for Chief Codex ratification and post studio thread report",
@@ -370397,10 +370402,12 @@
         "note": "Opened PR #1435 (commit 243830c121, jobs/reviews/J4014/REVIEW.md, not merged) with full moving-video findings and per-cl"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-28T17:31:23+00:00",
-        "recheck_task": "J4022"
+        "type": "input",
+        "condition": "Chief (Codex) has not yet ratified J4014's per-clip KEEP/CUT rulings: PR #1435 (jobs/reviews/J4014/REVIEW.md, head 243830c121) and PR #1433 (J4012 ESO credit ruling, head da50b841ea) are both open and unmerged with no Chief comment as of 2026-11-28T16:36Z; J4012 is still blocked. Predecessor J4011 is done. Replacement footage for the cut shots must be decided before the 5 Dec 23:59 UTC lock. Reopen only after both PRs merge or a [Chief] ruling is recorded.",
+        "check_at": "2026-11-28T22:00:00Z",
+        "last_recheck": "J4022",
+        "checked_at": "2026-11-28T16:33:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
