@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J4008 | mini | open (after J4007) | – | – | review · J4005: independently review corrected Geminids draft and test eligibility |  |
+| J4008 | mini | claimed | claudecode | 2026-11-28T17:47Z | review · J4005: independently review corrected Geminids draft and test eligibility |  |
 
 Recently finished:
 
