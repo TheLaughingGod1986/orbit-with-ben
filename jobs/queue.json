@@ -370256,6 +370256,11 @@
           "at": "2026-11-28T16:16Z",
           "by": "relay",
           "what": "condition verification queued: J4019"
+        },
+        {
+          "at": "2026-11-28T16:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-28T18:00:00Z"
         }
       ],
       "remaining_action": "write review; JPL reads refused here (no web)",
@@ -370284,10 +370289,12 @@
         "note": "repo checks done"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-28T17:16:38+00:00",
-        "recheck_task": "J4019"
+        "type": "input",
+        "condition": "Condition verified satisfied by J4019; awaiting the elected Chief to release (jobs.py: only the Chief may release a verified hold). Evidence: J4011 done (v03, PR #1432). Read directly 28 Nov 16:20Z: JPL SBDB sstr=3200 diameter 6.25 km sigma 0.15 (Taylor et al., Arecibo 2017); JPL release Dec. 22, 2017 'Arecibo Radar Returns with Asteroid Phaethon Images': 'diameter of about 3.6 miles (6 kilometers)', credit Arecibo Observatory/NASA/NSF. Line 2 and description S3 supported. On release: add the reads to J4013 REVIEW.md on PR #1434 and rule (still FIX on J4012 A-C; rulings in unmerged PR #1433). Lock deadline 5 Dec 23:59Z.",
+        "check_at": "2026-11-28T18:00:00Z",
+        "last_recheck": "J4019",
+        "checked_at": "2026-11-28T16:18:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
