@@ -368853,9 +368853,14 @@
           "at": "2026-11-28T14:39Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T14:40Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Read REVIEW_02.md ruling; starting bounded FIX repairs on PR #1429"
         }
       ],
-      "remaining_action": "Correct the audit evidence and cohort counts, mark the redundant test dropped, then submit the corrected report for review",
+      "remaining_action": "Inspect PR #1429 diff and check upload receipts/hashes and Muons/YR4 records",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -368872,11 +368877,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T14:39Z",
+        "of": 5,
+        "at": "2026-11-28T14:40Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR #1429 & check provenance",
+          "Verify upload SHA-256 & cut metadata (YR4/ISS/Equator/Muons)",
+          "Recompute mature cohort & runtime conversions",
+          "Update audit, appendix, LEARNINGS & PR #1429",
+          "Verify, push, park for Chief & report"
+        ],
+        "note": "Read REVIEW_02.md ruling; starting bounded FIX repairs on PR #1429"
       }
     },
     {
