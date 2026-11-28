@@ -1,5 +1,5 @@
 {
-  "next_id": 4029,
+  "next_id": 4030,
   "jobs": [
     {
       "id": "J0001",
@@ -371232,6 +371232,36 @@
       ],
       "remaining_action": "Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049",
       "kind": "chief"
+    },
+    {
+      "id": "J4029",
+      "title": "HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Date-held Rule 41 / Learning 43 readout for History of Science (queued by J4023 per Acting Chief Codex ruling on J4020, 28 Nov 2026). Read-only analytics readout (£0, no Studio/YouTube/schedule changes).\n\n1. Read live read-only HOS YouTube Analytics (YT_ANALYTICS_REFRESH_TOKEN_HOS) and dated Studio read (`05_Analytics/hos/studio_ctr.json`) for the Rule 41 / Learning 43 exploratory cohort, preserving exact pre-outcome classifications logged on 28 Nov 2026 (do NOT change titles/cuts/schedules or silently substitute held Shorts):\n   - `4sYTV_rQcqs` (*How Does a Lightning Rod Work?*, scheduled `2026-11-29T11:30Z`, pre-classified **process** [device-mechanism]; first-7d window `2026-11-29..2026-12-05`, mature by `2026-12-12T18:00Z`).\n   - `9ETHUOUH5-A` (*How Did Newton Discover Gravity?*, scheduled `2026-12-05T11:30Z`, pre-classified **named-entity**; first-7d window `2026-12-05..2026-12-11` ends `12 Dec 11:30Z`; note exact settled YTA lag if <7 settled days).\n   - `mpK3D6S7WLk` (*What Killed the Dinosaurs?*, Private unscheduled as of 28 Nov, pre-classified **named-entity**).\n   - `sMPlMuxK3YU` (*Are Birds Really Dinosaurs?*, Private unscheduled as of 28 Nov, pre-classified **named-entity**).\n   - Also report any other Rule 41 eligible named-subject HOS Shorts that aired during the Rule 41 window (`__UtUYdEUwg`, `f_-BsKZf8X0`, `OhdDVA9kWBk`), keeping them clearly separated from the 4-Short observational cohort.\n2. Score mature first-7-day windows against the retained joint experimental threshold: `>=30` `YT_SEARCH` views in the first 7 days AND `>=45%` stayed-to-watch on `>=2` of 4 eligible Shorts (noting this is an experimental threshold, NOT a replacement for house targets `60%` stayed / `70%` avg viewed).\n3. Enforce all ruling guardrails: `<100` Studio views is inconclusive; distinguish feed (`SHORTS`) from search (`YT_SEARCH`) views; name any later immature or unscheduled Shorts without treating them as failures; if fewer than 2 process examples have matured, record the Learning 43 process-question extension as **inconclusive** (the mixed cohort cannot prove a process-title advantage).\n4. Record the readout in `05_Analytics/LEARNINGS.md` (rows 41 and 43) via clean worktree PR and post summary on HOS desk `#694` for Chief ruling. No spend, no public changes.\n",
+      "ref": "J4023",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-11-28T16:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T16:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-12T18:00:00Z, then run read-only Rule 41 / Learning 43 readout",
+      "due": "2026-12-12T22:00:00Z",
+      "kind": "review",
+      "plain": "Read out HOS Rule 41 and exploratory Learning 43 on 12 Dec 2026 after first-seven-day windows settle"
     }
   ],
   "focus": [
