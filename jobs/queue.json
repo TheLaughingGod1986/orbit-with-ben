@@ -373538,13 +373538,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-28T22:32Z",
-      "eta": "2026-11-29T00:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T22:30Z",
-      "result": "",
+      "result": "Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z.",
       "history": [
         {
           "at": "2026-11-28T22:30Z",
@@ -373575,6 +373575,11 @@
           "at": "2026-11-28T22:33Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J3871 wait recorded (c68bef6b1c), next check 2026-11-29T04:35Z"
+        },
+        {
+          "at": "2026-11-28T22:33Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z."
         }
       ],
       "remaining_action": "Finishing and reporting",
@@ -373604,7 +373609,8 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "done_ref": "c68bef6b1c"
     }
   ],
   "focus": [
