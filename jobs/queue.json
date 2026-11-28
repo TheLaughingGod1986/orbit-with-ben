@@ -373333,9 +373333,14 @@
           "at": "2026-11-28T21:38Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-28T21:39Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: channel-audit.ts: 80 uploads, 0 contract errors; 45 public; 10 longs in scope (8 public, 2 scheduled)"
         }
       ],
-      "remaining_action": "Reading HOS rules and listing live videos",
+      "remaining_action": "Pulling each live/scheduled listing (descriptions, Related, end screens)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -373347,17 +373352,26 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-28T21:38Z",
+        "at": "2026-11-28T21:39Z",
         "by": "claudecode",
         "plan": [
           "Read HOS rules and list live videos",
           "Pull each listing via Data API",
           "Check chapters, sources, end screens, Related",
           "Commit fix list and report"
-        ]
-      }
+        ],
+        "note": "channel-audit.ts: 80 uploads, 0 contract errors; 45 public; 10 longs in scope (8 public, 2 scheduled)"
+      },
+      "taskKeys": [
+        "HOS:004",
+        "HOS:005",
+        "HOS:006",
+        "HOS:007",
+        "HOS:008",
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
