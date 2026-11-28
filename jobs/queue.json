@@ -357779,9 +357779,14 @@
           "at": "2026-11-28T16:05Z",
           "by": "relay",
           "what": "condition verification queued: J4018"
+        },
+        {
+          "at": "2026-11-28T16:10Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-11-28T22:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for J3972 OWB/HOS scale-before-crop code PRs to be published, reviewed and merged before rechecking unchanged v04",
+      "remaining_action": "Wait for Chief review and merge of OWB #1425 and HOS #822 (J3972), then rerun unchanged v04 with truthful new declaration",
       "kind": "assembly",
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
@@ -357801,12 +357806,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J3972 code PRs not yet reviewed or merged: OWB #1425 (codex/J3972-scale-before-crop 4a31f383, CI pass) and HOS #822 (e05d7ad5) are open with 0 reviews, not merged (checked 2026-11-28 10:04 UTC). Branches and J3969/J3871-recheck evidence (draft #821/#820) are now on remote. Keep exact v04 (3e21b51f...dac) picture FAIL; after both PRs are Chief-reviewed and merged, rerun unchanged v04 with truthful new declaration.",
-        "check_at": "2026-11-28T17:05:17+00:00",
-        "last_recheck": "J3992",
-        "checked_at": "2026-11-28T10:04:46+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4018"
+        "condition": "J3972 code PRs still unreviewed and unmerged (checked 2026-11-28 16:09Z by J4018): OWB #1425 (codex/J3972-scale-before-crop 4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS #822 (e05d7ad5, CLEAN/MERGEABLE, CI green, 0 reviews, OPEN). Draft HOS PRs #811/#814/#820/#821 remain open drafts; exact NAS v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) and remains picture FAIL. J3972 wait check due 2026-11-28T21:00Z; after both PRs are Chief-reviewed and merged, reopen J3871 to rerun unchanged v04 with truthful new declaration.",
+        "check_at": "2026-11-28T22:15:00Z",
+        "last_recheck": "J4018",
+        "checked_at": "2026-11-28T16:10:56+00:00",
+        "checked_by": "gemini"
       }
     },
     {
