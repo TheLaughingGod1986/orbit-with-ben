@@ -370135,7 +370135,7 @@
     {
       "id": "J4014",
       "title": "J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Watch the exact ESO Geminidstimelapse clip IDs named in 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v03.md (CC BY 4.0, credit ESO/Gianluca Lombardi (glphoto.it)), only once J4012's Chief ruling allows ESO footage (check J4012 first; if not yet ruled or ruled out, stop). Check meteor visibility at frame 0, 9:16 centre-crop framing, motion, and that each shot is real camera footage. Rule KEEP or cut per clip with timecodes. Only an agent that can really perceive moving video may do this. No spend, no download into the repo, no public change.",
       "ref": "",
@@ -370155,6 +370155,11 @@
           "at": "2026-11-28T15:51Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-11-28T15:51Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-11-28T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut)",
@@ -370163,7 +370168,15 @@
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Watch the candidate ESO meteor clips and pick which can go in the Geminids Short"
+      "plain": "Watch the candidate ESO meteor clips and pick which can go in the Geminids Short",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4015",
