@@ -97,6 +97,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4044 | mini | claimed | gemini | 2026-11-28T22:32Z | studio · Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path |  |
 | J4045 | mini | claimed | macbook-2 | 2026-11-28T22:33Z | review · Verify condition for J3023 |  |
+| J4046 | mini | open | – | – | for codex · review · Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
+| J4047 | mini | open | – | – | for gemini · review · Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
+| J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
+| J4049 | cloud | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 
 Recently finished:
 
