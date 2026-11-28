@@ -370677,9 +370677,14 @@
           "at": "2026-11-28T16:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T16:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: write review; JPL reads refused here (no web)",
+      "remaining_action": "Checking whether the job J4013 waits on is really finished",
       "kind": "review",
       "recheck_of": "J4013",
       "due": "2026-11-28T17:16:38+00:00",
@@ -370697,8 +370702,11 @@
         "of": 3,
         "at": "2026-11-28T16:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the waiting job and its history",
+          "Check the condition and gates",
+          "Reopen or re-park the waiting job"
+        ]
       }
     },
     {
