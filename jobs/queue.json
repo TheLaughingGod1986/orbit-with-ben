@@ -368975,16 +368975,21 @@
           "at": "2026-11-28T14:24Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Fresh API (14:18Z) & Studio CDP 9223 (14:22-14:23Z) reads complete: verified UC_esArsDKd3GJvOkeO0DUog, canonical public playlist PLOw2VKzGCOWU (12 items, T3cBBss1F60 pos 10, 6bbbvfCx6zY pos 11), endscreens match brief (T3cBBss1F60 Subscribe+BestForViewer 565.433-585.433s; 6bbbvfCx6zY Subscribe+VBaYRPp85Sw 426.299-446.299s), both running Test & Compare active; xvarZP2aYyE verified intact Private scheduled 2026-11-30T11:30:00Z; MScK2CK2ZFg verified Public with Related VBaYRPp85Sw."
+        },
+        {
+          "at": "2026-11-28T14:29Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Fixes 1-2 complete & verified on reload: T3cBBss1F60 endscreen Subscribe (6920641910570199952) + Playlist PLOw2VKzGCOWU (7236763984296743239) at 565.433-585.433s (read 14:27:31Z); 6bbbvfCx6zY endscreen Subscribe (6240688411120120259) + Playlist PLOw2VKzGCOWU (16746466115345123421) at 426.299-446.299s (read 14:28:55Z). Both non-overlapping."
         }
       ],
-      "remaining_action": "Updating end screens on T3cBBss1F60 and 6bbbvfCx6zY to playlist PLOw2VKzGCOWU while preserving Subscribe, exact timings, and active tests",
+      "remaining_action": "Adding exact series playlist line above Sources in T3cBBss1F60 and 6bbbvfCx6zY descriptions via Studio UI, saving separately, and reading back descriptions + active test states",
       "due": "2026-11-29T12:00:00Z",
       "kind": "studio",
       "plain": "Add series links to Titan and Earth Spin and check the upcoming comet Short",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-11-28T14:24Z",
+        "at": "2026-11-28T14:29Z",
         "by": "gemini",
         "plan": [
           "Read rules, audit & fresh API/Studio state",
@@ -368994,7 +368999,7 @@
           "Direct check xvarZP2aYyE & reconcile MScK2CK2ZFg",
           "Commit evidence PR/follow-up & post receipt"
         ],
-        "note": "Fresh API (14:18Z) & Studio CDP 9223 (14:22-14:23Z) reads complete: verified UC_esArsDKd3GJvOkeO0DUog, canonical public "
+        "note": "Fixes 1-2 complete & verified on reload: T3cBBss1F60 endscreen Subscribe (6920641910570199952) + Playlist PLOw2VKzGCOWU "
       },
       "taskKeys": [
         "OWB:032",
