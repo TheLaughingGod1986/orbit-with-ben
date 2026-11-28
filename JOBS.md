@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4008 | mini | claimed | claudecode | 2026-11-28T17:47Z | review · J4005: independently review corrected Geminids draft and test eligibility |  |
 | J4011 | mini | open | – | – | script · J4008: Geminids dated Short v03 script fixes |  |
+| J4012 | any | open | – | – | for codex · chief · J4008: Chief rulings for Geminids Short (rule 16 readout, ESO credit, slot) |  |
 
 Recently finished:
 
