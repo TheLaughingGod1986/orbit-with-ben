@@ -1,7 +1,7 @@
 # Dated-event Short: Geminid meteor shower, night of 13–14 December 2026 (v03)
 
 - **Job:** `J4011`, the script revision asked for by the J4008 independent review (`jobs/reviews/J4008/REVIEW.md` section 5, commit `2830ccf3d2`).
-- **Prepared by:** `macbook-2` (worker, MacBook, 28 Nov 2026). **Draft only. Not locked for VO, picture or publication. No PASS claimed. No clip is KEEP.**
+- **Prepared by:** `macbook-2` (worker, MacBook, 28 Nov 2026). **Revised by:** `macbook` (28 Nov 2026) per the Chief FIX on PR #1432 head `cb919642d8` (codex reopen, 16:04Z): timing arithmetic corrected, answer start brought to ≥70% of the full cut with no exception, cohort kept conditional under J4012, and the clip-4 return at 9.8 s replaced (section 8). **Draft only. Not locked for VO, picture or publication. No PASS claimed. No clip is KEEP.**
 - **Earlier versions kept unchanged:** v01 `2026-12-14_geminids-rock-not-comet.md`, v02 `2026-12-14_geminids-rock-not-comet_v02.md`.
 - **Spend:** £0. No TTS, no generation, no build, no YouTube, Buffer or Studio change.
 - **Lock deadline:** Sat 5 Dec 2026. If the script isn't locked by then, J4005 closes no-go. Don't publish late.
@@ -16,38 +16,40 @@
 | 1. Line 2 size | "almost fifty football pitches wide" (NASA Science 5.10 km) | **"almost sixty football pitches wide"**: JPL SBDB 6.25 ± 0.15 km from the Arecibo radar shown in shot 2; JPL 22 Dec 2017 release "about 3.6 miles (6 kilometers)". 6,250 m ÷ 105 m ≈ 59.5; 6,000 m ÷ 105 m ≈ 57.1. Same word count. New source S5. |
 | 2. Description S3 | "about 5 km across" | **"about 6 km across"** |
 | 3. Description S4 | "Look from anywhere dark after mid-evening … the broad peak lasts most of the 14th." | Evening advice scoped to the **Northern Hemisphere**; the Southern Hemisphere line follows IMO ("only around local midnight or so"); peak length now IMO's own words, high rates "over roughly 10–12 hours", with IMO named. |
-| 4. Length | 50 words, ≈19.8 s, cited the stale 22–27 s band | **46 words**, ≈17.9 s of speech, tail ≤1.0 s, so the cut is ≤18.9 s, inside the **16.0–19.0 s** gate (`studio/RULES.md`, Ben 19 Nov 2026). Trimmed lines 1 and 3 only; line 4's "Perfect skies" qualifier and the line-5 answer are untouched. Answer-start share recomputed: **≈68%** (section 3). |
+| 4. Length | 50 words, ≈19.8 s, cited the stale 22–27 s band | **44 words**, ≈17.1 s of speech, tail ≤0.6 s, so the cut is ≈17.7 s, inside the **16.0–19.0 s** gate (`studio/RULES.md`, Ben 19 Nov 2026). Line 1 trimmed; line 3 back to v02's wording; line 6 ("So look up") cut so the answer is the last line; line 4's "Perfect skies" qualifier and the line-5 answer are untouched. Answer-start share: **≈71% of the full cut** (section 3). |
 | 5. Shot 2 credit | `NASA/JPL-Caltech/Arecibo Observatory/USRA/NSF` | **`Arecibo Observatory/NASA/NSF`** (PIA22185; 1440×960 still and an animated GIF both exist) |
 | 6. Footage | Open gap, no IDs | Exact ESO clip IDs and source intervals for every footage shot (section 5). Still **not KEEP** and still subject to the Chief's ESO credit ruling. |
 | 7. IMO page label | "printed pp. 20–21 (PDF pp. 19–20)", quote not captured | Printed pp. 20–21 = **1-indexed PDF pp. 20–21**. IMO quotes pasted (section 6, S3). |
-| 8. Shot 7 asset | "Orbit looking up (existing approved Orbit asset)", unnamed | **Replaced with a further real ESO meteor clip** (`Geminidstimelapse7`, a later stretch). No Orbit asset is needed, so none has to be named. |
+| 8. Shot 7 asset | "Orbit looking up (existing approved Orbit asset)", unnamed | **Replaced with real ESO meteor footage** (`Geminidstimelapse4`, a later stretch, 14.0 s after its first showing; section 5). No Orbit asset is needed, so none has to be named. |
 
 ## 2. Rule 16 cohort and slot
 
-Unchanged from v02 and the J4008 review (sections 3 and 4 there). The cohort meets its pass condition on YouTube views (YR4 and ISS are both over 236); the formal readout is the Chief's, set for 1 Dec 2026. Recommended slot for the Chief: **Thu 10 Dec 2026, 11:30 UTC**; fallback Tue 8 Dec 11:30 UTC. No slot lock here. If the 1 Dec readout fails, this candidate closes no-go.
+Unchanged from v02 and the J4008 review (sections 3 and 4 there). **The cohort is conditional:** it is not passed until the Chief's rule 16 readout under **J4012** at the **1 Dec 2026** checkpoint. Nothing in this file counts as that readout. Recommended slot for the Chief: **Thu 10 Dec 2026, 11:30 UTC**; fallback Tue 8 Dec 11:30 UTC. No slot lock here. If the 1 Dec readout fails, this candidate closes no-go.
 
 ## 3. Length and answer-start share (recorded against the 16.0–19.0 s gate)
 
-- **Words:** 46 (6 + 10 + 6 + 9 + 12 + 3), counted by whitespace.
-- **Estimate:** 46 ÷ 2.7 words/s ≈ 17.0 s of speech + five 0.2 s pauses ≈ **17.9 s** to the end of "up". Tail after "up" **≤1.0 s** (tighter than v02's 1.5 s) so the cut lands at **≤18.9 s**. Measure it on the VO take: if the take runs over 18.0 s to "up", shorten the tail first; if the cut still passes 19.0 s, trim line 3 to "Earth crosses it yearly." (4 words) and re-measure.
-- **Gate:** 16.0–19.0 s (warns outside). Under the 40 s Never line. The old 22–27 s band is no longer cited.
-- **Answer start (rule 6):** 31 words before line 5 ≈ 11.5 s + four pauses ≈ **12.2 s of ≈17.9 s ≈ 68%** (≈65% of an 18.9 s cut). That is **under 70%**. The review foresaw this: trimming lines 1–4 to meet the length gate pulls the answer earlier. Measure on the VO take; if it is still under 70%, **the Chief records a dated-test exception** (the length gate and "trim lines 1–4, not the answer" both come from the review), or rules a different trim. No PASS claimed.
+- **Correction to the first v03 draft (Chief FIX):** it gave 46 words as "≈17.9 s". The right sum is 46 ÷ 2.7 = 17.04 s + five 0.2 s pauses = **18.04 s** before any tail, so a 1.0 s tail would have made 19.04 s, outside the gate. That version is gone.
+- **Words now:** 44 (6 + 10 + 7 + 9 + 12), counted by whitespace. Five lines, four pauses.
+- **Estimate:** 44 ÷ 2.7 words/s = 16.30 s of speech + four 0.2 s pauses = **17.10 s** to the end of "fifty". Tail after "fifty" **≤0.6 s**, then the hard loop to line 1, so the full cut is **≈17.7 s**.
+- **Gate:** 16.0–19.0 s (warns outside). Under the 40 s Never line. The old 22–27 s band is no longer cited. A slower take still fits: at 2.5 words/s the speech runs 18.40 s and the cut 19.0 s, so on a slow take shorten the tail first.
+- **Answer start (rule 6), against the full cut:** 32 words before line 5 = 11.85 s + four pauses = **12.65 s**. 12.65 ÷ 17.70 = **71.5%** (≥70%, no exception asked for). It holds at any reading speed because the answer is now the last line: at 2.5 words/s it is 13.60 ÷ 19.00 = 71.6%. It drops under 70% only if the tail passes about 0.97 s at 2.7 words/s, so the ≤0.6 s tail is a lock condition. Measure on the VO take and record the measured share. No PASS claimed.
+- **How 70% was reached (no payoff exception):** the answer line is unchanged. "So look up" (3 words of tail-end call to action) is cut, so the answer closes the film and loops straight into the question. Line 3 goes back to v02's "Earth ploughs through its trail every year." (+1 word before the answer, already reviewed in J4008).
 
 ## 4. Script and package
 
-### VO (46 words; ≈17.9 s estimated; measure at lock)
+### VO (44 words; ≈17.1 s of speech, ≈17.7 s cut; measure at lock)
 
 | # | Line | Words | Est. time |
 |---|---|---|---|
 | 1 | How many Geminids can you see? | 6 | 0.0–2.2 s ("Geminids" is word 3, at about 0.8 s) |
 | 2 | They're grit from asteroid Phaethon, almost sixty football pitches wide. | 10 | 2.4–6.1 s |
-| 3 | Earth crosses its trail every year. | 6 | 6.3–8.5 s |
-| 4 | Perfect skies give a hundred and twenty an hour. | 9 | 8.7–12.0 s |
-| 5 | From somewhere dark, the night of the thirteenth, expect forty or fifty. | 12 | 12.2–16.6 s (**answer start ≈ 12.2 s**) |
-| 6 | So look up. | 3 | 16.8–17.9 s, tail ≤1.0 s, hard loop to line 1 |
+| 3 | Earth ploughs through its trail every year. | 7 | 6.3–8.9 s |
+| 4 | Perfect skies give a hundred and twenty an hour. | 9 | 9.1–12.4 s |
+| 5 | From somewhere dark, the night of the thirteenth, expect forty or fifty. | 12 | 12.65–17.1 s (**answer start ≈ 12.65 s, 71.5% of the cut**); tail ≤0.6 s, hard loop to line 1 |
 
 - Line 1 now matches the title's words exactly ("How many Geminids can you see"), and still names the subject inside about 1 s. "really" and "this December" are cut; line 5 carries the date.
-- Line 3 "ploughs through" became "crosses" (one word shorter, same meaning, no number in it).
+- Line 3 keeps v02's "ploughs through" (the first v03 draft's "crosses" is undone to put one more word before the answer).
+- No closing "So look up": the answer ends the film, and the loop goes from "forty or fifty" straight back to "How many Geminids can you see?".
 - Line 2 surprise (an asteroid, not a comet) stays as the reason the shower exists.
 - Everyday scale: "almost sixty football pitches wide" (6.25 km ÷ 105 m ≈ 59.5; at the release's rounded 6 km, ≈57.1). Both round to "almost sixty".
 - Say "a hundred and twenty" and "forty or fifty". Phaethon is said "FAY-uh-thon".
@@ -57,7 +59,7 @@ Unchanged from v02 and the J4008 review (sections 3 and 4 there). The cohort mee
 - **Title (45 characters):** `How Many Geminids Can You See on December 13?`
 - **Frame-0 hook caption (one yellow `#FFE000` keyword):** `HOW MANY **METEORS**?`
 - **Cover text (2 words, none shared with the title):** `DARK SKIES`
-- **The one teaching overlay (12.2–16.0 s, at the answer):** `40–50 AN HOUR · DARK SKY`
+- **The one teaching overlay (12.65–16.4 s, at the answer):** `40–50 AN HOUR · DARK SKY`
 - **Description (no clock time):**
 
   > The Geminids peak on the night of 13–14 December 2026. Under perfect skies observers can see up to 120 meteors an hour; from a dark site, expect about 40 to 50. They come from asteroid 3200 Phaethon, about 6 km across, not from a comet like most showers. In the Northern Hemisphere, look from anywhere dark from mid-evening on; in the Southern Hemisphere the radiant only rises around midnight. The International Meteor Organization expects high rates over roughly 10–12 hours around the peak on the 14th. The Moon is a thin crescent that sets early, so it won't spoil the view.
@@ -78,17 +80,19 @@ Every shot ≤4 s; cut 1 to a different scene by 2.8 s (rule 40); one overlay on
 | Film time | Shot | Source (exact ID and source interval) |
 |---|---|---|
 | 0.0–2.4 s | Real Geminid time-lapse over Paranal, meteors moving at frame 0, caption `HOW MANY METEORS?` | ESO `Geminidstimelapse4`, src 0.0–2.4 s (clip 17 s) |
-| 2.4–5.4 s | Asteroid Phaethon radar images, Arecibo, Dec 2017 | NASA Photojournal **PIA22185**, credit `Arecibo Observatory/NASA/NSF`. Animated GIF preferred (motion), else the 1440×960 still with a smooth push. Check the 9:16 upscale against the 2.35× limit at build: a 1440×960 frame cropped to 9:16 is 540×960, and filling 1080×1920 needs 2.0×: inside the 2.35× FAIL line, at the 2× WARN line. Measure at build. |
-| 5.4–8.4 s | Second real meteor time-lapse, a different clip from frame 0 | ESO `Geminidstimelapse7`, src 0.0–3.0 s (clip 12 s) |
-| 8.4–12.2 s | Wide real night-sky time-lapse with meteors | ESO `Geminidstimelapse8`, src 0.0–3.8 s (clip 10 s) |
-| 12.2–16.0 s | Real sky with meteors, with the one overlay `40–50 AN HOUR · DARK SKY` | ESO `Geminidstimelapse4`, src 10.0–13.8 s (a different stretch from frame 0, 9.8 s of film later). If the footage reviewer reads that as footage coming back, swap in another `Geminidstimelapse1`–`13` clip after reading its page. |
-| 16.0–18.9 s | Last real meteor shot (replaces v02's unnamed Orbit asset, FIX 8); cut back to frame 0 on the last syllable | ESO `Geminidstimelapse7`, src 8.0–10.9 s; tail after "up" ≤1.0 s |
+| 2.4–6.3 s | Asteroid Phaethon radar images, Arecibo, Dec 2017 | NASA Photojournal **PIA22185**, credit `Arecibo Observatory/NASA/NSF`. Animated GIF preferred (motion), else the 1440×960 still with a smooth push. Check the 9:16 upscale against the 2.35× limit at build: a 1440×960 frame cropped to 9:16 is 540×960, and filling 1080×1920 needs 2.0×: inside the 2.35× FAIL line, at the 2× WARN line. Measure at build. |
+| 6.3–9.1 s | Second real meteor time-lapse, a different clip from frame 0 | ESO `Geminidstimelapse7`, src 0.0–2.8 s (clip 12 s) |
+| 9.1–12.65 s | Wide real night-sky time-lapse with meteors | ESO `Geminidstimelapse8`, src 0.0–3.55 s (clip 10 s) |
+| 12.65–16.4 s | Real sky with meteors, with the one overlay `40–50 AN HOUR · DARK SKY` | ESO **`Geminidstimelapse10`**, src 0.0–3.75 s, https://www.eso.org/public/videos/Geminidstimelapse10/ (same 13-clip ESO series, credit and CC BY 4.0 licence per the Gemini facts file; **its page has not been read by anyone yet**, so the footage review confirms it runs ≥4 s and shows meteors in that interval). Replaces the first draft's `Geminidstimelapse4` return 9.8 s after frame 0 (Chief FIX). If clip 10 fails, use another unused series clip (1–3, 5, 6, 9, 11–13) after reading its page. Not 4, 7 or 8 here: each was shown less than 10 s earlier. |
+| 16.4–17.7 s | Last real meteor shot (replaces v02's unnamed Orbit asset, FIX 8); cut back to frame 0 on the loop | ESO `Geminidstimelapse4`, src 12.0–13.3 s: a different stretch, **14.0 s** after its first showing ended (2.4 s), so it clears the "footage back within 10 s" FAIL line; clip 4 appears in 2 stretches (limit 5). Tail after "fifty" ≤0.6 s |
+
+**Footage-return check (`studio/RULES.md` FAIL line: footage back within 10 s of a stretch already shown, or in more than 5 stretches):** clip 4 at 0.0–2.4 and 16.4–17.7 (gap 14.0 s); clips 7, 8 and 10 once each; PIA22185 once. The first v03 draft also brought `Geminidstimelapse7` back 7.6 s after its first stretch (5.4–8.4, then 16.0); that return is gone too.
 
 **What is known about the clips** (from the J4008 review and the Gemini facts file, not re-read by me):
 - `Geminidstimelapse4`: "On 14–16 December 2012 the Geminids meteor shower made a spectacular appearance over ESO's Paranal Observatory." Credit "ESO/Gianluca Lombardi (glphoto.it)". Duration 17 s (both review and Gemini read the page).
 - `Geminidstimelapse7`: 12 s; `Geminidstimelapse8`: 10 s (Gemini read the pages; same series and credit).
 - All 13 in the series: real-camera 4K UHD, 30 fps, CC BY 4.0. 4K 16:9 gives a 1215×2160 9:16 crop, so resolution is fine on paper.
-- I picked 4, 7 and 8 because they are the three whose pages someone has actually read. The other ten are not used.
+- 4, 7 and 8 are the three whose pages someone has actually read. `Geminidstimelapse10` is added only for shot 5 (to stop clip 4 coming back early) and is unread. The other nine are not used.
 
 **Still open (not solved by naming IDs):**
 1. **Chief ruling (protected call):** `studio/RULES.md` says Shorts carry no corner credit labels; ESO requires a credit that is "clear and visible" and "not hidden or disassociated from the image footage". The Chief rules whether the description credit above is enough, whether ESO footage gets an on-screen credit exception, or whether ESO is out. If ESO is out and no other real clip clears by 5 Dec, the Short is no-go.
@@ -119,7 +123,18 @@ Every shot ≤4 s; cut 1 to a different scene by 2.8 s (rule 40); one overlay on
 
 ## 7. Handoff
 
-- **Independent review (next):** check the changed lines against the sources directly, not against this file: line 2 "almost sixty football pitches wide" and description S3 "about 6 km" against SBDB (6.25 ± 0.15 km) and the JPL 22 Dec 2017 release ("about 3.6 miles (6 kilometers)", record its URL); description S4 against IMO pp. 20–21; the 46-word count and ≈17.9 s estimate; the 68% answer-start share. Rule KEEP or FIX with exact files.
-- **Chief:** rule 16 readout (1 Dec), ESO credit placement (section 5, item 1), slot and cadence, and the rule-6 exception if the measured share stays under 70%.
-- **Footage review (moving-video input):** ESO `Geminidstimelapse4`, `7`, `8` at the intervals above, plus PIA22185 GIF vs still.
+- **Independent review (next):** check the changed lines against the sources directly, not against this file: line 2 "almost sixty football pitches wide" and description S3 "about 6 km" against SBDB (6.25 ± 0.15 km) and the JPL 22 Dec 2017 release ("about 3.6 miles (6 kilometers)", record its URL); description S4 against IMO pp. 20–21; the 44-word count, the 17.10 s speech estimate, the ≤0.6 s tail and the 71.5% answer-start share of the full ≈17.7 s cut. Rule KEEP or FIX with exact files. (J4013.)
+- **Chief:** rule 16 readout under J4012 (1 Dec checkpoint), ESO credit placement (section 5, item 1), slot and cadence. No rule-6 exception is asked for.
+- **Footage review (moving-video input, J4014):** ESO `Geminidstimelapse4` (two stretches), `7`, `8` and the unread `10` at the intervals above, plus PIA22185 GIF vs still.
+
+## 8. Revision log (Chief FIX on PR #1432, 28 Nov 2026)
+
+| Chief FIX | Done in this revision |
+|---|---|
+| Correct the 46-word timing (18.037 s plus tail, not 17.9) | Section 3 records the error. The script is now 44 words: 17.10 s of speech + ≤0.6 s tail ≈ 17.7 s. |
+| No payoff exception; answer start ≥70% of the full cut, naturally | "So look up" cut, so the answer is the last line; line 3 back to v02 wording. 12.65 ÷ 17.70 = 71.5%. Answer line unchanged. No exception asked for. |
+| Cohort stays conditional under J4012, 1 Dec checkpoint | Section 2 reworded; nothing here claims the cohort passed. |
+| Replace the clip-4 return after 9.8 s | Shot 5 is now `Geminidstimelapse10` (page unread, flagged for J4014). The clip-7 return 7.6 s after its first stretch is also removed; the end shot is clip 4 again, 14.0 s after its first showing. |
+
+Unchanged: description, sources, credits, packaging other than the overlay timing. v01 and v02 untouched. No spend, VO, build or public change. J4005 stays held (1 Dec 12:00Z check, 5 Dec no-go deadline).
 - **Not queued here:** VO and build wait for v03 lock, footage KEEP and the Chief's rulings. Packaging panel after lock.
