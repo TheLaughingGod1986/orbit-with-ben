@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4006 | any | open | – | – | script · Backlog OWB J4005 FIX: revise Geminids dated-event Short draft |  |
+| J4007 | gemini | open (after J4006) | – | – | facts · Backlog OWB J4005: Gemini checks revised Geminids facts |  |
 
 Recently finished:
 
