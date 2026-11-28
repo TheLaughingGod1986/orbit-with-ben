@@ -370084,9 +370084,14 @@
           "at": "2026-11-28T16:05Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T16:06Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "J4008: Geminids dated Short v03 script fixes",
+      "remaining_action": "revise timing, answer-start, clip4; push; report",
       "due": "2026-12-03T18:00:00Z",
       "kind": "script",
       "plain": "Fix the Geminids Short script per the J4008 review (size, length, description, credits, clip IDs)",
@@ -370099,12 +370104,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-28T16:05Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-11-28T16:06Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "read ruling and draft",
+          "revise v03 per Chief FIX",
+          "push to PR 1432",
+          "report"
+        ]
       }
     },
     {
