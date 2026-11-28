@@ -370538,9 +370538,14 @@
           "at": "2026-11-28T16:09Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Inspected J3871, J3972, J3969, J3816, J3872, and J3992/J4004 history; checked HOS desk and OWB thread."
+        },
+        {
+          "at": "2026-11-28T16:10Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified 2026-11-28T16:08-16:10Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both remain OPEN with 0 reviews, unmerged; draft HOS #811/#814/#820/#821 open; NAS v04 SHA-256 unchanged (3e21b51f...dac)."
         }
       ],
-      "remaining_action": "Verify OWB #1425, HOS #822, draft PRs #811/#814/#820/#821, and exact NAS v04 hash",
+      "remaining_action": "Record J3871 wait hold (--recheck J4018), post verification reports and finish J4018",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-28T17:05:17+00:00",
@@ -370554,16 +370559,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-28T16:09Z",
+        "at": "2026-11-28T16:10Z",
         "by": "gemini",
         "plan": [
           "Inspect J3871 and J3972 job/approval history",
           "Verify OWB #1425, HOS #822 and related PR/queue states",
           "Update J3871 wait/reopen state, report and finish J4018"
         ],
-        "note": "Inspected J3871, J3972, J3969, J3816, J3872, and J3992/J4004 history; checked HOS desk and OWB thread."
+        "note": "Verified 2026-11-28T16:08-16:10Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both remain OPEN with 0 reviews, unmerged"
       },
       "taskKeys": [
         "HOS:009"
