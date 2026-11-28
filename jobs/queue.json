@@ -369383,13 +369383,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-28T15:01Z",
-      "eta": "2026-11-28T17:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T15:00Z",
-      "result": "",
+      "result": "J3972 condition unmet at 2026-11-28 15:01Z: OWB PR #1425 and HOS PR #822 both open, unmerged, no Chief review (#1425 CLEAN, CI pass; #822 MERGEABLE). J3972 kept blocked; wait recorded with --recheck J4004, next check 2026-11-28T21:00Z.",
       "history": [
         {
           "at": "2026-11-28T15:00Z",
@@ -369415,6 +369415,11 @@
           "at": "2026-11-28T15:01Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Checked 15:01Z: OWB PR #1425 open, not merged, no reviews (mergeState CLEAN, CI pass); HOS PR #822 open, not merged, no reviews (MERGEABLE)"
+        },
+        {
+          "at": "2026-11-28T15:02Z",
+          "by": "claudecode",
+          "what": "done: J3972 condition unmet at 2026-11-28 15:01Z: OWB PR #1425 and HOS PR #822 both open, unmerged, no Chief review (#1425 CLEAN, CI pass; #822 MERGEABLE). J3972 kept blocked; wait recorded with --recheck J4004, next check 2026-11-28T21:00Z."
         }
       ],
       "remaining_action": "Record J3972 still waiting on Chief review and merge",
