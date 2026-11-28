@@ -372856,13 +372856,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-11-28T20:33Z",
-      "eta": "2026-11-28T22:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T20:31Z",
-      "result": "",
+      "result": "Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-11-28T20:31Z",
@@ -372893,6 +372893,11 @@
           "at": "2026-11-28T20:36Z",
           "by": "macbook-2",
           "what": "step 3 of 3 done: J3023 kept blocked; wait recorded (--recheck J4045), next check 2026-11-29T02:30:00Z"
+        },
+        {
+          "at": "2026-11-28T20:36Z",
+          "by": "macbook-2",
+          "what": "done: Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change."
         }
       ],
       "remaining_action": "Finish J4045 and post thread report",
