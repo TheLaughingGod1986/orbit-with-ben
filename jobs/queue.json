@@ -368731,13 +368731,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T14:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-28T13:53Z",
-      "result": "parked for Chief: independent review and merge of PR #1429 (a7774c9a57) completing all 4 REVIEW_02.md repairs (SHA-256 cut identity, causal/opening-rule wording, mature >=48h cohort recount ex-GbELka8Yu9U + Muons/YR4 details + verified runtime conversions, Learning 42 dropped, one-page summary + appendix); J4003 owns 29 Nov/1 Dec mature refresh",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T13:53Z",
@@ -368898,6 +368898,11 @@
           "at": "2026-11-28T14:52Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent review and merge of PR #1429 (a7774c9a57) completing all 4 REVIEW_02.md repairs (SHA-256 cut identity, causal/opening-rule wording, mature >=48h cohort recount ex-GbELka8Yu9U + Muons/YR4 details + verified runtime conversions, Learning 42 dropped, one-page summary + appendix); J4003 owns 29 Nov/1 Dec mature refresh"
+        },
+        {
+          "at": "2026-11-28T15:01Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded in merged PR1429 fa722adc9bcd7043548314e3e879022d53ac2b75, REVIEW_03.md. Four full-file hashes and cohort independently verified; Learning42 dropped, anomalies quarantined. Reopen solely to record completion; J4003 remains dependent and owns 29 Nov 09:00Z refresh, retry 1 Dec 09:00Z."
         }
       ],
       "remaining_action": "Parked for independent Chief review and merge of PR #1429 (a7774c9a57)",
@@ -368914,21 +368919,7 @@
       "taskKeys": [
         "OWB:030",
         "OWB:027"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-11-28T14:52Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect PR #1429 & check provenance",
-          "Verify upload SHA-256 & cut metadata (YR4/ISS/Equator/Muons)",
-          "Recompute mature cohort & runtime conversions",
-          "Update audit, appendix, LEARNINGS & PR #1429",
-          "Verify, push, park for Chief & report"
-        ],
-        "note": "Pushed a7774c9a57 to PR #1429, updated PR title/body, verified MERGEABLE/CLEAN and 75/75 launch_check tests"
-      }
+      ]
     },
     {
       "id": "J3998",
