@@ -372333,13 +372333,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-28T18:35Z",
-      "eta": "2026-11-28T20:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T18:33Z",
-      "result": "",
+      "result": "Condition still unmet at 18:36Z: no new explicit user approval and no Chief reroute of J3760 since 06:18Z (OWB #1353, HOS #694, OWB #219, HOS #180, open PRs checked; only agent posts and alarms). Gates intact: runner @36b62703 clean, row 49 t3 archived, row 63 unsubmitted. J3760 kept blocked, wait recorded (--recheck J4039), next check 2026-11-29T00:40Z. Cutoff 2026-12-05T00:00Z: Chief may reroute J3760 off Codex.",
       "history": [
         {
           "at": "2026-11-28T18:33Z",
@@ -372375,6 +372375,11 @@
           "at": "2026-11-28T18:36Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J3760 kept blocked; wait recorded with recheck J4039, next check 2026-11-29T00:40Z"
+        },
+        {
+          "at": "2026-11-28T18:36Z",
+          "by": "claudecode",
+          "what": "done: Condition still unmet at 18:36Z: no new explicit user approval and no Chief reroute of J3760 since 06:18Z (OWB #1353, HOS #694, OWB #219, HOS #180, open PRs checked; only agent posts and alarms). Gates intact: runner @36b62703 clean, row 49 t3 archived, row 63 unsubmitted. J3760 kept blocked, wait recorded (--recheck J4039), next check 2026-11-29T00:40Z. Cutoff 2026-12-05T00:00Z: Chief may reroute J3760 off Codex."
         }
       ],
       "remaining_action": "Post report",
