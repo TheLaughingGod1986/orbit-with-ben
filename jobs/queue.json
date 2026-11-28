@@ -370516,13 +370516,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-28T16:08Z",
-      "eta": "2026-11-28T18:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T16:05Z",
-      "result": "",
+      "result": "Condition UNMET for J3871 (checked 2026-11-28T16:08-16:10Z): OWB PR #1425 (4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS PR #822 (e05d7ad5, CLEAN/MERGEABLE, CI green, 0 reviews, OPEN) remain unreviewed and unmerged; neither commit is on main. Draft HOS PRs #811/#814/#820/#821 remain open drafts; exact NAS v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) and remains picture FAIL. Kept J3871 blocked via wait --type input --recheck J4018 --check-at 2026-11-28T22:15:00Z; posted HOS #694 (7242039994) and OWB #1353 (7242040141). No media edit, PASS, UAT, spend, upload or schedule change.",
       "history": [
         {
           "at": "2026-11-28T16:05Z",
@@ -370558,6 +370558,11 @@
           "at": "2026-11-28T16:11Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J3871 wait hold (--recheck J4018, check_at 2026-11-28T22:15:00Z); posted reports to HOS #694 (7242039994) and OWB #1353 (7242040141)."
+        },
+        {
+          "at": "2026-11-28T16:11Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET for J3871 (checked 2026-11-28T16:08-16:10Z): OWB PR #1425 (4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS PR #822 (e05d7ad5, CLEAN/MERGEABLE, CI green, 0 reviews, OPEN) remain unreviewed and unmerged; neither commit is on main. Draft HOS PRs #811/#814/#820/#821 remain open drafts; exact NAS v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) and remains picture FAIL. Kept J3871 blocked via wait --type input --recheck J4018 --check-at 2026-11-28T22:15:00Z; posted HOS #694 (7242039994) and OWB #1353 (7242040141). No media edit, PASS, UAT, spend, upload or schedule change."
         }
       ],
       "remaining_action": "Verification complete",
