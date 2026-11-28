@@ -370553,9 +370553,14 @@
           "at": "2026-11-28T16:10Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified 2026-11-28T16:08-16:10Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both remain OPEN with 0 reviews, unmerged; draft HOS #811/#814/#820/#821 open; NAS v04 SHA-256 unchanged (3e21b51f...dac)."
+        },
+        {
+          "at": "2026-11-28T16:11Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded J3871 wait hold (--recheck J4018, check_at 2026-11-28T22:15:00Z); posted reports to HOS #694 (7242039994) and OWB #1353 (7242040141)."
         }
       ],
-      "remaining_action": "Record J3871 wait hold (--recheck J4018), post verification reports and finish J4018",
+      "remaining_action": "Verification complete",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-28T17:05:17+00:00",
@@ -370569,16 +370574,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-11-28T16:10Z",
+        "at": "2026-11-28T16:11Z",
         "by": "gemini",
         "plan": [
           "Inspect J3871 and J3972 job/approval history",
           "Verify OWB #1425, HOS #822 and related PR/queue states",
           "Update J3871 wait/reopen state, report and finish J4018"
         ],
-        "note": "Verified 2026-11-28T16:08-16:10Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both remain OPEN with 0 reviews, unmerged"
+        "note": "Recorded J3871 wait hold (--recheck J4018, check_at 2026-11-28T22:15:00Z); posted reports to HOS #694 (7242039994) and O"
       },
       "taskKeys": [
         "HOS:009"
