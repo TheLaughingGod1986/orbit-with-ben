@@ -373134,9 +373134,14 @@
           "at": "2026-11-28T20:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T20:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: close J3969 and decide on merging HOS PR820/821",
+      "remaining_action": "Checking J3969 and HOS PR820/821",
       "kind": "review",
       "recheck_of": "J3969",
       "due": "2026-11-28T21:54:31+00:00",
@@ -373152,11 +373157,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-28T20:57Z",
+        "at": "2026-11-28T20:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3969 history",
+          "Check PRs and rulings",
+          "Record result"
+        ]
+      },
+      "taskKeys": [
+        "HOS:007"
+      ]
     }
   ],
   "focus": [
