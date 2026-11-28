@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4047 | mini | claimed | gemini | 2026-11-28T21:26Z | for gemini · review · Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4050 | mini | open | – | – | review · Verify condition for J3969 |  |
+| J4050 | mini | claimed | claudecode | 2026-11-28T22:57Z | review · Verify condition for J3969 |  |
 
 Recently finished:
 
