@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3972 | mini | blocked | codex | – | assembly · Gates: verify explicit scale-before-crop terminal return and nearest-even portrait width |  |
 | J3989 | mini | blocked | claude | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
 | J3990 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J3997 | mini | open | – | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J3997 | mini | claimed | claudecode | 2026-11-28T16:24Z | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J3999 | mini | claimed | gemini | 2026-11-28T16:16Z | studio · J3998 approved series playlist fixes and direct Short state check |  |
 | J4000 | mini | open (after J3999) | – | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 
