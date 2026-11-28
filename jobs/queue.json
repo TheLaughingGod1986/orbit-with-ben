@@ -371584,9 +371584,14 @@
           "at": "2026-11-28T17:07Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-28T17:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Data API 17:08Z: RqYjADxvJy8 public (publishedAt 17:00:16Z); RtEMDrfeKR8 private, publishAt 2026-11-29T12:30:00Z. Studio 9224 signed in to OWB channel UC_esArsDKd3GJvOkeO0DUog only; WW2 channel UCu94mInMFosxu3W0H6jlI6Q gives 'Oops, you don't have permission'"
         }
       ],
-      "remaining_action": "Read J3790 history and check both conditions",
+      "remaining_action": "Re-wait J3790 on the Studio 9224 sign-in for the WW2 channel",
       "kind": "review",
       "recheck_of": "J3790",
       "mini_only": true,
@@ -371601,15 +371606,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-28T17:07Z",
+        "at": "2026-11-28T17:09Z",
         "by": "claudecode",
         "plan": [
           "Read J3790 history",
           "Check public status and Studio 9224 sign-in",
           "Reopen or re-wait J3790"
-        ]
+        ],
+        "note": "Data API 17:08Z: RqYjADxvJy8 public (publishedAt 17:00:16Z); RtEMDrfeKR8 private, publishAt 2026-11-29T12:30:00Z. Studio"
       },
       "taskKeys": [
         "WW2:003"
