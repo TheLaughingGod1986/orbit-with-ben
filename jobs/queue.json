@@ -370308,13 +370308,13 @@
       "stage": "",
       "after": "J4011",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-11-28T16:12Z",
-      "eta": "2026-11-28T18:12Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-28T15:51Z",
-      "result": "",
+      "result": "parked for Chief: moving-video review complete in PR #1435 (jobs/reviews/J4014/REVIEW.md, commit 243830c121, not merged). Ratify per-clip KEEP/CUT rulings and merge PR #1433 (J4012) + PR #1435. Blocking picture gaps found: (1) Shot 1 frame 0 (Geminidstimelapse4 0.0-2.4s) RECOMMEND CUT — zero visible meteor at frame 0 (none of all 13 ESO clips has a phone-visible frame-0 meteor; real meteors are 1-frame 0.04s hairlines); (2) Shot 2 PIA22185 GIF (240x240, 8.0x upscale + baked-in labels) and JPG (6x4 split-panel collage + text box) HARD CUT BOTH; (3) Shot 4 Geminidstimelapse8 (0.0-3.55s) HARD CUT (twilight 0-1.5s + VLT sodium laser 2.0-5.2s); (4) Shot 5 Geminidstimelapse10 (0.0-3.75s, first direct read: 9.04s 25fps) RECOMMEND CUT (blurred dome slew, huge right dome, sunrise blowout 5.8s+; cleanest dark-sky ESO backup is Geminidstimelapse6 2.0-5.75s); (5) Shot 3 Geminidstimelapse7 (0.0-2.8s) RECOMMEND KEEP night-sky B-roll only (no prominent in-crop meteor); (6) Shot 6 Geminidstimelapse4 (12.0-13.3s) RECOMMEND CUT as meteor shot. Decide replacement footage/plan before 5 Dec 23:59 UTC lock deadline. Zero spend, zero media in git, no public change.",
       "history": [
         {
           "at": "2026-11-28T15:51Z",
@@ -370355,6 +370355,11 @@
           "at": "2026-11-28T16:30Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Opened PR #1435 (commit 243830c121, jobs/reviews/J4014/REVIEW.md, not merged) with full moving-video findings and per-clip recommended KEEP/CUT rulings"
+        },
+        {
+          "at": "2026-11-28T16:30Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: moving-video review complete in PR #1435 (jobs/reviews/J4014/REVIEW.md, commit 243830c121, not merged). Ratify per-clip KEEP/CUT rulings and merge PR #1433 (J4012) + PR #1435. Blocking picture gaps found: (1) Shot 1 frame 0 (Geminidstimelapse4 0.0-2.4s) RECOMMEND CUT — zero visible meteor at frame 0 (none of all 13 ESO clips has a phone-visible frame-0 meteor; real meteors are 1-frame 0.04s hairlines); (2) Shot 2 PIA22185 GIF (240x240, 8.0x upscale + baked-in labels) and JPG (6x4 split-panel collage + text box) HARD CUT BOTH; (3) Shot 4 Geminidstimelapse8 (0.0-3.55s) HARD CUT (twilight 0-1.5s + VLT sodium laser 2.0-5.2s); (4) Shot 5 Geminidstimelapse10 (0.0-3.75s, first direct read: 9.04s 25fps) RECOMMEND CUT (blurred dome slew, huge right dome, sunrise blowout 5.8s+; cleanest dark-sky ESO backup is Geminidstimelapse6 2.0-5.75s); (5) Shot 3 Geminidstimelapse7 (0.0-2.8s) RECOMMEND KEEP night-sky B-roll only (no prominent in-crop meteor); (6) Shot 6 Geminidstimelapse4 (12.0-13.3s) RECOMMEND CUT as meteor shot. Decide replacement footage/plan before 5 Dec 23:59 UTC lock deadline. Zero spend, zero media in git, no public change."
         }
       ],
       "remaining_action": "Park J4014 for Chief Codex ratification and post studio thread report",
