@@ -92,7 +92,7 @@ Every shot is ≤4 s, and Cut 1 goes to a distinct scene by 2.8 s (rules 3 and 4
 | 12.0–16.8 s | Dark winter sky with Gemini rising and meteors; caption `DEC 13 · UP TO 120/HR` | NASA MEO/SVS footage, or ESA Geminid timelapse (check the CC BY-SA credit) |
 | 16.8–18.8 s | Orbit looking up at a streaking sky, then a hard cut back to the frame-0 fireball for the loop | Existing Orbit asset plus the frame-0 clip |
 
-All clips must go through `asset_ledger.py` before the build. Exact clip IDs still need choosing at build time.
+Exact clip IDs and credit lines still need choosing at build time and go in the film's credits/SOURCES as the playbook requires.
 
 ## 5. What Chief needs to decide
 1. Script PASS, or edits to the five lines.
