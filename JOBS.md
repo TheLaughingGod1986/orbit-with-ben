@@ -94,7 +94,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4027 | mini | open (after J4024) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4044 | mini | claimed | gemini | 2026-11-28T22:32Z | studio · Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path |  |
 | J4046 | mini | open | – | – | for codex · review · Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4047 | mini | open | – | – | for gemini · review · Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
@@ -103,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J4045 done: Verify condition for J3023 (Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change.)
+- J4044 done: Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path (done)
 - J4043 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Clean: last 10 public OWB videos need no listing fix. Shorts' Related all correct; Titan and Earth end screens = Subscribe + PLOw2VKzGCOWU (J3999 holds); chapters and sources unchanged (3 known bot-block 403s). File 05_Analytics/live_fixes/2026-11-28_J4043_recheck.md on PR #1440; PR #1430 (J3999 receipt) still open.)
 - J4042 done: Geminids dated Short: re-check v04 (fixes A-C, source rows, picture plan) for script lock (done)
 - J4041 done: Geminids dated Short v04: J4012 credit fixes A-C, J4014 picture swaps, real frame-0 meteor footage (PR #1441 opened (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1441, commit b37d6bf18a, not merged): wrote 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v04.md (v01-v03 untouched) applying J4013 fixes A-C, J4012 rulings, Chief's 28 Nov Phaethon S5 source read, ESO UHD 25 fps + exact stream durations, J4014 Shot 2 code-graphic illustration spec + Shots 3-6 swaps (G7 0.0-2.8s, G3 6.0-9.55s [backup G9 0.0-3.55s], G6 2.0-5.75s, G4 12.0-13.3s, zero reuse), and verified moving real frame-0 meteor clip NASA 288_ISSMeteorGeminids (src 71.1-73.5s, crop 534x950 at x=940 y=0, 2.02x upscale <=2.35x, zero watermarks, blazing meteor + bolide flare on frame 0 in 16:9 center band, polish_gate PASS with dark-sky grade). £0 spend; no VO/build/upload/merge/PASS claimed; ready for Chief Codex review, merge, script lock and KEEP ratification.)
@@ -119,19 +119,3 @@ Verdict: UNKNOWN
 Do now
   - Read it again from tomorrow morning's snapshot.)
 - J4036 done: Verify condition for J4013 (Condition re-verified satisfied: J4011 done (PR #1432 open); JPL SBDB/JPL 2017 reads already recorded by J4019. Reopen refused again (only the elected Chief may release a verified hold); J4013 hold re-recorded with evidence, recheck J4036, next check 29 Nov 00:30Z. Chief: release J4013 so its review can add the reads to PR #1434 and rule (still FIX on J4012 A-C). Lock deadline 5 Dec 23:59Z.)
-- J4035 done: First-day check at 6 h: "Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?" (MScK2CK2ZFg) (PR #1438 (macbook/J4035, 05_Analytics/owb/launch/MScK2CK2ZFg.json; open for Chief merge). Step 1: 0 faults (Public, Shorts tab, Restrictions/Notices empty, not Made for kids, SD+HD done, Related video "What Happened to Venus?" VBaYRPp85Sw, description matches package).
-
-"Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?" (MScK2CK2ZFg) · Orbit With Ben · Short · went live Sat 28 Nov 11:30 London
-At 6 h: views 325 · Studio rank 3 of 10 · shown in feed about 891 (from 277 feed views) · stayed to watch 31.1% · average viewed 88.8%
-Usual for this channel: stayed to watch 33.9%, average viewed 68.0%
-
-Verdict: AHEAD
-  - 325 views at 6 h; the last 10 checked at the same age had 214 (median).
-  - 325 views at 6 h; Studio says the usual for us at this age is 240.
-  - Studio ranks it 3 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
