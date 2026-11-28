@@ -366651,9 +366651,14 @@
           "at": "2026-11-28T15:00Z",
           "by": "relay",
           "what": "condition verification queued: J4004"
+        },
+        {
+          "at": "2026-11-28T15:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-28T21:00:00Z"
         }
       ],
-      "remaining_action": "Claude Code must review privacy, publish both code branches and open separate Chief-review pull requests",
+      "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
       "due": "2026-11-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Make the loop check verify the Newton apple Short’s actual framing",
@@ -366675,12 +366680,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Publish step done by Claude Code (J3983): branches pushed, OWB PR #1425 and HOS PR #822 open and merging cleanly. Still unmet: elected-Chief code review and merge of both PRs (J3969); then the Chief releases this hold and J3871 reruns the same v04 hash.",
-        "check_at": "2026-11-28T16:00:27+00:00",
-        "last_recheck": "J3983",
-        "checked_at": "2026-11-28T07:01:47+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4004"
+        "condition": "Elected-Chief code review and merge of OWB PR #1425 and HOS PR #822 (J3969). Checked 2026-11-28 15:01Z by J4004: both PRs open, unmerged, no reviews; #1425 mergeState CLEAN with CI passing, #822 MERGEABLE. After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f.",
+        "check_at": "2026-11-28T21:00:00Z",
+        "last_recheck": "J4004",
+        "checked_at": "2026-11-28T15:01:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
