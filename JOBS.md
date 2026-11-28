@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4020 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4021 | mini | claimed | macbook-2 | 2026-11-28T19:18Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4022 | mini | open | – | – | review · Verify condition for J4014 |  |
+| J4023 | mini | open | – | – | review · Finish HOS weekly audit evidence and apply J4020 ruling |  |
 
 Recently finished:
 
