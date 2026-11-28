@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4042 | mini | claimed | claudecode | 2026-11-28T20:53Z | review · Geminids dated Short: re-check v04 (fixes A-C, source rows, picture plan) for script lock |  |
+| J4044 | mini | open | – | – | studio · Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path |  |
 
 Recently finished:
 
