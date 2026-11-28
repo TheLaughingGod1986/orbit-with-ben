@@ -371839,9 +371839,14 @@
           "at": "2026-11-28T17:38Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected J3780/J3988/J4034, rules, board, HOS #694 & OWB #1353 (read to #7243152895); zero new rulings on HOS 128/PR #797/J3780 since J3988"
+        },
+        {
+          "at": "2026-11-28T17:40Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Probed capabilities (codex 17:12:02Z & claudecode 16:54:31Z audio FAIL 0.00 available=[]; cursor down until 4 Dec available=[]; claude down until 17:50:00Z no Mini probe; grok no probe; gemini has audio_input via 16:53:39Z probe + 17:39Z read_file session probe but barred by non-producer guard) & verified PR #797 (a855da7475 OPEN/MERGEABLE/CLEAN 6/6 CI green 0 comments 33 files zero media), 5/5 SHA-256 hashes, HOS:128 status.json intact"
         }
       ],
-      "remaining_action": "Probing reviewer audio_input capabilities and availability across Chief/worker chain",
+      "remaining_action": "Recording unmet capability wait on J3780, posting HOS #694 & OWB #1353 reports, and closing J4034",
       "kind": "review",
       "recheck_of": "J3780",
       "required_capabilities": [
@@ -371858,9 +371863,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-28T17:38Z",
+        "at": "2026-11-28T17:40Z",
         "by": "gemini",
         "plan": [
           "Inspect J3780, thread, desk & relay status",
@@ -371868,7 +371873,7 @@
           "Verify PR #797, HOS:128 status & NAS master hashes",
           "Update J3780 wait/reopen, finish J4034 & report"
         ],
-        "note": "Inspected J3780/J3988/J4034, rules, board, HOS #694 & OWB #1353 (read to #7243152895); zero new rulings on HOS 128/PR #7"
+        "note": "Probed capabilities (codex 17:12:02Z & claudecode 16:54:31Z audio FAIL 0.00 available=[]; cursor down until 4 Dec availa"
       },
       "taskKeys": [
         "HOS:128"
