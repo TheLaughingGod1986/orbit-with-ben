@@ -373373,9 +373373,14 @@
           "at": "2026-11-28T21:45Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: live fixes. 4 HOS end screens deviate from STUDIO_PLAYBOOK §7: YqCWYlv_LCY and wiyfRnsTfTY have no related long; GHZDsiH7L7A and _C92tIJCk8A elements run 6 s, not 20 s. Exact fix list in HOS PR #826 (audits/live_fixes/2026-11-28_J4052.md). Chapters, Related and paid promo PASS. No Studio changes."
+        },
+        {
+          "at": "2026-11-28T22:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T10:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: end-screen fixes",
+      "remaining_action": "Review the corrected audit and four end-screen receipts from the queued follow-up",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -373410,7 +373415,12 @@
         "HOS:008",
         "HOS:009",
         "HOS:099"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX, 28 Nov: J4053 must deliver corrected capture-time evidence and fresh four-ID end-screen readbacks plus gated conditional corrections before final evidence review/merge of HOS PR826. Original 22:15Z timestamp is unverified and later than completion. No full Studio PASS; optional repointing rejected. J3501 hold unchanged.",
+        "check_at": "2026-11-29T10:00:00Z"
+      }
     },
     {
       "id": "J4053",
