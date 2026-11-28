@@ -371063,9 +371063,14 @@
           "at": "2026-11-28T16:50Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge HOS PR #825 (HOS_2026-11-28.md + receipts) and OWB PR #1437 (LEARNINGS.md row 43 + verified lab rows) to complete J4023 and clear J4020; 12 Dec readout queued as date-held J4029"
+        },
+        {
+          "at": "2026-11-28T17:00Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T16:30:00Z"
         }
       ],
-      "remaining_action": "Await Acting Chief Codex review and merge of HOS PR #825 and OWB PR #1437 before closing J4020",
+      "remaining_action": "Await J4030 corrections to comparison claims and reproducible analytics receipts, then review both PRs",
       "due": "2026-11-29T16:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and corrections in the History of Science weekly review",
@@ -371098,7 +371103,12 @@
         "HOS:008",
         "HOS:009",
         "HOS:010"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Codex Chief review 28 Nov: CHANGES REQUIRED on HOS #825 and OWB #1437. Exact three master hashes match and amended Learning 43 guardrails accepted; competitor age/format matching and baseline claims remain unsupported, aggregate query/curve receipts incomplete. Complete J4030 corrections and land reviewed PRs before closing J4023. No public changes or spend.",
+        "check_at": "2026-11-29T16:30:00Z"
+      }
     },
     {
       "id": "J4024",
