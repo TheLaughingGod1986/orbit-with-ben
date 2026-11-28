@@ -372540,20 +372540,31 @@
           "at": "2026-11-28T19:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T19:48Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified moving_video_input via read_file on clip7_9x16.mp4; audited v03 (PR #1432), J4012, J4013, and J4014 reviews"
         }
       ],
-      "remaining_action": "Write v04 (A-C), swap the cut clips, source a cleared real frame-0 meteor clip; no spend",
+      "remaining_action": "Searching NASA MEO and NASA media library for cleared real frame-0 meteor video",
       "due": "2026-12-04T12:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "for": "gemini",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-28T19:47Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-11-28T19:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Audit v03 and rulings",
+          "Search NASA MEO and NASA library for frame-0 meteor video",
+          "Download, verify licence, 9:16 crop, watch clips moving",
+          "Draft Geminids v04 with fixes A-C and picture swaps",
+          "Commit v04 in clean worktree, open PR, and report"
+        ],
+        "note": "Verified moving_video_input via read_file on clip7_9x16.mp4; audited v03 (PR #1432), J4012, J4013, and J4014 reviews"
       }
     },
     {
