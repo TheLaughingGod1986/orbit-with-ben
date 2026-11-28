@@ -371582,13 +371582,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-28T17:31Z",
-      "eta": "2026-11-28T19:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-28T17:06Z",
-      "result": "",
+      "result": "Condition UNMET for J3756 (HOS 013 take-2 rows 3, 10, 24, 28, 47, 54). Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High) confirmed audio_input (hos_013_pickup_shaping_v01.mp3) and image_input PASS, but NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, 190 frames) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving_video_input (recorded honest capabilities via chief_relay.py; relay 16:53:39Z colour-block probe false-positives). Codex (Chief), Claude Code, and Cursor all have available=[]; Claude down until 2026-11-28T17:50:00Z; Grok Bot UP with no verified 24-fps playback. Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset); zero new 013 continuous-playback evidence or playback-lane resolution on HOS #694, OWB #1353, or PRs. Recorded typed capability hold on J3756 (--type capability --requires moving_video_input --recheck J4031, next check 2026-11-29T00:00:00Z) per PR #1401. Reports posted: OWB #1353 #7243135097, HOS #694 #7243135409. £0 / 0 credits spent.",
       "history": [
         {
           "at": "2026-11-28T17:06Z",
@@ -371624,6 +371624,11 @@
           "at": "2026-11-28T17:35Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded unmet capability hold on J3756 (--type capability --requires moving_video_input --recheck J4031, next check 2026-11-29T00:00:00Z); posted OWB #1353 #7243135097 and HOS #694 #7243135409."
+        },
+        {
+          "at": "2026-11-28T17:35Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET for J3756 (HOS 013 take-2 rows 3, 10, 24, 28, 47, 54). Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High) confirmed audio_input (hos_013_pickup_shaping_v01.mp3) and image_input PASS, but NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, 190 frames) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving_video_input (recorded honest capabilities via chief_relay.py; relay 16:53:39Z colour-block probe false-positives). Codex (Chief), Claude Code, and Cursor all have available=[]; Claude down until 2026-11-28T17:50:00Z; Grok Bot UP with no verified 24-fps playback. Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset); zero new 013 continuous-playback evidence or playback-lane resolution on HOS #694, OWB #1353, or PRs. Recorded typed capability hold on J3756 (--type capability --requires moving_video_input --recheck J4031, next check 2026-11-29T00:00:00Z) per PR #1401. Reports posted: OWB #1353 #7243135097, HOS #694 #7243135409. £0 / 0 credits spent."
         }
       ],
       "remaining_action": "Close J4031 after recording J3756 wait state and posting OWB/HOS reports",
