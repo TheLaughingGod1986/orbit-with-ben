@@ -1,5 +1,5 @@
 {
-  "next_id": 4009,
+  "next_id": 4010,
   "jobs": [
     {
       "id": "J0001",
@@ -369697,6 +369697,36 @@
       "due": "2026-11-30T12:00:00Z",
       "kind": "review",
       "plain": "Reviewing the corrected Geminid Short before production can begin"
+    },
+    {
+      "id": "J4009",
+      "title": "J4005: inspect completed review branch for publication handoff",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Completed J4005 review is committed in /Volumes/MiniWork/scratch/j4005-chief-review, branch codex/j4005-chief-review, commit 0c805917d5. Codex automatic approval review rejected the push, describing the remote as unverified. Do not bypass that rejection. Under Ben's standing refused-push handoff, independently inspect the full diff for private material and verify repository destination/authorization before any publication; if authorization remains unresolved, stop with the precise reason. Review-only markdown: no media, no secrets or account/private-network details. If checks and authorization permit, publish branch and open PR; merge only with required green checks and elected-Chief authority where needed. J4005 substantive FIX and its follow-up chain are already recorded through queue metadata; do not reinterpret this as script/package PASS. Report the actual publication outcome and PR on J4005. No content production or public channel changes.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-28T15:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T15:29Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Verify authorization and privacy before publishing the completed review branch",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Checking and publishing the completed Geminid Short review record"
     }
   ],
   "focus": [
