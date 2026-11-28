@@ -373338,9 +373338,14 @@
           "at": "2026-11-28T21:39Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: channel-audit.ts: 80 uploads, 0 contract errors; 45 public; 10 longs in scope (8 public, 2 scheduled)"
+        },
+        {
+          "at": "2026-11-28T21:44Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Read 10 end screens + 41 Related pills via Studio CDP 9460 (read-only); paid promo now false on all 51"
         }
       ],
-      "remaining_action": "Pulling each live/scheduled listing (descriptions, Related, end screens)",
+      "remaining_action": "Committing fix list to HOS repo and parking for Chief",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -373352,9 +373357,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-28T21:39Z",
+        "at": "2026-11-28T21:44Z",
         "by": "claudecode",
         "plan": [
           "Read HOS rules and list live videos",
@@ -373362,15 +373367,19 @@
           "Check chapters, sources, end screens, Related",
           "Commit fix list and report"
         ],
-        "note": "channel-audit.ts: 80 uploads, 0 contract errors; 45 public; 10 longs in scope (8 public, 2 scheduled)"
+        "note": "Read 10 end screens + 41 Related pills via Studio CDP 9460 (read-only); paid promo now false on all 51"
       },
       "taskKeys": [
+        "HOS:001",
+        "HOS:002",
+        "HOS:003",
         "HOS:004",
         "HOS:005",
         "HOS:006",
         "HOS:007",
         "HOS:008",
-        "HOS:009"
+        "HOS:009",
+        "HOS:099"
       ]
     }
   ],
