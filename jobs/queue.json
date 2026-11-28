@@ -371829,9 +371829,14 @@
           "at": "2026-11-28T17:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T17:37Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Listen independently to both Shorts voiceovers, then rule and merge if passed",
+      "remaining_action": "Inspecting J3780, studio thread, HOS desk, and relay/agent capabilities",
       "kind": "review",
       "recheck_of": "J3780",
       "required_capabilities": [
@@ -371849,12 +371854,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T17:36Z",
+        "of": 4,
+        "at": "2026-11-28T17:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3780, thread, desk & relay status",
+          "Probe reviewer capabilities & availability",
+          "Verify PR #797, HOS:128 status & NAS master hashes",
+          "Update J3780 wait/reopen, finish J4034 & report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J4035",
