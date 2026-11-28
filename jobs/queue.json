@@ -336757,20 +336757,33 @@
           "at": "2026-11-28T17:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T17:09Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Wait until 2026-11-28T17:05:00Z after RqYjADxvJy8 goes Public",
+      "remaining_action": "Verify RqYjADxvJy8 is Public and 3-way T&C is running on Studio 9224",
       "due": "2026-11-28T18:00:00Z",
       "kind": "studio",
       "plain": "Confirm B-29 film RqYjADxvJy8 is live with its 3-way thumbnail test running, pin its question, and cross-link pilot 2 and Shorts",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T17:08Z",
+        "of": 5,
+        "at": "2026-11-28T17:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify public & 3-way T&C",
+          "Post & pin comment",
+          "Cross-link Pilot 2 end screen & card",
+          "Link 003 Shorts Related Video",
+          "Record receipt PR & report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J3656",
