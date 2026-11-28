@@ -1,5 +1,5 @@
 {
-  "next_id": 4031,
+  "next_id": 4033,
   "jobs": [
     {
       "id": "J0001",
@@ -336715,13 +336715,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-25T01:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T01:04Z",
-      "result": "Waiting for: RqYjADxvJy8 scheduled to go Public at Sat 28 Nov 2026 17:00:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T01:04Z",
@@ -336747,26 +336747,17 @@
           "at": "2026-11-27T19:55Z",
           "by": "claude",
           "what": "body: step 3 detail from J3930. Claude, acting Chief, evening sweep 27 Nov 20:30Z."
+        },
+        {
+          "at": "2026-11-28T17:06Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-11-28T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 2026-11-28T17:05:00Z after RqYjADxvJy8 goes Public",
       "due": "2026-11-28T18:00:00Z",
       "kind": "studio",
-      "plain": "Confirm B-29 film RqYjADxvJy8 is live with its 3-way thumbnail test running, pin its question, and cross-link pilot 2 and Shorts",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-25T01:05Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "RqYjADxvJy8 scheduled to go Public at Sat 28 Nov 2026 17:00:00Z",
-        "check_at": "2026-11-28T17:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Confirm B-29 film RqYjADxvJy8 is live with its 3-way thumbnail test running, pin its question, and cross-link pilot 2 and Shorts"
     },
     {
       "id": "J3656",
@@ -346339,6 +346330,11 @@
           "at": "2026-11-28T01:01Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-28T08:15:00Z"
+        },
+        {
+          "at": "2026-11-28T17:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4031"
         }
       ],
       "remaining_action": "Complete genuine continuous 24-fps moving_video_input playback review of 6 visually clean HOS 013 take-2 retake plates (rows 3, 10, 24, 28, 47, 54) alongside J3178 (rows 56-62, 64-66), or resolve the playback lane with Claude/Ben",
@@ -346367,13 +346363,14 @@
       "hold": {
         "type": "capability",
         "condition": "J3967 verification (2026-11-28T00:59Z, worker gemini, PR #1401 verifier wait-update): condition UNMET. Direct read_file probe on NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, used 0.00-4.00s) in agy 1.5.18 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 / J3756 (audio_input and image_input demonstrated and recorded via chief_relay.py capabilities; relay 00:54:32Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 00:54:46Z probe), Claude Code (UP, 00:55:37Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-28T07:50:00Z (cloud-only); Grok Bot down (no verified 24-fps moving_video_input). Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset); zero new continuous-playback evidence or Claude/Ben playback-lane resolution on HOS #694 (through #7231277694), OWB #1353, or PRs (open J3807 #1347, J3840 #1363, J3906 #1392 unmerged). Keep J3756 held pending continuous 24-fps moving_video_input review of take-2 rows 3, 10, 24, 28, 47, 54 alongside J3178 (rows 56-62, 64-66); no playback PASS claimed, no minting or assembly authorised.",
-        "check_at": "2026-11-28T08:15:00Z",
+        "check_at": "2026-11-28T18:06:53+00:00",
         "requires": [
           "moving_video_input"
         ],
         "last_recheck": "J3967",
         "checked_at": "2026-11-28T01:01:50+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4031"
       }
     },
     {
@@ -349830,6 +349827,11 @@
           "at": "2026-11-26T12:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-28T17:05:00Z"
+        },
+        {
+          "at": "2026-11-28T17:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4032"
         }
       ],
       "remaining_action": "Verify RtEMDrfeKR8 in Studio 9224 after reload, set Related video to Public RqYjADxvJy8 before Sun 29 Nov 12:30Z, and update 003/status.json + UPLOADS.json",
@@ -349856,7 +349858,8 @@
       "hold": {
         "type": "public",
         "condition": "Step 1 done: RtEMDrfeKR8 moved Private 2026-11-28T12:30:00Z -> 2026-11-29T12:30:00Z via Data API (verified 2026-11-26T12:43:16Z; ww2 PR #185 merged). Waiting for: (1) WW2:003 B-29 long RqYjADxvJy8 to go Public (Sat 28 Nov 2026 17:00Z) and (2) Ben to sign Field Order History Studio Chrome 9224 back into Google (signed out since 26 Nov 02:07Z reboot), so Step 2 can reload-verify RtEMDrfeKR8 in Studio 9224, link RqYjADxvJy8 as Related video before Sun 29 Nov 12:30Z (replacing deferred J3655 step), and update related_video in 003/status.json and UPLOADS.json",
-        "check_at": "2026-11-28T17:05:00Z"
+        "check_at": "2026-11-28T18:06:53+00:00",
+        "recheck_task": "J4032"
       }
     },
     {
@@ -371476,6 +371479,72 @@
         "HOS:005",
         "HOS:006"
       ]
+    },
+    {
+      "id": "J4031",
+      "title": "Verify condition for J3756",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3756: J3967 verification (2026-11-28T00:59Z, worker gemini, PR #1401 verifier wait-update): condition UNMET. Direct read_file probe on NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, used 0.00-4.00s) in agy 1.5.18 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 / J3756 (audio_input and image_input demonstrated and recorded via chief_relay.py capabilities; relay 00:54:32Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 00:54:46Z probe), Claude Code (UP, 00:55:37Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-28T07:50:00Z (cloud-only); Grok Bot down (no verified 24-fps moving_video_input). Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset); zero new continuous-playback evidence or Claude/Ben playback-lane resolution on HOS #694 (through #7231277694), OWB #1353, or PRs (open J3807 #1347, J3840 #1363, J3906 #1392 unmerged). Keep J3756 held pending continuous 24-fps moving_video_input review of take-2 rows 3, 10, 24, 28, 47, 54 alongside J3178 (rows 56-62, 64-66); no playback PASS claimed, no minting or assembly authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3756 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T17:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T17:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete genuine continuous 24-fps moving_video_input playback review of 6 visually clean HOS 013 take-2 retake plates (rows 3, 10, 24, 28, 47, 54) alongside J317",
+      "kind": "review",
+      "recheck_of": "J3756",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "due": "2026-11-28T18:06:53+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4032",
+      "title": "Verify condition for J3790",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3790: Step 1 done: RtEMDrfeKR8 moved Private 2026-11-28T12:30:00Z -> 2026-11-29T12:30:00Z via Data API (verified 2026-11-26T12:43:16Z; ww2 PR #185 merged). Waiting for: (1) WW2:003 B-29 long RqYjADxvJy8 to go Public (Sat 28 Nov 2026 17:00Z) and (2) Ben to sign Field Order History Studio Chrome 9224 back into Google (signed out since 26 Nov 02:07Z reboot), so Step 2 can reload-verify RtEMDrfeKR8 in Studio 9224, link RqYjADxvJy8 as Related video before Sun 29 Nov 12:30Z (replacing deferred J3655 step), and update related_video in 003/status.json and UPLOADS.json. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3790 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T17:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T17:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify RtEMDrfeKR8 in Studio 9224 after reload, set Related video to Public RqYjADxvJy8 before Sun 29 Nov 12:30Z, and update 003/status.json + UPLOADS.json",
+      "kind": "review",
+      "recheck_of": "J3790",
+      "mini_only": true,
+      "due": "2026-11-27T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
