@@ -1,5 +1,5 @@
 {
-  "next_id": 4019,
+  "next_id": 4020,
   "jobs": [
     {
       "id": "J0001",
@@ -370251,6 +370251,11 @@
           "at": "2026-11-28T16:12Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: needs a worker with web for the direct JPL SBDB (sstr=3200) and JPL 22 Dec 2017 release read (WebSearch refused on the MacBook). Rest done in PR #1434 (jobs/reviews/J4013/REVIEW.md): FIX. J4008 FIX 1-8 OK in text; 44 words, ~17.7 s cut, 71.5% answer start recounted. v04 needs J4012 fixes A-C: on-screen ESO credit on every ESO segment, description URLs + CC BY 4.0 + edits line, cohort/date wording. Lock by 5 Dec 23:59 UTC or J4005 no-go."
+        },
+        {
+          "at": "2026-11-28T16:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4019"
         }
       ],
       "remaining_action": "write review; JPL reads refused here (no web)",
@@ -370277,6 +370282,12 @@
           "ruling + PR"
         ],
         "note": "repo checks done"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-11-28T17:16:38+00:00",
+        "recheck_task": "J4019"
       }
     },
     {
@@ -370632,6 +370643,37 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4019",
+      "title": "Verify condition for J4013",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4013: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4013 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-28T16:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T16:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: write review; JPL reads refused here (no web)",
+      "kind": "review",
+      "recheck_of": "J4013",
+      "due": "2026-11-28T17:16:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
