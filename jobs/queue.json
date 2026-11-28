@@ -371610,9 +371610,14 @@
           "at": "2026-11-28T17:32Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Checked OWB/HOS/WW2 rules, relay capabilities (Codex/ClaudeCode/Cursor available=[]; Claude down until 17:50Z; Grok Bot UP/no verified 24-fps playback), OWB #1353 (to #7243063529), HOS #694 (to #7242759501), and open PRs (#1347/#1363/#1392 unmerged); no new 013 playback evidence or playback-lane resolution."
+        },
+        {
+          "at": "2026-11-28T17:34Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High): audio_input PASS (hos_013_pickup_shaping_v01.mp3), image_input PASS, moving_video_input UNMET (P01_03a_unlabelled_birds_t2.mp4 7.917s 24fps still returns only 8 discrete 1-fps integer-second stills 00:00..00:07); recorded honest capabilities via chief_relay.py. Verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match RETAKE1_RECEIPT.json (keep=false/PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset)."
         }
       ],
-      "remaining_action": "Directly probe video/mp4 and audio via read_file in agy 1.5.19 and record honest capabilities",
+      "remaining_action": "Record unmet capability hold on J3756 (--recheck J4031), post OWB/HOS reports, and close J4031",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -371629,9 +371634,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-28T17:32Z",
+        "at": "2026-11-28T17:34Z",
         "by": "gemini",
         "plan": [
           "Check rules, threads, PRs, and capabilities",
@@ -371639,7 +371644,7 @@
           "Verify NAS hashes, receipts, and review state",
           "Update J3756 wait state, finish J4031, and report"
         ],
-        "note": "Checked OWB/HOS/WW2 rules, relay capabilities (Codex/ClaudeCode/Cursor available=[]; Claude down until 17:50Z; Grok Bot "
+        "note": "Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High): audio_input PASS (hos_013_pickup_shaping_v01.mp3), image_"
       },
       "taskKeys": [
         "HOS:013"
