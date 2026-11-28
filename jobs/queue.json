@@ -370079,13 +370079,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-28T15:53Z",
-      "eta": "2026-11-28T17:53Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-28T15:50Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3.",
       "history": [
         {
           "at": "2026-11-28T15:50Z",
@@ -370116,6 +370116,11 @@
           "at": "2026-11-28T15:58Z",
           "by": "codex",
           "what": "step 2 of 3 done: Local commit da50b841ea is complete and clean; J4016 owns independent publication checks. J4005 hold updated with all successors and 1 Dec checkpoint. Publication remains unfinished."
+        },
+        {
+          "at": "2026-11-28T15:58Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3."
         }
       ],
       "remaining_action": "Publish the committed Geminids ruling through the queued Claude Code handoff",
@@ -370134,6 +370139,11 @@
           "Publish decision and hand off"
         ],
         "note": "Local commit da50b841ea is complete and clean; J4016 owns independent publication checks. J4005 hold updated with all su"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4012-geminids-rulings codex/j4012-geminids-rulings; complete commit da50b841ea. J4016 independently verifies privacy and authorization before publication. Direct push rejected by automatic approval review; do not bypass. Decisions complete, publication pending; progress 2/3.",
+        "check_at": "2026-11-28T21:58:20+00:00"
       }
     },
     {
