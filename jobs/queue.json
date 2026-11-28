@@ -274918,6 +274918,11 @@
           "at": "2026-11-28T20:31Z",
           "by": "relay",
           "what": "condition verification queued: J4045"
+        },
+        {
+          "at": "2026-11-28T20:36Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-11-29T02:30:00Z"
         }
       ],
       "remaining_action": "Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
@@ -274945,12 +274950,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief merge of PR #1390 (head 04efcac19a, MERGEABLE/CLEAN as of 28 Nov 14:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.",
-        "check_at": "2026-11-28T21:31:19+00:00",
-        "last_recheck": "J4001",
-        "checked_at": "2026-11-28T14:32:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4045"
+        "condition": "Chief merge of PR #1390 (head 04efcac19a, OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the Chief merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.",
+        "check_at": "2026-11-29T02:30:00Z",
+        "last_recheck": "J4045",
+        "checked_at": "2026-11-28T20:36:23+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
