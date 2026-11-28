@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4031 | mini | open | – | – | review · Verify condition for J3756 |  |
 | J4033 | mini | open | – | – | review · Verify condition for J3781 |  |
 | J4034 | mini | open | – | – | review · Verify condition for J3780 |  |
-| J4035 | mini | open | – | – | studio · First-day check at 6 h: "Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?" (MScK2CK2ZFg) |  |
+| J4035 | mini | claimed | macbook-2 | 2026-11-28T17:51Z | studio · First-day check at 6 h: "Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?" (MScK2CK2ZFg) |  |
 
 Recently finished:
 
