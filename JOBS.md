@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4006 | mini | open | – | – | script · Backlog OWB J4005 FIX: revise Geminids dated-event Short draft |  |
 | J4007 | gemini | open (after J4006) | – | – | facts · Backlog OWB J4005: Gemini checks revised Geminids facts |  |
-| J4008 | any | open (after J4007) | – | – | review · J4005: independently review corrected Geminids draft and test eligibility |  |
+| J4008 | mini | open (after J4007) | – | – | review · J4005: independently review corrected Geminids draft and test eligibility |  |
 | J4009 | mini | open | – | – | for claudecode · assembly · J4005: inspect completed review branch for publication handoff |  |
 
 Recently finished:
