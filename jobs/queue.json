@@ -371254,10 +371254,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-11-28T16:50Z",
+      "eta": "2026-11-28T18:50Z",
       "created_by": "gemini",
       "created_at": "2026-11-28T16:43Z",
       "result": "",
@@ -371271,6 +371271,11 @@
           "at": "2026-11-28T16:49Z",
           "by": "gemini",
           "what": "opened to any worker in its chain (preferred gemini): Temporary claim by gemini to apply J4023 explicit 12 Dec 18:00Z date hold"
+        },
+        {
+          "at": "2026-11-28T16:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 2026-12-12T18:00:00Z, then run read-only Rule 41 / Learning 43 readout",
@@ -371284,7 +371289,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-28T16:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
