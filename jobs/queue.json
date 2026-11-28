@@ -372121,21 +372121,33 @@
           "at": "2026-11-28T18:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T18:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Checking HOS 008 upload package and inspecting Studio Content on CDP 9222",
       "due": "2026-11-28T20:01:00Z",
       "kind": "studio",
       "launch": "YqCWYlv_LCY@48",
       "plain": "Check how \"Benjamin Franklin's Kite Experiment Explained\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-28T18:02Z",
+        "of": 4,
+        "at": "2026-11-28T18:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check upload package and Studio Content",
+          "Read Studio Analytics Since published",
+          "Record 48h metrics and run judge",
+          "Close or park job and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4038",
