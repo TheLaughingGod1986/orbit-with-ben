@@ -373640,21 +373640,33 @@
           "at": "2026-11-28T23:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T23:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting RqYjADxvJy8 status and details in Field Order History Studio (CDP 9224)",
       "due": "2026-11-29T01:01:00Z",
       "kind": "studio",
       "launch": "RqYjADxvJy8@6",
       "plain": "Check how \"B-29: Why It Cost More Than the Atomic Bomb\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-28T23:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check video details in Studio",
+          "Read 6h analytics numbers",
+          "Record and judge in launch_check",
+          "Report and finalize job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     }
   ],
   "focus": [
