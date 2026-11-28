@@ -369833,19 +369833,28 @@
           "at": "2026-11-28T15:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T15:37Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify authorization and privacy before publishing the completed review branch",
+      "remaining_action": "Inspect J4005 review branch diff and remote",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Checking and publishing the completed Geminid Short review record",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-28T15:37Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and J4005 history",
+          "Inspect branch diff for private material",
+          "Verify remote destination and authorisation",
+          "Publish or park and report"
+        ]
       }
     },
     {
