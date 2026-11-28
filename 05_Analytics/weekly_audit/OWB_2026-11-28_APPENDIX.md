@@ -75,3 +75,46 @@ Thumbnails were **not** inspected this run (titles, lengths, upload dates, views
 - **Query bounds:** YTA `last7` = `2026-11-19` to `2026-11-25` (snapshot `2026-11-27`, settled to `25 Nov`); YTA `last28` = `2026-10-29` to `2026-11-25`; Studio `studio_ctr.json` = lifetime read at `2026-11-28T07:14:24Z`.
 - **Quarantined rows:** `ffYKoNVPoqg` (`last7`: `5 v / 1,045 min / 330,002%`; `last28`: `115 v / 1,054 min / 6,786%`; Studio: `115 v / 6,785% / 1,289 s`) and `iyvWYFP_ETA` (`5 v / 2,243%`). Channel 7d sum (`2,687` v) vs per-video 7d sum (`1,512` v) remains unreconciled.
 - **Follow-up (`J4003`, dependent on `J3997`):** First read-only refresh at `2026-11-29T09:00Z` for a timestamped `≥48 h` `GbELka8Yu9U` Studio read and settled check of quarantined metrics; retry `2026-12-01T09:00Z` alongside Learning 40 if still unavailable.
+
+## A6. Detailed weekly findings retained from the worker report
+
+## 0. First-day checks (`launch_check.py report`, 28 Nov)
+- 18 OWB videos checked; **6 weak on `main` → 5 weak after record repair** (`ffYKoNVPoqg`, `B1z2dv7m7Vk`, `uhZSRcvngvE`, `dH_yCRmzkMo`, `HXacmpYkXcA`). Shared by 3+: **`stage: not shown` on 5/5 weak vs 0/13 others** (same pattern as last week; covered by Rule 35 & Learning 40; no new rule proposed). No weak start has an empty `Done` line.
+- **`Dm4xsF1Ateg`** (*Why Do You Weigh Less at Earth's Equator?*, 23 Nov, 35 Studio v): **it was fed** (`27/30 = 90.0%` first-day Shorts feed, `J3444`, 26 Nov; low volume, not absent feed distribution). Its stale Related fault (repaired `J3439`, verified `J3444`) is moved to `resolvedFaults` (`Dm4xsF1Ateg.json`), changing its launch status from `fault` to `usual`. `93JL_IK57EM` already had no active fault (resolved 21 Nov).
+- Strong 6 h starts: `_dVWVUnbDzA` ISS **906 v** (typical 210), `GbELka8Yu9U` Moon–Jupiter **528 v**, `2YiV_zDgLJg` Muons **236 v**, `93JL_IK57EM` YR4 **179 v**.
+
+## 1. What moved (read-only YTA settled through 25 Nov; Studio `2026-11-28T07:14Z`)
+| Metric | This week | Prior | Change / note |
+|---|---:|---:|---|
+| 7d views (19–25 Nov) | **2,687** | 2,577 (12–18 Nov) | **+4.3%** (per-video sum `1,512`; denominator gap unreconciled) |
+| 7d watch min / AVD | 1,426 min (**quarantined**) | 542 min / 28 s | **Withdrawn:** `1,045` min sit on `ffYKoNVPoqg` (`5` v); `1,426 / 2,687 = 31.8 s`, not `76 s`; ex-`ffYKoNVPoqg` ≈ `381` min (**no retention gain shown**) |
+| 28d views (29 Oct–25 Nov) | **10,595** | 5,080 (1–28 Oct) | **+109%** (prior week's 28d: `10,967`, window shifted); Nov 1–25 vs Oct 1–25: `8,855` vs `3,077` (**+188%**) |
+| 28d watch min / subs | 2,733 min (**quarantined**) · +10/−5 subs | 776 min · +6/−2 subs | `1,054` min sit on `ffYKoNVPoqg` (`115` v); net **+5 subs** (7d `+3/−1`) |
+- **Shorts vs longs (28d):** Shorts `10,500` v (`99.1%`), `+10` subs. Longs **`95` v**, `145` min, `0` subs, `22.0%` avg viewed (`7d`: `34` v). Recent longs remain near-invisible: `027` `6bbbvfCx6zY` `10` Studio v / `16` impr / `0%` CTR; `032` `T3cBBss1F60` `5` v / `16` impr / `0%` CTR.
+- **Data quarantine (`J4003` refresh 29 Nov 09:00Z / retry 1 Dec 09:00Z):** `ffYKoNVPoqg` reads `5 v / 1,045 min / 330,002%` (YTA 7d), `115 v / 1,054 min / 6,786%` (YTA 28d), and `6,785% / 1,289 s` in Studio; `iyvWYFP_ETA` (`5 v / 2,243%`) is also implausible. All affected aggregates stay quarantined.
+- **Traffic & search (28d):** SHORTS `9,467` (`89.4%`), YT_SEARCH `873` (`8.2%`, up from `776`), other `255`. Top/new terms (tiny 2–8 view samples): `shooting stars` 8, `pluto heart/pluto's heart` 6, `pluto projector` 5, `live moon today from earth` 4, `jupiter robot` 4, `supermoon` 3, `moon 2040` 3, `titan moon of saturn` 3, `where is voyager 1 right now 2026` 3, `2024 yr4` 2, `2032 asteroid` 2, `earth vs venus` 2.
+
+## 2. Shorts lab + two-target check (mature threshold: `≥48 h` at `28 Nov 07:14Z`, judged `≥100` Studio v)
+**All 4 newly matured Shorts verified by upload receipt + local SHA-256 (exact full-cut identity; see appendix).** Stayed-to-watch (feed swipe metric) is tracked separately from YTA audience retention (`audienceWatchRatio`, viewers who started watching; times converted with verified `ffprobe` runtimes).
+
+| Mature Short (pub date · verified dur) | Studio v | Stayed (60%) | Avg viewed (70%) | Steepest YTA drop (verified runtime) & content |
+|---|---:|---|---|---|
+| `93JL_IK57EM` YR4 (20 Nov · `19.37 s`) | 1,025 | 42.6% **MISS** | 81% **PASS** | `0.30→0.31` (**`5.81–6.00 s`**, `−4.00 pp`): Shot 2 Moon still `e000868` + `22 DEC 2032` overlay at `6.00 s` cut, VO `"22nd,"` (`5.40–6.48 s`) |
+| `2YiV_zDgLJg` Muons (21 Nov · `22.20 s`) | 283 | 46.1% **WATCH** | 74% **PASS** | `0.19→0.20` (**`4.22–4.44 s`**, `−6.42 pp`): `s02_graphic` during **`1.08 s` silence** (`3.74–4.82 s`) after `"here."` before `"Muons"` |
+| `Dm4xsF1Ateg` Equator (23 Nov · `22.97 s`) | 35 | 40.6% **too few** | 59% **too few** | Descriptive only (`<100` v; 13-viewer curve, `5.28–5.51 s`); fed `90.0%` d1 (`J3444`) |
+| `_dVWVUnbDzA` ISS (25 Nov · `18.40 s`) | 1,222 | 44.7% **MISS** | 86% **PASS** | `0.04→0.05` (**`0.74–0.92 s`**, `−5.75 pp`): `J1849` animated ISS open (`0–2.4 s`), VO `"plans to crash"` (`0.44–1.20 s`) |
+
+- **Mature cohort totals (excluding `<48 h` provisionals):**
+  - **This week's 4 newly matured (`20–25 Nov`):** **3 judged (`≥100` v)** + `1` too few (`Dm4xsF1Ateg`). Judged: stayed **0/3 PASS** (`1` WATCH, `2` MISS); avg viewed **3/3 PASS** (`0` LOOP).
+  - **Full 14-day mature (`14–25 Nov`, 9 Shorts):** **6 judged (`≥100` v)** + `3` too few (`HXacmpYkXcA` 99 v, `Dm4xsF1Ateg` 35 v, `dH_yCRmzkMo` 27 v). Judged: stayed **0/6 PASS** (`2` WATCH, `4` MISS); avg viewed **6/6 ≥70%** (`3` LOOP, `3` PASS). Zero reached 60% stayed (5 weeks running).
+- **Separate provisional `<48 h` reads (excluded from mature totals; deferred to `J4003`):** `GbELka8Yu9U` Moon–Jupiter (pub `26 Nov 11:30Z`, `43.7 h` at `28 Nov 07:14Z`; `1,162` v, `33.9%` stayed, `69%` viewed; YTA curve & cut provenance unknown/pending); `aAUgIGEuPwQ` (`19.7 h`; `197` v, `30%` stayed, avg viewed unavailable).
+- **Opening-rules & hypothesis read:** All 4 verified cuts have fast VO onset (`0.00–0.12 s`) and zero meta-promise, **but none satisfied every 60% subject/surprise or raw-video rule**: `93JL_IK57EM` puts `"will skim past the Moon"` at `3.02–4.60 s` (`>1.5 s`) over a composite-on-still open; `_dVWVUnbDzA` finishes `"space station"` at `2.22 s` (`>1.5 s`) on a 3D animation; `2YiV_zDgLJg` delays `"Muons"` to `4.82 s` (`>1.5 s`, Cut 1 `3.00 s`, spoken CTA, no loop). Topic/promise and opening framing remain **hypotheses** — not proven causes — and timing effects (including small Cut-1 shifts) are neither proven nor ruled out here. No re-cut proposed (all Shorts through 30 Nov are public or locked).
+- **Longs working/not working:** No long reached `100` new impressions this week; prior rankings stand (`b8-X_FyJnHM` `3.5%` CTR, `VBaYRPp85Sw` `25.2%` AVD; `Mo93x0fxB1Q` `0.0%`).
+
+## 3. Competitors (30 d `yt-dlp` metadata, 28 Nov; descriptive only, thumbnails uninspected)
+- **Astrum:** 5 uploads; highest velocity on recent-discovery topics — `oe7ot4_DI1I` Venus life (`574k/d`, `28:50`), `NiVGpee8M7s` Voyager 1 (`294k/d`, `31:25`), `cldstYb9RaA` Supernova (`216k/d`, `51:45`). **HOTU:** 1 upload `Wp8cvXLdKyw` *What Happens If You Just Keep Going?* (`115k/d`, `58:29`). **Kurzgesagt:** 1 non-space upload `fEjvSbI_PT4` (`371k/d`, `14:00`). **melodysheep:** 1 trailer `XfXdF53wtBE` (`30k/d`, `2:07`). **SEA:** 0 public uploads in 30 d. Descriptive only; table does not prove framing causes velocity.
+
+## 4. Production suggestions (advisory only) & Learnings
+- **Suggestions (non-authorising; `034`/`J01` scheduled, `064` locked; search counts 2–8/term):** (1) `028` (`F-jImX5h7ws`, 29 Nov) Shorts: keep `J3121` spacing (Rule 35); (2) `064` (16 Dec): note small-sample search terms (`earth vs venus`, `titan moon of saturn`), keep Rule 38 no-agenda open; (3) `034` (13 Dec): keep `"Pluto's Heart"` early (`6` searches); (4) Dec dated Shorts (`2026-12-07` Roman+): keep moving frame 0, early subject+surprise, and `<0.4 s` pre-payoff silences (Learning 39); (5) `J01` (8 Dec): note HOTU's `"keep going"` journey shape.
+- **3 unlocked ideas (Jan 2027 search method & Rule 34 pause apply):** (1) *Where Will the ISS Crash, and When?* long; (2) *What Voyager 1 Found at the Edge*; (3) *Could There Be Life on Venus?*.
+- **Learnings (`LEARNINGS.md` updated):** **Learning 42 marked `dropped`** per Chief ruling (`REVIEW_02.md`): overlapping, unregistered proposal with no eligible unbuilt Shorts; no causal claim about a `0.4 s` cut difference; descriptive observations retained; no speculative `J01`/`064` Shorts created. **Learnings 39–40 preserved intact** (`2YiV_zDgLJg`'s `1.08 s` silence at `3.74–4.82 s` adds descriptive context to Learning 39).
