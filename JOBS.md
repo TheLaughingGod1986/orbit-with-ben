@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4047 | mini | claimed | gemini | 2026-11-28T21:26Z | for gemini · review · Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4050 | mini | claimed | claudecode | 2026-11-28T22:57Z | review · Verify condition for J3969 |  |
 
 Recently finished:
 
+- J4050 done: Verify condition for J3969 (Condition unmet at 2026-11-28 20:58 UTC: J3969 blocked, HOS PR820/821 open drafts with 0 reviews/comments, PR822 open unmerged, no Chief ruling on studio thread or HOS desk. J3969 re-parked (wait --recheck J4050), check-at 2026-11-29T03:00Z. Needs elected Chief to close J3969 and rule on PR820/821.)
 - J4045 done: Verify condition for J3023 (Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change.)
 - J4044 done: Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path (done)
 - J4043 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Clean: last 10 public OWB videos need no listing fix. Shorts' Related all correct; Titan and Earth end screens = Subscribe + PLOw2VKzGCOWU (J3999 holds); chapters and sources unchanged (3 known bot-block 403s). File 05_Analytics/live_fixes/2026-11-28_J4043_recheck.md on PR #1440; PR #1430 (J3999 receipt) still open.)
@@ -119,4 +119,3 @@ Verdict: UNKNOWN
 
 Do now
   - Read it again from tomorrow morning's snapshot.)
-- J4036 done: Verify condition for J4013 (Condition re-verified satisfied: J4011 done (PR #1432 open); JPL SBDB/JPL 2017 reads already recorded by J4019. Reopen refused again (only the elected Chief may release a verified hold); J4013 hold re-recorded with evidence, recheck J4036, next check 29 Nov 00:30Z. Chief: release J4013 so its review can add the reads to PR #1434 and rule (still FIX on J4012 A-C). Lock deadline 5 Dec 23:59Z.)
