@@ -373470,13 +373470,18 @@
           "at": "2026-11-28T22:25Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Saved and post-reload verified 3 end screens on CDP 9460: HOS 008 YqCWYlv_LCY (+GHZDsiH7L7A 20s, T&C intact), HOS 009 wiyfRnsTfTY (+YqCWYlv_LCY 20s, Scheduled 3 Dec intact), HOS 004 GHZDsiH7L7A (all 3 extended 5999ms->20000ms + Video AL_-qlWko_g repositioned to top-right clearing DISCOVERY text). HOS 001 _C92tIJCk8A left untouched and stopped for Chief review due to demonstrable 5:44-6:00 teaching/label + 6:00-6:04 end-card layout conflict."
+        },
+        {
+          "at": "2026-11-28T22:25Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Post-Studio channel:audit PASS (80 videos, 0 errors; wiyfRnsTfTY private scheduled 2026-12-03 18:00 UK intact)."
         }
       ],
-      "remaining_action": "Running post-Studio channel:audit and preparing isolated worktree PR with corrected audit, receipts, and production-status records",
+      "remaining_action": "Writing corrected J4052 audit, J4053 sanitized receipts, screenshots, and production-status records in isolated worktree PR and running check_all.sh",
       "kind": "studio",
       "plain": "Check and fix the next-video links on four History of Science films",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
         "at": "2026-11-28T22:25Z",
         "by": "gemini",
@@ -373488,7 +373493,7 @@
           "Commit corrected audit, receipts, and status records in PR",
           "Post HOS desk report and complete J4053"
         ],
-        "note": "Saved and post-reload verified 3 end screens on CDP 9460: HOS 008 YqCWYlv_LCY (+GHZDsiH7L7A 20s, T&C intact), HOS 009 wi"
+        "note": "Post-Studio channel:audit PASS (80 videos, 0 errors; wiyfRnsTfTY private scheduled 2026-12-03 18:00 UK intact)."
       },
       "taskKeys": [
         "HOS:001",
