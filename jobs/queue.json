@@ -1,5 +1,5 @@
 {
-  "next_id": 4011,
+  "next_id": 4012,
   "jobs": [
     {
       "id": "J0001",
@@ -370003,6 +370003,36 @@
         "HOS:099"
       ],
       "done_ref": "0030d47a"
+    },
+    {
+      "id": "J4011",
+      "title": "J4008: Geminids dated Short v03 script fixes",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Write 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v03.md from v02 per jobs/reviews/J4008/REVIEW.md section 5 (commit 2830ccf3d2): FIX 1 line 2 size to 6 km / \"almost sixty football pitches wide\" (JPL SBDB 6.25 +/- 0.15 km, JPL 22 Dec 2017 release); FIX 2 description \"about 6 km\"; FIX 3 description S4 Northern Hemisphere scope and source-backed peak-duration wording; FIX 4 measured length must fit the 16.0-19.0 s gate (about 46-47 words max), trim lines 1-4 not the answer, recompute answer-start share; FIX 5 PIA22185 credit \"Arecibo Observatory/NASA/NSF\"; FIX 6 name exact ESO Geminidstimelapse clip IDs per shot (or a cleared NASA MEO clip URL), nothing KEEP; FIX 7 IMO page label and paste the IMO quotes; FIX 8 name shot 7 asset file. Keep v01/v02 unchanged. No spend, VO, build or public change. Lock deadline 5 Dec or J4005 closes no-go. Hand off to an independent review that checks the changed lines against SBDB/JPL directly.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-11-28T15:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T15:50Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4008: Geminids dated Short v03 script fixes",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "script",
+      "plain": "Fix the Geminids Short script per the J4008 review (size, length, description, credits, clip IDs)"
     }
   ],
   "focus": [
