@@ -373460,15 +373460,20 @@
           "at": "2026-11-28T22:11Z",
           "by": "gemini",
           "what": "step 1 of 6 done: PR826 inspected (no retained J4052 endpoint receipts found); lint:package PASS; CDP 9460 active; desk-lock.sh located"
+        },
+        {
+          "at": "2026-11-28T22:19Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Fresh-read all 4 IDs on CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) with exact UTC get_creator_endscreens receipts and 20 final-20s preview frames. 008/009 clear to add Video; 004 clear to extend 20s + reposition Video to top-right to clear DISCOVERY text; 001 has demonstrable conflict over 5:44-6:00 teaching content/labels (stopping 001 for Chief review)."
         }
       ],
-      "remaining_action": "Fresh-reading four HOS IDs in Studio via reuse_page + desk-lock and checking target availability and final-20s layout",
+      "remaining_action": "Applying conditional end-screen edits for HOS 008, 009, and 004 with per-save reload verification",
       "kind": "studio",
       "plain": "Check and fix the next-video links on four History of Science films",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-11-28T22:11Z",
+        "at": "2026-11-28T22:19Z",
         "by": "gemini",
         "plan": [
           "Inspect PR826 and run lint:package",
@@ -373478,7 +373483,7 @@
           "Commit corrected audit, receipts, and status records in PR",
           "Post HOS desk report and complete J4053"
         ],
-        "note": "PR826 inspected (no retained J4052 endpoint receipts found); lint:package PASS; CDP 9460 active; desk-lock.sh located"
+        "note": "Fresh-read all 4 IDs on CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) with exact UTC get_creator_endscreens receipts and 20 final-"
       },
       "taskKeys": [
         "HOS:001",
