@@ -373556,9 +373556,14 @@
           "at": "2026-11-28T22:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T22:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for Chief review and merge of OWB #1425 and HOS #822 (J3972), then rerun unchanged v04 with truthful new declaration",
+      "remaining_action": "Checking OWB #1425 and HOS #822 review/merge state",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-28T23:30:16+00:00",
@@ -373576,8 +373581,11 @@
         "of": 3,
         "at": "2026-11-28T22:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check PRs and v04",
+          "Record wait on J3871",
+          "Finish and report"
+        ]
       }
     }
   ],
