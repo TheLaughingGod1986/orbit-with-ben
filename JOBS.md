@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J4015 | mini | open (after J4042) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
+| J4015 | mini | claimed | claudecode | 2026-11-28T22:33Z | review · J4008: independent packaging panel for Geminids Short |  |
 | J4024 | mini | open | – | – | for codex · review · Packaging panel (codex): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4027 | mini | open (after J4024) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
