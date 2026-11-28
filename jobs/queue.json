@@ -371786,9 +371786,14 @@
           "at": "2026-11-28T17:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T17:42Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete independent non-producer audio_input listen on HOS 136 Shorts S01/S02 tight masters, resolve S01 proved/prove delivery, rule KEEP/RETAKE, and merge HOS P",
+      "remaining_action": "Inspect J3781, relay status, and agent audio_input capabilities",
       "kind": "review",
       "recheck_of": "J3781",
       "required_capabilities": [
@@ -371806,12 +371811,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-28T17:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J3781 and relay capabilities",
+          "Verify PR #798, NAS files and review branch",
+          "Update J3781 wait or reopen",
+          "Finish J4033 and post report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J4034",
