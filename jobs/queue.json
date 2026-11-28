@@ -369895,13 +369895,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-28T15:40Z",
-      "eta": "2026-11-28T16:40Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-28T15:36Z",
-      "result": "",
+      "result": "Read-only delta check: channel:audit 80 videos 0 errors; videos.list 15:42Z 51 active (45 public, 6 scheduled), 0 paid-promotion flags (J3976 fix holds), 0 MFK, 0 /go/, 0 broken links, chapters match J3975 on 10/10 longs. No live fixes. Studio not reopened (J3975 03:37Z Studio PASS carried). HOS PR #824 for Chief review.",
       "history": [
         {
           "at": "2026-11-28T15:36Z",
@@ -369932,6 +369932,11 @@
           "at": "2026-11-28T15:46Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Fix list committed: HOS PR #824 (0030d47a), no live fixes"
+        },
+        {
+          "at": "2026-11-28T15:46Z",
+          "by": "claudecode",
+          "what": "done: Read-only delta check: channel:audit 80 videos 0 errors; videos.list 15:42Z 51 active (45 public, 6 scheduled), 0 paid-promotion flags (J3976 fix holds), 0 MFK, 0 /go/, 0 broken links, chapters match J3975 on 10/10 longs. No live fixes. Studio not reopened (J3975 03:37Z Studio PASS carried). HOS PR #824 for Chief review."
         }
       ],
       "remaining_action": "Post reports and close the job",
@@ -369963,7 +369968,8 @@
         "HOS:008",
         "HOS:009",
         "HOS:099"
-      ]
+      ],
+      "done_ref": "0030d47a"
     }
   ],
   "focus": [
