@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4012 | any | open | – | – | for codex · chief · J4008: Chief rulings for Geminids Short (rule 16 readout, ESO credit, slot) |  |
 | J4013 | mini | open (after J4011) | – | – | review · J4008: independent review of Geminids v03 and lock decision |  |
 | J4014 | mini | open (after J4011) | – | – | qa · J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut) |  |
-| J4015 | any | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
+| J4015 | mini | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
 
 Recently finished:
 
