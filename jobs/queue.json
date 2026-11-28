@@ -373244,9 +373244,14 @@
           "at": "2026-11-28T21:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-28T21:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: review and merge OWB PR #1425 and HOS PR #822",
+      "remaining_action": "Check whether PR #1425 and #822 are merged",
       "kind": "review",
       "recheck_of": "J3972",
       "due": "2026-11-28T22:01:34+00:00",
@@ -373264,8 +373269,11 @@
         "of": 3,
         "at": "2026-11-28T21:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check PR state",
+          "Update J3972 hold",
+          "Report"
+        ]
       }
     }
   ],
