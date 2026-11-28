@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4012 | any | blocked | codex | – | for codex · chief · J4008: Chief rulings for Geminids Short (rule 16 readout, ESO credit, slot) |  |
-| J4013 | mini | claimed | macbook | 2026-11-28T18:09Z | review · J4008: independent review of Geminids v03 and lock decision |  |
+| J4013 | mini | blocked | macbook | – | review · J4008: independent review of Geminids v03 and lock decision |  |
 | J4014 | mini | claimed | gemini | 2026-11-28T18:12Z | qa · J4008: watch ESO Geminid clips for the Geminids Short (footage KEEP/cut) |  |
 | J4015 | mini | open (after J4013) | – | – | review · J4008: independent packaging panel for Geminids Short |  |
 
