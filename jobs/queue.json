@@ -274908,9 +274908,14 @@
           "at": "2026-11-28T14:30Z",
           "by": "relay",
           "what": "condition verification queued: J4001"
+        },
+        {
+          "at": "2026-11-28T14:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-28T20:30:00Z"
         }
       ],
-      "remaining_action": "Review and merge PR #1390 at 04efcac19a7e1491e9972fd9bc8b35a2322f6f35, then put the finished film on Ben’s watch board; J3950 provenance and package checks pass.",
+      "remaining_action": "Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
       "due": "2026-12-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble and check the every-planet film, then put it on Ben’s watch board",
@@ -274934,13 +274939,12 @@
         "note": "Master v03 verified on studio-live (d59057ae, 557.5 MB; v01/v02 preserved), all 6 gates + package dry-run PASS, 37s trai"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) with provenance FIX; J3950 fixes PR #1390's provenance and merges main into it; then the Chief merges #1390 and J3023 puts the cut on Ben's watch board. No package PASS or UAT before that.",
-        "check_at": "2026-11-28T15:30:26+00:00",
-        "last_recheck": "J3905",
-        "checked_at": "2026-11-27T14:29:56+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4001"
+        "type": "input",
+        "condition": "Chief merge of PR #1390 (head 04efcac19a, MERGEABLE/CLEAN as of 28 Nov 14:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.",
+        "check_at": "2026-11-28T20:30:00Z",
+        "last_recheck": "J4001",
+        "checked_at": "2026-11-28T14:32:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
