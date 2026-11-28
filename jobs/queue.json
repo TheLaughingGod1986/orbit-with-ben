@@ -371619,9 +371619,14 @@
           "at": "2026-11-28T17:34Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High): audio_input PASS (hos_013_pickup_shaping_v01.mp3), image_input PASS, moving_video_input UNMET (P01_03a_unlabelled_birds_t2.mp4 7.917s 24fps still returns only 8 discrete 1-fps integer-second stills 00:00..00:07); recorded honest capabilities via chief_relay.py. Verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match RETAKE1_RECEIPT.json (keep=false/PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset)."
+        },
+        {
+          "at": "2026-11-28T17:35Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Recorded unmet capability hold on J3756 (--type capability --requires moving_video_input --recheck J4031, next check 2026-11-29T00:00:00Z); posted OWB #1353 #7243135097 and HOS #694 #7243135409."
         }
       ],
-      "remaining_action": "Record unmet capability hold on J3756 (--recheck J4031), post OWB/HOS reports, and close J4031",
+      "remaining_action": "Close J4031 after recording J3756 wait state and posting OWB/HOS reports",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -371638,9 +371643,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-11-28T17:34Z",
+        "at": "2026-11-28T17:35Z",
         "by": "gemini",
         "plan": [
           "Check rules, threads, PRs, and capabilities",
@@ -371648,7 +371653,7 @@
           "Verify NAS hashes, receipts, and review state",
           "Update J3756 wait state, finish J4031, and report"
         ],
-        "note": "Direct read_file probes in agy 1.5.19 on Gemini 4 Neon (High): audio_input PASS (hos_013_pickup_shaping_v01.mp3), image_"
+        "note": "Recorded unmet capability hold on J3756 (--type capability --requires moving_video_input --recheck J4031, next check 202"
       },
       "taskKeys": [
         "HOS:013"
