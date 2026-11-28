@@ -1,5 +1,5 @@
 {
-  "next_id": 4053,
+  "next_id": 4054,
   "jobs": [
     {
       "id": "J0001",
@@ -373411,6 +373411,35 @@
         "HOS:009",
         "HOS:099"
       ]
+    },
+    {
+      "id": "J4053",
+      "title": "J4052 follow-up: verify and correct four HOS end screens",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected acting Chief Codex ruling, 28 Nov 2026, J4052. Ready now; this is the concrete follow-up to that review, not a new audit of the whole catalogue. HOS PR826 remains unmerged until evidence is corrected. No further approval needed for the conditional changes below.\n\nFirst resolve evidence: PR826 says sources read about 22:15Z but job history and PR commit show completion around 21:45Z. Recover actual timestamped endpoint receipts if retained, or explicitly mark original capture time unverified and replace with a fresh authenticated Studio read. Never invent the old time. Retain sanitized per-ID before/after receipts (IDs, targets, timing and read UTC only; no tokens, cookies, account addresses or raw Studio export). Correct the audit in PR826 from an isolated worktree, or a clearly linked correction PR. Its general findings are bounded reported evidence, not an independent complete Studio PASS.\n\nUse existing HOS Studio tab with reuse_page and normal writer lock; prior audit used CDP9460, verify channel UCXp7HkBIl1LgaznXuZHJyRg rather than assuming a port. No public watch/shorts pages. Run required lint:package before changes; no failed gate waived. Fresh-read four IDs and target availability; an already-correct ID is no-op. Check final 20-second layout in Studio/local stills against cream-card text and teaching content. Preserve Subscribe and existing playlists. This ruling supersedes only playlist-only end-screen plans for 008/009, not any film approval or upload manifest.\n\nConditional exact changes:\n1. HOS008 YqCWYlv_LCY: add video GHZDsiH7L7A for final 20 s, keeping existing Subscribe and playlist.\n2. HOS009 wiyfRnsTfTY: add video YqCWYlv_LCY for final 20 s, keeping Subscribe and playlist; leave private schedule 3 Dec 18:00Z intact.\n3. HOS004 GHZDsiH7L7A and HOS001 _C92tIJCk8A: extend existing three end-screen elements to final 20 s, keeping every target and position if clear. If they obscure picture/text, reposition within Studio only where clearance is demonstrable; otherwise record exact conflict and stop that ID for review, completing independent IDs.\n\nAfter each save reload and verify element IDs/targets/start/end, Audience Not Made for Kids, Visibility and schedule, Altered Yes, paid-promotion No and intact Test & Compare. Cancel any test-reset prompt. Save final screenshots and sanitized receipts; channel:audit must show zero errors. Record changes in each affected production-status.md and run required HOS checks. Do not edit uploaded manifests, titles, descriptions, captions, tests, cards, visibility, schedule, media or Buffer. No optional X-rays repointing or extra inbound-link changes. Legacy sources decisions remain unchanged; J3501 public-parent hold/check-at 2026-12-03T18:05Z remains unchanged.\n\nDeliver corrected audit/evidence and bounded change records in PR(s), post HOS desk report, and reference parent J4052 for final evidence review/merge. This job has no dependency on J4052 closing (avoid a cycle). No spend. Any real external wait gets a typed condition and retry date; no generic waiting for absent Chief.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/826",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-28T22:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-28T22:07Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the recorded evidence and correct the four end screens",
+      "kind": "studio",
+      "plain": "Check and fix the next-video links on four History of Science films"
     }
   ],
   "focus": [
