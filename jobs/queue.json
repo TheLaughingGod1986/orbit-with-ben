@@ -376781,9 +376781,14 @@
           "at": "2026-11-29T10:56Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4087 to verify waiting condition for J3178 (HOS 013 ten unresolved pass-one plates)"
+        },
+        {
+          "at": "2026-11-29T10:56Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reviewed J3178, J3668 ruling, REVIEW_STATE.json (48 KEEP / 8 RETAKE / 10 unset), and capabilities.json; agy is now 1.5.20"
         }
       ],
-      "remaining_action": "Reading J3178 history, J3668 ruling, and REVIEW_STATE.json",
+      "remaining_action": "Probing native media capability in agy 1.5.20 and checking worker capabilities",
       "kind": "review",
       "recheck_of": "J3178",
       "required_capabilities": [
@@ -376800,7 +376805,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-11-29T10:56Z",
         "by": "gemini",
@@ -376810,7 +376815,7 @@
           "Verify HOS 013 NAS hashes and desk state",
           "Update J3178 wait or reopen and finish J4087"
         ],
-        "note": "Claimed J4087 to verify waiting condition for J3178 (HOS 013 ten unresolved pass-one plates)"
+        "note": "Reviewed J3178, J3668 ruling, REVIEW_STATE.json (48 KEEP / 8 RETAKE / 10 unset), and capabilities.json; agy is now 1.5.2"
       },
       "taskKeys": [
         "HOS:013"
