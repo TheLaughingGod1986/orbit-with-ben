@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4121 | mini | blocked | claude | – | WW2:003 upload · studio · FOH B-29: once 004 is public, point its end screen and a card at 004 (keep the long-film chain going) |  |
 | J4122 | mini | blocked | codex | – | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
 | J4124 | any | open | – | – | 009 edit · chief · Independent review of J4122 paired absent-SAR code and unchanged-cut failure |  |
+| J4125 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "How Britain Built Two Harbours in Secret and Floated Them to Nor" (ek9F61FVYqY) |  |
 
 Recently finished:
 
