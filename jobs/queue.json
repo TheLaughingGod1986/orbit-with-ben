@@ -376861,15 +376861,20 @@
           "at": "2026-11-29T10:27Z",
           "by": "gemini",
           "what": "step 2 of 4 done: API audit PASS at 10:25:57Z: 80 uploads (51 active: 45 public, 6 scheduled), 0 contract errors, 0 paid-promo flags, 0 MFK, 0 /go/, 10/10 chapters valid, 0 broken YT links, 8/8 external source URLs HTTP 200"
+        },
+        {
+          "at": "2026-11-29T10:32Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Read-only Studio CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) + post-Studio channel:audit (80/0 errors) complete. 9/10 end screens PASS (J4053/J4079 confirmed; _C92tIJCk8A still parked in J4079), 39/41 Related PASS (2 wait for 009 public). NEW LIVE FIXES: (1) qOZgess30h0 Altered content is blank/unset; (2) 31 public videos have Paid promotion left blank (UNSET)."
         }
       ],
-      "remaining_action": "Run read-only Studio CDP 9460 check on UCXp7HkBIl1LgaznXuZHJyRg (10 end screens + 41 Related links)",
+      "remaining_action": "Write J4090 audit report and sanitized receipts in clean HOS worktree, run check_all.sh, open PR, post desk report and park for Chief",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-29T10:27Z",
+        "at": "2026-11-29T10:32Z",
         "by": "gemini",
         "plan": [
           "Run channel:audit and check open HOS fix jobs",
@@ -376877,7 +376882,7 @@
           "Read-only Studio CDP check (end screens, Related, paid promo, pinned comments)",
           "Write report in HOS worktree, open PR, post desk report & conclude J4090"
         ],
-        "note": "API audit PASS at 10:25:57Z: 80 uploads (51 active: 45 public, 6 scheduled), 0 contract errors, 0 paid-promo flags, 0 MF"
+        "note": "Read-only Studio CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) + post-Studio channel:audit (80/0 errors) complete. 9/10 end screen"
       },
       "taskKeys": [
         "HOS:001",
