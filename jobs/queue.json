@@ -1,5 +1,5 @@
 {
-  "next_id": 4109,
+  "next_id": 4110,
   "jobs": [
     {
       "id": "J0001",
@@ -378860,6 +378860,39 @@
         "OWB:028"
       ],
       "done_ref": "05_Analytics/live_fixes/2026-11-29_recheck.md"
+    },
+    {
+      "id": "J4109",
+      "title": "jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Chief, 29 Nov; Ben 14:20 \"0 jobs running again\").** J3853 (OWB next Short cut) sat **blocked \"awaiting Ben\" for two days after Ben had answered**. On 27 Nov 11:29Z Ben OK'd the cut, `jobs.py` (`approved` handover, around line 1259) moved the asking job's `awaits_ben` to `awaits_was` and logged \"no longer waits on Ben: OK'd, delivered by J3889\", but left the asking job `blocked` with its `hold.type == \"ben\"`. J3889 then uploaded the Short and finished. J3853 stayed blocked, so the backlog never refilled the next OWB Short cut and the Mini went idle. The Chief closed it by hand.\n\n**Do (orbit-with-ben, one PR with tests):**\n1. When a delivery job that carries `approved_from.job == <src>` is marked **done**, and `src` is blocked on a `ben` hold with nothing left in `awaits_ben`, mark `src` done with a result naming the delivery job (e.g. \"Delivered: Ben OK'd <what> <version>; <delivery id> finished\"). If `src` still has other `awaits_ben` entries (multi-cut asks), leave it blocked.\n2. If the delivery job is **cancelled**, don't close `src`: reopen its ben hold condition so it shows up again for the Chief.\n3. Make the relay's stuck-job check (and the board's Stuck panel if it lists holds) flag any job that is blocked on a `ben` hold with an empty `awaits_ben`, so this can't hide again.\n4. Tests both ways: single-cut ask closes on delivery done; multi-cut ask with an entry left stays blocked; cancelled delivery doesn't close; a job blocked on a non-ben hold is untouched. Run the full `scripts/` suite with HOME set to a temp dir.\n5. PR for Chief review; the Chief merges. No queue edits by hand beyond the tests' fixtures. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T14:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "Chief: found while unsticking the queue on 29 Nov."
+        }
+      ],
+      "remaining_action": "approved handover: close src on delivery done; flag ben-hold with empty awaits; tests; PR",
+      "due": "2026-12-01T18:00:00Z"
     }
   ],
   "focus": [

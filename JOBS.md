@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4104 | mini | blocked | gemini | – | WW2:002 upload · studio · FOH Shorts audit: reconcile metrics and attribution in PR224 |  |
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
+| J4109 | mini | open | – | – | jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) |  |
 
 Recently finished:
 
