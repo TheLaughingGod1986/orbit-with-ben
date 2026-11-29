@@ -375447,9 +375447,14 @@
           "at": "2026-11-29T09:12Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: claimed 09:12Z; checking YTA + Studio"
+        },
+        {
+          "at": "2026-11-29T09:14Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: YTA settled to 26 Nov with GbELka8Yu9U rows+curve; Studio CDP raw-websocket read OK, video 69.7 h old"
         }
       ],
-      "remaining_action": "Query YTA and Studio for GbELka8Yu9U, then reopen or re-wait J4003",
+      "remaining_action": "Chief to reopen J4003 (worker cannot release a verified hold)",
       "kind": "review",
       "recheck_of": "J4003",
       "due": "2026-11-29T10:00:07+00:00",
@@ -375463,16 +375468,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T09:12Z",
+        "at": "2026-11-29T09:14Z",
         "by": "claudecode",
         "plan": [
           "YTA settled check GbELka8Yu9U",
           "Studio CDP read check",
           "Reopen or re-wait J4003"
         ],
-        "note": "claimed 09:12Z; checking YTA + Studio"
+        "note": "YTA settled to 26 Nov with GbELka8Yu9U rows+curve; Studio CDP raw-websocket read OK, video 69.7 h old"
       },
       "taskKeys": [
         "OWB:032"
