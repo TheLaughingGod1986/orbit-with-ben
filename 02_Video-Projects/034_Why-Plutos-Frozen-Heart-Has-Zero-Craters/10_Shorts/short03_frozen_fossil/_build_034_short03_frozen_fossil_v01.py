@@ -119,18 +119,27 @@ def sha256(p: Path) -> str:
     return h.hexdigest()
 
 
+def disc_bbox(im: Image.Image, thresh: int = 20) -> tuple[int, int, int, int]:
+    """Square box around the lit disk: centre of the >thresh bounding box, side = its longer edge."""
+    a = np.asarray(im.convert("L"))
+    ys, xs = np.where(a > thresh)
+    x0, x1, y0, y1 = int(xs.min()), int(xs.max()) + 1, int(ys.min()), int(ys.max()) + 1
+    side = max(x1 - x0, y1 - y0)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    lx, ty = round(cx - side / 2), round(cy - side / 2)
+    return lx, ty, lx + side, ty + side
+
+
 def disc(img: Path, diam: int, crop_box=None) -> Image.Image:
     im = Image.open(img).convert("RGB")
-    if crop_box:
-        im = im.crop(crop_box)
+    # Crop to the measured disk so the masked circle IS the body (no black ring, true-scale ratios hold).
+    im = im.crop(crop_box or disc_bbox(im))
     im = ImageEnhance.Color(im).enhance(1.12)
-    side = min(im.size)
-    lx, ty = (im.width - side) // 2, (im.height - side) // 2
-    im = im.crop((lx, ty, lx + side, ty + side)).resize((diam, diam), Image.Resampling.LANCZOS)
+    im = im.resize((diam, diam), Image.Resampling.LANCZOS)
     mask = Image.new("L", (diam, diam), 0)
-    ImageDraw.Draw(mask).ellipse((2, 2, diam - 3, diam - 3), fill=255)
+    ImageDraw.Draw(mask).ellipse((1, 1, diam - 2, diam - 2), fill=255)
     rgba = im.convert("RGBA")
-    rgba.putalpha(mask.filter(ImageFilter.GaussianBlur(1.5)))
+    rgba.putalpha(mask.filter(ImageFilter.GaussianBlur(1.2)))
     return rgba
 
 
@@ -143,7 +152,7 @@ def label(d: ImageDraw.ImageDraw, y: int, txt: str, font, col, cx: int = W // 2)
 def render_scale(phase: int, frames_n: int, dest: Path, pool: dict[str, Path]) -> float:
     st = s2.get_clean_starfield()
     bg = Image.fromarray(np.clip(st, 28, 255).astype(np.uint8)).convert("RGBA")
-    # PIA20291 is a 1024 px full-disk frame; the disk fills about 92% of it.
+    # PIA20291 is a 1024 px frame; the disk spans only about 61% of it, so disc() measures the disk.
     pluto_src = pool["PIA20291.jpg"]
     f_big = ImageFont.truetype(FONT_BLACK, 76)
     f_sub = ImageFont.truetype(FONT_BOLD, 48)
@@ -153,7 +162,7 @@ def render_scale(phase: int, frames_n: int, dest: Path, pool: dict[str, Path]) -
     elif phase == 1:
         de = 600
         dp = round(de * KM_PLUTO / KM_EARTH)
-        g_e = disc(pool["PIA18033.jpg"], de, crop_box=(600, 600, 6000, 6000))
+        g_e = disc(pool["PIA18033.jpg"], de)
         g_p = disc(pluto_src, dp)
     else:
         dm = 540
