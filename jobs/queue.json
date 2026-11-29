@@ -352856,6 +352856,11 @@
           "at": "2026-11-29T16:06Z",
           "by": "relay",
           "what": "condition verification queued: J4118"
+        },
+        {
+          "at": "2026-11-29T16:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T21:00:00Z"
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -352879,12 +352884,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov 00:10Z): J3972 core PRs HOS #822 and OWB #1425 still open and unmerged, waiting on Chief merge; J3972 and J3871 still blocked (J3871 needs an unchanged v04 gate rerun to PASS after merge); exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-29T17:06:48+00:00",
-        "last_recheck": "J4057",
-        "checked_at": "2026-11-29T00:06:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4118"
+        "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov ~17:10Z): core PRs HOS #822 and OWB #1425 are now merged, but the J3871 exact-v04 rerun after merge gave a new picture FAIL (square source pixels required, source SAR absent); J3871 is held on J4110 (open: decide absent-SAR, then any scoped change must merge before another exact v04 rerun; J3871 check 20:35Z). Exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input). HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
+        "check_at": "2026-11-29T21:00:00Z",
+        "last_recheck": "J4118",
+        "checked_at": "2026-11-29T16:16:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
