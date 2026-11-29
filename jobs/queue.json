@@ -363686,20 +363686,34 @@
           "at": "2026-11-29T12:35Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T12:36Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read Studio: views each Short sent to its long, and subscribers",
+      "remaining_action": "Inspecting WW2 analytics files, LEARNINGS.md, and existing Studio 9223 reader scripts",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T12:35Z",
+        "of": 5,
+        "at": "2026-11-29T12:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check WW2 analytics & Studio CDP helpers",
+          "Read U-boat & Mulberry Shorts in Studio",
+          "Read 001 & 002 longs traffic sources in Studio",
+          "Write SHORT_FEED_48H.md & LEARNINGS line",
+          "Open ww2 PR & report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:001",
+        "WW2:002"
+      ]
     },
     {
       "id": "J3929",
