@@ -1,5 +1,5 @@
 {
-  "next_id": 4145,
+  "next_id": 4146,
   "jobs": [
     {
       "id": "J0001",
@@ -382366,6 +382366,34 @@
       ],
       "remaining_action": "Fix analytics_dir path for ww2 in retention_autopsy inspect; test",
       "due": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "J4145",
+      "title": "Rebase PR #1166 (relay idle alarm + pin recovery) onto main and re-test",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Chief sweep, 29 Nov).** PR #1166 (J3357, 22 Nov) adds the relay's idle alarm: one alert when the Mini sits idle 30 minutes with open work, plus soft-pin recovery and an Agents-tab line. Ben hit exactly that on 27 and 29 Nov (\"Nothing running\", \"0 jobs running again\") and nobody was alerted. The branch `macbook/J3357` predates big `chief_relay.py` changes (second slot #1248/#1285, delegated Chief #1422, verifier waits #1401).\n\n**Do:** merge current main into `macbook/J3357` (merge commit, no force-push), resolve conflicts keeping main's behaviour plus the PR's additions, and make sure the alarm counts both slots and the delegated Chief. Run the full `scripts/` suite with HOME set to a temp dir, plus `node scripts/test_studio_app.cjs`. Push to the same branch and comment on #1166 with the test result. The Chief reviews and merges. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Merge main into macbook/J3357, resolve, full tests, push, comment",
+      "due": "2026-12-01T18:00:00Z"
     }
   ],
   "focus": [

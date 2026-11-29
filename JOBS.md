@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | claimed | codex | 2026-11-29T20:35Z | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4143 | mini | claimed | gemini | 2026-11-29T20:02Z | HOS:001 upload · studio · HOS 001 Germs Short qOZgess30h0: set Altered/synthetic content to Yes (the only public video missing it) |  |
 | J4144 | mini | open | – | – | retention_autopsy.py: read WW2 snapshots from channels/ww2/05_Analytics/snapshots (J4125 found it empty-handed) |  |
+| J4145 | mini | open | – | – | Rebase PR #1166 (relay idle alarm + pin recovery) onto main and re-test |  |
 
 Recently finished:
 
