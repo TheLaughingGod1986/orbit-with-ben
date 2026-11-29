@@ -1,5 +1,5 @@
 {
-  "next_id": 4083,
+  "next_id": 4084,
   "jobs": [
     {
       "id": "J0001",
@@ -376182,6 +376182,35 @@
       "remaining_action": "Check the finished Venus test and start the approved thumbnail comparison",
       "kind": "studio",
       "plain": "Test the approved Venus thumbnail against the current cover"
+    },
+    {
+      "id": "J4083",
+      "title": "Arm T048 Saturn v02 thumbnail-only test after J4028 publication",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex acting Chief, J4028: authorize ONE two-arm thumbnail-only Round-1 successor T048 for OWB:021 / 55AEQwvs36g after the J4028 review/ledger commit is published and merged. Read jobs/reviews/J4028/REVIEW.md on main first; if absent, do not write Studio. Approval is for this exact v02 only (v01 rejected by panel J4027).\n\nB file: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v02/55AEQwvs36g_B_v02.jpg\nSHA-256: 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d\nHook: RING RAIN\nMaker: gemini (actual fallback builder J4076), not codex.\nA: unchanged current live thumbnail. Title unchanged: How Long Do Saturn's Rings Have Left?.\n\nBefore any write, re-hash the file, save the fresh matching FINISHED T035 report (experiment 3, 2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z, NOT_ENOUGH_DATA, Option A retained) and confirm no running/STARTED/INITIALIZED or intervening test. Preserve full prior report and baseline. A changed predecessor, file, baseline or any current test means stop and return to Chief; never delete a running test. Explicit J4028 successor permission covers only the named finished report after it is saved. Keep current title, description, privacy, schedule and video unchanged. Do not arm title-only or combined tests; Round-2 title is a separate later decision.\n\nUse Orbit Studio CDP 9223 and reuse_page; no new duplicate tab. Save exactly two arms (live A and approved v02 B), reload and verify running state and unchanged title. Run thumb_ledger.py start T048 on the existing row; do not duplicate rows. Record exact start time, experiment ID, A evidence and B hash, then queue the usual 14-day readback. No spend. Report to studio thread using a body file.\n",
+      "ref": "",
+      "film": "021",
+      "stage": "thumbs",
+      "after": "J4028",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T09:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T09:49Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the finished Saturn test and start the approved thumbnail comparison",
+      "kind": "studio",
+      "plain": "Test the approved Saturn thumbnail against the current cover"
     }
   ],
   "focus": [
