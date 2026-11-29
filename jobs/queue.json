@@ -377583,9 +377583,14 @@
           "at": "2026-11-29T11:14Z",
           "by": "relay",
           "what": "condition verification queued: J4099"
+        },
+        {
+          "at": "2026-11-29T11:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T17:00:00Z"
         }
       ],
-      "remaining_action": "Parked for elected Chief review",
+      "remaining_action": "Awaiting elected Chief review/merge of HOS PR 831 and closure of J4079",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Moving the Germs film links so they leave the lesson and end card readable",
@@ -377609,10 +377614,12 @@
         "HOS:001"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-29T12:14:16+00:00",
-        "recheck_task": "J4099"
+        "type": "input",
+        "condition": "Elected Chief acceptance of the saved HOS 001 _C92tIJCk8A end-screen repair: HOS PR #831 is OPEN with no reviews or merge (checked 2026-11-29 via gh); parent J4079 still blocked. J4094 work itself is finished; do not reopen to redo the Studio save.",
+        "check_at": "2026-11-29T17:00:00Z",
+        "last_recheck": "J4099",
+        "checked_at": "2026-11-29T11:17:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
