@@ -380731,9 +380731,14 @@
           "at": "2026-11-29T17:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T17:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish the finished local Chief review as a draft",
+      "remaining_action": "Reading the J4124 review diff",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the completed independent review of the apple Short checks",
@@ -380742,9 +380747,15 @@
         "of": 3,
         "at": "2026-11-29T17:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read diff for private data",
+          "Push and open draft PR",
+          "Record URL on J4124 and HOS desk"
+        ]
+      },
+      "taskKeys": [
+        "OWB:009"
+      ]
     },
     {
       "id": "J4129",
