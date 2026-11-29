@@ -379945,13 +379945,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T16:18Z",
-      "eta": "2026-11-29T18:18Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T16:13Z",
-      "result": "",
+      "result": "UNMET: J4117 predecessor done, but no Chief Short PASS/FIX on J4113 034 short03 v01 render 4 (sha 1d742fb0c412) or the R09 loop/music self-match rulings. J4113 stays blocked, parked for Chief; hold re-recorded, next check 2026-11-29T20:00Z.",
       "history": [
         {
           "at": "2026-11-29T16:13Z",
@@ -379977,6 +379977,11 @@
           "at": "2026-11-29T16:19Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J4113 hold recorded: Chief Short PASS/FIX on render 4 still missing; next check 2026-11-29T20:00Z (d99807af4c)"
+        },
+        {
+          "at": "2026-11-29T16:19Z",
+          "by": "claudecode",
+          "what": "done: UNMET: J4117 predecessor done, but no Chief Short PASS/FIX on J4113 034 short03 v01 render 4 (sha 1d742fb0c412) or the R09 loop/music self-match rulings. J4113 stays blocked, parked for Chief; hold re-recorded, next check 2026-11-29T20:00Z."
         }
       ],
       "remaining_action": "Record unmet Chief-review condition on J4113",
@@ -380005,7 +380010,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "d99807af4c"
     }
   ],
   "focus": [
