@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4079 | mini | open | – | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
 | J4080 | mini | claimed | gemini | 2026-11-29T10:13Z | for gemini · studio · Publish three refused Codex branches for the HOS loop-gate fix (J3871 recheck, J3969 ruling, J3972 HOS code) |  |
 | J4081 | mini | open | – | – | WW2:003 upload · for gemini · studio · URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now |  |
+| J4082 | mini | open (after J4028) | – | – | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 
 Recently finished:
 
