@@ -382307,20 +382307,32 @@
           "at": "2026-11-29T19:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T19:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Studio: Altered content = Yes on qOZgess30h0, read back",
+      "remaining_action": "Checking rules, HOS Studio CDP port, and existing live_fixes receipts",
       "due": "2026-12-01T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T19:52Z",
+        "of": 4,
+        "at": "2026-11-29T19:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check rules and HOS Studio CDP setup",
+          "Set Altered content to Yes and verify on reload",
+          "Write live_fixes receipt in HOS PR",
+          "Report on thread and finish job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:001"
+      ]
     },
     {
       "id": "J4144",
