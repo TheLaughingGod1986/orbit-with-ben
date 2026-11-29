@@ -1,5 +1,5 @@
 {
-  "next_id": 4117,
+  "next_id": 4118,
   "jobs": [
     {
       "id": "J0001",
@@ -379645,6 +379645,35 @@
         "OWB:031"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1460"
+    },
+    {
+      "id": "J4117",
+      "title": "J4113 recorded-passage alternative review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Review J4113 bounded source-selection fallback, not its failed v05 cut. Read /Volumes/MiniWork/scratch/J4113-wt/jobs/reviews/J4113/REPAIR_SELECTION.md and SOURCE_AUDIT_2026-11-29.json on codex/j4113-short, plus main jobs/reviews/J4113/CHIEF_REVIEW.md. The Chief explicitly required a concrete alternate if no compliant 031 sequence exists. All recorded questions in 031 were checked. Proposed alternate is 034: complete recorded sentences 364.80–367.62, 109.70–123.30, 369.64–375.96 of pluto_frozen_heart_vo_v03. Proposed 23.76s; third sentence starts after 70%. Check whether frozen at 0.72–1.06s meets surprise rule despite fossil ending at 1.52s; verify 54 alignment tokens vs spoken-number word count; decide if the size context and final active-surface fact form a useful answer rather than filler. Check existing two Pluto Shorts for duplication and keep their slots unchanged. Decide KEEP sequence or exact FIX using existing words only, and immediately reopen parent J4113 with a concrete assembly action. Do not require Ben approval or another Chief review for routine passage selection. No spend, upload, schedule, privacy, rule changes, or claim of rendered gate PASS. Existing 031 v05 remains FIX. This is a local evidence review; do not push the unfinished worker branch. Finished repair publication will go through Claude Code only after production work is complete.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T15:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T15:26Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Choose the exact existing narration sequence for the next Short and reopen its build job",
+      "kind": "review",
+      "plain": "Check a recorded Pluto passage before building the next Short"
     }
   ],
   "focus": [
