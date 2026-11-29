@@ -373903,13 +373903,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T00:40Z",
-      "eta": "2026-11-29T02:40Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T00:40Z",
-      "result": "",
+      "result": "Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z.",
       "history": [
         {
           "at": "2026-11-29T00:40Z",
@@ -373940,6 +373940,11 @@
           "at": "2026-11-29T00:43Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J3760 kept blocked; wait recorded with recheck J4058, next check 2026-11-29T08:00Z (after Claude's 07:50Z reset)"
+        },
+        {
+          "at": "2026-11-29T00:43Z",
+          "by": "claudecode",
+          "what": "done: Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z."
         }
       ],
       "remaining_action": "Finish J4058",
