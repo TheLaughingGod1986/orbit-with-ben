@@ -366880,6 +366880,11 @@
           "at": "2026-11-29T03:02Z",
           "by": "relay",
           "what": "condition verification queued: J4063"
+        },
+        {
+          "at": "2026-11-29T03:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T09:10:00Z"
         }
       ],
       "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
@@ -366904,12 +366909,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected-Chief code review and merge of OWB PR #1425 (head 4a31f383) and HOS PR #822 (J3969). Rechecked by J4051: both still OPEN, mergedAt null, 0 reviews, no review decision (mergeState/mergeable UNKNOWN at check time). After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f..",
-        "check_at": "2026-11-29T04:02:31+00:00",
-        "last_recheck": "J4051",
-        "checked_at": "2026-11-28T21:02:47+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4063"
+        "condition": "Elected-Chief review and merge of OWB PR #1425 (head 4a31f383) and HOS PR #822 (head e05d7ad5). Rechecked by J4063 at 2026-11-29T03:09Z: both still OPEN, mergedAt null, 0 reviews, no review decision (OWB mergeable UNKNOWN, HOS MERGEABLE). After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f.",
+        "check_at": "2026-11-29T09:10:00Z",
+        "last_recheck": "J4063",
+        "checked_at": "2026-11-29T03:09:23+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
