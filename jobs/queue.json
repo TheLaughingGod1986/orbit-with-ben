@@ -376975,17 +376975,22 @@
           "at": "2026-11-29T10:37Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-29T10:40Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Pre-change lint:package PASS; fresh Studio read confirmed _C92tIJCk8A 5999ms 3-element state (startMs 358542, end 364541, Public, Not MFK, Altered Yes, Paid UI unset); extracted 41 0.5s stills from sha256-verified local master"
         }
       ],
-      "remaining_action": "Run pre-change lint:package, inspect J4079 receipts and HOS 001 local master/Studio state",
+      "remaining_action": "Measure exact Studio element bounds/sizes and test up to 3 two-element layouts across all 41 0.5s stills (344.5-364.5s)",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Fixing the Germs film end screen so its links leave the lesson readable",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-29T10:37Z",
+        "at": "2026-11-29T10:40Z",
         "by": "gemini",
         "plan": [
           "Pre-change lint and Studio read",
@@ -376993,7 +376998,8 @@
           "Save and verify in Studio or discard",
           "Run channel:audit and write evidence",
           "Run check_all, open PR and report"
-        ]
+        ],
+        "note": "Pre-change lint:package PASS; fresh Studio read confirmed _C92tIJCk8A 5999ms 3-element state (startMs 358542, end 364541"
       },
       "taskKeys": [
         "HOS:001"
