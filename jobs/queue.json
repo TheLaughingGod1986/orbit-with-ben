@@ -374872,22 +374872,27 @@
           "at": "2026-11-29T08:18Z",
           "by": "codex",
           "what": "step 2 of 3 done: Split early-live regression now passes both tests. Also fixed default upload-index lookup to use all registered channel checkouts; explicit-root behavior preserved."
+        },
+        {
+          "at": "2026-11-29T08:23Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 42 tracker tests passed (one skipped), 25 split tests passed, full rehearsal returned zero blockers. Final rehearsal includes persistent same-day failure reset so the clean count starts at day 1."
         }
       ],
-      "remaining_action": "Run the corrected split rehearsal and publish the result",
+      "remaining_action": "Record the zero-blocker rehearsal, merge the fix, and close this job",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-11-29T08:18Z",
+        "at": "2026-11-29T08:23Z",
         "by": "codex",
         "plan": [
           "Inspect split-path failure",
           "Fix and run tracker tests",
           "Rehearse split and publish result"
         ],
-        "note": "Split early-live regression now passes both tests. Also fixed default upload-index lookup to use all registered channel "
+        "note": "42 tracker tests passed (one skipped), 25 split tests passed, full rehearsal returned zero blockers. Final rehearsal inc"
       },
       "taskKeys": [
         "OWB:020"
