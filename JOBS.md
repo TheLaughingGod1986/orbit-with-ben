@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4127 | any | claimed | codex | 2026-11-29T19:25Z | assembly · J4124: repair shared publishing core and HOS adapter baseline |  |
 | J4129 | any | open (after J4126) | – | – | 009 edit · chief · J4126: independent Chief decision on apple early cut evidence |  |
+| J4130 | mini | open | – | – | studio · First-day check at 6 h: "How Does a Lightning Rod Work?" (4sYTV_rQcqs) |  |
 
 Recently finished:
 
