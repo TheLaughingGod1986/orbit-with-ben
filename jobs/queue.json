@@ -376840,19 +376840,33 @@
           "at": "2026-11-29T14:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:26Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4082; J4028 REVIEW.md present on main"
         }
       ],
-      "remaining_action": "Check the finished Venus test and start the approved thumbnail comparison",
+      "remaining_action": "Verify J4028 review, T047 ledger row, and v02 JPEG hash",
       "kind": "studio",
       "plain": "Test the approved Venus thumbnail against the current cover",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T14:25Z",
+        "of": 5,
+        "at": "2026-11-29T14:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4028 review and v02 hash",
+          "Capture fresh T034 Studio report and check no active test",
+          "Arm two-arm T047 thumbnail test and verify after reload",
+          "Update T047 ledger and queue 14-day readback",
+          "Report evidence to studio thread"
+        ],
+        "note": "Claimed J4082; J4028 REVIEW.md present on main"
+      },
+      "taskKeys": [
+        "OWB:023"
+      ]
     },
     {
       "id": "J4083",
