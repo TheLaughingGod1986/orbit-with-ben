@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4129 | any | open (after J4126) | – | – | 009 edit · chief · J4126: independent Chief decision on apple early cut evidence |  |
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
 | J4137 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "What If Earth Stopped Spinning? (It's Already Slowing Down)" (6bbbvfCx6zY) |  |
-| J4139 | mini | open | – | – | review · Verify condition for J4000 |  |
+| J4139 | mini | claimed | codex | 2026-11-29T20:51Z | review · Verify condition for J4000 |  |
 | J4140 | mini | blocked | gemini | – | studio · First-day check at 6 h: "B-29 vs the Atomic Bomb: Which Cost More?" (RtEMDrfeKR8) |  |
 
 Recently finished:
