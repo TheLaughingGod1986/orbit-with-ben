@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4152 | mini | open | – | – | review · Verify condition for J4141 |  |
+| J4152 | mini | claimed | claudecode | 2026-11-29T23:04Z | review · Verify condition for J4141 |  |
 
 Recently finished:
 
