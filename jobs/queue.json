@@ -379319,13 +379319,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-29T14:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
-      "result": "parked for Chief: Short PASS; current decision FIX: horizon pixel FAIL, native terminal-loop contract missing, E1 spoken surprise late. Draft and complete repair evidence preserved in /Volumes/MiniWork/scratch/J4113-wt on codex/j4113-short at daf1784bc7; automatic push review refused, do not retry.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T14:54Z",
@@ -379371,24 +379371,16 @@
           "at": "2026-11-29T15:09Z",
           "by": "codex",
           "what": "blocked: parked for Chief: Short PASS; current decision FIX: horizon pixel FAIL, native terminal-loop contract missing, E1 spoken surprise late. Draft and complete repair evidence preserved in /Volumes/MiniWork/scratch/J4113-wt on codex/j4113-short at daf1784bc7; automatic push review refused, do not retry."
+        },
+        {
+          "at": "2026-11-29T15:16Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX recorded at 63bf092ac8 jobs/reviews/J4113/CHIEF_REVIEW.md. Reopen for existing-media repair: recorded question/surprise by 1.5s and honest payoff >=70%; replace S02; verify actual two-stage terminal-loop contract; rerun gates and submit independent review. Resume /Volumes/MiniWork/scratch/J4113-wt codex/j4113-short daf1784bc7. Bound source selection to 30min; return concrete alternate if infeasible. No spend or upload. Finish locally before Claude Code publishes; do not retry refused draft push."
         }
       ],
       "remaining_action": "Publish draft evidence and record required fixes",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-29T15:07Z",
-        "by": "codex",
-        "plan": [
-          "Inspect source films",
-          "Build Short",
-          "Run checks",
-          "Report cut"
-        ],
-        "note": "Final v05 952x1692: Shorts gate zero failures, -14.0 LUFS/-2.0 dBTP, full decode clean, max source upscale 2.35x. Pictur"
-      },
       "taskKeys": [
         "OWB:031"
       ]
