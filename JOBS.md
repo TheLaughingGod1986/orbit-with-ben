@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
-| J4095 | mini | open | – | – | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
+| J4095 | mini | claimed | gemini | 2026-11-29T11:30Z | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 | J4097 | mini | open | – | – | review · Verify condition for J3969 |  |
 | J4098 | mini | open | – | – | review · Verify condition for J3972 |  |
