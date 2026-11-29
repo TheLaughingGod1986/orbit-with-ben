@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4028 | cloud | blocked | codex | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4079 | mini | claimed | gemini | 2026-11-29T10:48Z | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
+| J4079 | mini | blocked | gemini | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
 | J4082 | mini | open (after J4028) | – | – | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
 | J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
