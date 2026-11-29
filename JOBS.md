@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4091 | mini | open | – | – | studio · J4079 follow-up: fit Germs end screen without covering teaching content |  |
-| J4092 | mini | open | – | – | review · Verify condition for J3023 |  |
+| J4092 | mini | claimed | claudecode | 2026-11-29T12:36Z | review · Verify condition for J3023 |  |
 
 Recently finished:
 
