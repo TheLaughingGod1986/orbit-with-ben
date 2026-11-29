@@ -376540,9 +376540,14 @@
           "at": "2026-11-29T10:21Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: J4028 is a Codex publication handoff (AGENTS.md, Ben 24 Nov); branch codex/J4028-review ahead 5"
+        },
+        {
+          "at": "2026-11-29T10:22Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Diff privacy-clean; pushed codex/J4028-review; opened PR #1452"
         }
       ],
-      "remaining_action": "Privacy-check and publish Codex's J4028 review branch",
+      "remaining_action": "Wait for PR #1452 checks, merge, then reopen J4028",
       "kind": "review",
       "recheck_of": "J4028",
       "due": "2026-11-29T10:50:38+00:00",
@@ -376556,9 +376561,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-29T10:21Z",
+        "at": "2026-11-29T10:22Z",
         "by": "claudecode",
         "plan": [
           "Read J4028 and the handoff rule",
@@ -376566,7 +376571,7 @@
           "Push, open PR, merge on green",
           "Reopen/finish J4028 and report"
         ],
-        "note": "J4028 is a Codex publication handoff (AGENTS.md, Ben 24 Nov); branch codex/J4028-review ahead 5"
+        "note": "Diff privacy-clean; pushed codex/J4028-review; opened PR #1452"
       },
       "taskKeys": [
         "OWB:021",
