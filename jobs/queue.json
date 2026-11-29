@@ -382155,10 +382155,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-11-29T19:50Z",
+      "eta": "2026-11-29T20:35Z",
       "created_by": "claude",
       "created_at": "2026-11-29T19:47Z",
       "result": "",
@@ -382172,11 +382172,24 @@
           "at": "2026-11-29T19:48Z",
           "by": "claude",
           "what": "repo slug corrected to hos."
+        },
+        {
+          "at": "2026-11-29T19:50Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Rebuild seg0 with PTS reset (24 frames), re-concat, rerun correspondence + all gates unmodified",
       "due": "2026-12-01T18:00:00Z",
-      "kind": "assembly"
+      "kind": "assembly",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-29T19:50Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4142",
