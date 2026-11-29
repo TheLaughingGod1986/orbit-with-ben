@@ -77942,18 +77942,25 @@
           "at": "2026-11-29T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J4138"
+        },
+        {
+          "at": "2026-11-29T18:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T19:05:00Z"
         }
       ],
       "kind": "studio",
       "taskKeys": [
         "OWB:028"
       ],
-      "remaining_action": "After long reads Public, set Related on five verified current Shorts (xvarZP2aYyE first) and pin Gliese comment",
+      "remaining_action": "Chief reopen; then pin Gliese comment and set Related on five Shorts (xvarZP2aYyE first)",
       "hold": {
         "type": "public",
-        "condition": "Gliese long F-jImX5h7ws must read back Public",
-        "check_at": "2026-11-29T19:05:17+00:00",
-        "recheck_task": "J4138"
+        "condition": "MET 2026-11-29T18:17:48Z (J4138, Data API videos.list): F-jImX5h7ws privacyStatus=public, publishAt=null, uploadStatus=processed. Chief to reopen J0910 now; Related on xvarZP2aYyE must land before Mon 30 Nov 11:30Z",
+        "check_at": "2026-11-29T19:05:00Z",
+        "last_recheck": "J4138",
+        "checked_at": "2026-11-29T18:18:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
