@@ -379008,13 +379008,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-11-29T14:40Z",
-      "eta": "2026-11-29T16:40Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-29T14:36Z",
-      "result": "",
+      "result": "Waiting for: 14-day T047 Venus thumbnail-only test (experimentId 3, started 2026-11-29T14:34:07Z on VBaYRPp85Sw) completes around 2026-12-13T14:34Z",
       "history": [
         {
           "at": "2026-11-29T14:36Z",
@@ -379025,9 +379025,19 @@
           "at": "2026-11-29T14:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:40Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: 14-day T047 Venus thumbnail-only test (experimentId 3, started 2026-11-29T14:34:07Z on VBaYRPp85Sw) completes around 2026-12-13T14:34Z"
+        },
+        {
+          "at": "2026-11-29T14:40Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T15:30:00Z"
         }
       ],
-      "remaining_action": "Wait until 2026-12-13T15:30Z then read finished T047 report in Studio and update THUMB_LEDGER.json",
+      "remaining_action": "Read back finished T047 Venus test in Studio, update THUMB_LEDGER.json, and report to studio thread",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day T047 Venus thumbnail test result on VBaYRPp85Sw",
@@ -379038,6 +379048,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "14-day T047 Venus thumbnail-only test (experimentId 3, started 2026-11-29T14:34:07Z on VBaYRPp85Sw) completes around 2026-12-13T14:34Z",
+        "check_at": "2026-12-13T15:30:00Z",
+        "release": "auto"
       }
     }
   ],
