@@ -1,5 +1,5 @@
 {
-  "next_id": 4148,
+  "next_id": 4149,
   "jobs": [
     {
       "id": "J0001",
@@ -382699,6 +382699,36 @@
         "OWB:034"
       ],
       "done_ref": "60662f9bf8"
+    },
+    {
+      "id": "J4148",
+      "title": "Geminids cover: re-pick frame at film 14.00-14.10 with longer trail (J4088 FIX)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Geminids cover frame repair (from J4088 review, cover only).** Read `jobs/reviews/J4088/REVIEW.md` (branch claudecode/J4088-review) and J4049 DECISION.md (`05_Analytics/tests/panels/owb-geminids-short-j4015/DECISION.md`). Build on PR #1451 / branch codex/J4086-package, script `scripts/build_j4086_package.py`.\n\n1. Re-pick the cover frame from Shot 5 at film 14.00–14.10 s (src about 117.15–117.25). Choose the frame with the longest visible green trail where the head and the trail are inside the 16:9 centre band (y656–1264). It must come before the 14.70 s teaching overlay. (J4088 measured: 13.80 shows 28 green trail rows, 14.00 shows 74 with the head at y828, 14.10 shows 138 with the head at y790.)\n2. Keep `120 AN HOUR?` exactly (120 yellow #FFE000, rest white, heavy dark outline), inside the centre band and above the head with no overlap. Reduce the point size if needed; never leave the band. If nothing in 14.00–14.10 fits, use the latest earlier frame that does and record the measurements.\n3. No grade, denoise or meteor enlargement changes. Re-run `thumb_preview.py short`. Write the new cover jpg plus 168 px portrait and centre stills to the NAS proof root `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/j4049_build/` and update SHA256SUMS.txt. Note the change in jobs/reviews/J4086/BUILD.md.\n\nEverything else in the J4086 package is KEEP (y0 crop, caption, ESO credit, seam, clip list). No VO, final build, upload, scheduling or spend. Chief reviews the new cover from stills.\n",
+      "ref": "PR #1451",
+      "film": "",
+      "stage": "",
+      "after": "J4088",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-11-29T20:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T20:22Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Geminids cover: re-pick frame at film 14.00-14.10 with longer trail (J4088 FIX)",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Rebuild the Geminids Short cover on a frame that shows more of the meteor's green trail"
     }
   ],
   "focus": [
