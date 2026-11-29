@@ -382738,19 +382738,29 @@
           "at": "2026-11-29T20:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T20:25Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Geminids cover: re-pick frame at film 14.00-14.10 with longer trail (J4088 FIX)",
+      "remaining_action": "Inspect build_j4086_package.py, NAS manifest and candidate Shot 5 frames",
       "due": "2026-12-04T18:00:00Z",
       "kind": "thumb",
       "plain": "Rebuild the Geminids Short cover on a frame that shows more of the meteor's green trail",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T20:24Z",
+        "of": 5,
+        "at": "2026-11-29T20:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect script and candidate Shot 5 frames",
+          "Measure head, trail and text placement",
+          "Render cover, 168px stills and preview",
+          "Verify stills and update NAS + SHA256SUMS",
+          "Update script/BUILD.md, open PR and report"
+        ]
       }
     }
   ],
