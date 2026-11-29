@@ -561,7 +561,9 @@
         "started_at_utc": "2026-11-01T18:50:38Z",
         "finished_at_utc": "2026-11-15T19:04:11Z",
         "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
-        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-01T18:50:38Z to 2026-11-15T19:04:11Z); Option A kept live; finished report preserved untouched."
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-01T18:50:38Z to 2026-11-15T19:04:11Z); Option A kept live; finished report preserved untouched.",
+        "preserved_report": "jobs/reviews/J4084/h8HGfyShEHI_T019_preserved_report.txt",
+        "preserved_api": "jobs/reviews/J4084/h8HGfyShEHI_T019_preserved_api.json"
       },
       "readBack": "2026-11-28",
       "note": "Armed 1 Nov 2026 (J0969 / J0963 Chief PASS c54/c57). Thumbnail only. A house live winner BURNING HARDER (sun_thumb_A_burning-harder.png). B codex J0963 v02 10% BRIGHTER (1280x720, sha256 e7247c5232a3ec78). Prior 18 Oct–1 Nov thumbnail-only A/B/C test (T012) finished inconclusive (no winner, A visible to all; Reach 18 Oct–1 Nov: 118 impressions, 4.2% CTR, 9 views, 5 engaged views). Studio read-back after reload: Thumbnail Running…, Estimated time remaining: 13 days 23 hours…, Title Is the Sun Getting Brighter? and Public unchanged."
@@ -2114,8 +2116,8 @@
     },
     {
       "id": "T049",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-29",
       "channel": "owb",
       "film": "022",
       "video": "h8HGfyShEHI",
@@ -2125,7 +2127,9 @@
       "a": {
         "maker": "house",
         "file": "live thumbnail",
-        "text": "BURNING HARDER"
+        "text": "BURNING HARDER",
+        "sha256": "bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893",
+        "evidence": "jobs/reviews/J4084/h8HGfyShEHI_T049_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2134,7 +2138,7 @@
         "text": "LESS FUEL, HOTTER"
       },
       "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4084 armed 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A BURNING HARDER sha256 bfe57f17...26c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b50...71ca83b; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T019 exp 2 preserved in jobs/reviews/J4084/; 14-day readback queued as J4115 for 2026-12-13).",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2164,7 +2168,15 @@
         "prior_test": "T019",
         "evidence": "jobs/reviews/J4028/REVIEW.md",
         "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
-      }
+      },
+      "started_at_utc": "2026-11-29T15:13:56Z",
+      "experiment_id": 3,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-13",
+      "readback_job": "J4115",
+      "evidence": "jobs/reviews/J4084/REPORT.md"
     }
   ]
 }
