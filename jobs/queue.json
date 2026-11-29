@@ -1,5 +1,5 @@
 {
-  "next_id": 4070,
+  "next_id": 4071,
   "jobs": [
     {
       "id": "J0001",
@@ -374984,6 +374984,36 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4070",
+      "title": "J4069 approved Gliese series playlist membership fix",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief codex ruling on J4069, 29 Nov 2026: APPROVE Fix 1 from 05_Analytics/live_fixes/2026-11-29.md, only the playlist membership change below. This is the concrete follow-up to the completed audit; no new production approval.\n\nFresh authenticated Chief API read 2026-11-29T08:33:09Z confirms channel UC_esArsDKd3GJvOkeO0DUog, F-jImX5h7ws (What Happens When a Star Enters Our Solar System?) private and scheduled 2026-11-29T18:00:00Z, canonical public playlist PLOw2VKzGCOWU (What Would Happen If…: Black Holes, Neutron Stars and Extreme Space), 12 items, zero matching memberships. Receipt: local ~/_desk/J4069/chief_readback.json. Rule 20 requires named-series membership. J4000 depends on it at 18:05Z.\n\n1. Re-read channel/video identity, current privacy and publishAt, playlist identity and membership with authenticated Data API and Orbit Studio as needed. Add F-jImX5h7ws once to PLOw2VKzGCOWU if still absent, preserving other memberships and existing playlist order. If already present, make no duplicate. Aim to finish before 29 Nov 18:00Z; late execution still repairs membership without changing publication state.\n2. Reload and verify actual playlist item/video ID, count and membership, plus unchanged title, privacy, schedule, thumbnails and tests. Keep sanitized before/after receipts and completion time. No public watch pages or playback. No spend. No title, description, end-screen, caption, thumbnail, test, privacy, schedule, media or Buffer changes. Never accept any dialog that removes a test.\n3. Read-only check of 028 series-description line and end-screen elements may be recorded now; any deficiency gets an exact proposed fix for Chief, not an unapproved edit. J0910 remains the existing post-public comment/Related owner.\n4. Post completion to the studio thread, explicitly linking J4069 and J4000. J4000 remains on its original authenticated-public hold at 2026-11-29T18:05:00Z, then its existing Uranus hold at 2026-12-09T18:05:00Z. Do not reopen either hold merely because membership is repaired. If Studio/API unavailable, record a typed input hold with actual error and retry no later than 2026-11-29T16:00:00Z (or one hour after attempt if later); no generic parked-for-Chief loop.\n\nProgress film link: OWB:028. Route as studio (Gemini first, then configured fallbacks). No Ben action required. The audit's remarks about Uranus/Pluto end screens are outside this bounded fix and confer no authority to edit them.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4069",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T08:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T08:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify and add the approaching-star film to its series playlist",
+      "due": "2026-11-29T17:30:00Z",
+      "kind": "studio",
+      "plain": "Add the approaching-star film to its series playlist before it airs"
     }
   ],
   "focus": [
