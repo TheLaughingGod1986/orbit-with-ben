@@ -374014,9 +374014,14 @@
           "at": "2026-11-29T01:08Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-29T01:10Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Found: OWB 064 long v03 and HOS 009 long v03, HOS 009 s03 v04 (J3871) and HOS 008 s04 (J3763) already have gates newer than their render. Ungated: OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03. Gates running in tmux J4059-gates."
         }
       ],
-      "remaining_action": "Find the newest OWB and HOS packs that lack gate output newer than their render",
+      "remaining_action": "Run picture, polish and music gates on three OWB Shorts, then post results",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -374028,17 +374033,24 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-29T01:08Z",
+        "at": "2026-11-29T01:10Z",
         "by": "claudecode",
         "plan": [
           "Find newest packs without fresh gates",
           "Run gates on OWB packs",
           "Run gates on HOS packs",
           "Post results and add fix jobs"
-        ]
-      }
+        ],
+        "note": "Found: OWB 064 long v03 and HOS 009 long v03, HOS 009 s03 v04 (J3871) and HOS 008 s04 (J3763) already have gates newer t"
+      },
+      "taskKeys": [
+        "OWB:064",
+        "OWB:032",
+        "HOS:009",
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
