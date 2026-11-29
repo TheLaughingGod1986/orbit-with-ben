@@ -379347,10 +379347,10 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-11-29T16:07Z",
+      "eta": "2026-11-29T18:07Z",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
       "result": "Chief review complete: retain the prior 031 v05 FIX and accept J4117 passage-selection handoff (5f7e547328, jobs/reviews/J4117/REVIEW.md). Build 034 short03_frozen_fossil v01 from exact windows 364.80-367.62, 109.70-123.30, 369.64-375.96; 0.06s lead, 0.18s joins, 0.60s tail. Record surprise onset 1.24s AND end 1.58s; verify rendered timings and word count. No finished-Short PASS. All picture, loop, sound and independent perceptual checks remain. No spend/upload/scheduling; preserve existing cuts and slots. J4117 is done, so assembly may proceed now, with no external wait.",
@@ -379499,6 +379499,11 @@
           "at": "2026-11-29T16:01Z",
           "by": "claudecode",
           "what": "released: Clean stop at stage 2 of 5. Branch claudecode/j4113-short03-s2 @bb0cff2398. Render 3 at NAS short03_frozen_fossil/06_Final-Exports (v01.mp4, contact sheet, GATE_REPORT_v01.md). gate_shorts_open PASS, polish PASS, sfx PASS. picture_qa FAIL: R09 is the intended 0.6 s native loop return; terminal-loop mode refuses because of DUR_BAND 16-19 s (Chief call). music_gate FAIL: self-match to the repo copy of the film's own bed. FIX first: disc() in the scale beats must crop PIA20291 and the Moon to the disc bounding box (black ring now; scale is off). Then re-render (2.5 min), re-run gates, post and park for Chief. No render running; tmux session finished."
+        },
+        {
+          "at": "2026-11-29T16:07Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Fix scale-beat disc crop, re-render, re-run gates, then post and park for Chief",
