@@ -381054,9 +381054,14 @@
           "at": "2026-11-29T17:43Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Checked HOS/OWB AGENTS.md and studio/RULES.md, J3756/J4031/J3178 history, HOS #694 (to #7259876915), OWB #1353 (to #7259838575), open PRs (#1347, #1363, #1392, HOS #832), and agy 1.5.20"
+        },
+        {
+          "at": "2026-11-29T17:44Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Direct read_file probe in agy 1.5.20 confirmed audio_input + image_input only; P01_03a_unlabelled_birds_t2.mp4 still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps playback; recorded capabilities"
         }
       ],
-      "remaining_action": "Probing native read_file video and audio capability on HOS 013 NAS media",
+      "remaining_action": "Verifying NAS archive SHA-256 hashes, RETAKE1_RECEIPT.json, and J2529 REVIEW_STATE.json",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -381073,9 +381078,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-29T17:43Z",
+        "at": "2026-11-29T17:44Z",
         "by": "gemini",
         "plan": [
           "Read rules, job history, threads, and PRs",
@@ -381084,7 +381089,7 @@
           "Update J3756 wait state or reopen",
           "Finish J4132 and post report"
         ],
-        "note": "Checked HOS/OWB AGENTS.md and studio/RULES.md, J3756/J4031/J3178 history, HOS #694 (to #7259876915), OWB #1353 (to #7259"
+        "note": "Direct read_file probe in agy 1.5.20 confirmed audio_input + image_input only; P01_03a_unlabelled_birds_t2.mp4 still ret"
       },
       "taskKeys": [
         "HOS:013"
