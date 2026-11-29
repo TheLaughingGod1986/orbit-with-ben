@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4104 | mini | blocked | gemini | – | WW2:002 upload · studio · FOH Shorts audit: reconcile metrics and attribution in PR224 |  |
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
-| J4108 | any | claimed | claudecode | 2026-11-29T15:09Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J4108 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Read-only listing recheck of the last 10 public OWB videos at 14:09-14:15Z (API + Studio CDP): all pass, no fixes. Same 10 as J4069; titles/descriptions unchanged; 8 Shorts Related pills and 2 long end screens (Subscribe + PLOw2VKzGCOWU) unchanged; sources same (3 known bot-wall 403s). J4070 verified: F-jImX5h7ws in PLOw2VKzGCOWU (13 items), still private for 18:00Z.)
 - J4107 done: Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 (done)
 - J4106 done: Verify condition for J4003 (done)
 - J4103 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (PR #1454 (orbit-with-ben, parked for Chief review): 2026-11-29 weekly HOS thumbnail audit (51 videos: 10 longs, 41 Shorts), 46/51 shelf JPEGs + 5/5 package covers hashed, 50 thumb_preview.py + 12 style_sheet.py sheets + 5 hash-verified new 008/009 Short master frame-0s inspected, T050 (running 008 Franklin) added to THUMB_LEDGER.json, PATTERNS.md updated, 90d within-channel competitor study (n=189, 6 channels + 50 search results). Exact 28d Studio impr/CTR marked UNKNOWN (MacBook CDP 9222 signed out; read-only Mini CDP 9460 follow-up noted for Chief). 0 new Bs built (J0777 hold + all 10 longs protected/covered); GBP 0, 0 credits, 0 Studio/YouTube/NAS writes.)
@@ -112,4 +112,3 @@ Recently finished:
 - J4097 done: Verify condition for J3969 (done)
 - J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
 - J4093 done: Verify condition for J4003 (Condition NOT met (29 Nov 10:47Z): PR #1450 OPEN/unmerged at 2922ee820; only Chief ruling is codex FIX against cd1acd207, no independent Chief re-review of the repairs yet. J4003 kept blocked with typed input hold (--recheck J4093), next verification 29 Nov 13:30Z. Repair 1 spot-checked present (100 retention pairs). No writes outside the queue.)
-- J4092 done: Verify condition for J3023 (done)
