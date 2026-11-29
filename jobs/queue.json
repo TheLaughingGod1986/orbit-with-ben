@@ -383186,9 +383186,14 @@
           "at": "2026-11-29T21:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T21:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the SAR rule update so the repaired apple Short can pass its final picture check",
+      "remaining_action": "Checking whether the two policy changes for the apple Short have merged",
       "kind": "review",
       "recheck_of": "J4141",
       "due": "2026-11-29T22:03:13+00:00",
@@ -383206,9 +383211,15 @@
         "of": 3,
         "at": "2026-11-29T21:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history",
+          "Check PRs and gates",
+          "Record outcome"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
