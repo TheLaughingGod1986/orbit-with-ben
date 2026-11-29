@@ -379881,9 +379881,14 @@
           "at": "2026-11-29T16:15Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T16:15Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Live check 29 Nov ~17:10Z: HOS #822 merged 14:24Z, OWB #1425 merged 09:45Z. J3871 exact-v04 rerun after merge gave a new picture FAIL (source SAR absent); J3871 held on J4110 (open). J3872 open. HOS 811/814/820/821 still draft."
         }
       ],
-      "remaining_action": "Check J3816 wait condition against live PR and job state",
+      "remaining_action": "Record J3816 wait and finish J4118",
       "kind": "review",
       "recheck_of": "J3816",
       "due": "2026-11-29T17:06:48+00:00",
@@ -379897,7 +379902,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-11-29T16:15Z",
         "by": "claudecode",
@@ -379905,7 +379910,8 @@
           "Read J3816 and linked jobs",
           "Check PRs and gates live",
           "Record wait and finish"
-        ]
+        ],
+        "note": "Live check 29 Nov ~17:10Z: HOS #822 merged 14:24Z, OWB #1425 merged 09:45Z. J3871 exact-v04 rerun after merge gave a new"
       },
       "taskKeys": [
         "HOS:009"
