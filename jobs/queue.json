@@ -379335,10 +379335,10 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-11-29T15:36Z",
-      "eta": "2026-11-29T17:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
       "result": "Chief review complete: retain the prior 031 v05 FIX and accept J4117 passage-selection handoff (5f7e547328, jobs/reviews/J4117/REVIEW.md). Build 034 short03_frozen_fossil v01 from exact windows 364.80-367.62, 109.70-123.30, 369.64-375.96; 0.06s lead, 0.18s joins, 0.60s tail. Record surprise onset 1.24s AND end 1.58s; verify rendered timings and word count. No finished-Short PASS. All picture, loop, sound and independent perceptual checks remain. No spend/upload/scheduling; preserve existing cuts and slots. J4117 is done, so assembly may proceed now, with no external wait.",
@@ -379452,6 +379452,11 @@
           "at": "2026-11-29T15:38Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Stage 1 done at 20d5355c37 (branch claudecode/j4113-short03-vo): VO stem 713f/23.767 s, surprise onset 1.24 s end 1.58 s, answer at 16.84 s (70.9%), 59 spoken words"
+        },
+        {
+          "at": "2026-11-29T15:38Z",
+          "by": "claudecode",
+          "what": "released: Clean stop, stage 1 of 5 done. Branch claudecode/j4113-short03-vo @20d5355c37 adds 10_Shorts/short03_frozen_fossil/_build_034_short03_frozen_fossil_vo_v01.py. NAS 10_Shorts/short03_frozen_fossil/06_Final-Exports now holds 034_short03_frozen_fossil_v01_stem_vo.wav (sha 3e75bd09) and _words.json with the E1 record: 713 frames = 23.767 s (tail 0.607 s from rounding to whole frames), first word 0.06 s, Pluto 0.22 s, surprise frozen 0.78-1.12 s, fossil onset 1.24 s / end 1.58 s (passes at onset, not at end), breath 0.18 s, answer 16.84 s (70.9%), active 21.22 s, max gap 0.52 s at 8.06 s, 54 tokens = 59 spoken words (62 if hyphenated words are split). All match J4117. Next: stage 2 picture/overlays/SFX+bed/mux, reusing short02 v02 builder pieces (TOTAL_FRAMES=713, stems from stage 1). Frame 0 must not be PIA19952 or a repeat of short02's PIA20732 opener. 2,377 km scale bar at about 4.5-8.9 s; exact long title at 9-14 s; loop back to the opening source. Then gate_shorts_open and the other gates. No render is running. 031 v05 and the other Shorts are untouched."
         }
       ],
       "remaining_action": "Stage 2: build 9:16 picture, overlays, SFX/bed, then mux and run the gates",
