@@ -382764,16 +382764,21 @@
           "at": "2026-11-29T20:29Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Selected film 14.10s (clip 1.45s, src 117.25s, frame 44): head y790-864, 148 strict green trail rows inside y656-1264 (0 below); single-line 120 AN HOUR? at 98px (sw=9) fits y672-762 (16px inside band top, 28px above head, 75% width)"
+        },
+        {
+          "at": "2026-11-29T20:31Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Rendered and visually inspected cover_120_an_hour.jpg, portrait168, centre168 and thumb_preview.jpg at film 14.10s (ink y672-762, head y790, 28px clearance, 16px inside band top, full green trail legible at 168x94)"
         }
       ],
-      "remaining_action": "Render new cover at film 14.10s (src 117.25s), 168px stills, and thumb_preview.py short",
+      "remaining_action": "Copy verified cover stills to NAS proof root, update SHA256SUMS.txt, and verify 74/74 hashes",
       "due": "2026-12-04T18:00:00Z",
       "kind": "thumb",
       "plain": "Rebuild the Geminids Short cover on a frame that shows more of the meteor's green trail",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-29T20:29Z",
+        "at": "2026-11-29T20:31Z",
         "by": "gemini",
         "plan": [
           "Inspect script and candidate Shot 5 frames",
@@ -382782,7 +382787,7 @@
           "Verify stills and update NAS + SHA256SUMS",
           "Update script/BUILD.md, open PR and report"
         ],
-        "note": "Selected film 14.10s (clip 1.45s, src 117.25s, frame 44): head y790-864, 148 strict green trail rows inside y656-1264 (0"
+        "note": "Rendered and visually inspected cover_120_an_hour.jpg, portrait168, centre168 and thumb_preview.jpg at film 14.10s (ink "
       }
     }
   ],
