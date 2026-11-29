@@ -374796,19 +374796,30 @@
           "at": "2026-11-29T08:02Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T08:03Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Split-layout dry run: test_video_tracker early live Orbit test fails for film 020 (studio root has no 02_Video-Projects)",
+      "remaining_action": "Fix the split-layout film lookup and verify the dry run",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-29T08:02Z",
+        "at": "2026-11-29T08:03Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect split lookup",
+          "Fix and test",
+          "Run split dry run and hand off"
+        ]
+      },
+      "taskKeys": [
+        "OWB:020"
+      ]
     }
   ],
   "focus": [
