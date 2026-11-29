@@ -378716,16 +378716,21 @@
           "at": "2026-11-29T14:00Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-29T14:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Built from main in clean worktree: dist/version.json = 035cf02f6283fa10 (live is e413a808fd966f24)"
         }
       ],
-      "remaining_action": "Building the board from main",
+      "remaining_action": "Deploying to Cloudflare Pages",
       "due": "2026-11-29T18:00:00Z",
       "mini_only": true,
       "urgent": 4,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-29T14:00Z",
+        "at": "2026-11-29T14:01Z",
         "by": "claudecode",
         "plan": [
           "Build and check version",
@@ -378733,7 +378738,8 @@
           "Read back pages",
           "Dry-run tap test",
           "Thread line on #1353"
-        ]
+        ],
+        "note": "Built from main in clean worktree: dist/version.json = 035cf02f6283fa10 (live is e413a808fd966f24)"
       }
     }
   ],
