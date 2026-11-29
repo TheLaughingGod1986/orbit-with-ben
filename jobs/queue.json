@@ -1,5 +1,5 @@
 {
-  "next_id": 4062,
+  "next_id": 4064,
   "jobs": [
     {
       "id": "J0001",
@@ -366657,6 +366657,11 @@
           "at": "2026-11-28T20:58Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T03:00:00Z"
+        },
+        {
+          "at": "2026-11-29T03:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4062"
         }
       ],
       "remaining_action": "Chief: close J3969 and decide on merging HOS PR820/821",
@@ -366680,10 +366685,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-28 20:58 UTC, J3969 still blocked; PR820 and PR821 OPEN, draft, 0 reviews, no comments (last update 06:45Z); no J3969/820/821 ruling on studio thread or HOS desk. Related HOS PR822 (J3972) open, unmerged. Worker cannot close a Chief job.",
-        "check_at": "2026-11-29T03:00:00Z",
+        "check_at": "2026-11-29T04:02:31+00:00",
         "last_recheck": "J4050",
         "checked_at": "2026-11-28T20:58:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4062"
       }
     },
     {
@@ -366865,6 +366871,11 @@
           "at": "2026-11-28T21:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T03:02:00Z"
+        },
+        {
+          "at": "2026-11-29T03:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4063"
         }
       ],
       "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
@@ -366890,10 +366901,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected-Chief code review and merge of OWB PR #1425 (head 4a31f383) and HOS PR #822 (J3969). Rechecked by J4051: both still OPEN, mergedAt null, 0 reviews, no review decision (mergeState/mergeable UNKNOWN at check time). After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f..",
-        "check_at": "2026-11-29T03:02:00Z",
+        "check_at": "2026-11-29T04:02:31+00:00",
         "last_recheck": "J4051",
         "checked_at": "2026-11-28T21:02:47+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4063"
       }
     },
     {
@@ -374240,6 +374252,68 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4062",
+      "title": "Verify condition for J3969",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3969: Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-28 20:58 UTC, J3969 still blocked; PR820 and PR821 OPEN, draft, 0 reviews, no comments (last update 06:45Z); no J3969/820/821 ruling on studio thread or HOS desk. Related HOS PR822 (J3972) open, unmerged. Worker cannot close a Chief job.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3969 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T03:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T03:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: close J3969 and decide on merging HOS PR820/821",
+      "kind": "review",
+      "recheck_of": "J3969",
+      "due": "2026-11-29T04:02:31+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4063",
+      "title": "Verify condition for J3972",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3972: Elected-Chief code review and merge of OWB PR #1425 (head 4a31f383) and HOS PR #822 (J3969). Rechecked by J4051: both still OPEN, mergedAt null, 0 reviews, no review decision (mergeState/mergeable UNKNOWN at check time). After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f... Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3972 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T03:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T03:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: review and merge OWB PR #1425 and HOS PR #822",
+      "kind": "review",
+      "recheck_of": "J3972",
+      "due": "2026-11-29T04:02:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
