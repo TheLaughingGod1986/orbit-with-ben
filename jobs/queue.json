@@ -337130,23 +337130,29 @@
           "at": "2026-11-29T17:07Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-29T17:10Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: 24h read (2026-11-29T17:08Z, +24h08m, CDP 9222 read-only + Data API): RqYjADxvJy8 has 8 impressions (all 8 YT_SEARCH, 0 Browse, 0 Suggested; funnel lags at 2), 0.0% strangers CTR, 0 views (Studio & API), 0.0 watch hrs, 0:00 (0%) AVD, 0 unique viewers, 0 subs, 1 comment (pinned). Retention: Not enough data (TRIM_PLAN 1:00-5:00 <11pp not yet testable). 3-way Thumbnail T&C (A/B/C): Running (CREATOR_EXPERIMENT_STATE_STARTED / NOT_ENOUGH_DATA, no shares/winner; untouched). 003-S3 RtEMDrfeKR8 remains Private (0 views). Under ~1,000 impressions: re-holding to 48h mark (2026-11-30T17:05Z) per 25 Nov update."
         }
       ],
-      "remaining_action": "Inspect Studio import scripts and read WW2:003 RqYjADxvJy8 24h analytics on CDP 9224",
+      "remaining_action": "Complete full 48h Studio read, dated import, Rule 8 check and TRIM_PLAN retention comparison at 2026-11-30T17:05Z",
       "due": "2026-11-30T21:00:00Z",
       "kind": "studio",
       "plain": "Read B-29 film RqYjADxvJy8 48-hour Analytics numbers, check Rule 8 CTR bar, and feed Rule 12 rules review",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-29T17:07Z",
+        "at": "2026-11-29T17:10Z",
         "by": "gemini",
         "plan": [
-          "Read Studio 24h metrics",
-          "Import dated read & check Rule 8",
-          "Apply 24h decision or re-hold",
-          "Commit receipt & post thread"
-        ]
+          "24h early Studio check",
+          "Full 48h Studio read & dated import",
+          "Rule 8 bar check & TRIM_PLAN retention read",
+          "Commit receipt, Rule 12 review check & thread post"
+        ],
+        "note": "24h read (2026-11-29T17:08Z, +24h08m, CDP 9222 read-only + Data API): RqYjADxvJy8 has 8 impressions (all 8 YT_SEARCH, 0 "
       },
       "taskKeys": [
         "WW2:003"
