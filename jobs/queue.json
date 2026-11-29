@@ -376558,16 +376558,21 @@
           "at": "2026-11-29T10:08Z",
           "by": "codex",
           "what": "step 3 of 4 done: All five proof clips pass polish/picture QA. Shorts opening gate correctly FAILs missing narrator; 2.4s duration and low-motion WARNs retained. Full Short not assembled or release-passed."
+        },
+        {
+          "at": "2026-11-29T10:10Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: PR1451 d5712c6f1d opened; 74 NAS proof files SHA256 verified. Build complete for Chief review; clean y0 fallback and silent-proof gate FAIL documented, no full Short PASS."
         }
       ],
-      "remaining_action": "Saving checksum-verified proof package and writing the Chief review handoff",
+      "remaining_action": "Chief to review PR1451 packaging proofs; retain original footage and cohort gates",
       "due": "2026-12-05T23:00:00Z",
       "kind": "assembly",
       "plain": "Builds the Geminids Short packaging changes the panel decided: a better frame 0, the new cover and proof the ESO credit is readable on a phone",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-11-29T10:08Z",
+        "at": "2026-11-29T10:10Z",
         "by": "codex",
         "plan": [
           "Inspect approved cut and sources",
@@ -376575,7 +376580,7 @@
           "Run gates and make phone proofs",
           "Commit review note and hand off"
         ],
-        "note": "All five proof clips pass polish/picture QA. Shorts opening gate correctly FAILs missing narrator; 2.4s duration and low"
+        "note": "PR1451 d5712c6f1d opened; 74 NAS proof files SHA256 verified. Build complete for Chief review; clean y0 fallback and sil"
       }
     },
     {
