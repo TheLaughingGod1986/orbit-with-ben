@@ -1,5 +1,5 @@
 {
-  "next_id": 4124,
+  "next_id": 4125,
   "jobs": [
     {
       "id": "J0001",
@@ -380368,6 +380368,35 @@
         "HOS:009"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/833"
+    },
+    {
+      "id": "J4124",
+      "title": "Independent review of J4122 paired absent-SAR code and unchanged-cut failure",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independently review J4122 implementation under J4110 scope. This implementer may not self-approve.\n\nOWB draft PR https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1461 head 41357187a4b44df5582f0e5610d4d15b03e1cc08.\nHOS draft PR https://github.com/TheLaughingGod1986/history-of-science/pull/834 head 0d0cc6f7f6f1605842e45f68aa612f7277d0c5b9 (post-push head; inspect ancestry against implementation e4213e).\nBoth branches codex/J4122-absent-sar, isolated worktrees /Volumes/MiniWork/scratch/J4122-owb and /Volumes/MiniWork/scratch/J4122-hos.\n\nRead J4110/J4122 full scope, jobs/reviews/J4122/REPORT.md, CORE_SYNC.json, CORRESPONDENCE.json and recheck.py in each branch; inspect exact code diff and CI. 52 terminal-loop tests pass in each checkout; encoded absent-source, square control and non-square negatives are present. Both local core/rules checks pass, HOS check_all passes. Broad suites and CI read-back belong to implementation handoff.\n\nTwo blockers to accepting the whole original contract must be decided explicitly:\n1. Exact unchanged v04 correspondence FAIL at 0.758333 s, MAE 59.4392 >8. All sample errors [4.7673,59.4392,1.1831,0.474] retained, hashes unchanged. Do not widen tolerances, change sampling or media. Source preflight alone succeeds. No J3871 reopening or fresh film gate authorisation while this is unresolved. Chief should define the next bounded investigation if warranted; do not silently broaden this code scope.\n2. Full core push exposed two pre-existing publishing-file divergences. Copying canonical upload script imports channel.uploadFor absent from the HOS adapter. Those unrelated changes were removed; only the two terminal-loop hashes change identically, with original publishing hashes retained in each lock. CORE_SYNC.json proves baseline vs changed entries. Full cross-repo lock parity is NOT achieved. Decide safe baseline repair/exception before merging; no implementer self-approval.\n\nExisting picture FAIL, five picture warnings, two unreadable music comparisons, failed-film ancestry and J3871 final-recheck publication assignment remain. J3816 held; J3872 dependencies and demonstrated audio_input/moving_video_input requirements remain. No motion or audio perceived. No generation, spend, media modification, UAT, production PASS, upload or public metadata changes. Read chief_relay.py status immediately before any protected call. An independent reviewer, not this implementation session, decides. Nothing requires Ben.\n",
+      "ref": "",
+      "film": "009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T17:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T17:00Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review both code branches, resolve the baseline core drift and rule on the failed exact-file comparison",
+      "kind": "chief",
+      "plain": "Review the pixel-shape code fix and the remaining Newton picture mismatch"
     }
   ],
   "focus": [
