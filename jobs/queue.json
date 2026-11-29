@@ -374920,13 +374920,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-29T08:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T08:08Z",
-      "result": "parked for Chief: live fixes. All 10 live videos pass and J3999 is verified live. One fix, due before 29 Nov 18:00Z: add F-jImX5h7ws (028, public 18:00Z) to series playlist PLOw2VKzGCOWU. The API shows it in no playlist, and J4000's 18:05Z check needs that membership. Exact text in 05_Analytics/live_fixes/2026-11-29.md (dd1b53a8a6)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T08:08Z",
@@ -374962,25 +374962,16 @@
           "at": "2026-11-29T08:16Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: live fixes. All 10 live videos pass and J3999 is verified live. One fix, due before 29 Nov 18:00Z: add F-jImX5h7ws (028, public 18:00Z) to series playlist PLOw2VKzGCOWU. The API shows it in no playlist, and J4000's 18:05Z check needs that membership. Exact text in 05_Analytics/live_fixes/2026-11-29.md (dd1b53a8a6)"
+        },
+        {
+          "at": "2026-11-29T08:34Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling 29 Nov: ACCEPT read-only audit with scope limits; APPROVE playlist-only Fix 1, delegated to J4070 due 17:30Z and dependent on this review closure. Raw Studio receipts confirm 8 Related targets and 2 playlist end screens. Fresh authenticated API 08:33:09Z verifies F-jImX5h7ws private scheduled 18:00Z and absent from canonical public PLOw2VKzGCOWU (12 items). No fresh motion/audio review claimed; chapter alignment relies on cited earlier frame reviews and unchanged text, and publisher 403s remain access-limited rather than newly verified. J4000 public holds at 29 Nov 18:05Z and 9 Dec 18:05Z preserved. Reopen solely to record and close this Chief review, not to repeat the audit or execute Studio work."
         }
       ],
       "remaining_action": "Park for Chief: add F-jImX5h7ws to the series playlist before 18:00Z",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-11-29T08:16Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick last 10 live videos",
-          "Pull listings via API",
-          "Check chapters, sources, end screens, Related",
-          "Write fix list",
-          "Commit and report"
-        ],
-        "note": "Fix list committed dd1b53a8a6 (05_Analytics/live_fixes/2026-11-29.md)"
-      },
       "taskKeys": [
         "OWB:028"
       ]
