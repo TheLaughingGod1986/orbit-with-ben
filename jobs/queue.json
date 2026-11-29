@@ -380722,22 +380722,28 @@
           "at": "2026-11-29T17:25Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-29T17:27Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Compared both diverged files; added HOS uploadFor and optional package argument without changing auth or Buffer hooks; core sync reports full parity."
         }
       ],
-      "remaining_action": "Comparing the two channels publishing code",
+      "remaining_action": "Running offline tests for both channel adapters and the shared publishing code",
       "kind": "assembly",
       "plain": "Repair the shared upload code so both channels keep their correct settings",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-29T17:25Z",
+        "at": "2026-11-29T17:27Z",
         "by": "codex",
         "plan": [
           "Compare publishing contracts",
           "Repair adapters and sync core",
           "Run offline checks",
           "Open paired reviews"
-        ]
+        ],
+        "note": "Compared both diverged files; added HOS uploadFor and optional package argument without changing auth or Buffer hooks; c"
       }
     },
     {
