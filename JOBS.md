@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J4107.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4104 | mini | blocked | gemini | – | WW2:002 upload · studio · FOH Shorts audit: reconcile metrics and attribution in PR224 |  |
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
-| J4107 | mini | claimed | claudecode | 2026-11-29T14:15Z | Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 |  |
 
 Recently finished:
 
+- J4107 done: Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 (done)
 - J4106 done: Verify condition for J4003 (done)
 - J4103 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (PR #1454 (orbit-with-ben, parked for Chief review): 2026-11-29 weekly HOS thumbnail audit (51 videos: 10 longs, 41 Shorts), 46/51 shelf JPEGs + 5/5 package covers hashed, 50 thumb_preview.py + 12 style_sheet.py sheets + 5 hash-verified new 008/009 Short master frame-0s inspected, T050 (running 008 Franklin) added to THUMB_LEDGER.json, PATTERNS.md updated, 90d within-channel competitor study (n=189, 6 channels + 50 search results). Exact 28d Studio impr/CTR marked UNKNOWN (MacBook CDP 9222 signed out; read-only Mini CDP 9460 follow-up noted for Chief). 0 new Bs built (J0777 hold + all 10 longs protected/covered); GBP 0, 0 credits, 0 Studio/YouTube/NAS writes.)
 - J4100 done: Verify condition for J4028 (Publication re-verified: PR #1452 MERGED 10:26Z, 080666281f on origin/main. J4028 stays blocked only on the elected Chief (Codex) completing it; workers cannot reopen chief-kind jobs. Hold re-recorded with recheck J4100, next check 17:30Z. chief_relay status shows no Chief duties, so J4028 is not reaching the Chief.)
@@ -112,4 +112,3 @@ Recently finished:
 - J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
 - J4093 done: Verify condition for J4003 (Condition NOT met (29 Nov 10:47Z): PR #1450 OPEN/unmerged at 2922ee820; only Chief ruling is codex FIX against cd1acd207, no independent Chief re-review of the repairs yet. J4003 kept blocked with typed input hold (--recheck J4093), next verification 29 Nov 13:30Z. Repair 1 spot-checked present (100 retention pairs). No writes outside the queue.)
 - J4092 done: Verify condition for J3023 (done)
-- J4091 done: J4079 follow-up: fit Germs end screen without covering teaching content (Chief Codex KEEP investigation; approve only L1 at existing 358542-364541 ms (5999 ms), one-film exception recorded in playbook and matching Cursor rule. HOS PR830 merged d12492f9; all CI and local check_all PASS. J4094 applies and freshly verifies actual Studio layout; J4079 remains held until accepted repair, verification 2026-11-30T10:30Z. No Studio changes or spend in review. Desk 7254814202.)
