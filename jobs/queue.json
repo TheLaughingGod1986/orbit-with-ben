@@ -374811,22 +374811,27 @@
           "at": "2026-11-29T08:04Z",
           "by": "codex",
           "what": "step 2 of 3 done: Committed 4cfb54e821. Full split dry run started detached; log and completion marker in _desk/logs/J4068-dry-run.*."
+        },
+        {
+          "at": "2026-11-29T08:06Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Commit 51124f1450 also passes the channel checkout to release_record. Monolithic early-live tests pass (2). Final full dry run detached at PID 53548; _desk/logs/J4068-final-dry-run.log and .done. Push rejected by auto-review: publish via Claude Code from /Volumes/MiniWork/scratch/J4068-split-tracker branch codex/J4068-split-tracker when validation completes."
         }
       ],
-      "remaining_action": "Run the full split-layout dry run and prepare the review handoff",
+      "remaining_action": "Finish split validation, then publish through Claude Code",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-11-29T08:04Z",
+        "at": "2026-11-29T08:06Z",
         "by": "codex",
         "plan": [
           "Inspect split lookup",
           "Fix and test",
           "Run split dry run and hand off"
         ],
-        "note": "Committed 4cfb54e821. Full split dry run started detached; log and completion marker in _desk/logs/J4068-dry-run.*."
+        "note": "Commit 51124f1450 also passes the channel checkout to release_record. Monolithic early-live tests pass (2). Final full d"
       },
       "taskKeys": [
         "OWB:020"
