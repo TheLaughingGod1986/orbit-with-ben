@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
-| J4100 | any | open | – | – | review · Verify condition for J4028 |  |
+| J4100 | mini | open | – | – | review · Verify condition for J4028 |  |
 
 Recently finished:
 
