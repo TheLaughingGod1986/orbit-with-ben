@@ -57,3 +57,9 @@ All eight newly finished tests are NOT_ENOUGH_DATA with null shares; no maker or
 Disk check: approximately 8.1 GB free on Mini. Prescribed nas_offload.py --apply found no eligible old scratch; no deletion or NAS mutation occurred. Review worktree and preview use the mounted scratch SSD.
 
 No spend; no live metadata change; no audio or motion review claimed.
+
+## Queued execution and publication handoff
+
+J4082 (Venus T047), J4083 (Saturn T048), J4084 (Sun T049) are queued, each dependent on J4028 completion and this review being merged on main. They cannot run from the old v01 ledger rows. No Studio test has been armed.
+
+Automatic approval review rejected Codex pushing this completed branch, stating publication belongs to Claude Code. The finished work is committed in `/Volumes/MiniWork/scratch/J4028-review`, branch `codex/J4028-review`. Claude Code must inspect the final diff for private material, push/open the PR, and merge on green checks under the standing publication handoff; no new protected decision is required beyond merge because the exact-file Chief ruling is recorded above. Then complete J4028 so its three dependent Studio jobs can run. PR1436 and PR1449 are already merged.
