@@ -379533,6 +379533,11 @@
           "at": "2026-11-29T16:13Z",
           "by": "relay",
           "what": "condition verification queued: J4119"
+        },
+        {
+          "at": "2026-11-29T16:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T20:00:00Z"
         }
       ],
       "remaining_action": "Post on #99 and park for Chief",
@@ -379556,10 +379561,12 @@
         "note": "Render 4 (mp4 sha 1d742fb0c412): gate_shorts_open PASS, polish PASS, sfx PASS; picture_qa R09 loop-reuse and music self-"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-29T17:13:07+00:00",
-        "recheck_task": "J4119"
+        "type": "input",
+        "condition": "Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (mp4 sha 1d742fb0c412, thread post 'parked for Chief: Short PASS'), including rulings on picture_qa R09 loop-return reuse and music_gate self-match. Predecessor J4117 is done; no Chief review of render 4 exists yet.",
+        "check_at": "2026-11-29T20:00:00Z",
+        "last_recheck": "J4119",
+        "checked_at": "2026-11-29T16:19:31+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
