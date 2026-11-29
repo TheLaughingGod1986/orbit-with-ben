@@ -347248,6 +347248,11 @@
           "at": "2026-11-29T14:51Z",
           "by": "relay",
           "what": "condition verification queued: J4112"
+        },
+        {
+          "at": "2026-11-29T14:53Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T22:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -347275,10 +347280,12 @@
         "note": "Posted receipts, hashes, and row 63 0.5 s contact sheet on HOS desk #694 (comment 7257618667); HOS PR #832 open and all "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-29T15:51:18+00:00",
-        "recheck_task": "J4112"
+        "type": "input",
+        "condition": "Chief UAT review and KEEP/RETAKE marks on HOS 013 take-3 clips rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) plus merge of HOS PR #832. Checked 29 Nov ~16:00Z: PR #832 OPEN, 0 reviews, 0 comments; no Chief reply on desk #694 after Gemini comment 7257618667. Mint itself is complete (200/200 Flow cr, £0); do NOT remint either row.",
+        "check_at": "2026-11-29T22:00:00Z",
+        "last_recheck": "J4112",
+        "checked_at": "2026-11-29T14:53:04+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
