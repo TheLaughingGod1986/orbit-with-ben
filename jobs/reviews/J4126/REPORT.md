@@ -1,0 +1,26 @@
+Codex covering — J4126 read-only apple correspondence diagnosis, 29 November 2026.
+
+Finding: real rendered cut/declaration mismatch, originating in retained segment timing and concat, not a demonstrated terminal_loop validator defect. Keep the correspondence FAIL. Investigation completed within the single 20-minute active limit. No media was written or changed; no audio or moving video was perceived.
+
+Exact code heads: OWB 41357187a4b44df5582f0e5610d4d15b03e1cc08; HOS 0d0cc6f7f6f1605842e45f68aa612f7277d0c5b9. Fresh execution of that OWB head's read-only recheck.py exactly equals CORRESPONDENCE.json, including hashes and original four positions: [4.7673, 59.4392, 1.1831, 0.474]. Source/video/NAS copy/VO/SFX/words/prescription hashes independently verified in DIAGNOSIS.json. Production declarations, thresholds and samples untouched.
+
+Decoded evidence (zero-based indexes):
+- Original source query 1.6583333333333332 selects native index 40, PTS 1.666667; its spatially transformed pixels exactly equal the validator expected sample (MAE 0, matching recorded sample hash).
+- Original render query 0.7583333333333334 selects index 23, PTS 0.766667; it exactly equals sequential decode index 23 (MAE 0). Thus random seek and sequential decoding agree on the failing frame.
+- Render index 22 at 0.733333 still corresponds to source index 40, MAE 5.1479 including overlays. Index 23 at 0.766667 differs by 59.4392 from source index 40. This is not merely a neighboring apple frame: every native apple frame differs by at least 57.0512 at the sampled size.
+- Retained seg0 has only 23 frames. First PTS 507/15360 = 0.033008; last PTS 11771/15360 = 0.766341. Its last decoded pixels match apple source index 40 at MAE 0.4211.
+- In retained picture.mp4, before overlays, index 22 at 0.733333 matches that last seg0 frame at MAE 0.4211 against source index 40. Index 23 at 0.766667 is the first frame of seg1 (new H.264 sequence side data at this position); its MAE against apple index 40 is 58.9655. Final index 23 differs from seg1 first frame by just 4.5934, consistent with overlay/encoding contribution. Therefore the early transition is already in the picture concat, not created by caption overlays.
+
+Builder trace: preserved text and sha256 in BUILDER.txt / BUILDER_TRACE.json. Opening uses input -ss 0.9, output -t 0.8, then scale=3008:1692:flags=lanczos,crop=952:1692:1028:0,setsar=1,fps=30. There is no explicit timestamp reset or fps start_time before per-segment encoding. The nonzero first PTS and 23-frame segment are retained facts. pic.txt concatenates encoded segments with -c copy. The final pass overlays hook 0–1.65 and chunk captions (plus later title/WHO) and re-encodes at -r 30. Retained picture has 510 frames, final has 513; matching total duration does not establish matching internal cut boundaries. We establish the failure's location in this pipeline, without claiming a counterfactual rebuild has been tested.
+
+Reproduction: run python3 jobs/reviews/J4126/diagnose.py then trace_builder.py from this evidence branch. Their JSON receipts contain exact ffmpeg/ffprobe argv, PTS/index tables and comparisons. They decode inputs to memory and write JSON only. The four-sample recheck used the exact J4122 worktree script with --prior pointing to the retained recheck_20261129 folder and --out FRESH_RECHECK.json. ffprobe -show_frames and ffmpeg -fps_mode passthrough avoid inferring frame indexes from nominal rates.
+
+Proposed separate scope for Chief decision (not authorised or performed here): repair the cut builder's timestamp/frame allocation, preserving source windows, spatial recipe, locked VO/SFX/words/prescription and gates. Require an encoded synthetic fixture with a 24fps numbered source, fractional 0.9s seek, 0.8s 30fps opening, concat and final overlay/re-encode; assert first frame PTS zero, exactly 24 opening frames, and next shot first at final frame 24 / 0.8s. Use explicit trim/setpts/fps start-time and output frame counts, and verify decoded identity rather than relying on -t. A whole-film frame-boundary schedule and any changes to other fractional boundaries need explicit review before a new version is rendered. Do not change the validator or declaration to accommodate the bad cut. The independent Chief should authorise a bounded builder regression/repair proposal and, separately, any new version; no automatic fix is granted by these findings.
+
+Both paired code PRs stay drafts. J3871/J3816/J3872 holds, failed-film ancestry, designated Claude Code final-recheck publication route, audio_input/moving_video_input requirements, five picture warnings and two unreadable music comparisons remain. No production PASS, gate waiver, UAT, spend, generation, upload, scheduling, privacy or public metadata change. J4127 baseline publishing-core repair remains separate. No Ben decision needed.
+
+System disk below 20GB: prescribed nas_offload --apply found nothing eligible; all diagnostic work is on MiniWork. WW2 AGENTS.md absent; its channel rules read, no WW2 task taken.
+
+Next: independent Chief decision on this evidence, queued immediately. This run stops after J4126 and does not perform that decision or any repair.
+
+Thread read to #7259496042.
