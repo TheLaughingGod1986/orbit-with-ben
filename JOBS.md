@@ -95,10 +95,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
 | J4110 | mini | open | – | – | 009 edit · chief · J3871: decide absent source SAR in the exact apple loop check |  |
 | J4111 | mini | blocked | gemini | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
-| J4112 | mini | claimed | claudecode | 2026-11-29T16:52Z | review · Verify condition for J3760 |  |
 
 Recently finished:
 
+- J4112 done: Verify condition for J3760 (Condition not met: J3760 mint is complete (rows 49+63 take 3, 200/200 Flow cr, £0) but its remaining gate is Chief UAT/KEEP marks + merge of HOS PR #832; PR is OPEN with 0 reviews and no Chief reply on desk #694 after comment 7257618667. J3760 kept blocked with typed wait (input, recheck J4112, next 2026-11-29T22:00Z).)
 - J4109 done: jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) (PR #1457 for Chief review: delivery done closes the asking job; a cancelled delivery reopens it as a Chief check; relay, watch and board Stuck panel flag ben holds with no asks. New tests pass; full suite still running at hand-off (log /tmp/j4109_suite.log on the Mini))
 - J4108 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Read-only listing recheck of the last 10 public OWB videos at 14:09-14:15Z (API + Studio CDP): all pass, no fixes. Same 10 as J4069; titles/descriptions unchanged; 8 Shorts Related pills and 2 long end screens (Subscribe + PLOw2VKzGCOWU) unchanged; sources same (3 known bot-wall 403s). J4070 verified: F-jImX5h7ws in PLOw2VKzGCOWU (13 items), still private for 18:00Z.)
 - J4107 done: Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 (done)
@@ -108,4 +108,3 @@ Recently finished:
 - J4099 done: Verify condition for J4094 (Condition unmet: J4094 work complete but HOS PR #831 still OPEN with no Chief review/merge; J4079 still blocked. Kept J4094 blocked via wait (type input, check 2026-11-29T17:00Z, recheck J4099); not reopened to avoid a duplicate live Studio save.)
 - J4098 done: Verify condition for J3972 (done)
 - J4097 done: Verify condition for J3969 (done)
-- J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
