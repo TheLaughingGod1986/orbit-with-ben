@@ -1843,3 +1843,5 @@ assert(!fieldHtml.includes('(undefined'));
   assert(pending.includes('Pending first sweep'), 'Pending empty market state renders cleanly');
   console.log('Market tab OK');
 }
+
+assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief review (oldest 1 h 20 m)"}},NOW).includes("Idle: 3 waiting on a Chief review"));
