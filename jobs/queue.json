@@ -366054,13 +366054,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T09:31Z",
-      "eta": "2026-11-29T11:31Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T22:07Z",
-      "result": "",
+      "result": "Waiting for: Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication.",
       "history": [
         {
           "at": "2026-11-27T22:07Z",
@@ -366081,9 +366081,19 @@
           "at": "2026-11-29T09:34Z",
           "by": "codex",
           "what": "step 1 of 4 done: Current gate verified: official split streak reset to 1 on 29 Nov after J4068 repair. Both MacBook heartbeats idle; production still Orbit; no freeze or activation. Earliest seventh clean day 5 Dec if all daily checks pass."
+        },
+        {
+          "at": "2026-11-29T09:35Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication."
+        },
+        {
+          "at": "2026-11-29T09:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T08:45:00Z"
         }
       ],
-      "remaining_action": "Wait for seven consecutive clean daily checks, then coordinate the move",
+      "remaining_action": "Wait for seven clean daily checks, then stage the coordinated move",
       "kind": "chief",
       "plain": "Move the studio machinery safely and check that both computers and the board work",
       "mini_only": true,
@@ -366099,6 +366109,11 @@
           "Prove operation and record handoff"
         ],
         "note": "Current gate verified: official split streak reset to 1 on 29 Nov after J4068 repair. Both MacBook heartbeats idle; prod"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication.",
+        "check_at": "2026-12-05T08:45:00Z"
       }
     },
     {
