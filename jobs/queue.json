@@ -1,5 +1,5 @@
 {
-  "next_id": 4091,
+  "next_id": 4092,
   "jobs": [
     {
       "id": "J0001",
@@ -376896,6 +376896,37 @@
         "HOS:009",
         "HOS:099"
       ]
+    },
+    {
+      "id": "J4091",
+      "title": "J4079 follow-up: fit Germs end screen without covering teaching content",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex ruling, 29 Nov 2026, review of J4079. Ready now; no dependency on parent closure. This is the sole remaining end-screen fix, not another catalogue audit.\n\nHOS 001 _C92tIJCk8A: the existing 5999 ms three-element layout clips DISCOVERY on the end card and Subscribe covers the flask near 359 s. Do not extend this layout or accept overlap. PR827 screenshots show the problem; they do not prove every possible two-element layout is impossible. The playbook requires one related long plus Subscribe, not a playlist.\n\nAuthorize removing ONLY this end screen's optional playlist element, retaining fixed video AL_-qlWko_g and Subscribe, and repositioning those two elements at Studio's permitted sizes for the full final 20 seconds (current recorded end 364541 ms, expected start 344541 ms; derive exact values from fresh Studio read). First trial: related video in the freed upper-left area; Subscribe in a separate left-side clear area below it, away from the centre/end-card text. This is a candidate, not pre-approved clearance. Check at least every scene/label change and 0.5-second still samples across the last 20 seconds, including the tap/soap scene, INVISIBLE/A MAP, flask at 355/359 s, and end card. Use paused Studio seeks or the matching private local master; never play/open public watch pages. Check legibility and element non-overlap. Bound investigation to 20 active minutes and at most three two-element layouts. Save only if clearance is demonstrated across all sampled scenes; retain before/after coordinates and exact timing. If none passes, discard unsaved edits, preserve live state and return the rejected layouts with exact collision evidence and a proposed shortest clear interval for Chief; do not invent a PASS or repeat the same three-element search. No recut, reupload, media change or duration-rule exception is authorized.\n\nUse normal Studio writer lock and reuse_page; verify HOS channel UCXp7HkBIl1LgaznXuZHJyRg (previously CDP9460). Run lint:package first. One setting per save, then reload and verify target, timing, Audience Not Made for Kids, Public visibility unchanged, Altered Yes, and untouched tests. Paid-promotion UI was unset but Data API false: record fresh state only; no unrelated metadata edit. Cancel any test-reset prompt. No title, thumbnail, description, caption, card, privacy, schedule, upload manifest, Buffer or other video change. No spend.\n\nRun channel:audit after the session (zero errors required); record sanitized receipts, still evidence, result and pasted checks in audits/live_fixes and 001 production-status.md from a clean worktree. Run check_all.sh and open one evidence PR. Report to HOS desk and link J4079. Parent stays held until this result is reviewed; no existing Ben/date/credit holds change. The review, not the worker, closes J4079 after accepting the remaining result.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 35,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T10:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T10:32Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Test and save a clear two-element end screen on the Germs film",
+      "due": "2026-11-30T18:00:00Z",
+      "kind": "studio",
+      "plain": "Fixing the Germs film end screen so its links leave the lesson readable",
+      "mini_only": true
     }
   ],
   "focus": [
