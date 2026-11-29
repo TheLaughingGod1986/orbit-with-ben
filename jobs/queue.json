@@ -375420,13 +375420,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-11-29T09:12Z",
-      "eta": "2026-11-29T11:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T09:00Z",
-      "result": "",
+      "result": "parked for Chief: J4003 condition VERIFIED MET 29 Nov 09:13-09:16Z, please reopen J4003 (jobs.py refused worker: only the elected Chief may release a verified hold). Evidence: YTA OWB read-only queried 09:13Z settled through 2026-11-26; GbELka8Yu9U 26 Nov = 762 views / 254 engaged / 73 min / AVD 13 s; audienceWatchRatio curve returned. Studio CDP 9223 raw-websocket read works (Playwright hang bypassed): get_creator_videos + 5 yta_web/get_cards captured; video PUBLIC, published 2026-11-26T11:30:39Z, 69.7 h old at read. Read-only, no Studio writes. No Ben gates on J4003.",
       "history": [
         {
           "at": "2026-11-29T09:00Z",
@@ -375452,6 +375452,11 @@
           "at": "2026-11-29T09:14Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: YTA settled to 26 Nov with GbELka8Yu9U rows+curve; Studio CDP raw-websocket read OK, video 69.7 h old"
+        },
+        {
+          "at": "2026-11-29T09:14Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4003 condition VERIFIED MET 29 Nov 09:13-09:16Z, please reopen J4003 (jobs.py refused worker: only the elected Chief may release a verified hold). Evidence: YTA OWB read-only queried 09:13Z settled through 2026-11-26; GbELka8Yu9U 26 Nov = 762 views / 254 engaged / 73 min / AVD 13 s; audienceWatchRatio curve returned. Studio CDP 9223 raw-websocket read works (Playwright hang bypassed): get_creator_videos + 5 yta_web/get_cards captured; video PUBLIC, published 2026-11-26T11:30:39Z, 69.7 h old at read. Read-only, no Studio writes. No Ben gates on J4003."
         }
       ],
       "remaining_action": "Chief to reopen J4003 (worker cannot release a verified hold)",
