@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
 | J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
 | J4085 | mini | open | – | – | review · Verify condition for J4028 |  |
-| J4086 | mini | open (after J4049) | – | – | assembly · Geminids dated Short: J4049 package build (frame-0 reframe, 120 AN HOUR? cover still, ESO credit phone proof) |  |
+| J4086 | mini | claimed | codex | 2026-11-29T12:03Z | assembly · Geminids dated Short: J4049 package build (frame-0 reframe, 120 AN HOUR? cover still, ESO credit phone proof) |  |
 | J4087 | mini | open | – | – | review · Verify condition for J3178 |  |
 
 Recently finished:
