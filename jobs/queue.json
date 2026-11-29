@@ -380279,15 +380279,20 @@
           "at": "2026-11-29T17:01Z",
           "by": "codex",
           "what": "step 4 of 5 done: Paired draft code PRs OWB1461/HOS834 opened; independent Chief review J4124 queued immediately with published heads. Exact-file FAIL and pre-existing full-core baseline drift are explicit blockers; no production-state promotion. Hosted CI and broad-suite read-back still running."
+        },
+        {
+          "at": "2026-11-29T17:02Z",
+          "by": "codex",
+          "what": "step 4 of 5 done: Both draft PR hosted CI sets are green (OWB Rules check; HOS Rules/Core/Tests/No-media/Desk). HOS additional 370 local tests PASS. Production correspondence FAIL and pre-existing core parity issue remain for independent J4124; preparing final record."
         }
       ],
-      "remaining_action": "Read the remaining validation results and publish the implementation handoff",
+      "remaining_action": "Publish the validated code handoff and preserve both independent-review blockers",
       "kind": "assembly",
       "plain": "Fix the pixel-shape check blocking the Newton apple Short",
       "progress": {
         "step": 4,
         "of": 5,
-        "at": "2026-11-29T17:01Z",
+        "at": "2026-11-29T17:02Z",
         "by": "codex",
         "plan": [
           "Inspect shared contract",
@@ -380296,7 +380301,7 @@
           "Sync and validate both repositories",
           "Open paired reviews and report"
         ],
-        "note": "Paired draft code PRs OWB1461/HOS834 opened; independent Chief review J4124 queued immediately with published heads. Exa"
+        "note": "Both draft PR hosted CI sets are green (OWB Rules check; HOS Rules/Core/Tests/No-media/Desk). HOS additional 370 local t"
       },
       "taskKeys": [
         "HOS:009"
