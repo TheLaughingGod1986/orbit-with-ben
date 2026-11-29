@@ -376980,17 +376980,22 @@
           "at": "2026-11-29T10:40Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Pre-change lint:package PASS; fresh Studio read confirmed _C92tIJCk8A 5999ms 3-element state (startMs 358542, end 364541, Public, Not MFK, Altered Yes, Paid UI unset); extracted 41 0.5s stills from sha256-verified local master"
+        },
+        {
+          "at": "2026-11-29T10:45Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Tested 3 distinct 2-element layouts (L1 left-stack, L2 left+mid-right, L3 upper-left sub+lower-right vid) across all 41 0.5s stills (344.5-364.5s) + 0.25s flask-exit stills; confirmed Studio min video width 0.322807 & fixed sub width 0.154386; ALL 3 layouts collide with hero objects/text across full 20s (continuous flask pan sweeps x=0..1 across 352.5-357.5s); none passes 20s clearance, so preserving live state and preparing Chief evidence + clear-interval proposal"
         }
       ],
-      "remaining_action": "Measure exact Studio element bounds/sizes and test up to 3 two-element layouts across all 41 0.5s stills (344.5-364.5s)",
+      "remaining_action": "Verify Studio live state preserved untouched and cross-check paused Studio seek alignment",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Fixing the Germs film end screen so its links leave the lesson readable",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-29T10:40Z",
+        "at": "2026-11-29T10:45Z",
         "by": "gemini",
         "plan": [
           "Pre-change lint and Studio read",
@@ -376999,7 +377004,7 @@
           "Run channel:audit and write evidence",
           "Run check_all, open PR and report"
         ],
-        "note": "Pre-change lint:package PASS; fresh Studio read confirmed _C92tIJCk8A 5999ms 3-element state (startMs 358542, end 364541"
+        "note": "Tested 3 distinct 2-element layouts (L1 left-stack, L2 left+mid-right, L3 upper-left sub+lower-right vid) across all 41 "
       },
       "taskKeys": [
         "HOS:001"
