@@ -1,6 +1,7 @@
 """J3357: soft pin outage recovery and one alarm per observed idle spell."""
 import datetime as dt
 import pathlib
+import os
 import sys
 import tempfile
 import unittest
@@ -42,7 +43,7 @@ class Recovery(unittest.TestCase):
         self.assertEqual(self.recover(AT + dt.timedelta(minutes=119)), [])
         moves = self.recover(AT + dt.timedelta(hours=2))
         self.assertEqual(moves[0][0]["id"], "J1")
-        self.assertEqual(moves[0][1][0], "cursor")
+        self.assertEqual(moves[0][1][0], "gemini")
         with mock.patch.object(cr, "workers_up", return_value={"cursor", "gemini"}), mock.patch.object(cr, "claude_out", return_value=(False, "")), mock.patch.object(cr, "hand_back_claude"), mock.patch.object(cr, "stalled_claims", return_value=[]), mock.patch.object(cr, "reroute", return_value=True) as reroute, mock.patch.object(cr, "notify"), mock.patch.object(cr, "log"):
             cr.reroute_work(AT + dt.timedelta(hours=2))
             self.assertTrue(reroute.call_args.kwargs["open_claim"])
@@ -51,7 +52,7 @@ class Recovery(unittest.TestCase):
     def test_pin_reopens_even_when_other_lanes_are_temporarily_down(self):
         self.down(AT - dt.timedelta(hours=3))
         moves = cr.recover_pinned_jobs(self.data, AT, set(), {})
-        self.assertEqual(moves[0][1][0], "cursor")
+        self.assertEqual(moves[0][1][0], "gemini")
 
     def test_hard_pin_stays_and_is_listed(self):
         self.down(AT - dt.timedelta(hours=3))
@@ -110,6 +111,22 @@ class Recovery(unittest.TestCase):
             cr.check_idle_alarm(AT + dt.timedelta(minutes=42))
             cr.check_idle_alarm(AT + dt.timedelta(minutes=72))
             self.assertEqual(post.call_count, 2)
+
+    def test_each_slot_and_delegated_chief_reset_alarm(self):
+        # Exercise real lease discovery, including a delegated Chief in slot 2.
+        for slot, kind in ((1, "assembly"), (2, "assembly"), (2, "chief"), (2, "chief-review")):
+            with self.subTest(slot=slot, kind=kind):
+                path = cr.d(f"execution-{slot}.json")
+                cr.write_json(cr.d("idle-alarm.json"), {"since": cr.iso(AT - dt.timedelta(hours=1)), "message": "old"})
+                cr.write_json(path, {"job": "J2", "worker": "codex", "slot": slot,
+                    "kind": kind, "pid": os.getpid(), "expiresAt": cr.iso(AT + dt.timedelta(hours=1))})
+                with mock.patch.object(cr, "notify") as post:
+                    cr.check_idle_alarm(AT)
+                    post.assert_not_called()
+                self.assertEqual(cr.read_json(cr.d("idle-alarm.json")), {})
+                cr.write_json(cr.d("idle-alarm.json"), {"message": "stale"})
+                self.assertEqual(cr.heartbeat_doc(AT, "idle")["idleAlarm"], {})
+                path.unlink()
 
     def test_no_open_work_clears_alarm(self):
         cr.write_json(cr.d("idle-alarm.json"), {"since": cr.iso(AT), "message": "old"})

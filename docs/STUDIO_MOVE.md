@@ -4,7 +4,70 @@ Prepared 18 November 2026. This is the phase 3 execution runbook, not permission
 The latest J3012 brief supersedes the original history-rewrite dependency: create a clean root commit; do not
 copy Orbit's Git history. J2537's history rewrite is not a prerequisite. The source history remains in Orbit.
 
-## Resume here (20 November, complete-source rehearsal)
+## Current gate — 29 November 2026 (J3962)
+
+**Live cutover is held: the current clean streak is 1, not 14.** The 29 November daily
+rehearsal failed before J4068 repaired the tracker fixtures and upload-index routing.
+The repaired full rehearsal later that morning has zero blockers, but its official history
+row deliberately keeps `streak_reset: true`, so `studio_split.py --streak
+jobs/reviews/studio_split/history.jsonl` returns **1**. Do not reuse the 27 November
+streak as current cutover permission or clear the reset marker.
+
+The earliest possible seventh clean day is **5 December 2026**, and only if every
+intervening daily check passes. Recheck after that day's recorded result; a date alone
+does not pass the gate and is not activation permission. J3012 stays at **3/4**, dependent
+on J3962's live acceptance. Ben's existing move authorization and the completed production
+credential probe remain valid; no repeat probe or new Ben approval is needed without drift.
+A new window still needs its preceding-day notice under the existing notice rule.
+
+No live cutover has been armed and production is not paused to wait out the streak. When
+the gate is met, the bounded coordination step under J3962 follows the reviewed J3896
+protocol with the PR #1389 correction. Current-state summary:
+`jobs/reviews/J3962/READINESS_2026-11-29.md`.
+
+The 27 November handoff below remains useful preparation history; its claim that the move
+is due now and its streak count are superseded by this current gate.
+
+## Current handoff — 27 November 2026
+
+The move is due now. Preserve J3012 at **3/4**. PR #1011 and the earlier preparation fixes are merged;
+the historical sections below are not outstanding approval requests. The production credential probe passed
+on 25 November (thread #7159250002), and the preceding-day notice was posted on 26 November (#7186248983).
+The official split streak is now 14 days. Do not repeat the credential probe or ask Ben for another move approval.
+
+Current execution evidence: `jobs/reviews/J3012/RUNTIME_STAGING_2026-11-27.md`.
+Both detached checks finished with exit 0: split zero blockers; future identity core/rules checks plus
+1,606 Python tests (six skips). Do not rerun these unchanged checks or wait on their already-complete processes.
+
+The verified private rehearsal is `rehearsal/j3012-20261127` at
+`eda81876dc28c11b6a0d7b6cb0281b801bfd00c9`, a parentless 2,669-file tree with zero address/key findings and
+no active workflow YAML. Source is Orbit `f5a2bd4fa734c73be9c681484cb21105ab0696d5`. The Mini runtime clone
+`~/YouTube/studio` is clean at this rehearsal; **never run its stale rehearsal queue as production**.
+Eight linted proposals now use that final runtime path and are stored privately at
+`/Volumes/MiniWork/scratch/J3012-runtime-proposals-1127/`. Reconcile current source hashes before installation.
+
+Both MacBook engine clones were staged and verified by J3885 (merged PR #1378); PR #1375 is also merged.
+J3888 reopened this job after reviewing that evidence. J3890's MacBook readiness report is now
+reviewed and merged (PR #1379); the loop-test isolation fix is merged in PR #1380. The early private
+slot-2 heartbeat has been traced to the Mini's detached future-identity suite, not the actual MacBook.
+Its accidental Mini clone is clean, its queue unchanged, and no test worker remains running.
+See `jobs/reviews/J3012/COORDINATION_2026-11-27.md` for provenance and limits.
+
+Eight Mini services have matching installed/loaded argv, configured environment and observed path/interval
+fields; both remote-worker proposals use the final runtime path. This is not a drain or full effective-policy
+acceptance. **J3892 implements the external MacBook installer handoff** required to avoid booting out its own
+coordinator. Review that code and machine-local dry run, stage its bounded detached coordinator through the
+installed worker, then coordinate both-machine drain and a NEW frozen queue export. An existing main branch
+or the rehearsal queue is never activation permission. No live switch, pause, activation marker, production
+branch, default branch, board deployment or approval store has changed.
+
+After the engine passes relay/publish/tick/both-slot acceptance, the latest J3012 brief additionally requires
+moving the tick store and studio thread into private Studio, including HOS watch ticks. The older instruction
+below to retain the public stores applies only during the first engine cutover. Preserve existing approvals,
+test an explicitly migration-only tick on every channel, and only then tell Ben he can remove the two public
+repositories from the board token. Do not narrow that access before the private-store round trips work.
+
+## Historical preparation (20 November, complete-source rehearsal)
 
 PR 1011 is the existing delivery branch; do not recreate the runbook or reset J3012's **3/4** progress.
 Its queue history and the newest `jobs/reviews/J3012/` evidence describe completed preparation.

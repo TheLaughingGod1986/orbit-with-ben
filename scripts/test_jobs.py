@@ -344,6 +344,21 @@ class Progress(unittest.TestCase):
         self.assertEqual(j["progress"], {"step": 3, "of": 8, "at": "2026-10-07T12:10Z", "by": "cursor", "note": "grade done"})
         self.assertEqual(j["history"][-1]["what"], "step 3 of 8 done: grade done")
 
+    def test_named_steps_are_kept_until_the_step_count_changes(self):
+        # Ben, 23 Nov 2026: the board lists which steps are left.
+        d = queue(("mini", "edit fixes", {}))
+        j = jobs.do_next(d, "cursor", {"mini"}, T0)
+        jobs.do_progress(j, "cursor", 0, 3, T0 + MIN, plan="check brief | fix photos | final gates")
+        self.assertEqual(j["progress"]["plan"], ["check brief", "fix photos", "final gates"])
+        jobs.do_progress(j, "cursor", 1, 3, T0 + 2 * MIN, note="brief checked")
+        self.assertEqual(j["progress"]["plan"], ["check brief", "fix photos", "final gates"])
+        jobs.do_progress(j, "cursor", 1, 4, T0 + 3 * MIN)
+        self.assertNotIn("plan", j["progress"])
+        with self.assertRaises(ValueError):
+            jobs.do_progress(j, "cursor", 1, 4, T0 + 4 * MIN, plan="only | three | names")
+        with self.assertRaises(ValueError):
+            jobs.do_progress(j, "cursor", 1, 2, T0 + 4 * MIN, plan="ok | " + "x" * 81)
+
     def test_progress_links_a_shared_job_without_completing_a_film_stage(self):
         d = queue(("mini", "Teaching overlays", {}))
         j = jobs.do_next(d, "cursor", {"mini"}, T0)
@@ -588,6 +603,21 @@ class MacBookTakesTextJobs(unittest.TestCase):
         self.assertTrue(jobs.macbook_portable(d["jobs"][1], d))
         self.assertTrue(jobs.claimable(d, d["jobs"][1], {"macbook", "any"}, T0, "macbook"))
         self.assertTrue(jobs.macbook_portable(d["jobs"][2], d))
+
+    def test_the_verifier_records_an_unmet_condition_but_never_releases_it(self):
+        # 27 Nov 2026: 89 verifications in three days; every UNMET one was parked for the Chief, who alone could
+        # record it. The job's own verifier now records "still unmet" (the hold stays, its next check moves).
+        parent = {"id": "J0001", "status": "blocked", "by": "codex", "history": [],
+                  "hold": {"type": "capability", "condition": "needs audio", "check_at": T0.isoformat(), "requires": ["audio_input"]}}
+        later = (T0 + dt.timedelta(hours=6)).isoformat()
+        hold = {"type": "capability", "condition": "still no audio reviewer", "check_at": later, "requires": ["audio_input"]}
+        with mock.patch.object(jobs.chief_relay, "elected_for", return_value=False):
+            with self.assertRaisesRegex(ValueError, "holder or elected Chief"):
+                jobs.set_wait(dict(parent), "gemini", T0, hold, recheck="J0002")
+            jobs.set_wait(parent, "gemini", T0, hold, recheck="J0002", verifier=True)
+        self.assertEqual(parent["status"], "blocked")
+        self.assertEqual(parent["hold"]["condition"], "still no audio reviewer")
+        self.assertEqual(parent["hold"]["last_recheck"], "J0002")
 
     def test_mini_only_tools_keep_a_condition_check_on_the_mini(self):
         for body in ("Mint the next Veo take if the condition holds.",
