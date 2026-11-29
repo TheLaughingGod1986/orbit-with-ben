@@ -376182,17 +376182,22 @@
           "at": "2026-11-29T10:14Z",
           "by": "gemini",
           "what": "step 1 of 7 done: Baseline read on CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) + lint:package PASS: A (YqCWYlv_LCY), B (wiyfRnsTfTY), C1 (GHZDsiH7L7A) already fixed by J4053 (PR #827 open); C2 (_C92tIJCk8A) still 5999ms (stopped in J4053 for layout conflict); D (frP_YrNShsU) still Best for viewer and ready to update to YqCWYlv_LCY."
+        },
+        {
+          "at": "2026-11-29T10:17Z",
+          "by": "gemini",
+          "what": "step 4 of 7 done: Verified A (YqCWYlv_LCY), B (wiyfRnsTfTY), C1 (GHZDsiH7L7A) already fixed by J4053 (PR #827) with Audience/Visibility/Altered/Paid/T&C intact. Confirmed C2 (_C92tIJCk8A) still has demonstrable 5:44-6:04 teach-label + end-card conflict (left untouched for Chief ruling alongside PR #827). Inspected frP_YrNShsU final 20s (clear layout)."
         }
       ],
-      "remaining_action": "Inspecting 001 Germs conflict stills and 003 X-rays final 20s layout before executing Fix D",
+      "remaining_action": "Applying Fix D on frP_YrNShsU (replace Best for viewer with YqCWYlv_LCY) and verifying reload + Audience/Visibility",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "for": "gemini",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 7,
-        "at": "2026-11-29T10:14Z",
+        "at": "2026-11-29T10:17Z",
         "by": "gemini",
         "plan": [
           "Read baseline end screens and Audience/Visibility",
@@ -376203,7 +376208,7 @@
           "Run channel audit and write report",
           "Open HOS PR and report"
         ],
-        "note": "Baseline read on CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) + lint:package PASS: A (YqCWYlv_LCY), B (wiyfRnsTfTY), C1 (GHZDsiH7"
+        "note": "Verified A (YqCWYlv_LCY), B (wiyfRnsTfTY), C1 (GHZDsiH7L7A) already fixed by J4053 (PR #827) with Audience/Visibility/Al"
       },
       "taskKeys": [
         "HOS:001",
