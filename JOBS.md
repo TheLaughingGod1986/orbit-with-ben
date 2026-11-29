@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3969 | any | blocked | codex | – | 009 edit · chief · HOS 009: rule on actual scaled-crop loop contract after v04 rerun |  |
 | J3972 | mini | blocked | codex | – | assembly · Gates: verify explicit scale-before-crop terminal return and nearest-even portrait width |  |
 | J3989 | mini | blocked | claude | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
-| J3990 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J3990 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4072 | mini | open (after J3876) | – | – | 016 picture · chart · WW2 016: repair ledger graphic, thumbnail C and DVIDS date labels | ww2-channel#207 |
 | J4073 | mini | open (after J4072) | – | – | 016 picture · chief · WW2 016: Chief recheck corrected closing graphic and thumbnail |  |
+| J4074 | mini | open | – | – | review · Verify condition for J4003 |  |
 
 Recently finished:
 

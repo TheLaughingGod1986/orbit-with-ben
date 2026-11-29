@@ -1,5 +1,5 @@
 {
-  "next_id": 4074,
+  "next_id": 4075,
   "jobs": [
     {
       "id": "J0001",
@@ -368456,13 +368456,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T09:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-28T09:12Z",
-      "result": "Waiting for: Next daily Orbit With Ben comment check window (29 Nov 2026 09:00 London)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T09:12Z",
@@ -368483,26 +368483,17 @@
           "at": "2026-11-28T09:13Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-29T09:00:00Z"
+        },
+        {
+          "at": "2026-11-29T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-11-29T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Check Orbit With Ben YouTube Studio comments from the last 14 days after 2026-11-29 09:00 London",
       "due": "2026-11-29T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-28T09:13Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Next daily Orbit With Ben comment check window (29 Nov 2026 09:00 London)",
-        "check_at": "2026-11-29T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J3991",
@@ -369702,6 +369693,11 @@
           "at": "2026-11-28T15:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T09:00:00Z"
+        },
+        {
+          "at": "2026-11-29T09:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4074"
         }
       ],
       "remaining_action": "Re-read Studio + YTA, then write appendix/Shorts lab rows",
@@ -369735,7 +369731,8 @@
       "hold": {
         "type": "input",
         "condition": "Observed 28 Nov 15:09-15:25Z: YouTube Analytics API settled only through 2026-11-25 (no GbELka8Yu9U rows or retention curve yet); Studio CDP 9223 Playwright read connected but hung with no page response twice. Need a timestamped >=48 h Studio read of GbELka8Yu9U and its YTA curve; Titan/Mars anomaly days already isolated (see progress note).",
-        "check_at": "2026-11-29T09:00:00Z"
+        "check_at": "2026-11-29T10:00:07+00:00",
+        "recheck_task": "J4074"
       }
     },
     {
@@ -375275,6 +375272,37 @@
       "remaining_action": "Review the replacement pictures before approving assembly",
       "kind": "chief",
       "plain": "Check the corrected Battle of the Bulge pictures and third thumbnail"
+    },
+    {
+      "id": "J4074",
+      "title": "Verify condition for J4003",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4003: Observed 28 Nov 15:09-15:25Z: YouTube Analytics API settled only through 2026-11-25 (no GbELka8Yu9U rows or retention curve yet); Studio CDP 9223 Playwright read connected but hung with no page response twice. Need a timestamped >=48 h Studio read of GbELka8Yu9U and its YTA curve; Titan/Mars anomaly days already isolated (see progress note).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4003 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T09:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T09:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Re-read Studio + YTA, then write appendix/Shorts lab rows",
+      "kind": "review",
+      "recheck_of": "J4003",
+      "due": "2026-11-29T10:00:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
