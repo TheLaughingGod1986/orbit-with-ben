@@ -1,5 +1,5 @@
 {
-  "next_id": 4061,
+  "next_id": 4062,
   "jobs": [
     {
       "id": "J0001",
@@ -274923,6 +274923,11 @@
           "at": "2026-11-28T20:36Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-11-29T02:30:00Z"
+        },
+        {
+          "at": "2026-11-29T02:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J4061"
         }
       ],
       "remaining_action": "Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
@@ -274951,10 +274956,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief merge of PR #1390 (head 04efcac19a, OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the Chief merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.",
-        "check_at": "2026-11-29T02:30:00Z",
+        "check_at": "2026-11-29T03:30:18+00:00",
         "last_recheck": "J4045",
         "checked_at": "2026-11-28T20:36:23+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J4061"
       }
     },
     {
@@ -374146,6 +374152,37 @@
         "OWB:032",
         "OWB:027"
       ]
+    },
+    {
+      "id": "J4061",
+      "title": "Verify condition for J3023",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3023: Chief merge of PR #1390 (head 04efcac19a, OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the Chief merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3023 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T02:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T02:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
+      "kind": "review",
+      "recheck_of": "J3023",
+      "due": "2026-11-29T03:30:18+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
