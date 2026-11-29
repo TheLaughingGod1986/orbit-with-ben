@@ -377122,15 +377122,20 @@
           "at": "2026-11-29T15:14Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Armed two-arm thumbnail-only T049 on h8HGfyShEHI at 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, hasThumbnails=true/hasTitles=false, 2 arms: unchanged live A BURNING HARDER vs approved v02 B LESS FUEL, HOTTER). Hard-reloaded at 15:13:57Z and verified Test running (Estimated time remaining: 13 days 23 hours), title/description/Public/audience unchanged."
+        },
+        {
+          "at": "2026-11-29T15:18Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened PR #1459 (gemini/J4084-t049-sun-arm) with thumb_ledger.py start T049, preserved T019 and armed T049 evidence, 022 status.json/STATUS.md update, 71/71 tests passing; queued 14-day readback J4115."
         }
       ],
-      "remaining_action": "Update T049 ledger row, save evidence in worktree PR, and queue 14-day readback",
+      "remaining_action": "Post completion report to studio thread and mark J4084 done",
       "kind": "studio",
       "plain": "Test the approved Sun thumbnail against the current cover",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-29T15:14Z",
+        "at": "2026-11-29T15:18Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review, ledger, and B file hash",
@@ -377139,7 +377144,7 @@
           "Update T049 ledger, save evidence, and queue 14-day readback",
           "Post report to studio thread and finish J4084"
         ],
-        "note": "Armed two-arm thumbnail-only T049 on h8HGfyShEHI at 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_START"
+        "note": "Opened PR #1459 (gemini/J4084-t049-sun-arm) with thumb_ledger.py start T049, preserved T019 and armed T049 evidence, 022"
       },
       "taskKeys": [
         "OWB:022"
