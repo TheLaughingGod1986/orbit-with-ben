@@ -378919,17 +378919,27 @@
           "at": "2026-11-29T14:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "approved handover: close src on delivery done; flag ben-hold with empty awaits; tests; PR",
+      "remaining_action": "Read the approved handover code in jobs.py",
       "due": "2026-12-01T18:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T14:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the handover code",
+          "Close/reopen on delivery",
+          "Flag ben holds with no asks",
+          "Tests + full suite",
+          "Open PR"
+        ]
       }
     },
     {
