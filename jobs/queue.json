@@ -380960,13 +380960,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T17:44Z",
-      "eta": "2026-11-29T19:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T17:31Z",
-      "result": "",
+      "result": "Waiting for: Assigned independent reviewer Claude is out of usage until 2026-11-29T17:50:00Z per chief_relay status. Codex authored the repair and the brief forbids Codex self-approval; retain for=claude and resume with Claude only after availability is verified.",
       "history": [
         {
           "at": "2026-11-29T17:31Z",
@@ -380997,6 +380997,16 @@
           "at": "2026-11-29T17:44Z",
           "by": "codex",
           "what": "step 0 of 3 done: Confirmed author-review conflict: brief bars Codex self-approval; for=claude preserved. No independent review or check completed."
+        },
+        {
+          "at": "2026-11-29T17:45Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Assigned independent reviewer Claude is out of usage until 2026-11-29T17:50:00Z per chief_relay status. Codex authored the repair and the brief forbids Codex self-approval; retain for=claude and resume with Claude only after availability is verified."
+        },
+        {
+          "at": "2026-11-29T17:45Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T17:50:00Z"
         }
       ],
       "remaining_action": "Claude must independently review both publishing repairs before approval or merge",
@@ -381014,6 +381024,11 @@
           "Decide and record paired merge"
         ],
         "note": "Confirmed author-review conflict: brief bars Codex self-approval; for=claude preserved. No independent review or check c"
+      },
+      "hold": {
+        "type": "credits",
+        "condition": "Assigned independent reviewer Claude is out of usage until 2026-11-29T17:50:00Z per chief_relay status. Codex authored the repair and the brief forbids Codex self-approval; retain for=claude and resume with Claude only after availability is verified.",
+        "check_at": "2026-11-29T17:50:00Z"
       }
     },
     {
