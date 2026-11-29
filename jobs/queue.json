@@ -381088,9 +381088,14 @@
           "at": "2026-11-29T17:45Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json and J3756 (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 STANDS_KEEP_UNSET)"
+        },
+        {
+          "at": "2026-11-29T17:46Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated J3756 typed capability hold (--type capability --requires moving_video_input --recheck J4132 --check-at 2026-11-30T00:00:00Z)"
         }
       ],
-      "remaining_action": "Recording unmet capability hold on J3756 with --recheck J4132",
+      "remaining_action": "Posting OWB thread and HOS desk reports and closing J4132",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -381107,9 +381112,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-29T17:45Z",
+        "at": "2026-11-29T17:46Z",
         "by": "gemini",
         "plan": [
           "Read rules, job history, threads, and PRs",
@@ -381118,7 +381123,7 @@
           "Update J3756 wait state or reopen",
           "Finish J4132 and post report"
         ],
-        "note": "Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT."
+        "note": "Updated J3756 typed capability hold (--type capability --requires moving_video_input --recheck J4132 --check-at 2026-11-"
       },
       "taskKeys": [
         "HOS:013"
