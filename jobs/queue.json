@@ -380480,22 +380480,27 @@
           "at": "2026-11-29T17:11Z",
           "by": "codex",
           "what": "step 1 of 3 done: Inspected both exact diffs, scope, receipts and hosted CI; both PRs target main and remain drafts. OWB core CI is skipped, not passed."
+        },
+        {
+          "at": "2026-11-29T17:12Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 52 terminal-loop tests PASS in each repo; both exact-file reruns reproduce every prior receipt and the 59.4392 failure. Local core checks pass; only two pre-existing publishing files differ."
         }
       ],
-      "remaining_action": "Reproduce paired regression and exact-file checks before the Chief ruling",
+      "remaining_action": "Record the Chief ruling and queue bounded investigation and core baseline repair",
       "kind": "chief",
       "plain": "Review the pixel-shape code fix and the remaining Newton picture mismatch",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T17:11Z",
+        "at": "2026-11-29T17:12Z",
         "by": "codex",
         "plan": [
           "Inspect scope and paired changes",
           "Reproduce checks and inspect CI",
           "Record Chief decision and next work"
         ],
-        "note": "Inspected both exact diffs, scope, receipts and hosted CI; both PRs target main and remain drafts. OWB core CI is skippe"
+        "note": "52 terminal-loop tests PASS in each repo; both exact-file reruns reproduce every prior receipt and the 59.4392 failure. "
       },
       "taskKeys": [
         "HOS:009"
