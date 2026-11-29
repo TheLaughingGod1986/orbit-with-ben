@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4068 | any | open | – | – | for codex · Split-layout dry run: test_video_tracker early live Orbit test fails for film 020 (studio root has no 02_Video-Projects) |  |
+| J4069 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
