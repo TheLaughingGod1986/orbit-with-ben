@@ -377041,15 +377041,20 @@
           "at": "2026-11-29T15:01Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Armed T048 two-arm thumbnail-only test (experimentId=4, STARTED 2026-11-29T15:00:51Z) on 55AEQwvs36g; reloaded and verified running state, both arms (live A HOW LONG? vs v02 B RING RAIN), and unchanged title/description/privacy/audience"
+        },
+        {
+          "at": "2026-11-29T15:04Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened PR #1458 with THUMB_LEDGER start T048, preserved T035 and armed T048 evidence, updated 021 status.json/STATUS.md (71/71 tests OK), queued J4114 readback, posted studio thread report"
         }
       ],
-      "remaining_action": "Updating THUMB_LEDGER.json, 021 status.json, committing evidence PR in clean worktree, queueing 14-day readback, and posting thread report",
+      "remaining_action": "Done — awaiting Chief merge of PR #1458 and 14-day readback J4114",
       "kind": "studio",
       "plain": "Test the approved Saturn thumbnail against the current cover",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-11-29T15:01Z",
+        "at": "2026-11-29T15:04Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review and B hash",
@@ -377058,7 +377063,7 @@
           "Verify running T048 and title",
           "Update ledger and queue readback"
         ],
-        "note": "Armed T048 two-arm thumbnail-only test (experimentId=4, STARTED 2026-11-29T15:00:51Z) on 55AEQwvs36g; reloaded and verif"
+        "note": "Opened PR #1458 with THUMB_LEDGER start T048, preserved T035 and armed T048 evidence, updated 021 status.json/STATUS.md "
       },
       "taskKeys": [
         "OWB:021"
