@@ -378689,10 +378689,10 @@
       "stage": "",
       "after": "",
       "eta_min": 15,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-11-29T14:00Z",
+      "eta": "2026-11-29T14:15Z",
       "created_by": "claude",
       "created_at": "2026-11-29T13:59Z",
       "result": "",
@@ -378706,12 +378706,25 @@
           "at": "2026-11-29T13:59Z",
           "by": "claude",
           "what": "Chief-reviewed diff (checks.js thread #954 -> #1353 only). Claude, acting Chief, 29 Nov (Ben 'Yes' to the board redeploy)."
+        },
+        {
+          "at": "2026-11-29T14:00Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "build.py, wrangler pages deploy, read back version 035cf02f + dryRun tap to #1353",
       "due": "2026-11-29T18:00:00Z",
       "mini_only": true,
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-29T14:00Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
