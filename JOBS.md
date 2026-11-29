@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
 | J4110 | mini | open | – | – | 009 edit · chief · J3871: decide absent source SAR in the exact apple loop check |  |
 | J4111 | mini | blocked | gemini | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
-| J4113 | mini | claimed | claudecode | 2026-11-29T18:07Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4113 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4118 | mini | open | – | – | review · Verify condition for J3816 |  |

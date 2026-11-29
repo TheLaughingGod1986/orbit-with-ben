@@ -379347,13 +379347,13 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-11-29T16:07Z",
-      "eta": "2026-11-29T18:07Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
-      "result": "Chief review complete: retain the prior 031 v05 FIX and accept J4117 passage-selection handoff (5f7e547328, jobs/reviews/J4117/REVIEW.md). Build 034 short03_frozen_fossil v01 from exact windows 364.80-367.62, 109.70-123.30, 369.64-375.96; 0.06s lead, 0.18s joins, 0.60s tail. Record surprise onset 1.24s AND end 1.58s; verify rendered timings and word count. No finished-Short PASS. All picture, loop, sound and independent perceptual checks remain. No spend/upload/scheduling; preserve existing cuts and slots. J4117 is done, so assembly may proceed now, with no external wait.",
+      "result": "parked for Chief: Short PASS. 034 short03 v01 render 4 (disc fix cfba6f366d on claudecode/j4113-short03-s2): gate_shorts_open PASS; picture_qa R09 loop-return reuse and music_gate self-match need Chief rulings; perceptual audio/motion checks still open",
       "history": [
         {
           "at": "2026-11-29T14:54Z",
@@ -379519,6 +379519,11 @@
           "at": "2026-11-29T16:12Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Render 4 (mp4 sha 1d742fb0c412): gate_shorts_open PASS, polish PASS, sfx PASS; picture_qa R09 loop-reuse and music self-match FAIL as before (Chief calls); contact sheet rebuilt on NAS"
+        },
+        {
+          "at": "2026-11-29T16:12Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: Short PASS. 034 short03 v01 render 4 (disc fix cfba6f366d on claudecode/j4113-short03-s2): gate_shorts_open PASS; picture_qa R09 loop-return reuse and music_gate self-match need Chief rulings; perceptual audio/motion checks still open"
         }
       ],
       "remaining_action": "Post on #99 and park for Chief",
