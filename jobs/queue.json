@@ -377770,9 +377770,14 @@
           "at": "2026-11-29T20:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T20:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; read J4086 BUILD.md"
         }
       ],
-      "remaining_action": "Review the rendered packaging proofs and decide the clean opening crop fallback",
+      "remaining_action": "Checking Geminids proof stills and hashes on the NAS",
       "due": "2026-12-05T23:00:00Z",
       "kind": "review",
       "plain": "Checks the meteor shower cover, opening caption and readable picture credits before the Short is built",
@@ -377780,11 +377785,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T20:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read build notes",
+          "Check proof stills and hashes",
+          "Write REVIEW.md on branch",
+          "Queue repairs and report"
+        ],
+        "note": "Claimed; read J4086 BUILD.md"
       }
     },
     {
