@@ -346937,6 +346937,11 @@
           "at": "2026-11-29T00:40Z",
           "by": "relay",
           "what": "condition verification queued: J4058"
+        },
+        {
+          "at": "2026-11-29T00:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T08:00:00Z"
         }
       ],
       "remaining_action": "Obtain explicit submission approval or Chief reroute off Codex, then mint only row 63 take 3 (100 cr max, before 5 Dec)",
@@ -346963,12 +346968,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Unmet at 2026-11-28T18:36Z (J4039): no new explicit user approval and no Chief reroute since 06:18Z across OWB #1353, HOS #694, OWB #219, HOS #180 or open PRs (only agent posts and missed-run alarms). Codex automatic approval review rejected live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Gates intact: Chief PASS gates (J3757 PR #792, J3759 #7180256469, J3979); clean scratch runner /Volumes/MiniWork/scratch/J3760-hos @ 36b62703; row 49 t3 archived in archive_v01_retake2 (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z. For the elected Chief: reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or wait for explicit approval.",
-        "check_at": "2026-11-29T01:40:25+00:00",
-        "last_recheck": "J4039",
-        "checked_at": "2026-11-28T18:36:33+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4058"
+        "condition": "Unmet at 2026-11-29T00:42Z (J4058): no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov across OWB #1353, HOS #694, OWB #219, HOS #180 or PRs (only agent posts and relay notes). Codex automatic approval review rejected the live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Gates intact: Chief PASS gates (J3757 PR #792, J3759, J3979); scratch runner /Volumes/MiniWork/scratch/J3760-hos @ 36b62703 clean; hos013-retake2 ledger unchanged since 26 Nov, runner.pid stale (no process); row 49 t3 archived in archive_v01_retake2 (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z. For the elected Chief (Claude back 07:50Z): reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or wait for explicit approval.",
+        "check_at": "2026-11-29T08:00:00Z",
+        "last_recheck": "J4058",
+        "checked_at": "2026-11-29T00:43:05+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
