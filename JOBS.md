@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4113 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
-| J4118 | mini | open | – | – | review · Verify condition for J3816 |  |
+| J4118 | mini | claimed | claudecode | 2026-11-29T18:15Z | review · Verify condition for J3816 |  |
 | J4119 | mini | open | – | – | review · Verify condition for J4113 |  |
 
 Recently finished:
