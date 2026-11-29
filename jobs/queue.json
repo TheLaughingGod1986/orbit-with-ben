@@ -379858,13 +379858,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T16:15Z",
-      "eta": "2026-11-29T18:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T16:06Z",
-      "result": "",
+      "result": "Condition NOT met; J3816 stays held. Live 29 Nov ~17:10Z: HOS #822 and OWB #1425 are merged, but the J3871 exact-v04 rerun after merge gave a new picture FAIL (source SAR absent). J3871 is held on J4110 (open). J3872 is open (needs audio+motion). HOS 811/814/820/821 are still draft. Wait recorded with --recheck J4118, next check 2026-11-29T21:00Z. No media, PASS, UAT, upload or spend.",
       "history": [
         {
           "at": "2026-11-29T16:06Z",
@@ -379890,6 +379890,11 @@
           "at": "2026-11-29T16:15Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Live check 29 Nov ~17:10Z: HOS #822 merged 14:24Z, OWB #1425 merged 09:45Z. J3871 exact-v04 rerun after merge gave a new picture FAIL (source SAR absent); J3871 held on J4110 (open). J3872 open. HOS 811/814/820/821 still draft."
+        },
+        {
+          "at": "2026-11-29T16:16Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met; J3816 stays held. Live 29 Nov ~17:10Z: HOS #822 and OWB #1425 are merged, but the J3871 exact-v04 rerun after merge gave a new picture FAIL (source SAR absent). J3871 is held on J4110 (open). J3872 is open (needs audio+motion). HOS 811/814/820/821 are still draft. Wait recorded with --recheck J4118, next check 2026-11-29T21:00Z. No media, PASS, UAT, upload or spend."
         }
       ],
       "remaining_action": "Record J3816 wait and finish J4118",
@@ -379919,7 +379924,8 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "done_ref": "bd270db325"
     },
     {
       "id": "J4119",
