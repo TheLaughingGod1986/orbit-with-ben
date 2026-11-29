@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4121 | mini | blocked | claude | – | WW2:003 upload · studio · FOH B-29: once 004 is public, point its end screen and a card at 004 (keep the long-film chain going) |  |
 | J4122 | mini | claimed | codex | 2026-11-29T18:51Z | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
-| J4123 | mini | open | – | – | for claudecode · assembly · Publish J4110 finished ruling as draft after privacy review |  |
+| J4123 | mini | claimed | claudecode | 2026-11-29T18:52Z | for claudecode · assembly · Publish J4110 finished ruling as draft after privacy review |  |
 
 Recently finished:
 
