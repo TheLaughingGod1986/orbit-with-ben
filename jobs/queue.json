@@ -382192,22 +382192,27 @@
           "at": "2026-11-29T19:54Z",
           "by": "codex",
           "what": "step 2 of 3 done: Opening now decodes to 24 frames from PTS zero. All later segments, VO, SFX and caption images match v04 hashes. Unmodified candidate correspondence MAEs 4.7596,5.1643,0.7488,0.4795; formal SAR gate waits J4122."
+        },
+        {
+          "at": "2026-11-29T19:56Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: v05 and all evidence checksum-verified on NAS. HOS PR 837 opened at 15a45c8b. Repository checks all pass. Picture gate waits J4122; no production PASS."
         }
       ],
-      "remaining_action": "Running gates and preparing the v05 evidence for review",
+      "remaining_action": "Waiting for the SAR policy merge before the final v05 picture check",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-11-29T19:54Z",
+        "at": "2026-11-29T19:56Z",
         "by": "codex",
         "plan": [
           "Inspect build and checks",
           "Rebuild opening and v05",
           "Verify and publish evidence"
         ],
-        "note": "Opening now decodes to 24 frames from PTS zero. All later segments, VO, SFX and caption images match v04 hashes. Unmodif"
+        "note": "v05 and all evidence checksum-verified on NAS. HOS PR 837 opened at 15a45c8b. Repository checks all pass. Picture gate w"
       },
       "taskKeys": [
         "HOS:009"
