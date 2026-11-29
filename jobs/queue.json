@@ -383488,13 +383488,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T21:59Z",
-      "eta": "2026-11-29T23:59Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T21:59Z",
-      "result": "",
+      "result": "Condition unmet: relay confirms Claude down until 30 Nov 07:50 UTC. J4131 remains blocked for=claude, next check 30 Nov 07:55 UTC, recheck J4156. No independent approval or merge.",
       "history": [
         {
           "at": "2026-11-29T21:59Z",
@@ -383525,6 +383525,11 @@
           "at": "2026-11-29T22:01Z",
           "by": "codex",
           "what": "step 3 of 3 done: Parent J4131 remains blocked; linked recheck J4156 recorded, next verification 30 Nov 07:55 UTC. No approval or merge."
+        },
+        {
+          "at": "2026-11-29T22:01Z",
+          "by": "codex",
+          "what": "done: Condition unmet: relay confirms Claude down until 30 Nov 07:50 UTC. J4131 remains blocked for=claude, next check 30 Nov 07:55 UTC, recheck J4156. No independent approval or merge."
         }
       ],
       "remaining_action": "Finish verification with the independent review still waiting for Claude",
