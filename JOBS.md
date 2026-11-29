@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4101 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History channel verdict for Ben: films 004-006's first 48 hours with no new Shorts |  |
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4103 | mini | claimed | macbook-2 | 2026-11-29T16:15Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J4104 | mini | open | – | – | WW2:002 upload · studio · FOH Shorts audit: reconcile metrics and attribution in PR224 |  |
 
 Recently finished:
 

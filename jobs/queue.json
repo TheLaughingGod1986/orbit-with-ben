@@ -1,5 +1,5 @@
 {
-  "next_id": 4104,
+  "next_id": 4105,
   "jobs": [
     {
       "id": "J0001",
@@ -378415,6 +378415,36 @@
         "HOS:009",
         "HOS:099"
       ]
+    },
+    {
+      "id": "J4104",
+      "title": "FOH Shorts audit: reconcile metrics and attribution in PR224",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex covering — J3928 Chief review, 29 November 2026\n\nRuling: FIX before merge of ww2-channel PR #224, reviewed at fd880efe922096a62e4bdde2515bef8daeb9bbaf. Original J3928 remains held. Codex is the elected Chief; checked immediately before ruling. Reviewed the brief, result, full history, all three changed files, PR ownership (owner, same repository), current FOH rules and existing follow-ups. No public video played and no Studio changes made.\n\nThe worker reports 788 U-boat Short views and 81 Mulberry Short views, with +1 subscriber combined and no identified long referrals. This is an interim negative signal, not proof that exactly zero people crossed over or that Shorts caused lower long reach. Keep the existing Rule 1 pause until the film 004 read and J4096 decision; leave both live Shorts unchanged. The seven-day windows are incomplete.\n\nRequired corrections:\n1. Reconcile pilot 2 Browse metrics: 12 views, 63.4 seconds watch time and 22.0 seconds AVD cannot describe one matched cohort (63.4 / 12 = 5.28 seconds). Recover the original evidence or explicitly label conflicting displays, cohorts and unavailable fields; do not silently replace an observed metric with arithmetic. Check lifetime totals/AVD for the same issue.\n2. Related-video click counts were not exposed. A missing Short ID in Suggested detail establishes no identified referral there, not a direct measured zero for all Related clicks. Separate observed Shorts-source counts, absent suggesting-video rows, and unavailable click/unique-viewer attribution. Realtime Related zero needs its own evidence or UNKNOWN. Use 'no attributed referrals found in available reports' consistently, including LEARNINGS; no exact unique-viewer conversion claim.\n3. Label Pacific-day tables as launch-date-inclusive windows (4 or 4.5 hours pre-launch), not exact 'since launch'; retain realtime as a separate cohort. Mulberry is a 72.7-hour read, not its first 48 hours.\n4. Add reviewable sanitized evidence: relevant Studio captures or minimal extracted rows, exact filters/date bounds, capture UTC and local evidence paths/hashes. Do not commit raw authenticated exports, cookies, tokens, personal/account details or revenue. If original evidence is unavailable, perform a fresh read-only capture and label it as later; never manufacture the earlier capture.\n5. Keep the historical 10+ viewers/7-day criterion as a test criterion, not the current Rule 1 permission to produce more Shorts. Current Rule 1 pauses new Shorts. Preserve J3648 on 3 December and J4096 after film 004; add the missing U-boat seven-day read on 4 December at or after 12:30 UTC. Seven-day source views do not measure unique people unless Studio explicitly provides that metric.\n\nNext: Studio specialist corrects the existing PR, then returns it for Chief review. This ruling authorizes only read-only Studio evidence and report corrections, at zero spend. No upload, scheduling, metadata, visibility or test changes.\n",
+      "ref": "",
+      "film": "WW2:002",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T13:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T13:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the two Shorts reports and return the existing pull request for review",
+      "due": "2026-11-29T18:00:00Z",
+      "kind": "studio",
+      "plain": "Correcting the evidence on whether the two history Shorts brought viewers to their full films"
     }
   ],
   "focus": [
