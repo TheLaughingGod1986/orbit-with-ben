@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4061 | mini | claimed | claudecode | 2026-11-29T04:31Z | review · Verify condition for J3023 |  |
 
 Recently finished:
 
+- J4061 done: Verify condition for J3023 (Condition NOT met: PR #1390 (head 04efcac19a) still OPEN/unmerged at 2026-11-29T02:31Z, no reviews or comments; head not in origin/main. J3023 kept blocked; wait re-recorded with --recheck J4061, next check 2026-11-29T08:30Z. Needs the elected Chief to review/merge #1390.)
 - J4060 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
 - J4059 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN).)
 - J4058 done: Verify condition for J3760 (Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z.)
@@ -120,4 +120,3 @@ Done (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-
 - J4054 done: Verify condition for J3871 (Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z.)
 - J4053 done: J4052 follow-up: verify and correct four HOS end screens (done)
 - J4051 done: Verify condition for J3972 (Condition unmet: OWB PR #1425 and HOS PR #822 both OPEN, unmerged, no reviews at 2026-11-28T21:02Z. J3972 kept waiting (type input, recheck J4051, check-at 2026-11-29T03:02Z). Needs elected-Chief code review + merge.)
-- J4050 done: Verify condition for J3969 (Condition unmet at 2026-11-28 20:58 UTC: J3969 blocked, HOS PR820/821 open drafts with 0 reviews/comments, PR822 open unmerged, no Chief ruling on studio thread or HOS desk. J3969 re-parked (wait --recheck J4050), check-at 2026-11-29T03:00Z. Needs elected Chief to close J3969 and rule on PR820/821.)
