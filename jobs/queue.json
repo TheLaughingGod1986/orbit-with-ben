@@ -1,5 +1,5 @@
 {
-  "next_id": 4146,
+  "next_id": 4147,
   "jobs": [
     {
       "id": "J0001",
@@ -382420,6 +382420,35 @@
       ],
       "remaining_action": "Merge main into macbook/J3357, resolve, full tests, push, comment",
       "due": "2026-12-01T18:00:00Z"
+    },
+    {
+      "id": "J4146",
+      "title": "Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 29 Nov ~19:55: \"nothing working ... again. Why does this keep happening? ... whenever the job's free, it doesn't pick it up\").** The board is right; the queue is the problem. Three times in three days (27 Nov midnight, 29 Nov 14:20 and 19:42) the Mini went idle because every remaining job waited on a **Chief sign-off**: a review, a merge or a ruling. The Mini's Chief (Codex) often can't finish them: its sandbox refuses pushes, it can't watch or hear media, and it hits usage limits. The cloud Chief only comes in at sweep times. The workers that ARE free aren't allowed to take Chief work, so nothing runs. `escalate_stale()` only posts a notice on **#99**, an old thread nobody reads.\n\n**Chief decision (Claude, acting Chief):** a Chief sign-off may not wait more than 60 minutes for one agent.\n\n**Do (orbit-with-ben, one PR with tests; Chief merges):**\n1. **Hand stale Chief work to a free, capable, non-producer Mini agent.** A job blocked \"parked for Chief\", or an open `kind: chief` job, waiting more than **60 min** (env `CHIEF_HANDOFF_MIN`) goes to the first eligible agent in this order: **claudecode** (can push, review code, read the NAS), then **gemini** (has moving-video and audio input, so it takes watch/listen reviews), then **codex**. Never the agent that produced the work (from the job's and its predecessor's history). The agent must have any capability the job requires. Reuse the delegated-Chief path from #1422 (`delegate_for` / `delegated_from`) rather than a new mechanism. The delegate acts with the Chief's authority for that one job: close on evidence, merge a PR after the privacy check with green CI, rule, queue repairs. It never releases holds on other jobs.\n2. **Exclusions:** anything needing Ben (his watch, money, his logins); live operations such as J3962 (engine move); jobs whose body says \"elected Chief only\".\n3. **Escalation goes where people look:** `escalate_stale()` posts on the current studio thread (`scripts/thread.json`, now #1353), not #99, and says who the job was handed to.\n4. **Board:** when the Mini has nothing running, Overview says why in one line, e.g. \"Idle: 3 waiting on a Chief review (oldest 1 h 20 m), 2 waiting on credits, 4 on dates\". It reads the same data the relay uses.\n5. **AGENTS.md:** update the \"only the elected Chief\" line to state the 60-minute handoff, with this job's ID.\n6. **Tests:** stale review handed to claudecode; producer never chosen; capability respected (watch review goes to gemini); Ben-needed and J3962-type jobs untouched; nothing handed before 60 min; notice goes to the thread.json issue. Run the full `scripts/` suite with HOME set to a temp dir, plus `node scripts/test_studio_app.cjs`.\n7. Then redeploy the board page per the README (Cloudflare Pages, Chief OK given here once tests pass) so step 4 shows. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T19:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T19:56Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "60-min Chief handoff via delegated-Chief path; notices to #1353; board idle reason; tests; PR",
+      "due": "2026-11-30T18:00:00Z",
+      "urgent": 4
     }
   ],
   "focus": [
