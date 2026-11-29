@@ -1,5 +1,5 @@
 {
-  "next_id": 4086,
+  "next_id": 4087,
   "jobs": [
     {
       "id": "J0001",
@@ -376416,6 +376416,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4086",
+      "title": "Geminids dated Short: J4049 package build (frame-0 reframe, 120 AN HOUR? cover still, ESO credit phone proof)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Geminids dated Short: build the J4049 packaging changes (frame-0 reframe, cover still, ESO credit phone proof).**\n\nRead `05_Analytics/tests/panels/owb-geminids-short-j4015/DECISION.md` (J4049) and the v05 script (PR #1443, branch `gemini/j4044-geminids-v05`, `02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v05.md`). No spoken word changes, no VO, no upload, £0.\n\n1. **Frame 0 reframe (Shot 1, the NASA ISS meteor clip (images.nasa.gov ID 288 ISSMeteorGeminids), src 71.10-73.50 s):** move the `534x950` crop window down the source (up to `y=130`; small `x` shift allowed), same 2.02x scale, so the meteor head sits at about `y = 45-50%` with more green trail inside the 16:9 centre band and clear of the bottom-right corner. No enlarging or inventing the meteor. Re-time the `HOW MANY METEORS?` fade and re-measure clearance against head and flare (frames 1.15, 1.6, 1.9, 2.3 s and where the head crosses 23.5%). If no offset keeps the head in band with the caption fully on at least 0.00-0.80 s, keep `y=0` and say so. Re-run `gate_shorts_open.py`, `polish_gate.py`, `picture_qa.py`.\n2. **Cover still:** a Shot 5 frame (film ~13.6-14.2 s, before the 14.70 s overlay) with cover text `120 AN HOUR?` (`120` yellow `#FFE000`, rest white, heavy outline) inside the 16:9 centre band; check with `thumb_preview.py short`. Never call either NASA meteor a Geminid.\n3. **ESO credit phone proof:** render the full `ESO/Gianluca Lombardi (glphoto.it)` per DECISION.md (one line at 34 px cap or more, upper band about y 220-300 px, x 55-860; two lines only if needed), on Shots 3, 4, 6 and the loop seam; scale those frames to 390 px wide with a Shorts UI mask. Drop any clip that can't carry it legibly (J4012).\n4. **Outputs for the Chief:** 168 px stills of the captioned frame 0 (portrait and 16:9 centre crop), the cover still at 168 px, and the credit proof frames, on the NAS under `.../_dated_shorts/2026-12-14_geminids/j4049_build/`; a short note (in a PR) giving the chosen crop, caption timing, gate results, and the final ESO clip list so the description URLs match the cut. Park the result for the Chief's package review.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4049",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-11-29T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T10:00Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Geminids dated Short: J4049 package build (frame-0 reframe, 120 AN HOUR? cover still, ESO credit phone proof)",
+      "due": "2026-12-05T23:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the Geminids Short packaging changes the panel decided: a better frame 0, the new cover and proof the ESO credit is readable on a phone"
     }
   ],
   "focus": [
