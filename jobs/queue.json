@@ -370172,13 +370172,13 @@
       "stage": "",
       "after": "J3999",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-11-28T14:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T14:13Z",
-      "result": "Waiting for: F-jImX5h7ws (OWB 028 Gliese) must be Public in authenticated YouTube Data API (plus verified OWB 028 and PLOw2VKzGCOWU series playlist membership) before adding next-film link to Earth Spin 6bbbvfCx6zY. Evidence 2026-11-28T14:38-14:39Z (Orbit Studio CDP 9223, UC_esArsDKd3GJvOkeO0DUog) + 2026-11-28T06:40Z API snapshot: F-jImX5h7ws is Scheduled/private (publishAt 2026-11-29T18:00:00Z; note Studio Details playlist reads Select — check PLOw2VKzGCOWU via API at 29 Nov 18:05Z); oASsmqZfWU4 (OWB 033 Uranus, J2986) is Scheduled/private (publishAt 2026-12-09T18:00:00Z, playlist Real Worlds). After Gliese step, retain typed public hold until 2026-12-09T18:05:00Z for Uranus/Titan. No Studio edits, no publication changes, J2986 untouched.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T14:13Z",
@@ -370219,38 +370219,22 @@
           "at": "2026-11-29T18:22Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-29T19:05:00Z"
+        },
+        {
+          "at": "2026-11-29T18:52Z",
+          "by": "codex",
+          "what": "reopened: J4139 Chief ruling: ACCEPT authenticated API receipt 2026-11-29T18:21:19Z, corroborated by thread #7260484418 and J0910 completion. F-jImX5h7ws is Public, correct OWB 028 identity, and exactly once in canonical public playlist PLOw2VKzGCOWU at position 12. J3999 and J4070 complete; Ben OK v03 remains valid. Release Gliese condition ONLY. Studio worker must freshly verify status/title/membership and add the approved next-film line once above Sources on Earth Spin 6bbbvfCx6zY, preserving all other metadata/tests. After saved readback retain J4000 on typed public wait until 2026-12-09T18:05:00Z for oASsmqZfWU4 Public before any Titan link or end-screen edit. Uranus/Titan gate and J2986 unchanged. Evidence ~/_desk/J4139/api_verification_receipt.json; last_recheck J4139. No YouTube mutation performed by this review."
         }
       ],
       "remaining_action": "Chief: reopen J4000 for Earth Spin (6bbbvfCx6zY) next-film link to Gliese (F-jImX5h7ws), then hold for Uranus (oASsmqZfWU4) Public at 9 Dec 18:05Z",
       "kind": "studio",
       "plain": "Connect Earth Spin and Titan to their next films once those films are public",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-11-28T14:40Z",
-        "by": "macbook-2",
-        "plan": [
-          "Read rules & job brief",
-          "Verify live status of Gliese & Uranus in Studio/snapshot",
-          "Record typed public hold & evidence",
-          "Post receipt on studio thread"
-        ],
-        "note": "Verified live Orbit Studio CDP 9223 (14:38-14:39Z) + 28 Nov 06:40Z API snapshot: F-jImX5h7ws (028) & oASsmqZfWU4 (033) b"
-      },
       "taskKeys": [
         "OWB:027",
         "OWB:028",
         "OWB:032",
         "OWB:033"
-      ],
-      "hold": {
-        "type": "public",
-        "condition": "MET 2026-11-29T18:21:19Z (J4139, authenticated Data API UC_esArsDKd3GJvOkeO0DUog): F-jImX5h7ws (OWB 028 Gliese) privacyStatus=public, publishAt=null, publishedAt=2026-11-29T18:00:15Z, processed, title='What Happens When a Star Enters Our Solar System?'; in public series playlist PLOw2VKzGCOWU at pos 12 (13 items, itemId UExPdzJWS3pHQ09XVS45ODRDNTg0QjA4NkFBNkQy; 6bbbvfCx6zY pos 11, T3cBBss1F60 pos 10). 6bbbvfCx6zY has series line and lacks F-jImX5h7ws link. oASsmqZfWU4 (OWB 033 Uranus) remains private scheduled 2026-12-09T18:00:00Z. Chief to reopen J4000 for 6bbbvfCx6zY next-film link, then retain typed public hold to 2026-12-09T18:05:00Z for Uranus/Titan (J2986 untouched).",
-        "check_at": "2026-11-29T19:05:00Z",
-        "last_recheck": "J4139",
-        "checked_at": "2026-11-29T18:22:55+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J4001",
