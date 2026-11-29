@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4122 | mini | blocked | codex | – | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
 | J4124 | any | claimed | codex | 2026-11-29T19:09Z | 009 edit · chief · Independent review of J4122 paired absent-SAR code and unchanged-cut failure |  |
 | J4125 | mini | claimed | gemini | 2026-11-29T17:37Z | review · `gemini-argon` · Retention autopsy (7d): "How Britain Built Two Harbours in Secret and Floated Them to Nor" (ek9F61FVYqY) |  |
+| J4126 | mini | open | – | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 
 Recently finished:
 
