@@ -358071,10 +358071,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-11-29T14:27Z",
+      "eta": "2026-11-29T16:27Z",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
       "result": "",
@@ -358228,6 +358228,11 @@
           "at": "2026-11-29T14:25Z",
           "by": "claude",
           "what": "reopened: Hold met: both J3972 gate PRs are merged. OWB #1425 merged 09:45Z (Chief review); HOS #822 merged 29 Nov by the Chief (c970fbd9; terminal_loop.py and its test byte-identical to OWB main). Re-run the unmodified v04 through both gates as J3874 set out; no media changes, spend or upload. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again')."
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for Chief review and merge of OWB #1425 and HOS #822 (J3972), then rerun unchanged v04 with truthful new declaration",
@@ -358235,7 +358240,15 @@
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-29T14:27Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3872",
