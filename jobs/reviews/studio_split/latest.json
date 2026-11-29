@@ -1,8 +1,8 @@
 {
-  "at": "2026-11-28T07:54Z",
-  "commit": "afd2572bd3",
+  "at": "2026-11-29T07:54Z",
+  "commit": "e30c37e2fe",
   "clean": true,
-  "left": 0,
+  "left": 2,
   "counts": {
     "names": 0,
     "home": 0,
@@ -11,7 +11,7 @@
     "registry": 0,
     "keys": 0,
     "addresses": 0,
-    "tests": 0
+    "tests": 2
   },
   "groups": [
     {
@@ -59,16 +59,19 @@
     {
       "key": "tests",
       "title": "Tests that fail once the studio and the channels are apart",
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        "test_studio.py: 1 test",
+        "test_video_tracker.py: 1 test"
+      ]
     }
   ],
   "tests": "run",
   "layout": {
-    "studio": 2789,
-    "Orbit With Ben": 13151,
-    "History of Science": 80,
-    "Field Order History": 8,
+    "studio": 2832,
+    "Orbit With Ben": 13180,
+    "History of Science": 82,
+    "Field Order History": 9,
     "built": 1,
     "not on this machine": [
       "Field Order History"
