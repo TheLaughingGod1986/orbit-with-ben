@@ -352498,6 +352498,11 @@
           "at": "2026-11-29T00:03Z",
           "by": "relay",
           "what": "condition verification queued: J4057"
+        },
+        {
+          "at": "2026-11-29T00:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T08:00:00Z"
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -352521,12 +352526,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "HOS 009 apple Short still not repaired or passed (checked 28 Nov): J3972 core PRs HOS #822 and OWB #1425 are open and unmerged (CI green, waiting on Chief merge); then J3871 needs an unchanged v04 gate rerun to PASS; exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-29T01:03:48+00:00",
-        "last_recheck": "J4017",
-        "checked_at": "2026-11-28T16:03:44+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4057"
+        "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov 00:10Z): J3972 core PRs HOS #822 and OWB #1425 still open and unmerged, waiting on Chief merge; J3972 and J3871 still blocked (J3871 needs an unchanged v04 gate rerun to PASS after merge); exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
+        "check_at": "2026-11-29T08:00:00Z",
+        "last_recheck": "J4057",
+        "checked_at": "2026-11-29T00:06:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
