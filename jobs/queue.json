@@ -363716,9 +363716,14 @@
           "at": "2026-11-29T12:58Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: FOH Shorts 48h feed audit complete and open in TheLaughingGod1986/ww2-channel#224 (001 & 002 SHORT_FEED_48H.md + LEARNINGS.md Row #17; 0 attributed long views from 869 Short views, +1 sub) — ready for Chief review and merge"
+        },
+        {
+          "at": "2026-11-29T13:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review and merge of ww2-channel PR #224",
+      "remaining_action": "Await corrected Shorts referral evidence from J4104, then review PR224 for merge",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
@@ -363739,7 +363744,12 @@
       "taskKeys": [
         "WW2:001",
         "WW2:002"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 29 Nov on PR224 comment 7256452306: J4104 must reconcile conflicting metrics, qualify absent attribution and date windows, and supply sanitized evidence; then elected Chief reviews corrected PR224. Existing Shorts pause retained.",
+        "check_at": "2026-11-29T18:00:00Z"
+      }
     },
     {
       "id": "J3929",
