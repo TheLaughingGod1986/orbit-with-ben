@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3790, J4095.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J4095.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -36,13 +36,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3536 | mini | blocked | gemini | – | WW2:012 vo · vo · WW2 film 012: narration in Ben's voice (Liberty Ships, post-reset) |  |
 | J3537 | mini | blocked | gemini | – | WW2:013 vo · vo · WW2 film 013: narration in Ben's voice (Ghost Army, post-reset) |  |
 | J3559 | mini | blocked | claudecode | – | WW2:017 vo · vo · WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset) |  |
-| J3577 | mini | blocked | macbook-2 | – | WW2:007 edit · assembly · WW2 007 Short 1: build 'WW2 Floating Dry Docks: 55ft Fold-Up Steel Walls' for Ben watch | J3563 |
-| J3578 | mini | blocked | macbook-2 | – | WW2:007 edit · assembly · WW2 007 Short 2: build 'WW2 Floating Dry Dock: How It Lifted Itself' for Ben watch | J3563 |
-| J3579 | mini | blocked | macbook-2 | – | WW2:008 edit · assembly · WW2 008 Short 1: build 'Operation Mincemeat: Faking a Man's Pocket Clutter' for Ben watch | J3563 |
-| J3580 | mini | blocked | macbook-2 | – | WW2:008 edit · assembly · WW2 008 Short 2: build 'Operation Mincemeat: The Single Eyelash Trap' for Ben watch | J3563 |
-| J3581 | mini | blocked | macbook-2 | – | WW2:009 edit · assembly · WW2 009 Short 1: build 'SS Ohio: Why a 27ft Torpedo Hole Didn't Sink Her' for Ben watch | J3563 |
-| J3582 | mini | blocked | macbook-2 | – | WW2:009 edit · assembly · WW2 009 Short 2: build 'Operation Pedestal: The 4-Ship Splint Tow to Malta' for Ben watch | J3563 |
-| J3583 | mini | open (after J3517) | – | – | WW2:010 edit · assembly · WW2 010 Short 1: build 'Sherman DD: How Britain Made a 30-Ton Tank Swim' for Ben watch | J3563 |
+| J3577 | mini | blocked | claude | – | WW2:007 edit · assembly · WW2 007 Short 1: build 'WW2 Floating Dry Docks: 55ft Fold-Up Steel Walls' for Ben watch | J3563 |
+| J3578 | mini | blocked | claude | – | WW2:007 edit · assembly · WW2 007 Short 2: build 'WW2 Floating Dry Dock: How It Lifted Itself' for Ben watch | J3563 |
+| J3579 | mini | blocked | claude | – | WW2:008 edit · assembly · WW2 008 Short 1: build 'Operation Mincemeat: Faking a Man's Pocket Clutter' for Ben watch | J3563 |
+| J3580 | mini | blocked | claude | – | WW2:008 edit · assembly · WW2 008 Short 2: build 'Operation Mincemeat: The Single Eyelash Trap' for Ben watch | J3563 |
+| J3581 | mini | blocked | claude | – | WW2:009 edit · assembly · WW2 009 Short 1: build 'SS Ohio: Why a 27ft Torpedo Hole Didn't Sink Her' for Ben watch | J3563 |
+| J3582 | mini | blocked | claude | – | WW2:009 edit · assembly · WW2 009 Short 2: build 'Operation Pedestal: The 4-Ship Splint Tow to Malta' for Ben watch | J3563 |
+| J3583 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 1: build 'Sherman DD: How Britain Made a 30-Ton Tank Swim' for Ben watch | J3563 |
 | J3584 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 2: build 'Sherman Crab: The 43-Chain Mine-Clearing Tank' for Ben watch | J3563 |
 | J3585 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 3: build 'Churchill AVRE: The 40-Pound Flying Dustbin Gun' for Ben watch | J3563 |
 | J3586 | mini | blocked | gemini | – | WW2:014 vo · vo · WW2 film 014: narration in Ben's voice (Dambusters, post-reset) |  |
@@ -55,18 +55,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3678 | mini | blocked | gemini | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3706 | mini | blocked | claude | – | studio · WW2 pilot 2: 7-day after-check of the new title and U-boat thumbnail (changed 25 Nov 10:48Z) |  |
-| J3729 | mini | open (after J3559) | – | – | WW2:017 edit · assembly · WW2 017 Short 1: Pearl Harbor salvage Short for the 7 Dec anniversary, from the film's narration, for Ben's watch |  |
+| J3729 | mini | blocked | claude | – | WW2:017 edit · assembly · WW2 017 Short 1: Pearl Harbor salvage Short for the 7 Dec anniversary, from the film's narration, for Ben's watch |  |
 | J3739 | mini | open (after J3678) | – | – | 137 vo · vo · HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts | J3734 |
 | J3742 | mini | open (after J3678) | – | – | 011 vo · vo · HOS 011 Anaesthesia: Shorts S01 & S02 voiceover from locked v03 scripts | J3740 |
-| J3754 | mini | blocked | gemini | – | WW2:003 upload · studio · WW2 003-S3 (RtEMDrfeKR8): 7-day Short read and RqYjADxvJy8 Related traffic | J3752 |
-| J3755 | mini | blocked | claudecode | – | WW2:004 upload · studio · WW2 004-S1 (l7P2DdGCr-A): 7-day Short read and WW2:004 Related traffic | J3753 |
 | J3756 | mini | blocked | gemini | – | 013 picture · review · HOS 013: continuous 24-fps playback review of 6 visually clean take-2 retake plates (rows 3,10,24,28,47,54) | J3747 |
 | J3760 | mini | blocked | codex | – | 013 picture · video · HOS 013: mint take-3 Veo 3.1 Quality clips for rows 49 and 63 (Option A, 200 Flow cr max, before 5 Dec) | J3757 |
 | J3776 | mini | blocked | gemini | – | 015 vo · vo · WW2 film 015: narration in Ben's voice (Higgins Boat, post-reset) |  |
 | J3780 | any | blocked | codex | – | HOS:128 vo · chief · HOS 128 Edison vs Tesla: non-producer Chief review & PASS on Shorts S01/S02 VO (HOS PR #797) | HOS PR #797, J3671, J3660 |
 | J3781 | mini | blocked | codex | – | HOS:136 vo · for codex · chief · `gpt-6-astra` · HOS 136 Trinity Test Explained: non-producer Chief review & PASS on Shorts S01/S02 VO (HOS PRs #798 & #799) | HOS PR #798, HOS PR #799, J3679, J3677 |
-| J3788 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004-S1 Short: move from Mon 30 Nov to Wed 2 Dec 12:30 (the day after film 4) and link film 4 as Related video |  |
-| J3790 | mini | blocked | gemini | – | WW2:003 upload · studio · WW2 003-S3 Short: move from Sat 28 to Sun 29 Nov 12:30 (the day after the B-29 film) and link the film as Related video |  |
 | J3816 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J3823 | mini | blocked | claude | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3838 | mini | blocked | – | – | WW2:009 vo · vo · WW2 009: record locked Operation Pedestal v06 after reset | J3834; ww2-channel PR200 and PR203 |
@@ -99,8 +95,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4094 | mini | claimed | gemini | 2026-11-29T11:26Z | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
-| J4095 | mini | open | – | – | WW2:003 upload · for gemini · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
-| J4096 | cloud | blocked | claude | – | for claude · review · Chief: decide whether Field Order History Shorts resume, from film 004's first 48 hours vs the pilots and B-29 |  |
+| J4095 | mini | open | – | – | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
+| J4096 | cloud | blocked | claude | – | for claude · review · Field Order History: did stopping Shorts help? Film 004's first 48 hours vs the pilots and B-29, for Ben |  |
 
 Recently finished:
 
