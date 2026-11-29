@@ -383002,15 +383002,20 @@
           "at": "2026-11-29T20:46Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Reviewed J4090 (PR #829 Chief ruling waiving Paid promotion UNSET), J4094 (PR #831 Germs Layout 1), and J4143 (PR #838 qOZgess30h0 Altered=Yes)"
+        },
+        {
+          "at": "2026-11-29T20:48Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Pre-Studio channel:audit PASS (80 uploads, 0 errors, 46 public=videoCount; 51 active = 10 longs + 41 Shorts); API checks PASS (chapters 10/10, Sources 7/10, /go/ 0, internal links 0 broken, external URLs 8/8 HTTP 200, Not MFK 51/51, Paid promo API false 51/51)"
         }
       ],
-      "remaining_action": "Running pre-Studio channel:audit and read-only YouTube Data API checks",
+      "remaining_action": "Inspecting HOS Studio settings read-only via CDP 9460",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-29T20:46Z",
+        "at": "2026-11-29T20:48Z",
         "by": "gemini",
         "plan": [
           "Review baseline and rules",
@@ -383019,7 +383024,7 @@
           "Write audit report in HOS worktree",
           "Run checks, open PR, and report"
         ],
-        "note": "Reviewed J4090 (PR #829 Chief ruling waiving Paid promotion UNSET), J4094 (PR #831 Germs Layout 1), and J4143 (PR #838 q"
+        "note": "Pre-Studio channel:audit PASS (80 uploads, 0 errors, 46 public=videoCount; 51 active = 10 longs + 41 Shorts); API checks"
       }
     },
     {
