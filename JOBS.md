@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4144 | mini | open | – | – | retention_autopsy.py: read WW2 snapshots from channels/ww2/05_Analytics/snapshots (J4125 found it empty-handed) |  |
 | J4145 | mini | claimed | macbook-2 | 2026-11-29T20:59Z | Rebase PR #1166 (relay idle alarm + pin recovery) onto main and re-test |  |
 | J4146 | mini | open | – | – | Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini) |  |
+| J4147 | mini | open | – | – | review · Verify condition for J4113 |  |
 
 Recently finished:
 
