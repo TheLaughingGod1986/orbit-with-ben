@@ -374857,22 +374857,26 @@
           "at": "2026-11-29T08:13Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T08:13Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the detached dry-run result and publish the fix through Claude Code",
+      "remaining_action": "Fix the tracker test to read Orbit films from their channel checkout",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
-        "step": 2,
+        "step": 0,
         "of": 3,
-        "at": "2026-11-29T08:07Z",
+        "at": "2026-11-29T08:13Z",
         "by": "codex",
         "plan": [
-          "Inspect split lookup",
-          "Fix and test",
-          "Run split dry run and hand off"
-        ],
-        "note": "Final commit 56df2bc551; isolated worktree clean. EarlyOrbitLiveVideos: 2 tests pass in monolithic and split layouts. Fu"
+          "Inspect split-path failure",
+          "Fix and run tracker tests",
+          "Rehearse split and publish result"
+        ]
       },
       "taskKeys": [
         "OWB:020"
