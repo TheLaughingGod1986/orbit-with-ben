@@ -382854,9 +382854,14 @@
           "at": "2026-11-29T20:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T20:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the tested source-pixel correction and exact-render verification before rerunning the apple Short checks",
+      "remaining_action": "Reading J3871, J4110, J4122 history",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-29T21:35:25+00:00",
@@ -382874,8 +382879,11 @@
         "of": 3,
         "at": "2026-11-29T20:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3871 and its evidence",
+          "Check J4122 PRs merged and verified",
+          "Reopen or re-wait J3871"
+        ]
       }
     }
   ],
