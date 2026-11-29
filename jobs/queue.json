@@ -379215,21 +379215,27 @@
           "at": "2026-11-29T16:45Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T16:46Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified prior receipts and current strict SAR rejection; local/source/NAS hashes and fresh probes checked."
         }
       ],
-      "remaining_action": "Check the unchanged apple Short and source-pixel validation",
+      "remaining_action": "Write the bounded shared-core correction and its acceptance checks",
       "kind": "chief",
       "plain": "Resolve the source-pixel check blocking the Newton apple Short",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T16:45Z",
+        "at": "2026-11-29T16:46Z",
         "by": "codex",
         "plan": [
           "Check exact evidence and validator",
           "Decide bounded correction and acceptance checks",
           "Queue handoff and record ruling"
-        ]
+        ],
+        "note": "Verified prior receipts and current strict SAR rejection; local/source/NAS hashes and fresh probes checked."
       },
       "taskKeys": [
         "HOS:009"
