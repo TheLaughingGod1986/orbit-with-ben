@@ -380544,9 +380544,14 @@
           "at": "2026-11-29T17:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T17:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on ek9F61FVYqY, watch 3 steepest drop windows with video+audio, write 05_Analytics/ww2/autopsy/ek9F61FVYqY_7d.md",
+      "remaining_action": "Running RSI/funnel inspector and reading recent thread/WW2 context",
       "due": "2026-11-30T05:06:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -380558,12 +380563,20 @@
       "plain": "Analyse why viewers stayed or left on \"How Britain Built Two Harbours in Secret and Floated The\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T17:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & funnel",
+          "Cut 40s watch clips",
+          "Watch clips with audio",
+          "Write 7d autopsy & learnings",
+          "Open PR & report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     }
   ],
   "focus": [
