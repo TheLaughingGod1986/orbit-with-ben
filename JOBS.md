@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J4095.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
-| J4095 | mini | claimed | gemini | 2026-11-29T11:30Z | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 
 Recently finished:
@@ -103,10 +102,10 @@ Recently finished:
 - J4099 done: Verify condition for J4094 (Condition unmet: J4094 work complete but HOS PR #831 still OPEN with no Chief review/merge; J4079 still blocked. Kept J4094 blocked via wait (type input, check 2026-11-29T17:00Z, recheck J4099); not reopened to avoid a duplicate live Studio save.)
 - J4098 done: Verify condition for J3972 (done)
 - J4097 done: Verify condition for J3969 (done)
+- J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
 - J4093 done: Verify condition for J4003 (Condition NOT met (29 Nov 10:47Z): PR #1450 OPEN/unmerged at 2922ee820; only Chief ruling is codex FIX against cd1acd207, no independent Chief re-review of the repairs yet. J4003 kept blocked with typed input hold (--recheck J4093), next verification 29 Nov 13:30Z. Repair 1 spot-checked present (100 retention pairs). No writes outside the queue.)
 - J4092 done: Verify condition for J3023 (done)
 - J4091 done: J4079 follow-up: fit Germs end screen without covering teaching content (Chief Codex KEEP investigation; approve only L1 at existing 358542-364541 ms (5999 ms), one-film exception recorded in playbook and matching Cursor rule. HOS PR830 merged d12492f9; all CI and local check_all PASS. J4094 applies and freshly verifies actual Studio layout; J4079 remains held until accepted repair, verification 2026-11-30T10:30Z. No Studio changes or spend in review. Desk 7254814202.)
 - J4087 done: Verify condition for J3178 (Condition UNMET for J3178 (HOS 013 pass-1 rows 56-62, 64-66). Direct read_file probes in agy 1.5.20 on Gemini 4 Neon (High) confirmed audio_input (hos_013_pickup_shaping_v01.wav) and image_input PASS, but NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) still returns only 8 discrete 1-fps integer-second static JPEG frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving_video_input (recorded honest capabilities via chief_relay.py; relay 10:39:40Z colour-block probe false-positives). Codex (Chief), Claude Code, and Cursor all have available=[]; Claude down until 2026-11-29T12:50:00Z; Grok Bot UP with no verified 24-fps playback. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #180/#694, OWB #954/#1353, or open PRs. Recorded typed capability hold on J3178 (--type capability --requires moving_video_input --recheck J4087, next check 2026-11-29T17:00:00Z). Reports posted: OWB #1353 #7254803427, HOS #694 #7254804033. £0 / 0 credits spent.)
 - J4086 done: Geminids dated Short: J4049 package build (frame-0 reframe, 120 AN HOUR? cover still, ESO credit phone proof) (Build delivered for review: PR1451 d5712c6f1d; 74 NAS proof files SHA256 verified. Clean y0 fallback documented (downward crop exposes NASA badge), 120 AN HOUR? cover and full ESO phone/seam credits rendered. Five proof clips picture/polish exit0; silent opening Shorts gate FAIL missing narrator, duration/motion WARN. No full Short PASS. J4088 owns Chief package review; original footage/cohort/lock gates remain.)
 - J4085 done: Verify condition for J4028 (Condition met: Codex's J4028 review branch was privacy-checked, pushed, and merged as PR #1452 (080666281f). jobs.py refused claudecode's reopen of J4028 because only the elected Chief may resume it, so the J4028 hold now reads 'Chief completes J4028' (recheck J4085, check 11:00Z). J4082-J4084 run after that.)
-- J4081 done: URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now (done)
