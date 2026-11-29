@@ -371880,18 +371880,32 @@
           "at": "2026-11-29T09:43Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:43Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049",
+      "remaining_action": "Reviewing the weekly thumbnail audit and proposed test images",
       "kind": "chief",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T09:43Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read audit and panel decision",
+          "Verify thumbnail files and quality",
+          "Decide and merge reviewed changes",
+          "Queue approved tests and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:023",
+        "OWB:013",
+        "OWB:022"
+      ]
     },
     {
       "id": "J4029",
