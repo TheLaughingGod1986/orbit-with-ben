@@ -376996,17 +376996,22 @@
           "at": "2026-11-29T10:45Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Tested 3 distinct 2-element layouts (L1 left-stack, L2 left+mid-right, L3 upper-left sub+lower-right vid) across all 41 0.5s stills (344.5-364.5s) + 0.25s flask-exit stills; confirmed Studio min video width 0.322807 & fixed sub width 0.154386; ALL 3 layouts collide with hero objects/text across full 20s (continuous flask pan sweeps x=0..1 across 352.5-357.5s); none passes 20s clearance, so preserving live state and preparing Chief evidence + clear-interval proposal"
+        },
+        {
+          "at": "2026-11-29T10:46Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Confirmed live Studio state of _C92tIJCk8A 100% preserved untouched (startMs 358542, 5999ms, 3 elements intact, Public, Not MFK, Altered Yes, Paid UI unset, no tests touched; duration 364.553s matches local master 364.555s)"
         }
       ],
-      "remaining_action": "Verify Studio live state preserved untouched and cross-check paused Studio seek alignment",
+      "remaining_action": "Run post-session channel:audit and write sanitized receipts, still evidence and production-status in clean worktree",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Fixing the Germs film end screen so its links leave the lesson readable",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-29T10:45Z",
+        "at": "2026-11-29T10:46Z",
         "by": "gemini",
         "plan": [
           "Pre-change lint and Studio read",
@@ -377015,7 +377020,7 @@
           "Run channel:audit and write evidence",
           "Run check_all, open PR and report"
         ],
-        "note": "Tested 3 distinct 2-element layouts (L1 left-stack, L2 left+mid-right, L3 upper-left sub+lower-right vid) across all 41 "
+        "note": "Confirmed live Studio state of _C92tIJCk8A 100% preserved untouched (startMs 358542, 5999ms, 3 elements intact, Public, "
       },
       "taskKeys": [
         "HOS:001"
