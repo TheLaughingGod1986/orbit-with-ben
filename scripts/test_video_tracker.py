@@ -16,6 +16,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import video_tracker as vt  # noqa: E402
 import channel_pins  # noqa: E402
+import channels  # noqa: E402
 
 # These tests hand the board History of Science's films as one pipeline document. They are about that shape, so
 # they say so, whatever the real channel does this week (J2622).
@@ -38,7 +39,7 @@ def live_fixture():
         raise unittest.SkipTest("HOS PIPELINE not at /tmp/hos-sparse (sparse-fetch it for integration checks)")
     from kanban_snapshot import release_record
     hos = json.loads(HOS_PIPE.read_text())
-    owb = [json.loads(p.read_text()) for p in sorted((ROOT / "02_Video-Projects").glob("*/status.json"))]
+    owb = [json.loads(p.read_text()) for p in sorted((channels.checkout("owb") / "02_Video-Projects").glob("*/status.json"))]
     for film in owb:
         rec = release_record(str(film.get("film", "")))
         if rec:
@@ -607,12 +608,12 @@ class EarlyOrbitLiveVideos(unittest.TestCase):
     }
 
     def test_ww2_created_orbit_status_shells_are_removed(self):
-        self.assertFalse((ROOT / "02_Video-Projects/001_Will-We-Ever-Meet-Aliens/status.json").exists())
-        self.assertFalse((ROOT / "02_Video-Projects/002_What-Happens-If-You-Fall-Into-A-Black-Hole/status.json").exists())
+        self.assertFalse((channels.checkout("owb") / "02_Video-Projects/001_Will-We-Ever-Meet-Aliens/status.json").exists())
+        self.assertFalse((channels.checkout("owb") / "02_Video-Projects/002_What-Happens-If-You-Fall-Into-A-Black-Hole/status.json").exists())
 
     def test_early_live_orbit_films_have_one_live_card_and_no_planned_shorts(self):
         from kanban_snapshot import release_record
-        owb = [json.loads(p.read_text()) for p in sorted((ROOT / "02_Video-Projects").glob("*/status.json"))]
+        owb = [json.loads(p.read_text()) for p in sorted((channels.checkout("owb") / "02_Video-Projects").glob("*/status.json"))]
         for film in owb:
             rec = release_record(str(film.get("film", "")))
             if rec:
