@@ -378459,20 +378459,34 @@
           "at": "2026-11-29T13:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T13:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct the two Shorts reports and return the existing pull request for review",
+      "remaining_action": "Inspecting PR #224 diff and checking for original J3928 Studio evidence",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence on whether the two history Shorts brought viewers to their full films",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T13:21Z",
+        "of": 5,
+        "at": "2026-11-29T13:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 224 and local evidence",
+          "Read-only Studio capture & metric reconciliation",
+          "Update SHORT_FEED_48H and LEARNINGS with sanitized evidence",
+          "Queue U-boat 7d read job on 4 Dec",
+          "Push PR 224 fixes and park for Chief review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:001",
+        "WW2:002"
+      ]
     },
     {
       "id": "J4105",
