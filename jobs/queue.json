@@ -382660,23 +382660,28 @@
           "at": "2026-11-29T20:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T20:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Finish full validation, review and merge the PR, then deploy the board",
+      "remaining_action": "Reading the delegated-Chief relay code",
       "due": "2026-11-30T18:00:00Z",
       "urgent": 4,
       "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-11-29T20:35Z",
-        "by": "codex",
+        "step": 0,
+        "of": 5,
+        "at": "2026-11-29T20:42Z",
+        "by": "claudecode",
         "plan": [
-          "Inspect delegation and board data",
-          "Implement safe stale handoff and idle reason",
-          "Run full checks and review",
-          "Publish PR and deploy board"
-        ],
-        "note": "PR #1470, head 6e7589cdd2. Final full suite running detached in tmux J4146-checks; logs and exit codes under ~/_desk/log"
+          "Read relay code",
+          "Handoff + escalation code",
+          "Board idle line",
+          "Tests + AGENTS.md line",
+          "PR for Chief + deploy"
+        ]
       }
     },
     {
