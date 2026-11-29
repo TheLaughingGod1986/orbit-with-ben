@@ -375710,19 +375710,35 @@
           "at": "2026-11-29T09:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:28Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER",
+      "remaining_action": "Inspecting v01 drafts, live A thumbs, source plates, and build script",
       "kind": "thumb",
       "plain": "Codex rebuilds three test thumbnails (Venus, Saturn, Sun) as the packaging panel asked, before the Chief passes them",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T09:27Z",
+        "of": 6,
+        "at": "2026-11-29T09:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v01 and source plates",
+          "Build T047 Venus v02",
+          "Build T048 Saturn v02",
+          "Build T049 Sun v02",
+          "Verify scores, sheets and hashes",
+          "Commit builder and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:021",
+        "OWB:022",
+        "OWB:023"
+      ]
     }
   ],
   "focus": [
