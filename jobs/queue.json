@@ -382449,18 +382449,29 @@
           "at": "2026-11-29T19:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T19:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "60-min Chief handoff via delegated-Chief path; notices to #1353; board idle reason; tests; PR",
+      "remaining_action": "Reading relay delegate path and escalate_stale",
       "due": "2026-11-30T18:00:00Z",
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-11-29T19:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read relay code",
+          "Handoff logic",
+          "Thread escalation",
+          "Board idle line",
+          "AGENTS.md line",
+          "Tests + PR"
+        ]
       }
     }
   ],
