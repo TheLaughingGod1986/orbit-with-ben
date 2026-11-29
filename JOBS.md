@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4088 | mini | open (after J4086) | – | – | chief · Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits |  |
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4094 | mini | claimed | gemini | 2026-11-29T11:26Z | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
+| J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
 | J4095 | mini | open | – | – | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Field Order History: did stopping Shorts help? Film 004's first 48 hours vs the pilots and B-29, for Ben |  |
 
