@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4143 | mini | claimed | gemini | 2026-11-29T20:02Z | HOS:001 upload · studio · HOS 001 Germs Short qOZgess30h0: set Altered/synthetic content to Yes (the only public video missing it) |  |
 | J4144 | mini | open | – | – | retention_autopsy.py: read WW2 snapshots from channels/ww2/05_Analytics/snapshots (J4125 found it empty-handed) |  |
 | J4145 | mini | open | – | – | Rebase PR #1166 (relay idle alarm + pin recovery) onto main and re-test |  |
-| J4146 | mini | open | – | – | Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini) |  |
+| J4146 | mini | claimed | claudecode | 2026-11-29T21:57Z | Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini) |  |
 
 Recently finished:
 
