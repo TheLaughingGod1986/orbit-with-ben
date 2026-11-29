@@ -377107,15 +377107,20 @@
           "at": "2026-11-29T15:08Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-29T15:09Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified jobs/reviews/J4028/REVIEW.md on main, T049 ledger row, exact B file hash 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b (1280x720 RGB JPEG 222137B), and unchanged live maxresdefault hash bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893"
         }
       ],
-      "remaining_action": "Verify J4028 review, ledger row T049, existing Studio scripts, and B file hash",
+      "remaining_action": "Inspect h8HGfyShEHI in Studio via CDP 9223 (reuse_page) and save fresh matching FINISHED T019 report",
       "kind": "studio",
       "plain": "Test the approved Sun thumbnail against the current cover",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-29T15:08Z",
+        "at": "2026-11-29T15:09Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review, ledger, and B file hash",
@@ -377123,7 +377128,8 @@
           "Arm T049 two-arm thumbnail test and verify after reload",
           "Update T049 ledger, save evidence, and queue 14-day readback",
           "Post report to studio thread and finish J4084"
-        ]
+        ],
+        "note": "Verified jobs/reviews/J4028/REVIEW.md on main, T049 ledger row, exact B file hash 93102b507fd6becb694a2750d24c8feb3ffa65"
       },
       "taskKeys": [
         "OWB:022"
