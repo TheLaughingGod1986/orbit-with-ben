@@ -1,5 +1,5 @@
 {
-  "next_id": 4076,
+  "next_id": 4077,
   "jobs": [
     {
       "id": "J0001",
@@ -375646,6 +375646,35 @@
         "check_at": "2026-11-30T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4076",
+      "title": "Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Rebuild the J4021 weekly OWB B thumbnails as v02 per the packaging panel decision** (J4027, `05_Analytics/tests/panels/owb-j4021-weekly-2026-11-28/DECISION.md`; read it first, it holds the exact spec).\n\nThe v01 Bs are NOT to be armed. Build three v02 files next to v01 (same `08_Thumbnails/repackage_2026-11/` folder, `J4021_v02/`):\n- **T047 Venus** `VBaYRPp85Sw_B_v02.jpg`: Earth and Venus at roughly equal diameter, a recognisable non-glowing Venus with the south-pole radar wedge cropped out, deep indigo/navy space, hook `VENUS LOST WATER` (WATER in yellow).\n- **T048 Saturn** `55AEQwvs36g_B_v02.jpg`: intact Cassini Saturn with its natural ring shadow (no black-keyed blue fill), dark-navy space, stray dot near Earth removed, Earth kept visually separate; hook `RING RAIN` (RAIN in yellow). Optional faint ice-blue infall arcs only if they read at 168 px.\n- **T049 Sun** `h8HGfyShEHI_B_v02.jpg`: blazing white-gold textured Sun at least as strong as live A, darker gradient, glow feathered with no rectangular seam, Earth only as a clear separate inset or a tiny dot; hook `LESS FUEL, HOTTER` (HOTTER in yellow). Layout must differ clearly from Venus.\n\nAll three: about 18-25% near-black (pass `thumb_preview.py --score` honestly; don't game near-black down), 1280x720, under 2 MB, readable at 168 px, nothing under the duration badge, no Orbit. Existing plates/master frames first; any generation only inside the plan, GBP0 extra. Make a new PHONE_SHEET_v02.jpg and THUMB_PREVIEW_SCORE_SHEET_v02.jpg alongside live A, and record sha256 of each B.\n\nLedger: once PR #1436 (macbook/J4021) is merged, update THUMB_LEDGER rows T047-T049 (still `proposed`): b.maker `codex`, b.file v02 path, b.text the hook, and title_b to the DECISION.md Round-2 titles (T047 `Why Is Venus So Hot? (Earth's Twin Explained)`, T048 `How Long Until Saturn Has No Rings?`, T049 unchanged). If #1436 is still open, note the needed ledger edit on the job instead.\n\nThen park for Chief (J4028 exact-file PASS on the v02 hashes). No YouTube changes, no Test & Compare arming here.\n",
+      "ref": "f1358c6eca",
+      "film": "023",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-11-29T09:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T09:25Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER",
+      "kind": "thumb",
+      "plain": "Codex rebuilds three test thumbnails (Venus, Saturn, Sun) as the packaging panel asked, before the Chief passes them"
     }
   ],
   "focus": [
