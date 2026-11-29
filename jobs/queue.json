@@ -374806,13 +374806,18 @@
           "at": "2026-11-29T08:04Z",
           "by": "codex",
           "what": "step 1 of 3 done: Found four studio-root film lookups in the tracker tests; changed them to channels.checkout(owb)."
+        },
+        {
+          "at": "2026-11-29T08:04Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Committed 4cfb54e821. Full split dry run started detached; log and completion marker in _desk/logs/J4068-dry-run.*."
         }
       ],
-      "remaining_action": "Verify the channel-aware film lookups in both layouts",
+      "remaining_action": "Run the full split-layout dry run and prepare the review handoff",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-11-29T08:04Z",
         "by": "codex",
@@ -374821,7 +374826,7 @@
           "Fix and test",
           "Run split dry run and hand off"
         ],
-        "note": "Found four studio-root film lookups in the tracker tests; changed them to channels.checkout(owb)."
+        "note": "Committed 4cfb54e821. Full split dry run started detached; log and completion marker in _desk/logs/J4068-dry-run.*."
       },
       "taskKeys": [
         "OWB:020"
