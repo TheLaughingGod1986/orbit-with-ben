@@ -380660,6 +380660,11 @@
           "at": "2026-11-29T23:06Z",
           "by": "relay",
           "what": "condition verification queued: J4158"
+        },
+        {
+          "at": "2026-11-29T23:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T08:30:00Z"
         }
       ],
       "remaining_action": "Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
@@ -380684,9 +380689,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.",
-        "check_at": "2026-11-30T00:06:52+00:00",
-        "recheck_task": "J4158"
+        "condition": "Not yet satisfied (checked 2026-11-29T23:09Z by claudecode): independent review J4124 ruled HOLD on paired SAR PRs OWB1461 (head 41357187) and HOS834 (head 0d0cc6f7); both still OPEN drafts, unmerged, CI green. Second blocker in progress: core baseline repair PRs OWB1464 (daf85f5e) and HOS835 (33e97ef9) are open and unmerged; their independent review J4131 waits for Claude (out of usage until 2026-11-30T07:50Z). Exact v04 MAE FAIL confirmed real by J4129 (seg0 timestamp cut one frame early); film repair is J4141. Reopen J4122 only after J4131 approves and merges the core repair and an elected Chief re-reviews and approves OWB1461/HOS834.",
+        "check_at": "2026-11-30T08:30:00Z",
+        "last_recheck": "J4158",
+        "checked_at": "2026-11-29T23:09:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
