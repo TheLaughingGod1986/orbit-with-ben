@@ -1,5 +1,5 @@
 {
-  "next_id": 4095,
+  "next_id": 4097,
   "jobs": [
     {
       "id": "J0001",
@@ -349813,6 +349813,11 @@
           "at": "2026-11-26T12:45Z",
           "by": "claude",
           "what": "Chief: added the description link step (three ways to point to the film)."
+        },
+        {
+          "at": "2026-11-29T11:04Z",
+          "by": "claude",
+          "what": "hold: FOH Shorts paused (J4095). Claude, acting Chief, 29 Nov 11:10Z."
         }
       ],
       "remaining_action": "Verify l7P2DdGCr-A in Studio 9224 after reload, set Related video to Public WW2:004 long (or reschedule if 004 slipped), and update 004/status.json + UPLOADS.json",
@@ -349845,8 +349850,8 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "Step 1 done: l7P2DdGCr-A moved Private 2026-11-30T12:30:00Z -> 2026-12-02T12:30:00Z via Data API (verified 2026-11-26T09:58:45Z; ww2 PR #184 merged). Waiting for: (1) WW2:004 long to go Public (planned Tue 1 Dec 2026 17:00Z; if it slips, move l7P2DdGCr-A to day after new air date) and (2) Ben to sign Field Order History Studio Chrome 9224 back into Google (signed out since 26 Nov 02:07Z reboot), so Step 2 can reload-verify l7P2DdGCr-A in Studio 9224, link WW2:004 as Related video before Wed 2 Dec 12:30Z, and update related_video in 004/status.json and UPLOADS.json",
-        "check_at": "2026-12-01T17:05:00Z"
+        "condition": "FOH Shorts paused until the Chief's decision after film 004's 48-hour read (3 Dec 17:05Z): set 004-S1's Related video to film 4 once it is public if that's possible while Private, but do NOT schedule or publish it.",
+        "check_at": "2026-12-03T18:30:00Z"
       }
     },
     {
@@ -377326,6 +377331,84 @@
       "taskKeys": [
         "HOS:001"
       ]
+    },
+    {
+      "id": "J4095",
+      "title": "URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why.** Ben, 29 Nov: 'pilot 1 and 2 had good traction, only once we started to show shorts we got less views on longs'. J4081 (Studio, 17 h after launch): B-29 had 3 impressions, all search, 0 suggested or browse, with no restriction or claim; pilot 2 had 896 impressions at the same age, before any Short existed. To test whether new Shorts are holding the long films back, Field Order History publishes no new Shorts until film 004's 48-hour read (Thu 3 Dec 17:05Z).\n\n**Do NOW, before Sun 29 Nov 12:30Z (Mini, Field Order History Studio, the existing tab; never play a public video):**\n1. `RtEMDrfeKR8` (003-S3, scheduled today 12:30): Visibility from **Scheduled to Private**, so it doesn't publish. Keep the file, title, description, cover and Related setting exactly as they are. Save, reload and read back Private with no publish time. Confirm with the Data API (`status.privacyStatus=private`, no `publishAt`).\n2. `l7P2DdGCr-A` (004-S1, scheduled 2 Dec 12:30): the same, Scheduled to Private.\n3. Record both in ww2-channel status.json (003 and 004, shorts entries: state `paused_private`, note this job) in one PR, and post one line on the studio thread.\n**Never delete a video, never touch a public video, change nothing else.** If 12:30Z passes before you can do step 1, leave RtEMDrfeKR8 public, never make a live video private, and do step 2 only. £0.",
+      "ref": "",
+      "film": "WW2:003",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T11:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T11:04Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Studio: set RtEMDrfeKR8 and l7P2DdGCr-A from Scheduled to Private; read back; never delete",
+      "due": "2026-11-29T12:15:00Z",
+      "kind": "studio",
+      "mini_only": true,
+      "for": "gemini",
+      "urgent": 5
+    },
+    {
+      "id": "J4096",
+      "title": "Chief: decide whether Field Order History Shorts resume, from film 004's first 48 hours vs the pilots and B-29",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "**Why.** Ben, 29 Nov: 'pilot 1 and 2 had good traction, only once we started to show shorts we got less views on longs'. J4081 (Studio, 17 h after launch): B-29 had 3 impressions, all search, 0 suggested or browse, with no restriction or claim; pilot 2 had 896 impressions at the same age, before any Short existed. To test whether new Shorts are holding the long films back, Field Order History publishes no new Shorts until film 004's 48-hour read (Thu 3 Dec 17:05Z).\n\n**Do (after J3927's 48-hour read of film 004, Thu 3 Dec 17:05Z):** compare 004's first-48-hour impressions and traffic sources (Suggested, Browse, Search) with pilot 1 (1,561), pilot 2 (1,044) and B-29 (J4081: 3 at 17 h; its 48 h read on 30 Nov). Read J3928 (do the Shorts send viewers to their longs?). Then decide: resume Shorts as planned, change them (for example only after a long has had 48 hours), or stop them for Field Order History. Record the decision in ww2-channel studio/LEARNINGS.md with the numbers (rule 8: one deliberate change), reschedule or keep RtEMDrfeKR8 and l7P2DdGCr-A private, and tell Ben in plain words.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "claude",
+      "since": "2026-11-29T11:04Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T11:04Z",
+      "result": "Waiting for: After film 004's 48-hour read (J3927, 3 Dec 17:05Z)",
+      "history": [
+        {
+          "at": "2026-11-29T11:04Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-29T11:04Z",
+          "by": "claude",
+          "what": "blocked: Waiting for: After film 004's 48-hour read (J3927, 3 Dec 17:05Z)"
+        },
+        {
+          "at": "2026-11-29T11:04Z",
+          "by": "claude",
+          "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
+        }
+      ],
+      "remaining_action": "Compare 004's 48 h impressions/sources with pilots and B-29; resume, change or stop FOH Shorts; tell Ben",
+      "due": "2026-12-03T22:00:00Z",
+      "kind": "review",
+      "for": "claude",
+      "hold": {
+        "type": "date",
+        "condition": "After film 004's 48-hour read (J3927, 3 Dec 17:05Z)",
+        "check_at": "2026-12-03T18:00:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
