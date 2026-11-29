@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4028 | cloud | blocked | codex | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4049 | mini | open | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
+| J4049 | mini | claimed | claudecode | 2026-11-29T10:27Z | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4079 | mini | open | – | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
 | J4081 | mini | claimed | gemini | 2026-11-29T10:14Z | WW2:003 upload · for gemini · studio · URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now |  |
