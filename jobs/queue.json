@@ -376805,9 +376805,14 @@
           "at": "2026-11-29T10:58Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Freshly verified 11/11 Batch 12-14 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 unset); zero new 013 playback marks on HOS #180/#694, OWB #954/#1353, or open PRs"
+        },
+        {
+          "at": "2026-11-29T10:59Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Recorded J3178 typed capability hold (--recheck J4087, next check 2026-11-29T17:00:00Z); posted OWB #1353 #7254803427 and HOS #694 #7254804033"
         }
       ],
-      "remaining_action": "Recording J3178 typed capability hold, posting OWB and HOS reports, and closing J4087",
+      "remaining_action": "Closing J4087 after recording J3178 typed capability hold and posting OWB/HOS reports",
       "kind": "review",
       "recheck_of": "J3178",
       "required_capabilities": [
@@ -376824,9 +376829,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-11-29T10:58Z",
+        "at": "2026-11-29T10:59Z",
         "by": "gemini",
         "plan": [
           "Review J3178 and J3668 history",
@@ -376834,7 +376839,7 @@
           "Verify HOS 013 NAS hashes and desk state",
           "Update J3178 wait or reopen and finish J4087"
         ],
-        "note": "Freshly verified 11/11 Batch 12-14 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.jso"
+        "note": "Recorded J3178 typed capability hold (--recheck J4087, next check 2026-11-29T17:00:00Z); posted OWB #1353 #7254803427 an"
       },
       "taskKeys": [
         "HOS:013"
