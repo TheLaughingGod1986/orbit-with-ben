@@ -374901,18 +374901,28 @@
           "at": "2026-11-29T08:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T08:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Pick the last 10 live videos and pull their listings",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T08:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick last 10 live videos",
+          "Pull listings via API",
+          "Check chapters, sources, end screens, Related",
+          "Write fix list",
+          "Commit and report"
+        ]
       }
     }
   ],
