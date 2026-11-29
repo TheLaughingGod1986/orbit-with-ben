@@ -375951,9 +375951,14 @@
           "at": "2026-11-29T09:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:43Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Listen independently to both Shorts voiceovers, then rule and merge if passed",
+      "remaining_action": "Inspecting relay status, agent capabilities, and session audio_input probe",
       "kind": "review",
       "recheck_of": "J3780",
       "required_capabilities": [
@@ -375971,12 +375976,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T09:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check agent capabilities & relay status",
+          "Verify HOS PR #797 & desk/thread state",
+          "Verify script & NAS master SHA-256 hashes",
+          "Update J3780 wait/reopen & post report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
