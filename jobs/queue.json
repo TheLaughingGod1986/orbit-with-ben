@@ -369892,9 +369892,14 @@
           "at": "2026-11-29T10:46Z",
           "by": "relay",
           "what": "condition verification queued: J4093"
+        },
+        {
+          "at": "2026-11-29T10:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T13:30:00Z"
         }
       ],
-      "remaining_action": "PR #1450 updated (2922ee820) with Chief FIX repairs; parking for independent Chief review and merge",
+      "remaining_action": "Independent Chief re-review of PR #1450 at 2922ee820, then merge or FIX",
       "kind": "review",
       "plain": "Check the mature Moon and Jupiter Short numbers and resolve unusual viewing figures",
       "rerouted_from": {
@@ -369921,10 +369926,12 @@
         ]
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-29T11:46:00+00:00",
-        "recheck_task": "J4093"
+        "type": "input",
+        "condition": "Observed 29 Nov 10:50Z (J4093): PR #1450 still OPEN and unmerged at head 2922ee820 (macbook-2 FIX repairs, 10:36Z). Only Chief ruling on the branch is codex FIX (REVIEW.md) against cd1acd207; no independent Chief review of 2922ee820 exists. Remaining gate: second independent Chief review and merge of PR #1450. Data gates already met (J4074). No Ben gates.",
+        "check_at": "2026-11-29T13:30:00Z",
+        "last_recheck": "J4093",
+        "checked_at": "2026-11-29T10:47:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
