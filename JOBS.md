@@ -93,12 +93,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4104 | mini | blocked | gemini | – | WW2:002 upload · studio · FOH Shorts audit: reconcile metrics and attribution in PR224 |  |
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
-| J4109 | mini | claimed | claudecode | 2026-11-29T15:33Z | jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) |  |
 | J4110 | mini | open | – | – | 009 edit · chief · J3871: decide absent source SAR in the exact apple loop check |  |
 | J4111 | mini | blocked | gemini | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
 
 Recently finished:
 
+- J4109 done: jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) (PR #1457 for Chief review: delivery done closes the asking job; a cancelled delivery reopens it as a Chief check; relay, watch and board Stuck panel flag ben holds with no asks. New tests pass; full suite still running at hand-off (log /tmp/j4109_suite.log on the Mini))
 - J4108 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Read-only listing recheck of the last 10 public OWB videos at 14:09-14:15Z (API + Studio CDP): all pass, no fixes. Same 10 as J4069; titles/descriptions unchanged; 8 Shorts Related pills and 2 long end screens (Subscribe + PLOw2VKzGCOWU) unchanged; sources same (3 known bot-wall 403s). J4070 verified: F-jImX5h7ws in PLOw2VKzGCOWU (13 items), still private for 18:00Z.)
 - J4107 done: Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 (done)
 - J4106 done: Verify condition for J4003 (done)
@@ -108,4 +108,3 @@ Recently finished:
 - J4098 done: Verify condition for J3972 (done)
 - J4097 done: Verify condition for J3969 (done)
 - J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
-- J4094 done: J4091 ruling: apply clear Germs end screen at existing six-second interval (Accepted. HOS PR #831 merged (a2eb5517). The reload read-back matches the J4091 ruling exactly: interval 358542-364541 ms unchanged, two elements (fixed video AL_-qlWko_g upper-left, Subscribe lower-left), playlist removed. 20 paused-seek clearance checks were made before saving, all other metadata is unchanged, and channel:audit gave 80 videos with 0 errors. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again').)
