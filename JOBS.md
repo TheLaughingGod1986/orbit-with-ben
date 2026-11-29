@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4065 | mini | claimed | claudecode | 2026-11-29T08:35Z | review · Verify condition for J3871 |  |
 
 Recently finished:
 
+- J4065 done: Verify condition for J3871 (Condition still unmet at 2026-11-29 06:36Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; HOS #811/#814/#820/#821 still open drafts; NAS J3871/v04 sha256 3e21b51f... unchanged. J3871 kept blocked; wait recorded with --recheck J4065, next check 2026-11-29T12:36Z. Unblock needs Chief review and merge of both J3972 PRs.)
 - J4064 done: Verify condition for J3012 (Condition unmet, verified 29 Nov 04:23Z: J3962 still open and unclaimed; studio remote has no main (heads macbook-heartbeat-2, rehearsal/j3012, rehearsal/j3012-20261120, rehearsal/j3012-20261127); Mini launchd com.owb.chief-relay (running) and com.owb.board-publish still run from ~/YouTube/orbit-with-ben. J3012 kept blocked at 3/4, all gates preserved, nothing activated; next check 2026-11-29T10:30Z.)
 - J4063 done: Verify condition for J3972 (Condition unmet at 2026-11-29T03:09Z: OWB PR #1425 (4a31f383) and HOS PR #822 (e05d7ad5) both OPEN, not merged, 0 reviews, no decision. J3972 kept blocked; wait re-recorded with --recheck J4063, next check 2026-11-29T09:10Z. No upload, spend or schedule change.)
 - J4062 done: Verify condition for J3969 (Condition not met: J3969 still blocked; HOS PR820/821 open drafts, 0 reviews/comments since 2026-11-28 06:45Z; PR822 open; no Chief ruling on thread/desk/main. Recorded jobs.py wait J3969 --recheck J4062, check-at 2026-11-29T09:05Z.)
@@ -111,13 +111,3 @@ Recently finished:
 - J4058 done: Verify condition for J3760 (Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z.)
 - J4057 done: Verify condition for J3816 (done)
 - J4056 done: Verify condition for J3964 (Condition for J3964 NOT met (checked 2026-11-29 ~00:02Z): PR #1390 OPEN at 04efcac19a, PR #1419 OPEN at 88a4c2e9cd, J3023 still blocked before Ben's watch, no 064 YouTube ID/publishAt in social/UPLOADS.json or the 28 Nov snapshot. J3964 kept blocked with jobs.py wait (type input, recheck J4056), next check 2026-11-30T00:00Z. No upload, schedule or spend.)
-- J4055 done: First-day check at 6 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) ("B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London
-At 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed 0.0%
-
-Verdict: UNKNOWN
-  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
-
-Do now
-  - Read it again from tomorrow morning's snapshot.
-
-Done (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-23:11Z (6h 10m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9223 via single-tab switch (CDP 9224 returned permission denied on FOH and was restored to Orbit dashboard; CDP 9223 switched back to Orbit With Ben and restored to 6bbbvfCx6zY/editor). Visibility Public (published 28 Nov 2026, 23:49); Content Notices column dash (no copyright claim); Not Made for Kids and no age restriction selected; Altered content Yes; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-23:10): 0 views, 0.0 watch hours, 0 subscribers, 1 thumbnail impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned comment), audience retention processing. No Studio ranking or usual-views baseline displayed; omitted. No settings edited, no spend, 0 faults. Verdict UNKNOWN (<3 earlier 6h checks); read tomorrow morning snapshot and 48h check.)
