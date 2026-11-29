@@ -180393,9 +180393,14 @@
           "at": "2026-11-29T16:26Z",
           "by": "relay",
           "what": "condition verification queued: J4120"
+        },
+        {
+          "at": "2026-11-29T16:29Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T13:00:00Z"
         }
       ],
-      "remaining_action": "Await operator confirmation and fresh-session acceptance evidence for the Mini permission settings; verify on 27 November at 13:00 UTC, then resolve the documentation draft.",
+      "remaining_action": "Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 30 Nov 13:00 UTC, then resolve draft PR490.",
       "kind": "assembly",
       "urgent": 1,
       "rerouted_from": {
@@ -180416,12 +180421,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief ruling J3798: CONDITION NOT MET. Evidence PR1344 merged; independent Codex read confirms all eight local configuration/rule/gateway hashes match J3423 unchanged, and PR490 remains OPEN draft f521bcd3f1. Trusted studio messages through 7197493120 add no operator confirmation or fresh-session scoped acceptance evidence. Authorized operator must confirm the Mini configuration and supply scoped acceptance/refusal evidence; verification worker then resolves draft PR490. Existing approval controls and fallback routing remain. J2517/J2559 done; J2007 cancelled, never retry. Next check 27 Nov 13:00 UTC.",
-        "check_at": "2026-11-29T17:26:26+00:00",
-        "last_recheck": "J3798",
-        "checked_at": "2026-11-26T16:25:51+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4120"
+        "condition": "J4120 (29 Nov 16:40Z, claudecode): NOT MET. All eight Mini ~/.codex hashes unchanged from J3423/J3798 (codex-cli 0.160.0; config.toml efa1987b, rules default b6d57758 / studio e3b8c84f, five bin scripts same); PR490 OPEN draft f521bcd3f1 (last update 17 Nov); OWB #1353/#954 through 7258907014, HOS #694 through 7257618667 and HOS #180 contain no operator confirmation or fresh-session scoped acceptance evidence. Authorized operator must confirm Mini configuration and supply that evidence; then resolve draft PR490. Retain approval controls and fallback routing; never retry J2007.",
+        "check_at": "2026-11-30T13:00:00Z",
+        "last_recheck": "J4120",
+        "checked_at": "2026-11-29T16:29:46+00:00",
+        "checked_by": "claudecode"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
