@@ -377036,15 +377036,20 @@
           "at": "2026-11-29T14:59Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Saved fresh matching FINISHED T035 report (experimentId=3, 2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z, NOT_ENOUGH_DATA, Option A retained, no running test) on CDP 9224 (UC_esArsDKd3GJvOkeO0DUog)"
+        },
+        {
+          "at": "2026-11-29T15:01Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Armed T048 two-arm thumbnail-only test (experimentId=4, STARTED 2026-11-29T15:00:51Z) on 55AEQwvs36g; reloaded and verified running state, both arms (live A HOW LONG? vs v02 B RING RAIN), and unchanged title/description/privacy/audience"
         }
       ],
-      "remaining_action": "Arming two-arm thumbnail-only T048 in Studio (live A + verified v02 B)",
+      "remaining_action": "Updating THUMB_LEDGER.json, 021 status.json, committing evidence PR in clean worktree, queueing 14-day readback, and posting thread report",
       "kind": "studio",
       "plain": "Test the approved Saturn thumbnail against the current cover",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-29T14:59Z",
+        "at": "2026-11-29T15:01Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review and B hash",
@@ -377053,7 +377058,7 @@
           "Verify running T048 and title",
           "Update ledger and queue readback"
         ],
-        "note": "Saved fresh matching FINISHED T035 report (experimentId=3, 2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z, NOT_ENOUGH_DATA"
+        "note": "Armed T048 two-arm thumbnail-only test (experimentId=4, STARTED 2026-11-29T15:00:51Z) on 55AEQwvs36g; reloaded and verif"
       },
       "taskKeys": [
         "OWB:021"
