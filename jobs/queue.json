@@ -380259,15 +380259,20 @@
           "at": "2026-11-29T16:54Z",
           "by": "codex",
           "what": "step 2 of 5 done: Inspected shared contract; implemented explicit version-three policy and real encoded absent-SAR/DAR fixture. Running regressions before sync."
+        },
+        {
+          "at": "2026-11-29T16:56Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: 52 targeted tests PASS. Unchanged v04 correspondence FAIL: MAE 4.7673,59.4392,1.1831,0.474; source preflight succeeds. No media or threshold change. HOS full local check_all PASS; validating paired core."
         }
       ],
-      "remaining_action": "Test the explicit absent-metadata contract and compare the unchanged Newton cut",
+      "remaining_action": "Validate both code branches and prepare independent review of the correspondence failure",
       "kind": "assembly",
       "plain": "Fix the pixel-shape check blocking the Newton apple Short",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-29T16:54Z",
+        "at": "2026-11-29T16:56Z",
         "by": "codex",
         "plan": [
           "Inspect shared contract",
@@ -380276,7 +380281,7 @@
           "Sync and validate both repositories",
           "Open paired reviews and report"
         ],
-        "note": "Inspected shared contract; implemented explicit version-three policy and real encoded absent-SAR/DAR fixture. Running re"
+        "note": "52 targeted tests PASS. Unchanged v04 correspondence FAIL: MAE 4.7673,59.4392,1.1831,0.474; source preflight succeeds. N"
       },
       "taskKeys": [
         "HOS:009"
