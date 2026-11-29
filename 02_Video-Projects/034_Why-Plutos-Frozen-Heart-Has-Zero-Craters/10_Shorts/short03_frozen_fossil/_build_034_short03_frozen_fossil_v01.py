@@ -5,15 +5,15 @@ Uses the stage-1 VO stem byte-for-byte (034_short03_frozen_fossil_v01_stem_vo.wa
 713 frames = 23.767 s) and its word map. No new VO, no speed change, no spend.
 
 Picture is the house full-bleed 1080x1920 way, reusing the short02 v02 helpers (imported, not copied):
-  R01 0.00-2.50  LORRI flyby video, offset 10.000 s (old cratered plains; short01/02 open at 16.0 s)
+  R01 0.00-2.50  LORRI flyby video, offset 13.000 s (old cratered terrain; short01/02 open at 16.0 s)
   R02 2.50-4.70  PIA20291 colour Pluto disk                    "With an equatorial diameter"
   R03 4.70-8.60  9:16 scale beat: Pluto disk + caliper 0 -> 2,377 KM   (the single teach number object)
   R04 8.60-11.50 9:16 scale beat: Earth vs Pluto at true scale  "one-fifth the width of Earth"
   R05 11.50-14.10 9:16 scale beat: Moon vs Pluto at true scale  "two-thirds the diameter of Earth's moon"
   R06 14.10-16.83 PIA18033 North America                         "half the width of the United States"
-  R07 16.83-19.90 PIA19710 icy mountains                         "When the pictures came down"
-  R08 19.90-22.40 PIA20726 convection cells                      "how active Pluto's surface is"
-  R09 22.40-23.767 LORRI flyby forward preroll 8.633->10.000 s on the R01 pan line, so the last frame
+  R07 16.83-19.90 PIA19842 mountain range                         "When the pictures came down"
+  R08 19.90-23.167 PIA20726 convection cells                      "how active Pluto's surface is"
+  R09 23.167-23.767 LORRI flyby native preroll 12.400->13.000 s at R01's fixed crop, after the last word (23.16 s), so the last frame
                   runs straight into frame 0 (terminal-loop contract: same source, same pan, real preroll).
 Hook 0.00-2.40, exact long title 9.50-13.50, captions from the stage-1 word map.
 """
@@ -70,16 +70,17 @@ TEACH_IN, TEACH_OUT = 4.70, 8.60
 TEACH_TEXT = "2,377 KM"
 
 FLY = "File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm"
-OPEN_OFF = 10.0
-OPEN_X0, PAN_PX_PER_F = 560.0, 1.2
+OPEN_OFF = 13.0  # cratered terrain; 10.0 s plains failed the low-detail floor in the tail
+OPEN_X0, PAN_PX_PER_F = 560.0, 0.0  # fixed crop: the loop contract needs identical framing
+CROP_W = 608
 
 KM_PLUTO, KM_EARTH, KM_MOON = 2377.0, 12742.0, 3474.8
 
 SHOT_PLAN = [
     {"row": "R01", "frames": 75, "kind": "video_pan", "source": FLY, "video": True, "offset": OPEN_OFF,
-     "x0_start": OPEN_X0, "x0_end": OPEN_X0 + PAN_PX_PER_F * 74,
+     "x0_start": OPEN_X0, "x0_end": OPEN_X0,
      "title": "New Horizons LORRI Pluto Flyby Sequence (14 July 2015)",
-     "note": "Native flyby motion over old cratered plains ('frozen fossil'); offset 10.0 s, not short01/02's 16.0 s."},
+     "note": "Native flyby motion over old cratered plains ('frozen fossil'); offset 13.0 s, not short01/02's 16.0 s."},
     {"row": "R02", "frames": 66, "kind": "still_cover", "source": "PIA20291.jpg", "video": False,
      "pan_x_frac": 0.5, "pan_y_frac": 0.5, "z1": 1.04, "star_dark": True,
      "title": "Color Image of Pluto", "note": "Whole Pluto disk for 'equatorial diameter'."},
@@ -95,15 +96,16 @@ SHOT_PLAN = [
     {"row": "R06", "frames": 82, "kind": "still_cover", "source": "PIA18033.jpg", "video": False,
      "pan_x_frac": 0.5, "pan_y_frac": 0.5, "z1": 1.04,
      "title": "Blue Marble Earth (NASA)", "note": "North America for 'half the width of the United States'."},
-    {"row": "R07", "frames": 92, "kind": "still_cover", "source": "PIA19710.jpg", "video": False,
-     "pan_x_frac": 0.5, "pan_y_frac": 0.5, "z1": 1.04,
-     "title": "The Icy Mountains of Pluto", "note": "The long's own picture for 'When the pictures came down'."},
-    {"row": "R08", "frames": 75, "kind": "still_cover", "source": "PIA20726.jpg", "video": False,
+    {"row": "R07", "frames": 92, "kind": "still_cover", "source": "PIA19842.jpg", "video": False,
+     "pan_x_frac": 0.5, "pan_y_frac": 0.5, "z1": 1.035,
+     "title": "A Mountain Range within Pluto Heart",
+     "note": "The long's own close-up (PIA19842, 364.97 s in the long); PIA19710 needs 2.69x in 9:16, over the 2.00x limit."},
+    {"row": "R08", "frames": 98, "kind": "still_cover", "source": "PIA20726.jpg", "video": False,
      "pan_x_frac": 0.5, "pan_y_frac": 0.5, "z1": 1.04,
      "title": "Pluto Heart: Like a Cosmic Lava Lamp", "note": "Active convecting ice for 'how active'."},
-    {"row": "R09", "frames": 41, "kind": "video_pan", "source": FLY, "video": True,
-     "offset": round(OPEN_OFF - 41 / FPS, 3),
-     "x0_start": OPEN_X0 - PAN_PX_PER_F * 41, "x0_end": OPEN_X0 - PAN_PX_PER_F,
+    {"row": "R09", "frames": 18, "kind": "video_pan", "source": FLY, "video": True,
+     "offset": round(OPEN_OFF - 18 / FPS, 3), "role": "prescribed_terminal_loop",
+     "x0_start": OPEN_X0, "x0_end": OPEN_X0,
      "title": "New Horizons LORRI Pluto Flyby Sequence (14 July 2015)",
      "note": "Forward preroll on R01's source and pan line; last frame is one step before frame 0."},
 ]
@@ -203,7 +205,7 @@ def render_scale(phase: int, frames_n: int, dest: Path, pool: dict[str, Path]) -
 
 def render_video_pan(shot: dict, dest: Path, pool: dict[str, Path], f0: Path | None) -> float:
     raw = s2.load_raw_video_frames(pool[shot["source"]], float(shot["offset"]), shot["frames"])
-    cw = 1080.0 * (W / H)
+    cw = float(CROP_W)
     denom = float(max(1, shot["frames"] - 1))
     frames = []
     for i, im in enumerate(raw):
@@ -376,9 +378,13 @@ def main() -> None:
         lines.append(f"file '{piece.name}'")
         cuts.append({"row": shot["row"], "timeline_in": t_in, "timeline_out": t_out, "source": shot["source"],
                      "upscale": up, "video": bool(shot["video"]),
-                     "framing": ({"offset": shot.get("offset", 0.0), "crop": "9:16 full-bleed", "mode": "cover"}
+                     "framing": ({"offset": shot["offset"], "crop": [int(OPEN_X0), 0, CROP_W, 1080], "output": [W, H]}
+                                 if shot["kind"] == "video_pan" else
+                                 {"offset": shot.get("offset", 0.0), "crop": "9:16 full-bleed", "mode": "cover"}
                                  if shot["video"] else {"crop": "9:16 full-bleed", "mode": "cover"}),
                      "note": shot["note"]})
+        if shot.get("role"):
+            cuts[-1]["role"] = shot["role"]
         if shot["source"] not in seen:
             seen.add(shot["source"])
             pool_meta.append({"id": Path(shot["source"]).stem, "file": shot["source"], "file_id": shot["source"],
@@ -449,7 +455,7 @@ def main() -> None:
         "loop_contract": {"open_source": FLY, "open_offset_s": OPEN_OFF, "open_x0": OPEN_X0,
                           "preroll_offset_s": SHOT_PLAN[-1]["offset"], "preroll_x0_end": SHOT_PLAN[-1]["x0_end"],
                           "pan_px_per_frame": PAN_PX_PER_F, "xfade": 0},
-        "cut_1_s": 2.50, "cut_2_s": 4.70, "max_shot_s": 3.90,
+        "cut_1_s": 2.50, "cut_2_s": 4.70, "max_shot_s": 3.90, "loop_return_s": [round(695 / FPS, 3), round(TOTAL_S, 3)],
         "hook": hook, "title_card": title, "cover": cover_info, "audio": audio,
         "loudness": {"integrated_lufs": audio["aac_integrated_lufs"], "true_peak_dbtp": audio["aac_true_peak_dbtp"]},
         "spend_gbp": 0.0,
