@@ -378467,13 +378467,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T13:20Z",
-      "eta": "2026-11-29T15:20Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T13:19Z",
-      "result": "",
+      "result": "Waiting for: Seven days after U-boat Short ZCnSldSJzME went public on 27 Nov at 12:30 UTC; start seven-day Studio referral read.",
       "history": [
         {
           "at": "2026-11-29T13:19Z",
@@ -378484,9 +378484,19 @@
           "at": "2026-11-29T13:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T13:20Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Seven days after U-boat Short ZCnSldSJzME went public on 27 Nov at 12:30 UTC; start seven-day Studio referral read."
+        },
+        {
+          "at": "2026-11-29T13:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T12:35:00Z"
         }
       ],
-      "remaining_action": "Read the U-boat Short and full-film referrals after seven days",
+      "remaining_action": "Read the U-boat Short referral and subscriber results at seven days",
       "due": "2026-12-04T13:00:00Z",
       "kind": "studio",
       "plain": "Checking whether the U-boat Short brought viewers to the full film after one week",
@@ -378497,6 +378507,12 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Seven days after U-boat Short ZCnSldSJzME went public on 27 Nov at 12:30 UTC; start seven-day Studio referral read.",
+        "check_at": "2026-12-04T12:35:00Z",
+        "release": "auto"
       }
     }
   ],
