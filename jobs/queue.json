@@ -382612,15 +382612,20 @@
           "at": "2026-11-29T20:28Z",
           "by": "codex",
           "what": "step 2 of 4 done: Implemented stale handoff, producer and busy-worker exclusion, verified capabilities, scoped authority, current-thread notices and a shared idle reason. Focused handoff, succession, refill, workflow and JavaScript checks pass."
+        },
+        {
+          "at": "2026-11-29T20:35Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: PR #1470, head 6e7589cdd2. Final full suite running detached in tmux J4146-checks; logs and exit codes under ~/_desk/logs/J4146-*. Focused checks and board build pass. No merge/deploy yet."
         }
       ],
-      "remaining_action": "Run the full scripts suite and review the relay and board changes",
+      "remaining_action": "Finish full validation, review and merge the PR, then deploy the board",
       "due": "2026-11-30T18:00:00Z",
       "urgent": 4,
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-11-29T20:28Z",
+        "at": "2026-11-29T20:35Z",
         "by": "codex",
         "plan": [
           "Inspect delegation and board data",
@@ -382628,7 +382633,7 @@
           "Run full checks and review",
           "Publish PR and deploy board"
         ],
-        "note": "Implemented stale handoff, producer and busy-worker exclusion, verified capabilities, scoped authority, current-thread n"
+        "note": "PR #1470, head 6e7589cdd2. Final full suite running detached in tmux J4146-checks; logs and exit codes under ~/_desk/log"
       }
     },
     {
