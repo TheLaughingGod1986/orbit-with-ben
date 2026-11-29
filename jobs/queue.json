@@ -376535,9 +376535,14 @@
           "at": "2026-11-29T10:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T10:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: J4028 is a Codex publication handoff (AGENTS.md, Ben 24 Nov); branch codex/J4028-review ahead 5"
         }
       ],
-      "remaining_action": "Verify readiness: Claude Code publishes and merges the completed review so the three tests can run",
+      "remaining_action": "Privacy-check and publish Codex's J4028 review branch",
       "kind": "review",
       "recheck_of": "J4028",
       "due": "2026-11-29T10:50:38+00:00",
@@ -376552,12 +376557,22 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T10:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4028 and the handoff rule",
+          "Privacy-check the diff",
+          "Push, open PR, merge on green",
+          "Reopen/finish J4028 and report"
+        ],
+        "note": "J4028 is a Codex publication handoff (AGENTS.md, Ben 24 Nov); branch codex/J4028-review ahead 5"
+      },
+      "taskKeys": [
+        "OWB:021",
+        "OWB:022",
+        "OWB:023"
+      ]
     },
     {
       "id": "J4086",
