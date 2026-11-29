@@ -382859,9 +382859,14 @@
           "at": "2026-11-29T20:38Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T20:38Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Read J3871/J4110/J4122/J4124/J4129/J4141. Checked live: OWB PR1461 (head 41357187) and HOS PR834 (head 0d0cc6f7) both OPEN draft, not merged; J4131 core-repair review still blocked awaiting Claude. Condition unmet."
         }
       ],
-      "remaining_action": "Reading J3871, J4110, J4122 history",
+      "remaining_action": "Re-park J3871 with the unmet condition and finish this check",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-29T21:35:25+00:00",
@@ -382875,7 +382880,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-11-29T20:38Z",
         "by": "claudecode",
@@ -382883,8 +382888,12 @@
           "Read J3871 and its evidence",
           "Check J4122 PRs merged and verified",
           "Reopen or re-wait J3871"
-        ]
-      }
+        ],
+        "note": "Read J3871/J4110/J4122/J4124/J4129/J4141. Checked live: OWB PR1461 (head 41357187) and HOS PR834 (head 0d0cc6f7) both OP"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
