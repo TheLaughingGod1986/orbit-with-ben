@@ -358074,13 +358074,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-28T00:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
-      "result": "Waiting for: J3969 must resolve the actual scale-before-crop and codec-rounded portrait contract; exact v04 still picture FAIL. Publish via Claude Code: /Volumes/MiniWork/scratch/J3871-recheck codex/J3871-recheck at 0511c938. Prior public push rejection remains; do not retry Codex push. Five other gates PASS. J3816 held, J3872 dependent; no media edit, PASS, UAT or upload.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T08:27Z",
@@ -358226,6 +358226,11 @@
           "at": "2026-11-29T06:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T12:36:00Z"
+        },
+        {
+          "at": "2026-11-29T14:25Z",
+          "by": "claude",
+          "what": "reopened: Hold met: both J3972 gate PRs are merged. OWB #1425 merged 09:45Z (Chief review); HOS #822 merged 29 Nov by the Chief (c970fbd9; terminal_loop.py and its test byte-identical to OWB main). Re-run the unmodified v04 through both gates as J3874 set out; no media changes, spend or upload. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "Wait for Chief review and merge of OWB #1425 and HOS #822 (J3972), then rerun unchanged v04 with truthful new declaration",
@@ -358233,27 +358238,7 @@
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-28T00:31Z",
-        "by": "codex",
-        "plan": [
-          "Verify existing v04 and merged gate ruling",
-          "Run exact-file gate checks",
-          "Commit receipts and hand off for review"
-        ],
-        "note": "Exact v04/NAS/stems hashes verified; fresh opening/polish/music/VO/SFX PASS, picture FAIL integer source-crop contract. "
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J3972 code PRs still unreviewed and unmerged (checked 2026-11-29 06:36Z by J4065): OWB #1425 (head 4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS #822 (head e05d7ad5, CLEAN, 0 reviews, OPEN). Draft HOS PRs #811/#814/#820/#821 remain open drafts; NAS J3871/v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac), still picture FAIL. After both PRs are Chief-reviewed and merged, reopen J3871 to rerun unchanged v04 with truthful new declaration.",
-        "check_at": "2026-11-29T12:36:00Z",
-        "last_recheck": "J4065",
-        "checked_at": "2026-11-29T06:36:48+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3872",
@@ -370077,13 +370062,13 @@
       "stage": "",
       "after": "J3997",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-11-29T10:19Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-29T14:25Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T14:37Z",
-      "result": "parked for Chief: PR #1450 updated (macbook/J4003, 2922ee820) addressing REVIEW.md FIX — persisted full 100-pt native GbELka8Yu9U retention curve (10:28Z, verified -4.58 pp 1-bucket & -17.56 pp 5-bucket minima), compact metric-labelled Mars/Titan Studio source rows with bucket semantics, softened denominator claims (no separate engaged watch-time numerator), removed unproven minute-rounding explanation (6/5-min gaps & 23 Nov watch-time aggregates remain quarantined), neutral Titan source-revision wording, coordinated J4089 readout, all 88 tests + diff check PASS",
+      "result": "Done. PR #1450 (head 2922ee82) merged as c31eb23e after the second independent Chief review: Codex's FIX items 1-3 are met. The full 100-pair GbELka8Yu9U retention series is stored and both minima recompute (i=28->29 -4.58 pp; i=25->30 -17.56 pp). The rounding explanation is withdrawn and the gaps stay quarantined. Mars rows carry metric labels. Privacy clean. J4089 reads on 1 Dec 09:00Z. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again').",
       "history": [
         {
           "at": "2026-11-28T14:37Z",
@@ -370224,6 +370209,21 @@
           "at": "2026-11-29T13:50Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T21:00:00Z"
+        },
+        {
+          "at": "2026-11-29T14:25Z",
+          "by": "claude",
+          "what": "reopened: Second independent Chief review done: PR #1450 merged. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again')."
+        },
+        {
+          "at": "2026-11-29T14:25Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:25Z",
+          "by": "claude",
+          "what": "done: Done. PR #1450 (head 2922ee82) merged as c31eb23e after the second independent Chief review: Codex's FIX items 1-3 are met. The full 100-pair GbELka8Yu9U retention series is stored and both minima recompute (i=28->29 -4.58 pp; i=25->30 -17.56 pp). The rounding explanation is withdrawn and the gaps stay quarantined. Mars rows carry metric labels. Privacy clean. J4089 reads on 1 Dec 09:00Z. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "Independent Chief re-review of PR #1450 at 2922ee820, then merge or FIX",
@@ -370240,26 +370240,6 @@
       "taskKeys": [
         "OWB:032"
       ],
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-29T10:37Z",
-        "by": "macbook-2",
-        "plan": [
-          "Capture compact Studio retention & Mars series",
-          "Recompute minima & verify denominators",
-          "Repair evidence, appendix & lab wording",
-          "Run checks, push PR #1450 & park for Chief"
-        ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Observed 29 Nov 13:50Z (J4106): PR #1450 (macbook/J4003) still OPEN, unmerged, head 2922ee820 unchanged since 10:36Z; no GitHub reviews or comments; only Chief ruling is codex FIX against cd1acd207. Remaining gate: second independent Chief review of 2922ee820 and merge of PR #1450. Data gates met (J4074). No Ben gates.",
-        "check_at": "2026-11-29T21:00:00Z",
-        "last_recheck": "J4106",
-        "checked_at": "2026-11-29T13:50:11+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-29T13:00Z"
     },
     {
@@ -377270,6 +377250,11 @@
           "at": "2026-11-29T10:19Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-11-29T14:25Z",
+          "by": "claude",
+          "what": "not before 1 Dec 09:00 London (its brief's first read), now that J4003 is done. Claude, acting Chief, 29 Nov (unsticking the queue after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "After the evidence review, read the three dated Shorts on December 1 and recheck the Mars anomaly",
@@ -377283,7 +377268,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "not_before": "2026-12-01T09:00Z"
     },
     {
       "id": "J4090",
