@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4082 | mini | open (after J4028) | – | – | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
 | J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
-| J4087 | mini | open | – | – | review · Verify condition for J3178 |  |
+| J4087 | mini | claimed | gemini | 2026-11-29T12:55Z | review · Verify condition for J3178 |  |
 | J4088 | mini | open (after J4086) | – | – | chief · Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits |  |
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
