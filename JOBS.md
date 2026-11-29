@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4079 | mini | blocked | gemini | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
-| J4082 | mini | open (after J4028) | – | – | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
+| J4082 | mini | claimed | gemini | 2026-11-29T16:25Z | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
 | J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
 | J4088 | mini | open (after J4086) | – | – | for claudecode · review · Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits |  |
