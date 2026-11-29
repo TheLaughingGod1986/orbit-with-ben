@@ -97,6 +97,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
 | J4095 | mini | open | – | – | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Field Order History: did stopping Shorts help? Film 004's first 48 hours vs the pilots and B-29, for Ben |  |
+| J4097 | any | open | – | – | review · Verify condition for J3969 |  |
+| J4098 | mini | open | – | – | review · Verify condition for J3972 |  |
+| J4099 | mini | open | – | – | review · Verify condition for J4094 |  |
 
 Recently finished:
 
