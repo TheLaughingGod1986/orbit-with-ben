@@ -377102,19 +377102,32 @@
           "at": "2026-11-29T15:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T15:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the finished Sun test and start the approved thumbnail comparison",
+      "remaining_action": "Verify J4028 review, ledger row T049, existing Studio scripts, and B file hash",
       "kind": "studio",
       "plain": "Test the approved Sun thumbnail against the current cover",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T15:07Z",
+        "of": 5,
+        "at": "2026-11-29T15:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4028 review, ledger, and B file hash",
+          "Inspect Studio via CDP 9223 and save fresh T019 report",
+          "Arm T049 two-arm thumbnail test and verify after reload",
+          "Update T049 ledger, save evidence, and queue 14-day readback",
+          "Post report to studio thread and finish J4084"
+        ]
+      },
+      "taskKeys": [
+        "OWB:022"
+      ]
     },
     {
       "id": "J4085",
