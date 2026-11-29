@@ -379689,9 +379689,14 @@
           "at": "2026-11-29T15:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T15:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Choose the exact existing narration sequence for the next Short and reopen its build job",
+      "remaining_action": "Read J4113 repair selection and source audit",
       "kind": "review",
       "plain": "Check a recorded Pluto passage before building the next Short",
       "rerouted_from": {
@@ -379704,12 +379709,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T15:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read selection + audit",
+          "Check rules (surprise, numbers, answer)",
+          "Check Pluto Shorts duplication",
+          "Verdict + reopen J4113"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034",
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
