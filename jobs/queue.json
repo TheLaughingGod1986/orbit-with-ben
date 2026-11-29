@@ -358222,24 +358222,30 @@
           "at": "2026-11-29T14:27Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T14:28Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Recovered latest reopen: J3972 changes merged in both repos; exact unchanged v04 rerun only, no media edits."
         }
       ],
-      "remaining_action": "Inspecting the Newton apple Short and its failed checks",
+      "remaining_action": "Checking the unchanged Newton apple Short with the merged framing validator",
       "kind": "assembly",
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T14:27Z",
+        "at": "2026-11-29T14:28Z",
         "by": "codex",
         "plan": [
-          "Inspect draft and source windows",
-          "Repair cut and run checks",
-          "Record evidence and hand off review"
-        ]
+          "Recover latest scope and verify unchanged draft",
+          "Rerun exact-file gates",
+          "Commit evidence and hand off review"
+        ],
+        "note": "Recovered latest reopen: J3972 changes merged in both repos; exact unchanged v04 rerun only, no media edits."
       }
     },
     {
