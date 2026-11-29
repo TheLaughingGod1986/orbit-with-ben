@@ -381756,9 +381756,14 @@
           "at": "2026-11-29T18:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T18:17Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J0910 hold: Public readback; publishAt 29 Nov 18:00Z; it is 18:17Z"
         }
       ],
-      "remaining_action": "Verify readiness: After long reads Public, set Related on five verified current Shorts (xvarZP2aYyE first) and pin Gliese comment",
+      "remaining_action": "Read back F-jImX5h7ws privacy status",
       "kind": "review",
       "recheck_of": "J0910",
       "due": "2026-11-29T19:05:17+00:00",
@@ -381772,13 +381777,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T18:16Z",
+        "at": "2026-11-29T18:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J0910 history",
+          "Read back YouTube status",
+          "Reopen or re-wait J0910"
+        ],
+        "note": "J0910 hold: Public readback; publishAt 29 Nov 18:00Z; it is 18:17Z"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4139",
