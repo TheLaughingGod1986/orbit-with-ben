@@ -356178,13 +356178,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-27T10:09Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-29T14:27Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-27T05:58Z",
-      "result": "awaiting Ben",
+      "result": "Delivered: Ben OK'd 032 Short 2 v03 and J3889 uploaded it (yDwDH-MV2wc, Private, scheduled 21 Dec 11:30; PR #1381). The relay recorded 'no longer waits on Ben' on 27 Nov but left this blocked, so the backlog never refilled the next OWB Short cut. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again').",
       "history": [
         {
           "at": "2026-11-27T05:58Z",
@@ -356295,6 +356295,21 @@
           "at": "2026-11-27T11:29Z",
           "by": "relay",
           "what": "no longer waits on Ben: OK'd, delivered by J3889"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "done: Delivered: Ben OK'd 032 Short 2 v03 and J3889 uploaded it (yDwDH-MV2wc, Private, scheduled 21 Dec 11:30; PR #1381). The relay recorded 'no longer waits on Ben' on 27 Nov but left this blocked, so the backlog never refilled the next OWB Short cut. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "Awaiting Ben's watch of 032 Titan Short #2 (two oceans) v03",
@@ -356305,24 +356320,6 @@
       ],
       "escalated_at": "2026-11-27T08:48Z",
       "for": "gemini",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-27T10:15Z",
-        "by": "gemini",
-        "plan": [
-          "Copy v03 master and cover to OWB UAT",
-          "Register Ben's watch on J3853",
-          "Reconcile PR #1366 with main and update to v03",
-          "Block J3853 awaiting Ben and post report"
-        ],
-        "note": "Posted studio thread #1353 report; UAT files verified (5b5703855c18 / 8acb817fa135), Ben's watch registered (due 2026-11"
-      },
-      "hold": {
-        "type": "ben",
-        "condition": "awaiting Ben",
-        "check_at": "2026-11-27T16:15:20+00:00"
-      },
       "awaits_was": {
         "what": "Watch 032 Titan Short #2 (two oceans) v03 and its cover",
         "file": "OWB UAT/032_short_dry_desert_two_oceans_v03.mp4",
@@ -376536,13 +376533,13 @@
       "stage": "",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T10:08Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-29T14:27Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T09:46Z",
-      "result": "parked for Chief: Fix D (frP_YrNShsU -> YqCWYlv_LCY) applied & post-reload verified in HOS PR #828 (desk #7254381937); A (YqCWYlv_LCY), B (wiyfRnsTfTY), C1 (GHZDsiH7L7A) already fixed by J4053 (open PR #827) & re-verified intact; C2 (_C92tIJCk8A) left untouched pending Chief ruling on demonstrable 5:44-6:04 teach-label/end-card layout conflict (same stop as PR #827).",
+      "result": "All four HOS end-screen deviations are resolved: 008/009/004 by J4053 (HOS #827), 003 by J4079 (HOS #828), and 001 Germs by J4094 (HOS #831, accepted). Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again').",
       "history": [
         {
           "at": "2026-11-29T09:46Z",
@@ -376603,6 +376600,21 @@
           "at": "2026-11-29T12:32Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "done: All four HOS end-screen deviations are resolved: 008/009/004 by J4053 (HOS #827), 003 by J4079 (HOS #828), and 001 Germs by J4094 (HOS #831, accepted). Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "Review the saved Germs end-screen repair from J4094 before closing the final fix",
@@ -376610,22 +376622,6 @@
       "kind": "studio",
       "mini_only": true,
       "for": "gemini",
-      "progress": {
-        "step": 6,
-        "of": 7,
-        "at": "2026-11-29T10:20Z",
-        "by": "gemini",
-        "plan": [
-          "Read baseline end screens and Audience/Visibility",
-          "Fix A 008 Franklin",
-          "Fix B 009 Newton",
-          "Fix C 004 Atom and 001 Germs",
-          "Fix D 003 X-rays",
-          "Run channel audit and write report",
-          "Open HOS PR and report"
-        ],
-        "note": "Post-Studio channel:audit PASS (80 videos, 0 errors); wrote 2026-11-29_J4079.md, sanitized 2026-11-29_J4079_receipts.jso"
-      },
       "taskKeys": [
         "HOS:001",
         "HOS:003",
@@ -376633,11 +376629,6 @@
         "HOS:008",
         "HOS:009"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4091 Chief ruling: KEEP bounded investigation; one-film 5999 ms exception approved for L1. J4094 must apply and freshly verify the clear two-element Germs layout; elected Chief must accept its saved-state receipts before closing J4079. A/B/C1/D remain accepted; no broader search or unrelated holds reopened. Ruling in HOS PR830, 2026-11-29_J4091_CHIEF.md.",
-        "check_at": "2026-11-30T10:30:00Z"
-      },
       "escalated_at": "2026-11-29T12:32Z"
     },
     {
@@ -377634,13 +377625,13 @@
       "stage": "",
       "after": "J4091",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T11:01Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-29T14:27Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T10:57Z",
-      "result": "parked for Chief: HOS 001 _C92tIJCk8A Layout 1 end screen saved and reload-verified at preserved 358542-364541 ms (5999 ms), playlist PLEbpfUzWzcXU removed, fixed AL_-qlWko_g upper-left + Subscribe lower-left, 20-seek pre-save Studio check clear, Public/Not Made for Kids/Altered Yes/Paid unset untouched/tests unchanged, channel:audit 80 videos 0 errors, check_all.sh PASS, HOS PR #831 (6cf377b7), desk #7254966414; awaiting elected Chief acceptance, PR merge, and closure of parent J4079",
+      "result": "Accepted. HOS PR #831 merged (a2eb5517). The reload read-back matches the J4091 ruling exactly: interval 358542-364541 ms unchanged, two elements (fixed video AL_-qlWko_g upper-left, Subscribe lower-left), playlist removed. 20 paused-seek clearance checks were made before saving, all other metadata is unchanged, and channel:audit gave 80 videos with 0 errors. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again').",
       "history": [
         {
           "at": "2026-11-29T10:57Z",
@@ -377706,6 +377697,21 @@
           "at": "2026-11-29T13:14Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:27Z",
+          "by": "claude",
+          "what": "done: Accepted. HOS PR #831 merged (a2eb5517). The reload read-back matches the J4091 ruling exactly: interval 358542-364541 ms unchanged, two elements (fixed video AL_-qlWko_g upper-left, Subscribe lower-left), playlist removed. 20 paused-seek clearance checks were made before saving, all other metadata is unchanged, and channel:audit gave 80 videos with 0 errors. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again')."
         }
       ],
       "remaining_action": "Awaiting elected Chief review/merge of HOS PR 831 and closure of J4079",
@@ -377713,32 +377719,9 @@
       "kind": "studio",
       "plain": "Moving the Germs film links so they leave the lesson and end card readable",
       "mini_only": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-11-29T11:13Z",
-        "by": "gemini",
-        "plan": [
-          "Run lint:package and verify fresh Studio baseline",
-          "Stage Layout 1 and inspect paused seeks across 358542-364541ms",
-          "Save end screen, reload and verify all fields",
-          "Run channel:audit and write receipts, stills and production-status.md",
-          "Run check_all.sh and open evidence PR",
-          "Post HOS desk report and park for Chief review"
-        ],
-        "note": "Posted HOS desk report #7254966414 linking J4091/J4079 and PR #831; parking J4094 for elected Chief acceptance and closu"
-      },
       "taskKeys": [
         "HOS:001"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief acceptance of the saved HOS 001 _C92tIJCk8A end-screen repair: HOS PR #831 is OPEN with no reviews or merge (checked 2026-11-29 via gh); parent J4079 still blocked. J4094 work itself is finished; do not reopen to redo the Studio save.",
-        "check_at": "2026-11-29T17:00:00Z",
-        "last_recheck": "J4099",
-        "checked_at": "2026-11-29T11:17:49+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-29T13:14Z"
     },
     {

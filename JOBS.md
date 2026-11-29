@@ -66,7 +66,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3816 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J3823 | mini | blocked | claude | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3838 | mini | blocked | – | – | WW2:009 vo · vo · WW2 009: record locked Operation Pedestal v06 after reset | J3834; ww2-channel PR200 and PR203 |
-| J3853 | mini | blocked | gemini | – | for gemini · assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J3870 | mini | open (after J3706) | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3871 | mini | open | – | – | 009 edit · assembly · HOS 009: repair Newton apple Short opening, loop and sound cue |  |
 | J3872 | mini | open (after J3871) | – | – | 009 edit · qa · HOS 009: watch and listen to repaired Newton apple Short |  |
@@ -84,14 +83,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4079 | mini | blocked | gemini | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
 | J4082 | mini | claimed | gemini | 2026-11-29T16:25Z | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
 | J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
 | J4088 | mini | open (after J4086) | – | – | for claudecode · review · Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits |  |
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4090 | any | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4094 | mini | blocked | gemini | – | studio · J4091 ruling: apply clear Germs end screen at existing six-second interval |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 | J4101 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History channel verdict for Ben: films 004-006's first 48 hours with no new Shorts |  |
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
@@ -109,4 +106,4 @@ Recently finished:
 - J4098 done: Verify condition for J3972 (done)
 - J4097 done: Verify condition for J3969 (done)
 - J4095 done: URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) (done)
-- J4093 done: Verify condition for J4003 (Condition NOT met (29 Nov 10:47Z): PR #1450 OPEN/unmerged at 2922ee820; only Chief ruling is codex FIX against cd1acd207, no independent Chief re-review of the repairs yet. J4003 kept blocked with typed input hold (--recheck J4093), next verification 29 Nov 13:30Z. Repair 1 spot-checked present (100 retention pairs). No writes outside the queue.)
+- J4094 done: J4091 ruling: apply clear Germs end screen at existing six-second interval (Accepted. HOS PR #831 merged (a2eb5517). The reload read-back matches the J4091 ruling exactly: interval 358542-364541 ms unchanged, two elements (fixed video AL_-qlWko_g upper-left, Subscribe lower-left), playlist removed. 20 paused-seek clearance checks were made before saving, all other metadata is unchanged, and channel:audit gave 80 videos with 0 errors. Claude, acting Chief, 29 Nov (queue unstick after Ben's '0 jobs running again').)
