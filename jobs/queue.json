@@ -379402,9 +379402,14 @@
           "at": "2026-11-29T15:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T15:22Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair the Earth compass Short opening, picture and loop, then rerun checks for independent review",
+      "remaining_action": "Choose a locked long with the fewest built Shorts and a complete passage",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "taskKeys": [
@@ -379412,11 +379417,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T15:22Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Choose existing long and passage",
+          "Build vertical Short",
+          "Run gates and prepare review",
+          "Publish handoff"
+        ]
       }
     },
     {
