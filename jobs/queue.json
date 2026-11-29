@@ -374867,22 +374867,27 @@
           "at": "2026-11-29T08:14Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed all three Orbit status-path reads assume the studio root; production channel resolver already supports the split."
+        },
+        {
+          "at": "2026-11-29T08:18Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Split early-live regression now passes both tests. Also fixed default upload-index lookup to use all registered channel checkouts; explicit-root behavior preserved."
         }
       ],
-      "remaining_action": "Update the tracker fixtures and verify the registered Orbit checkout",
+      "remaining_action": "Run the corrected split rehearsal and publish the result",
       "for": "codex",
       "plain": "Fix a test that only fails when the studio and the channels are in separate repos, so the move dry run can read zero again",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T08:14Z",
+        "at": "2026-11-29T08:18Z",
         "by": "codex",
         "plan": [
           "Inspect split-path failure",
           "Fix and run tracker tests",
           "Rehearse split and publish result"
         ],
-        "note": "Confirmed all three Orbit status-path reads assume the studio root; production channel resolver already supports the spl"
+        "note": "Split early-live regression now passes both tests. Also fixed default upload-index lookup to use all registered channel "
       },
       "taskKeys": [
         "OWB:020"
