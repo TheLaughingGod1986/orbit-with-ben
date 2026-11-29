@@ -347228,9 +347228,14 @@
           "at": "2026-11-29T14:47Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Verified 2/2 take-3 clips (rows 49 and 63) in archive_v01_retake2 with matching SHA-256s, built 4 contact sheets (0.5s full + 0.25s close for each), wrote RETAKE2_RECEIPT.json and SHEETS_INDEX.json (200/200 Flow cr, post-mint bal 22500, £0 cash, keep false)."
+        },
+        {
+          "at": "2026-11-29T14:49Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Updated 013 status.json, status_board.py --check PASS, check_all.sh ALL CHECKS PASS, pushed gemini/J3760-hos013-retake2 and opened HOS PR #832."
         }
       ],
-      "remaining_action": "Update 013 status.json, run status_board.py and check_all.sh, and open clean HOS PR",
+      "remaining_action": "Post receipts and contact sheets on HOS desk and park J3760 for Chief UAT review",
       "due": "2026-12-02T18:00:00Z",
       "kind": "video",
       "plain": "Mint 2 take-3 Veo 3.1 Quality clips for Darwin & Wallace rows 49 and 63 (200 cr max, before 5 Dec) after Chief still PASS",
@@ -347240,9 +347245,9 @@
       "for": "gemini",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-11-29T14:47Z",
+        "at": "2026-11-29T14:49Z",
         "by": "gemini",
         "plan": [
           "Verify Stage-1 PASS and hashes",
@@ -347252,7 +347257,7 @@
           "Update status and open HOS PR",
           "Post desk receipts and park for Chief UAT"
         ],
-        "note": "Verified 2/2 take-3 clips (rows 49 and 63) in archive_v01_retake2 with matching SHA-256s, built 4 contact sheets (0.5s f"
+        "note": "Updated 013 status.json, status_board.py --check PASS, check_all.sh ALL CHECKS PASS, pushed gemini/J3760-hos013-retake2 "
       }
     },
     {
