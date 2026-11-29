@@ -382182,21 +382182,27 @@
           "at": "2026-11-29T19:51Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T19:53Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Inputs and builder inspected; isolated HOS branch created. SAR PR 834 remains open. Required scratch offload found nothing eligible."
         }
       ],
-      "remaining_action": "Inspecting the apple Short build before resetting opening timestamps",
+      "remaining_action": "Rebuilding the opening and reusing the later segments and audio",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T19:51Z",
+        "at": "2026-11-29T19:53Z",
         "by": "codex",
         "plan": [
           "Inspect build and checks",
           "Rebuild opening and v05",
           "Verify and publish evidence"
-        ]
+        ],
+        "note": "Inputs and builder inspected; isolated HOS branch created. SAR PR 834 remains open. Required scratch offload found nothi"
       },
       "taskKeys": [
         "HOS:009"
