@@ -380633,22 +380633,27 @@
           "at": "2026-11-29T17:17Z",
           "by": "codex",
           "what": "step 1 of 3 done: Exact heads, four original samples, hashes and builder manifest located; media unchanged."
+        },
+        {
+          "at": "2026-11-29T17:18Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Sequential decoding proves shot two starts at frame 23, 0.766667s, before declared 0.8s. seg0 has 23 frames; mismatch exists before overlays. No validator repair demonstrated."
         }
       ],
-      "remaining_action": "Compare decoded frames and retained builder timestamps",
+      "remaining_action": "Write frame receipts and queue independent Chief decision",
       "kind": "assembly",
       "plain": "Find why one checked frame in the apple Short does not match its source",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T17:17Z",
+        "at": "2026-11-29T17:18Z",
         "by": "codex",
         "plan": [
           "Read exact evidence",
           "Trace failing frame",
           "Record findings and queue decision"
         ],
-        "note": "Exact heads, four original samples, hashes and builder manifest located; media unchanged."
+        "note": "Sequential decoding proves shot two starts at frame 23, 0.766667s, before declared 0.8s. seg0 has 23 frames; mismatch ex"
       },
       "taskKeys": [
         "HOS:009"
