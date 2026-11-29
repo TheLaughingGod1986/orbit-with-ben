@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4073 | mini | claimed | codex | 2026-11-29T11:11Z | 016 picture · chief · WW2 016: Chief recheck corrected closing graphic and thumbnail |  |
 | J4074 | mini | open | – | – | review · Verify condition for J4003 |  |
-| J4075 | mini | claimed | macbook-2 | 2026-11-29T11:08Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
