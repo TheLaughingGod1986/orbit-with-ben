@@ -380727,15 +380727,20 @@
           "at": "2026-11-29T17:27Z",
           "by": "codex",
           "what": "step 2 of 4 done: Compared both diverged files; added HOS uploadFor and optional package argument without changing auth or Buffer hooks; core sync reports full parity."
+        },
+        {
+          "at": "2026-11-29T17:30Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Offline validation complete: OWB 240 tests plus typecheck/lint; HOS 203 offline tests plus typecheck, check_all and 370 Python tests. Full core parity passes. Four HOS full-suite tests require unavailable local database."
         }
       ],
-      "remaining_action": "Running offline tests for both channel adapters and the shared publishing code",
+      "remaining_action": "Opening paired code reviews and checking their automated results",
       "kind": "assembly",
       "plain": "Repair the shared upload code so both channels keep their correct settings",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-29T17:27Z",
+        "at": "2026-11-29T17:30Z",
         "by": "codex",
         "plan": [
           "Compare publishing contracts",
@@ -380743,7 +380748,7 @@
           "Run offline checks",
           "Open paired reviews"
         ],
-        "note": "Compared both diverged files; added HOS uploadFor and optional package argument without changing auth or Buffer hooks; c"
+        "note": "Offline validation complete: OWB 240 tests plus typecheck/lint; HOS 203 offline tests plus typecheck, check_all and 370 "
       }
     },
     {
