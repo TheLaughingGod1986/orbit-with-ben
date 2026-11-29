@@ -382026,17 +382026,22 @@
           "at": "2026-11-29T18:44Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4140; checking J4095 outcome and live Studio/Data API status for RtEMDrfeKR8"
+        },
+        {
+          "at": "2026-11-29T18:45Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: YouTube Data API read-only check confirms RtEMDrfeKR8 is Private with NO publishAt (0 views, 0 likes), intentionally unscheduled in J4095 at 11:18Z before 12:30Z; PR #223 only updated status.json, leaving UPLOADS.json without unscheduledAt"
         }
       ],
-      "remaining_action": "Verify whether RtEMDrfeKR8 is Public or paused Private per J4095, then read Studio details and analytics",
+      "remaining_action": "Confirm snapshot and check whether Studio readback is needed, then record accurate outcome",
       "due": "2026-11-29T20:43:00Z",
       "kind": "studio",
       "launch": "RtEMDrfeKR8@6",
       "plain": "Check how \"B-29 vs the Atomic Bomb: Which Cost More?\" is doing 6 hours after it went live",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-29T18:44Z",
+        "at": "2026-11-29T18:45Z",
         "by": "gemini",
         "plan": [
           "Check video live state and Studio details",
@@ -382044,7 +382049,7 @@
           "Record findings or handle paused-Private state",
           "Report and finish or park for Chief"
         ],
-        "note": "Claimed J4140; checking J4095 outcome and live Studio/Data API status for RtEMDrfeKR8"
+        "note": "YouTube Data API read-only check confirms RtEMDrfeKR8 is Private with NO publishAt (0 views, 0 likes), intentionally uns"
       },
       "taskKeys": [
         "WW2:003"
