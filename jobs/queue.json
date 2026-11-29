@@ -373837,9 +373837,14 @@
           "at": "2026-11-29T00:05Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T00:06Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Checked 29 Nov ~00:10Z: OWB #1425 + HOS #822 open/unmerged; J3972, J3871 blocked; J3872 open; HOS 811/814/820/821 draft"
         }
       ],
-      "remaining_action": "Check whether the HOS 009 apple Short repair has landed",
+      "remaining_action": "Record the unmet condition on the apple Short job and finish",
       "kind": "review",
       "recheck_of": "J3816",
       "due": "2026-11-29T01:03:48+00:00",
@@ -373853,15 +373858,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T00:05Z",
+        "at": "2026-11-29T00:06Z",
         "by": "claudecode",
         "plan": [
           "Read original job and evidence",
           "Check PRs and dependent jobs",
           "Record result and finish"
-        ]
+        ],
+        "note": "Checked 29 Nov ~00:10Z: OWB #1425 + HOS #822 open/unmerged; J3972, J3871 blocked; J3872 open; HOS 811/814/820/821 draft"
       },
       "taskKeys": [
         "HOS:009"
