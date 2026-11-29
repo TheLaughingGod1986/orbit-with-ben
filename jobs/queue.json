@@ -376823,18 +376823,28 @@
           "at": "2026-11-29T10:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T10:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4090; reviewing J4052 baseline and queued follow-up jobs"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Run channel:audit and check open HOS fix jobs and prior live_fixes baseline",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T10:23Z",
+        "of": 4,
+        "at": "2026-11-29T10:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run channel:audit and check open HOS fix jobs",
+          "Audit live & scheduled HOS API listings (chapters, sources, links, metadata)",
+          "Read-only Studio CDP check (end screens, Related, paid promo, pinned comments)",
+          "Write report in HOS worktree, open PR, post desk report & conclude J4090"
+        ],
+        "note": "Claimed J4090; reviewing J4052 baseline and queued follow-up jobs"
       }
     }
   ],
