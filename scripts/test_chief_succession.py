@@ -418,3 +418,27 @@ class DelegatedChief(ChiefTestCase):
         self.assertEqual(cr.acting(later)[1], 'gemini')
         self.assertEqual(cr.delegated_from('gemini', later, j), '')
         self.assertTrue(cr.elected_for('gemini', later, j))  # elected in its own right once the override ends
+
+class StaleChiefDispatch(ChiefTestCase):
+    def test_stale_open_chief_job_wakes_independent_delegate_with_scoped_authority(self):
+        j = {'id':'J41460', 'title':'Review code', 'kind':'chief', 'needs':'mini', 'status':'open',
+             'created_at':cr.iso(T0-61*MIN), 'history':[]}
+        self.queue([j])
+        calls=[]
+        with mock.patch.object(cr,'run_cli',side_effect=lambda a,p,c,m:(calls.append((a,p)) or (0,'done'))), mock.patch.object(cr,'reroute_work',return_value=[]):
+            cr.cmd_run(T0)
+        self.assertEqual(calls[0][0], 'claudecode')
+        self.assertIn('J41460 ONLY', calls[0][1])
+        self.assertIn('claim only J41460', calls[0][1])
+
+    def test_stale_parked_review_wakes_delegate_as_review_not_worker_job(self):
+        j = {'id':'J41461', 'title':'Review code', 'kind':'assembly', 'needs':'mini', 'status':'blocked',
+             'result':'parked for Chief: merge', 'history':[{'at':cr.iso(T0-61*MIN),'by':'codex','what':'blocked: parked for Chief'}]}
+        self.queue([j])
+        calls=[]
+        with mock.patch.object(cr,'run_cli',side_effect=lambda a,p,c,m:(calls.append((a,p)) or (0,'done'))), mock.patch.object(cr,'reroute_work',return_value=[]):
+            cr.cmd_run(T0)
+        self.assertEqual(calls[0][0], 'claudecode')
+        self.assertIn('CHIEF REVIEW PRIORITY', calls[0][1])
+        self.assertIn('J41461 ONLY', calls[0][1])
+        self.assertEqual(sum('CHIEF REVIEW PRIORITY' in p for _,p in calls), 1)

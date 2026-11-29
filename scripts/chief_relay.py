@@ -775,6 +775,93 @@ CHIEF_RUNS = {"claude": {"cloud", "any"}}
 DELEGABLE_NEEDS = {"mini", "gemini"}
 
 
+def chief_wait_since(job):
+    """Start of the current Chief wait; escalation notices never reset the clock."""
+    history = job.get("history") or []
+    prefixes = ("blocked",) if workflow.is_review(job) else ("added", "reopened", "released")
+    stamps = [workflow.timestamp(h.get("at")) for h in history
+              if str(h.get("what") or "").startswith(prefixes)]
+    return next((t for t in reversed(stamps) if t), None) or workflow.timestamp(job.get("created_at") or job.get("addedAt"))
+
+
+def chief_handoff_excluded(job):
+    text = " ".join(str(job.get(k) or "") for k in ("title", "body", "result")).lower()
+    if (job.get("needs") == "ben" or job.get("awaits_ben") or job.get("id") == "J3962"
+            or any(w in text for w in ("elected chief only", "engine move", "live operation", "ben's watch",
+                                      "ben’s watch", "ben's login", "ben’s login", "needs ben to", "requires ben", "spend money"))
+            or (job.get("hold") or {}).get("type") == "ben"):
+        return True
+    return False
+
+
+def stale_chief_job(job, at):
+    if chief_handoff_excluded(job):
+        return False
+    since = chief_wait_since(job)
+    return bool((workflow.is_review(job) or (workflow.role_job(job) and job.get("status") == "open"))
+                and since and at - since > dt.timedelta(minutes=float(os.environ.get("CHIEF_HANDOFF_MIN", "60"))))
+
+
+def stale_chief_delegate(at, job, data=None, available=None, capabilities=None):
+    """J4146: independent, capable and free Mini reviewer, for this job only."""
+    # Keep the one-job delegation while its launched reviewer records the decision.
+    if job.get("status") == "claimed":
+        claim = next((h for h in reversed(job.get("history") or []) if h.get("what", "").startswith("claimed")), None)
+        if claim and "delegated_from:" in claim.get("what", "") and claim.get("by") == job.get("by"):
+            return claim["by"]
+    if not stale_chief_job(job, at):
+        return ""
+    data = data if data is not None else read_json(STUDIO / "jobs" / "queue.json") or {}
+    rows = data.get("jobs", [])
+    by_id = {j["id"]: j for j in rows}
+    if workflow.external_hold(job, at) or workflow.dependency_problem(job, by_id):
+        return ""
+    producers = set()
+    current, visited = job, set()
+    while current and current.get("id") not in visited:
+        visited.add(current.get("id"))
+        producers.update(h.get("by") or h.get("agent") for h in current.get("history", [])
+                         if not str(h.get("what") or "").startswith(("added", "escalated")))
+        if current.get("by"):
+            producers.add(current["by"])
+        current = by_id.get(current.get("after"))
+    busy = {j.get("by") for j in rows if j.get("status") == "claimed"}
+    busy.update(e.get("worker") for e in workflow.leases(current_execution(at)) if e.get("job") != job.get("id")
+                if workflow.timestamp(e.get("expiresAt")) and workflow.timestamp(e["expiresAt"]) > at)
+    caps = worker_capabilities() if capabilities is None else capabilities
+    for agent in ("claudecode", "gemini", "codex"):
+        if agent in producers or agent in busy or (available is not None and agent not in available):
+            continue
+        if state_of(agent, at)[0] and not workflow.capability_problem(job, agent, at, caps):
+            return agent
+    return ""
+
+
+def stale_dispatch_delegate(at, job, data, available):
+    # None preserves normal selection; empty means a stale sign-off has no safe delegate.
+    if not stale_chief_job(job, at):
+        return None
+    agent = stale_chief_delegate(at, job, data, available)
+    if agent and workflow.is_review(job) and not due_chief_reviews([job], agent, at):
+        return ""
+    return agent
+
+
+def idle_reason(rows, at):
+    chief = [j for j in rows if j.get("status") in ("open", "blocked")
+             and (workflow.role_job(j) or workflow.is_review(j))]
+    parts = []
+    if chief:
+        ages = [(at-t).total_seconds() for j in chief if (t := chief_wait_since(j))]
+        minutes = int(max(ages, default=0) // 60)
+        parts.append(f"{len(chief)} waiting on a Chief review (oldest {minutes//60} h {minutes%60} m)")
+    for kind, label in (("credits", "credits"), ("date", "dates"), ("ben", "Ben")):
+        count = sum(j.get("status") in ("open", "blocked") and (j.get("hold") or {}).get("type") == kind for j in rows)
+        if count:
+            parts.append(f"{count} waiting on {label}")
+    return "Idle: " + (", ".join(parts) or "no eligible work; see queue holds and worker availability")
+
+
 def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     """(stand-in, elected Chief) for this role job, or ("", "") when nothing is delegated.
 
@@ -782,6 +869,12 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     below it in the same chain that is up on the Mini is the delegated Chief for that job only: the Chief's authority
     for it (claim, PASS, merge, close) and nothing more. Ben's gates and the Never list are unchanged. `acted` is an
     acting() result the caller already has: one queue scan asks for the acting Chief once (test_refill)."""
+    if job and chief_handoff_excluded(job):
+        return "", ""
+    if job and (stale_chief_job(job, at) or (job.get("status") == "claimed" and any("delegated_from:" in h.get("what", "") for h in job.get("history", [])))):
+        elected = (acted if acted is not None else acting(at, job_chain(job)))[1]
+        delegate = stale_chief_delegate(at, job)
+        return (delegate, elected) if delegate and elected else ("", "")
     if not job or not workflow.role_job(job) or job.get("needs") not in DELEGABLE_NEEDS:
         return "", ""
     slug = job_chain(job)
@@ -808,6 +901,8 @@ def elected_for(agent: str, at: dt.datetime, job: dict | None) -> bool:
     """True when `agent` is the Chief for this job's channel, or its delegated Chief for this job (delegated_from).
     A home-channel job calls the two-argument check, so existing stand-ins keep working."""
     slug = job_chain(job)
+    if workflow.is_review(job or {}) and stale_chief_job(job, at):
+        return bool(delegated_from(agent, at, job))
     if (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at)):
         return True
     return bool(delegated_from(agent, at, job))
@@ -879,7 +974,9 @@ def record_chief_attempt(job: dict, agent: str, at: dt.datetime) -> None:
 def review_progress(agent: str, job: str, step: int, note: str, at: dt.datetime) -> None:
     active = read_json(d("active.json")) or {}
     slug = active.get("chain")
-    elected = is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at)
+    queue = read_json(STUDIO / "jobs" / "queue.json") or {}
+    row = next((j for j in queue.get("jobs", []) if j.get("id") == job), None)
+    elected = elected_for(agent, at, row) if row else (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at))
     if not elected or active.get("agent") != agent or active.get("job") != job or not active.get("expiresAt") or parse(active["expiresAt"]) <= at:
         raise ValueError("Only the elected Chief may update its active review")
     if not 0 <= step <= 3:
@@ -1325,7 +1422,7 @@ def heartbeat_doc(at: dt.datetime, state: str, agent: str = "", note: str = "") 
     and who the acting Chief is (Claude's hourly run reads it to know whether the Chief work is its own)."""
     chief = (read_json(d("current.json")) or {}).get("agent") or ""
     chain_rows = (read_json(d("chain.json")) or {}).get("rows") or []
-    return {"at": iso(at), "state": state, "agent": agent, "note": note[:200], "host": "mac-mini", "chief": chief,
+    return {"at": iso(at), "state": state, "agent": agent, "note": (idle_reason((read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs", []), at) if state == "idle" else note)[:500], "host": "mac-mini", "chief": chief,
             "chain": chain_rows, "workers": worker_rows(at)}
 
 
@@ -2001,18 +2098,18 @@ def keep_busy() -> list:
 
 
 def escalate_stale() -> None:
-    """A review parked for Chief past CHIEF_STALE_H hours (default 2) is posted once on #99 for the Chief. Parking
+    """Post stale reviews on the current studio thread, including their eligible delegate. Parking
     holds only that job; every other job keeps running."""
     try:
         r = subprocess.run([sys.executable, str(STUDIO / "scripts" / "refill.py"), "escalate", "--git",
-                            "--hours", os.environ.get("CHIEF_STALE_H", "2")], cwd=str(STUDIO),
+                            "--hours", str(float(os.environ.get("CHIEF_HANDOFF_MIN", "60")) / 60)], cwd=str(STUDIO),
                            capture_output=True, text=True, timeout=180)
     except (OSError, subprocess.SubprocessError) as e:
         log(f"escalate failed: {e}")
         return
     lines = [x for x in r.stdout.splitlines() if x.strip()]
     if lines:
-        notify("[relay] @Chief stale reviews (parked over " + os.environ.get("CHIEF_STALE_H", "2") + " h): "
+        notify("[relay] @Chief stale reviews (waiting over " + os.environ.get("CHIEF_HANDOFF_MIN", "60") + " min): "
                + "; ".join(lines))
 
 
@@ -2414,7 +2511,8 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             return 0
         selection = workflow.select_dispatch(data, at, leader, up_slot, lambda j, workers: routing.preferred_worker(j, workers) or next(iter(sorted(workers)), ""),
                                              review_ids={j["id"] for j in chief_reviews}, execution=current_execution(at),
-                                             exclude=attempted, capabilities=worker_capabilities())
+                                             exclude=attempted | reviewed, capabilities=worker_capabilities(),
+                                             delegate=lambda j: stale_dispatch_delegate(at, j, data, up_slot))
         if selection and selection.get("job") and desk_blocked(selection["job"], at, slot):
             log(f"desk-lock: {selection['job']['id']} needs {desk_resource(selection['job'])}, already held; leaving it")
             attempted.add(selection["job"]["id"])
@@ -2455,7 +2553,8 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             not last_wake or (at - last_wake) >= dt.timedelta(minutes=int(os.environ.get("CHIEF_SWEEP_MIN", "120"))))
         if worker_only:
             sweep = False
-        reviews = chief_reviews if who == leader and not worker_only else []
+        reviews = ([selection["job"]] if review_due and selection else
+                   chief_reviews if who == leader and not worker_only else [])
         review_work = bool(reviews and review_due)
         if not queue_has_work(who) and not sweep and not review_work:
             ago = f"{int((at - last_wake).total_seconds() // 60)} min ago" if last_wake else "never"
@@ -2524,8 +2623,19 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                        "In step 3 skip the channel check and the desk inbox: do only the job "
                        "`jobs.py next` gives you. If it exits 10, stop without posting")
         auth_leader = guest_who if guest_job else leader
+        authority_job = reviews[0] if review_work else job
+        delegated = delegated_from(who, at, authority_job)
+        if delegated:
+            why = (f"You are delegated Chief for {authority_job['id']} only, from {delegated}. "
+                   "Review independently, check privacy and green CI before merging, and record the decision. "
+                   "Ben's watch, money, login and irreversible-action gates remain. Never release other jobs' holds.")
+            auth_leader = who
         prompt = PROMPT.format(name=NAMES.get(who, who), agent=who, why=why,
-                               authority=authority_prompt(who, auth_leader, guest_job),
+                               authority=(f"You are delegated Chief from {delegated} for {authority_job['id']} ONLY (J4146). "
+                                          "You may review, PASS, merge with privacy checks and green CI, and record a ruling for this job. "
+                                          "Never release another job’s holds. Ben’s watch, money, logins, failed gates and irreversible actions remain protected. "
+                                          "Use your own agent id and check the current delegation before a protected call."
+                                          if delegated else authority_prompt(who, auth_leader, guest_job)),
                                priority=priority + ("\n" + approval_summary(approval_round(at)) if who == auth_leader else ""),
                                role="the elected acting Chief" if who == auth_leader else "a specialist worker",
                                **brief_channels(who))
