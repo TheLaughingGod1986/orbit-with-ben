@@ -378484,16 +378484,21 @@
           "at": "2026-11-29T13:24Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected PR #224 diff and Codex review (5 corrections). Confirmed original 12:42-12:54Z J3928 raw captures were not archived on disk; proceeding to fresh read-only Studio capture labeled as later capture."
+        },
+        {
+          "at": "2026-11-29T13:41Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Completed fresh read-only Studio capture (13:32-13:40Z, port 9223, restored to OWB UC_esArsDKd3GJvOkeO0DUog; 64 local sanitized files hashed in ~/_desk/J4104/SHA256SUMS.txt). Reconciled EXTERNAL_VIEWS vs ENGAGED_VIEWS (VIEWS) vs EXTERNAL_WATCH_TIME vs AVERAGE_WATCH_TIME cohorts on both longs, verified all YT_RELATED detail rows and SHORTS=0."
         }
       ],
-      "remaining_action": "Running fresh read-only Studio capture for both Shorts and both longs, saving local evidence and SHA-256 hashes",
+      "remaining_action": "Updating PR #224 reports and studio/LEARNINGS.md with reconciled cohorts, exact date bounds, qualified attribution, and sanitized evidence",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence on whether the two history Shorts brought viewers to their full films",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-29T13:24Z",
+        "at": "2026-11-29T13:41Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 224 and local evidence",
@@ -378502,7 +378507,7 @@
           "Queue U-boat 7d read job on 4 Dec",
           "Push PR 224 fixes and park for Chief review"
         ],
-        "note": "Inspected PR #224 diff and Codex review (5 corrections). Confirmed original 12:42-12:54Z J3928 raw captures were not arc"
+        "note": "Completed fresh read-only Studio capture (13:32-13:40Z, port 9223, restored to OWB UC_esArsDKd3GJvOkeO0DUog; 64 local sa"
       },
       "taskKeys": [
         "WW2:001",
