@@ -1,5 +1,5 @@
 {
-  "next_id": 4094,
+  "next_id": 4095,
   "jobs": [
     {
       "id": "J0001",
@@ -377234,6 +377234,37 @@
       "taskKeys": [
         "OWB:032"
       ]
+    },
+    {
+      "id": "J4094",
+      "title": "J4091 ruling: apply clear Germs end screen at existing six-second interval",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex ruling 29 Nov 2026 on J4091, HOS PR830. Implement the sole remaining Germs end-screen repair for parent J4079. Follow 00_Brand/Channel-Setup/audits/live_fixes/2026-11-29_J4091_CHIEF.md and the one-film STUDIO_PLAYBOOK section 9 exception. HOS 001 _C92tIJCk8A only: preserve startMs 358542, endMs 364541, durationMs 5999; remove optional playlist PLEbpfUzWzcXU; keep fixed related AL_-qlWko_g at left 0.022807, top 0.130841, width 0.322807; Subscribe left 0.022807, top 0.549065, width 0.154386 (Layout 1). Do not extend to 20 seconds or select the 5.0/6.541 second alternatives.\n\nUse Studio specialist chain, normal writer lock and reuse_page, verified HOS channel UCXp7HkBIl1LgaznXuZHJyRg. Run lint:package first. Verify fresh baseline against receipts. Before save inspect actual Studio elements on paused seeks at exact interval endpoints, each scene/label transition and at least every 0.5 s throughout the interval. Teaching objects, INVISIBLE and end-card words must stay clear, elements non-overlapping. Mock outlines alone are insufficient. If any collision, baseline drift or test-reset prompt, discard and return exact evidence; no renewed broad search.\n\nSave only the end-screen configuration; reload and record target, two elements, coordinates, exact start/end/duration, Not Made for Kids, Public, Altered Yes and tests unchanged. Paid-promotion state is read-only here (J4090 owns its separate finding). No title/thumbnail/description/caption/card/privacy/schedule/manifest/Buffer/other-video changes. No recut, reupload, public watch page or spend.\n\nRun channel:audit (zero errors); record sanitized before/after receipts, still evidence, pasted checks and production-status.md in clean HOS worktree; check_all.sh and one evidence PR. Report to HOS desk from own id, link J4091/J4079. Park result for elected Chief to accept saved repair and close parent J4079; do not close parent yourself. Scope 20 active minutes; if blocked preserve live state and give concrete cause. This job becomes ready immediately after J4091 ruling closes; no date delay.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4091",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T10:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T10:57Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply and verify the approved Germs end-screen layout",
+      "due": "2026-11-30T18:00:00Z",
+      "kind": "studio",
+      "plain": "Moving the Germs film links so they leave the lesson and end card readable",
+      "mini_only": true
     }
   ],
   "focus": [
