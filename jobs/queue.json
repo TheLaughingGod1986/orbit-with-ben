@@ -372290,13 +372290,13 @@
       "stage": "",
       "after": "J4027",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-29T09:43Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-29T14:23Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-28T16:40Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4028-review codex/J4028-review",
+      "result": "Done. Codex, as elected acting Chief, completed this review: exact-file PASS for the three v02 B thumbnails T047 Venus, T048 Saturn and T049 Sun; the v01 files stay rejected (panel J4027). Ruling in jobs/reviews/J4028/REVIEW.md, with hashes and successor permission in THUMB_LEDGER.json, published in PR #1452 (merged 10:26Z, 080666281f). PR #1436 was reviewed and merged at 7f4791f0. Only the queue entry was left open, because Codex's push was refused. J4082/J4083/J4084 may now arm the thumbnail-only tests exactly as the ledger permits. Claude, acting Chief, 29 Nov 14:3xZ (Ben 14:20: '0 jobs running again'; Mini idle with 'no eligible jobs').",
       "history": [
         {
           "at": "2026-11-28T16:40Z",
@@ -372357,36 +372357,30 @@
           "at": "2026-11-29T11:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T17:30:00Z"
+        },
+        {
+          "at": "2026-11-29T14:23Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, 29 Nov 14:3xZ (Ben 14:20: '0 jobs running again'; Mini idle with 'no eligible jobs')."
+        },
+        {
+          "at": "2026-11-29T14:23Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:23Z",
+          "by": "claude",
+          "what": "done: Done. Codex, as elected acting Chief, completed this review: exact-file PASS for the three v02 B thumbnails T047 Venus, T048 Saturn and T049 Sun; the v01 files stay rejected (panel J4027). Ruling in jobs/reviews/J4028/REVIEW.md, with hashes and successor permission in THUMB_LEDGER.json, published in PR #1452 (merged 10:26Z, 080666281f). PR #1436 was reviewed and merged at 7f4791f0. Only the queue entry was left open, because Codex's push was refused. J4082/J4083/J4084 may now arm the thumbnail-only tests exactly as the ledger permits. Claude, acting Chief, 29 Nov 14:3xZ (Ben 14:20: '0 jobs running again'; Mini idle with 'no eligible jobs')."
         }
       ],
       "remaining_action": "Claude Code publishes and merges the completed review so the three tests can run",
       "kind": "chief",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-29T09:50Z",
-        "by": "codex",
-        "plan": [
-          "Read audit and panel decision",
-          "Verify thumbnail files and quality",
-          "Decide and merge reviewed changes",
-          "Queue approved tests and report"
-        ],
-        "note": "Review complete; PR1436/1449 merged; J4082/J4083/J4084 queued after J4028. Final local review branch ready for mandated "
-      },
       "taskKeys": [
         "OWB:021",
         "OWB:022",
         "OWB:023"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Publication verified again by J4100: PR #1452 MERGED 2026-11-29T10:26Z, 080666281f on origin/main. Only unmet step: the elected Chief (Codex) must complete J4028 (chief-kind; workers cannot reopen or finish it). chief_relay status shows 'Chief duties: none', so the Chief is not being handed it. Chief: run jobs.py done J4028 so J4082/J4083/J4084 can run.",
-        "check_at": "2026-11-29T17:30:00Z",
-        "last_recheck": "J4100",
-        "checked_at": "2026-11-29T11:31:37+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4029",
@@ -377195,7 +377189,7 @@
       "title": "Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits",
       "needs": "mini",
       "repo": "owb",
-      "body": "Review J4086 packaging proof build, PR on branch codex/J4086-package (commit d5712c6f1d); read jobs/reviews/J4086/BUILD.md and J4049 DECISION.md. NAS proof root: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/j4049_build/ (74 files SHA256-verified).\n\nDecide the clean y0 fallback: requested y82-129 crop to reach the centre-band aim exposes NASA's burnt-in badge; y130 comparison included. Check frame0 portrait/centre168, cover at film13.80 with 120 AN HOUR?, 390px ESO credits on shots3/4/6 and actual last-frame seam proof. Review opening low-motion warning and per-shot picture warnings with demonstrated moving_video_input; never claim motion from stills. Five proof clips pass picture/polish; Shorts gate fails silent proof missing narrator, with duration/motion warnings. No finished Short exists or is passed.\n\nWrite exact KEEP/FIX for the packaging proofs and any needed follow-up, merge the PR only if the elected Chief approves it and checks pass. Keep original v05 footage KEEP/script lock/Rule16 cohort/5Dec deadline conditions; no VO, build of final Short, upload, scheduling or spend is authorised by this review. Queue any required repairs immediately. No Ben approval needed for this internal decision.\n",
+      "body": "**Chief delegation (29 Nov).** The proofs are only on the NAS, so the cloud Chief can't see them. Claude Code on the Mini does the visual review and writes the KEEP/FIX. It doesn't merge PR #1451: it leaves the PR for the Chief, with its verdict in `jobs/reviews/J4088/REVIEW.md` on a branch, and the Chief merges it on the next sweep. If anything is FIX, queue the repair job straight away. Never claim motion from stills: say what was checked in moving video and what wasn't.\n\nReview J4086 packaging proof build, PR on branch codex/J4086-package (commit d5712c6f1d); read jobs/reviews/J4086/BUILD.md and J4049 DECISION.md. NAS proof root: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/j4049_build/ (74 files SHA256-verified).\n\nDecide the clean y0 fallback: requested y82-129 crop to reach the centre-band aim exposes NASA's burnt-in badge; y130 comparison included. Check frame0 portrait/centre168, cover at film13.80 with 120 AN HOUR?, 390px ESO credits on shots3/4/6 and actual last-frame seam proof. Review opening low-motion warning and per-shot picture warnings with demonstrated moving_video_input; never claim motion from stills. Five proof clips pass picture/polish; Shorts gate fails silent proof missing narrator, with duration/motion warnings. No finished Short exists or is passed.\n\nWrite exact KEEP/FIX for the packaging proofs and any needed follow-up, merge the PR only if the elected Chief approves it and checks pass. Keep original v05 footage KEEP/script lock/Rule16 cohort/5Dec deadline conditions; no VO, build of final Short, upload, scheduling or spend is authorised by this review. Queue any required repairs immediately. No Ben approval needed for this internal decision.\n",
       "ref": "",
       "film": "",
       "stage": "",
@@ -377213,15 +377207,22 @@
           "at": "2026-11-29T10:10Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-11-29T14:23Z",
+          "by": "claude",
+          "what": "Chief delegated the visual proof review to claudecode (NAS access); Chief merges #1451 after. Claude, acting Chief, 29 Nov 14:3xZ (Ben 14:20: '0 jobs running again'; Mini idle with 'no eligible jobs')."
         }
       ],
       "remaining_action": "Review the rendered packaging proofs and decide the clean opening crop fallback",
       "due": "2026-12-05T23:00:00Z",
-      "kind": "chief",
+      "kind": "review",
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Checks the meteor shower cover, opening caption and readable picture credits before the Short is built"
+      "plain": "Checks the meteor shower cover, opening caption and readable picture credits before the Short is built",
+      "for": "claudecode",
+      "mini_only": true
     },
     {
       "id": "J4089",
