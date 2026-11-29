@@ -371865,13 +371865,13 @@
       "stage": "",
       "after": "J4027",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T09:43Z",
-      "eta": "2026-11-29T11:43Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-28T16:40Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4028-review codex/J4028-review",
       "history": [
         {
           "at": "2026-11-28T16:40Z",
@@ -371907,6 +371907,11 @@
           "at": "2026-11-29T09:50Z",
           "by": "codex",
           "what": "step 4 of 4 done: Review complete; PR1436/1449 merged; J4082/J4083/J4084 queued after J4028. Final local review branch ready for mandated Claude Code publication."
+        },
+        {
+          "at": "2026-11-29T09:50Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4028-review codex/J4028-review"
         }
       ],
       "remaining_action": "Claude Code publishes and merges the completed review so the three tests can run",
@@ -371928,7 +371933,12 @@
         "OWB:021",
         "OWB:022",
         "OWB:023"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4028-review codex/J4028-review",
+        "check_at": "2026-11-29T15:50:23+00:00"
+      }
     },
     {
       "id": "J4029",
