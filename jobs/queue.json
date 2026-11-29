@@ -382187,22 +382187,27 @@
           "at": "2026-11-29T19:53Z",
           "by": "codex",
           "what": "step 1 of 3 done: Inputs and builder inspected; isolated HOS branch created. SAR PR 834 remains open. Required scratch offload found nothing eligible."
+        },
+        {
+          "at": "2026-11-29T19:54Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Opening now decodes to 24 frames from PTS zero. All later segments, VO, SFX and caption images match v04 hashes. Unmodified candidate correspondence MAEs 4.7596,5.1643,0.7488,0.4795; formal SAR gate waits J4122."
         }
       ],
-      "remaining_action": "Rebuilding the opening and reusing the later segments and audio",
+      "remaining_action": "Running gates and preparing the v05 evidence for review",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-29T19:53Z",
+        "at": "2026-11-29T19:54Z",
         "by": "codex",
         "plan": [
           "Inspect build and checks",
           "Rebuild opening and v05",
           "Verify and publish evidence"
         ],
-        "note": "Inputs and builder inspected; isolated HOS branch created. SAR PR 834 remains open. Required scratch offload found nothi"
+        "note": "Opening now decodes to 24 frames from PTS zero. All later segments, VO, SFX and caption images match v04 hashes. Unmodif"
       },
       "taskKeys": [
         "HOS:009"
