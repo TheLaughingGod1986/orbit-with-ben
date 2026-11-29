@@ -382701,15 +382701,20 @@
           "at": "2026-11-29T21:00Z",
           "by": "codex",
           "what": "step 4 of 5 done: Chief approved and merged PR 1470; full Python and JS validation and CI passed. Deployment remains."
+        },
+        {
+          "at": "2026-11-29T21:01Z",
+          "by": "codex",
+          "what": "step 5 of 5 done: Merged PR 1470 as ac428253ee; Cloudflare deployment 4cb490b4 complete, live version ead51528a8ca9281 matches clean build. All four README routes return 200; root and tracker have noindex,nofollow. Live HTML and published board data contain idle reason."
         }
       ],
-      "remaining_action": "Deploy the approved board change and check the live page",
+      "remaining_action": "Review and deployment complete",
       "due": "2026-11-30T18:00:00Z",
       "urgent": 4,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-11-29T21:00Z",
+        "at": "2026-11-29T21:01Z",
         "by": "codex",
         "plan": [
           "Read relay code",
@@ -382718,7 +382723,7 @@
           "Tests + AGENTS.md line",
           "PR for Chief + deploy"
         ],
-        "note": "Chief approved and merged PR 1470; full Python and JS validation and CI passed. Deployment remains."
+        "note": "Merged PR 1470 as ac428253ee; Cloudflare deployment 4cb490b4 complete, live version ead51528a8ca9281 matches clean build"
       }
     },
     {
