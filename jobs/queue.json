@@ -373987,13 +373987,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T01:08Z",
-      "eta": "2026-11-29T02:08Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T01:06Z",
-      "result": "",
+      "result": "Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN).",
       "history": [
         {
           "at": "2026-11-29T01:06Z",
@@ -374024,6 +374024,11 @@
           "at": "2026-11-29T01:11Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: 3 OWB Shorts gated: all PASS (9/9). HOS newest packs already gated. Report #1353 7248624028"
+        },
+        {
+          "at": "2026-11-29T01:12Z",
+          "by": "claudecode",
+          "what": "done: Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN)."
         }
       ],
       "remaining_action": "Done",
@@ -374055,7 +374060,8 @@
         "OWB:032",
         "HOS:009",
         "HOS:008"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7248624028"
     }
   ],
   "focus": [
