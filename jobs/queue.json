@@ -177684,13 +177684,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claude",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-04T11:49Z",
-      "result": "Waiting for: Sun 29 Nov 2026 18:00Z reached (14 days after 026 long public)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-04T11:49Z",
@@ -177716,6 +177716,11 @@
           "at": "2026-11-29T18:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T07:00:00Z"
+        },
+        {
+          "at": "2026-11-29T18:09Z",
+          "by": "codex",
+          "what": "reopened: J4135 Chief ruling KEEP / condition satisfied. Snapshot 05_Analytics/owb/snapshots/2026-11-29.json taken 06:40:11.295Z records c5AdqQsnnys public since 2026-11-15T18:00:37Z; J2908 corroborates actual publication. Fourteen days elapsed 2026-11-29T18:00:37Z, before this review. Read-only scope has no unmet Ben or publishing approval. Follow-up: run Rule 17 readout using aEfdxex__Bo, dH_yCRmzkMo, aAUgIGEuPwQ; state analytics window (current snapshot through 27 Nov), use matched views/subscribers windows, and verify Related receipts rather than pending_studio metadata. Missing traffic-source data is unavailable, not zero. No new external wait required; this releases analysis only."
         }
       ],
       "remaining_action": "Chief: jobs.py reopen J2021, then run the Rule 17 026 readout",
@@ -177727,15 +177732,7 @@
           "by": "claude",
           "what": "claimed to record a date/dependency hold"
         }
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4135, 18:03Z 29 Nov): 026 long c5AdqQsnnys public since 2026-11-15T18:00:37Z (snapshots/2026-11-29.json + J2908 receipt), 14 days ended 18:00:37Z today. Chief to reopen J2021 (reads-only, no Ben gate). Measure the replacement Short ids aEfdxex__Bo, dH_yCRmzkMo, aAUgIGEuPwQ; the 30 Nov 06:40Z snapshot gives analytics to about 28 Nov.",
-        "check_at": "2026-11-30T07:00:00Z",
-        "last_recheck": "J4135",
-        "checked_at": "2026-11-29T18:03:23+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J2022",
