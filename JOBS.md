@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4058 | mini | open | – | – | review · Verify condition for J3760 |  |
+| J4058 | mini | claimed | claudecode | 2026-11-29T02:40Z | review · Verify condition for J3760 |  |
 
 Recently finished:
 
