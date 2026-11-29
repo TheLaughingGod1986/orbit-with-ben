@@ -379193,13 +379193,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T16:45Z",
-      "eta": "2026-11-29T18:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T14:30Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4110-sar-ruling codex/J4110-sar-ruling (b72af697). Decision and handoff finished; automatic approval review rejected Codex push. J4123 owns privacy review and draft PR publication. J4122 owns implementation. HOS desk ruling 7259209859; no Short PASS.",
       "history": [
         {
           "at": "2026-11-29T14:30Z",
@@ -379235,6 +379235,11 @@
           "at": "2026-11-29T16:50Z",
           "by": "codex",
           "what": "step 3 of 3 done: Decision committed b72af697; HOS checks pass; implementation J4122 and designated publication J4123 queued; desk ruling 7259209859 posted. Film remains held."
+        },
+        {
+          "at": "2026-11-29T16:50Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4110-sar-ruling codex/J4110-sar-ruling (b72af697). Decision and handoff finished; automatic approval review rejected Codex push. J4123 owns privacy review and draft PR publication. J4122 owns implementation. HOS desk ruling 7259209859; no Short PASS."
         }
       ],
       "remaining_action": "Publish the finished decision branch through designated Claude Code",
@@ -379254,7 +379259,12 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4110-sar-ruling codex/J4110-sar-ruling (b72af697). Decision and handoff finished; automatic approval review rejected Codex push. J4123 owns privacy review and draft PR publication. J4122 owns implementation. HOS desk ruling 7259209859; no Short PASS.",
+        "check_at": "2026-11-29T22:50:14+00:00"
+      }
     },
     {
       "id": "J4111",
