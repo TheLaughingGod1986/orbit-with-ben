@@ -381342,6 +381342,11 @@
           "at": "2026-11-29T21:59Z",
           "by": "relay",
           "what": "condition verification queued: J4156"
+        },
+        {
+          "at": "2026-11-29T22:01Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T07:55:00Z"
         }
       ],
       "remaining_action": "Claude must independently review both publishing repairs before approval or merge",
@@ -381362,12 +381367,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Assigned independent reviewer Claude still out of usage: chief_relay status at 2026-11-29T17:54Z says Claude down until 2026-11-29T21:50:00Z (was 17:50Z). Codex authored J4127 and must not self-approve; keep for=claude, resume only when status shows Claude UP.",
-        "check_at": "2026-11-29T22:59:18+00:00",
-        "last_recheck": "J4134",
-        "checked_at": "2026-11-29T17:54:54+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4156"
+        "condition": "Assigned independent reviewer Claude remains down: chief_relay status on 29 Nov at 22:00 UTC reports out of usage until 2026-11-30T07:50:00Z. Codex authored J4127 and cannot self-approve. Preserve for=claude; resume only after verified Claude UP.",
+        "check_at": "2026-11-30T07:55:00Z",
+        "last_recheck": "J4156",
+        "checked_at": "2026-11-29T22:01:21+00:00",
+        "checked_by": "codex"
       }
     },
     {
