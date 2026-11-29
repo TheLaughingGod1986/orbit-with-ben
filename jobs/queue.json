@@ -375846,13 +375846,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T09:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-29T09:25Z",
-      "result": "parked for Chief: J4028 exact-file PASS on v02 hashes (T047 VBaYRPp85Sw_B_v02.jpg 3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14 sat=165.4 blk=23.8%; T048 55AEQwvs36g_B_v02.jpg 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d sat=171.0 blk=20.7%; T049 h8HGfyShEHI_B_v02.jpg 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b sat=161.8 blk=23.5%), PHONE_SHEET_v02.jpg e0e81af634df2e792eb159c3096d973d20eec342090ac899c6e05fb4ddc1bd3e, THUMB_PREVIEW_SCORE_SHEET_v02.jpg 857050b259082a70aec74c65fd09fe7104430f6356c07c284499872b150ddd67, PR #1449 merge; PR #1436 still OPEN so THUMB_LEDGER rows T047-T049 still need b.file->v02 paths, b.text->VENUS LOST WATER / RING RAIN / LESS FUEL, HOTTER, title_b->Why Is Venus So Hot? (Earth's Twin Explained) / How Long Until Saturn Has No Rings? / unchanged, and b.maker (gemini built v02 on fallback; brief named codex) after #1436 merges",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T09:25Z",
@@ -375893,26 +375893,16 @@
           "at": "2026-11-29T09:42Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J4028 exact-file PASS on v02 hashes (T047 VBaYRPp85Sw_B_v02.jpg 3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14 sat=165.4 blk=23.8%; T048 55AEQwvs36g_B_v02.jpg 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d sat=171.0 blk=20.7%; T049 h8HGfyShEHI_B_v02.jpg 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b sat=161.8 blk=23.5%), PHONE_SHEET_v02.jpg e0e81af634df2e792eb159c3096d973d20eec342090ac899c6e05fb4ddc1bd3e, THUMB_PREVIEW_SCORE_SHEET_v02.jpg 857050b259082a70aec74c65fd09fe7104430f6356c07c284499872b150ddd67, PR #1449 merge; PR #1436 still OPEN so THUMB_LEDGER rows T047-T049 still need b.file->v02 paths, b.text->VENUS LOST WATER / RING RAIN / LESS FUEL, HOTTER, title_b->Why Is Venus So Hot? (Earth's Twin Explained) / How Long Until Saturn Has No Rings? / unchanged, and b.maker (gemini built v02 on fallback; brief named codex) after #1436 merges"
+        },
+        {
+          "at": "2026-11-29T09:54Z",
+          "by": "codex",
+          "what": "reopened: Chief reconciliation: existing exact-v02 PASS on thread 7254034417 stands. All five NAS hashes rechecked and PR1436/1449 merged. Reopening only to close completed rebuild; J4028 publication hold and downstream test dependencies remain."
         }
       ],
       "remaining_action": "Parked for Chief exact-file PASS (J4028) and PR #1449 merge",
       "kind": "thumb",
       "plain": "Codex rebuilds three test thumbnails (Venus, Saturn, Sun) as the packaging panel asked, before the Chief passes them",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-11-29T09:42Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect v01 and source plates",
-          "Build T047 Venus v02",
-          "Build T048 Saturn v02",
-          "Build T049 Sun v02",
-          "Verify scores, sheets and hashes",
-          "Commit builder and park for Chief"
-        ],
-        "note": "PR #1449 opened with builder and DESIGN_MANIFEST_v02.json; PR #1436 still OPEN so needed THUMB_LEDGER edits noted for Ch"
-      },
       "taskKeys": [
         "OWB:021",
         "OWB:022",
