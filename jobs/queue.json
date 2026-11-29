@@ -380732,15 +380732,20 @@
           "at": "2026-11-29T17:30Z",
           "by": "codex",
           "what": "step 3 of 4 done: Offline validation complete: OWB 240 tests plus typecheck/lint; HOS 203 offline tests plus typecheck, check_all and 370 Python tests. Full core parity passes. Four HOS full-suite tests require unavailable local database."
+        },
+        {
+          "at": "2026-11-29T17:33Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: OWB PR1464 daf85f5eafee80c322f03ccb8bea838c9d0480b9 and HOS PR835 33e97ef946a89dfa3996cd9ed0d56151604c6c26: all hosted CI green; independent review J4131 assigned to Claude. No approval or merge by author."
         }
       ],
-      "remaining_action": "Opening paired code reviews and checking their automated results",
+      "remaining_action": "Implementation complete; independent review is queued",
       "kind": "assembly",
       "plain": "Repair the shared upload code so both channels keep their correct settings",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-11-29T17:30Z",
+        "at": "2026-11-29T17:33Z",
         "by": "codex",
         "plan": [
           "Compare publishing contracts",
@@ -380748,7 +380753,7 @@
           "Run offline checks",
           "Open paired reviews"
         ],
-        "note": "Offline validation complete: OWB 240 tests plus typecheck/lint; HOS 203 offline tests plus typecheck, check_all and 370 "
+        "note": "OWB PR1464 daf85f5eafee80c322f03ccb8bea838c9d0480b9 and HOS PR835 33e97ef946a89dfa3996cd9ed0d56151604c6c26: all hosted C"
       }
     },
     {
