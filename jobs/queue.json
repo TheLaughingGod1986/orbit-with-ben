@@ -1,5 +1,5 @@
 {
-  "next_id": 4107,
+  "next_id": 4108,
   "jobs": [
     {
       "id": "J0001",
@@ -378677,6 +378677,41 @@
           "Record result"
         ]
       }
+    },
+    {
+      "id": "J4107",
+      "title": "Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 29 Nov: \"Yes\" to redeploying the board).** Every OK / change tap since 26 Nov 22:20Z has shown \"Saved, but it didn't reach the Chief's thread\". The live Cloudflare board (https://board.oppti.dev/version.json = `e413a808fd966f24`) is the build from the commit just before ea491b47 (26 Nov thread rollover), so its `api/checks.js` still posts taps to **#954**, which is full at GitHub's 2,500-comment limit and returns 403. Main builds `035cf02f6283fa10`. The only difference in any page/API file between the live build and main is two lines of `api/checks.js`: OWB and WW2 taps go to **#1353** instead of #954 (HOS stays #694). The Chief reviewed that diff on 29 Nov. Ticks themselves still save (issue #219) and act; only the thread copy fails.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads `035cf02f6283fa10`. If it doesn't, main has changed page files since this job was written: stop, put the job on hold and say what changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main` (README \"Deploying the page\"). Write down the old and new deployment IDs so it can be rolled back.\n3. Read it back: `/version.json` = `035cf02f6283fa10`; `/`, `/tracker` and `/ai` return 200; `/` and `/tracker` carry `X-Robots-Tag: noindex, nofollow`.\n4. Prove a tap reaches the thread without approving anything: as the README says, `POST /api/checks` with `dryRun: true` using the existing board key from the Mini's config. Never print it. It must return a line addressed to orbit-with-ben **#1353**. Don't post a real tick.\n5. One thread line on #1353 with both deployment IDs and the read-back results.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or env var. Keep open taps off (`BOARD_OPEN_TAPS=0`). Don't touch the old Vercel project (it's retired and blocked, and has nothing to do with this). £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T13:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T13:59Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-29T13:59Z",
+          "by": "claude",
+          "what": "Chief-reviewed diff (checks.js thread #954 -> #1353 only). Claude, acting Chief, 29 Nov (Ben 'Yes' to the board redeploy)."
+        }
+      ],
+      "remaining_action": "build.py, wrangler pages deploy, read back version 035cf02f + dryRun tap to #1353",
+      "due": "2026-11-29T18:00:00Z",
+      "mini_only": true,
+      "urgent": 4
     }
   ],
   "focus": [
