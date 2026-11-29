@@ -382555,10 +382555,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-11-29T20:22Z",
-      "eta": "2026-11-29T22:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T19:56Z",
       "result": "",
@@ -382617,6 +382617,11 @@
           "at": "2026-11-29T20:35Z",
           "by": "codex",
           "what": "step 2 of 4 done: PR #1470, head 6e7589cdd2. Final full suite running detached in tmux J4146-checks; logs and exit codes under ~/_desk/logs/J4146-*. Focused checks and board build pass. No merge/deploy yet."
+        },
+        {
+          "at": "2026-11-29T20:35Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: PR https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1470; branch codex/J4146-chief-handoff; worktree /Users/benjaminoats/_desk/worktrees/J4146; head 6e7589cdd2. Final required full scripts suite with temporary HOME plus JavaScript checks running detached: tmux J4146-checks; ~/\\_desk/logs/J4146-full.log and J4146-js.log; exit codes ~/\\_desk/logs/J4146-checks.done (two integers: Python, JavaScript). Actual paths use _desk without a backslash. If .done missing, do not start another copy. Focused handoff 12, succession 32, relay 128, workflow 35, refill 30, board publisher 43, snapshot 36, privacy and JS checks passed before final exclusion fix; handoff/succession retested after it. Local board build passes. Remaining: read full suite result, fix failures if any; check green CI; privacy/diff review; refresh chief_relay.py status; ready and merge PR; pull main; deploy board with README Cloudflare Pages command and verify live routes/headers; finish J4146 and post report. No merge or deployment yet; no Ben action needed."
         }
       ],
       "remaining_action": "Finish full validation, review and merge the PR, then deploy the board",
