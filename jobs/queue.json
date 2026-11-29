@@ -376828,15 +376828,20 @@
           "at": "2026-11-29T10:24Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4090; reviewing J4052 baseline and queued follow-up jobs"
+        },
+        {
+          "at": "2026-11-29T10:25Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: channel:audit PASS (80 uploads, 0 contract errors, 45 public = channel videoCount); reviewed J4052/J4053/J4079 and open PRs #827/#828"
         }
       ],
-      "remaining_action": "Run channel:audit and check open HOS fix jobs and prior live_fixes baseline",
+      "remaining_action": "Audit all live & scheduled HOS videos via YouTube Data API (chapters, sources, links, metadata)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-29T10:24Z",
+        "at": "2026-11-29T10:25Z",
         "by": "gemini",
         "plan": [
           "Run channel:audit and check open HOS fix jobs",
@@ -376844,8 +376849,20 @@
           "Read-only Studio CDP check (end screens, Related, paid promo, pinned comments)",
           "Write report in HOS worktree, open PR, post desk report & conclude J4090"
         ],
-        "note": "Claimed J4090; reviewing J4052 baseline and queued follow-up jobs"
-      }
+        "note": "channel:audit PASS (80 uploads, 0 contract errors, 45 public = channel videoCount); reviewed J4052/J4053/J4079 and open "
+      },
+      "taskKeys": [
+        "HOS:001",
+        "HOS:002",
+        "HOS:003",
+        "HOS:004",
+        "HOS:005",
+        "HOS:006",
+        "HOS:007",
+        "HOS:008",
+        "HOS:009",
+        "HOS:099"
+      ]
     }
   ],
   "focus": [
