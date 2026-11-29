@@ -377026,15 +377026,20 @@
           "at": "2026-11-29T14:54Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4083 and starting preflight checks"
+        },
+        {
+          "at": "2026-11-29T14:56Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified J4028 REVIEW.md on main, B file SHA-256 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d (1280x720 RGB JPEG, 158501 bytes), and live A maxresdefault SHA-256 a24c0fc2c4aad79ecb6d70292cd918e9a89014387e13303ed9caf2f4d6a933e8 matching 28 Nov baseline"
         }
       ],
-      "remaining_action": "Verifying J4028 review on main, B file SHA-256, and studio rules",
+      "remaining_action": "Checking live Studio state on 55AEQwvs36g and preserving FINISHED T035 report",
       "kind": "studio",
       "plain": "Test the approved Saturn thumbnail against the current cover",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-29T14:54Z",
+        "at": "2026-11-29T14:56Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review and B hash",
@@ -377043,7 +377048,7 @@
           "Verify running T048 and title",
           "Update ledger and queue readback"
         ],
-        "note": "Claimed J4083 and starting preflight checks"
+        "note": "Verified J4028 REVIEW.md on main, B file SHA-256 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d (1280x"
       },
       "taskKeys": [
         "OWB:021"
