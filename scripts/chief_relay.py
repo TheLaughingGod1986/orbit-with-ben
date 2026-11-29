@@ -782,7 +782,12 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     below it in the same chain that is up on the Mini is the delegated Chief for that job only: the Chief's authority
     for it (claim, PASS, merge, close) and nothing more. Ben's gates and the Never list are unchanged. `acted` is an
     acting() result the caller already has: one queue scan asks for the acting Chief once (test_refill)."""
-    if not job or not workflow.role_job(job) or job.get("needs") not in DELEGABLE_NEEDS:
+    if not job:
+        return "", ""
+    handed = job.get("chief_handoff") or {}
+    if handed.get("to") and job.get("status") in ("open", "claimed"):
+        return handed["to"], handed.get("elected") or "chief"   # J4146: the relay handed this stale sign-off over
+    if not workflow.role_job(job) or job.get("needs") not in DELEGABLE_NEEDS:
         return "", ""
     slug = job_chain(job)
     order = chain(slug)
@@ -794,6 +799,60 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     up = {a for a, ok, _ in rows[:len(order)] if ok}
     stand_in = next((a for a in below if a in up and a in routing.MINI_WORKERS), None)
     return (stand_in, elected) if stand_in else ("", "")
+
+
+# J4146 (Ben, 29 Nov 2026: "whenever the job's free, it doesn't pick it up"): a Chief sign-off may not wait more than
+# CHIEF_HANDOFF_MIN (60) minutes for one agent. The relay hands it to the first free, capable agent here that did not
+# produce the work; it acts with the Chief's authority for that one job only (delegate_for), never on other holds.
+HANDOFF_ORDER = ("claudecode", "gemini", "codex")
+HANDOFF_EXCLUDE_IDS = {"J3962"}   # live operations (the engine move)
+HANDOFF_SKIP = re.compile(r"elected chief only|live operation", re.I)
+HANDOFF_IGNORE = {"", "relay", "refill", "ben", "chief-relay"}
+
+
+def handoff_min() -> int:
+    return int(os.environ.get("CHIEF_HANDOFF_MIN", "60"))
+
+
+def handoff_waiting_since(job: dict):
+    """When this Chief sign-off started waiting: its last block for a parked review, else when it last opened."""
+    starts = ("blocked",) if workflow.is_review(job) else ("added", "reopened", "released", "opened", "blocked")
+    for h in reversed(job.get("history") or []):
+        if str(h.get("what") or "").startswith(starts):
+            return workflow.timestamp(h.get("at"))
+    return workflow.timestamp(job.get("created_at") or job.get("addedAt"))
+
+
+def handoff_producers(job: dict, by_id: dict) -> set:
+    """Every agent that worked on the job or on the job it follows (its producer is never its reviewer)."""
+    out = {job.get("by") or ""}
+    for row in (job, by_id.get(job.get("after") or "") or {}):
+        out |= {str(h.get("by") or "") for h in row.get("history") or []}
+        out.add(row.get("by") or "")
+    return out - HANDOFF_IGNORE
+
+
+def handoff_candidate(job: dict, at: dt.datetime, by_id: dict, capabilities=None, up=None, elected: str = "") -> str:
+    """The agent a stale Chief sign-off goes to, or "" (not stale, excluded, or nobody free and able)."""
+    if not (workflow.is_review(job) or (workflow.role_job(job) and job.get("status") == "open")):
+        return ""
+    if (job.get("needs") == "ben" or job.get("awaits_ben") or job.get("id") in HANDOFF_EXCLUDE_IDS
+            or HANDOFF_SKIP.search(" ".join(str(job.get(k) or "") for k in ("title", "body")))):
+        return ""
+    if workflow.role_job(job) and job.get("chief_handoff", {}).get("to"):
+        return ""   # already handed; it waits for that agent's claim
+    since = handoff_waiting_since(job)
+    if not since or at - since < dt.timedelta(minutes=handoff_min()):
+        return ""
+    made = handoff_producers(job, by_id)
+    up = up if up is not None else (lambda a: state_of(a, at)[0])
+    for agent in HANDOFF_ORDER:
+        if agent in made or agent == elected or not up(agent):
+            continue
+        if workflow.capability_problem(job, agent, at, capabilities):
+            continue
+        return agent
+    return ""
 
 
 def delegated_from(agent: str, at: dt.datetime, job: dict | None) -> str:
@@ -2001,8 +2060,9 @@ def keep_busy() -> list:
 
 
 def escalate_stale() -> None:
-    """A review parked for Chief past CHIEF_STALE_H hours (default 2) is posted once on #99 for the Chief. Parking
-    holds only that job; every other job keeps running."""
+    """A Chief sign-off waiting past CHIEF_HANDOFF_MIN (60) minutes is handed to a free capable agent (J4146), and a
+    review parked past CHIEF_STALE_H hours (default 2) is posted once on the current studio thread. Parking holds only
+    that job; every other job keeps running."""
     try:
         r = subprocess.run([sys.executable, str(STUDIO / "scripts" / "refill.py"), "escalate", "--git",
                             "--hours", os.environ.get("CHIEF_STALE_H", "2")], cwd=str(STUDIO),
@@ -2012,8 +2072,9 @@ def escalate_stale() -> None:
         return
     lines = [x for x in r.stdout.splitlines() if x.strip()]
     if lines:
-        notify("[relay] @Chief stale reviews (parked over " + os.environ.get("CHIEF_STALE_H", "2") + " h): "
-               + "; ".join(lines))
+        # J4146: on the current studio thread (scripts/thread.json via notify), saying who each job was handed to.
+        notify("[relay] Chief sign-offs waiting (handed over after " + str(handoff_min()) + " min, or parked over "
+               + os.environ.get("CHIEF_STALE_H", "2") + " h): " + "; ".join(lines))
 
 
 def self_heal(at: dt.datetime) -> bool:

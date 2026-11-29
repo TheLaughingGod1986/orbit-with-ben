@@ -12,7 +12,8 @@ check of every video that went live about six hours ago (`first_day_checks`, scr
             open, claimed or blocked (parked for Chief or anything else), while it has "paused" set, and for every_h
             hours after its last one. Each backlog job routes by its kind
             (scripts/routing.py), so the fallback chain (Claude Code -> Cursor on Claude -> Gemini -> Codex) applies.
-  escalate  A job parked for Chief ("parked for Chief: ...") longer than STALE_H hours is posted once on #99 for the
+  escalate  A Chief sign-off waiting over CHIEF_HANDOFF_MIN (60) min is handed to a free capable agent (J4146); a
+            job parked for Chief ("parked for Chief: ...") longer than STALE_H hours is posted once on the studio thread for the
             Chief, and a backlog key at most once per ESCALATE_EVERY_H. Parking never blocks other work: a parked job holds only itself (and jobs --after it).
 
   python3 scripts/refill.py refill [--min 3] [--git]
@@ -227,9 +228,38 @@ def park_unshown_capabilities(data: dict, at: dt.datetime, capabilities: dict | 
     return out
 
 
+def do_handoff(data: dict, at: dt.datetime, capabilities: dict | None = None, up=None) -> list:
+    """J4146: a Chief sign-off (a parked review or an open Chief job) waiting over CHIEF_HANDOFF_MIN minutes goes to
+    the first free, capable agent that didn't produce it (chief_relay.handoff_candidate). A parked review reopens as a
+    Chief job for that agent only; it carries the Chief's authority for that one job (chief_relay.delegate_for)."""
+    cr = jobs.chief_relay
+    by_id = {j["id"]: j for j in data["jobs"]}
+    elected = {}
+    out = []
+    for j in data["jobs"]:
+        slug = cr.job_chain(j)
+        if slug not in elected:
+            try:
+                elected[slug] = cr.acting(at, slug)[1] or ""
+            except Exception:  # noqa: BLE001 — an unreadable chain must not stop the tick
+                elected[slug] = ""
+        agent = cr.handoff_candidate(j, at, by_id, capabilities, up, elected[slug])
+        if not agent:
+            continue
+        waited = int((at - cr.handoff_waiting_since(j)).total_seconds() // 60)
+        j["chief_handoff"] = {"to": agent, "elected": elected[slug] or "chief", "at": studio.iso(at),
+                              "was": {"status": j["status"], "for": j.get("for", "")}}
+        if j["status"] == "blocked":
+            j.update(status="open", by="", since="", eta="", **{"for": "chief"})
+        jobs.log(j, at, "refill", f"handed to {agent}: Chief sign-off waiting {waited} min (J4146)")
+        out.append(j)
+    return out
+
+
 def do_escalate(data: dict, at: dt.datetime, hours: float = STALE_H,
                 capabilities: dict | None = None, capability_hours: float = CAPABILITY_TRAP_H) -> list:
     out = list(park_unshown_capabilities(data, at, capabilities, capability_hours))
+    out += [j for j in do_handoff(data, at, capabilities) if j not in out]
     recent = studio.iso(at - dt.timedelta(hours=ESCALATE_EVERY_H))
     posted = {j["backlog"] for j in data["jobs"] if j.get("backlog") and j.get("escalated_at", "") > recent}
     for j in data["jobs"]:
@@ -278,7 +308,9 @@ def run(cmd: str, git: bool, min_ready: int = MIN_READY, hours: float = STALE_H)
         msg = "jobs: refill from backlog by relay"
     else:
         caps = jobs.chief_relay.worker_capabilities()
-        apply = lambda d: ([j["id"] + " " + j["title"][:80] for j in do_escalate(d, at, hours, capabilities=caps)], None, [])  # noqa: E731
+        apply = lambda d: ([j["id"] + " " + j["title"][:80] + (f" -> handed to {j['chief_handoff']['to']}"  # noqa: E731
+                                                               if (j.get("chief_handoff") or {}).get("at") == studio.iso(at) else "")
+                            for j in do_escalate(d, at, hours, capabilities=caps)], None, [])
         msg = "jobs: escalate stale Chief reviews by relay"
     if git:
         out, err = jobs.with_git(apply, msg)

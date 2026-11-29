@@ -830,6 +830,8 @@ def can_any_mini_claim(data, job, at, memo: dict | None = None):
     # J3966: a cloud Chief's Mini role job is claimable by its delegated Chief on the Mini (same acting() result).
     delegate = once(("delegate", chain, job.get("needs")),
                     lambda: chief_relay.delegate_for(at, job, acted)[0]) if role else ""
+    if role and (job.get("chief_handoff") or {}).get("to"):
+        delegate = chief_relay.delegate_for(at, job, acted)[0]   # J4146: a handoff names its own agent, per job
     actors = [chief, delegate] if role else [job["for"]] if job.get("for") else routing.MINI_WORKERS
     execution = once("execution", lambda: chief_relay.current_execution(at))
     capabilities = once("capabilities", chief_relay.worker_capabilities)
