@@ -374356,13 +374356,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T03:08Z",
-      "eta": "2026-11-29T05:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T03:02Z",
-      "result": "",
+      "result": "Condition unmet at 2026-11-29T03:09Z: OWB PR #1425 (4a31f383) and HOS PR #822 (e05d7ad5) both OPEN, not merged, 0 reviews, no decision. J3972 kept blocked; wait re-recorded with --recheck J4063, next check 2026-11-29T09:10Z. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-11-29T03:02Z",
@@ -374393,6 +374393,11 @@
           "at": "2026-11-29T03:09Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T03:09Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet at 2026-11-29T03:09Z: OWB PR #1425 (4a31f383) and HOS PR #822 (e05d7ad5) both OPEN, not merged, 0 reviews, no decision. J3972 kept blocked; wait re-recorded with --recheck J4063, next check 2026-11-29T09:10Z. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Check OWB PR #1425 and HOS PR #822 merge state",
