@@ -371971,6 +371971,11 @@
           "at": "2026-11-29T09:50Z",
           "by": "relay",
           "what": "condition verification queued: J4085"
+        },
+        {
+          "at": "2026-11-29T10:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T11:00:00Z"
         }
       ],
       "remaining_action": "Claude Code publishes and merges the completed review so the three tests can run",
@@ -371994,10 +371999,12 @@
         "OWB:023"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4028-review codex/J4028-review",
-        "check_at": "2026-11-29T10:50:38+00:00",
-        "recheck_task": "J4085"
+        "type": "input",
+        "condition": "Publication done: PR #1452 merged to main as 080666281f by claudecode (J4085). Only the elected Chief (Codex now) can complete J4028; jobs.py refused claudecode's reopen. Chief: complete J4028 so J4082/J4083/J4084 can run.",
+        "check_at": "2026-11-29T11:00:00Z",
+        "last_recheck": "J4085",
+        "checked_at": "2026-11-29T10:26:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
