@@ -886,5 +886,34 @@ class TheStudiosOwnName(unittest.TestCase):
                 self.assertEqual(counts.get(name, 0), 0)
 
 
+class RecordsDirTests(unittest.TestCase):
+    """J4144: where the 06:40 collector writes a channel's daily snapshots is one registry field."""
+
+    def test_registry_records_field_is_where_ww2_snapshots_are_read(self):
+        registry = {e["slug"]: e for e in json.loads((channels.DIR / "channels.json").read_text())["channels"]}
+        self.assertEqual(registry["ww2"]["records"], "channels/ww2/05_Analytics")
+        base = tuple(dict(c) for c in channels._load())
+        with mock.patch.object(channels, "_load", lambda directory=None: base):
+            self.assertEqual(channels.records_dir("ww2"), channels.ROOT / "channels" / "ww2" / "05_Analytics")
+            for slug in ("owb", "hos"):
+                self.assertEqual(channels.records_dir(slug), channels.analytics_dir(slug))
+
+    def test_records_dir_falls_back_without_a_home_channel(self):
+        base = tuple(dict(c, home=False) for c in channels._load())
+        with mock.patch.object(channels, "_load", lambda directory=None: base), \
+             mock.patch.object(channels, "checkout", return_value=None):
+            self.assertEqual(channels.records_dir("ww2"), channels.analytics_dir("ww2"))
+
+    def test_records_folder_must_stay_inside_the_studio(self):
+        with tempfile.TemporaryDirectory() as t:
+            (pathlib.Path(t) / "ww2").mkdir()
+            (pathlib.Path(t) / "ww2" / "channel.json").write_text(json.dumps(
+                {"slug": "ww2", "label": "WW2", "name": "x", "repo": {}, "title_match": "x", "wip": {}}))
+            (pathlib.Path(t) / "channels.json").write_text(json.dumps(
+                {"channels": [{"slug": "ww2", "records": "../elsewhere"}]}))
+            with self.assertRaises(ValueError):
+                channels._load(t)
+
+
 if __name__ == "__main__":
     unittest.main()

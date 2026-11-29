@@ -134,7 +134,7 @@ def _snapshot_doc(path: pathlib.Path) -> dict | None:
 
 def _all_snapshots(slug: str) -> list[tuple[dt.datetime, dict]]:
     out = []
-    snap_dir = channels.analytics_dir(slug) / "snapshots"
+    snap_dir = channels.records_dir(slug) / "snapshots"
     if not snap_dir.is_dir():
         return out
     for p in sorted(snap_dir.glob("*.json")):

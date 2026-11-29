@@ -83,7 +83,7 @@ def _json(path: pathlib.Path):
 
 
 def _snapshot_files(slug: str) -> list[pathlib.Path]:
-    return sorted((channels.analytics_dir(slug) / "snapshots").glob("*.json"))
+    return sorted((channels.records_dir(slug) / "snapshots").glob("*.json"))
 
 
 def _snapshot(path: pathlib.Path):

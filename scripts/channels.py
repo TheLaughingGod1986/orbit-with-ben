@@ -12,6 +12,7 @@ of naming a channel:
   channels.film_keys(text)          {'OWB:033', 'HOS:013'} named in a title or result
   channels.repo_path("hos")         the checkout ($HOS_REPO, else the first ~/YouTube folder that exists)
   channels.analytics_dir("hos")     where its numbers are kept (snapshots, Studio reads, first-day checks)
+  channels.records_dir("ww2")       where the 06:40 collector writes its daily snapshots (registry `records`)
   channels.uploads_file("hos")      its register of uploads, or None when its checkout is not on this machine
 
   python3 scripts/channels.py       list them, and which file each came from
@@ -63,8 +64,10 @@ def _load(directory: str = str(DIR)) -> tuple:
     if reg.is_file():
         for entry in json.loads(reg.read_text())["channels"]:
             local = entry.get("local")
-            if local and (pathlib.PurePosixPath(local).is_absolute() or ".." in pathlib.PurePosixPath(local).parts):
-                raise ValueError(f"{reg}: local channel folder must stay inside the studio")
+            for field in ("local", "records"):
+                kept = entry.get(field)
+                if kept and (pathlib.PurePosixPath(kept).is_absolute() or ".." in pathlib.PurePosixPath(kept).parts):
+                    raise ValueError(f"{reg}: {field} channel folder must stay inside the studio")
             co = (base.parent / entry["local"]) if entry.get("local") else _checkout(entry) if base == DIR else None
             src = (co / "studio" / "channel.json") if co else base / entry["slug"] / "channel.json"
             if entry.get("home") and not co:
@@ -74,7 +77,8 @@ def _load(directory: str = str(DIR)) -> tuple:
                 raise ValueError(f"{src}: slug {c['slug']!r} but the registry says {entry['slug']!r}")
             # Whether a channel's content lives in the studio's own root is the registry's to say, not the channel's:
             # a channel's settings file reads the same whichever studio it is plugged into.
-            out.append(dict(c, home=bool(entry.get("home")), local=entry.get("local"), _source=str(src)))
+            out.append(dict(c, home=bool(entry.get("home")), local=entry.get("local"), records=entry.get("records"),
+                            _source=str(src)))
     else:
         for p in sorted(base.glob("*/channel.json")):
             c = _check(json.loads(p.read_text()), p)
@@ -407,6 +411,15 @@ def analytics_dir(slug: str) -> pathlib.Path:
     machine)."""
     own = get(slug)["slug"]
     return (ROOT if home() else checkout(own) or repo_path(own)) / "05_Analytics" / own
+
+
+def records_dir(slug: str) -> pathlib.Path:
+    """Where the 06:40 collector writes the channel's daily numbers: snapshots/, channel_daily.json, board.json. That is
+    analytics_dir(slug) unless the registry entry's `records` names another folder inside the studio (WW2's live in
+    channels/ww2/05_Analytics). 07_Content-Ops/scripts/analytics-paths.ts reads the same field, so the collector and
+    the readers cannot drift apart. Like analytics_dir, it only applies while a home channel holds the studio's root."""
+    kept = get(slug).get("records")
+    return ROOT / kept if kept and home() else analytics_dir(slug)
 
 
 def uploads_file(slug: str) -> pathlib.Path | None:

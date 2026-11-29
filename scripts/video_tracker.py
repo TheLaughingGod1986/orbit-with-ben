@@ -328,7 +328,7 @@ def _norm_title(t: str) -> str:
 def _newest_snapshot_rows():
     """(channel label, video row) for every video in each channel's newest readable daily snapshot."""
     for slug in channels.slugs():
-        files = sorted((channels.analytics_dir(slug) / "snapshots").glob("*.json"))
+        files = sorted((channels.records_dir(slug) / "snapshots").glob("*.json"))
         for path in reversed(files):
             try:
                 rows = json.loads(path.read_text()).get("videos") or []

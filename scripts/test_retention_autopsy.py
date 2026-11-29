@@ -108,6 +108,7 @@ class AutopsyQueueWiringTests(unittest.TestCase):
             ("label", str.upper),
             ("studio_port", lambda slug: "9223"),
             ("analytics_dir", lambda slug: self.root / "05_Analytics" / slug),
+            ("records_dir", lambda slug: self.root / "05_Analytics" / slug),
             ("uploads_file", lambda slug: self.root / "uploads" / f"{slug}.json"),
         ):
             p = mock.patch.object(lc.channels, name, fake)
@@ -198,6 +199,22 @@ class AutopsyQueueWiringTests(unittest.TestCase):
         self.assertIn("Primary bottleneck: Step 2", txt)
         self.assertIn("PROXY", txt)
 
+
+    def test_ww2_snapshots_are_read_from_the_collector_records_folder(self):
+        # J4144: the 06:40 collector writes WW2 snapshots to channels/ww2/05_Analytics, not 05_Analytics/ww2.
+        records = self.root / "channels" / "ww2" / "05_Analytics"
+        folder = records / "snapshots"
+        folder.mkdir(parents=True)
+        (folder / "2026-11-29.json").write_text(json.dumps({"date": "2026-11-29", "takenAt": "2026-11-29T17:05:00Z",
+            "videos": [{"id": "ek9F61FVYqY", "kind": "long", "views": 42, "publishedAt": "2026-11-22T17:00:31Z"}]}))
+        self.assertFalse((self.root / "05_Analytics" / "ww2" / "snapshots").exists())
+        with mock.patch.object(lc.channels, "records_dir",
+                               lambda slug: records if slug == "ww2" else self.root / "05_Analytics" / slug):
+            snaps = ra._all_snapshots("ww2")
+            self.assertEqual(len(snaps), 1)
+            self.assertEqual(snaps[0][1]["videos"][0]["views"], 42)
+            self.assertEqual(lc._snapshot_files("ww2"), [folder / "2026-11-29.json"])
+            self.assertEqual(ra.video_context("ww2", "ek9F61FVYqY", "7d")["metrics"]["views"], 42)
 
     def test_launch_only_wrong_age_is_not_scored_as_requested_window(self):
         for reading_hours, window in ((6, "48h"), (48, "7d")):

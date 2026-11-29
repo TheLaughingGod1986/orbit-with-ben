@@ -13,8 +13,10 @@ export function channelRoot(key: ChannelKey, engine = ENGINE_ROOT): string {
     throw new Error(`Analytics channel is not registered: ${key}`);
   }
   // Preserve the running resident timer until its separate cutover.
+  // A registry entry's `records` names a different folder (scripts/channels.py records_dir reads the same field).
   if (registry.channels.some((entry: { home?: boolean }) => entry.home)) {
-    return key === "ww2" ? path.join(engine, "channels/ww2/05_Analytics") : path.join(engine, "05_Analytics", key);
+    const records = registry.channels.find((entry: { slug: string }) => entry.slug === key)?.records;
+    return records ? path.join(engine, records) : path.join(engine, "05_Analytics", key);
   }
   // Use the same loader as the board. Never guess a missing detached data checkout.
   const probe = `import json, pathlib, sys
