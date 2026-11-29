@@ -380707,18 +380707,27 @@
           "at": "2026-11-29T17:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T17:25Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair and independently review the publishing core compatibility before loop-code merge",
+      "remaining_action": "Comparing the two channels publishing code",
       "kind": "assembly",
       "plain": "Repair the shared upload code so both channels keep their correct settings",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T17:25Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Compare publishing contracts",
+          "Repair adapters and sync core",
+          "Run offline checks",
+          "Open paired reviews"
+        ]
       }
     },
     {
