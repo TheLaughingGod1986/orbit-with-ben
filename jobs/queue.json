@@ -381847,9 +381847,14 @@
           "at": "2026-11-29T18:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T18:20Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J4139 verification for J4000"
         }
       ],
-      "remaining_action": "Verify readiness: Verify F-jImX5h7ws Public and PLOw2VKzGCOWU via API at 29 Nov 18:05Z for 6bbbvfCx6zY link, then hold for oASsmqZfWU4 Public at 9 Dec 18:05Z for T3cBBss1F60",
+      "remaining_action": "Verify F-jImX5h7ws Public status, OWB 028 identity and PLOw2VKzGCOWU membership via authenticated YouTube Data API",
       "kind": "review",
       "recheck_of": "J4000",
       "due": "2026-11-29T19:05:17+00:00",
@@ -381864,12 +381869,23 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T18:18Z",
+        "of": 4,
+        "at": "2026-11-29T18:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4000 history and approvals",
+          "Check live YouTube Data API for F-jImX5h7ws, PLOw2VKzGCOWU and 6bbbvfCx6zY",
+          "Record verified status and park Chief reopen or update hold",
+          "Post studio thread report and finish"
+        ],
+        "note": "Starting J4139 verification for J4000"
+      },
+      "taskKeys": [
+        "OWB:027",
+        "OWB:028",
+        "OWB:032",
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
