@@ -382031,17 +382031,22 @@
           "at": "2026-11-29T18:45Z",
           "by": "gemini",
           "what": "step 1 of 4 done: YouTube Data API read-only check confirms RtEMDrfeKR8 is Private with NO publishAt (0 views, 0 likes), intentionally unscheduled in J4095 at 11:18Z before 12:30Z; PR #223 only updated status.json, leaving UPLOADS.json without unscheduledAt"
+        },
+        {
+          "at": "2026-11-29T18:47Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Confirmed via read-only Data API: RtEMDrfeKR8 is Private with no publishAt (0 views, paused in J4095 at 11:18Z before 12:30Z); skipped launch_check.py record to avoid polluting launch metrics; also confirmed l7P2DdGCr-A is Private with stale publishAt in ww2 UPLOADS.json"
         }
       ],
-      "remaining_action": "Confirm snapshot and check whether Studio readback is needed, then record accurate outcome",
+      "remaining_action": "Post studio thread report and park J4140 for Chief to cancel spurious launch check and add unscheduledAt to ww2 UPLOADS.json",
       "due": "2026-11-29T20:43:00Z",
       "kind": "studio",
       "launch": "RtEMDrfeKR8@6",
       "plain": "Check how \"B-29 vs the Atomic Bomb: Which Cost More?\" is doing 6 hours after it went live",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-29T18:45Z",
+        "at": "2026-11-29T18:47Z",
         "by": "gemini",
         "plan": [
           "Check video live state and Studio details",
@@ -382049,7 +382054,7 @@
           "Record findings or handle paused-Private state",
           "Report and finish or park for Chief"
         ],
-        "note": "YouTube Data API read-only check confirms RtEMDrfeKR8 is Private with NO publishAt (0 views, 0 likes), intentionally uns"
+        "note": "Confirmed via read-only Data API: RtEMDrfeKR8 is Private with no publishAt (0 views, paused in J4095 at 11:18Z before 12"
       },
       "taskKeys": [
         "WW2:003"
