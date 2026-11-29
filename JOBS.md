@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
-| J4144 | mini | claimed | claudecode | 2026-11-29T20:31Z | retention_autopsy.py: read WW2 snapshots from channels/ww2/05_Analytics/snapshots (J4125 found it empty-handed) |  |
+| J4144 | mini | open | – | – | retention_autopsy.py: read WW2 snapshots from channels/ww2/05_Analytics/snapshots (J4125 found it empty-handed) |  |
 | J4146 | mini | open | – | – | Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini) |  |
 
 Recently finished:
