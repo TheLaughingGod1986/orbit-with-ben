@@ -377085,13 +377085,13 @@
       "stage": "thumbs",
       "after": "J4028",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-29T15:07Z",
-      "eta": "2026-11-29T17:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T09:49Z",
-      "result": "",
+      "result": "Armed two-arm thumbnail-only T049 on h8HGfyShEHI (OWB:022) at 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, live A BURNING HARDER sha256 bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b; reload verified Test running 13d 23h left; title/desc/Public/audience unchanged). Preserved FINISHED T019 exp 2 report, updated existing T049 ledger row via thumb_ledger.py start, opened PR #1459 (71/71 tests OK), queued 14-day readback J4115, posted studio thread report #7257987473. Zero spend.",
       "history": [
         {
           "at": "2026-11-29T09:49Z",
@@ -377132,6 +377132,11 @@
           "at": "2026-11-29T15:18Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted completion report to studio thread (#7257987473); PR #1459 open for Chief merge; 14-day readback J4115 queued."
+        },
+        {
+          "at": "2026-11-29T15:18Z",
+          "by": "gemini",
+          "what": "done: Armed two-arm thumbnail-only T049 on h8HGfyShEHI (OWB:022) at 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, live A BURNING HARDER sha256 bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b; reload verified Test running 13d 23h left; title/desc/Public/audience unchanged). Preserved FINISHED T019 exp 2 report, updated existing T049 ledger row via thumb_ledger.py start, opened PR #1459 (71/71 tests OK), queued 14-day readback J4115, posted studio thread report #7257987473. Zero spend."
         }
       ],
       "remaining_action": "Complete J4084",
@@ -377153,7 +377158,8 @@
       },
       "taskKeys": [
         "OWB:022"
-      ]
+      ],
+      "done_ref": "PR #1459"
     },
     {
       "id": "J4085",
