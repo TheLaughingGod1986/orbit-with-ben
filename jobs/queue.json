@@ -1,5 +1,5 @@
 {
-  "next_id": 4106,
+  "next_id": 4107,
   "jobs": [
     {
       "id": "J0001",
@@ -370218,6 +370218,11 @@
           "at": "2026-11-29T13:00Z",
           "by": "refill",
           "what": "escalated to Chief: parked 2 h"
+        },
+        {
+          "at": "2026-11-29T13:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J4106"
         }
       ],
       "remaining_action": "Independent Chief re-review of PR #1450 at 2922ee820, then merge or FIX",
@@ -370249,10 +370254,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 29 Nov 10:50Z (J4093): PR #1450 still OPEN and unmerged at head 2922ee820 (macbook-2 FIX repairs, 10:36Z). Only Chief ruling on the branch is codex FIX (REVIEW.md) against cd1acd207; no independent Chief review of 2922ee820 exists. Remaining gate: second independent Chief review and merge of PR #1450. Data gates already met (J4074). No Ben gates.",
-        "check_at": "2026-11-29T13:30:00Z",
+        "check_at": "2026-11-29T14:46:06+00:00",
         "last_recheck": "J4093",
         "checked_at": "2026-11-29T10:47:39+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4106"
       },
       "escalated_at": "2026-11-29T13:00Z"
     },
@@ -378572,6 +378578,37 @@
         "check_at": "2026-12-04T12:35:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4106",
+      "title": "Verify condition for J4003",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4003: Observed 29 Nov 10:50Z (J4093): PR #1450 still OPEN and unmerged at head 2922ee820 (macbook-2 FIX repairs, 10:36Z). Only Chief ruling on the branch is codex FIX (REVIEW.md) against cd1acd207; no independent Chief review of 2922ee820 exists. Remaining gate: second independent Chief review and merge of PR #1450. Data gates already met (J4074). No Ben gates.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4003 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T13:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T13:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief re-review of PR #1450 at 2922ee820, then merge or FIX",
+      "kind": "review",
+      "recheck_of": "J4003",
+      "due": "2026-11-29T14:46:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
