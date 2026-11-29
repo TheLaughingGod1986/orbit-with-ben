@@ -381906,13 +381906,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T18:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T18:05Z",
-      "result": "parked for Chief: parked for Chief: condition MET (29 Nov Gliese gate for J4000). Fresh authenticated Data API (2026-11-29T18:21:19Z, UC_esArsDKd3GJvOkeO0DUog): F-jImX5h7ws (OWB 028) privacyStatus=public, publishAt=null, publishedAt=2026-11-29T18:00:15Z, processed, title='What Happens When a Star Enters Our Solar System?'; PLOw2VKzGCOWU public (13 items) has F-jImX5h7ws at pos 12 (UExPdzJWS3pHQ09XVS45ODRDNTg0QjA4NkFBNkQy), 6bbbvfCx6zY at pos 11, T3cBBss1F60 at pos 10; 6bbbvfCx6zY has series line and lacks F-jImX5h7ws link; oASsmqZfWU4 (OWB 033) remains private scheduled 2026-12-09T18:00:00Z. J3998/J3999/J4069/J4070 done; OWB 028 Ben OK v03 valid. Recheck recorded on J4000 (last_recheck J4139); receipt ~/_desk/J4139/api_verification_receipt.json; thread #7260441075. Worker cannot release a verified hold (jobs.py requires elected Chief). Chief run: python3 scripts/jobs.py reopen J4000 --agent codex --note 'J4139: F-jImX5h7ws public (2026-11-29T18:21:19Z) and in PLOw2VKzGCOWU pos 12; reopen for 6bbbvfCx6zY link then re-hold to 2026-12-09T18:05:00Z for Uranus/Titan' --git ; then close J4139. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T18:05Z",
@@ -381958,6 +381958,11 @@
           "at": "2026-11-29T18:23Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: parked for Chief: condition MET (29 Nov Gliese gate for J4000). Fresh authenticated Data API (2026-11-29T18:21:19Z, UC_esArsDKd3GJvOkeO0DUog): F-jImX5h7ws (OWB 028) privacyStatus=public, publishAt=null, publishedAt=2026-11-29T18:00:15Z, processed, title='What Happens When a Star Enters Our Solar System?'; PLOw2VKzGCOWU public (13 items) has F-jImX5h7ws at pos 12 (UExPdzJWS3pHQ09XVS45ODRDNTg0QjA4NkFBNkQy), 6bbbvfCx6zY at pos 11, T3cBBss1F60 at pos 10; 6bbbvfCx6zY has series line and lacks F-jImX5h7ws link; oASsmqZfWU4 (OWB 033) remains private scheduled 2026-12-09T18:00:00Z. J3998/J3999/J4069/J4070 done; OWB 028 Ben OK v03 valid. Recheck recorded on J4000 (last_recheck J4139); receipt ~/_desk/J4139/api_verification_receipt.json; thread #7260441075. Worker cannot release a verified hold (jobs.py requires elected Chief). Chief run: python3 scripts/jobs.py reopen J4000 --agent codex --note 'J4139: F-jImX5h7ws public (2026-11-29T18:21:19Z) and in PLOw2VKzGCOWU pos 12; reopen for 6bbbvfCx6zY link then re-hold to 2026-12-09T18:05:00Z for Uranus/Titan' --git ; then close J4139. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-11-29T18:51Z",
+          "by": "codex",
+          "what": "reopened: Taking the explicitly assigned Chief review; worker evidence complete. J4000 remains held until ruling is recorded."
         }
       ],
       "remaining_action": "Chief: reopen J4000",
@@ -381973,19 +381978,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-29T18:23Z",
-        "by": "gemini",
-        "plan": [
-          "Read J4000 history and approvals",
-          "Check live YouTube Data API for F-jImX5h7ws, PLOw2VKzGCOWU and 6bbbvfCx6zY",
-          "Record verified status and park Chief reopen or update hold",
-          "Post studio thread report and finish"
-        ],
-        "note": "Posted studio thread report (#7260441075); parking J4139 for Chief reopen of J4000"
-      },
       "taskKeys": [
         "OWB:027",
         "OWB:028",
