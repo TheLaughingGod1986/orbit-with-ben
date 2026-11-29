@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | claimed | codex | 2026-11-29T19:16Z | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4127 | any | open | – | – | assembly · J4124: repair shared publishing core and HOS adapter baseline |  |
 | J4128 | mini | open | – | – | 009 edit · for claudecode · assembly · Publish finished J4124 independent review through Claude Code |  |
+| J4129 | any | open (after J4126) | – | – | 009 edit · chief · J4126: independent Chief decision on apple early cut evidence |  |
 
 Recently finished:
 
