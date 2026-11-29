@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4121 | mini | blocked | claude | – | WW2:003 upload · studio · FOH B-29: once 004 is public, point its end screen and a card at 004 (keep the long-film chain going) |  |
 | J4122 | mini | blocked | codex | – | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
-| J4125 | mini | claimed | gemini | 2026-11-29T17:37Z | review · `gemini-argon` · Retention autopsy (7d): "How Britain Built Two Harbours in Secret and Floated Them to Nor" (ek9F61FVYqY) |  |
+| J4125 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Britain Built Two Harbours in Secret and Floated Them to Nor" (ek9F61FVYqY) |  |
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4127 | any | claimed | codex | 2026-11-29T19:25Z | assembly · J4124: repair shared publishing core and HOS adapter baseline |  |
 | J4129 | any | open (after J4126) | – | – | 009 edit · chief · J4126: independent Chief decision on apple early cut evidence |  |
