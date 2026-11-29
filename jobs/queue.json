@@ -379210,9 +379210,14 @@
           "at": "2026-11-29T16:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T16:45Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review the apple source with missing pixel-shape metadata and decide the supported check",
+      "remaining_action": "Check the unchanged apple Short and source-pixel validation",
       "kind": "chief",
       "plain": "Resolve the source-pixel check blocking the Newton apple Short",
       "progress": {
@@ -379220,9 +379225,15 @@
         "of": 3,
         "at": "2026-11-29T16:45Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check exact evidence and validator",
+          "Decide bounded correction and acceptance checks",
+          "Queue handoff and record ruling"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4111",
