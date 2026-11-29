@@ -378525,9 +378525,14 @@
           "at": "2026-11-29T13:58Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: all 5 J3928/PR224 reconciliation fixes opened in TheLaughingGod1986/ww2-channel#225 (commit 109e226 on top of main after PR #224 merged at 4548d9a), with verified fresh 13:32-13:40Z sanitized evidence under /Users/benjaminoats/_desk/J4104 — ready for Chief review and merge"
+        },
+        {
+          "at": "2026-11-29T14:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T18:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting Chief review and merge of ww2-channel PR #225",
+      "remaining_action": "Resolve publication restriction, then publish the corrected Shorts audit and merge it",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence on whether the two history Shorts brought viewers to their full films",
@@ -378547,7 +378552,12 @@
       "taskKeys": [
         "WW2:001",
         "WW2:002"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Chief review accepted local corrected commit 1c7aeabd23875cf12b81cb51f45dccdc43e44530; PR225 remains unmerged. Auto-review rejected remote push and prohibited indirect execution. Requires approval resolving publication restriction before any alternate publisher. Finished branch codex/J4104-chief-review in /Volumes/MiniWork/scratch/J4104-chief-review; full ruling /Users/benjaminoats/_desk/J4104/CHIEF_REVIEW_2026-11-29.md. After approval publish exact correction, recheck head and Chief authority, merge PR225 and close J4104. Preserve J3648/J4096/J4105 dates and Shorts pause.",
+        "check_at": "2026-11-29T18:00:00Z"
+      }
     },
     {
       "id": "J4105",
