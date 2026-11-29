@@ -374738,16 +374738,21 @@
           "at": "2026-11-29T07:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) via direct target CDP; data.json has 19+97 OWB and 8+37 HOS videos."
+        },
+        {
+          "at": "2026-11-29T07:14Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Read 19 OWB longs + 97 OWB Shorts (116/116 ok, 0 err) on CDP 9223 and 8 HOS longs + 37 HOS Shorts (45/45 ok, 0 err) on CDP 9460 with 0 anomalies."
         }
       ],
-      "remaining_action": "Read OWB longs (19) and Shorts (97) from Studio CDP 9223",
+      "remaining_action": "Run studio_reach morning, rebuild analytics-report, commit/push to main, and run board_publish",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-29T07:06Z",
+        "at": "2026-11-29T07:14Z",
         "by": "gemini",
         "plan": [
           "Verify Studio CDP sessions",
@@ -374756,7 +374761,7 @@
           "Run studio_reach morning and rebuild analytics/board",
           "Commit, push, and complete J4067"
         ],
-        "note": "Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) via direct target CDP; data"
+        "note": "Read 19 OWB longs + 97 OWB Shorts (116/116 ok, 0 err) on CDP 9223 and 8 HOS longs + 37 HOS Shorts (45/45 ok, 0 err) on C"
       }
     }
   ],
