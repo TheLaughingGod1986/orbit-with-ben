@@ -346967,6 +346967,11 @@
           "at": "2026-11-29T08:43Z",
           "by": "relay",
           "what": "condition verification queued: J4071"
+        },
+        {
+          "at": "2026-11-29T08:45Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-29T13:10:00Z"
         }
       ],
       "remaining_action": "Obtain explicit submission approval or Chief reroute off Codex, then mint only row 63 take 3 (100 cr max, before 5 Dec)",
@@ -346993,12 +346998,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Unmet at 2026-11-29T00:42Z (J4058): no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov across OWB #1353, HOS #694, OWB #219, HOS #180 or PRs (only agent posts and relay notes). Codex automatic approval review rejected the live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Gates intact: Chief PASS gates (J3757 PR #792, J3759, J3979); scratch runner /Volumes/MiniWork/scratch/J3760-hos @ 36b62703 clean; hos013-retake2 ledger unchanged since 26 Nov, runner.pid stale (no process); row 49 t3 archived in archive_v01_retake2 (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z. For the elected Chief (Claude back 07:50Z): reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or wait for explicit approval.",
-        "check_at": "2026-11-29T09:43:35+00:00",
-        "last_recheck": "J4058",
-        "checked_at": "2026-11-29T00:43:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4071"
+        "condition": "Unmet at 2026-11-29T08:48Z (J4071): no explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov; read OWB #1353, #219, HOS #694, #180 and PRs (comments since 00:40Z 29 Nov: none mention J3760). Codex became acting Chief 08:08Z; Claude (elected Chief) back 12:50Z. Codex's automatic approval review blocked the live row 63 take-3 submission. Gates intact: Chief PASS gates (J3757 PR #792, J3759, J3979); hos013-retake2 ledger unchanged since 26 Nov 02:14Z, runner.pid stale; row 49 t3 archived (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z (job due 2 Dec 18:00Z). Needs Chief to reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or explicit approval.",
+        "check_at": "2026-11-29T13:10:00Z",
+        "last_recheck": "J4071",
+        "checked_at": "2026-11-29T08:45:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
