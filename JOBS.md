@@ -97,10 +97,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4158 | mini | claimed | claudecode | 2026-11-30T01:08Z | review · Verify condition for J4122 |  |
 
 Recently finished:
 
+- J4158 done: Verify condition for J4122 (J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval.)
 - J4157 done: Verify condition for J3760 (Condition for J3760 not met at 22:03Z 29 Nov: HOS PR #832 OPEN, 0 reviews, 0 comments (last update 14:49Z); no reply on desk #694 to 7257618667, no Chief keep/retake marks on rows 49/63. J3760 kept blocked; wait recorded (type input, recheck J4157), next check 2026-11-30T04:05Z. Nothing spent, nothing reminted.)
 - J4156 done: Verify condition for J4131 (Condition unmet: relay confirms Claude down until 30 Nov 07:50 UTC. J4131 remains blocked for=claude, next check 30 Nov 07:55 UTC, recheck J4156. No independent approval or merge.)
 - J4154 done: J4151: apply Gliese series end screen and description fixes (done)
@@ -110,4 +110,3 @@ Recently finished:
 - J4149 done: Verify condition for J3871 (Condition unmet: OWB PR1461 and HOS PR834 still OPEN drafts, unmerged (J4124 HOLD; J4131 review blocked); exact v04 correspondence still FAILS (MAE 59.44, J4129), repair now on v05 under J4141. J3871 kept blocked, wait recorded --recheck J4149, next check 2026-11-30T02:00Z. No media, gate, spend or YouTube change.)
 - J4148 done: Geminids cover: re-pick frame at film 14.00-14.10 with longer trail (J4088 FIX) (done)
 - J4147 done: Verify condition for J4113 (UNMET: predecessor J4117 is done (5f7e547328) and NAS render 4 is unchanged (sha256 1d742fb0c412), but no Chief Short PASS/FIX on 034 short03_frozen_fossil v01 render 4 or rulings on picture_qa R09 loop-return reuse and music_gate self-match exist on #1353 (read to #7261740761), in jobs/reviews/J4113/ (only prior 031 v05 FIX 63bf092ac8 / PR #1460), or in PRs/queue. J4113 stays blocked; input hold re-recorded (60662f9bf8), next check 2026-11-30T00:00:00Z. No spend, upload or Chief call.)
-- J4146 done: Relay: a Chief sign-off waiting over 60 min goes to a free capable Mini agent (stop the idle Mini) (Chief approved exact PR 1470 head 6e7589cdd2 after full diff/privacy and independent Claude Code review. Python 1718 tests OK (13 skipped), JS OK, CI green. Merged ac428253eeef0c420cb752468102e7e7eaded44a. Deployed Cloudflare Pages 4cb490b4; live version ead51528a8ca9281 matches clean build. Root, tracker, ai and version routes 200; root/tracker noindex,nofollow; live idle UI and published data verified. No further J4146 work; no spend or YouTube changes.)

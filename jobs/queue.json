@@ -383671,13 +383671,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T23:08Z",
-      "eta": "2026-11-30T01:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T23:06Z",
-      "result": "",
+      "result": "J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval.",
       "history": [
         {
           "at": "2026-11-29T23:06Z",
@@ -383703,6 +383703,11 @@
           "at": "2026-11-29T23:09Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J4124 ruled HOLD on OWB1461/HOS834; both still OPEN drafts, unmerged at 23:09Z (heads 41357187/0d0cc6f7, CI green). Core repair PRs OWB1464/HOS835 open; their review J4131 waits for Claude (out until 07:50Z). J4129 confirmed the MAE FAIL is a real seg0 timestamp cut, repair is J4141."
+        },
+        {
+          "at": "2026-11-29T23:10Z",
+          "by": "claudecode",
+          "what": "done: J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval."
         }
       ],
       "remaining_action": "Record the unmet condition on J4122 and finish",
