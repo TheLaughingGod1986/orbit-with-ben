@@ -381261,13 +381261,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T17:54Z",
-      "eta": "2026-11-29T19:54Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T17:52Z",
-      "result": "",
+      "result": "Condition not met: chief_relay status 2026-11-29T17:54Z shows Claude down, out of usage until 21:50Z (moved from 17:50Z). J4131 kept blocked for=claude; jobs.py wait recorded (type input, recheck J4134, check-at 2026-11-29T21:55Z). No review, approval or merge done.",
       "history": [
         {
           "at": "2026-11-29T17:52Z",
@@ -381298,6 +381298,11 @@
           "at": "2026-11-29T17:55Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4131 kept blocked; wait recorded with recheck J4134, check at 2026-11-29T21:55Z (9dec8ab2e2)."
+        },
+        {
+          "at": "2026-11-29T17:55Z",
+          "by": "claudecode",
+          "what": "done: Condition not met: chief_relay status 2026-11-29T17:54Z shows Claude down, out of usage until 21:50Z (moved from 17:50Z). J4131 kept blocked for=claude; jobs.py wait recorded (type input, recheck J4134, check-at 2026-11-29T21:55Z). No review, approval or merge done."
         }
       ],
       "remaining_action": "Finished",
@@ -381324,7 +381329,8 @@
           "Reopen or re-wait J4131"
         ],
         "note": "J4131 kept blocked; wait recorded with recheck J4134, check at 2026-11-29T21:55Z (9dec8ab2e2)."
-      }
+      },
+      "done_ref": "9dec8ab2e2"
     }
   ],
   "focus": [
