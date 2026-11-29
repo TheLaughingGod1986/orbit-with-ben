@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4081 | mini | open | – | – | WW2:003 upload · for gemini · studio · URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now |  |
 | J4082 | mini | open (after J4028) | – | – | 023 thumbs · studio · Arm T047 Venus v02 thumbnail-only test after J4028 publication |  |
 | J4083 | mini | open (after J4028) | – | – | 021 thumbs · studio · Arm T048 Saturn v02 thumbnail-only test after J4028 publication |  |
+| J4084 | mini | open (after J4028) | – | – | 022 thumbs · studio · Arm T049 Sun v02 thumbnail-only test after J4028 publication |  |
 
 Recently finished:
 
