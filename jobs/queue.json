@@ -379155,9 +379155,14 @@
           "at": "2026-11-29T14:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
+      "remaining_action": "Read J3760, its predecessor and approval history",
       "kind": "review",
       "recheck_of": "J3760",
       "mini_only": true,
@@ -379176,8 +379181,11 @@
         "of": 3,
         "at": "2026-11-29T14:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3760 and its history",
+          "Check predecessor and gates",
+          "Reopen or re-wait J3760 and finish"
+        ]
       }
     }
   ],
