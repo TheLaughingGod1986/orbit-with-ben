@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4095 | mini | claimed | gemini | 2026-11-29T11:30Z | WW2:003 upload · studio · URGENT before 12:30Z today: pause Field Order History Shorts: unschedule 003-S3 RtEMDrfeKR8 and 004-S1 l7P2DdGCr-A (set Private) |  |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 | J4097 | mini | open | – | – | review · Verify condition for J3969 |  |
-| J4099 | mini | open | – | – | review · Verify condition for J4094 |  |
+| J4099 | mini | claimed | claudecode | 2026-11-29T13:17Z | review · Verify condition for J4094 |  |
 
 Recently finished:
 
