@@ -382545,10 +382545,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-11-29T20:22Z",
+      "eta": "2026-11-29T22:22Z",
       "created_by": "claude",
       "created_at": "2026-11-29T19:56Z",
       "result": "",
@@ -382582,6 +382582,11 @@
           "at": "2026-11-29T20:00Z",
           "by": "claudecode",
           "what": "released: Steps 1,2,3,5,6(part) done on branch j4146-chief-handoff (a51b4b50e2, pushed, no PR yet): refill.do_handoff + chief_relay.handoff_candidate, delegate_for honours chief_handoff, jobs.claimable per-job delegate, escalate_stale notice names agent on thread.json issue, AGENTS.md line 97, scripts/test_chief_handoff.py (8 pass). Full scripts suite was started on the Mini: log /tmp/j4146-suite.log, exit code in /tmp/j4146-suite.done. Left: step 4 board Overview idle line, node scripts/test_studio_app.cjs, open PR, step 7 redeploy after Chief merge. Worktree /tmp/j4146."
+        },
+        {
+          "at": "2026-11-29T20:22Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Board idle line on Overview, run node test_studio_app.cjs, open PR, redeploy board",
