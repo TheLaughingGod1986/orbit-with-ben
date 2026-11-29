@@ -1,5 +1,5 @@
 {
-  "next_id": 4115,
+  "next_id": 4116,
   "jobs": [
     {
       "id": "J0001",
@@ -379451,6 +379451,36 @@
         "check_at": "2026-12-13T16:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4115",
+      "title": "Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day Studio readback for T049 on Orbit With Ben h8HGfyShEHI (OWB:022, Is the Sun Getting Brighter?), armed by J4084 on 2026-11-29T15:13:56Z (experimentId 3, thumbnail-only, 2 arms).\n\n- Arm 1 (A, house): unchanged live thumbnail BURNING HARDER (live maxresdefault SHA-256 bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893).\n- Arm 2 (B, gemini): approved J4028 v02 LESS FUEL, HOTTER (/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v02/h8HGfyShEHI_B_v02.jpg, SHA-256 93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b).\n- Live title unchanged: Is the Sun Getting Brighter?. Round-2 title proposal (Why the Sun Gets Brighter as It Runs Out of Fuel) remains parked for Chief.\n\nCheck Studio read-only using reuse_page on the Orbit With Ben channel (UC_esArsDKd3GJvOkeO0DUog; CDP 9223 or 9224 whichever holds OWB cleanly). If experiment 3 is still running, do NOT stop or replace it; re-wait until finished. Once FINISHED, preserve the exact report modal text, videoCreatorExperiment API JSON, and screenshot; record exact watch-time shares (or null if NOT_ENOUGH_DATA / inconclusive), winner/selected arm, and experiment timestamps in 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result T049; run thumb_ledger.py verdict; open PR for Chief review/merge; and report to studio thread using a body file. Zero spend; no YouTube writes.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-11-29T15:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T15:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-13T16:00Z then read finished T049 report in Studio and update THUMB_LEDGER.json",
+      "due": "2026-12-13T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI"
     }
   ],
   "focus": [
