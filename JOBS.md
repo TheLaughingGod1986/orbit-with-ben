@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4153 | mini | open | – | – | for claudecode · assembly · J4151: publish finished Chief ruling and audit evidence | J4151 |
 | J4154 | mini | open (after J4153) | – | – | studio · J4151: apply Gliese series end screen and description fixes | J4151 |
+| J4155 | mini | open (after J4153) | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 
 Recently finished:
 
