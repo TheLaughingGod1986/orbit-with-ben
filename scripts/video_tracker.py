@@ -253,8 +253,14 @@ def _receipt_title(root: Path, package_dir: str) -> str:
 
 
 def uploads_index(root: Path | None = None) -> dict:
-    """Map film key / short id → upload meta from UPLOADS.json (+ receipt privacy)."""
-    root = root or ROOT
+    """Map film key / short id → upload meta from each channel's UPLOADS.json (+ receipt privacy)."""
+    if root is None:
+        combined = {}
+        for slug in channels.slugs():
+            base = channels.checkout(slug)
+            if base is not None:
+                combined.update(uploads_index(base))
+        return combined
     path = root / "00_Brand" / "Channel-Setup" / "social" / "UPLOADS.json"
     try:
         vids = json.loads(path.read_text()).get("videos", {})
