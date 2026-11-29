@@ -381741,13 +381741,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-11-29T18:16Z",
-      "eta": "2026-11-29T20:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T18:05Z",
-      "result": "",
+      "result": "parked for Chief: condition MET. F-jImX5h7ws reads public (Data API videos.list 2026-11-29T18:17:48Z, publishAt null, processed). Recheck recorded on J0910. Worker reopen refused ('Only the elected Chief may release a verified hold'). Chief run: python3 scripts/jobs.py reopen J0910 --agent <chief> --reason 'J4138: F-jImX5h7ws public 18:17:48Z' --git ; then python3 scripts/jobs.py done J4138. Urgent: Related on xvarZP2aYyE before Mon 30 Nov 11:30Z.",
       "history": [
         {
           "at": "2026-11-29T18:05Z",
@@ -381778,6 +381778,11 @@
           "at": "2026-11-29T18:18Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: condition MET; recheck recorded on J0910 (last_recheck J4138)"
+        },
+        {
+          "at": "2026-11-29T18:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET. F-jImX5h7ws reads public (Data API videos.list 2026-11-29T18:17:48Z, publishAt null, processed). Recheck recorded on J0910. Worker reopen refused ('Only the elected Chief may release a verified hold'). Chief run: python3 scripts/jobs.py reopen J0910 --agent <chief> --reason 'J4138: F-jImX5h7ws public 18:17:48Z' --git ; then python3 scripts/jobs.py done J4138. Urgent: Related on xvarZP2aYyE before Mon 30 Nov 11:30Z."
         }
       ],
       "remaining_action": "Chief: reopen J0910",
