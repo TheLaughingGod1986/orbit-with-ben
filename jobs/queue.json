@@ -377307,17 +377307,22 @@
           "at": "2026-11-29T11:02Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-11-29T11:05Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Pre-flight lint:package PASS (0 errors); fresh Studio read on CDP 9460 verified HOS UCXp7HkBIl1LgaznXuZHJyRg, _C92tIJCk8A baseline exact match (startMs 358542, durationMs 5999, 3 elements, Public, Not Made for Kids, Altered Yes, Paid unset, hasTestReport false)"
         }
       ],
-      "remaining_action": "Running pre-flight lint:package and verifying fresh Studio baseline on HOS 001 _C92tIJCk8A",
+      "remaining_action": "Staging Layout 1 in Studio (unsaved) and capturing paused seeks across 358542-364541 ms",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Moving the Germs film links so they leave the lesson and end card readable",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-11-29T11:02Z",
+        "at": "2026-11-29T11:05Z",
         "by": "gemini",
         "plan": [
           "Run lint:package and verify fresh Studio baseline",
@@ -377326,7 +377331,8 @@
           "Run channel:audit and write receipts, stills and production-status.md",
           "Run check_all.sh and open evidence PR",
           "Post HOS desk report and park for Chief review"
-        ]
+        ],
+        "note": "Pre-flight lint:package PASS (0 errors); fresh Studio read on CDP 9460 verified HOS UCXp7HkBIl1LgaznXuZHJyRg, _C92tIJCk8"
       },
       "taskKeys": [
         "HOS:001"
