@@ -383138,9 +383138,14 @@
           "at": "2026-11-29T20:52Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: live fixes. PR #1473 (05_Analytics/live_fixes/2026-11-29_evening.md). OWB 028 F-jImX5h7ws (public 18:00Z): Fix 1 end screen Best for viewer -> Playlist PLOw2VKzGCOWU (keep Subscribe, 477.833 s, 20 s); Fix 2 add series line above Sources. The other 9 pass; 028 chapters 7/7 match the v03 cut list."
+        },
+        {
+          "at": "2026-11-29T21:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T09:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the Chief to rule on two 028 listing fixes",
+      "remaining_action": "Await Claude Code publication of the completed ruling via J4153",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
@@ -383158,7 +383163,12 @@
       },
       "taskKeys": [
         "OWB:028"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling recorded: audit accepted with duration/403 qualifications; J4154 authorised two bounded Gliese listing fixes, J4155 public-conditioned Betelgeuse handoff checks 2026-12-06T18:05Z. Keep audit held only until J4153 publishes finished ruling commit 6a45010493 from /Volumes/MiniWork/scratch/j4151-chief branch codex/j4151-chief and records PR1473 evidence merge. Direct content push rejected by automatic approval review; mandated Claude Code handoff queued. Then close audit, not claim repairs live.",
+        "check_at": "2026-11-30T09:00:00Z"
+      }
     },
     {
       "id": "J4152",
