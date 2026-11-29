@@ -1,5 +1,5 @@
 {
-  "next_id": 4158,
+  "next_id": 4159,
   "jobs": [
     {
       "id": "J0001",
@@ -380655,6 +380655,11 @@
           "at": "2026-11-29T17:05Z",
           "by": "codex",
           "what": "blocked: Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS."
+        },
+        {
+          "at": "2026-11-29T23:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4158"
         }
       ],
       "remaining_action": "Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
@@ -380680,7 +380685,8 @@
       "hold": {
         "type": "input",
         "condition": "Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.",
-        "check_at": "2026-11-29T23:05:50+00:00"
+        "check_at": "2026-11-30T00:06:52+00:00",
+        "recheck_task": "J4158"
       }
     },
     {
@@ -383646,6 +383652,37 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J4158",
+      "title": "Verify condition for J4122",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4122: Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4122 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T23:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T23:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
+      "kind": "review",
+      "recheck_of": "J4122",
+      "due": "2026-11-30T00:06:52+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
