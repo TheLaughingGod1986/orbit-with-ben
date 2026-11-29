@@ -1,5 +1,5 @@
 {
-  "next_id": 4111,
+  "next_id": 4112,
   "jobs": [
     {
       "id": "J0001",
@@ -378975,6 +378975,36 @@
       "remaining_action": "Review the apple source with missing pixel-shape metadata and decide the supported check",
       "kind": "chief",
       "plain": "Resolve the source-pixel check blocking the Newton apple Short"
+    },
+    {
+      "id": "J4111",
+      "title": "Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day Studio readback for T047 on Orbit With Ben VBaYRPp85Sw (OWB:023, What Happened to Venus?), armed by J4082 on 2026-11-29T14:34:07Z (experimentId 3, thumbnail-only, 2 arms).\n\n- Arm 1 (A, house): unchanged live thumbnail MELTS LEAD (live maxresdefault SHA-256 2d0de6a45f8663c1d707aaa0b936d84d4f8c6ef115db29d977b20e565ee9f049).\n- Arm 2 (B, gemini): approved J4028 v02 VENUS LOST WATER (/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v02/VBaYRPp85Sw_B_v02.jpg, SHA-256 3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14).\n- Live title unchanged: What Happened to Venus?. Round-2 title proposal (Why Is Venus So Hot? (Earth's Twin Explained)) remains parked for Chief.\n\nCheck Studio read-only using reuse_page on the Orbit With Ben channel (UC_esArsDKd3GJvOkeO0DUog; CDP 9223 or 9224 whichever holds OWB cleanly). If experiment 3 is still running, do NOT stop or replace it; re-wait until finished. Once FINISHED, preserve the exact report modal text, videoCreatorExperiment API JSON, and screenshot; record exact watch-time shares (or null if NOT_ENOUGH_DATA / inconclusive), winner/selected arm, and experiment timestamps in 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result T047; run thumb_ledger.py verdict; open PR for Chief review/merge; and report to studio thread using a body file. Zero spend; no YouTube writes.\n",
+      "ref": "",
+      "film": "023",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-11-29T14:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T14:36Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-13T15:30Z then read finished T047 report in Studio and update THUMB_LEDGER.json",
+      "due": "2026-12-13T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read back 14-day T047 Venus thumbnail test result on VBaYRPp85Sw"
     }
   ],
   "focus": [

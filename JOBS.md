@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
 | J4109 | mini | claimed | claudecode | 2026-11-29T15:33Z | jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) |  |
 | J4110 | mini | open | – | – | 009 edit · chief · J3871: decide absent source SAR in the exact apple loop check |  |
+| J4111 | mini | open | – | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
 
 Recently finished:
 
