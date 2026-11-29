@@ -382992,18 +382992,29 @@
           "at": "2026-11-29T20:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T20:45Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4150; pulling recent HOS live_fixes baseline (J4090/J4094/J4052)"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Reviewing J4090 baseline and HOS rules",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T20:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review baseline and rules",
+          "Run read-only API and channel audit",
+          "Inspect Studio settings read-only",
+          "Write audit report in HOS worktree",
+          "Run checks, open PR, and report"
+        ],
+        "note": "Claimed J4150; pulling recent HOS live_fixes baseline (J4090/J4094/J4052)"
       }
     },
     {
