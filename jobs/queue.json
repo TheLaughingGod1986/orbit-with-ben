@@ -374733,16 +374733,21 @@
           "at": "2026-11-29T07:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-29T07:06Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) via direct target CDP; data.json has 19+97 OWB and 8+37 HOS videos."
         }
       ],
-      "remaining_action": "Verify CDP Studio browser sessions for OWB (9223) and HOS (9222) and inspect target video lists",
+      "remaining_action": "Read OWB longs (19) and Shorts (97) from Studio CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-29T07:03Z",
+        "at": "2026-11-29T07:06Z",
         "by": "gemini",
         "plan": [
           "Verify Studio CDP sessions",
@@ -374750,7 +374755,8 @@
           "Read HOS longs and Shorts from Studio",
           "Run studio_reach morning and rebuild analytics/board",
           "Commit, push, and complete J4067"
-        ]
+        ],
+        "note": "Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) via direct target CDP; data"
       }
     }
   ],
