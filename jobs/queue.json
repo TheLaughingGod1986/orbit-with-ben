@@ -374464,9 +374464,14 @@
           "at": "2026-11-29T04:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T04:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete live migration and operational proof through J3962",
+      "remaining_action": "Checking whether J3962 and the studio move have changed since 28 Nov",
       "kind": "review",
       "recheck_of": "J3012",
       "due": "2026-11-27T18:00:00+00:00",
@@ -374484,8 +374489,11 @@
         "of": 3,
         "at": "2026-11-29T04:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J3962 and studio repo",
+          "Check Mini launchd",
+          "Record wait on J3012"
+        ]
       }
     }
   ],
