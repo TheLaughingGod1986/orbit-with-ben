@@ -376529,13 +376529,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-29T10:21Z",
-      "eta": "2026-11-29T12:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T09:50Z",
-      "result": "",
+      "result": "Condition met: Codex's J4028 review branch was privacy-checked, pushed, and merged as PR #1452 (080666281f). jobs.py refused claudecode's reopen of J4028 because only the elected Chief may resume it, so the J4028 hold now reads 'Chief completes J4028' (recheck J4085, check 11:00Z). J4082-J4084 run after that.",
       "history": [
         {
           "at": "2026-11-29T09:50Z",
@@ -376566,6 +376566,11 @@
           "at": "2026-11-29T10:27Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR #1452 merged 080666281f; J4028 hold updated (recheck J4085, 11:00Z)"
+        },
+        {
+          "at": "2026-11-29T10:27Z",
+          "by": "claudecode",
+          "what": "done: Condition met: Codex's J4028 review branch was privacy-checked, pushed, and merged as PR #1452 (080666281f). jobs.py refused claudecode's reopen of J4028 because only the elected Chief may resume it, so the J4028 hold now reads 'Chief completes J4028' (recheck J4085, check 11:00Z). J4082-J4084 run after that."
         }
       ],
       "remaining_action": "None: J4028 awaits the elected Chief's completion",
@@ -376598,7 +376603,8 @@
         "OWB:021",
         "OWB:022",
         "OWB:023"
-      ]
+      ],
+      "done_ref": "080666281f"
     },
     {
       "id": "J4086",
