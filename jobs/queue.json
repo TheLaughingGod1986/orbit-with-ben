@@ -1,5 +1,5 @@
 {
-  "next_id": 4118,
+  "next_id": 4119,
   "jobs": [
     {
       "id": "J0001",
@@ -352851,6 +352851,11 @@
           "at": "2026-11-29T00:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T08:00:00Z"
+        },
+        {
+          "at": "2026-11-29T16:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4118"
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -352875,10 +352880,11 @@
       "hold": {
         "type": "input",
         "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov 00:10Z): J3972 core PRs HOS #822 and OWB #1425 still open and unmerged, waiting on Chief merge; J3972 and J3871 still blocked (J3871 needs an unchanged v04 gate rerun to PASS after merge); exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-29T08:00:00Z",
+        "check_at": "2026-11-29T17:06:48+00:00",
         "last_recheck": "J4057",
         "checked_at": "2026-11-29T00:06:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4118"
       }
     },
     {
@@ -379800,6 +379806,37 @@
         "OWB:034",
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4118",
+      "title": "Verify condition for J3816",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3816: HOS 009 apple Short still not repaired or passed (checked 29 Nov 00:10Z): J3972 core PRs HOS #822 and OWB #1425 still open and unmerged, waiting on Chief merge; J3972 and J3871 still blocked (J3871 needs an unchanged v04 gate rerun to PASS after merge); exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3816 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T16:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T16:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the queued apple Short repair and capable review",
+      "kind": "review",
+      "recheck_of": "J3816",
+      "due": "2026-11-29T17:06:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
