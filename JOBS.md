@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4056 | mini | claimed | claudecode | 2026-11-29T02:01Z | review · Verify condition for J3964 |  |
 
 Recently finished:
 
+- J4056 done: Verify condition for J3964 (Condition for J3964 NOT met (checked 2026-11-29 ~00:02Z): PR #1390 OPEN at 04efcac19a, PR #1419 OPEN at 88a4c2e9cd, J3023 still blocked before Ben's watch, no 064 YouTube ID/publishAt in social/UPLOADS.json or the 28 Nov snapshot. J3964 kept blocked with jobs.py wait (type input, recheck J4056), next check 2026-11-30T00:00Z. No upload, schedule or spend.)
 - J4055 done: First-day check at 6 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) ("B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London
 At 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed 0.0%
 
@@ -120,4 +120,3 @@ Done (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-
 - J4045 done: Verify condition for J3023 (Condition NOT met: PR #1390 still OPEN and unmerged (head 04efcac19a, GitHub mergeable=true/clean, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are done; only the Chief merge is missing (no Chief merge job queued). J3023 kept blocked; wait re-recorded (--recheck J4045), next check 2026-11-29T02:30:00Z. No merge, upload, spend or schedule change.)
 - J4044 done: Geminids dated Short v05: real meteor at the payoff and caption clear of the meteor path (done)
 - J4043 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Clean: last 10 public OWB videos need no listing fix. Shorts' Related all correct; Titan and Earth end screens = Subscribe + PLOw2VKzGCOWU (J3999 holds); chapters and sources unchanged (3 known bot-block 403s). File 05_Analytics/live_fixes/2026-11-28_J4043_recheck.md on PR #1440; PR #1430 (J3999 receipt) still open.)
-- J4042 done: Geminids dated Short: re-check v04 (fixes A-C, source rows, picture plan) for script lock (done)
