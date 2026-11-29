@@ -380244,19 +380244,32 @@
           "at": "2026-11-29T16:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T16:52Z",
+          "by": "codex",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Implement and test explicit handling of missing source pixel-shape metadata in both channels",
+      "remaining_action": "Inspect the shared pixel-shape contract and implement explicit absent-metadata support",
       "kind": "assembly",
       "plain": "Fix the pixel-shape check blocking the Newton apple Short",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T16:51Z",
+        "of": 5,
+        "at": "2026-11-29T16:52Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect shared contract",
+          "Implement version three",
+          "Test fixtures and unchanged cut",
+          "Sync and validate both repositories",
+          "Open paired reviews and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4123",
