@@ -98,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4121 | mini | blocked | claude | – | WW2:003 upload · studio · FOH B-29: once 004 is public, point its end screen and a card at 004 (keep the long-film chain going) |  |
 | J4122 | mini | blocked | codex | – | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
-| J4124 | any | claimed | codex | 2026-11-29T19:09Z | 009 edit · chief · Independent review of J4122 paired absent-SAR code and unchanged-cut failure |  |
 | J4125 | mini | claimed | gemini | 2026-11-29T17:37Z | review · `gemini-argon` · Retention autopsy (7d): "How Britain Built Two Harbours in Secret and Floated Them to Nor" (ek9F61FVYqY) |  |
 | J4126 | mini | open | – | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4127 | any | open | – | – | assembly · J4124: repair shared publishing core and HOS adapter baseline |  |
@@ -106,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J4124 done: Independent review of J4122 paired absent-SAR code and unchanged-cut failure (Independent review complete: HOLD OWB1461/HOS834 drafts; reproduced 52 tests per repo and exact MAE failure. J4126 investigates mismatch; J4127 repairs core baseline; J4128 publishes finished review 6fe7d39443 through Claude Code. No film approval.)
 - J4123 done: Publish J4110 finished ruling as draft after privacy review (Privacy review clean (3 files, decision evidence only). Pushed codex/J4110-sar-ruling b72af697; DRAFT HOS PR #833 kept draft, not merged, no Short PASS. Could not close J4110 hold: queue refuses claudecode (blocked by codex; wait --recheck needs a verification task). Chief: jobs.py done J4110 citing PR #833.)
 - J4120 done: Verify condition for J2040 (CONDITION NOT MET. All eight Mini ~/.codex hashes unchanged (codex-cli 0.160.0); PR490 still OPEN draft f521bcd3f1 (last update 17 Nov); no operator confirmation or fresh-session acceptance evidence on OWB #1353/#954 through 7258907014, HOS #694 through 7257618667, HOS #180. J2040 kept blocked; wait recorded with --recheck J4120, next check 2026-11-30T13:00Z. Nothing changed in ~/.codex, PR490, YouTube, Buffer or the NAS. £0.)
 - J4119 done: Verify condition for J4113 (UNMET: J4117 predecessor done, but no Chief Short PASS/FIX on J4113 034 short03 v01 render 4 (sha 1d742fb0c412) or the R09 loop/music self-match rulings. J4113 stays blocked, parked for Chief; hold re-recorded, next check 2026-11-29T20:00Z.)
@@ -115,4 +115,3 @@ Recently finished:
 - J4112 done: Verify condition for J3760 (Condition not met: J3760 mint is complete (rows 49+63 take 3, 200/200 Flow cr, £0) but its remaining gate is Chief UAT/KEEP marks + merge of HOS PR #832; PR is OPEN with 0 reviews and no Chief reply on desk #694 after comment 7257618667. J3760 kept blocked with typed wait (input, recheck J4112, next 2026-11-29T22:00Z).)
 - J4109 done: jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) (PR #1457 for Chief review: delivery done closes the asking job; a cancelled delivery reopens it as a Chief check; relay, watch and board Stuck panel flag ben holds with no asks. New tests pass; full suite still running at hand-off (log /tmp/j4109_suite.log on the Mini))
 - J4108 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Read-only listing recheck of the last 10 public OWB videos at 14:09-14:15Z (API + Studio CDP): all pass, no fixes. Same 10 as J4069; titles/descriptions unchanged; 8 Shorts Related pills and 2 long end screens (Subscribe + PLOw2VKzGCOWU) unchanged; sources same (3 known bot-wall 403s). J4070 verified: F-jImX5h7ws in PLOw2VKzGCOWU (13 items), still private for 18:00Z.)
-- J4107 done: Board: redeploy studio-kanban (Cloudflare Pages) from main so Ben's taps reach #1353, not the full #954 (done)
