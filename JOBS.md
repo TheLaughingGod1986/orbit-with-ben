@@ -96,10 +96,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4113 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | claimed | gemini | 2026-11-29T17:20Z | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
-| J4116 | mini | claimed | claudecode | 2026-11-29T17:19Z | 031 edit · for claudecode · assembly · Publish completed J4113 Chief FIX ruling |  |
 
 Recently finished:
 
+- J4116 done: Publish completed J4113 Chief FIX ruling (Published J4113 Chief FIX ruling: https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1460 merged as f3312d568d4066d36e81b4ad3e44f2b35990aa76 (branch codex/j4113-chief-review, commit 63bf092ac8). Diff inspected first: one file, jobs/reviews/J4113/CHIEF_REVIEW.md, no secrets/personal/account/network data. Not a Short PASS; J4113 left open; draft branch codex/j4113-short untouched; nothing changed on YouTube.)
 - J4112 done: Verify condition for J3760 (Condition not met: J3760 mint is complete (rows 49+63 take 3, 200/200 Flow cr, £0) but its remaining gate is Chief UAT/KEEP marks + merge of HOS PR #832; PR is OPEN with 0 reviews and no Chief reply on desk #694 after comment 7257618667. J3760 kept blocked with typed wait (input, recheck J4112, next 2026-11-29T22:00Z).)
 - J4109 done: jobs.py: a job asking Ben closes when its approved delivery finishes (J3853 sat blocked 2 days after Ben's OK) (PR #1457 for Chief review: delivery done closes the asking job; a cancelled delivery reopens it as a Chief check; relay, watch and board Stuck panel flag ben holds with no asks. New tests pass; full suite still running at hand-off (log /tmp/j4109_suite.log on the Mini))
 - J4108 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Read-only listing recheck of the last 10 public OWB videos at 14:09-14:15Z (API + Studio CDP): all pass, no fixes. Same 10 as J4069; titles/descriptions unchanged; 8 Shorts Related pills and 2 long end screens (Subscribe + PLOw2VKzGCOWU) unchanged; sources same (3 known bot-wall 403s). J4070 verified: F-jImX5h7ws in PLOw2VKzGCOWU (13 items), still private for 18:00Z.)
@@ -109,4 +109,3 @@ Recently finished:
 - J4100 done: Verify condition for J4028 (Publication re-verified: PR #1452 MERGED 10:26Z, 080666281f on origin/main. J4028 stays blocked only on the elected Chief (Codex) completing it; workers cannot reopen chief-kind jobs. Hold re-recorded with recheck J4100, next check 17:30Z. chief_relay status shows no Chief duties, so J4028 is not reaching the Chief.)
 - J4099 done: Verify condition for J4094 (Condition unmet: J4094 work complete but HOS PR #831 still OPEN with no Chief review/merge; J4079 still blocked. Kept J4094 blocked via wait (type input, check 2026-11-29T17:00Z, recheck J4099); not reopened to avoid a duplicate live Studio save.)
 - J4098 done: Verify condition for J3972 (done)
-- J4097 done: Verify condition for J3969 (done)
