@@ -374805,13 +374805,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T08:13Z",
-      "eta": "2026-11-29T10:13Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T07:59Z",
-      "result": "",
+      "result": "Merged PR1447. Tracker fixtures and default upload index use channel checkouts. 42 tracker tests OK (1 skipped), 25 split tests OK, full split dry run zero blockers at 08:26Z. Shared latest/history recorded; persistent same-day failure reset makes clean streak 1. Actual move untouched.",
       "history": [
         {
           "at": "2026-11-29T07:59Z",
@@ -374882,6 +374882,11 @@
           "at": "2026-11-29T08:29Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR1447 merged after green checks; final split rehearsal zero blockers, persistent reset recorded, computed streak 1. No actual move."
+        },
+        {
+          "at": "2026-11-29T08:29Z",
+          "by": "codex",
+          "what": "done: Merged PR1447. Tracker fixtures and default upload index use channel checkouts. 42 tracker tests OK (1 skipped), 25 split tests OK, full split dry run zero blockers at 08:26Z. Shared latest/history recorded; persistent same-day failure reset makes clean streak 1. Actual move untouched."
         }
       ],
       "remaining_action": "Completed: tracker fix merged and clean rehearsal recorded",
@@ -374901,7 +374906,8 @@
       },
       "taskKeys": [
         "OWB:020"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1447"
     },
     {
       "id": "J4069",
