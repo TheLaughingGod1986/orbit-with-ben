@@ -1,5 +1,5 @@
 {
-  "next_id": 4127,
+  "next_id": 4128,
   "jobs": [
     {
       "id": "J0001",
@@ -380606,6 +380606,35 @@
       "remaining_action": "Investigate the exact mismatched frame without changing the cut or checker",
       "kind": "assembly",
       "plain": "Find why one checked frame in the apple Short does not match its source"
+    },
+    {
+      "id": "J4127",
+      "title": "J4124: repair shared publishing core and HOS adapter baseline",
+      "needs": "any",
+      "repo": "hos",
+      "body": "J4124 Chief scope: separately repair the pre-existing shared publishing-core divergence safely. No exception to full cross-repo parity was granted. This blocks merging OWB #1461/HOS #834 (J4122 absent-SAR code), which stay draft pending this and separate correspondence investigation.\n\nCompare canonical OWB and HOS 07_Content-Ops/scripts/youtube-package-upload.ts and 07_Content-Ops/src/lib/publishing/youtube-package.ts plus their channel-youtube adapters. J4122 CORE_SYNC.json records the old hashes. OWB uploader calls channel.uploadFor(resolved.packageDir); HOS adapter lacks uploadFor and exports UPLOAD. Never blindly copy canonical code into an incompatible adapter.\n\nImplement the smallest shared-core/channel-adapter compatibility repair in isolated paired worktrees, preserving channel identity, defaults, auth ownership, package validation, existing approval guards and Buffer hooks. Add meaningful routing/defaults/adapter contract tests using mocks or offline dry-run fixtures; never invoke a live upload, metadata write or external publishing action. Do not print or commit secrets. Update canonical core lock and sync through core_sync; prove local checks and full cross-repo parity. Run both required suites and CI. Open paired code PRs, queue independent elected-Chief review with exact heads and compatibility evidence. Do not self-approve. J4122 branches must later refresh lock baselines without replacing this repair; no terminal-loop change belongs in this repair. If incompatibility requires a broader redesign, stop with a concrete minimal proposal for Chief. No spend or Ben action required.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T17:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T17:13Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair and independently review the publishing core compatibility before loop-code merge",
+      "kind": "assembly",
+      "plain": "Repair the shared upload code so both channels keep their correct settings"
     }
   ],
   "focus": [
