@@ -347213,9 +347213,14 @@
           "at": "2026-11-29T14:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T14:42Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Resuming J3760 after Chief reroute to gemini (Claude 29 Nov): restoring 6-step plan at 2/6. Row 49 take 3 already archived (100 cr, keep false, never remint). Inspecting existing worktree, ledger, and Flow :9222 before row 63 take 3."
         }
       ],
-      "remaining_action": "Obtain explicit submission approval or Chief reroute off Codex, then mint only row 63 take 3 (100 cr max, before 5 Dec)",
+      "remaining_action": "Verify live Flow :9222 balance/price and mint remaining row 63 take 3 (100 cr max; row 49 already archived)",
       "due": "2026-12-02T18:00:00Z",
       "kind": "video",
       "plain": "Mint 2 take-3 Veo 3.1 Quality clips for Darwin & Wallace rows 49 and 63 (200 cr max, before 5 Dec) after Chief still PASS",
@@ -347225,12 +347230,19 @@
       "for": "gemini",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-29T14:41Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-11-29T14:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Stage-1 PASS and hashes",
+          "Build runner and pass dry-run",
+          "Mint remaining row 63 take 3",
+          "Archive clip and build sheets/receipt",
+          "Update status and open HOS PR",
+          "Post desk receipts and park for Chief UAT"
+        ],
+        "note": "Resuming J3760 after Chief reroute to gemini (Claude 29 Nov): restoring 6-step plan at 2/6. Row 49 take 3 already archiv"
       }
     },
     {
