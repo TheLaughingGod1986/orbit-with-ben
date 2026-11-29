@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3790.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3790, J4081.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4076 | mini | blocked | gemini | – | 023 thumbs · thumb · Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER | f1358c6eca |
 | J4079 | mini | open | – | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
 | J4080 | mini | open | – | – | for gemini · studio · Publish three refused Codex branches for the HOS loop-gate fix (J3871 recheck, J3969 ruling, J3972 HOS code) |  |
+| J4081 | mini | open | – | – | WW2:003 upload · for gemini · studio · URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now |  |
 
 Recently finished:
 

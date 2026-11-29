@@ -1,5 +1,5 @@
 {
-  "next_id": 4081,
+  "next_id": 4082,
   "jobs": [
     {
       "id": "J0001",
@@ -376078,6 +376078,38 @@
       "kind": "studio",
       "mini_only": true,
       "for": "gemini"
+    },
+    {
+      "id": "J4081",
+      "title": "URGENT: B-29 shows 0 public views 17 h after going public: read restrictions, checks and Studio reach now",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why.** B-29 (`RqYjADxvJy8`, Field Order History) went public Sat 28 Nov 17:00:16Z. At Sun 29 Nov 09:50Z, about 17 hours later, its public view count still reads **0** (Data API via vidIQ; 1 comment, our pinned one). Pilot 1 had 9 views on its first day and pilot 2 had a few, so a true zero this late may mean something is stopping distribution. We need to know before the 48 h read.\n\n**Do now (Mini, Studio CDP 9223, Field Order History's Studio URL; read only; NEVER play a public video):**\n1. **Restrictions:** in Studio Content, read the Restrictions and Visibility columns for RqYjADxvJy8 (copyright claim, age restriction, limited ads, \"Made for kids\", any policy warning). Open the video's Checks panel (copyright and ad suitability) and record exactly what it says.\n2. **Data API (`videos.list` part=status,contentDetails,statistics):** privacyStatus, uploadStatus, embeddable, publicStatsViewable, madeForKids, contentRating (ytRating, age-restriction fields), regionRestriction, licensedContent. Record viewCount.\n3. **Studio Analytics since publish (Reach + Overview, \"Since published\"):** impressions, impressions CTR, views, unique viewers, traffic sources, and the realtime last-48-hours chart. Note whether Studio shows views the public count doesn't.\n4. **Compare** with pilot 2 (qfc6EBStOfo) at the same age if Studio's \"first 24 hours\" comparison card shows it.\n5. Post one line on the studio thread and record it in ww2-channel `02_Video-Projects/003_*/12_Analytics/B29_FIRST_DAY_CHECK.md` (one PR). If anything is restricted or flagged, park for the Chief with the exact wording; **change nothing** (no edits, appeals, re-uploads or visibility changes).\n\n£0. The thumbnail test stays untouched.",
+      "ref": "",
+      "film": "WW2:003",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-29T09:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T09:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read-only: B-29 restrictions, Checks, Data API status, Studio reach since publish",
+      "due": "2026-11-29T12:00:00Z",
+      "kind": "studio",
+      "mini_only": true,
+      "for": "gemini",
+      "urgent": 5
     }
   ],
   "focus": [
