@@ -86,21 +86,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3972 | mini | blocked | codex | – | assembly · Gates: verify explicit scale-before-crop terminal return and nearest-even portrait width |  |
 | J3989 | mini | blocked | claude | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
 | J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
-| J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
+| J4003 | mini | open (after J3997) | – | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4028 | cloud | claimed | codex | 2026-11-29T11:43Z | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4074 | mini | blocked | claudecode | – | review · Verify condition for J4003 |  |
+| J4049 | mini | open | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4076 | mini | blocked | gemini | – | 023 thumbs · thumb · Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER | f1358c6eca |
 | J4078 | mini | claimed | gemini | 2026-11-29T11:43Z | review · Verify condition for J3780 |  |
+| J4079 | mini | open | – | – | for gemini · studio · HOS end screens: fix four that deviate from STUDIO_PLAYBOOK section 7, and link the newest long (J4052) |  |
+| J4080 | mini | open | – | – | for gemini · studio · Publish three refused Codex branches for the HOS loop-gate fix (J3871 recheck, J3969 ruling, J3972 HOS code) |  |
 
 Recently finished:
 
 - J4077 done: J3962: privacy review of completed migration gate record (done)
+- J4074 done: Verify condition for J4003 (Verification accepted: condition MET; J4003 reopened with the evidence. Claude, acting Chief, morning sweep 29 Nov 10:00Z.)
 - J4073 done: WW2 016: Chief recheck corrected closing graphic and thumbnail (Picture assets and plan PASS; C v02 PASS, A/B unchanged. All hashes verified; 78.49% planned archive and 71s minimum repeat gap. PR219 corrections and PR220 ruling merged. VO reset/live-balance and Pilot2 Rule12 holds remain; no final render or publication.)
 - J4072 done: WW2 016: repair ledger graphic, thumbnail C and DVIDS date labels (Implemented ledger archive overlays, December Third Army C v02 and DVIDS date corrections. Exact hashes in J4072_DELIVERY.md; A/B unchanged; 78.5% planned archive, 71s minimum repeat gap. J4073 owns independent pixel acceptance and merge; no final render or publication.)
 - J4071 done: Verify condition for J3760 (Condition unmet at 08:48Z: no explicit approval or Chief reroute of J3760 on OWB #1353/#219, HOS #694/#180 or PRs since 00:40Z. Gates intact, ledger unchanged since 26 Nov, row 63 unsubmitted. J3760 kept blocked; wait recorded with next check 2026-11-29T13:10Z (after Claude's 12:50Z reset). Cutoff 5 Dec 00:00Z.)
@@ -109,4 +109,3 @@ Recently finished:
 - J4068 done: Split-layout dry run: test_video_tracker early live Orbit test fails for film 020 (studio root has no 02_Video-Projects) (Merged PR1447. Tracker fixtures and default upload index use channel checkouts. 42 tracker tests OK (1 skipped), 25 split tests OK, full split dry run zero blockers at 08:26Z. Shared latest/history recorded; persistent same-day failure reset makes clean streak 1. Actual move untouched.)
 - J4067 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (19 OWB + 8 HOS longs (and 97 OWB + 37 HOS = 134 Shorts) read for 29 Nov (commit 633bbebaf8); CTR hits vs 4%: OWB 4/19 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.9%, Js6EQJ8qDi8 4.4%, c5AdqQsnnys 4.2%), HOS 5/8 (wwcjcFfC-5M 13.6%, _C92tIJCk8A 6.7%, ETynHpIYLeY 6.0%, VbPubYd6Fbs 5.3%, YqCWYlv_LCY 4.0%); studio_reach morning skipped (29 Nov); analytics-report rebuilt and board_publish updated /tracker.)
 - J4066 done: Field Order History channel totals read 2026-11-29 (Chief KEEP: reviewed f0cb4f1630; PR1445 merged as bdd2c8166c. 22/22 analytics tests pass; strict importer reproduces outputs without diff. Studio 2026-11-29T06:46:34Z: total subscribers 2; lifetime watch hours 8.9 through 27 Nov, not qualified public hours. Prior video windows and eligible hours preserved. Ruling comment 7252146389. Follow-up: existing automatic daily totals read 2026-11-30, verify actual channel identity before reading; no account switches. No external wait or further repair required. Explicit Chief review priority used for closure; worker steps not reused.)
-- J4065 done: Verify condition for J3871 (Condition still unmet at 2026-11-29 06:36Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; HOS #811/#814/#820/#821 still open drafts; NAS J3871/v04 sha256 3e21b51f... unchanged. J3871 kept blocked; wait recorded with --recheck J4065, next check 2026-11-29T12:36Z. Unblock needs Chief review and merge of both J3972 PRs.)
