@@ -380910,17 +380910,22 @@
           "at": "2026-11-29T17:35Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Studio inspected on CDP 9460: Public, under Shorts tab, Notices empty, Not Made for Kids, Related video YqCWYlv_LCY, Description exact match; checking SD badge & exact analytics tooltips"
+        },
+        {
+          "at": "2026-11-29T17:39Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified 0 faults (Public, Shorts tab, Notices empty, Not Made for Kids, API definition=hd/processingStatus=succeeded, Related YqCWYlv_LCY, exact description) and 6h numbers (67 views, rank 3/10, 63 feed views, 23.8% stayed, 96.0% avg viewed, 0 likes)"
         }
       ],
-      "remaining_action": "Verify exact Shorts feed views, typical range tooltip, and SD/HD badge on 4sYTV_rQcqs",
+      "remaining_action": "Store 6h metrics via launch_check.py record and run judge",
       "due": "2026-11-29T19:30:00Z",
       "kind": "studio",
       "launch": "4sYTV_rQcqs@6",
       "plain": "Check how \"How Does a Lightning Rod Work?\" is doing 6 hours after it went live",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-29T17:35Z",
+        "at": "2026-11-29T17:39Z",
         "by": "gemini",
         "plan": [
           "Check upload package",
@@ -380928,7 +380933,7 @@
           "Read 6h Studio analytics",
           "Record numbers and run judge"
         ],
-        "note": "Studio inspected on CDP 9460: Public, under Shorts tab, Notices empty, Not Made for Kids, Related video YqCWYlv_LCY, Des"
+        "note": "Verified 0 faults (Public, Shorts tab, Notices empty, Not Made for Kids, API definition=hd/processingStatus=succeeded, R"
       },
       "taskKeys": [
         "HOS:008"
