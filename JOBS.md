@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4085 | mini | open | – | – | review · Verify condition for J4028 |  |
 | J4087 | mini | open | – | – | review · Verify condition for J3178 |  |
 | J4088 | mini | open (after J4086) | – | – | chief · Geminids package proofs: Chief review of J4086 clean crop, cover and ESO credits |  |
+| J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 
 Recently finished:
 
