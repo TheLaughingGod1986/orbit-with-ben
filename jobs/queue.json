@@ -379442,22 +379442,31 @@
           "at": "2026-11-29T15:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T15:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build the reviewed Pluto frozen-fossil Short from existing media, run all checks and submit independent review",
+      "remaining_action": "Inspect 034 short01/02 builders and source",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "taskKeys": [
-        "OWB:031",
         "OWB:034"
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T15:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect 034 short builders",
+          "Build short03 v01 cut",
+          "Gates and QA",
+          "NAS copy and evidence",
+          "Post and park for Chief"
+        ]
       }
     },
     {
