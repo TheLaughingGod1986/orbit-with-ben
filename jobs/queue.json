@@ -380299,20 +380299,32 @@
           "at": "2026-11-29T16:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T16:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the finished decision branch for privacy and publish its draft evidence pull request",
+      "remaining_action": "Read the J4110 ruling diff against origin/main",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the decision record for the Newton apple Short check",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T16:52Z",
+        "of": 4,
+        "at": "2026-11-29T16:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read diff",
+          "Privacy review",
+          "Push and open draft PR",
+          "Record on J4110 and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:007"
+      ]
     }
   ],
   "focus": [
