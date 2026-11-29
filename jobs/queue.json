@@ -382769,16 +382769,21 @@
           "at": "2026-11-29T20:31Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Rendered and visually inspected cover_120_an_hour.jpg, portrait168, centre168 and thumb_preview.jpg at film 14.10s (ink y672-762, head y790, 28px clearance, 16px inside band top, full green trail legible at 168x94)"
+        },
+        {
+          "at": "2026-11-29T20:32Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated 6 cover files on NAS proof root and SHA256SUMS.txt; verified shasum -a 256 -c SHA256SUMS.txt 74/74 OK (all 68 other files untouched)"
         }
       ],
-      "remaining_action": "Copy verified cover stills to NAS proof root, update SHA256SUMS.txt, and verify 74/74 hashes",
+      "remaining_action": "Commit script/BUILD.md in clean worktree, open PR, report on studio thread, and finish J4148",
       "due": "2026-12-04T18:00:00Z",
       "kind": "thumb",
       "plain": "Rebuild the Geminids Short cover on a frame that shows more of the meteor's green trail",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-29T20:31Z",
+        "at": "2026-11-29T20:32Z",
         "by": "gemini",
         "plan": [
           "Inspect script and candidate Shot 5 frames",
@@ -382787,7 +382792,7 @@
           "Verify stills and update NAS + SHA256SUMS",
           "Update script/BUILD.md, open PR and report"
         ],
-        "note": "Rendered and visually inspected cover_120_an_hour.jpg, portrait168, centre168 and thumb_preview.jpg at film 14.10s (ink "
+        "note": "Updated 6 cover files on NAS proof root and SHA256SUMS.txt; verified shasum -a 256 -c SHA256SUMS.txt 74/74 OK (all 68 ot"
       }
     }
   ],
