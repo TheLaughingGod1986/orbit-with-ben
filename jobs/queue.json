@@ -1,5 +1,5 @@
 {
-  "next_id": 4072,
+  "next_id": 4073,
   "jobs": [
     {
       "id": "J0001",
@@ -375212,6 +375212,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J4072",
+      "title": "WW2 016: repair ledger graphic, thumbnail C and DVIDS date labels",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J3876 elected-Chief decision: picture package FIX before final render; PR #207 was already merged. Work only on WW2:016.\n1. Replace diag10_third_army_ledger.png (S066/P51, 29 seconds) with archive-led visual proof: a verified Third Army image filling the frame with one simple number overlay at a time, or a sourced traffic map with the number integrated. No text-only dashboard; remove the unrelated night-convoy/date boxes. Keep the approved 19-23 Dec vehicle and cumulative-mile definitions. Version the pixels and update code, shot list, manifests and plan; recompute real archive share and end-to-next-start repeat gaps.\n2. Rebuild thumbnail C as v02 using a verified December Third Army/4th Armored image, preferably harvested #01 if its crop works, with TURN NORTH and at most one arrow. Current January Sourbrodt First Army image is readable but misrepresents the title-specific turn. Keep A and B exact approved pixels unchanged. Render the new phone sheet; preserve all v01 files.\n3. Correct #29 metadata: official DVIDS page establishes public-domain status and Sherman south of Bastogne but gives Date Taken/Posted 2 Jan 2024; 26 Dec 1944 is the associated historical story title, not independently established exposure date. No wartime negative is supplied. Label original exposure date unverified, DVIDS story association 26 Dec; no Cobra King, precise unit or exact-day photographic-evidence claim. Retain campaign-context use and thumbnail B, which Chief accepts on official release and visible subject.\n4. Retain January guards and S1 only Ch6/P52, no thumbnail/opening; excluded reel stays excluded. Review actual final crops during assembly, especially portrait scans. No narration changes, no generation/spend, no final film render or upload. Air 31 Dec and Ben watch 28 Dec; 016-S1 only; extra Shorts remain gated. VO remains behind verified reset/live balance plus Pilot 2 seven-day Rule-12 decision.\nReturn a PR and exact output hashes for Chief pixel recheck. This job implements the corrections; it cannot approve them itself.\n",
+      "ref": "ww2-channel#207",
+      "film": "016",
+      "stage": "picture",
+      "after": "J3876",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-29T08:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T08:57Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Replace the text-only closing graphic and mismatched thumbnail photograph",
+      "kind": "chart",
+      "plain": "Fix the closing graphic and third thumbnail for the Battle of the Bulge film"
     }
   ],
   "focus": [

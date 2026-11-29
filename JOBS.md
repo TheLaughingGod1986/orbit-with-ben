@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4072 | mini | open (after J3876) | – | – | 016 picture · chart · WW2 016: repair ledger graphic, thumbnail C and DVIDS date labels | ww2-channel#207 |
 
 Recently finished:
 
