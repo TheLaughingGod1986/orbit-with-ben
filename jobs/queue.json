@@ -379493,20 +379493,32 @@
           "at": "2026-11-29T15:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T15:21Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4115; J4084 armed T049 at 2026-11-29T15:13:56Z (~8 min ago). Verifying live Studio state read-only before applying 14-day wait."
         }
       ],
-      "remaining_action": "Wait until 2026-12-13T16:00Z then read finished T049 report in Studio and update THUMB_LEDGER.json",
+      "remaining_action": "Verify T049 experiment 3 running state read-only in Orbit Studio via reuse_page",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-29T15:20Z",
+        "at": "2026-11-29T15:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify T049 running state read-only in Studio",
+          "Place J4115 on date hold until T049 14-day end",
+          "Post read-only check report to studio thread"
+        ],
+        "note": "Claimed J4115; J4084 armed T049 at 2026-11-29T15:13:56Z (~8 min ago). Verifying live Studio state read-only before apply"
+      },
+      "taskKeys": [
+        "OWB:022"
+      ]
     },
     {
       "id": "J4116",
