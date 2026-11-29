@@ -124,7 +124,7 @@
         "winner": "draw",
         "wt_a": null,
         "wt_b": null,
-        "note": "J4021 Studio CDP readback 2026-11-28: prior experimentId=1 completed and superseded by active experimentId=2 (T042, started 2026-11-27T19:45:44Z); live A retained prior to T042."
+        "note": "J4021 Studio CDP readback 2026-11-28: prior experimentId=1 completed and superseded by active experimentId=2 (T042, started 2026-11-27T19:45:29Z); live A retained prior to T042."
       },
       "readBack": "2026-11-28",
       "note": "Armed 22 Oct by J0206, thumbnail only. A is the live answer cover (YOU: 1 YEAR / EARTH: 7 YEARS). B is 7 YEARS GONE. Title unchanged. Scheduled; Studio shows Ineligible until it airs. | J2680 check 12 Nov 2026 08:01Z–08:03Z (Orbit Studio CDP 9223 on the MacBook, Public since 1 Nov 18:00Z): Video details > Thumbnail shows 'Running…' (split preview A 'YOU: 1 YEAR / EARTH: 7 YEARS' vs B '7 YEARS GONE'); Analytics > Reach A/B test card shows 'Watch time share • Running' with both arms active. Since published Reach (1 Nov 18:00–12 Nov 08:02): 41 key-metric thumbnail impressions (40 funnel impressions), 0.0% CTR, 0 views, 0 engaged views. Expected 14-day test completion ~2026-11-15T18:00Z. Read-only: no new test queued or set."
@@ -2012,8 +2012,8 @@
       "film": "023",
       "video": "VBaYRPp85Sw",
       "title": "What Happened to Venus?",
-      "title_b": "How Did Venus Lose All Its Water? (Earth's Scorched Twin)",
-      "job": "J4021",
+      "title_b": "Why Is Venus So Hot? (Earth's Twin Explained)",
+      "job": "J4082",
       "a": {
         "maker": "house",
         "file": "live thumbnail",
@@ -2021,12 +2021,42 @@
       },
       "b": {
         "maker": "gemini",
-        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v01/VBaYRPp85Sw_B_v01.jpg",
-        "sha256": "2358ba3a72f9b3b58f8ecdef94d6cf280a5b9b66f880bb85051584a0a17db15d",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v02/VBaYRPp85Sw_B_v02.jpg",
+        "sha256": "3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14",
         "text": "VENUS LOST WATER"
       },
       "result": null,
-      "note": "J4021 weekly OWB thumbnail audit (28 Nov 2026): proposed challenger B 'VENUS LOST WATER' (yellow WATER; sat=138.4, near_black=4%, PASS). Plates: NASA/JPL PIA00104 (Magellan Venus global view), NASA/JSC AS17-148-22727 (Apollo 17 Blue Marble Earth). Round 1 thumbnail-only with unchanged live title; separate single-variable Round 2 Title B drafted ('How Did Venus Lose All Its Water? (Earth's Scorched Twin)'). Pending Packaging Panel (owb-j4021-weekly-2026-11-28) and Chief exact-file PASS + explicit successor authorization over finished T034 before any Studio write."
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v01/VBaYRPp85Sw_B_v01.jpg",
+            "sha256": "2358ba3a72f9b3b58f8ecdef94d6cf280a5b9b66f880bb85051584a0a17db15d",
+            "text": "VENUS LOST WATER"
+          },
+          "previous_title_b": "How Did Venus Lose All Its Water? (Earth's Scorched Twin)"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T034",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
     },
     {
       "id": "T048",
@@ -2036,8 +2066,8 @@
       "film": "021",
       "video": "55AEQwvs36g",
       "title": "How Long Do Saturn's Rings Have Left?",
-      "title_b": "Why Are Saturn's Rings Raining Into the Planet?",
-      "job": "J4021",
+      "title_b": "How Long Until Saturn Has No Rings?",
+      "job": "J4083",
       "a": {
         "maker": "house",
         "file": "live thumbnail",
@@ -2045,12 +2075,42 @@
       },
       "b": {
         "maker": "gemini",
-        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v01/55AEQwvs36g_B_v01.jpg",
-        "sha256": "fd48eb2dcec547e03d1af44f6855db229e9817f827470dff8c25e520233182cd",
-        "text": "SATURN'S RING RAIN"
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v02/55AEQwvs36g_B_v02.jpg",
+        "sha256": "95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d",
+        "text": "RING RAIN"
       },
       "result": null,
-      "note": "J4021 weekly OWB thumbnail audit (28 Nov 2026): proposed challenger B 'SATURN'S RING RAIN' (yellow RAIN; sat=164.1, near_black=4%, PASS). Plates: NASA/JPL/SSI PIA11141 (Cassini whole Saturn and rings), NASA/JSC AS17-148-22727 (Apollo 17 Blue Marble Earth). Round 1 thumbnail-only with unchanged live title; separate single-variable Round 2 Title B drafted ('Why Are Saturn's Rings Raining Into the Planet?'). Pending Packaging Panel (owb-j4021-weekly-2026-11-28) and Chief exact-file PASS + explicit successor authorization over finished T035 before any Studio write."
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v01/55AEQwvs36g_B_v01.jpg",
+            "sha256": "fd48eb2dcec547e03d1af44f6855db229e9817f827470dff8c25e520233182cd",
+            "text": "SATURN'S RING RAIN"
+          },
+          "previous_title_b": "Why Are Saturn's Rings Raining Into the Planet?"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T035",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
     },
     {
       "id": "T049",
@@ -2061,7 +2121,7 @@
       "video": "h8HGfyShEHI",
       "title": "Is the Sun Getting Brighter?",
       "title_b": "Why the Sun Gets Brighter as It Runs Out of Fuel",
-      "job": "J4021",
+      "job": "J4084",
       "a": {
         "maker": "house",
         "file": "live thumbnail",
@@ -2069,12 +2129,42 @@
       },
       "b": {
         "maker": "gemini",
-        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v01/h8HGfyShEHI_B_v01.jpg",
-        "sha256": "44239fac1c0a238c98c88259f811aa72b2cc00fc3fa7a45ddbf9022f78e72aa6",
-        "text": "SUN RUNS LOW"
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v02/h8HGfyShEHI_B_v02.jpg",
+        "sha256": "93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b",
+        "text": "LESS FUEL, HOTTER"
       },
       "result": null,
-      "note": "J4021 weekly OWB thumbnail audit (28 Nov 2026): proposed challenger B 'SUN RUNS LOW' (yellow LOW; sat=126.0, near_black=4%, PASS). Plates: NASA/GSFC/SDO GSFC_20171208_Archive_e002069 (Full-disk Sun AIA 304 A), NASA/JSC AS17-148-22727 (Apollo 17 Blue Marble Earth). Round 1 thumbnail-only with unchanged live title; separate single-variable Round 2 Title B drafted ('Why the Sun Gets Brighter as It Runs Out of Fuel'). Pending Packaging Panel (owb-j4021-weekly-2026-11-28) and Chief exact-file PASS + explicit successor authorization over finished T019 before any Studio write."
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v01/h8HGfyShEHI_B_v01.jpg",
+            "sha256": "44239fac1c0a238c98c88259f811aa72b2cc00fc3fa7a45ddbf9022f78e72aa6",
+            "text": "SUN RUNS LOW"
+          },
+          "previous_title_b": "Why the Sun Gets Brighter as It Runs Out of Fuel"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T019",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
     }
   ]
 }
