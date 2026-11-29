@@ -358055,13 +358055,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T14:27Z",
-      "eta": "2026-11-29T16:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-final-recheck codex/J3871-final-recheck at 27c457df. Finished exact-file recheck evidence only; retain draft ancestry PR811/PR814/0511c938 and draft publication. J4110 must resolve new picture FAIL: square source pixels required, actual source SAR absent. Five other gates PASS, repository check_all PASS. J3871 remains incomplete; J3816 held, J3872 dependent. Prior same-job automatic public-push rejection still applies; no retry. No media edit, Short PASS, UAT, spend or upload.",
       "history": [
         {
           "at": "2026-11-27T08:27Z",
@@ -358237,6 +358237,11 @@
           "at": "2026-11-29T14:31Z",
           "by": "codex",
           "what": "step 2 of 3 done: Evidence committed as HOS 27c457df; check_all ALL CHECKS PASS. Picture remains FAIL for missing source SAR; J4110 queued immediately. Final Short review cannot start."
+        },
+        {
+          "at": "2026-11-29T14:31Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J3871-final-recheck codex/J3871-final-recheck at 27c457df. Finished exact-file recheck evidence only; retain draft ancestry PR811/PR814/0511c938 and draft publication. J4110 must resolve new picture FAIL: square source pixels required, actual source SAR absent. Five other gates PASS, repository check_all PASS. J3871 remains incomplete; J3816 held, J3872 dependent. Prior same-job automatic public-push rejection still applies; no retry. No media edit, Short PASS, UAT, spend or upload."
         }
       ],
       "remaining_action": "Waiting for the source-pixel gate review, then rerun the unchanged Short",
@@ -358256,6 +358261,11 @@
           "Commit evidence and hand off review"
         ],
         "note": "Evidence committed as HOS 27c457df; check_all ALL CHECKS PASS. Picture remains FAIL for missing source SAR; J4110 queued"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-final-recheck codex/J3871-final-recheck at 27c457df. Finished exact-file recheck evidence only; retain draft ancestry PR811/PR814/0511c938 and draft publication. J4110 must resolve new picture FAIL: square source pixels required, actual source SAR absent. Five other gates PASS, repository check_all PASS. J3871 remains incomplete; J3816 held, J3872 dependent. Prior same-job automatic public-push rejection still applies; no retry. No media edit, Short PASS, UAT, spend or upload.",
+        "check_at": "2026-11-29T20:31:46+00:00"
       }
     },
     {
