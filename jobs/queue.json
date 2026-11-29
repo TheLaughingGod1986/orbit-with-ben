@@ -368504,19 +368504,28 @@
           "at": "2026-11-29T09:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check Orbit With Ben YouTube Studio comments from the last 14 days after 2026-11-29 09:00 London",
+      "remaining_action": "Inspect existing COMMENT_REPLIES.jsonl, recent comment-reply conventions, and open OWB YouTube Studio Comments on CDP 9223",
       "due": "2026-11-29T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T09:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect comment log and Studio Comments",
+          "Classify comments and check scripts",
+          "Post approved replies and verify",
+          "Log replies, queue next run, report"
+        ]
       }
     },
     {
