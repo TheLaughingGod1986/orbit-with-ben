@@ -1,5 +1,5 @@
 {
-  "next_id": 4133,
+  "next_id": 4134,
   "jobs": [
     {
       "id": "J0001",
@@ -349531,6 +349531,11 @@
           "at": "2026-11-28T17:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-29T00:00:00Z"
+        },
+        {
+          "at": "2026-11-29T17:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J4133"
         }
       ],
       "remaining_action": "Complete independent non-producer audio_input listen on HOS 136 Shorts S01/S02 tight masters, resolve S01 proved/prove delivery, rule KEEP/RETAKE, and merge HOS PR #798 only if approved",
@@ -349565,13 +349570,14 @@
       "hold": {
         "type": "capability",
         "condition": "Independent non-producer Chief/reviewer with demonstrated audio_input must directly hear HOS 136 Shorts tight masters (S01_v02_tight including proved/prove delivery, optional S01_v02b comparison, and S02_v02_tight). Verified 28 Nov 17:42-17:45Z (J4033): codex (elected Chief, UP, 17:12:02Z probe) and claudecode (UP, 16:54:31Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-28T17:50:00Z with no Mini audio_input probe; grok (UP per last_post 17:36:57Z) has no demonstrated audio_input in capabilities.json. gemini has verified audio_input (16:53:39Z relay probe PASS 1.00 + 17:44Z direct read_file session probe on NAS S01_v02_tight.mp3 recorded via chief_relay.py capabilities) but authored J3679 / HOS PRs #798 & #799 and is barred by the non-producer guard. PR #799 MERGED (b6a9d05e); PR #798 (17672ae226, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 32 files, zero media, 0 comments/reviews), 10/10 NAS audio + locked script SHORTS_SCRIPTS_v02.md (e1df5d81) SHA-256 hashes, HOS:136 status.json (long VO J3678 waits on credits until 2026-11-30T11:05:00Z), and local Codex review commit ea0c93d8 at /Volumes/MiniWork/scratch/J3781-hos remain intact; zero new desk/thread rulings.",
-        "check_at": "2026-11-29T00:00:00Z",
+        "check_at": "2026-11-29T18:47:33+00:00",
         "requires": [
           "audio_input"
         ],
         "last_recheck": "J4033",
         "checked_at": "2026-11-28T17:45:46+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4133"
       },
       "required_capabilities": [
         "audio_input"
@@ -381138,6 +381144,40 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J4133",
+      "title": "Verify condition for J3781",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3781: Independent non-producer Chief/reviewer with demonstrated audio_input must directly hear HOS 136 Shorts tight masters (S01_v02_tight including proved/prove delivery, optional S01_v02b comparison, and S02_v02_tight). Verified 28 Nov 17:42-17:45Z (J4033): codex (elected Chief, UP, 17:12:02Z probe) and claudecode (UP, 16:54:31Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-28T17:50:00Z with no Mini audio_input probe; grok (UP per last_post 17:36:57Z) has no demonstrated audio_input in capabilities.json. gemini has verified audio_input (16:53:39Z relay probe PASS 1.00 + 17:44Z direct read_file session probe on NAS S01_v02_tight.mp3 recorded via chief_relay.py capabilities) but authored J3679 / HOS PRs #798 & #799 and is barred by the non-producer guard. PR #799 MERGED (b6a9d05e); PR #798 (17672ae226, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 32 files, zero media, 0 comments/reviews), 10/10 NAS audio + locked script SHORTS_SCRIPTS_v02.md (e1df5d81) SHA-256 hashes, HOS:136 status.json (long VO J3678 waits on credits until 2026-11-30T11:05:00Z), and local Codex review commit ea0c93d8 at /Volumes/MiniWork/scratch/J3781-hos remain intact; zero new desk/thread rulings.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3781 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T17:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T17:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent non-producer audio_input listen on HOS 136 Shorts S01/S02 tight masters, resolve S01 proved/prove delivery, rule KEEP/RETAKE, and merge HOS P",
+      "kind": "review",
+      "recheck_of": "J3781",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-11-29T18:47:33+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
