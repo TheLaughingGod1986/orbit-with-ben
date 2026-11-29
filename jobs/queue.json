@@ -375275,13 +375275,13 @@
       "stage": "picture",
       "after": "J3876",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T09:02Z",
-      "eta": "2026-11-29T11:02Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T08:57Z",
-      "result": "",
+      "result": "Implemented ledger archive overlays, December Third Army C v02 and DVIDS date corrections. Exact hashes in J4072_DELIVERY.md; A/B unchanged; 78.5% planned archive, 71s minimum repeat gap. J4073 owns independent pixel acceptance and merge; no final render or publication.",
       "history": [
         {
           "at": "2026-11-29T08:57Z",
@@ -375317,6 +375317,11 @@
           "at": "2026-11-29T09:09Z",
           "by": "codex",
           "what": "step 4 of 4 done: Committed ccef36ebb9f4c46db1b3eb584f73afd2ad27dada and opened ww2-channel PR219. Clean worktree; exact NAS hashes recorded in J4072_DELIVERY.md."
+        },
+        {
+          "at": "2026-11-29T09:09Z",
+          "by": "codex",
+          "what": "done: Implemented ledger archive overlays, December Third Army C v02 and DVIDS date corrections. Exact hashes in J4072_DELIVERY.md; A/B unchanged; 78.5% planned archive, 71s minimum repeat gap. J4073 owns independent pixel acceptance and merge; no final render or publication."
         }
       ],
       "remaining_action": "Corrections delivered; independent pixel review is queued as J4073",
@@ -375337,7 +375342,8 @@
       },
       "taskKeys": [
         "WW2:016"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/219"
     },
     {
       "id": "J4073",
