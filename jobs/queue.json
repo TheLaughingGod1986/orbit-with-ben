@@ -381001,6 +381001,11 @@
           "at": "2026-11-29T23:22Z",
           "by": "relay",
           "what": "condition verification queued: J4159"
+        },
+        {
+          "at": "2026-11-29T23:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T06:30:00Z"
         }
       ],
       "remaining_action": "Publish completed diagnostic evidence through Claude Code",
@@ -381023,9 +381028,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4126 codex/J4126-frame-diagnosis; finished commit a41275ed76. Automatic approval review rejected public push of internal evidence to unverified remote; inspect whole diff, publish only if clean. Independent decision J4129 queued; all media and production holds unchanged.",
-        "check_at": "2026-11-30T00:22:24+00:00",
-        "recheck_task": "J4159"
+        "condition": "Publication done and verified by J4159 (Claude Code): diff a41275ed76 clean (no secrets/emails/URLs; local paths only, as on main); origin/codex/J4126-frame-diagnosis = a41275ed76; draft PR #1468 open. J4129 decision done. Only remaining step: elected Chief releases this hold and marks J4126 done (merge or keep #1468 as Chief decides). Worker reopen refused.",
+        "check_at": "2026-11-30T06:30:00Z",
+        "last_recheck": "J4159",
+        "checked_at": "2026-11-29T23:25:28+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
