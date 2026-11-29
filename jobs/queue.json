@@ -382317,23 +382317,29 @@
           "at": "2026-11-29T19:53Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-29T19:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Pre-change lint:package PASS (0 errors); CDP 9460 up; desk-lock studio free"
         }
       ],
-      "remaining_action": "Checking rules, HOS Studio CDP port, and existing live_fixes receipts",
+      "remaining_action": "Opening qOZgess30h0 in HOS Studio (CDP 9460, desk-lock studio) to set Altered content to Yes and verify on reload",
       "due": "2026-12-01T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-29T19:53Z",
+        "at": "2026-11-29T19:54Z",
         "by": "gemini",
         "plan": [
           "Check rules and HOS Studio CDP setup",
           "Set Altered content to Yes and verify on reload",
           "Write live_fixes receipt in HOS PR",
           "Report on thread and finish job"
-        ]
+        ],
+        "note": "Pre-change lint:package PASS (0 errors); CDP 9460 up; desk-lock studio free"
       },
       "taskKeys": [
         "HOS:001"
