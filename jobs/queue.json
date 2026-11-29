@@ -1,5 +1,5 @@
 {
-  "next_id": 4093,
+  "next_id": 4094,
   "jobs": [
     {
       "id": "J0001",
@@ -369887,6 +369887,11 @@
           "at": "2026-11-29T10:37Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: PR #1450 updated (macbook/J4003, 2922ee820) addressing REVIEW.md FIX — persisted full 100-pt native GbELka8Yu9U retention curve (10:28Z, verified -4.58 pp 1-bucket & -17.56 pp 5-bucket minima), compact metric-labelled Mars/Titan Studio source rows with bucket semantics, softened denominator claims (no separate engaged watch-time numerator), removed unproven minute-rounding explanation (6/5-min gaps & 23 Nov watch-time aggregates remain quarantined), neutral Titan source-revision wording, coordinated J4089 readout, all 88 tests + diff check PASS"
+        },
+        {
+          "at": "2026-11-29T10:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J4093"
         }
       ],
       "remaining_action": "PR #1450 updated (2922ee820) with Chief FIX repairs; parking for independent Chief review and merge",
@@ -369914,6 +369919,12 @@
           "Repair evidence, appendix & lab wording",
           "Run checks, push PR #1450 & park for Chief"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-11-29T11:46:00+00:00",
+        "recheck_task": "J4093"
       }
     },
     {
@@ -377081,6 +377092,37 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4093",
+      "title": "Verify condition for J4003",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4003: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4003 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T10:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T10:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: PR #1450 updated (2922ee820) with Chief FIX repairs; parking for independent Chief review and merge",
+      "kind": "review",
+      "recheck_of": "J4003",
+      "due": "2026-11-29T11:46:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
