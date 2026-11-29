@@ -383591,9 +383591,14 @@
           "at": "2026-11-29T22:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T22:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
+      "remaining_action": "Check HOS PR #832 and desk #694 for the Chief's review",
       "kind": "review",
       "recheck_of": "J3760",
       "mini_only": true,
@@ -383612,9 +383617,15 @@
         "of": 3,
         "at": "2026-11-29T22:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3760 and evidence",
+          "Check PR 832 and desk replies",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
