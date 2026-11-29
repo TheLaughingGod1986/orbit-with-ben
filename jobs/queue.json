@@ -377644,21 +377644,34 @@
           "at": "2026-11-29T11:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T11:15Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Studio: set RtEMDrfeKR8 and l7P2DdGCr-A from Scheduled to Private; read back; never delete",
+      "remaining_action": "Checking Field Order History Studio CDP tab and YouTube Data API status for both Shorts",
       "due": "2026-11-29T12:15:00Z",
       "kind": "studio",
       "mini_only": true,
       "urgent": 5,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-29T11:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Studio CDP and Data API",
+          "Unschedule RtEMDrfeKR8 to Private and verify",
+          "Unschedule l7P2DdGCr-A to Private and verify",
+          "Update ww2 status.json PR and post thread update"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003",
+        "WW2:004"
+      ]
     },
     {
       "id": "J4096",
