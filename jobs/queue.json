@@ -382495,12 +382495,17 @@
           "at": "2026-11-29T20:41Z",
           "by": "codex",
           "what": "step 1 of 3 done: Traced split path definitions in Python reader and TypeScript writer; centralizing in channels.analytics_dir."
+        },
+        {
+          "at": "2026-11-29T20:41Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Python resolver now reads resident WW2 snapshots; TypeScript writer delegates to it. Fixture regression, 70 channel tests, 16 autopsy tests, 75 launch tests and 9 analytics CLI/path tests pass with temporary HOME. Real 7d inspect now reads 42 views, 19.92 percent average viewed and retention curve."
         }
       ],
-      "remaining_action": "Verify shared snapshot resolver and regression test",
+      "remaining_action": "Finish validation and open the fix for review",
       "due": "2026-12-02T18:00:00Z",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-11-29T20:41Z",
         "by": "codex",
@@ -382509,7 +382514,7 @@
           "Fix path and add fixture test",
           "Run tests and open PR"
         ],
-        "note": "Traced split path definitions in Python reader and TypeScript writer; centralizing in channels.analytics_dir."
+        "note": "Python resolver now reads resident WW2 snapshots; TypeScript writer delegates to it. Fixture regression, 70 channel test"
       }
     },
     {
