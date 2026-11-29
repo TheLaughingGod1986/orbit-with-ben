@@ -376840,15 +376840,20 @@
           "at": "2026-11-29T10:25Z",
           "by": "gemini",
           "what": "step 1 of 4 done: channel:audit PASS (80 uploads, 0 contract errors, 45 public = channel videoCount); reviewed J4052/J4053/J4079 and open PRs #827/#828"
+        },
+        {
+          "at": "2026-11-29T10:27Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: API audit PASS at 10:25:57Z: 80 uploads (51 active: 45 public, 6 scheduled), 0 contract errors, 0 paid-promo flags, 0 MFK, 0 /go/, 10/10 chapters valid, 0 broken YT links, 8/8 external source URLs HTTP 200"
         }
       ],
-      "remaining_action": "Audit all live & scheduled HOS videos via YouTube Data API (chapters, sources, links, metadata)",
+      "remaining_action": "Run read-only Studio CDP 9460 check on UCXp7HkBIl1LgaznXuZHJyRg (10 end screens + 41 Related links)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-29T10:25Z",
+        "at": "2026-11-29T10:27Z",
         "by": "gemini",
         "plan": [
           "Run channel:audit and check open HOS fix jobs",
@@ -376856,7 +376861,7 @@
           "Read-only Studio CDP check (end screens, Related, paid promo, pinned comments)",
           "Write report in HOS worktree, open PR, post desk report & conclude J4090"
         ],
-        "note": "channel:audit PASS (80 uploads, 0 contract errors, 45 public = channel videoCount); reviewed J4052/J4053/J4079 and open "
+        "note": "API audit PASS at 10:25:57Z: 80 uploads (51 active: 45 public, 6 scheduled), 0 contract errors, 0 paid-promo flags, 0 MF"
       },
       "taskKeys": [
         "HOS:001",
