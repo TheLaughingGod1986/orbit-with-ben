@@ -378177,9 +378177,14 @@
           "at": "2026-11-29T12:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T12:23Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4102; confirmed OWB:064 long (PR #1390) is not on YouTube yet and Short 2 already has an initial PACKAGE_MANIFEST.json to finalize and verify."
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify approved v01 master/cover hashes, OWB:064 YouTube status, and Dec 2026 cadence slots",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -378202,12 +378207,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T12:21Z",
+        "of": 4,
+        "at": "2026-11-29T12:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify approved v01 cut, parent-long status and cadence slot",
+          "Finalize Short 2 listing package and run dry-run and tests",
+          "Push branch and open PR for Chief merge",
+          "Block J4102 waiting for OWB:064 schedule and post report"
+        ],
+        "note": "Claimed J4102; confirmed OWB:064 long (PR #1390) is not on YouTube yet and Short 2 already has an initial PACKAGE_MANIFE"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
