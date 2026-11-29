@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4129 | any | open (after J4126) | – | – | 009 edit · chief · J4126: independent Chief decision on apple early cut evidence |  |
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
-| J4135 | mini | open | – | – | review · Verify condition for J2021 |  |
+| J4135 | mini | claimed | claudecode | 2026-11-29T20:01Z | review · Verify condition for J2021 |  |
 | J4136 | mini | open | – | – | review · Verify condition for J4104 |  |
 | J4137 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "What If Earth Stopped Spinning? (It's Already Slowing Down)" (6bbbvfCx6zY) |  |
 
