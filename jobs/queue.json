@@ -375846,13 +375846,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T09:54Z",
-      "eta": "2026-11-29T11:54Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-11-29T09:25Z",
-      "result": "",
+      "result": "Chief review resolved: uphold existing J4028 exact-v02 PASS (thread 7254034417), no second ruling. Rechecked all three JPEG SHA256s and both sheets against DESIGN_MANIFEST_v02.json: five matches. PR1436 and PR1449 are merged. Actual maker remains gemini. Rebuild complete; v01 remains rejected. Concrete follow-up: Claude Code publishes codex/J4028-review from /Volumes/MiniWork/scratch/J4028-review (commits d82083f13e and a93b9ae80b), including v02 ledger corrections; J4085 verifies publication, existing J4028 dependency hold check 2026-11-29T10:50:38Z unchanged. J4082/J4083/J4084 remain after J4028 and require fresh finished-predecessor/no-running-test/hash checks. No YouTube changes or spend.",
       "history": [
         {
           "at": "2026-11-29T09:25Z",
@@ -375903,6 +375903,11 @@
           "at": "2026-11-29T09:54Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:55Z",
+          "by": "codex",
+          "what": "done: Chief review resolved: uphold existing J4028 exact-v02 PASS (thread 7254034417), no second ruling. Rechecked all three JPEG SHA256s and both sheets against DESIGN_MANIFEST_v02.json: five matches. PR1436 and PR1449 are merged. Actual maker remains gemini. Rebuild complete; v01 remains rejected. Concrete follow-up: Claude Code publishes codex/J4028-review from /Volumes/MiniWork/scratch/J4028-review (commits d82083f13e and a93b9ae80b), including v02 ledger corrections; J4085 verifies publication, existing J4028 dependency hold check 2026-11-29T10:50:38Z unchanged. J4082/J4083/J4084 remain after J4028 and require fresh finished-predecessor/no-running-test/hash checks. No YouTube changes or spend."
         }
       ],
       "remaining_action": "Parked for Chief exact-file PASS (J4028) and PR #1449 merge",
@@ -375920,7 +375925,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7254034417"
     },
     {
       "id": "J4077",
