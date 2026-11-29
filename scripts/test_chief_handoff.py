@@ -60,6 +60,10 @@ class StaleHandoff(unittest.TestCase):
         j["history"].append(dict(by="claudecode", what="claimed; delegated_from: codex"))
         self.assertEqual(self.pick(j), "claudecode")
 
+    def test_explicit_exclusions_cannot_use_the_older_delegation_path(self):
+        for j in (self.job(body="elected Chief only"),self.job(id="J3962")):
+            self.assertEqual(cr.delegate_for(AT,j,([('codex',True,'ready')], 'claude')), ("", ""))
+
     def test_no_safe_delegate_does_not_fall_back_to_producer_chief(self):
         j=self.job()
         self.assertIsNone(flow.select_dispatch({"jobs":[j]},AT,"codex",{"codex"},lambda j,w:"codex",delegate=lambda j:""))

@@ -784,12 +784,18 @@ def chief_wait_since(job):
     return next((t for t in reversed(stamps) if t), None) or workflow.timestamp(job.get("created_at") or job.get("addedAt"))
 
 
-def stale_chief_job(job, at):
+def chief_handoff_excluded(job):
     text = " ".join(str(job.get(k) or "") for k in ("title", "body", "result")).lower()
     if (job.get("needs") == "ben" or job.get("awaits_ben") or job.get("id") == "J3962"
             or any(w in text for w in ("elected chief only", "engine move", "live operation", "ben's watch",
                                       "ben’s watch", "ben's login", "ben’s login", "needs ben to", "requires ben", "spend money"))
             or (job.get("hold") or {}).get("type") == "ben"):
+        return True
+    return False
+
+
+def stale_chief_job(job, at):
+    if chief_handoff_excluded(job):
         return False
     since = chief_wait_since(job)
     return bool((workflow.is_review(job) or (workflow.role_job(job) and job.get("status") == "open"))
@@ -800,8 +806,8 @@ def stale_chief_delegate(at, job, data=None, available=None, capabilities=None):
     """J4146: independent, capable and free Mini reviewer, for this job only."""
     # Keep the one-job delegation while its launched reviewer records the decision.
     if job.get("status") == "claimed":
-        claim = next((h for h in reversed(job.get("history") or []) if "delegated_from:" in h.get("what", "")), None)
-        if claim and claim.get("by") == job.get("by"):
+        claim = next((h for h in reversed(job.get("history") or []) if h.get("what", "").startswith("claimed")), None)
+        if claim and "delegated_from:" in claim.get("what", "") and claim.get("by") == job.get("by"):
             return claim["by"]
     if not stale_chief_job(job, at):
         return ""
@@ -863,6 +869,8 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     below it in the same chain that is up on the Mini is the delegated Chief for that job only: the Chief's authority
     for it (claim, PASS, merge, close) and nothing more. Ben's gates and the Never list are unchanged. `acted` is an
     acting() result the caller already has: one queue scan asks for the acting Chief once (test_refill)."""
+    if job and chief_handoff_excluded(job):
+        return "", ""
     if job and (stale_chief_job(job, at) or (job.get("status") == "claimed" and any("delegated_from:" in h.get("what", "") for h in job.get("history", [])))):
         elected = (acted if acted is not None else acting(at, job_chain(job)))[1]
         delegate = stale_chief_delegate(at, job)
