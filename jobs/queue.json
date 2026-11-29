@@ -378920,9 +378920,14 @@
           "at": "2026-11-29T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J4136"
+        },
+        {
+          "at": "2026-11-29T18:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-11-29T22:15:00Z"
         }
       ],
-      "remaining_action": "Resolve publication restriction, then publish the corrected Shorts audit and merge it",
+      "remaining_action": "Obtain approval resolving publication restriction, then publish exact commit 1c7aeabd23875cf12b81cb51f45dccdc43e44530 to ww2-channel PR225, recheck head and Chief authority, merge PR225 and close J4104",
       "due": "2026-11-29T18:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence on whether the two history Shorts brought viewers to their full films",
@@ -378945,9 +378950,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief review accepted local corrected commit 1c7aeabd23875cf12b81cb51f45dccdc43e44530; PR225 remains unmerged. Auto-review rejected remote push and prohibited indirect execution. Requires approval resolving publication restriction before any alternate publisher. Finished branch codex/J4104-chief-review in /Volumes/MiniWork/scratch/J4104-chief-review; full ruling /Users/benjaminoats/_desk/J4104/CHIEF_REVIEW_2026-11-29.md. After approval publish exact correction, recheck head and Chief authority, merge PR225 and close J4104. Preserve J3648/J4096/J4105 dates and Shorts pause.",
-        "check_at": "2026-11-29T19:01:04+00:00",
-        "recheck_task": "J4136"
+        "condition": "Chief review accepted local corrected commit 1c7aeabd23875cf12b81cb51f45dccdc43e44530; PR225 remains OPEN at 109e2268df28ce4011f3cb06a091dd51d39b8420 with 0 comments/reviews. Auto-review rejected remote push and prohibited indirect execution; no approval resolving the publication restriction exists yet (verified 29 Nov 18:04Z across thread #1353 to #7260179763, PR225/224, issue #219, HOS #180, queue). Finished branch codex/J4104-chief-review in /Volumes/MiniWork/scratch/J4104-chief-review (HEAD 1c7aeabd23875cf12b81cb51f45dccdc43e44530) and ruling /Users/benjaminoats/_desk/J4104/CHIEF_REVIEW_2026-11-29.md intact. After approval resolving publication restriction, authorized publisher inspects full diff, publishes exact correction to PR225, rechecks head and Chief authority, merges PR225 and closes J4104. Preserve J3648/J4096/J4105 dates and Shorts pause.",
+        "check_at": "2026-11-29T22:15:00Z",
+        "last_recheck": "J4136",
+        "checked_at": "2026-11-29T18:05:49+00:00",
+        "checked_by": "gemini"
       },
       "escalated_at": "2026-11-29T16:04Z"
     },
