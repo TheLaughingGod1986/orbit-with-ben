@@ -380448,19 +380448,30 @@
           "at": "2026-11-29T17:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T17:10Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review both code branches, resolve the baseline core drift and rule on the failed exact-file comparison",
+      "remaining_action": "Independently review the paired loop-check code and decide its two blockers",
       "kind": "chief",
       "plain": "Review the pixel-shape code fix and the remaining Newton picture mismatch",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-29T17:09Z",
+        "at": "2026-11-29T17:10Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect scope and paired changes",
+          "Reproduce checks and inspect CI",
+          "Record Chief decision and next work"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4125",
