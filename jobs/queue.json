@@ -374779,10 +374779,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-11-29T08:02Z",
-      "eta": "2026-11-29T10:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T07:59Z",
       "result": "",
@@ -374821,6 +374821,11 @@
           "at": "2026-11-29T08:07Z",
           "by": "codex",
           "what": "step 2 of 3 done: Final commit 56df2bc551; isolated worktree clean. EarlyOrbitLiveVideos: 2 tests pass in monolithic and split layouts. Full current-revision dry run queued detached PID 67958 after the preceding revision finishes; inspect _desk/logs/J4068-current-dry-run.done, .json and .log. Missing .done means running or waiting: do not duplicate. Move never run."
+        },
+        {
+          "at": "2026-11-29T08:08Z",
+          "by": "codex",
+          "what": "released: Clean continuation: /Volumes/MiniWork/scratch/J4068-split-tracker branch codex/J4068-split-tracker at 56df2bc551. Read /Users/benjaminoats/_desk/logs/J4068-current-dry-run.done (missing = still running/waiting), .json and .log; PID 67958. Do not launch a duplicate. Targeted early-live tests pass in both layouts. Once full validation completes: publish via Claude Code (auto-review refused Codex push), then Chief review/merge. Seven-clean-day history is not advanced by this unfinished run; no move performed."
         }
       ],
       "remaining_action": "Read the detached dry-run result and publish the fix through Claude Code",
