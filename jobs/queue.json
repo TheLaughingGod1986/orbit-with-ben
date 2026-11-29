@@ -358335,9 +358335,14 @@
           "at": "2026-11-29T14:32Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-29T20:35:00Z"
+        },
+        {
+          "at": "2026-11-29T16:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-29T20:35:00Z"
         }
       ],
-      "remaining_action": "Resolve the source-pixel check before the Newton apple Short can pass",
+      "remaining_action": "Wait for the tested source-pixel correction and exact-render verification before rerunning the apple Short checks",
       "kind": "assembly",
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
@@ -358357,7 +358362,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4110 must decide the newly observed absent-source-SAR failure and any separately scoped change must merge before exact v04 rerun. Evidence publication via Claude Code: /Volumes/MiniWork/scratch/J3871-final-recheck codex/J3871-final-recheck 27c457df; retain draft. Picture remains FAIL; no Short PASS/UAT.",
+        "condition": "J4110 ruling queued implementation J4122. Keep exact v04 held until paired shared-core PRs are independently Chief-reviewed and merged with actual unchanged-render correspondence verified. Then reopen only for full gate rerun. J3816 held; J3872 still requires audio_input and moving_video_input. Final-recheck evidence publication remains via designated Claude Code as draft.",
         "check_at": "2026-11-29T20:35:00Z"
       }
     },
