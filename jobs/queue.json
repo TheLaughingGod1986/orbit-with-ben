@@ -377312,17 +377312,22 @@
           "at": "2026-11-29T11:05Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Pre-flight lint:package PASS (0 errors); fresh Studio read on CDP 9460 verified HOS UCXp7HkBIl1LgaznXuZHJyRg, _C92tIJCk8A baseline exact match (startMs 358542, durationMs 5999, 3 elements, Public, Not Made for Kids, Altered Yes, Paid unset, hasTestReport false)"
+        },
+        {
+          "at": "2026-11-29T11:07Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Pre-save visual inspection PASS across all 20 actual Studio paused seeks (358.542-364.541s, endpoints + transitions + 0.5s grid): Layout 1 clears flask #2, INVISIBLE, History of Science, DISCOVERY. WONDER. PROOF., and elements do not overlap; discarded cleanly before save run"
         }
       ],
-      "remaining_action": "Staging Layout 1 in Studio (unsaved) and capturing paused seeks across 358542-364541 ms",
+      "remaining_action": "Applying Layout 1 in Studio, saving end screen only, reloading and verifying all fields",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Moving the Germs film links so they leave the lesson and end card readable",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-11-29T11:05Z",
+        "at": "2026-11-29T11:07Z",
         "by": "gemini",
         "plan": [
           "Run lint:package and verify fresh Studio baseline",
@@ -377332,7 +377337,7 @@
           "Run check_all.sh and open evidence PR",
           "Post HOS desk report and park for Chief review"
         ],
-        "note": "Pre-flight lint:package PASS (0 errors); fresh Studio read on CDP 9460 verified HOS UCXp7HkBIl1LgaznXuZHJyRg, _C92tIJCk8"
+        "note": "Pre-save visual inspection PASS across all 20 actual Studio paused seeks (358.542-364.541s, endpoints + transitions + 0."
       },
       "taskKeys": [
         "HOS:001"
