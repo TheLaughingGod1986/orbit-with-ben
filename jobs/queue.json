@@ -1,5 +1,5 @@
 {
-  "next_id": 4102,
+  "next_id": 4103,
   "jobs": [
     {
       "id": "J0001",
@@ -361347,6 +361347,11 @@
           "at": "2026-11-28T09:51Z",
           "by": "claudecode",
           "what": "done: Ben's phone watch registered for OWB 064 Short 2 v01 (Why Is Venus 464°C While Uranus Drops to −224°C?, 18.375 s). File: iCloud OWB UAT/064_short02_venus_vs_uranus_v01.mp4, copied from the canonical NAS master; sha256 4eb7d943... matches the brief (cover b9e390f1... too). Watch by 14 Dec 18:00 London. Not uploaded or scheduled; never airs before the 064 long is public on Wed 16 Dec 18:00."
+        },
+        {
+          "at": "2026-11-29T12:20Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4102"
         }
       ],
       "remaining_action": "Posting the report",
@@ -361377,7 +361382,7 @@
         ],
         "note": "Copied v01 (sha 4eb7d943, matches brief) and cover to iCloud OWB UAT; watch card registered, due 14 Dec 18:00 London"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 064 Short 2, Why Is Venus 464°C While Uranus Drops to −224°C? (18 s), before it is uploaded",
         "file": "OWB UAT/064_short02_venus_vs_uranus_v01.mp4",
         "version": "v01",
@@ -378137,6 +378142,58 @@
         "condition": "After film 006's 48-hour read (J3947, 7 Dec 17:05Z)",
         "check_at": "2026-12-07T17:30:00Z",
         "release": "auto"
+      }
+    },
+    {
+      "id": "J4102",
+      "title": "Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Is Venus 464°C While Uranus Drops to −224°C?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nIts long (OWB:064) is not on YouTube yet: build the package now, then schedule this Short after the long's publish time; if the long has none yet, block 'waiting for OWB:064 to be scheduled'.\nApproved board card: OWB:ASK:J3904; cut: v01.\nApproval/watch job: J3904.\nWatch file: OWB UAT/064_short02_venus_vs_uranus_v01.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-29T12:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T12:20Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-29T12:20Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v01 (asked in J3904)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/064_short02_venus_vs_uranus_v01.mp4",
+        "version": "v01",
+        "title": "Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z",
+        "number": "064 Short 2",
+        "type": "short",
+        "airs": "2026-12-23T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J3904",
+        "job": "J3904",
+        "okAt": "2026-11-29T12:18:24.877Z"
+      },
+      "board_ok": {
+        "id": "OWB-J3904",
+        "at": "2026-11-29T12:18:24.877Z",
+        "version": "v01",
+        "handled": true
       }
     }
   ],
