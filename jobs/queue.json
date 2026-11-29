@@ -1,5 +1,5 @@
 {
-  "next_id": 4114,
+  "next_id": 4115,
   "jobs": [
     {
       "id": "J0001",
@@ -379320,6 +379320,36 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4114",
+      "title": "Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day Studio readback for T048 on Orbit With Ben 55AEQwvs36g (OWB:021, How Long Do Saturn's Rings Have Left?), armed by J4083 on 2026-11-29T15:00:51Z (experimentId 4, thumbnail-only, 2 arms).\n\n- Arm 1 (A, house): unchanged live thumbnail HOW LONG? (live maxresdefault SHA-256 a24c0fc2c4aad79ecb6d70292cd918e9a89014387e13303ed9caf2f4d6a933e8).\n- Arm 2 (B, gemini): approved J4028 v02 RING RAIN (/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v02/55AEQwvs36g_B_v02.jpg, SHA-256 95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d).\n- Live title unchanged: How Long Do Saturn's Rings Have Left?. Round-2 title proposal (How Long Until Saturn Has No Rings?) remains parked for Chief.\n\nCheck Studio read-only using reuse_page on the Orbit With Ben channel (UC_esArsDKd3GJvOkeO0DUog; CDP 9223 or 9224 whichever holds OWB cleanly). If experiment 4 is still running, do NOT stop or replace it; re-wait until finished. Once FINISHED, preserve the exact report modal text, videoCreatorExperiment API JSON, and screenshot; record exact watch-time shares (or null if NOT_ENOUGH_DATA / inconclusive), winner/selected arm, and experiment timestamps in 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result T048; run thumb_ledger.py verdict; open PR for Chief review/merge; and report to studio thread using a body file. Zero spend; no YouTube writes.\n",
+      "ref": "",
+      "film": "021",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-11-29T15:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-29T15:02Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-13T16:00Z then read finished T048 report in Studio and update THUMB_LEDGER.json",
+      "due": "2026-12-13T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read back 14-day T048 Saturn thumbnail test result on 55AEQwvs36g"
     }
   ],
   "focus": [
