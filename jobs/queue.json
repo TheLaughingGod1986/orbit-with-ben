@@ -379520,23 +379520,28 @@
           "at": "2026-11-29T15:21Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J4115; J4084 armed T049 at 2026-11-29T15:13:56Z (~8 min ago). Verifying live Studio state read-only before applying 14-day wait."
+        },
+        {
+          "at": "2026-11-29T15:23Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Read-only Studio check via reuse_page on CDP 9224 (UC_esArsDKd3GJvOkeO0DUog, h8HGfyShEHI) confirmed experimentId=3 CREATOR_EXPERIMENT_STATE_STARTED (Running..., 2 thumbnail-only arms, startTime 1795965236s = 2026-11-29T15:13:56.875Z, live title unchanged 'Is the Sun Getting Brighter?', Public). Zero writes."
         }
       ],
-      "remaining_action": "Verify T049 experiment 3 running state read-only in Orbit Studio via reuse_page",
+      "remaining_action": "Place J4115 on auto-releasing date hold until 2026-12-13T16:00:00Z after 14-day T049 window",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T15:21Z",
+        "at": "2026-11-29T15:23Z",
         "by": "gemini",
         "plan": [
           "Verify T049 running state read-only in Studio",
           "Place J4115 on date hold until T049 14-day end",
           "Post read-only check report to studio thread"
         ],
-        "note": "Claimed J4115; J4084 armed T049 at 2026-11-29T15:13:56Z (~8 min ago). Verifying live Studio state read-only before apply"
+        "note": "Read-only Studio check via reuse_page on CDP 9224 (UC_esArsDKd3GJvOkeO0DUog, h8HGfyShEHI) confirmed experimentId=3 CREAT"
       },
       "taskKeys": [
         "OWB:022"
