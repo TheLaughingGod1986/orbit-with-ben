@@ -41,7 +41,7 @@ def live_fixture():
     hos = json.loads(HOS_PIPE.read_text())
     owb = [json.loads(p.read_text()) for p in sorted((channels.checkout("owb") / "02_Video-Projects").glob("*/status.json"))]
     for film in owb:
-        rec = release_record(str(film.get("film", "")))
+        rec = release_record(str(film.get("film", "")), channels.checkout("owb"))
         if rec:
             film["release"] = rec
     briefs = json.loads((ROOT / "05_Analytics" / "kanban" / "film_briefs.json").read_text())["films"]
@@ -615,7 +615,7 @@ class EarlyOrbitLiveVideos(unittest.TestCase):
         from kanban_snapshot import release_record
         owb = [json.loads(p.read_text()) for p in sorted((channels.checkout("owb") / "02_Video-Projects").glob("*/status.json"))]
         for film in owb:
-            rec = release_record(str(film.get("film", "")))
+            rec = release_record(str(film.get("film", "")), channels.checkout("owb"))
             if rec:
                 film["release"] = rec
         public, _ = vt.public_index(ROOT)
