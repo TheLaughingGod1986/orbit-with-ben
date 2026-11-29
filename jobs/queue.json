@@ -381757,13 +381757,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-29T18:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T18:05Z",
-      "result": "parked for Chief: condition MET. F-jImX5h7ws reads public (Data API videos.list 2026-11-29T18:17:48Z, publishAt null, processed). Recheck recorded on J0910. Worker reopen refused ('Only the elected Chief may release a verified hold'). Chief run: python3 scripts/jobs.py reopen J0910 --agent <chief> --reason 'J4138: F-jImX5h7ws public 18:17:48Z' --git ; then python3 scripts/jobs.py done J4138. Urgent: Related on xvarZP2aYyE before Mon 30 Nov 11:30Z.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T18:05Z",
@@ -381799,6 +381799,11 @@
           "at": "2026-11-29T18:18Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. F-jImX5h7ws reads public (Data API videos.list 2026-11-29T18:17:48Z, publishAt null, processed). Recheck recorded on J0910. Worker reopen refused ('Only the elected Chief may release a verified hold'). Chief run: python3 scripts/jobs.py reopen J0910 --agent <chief> --reason 'J4138: F-jImX5h7ws public 18:17:48Z' --git ; then python3 scripts/jobs.py done J4138. Urgent: Related on xvarZP2aYyE before Mon 30 Nov 11:30Z."
+        },
+        {
+          "at": "2026-11-29T18:25Z",
+          "by": "codex",
+          "what": "reopened: Chief has recorded ruling and released J0910 after fresh Public evidence; reopen verification solely to claim and close this completed review."
         }
       ],
       "remaining_action": "Chief: reopen J0910",
@@ -381814,18 +381819,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-11-29T18:18Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J0910 history",
-          "Read back YouTube status",
-          "Reopen or re-wait J0910"
-        ],
-        "note": "condition MET; recheck recorded on J0910 (last_recheck J4138)"
-      },
       "taskKeys": [
         "OWB:028"
       ]
