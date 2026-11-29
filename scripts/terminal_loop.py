@@ -31,7 +31,7 @@ def evidence(item):
 
 def probe(path):
     return json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
-        '-show_entries', 'stream=width,height,avg_frame_rate,sample_aspect_ratio:format=duration', '-of', 'json', str(path)],
+        '-show_entries', 'stream=width,height,avg_frame_rate,sample_aspect_ratio,display_aspect_ratio:format=duration', '-of', 'json', str(path)],
         capture_output=True, check=True, timeout=30).stdout)
 
 
@@ -55,10 +55,23 @@ def integers(value, length, name):
     return value
 
 
-def scale_before_crop(framing, stream):
-    """Version 2 has one fixed operation order, with no implicit parameters."""
-    if set(framing) != {'operations', 'output', 'portrait_width'}:
-        raise ValueError('unexpected or missing version 2 framing fields')
+ABSENT_SAR_POLICY = 'absent_sar_and_dar_pixel_array'
+
+
+def scale_before_crop(framing, stream, version=2):
+    """Versions 2/3 share a fixed recipe; v3 requires absent source SAR/DAR."""
+    if type(version) is not int or version not in (2, 3):
+        raise ValueError('scale-before-crop requires version 2 or 3')
+    fields = {'operations', 'output', 'portrait_width'}
+    if version == 3:
+        fields.add('source_sar_policy')
+    if set(framing) != fields:
+        raise ValueError('unexpected or missing scale-before-crop framing fields')
+    if version == 3:
+        if framing['source_sar_policy'] != ABSENT_SAR_POLICY:
+            raise ValueError('explicit absent SAR/DAR pixel-array policy required')
+        if 'sample_aspect_ratio' in stream or 'display_aspect_ratio' in stream:
+            raise ValueError('version 3 policy requires genuinely absent source SAR and DAR keys')
     ops = framing['operations']
     fields = [{'op','width','height','interpolation'}, {'op','x','y','width','height'},
               {'op','num','den'}, {'op','num','den'}]
@@ -95,7 +108,7 @@ def scale_before_crop(framing, stream):
         raise ValueError('explicit exact or nearest_even portrait width rule required')
     if sar != {'op':'setsar','num':1,'den':1}:
         raise ValueError('square sample aspect 1:1 required')
-    if stream.get('sample_aspect_ratio') != '1:1':
+    if version == 2 and stream.get('sample_aspect_ratio') != '1:1':
         raise ValueError('square source pixels required')
     if min(fps['num'],fps['den']) <= 0:
         raise ValueError('positive rational output fps required')
@@ -125,8 +138,8 @@ def validate(cuts, declaration, video=None):
                   pending=['rendered pixel/loop checks', 'human moving/phone and audio review'])
     try:
         d = declaration
-        if type(d['version']) is not int or d['version'] not in (1, 2) or d['format'] != 'short':
-            raise ValueError('only version 1 or 2 prescribed Shorts are supported')
+        if type(d['version']) is not int or d['version'] not in (1, 2, 3) or d['format'] != 'short':
+            raise ValueError('only version 1, 2 or 3 prescribed Shorts are supported')
         if set(d) != {'version','format','cut','duration','last_vo_word','source','words','vo','prescription','source_in','source_out','framing'}:
             raise ValueError('missing or unexpected terminal-loop declaration fields')
         if type(d['cut']) is not int or d['cut'] != len(cuts) - 1 or d['cut'] < 2:
@@ -175,12 +188,13 @@ def validate(cuts, declaration, video=None):
         # This intentionally small recipe admits no unmodelled filters/speed/flip.
         for c in (first, tail):
             if set(c['framing']) != ({'offset', 'crop', 'output'} if d['version'] == 1 else
-                                     {'offset', 'operations', 'output', 'portrait_width'}):
+                                     ({'offset', 'operations', 'output', 'portrait_width'} |
+                                      ({'source_sar_policy'} if d['version'] == 3 else set()))):
                 raise ValueError('explicit offset, crop and output framing required')
         if {a: b for a, b in first['framing'].items() if a != 'offset'} != d['framing'] or \
            {a: b for a, b in tail['framing'].items() if a != 'offset'} != d['framing']:
             raise ValueError('opening and return framing must match declaration')
-        if d['version'] == 2:
+        if d['version'] in (2, 3):
             expected = json.dumps(d['framing'], sort_keys=True, allow_nan=False)
             for row in (first, tail):
                 actual = {k:v for k,v in row['framing'].items() if k != 'offset'}
@@ -188,8 +202,8 @@ def validate(cuts, declaration, video=None):
                     raise ValueError('opening and return recipe types/values must match exactly')
         recipe = None
         crop = None
-        if d['version'] == 2:
-            output, recipe = scale_before_crop(d['framing'], stream)
+        if d['version'] in (2, 3):
+            output, recipe = scale_before_crop(d['framing'], stream, d['version'])
         else:
             if set(d['framing']) != {'crop', 'output'}:
                 raise ValueError('unexpected version 1 framing fields')
@@ -231,25 +245,34 @@ def validate(cuts, declaration, video=None):
             source_duration=bound, framing=d['framing'], last_vo_word=last_word,
             words_sha256=digest(words_path), prescription_sha256=digest(prescription),
             source_sample_sha256=frame_hashes)
+        if d['version'] == 3:
+            # Preserve the actual probe fields: an empty mapping means absent,
+            # never an inferred 1:1 source. Policy is a separate declaration.
+            result['evidence']['source_pixel_metadata'] = {
+                key: stream[key] for key in ('sample_aspect_ratio', 'display_aspect_ratio') if key in stream}
+            result['evidence']['source_sar_policy'] = d['framing']['source_sar_policy']
         if video:
             render = probe(video); rs = render['streams'][0]
             if [rs['width'], rs['height']] != output or abs(number(float(render['format']['duration']))-duration) > .05:
                 raise ValueError('rendered dimensions/duration disagree with Short contract')
-            if d['version'] == 2:
+            if d['version'] in (2, 3):
                 declared_fps = d['framing']['operations'][3]
                 rn, rd = map(int, rs['avg_frame_rate'].split('/'))
                 if min(rn, rd) <= 0 or rn * declared_fps['den'] != rd * declared_fps['num'] or rs.get('sample_aspect_ratio') != '1:1':
                     raise ValueError('rendered fps/SAR disagree with explicit recipe')
             errors = []
+            failures = []
             for source_t, render_t in samples:
                 expected = frame(src, source_t, crop, recipe)
                 actual = frame(video, render_t)
                 mae = sum(abs(a-b) for a,b in zip(expected, actual)) / len(actual)
                 errors.append(round(mae, 4))
                 if mae > 8:
-                    raise ValueError(f'rendered opening/return correspondence failed at {render_t:g}s (MAE {mae:.2f})')
+                    failures.append(f'rendered opening/return correspondence failed at {render_t:g}s (MAE {mae:.2f})')
             result['evidence']['rendered_frame_mae'] = errors
             result['evidence']['render_sha256'] = digest(video)
+            if failures:
+                raise ValueError('; '.join(failures))
             result['pending'] = ['human moving/phone and audio review; samples do not establish seamless motion']
         result.update(status='rendered_correspondence' if video else 'source_preflight', eligible_cut=k)
     except (KeyError, TypeError, ValueError, OSError, IndexError, subprocess.SubprocessError, ZeroDivisionError) as exc:
