@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4024 | mini | open | – | – | for codex · review · Packaging panel (codex): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
-| J4027 | mini | open (after J4024) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
+| J4027 | cloud | open (after J4024) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
 | J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4046 | mini | open | – | – | for codex · review · Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
