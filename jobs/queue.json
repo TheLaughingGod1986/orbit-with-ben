@@ -380274,15 +380274,20 @@
           "at": "2026-11-29T16:56Z",
           "by": "codex",
           "what": "step 3 of 5 done: 52 targeted tests PASS. Unchanged v04 correspondence FAIL: MAE 4.7673,59.4392,1.1831,0.474; source preflight succeeds. No media or threshold change. HOS full local check_all PASS; validating paired core."
+        },
+        {
+          "at": "2026-11-29T17:01Z",
+          "by": "codex",
+          "what": "step 4 of 5 done: Paired draft code PRs OWB1461/HOS834 opened; independent Chief review J4124 queued immediately with published heads. Exact-file FAIL and pre-existing full-core baseline drift are explicit blockers; no production-state promotion. Hosted CI and broad-suite read-back still running."
         }
       ],
-      "remaining_action": "Validate both code branches and prepare independent review of the correspondence failure",
+      "remaining_action": "Read the remaining validation results and publish the implementation handoff",
       "kind": "assembly",
       "plain": "Fix the pixel-shape check blocking the Newton apple Short",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-29T16:56Z",
+        "at": "2026-11-29T17:01Z",
         "by": "codex",
         "plan": [
           "Inspect shared contract",
@@ -380291,7 +380296,7 @@
           "Sync and validate both repositories",
           "Open paired reviews and report"
         ],
-        "note": "52 targeted tests PASS. Unchanged v04 correspondence FAIL: MAE 4.7673,59.4392,1.1831,0.474; source preflight succeeds. N"
+        "note": "Paired draft code PRs OWB1461/HOS834 opened; independent Chief review J4124 queued immediately with published heads. Exa"
       },
       "taskKeys": [
         "HOS:009"
