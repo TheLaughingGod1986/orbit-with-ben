@@ -368514,16 +368514,21 @@
           "at": "2026-11-29T09:07Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified OWB Studio Comments on CDP 9223 (Published Unresponded = 0, Published Newest through 1 month ago = 0 new unanswered viewer comments in last 14d, Held = 0). 0 replies needed, 0 held drafts; COMMENT_REPLIES.jsonl unchanged (3 rows)."
+        },
+        {
+          "at": "2026-11-29T09:09Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Queued tomorrow's run J4075; COMMENT_REPLIES.jsonl unchanged (3 rows, sha256 c17c74f9365f1df7d05d61b61a8b2b93e4f664a65826bea4c830e3b2961b697c)."
         }
       ],
-      "remaining_action": "Queue tomorrow's 30 Nov 09:00Z comment-check job, post studio thread summary, and close J3990",
+      "remaining_action": "Closing J3990, setting 30 Nov 09:00Z release-at-time hold on J4075, and posting studio thread summary",
       "due": "2026-11-29T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-11-29T09:07Z",
+        "at": "2026-11-29T09:09Z",
         "by": "gemini",
         "plan": [
           "Inspect comment log and Studio Comments",
@@ -368531,7 +368536,7 @@
           "Post approved replies and verify",
           "Log replies, queue next run, report"
         ],
-        "note": "Verified OWB Studio Comments on CDP 9223 (Published Unresponded = 0, Published Newest through 1 month ago = 0 new unansw"
+        "note": "Queued tomorrow's run J4075; COMMENT_REPLIES.jsonl unchanged (3 rows, sha256 c17c74f9365f1df7d05d61b61a8b2b93e4f664a6582"
       }
     },
     {
