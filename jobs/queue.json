@@ -379181,7 +379181,7 @@
       "id": "J4110",
       "title": "J3871: decide absent source SAR in the exact apple loop check",
       "needs": "mini",
-      "repo": "owb",
+      "repo": "hos",
       "body": "J3871 exact unchanged v04 rerun after both J3972 PRs merged still fails picture QA: terminal loop: square source pixels required. Evidence in /Volumes/MiniWork/scratch/J3871-final-recheck branch codex/J3871-final-recheck, film 009 /10_Shorts/J3871/v04/recheck_20261129/REPORT.md, source_probe.json, terminal_loop.json and full GATES.json. This branch requires designated Claude Code publication as draft after full privacy review (same-job prior push rejected; do not retry Codex push). Ancestry PR811, PR814 and 0511c938; keep all Short evidence draft.\n\nThe actual apple source hash 357e8de3e9c771ef212fb01ee0a6052ebfedbc0de0ad9794270f5ff2128a5b44 probes 1280x720 24/1 fps; SAR and DAR fields are absent. V2 scale_before_crop requires explicit stream SAR 1:1 before correspondence. Declared actual recipe setsar=1 is preserved. Source absence is not proof of nonsquare pixels. Exact v04 hash 3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac and NAS copy verified unchanged; five other gates PASS. No media or source mutation, no waiver, no Short PASS.\n\nElected Chief: review this new incompatibility and decide a separately scoped, tested shared-core treatment of unspecified source SAR, or another authorised approach. Do not invent source metadata or silently edit the validator. Any gate implementation must be separate, preserve explicit nonsquare-source rejection and existing protections, sync core in both repos and verify actual rendered correspondence before reopening J3871. Current scope is review/decision only, no media edits, generation, spend, upload or UAT. J3871 remains incomplete, J3816 held, J3872 dependent with actual audio/moving-video capability requirements. Record the ruling on HOS desk and queue the concrete next step immediately.\n",
       "ref": "",
       "film": "009",
@@ -379200,6 +379200,11 @@
           "at": "2026-11-29T14:30Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-11-29T16:45Z",
+          "by": "codex",
+          "what": "Correct repo owb -> hos: review concerns HOS Newton 009; failed claim made no mutation"
         }
       ],
       "remaining_action": "Review the apple source with missing pixel-shape metadata and decide the supported check",
