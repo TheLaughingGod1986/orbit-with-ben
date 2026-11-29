@@ -379352,10 +379352,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-11-29T15:05Z",
+      "eta": "2026-11-29T17:05Z",
       "created_by": "gemini",
       "created_at": "2026-11-29T15:02Z",
       "result": "",
@@ -379364,12 +379364,25 @@
           "at": "2026-11-29T15:02Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-11-29T15:05Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 2026-12-13T16:00Z then read finished T048 report in Studio and update THUMB_LEDGER.json",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
-      "plain": "Read back 14-day T048 Saturn thumbnail test result on 55AEQwvs36g"
+      "plain": "Read back 14-day T048 Saturn thumbnail test result on 55AEQwvs36g",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-29T15:05Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
