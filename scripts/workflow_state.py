@@ -128,6 +128,20 @@ def claim_is_stalled(j, at, execution=None):
 SIGNIN_RE = re.compile(r"sign(?:ed)?[- ]?(?:back )?(?:in(?:to)?|out)\b", re.I)
 
 
+# A ben hold for Ben's own money or sign-in has no cut to watch, so an empty awaits_ben is normal for it.
+BEN_OWN_RE = re.compile(r"signs?[- ]?(?:back )?in|signed[- ]?in|logs?[- ]?in|password|2fa|two-factor|top-?up|\bbuy\b|purchase|subscri|£\s*[1-9]", re.I)
+
+
+def answered_ben_hold(j):
+    """True when a job is still blocked on a `ben` hold although Ben has nothing left to answer: its awaits_ben is
+    empty (cleared when he OK'd the cut) and the hold is not one for his own money or sign-in. J4109: J3853 sat
+    blocked "awaiting Ben" for two days after his OK; hold_due never checks a ben hold, so nothing surfaced it."""
+    hold = j.get("hold") or {}
+    if j.get("status") != "blocked" or hold.get("type") != "ben" or j.get("awaits_ben") or j.get("needs") == "ben":
+        return False
+    return bool(j.get("awaits_was")) or not BEN_OWN_RE.search(str(hold.get("condition") or ""))
+
+
 def hold_due(j, by_id, at):
     """A due hold requests verification; it never grants permission to release the work."""
     hold = j.get("hold") or {}
