@@ -376786,9 +376786,14 @@
           "at": "2026-11-29T10:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reviewed J3178, J3668 ruling, REVIEW_STATE.json (48 KEEP / 8 RETAKE / 10 unset), and capabilities.json; agy is now 1.5.20"
+        },
+        {
+          "at": "2026-11-29T10:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Direct read_file probe in agy 1.5.20 still returns 8 discrete 1-fps stills 00:00..00:07 for row 58 (Darwin whole at 00:03, absent at 00:04; 3.833-4.250s unseen); recorded capabilities audio_input,image_input only; verified codex/claudecode/cursor have available=[]"
         }
       ],
-      "remaining_action": "Probing native media capability in agy 1.5.20 and checking worker capabilities",
+      "remaining_action": "Checking HOS desk #180/#694, OWB #954, and open PRs for any new 013 continuous-playback marks",
       "kind": "review",
       "recheck_of": "J3178",
       "required_capabilities": [
@@ -376805,9 +376810,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-29T10:56Z",
+        "at": "2026-11-29T10:57Z",
         "by": "gemini",
         "plan": [
           "Review J3178 and J3668 history",
@@ -376815,7 +376820,7 @@
           "Verify HOS 013 NAS hashes and desk state",
           "Update J3178 wait or reopen and finish J4087"
         ],
-        "note": "Reviewed J3178, J3668 ruling, REVIEW_STATE.json (48 KEEP / 8 RETAKE / 10 unset), and capabilities.json; agy is now 1.5.2"
+        "note": "Direct read_file probe in agy 1.5.20 still returns 8 discrete 1-fps stills 00:00..00:07 for row 58 (Darwin whole at 00:0"
       },
       "taskKeys": [
         "HOS:013"
