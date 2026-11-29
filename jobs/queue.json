@@ -374728,19 +374728,29 @@
           "at": "2026-11-29T07:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T07:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Verify CDP Studio browser sessions for OWB (9223) and HOS (9222) and inspect target video lists",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T07:02Z",
+        "of": 5,
+        "at": "2026-11-29T07:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Studio CDP sessions",
+          "Read OWB longs and Shorts from Studio",
+          "Read HOS longs and Shorts from Studio",
+          "Run studio_reach morning and rebuild analytics/board",
+          "Commit, push, and complete J4067"
+        ]
       }
     }
   ],
