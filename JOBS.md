@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4074 | mini | blocked | claudecode | – | review · Verify condition for J4003 |  |
 | J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4076 | mini | claimed | gemini | 2026-11-29T11:27Z | 023 thumbs · thumb · Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER | f1358c6eca |
+| J4076 | mini | blocked | gemini | – | 023 thumbs · thumb · Rebuild J4021 OWB weekly Bs as v02 per panel J4027: T047 Venus VENUS LOST WATER, T048 Saturn RING RAIN, T049 Sun LESS FUEL, HOTTER | f1358c6eca |
 | J4078 | mini | open | – | – | review · Verify condition for J3780 |  |
 
 Recently finished:
