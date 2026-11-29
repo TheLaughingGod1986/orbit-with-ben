@@ -380242,13 +380242,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-29T16:51Z",
-      "eta": "2026-11-29T18:51Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T16:48Z",
-      "result": "",
+      "result": "Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.",
       "history": [
         {
           "at": "2026-11-29T16:48Z",
@@ -380289,6 +380289,11 @@
           "at": "2026-11-29T17:05Z",
           "by": "codex",
           "what": "step 5 of 5 done: Implementation, encoded regressions, unchanged-file receipts, paired draft PRs and independent review J4124 complete. Both hosted CI sets green. Code acceptance remains unapproved; exact v04 correspondence FAIL and pre-existing publishing-core baseline drift explicitly retained for J4124."
+        },
+        {
+          "at": "2026-11-29T17:05Z",
+          "by": "codex",
+          "what": "blocked: Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS."
         }
       ],
       "remaining_action": "Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
@@ -380310,7 +380315,12 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.",
+        "check_at": "2026-11-29T23:05:50+00:00"
+      }
     },
     {
       "id": "J4123",
