@@ -376862,15 +376862,20 @@
           "at": "2026-11-29T14:28Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified J4028 REVIEW.md on main, T047 ledger row, and VBaYRPp85Sw_B_v02.jpg (1280x720 RGB JPEG, 383202 B, SHA-256 3780b549...bbaa14)"
+        },
+        {
+          "at": "2026-11-29T14:31Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Captured fresh FINISHED T034 report (exp 2, 2026-11-12T00:46:46Z to 2026-11-26T01:46:42Z, NOT_ENOUGH_DATA, Option A retained, live A sha256 2d0de6a4...9f049, no active test)"
         }
       ],
-      "remaining_action": "Inspect Studio CDP state, verify unchanged baseline and save fresh T034 FINISHED report",
+      "remaining_action": "Arm two-arm T047 thumbnail-only test (live A vs v02 B) and verify after reload",
       "kind": "studio",
       "plain": "Test the approved Venus thumbnail against the current cover",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-29T14:28Z",
+        "at": "2026-11-29T14:31Z",
         "by": "gemini",
         "plan": [
           "Verify J4028 review and v02 hash",
@@ -376879,7 +376884,7 @@
           "Update T047 ledger and queue 14-day readback",
           "Report evidence to studio thread"
         ],
-        "note": "Verified J4028 REVIEW.md on main, T047 ledger row, and VBaYRPp85Sw_B_v02.jpg (1280x720 RGB JPEG, 383202 B, SHA-256 3780b"
+        "note": "Captured fresh FINISHED T034 report (exp 2, 2026-11-12T00:46:46Z to 2026-11-26T01:46:42Z, NOT_ENOUGH_DATA, Option A reta"
       },
       "taskKeys": [
         "OWB:023"
