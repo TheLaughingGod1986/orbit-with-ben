@@ -376213,9 +376213,14 @@
           "at": "2026-11-29T09:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T09:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4081; starting read-only diagnostics for RqYjADxvJy8"
         }
       ],
-      "remaining_action": "Read-only: B-29 restrictions, Checks, Data API status, Studio reach since publish",
+      "remaining_action": "Query Data API and inspect Studio CDP 9223 setup for Field Order History",
       "due": "2026-11-29T12:00:00Z",
       "kind": "studio",
       "mini_only": true,
@@ -376223,12 +376228,21 @@
       "urgent": 5,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-29T09:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Data API status check",
+          "Studio Content restrictions & Checks",
+          "Studio Analytics reach/overview & Pilot 2 compare",
+          "Write B29_FIRST_DAY_CHECK.md & open PR",
+          "Post summary on studio thread"
+        ],
+        "note": "Claimed J4081; starting read-only diagnostics for RqYjADxvJy8"
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J4082",
