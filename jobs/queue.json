@@ -377317,17 +377317,22 @@
           "at": "2026-11-29T11:07Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Pre-save visual inspection PASS across all 20 actual Studio paused seeks (358.542-364.541s, endpoints + transitions + 0.5s grid): Layout 1 clears flask #2, INVISIBLE, History of Science, DISCOVERY. WONDER. PROOF., and elements do not overlap; discarded cleanly before save run"
+        },
+        {
+          "at": "2026-11-29T11:09Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Saved Layout 1 end screen on _C92tIJCk8A at 11:08Z and verified after full reload: startMs 358542, endMs 364541, durationMs 5999, 2 elements (AL_-qlWko_g upper-left 0.022807017/0.13084112/0.322807 + Subscribe lower-left 0.022807017/0.5490654/0.15438597), playlist removed, Public, Not Made for Kids, Altered Yes, Paid unset untouched, tests unchanged"
         }
       ],
-      "remaining_action": "Applying Layout 1 in Studio, saving end screen only, reloading and verifying all fields",
+      "remaining_action": "Running channel:audit and preparing sanitized receipts, still evidence and production-status.md in clean HOS worktree",
       "due": "2026-11-30T18:00:00Z",
       "kind": "studio",
       "plain": "Moving the Germs film links so they leave the lesson and end card readable",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-11-29T11:07Z",
+        "at": "2026-11-29T11:09Z",
         "by": "gemini",
         "plan": [
           "Run lint:package and verify fresh Studio baseline",
@@ -377337,7 +377342,7 @@
           "Run check_all.sh and open evidence PR",
           "Post HOS desk report and park for Chief review"
         ],
-        "note": "Pre-save visual inspection PASS across all 20 actual Studio paused seeks (358.542-364.541s, endpoints + transitions + 0."
+        "note": "Saved Layout 1 end screen on _C92tIJCk8A at 11:08Z and verified after full reload: startMs 358542, endMs 364541, duratio"
       },
       "taskKeys": [
         "HOS:001"
