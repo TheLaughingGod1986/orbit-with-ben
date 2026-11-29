@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
 | J4137 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "What If Earth Stopped Spinning? (It's Already Slowing Down)" (6bbbvfCx6zY) |  |
 | J4138 | mini | blocked | claudecode | – | review · Verify condition for J0910 |  |
-| J4139 | mini | open | – | – | review · Verify condition for J4000 |  |
+| J4139 | mini | claimed | gemini | 2026-11-29T20:18Z | review · Verify condition for J4000 |  |
 
 Recently finished:
 
