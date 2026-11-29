@@ -380628,21 +380628,27 @@
           "at": "2026-11-29T17:16Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-29T17:17Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact heads, four original samples, hashes and builder manifest located; media unchanged."
         }
       ],
-      "remaining_action": "Trace the apple Short frame mismatch without changing media",
+      "remaining_action": "Compare decoded frames and retained builder timestamps",
       "kind": "assembly",
       "plain": "Find why one checked frame in the apple Short does not match its source",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-11-29T17:16Z",
+        "at": "2026-11-29T17:17Z",
         "by": "codex",
         "plan": [
           "Read exact evidence",
           "Trace failing frame",
           "Record findings and queue decision"
-        ]
+        ],
+        "note": "Exact heads, four original samples, hashes and builder manifest located; media unchanged."
       },
       "taskKeys": [
         "HOS:009"
