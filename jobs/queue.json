@@ -370229,9 +370229,14 @@
           "at": "2026-11-29T18:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-29T18:54Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Starting Gliese phase of J4000 under J4139 Chief reopen"
         }
       ],
-      "remaining_action": "Chief: reopen J4000 for Earth Spin (6bbbvfCx6zY) next-film link to Gliese (F-jImX5h7ws), then hold for Uranus (oASsmqZfWU4) Public at 9 Dec 18:05Z",
+      "remaining_action": "Freshly verify F-jImX5h7ws Public/028/PLOw2VKzGCOWU and read 6bbbvfCx6zY before-state",
       "kind": "studio",
       "plain": "Connect Earth Spin and Titan to their next films once those films are public",
       "taskKeys": [
@@ -370242,11 +370247,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-29T18:53Z",
+        "of": 6,
+        "at": "2026-11-29T18:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Gliese Public and playlist membership",
+          "Read Earth Spin before-state in API and Studio",
+          "Add Gliese next-film line to Earth Spin",
+          "Reload and verify Earth Spin metadata and test",
+          "Save receipts and hold for Uranus Public",
+          "After 9 Dec 18:05Z link Uranus on Titan"
+        ],
+        "note": "Starting Gliese phase of J4000 under J4139 Chief reopen"
       }
     },
     {
