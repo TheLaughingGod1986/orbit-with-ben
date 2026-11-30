@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4244 | mini | claimed | gemini | 2026-11-30T23:59Z | 005 upload · for gemini · studio · WW2 005 St Nazaire: move the scheduled publish from Thu 3 Dec 17:00 to Wed 2 Dec 17:00 London |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
-| J4246 | mini | open | – | – | assembly · Board: redeploy studio-kanban so the Score tab opens in schedule order (PR #1502) |  |
+| J4246 | mini | claimed | claudecode | 2026-11-30T23:51Z | assembly · Board: redeploy studio-kanban so the Score tab opens in schedule order (PR #1502) |  |
 
 Recently finished:
 
