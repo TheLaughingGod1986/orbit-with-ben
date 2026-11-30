@@ -1,5 +1,5 @@
 {
-  "next_id": 4160,
+  "next_id": 4162,
   "jobs": [
     {
       "id": "J0001",
@@ -366934,6 +366934,11 @@
           "at": "2026-11-29T00:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T00:00:00Z"
+        },
+        {
+          "at": "2026-11-30T00:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4160"
         }
       ],
       "remaining_action": "After Chief merges PR #1419 and OWB:064 long has a confirmed YouTube ID and publishAt, add the long URL to description line 1 and relatedVideoId, confirm publishAt > long publishAt, upload v03 Private via youtube:package, read back, and record in UPLOADS.json",
@@ -366976,10 +366981,11 @@
       "hold": {
         "type": "input",
         "condition": "waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, no 064 YouTube ID/publishAt in UPLOADS.json or snapshots) and Chief merge of PR #1419 (88a4c2e9cd still OPEN). Checked by claudecode 2026-11-29 ~01:40Z.",
-        "check_at": "2026-11-30T00:00:00Z",
+        "check_at": "2026-11-30T01:01:06+00:00",
         "last_recheck": "J4056",
         "checked_at": "2026-11-29T00:03:01+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4160"
       }
     },
     {
@@ -379999,6 +380005,11 @@
           "at": "2026-11-29T20:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T00:00:00Z"
+        },
+        {
+          "at": "2026-11-30T00:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4161"
         }
       ],
       "remaining_action": "Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-match rulings",
@@ -380024,10 +380035,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (mp4 sha 1d742fb0c412, thread #1353 comment #7258706880 'parked for Chief: Short PASS'), including rulings on picture_qa R09 loop-return reuse and music_gate self-match, plus independent perceptual audio/motion checks. Predecessor J4117 is done (5f7e547328); no Chief review of render 4 exists yet as of 2026-11-29T20:05Z (thread read to #7261740761).",
-        "check_at": "2026-11-30T00:00:00Z",
+        "check_at": "2026-11-30T01:01:06+00:00",
         "last_recheck": "J4147",
         "checked_at": "2026-11-29T20:05:40+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4161"
       },
       "escalated_at": "2026-11-29T18:20Z"
     },
@@ -383845,6 +383857,68 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4160",
+      "title": "Verify condition for J3964",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3964: waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, no 064 YouTube ID/publishAt in UPLOADS.json or snapshots) and Chief merge of PR #1419 (88a4c2e9cd still OPEN). Checked by claudecode 2026-11-29 ~01:40Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3964 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T00:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T00:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After Chief merges PR #1419 and OWB:064 long has a confirmed YouTube ID and publishAt, add the long URL to description line 1 and relatedVideoId, confirm publishA",
+      "kind": "review",
+      "recheck_of": "J3964",
+      "due": "2026-11-30T01:01:06+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4161",
+      "title": "Verify condition for J4113",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4113: Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (mp4 sha 1d742fb0c412, thread #1353 comment #7258706880 'parked for Chief: Short PASS'), including rulings on picture_qa R09 loop-return reuse and music_gate self-match, plus independent perceptual audio/motion checks. Predecessor J4117 is done (5f7e547328); no Chief review of render 4 exists yet as of 2026-11-29T20:05Z (thread read to #7261740761).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4113 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T00:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T00:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-mat",
+      "kind": "review",
+      "recheck_of": "J4113",
+      "due": "2026-11-30T01:01:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
