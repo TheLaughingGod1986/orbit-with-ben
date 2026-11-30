@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
-| J4248 | mini | open | – | – | assembly · Score backtest: count how busy each published long's topic was in the week before it launched |  |
+| J4248 | mini | claimed | gemini | 2026-12-01T01:22Z | assembly · Score backtest: count how busy each published long's topic was in the week before it launched |  |
 
 Recently finished:
 
