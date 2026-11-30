@@ -391154,9 +391154,14 @@
           "at": "2026-11-30T18:01Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J4228 done (48h first-day check). OWB PR #1499 OPEN, unmerged; WW2 PR #239 OPEN, unmerged, MERGEABLE. Gate unmet: Chief review/merge."
+        },
+        {
+          "at": "2026-11-30T18:02Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: wait --recheck J4231 recorded on J4229 (check 1 Dec 00:00Z)"
         }
       ],
-      "remaining_action": "Record recheck on J4229 and finish",
+      "remaining_action": "Done",
       "kind": "review",
       "recheck_of": "J4229",
       "due": "2026-11-30T19:00:06+00:00",
@@ -391170,16 +391175,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-11-30T18:01Z",
+        "at": "2026-11-30T18:02Z",
         "by": "claudecode",
         "plan": [
           "Read J4229 and its predecessor",
           "Verify gates and approvals",
           "Record recheck and finish"
         ],
-        "note": "J4228 done (48h first-day check). OWB PR #1499 OPEN, unmerged; WW2 PR #239 OPEN, unmerged, MERGEABLE. Gate unmet: Chief "
+        "note": "wait --recheck J4231 recorded on J4229 (check 1 Dec 00:00Z)"
       },
       "taskKeys": [
         "WW2:003"
