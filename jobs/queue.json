@@ -1,5 +1,5 @@
 {
-  "next_id": 4209,
+  "next_id": 4211,
   "jobs": [
     {
       "id": "J0001",
@@ -379827,6 +379827,11 @@
           "at": "2026-11-29T12:28Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T12:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4209"
         }
       ],
       "remaining_action": "After Chief merges PR #1453 and OWB:064 long has a confirmed YouTube ID and publishAt, append the long URL to description line 1, set relatedVideoId, confirm publishAt (target 2026-12-30T11:30:00Z) is strictly after the long's publishAt and clear of booked Shorts, set status to final, upload v01 Private via youtube:package, read back, and record in UPLOADS.json",
@@ -379869,7 +379874,8 @@
       "hold": {
         "type": "dependency",
         "condition": "waiting for OWB:064 to be scheduled (PR #1390 / J3023 not yet merged, Ben-watched, or on YouTube; zero 064 YouTube ID or publishAt in UPLOADS.json or 2026-11-29 snapshot) and Chief merge of PR #1453 (ae1e1d2302, finalized 064 Short 2 v01 listing package)",
-        "check_at": "2026-11-30T12:00:00Z"
+        "check_at": "2026-11-30T13:02:08+00:00",
+        "recheck_task": "J4209"
       }
     },
     {
@@ -382354,6 +382360,11 @@
           "at": "2026-11-30T08:00Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T08:15:00Z"
+        },
+        {
+          "at": "2026-11-30T12:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4210"
         }
       ],
       "remaining_action": "Claude must reopen and independently review both publishing repairs",
@@ -382375,10 +382386,11 @@
       "hold": {
         "type": "input",
         "condition": "J4184 verified Claude UP and elected Chief at 07:59 UTC with recent heartbeat and no usage-limit sign. Availability is satisfied, but jobs.py reopen refuses worker Codex: only elected Chief may resume this chief-kind job. Claude must reopen and independently review; for=claude and author self-approval prohibition preserved. Earlier J4184 progress note claiming reopened was incorrect; reopen failed and parent stays blocked.",
-        "check_at": "2026-11-30T08:15:00Z",
+        "check_at": "2026-11-30T13:02:08+00:00",
         "last_recheck": "J4184",
         "checked_at": "2026-11-30T08:00:42+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4210"
       }
     },
     {
@@ -388756,6 +388768,68 @@
       "taskKeys": [
         "WW2:009"
       ]
+    },
+    {
+      "id": "J4209",
+      "title": "Verify condition for J4102",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4102: waiting for OWB:064 to be scheduled (PR #1390 / J3023 not yet merged, Ben-watched, or on YouTube; zero 064 YouTube ID or publishAt in UPLOADS.json or 2026-11-29 snapshot) and Chief merge of PR #1453 (ae1e1d2302, finalized 064 Short 2 v01 listing package). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4102 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T12:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T12:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After Chief merges PR #1453 and OWB:064 long has a confirmed YouTube ID and publishAt, append the long URL to description line 1, set relatedVideoId, confirm publ",
+      "kind": "review",
+      "recheck_of": "J4102",
+      "due": "2026-11-30T13:02:08+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4210",
+      "title": "Verify condition for J4131",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4131: J4184 verified Claude UP and elected Chief at 07:59 UTC with recent heartbeat and no usage-limit sign. Availability is satisfied, but jobs.py reopen refuses worker Codex: only elected Chief may resume this chief-kind job. Claude must reopen and independently review; for=claude and author self-approval prohibition preserved. Earlier J4184 progress note claiming reopened was incorrect; reopen failed and parent stays blocked.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4131 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T12:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T12:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Claude must reopen and independently review both publishing repairs",
+      "kind": "review",
+      "recheck_of": "J4131",
+      "due": "2026-11-30T13:02:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
