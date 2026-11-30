@@ -393072,20 +393072,33 @@
           "at": "2026-11-30T23:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T23:45Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4247 after verifying J4244 is done (PR #248 merged; publishAt 2026-12-02T17:00:00Z)"
         }
       ],
-      "remaining_action": "WW2 005 St Nazaire: change the title to the Ben-approved 'Disguised as a German Warship'",
+      "remaining_action": "Acquire studio desk-lock and inspect aW1cF9DPcY8 on FOH Studio CDP 9222 and Data API",
       "due": "2026-12-01T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-30T23:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check FOH Studio and current metadata",
+          "Set title in Studio and reload-verify",
+          "Verify title and fields via Data API",
+          "Open and merge WW2 PR and post thread line"
+        ],
+        "note": "Claimed J4247 after verifying J4244 is done (PR #248 merged; publishAt 2026-12-02T17:00:00Z)"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4248",
