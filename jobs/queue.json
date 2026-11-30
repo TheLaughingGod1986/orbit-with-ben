@@ -331261,9 +331261,14 @@
           "at": "2026-11-30T11:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T14:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T11:00:00Z"
         }
       ],
-      "remaining_action": "Chief: reopen J3586 so the Mini can record NARRATION_v02",
+      "remaining_action": "Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
       "due": "2026-12-06T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 014 (Dambusters) after the 30 Nov ElevenLabs reset and Pilot 2 check",
@@ -331285,12 +331290,12 @@
         "WW2:014"
       ],
       "hold": {
-        "type": "input",
-        "condition": "MET (J4207, 30 Nov 11:15Z): reset proven, live EL balance 114,765/128,179 covers 18,011 + margin; NARRATION_v02 SHA 4277f270 matches on main; Pilot 2 48h review J3859 needed no 014 rewrite (7d J3706 due 2 Dec); Rule 6 1,200-word read passed (ww2-channel PR #232); lane Amber. Chief to reopen J3586 for recording.",
-        "check_at": "2026-11-30T14:00:00Z",
+        "type": "dependency",
+        "condition": "Chief ruling on J4207: NOT fully met. Preserve Claude 30 Nov 01:31Z explicit pilots seven-day hold. Pilot 2 J3706 is still date-held until 2 Dec 10:50Z; obtain its read and resulting Rule-12 script-impact decision before releasing narration. Script SHA matches main; worker credit read and 48h review accepted as evidence only, not authority to bypass seven-day hold. Recheck live whole-film balance plus retake margin in approved score order at recording. Rule-6 evidence is open WW2 PR232.",
+        "check_at": "2026-12-02T11:00:00Z",
         "last_recheck": "J4207",
-        "checked_at": "2026-11-30T11:14:00+00:00",
-        "checked_by": "claudecode"
+        "checked_at": "2026-11-30T11:33:44+00:00",
+        "checked_by": "codex"
       }
     },
     {
