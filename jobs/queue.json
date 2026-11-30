@@ -390660,9 +390660,14 @@
           "at": "2026-11-30T17:02Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-30T17:03Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J3838 history read; PR #236 still OPEN, mergedAt null, 0 comments, 0 reviews, head fed5baf"
         }
       ],
-      "remaining_action": "Checking ww2 PR #236 and J3838 history",
+      "remaining_action": "Record wait on J3838 and finish",
       "kind": "review",
       "recheck_of": "J3838",
       "mini_only": true,
@@ -390677,16 +390682,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-30T17:02Z",
+        "at": "2026-11-30T17:03Z",
         "by": "claudecode",
         "plan": [
           "Read J3838 history",
           "Check PR 236 state",
           "Wait or reopen J3838"
-        ]
-      }
+        ],
+        "note": "J3838 history read; PR #236 still OPEN, mergedAt null, 0 comments, 0 reviews, head fed5baf"
+      },
+      "taskKeys": [
+        "WW2:009"
+      ]
     },
     {
       "id": "J4228",
