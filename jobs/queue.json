@@ -390029,9 +390029,14 @@
           "at": "2026-11-30T22:43Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Claimed J4215 as elected acting Chief (gemini). PR849 (a97940e2) has green CI; verifying carried files and pins before merge and closure."
+        },
+        {
+          "at": "2026-11-30T22:49Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Merged PR849 (b964f92f) and closed PR673/674/678/679 unmerged with retained branches; tested and merged PR685 (38e92620); reviewed PR682/683/684/689/690/692 (RETAIN OPEN / FIX). Writing Batch 4 inventory, pins, and RETAINED_DISPOSITION.md update."
         }
       ],
-      "remaining_action": "Independently verify and merge PR849, close PR673/674/678/679, then review next oldest batch (PR682-685)",
+      "remaining_action": "Publish and verify Batch 4 disposition records (PR682-685, PR689-690, PR692), then release cleanly",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390041,14 +390046,14 @@
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-11-30T22:43Z",
+        "at": "2026-11-30T22:49Z",
         "by": "gemini",
         "plan": [
           "Refresh exact pull request inventory",
           "Review oldest bounded batch",
           "Record outcomes and handoff"
         ],
-        "note": "Claimed J4215 as elected acting Chief (gemini). PR849 (a97940e2) has green CI; verifying carried files and pins before m"
+        "note": "Merged PR849 (b964f92f) and closed PR673/674/678/679 unmerged with retained branches; tested and merged PR685 (38e92620)"
       },
       "rerouted_from": {
         "needs": "mini",
