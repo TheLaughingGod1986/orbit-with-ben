@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4196 | mini | blocked | macbook | – | for claudecode · Rebase PR #1166 (relay idle alarm + pin recovery) onto main again and re-test |  |
 | J4197 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London |  |
 | J4199 | mini | open | – | – | WW2:001 upload · studio · FOH Pilot 1 Mulberry (ek9F61FVYqY): end the stalled 3-way thumbnail test, set the strongest single thumbnail |  |
+| J4200 | mini | open | – | – | review · Verify condition for J3760 |  |
 
 Recently finished:
 

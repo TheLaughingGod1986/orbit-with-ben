@@ -1,5 +1,5 @@
 {
-  "next_id": 4200,
+  "next_id": 4201,
   "jobs": [
     {
       "id": "J0001",
@@ -347773,6 +347773,11 @@
           "at": "2026-11-30T09:54Z",
           "by": "claude",
           "what": "Ben, 30 Nov: fine to wait until a free agent who didn't make the clips and can watch moving video reviews them. Don't escalate this to Ben again; it waits for a capable non-producer reviewer. Claude, acting Chief, 30 Nov ~10:05Z."
+        },
+        {
+          "at": "2026-11-30T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4200"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -347802,10 +347807,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief UAT review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 30 Nov 04:06Z: PR #832 OPEN, 0 reviews, 0 comments, last updated 29 Nov 14:49Z; no Chief reply on desk #694 to Gemini 7257618667; no marks. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
-        "check_at": "2026-11-30T10:00:00Z",
+        "check_at": "2026-11-30T11:00:54+00:00",
         "last_recheck": "J4177",
         "checked_at": "2026-11-30T04:06:53+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4200"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
@@ -387661,6 +387667,38 @@
       "due": "2026-11-30T16:00:00Z",
       "kind": "studio",
       "mini_only": true
+    },
+    {
+      "id": "J4200",
+      "title": "Verify condition for J3760",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3760: Chief UAT review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 30 Nov 04:06Z: PR #832 OPEN, 0 reviews, 0 comments, last updated 29 Nov 14:49Z; no Chief reply on desk #694 to Gemini 7257618667; no marks. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3760 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
+      "kind": "review",
+      "recheck_of": "J3760",
+      "mini_only": true,
+      "due": "2026-11-30T11:00:54+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
