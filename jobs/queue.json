@@ -1,5 +1,5 @@
 {
-  "next_id": 4208,
+  "next_id": 4209,
   "jobs": [
     {
       "id": "J0001",
@@ -355901,6 +355901,11 @@
           "at": "2026-11-30T11:23Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: full heard-audio review complete (demonstrated audio_input) and published in private ww2-channel PR #233 (commit 5698428, NAS-relative paths only, 5/5 SHA256 OK locally and on NAS, zero spend). Pace (134.05 wpm), Skerki, Boxol clean; farther->further minor/OK. Recommend bounded 2-sentence patch (~200 chars, NO full retake) before VO PASS: (1) S09 01:45.38 clearly says 'As' instead of 'At'; (2) S29 09:05.70-09:07.80 drops 'and' AND pronounces 'sinking' as 'thinking'. Optional 3rd sentence (~148 chars): S06 01:10.92 pronounces Syfret 'SIGH-freight' vs S16 'SIGH-frets'. Chief to merge PR #233 and authorize bounded patch + splice review (or rule on VO PASS)."
+        },
+        {
+          "at": "2026-11-30T11:23Z",
+          "by": "relay",
+          "what": "condition verification queued: J4208"
         }
       ],
       "remaining_action": "Chief review of ww2-channel PR #233 and authorization for bounded 2-sentence patch before VO PASS",
@@ -355927,6 +355932,12 @@
           "Queue Chief VO review or bounded patch"
         ],
         "note": "Published sanitized verification + full heard-audio review in private ww2-channel PR #233 (commit 5698428). Zero ElevenL"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-11-30T12:23:57+00:00",
+        "recheck_task": "J4208"
       }
     },
     {
@@ -388536,6 +388547,38 @@
       "taskKeys": [
         "WW2:014"
       ]
+    },
+    {
+      "id": "J4208",
+      "title": "Verify condition for J3838",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3838: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3838 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:23Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief review of ww2-channel PR #233 and authorization for bounded 2-sentence patch before VO PASS",
+      "kind": "review",
+      "recheck_of": "J3838",
+      "mini_only": true,
+      "due": "2026-11-30T12:23:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
