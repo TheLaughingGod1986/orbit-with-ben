@@ -1,5 +1,5 @@
 {
-  "next_id": 4241,
+  "next_id": 4242,
   "jobs": [
     {
       "id": "J0001",
@@ -391865,6 +391865,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4241",
+      "title": "Relay: flag a film with an air date in the next 14 days whose next stage has no live job",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Why (Ben, 30 Nov 21:35Z: 'No jobs running in the studio'): the Mini sat idle while Higgins Boat (the only 6/6 film, air 8 Dec) had its archive harvested on 26 Nov but no picture job after it, and Pedestal (air 12 Dec) had passed narration but no shots job. The 07:50 'no film without a next job' check missed Higgins because its picture stage read 'doing' (owner cursor, now out until 4 Dec). Do: in the refill or relay tick, for every channel film whose status.json has an air date within 14 days, find the first stage not done or skip; if no open, claimed or blocked job names that film and stage, post one thread line and add it to the heartbeat's idle note as 'N films with no next job' (never queue production itself). A stage marked doing by an agent that is down counts as no live job. Tests with a fixture film. One PR for the Chief. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T21:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T21:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Relay: flag a film with an air date in the next 14 days whose next stage has no live job",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "assembly"
     }
   ],
   "focus": [
