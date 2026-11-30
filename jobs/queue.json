@@ -392387,10 +392387,10 @@
       "stage": "shots",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-11-30T23:43Z",
-      "eta": "2026-12-01T03:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
       "result": "",
@@ -392574,6 +392574,11 @@
           "at": "2026-11-30T23:53Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Checkpoint 4, ww2 PR #250: 36 of 41 photos fetched and looked at; flags on GM 1480 and GM 1426; 5 misses retrying in tmux j4240-fetch2"
+        },
+        {
+          "at": "2026-11-30T23:53Z",
+          "by": "claudecode",
+          "what": "released: Checkpoint 4: ww2-channel PR #250 (stacked on #246, branch claudecode/J4240-checkpoint4). 36 of 41 IWM photos fetched and looked at on contact sheets (/Volumes/MiniWork/scratch/ww2_009/qa/contact_archive_1.jpg and _2.jpg). Two caption flags are in ARCHIVE_PROVENANCE.md: GM 1480 shows Ohio in Grand Harbour, not at sea; GM 1426's ship looks like a warship, not Port Chalmers. The retry for the 5 Commons 429 misses runs in tmux j4240-fetch2 (log ~/_desk/logs/j4240-fetch2.log, done file ~/_desk/logs/j4240-fetch2.done). 38 files at release; A 11355 and A 11295 have arrived but nobody has looked at them yet. Do not start a second fetch while the done file is missing. Next: look at the late arrivals, paste the output of tools/provenance_fetched.py into ARCHIVE_PROVENANCE.md, then run build_film_009_v01.py, build_score_009_v01.py and qa_technical_009_v01.py. Mini system disk is at 3.3 GB free; nothing in /private/tmp was eligible for the NAS. Work lives on MiniWork. Worktree: /Volumes/MiniWork/scratch/J4240-cp4."
         }
       ],
       "remaining_action": "Assemble the first cut with the 07_Edit build, score and QA scripts",
