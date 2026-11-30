@@ -356042,9 +356042,14 @@
           "at": "2026-11-30T14:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J3838 after Chief 14:45Z ruling authorizing bounded 3-sentence pickup (S06, S09, S29, ~350 chars) and splice into pedestal_vo_v06b."
+        },
+        {
+          "at": "2026-11-30T14:51Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Live ElevenLabs balance verified: 114,765 remaining of 128,179 (creator, no overage; conservative ~99,686 net of 30 Nov lag, ~81,920 net of 17,766 Higgins reserve). Local + NAS SHA256SUMS_v06.txt 5/5 OK. NARRATION_v06 hash 8e670990... verified; exact 3 sentences = 353 chars (S06 150, S09 92, S29 111)."
         }
       ],
-      "remaining_action": "Check live ElevenLabs balance, verify v06 stems, and run dry-run for bounded 3-sentence pickup",
+      "remaining_action": "Run dry-run and record bounded 3-sentence pickup (S06, S09, S29; 353 chars) via el_client",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -356058,9 +356063,9 @@
       "for_agent": "gemini",
       "escalated_at": "2026-11-30T12:23Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-30T14:50Z",
+        "at": "2026-11-30T14:51Z",
         "by": "gemini",
         "plan": [
           "Check live ElevenLabs balance and verify v06 stems",
@@ -356069,7 +356074,7 @@
           "Hear all three splices and verify NAS checksums",
           "Open ww2-channel PR and hand off for Chief merge"
         ],
-        "note": "Claimed J3838 after Chief 14:45Z ruling authorizing bounded 3-sentence pickup (S06, S09, S29, ~350 chars) and splice int"
+        "note": "Live ElevenLabs balance verified: 114,765 remaining of 128,179 (creator, no overage; conservative ~99,686 net of 30 Nov "
       }
     },
     {
