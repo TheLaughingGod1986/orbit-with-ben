@@ -1,5 +1,5 @@
 {
-  "next_id": 4215,
+  "next_id": 4216,
   "jobs": [
     {
       "id": "J0001",
@@ -389323,6 +389323,36 @@
       "taskKeys": [
         "WW2:009"
       ]
+    },
+    {
+      "id": "J4215",
+      "title": "Resolve HOS pull-request dispositions before history cleanup",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow-up from Codex elected-Chief review of J4212, 30 Nov 2026. Preparation only; J3532 remains held and the 1 Dec window is cancelled. Do not rewrite or force-push any live history, freeze writers, touch protected PR180, or send Support as Ben.\n\nResolve the ordinary HOS pull-request prerequisite in J2537 RETAINED_DISPOSITION.md. Fresh read found 64 ordinary open PRs including evidence PR844 (worker inventory had 63). A clean diff is not a merge decision, and unique commits are not a reason to discard useful work. Refresh inventory with exact heads, ownership and base. Review oldest first in bounded batches, preserving useful changes through normal review/merge/carry; close only with a specific supported disposition after preservation. Retain branches and exact review inputs where pending independent review or production holds require them. Never blanket merge/close drafts or waive failed gates. PR180 stays open and never merges/closes. No film stage advances merely because migration records merge.\n\nFor PR844 abc684c2, J4212 Chief accepts snapshot findings only and requires amendments before merge: keep original PR561 pin 3a47bd83 and all 58 mapped inputs; separately inventory current branch 44cbd78a (two index updates and eleven new contact sheets), preserving all current bytes and modes through filtering without any picture KEEP. The worker will amend this evidence under J4212 after this disposition job; exclude PR844 from closure requirement here and explicitly hand it back. Other newly arriving evidence PRs must receive explicit disposition too.\n\nWork can start now; no date wait. Within each run finish a coherent batch and record exact PR outcomes and remaining count in the existing J2537 evidence; release before the runtime cap. All ordinary PRs other than PR844 must have resolved disposition before this job completes. Run required channel/privacy checks and recheck Chief election before protected calls. If too much for one run, resume this same job with prior inventory; do not create duplicate sweeps. Result: reviewed disposition table and preserved branches/pins; hand back to J4212 for fresh backup/rehearsal and exact per-ref plan. No live cleanup authorization is granted by completion.\n",
+      "ref": "7279169562",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-30T13:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T13:04Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the open changes and record which are merged, carried or retained",
+      "due": "2026-12-04T17:00:00Z",
+      "kind": "chief",
+      "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup"
     }
   ],
   "focus": [
