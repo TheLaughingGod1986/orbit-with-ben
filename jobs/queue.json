@@ -390578,15 +390578,20 @@
           "at": "2026-11-30T16:43Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified channel UC_esArsDKd3GJvOkeO0DUog, both videos public/processed/madeForKids=false, parent title Enters, Short line 1 Passes Through, Related F-jImX5h7ws; saved before receipt locally"
+        },
+        {
+          "at": "2026-11-30T16:45Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Saved line 1 edit in Studio (metadata_update 200), reloaded Studio and read back Data API: exact -8 byte line-1 delta confirmed; rest sha256 f6364845... unchanged; public/processed/madeForKids=false/Related F-jImX5h7ws unchanged"
         }
       ],
-      "remaining_action": "Editing Short xvarZP2aYyE description line 1 in Studio (CDP 9223) and saving",
+      "remaining_action": "Committing sanitized receipts and result in clean worktree, opening PR, reporting on studio thread, and closing J4226",
       "kind": "studio",
       "plain": "Correct the film name in the Gliese comet Short description",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-30T16:43Z",
+        "at": "2026-11-30T16:45Z",
         "by": "gemini",
         "plan": [
           "Inspect spec and scripts",
@@ -390595,7 +390600,7 @@
           "Reload Studio and read back API",
           "Commit sanitized receipts and report"
         ],
-        "note": "Verified channel UC_esArsDKd3GJvOkeO0DUog, both videos public/processed/madeForKids=false, parent title Enters, Short li"
+        "note": "Saved line 1 edit in Studio (metadata_update 200), reloaded Studio and read back Data API: exact -8 byte line-1 delta co"
       },
       "taskKeys": [
         "OWB:028"
