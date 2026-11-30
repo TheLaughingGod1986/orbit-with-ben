@@ -355646,9 +355646,14 @@
           "at": "2026-11-30T09:29Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T09:30Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Locked hash and 37-block parity verified. Dry run 10050 characters. Live remaining 119410; conservative 18453 ledger lag allowance plus 2010 retake margin fits. Shared recorder lock free. Early refresh permitted by current lock."
         }
       ],
-      "remaining_action": "Verify the locked Operation Pedestal narration and recording budget",
+      "remaining_action": "Record Operation Pedestal narration, then check transcript and opening timings",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -355657,16 +355662,17 @@
         "WW2:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-30T09:29Z",
+        "at": "2026-11-30T09:30Z",
         "by": "codex",
         "plan": [
           "Verify locked narration",
           "Check voice balance and dry run",
           "Record and verify take",
           "Deliver and queue review"
-        ]
+        ],
+        "note": "Locked hash and 37-block parity verified. Dry run 10050 characters. Live remaining 119410; conservative 18453 ledger lag"
       }
     },
     {
