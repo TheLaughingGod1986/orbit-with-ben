@@ -325003,9 +325003,14 @@
           "at": "2026-11-30T11:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T11:26Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for the voice credit reset, then record and verify the tank film narration",
+      "remaining_action": "Checking the locked Hobart narration and available voice credits",
       "due": "2026-12-03T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 010 (Hobart's Funnies) after the 30 Nov ElevenLabs reset",
@@ -325016,11 +325021,15 @@
       "for_agent": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-30T11:25Z",
+        "of": 4,
+        "at": "2026-11-30T11:26Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify script and credit balance",
+          "Record and verify narration",
+          "Copy masters safely",
+          "Submit narration report"
+        ]
       }
     },
     {
