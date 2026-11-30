@@ -387331,13 +387331,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-11-30T09:46Z",
-      "eta": "2026-11-30T10:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T09:47Z",
-      "result": "",
+      "result": "needs a Mini run of the python tests: main merged into macbook/J3357 (PR #1166) as merge commit 361a8806e, pushed, no force. One conflict (scripts/chief_relay.py heartbeat_doc) resolved keeping both: main's idle_reason note and the PR's idleAlarm + hardPins. node scripts/test_studio_app.cjs passes (Score tab, simpler board, relay idle alarm). Not run: test_relay_idle_recovery.py, test_board_publish.py, chief_relay tests - this MacBook's unattended allowlist refuses python3 scripts (even py_compile). A Mini worker should run those with HOME set to a temp dir, then the Chief can merge #1166.",
       "history": [
         {
           "at": "2026-11-30T09:47Z",
@@ -387353,6 +387353,11 @@
           "at": "2026-11-30T09:49Z",
           "by": "macbook",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T09:51Z",
+          "by": "macbook",
+          "what": "blocked: needs a Mini run of the python tests: main merged into macbook/J3357 (PR #1166) as merge commit 361a8806e, pushed, no force. One conflict (scripts/chief_relay.py heartbeat_doc) resolved keeping both: main's idle_reason note and the PR's idleAlarm + hardPins. node scripts/test_studio_app.cjs passes (Score tab, simpler board, relay idle alarm). Not run: test_relay_idle_recovery.py, test_board_publish.py, chief_relay tests - this MacBook's unattended allowlist refuses python3 scripts (even py_compile). A Mini worker should run those with HOME set to a temp dir, then the Chief can merge #1166."
         }
       ],
       "remaining_action": "merge origin/main into macbook/J3357",
@@ -387369,6 +387374,11 @@
           "run tests",
           "push and report"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "needs a Mini run of the python tests: main merged into macbook/J3357 (PR #1166) as merge commit 361a8806e, pushed, no force. One conflict (scripts/chief_relay.py heartbeat_doc) resolved keeping both: main's idle_reason note and the PR's idleAlarm + hardPins. node scripts/test_studio_app.cjs passes (Score tab, simpler board, relay idle alarm). Not run: test_relay_idle_recovery.py, test_board_publish.py, chief_relay tests - this MacBook's unattended allowlist refuses python3 scripts (even py_compile). A Mini worker should run those with HOME set to a temp dir, then the Chief can merge #1166.",
+        "check_at": "2026-11-30T15:51:46+00:00"
       }
     },
     {
