@@ -1,5 +1,5 @@
 {
-  "next_id": 4170,
+  "next_id": 4171,
   "jobs": [
     {
       "id": "J0001",
@@ -384855,6 +384855,38 @@
       "taskKeys": [
         "WW2:009"
       ]
+    },
+    {
+      "id": "J4170",
+      "title": "HOS 011 Shorts VO: listen to both checked takes and decide PASS",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Listen to both HOS 011 Shorts VO v01 takes and decide VO PASS after the required independent checks. Requires actual demonstrated audio_input; text, Scribe and ffmpeg are not listening. No spend.\n\nProducer evidence is committed at daf4f596 on branch codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos. Publication is blocked by automatic approval review; do not bypass that rejection. A separate authorized publication resolution is needed before the PR can be opened.\n\nDurable media and SHA-256 manifest: /Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/10_Shorts/VO_v01. Read MANIFEST.json and REVIEW_HANDOFF.md. Both WAVs: S01 16.48 s; S02 18.24 s, opening word 0.08 s. Pinned Python independent vo_check PASS on both. S02 raw Scribe REVIEW only because numbers are digits; explicitly listen to eighteen forty-two and twenty. Confirm warmth, pronunciation, no doubles/stumbles and last-clause-to-first-sentence loop on each. No atempo used. Preserve locked words; no regeneration without a scoped pickup decision. Chief must check current election before PASS. No picture spend before VO PASS. Resolve original J3742 with the review result and record durable desk outcome.\n",
+      "ref": "J3742",
+      "film": "011",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-11-30T02:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T02:03Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Listen to both recorded surgery Shorts and decide whether narration is ready",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to the two surgery Shorts and approve the narration if it is clean"
     }
   ],
   "focus": [
