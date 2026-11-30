@@ -97,12 +97,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4160 | mini | claimed | claudecode | 2026-11-30T02:02Z | review · Verify condition for J3964 |  |
 | J4161 | mini | open | – | – | review · Verify condition for J4113 |  |
 | J4162 | mini | claimed | gemini | 2026-11-30T00:21Z | studio · First-day check at 6 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 
 Recently finished:
 
+- J4160 done: Verify condition for J3964 (done)
 - J4159 done: Verify condition for J4126 (Condition met: J4126 evidence a41275ed76 inspected whole (no secrets/emails/URLs; local paths only, as on main), already on origin, draft PR #1468 open. jobs.py reopen refused for worker; recorded via wait J4126 --recheck J4159. Chief: release J4126 hold and mark done; merge or keep #1468 at your call.)
 - J4158 done: Verify condition for J4122 (J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval.)
 - J4157 done: Verify condition for J3760 (Condition for J3760 not met at 22:03Z 29 Nov: HOS PR #832 OPEN, 0 reviews, 0 comments (last update 14:49Z); no reply on desk #694 to 7257618667, no Chief keep/retake marks on rows 49/63. J3760 kept blocked; wait recorded (type input, recheck J4157), next check 2026-11-30T04:05Z. Nothing spent, nothing reminted.)
@@ -112,4 +112,3 @@ Recently finished:
 - J4152 done: Verify condition for J4141 (done)
 - J4150 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J4149 done: Verify condition for J3871 (Condition unmet: OWB PR1461 and HOS PR834 still OPEN drafts, unmerged (J4124 HOLD; J4131 review blocked); exact v04 correspondence still FAILS (MAE 59.44, J4129), repair now on v05 under J4141. J3871 kept blocked, wait recorded --recheck J4149, next check 2026-11-30T02:00Z. No media, gate, spend or YouTube change.)
-- J4148 done: Geminids cover: re-pick frame at film 14.00-14.10 with longer trail (J4088 FIX) (done)
