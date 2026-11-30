@@ -1,5 +1,5 @@
 {
-  "next_id": 4191,
+  "next_id": 4193,
   "jobs": [
     {
       "id": "J0001",
@@ -377047,13 +377047,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-11-29T09:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-29T09:08Z",
-      "result": "Waiting for: Next daily Orbit With Ben comment check window (30 Nov 2026 09:00 London)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T09:08Z",
@@ -377074,26 +377074,17 @@
           "at": "2026-11-29T09:11Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-11-30T09:00:00Z"
+        },
+        {
+          "at": "2026-11-30T09:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-11-30T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Check Orbit With Ben Studio comments (last 14 days), reply to approved plain questions/thanks, hold tricky drafts for Ben, log to COMMENT_REPLIES.jsonl, queue 1 Dec 09:00Z run",
       "due": "2026-11-30T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-29T09:08Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Next daily Orbit With Ben comment check window (30 Nov 2026 09:00 London)",
-        "check_at": "2026-11-30T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J4076",
@@ -382799,6 +382790,11 @@
           "at": "2026-11-30T03:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T09:00:00Z"
+        },
+        {
+          "at": "2026-11-30T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4191"
         }
       ],
       "remaining_action": "Waiting for the SAR rule update so the repaired apple Short can pass its final picture check",
@@ -382822,10 +382818,11 @@
       "hold": {
         "type": "input",
         "condition": "J4122 paired SAR policy PRs OWB 1461 (head 41357187) and HOS 834 (head 0d0cc6f7) are still OPEN drafts, unmerged (gh pr view, 2026-11-30T03:03Z; heads unchanged since 29 Nov 21:04Z). Upstream: J4131 independent review of core repair PRs OWB1464 (head daf85f5e)/HOS835 (head 33e97ef9) still open; J4124 ruled HOLD on 1461/834. When both merge: rerun current-main picture/SAR on exact v05 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; repair/evidence HOS PR 837 (open, head 15a45c8b); all other gates exit 0. No production PASS, watch or upload.",
-        "check_at": "2026-11-30T09:00:00Z",
+        "check_at": "2026-11-30T10:02:33+00:00",
         "last_recheck": "J4174",
         "checked_at": "2026-11-30T03:02:53+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4191"
       }
     },
     {
@@ -383669,6 +383666,11 @@
           "at": "2026-11-29T21:54Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4192"
         }
       ],
       "remaining_action": "Await Claude Code publication of the completed ruling via J4153",
@@ -383693,7 +383695,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling recorded: audit accepted with duration/403 qualifications; J4154 authorised two bounded Gliese listing fixes, J4155 public-conditioned Betelgeuse handoff checks 2026-12-06T18:05Z. Keep audit held only until J4153 publishes finished ruling commit 6a45010493 from /Volumes/MiniWork/scratch/j4151-chief branch codex/j4151-chief and records PR1473 evidence merge. Direct content push rejected by automatic approval review; mandated Claude Code handoff queued. Then close audit, not claim repairs live.",
-        "check_at": "2026-11-30T09:00:00Z"
+        "check_at": "2026-11-30T10:02:33+00:00",
+        "recheck_task": "J4192"
       },
       "escalated_at": "2026-11-29T21:54Z"
     },
@@ -386746,6 +386749,68 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "HOS PR841; f2dabd32"
+    },
+    {
+      "id": "J4191",
+      "title": "Verify condition for J4141",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4141: J4122 paired SAR policy PRs OWB 1461 (head 41357187) and HOS 834 (head 0d0cc6f7) are still OPEN drafts, unmerged (gh pr view, 2026-11-30T03:03Z; heads unchanged since 29 Nov 21:04Z). Upstream: J4131 independent review of core repair PRs OWB1464 (head daf85f5e)/HOS835 (head 33e97ef9) still open; J4124 ruled HOLD on 1461/834. When both merge: rerun current-main picture/SAR on exact v05 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; repair/evidence HOS PR 837 (open, head 15a45c8b); all other gates exit 0. No production PASS, watch or upload.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4141 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the SAR rule update so the repaired apple Short can pass its final picture check",
+      "kind": "review",
+      "recheck_of": "J4141",
+      "due": "2026-11-30T10:02:33+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4192",
+      "title": "Verify condition for J4151",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4151: Chief ruling recorded: audit accepted with duration/403 qualifications; J4154 authorised two bounded Gliese listing fixes, J4155 public-conditioned Betelgeuse handoff checks 2026-12-06T18:05Z. Keep audit held only until J4153 publishes finished ruling commit 6a45010493 from /Volumes/MiniWork/scratch/j4151-chief branch codex/j4151-chief and records PR1473 evidence merge. Direct content push rejected by automatic approval review; mandated Claude Code handoff queued. Then close audit, not claim repairs live.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4151 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Claude Code publication of the completed ruling via J4153",
+      "kind": "review",
+      "recheck_of": "J4151",
+      "due": "2026-11-30T10:02:33+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
