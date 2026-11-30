@@ -100,10 +100,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
 | J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
-| J4189 | mini | claimed | claudecode | 2026-11-30T10:36Z | review · Verify condition for J4126 |  |
 
 Recently finished:
 
+- J4189 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 done. Worker reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4189, check 2026-11-30T14:30Z. Chief: release J4126 and mark it done; merge or keep #1468.)
 - J4188 done: Verify condition for J4122 (Verified four PRs remain OPEN/unmerged at unchanged heads; SAR pair still drafts. J4131 independent Claude review remains blocked. J4122 hold updated via --recheck J4188 for 14:35 UTC. No reopening, approval, merge or production-state change.)
 - J4187 done: Verify condition for J3871 (Verified condition unmet: paired SAR PRs 1461/834 and core repairs 1464/835 still unmerged. Updated J3871 input hold with --recheck J4187, next check 30 Nov 14:30 UTC. Corrected stale hold: published v05 candidate correspondence has no errors, but current-main gates await SAR merge; capable review still required. No production approval or media changes.)
 - J4186 done: Verify condition for J4113 (done)
@@ -113,4 +113,3 @@ Recently finished:
 - J4182 done: Field Order History channel totals read 2026-11-30 (Chief KEEP: PR1485 merged as 9c5885fe39970951082bc7b632c8b4ca42de63e8; ruling https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1485#issuecomment-7271913767. Isolated importer replay has zero diff; 17 tests pass. Dated Lifetime evidence accepted, eligible-hours evidence preserved. Follow-up: existing automatic daily totals read on 2026-12-01; no external hold or new production work.)
 - J4180 done: Field Order History rules review ek9F61FVYqY 7d (ww2-channel PR #229 open (branch macbook/J4180, Chief to merge alongside J4179 orbit-with-ben PR #1483): evaluated open LEARNINGS.md predictions against J4179 7d read (22-28 Nov Pacific: 1,986 impr, 0.8% CTR, Suggested 26.5% avg viewed, Search 4.0%/0% CTR, API 19.36% avg viewed, uncut 0:30 43.75%, B v02/C/D still Running with 33 views/~7d 2h left/no shares) and J4125 autopsy; sharpened Rule 1 (Row #19: archive-led first 60 s / opening schematics <=8 s, no consecutive stat cards, orphaned-arrow diagram check) and Rule 8 (Row #20: end shareless 3-arm thumbnail test at day 7 or post-retitle <2% CTR and swap directly to strongest close-crop archive thumb); zero live edits made, proposed separate swap job after J3605 (1 Dec). Thread comment 7271243633.)
 - J4178 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open, J4129 done. Reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4178, check 2026-11-30T08:30Z. Chief: release J4126 and mark done; merge or keep #1468.)
-- J4177 done: Verify condition for J3760 (done)
