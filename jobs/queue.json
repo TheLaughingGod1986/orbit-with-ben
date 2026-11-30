@@ -382065,6 +382065,11 @@
           "at": "2026-11-30T14:31Z",
           "by": "relay",
           "what": "condition verification queued: J4219"
+        },
+        {
+          "at": "2026-11-30T14:41Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T20:30:00Z"
         }
       ],
       "remaining_action": "Publish completed diagnostic evidence through Claude Code",
@@ -382087,12 +382092,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4189 (Claude Code, 30 Nov 08:4xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done. Worker reopen refused again.",
-        "check_at": "2026-11-30T15:31:58+00:00",
-        "last_recheck": "J4189",
-        "checked_at": "2026-11-30T08:36:54+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4219"
+        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4219 (Claude Code, 30 Nov 14:4xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release yet.",
+        "check_at": "2026-11-30T20:30:00Z",
+        "last_recheck": "J4219",
+        "checked_at": "2026-11-30T14:41:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
