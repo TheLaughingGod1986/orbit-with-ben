@@ -393183,22 +393183,28 @@
           "at": "2026-11-30T23:52Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T23:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified YouTube Data API OAuth auth (1 unit), confirmed 28 retro items, 4 own channel IDs, and 133 units used by market_track today (budget <=7,600 units for this run to stay <8,000/day)."
         }
       ],
-      "remaining_action": "Verify YouTube Data API credentials, quota budget, and channel IDs to exclude",
+      "remaining_action": "Run YouTube Data API search.list/videos.list/channels.list for all 28 retro longs",
       "due": "2026-12-02T12:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T23:52Z",
+        "at": "2026-11-30T23:54Z",
         "by": "gemini",
         "plan": [
           "Verify YouTube Data API auth and quota",
           "Count 7-day pre-launch videos and 100k+ channels for 28 retro longs",
           "Update scores.json and pass test_scorecard.py",
           "Open PR for the Chief"
-        ]
+        ],
+        "note": "Verified YouTube Data API OAuth auth (1 unit), confirmed 28 retro items, 4 own channel IDs, and 133 units used by market"
       }
     }
   ],
