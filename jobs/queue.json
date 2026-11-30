@@ -391552,7 +391552,7 @@
     {
       "id": "J4235",
       "title": "Verify condition for J4131",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4131: Rechecked 2026-11-30 12:06Z (J4210): chief_relay status shows Claude DOWN (out of usage until 12:50Z) and elected Chief = Codex, the J4127 author, who must not self-approve. The J4184 claim (Claude UP and Chief at 07:59Z) no longer holds. OWB PR 1464 (head daf85f5) and HOS PR 835 (head 33e97ef) are still OPEN with unchanged heads. Needs Claude UP and elected Chief to reopen and independently review; for=claude and the no-self-approval rule stay in place.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4131 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -391572,13 +391572,26 @@
           "at": "2026-11-30T20:07Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-11-30T20:07Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-30T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Claude must reopen and independently review both publishing repairs",
       "kind": "review",
       "recheck_of": "J4131",
       "due": "2026-11-30T21:07:24+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
