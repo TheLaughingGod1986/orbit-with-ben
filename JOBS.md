@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4212 | mini | blocked | claudecode | – | for claudecode · assembly · Prepare refreshed HOS history-rewrite evidence for the 1 December window | cb8d6a5fed |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4217 | mini | blocked | claudecode | – | review · Verify condition for J3517 |  |
-| J4219 | mini | open | – | – | review · Verify condition for J4126 |  |
+| J4219 | mini | claimed | claudecode | 2026-11-30T16:40Z | review · Verify condition for J4126 |  |
 | J4220 | mini | open | – | – | review · Verify condition for J4122 |  |
 
 Recently finished:
