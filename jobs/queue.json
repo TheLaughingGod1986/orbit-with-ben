@@ -392417,24 +392417,28 @@
           "at": "2026-11-30T23:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T23:08Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Fix 5 map plates, finish photo fetch, assemble first cut, QA",
+      "remaining_action": "Parsing pedestal_vo_v06b word timings and creating branch macbook/J4240",
       "due": "2026-12-06T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 2,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-30T22:55Z",
-        "by": "claudecode",
+        "at": "2026-11-30T23:08Z",
+        "by": "macbook-2",
         "plan": [
-          "Fetch 41 IWM masters",
-          "Shot plan to v06b word timings",
-          "Code-drawn maps",
-          "Assemble first cut",
-          "QA and PR"
-        ],
-        "note": "Maps drawn (ww2 PR #245): 12 plates rendered; M1, M2, M5, M7, M9, M10 need label or path fixes. Fetch at 11 photos"
+          "Parse v06b word timings",
+          "Verify 41 IWM archive photos",
+          "Build & validate shot plan",
+          "Draw & check code maps",
+          "Assemble cut or checkpoint PR"
+        ]
       },
       "taskKeys": [
         "WW2:009"
