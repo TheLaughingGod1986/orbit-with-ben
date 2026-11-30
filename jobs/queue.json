@@ -384454,18 +384454,37 @@
           "at": "2026-11-30T01:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Re-date the WW2 films per the table; move their jobs' dues; update scores.json air",
+      "remaining_action": "Mapping current film dates and open jobs",
       "due": "2026-12-01T12:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-30T01:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Map current dates",
+          "Re-date ww2 status.json",
+          "Shift OWB queue jobs",
+          "Update scorecard air",
+          "Checks, PRs, thread line"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015",
+        "WW2:009",
+        "WW2:010",
+        "WW2:014",
+        "WW2:011",
+        "WW2:012",
+        "WW2:007"
+      ]
     }
   ],
   "focus": [
