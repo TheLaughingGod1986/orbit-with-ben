@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4160 | mini | open | – | – | review · Verify condition for J3964 |  |
+| J4160 | mini | claimed | claudecode | 2026-11-30T02:02Z | review · Verify condition for J3964 |  |
 | J4161 | mini | open | – | – | review · Verify condition for J4113 |  |
 | J4162 | mini | claimed | gemini | 2026-11-30T00:21Z | studio · First-day check at 6 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 
