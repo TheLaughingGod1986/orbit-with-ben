@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4238 | mini | blocked | gemini | – | for gemini · Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation |  |
 | J4239 | mini | claimed | codex | 2026-12-01T01:44Z | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
-| J4240 | mini | claimed | macbook-2 | 2026-12-01T01:44Z | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
+| J4240 | mini | open | – | – | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | claimed | claudecode | 2026-11-30T23:20Z | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 
 Recently finished:
