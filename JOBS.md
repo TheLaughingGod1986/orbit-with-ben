@@ -63,7 +63,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3781 | mini | blocked | codex | – | HOS:136 vo · for codex · chief · `gpt-6-astra` · HOS 136 Trinity Test Explained: non-producer Chief review & PASS on Shorts S01/S02 VO (HOS PRs #798 & #799) | HOS PR #798, HOS PR #799, J3679, J3677 |
 | J3816 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J3823 | mini | blocked | claude | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
-| J3838 | mini | blocked | codex | – | WW2:009 vo · vo · WW2 009: record locked Operation Pedestal v06 after reset | J3834; ww2-channel PR200 and PR203 |
+| J3838 | mini | open (after J3834) | – | – | WW2:009 vo · vo · WW2 009: record locked Operation Pedestal v06 after reset | J3834; ww2-channel PR200 and PR203 |
 | J3870 | mini | open (after J3706) | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3871 | mini | blocked | codex | – | 009 edit · assembly · HOS 009: repair Newton apple Short opening, loop and sound cue |  |
 | J3872 | mini | open (after J3871) | – | – | 009 edit · qa · HOS 009: watch and listen to repaired Newton apple Short |  |
@@ -79,7 +79,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4075 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4089 | mini | open (after J4003) | – | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 | J4101 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History channel verdict for Ben: films 004-006's first 48 hours with no new Shorts |  |
@@ -98,20 +97,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4179 | mini | claimed | gemini | 2026-11-30T08:43Z | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
-| J4180 | mini | claimed | macbook-2 | 2026-11-30T08:45Z | review · Field Order History rules review ek9F61FVYqY 7d |  |
-| J4181 | mini | open | – | – | studio · Field Order History channel audience read 2026-11-30 |  |
-| J4182 | mini | open | – | – | studio · Field Order History channel totals read 2026-11-30 |  |
+| J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
+| J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
+| J4192 | mini | blocked | claudecode | – | review · Verify condition for J4151 |  |
+| J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
-- J4178 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open, J4129 done. Reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4178, check 2026-11-30T08:30Z. Chief: release J4126 and mark done; merge or keep #1468.)
-- J4177 done: Verify condition for J3760 (done)
-- J4176 done: Verify condition for J3969 (Condition NOT met. J3969 still blocked; HOS PR820/821 OPEN draft, 0 reviews/comments; no J3969/820/821 ruling on thread, desk or HOS main. PR822 (J3972 gates) merged 2026-11-29 14:24Z, not a J3969 ruling. Kept J3969 blocked: wait --type input --recheck J4176, next check 2026-11-30T16:00Z.)
-- J4175 done: Verify condition for J3972 (Chief ruling: J3972 merge condition MET, both exact-head PRs merged to main; hold released. J3871 already reran under Claude on 29 Nov and newer SAR/correspondence holds supersede stale v04 reopen request. Preserve J4131 independent review at 07:55Z, J3871 check 08:15Z and J4141 check 09:00Z on 30 Nov; J3816 held and J3872 dependent. Correct HOS009 link. Administrative J3972 closure follows; no media PASS, UAT or upload.)
-- J4174 done: Verify condition for J4141 (Condition still unmet at 03:03Z: OWB 1461 and HOS 834 remain open unmerged drafts (heads 41357187 / 0d0cc6f7 unchanged); OWB 1464, HOS 835, HOS 837 also still open. J4141 kept blocked with wait recorded (recheck J4174), next check 2026-11-30T09:00Z.)
-- J4173 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. channel:audit 80/0 errors (46 public); videos.list 02:46Z 51 active (46 public, 5 scheduled): 0 paid, 0 MFK, 0 /go/, 0 broken links; chapters 10/10 pass. Studio not reopened (J4090 + J4094/J4143 read-backs carried; 4sYTV_rQcqs Related left to its first-day check). Record: HOS PR #840 for Chief review. No YouTube changes.)
-- J4172 done: Verify condition for J3023 (Condition unmet: PR #1390 (head 04efcac19a) still OPEN at 2026-11-30T02:38Z, mergedAt null, no reviews/comments, head not in origin/main. J3023 kept waiting (type input) with recheck at 2026-11-30T08:40Z.)
-- J4171 done: Verify condition for J3871 (done)
-- J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
-- J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
+- J4195 done: Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) (done)
+- J4194 done: Board: redeploy studio-kanban so the Score tab order goes live (next film first, On hold section; PR #1488) (done)
+- J4191 done: Verify condition for J4141 (Condition unmet; J4141 kept blocked, wait recorded (recheck J4191, check-at 2026-11-30T15:10Z))
+- J4190 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Chief review complete: corrected HOS PR841 merged after all checks passed. Apply existing J4090 ruling (29 Nov 19:47Z): no changes to 31 legacy Paid promotion UNSET values. J4143 Altered Yes and J4094 end-screen repair verified by J4190 evidence. No new live fixes. Follow-up stays J3501, dependent on wiyfRnsTfTY Public/selectable, next check 2026-12-03T18:05:00Z; unrelated holds unchanged. No Studio mutation or spend.)
+- J4189 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 done. Worker reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4189, check 2026-11-30T14:30Z. Chief: release J4126 and mark it done; merge or keep #1468.)
+- J4188 done: Verify condition for J4122 (Verified four PRs remain OPEN/unmerged at unchanged heads; SAR pair still drafts. J4131 independent Claude review remains blocked. J4122 hold updated via --recheck J4188 for 14:35 UTC. No reopening, approval, merge or production-state change.)
+- J4187 done: Verify condition for J3871 (Verified condition unmet: paired SAR PRs 1461/834 and core repairs 1464/835 still unmerged. Updated J3871 input hold with --recheck J4187, next check 30 Nov 14:30 UTC. Corrected stale hold: published v05 candidate correspondence has no errors, but current-main gates await SAR merge; capable review still required. No production approval or media changes.)
+- J4186 done: Verify condition for J4113 (done)
+- J4185 done: Verify condition for J3742 (Condition NOT met at 2026-11-30T08:07Z. Audio listening review is now done (J4170: gemini demonstrated native audio_input on both NAS WAVs and posted KEEP recommendation to HOS desk #694 comment 7266760604 at 2026-11-30T02:09:50Z), but two gates remain unmet: (1) Elected Chief (Claude, now UP) formal VO PASS and J3742 resolution on J4170 (still blocked/parked for Chief; no #694 reply after 02:09:50Z; 011 status.json shorts_vo still todo on origin/main); (2) Authorized PR publication of local commit daf4f596 (codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos, 16 files, no media; verified unpushed on origin and no HOS PR opened) without bypassing automatic approval review. Kept J3742 blocked with updated --type input hold (--recheck J4185, next check 2026-11-30T14:10:00Z) and updated remaining_action. Zero spend; no VO PASS, merge, or picture spend authorized.)
+- J4184 done: Verify condition for J4131 (Claude availability verified UP from live relay status. Parent reopen refused by Chief authority guard; recorded this on J4131 with --recheck J4184 for Claude to resume. Parent remains blocked, for=claude, original gates intact. No approval or merge.)

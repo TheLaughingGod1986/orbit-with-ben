@@ -900,7 +900,11 @@ def add_scorecard(board: dict) -> None:
     """Score tab (Ben, 30 Nov 2026): each video and idea's search, competition and busy score beside its 48-hour result."""
     try:
         import scorecard
-        board["scorecard"] = scorecard.build(wt())
+        airs = {}
+        for v in (board.get("tracker") or {}).get("videos") or []:
+            if v.get("type") == "long" and v.get("key") and v["key"] not in airs:
+                airs[v["key"]] = v.get("air") or ""
+        board["scorecard"] = scorecard.build(wt(), airs=airs)
     except Exception as e:  # noqa: BLE001  the board never waits on the score
         log(f"scorecard not built: {e}")
         board["scorecard"] = {"schemaVersion": 1, "items": [], "note": "The score could not be read."}
