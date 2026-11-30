@@ -1,5 +1,5 @@
 {
-  "next_id": 4188,
+  "next_id": 4189,
   "jobs": [
     {
       "id": "J0001",
@@ -381090,6 +381090,11 @@
           "at": "2026-11-29T23:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T08:30:00Z"
+        },
+        {
+          "at": "2026-11-30T08:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J4188"
         }
       ],
       "remaining_action": "Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
@@ -381115,10 +381120,11 @@
       "hold": {
         "type": "input",
         "condition": "Not yet satisfied (checked 2026-11-29T23:09Z by claudecode): independent review J4124 ruled HOLD on paired SAR PRs OWB1461 (head 41357187) and HOS834 (head 0d0cc6f7); both still OPEN drafts, unmerged, CI green. Second blocker in progress: core baseline repair PRs OWB1464 (daf85f5e) and HOS835 (33e97ef9) are open and unmerged; their independent review J4131 waits for Claude (out of usage until 2026-11-30T07:50Z). Exact v04 MAE FAIL confirmed real by J4129 (seg0 timestamp cut one frame early); film repair is J4141. Reopen J4122 only after J4131 approves and merges the core repair and an elected Chief re-reviews and approves OWB1461/HOS834.",
-        "check_at": "2026-11-30T08:30:00Z",
+        "check_at": "2026-11-30T09:30:55+00:00",
         "last_recheck": "J4158",
         "checked_at": "2026-11-29T23:09:49+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4188"
       }
     },
     {
@@ -386496,6 +386502,37 @@
         "HOS:009"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7272826784"
+    },
+    {
+      "id": "J4188",
+      "title": "Verify condition for J4122",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4122: Not yet satisfied (checked 2026-11-29T23:09Z by claudecode): independent review J4124 ruled HOLD on paired SAR PRs OWB1461 (head 41357187) and HOS834 (head 0d0cc6f7); both still OPEN drafts, unmerged, CI green. Second blocker in progress: core baseline repair PRs OWB1464 (daf85f5e) and HOS835 (33e97ef9) are open and unmerged; their independent review J4131 waits for Claude (out of usage until 2026-11-30T07:50Z). Exact v04 MAE FAIL confirmed real by J4129 (seg0 timestamp cut one frame early); film repair is J4141. Reopen J4122 only after J4131 approves and merges the core repair and an elected Chief re-reviews and approves OWB1461/HOS834.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4122 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T08:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T08:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
+      "kind": "review",
+      "recheck_of": "J4122",
+      "due": "2026-11-30T09:30:55+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
