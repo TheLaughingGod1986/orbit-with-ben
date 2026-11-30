@@ -60,6 +60,48 @@ class Gates(unittest.TestCase):
         self.assertIsNone(scorecard.prediction("pass", None))
 
 
+class StudioReads(unittest.TestCase):
+    def test_every_registered_channel_has_a_read_path(self):
+        import channels
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            reads = scorecard.studio_reads(root)
+            self.assertEqual(set(reads), set(channels.slugs()), "channels come from the registry")
+            for slug, rel in reads.items():
+                self.assertEqual(rel, f"05_Analytics/{slug}/studio_read.json")
+            (root / "channels/ww2/05_Analytics").mkdir(parents=True)
+            (root / "channels/ww2/05_Analytics/studio_read.json").write_text("{}")
+            self.assertEqual(scorecard.studio_reads(root)["ww2"], "channels/ww2/05_Analytics/studio_read.json")
+
+    def test_the_repo_reads_cover_every_published_long(self):
+        tracker = json.loads((scorecard.ROOT / scorecard.TRACKER).read_text())
+        reads = {slug: json.loads((scorecard.ROOT / rel).read_text()).get("videos", {})
+                 for slug, rel in scorecard.studio_reads().items() if (scorecard.ROOT / rel).exists()}
+        for ch in tracker.get("channels") or []:
+            if ch.get("channel") not in ("owb", "hos"):
+                continue
+            read_at = json.loads((scorecard.ROOT / scorecard.studio_reads()[ch["channel"]]).read_text()).get("readAt", "")
+            for v in ch.get("videos") or []:
+                # only longs published two days before the read: a newer long has no 48-hour window yet, so the
+                # tracker gaining a video never breaks this test before the next read
+                if v.get("format") == "long" and (v.get("publishedAt") or "9") < (read_at[:10] or "0") and \
+                        (dt.date.fromisoformat(read_at[:10]) - dt.date.fromisoformat(v["publishedAt"][:10])).days >= 2:
+                    w = reads[ch["channel"]].get(v["id"], {}).get("windows", {}).get("48h", {})
+                    self.assertIsInstance(w.get("impressions"), int, f"{ch['channel']} {v['id']} has no 48h read")
+
+    def test_published_row_takes_the_studio_48h_read(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/dashboard").mkdir(parents=True)
+            (root / "05_Analytics/owb").mkdir(parents=True)
+            (root / scorecard.TRACKER).write_text(json.dumps({"channels": [{"channel": "owb", "videos": [
+                {"id": "o1", "format": "long", "title": "Venus", "publishedAt": "2026-10-25T18:00:00Z"}]}]}))
+            (root / "05_Analytics/owb/studio_read.json").write_text(json.dumps({"videos": {"o1": {"windows": {
+                "48h": {"startDate": "2026-10-25", "endDate": "2026-10-26", "impressions": 384, "ctr": 1.3, "views": 66}}}}}))
+            row = scorecard.published(root)[0]
+        self.assertEqual((row["impressions48h"], row["ctr48h"], row["views48h"]), (384, 1.3, 66))
+
+
 class Build(unittest.TestCase):
     def test_build_joins_the_studio_read_and_calibrates(self):
         with tempfile.TemporaryDirectory() as d:
@@ -76,7 +118,7 @@ class Build(unittest.TestCase):
                  "score": {"searchMonthly": 21000, "competition": 40, "busyPerDay": 2}},
                 {"id": "HOS:idea", "channel": "hos", "title": "D", "score": {"searchMonthly": 9000, "competition": 40, "busyPerDay": 1}},
             ]}))
-            (root / scorecard.STUDIO_READS["ww2"]).write_text(json.dumps(
+            (root / "channels/ww2/05_Analytics/studio_read.json").write_text(json.dumps(
                 {"videos": {"vid1": {"windows": {"48h": {"impressions": 1561, "ctr": 0.9}}}}}))
             data = scorecard.build(root, today=dt.date(2026, 11, 30))
         by = {i["id"]: i for i in data["items"]}

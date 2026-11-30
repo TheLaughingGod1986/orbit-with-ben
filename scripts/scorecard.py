@@ -22,13 +22,32 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/scores.json"
-STUDIO_READS = {"ww2": "channels/ww2/05_Analytics/studio_read.json"}
 TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
 ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
+
+
+def studio_reads(root: pathlib.Path = ROOT) -> dict:
+    """{slug: the channel's Studio read, relative to root} for every channel in the registry (scripts/channels.py).
+    A channel's read sits beside its other numbers, 05_Analytics/<slug>/studio_read.json; a channel whose numbers
+    are cached under channels/<slug>/ keeps it there when that file exists (Field Order History)."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import channels
+        slugs = list(channels.slugs())
+    except Exception:  # noqa: BLE001  no registry: no Studio reads
+        return {}
+    out = {}
+    for slug in slugs:
+        cached = f"channels/{slug}/05_Analytics/studio_read.json"
+        out[slug] = cached if (root / cached).exists() else f"05_Analytics/{slug}/studio_read.json"
+    return out
+
+
+STUDIO_READS = studio_reads()
 
 
 def channel_name(slug: str) -> str:
@@ -217,6 +236,15 @@ def published(root: pathlib.Path) -> list[dict]:
             if f.get("window") == "48h":
                 row.update(views48h=_num((f.get("metrics") or {}).get("views")),
                            impressions48h=_num(f.get("impressions")), ctr48h=_num(f.get("ctr")))
+    for slug, rel in studio_reads(root).items():  # a Studio 48-hour read fills what the board reads lack
+        for vid, v in ((_read(root / rel) or {}).get("videos") or {}).items():
+            w = ((v or {}).get("windows") or {}).get("48h") or {}
+            row = rows.get((slug, vid))
+            if row is None or w.get("impressions") is None:
+                continue
+            for key, field in (("impressions48h", "impressions"), ("ctr48h", "ctr"), ("views48h", "views")):
+                if row.get(key) is None and _num(w.get(field)) is not None:
+                    row[key] = _num(w.get(field))
     return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
 
 
@@ -227,7 +255,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
         return {"schemaVersion": 1, "updatedAt": "", "rules": RULES, "items": [],
                 "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
     rules = {**RULES, **(ledger.get("rules") or {})}
-    reads = {ch: _read(root / rel) or {} for ch, rel in STUDIO_READS.items()}
+    reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
     items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
     add_estimates(items)
