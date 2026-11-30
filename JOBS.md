@@ -94,7 +94,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4203 | mini | claimed | claudecode | 2026-11-30T13:01Z | review · Verify condition for J3517 |  |
 | J4204 | mini | open | – | – | review · Verify condition for J3536 |  |
 | J4205 | mini | open | – | – | review · Verify condition for J3537 |  |
 | J4206 | mini | open | – | – | review · Verify condition for J3559 |  |
@@ -102,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J4203 done: Verify condition for J3517 (Condition MET for J3517: live EL read 11:05Z 114,765/128,179 left, no overage; J3494 merge 534c3b8 on ww2 main, NARRATION_v02 SHA matches. VO take hobarts_funnies_vo_v01 already recorded 09:21Z by codex (exit 0, Scribe 96.25%, NAS copies): do not re-record. Worker reopen refused; hold updated via wait --recheck J4203. Chief: jobs.py reopen J3517.)
 - J4202 done: Board: an approval card's planned slot must follow the registered upload (paused Shorts showed as scheduled) (PR #1494 (awaits Chief merge): a finished approval job whose result text said 'Private, publishAt' counted as read back, so its OK card got a scheduled slot from airs. Now the UPLOADS.json row (matched by file, short id or video id) wins: publishAt null or unscheduledAt means the card is off the Schedule (dropped if the video has its own card, else 'Private on YouTube, not scheduled'). New paused-Short tests. test_board_approved 19 OK, test_board_publish 40 OK, test_studio_app exit 0 (HOME temp). Live check: J3752/J3753 resolve to unscheduled. £0.)
 - J4201 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (No fixes: last 10 public OWB videos pass (chapters, sources, end screens, Shorts Related). J4151 Fix 1 (028 end screen playlist) and Fix 2 (028 series line) verified live. 05_Analytics/live_fixes/2026-11-30.md)
 - J4200 done: Verify condition for J3760 (done)
@@ -111,4 +111,3 @@ Recently finished:
 - J4196 done: Rebase PR #1166 (relay idle alarm + pin recovery) onto main again and re-test (Python tests run by the Chief in a clean cloud checkout of 361a8806 with newer main merged: test_relay_idle_recovery, test_board_publish, test_chief_relay, test_machines OK; test_studio_app.cjs OK. CI green. PR #1166 merged 30 Nov.)
 - J4195 done: Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) (done)
 - J4194 done: Board: redeploy studio-kanban so the Score tab order goes live (next film first, On hold section; PR #1488) (done)
-- J4192 done: Verify condition for J4151 (Verified MET: PRs #1473 and #1474 are on main. Claude, acting Chief, morning sweep 30 Nov 09:4xZ.)
