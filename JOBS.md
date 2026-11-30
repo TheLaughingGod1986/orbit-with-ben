@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4168.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
-| J4168 | mini | claimed | claudecode | 2026-11-30T01:51Z | Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) |  |
 
 Recently finished:
 
+- J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
 - J4167 done: WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order (Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean)
 - J4166 done: WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) (015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean)
 - J4165 done: Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477) (done)
@@ -122,4 +122,3 @@ Carry forward
 - J4160 done: Verify condition for J3964 (done)
 - J4159 done: Verify condition for J4126 (Condition met: J4126 evidence a41275ed76 inspected whole (no secrets/emails/URLs; local paths only, as on main), already on origin, draft PR #1468 open. jobs.py reopen refused for worker; recorded via wait J4126 --recheck J4159. Chief: release J4126 hold and mark done; merge or keep #1468 at your call.)
 - J4158 done: Verify condition for J4122 (J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval.)
-- J4157 done: Verify condition for J3760 (Condition for J3760 not met at 22:03Z 29 Nov: HOS PR #832 OPEN, 0 reviews, 0 comments (last update 14:49Z); no reply on desk #694 to 7257618667, no Chief keep/retake marks on rows 49/63. J3760 kept blocked; wait recorded (type input, recheck J4157), next check 2026-11-30T04:05Z. Nothing spent, nothing reminted.)
