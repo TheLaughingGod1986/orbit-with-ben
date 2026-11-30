@@ -1917,14 +1917,30 @@ console.log('simpler board ok');
     points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
   const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming'), mk('004', '2026-12-01', 4, 'upcoming'), mk('015', '2026-12-08', 6, 'upcoming'),
     mk('017', '', 3, 'held')], calibration: {n: 0}}};
-  t.setScoreCh('all'); t.setScoreSort('date');
+  t.setScoreCh('all'); t.setScoreSort('schedule');
   const h = t.scoreTab(ob);
   assert(h.indexOf('Film 004') < h.indexOf('Film 015') && h.indexOf('Film 015') < h.indexOf('Film 009'), 'next film first by date');
-  assert(h.includes('On hold: score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under Coming up');
+  assert(h.includes('On hold: no date, score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under the schedule');
   assert(h.indexOf('Is the score working?') > h.indexOf('Published long videos'), 'the score check sits at the bottom');
   t.setScoreSort('score');
   const s2 = t.scoreTab(ob);
   assert(s2.indexOf('Film 015') < s2.indexOf('Film 004'), 'best score first when chosen');
-  t.setScoreSort('date');
+  t.setScoreSort('schedule');
 }
 console.log('score order ok');
+
+// Schedule order (Ben, 30 Nov: "list the topic score tab video in the order they are scheduled").
+{
+  const mk = (id, air, total, stage, aired) => ({id, channel: 'ww2', channelName: 'FOH', film: id, title: 'Film ' + id, stage, aired, air,
+    points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
+  const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming', false), mk('001', '2026-11-22', 6, 'out', true),
+    mk('005', '2026-12-02', 5, 'upcoming', false), mk('003', '2026-11-28', 4, 'out', true), mk('017', '', 3, 'held', false)], calibration: {n: 0}}};
+  t.setScoreCh('all'); t.setScoreSort('schedule');
+  const h = t.scoreTab(ob);
+  const at = f => h.indexOf('Film ' + f);
+  assert(h.includes('In schedule order') && at('001') < at('003') && at('003') < at('005') && at('005') < at('009'), 'aired and coming films in one list by air date');
+  assert(at('017') > at('009'), 'films with no date come after the schedule');
+  assert(/Next · Airs 2 Dec[\s\S]*Film 009|Film 005[\s\S]*Next · Airs 2 Dec/.test(h) && (h.match(/Next · /g) || []).length === 1, 'only the next film to air is marked Next');
+  assert(h.includes('Aired 22 Nov'), 'aired films keep their aired date');
+}
+console.log('schedule order ok');
