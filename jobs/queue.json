@@ -238828,13 +238828,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-30T10:44Z",
-      "eta": "2026-11-30T11:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-11T23:59Z",
-      "result": "",
+      "result": "Chief ruling: APPROVED Ben 11 Nov finished-test exception from J2656/J0275/J0978/J1198/J2449; freshly verify Finished, record result and Studio-read time in ledger, save screenshot before Continue. No running-test permission under this exception; existing separately approved exceptions preserved. Implemented and merged on green CI: OWB PR1495 (b944ccf0a233fe425fa41a80595fca41c579adfa), HOS PR843. sync_rules and core_sync check pass; 13 privacy tests per repo pass. No further dependency or external wait; no YouTube changes or spend.",
       "history": [
         {
           "at": "2026-11-11T23:59Z",
@@ -238885,6 +238885,11 @@
           "at": "2026-11-30T10:48Z",
           "by": "codex",
           "what": "step 2 of 2 done: Approved finished-test exception merged on green CI in OWB PR1495 and HOS PR843. Fresh finish verification, ledger result/read time and screenshot required; other exceptions retained. Local sync/core checks and 13 privacy tests per repo passed."
+        },
+        {
+          "at": "2026-11-30T10:48Z",
+          "by": "codex",
+          "what": "done: Chief ruling: APPROVED Ben 11 Nov finished-test exception from J2656/J0275/J0978/J1198/J2449; freshly verify Finished, record result and Studio-read time in ledger, save screenshot before Continue. No running-test permission under this exception; existing separately approved exceptions preserved. Implemented and merged on green CI: OWB PR1495 (b944ccf0a233fe425fa41a80595fca41c579adfa), HOS PR843. sync_rules and core_sync check pass; 13 privacy tests per repo pass. No further dependency or external wait; no YouTube changes or spend."
         }
       ],
       "remaining_action": "Close the completed rules job and report the merged change",
