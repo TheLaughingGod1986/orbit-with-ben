@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
 | J4247 | mini | open (after J4244) | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: change the title to the Ben-approved 'Disguised as a German Warship' |  |
+| J4248 | mini | open | – | – | assembly · Score backtest: count how busy each published long's topic was in the week before it launched |  |
 
 Recently finished:
 
