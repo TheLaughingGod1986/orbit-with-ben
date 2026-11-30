@@ -142,6 +142,37 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
     }
 
 
+MIN_LIKE = 3   # launches needed before the score gives a number instead of a range
+
+
+def estimate(item: dict, launched: list[dict]) -> dict | None:
+    """Expected 48-hour impressions for an item, from launches with the same verdict (Ben, 30 Nov: "worth estimating
+    the impressions we will get"). Same channel first; all channels if that channel has too few. None until MIN_LIKE
+    comparable launches have a 48-hour read, so the score never shows a number it can't back."""
+    like = [i for i in launched if i["verdict"] == item["verdict"] and i["id"] != item["id"]]
+    for pool, scope in (([i for i in like if i["channel"] == item["channel"]], "this channel"), (like, "all channels")):
+        vals = sorted(i["outcome"]["impressions48h"] for i in pool)
+        if len(vals) >= MIN_LIKE:
+            return {"impressions48h": round(statistics.median(vals)), "low": vals[0], "high": vals[-1],
+                    "n": len(vals), "scope": scope}
+    return None
+
+
+def add_estimates(items: list[dict]) -> None:
+    launched = [i for i in items if i["outcome"].get("impressions48h") is not None and i["verdict"] in EXPECT]
+    for it in items:
+        est = estimate(it, launched)
+        it["estimate"] = est
+        if est and it["stage"] != "out":
+            it["expect"] = (f"about {est['impressions48h']:,} impressions in 48 h (range {est['low']:,}–{est['high']:,}, "
+                            f"from {est['n']} {it['verdict']} launches, {est['scope']})")
+        elif est and it["outcome"].get("impressions48h") is not None:
+            got = it["outcome"]["impressions48h"]
+            it["estimateError"] = round((got - est["impressions48h"]) / max(est["impressions48h"], 1) * 100)
+        elif it["stage"] != "out" and it["verdict"] in EXPECT:
+            it["expect"] = EXPECT[it["verdict"]] + " (a number once 3 launches like it have a 48-hour read)"
+
+
 def calibration(items: list[dict]) -> dict:
     scored = [i for i in items if i["result"] and i["verdict"] in EXPECT]
     by = {}
@@ -149,7 +180,9 @@ def calibration(items: list[dict]) -> dict:
         rows = [i["outcome"]["impressions48h"] for i in scored if i["verdict"] == v]
         by[v] = {"n": len(rows), "medianImpressions48h": statistics.median(rows) if rows else None}
     right = sum(1 for i in scored if i["prediction"] == "as predicted")
+    errs = [abs(i["estimateError"]) for i in items if i.get("estimateError") is not None]
     return {"n": len(scored), "asPredicted": right, "byVerdict": by,
+            "estimateErrorPct": round(statistics.median(errs)) if errs else None, "estimated": len(errs),
             "note": ("Too few launches to trust the numbers yet: re-tune the rules after about 10 scored launches."
                      if len(scored) < 10 else "")}
 
@@ -197,6 +230,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
     reads = {ch: _read(root / rel) or {} for ch, rel in STUDIO_READS.items()}
     items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
+    add_estimates(items)
     pub = published(root)
     by_video = {i["videoId"]: i for i in items if i["videoId"]}
     for row in pub:
