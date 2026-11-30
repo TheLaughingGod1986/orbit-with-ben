@@ -383968,9 +383968,14 @@
           "at": "2026-11-30T00:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T00:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-mat",
+      "remaining_action": "Reading J4113 and the thread for a Chief ruling on render 4",
       "kind": "review",
       "recheck_of": "J4113",
       "due": "2026-11-30T01:01:06+00:00",
@@ -383986,11 +383991,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T00:04Z",
+        "at": "2026-11-30T00:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4113 and evidence",
+          "Check thread for Chief ruling",
+          "Update J4113 and finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J4162",
