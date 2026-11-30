@@ -1877,6 +1877,8 @@ assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief revie
   const ph = t.scoreTab(sb);
   assert(ph.includes('Published long videos') && ph.includes('Pub &lt;i&gt;') && !ph.includes('Pub <i>'), 'published longs are listed and escaped');
   assert(ph.includes('Score 6/6') && ph.includes('Not scored yet') && ph.includes('in first 7 days'), 'each published long shows its score or that it has none, and its numbers');
+  sb.scorecard.published.push({channel: 'ww2', channelName: 'Field Order History', videoId: 'v3', title: 'B-29', publishedAt: '2026-11-28', pending: '48-hour read due Mon 30 Nov', total: 4, verdict: 'fail'});
+  assert(t.scoreTab(sb).includes('48-hour read due Mon 30 Nov'), 'a live video waiting for its read says when it is due');
   t.setScoreCh('hos');
   assert(!t.scoreTab(sb).includes('Pub &lt;i&gt;'), 'the channel filter applies to published longs');
   t.setScoreCh('all');

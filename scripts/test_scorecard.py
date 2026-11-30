@@ -196,6 +196,18 @@ class Build(unittest.TestCase):
         self.assertEqual(by["WW2:017"]["stage"], "held")
         self.assertEqual(by["HOS:x"]["stage"], "idea")
 
+    def test_a_live_scored_video_without_numbers_is_listed_as_pending(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"items": [
+                {"id": "WW2:003", "channel": "ww2", "film": "003", "title": "B-29", "air": "2026-11-28", "videoId": "b29",
+                 "score": {"searchMonthly": 60000, "competition": 44, "busyPerDay": 9, "bigChannel": True}}]}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30))
+        row = [r for r in data["published"] if r["videoId"] == "b29"][0]
+        self.assertEqual(row["pending"], "48-hour read due Mon 30 Nov")
+        self.assertEqual(row["total"], 4)
+
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:
             data = scorecard.build(pathlib.Path(d))
