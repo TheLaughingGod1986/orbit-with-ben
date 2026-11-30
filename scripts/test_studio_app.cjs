@@ -7,7 +7,7 @@ assert(source.includes(hook), 'studio_app.js keeps its test hook');
 const context = {Date, Intl, URLSearchParams, console, location: {hash: ''}, document: {getElementById: () => ({})}, window: {}};
 vm.createContext(context);
 vm.runInContext(source.slice(0, source.indexOf(hook)) + `
-  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
+  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},setScoreSort:v=>{scoreSort=v||'date';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
 })();`, context);
 const t = context.test;
 const NOW = Date.parse('2026-10-28T20:00:00Z');
@@ -1896,3 +1896,21 @@ console.log('score tab ok');
   assert(t.channelsPage(tb).includes('pending / 1,000'), 'the monetisation card sits on Channels');
 }
 console.log('simpler board ok');
+
+// Score tab order (Ben, 30 Nov: "I'd like to see the next film 4 ... in some form of order").
+{
+  const mk = (id, air, total, stage) => ({id, channel: 'ww2', channelName: 'FOH', film: id, title: 'Film ' + id, stage, aired: false, air,
+    points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
+  const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming'), mk('004', '2026-12-01', 4, 'upcoming'), mk('015', '2026-12-08', 6, 'upcoming'),
+    mk('017', '', 3, 'held')], calibration: {n: 0}}};
+  t.setScoreCh('all'); t.setScoreSort('date');
+  const h = t.scoreTab(ob);
+  assert(h.indexOf('Film 004') < h.indexOf('Film 015') && h.indexOf('Film 015') < h.indexOf('Film 009'), 'next film first by date');
+  assert(h.includes('On hold: score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under Coming up');
+  assert(h.indexOf('Is the score working?') > h.indexOf('Published long videos'), 'the score check sits at the bottom');
+  t.setScoreSort('score');
+  const s2 = t.scoreTab(ob);
+  assert(s2.indexOf('Film 015') < s2.indexOf('Film 004'), 'best score first when chosen');
+  t.setScoreSort('date');
+}
+console.log('score order ok');
