@@ -355347,6 +355347,11 @@
           "at": "2026-11-30T01:41Z",
           "by": "relay",
           "what": "condition verification queued: J4169"
+        },
+        {
+          "at": "2026-11-30T01:42Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
         }
       ],
       "remaining_action": "Record Pedestal after Higgins Boat, checking the live voice-credit balance first",
@@ -355371,9 +355376,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Latest Chief reopening accepts early credit refresh in place of 10:50Z, and explicitly orders 015 Higgins before 009 Pedestal. J3776 remains blocked/incomplete as of 30 Nov 01:43Z. Resume J3838 after Higgins recording is settled, then check live balance, reservations and full-take margin. No credits spent. J3776 history already contains Chief waiver of its old date and Pilot 2 seven-day prerequisites; its new 01:38Z hold did not account for that waiver.",
-        "check_at": "2026-11-30T02:41:12+00:00",
-        "recheck_task": "J4169"
+        "condition": "015 Higgins is not recorded: Chief at 30 Nov 01:40Z accepted Codex's guard to voice Higgins only after Pilot 2's 7-day read and Rule-12 decision (2 Dec 10:50Z). The Chief's order (015 Higgins, then 009 Pedestal) still stands and no Chief note lets 009 go first. Credits are MET (0 of 128,179 used at 01:38Z). Resume after the Higgins recording is settled, or sooner if the Chief swaps 015 and 009. Then check live balance, reservations and full-take margin. No credits spent.",
+        "check_at": "2026-12-02T12:00:00Z",
+        "last_recheck": "J4169",
+        "checked_at": "2026-11-30T01:42:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
