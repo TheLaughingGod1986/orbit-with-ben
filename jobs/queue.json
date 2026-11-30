@@ -387532,9 +387532,14 @@
           "at": "2026-11-30T09:57Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T09:58Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read OWB/HOS/WW2 rules, J3780/J4078/J4198 history, and relay status (Codex Chief UP, Claude down until 12:50Z, Cursor down until 4 Dec)"
         }
       ],
-      "remaining_action": "Inspect J3780/J4078 records, relay capabilities, and channel rules",
+      "remaining_action": "Probe capabilities and verify HOS PR #797, NAS hashes, status.json, and desk/thread rulings",
       "kind": "review",
       "recheck_of": "J3780",
       "required_capabilities": [
@@ -387551,16 +387556,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T09:57Z",
+        "at": "2026-11-30T09:58Z",
         "by": "gemini",
         "plan": [
           "Read rules, J3780 history, and relay capabilities",
           "Check non-producer audio_input eligibility and probe session capability",
           "Verify HOS PR #797, NAS SHA-256 hashes, status.json, and desk/thread rulings",
           "Update J3780 wait/reopen, finish J4198, and post report"
-        ]
+        ],
+        "note": "Read OWB/HOS/WW2 rules, J3780/J4078/J4198 history, and relay status (Codex Chief UP, Claude down until 12:50Z, Cursor do"
       },
       "taskKeys": [
         "HOS:128"
