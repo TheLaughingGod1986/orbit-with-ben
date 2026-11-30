@@ -390119,9 +390119,14 @@
           "at": "2026-11-30T15:06Z",
           "by": "gemini",
           "what": "step 1 of 4 done: channel:audit 80/0 errors (46 public); Data API 51 active (10 longs, 41 Shorts), 0 diffs vs J4190; 10/10 chapters PASS; 8/8 external URLs 200; 39/39 YT links valid; 0 /go/ links"
+        },
+        {
+          "at": "2026-11-30T15:09Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9460 read-only check done (10/10 end screens PASS incl. 001 J4094 repair; 6/6 Shorts verified incl. f_-BsKZf8X0 Related=YqCWYlv_LCY and qOZgess30h0 Altered=Yes; post-Studio channel:audit 80/0 errors). Zero live fixes needed."
         }
       ],
-      "remaining_action": "Run read-only Studio CDP 9460 check for end screens, Related links, Altered content and Paid promotion",
+      "remaining_action": "Write J4221 audit record in clean HOS worktree, run checks, and open PR",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -390133,9 +390138,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-30T15:06Z",
+        "at": "2026-11-30T15:09Z",
         "by": "gemini",
         "plan": [
           "Run HOS channel:audit and API listing checks",
@@ -390143,7 +390148,7 @@
           "Write audit record and open HOS PR",
           "Post desk report and close or park J4221"
         ],
-        "note": "channel:audit 80/0 errors (46 public); Data API 51 active (10 longs, 41 Shorts), 0 diffs vs J4190; 10/10 chapters PASS; "
+        "note": "Studio CDP 9460 read-only check done (10/10 end screens PASS incl. 001 J4094 repair; 6/6 Shorts verified incl. f_-BsKZf8"
       }
     },
     {
