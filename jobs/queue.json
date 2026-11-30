@@ -384370,19 +384370,33 @@
           "at": "2026-11-30T01:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Move 015 to 2026-12-08 and 017 to 2026-12-29 the studio's usual way; move their jobs' dues; update scores.json air",
+      "remaining_action": "Finding how WW2 films are re-dated",
       "due": "2026-11-30T18:00:00Z",
       "urgent": 6,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-30T01:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find how films are re-dated",
+          "Re-date 015 and 017 in ww2",
+          "Shift their open jobs",
+          "Update scores.json",
+          "Checks, PRs, thread line"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015",
+        "WW2:017"
+      ]
     }
   ],
   "focus": [
