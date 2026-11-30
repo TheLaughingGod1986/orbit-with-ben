@@ -228409,6 +228409,11 @@
           "at": "2026-11-30T02:30Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T14:46Z",
+          "by": "claude",
+          "what": "Chief rulings 30 Nov 15:00Z on J4212 evidence (HOS PR #844, merged): (1) evidence ACCEPTED (backup bundle verified on NAS, rehearsal 9,177 matches to 0, 3,300 commits mapped, 0 dropped, fsck clean, main tree unchanged). (2) PR561: RE-PIN at 44cbd78a so the rehearsal passes cleanly; do not accept a known exit 5. (3) The 63 ordinary open PRs: KEEP and carry on their rewritten branches (0 pattern hits, identity-only change); the normal sweeps may merge or close any before the window, and the final allowlist is whatever is open on 7 Dec. PR180 stays open. (4) Window Tue 8 Dec 08:00-10:00 London ACCEPTED; notice to Ben on Mon 7 Dec; recheck J3012 before execution. J2537's live stage 4 waits for that window."
         }
       ],
       "remaining_action": "Check the protected-history authorization at the next review, then prepare a controlled rewrite window",
@@ -228422,7 +228427,8 @@
         "HOS:011",
         "HOS:013"
       ],
-      "escalated_at": "2026-11-30T02:30Z"
+      "escalated_at": "2026-11-30T02:30Z",
+      "not_before": "2026-12-08T08:00:00Z"
     },
     {
       "id": "J2538",
@@ -371663,13 +371669,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-28T15:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-28T15:14Z",
-      "result": "parked for Chief: dated-event Short script + slot (Geminids 13-14 Dec; proposed Thu 10 Dec 11:30 UTC; note 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet.md)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T15:14Z",
@@ -371735,6 +371741,11 @@
           "at": "2026-11-28T19:46Z",
           "by": "claude",
           "what": "hold updated. Claude, acting Chief, evening sweep 28 Nov 20:10Z."
+        },
+        {
+          "at": "2026-11-30T14:46Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling: Geminids dated-event Short APPROVED for Thu 10 Dec 11:30 UTC (LEARNINGS rule 16 test). Keep it small while OWB is slowed for FOH: narration 1,200 characters or less, existing picture pipeline, £0 beyond that. Next: VO, picture, gates, then Ben's watch card by Tue 8 Dec; never scheduled before his OK. Claude, acting Chief."
         }
       ],
       "remaining_action": "Finish Geminids script and footage checks, publish the Chief ruling, and verify the seven-day test",
@@ -371748,24 +371759,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-28T15:20Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick event + check coverage",
-          "Facts from official sources",
-          "Script, title, picture plan, slot",
-          "Commit note + park for Chief"
-        ],
-        "note": "Committed 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet.md (c2a6d4641d): 51-word script, title, pic"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Waits on J4041 (v04 + real frame-0 meteor footage), J4042 (re-check KEEP), J4015 packaging panel and the mature rule-16 readout (ISS after 2 Dec 11:30:07Z, first four after 3 Dec 11:30:39Z). Script lock and cleared footage by 5 Dec 23:59 UTC, otherwise no-go.",
-        "check_at": "2026-12-03T18:00:00Z"
-      },
       "escalated_at": "2026-11-28T17:22Z"
     },
     {
@@ -380756,13 +380749,13 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-29T16:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
-      "result": "parked for Chief: Short PASS. 034 short03 v01 render 4 (disc fix cfba6f366d on claudecode/j4113-short03-s2): gate_shorts_open PASS; picture_qa R09 loop-return reuse and music_gate self-match need Chief rulings; perceptual audio/motion checks still open",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T14:54Z",
@@ -380978,6 +380971,11 @@
           "at": "2026-11-30T08:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T16:00:00Z"
+        },
+        {
+          "at": "2026-11-30T14:46Z",
+          "by": "claude",
+          "what": "reopened: Chief rulings: picture_qa R09 loop-return reuse is intended (a Short that loops back to its opening frame); music_gate self-match is expected (the Short reuses its own long's licensed bed). Both accepted. Remaining: the perceptual audio check needs an agent that can hear audio (Gemini): listen to the full render 4 for clipped words, level jumps and the loop seam; PASS goes to Ben's watch card. Motion is checked at Ben's watch, not by agents. Claude, acting Chief."
         }
       ],
       "remaining_action": "Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-match rulings",
@@ -380986,29 +380984,8 @@
       "taskKeys": [
         "OWB:034"
       ],
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-11-29T16:12Z",
-        "by": "claudecode",
-        "plan": [
-          "Build VO stem and E1 record",
-          "Build picture and overlays",
-          "Gates and QA",
-          "NAS copy and evidence",
-          "Post and park for Chief"
-        ],
-        "note": "Render 4 (mp4 sha 1d742fb0c412): gate_shorts_open PASS, polish PASS, sfx PASS; picture_qa R09 loop-reuse and music self-"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (NAS mp4 sha256 1d742fb0c412, posted #7258706880), incl. rulings on picture_qa R09 loop-return reuse and music_gate self-match plus independent perceptual audio/motion checks. Thread read to #7272437566 (2026-11-30T08:03Z): no ruling; jobs/reviews/J4113 has only the old 031 FIX; no new PR or Chief review job.",
-        "check_at": "2026-11-30T16:00:00Z",
-        "last_recheck": "J4186",
-        "checked_at": "2026-11-30T08:07:10+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-11-29T18:20Z"
+      "escalated_at": "2026-11-29T18:20Z",
+      "for_agent": "gemini"
     },
     {
       "id": "J4114",
@@ -389117,13 +389094,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T12:53Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T12:28Z",
-      "result": "parked for Chief: evidence published at HOS PR844 (jobs/reviews/J2537/J4212_2026-11-30/EVIDENCE.md). Needs elected Chief: (1) accept evidence; (2) PR561 drift - accept or re-pin at 44cbd78a (rehearsal exit 5 solely from that); (3) disposition of 63 ordinary open PRs (all unique commits, 0 content pattern hits, identity-only rewrite); (4) 1 Dec unreachable, proposed Tue 8 Dec 08:00-10:00 with 7 Dec notice, recheck J3012. Rehearsal copy kept at /Volumes/MiniWork/scratch/j4212-rehearsal-20261130; no tmux running.",
+      "result": "Chief rulings 30 Nov 15:00Z on J4212 evidence (HOS PR #844, merged): (1) evidence ACCEPTED (backup bundle verified on NAS, rehearsal 9,177 matches to 0, 3,300 commits mapped, 0 dropped, fsck clean, main tree unchanged). (2) PR561: RE-PIN at 44cbd78a so the rehearsal passes cleanly; do not accept a known exit 5. (3) The 63 ordinary open PRs: KEEP and carry on their rewritten branches (0 pattern hits, identity-only change); the normal sweeps may merge or close any before the window, and the final allowlist is whatever is open on 7 Dec. PR180 stays open. (4) Window Tue 8 Dec 08:00-10:00 London ACCEPTED; notice to Ben on Mon 7 Dec; recheck J3012 before execution.",
       "history": [
         {
           "at": "2026-11-30T12:28Z",
@@ -389204,6 +389181,11 @@
           "at": "2026-11-30T13:57Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T14:46Z",
+          "by": "claude",
+          "what": "done (Chief): Chief rulings 30 Nov 15:00Z on J4212 evidence (HOS PR #844, merged): (1) evidence ACCEPTED (backup bundle verified on NAS, rehearsal 9,177 matches to 0, 3,300 commits mapped, 0 dropped, fsck clean, main tree unchanged). (2) PR561: RE-PIN at 44cbd78a so the rehearsal passes cleanly; do not accept a known exit 5. (3) The 63 ordinary open PRs: KEEP and carry on their rewritten branches (0 pattern hits, identity-only change); the normal sweeps may merge or close any before the window, and the final allowlist is whatever is open on 7 Dec. PR180 stays open. (4) Window Tue 8 Dec 08:00-10:00 London ACCEPTED; notice to Ben on Mon 7 Dec; recheck J3012 before execution."
         }
       ],
       "remaining_action": "Resolve outstanding changes, then finish the corrected cleanup evidence and execution plan",
@@ -389229,11 +389211,6 @@
       "taskKeys": [
         "HOS:000"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 30 Nov: snapshot findings accepted, readiness CHANGES REQUIRED. J4215 must resolve ordinary PRs except PR844, then verify dependency and resume Claude Code preparation: preserve old PR561 pin plus separate current-head inventory; correct verifier and regenerate evidence; amend PR844; fresh backup/rehearsal; exact disposition and lease map for every branch/tag; operational drain/refresh plan. PR844 remains unmerged. Original 1 Dec window CANCELLED; 8 Dec candidate only. Full ruling in HOS desk and studio thread, local _desk/jobs/J4212/CHIEF_RULING_2026-11-30.md. No failed-gate waiver, no live rewrite. Existing approval cb8d6a5fed remains valid. Published ruling: HOS desk694 comment7279361017 and studio1353 comment7279364636. Follow-up J4215 is open; preparation remains held, not completed.",
-        "check_at": "2026-12-01T12:00:00Z"
-      },
       "escalated_at": "2026-11-30T13:57Z"
     },
     {
@@ -389618,13 +389595,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T14:33Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T14:31Z",
-      "result": "parked for Chief: J3517 audio condition MET and recorded (wait --recheck J4217). Gemini audit PR #235 matches all 60 Scribe mismatches 1:1, all clean; NAS hashes match; no re-record, 0 spend. Reopen is Chief-only. Chief run: python3 scripts/jobs.py reopen J3517 --agent <chief> --reason 'audio audit verified J4217' --git; then merge ww2-channel PR #234 + #235, formal WW2:010 VO PASS, close J3517.",
+      "result": "Condition MET; J3517 closed with VO PASS at 14:55Z (PRs #234/#235 merged).",
       "history": [
         {
           "at": "2026-11-30T14:31Z",
@@ -389660,6 +389637,11 @@
           "at": "2026-11-30T14:38Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J3517 audio condition MET and recorded (wait --recheck J4217). Gemini audit PR #235 matches all 60 Scribe mismatches 1:1, all clean; NAS hashes match; no re-record, 0 spend. Reopen is Chief-only. Chief run: python3 scripts/jobs.py reopen J3517 --agent <chief> --reason 'audio audit verified J4217' --git; then merge ww2-channel PR #234 + #235, formal WW2:010 VO PASS, close J3517."
+        },
+        {
+          "at": "2026-11-30T14:46Z",
+          "by": "claude",
+          "what": "done (Chief): Condition MET; J3517 closed with VO PASS at 14:55Z (PRs #234/#235 merged)."
         }
       ],
       "remaining_action": "Chief: reopen the WW2 film 010 narration job and give the final pass",
