@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J4165.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4164 | mini | claimed | claudecode | 2026-11-30T01:59Z | Studio: first-48-hour impressions and click rate for every published Orbit and HOS long (Score tab calibration) |  |
+| J4165 | mini | open | – | – | Board: redeploy studio-kanban (Cloudflare Pages) so the new Score tab goes live (PR #1476) |  |
 
 Recently finished:
 
