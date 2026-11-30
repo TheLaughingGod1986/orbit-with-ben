@@ -1,5 +1,5 @@
 {
-  "next_id": 4202,
+  "next_id": 4203,
   "jobs": [
     {
       "id": "J0001",
@@ -387901,6 +387901,35 @@
         "OWB:027",
         "OWB:032"
       ]
+    },
+    {
+      "id": "J4202",
+      "title": "Board: an approval card's planned slot must follow the registered upload (paused Shorts showed as scheduled)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 30 Nov screenshot).** The Schedule showed FOH Short 004-S1 going out today at 12:30, but it had been unscheduled to Private on 29 Nov (UPLOADS.json publishAt null). The row was the approval card `WW2:OK:J3753`, whose `approved_from.airs` kept the 26 Nov slot; the Chief cleared it by hand (J3753, J3752).\n\n**Do:** in `scripts/video_tracker.py` / `scripts/kanban_snapshot.py`, when an approved entry's video is registered in the channel's UPLOADS.json (match by videoId, or by short_id/card number), take the schedule from that registry: publishAt null or unscheduledAt set means not scheduled, and the card leaves the Schedule. Add a test with a paused Short. Run `test_board_approved.py`, `test_board_publish.py` and `test_studio_app.cjs` with HOME set to a temp dir; one PR for the Chief. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T10:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T10:21Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "video_tracker/kanban_snapshot: when the OK'd video is in UPLOADS.json, use its publishAt (null = not scheduled)",
+      "due": "2026-12-02T18:00:00Z",
+      "for": "claudecode"
     }
   ],
   "focus": [

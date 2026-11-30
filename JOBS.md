@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4196 | mini | blocked | macbook | – | for claudecode · Rebase PR #1166 (relay idle alarm + pin recovery) onto main again and re-test |  |
 | J4197 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London |  |
 | J4201 | any | claimed | claudecode | 2026-11-30T11:20Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4202 | mini | open | – | – | for claudecode · Board: an approval card's planned slot must follow the registered upload (paused Shorts showed as scheduled) |  |
 
 Recently finished:
 
