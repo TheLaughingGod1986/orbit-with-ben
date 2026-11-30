@@ -388956,13 +388956,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-11-30T12:19Z",
-      "eta": "2026-11-30T14:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T12:18Z",
-      "result": "",
+      "result": "parked for Chief: condition MET, reopen J3532 (worker refused: only the elected Chief may release a verified hold). Evidence: acting Chief ruling cb8d6a5fed (30 Nov 01:30Z) records Ben's \"Yes to all\" (~01:25Z), which covers the HOS protected desk-history rewrite with PR180 kept open. Nothing from Ben since then withdraws it. The 30 Nov window passed with no 29 Nov notice, so move to Tue 1 Dec 08:00-10:00 London, with today's notice. J3012 is not due before 5 Dec. Chief command: python3 scripts/jobs.py reopen J3532 --agent codex --ref cb8d6a5fed --note-file-text in /tmp/j4211_note.txt (verbatim below) --git, then done J4211. NOTE: J4211 verification (claudecode, 30 Nov 12:25Z): the hold's condition is now met. Acting Chief Claude's ruling in cb8d6a5fed (30 Nov 01:30Z, J2537 history) records Ben, 30 Nov ~01:25Z, \"Yes to all\" to the Chief's direct question about rewriting the HOS and Orbit history, and rules that it covers the HOS protected desk branch with PR #180 kept open. That is the named one-time exception the J3894 hold asked for. J2537 is now set to run after J3532. Ben comments since 27 Nov 12:00Z on OWB, HOS and WW2: none, and none that withdraws it. The 30 Nov 08:00-10:00 London window has passed without a rewrite, and no day-before notice was posted on 29 Nov. So, by this brief's own rule, move to the next quiet weekday morning: Tue 1 Dec 08:00-10:00 London. That window needs a notice on the thread today, 30 Nov. Otherwise use the next weekday and post its notice the day before. J3012 is not due within 24 h: its hold says 5 Dec at the earliest. Before the window: refresh the NAS bundle (keep J2537-20261118 as well) and re-run the private rehearsal against the current HOS heads (main was c8787ce648 and hos-desk 4fe95857d4 on 27 Nov, and both have moved since). At the window start, check that no HOS job is claimed or running a picture job, then hold the HOS writers. Never push before the window opens, and never print an address. Then follow J2537 stages 3 to 5 exactly.",
       "history": [
         {
           "at": "2026-11-30T12:18Z",
@@ -388988,6 +388988,11 @@
           "at": "2026-11-30T12:20Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Named exception found: acting Chief ruling cb8d6a5fed (30 Nov 01:30Z) records Ben's Yes to all covering HOS desk history with PR180 kept open. 30 Nov window missed (no 29 Nov notice). J3012 not due before 5 Dec."
+        },
+        {
+          "at": "2026-11-30T12:21Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET, reopen J3532 (worker refused: only the elected Chief may release a verified hold). Evidence: acting Chief ruling cb8d6a5fed (30 Nov 01:30Z) records Ben's \"Yes to all\" (~01:25Z), which covers the HOS protected desk-history rewrite with PR180 kept open. Nothing from Ben since then withdraws it. The 30 Nov window passed with no 29 Nov notice, so move to Tue 1 Dec 08:00-10:00 London, with today's notice. J3012 is not due before 5 Dec. Chief command: python3 scripts/jobs.py reopen J3532 --agent codex --ref cb8d6a5fed --note-file-text in /tmp/j4211_note.txt (verbatim below) --git, then done J4211. NOTE: J4211 verification (claudecode, 30 Nov 12:25Z): the hold's condition is now met. Acting Chief Claude's ruling in cb8d6a5fed (30 Nov 01:30Z, J2537 history) records Ben, 30 Nov ~01:25Z, \"Yes to all\" to the Chief's direct question about rewriting the HOS and Orbit history, and rules that it covers the HOS protected desk branch with PR #180 kept open. That is the named one-time exception the J3894 hold asked for. J2537 is now set to run after J3532. Ben comments since 27 Nov 12:00Z on OWB, HOS and WW2: none, and none that withdraws it. The 30 Nov 08:00-10:00 London window has passed without a rewrite, and no day-before notice was posted on 29 Nov. So, by this brief's own rule, move to the next quiet weekday morning: Tue 1 Dec 08:00-10:00 London. That window needs a notice on the thread today, 30 Nov. Otherwise use the next weekday and post its notice the day before. J3012 is not due within 24 h: its hold says 5 Dec at the earliest. Before the window: refresh the NAS bundle (keep J2537-20261118 as well) and re-run the private rehearsal against the current HOS heads (main was c8787ce648 and hos-desk 4fe95857d4 on 27 Nov, and both have moved since). At the window start, check that no HOS job is claimed or running a picture job, then hold the HOS writers. Never push before the window opens, and never print an address. Then follow J2537 stages 3 to 5 exactly."
         }
       ],
       "remaining_action": "Reopen J3532 with the evidence note and finish this check",
