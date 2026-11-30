@@ -392028,15 +392028,20 @@
           "at": "2026-11-30T22:01Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: air_gaps() in workflow_handoffs + check_air_gaps() each relay tick + idle-note count; 10 new tests pass; live data flags HOS:009 scheduled and OWB:034 edit"
+        },
+        {
+          "at": "2026-11-30T22:02Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: PR #1500 open: air-date no-next-job check + 10 tests; 188 relay/handoff tests pass; full suite running in tmux J4241-tests (log ~/_desk/logs/J4241-tests.log, exit code in ~/_desk/logs/J4241-tests.done)"
         }
       ],
-      "remaining_action": "Running the full test suite, then the PR",
+      "remaining_action": "Chief reviews and merges PR #1500",
       "due": "2026-12-03T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-30T22:01Z",
+        "at": "2026-11-30T22:02Z",
         "by": "claudecode",
         "plan": [
           "Find relay tick and existing next-job check",
@@ -392044,8 +392049,12 @@
           "Tests with fixture film",
           "Open PR for Chief"
         ],
-        "note": "air_gaps() in workflow_handoffs + check_air_gaps() each relay tick + idle-note count; 10 new tests pass; live data flags"
-      }
+        "note": "PR #1500 open: air-date no-next-job check + 10 tests; 188 relay/handoff tests pass; full suite running in tmux J4241-tes"
+      },
+      "taskKeys": [
+        "WW2:015",
+        "WW2:009"
+      ]
     }
   ],
   "focus": [
