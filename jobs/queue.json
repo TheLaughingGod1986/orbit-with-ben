@@ -356052,9 +356052,14 @@
           "at": "2026-11-30T14:55Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded and auditioned all 3 pickups (464 chars total under WW2:009: 353 initial + 111 S29_t2 retake after take 1 retained soft sinking->thinking). S06 (SIGH-fret), S09 (At), S29_t2 (and + crisp sinking) all verified clean via audio_input."
+        },
+        {
+          "at": "2026-11-30T14:58Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: pedestal_vo_v06b spliced (743.18s, -19.9 LUFS, 0-65s bit-exact: promise 41.80s <=45s, S05 58.72s <=60s). Scribe full 98.92% (16 spelling/numeral diffs, 0 real errors); all 3 spliced windows auditioned clean via audio_input; 11/11 local + NAS SHA256 verified OK."
         }
       ],
-      "remaining_action": "Splice clean S06, S09, S29_t2 pickups into pedestal_vo_v06b stems and run Scribe/timing checks",
+      "remaining_action": "Open ww2-channel PR with RECORDING_REVIEW, VERIFICATION_v06b, SHA256SUMS_v06b and status.json, then park for Chief merge/VO PASS",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -356068,9 +356073,9 @@
       "for_agent": "gemini",
       "escalated_at": "2026-11-30T12:23Z",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-30T14:55Z",
+        "at": "2026-11-30T14:58Z",
         "by": "gemini",
         "plan": [
           "Check live ElevenLabs balance and verify v06 stems",
@@ -356079,7 +356084,7 @@
           "Hear all three splices and verify NAS checksums",
           "Open ww2-channel PR and hand off for Chief merge"
         ],
-        "note": "Recorded and auditioned all 3 pickups (464 chars total under WW2:009: 353 initial + 111 S29_t2 retake after take 1 retai"
+        "note": "pedestal_vo_v06b spliced (743.18s, -19.9 LUFS, 0-65s bit-exact: promise 41.80s <=45s, S05 58.72s <=60s). Scribe full 98."
       }
     },
     {
