@@ -392018,10 +392018,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 240,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-11-30T22:43Z",
+      "eta": "2026-12-01T02:43Z",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
       "result": "",
@@ -392130,6 +392130,11 @@
           "at": "2026-11-30T22:31Z",
           "by": "claudecode",
           "what": "released: Tarawa archive started: 4 US federal PD Tarawa photos (84-28-S pillbox view of the landing; NARA 532517 Marines storm Tarawa; NARA 532385 Red Beach 3 seawall; USN rubber-boat tow-out) in /Volumes/MiniWork/scratch/j4239-picture-v02/archive_add with ADD_LOG.json (sha256, Commons titles). Commons returned 429 before the 5th (USCG combat transport at Tarawa) and 6th (80-G-57359). 532517/532385 are 1920px Commons derivatives: pull the NARA TIFF masters if possible. Also found: Yokosuka 36 sits at B58.02 (1167.7 s), Normandy context, and fallback blocks it at B61 by the 60 s rule; B61.01 is also 26-G-2342 Omaha, not Yokosuka. Fix in a v02 script: Tarawa pool for beats 46-51, 34-36 out of the beats 52-59 fallback, 35 at beat 60, 36 held through beat 61. Add provenance rows 38+, build into a NEW dir j4239-picture-v02, render detached, run picture_qa, push to PR #243. Nothing committed this run. No PASS."
+        },
+        {
+          "at": "2026-11-30T22:43Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Find real Tarawa photos for beats 46-51 and a Yokosuka hold for beat 61",
