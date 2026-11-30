@@ -324752,13 +324752,13 @@
       "stage": "vo",
       "after": "J3494",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T06:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T11:43Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed with live balance >= 18,465 chars (ww2-channel PR #69/#74/#75 and NARRATION_v02.txt SHA-256 a4d08707afb6b6d4888421d8ef93f3871db5c953a3644225c84f871c9c99bc32 already verified on main)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-24T11:43Z",
@@ -324789,6 +324789,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record WW2:010 NARRATION_v02.txt after 2026-11-30 10:50Z ElevenLabs reset",
@@ -324796,27 +324801,9 @@
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 010 (Hobart's Funnies) after the 30 Nov ElevenLabs reset",
       "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-26T06:55Z",
-        "by": "gemini",
-        "plan": [
-          "Verify post-reset balance and locked script",
-          "Generate chapter VO and QA",
-          "Copy masters to NAS with SHA-256",
-          "Commit VO report and status PR"
-        ],
-        "note": "Pre-reset guard checked at 2026-11-26T06:55Z: ww2-channel main already has PR #69/#74/#75 merged and NARRATION_v02.txt S"
-      },
       "taskKeys": [
         "WW2:010"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed with live balance >= 18,465 chars (ww2-channel PR #69/#74/#75 and NARRATION_v02.txt SHA-256 a4d08707afb6b6d4888421d8ef93f3871db5c953a3644225c84f871c9c99bc32 already verified on main)",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3518",
@@ -326531,6 +326518,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
@@ -330943,6 +330935,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "After 2026-11-30T10:50Z reset, verify live ElevenLabs balance >= 18,011 chars and Pilot 2 Rule-12 check in ww2-channel/studio/LEARNINGS.md, then record NARRATION_v02.txt",
@@ -338653,13 +338650,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-25T19:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
-      "result": "Waiting for: ElevenLabs balance is at least 9,062 characters (read 8,003 of 121,114 left at 25 Nov; the full 6-part take needs 9,062; pool resets 2026-11-30T10:50Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T04:25Z",
@@ -338695,34 +338692,20 @@
           "at": "2026-11-25T19:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T11:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record the six narration parts once the voice credit resets on 30 Nov",
       "due": "2026-12-02T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-11-25T19:25Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify locked script and credit",
-          "Record 6 parts",
-          "Run voice checks on each part",
-          "Commit records in a pull request",
-          "Park for Chief review"
-        ],
-        "note": "Script hash matches c389c3cf; dry run 6 parts, 9,062 characters; live balance 8,003, so nothing recorded or spent"
-      },
       "taskKeys": [
         "HOS:128"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs balance is at least 9,062 characters (read 8,003 of 121,114 left at 25 Nov; the full 6-part take needs 9,062; pool resets 2026-11-30T10:50Z)",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3671",
@@ -339365,13 +339348,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T07:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T06:27Z",
-      "result": "Waiting for: ElevenLabs balance is at least 7,761 characters after higher-priority HOS:128 J3670 (9,062 chars); live balance read 7,630 of 121,114 left at 2026-11-26T07:17Z (short by 131 chars; resets 2026-11-30T10:50:31Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T06:27Z",
@@ -339407,33 +339390,20 @@
           "at": "2026-11-26T07:19Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T11:05:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record the five narration parts once the ElevenLabs voice pool resets on 30 Nov (after higher-priority HOS:128 J3670)",
       "due": "2026-12-04T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-11-26T07:18Z",
-        "by": "gemini",
-        "plan": [
-          "Verify script hash and ElevenLabs balance",
-          "Record 5 VO parts via API",
-          "Run vo_check_py312 on all parts",
-          "Commit VO evidence PR and park for review"
-        ],
-        "note": "Locked v02 script SHA-256 matches 85fb1286...; vo_take --dry-run needs 7,761 chars across 5 parts (1,240 words); live El"
-      },
       "taskKeys": [
         "HOS:136"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs balance is at least 7,761 characters after higher-priority HOS:128 J3670 (9,062 chars); live balance read 7,630 of 121,114 left at 2026-11-26T07:17Z (short by 131 chars; resets 2026-11-30T10:50:31Z)",
-        "check_at": "2026-11-30T11:05:00Z"
-      }
+      ]
     },
     {
       "id": "J3679",
@@ -349020,13 +348990,13 @@
       "stage": "vo",
       "after": "J3774",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T07:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
-      "result": "Waiting for: ElevenLabs monthly reset at 2026-11-30T10:50:00Z (logged balance 7,275 cr at 2026-11-26T07:30Z < 17,766 chars needed for NARRATION_v02.txt), Chief merge of ww2-channel PR #182 (gemini/J3774-ww2-015-script-lock-v02) to main, and Pilot 2 (qfc6EBStOfo) 48h (26 Nov 17:00Z) & 7d (2 Dec 10:50Z) Rule-12 checks in ww2-channel/studio/LEARNINGS.md and studio/RULES.md (may clear at 2026-11-30T11:00:00Z if Chief approves after 48h read)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T05:26Z",
@@ -349067,6 +349037,11 @@
           "at": "2026-11-30T01:22Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-01T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. 015's locked NARRATION_v02.txt is on ww2-channel main (script-lock PR condition MET). Chief waives the Pilot 2 7-day read for this film only: 015 now airs Tue 8 Dec (J4166), Pilot 2's 48-hour read is done, and the 7-day lessons apply from the next films. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Verify reset balance >= 17,766 chars, PR #182 merged with NARRATION_v02.txt SHA-256 28acf9437096dcd42d3a96a82ad5caf4b1f87886a6369c8033602a0a33730c7c, and Pilot 2 Rule-12 clearance, then record WW2:015 narration",
@@ -349074,27 +349049,9 @@
       "kind": "vo",
       "plain": "Record locked v02 narration in Ben's voice for WW2 film 015 Higgins boat strictly after 30 Nov reset, Pilot 2 48h/7d Rule-12 check, and Chief merge",
       "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-26T07:51Z",
-        "by": "gemini",
-        "plan": [
-          "Verify post-reset time, PR #182 merge, Pilot 2 Rule-12 check and balance",
-          "Generate chapter-split VO, run QA and log spend",
-          "Copy verified masters to NAS",
-          "Open WW2 PR with VO report and status"
-        ],
-        "note": "Early wake at 2026-11-26T07:51Z before 2026-11-30T10:50Z ElevenLabs reset (logged balance 7,275 cr < 17,766 chars needed"
-      },
       "taskKeys": [
         "WW2:015"
       ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly reset at 2026-11-30T10:50:00Z (logged balance 7,275 cr at 2026-11-26T07:30Z < 17,766 chars needed for NARRATION_v02.txt), Chief merge of ww2-channel PR #182 (gemini/J3774-ww2-015-script-lock-v02) to main, and Pilot 2 (qfc6EBStOfo) 48h (26 Nov 17:00Z) & 7d (2 Dec 10:50Z) Rule-12 checks in ww2-channel/studio/LEARNINGS.md and studio/RULES.md (may clear at 2026-11-30T11:00:00Z if Chief approves after 48h read)",
-        "check_at": "2026-12-02T12:00:00Z"
-      },
       "urgent": 4
     },
     {
@@ -355253,13 +355210,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "Recording date restriction set by elected Chief; no production claim or work started.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355280,19 +355237,18 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The 10:50Z date hold only waited for the credit reset, which Ben's refresh replaces. J3834's v06 script lock is done. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Wait for recording date, then check live credits and record the locked narration",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Do not record before 30 Nov 2026 10:50 UTC. J3834 dependency separately requires published script lock; live balance and no-overage checks remain mandatory at execution.",
-        "check_at": "2026-11-30T10:50:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J3839",
@@ -369239,6 +369195,11 @@
           "at": "2026-11-28T09:12Z",
           "by": "claude",
           "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record WW2 011's narration in Ben's voice from the locked v02 (not before 2 Dec 12:00)",
