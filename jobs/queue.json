@@ -349015,13 +349015,13 @@
       "stage": "vo",
       "after": "J3774",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-30T01:37Z",
-      "eta": "2026-11-30T03:37Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
-      "result": "",
+      "result": "Waiting for: Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
       "history": [
         {
           "at": "2026-11-26T05:26Z",
@@ -349077,9 +349077,19 @@
           "at": "2026-11-30T01:37Z",
           "by": "codex",
           "what": "step 0 of 4 done: UTC probe: 2026-11-30 01:37Z, before the hard 10:50Z reset. No recording or credit spend."
+        },
+        {
+          "at": "2026-11-30T01:38Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent."
+        },
+        {
+          "at": "2026-11-30T01:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the voice-credit reset and required Pilot 2 rules decision before recording Higgins Boat narration",
+      "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
       "due": "2026-12-01T12:00:00Z",
       "kind": "vo",
       "plain": "Record locked v02 narration in Ben's voice for WW2 film 015 Higgins boat strictly after 30 Nov reset, Pilot 2 48h/7d Rule-12 check, and Chief merge",
@@ -349100,6 +349110,11 @@
           "Commit voice report and handoff"
         ],
         "note": "UTC probe: 2026-11-30 01:37Z, before the hard 10:50Z reset. No recording or credit spend."
+      },
+      "hold": {
+        "type": "credits",
+        "condition": "Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
+        "check_at": "2026-12-02T12:00:00Z"
       }
     },
     {
