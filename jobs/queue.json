@@ -345487,9 +345487,14 @@
           "at": "2026-11-30T08:03Z",
           "by": "relay",
           "what": "condition verification queued: J4185"
+        },
+        {
+          "at": "2026-11-30T08:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-11-30T14:10:00Z"
         }
       ],
-      "remaining_action": "Resolve publication and complete the queued listening review",
+      "remaining_action": "Elected Chief (Claude) to decide J4170 VO PASS (gemini KEEP review on HOS #694), resolve J3742, and arrange authorized PR publication of daf4f596",
       "due": "2026-12-05T18:00:00Z",
       "kind": "vo",
       "plain": "Record the two locked 16-19 s Shorts voiceovers for HOS 011 Anaesthesia after the 30 Nov voice reset",
@@ -345509,13 +345514,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "Both takes and independent checks complete (daf4f596); session has no demonstrated listening input. J4170 queued for actual audio review and Chief VO PASS. Evidence publication also blocked by automatic approval review; no bypass authorized.",
-        "check_at": "2026-11-30T09:03:47+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J4185"
+        "type": "input",
+        "condition": "Audio listening review complete (J4170 gemini audio_input KEEP on HOS desk #694 comment 7266760604 at 2026-11-30T02:09:50Z), but two gates remain unmet at 2026-11-30T08:07Z: (1) Elected Chief (Claude, now UP) formal VO PASS and J3742 resolution on J4170 (still blocked/parked for Chief; no HOS #694 reply after 02:09:50Z; 011 status.json shorts_vo still todo on origin/main); (2) Authorized PR publication of local commit daf4f596 (codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos; verified unpushed on origin and no HOS PR opened) without bypassing automatic approval review. No picture spend before Chief VO PASS.",
+        "check_at": "2026-11-30T14:10:00Z",
+        "last_recheck": "J4185",
+        "checked_at": "2026-11-30T08:08:15+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
