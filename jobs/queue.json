@@ -385999,13 +385999,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-30T07:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T06:41Z",
-      "result": "parked for Chief: review and merge PR #1485 (Field Order History channel totals read 2026-11-30: subscribers=2, watchHours=9.7 at 2026-11-30T07:05:48Z; commit b1f675ac7e)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T06:41Z",
@@ -386036,25 +386036,17 @@
           "at": "2026-11-30T07:11Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1485 (Field Order History channel totals read 2026-11-30: subscribers=2, watchHours=9.7 at 2026-11-30T07:05:48Z; commit b1f675ac7e)"
+        },
+        {
+          "at": "2026-11-30T07:36Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded on PR1485 comment 7271913767; merged as 9c5885fe39970951082bc7b632c8b4ca42de63e8. Reopening solely to claim and close completed reviewed work. Follow-up: existing daily read 2026-12-01."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #1485",
       "due": "2026-11-30T06:40:49Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-30T07:11Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect importer and CDP Studio config",
-          "Read Lifetime totals from Field Order Studio tab",
-          "Run strict dated importer in clean worktree",
-          "Push/PR and report numbers"
-        ],
-        "note": "Imported subscribers=2, watchHours=9.7 (readAt 2026-11-30T07:05:48Z), pushed gemini/J4182-foh-channel-totals-2026-11-30 "
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J4183",
