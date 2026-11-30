@@ -16,6 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import pathlib
+import re
 import statistics
 import sys
 
@@ -25,6 +26,7 @@ TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channel
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
+ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
 
 
@@ -85,6 +87,15 @@ def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
     return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
 
 
+def audience(top_markets) -> tuple[str, list[str]]:
+    """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand; 'other' when
+    it lists markets and none of them is; 'unknown' when it lists none (Ben, 30 Nov 2026: yes to the audience check)."""
+    codes = re.findall(r"\b([A-Z]{2})\b", str(top_markets or ""))
+    if not codes:
+        return "unknown", []
+    return ("english" if any(c in ENGLISH_MARKETS for c in codes) else "other"), codes
+
+
 def outcome(item: dict, reads: dict) -> dict:
     """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
     manual = item.get("outcome") or {}
@@ -122,6 +133,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
     last = checks[-1] if checks else None
     pts = gates(score, rules, last)
     total, v = verdict(pts, rules)
+    aud, markets = audience(score.get("topMarkets"))
+    if aud == "other" and v in ("pass", "amber"):
+        v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
     air = item.get("air") or ""
     try:
         aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
@@ -139,11 +153,43 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
-        "topMarkets": score.get("topMarkets", ""), "basis": score.get("basis", ""), "note": item.get("note", ""),
+        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
+        "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
         "outcome": res, "result": result, "prediction": prediction(v, result),
         "laneChecks": checks,
     }
+
+
+MIN_LIKE = 3   # launches needed before the score gives a number instead of a range
+
+
+def estimate(item: dict, launched: list[dict]) -> dict | None:
+    """Expected 48-hour impressions for an item, from launches with the same verdict (Ben, 30 Nov: "worth estimating
+    the impressions we will get"). Same channel first; all channels if that channel has too few. None until MIN_LIKE
+    comparable launches have a 48-hour read, so the score never shows a number it can't back."""
+    like = [i for i in launched if i["verdict"] == item["verdict"] and i["id"] != item["id"]]
+    for pool, scope in (([i for i in like if i["channel"] == item["channel"]], "this channel"), (like, "all channels")):
+        vals = sorted(i["outcome"]["impressions48h"] for i in pool)
+        if len(vals) >= MIN_LIKE:
+            return {"impressions48h": round(statistics.median(vals)), "low": vals[0], "high": vals[-1],
+                    "n": len(vals), "scope": scope}
+    return None
+
+
+def add_estimates(items: list[dict]) -> None:
+    launched = [i for i in items if i["outcome"].get("impressions48h") is not None and i["verdict"] in EXPECT]
+    for it in items:
+        est = estimate(it, launched)
+        it["estimate"] = est
+        if est and it["stage"] != "out":
+            it["expect"] = (f"about {est['impressions48h']:,} impressions in 48 h (range {est['low']:,}–{est['high']:,}, "
+                            f"from {est['n']} {it['verdict']} launches, {est['scope']})")
+        elif est and it["outcome"].get("impressions48h") is not None:
+            got = it["outcome"]["impressions48h"]
+            it["estimateError"] = round((got - est["impressions48h"]) / max(est["impressions48h"], 1) * 100)
+        elif it["stage"] != "out" and it["verdict"] in EXPECT:
+            it["expect"] = EXPECT[it["verdict"]] + " (a number once 3 launches like it have a 48-hour read)"
 
 
 def calibration(items: list[dict]) -> dict:
@@ -153,7 +199,9 @@ def calibration(items: list[dict]) -> dict:
         rows = [i["outcome"]["impressions48h"] for i in scored if i["verdict"] == v]
         by[v] = {"n": len(rows), "medianImpressions48h": statistics.median(rows) if rows else None}
     right = sum(1 for i in scored if i["prediction"] == "as predicted")
+    errs = [abs(i["estimateError"]) for i in items if i.get("estimateError") is not None]
     return {"n": len(scored), "asPredicted": right, "byVerdict": by,
+            "estimateErrorPct": round(statistics.median(errs)) if errs else None, "estimated": len(errs),
             "note": ("Too few launches to trust the numbers yet: re-tune the rules after about 10 scored launches."
                      if len(scored) < 10 else "")}
 
@@ -210,6 +258,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
     items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
+    add_estimates(items)
     pub = published(root)
     by_video = {i["videoId"]: i for i in items if i["videoId"]}
     for row in pub:

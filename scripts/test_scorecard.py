@@ -39,6 +39,18 @@ class Gates(unittest.TestCase):
         self.assertEqual(scorecard.verdict({"search": 2, "competition": 2, "busy": 0}, R), (4, "fail"))
         self.assertEqual(scorecard.verdict({"search": None, "competition": 2, "busy": 2}, R), (None, "unscored"))
 
+    def test_audience(self):
+        self.assertEqual(scorecard.audience("US 40%, GB 12%"), ("english", ["US", "GB"]))
+        self.assertEqual(scorecard.audience("PK 15%, BR 13%, VN 12%")[0], "other")
+        self.assertEqual(scorecard.audience(""), ("unknown", []))
+        self.assertEqual(scorecard.audience("none")[0], "unknown")
+
+    def test_a_non_english_audience_fails_a_full_score(self):
+        item = {"id": "X", "channel": "abc", "score": {"searchMonthly": 200000, "competition": 40, "busyPerDay": 1,
+                                                       "topMarkets": "DE 30%, IN 20%, KE 10%"}}
+        g = scorecard.grade(item, R, {}, dt.date(2026, 11, 30))
+        self.assertEqual((g["total"], g["verdict"], g["audience"]), (6, "fail", "other"))
+
     def test_prediction(self):
         self.assertEqual(scorecard.prediction("pass", "strong"), "as predicted")
         self.assertEqual(scorecard.prediction("pass", "middling"), "worse than predicted")
@@ -139,6 +151,23 @@ class Build(unittest.TestCase):
         self.assertEqual(pub["w1"]["total"], 6)
         self.assertEqual(data["published"][0]["videoId"], "w1", "newest first")
         self.assertEqual(data["items"][0]["numbers"]["views48h"], 32)
+
+    def test_estimate_needs_three_like_launches_then_gives_a_number(self):
+        def it(i, verdict, impr=None, ch="abc", stage="out"):
+            return {"id": i, "channel": ch, "verdict": verdict, "stage": stage, "outcome": {"impressions48h": impr}}
+        two = [it("a", "pass", 1000), it("b", "pass", 1500)]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(two + [new])
+        self.assertIsNone(new["estimate"])
+        self.assertIn("a number once 3 launches", new["expect"])
+        three = two + [it("c", "pass", 2000, ch="xyz")]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(three + [new])
+        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "all channels"))
+        self.assertIn("about 1,500 impressions", new["expect"])
+        four = three + [it("d", "pass", 1200)]
+        scorecard.add_estimates(four)
+        self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
 
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:

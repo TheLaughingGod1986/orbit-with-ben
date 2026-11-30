@@ -24,11 +24,12 @@
   const boardFetch = sha => window.__boardUpdates ? window.__boardUpdates(sha, own, fullBoardFetch) : fullBoardFetch(sha);
   const DATA_AT = sha => `https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/${sha}/board.json`;
   const DATA = "https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/board-data/board.json";
-  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["market", "Market", "◈"], ["score", "Score", "◎"]];
+  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["topics", "Topics", "◎"]];
+  const TOPIC_VIEWS = [["score", "Score"], ["market", "Market"]];
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
   const POOLS = { elevenlabs: "ElevenLabs", flow: "Flow", vertex: "Vertex", cursor: "Cursor", codex: "Codex" };
-  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all";
+  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score";
   // Videos lane: smart default once per visit unless Ben taps a chip or the hash names a lane (Ben, 7 Nov 2026).
   let videosLaneChosen = false, videosLandingApplied = false;
   const sent = {};  // checkId -> the tick just sent, until board.json shows it
@@ -1631,7 +1632,8 @@
           <p class="ch-lead">Nothing on this page changes anything. Adding a channel starts with a message to Claude.</p>
           <ol class="ch-steps">${ADD_CHANNEL_STEPS.map(([who, what]) => `<li><b>${esc(who)}</b> ${esc(what)}</li>`).join("")}</ol>
           <p class="ch-note">A new channel starts small: two films in work at most, and its pictures are made only with credits already paid for.</p>
-          ${roomLine ? `<h3>Is the studio ready for another one?</h3><p>${esc(roomLine)}</p>` : ""}</article></div></div>`;
+          ${roomLine ? `<h3>Is the studio ready for another one?</h3><p>${esc(roomLine)}</p>` : ""}</article></div>
+      ${fieldOrderCard(b)}</div>`;
   }
   // The plan (Ben, 14 Nov 2026): one card above First day, and the page at #plan. The publish
   // writes board.plan; this only reads that block.
@@ -1644,10 +1646,17 @@
     const lines = [card.next, card.needs, card.score].filter(Boolean).map(line => `<span>${esc(line)}</span>`).join("");
     return `<a class="ov-card plan-card" href="#plan"><b>${esc(card.title || plan.title || "Plan")}</b>${lines}</a>`;
   }
+  // One card for every plan, one line each (Ben, 30 Nov 2026: the board is "very busy"); the scores sit on #plan.
+  function planRow(plan) {
+    const card = plan.card || {};
+    const bare = String(card.title || plan.title || "Plan").replace(/^Plan:\s*/i, "");
+    const title = bare.charAt(0).toUpperCase() + bare.slice(1);
+    return `<li><b>${esc(title)}</b>${card.next ? `<span>${esc(card.next)}</span>` : ""}${card.needs ? `<span class="amber">${esc(card.needs)}</span>` : ""}</li>`;
+  }
   function planSection(b) {
-    const cards = planList(b).map(planCard).join("");
-    if (!cards) return "";
-    return `<section class="overview-plan" aria-label="Plan"><div class="ov-stack">${cards}</div></section>`;
+    const plans = planList(b);
+    if (!plans.length) return "";
+    return `<section class="overview-plan" aria-label="Plan"><a class="ov-card plan-card plan-list" href="#plan"><div class="ov-section-head"><h2>Plans</h2><span class="more">All ›</span></div><ul role="list">${plans.map(planRow).join("")}</ul></a></section>`;
   }
   function planPage(b) {
     const plans = planList(b);
@@ -1707,8 +1716,6 @@
       ${activityCard(b,now)}
       ${workingOnNow(b)}
       ${last24Section(b)}
-      ${p24Totals(b)}
-      ${fieldOrderCard(b)}
       ${channelsSection(b)}</div>`;
   }
 
@@ -2076,8 +2083,9 @@
       ${jobTiles(s.jobs)}
       <div class="chief-card"><span class="dot ${c.agent ? "green" : "red"}"></span><div class="body"><b>Chief: ${esc(c.name || "nobody")} <span class="tag ${c.agent ? "green" : "red"}">${c.agent ? "Coordinating" : "Down"}</span></b>
         <span class="meta">${c.agent ? "Online · coordinating production" : "No Chief up: jobs wait"}</span></div></div>
-      ${section("Agent team", Object.keys(AGENTS).length, team + '<p class="meta">Green: working now. Amber: online but idle, or not checked in lately. Red: out of usage or failing; its jobs go to the next agent.</p>')}
+      ${section("Agent team", Object.keys(AGENTS).length, team)}
       ${agentQueue(b,now)}
+      ${p24Totals(b)}
       ${section("Credits", null, `<div class="credits">${credit}</div><p class="meta">Used vs time in the current window, plus plan advice from verified billing cycles or labelled rolling history. The board advises only; changing a plan is Ben's.</p>`, ' <a class="more" href="/ai">See all</a>')}`;
   }
 
@@ -2379,7 +2387,7 @@
       return `<div class="plan-line"><b>${esc(c.name || c.label)}</b><span class="meta">${longs} · ${shorts}</span></div>`;
     };
     const total = chans.reduce((n, c) => n + (c.cadence.long || []).length, 0), shorts = chans.reduce((n, c) => n + (c.cadence.short || []).length, 0);
-    return section("The plan", null, chans.map(line).join("") + `<p class="meta">In all: ${total} long films and ${shorts} Shorts a week · London time · each channel's own publishing days.</p>`);
+    return `<details class="sched-plan"><summary>The plan: ${total} long films and ${shorts} Shorts a week</summary>${chans.map(line).join("")}<p class="meta">London time · each channel's own publishing days.</p></details>`;
   }
   function scheduleTab(b, now) {
     const vs=uniqueVideos(((b.tracker||{}).videos)||[]);
@@ -2595,6 +2603,7 @@
         ${scoreGate("Search", search, p.search)}
         ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
         ${scoreGate("Busy", busy, p.busy)}
+        ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
       </div>
       ${result}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
@@ -2656,7 +2665,7 @@
         ${list.length ? list.map(scoreCard).join("") : `<p class="empty">${esc(empty)}</p>`}
       </section>`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. Busy is re-checked 7 days and 2 days before air.</p>
+      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. A topic searched mostly outside English-speaking countries fails. Busy is re-checked 7 days and 2 days before air.</p>
       <div class="seg">
         <div><b class="green">${count("pass")}</b><span>Pass</span></div>
         <div><b class="amber">${count("amber")}</b><span>Amber</span></div>
@@ -2674,9 +2683,15 @@
       </section>`;
   }
 
+  // Topics (Ben, 30 Nov 2026: fewer tabs): the Score and Market views behind one tab.
+  function topicsTab(b, now) {
+    const chips = TOPIC_VIEWS.map(([v, label]) => `<button type="button" data-tv="${v}" class="${topicsView === v ? "on" : ""}" aria-pressed="${topicsView === v ? "true" : "false"}">${esc(label)}</button>`).join("");
+    return `<div class="chips topics-chips" role="group" aria-label="Topics view">${chips}</div>${topicsView === "market" ? market(b) : scoreTab(b)}`;
+  }
+
   function renderTab(tab, b, now) {
     if (!b || !b.tracker) return '<p class="empty">Loading the studio…</p>';
-    return ({ overview, videos, review, agents, schedule: scheduleTab, market, score: scoreTab }[tab] || overview)(b, now);
+    return ({ overview, videos, review, agents, schedule: scheduleTab, market, score: scoreTab, topics: topicsTab }[tab] || overview)(b, now);
   }
 
   function renderView(b, tab, now, opts) {
@@ -2697,6 +2712,7 @@
     if (t.startsWith("uat=")) return "review";
     if (t.startsWith("v=")) return "videos";
     const tab=t.split("&")[0];
+    if (tab === "market" || tab === "score") { topicsView = tab; return "topics"; }
     return TABS.some(([id]) => id === tab) ? tab : "overview";
   }
   const uatKey = () => { const m = (location.hash || "").match(/^#uat=(.+)$/); return m ? decodeURIComponent(m[1]) : ""; };
@@ -2763,7 +2779,8 @@
       render();
     });
     document.querySelectorAll(".chips button").forEach(btn => btn.onclick = () => {
-      if (btn.dataset.sc) scoreCh = btn.dataset.sc;
+      if (btn.dataset.tv) topicsView = btn.dataset.tv;
+      else if (btn.dataset.sc) scoreCh = btn.dataset.sc;
       else if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
       else if (btn.dataset.mf === "fmt") marketFormat = btn.dataset.v;
       else if (btn.dataset.f === "ch") filterCh = btn.dataset.v;

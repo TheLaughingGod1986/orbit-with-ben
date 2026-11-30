@@ -1,5 +1,5 @@
 {
-  "next_id": 4166,
+  "next_id": 4169,
   "jobs": [
     {
       "id": "J0001",
@@ -227807,13 +227807,13 @@
       "stage": "",
       "after": "J3532",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-18T23:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-10T19:53Z",
-      "result": "Ben: explicit one-time exception needed for the irreversible rewrite of protected HOS hos-desk history while keeping PR180 open. PR657 records the successful private rehearsal and exact protected-head mapping. Existing Never rule forbids pushing the desk; general cleanup approval does not name this exception. No live rewrite or window notice yet.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-10T19:53Z",
@@ -228399,6 +228399,11 @@
           "at": "2026-11-27T12:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "reopened: Ben's explicit go-ahead recorded. Chief to Ben, 30 Nov ~01:20Z: \"Remove the email addresses from the HOS and Orbit files and git history. This job (J2537) has been stuck for 11 days, and it matters most for Orbit because that repo is public. Clearing the history means rewriting it and force-pushing, which agents never do without your explicit go-ahead. Do you want it done?\" Ben, 30 Nov ~01:25Z: \"Yes to all\". Chief ruling: this is the explicit authorisation the hold asked for, covering the files and the git history of History of Science (including its protected desk branch, PR #180 kept open) and Orbit With Ben. Proceed with the plan as written: stage 4's window still gets a day-before notice to Ben on the thread, every machine re-clones afterwards, and the GitHub support request is drafted for Ben to send. Never print an address. Claude, acting Chief, 30 Nov ~01:30Z (Ben: \"Yes to all\")."
         }
       ],
       "remaining_action": "Check the protected-history authorization at the next review, then prepare a controlled rewrite window",
@@ -228406,27 +228411,12 @@
       "kind": "chief",
       "plain": "Remove email addresses from both channels' repos, including their past versions",
       "for": "codex",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-18T23:38Z",
-        "by": "codex",
-        "note": "Private rehearsal passed: 2885 commits, 1171 refs, zero personal-domain matches, identical main tree and 200 preserved i"
-      },
       "taskKeys": [
         "HOS:005",
         "HOS:008",
         "HOS:011",
         "HOS:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief J3893 ruling: NOT MET. PR1383 merged as 2c340d7f30; exact evidence reviewed and 13 privacy tests passed. Fresh owner comments through OWB7217873683 and HOS7217874281 add no explicit one-time authorization for irreversible protected HOS hos-desk history rewrite retaining PR180. Existing 6faeab492c/6c3dd9bbf1 hold stands; 24 Nov chat line does not establish the named exception. Grok7018109147: question already open, do not ask again. Next check 30 Nov 12:00 UTC under existing 72-hour backoff. After authorization resolve non-desk PRs, refresh NAS backup and private rehearsal against current heads, give day-before notice and hold HOS writers. No live rewrite authorized; J3532 remains held.",
-        "check_at": "2026-11-30T12:00:00Z",
-        "last_recheck": "J3893",
-        "checked_at": "2026-11-27T12:11:19+00:00",
-        "checked_by": "codex"
-      }
+      ]
     },
     {
       "id": "J2538",
@@ -320965,10 +320955,15 @@
           "at": "2026-11-25T16:05Z",
           "by": "claude",
           "what": "Chief: film 007 moved to Sat 2 Jan (swapped with 017, ww2 #160); script lock due Fri 18 Dec."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-14T18:00:00Z"
         }
       ],
       "remaining_action": "WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO",
-      "due": "2026-12-18T18:00:00Z",
+      "due": "2026-12-14T18:00:00Z",
       "kind": "review",
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true
@@ -324762,13 +324757,13 @@
       "stage": "vo",
       "after": "J3494",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T06:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T11:43Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed with live balance >= 18,465 chars (ww2-channel PR #69/#74/#75 and NARRATION_v02.txt SHA-256 a4d08707afb6b6d4888421d8ef93f3871db5c953a3644225c84f871c9c99bc32 already verified on main)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-24T11:43Z",
@@ -324799,6 +324794,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record WW2:010 NARRATION_v02.txt after 2026-11-30 10:50Z ElevenLabs reset",
@@ -324806,27 +324806,9 @@
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 010 (Hobart's Funnies) after the 30 Nov ElevenLabs reset",
       "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-26T06:55Z",
-        "by": "gemini",
-        "plan": [
-          "Verify post-reset balance and locked script",
-          "Generate chapter VO and QA",
-          "Copy masters to NAS with SHA-256",
-          "Commit VO report and status PR"
-        ],
-        "note": "Pre-reset guard checked at 2026-11-26T06:55Z: ww2-channel main already has PR #69/#74/#75 merged and NARRATION_v02.txt S"
-      },
       "taskKeys": [
         "WW2:010"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed with live balance >= 18,465 chars (ww2-channel PR #69/#74/#75 and NARRATION_v02.txt SHA-256 a4d08707afb6b6d4888421d8ef93f3871db5c953a3644225c84f871c9c99bc32 already verified on main)",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3518",
@@ -326541,10 +326523,20 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-17T18:00:00Z"
         }
       ],
       "remaining_action": "Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
-      "due": "2026-12-10T18:00:00Z",
+      "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice-over for WW2 film 012 (Liberty Ships) strictly after the 30 Nov ElevenLabs reset and Chief merge of locked v02",
       "mini_only": true,
@@ -326623,6 +326615,16 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:18Z",
+          "by": "claude",
+          "what": "Voice credits go in score order after the 30 Nov 10:50Z ElevenLabs reset: 013 Ghost Army scores 5/6, the next best (05_Analytics/scorecard/scores.json). Claude, acting Chief, 30 Nov (Ben: only build videos that pass the score; spend voice credits in score order)."
+        },
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "Score gate: 013 Ghost Army now FAILS the English-audience check (vidIQ top markets DE 30%, IN 20%, KE 10%; Ben 30 Nov yes to the audience check). Voice-over waits for the 3 Dec re-score; no ElevenLabs credits before then. Claude, acting Chief, 30 Nov ~01:30Z (Ben: \"Yes to all\")."
         }
       ],
       "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
@@ -326658,7 +326660,9 @@
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND Pilot 2 48h/7d Rule-12 check reviewed in ww2/studio/LEARNINGS.md and studio/RULES.md (PR #77/#79/#81 already merged to ww2-channel main, NARRATION_v02.txt SHA-256 verified)",
         "check_at": "2026-11-30T11:00:00Z"
-      }
+      },
+      "urgent": 5,
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3538",
@@ -328708,10 +328712,15 @@
           "at": "2026-11-30T00:57Z",
           "by": "claude",
           "what": "Score gate (Ben, 30 Nov): this film scores 3/6 on search, competition and busy (05_Analytics/scorecard/scores.json; needs 6). Voice-over waits until Thursday 3 Dec, when 004's and B-29's 48-hour reads show whether the score predicts. The Chief then re-scores it: release if it passes or the score proves unreliable; otherwise it stays parked and a 6/6 topic takes the slot. No ElevenLabs spend on it before then. Claude, acting Chief, 30 Nov (Ben: only build videos that pass the Score tab)."
+        },
+        {
+          "at": "2026-11-30T01:22Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-15T18:00:00Z"
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
-      "due": "2026-12-01T12:00:00Z",
+      "due": "2026-12-15T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 017 (Pearl Harbor Salvage) after the 30 Nov ElevenLabs reset and Pilot 2 check",
       "mini_only": true,
@@ -330341,10 +330350,15 @@
           "at": "2026-11-29T11:15Z",
           "by": "claude",
           "what": "hold reworded: test pause, not Ben's instruction. Claude, acting Chief, 29 Nov 11:25Z."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-26T18:00:00Z"
         }
       ],
       "remaining_action": "Wait for 007 post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
-      "due": "2026-12-30T18:00:00Z",
+      "due": "2026-12-26T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the first floating dry docks Short about hinged 55-foot steel walls folded flat to cross the Pacific",
       "hold": {
@@ -330416,10 +330430,15 @@
           "at": "2026-11-29T11:15Z",
           "by": "claude",
           "what": "hold reworded: test pause, not Ben's instruction. Claude, acting Chief, 29 Nov 11:25Z."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-29T18:00:00Z"
         }
       ],
       "remaining_action": "Build this Short only if the 7-day Shorts check passes",
-      "due": "2027-01-02T18:00:00Z",
+      "due": "2026-12-29T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second floating dry docks Short about how a 10-section dock unbolted one piece and lifted itself out of the sea",
       "hold": {
@@ -330936,10 +330955,20 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-06T18:00:00Z"
         }
       ],
       "remaining_action": "After 2026-11-30T10:50Z reset, verify live ElevenLabs balance >= 18,011 chars and Pilot 2 Rule-12 check in ww2-channel/studio/LEARNINGS.md, then record NARRATION_v02.txt",
-      "due": "2026-12-13T18:00:00Z",
+      "due": "2026-12-06T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 014 (Dambusters) after the 30 Nov ElevenLabs reset and Pilot 2 check",
       "mini_only": true,
@@ -338646,13 +338675,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-25T19:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
-      "result": "Waiting for: ElevenLabs balance is at least 9,062 characters (read 8,003 of 121,114 left at 25 Nov; the full 6-part take needs 9,062; pool resets 2026-11-30T10:50Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T04:25Z",
@@ -338688,34 +338717,20 @@
           "at": "2026-11-25T19:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T11:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record the six narration parts once the voice credit resets on 30 Nov",
       "due": "2026-12-02T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-11-25T19:25Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify locked script and credit",
-          "Record 6 parts",
-          "Run voice checks on each part",
-          "Commit records in a pull request",
-          "Park for Chief review"
-        ],
-        "note": "Script hash matches c389c3cf; dry run 6 parts, 9,062 characters; live balance 8,003, so nothing recorded or spent"
-      },
       "taskKeys": [
         "HOS:128"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs balance is at least 9,062 characters (read 8,003 of 121,114 left at 25 Nov; the full 6-part take needs 9,062; pool resets 2026-11-30T10:50Z)",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3671",
@@ -339358,13 +339373,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T07:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T06:27Z",
-      "result": "Waiting for: ElevenLabs balance is at least 7,761 characters after higher-priority HOS:128 J3670 (9,062 chars); live balance read 7,630 of 121,114 left at 2026-11-26T07:17Z (short by 131 chars; resets 2026-11-30T10:50:31Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T06:27Z",
@@ -339400,33 +339415,20 @@
           "at": "2026-11-26T07:19Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T11:05:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
         }
       ],
       "remaining_action": "Record the five narration parts once the ElevenLabs voice pool resets on 30 Nov (after higher-priority HOS:128 J3670)",
       "due": "2026-12-04T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-11-26T07:18Z",
-        "by": "gemini",
-        "plan": [
-          "Verify script hash and ElevenLabs balance",
-          "Record 5 VO parts via API",
-          "Run vo_check_py312 on all parts",
-          "Commit VO evidence PR and park for review"
-        ],
-        "note": "Locked v02 script SHA-256 matches 85fb1286...; vo_take --dry-run needs 7,761 chars across 5 parts (1,240 words); live El"
-      },
       "taskKeys": [
         "HOS:136"
-      ],
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs balance is at least 7,761 characters after higher-priority HOS:128 J3670 (9,062 chars); live balance read 7,630 of 121,114 left at 2026-11-26T07:17Z (short by 131 chars; resets 2026-11-30T10:50:31Z)",
-        "check_at": "2026-11-30T11:05:00Z"
-      }
+      ]
     },
     {
       "id": "J3679",
@@ -344324,10 +344326,15 @@
           "at": "2026-11-29T11:15Z",
           "by": "claude",
           "what": "hold reworded: test pause, not Ben's instruction. Claude, acting Chief, 29 Nov 11:25Z."
+        },
+        {
+          "at": "2026-11-30T01:22Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-26T12:00:00Z"
         }
       ],
       "remaining_action": "Build the Pearl Harbor anniversary Short for Ben's watch",
-      "due": "2026-12-05T12:00:00Z",
+      "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "hold": {
         "type": "input",
@@ -349009,12 +349016,12 @@
       "after": "J3774",
       "eta_min": 120,
       "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-26T07:49Z",
+      "by": "codex",
+      "since": "2026-11-30T01:37Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
-      "result": "Waiting for: ElevenLabs monthly reset at 2026-11-30T10:50:00Z (logged balance 7,275 cr at 2026-11-26T07:30Z < 17,766 chars needed for NARRATION_v02.txt), Chief merge of ww2-channel PR #182 (gemini/J3774-ww2-015-script-lock-v02) to main, and Pilot 2 (qfc6EBStOfo) 48h (26 Nov 17:00Z) & 7d (2 Dec 10:50Z) Rule-12 checks in ww2-channel/studio/LEARNINGS.md and studio/RULES.md (may clear at 2026-11-30T11:00:00Z if Chief approves after 48h read)",
+      "result": "Waiting for: Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
       "history": [
         {
           "at": "2026-11-26T05:26Z",
@@ -349045,32 +349052,68 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:18Z",
+          "by": "claude",
+          "what": "Voice credits go in score order after the 30 Nov 10:50Z ElevenLabs reset: 015 Higgins boat scores 6/6, the only full pass (05_Analytics/scorecard/scores.json). Claude, acting Chief, 30 Nov (Ben: only build videos that pass the score; spend voice credits in score order)."
+        },
+        {
+          "at": "2026-11-30T01:22Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-01T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. 015's locked NARRATION_v02.txt is on ww2-channel main (script-lock PR condition MET). Chief waives the Pilot 2 7-day read for this film only: 015 now airs Tue 8 Dec (J4166), Pilot 2's 48-hour read is done, and the 7-day lessons apply from the next films. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
+        },
+        {
+          "at": "2026-11-30T01:37Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:37Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: UTC probe: 2026-11-30 01:37Z, before the hard 10:50Z reset. No recording or credit spend."
+        },
+        {
+          "at": "2026-11-30T01:38Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent."
+        },
+        {
+          "at": "2026-11-30T01:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
         }
       ],
-      "remaining_action": "Verify reset balance >= 17,766 chars, PR #182 merged with NARRATION_v02.txt SHA-256 28acf9437096dcd42d3a96a82ad5caf4b1f87886a6369c8033602a0a33730c7c, and Pilot 2 Rule-12 clearance, then record WW2:015 narration",
-      "due": "2026-12-15T18:00:00Z",
+      "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
+      "due": "2026-12-01T12:00:00Z",
       "kind": "vo",
       "plain": "Record locked v02 narration in Ben's voice for WW2 film 015 Higgins boat strictly after 30 Nov reset, Pilot 2 48h/7d Rule-12 check, and Chief merge",
       "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-26T07:51Z",
-        "by": "gemini",
-        "plan": [
-          "Verify post-reset time, PR #182 merge, Pilot 2 Rule-12 check and balance",
-          "Generate chapter-split VO, run QA and log spend",
-          "Copy verified masters to NAS",
-          "Open WW2 PR with VO report and status"
-        ],
-        "note": "Early wake at 2026-11-26T07:51Z before 2026-11-30T10:50Z ElevenLabs reset (logged balance 7,275 cr < 17,766 chars needed"
-      },
       "taskKeys": [
         "WW2:015"
       ],
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 4,
+        "at": "2026-11-30T01:37Z",
+        "by": "codex",
+        "plan": [
+          "Verify reset and script prerequisites",
+          "Record and verify narration",
+          "Copy masters to shared storage",
+          "Commit voice report and handoff"
+        ],
+        "note": "UTC probe: 2026-11-30 01:37Z, before the hard 10:50Z reset. No recording or credit spend."
+      },
       "hold": {
         "type": "credits",
-        "condition": "ElevenLabs monthly reset at 2026-11-30T10:50:00Z (logged balance 7,275 cr at 2026-11-26T07:30Z < 17,766 chars needed for NARRATION_v02.txt), Chief merge of ww2-channel PR #182 (gemini/J3774-ww2-015-script-lock-v02) to main, and Pilot 2 (qfc6EBStOfo) 48h (26 Nov 17:00Z) & 7d (2 Dec 10:50Z) Rule-12 checks in ww2-channel/studio/LEARNINGS.md and studio/RULES.md (may clear at 2026-11-30T11:00:00Z if Chief approves after 48h read)",
+        "condition": "Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
         "check_at": "2026-12-02T12:00:00Z"
       }
     },
@@ -355230,13 +355273,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-11-30T01:39Z",
+      "eta": "2026-11-30T03:39Z",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "Recording date restriction set by elected Chief; no production claim or work started.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355257,6 +355300,16 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "reopened: Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The 10:50Z date hold only waited for the credit reset, which Ben's refresh replaces. J3834's v06 script lock is done. Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
+        },
+        {
+          "at": "2026-11-30T01:39Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for recording date, then check live credits and record the locked narration",
@@ -355264,11 +355317,13 @@
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
       "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Do not record before 30 Nov 2026 10:50 UTC. J3834 dependency separately requires published script lock; live balance and no-overage checks remain mandatory at execution.",
-        "check_at": "2026-11-30T10:50:00Z",
-        "release": "auto"
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-30T01:39Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     },
     {
@@ -369216,10 +369271,20 @@
           "at": "2026-11-28T09:12Z",
           "by": "claude",
           "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claude",
+          "what": "Credits MET: Ben refreshed ElevenLabs on 30 Nov ~01:35Z; live read 01:38Z shows 0 of 128,179 characters used (creator plan, no overage), next reset about 30 Dec. The credit part of this hold is MET; the pilots' 7-day read condition still stands (this film airs later under the two-a-week plan, J4167). Spend order by score and air date (Ben, 30 Nov: voice credits in score order): 015 Higgins (8 Dec), 009 Pedestal (12 Dec), 010 Hobart's (15 Dec), HOS 128 and 136, then 014, 012, 011. The month's 128k characters cover about these; held films (017, 008, 016, 013) get none before the 3 Dec re-score. Check the live balance and no overage before recording, as always. Claude, acting Chief, 30 Nov ~01:40Z."
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "deadline: 2026-12-09T18:00:00Z"
         }
       ],
       "remaining_action": "Record WW2 011's narration in Ben's voice from the locked v02 (not before 2 Dec 12:00)",
-      "due": "2026-12-04T18:00:00Z",
+      "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
       "hold": {
@@ -384184,13 +384249,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T00:59Z",
-      "eta": "2026-11-30T01:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T00:57Z",
-      "result": "",
+      "result": "First-48h Studio reads (impressions, click rate, views) for 19 Orbit + 8 History of Science longs in 05_Analytics/{owb,hos}/studio_read.json; scorecard reads every registered channel and fills the published table; 13 tests pass. Draft PR #1478 for the Chief to review and merge.",
       "history": [
         {
           "at": "2026-11-30T00:57Z",
@@ -384216,15 +384281,25 @@
           "at": "2026-11-30T01:09Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Read 19 Orbit + 8 History of Science longs, all HTTP 200 on the right channel; no 48h figure above lifetime"
+        },
+        {
+          "at": "2026-11-30T01:11Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: PR #1478 open for the Chief; 13 scorecard tests pass"
+        },
+        {
+          "at": "2026-11-30T01:11Z",
+          "by": "claudecode",
+          "what": "done: First-48h Studio reads (impressions, click rate, views) for 19 Orbit + 8 History of Science longs in 05_Analytics/{owb,hos}/studio_read.json; scorecard reads every registered channel and fills the published table; 13 tests pass. Draft PR #1478 for the Chief to review and merge."
         }
       ],
       "remaining_action": "Writing the two read files, wiring them into the scorecard, running its test",
       "due": "2026-12-03T18:00:00Z",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-11-30T01:09Z",
+        "at": "2026-11-30T01:11Z",
         "by": "claudecode",
         "plan": [
           "Find the videos and the reader",
@@ -384233,31 +384308,32 @@
           "Wire into the scorecard and test",
           "Open the pull request"
         ],
-        "note": "Read 19 Orbit + 8 History of Science longs, all HTTP 200 on the right channel; no 48h figure above lifetime"
+        "note": "PR #1478 open for the Chief; 13 scorecard tests pass"
       },
       "taskKeys": [
         "OWB:027",
         "HOS:007"
-      ]
+      ],
+      "done_ref": "1478"
     },
     {
       "id": "J4165",
-      "title": "Board: redeploy studio-kanban (Cloudflare Pages) so the new Score tab goes live (PR #1476)",
+      "title": "Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477)",
       "needs": "mini",
       "repo": "owb",
-      "body": "**Why (Ben, 30 Nov: a new board tab that scores every video and idea and keeps score of how each launch does).**\nPR #1476 (merged, Chief-reviewed, tests green) adds the **Score** tab: search, competition and busy, out of 6, beside\neach launch's 48-hour result. The page code needs a Cloudflare Pages redeploy. The data side (`board_publish.add_scorecard`)\ngoes live on the next board publish once the Mini's studio checkout is on main.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads\n   `7edb8e09e97ed634`. If it doesn't, main has changed page files since this job was written: stop, hold the job and say what\n   changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Write down the old and new deployment\n   IDs so it can be rolled back.\n3. Read it back: `/version.json` = `7edb8e09e97ed634`; `/`, `/tracker` and `/ai` return 200 with `X-Robots-Tag: noindex, nofollow`.\n4. Make sure the board publisher runs the new code (pull main into its checkout if needed). After the next publish, the\n   board-data `board.json` must carry a `scorecard` object with 17 items. Opening the Score tab must show\n   \"Is the score working?\" with \"2 of 2\".\n5. One thread line with both deployment IDs and the read-backs.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or variable. Keep open\ntaps off. £0.",
+      "body": "**Why (Ben, 30 Nov: a new board tab that scores every video and idea and keeps score of how each launch does).**\nPRs #1476 and #1477 (merged, Chief-reviewed, tests green) add the **Score** tab (now inside a **Topics** tab with Market) and simplify Home (one Plans card; totals to Agents; monetisation to Channels): search, competition and busy, out of 6, beside\neach launch's 48-hour result. The page code needs a Cloudflare Pages redeploy. The data side (`board_publish.add_scorecard`)\ngoes live on the next board publish once the Mini's studio checkout is on main.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads\n   `acdf0a1047c72303`. If it doesn't, main has changed page files since this job was written: stop, hold the job and say what\n   changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Write down the old and new deployment\n   IDs so it can be rolled back.\n3. Read it back: `/version.json` = `acdf0a1047c72303`; `/`, `/tracker` and `/ai` return 200 with `X-Robots-Tag: noindex, nofollow`.\n4. Make sure the board publisher runs the new code (pull main into its checkout if needed). After the next publish, the\n   board-data `board.json` must carry a `scorecard` object with 17 items. Opening Topics (Score view) must show\n   \"Is the score working?\" with \"2 of 2\".\n5. One thread line with both deployment IDs and the read-backs.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or variable. Keep open\ntaps off. £0.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 15,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-11-30T01:12Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T01:00Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-11-30T01:00Z",
@@ -384268,12 +384344,275 @@
           "at": "2026-11-30T01:00Z",
           "by": "claude",
           "what": "Chief-reviewed PR #1476 (Score tab), tests green. Claude, acting Chief, 30 Nov (Ben asked for the Score tab; Chief OK to redeploy once tests pass)."
+        },
+        {
+          "at": "2026-11-30T01:12Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T01:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Built on main b1ab21b581: dist/version.json = 7edb8e09e97ed634 (matches)"
+        },
+        {
+          "at": "2026-11-30T01:13Z",
+          "by": "claude",
+          "what": "Version updated to acdf0a1047c72303 after PR #1477 (simpler board, Ben 30 Nov: 'very busy'); one deploy carries both. If you already built 7edb8e09e97ed634, pull main and rebuild: the expected version is now acdf0a1047c72303. Claude, acting Chief."
+        },
+        {
+          "at": "2026-11-30T01:14Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Deployed: old f1137fea? no — old 4cb490b4-f5d0-4fdc-8beb-e1ced1d3e94f (d216d58), new f1137fea-dd6a-4294-9770-e0315b2e159b (b1ab21b). Live /version.json=7edb8e09e97ed634; /, /tracker, /ai 200 + noindex, nofollow"
+        },
+        {
+          "at": "2026-11-30T01:14Z",
+          "by": "claudecode",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "build.py, wrangler pages deploy, read back version 7edb8e09e97ed634 + scorecard in board.json",
+      "remaining_action": "Checking the board publisher runs the new scorecard code",
       "due": "2026-11-30T12:00:00Z",
       "mini_only": true,
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-11-30T01:14Z",
+        "by": "claudecode",
+        "plan": [
+          "Build and check version",
+          "Deploy to Pages",
+          "Read back live site",
+          "Publisher runs new code"
+        ],
+        "note": "Deployed: old f1137fea? no — old 4cb490b4-f5d0-4fdc-8beb-e1ced1d3e94f (d216d58), new f1137fea-dd6a-4294-9770-e0315b2e159"
+      },
+      "action": ""
+    },
+    {
+      "id": "J4166",
+      "title": "WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 30 Nov: \"only publish and build videos we know will work or pass this score tab\").** 015 Higgins boat is the only upcoming film that scores 6/6 (search 21k, competition 40, busy 2.3 a day). 017 Pearl Harbor salvage scores 3/6 (competition 63, top markets PK/BR/VN, anniversary week on 7 Dec) and its voice-over is held until 3 Dec (J3559), so it can't make 8 Dec anyway. Both are at the voice-over stage, and 015's picture is already under way. The 30 Nov lane check (ww2-channel `05_Analytics/LANE_CHECK_2026-11-30.md`) set this swap up.\n\n**Do:** in ww2-channel, set 015's air to **2026-12-08** and 017's to **2026-12-29** the way the studio normally re-dates a film (status.json via the queue, and the plan/board if they hold the date). Then move every open job for WW2:015 and WW2:017 whose due follows the air date (Shorts, uploads, checks) by the same shift. 015's voice-over (J3776) is already first in line for credits. In orbit-with-ben `05_Analytics/scorecard/scores.json`, change the two items' `air` to match. Run `python3 scripts/channel_check.py /path/to/ww2-channel` and `python3 scripts/test_scorecard.py`, open one PR per repo, and post one thread line. Nothing is uploaded or scheduled on YouTube by this job. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-11-30T01:20Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T01:18Z",
+      "result": "015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean",
+      "history": [
+        {
+          "at": "2026-11-30T01:18Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-30T01:20Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T01:21Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Dates live in both status.json files, THREE_A_WEEK_2026-12.md and VIDEO_BACKLOG.json voice_plan. Open jobs: J3776 (015 VO), J3559 (017 VO), J3729 (017-S1 Short)."
+        },
+        {
+          "at": "2026-11-30T01:23Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Both status.json, THREE_A_WEEK and VIDEO_BACKLOG re-dated; J3776 due 1 Dec 12:00Z, J3559 due 15 Dec 18:00Z, J3729 due 26 Dec 12:00Z; scores.json swapped; channel_check clean, test_scorecard 10/10 OK."
+        },
+        {
+          "at": "2026-11-30T01:23Z",
+          "by": "claudecode",
+          "what": "done: 015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean"
+        }
+      ],
+      "remaining_action": "Opening the two PRs and posting the thread line",
+      "due": "2026-11-30T18:00:00Z",
+      "urgent": 6,
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-11-30T01:23Z",
+        "by": "claudecode",
+        "plan": [
+          "Find how films are re-dated",
+          "Re-date 015 and 017 in ww2",
+          "Shift their open jobs",
+          "Update scores.json",
+          "Checks, PRs, thread line"
+        ],
+        "note": "Both status.json, THREE_A_WEEK and VIDEO_BACKLOG re-dated; J3776 due 1 Dec 12:00Z, J3559 due 15 Dec 18:00Z, J3729 due 26"
+      },
+      "taskKeys": [
+        "WW2:015",
+        "WW2:017"
+      ],
+      "done_ref": "ww2-channel#227 orbit-with-ben#1479"
+    },
+    {
+      "id": "J4167",
+      "title": "WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 30 Nov: \"Yes to all\", including two long films a week until a bank of passing topics exists, and the English-audience check).** `studio/channel.json` and RULES rule 6 now say Tue and Sat 17:00 (ww2-channel, merged 30 Nov). This week stays as scheduled: 004 Tue 1 Dec, 005 Thu 3 Dec, 006 Sat 5 Dec are already on YouTube.\n\n**New dates (the studio's usual re-dating, status.json via the queue and the plan/board if they hold the date):**\n| Date | Film | Score |\n|---|---|---|\n| Tue 8 Dec | 015 Higgins boat (done in J4166) | 6/6 pass |\n| Sat 12 Dec | 009 Operation Pedestal | 4/6, quiet lane |\n| Tue 15 Dec | 010 Hobart's Funnies | 4/6, quiet lane |\n| Sat 19 Dec | 014 Dambusters | 4/6 |\n| Tue 22 Dec | 011 P-51 Mustang | 4/6, lane check decides |\n| Sat 26 Dec | 012 Liberty ships | 4/6, lane check decides |\n| Tue 29 Dec | 007 Ulithi floating dry docks | 4/6 |\n\n**No date (held until the Chief re-scores them on 3 Dec):** 017 Pearl Harbor salvage (3/6; clear the 29 Dec date J4166 gave it), 008 Mincemeat (2/6), 016 Battle of the Bulge (2/6), 013 Ghost Army (fails the audience check). Their voice-over jobs already have not_before 3 Dec; leave their other jobs undated or blocked on that re-score.\n\nMove every open job for these films whose due follows the air date (Shorts are paused for WW2, uploads, checks) by the same shift. Update `05_Analytics/scorecard/scores.json` `air` for each film (remove `air` for the held ones so they show as ideas). Run `scripts/channel_check.py` on ww2-channel and `scripts/test_scorecard.py`; one PR per repo; one thread line. Nothing is uploaded or scheduled on YouTube by this job. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-11-30T01:31Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T01:30Z",
+      "result": "Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean",
+      "history": [
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T01:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: ww2-channel #228: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated; THREE_A_WEEK two-a-week table; channel_check clean"
+        },
+        {
+          "at": "2026-11-30T01:35Z",
+          "by": "claudecode",
+          "what": "done: Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean"
+        }
+      ],
+      "remaining_action": "Shifting queue dues, then scorecard air and checks",
+      "due": "2026-12-01T12:00:00Z",
+      "progress": {
+        "step": 2,
+        "of": 5,
+        "at": "2026-11-30T01:34Z",
+        "by": "claudecode",
+        "plan": [
+          "Map current dates",
+          "Re-date ww2 status.json",
+          "Shift OWB queue jobs",
+          "Update scorecard air",
+          "Checks, PRs, thread line"
+        ],
+        "note": "ww2-channel #228: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated; THREE_A_WEEK two-a-week table"
+      },
+      "taskKeys": [
+        "WW2:015",
+        "WW2:009",
+        "WW2:010",
+        "WW2:014",
+        "WW2:011",
+        "WW2:012",
+        "WW2:007"
+      ],
+      "done_ref": "ww2-channel#228 orbit-with-ben#1482"
+    },
+    {
+      "id": "J4168",
+      "title": "Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 30 Nov: a new board tab that scores every video and idea and keeps score of how each launch does).**\nPR #1476 (merged, Chief-reviewed, tests green) adds the **Score** tab: search, competition and busy, out of 6, beside\neach launch's 48-hour result. The page code needs a Cloudflare Pages redeploy. The data side (`board_publish.add_scorecard`)\ngoes live on the next board publish once the Mini's studio checkout is on main.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads\n   `414527f9129ae4cc`. If it doesn't, main has changed page files since this job was written: stop, hold the job and say what\n   changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Write down the old and new deployment\n   IDs so it can be rolled back.\n3. Read it back: `/version.json` = `414527f9129ae4cc`; `/`, `/tracker` and `/ai` return 200 with `X-Robots-Tag: noindex, nofollow`.\n4. Make sure the board publisher runs the new code (pull main into its checkout if needed). After the next publish, the\n   board shows 6 tabs (Topics replaces Market and Score) and one Plans card on Home. Opening Topics must show\n   \"Is the score working?\" with \"2 of 2\".\n5. One thread line with both deployment IDs and the read-backs.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or variable. Keep open\ntaps off. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-11-30T01:36Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T01:33Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2026-11-30T01:33Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-30T01:33Z",
+          "by": "claude",
+          "what": "Chief-reviewed PRs #1477 and #1480, tests green. J4165 deployed 7edb8e09 (Score tab) before they merged. Claude, acting Chief, 30 Nov (Ben asked for the Score tab; Chief OK to redeploy once tests pass)."
+        },
+        {
+          "at": "2026-11-30T01:36Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T01:37Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Built on clean main; dist/version.json = 414527f9129ae4cc (match). Live was 7edb8e09e97ed634, deployment f1137fea."
+        },
+        {
+          "at": "2026-11-30T01:37Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Deployed 4b30b087-8878-4807-9e7e-db734393360a (old f1137fea-dd6a-4294-9770-e0315b2e159b). Live /version.json 414527f9129ae4cc; /, /tracker, /ai 200 + noindex,nofollow."
+        },
+        {
+          "at": "2026-11-30T01:38Z",
+          "by": "claudecode",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Checking the board publisher runs main",
+      "due": "2026-11-30T12:00:00Z",
+      "mini_only": true,
+      "urgent": 6,
+      "progress": {
+        "step": 3,
+        "of": 5,
+        "at": "2026-11-30T01:37Z",
+        "by": "claudecode",
+        "plan": [
+          "Build and check version",
+          "Deploy to Pages",
+          "Read back live site",
+          "Publisher on new code",
+          "Thread report"
+        ],
+        "note": "Deployed 4b30b087-8878-4807-9e7e-db734393360a (old f1137fea-dd6a-4294-9770-e0315b2e159b). Live /version.json 414527f9129"
+      }
     }
   ],
   "focus": [

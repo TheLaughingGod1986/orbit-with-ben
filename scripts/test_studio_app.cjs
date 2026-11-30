@@ -923,10 +923,8 @@ console.log('Queue forecast checks OK');
     'Active jobs sit above Working on now');
   assert(ov.indexOf('overview-working') < ov.indexOf('overview-last24'),
     'Working on now sits above Last 24 hours');
-  assert(ov.includes('overview-working') && ov.includes('overview-p24-stats'),
-    'Working on now and studio totals are separate sections');
-  assert(ov.indexOf('overview-last24') < ov.indexOf('overview-p24-stats'),
-    'Last 24 hours sits above Studio totals');
+  assert(ov.includes('overview-working') && !ov.includes('overview-p24-stats'),
+    'Working on now stays on Home; Studio totals moved to Agents (Ben, 30 Nov: the board is very busy)');
   assert(!ov.includes('overview-agents') && !ov.includes('overview-feature'),
     'Overview home omits Agents cards and the Ready-for-review feature block');
   assert(!/<details[^>]*p24-check-fold[^>]*\sopen/i.test(ov),
@@ -1384,10 +1382,10 @@ console.log('Jobs running count checks OK');
     {id: 'aaaaaaaaaaa', channel: 'OWB', format: 'short', title: 'Recent', wentLive: '2026-10-28T11:30Z', level: 'ahead', word: 'Strong start', summary: 'Fine.', next: null},
   ]}};
   const home = t.overview(board, NOW);
-  assert(home.includes('Plan: getting our long videos seen'), 'the card names the plan');
+  assert(home.includes('<b>Getting our long videos seen</b>') && home.includes('<h2>Plans</h2>'), 'one Plans card names each plan on its own line');
   assert(home.includes('Next: Journey film, Tue 8 Dec'), 'the card names the next date');
   assert(home.includes('1 thing needs you: lock the every-planet film'), 'the card says what needs Ben');
-  assert(home.includes('No test film is public yet. Best long so far: 230 views'), 'the card gives the score so far');
+  assert(!home.includes('Best long so far'), 'the score so far lives on the plan page, not Home (Ben, 30 Nov: very busy)');
   assert(home.includes('href="#plan"'), 'a tap opens the plan page');
   assert(home.indexOf('aria-label="Plan"') < home.indexOf('aria-label="First day"'), 'the plan card sits above First day');
   assert(!home.includes('J2859') && !home.includes('J2863'), 'the overview card has no job numbers');
@@ -1712,7 +1710,7 @@ assert(!fieldHtml.includes('(undefined'));
   assert(plan.includes('<b>2 long films</b> a week (Wed, Sun 18:00)') && plan.includes('<b>4 Shorts</b> (Mon, Wed, Fri, Sat 11:30)'), plan);
   assert(plan.includes('<b>1 long film</b> a week (Thu 18:00)') && plan.includes('(Tue, Fri, Sat, Sun 11:30)'), plan);
   assert(plan.includes('<b>3 long films</b> a week (Tue, Thu, Sat 17:00) · no Shorts'), plan);
-  assert(plan.includes('In all: 6 long films and 8 Shorts a week'), plan);
+  assert(plan.includes('The plan: 6 long films and 8 Shorts a week') && plan.includes('<details'), 'the weekly plan folds behind its total (Ben, 30 Nov: very busy)');
   assert.strictEqual(t.planOverview({channels:[]}), '');
   const tab=t.renderView({tracker:{videos:[]},owb:{jobs:[]},channels:chans},'schedule',Date.now(),{});
   assert(tab.indexOf('The plan') > tab.indexOf('<h1>Schedule</h1>'), 'plan sits on the Schedule tab');
@@ -1865,6 +1863,9 @@ assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief revie
   assert(html.includes('under 750') && html.includes('big channel'), 'unmeasured search and a big channel are named');
   assert(html.includes('Called right: <b>1 of 1</b>'), 'calibration counts the calls');
   assert(html.includes('Ideas'), 'ideas get their own section');
+  sb.scorecard.items[1].audience = 'other'; sb.scorecard.items[1].markets = ['DE', 'IN'];
+  assert(t.scoreTab(sb).includes('not English (DE, IN)'), 'a non-English audience is named on the card');
+  sb.scorecard.items[1].audience = 'unknown';
   t.setScoreCh('hos');
   assert(!t.scoreTab(sb).includes('Higgins Boat'), 'the channel filter hides other channels');
   t.setScoreCh('all');
@@ -1881,3 +1882,17 @@ assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief revie
   t.setScoreCh('all');
 }
 console.log('score tab ok');
+
+// Simpler board (Ben, 30 Nov 2026: "very busy"): Topics holds Score and Market; totals and monetisation leave Home.
+{
+  const tb = {tracker: {videos: []}, scorecard: {items: []}, market: {breakouts: []},
+    progress24h: {hours: 24, films: [], videoJobs: 3, jobsDone: 5, milestones: 1, moved: []},
+    fieldOrder: {name: 'Field Order History', targets: [], films: []}};
+  const topics = t.renderTab('topics', tb, NOW);
+  assert(topics.includes('data-tv="score"') && topics.includes('data-tv="market"') && topics.includes('<h1>Score</h1>'), 'Topics opens on Score with a Market switch');
+  const home = t.overview(tb, NOW);
+  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 1,000'), 'Home drops Studio totals and the monetisation card');
+  assert(t.renderTab('agents', tb, NOW).includes('overview-p24-stats'), 'Studio totals sit on Agents');
+  assert(t.channelsPage(tb).includes('pending / 1,000'), 'the monetisation card sits on Channels');
+}
+console.log('simpler board ok');
