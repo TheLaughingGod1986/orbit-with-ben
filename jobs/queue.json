@@ -367787,6 +367787,11 @@
           "at": "2026-11-30T14:00Z",
           "by": "relay",
           "what": "condition verification queued: J4216"
+        },
+        {
+          "at": "2026-11-30T14:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T19:00:00Z"
         }
       ],
       "remaining_action": "After Chief merges PR #1419 and OWB:064 long has a confirmed YouTube ID and publishAt, add the long URL to description line 1 and relatedVideoId, confirm publishAt > long publishAt, upload v03 Private via youtube:package, read back, and record in UPLOADS.json",
@@ -367828,12 +367833,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, no 064 YouTube ID/publishAt in UPLOADS.json) and Chief merge of PR #1419 (88a4c2e9cd still OPEN). Checked by claudecode 2026-11-30 ~01:45Z.",
-        "check_at": "2026-11-30T15:00:05+00:00",
-        "last_recheck": "J4160",
-        "checked_at": "2026-11-30T00:02:42+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4216"
+        "condition": "OWB:064 long not scheduled: PR #1390 still OPEN at 04efcac19a, J3023 still blocked before Ben watch (watch due Fri 11 Dec 18:00 London), no 064 YouTube id/publishAt in UPLOADS.json; and Chief merge of PR #1419 (88a4c2e9cd) still OPEN. Checked by claudecode 2026-11-30 ~15:35Z. Long cannot be scheduled before Ben watch, so next check after 11 Dec 18:00 London.",
+        "check_at": "2026-12-11T19:00:00Z",
+        "last_recheck": "J4216",
+        "checked_at": "2026-11-30T14:01:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
