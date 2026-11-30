@@ -389536,9 +389536,14 @@
           "at": "2026-11-30T14:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T14:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After Chief merges PR #1419 and OWB:064 long has a confirmed YouTube ID and publishAt, add the long URL to description line 1 and relatedVideoId, confirm publishA",
+      "remaining_action": "Checking whether OWB:064 long is scheduled and PR #1419 merged",
       "kind": "review",
       "recheck_of": "J3964",
       "due": "2026-11-30T15:00:05+00:00",
@@ -389554,11 +389559,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T14:00Z",
+        "at": "2026-11-30T14:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3964 and evidence",
+          "Check PR 1390, 1419, J3023, UPLOADS.json",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
