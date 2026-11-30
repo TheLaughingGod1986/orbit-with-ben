@@ -388431,9 +388431,14 @@
           "at": "2026-11-30T11:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T11:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
+      "remaining_action": "Check ElevenLabs reset, Pilot 2 Rule-12 readout and the 3 Dec score gate for J3537",
       "kind": "review",
       "recheck_of": "J3537",
       "mini_only": true,
@@ -388450,11 +388455,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T11:35Z",
+        "at": "2026-11-30T11:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3537 record and gates",
+          "Check reset, Pilot 2 and score gate",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J4206",
