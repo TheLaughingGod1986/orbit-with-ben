@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4197.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4197 | mini | claimed | gemini | 2026-11-30T10:46Z | WW2:004 upload · studio · WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London |  |
 
 Recently finished:
 
@@ -104,8 +103,8 @@ Recently finished:
 - J4200 done: Verify condition for J3760 (done)
 - J4199 done: FOH Pilot 1 Mulberry (ek9F61FVYqY): end the stalled 3-way thumbnail test, set the strongest single thumbnail (Ended Mulberry (ek9F61FVYqY) stalled 3-way thumbnail test at 2026-11-30T10:11:05Z (STOPPED_BY_USER, >7d, 33 views, em-dash shares on all 3 arms, 6d 23h left) via live FOH Studio session on CDP 9222 under desk-lock studio, and set Arm 3 (D: ww2_001_thumb_D_towed_by_tugs_v04.jpg, close-crop IWM A 25799 + TOWED BY TUGS). Full Studio reload and public CDN maxresdefault.jpg verified live; title, description (2973 chars, identical SHA-256), privacy, chapters, playlist and end screen untouched; B-29 test untouched. Evidence & LEARNINGS Row #21 in ww2-channel PR #231; THUMB_LEDGER T050 in orbit-with-ben PR #1492 (both awaiting Chief merge); thread line posted. £0.)
 - J4198 done: Verify condition for J3780 (Condition UNMET for J3780 (HOS:128 Shorts S01/S02 VO independent non-producer listen). Live 30 Nov 09:57-09:59Z checks: codex (elected Chief, UP, 09:55:29Z self-inspection) and claudecode (UP, 09:19:05Z relay probe audio FAIL 0.00) have capabilities available=[]; cursor down until 2026-12-04T02:42:04Z (available=[]); claude down until 2026-11-30T12:50:00Z with no Mini audio_input probe; grok (UP) has no demonstrated audio_input. gemini has verified audio_input (09:04:03Z relay probe PASS 1.00 + 09:58Z direct read_file session probe on NAS S01_v03_tight.mp3 recorded via chief_relay.py capabilities) but authored J3671/HOS PR #797 and is barred by the non-producer guard. Freshly verified: HOS PR #797 OPEN/MERGEABLE/CLEAN (a855da7475, 6/6 applicable CI SUCCESS, 0 comments, 0 reviews, 33 files, zero media); 5/5 SHA-256 hashes match (SHORTS_SCRIPTS_v03.md + both tight WAV/MP3 masters); HOS:128 status.json unchanged; zero new desk/thread rulings. Recorded typed capability wait on J3780 (--type capability --requires audio_input --recheck J4198 --check-at 2026-11-30T16:00:00Z). Reports posted: HOS desk #694 (#7274975553) and OWB thread #1353 (#7274976285). £0 / 0 credits spent.)
+- J4197 done: WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London (Studio CDP 9222 reload (desk-lock studio, 2026-11-30T10:30Z) and Data API v3 read-back verified 54sAav3iMQw on Field Order History (UCu94mInMFosxu3W0H6jlI6Q): Private, scheduled 30 Nov 2026 17:00 London (2026-11-30T17:00:00Z), Set as Premiere unchecked; title, description (2,249 chars), 3-way Thumbnail Test & Compare (mqdefault_custom_1/2/3), playlist, en-GB captions, SD/HD (PT21M36S), and Not Made for Kids intact; zero changes made. PR #230 merged, J3927/J4121 shifted, thread line posted. £0.)
 - J4196 done: Rebase PR #1166 (relay idle alarm + pin recovery) onto main again and re-test (Python tests run by the Chief in a clean cloud checkout of 361a8806 with newer main merged: test_relay_idle_recovery, test_board_publish, test_chief_relay, test_machines OK; test_studio_app.cjs OK. CI green. PR #1166 merged 30 Nov.)
 - J4195 done: Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) (done)
 - J4194 done: Board: redeploy studio-kanban so the Score tab order goes live (next film first, On hold section; PR #1488) (done)
 - J4192 done: Verify condition for J4151 (Verified MET: PRs #1473 and #1474 are on main. Claude, acting Chief, morning sweep 30 Nov 09:4xZ.)
-- J4191 done: Verify condition for J4141 (Condition unmet; J4141 kept blocked, wait recorded (recheck J4191, check-at 2026-11-30T15:10Z))
