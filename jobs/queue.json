@@ -390583,15 +390583,20 @@
           "at": "2026-11-30T16:45Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Saved line 1 edit in Studio (metadata_update 200), reloaded Studio and read back Data API: exact -8 byte line-1 delta confirmed; rest sha256 f6364845... unchanged; public/processed/madeForKids=false/Related F-jImX5h7ws unchanged"
+        },
+        {
+          "at": "2026-11-30T16:47Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Published sanitized receipts and result in PR #1498 and posted report on studio thread"
         }
       ],
-      "remaining_action": "Committing sanitized receipts and result in clean worktree, opening PR, reporting on studio thread, and closing J4226",
+      "remaining_action": "Closing J4226 after Studio reload, Data API read-back, PR #1498, and studio thread report",
       "kind": "studio",
       "plain": "Correct the film name in the Gliese comet Short description",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-11-30T16:45Z",
+        "at": "2026-11-30T16:47Z",
         "by": "gemini",
         "plan": [
           "Inspect spec and scripts",
@@ -390600,7 +390605,7 @@
           "Reload Studio and read back API",
           "Commit sanitized receipts and report"
         ],
-        "note": "Saved line 1 edit in Studio (metadata_update 200), reloaded Studio and read back Data API: exact -8 byte line-1 delta co"
+        "note": "Published sanitized receipts and result in PR #1498 and posted report on studio thread"
       },
       "taskKeys": [
         "OWB:028"
