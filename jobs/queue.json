@@ -368039,9 +368039,14 @@
           "at": "2026-11-30T03:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T03:23Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: J4175 verified exact-head OWB1425 and HOS822 merged to main. Claude already reopened J3871 and its rerun found new failures; preserve later repair holds."
         }
       ],
-      "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
+      "remaining_action": "Implementation complete; subsequent media repair remains separately held",
       "due": "2026-11-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Make the loop check verify the Newton apple Short’s actual framing",
@@ -368049,12 +368054,17 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 4,
+        "of": 4,
         "at": "2026-11-30T03:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect contract and regressions",
+          "Implement explicit framing recipe",
+          "Run gates and sync shared code",
+          "Commit and submit for review"
+        ],
+        "note": "J4175 verified exact-head OWB1425 and HOS822 merged to main. Claude already reopened J3871 and its rerun found new failu"
       }
     },
     {
