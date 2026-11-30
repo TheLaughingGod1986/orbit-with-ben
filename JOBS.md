@@ -95,11 +95,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4244 | mini | claimed | gemini | 2026-11-30T23:59Z | 005 upload · for gemini · studio · WW2 005 St Nazaire: move the scheduled publish from Thu 3 Dec 17:00 to Wed 2 Dec 17:00 London |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
-| J4246 | mini | claimed | claudecode | 2026-11-30T23:51Z | assembly · Board: redeploy studio-kanban so the Score tab opens in schedule order (PR #1502) |  |
 | J4247 | mini | open (after J4244) | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: change the title to the Ben-approved 'Disguised as a German Warship' |  |
 
 Recently finished:
 
+- J4246 done: Board: redeploy studio-kanban so the Score tab opens in schedule order (PR #1502) (Board redeployed: ff08e014 (was 151a6141), version 49e37170079f6928 = build.app_version() on c240e1070f; all board tests pass; Score tab defaults to Schedule order)
 - J4242 done: Verify condition for J4126 (Condition not met: no Chief release of J4126. Branch codex/J4126-frame-diagnosis still a41275ed76; draft PR #1468 open, unmerged, unchanged since 29 Nov 19:51Z; no thread or queue release since J4219. J4126 kept blocked; wait recorded, next check 2026-12-01T05:00Z.)
 - J4238 done: Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation (Chief KEEP: exact PR848 de399aab merged as 2ddfaa29df5d3865a552f58b6fa6068169bb76c1 after green CI, fresh check_all PASS, five live heads and 19 file hashes checked, seven carried files byte/mode identical. Ruling PR848 comment 7293184009; HOS desk 7293218164. J4215 reopened now: verify preservation on main and exact heads before individually supported PR667-671 closures, retain branches, update publication status and counts, continue PR673. Billing/production holds, PR844 amendment and J3532 cleanup hold unchanged.)
 - J4237 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. API 20:59Z: 80 read, 51 active (46 public, 5 scheduled), 0 diffs vs J4221 (15:05Z); channel:audit 80/0 errors; chapters 10/10; 8/8 source URLs 200; 39/39 YT links valid; 0 /go/, 0 MFK, 0 API paid. Studio not reopened (J4221 15:07Z read carried; no state change since). Record: HOS PR #847 for Chief review. No YouTube changes, £0.)
@@ -109,12 +109,3 @@ Recently finished:
 - J4233 done: Verify condition for J4122 (J4122 condition NOT met at 2026-11-30T18:50Z: OWB#1464/HOS#835 core repair and OWB#1461/HOS#834 SAR drafts all OPEN, unmerged, 0 reviews; HOS#837 OPEN; J4131, J4141, J3871 still blocked; Claude down until 21:50Z. J4122 kept blocked; wait recorded with --recheck J4233, check-at 2026-11-30T22:30Z (after Claude returns for the J4131 independent review). No reopen, no merge, no media or YouTube change.)
 - J4232 done: Verify condition for J3760 (Condition UNMET. HOS PR #832 OPEN, 0 reviews/comments/inline, last updated 29 Nov 14:49Z; no Chief/Codex desk #694 reply on 013 since 7257618667; J4215 inventory lists #832 with no disposition; no keep marks for rows 49/63. J3760 kept blocked: jobs.py wait --type input --recheck J4232 --check-at 2026-12-01T00:00:00Z. No spend, no remint, no YouTube action.)
 - J4231 done: Verify condition for J4229 (Condition partly met: predecessor J4228 done. Remaining gate unmet: OWB PR #1499 and WW2 PR #239 both OPEN, unmerged. J4229 kept blocked; wait --type input --recheck J4231 recorded, check 2026-12-01T00:00Z. Chief: review/merge both PRs, then jobs.py done J4229. No upload, spend or YouTube change.)
-- J4230 done: First-day check at 6 h: "Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) ("Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) · Orbit With Ben · Short · went live Mon 30 Nov 11:30 London
-At 6 h: views 179 · shown in feed about 572 (from 170 feed views) · stayed to watch 29.7% · average viewed 58.4%
-Usual for this channel: stayed to watch 33.5%, average viewed 70.2%
-
-Verdict: USUAL
-  - 179 views at 6 h; the last 10 checked at the same age had 214 (median).
-
-Do now
-  - Nothing to fix.)
