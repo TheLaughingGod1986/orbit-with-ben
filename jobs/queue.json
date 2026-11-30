@@ -386021,23 +386021,29 @@
           "at": "2026-11-30T07:03Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T07:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reviewed field-order-studio-import.ts, J4066 reference evidence, and open CDP tabs on ports 9224 and 9222"
         }
       ],
-      "remaining_action": "Inspecting importer script and Studio browser configuration",
+      "remaining_action": "Verifying Field Order History Studio tab identity and reading Lifetime totals",
       "due": "2026-11-30T06:40:49Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T07:03Z",
+        "at": "2026-11-30T07:04Z",
         "by": "gemini",
         "plan": [
           "Inspect importer and CDP Studio config",
           "Read Lifetime totals from Field Order Studio tab",
           "Run strict dated importer in clean worktree",
           "Push/PR and report numbers"
-        ]
+        ],
+        "note": "Reviewed field-order-studio-import.ts, J4066 reference evidence, and open CDP tabs on ports 9224 and 9222"
       }
     },
     {
