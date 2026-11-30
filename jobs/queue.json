@@ -390394,9 +390394,14 @@
           "at": "2026-11-30T16:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T16:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the queued apple Short repair and capable review",
+      "remaining_action": "Checking whether the HOS 009 apple Short blockers have cleared",
       "kind": "review",
       "recheck_of": "J3816",
       "due": "2026-11-30T17:16:04+00:00",
@@ -390414,9 +390419,15 @@
         "of": 3,
         "at": "2026-11-30T16:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3816 and its blockers",
+          "Check J3871/J4110/J3872 and PRs",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
