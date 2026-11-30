@@ -377155,16 +377155,21 @@
           "at": "2026-11-30T09:10Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Verified Published Unresponded = 0, Published All (Newest through 1 month ago) = 0 new unanswered viewer comments in last 14d, Held = 0. Replied: 0, Held for Ben: 0; COMMENT_REPLIES.jsonl unchanged at 3 rows."
+        },
+        {
+          "at": "2026-11-30T09:13Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Queued J4193 for 1 Dec 2026 09:00 London; ready to close J4075 and set date hold on J4193."
         }
       ],
-      "remaining_action": "Queueing tomorrow's daily comment check (1 Dec 2026 09:00 London) and posting studio thread summary",
+      "remaining_action": "Closing J4075, setting release-at-time date hold on J4193, and posting thread summary",
       "due": "2026-11-30T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-11-30T09:10Z",
+        "at": "2026-11-30T09:13Z",
         "by": "gemini",
         "plan": [
           "Read comment log and open Studio Comments",
@@ -377173,7 +377178,7 @@
           "Log results to COMMENT_REPLIES.jsonl and commit",
           "Post thread summary and queue tomorrow's run"
         ],
-        "note": "Verified Published Unresponded = 0, Published All (Newest through 1 month ago) = 0 new unanswered viewer comments in las"
+        "note": "Queued J4193 for 1 Dec 2026 09:00 London; ready to close J4075 and set date hold on J4193."
       }
     },
     {
