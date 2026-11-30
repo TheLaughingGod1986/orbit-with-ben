@@ -1,5 +1,5 @@
 {
-  "next_id": 4184,
+  "next_id": 4185,
   "jobs": [
     {
       "id": "J0001",
@@ -381782,6 +381782,11 @@
           "at": "2026-11-29T22:01Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T07:55:00Z"
+        },
+        {
+          "at": "2026-11-30T07:55Z",
+          "by": "relay",
+          "what": "condition verification queued: J4184"
         }
       ],
       "remaining_action": "Claude must independently review both publishing repairs before approval or merge",
@@ -381803,10 +381808,11 @@
       "hold": {
         "type": "input",
         "condition": "Assigned independent reviewer Claude remains down: chief_relay status on 29 Nov at 22:00 UTC reports out of usage until 2026-11-30T07:50:00Z. Codex authored J4127 and cannot self-approve. Preserve for=claude; resume only after verified Claude UP.",
-        "check_at": "2026-11-30T07:55:00Z",
+        "check_at": "2026-11-30T08:55:45+00:00",
         "last_recheck": "J4156",
         "checked_at": "2026-11-29T22:01:21+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4184"
       }
     },
     {
@@ -386144,6 +386150,37 @@
         ],
         "note": "Committed 6 analytics files (80270a0e40), ran studio_reach morning (30 Nov: skip), rebuilt tracker and published board"
       }
+    },
+    {
+      "id": "J4184",
+      "title": "Verify condition for J4131",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4131: Assigned independent reviewer Claude remains down: chief_relay status on 29 Nov at 22:00 UTC reports out of usage until 2026-11-30T07:50:00Z. Codex authored J4127 and cannot self-approve. Preserve for=claude; resume only after verified Claude UP.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4131 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T07:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T07:55Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Claude must independently review both publishing repairs before approval or merge",
+      "kind": "review",
+      "recheck_of": "J4131",
+      "due": "2026-11-30T08:55:45+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
