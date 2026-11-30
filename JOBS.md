@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4160 | mini | open | – | – | review · Verify condition for J3964 |  |
 | J4161 | mini | open | – | – | review · Verify condition for J4113 |  |
+| J4162 | mini | open | – | – | studio · First-day check at 6 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 
 Recently finished:
 
