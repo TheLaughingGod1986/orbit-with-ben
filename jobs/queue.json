@@ -355538,9 +355538,14 @@
           "at": "2026-11-30T09:05Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T09:07Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Verified published v06 lock, exact SHA256, 37-block SCRIPT parity, 10050 characters and 1664 words. vo_take dry-run passed. Read-only balance at 09:06Z: 127962 remaining; reservations and full retake margin must be checked under recorder lock after 10:50Z. No generation or credits spent."
         }
       ],
-      "remaining_action": "Verify the locked Operation Pedestal narration and voice budget",
+      "remaining_action": "After 10:50 UTC, recheck voice budget and record Operation Pedestal",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -355549,16 +355554,17 @@
         "WW2:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T09:05Z",
+        "at": "2026-11-30T09:07Z",
         "by": "codex",
         "plan": [
           "Verify locked narration",
           "Check voice budget",
           "Record and verify take",
           "Deliver and hand off"
-        ]
+        ],
+        "note": "Verified published v06 lock, exact SHA256, 37-block SCRIPT parity, 10050 characters and 1664 words. vo_take dry-run pass"
       }
     },
     {
