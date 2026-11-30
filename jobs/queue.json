@@ -390940,9 +390940,14 @@
           "at": "2026-11-30T17:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T17:52Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: 48h Studio read J4228 (13 impr, 0 views, 0.0% CTR), 30 Nov API snapshot (1,429s live), TRIM_RECEIPT_v01 (-121.942s pre-air trim), B29_FIRST_DAY_CHECK, and NAS v01 master (1,550.30s) all located and verified"
         }
       ],
-      "remaining_action": "Gather 48h analytics snapshots, Studio reads, and locate B-29 uploaded master MP4",
+      "remaining_action": "Verify RSI scores, funnel bottlenecks, and J4096 lane/search context",
       "due": "2026-12-01T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -390953,9 +390958,9 @@
       "autopsy": "RqYjADxvJy8@48h",
       "plain": "Analyse why viewers stayed or left on \"B-29: Why It Cost More Than the Atomic Bomb\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-30T17:51Z",
+        "at": "2026-11-30T17:52Z",
         "by": "gemini",
         "plan": [
           "Gather 48h analytics and locate B-29 master",
@@ -390963,7 +390968,8 @@
           "Cut and watch three 40s video+audio clips",
           "Write 48h autopsy report and LEARNINGS update",
           "Commit cleanly, open PR or publish, and report"
-        ]
+        ],
+        "note": "48h Studio read J4228 (13 impr, 0 views, 0.0% CTR), 30 Nov API snapshot (1,429s live), TRIM_RECEIPT_v01 (-121.942s pre-a"
       },
       "taskKeys": [
         "WW2:003"
