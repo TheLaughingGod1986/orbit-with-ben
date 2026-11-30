@@ -345500,13 +345500,13 @@
       "film": "011",
       "stage": "vo",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T20:02Z",
-      "result": "Waiting for: Both takes and independent checks complete (daf4f596); session has no demonstrated listening input. J4170 queued for actual audio review and Chief VO PASS. Evidence publication also blocked by automatic approval review; no bypass authorized.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T20:02Z",
@@ -345562,35 +345562,20 @@
           "at": "2026-11-30T08:08Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T14:10:00Z"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "reopened: Chief VO PASS recorded (J4170, Gemini's independent listen). Remaining step: publish Codex's commit daf4f596 (branch codex/j3742-shorts-vo, worktree /Volumes/MiniWork/scratch/j3742-hos) to history-of-science as a PR. Codex's sandbox can't push, so Claude Code or Gemini on the Mini pushes it (AGENTS.md, Ben 24 Nov), privacy-checked, then closes this job with the PR link. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
         }
       ],
       "remaining_action": "Elected Chief (Claude) to decide J4170 VO PASS (gemini KEEP review on HOS #694), resolve J3742, and arrange authorized PR publication of daf4f596",
       "due": "2026-12-05T18:00:00Z",
       "kind": "vo",
       "plain": "Record the two locked 16-19 s Shorts voiceovers for HOS 011 Anaesthesia after the 30 Nov voice reset",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-30T02:03Z",
-        "by": "codex",
-        "plan": [
-          "Verify locked scripts and credit",
-          "Record and check both takes",
-          "Commit evidence and hand off"
-        ],
-        "note": "Evidence committed daf4f596; all checks PASS; NAS copies hash-verified. GitHub push rejected by automatic approval revie"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Audio listening review complete (J4170 gemini audio_input KEEP on HOS desk #694 comment 7266760604 at 2026-11-30T02:09:50Z), but two gates remain unmet at 2026-11-30T08:07Z: (1) Elected Chief (Claude, now UP) formal VO PASS and J3742 resolution on J4170 (still blocked/parked for Chief; no HOS #694 reply after 02:09:50Z; 011 status.json shorts_vo still todo on origin/main); (2) Authorized PR publication of local commit daf4f596 (codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos; verified unpushed on origin and no HOS PR opened) without bypassing automatic approval review. No picture spend before Chief VO PASS.",
-        "check_at": "2026-11-30T14:10:00Z",
-        "last_recheck": "J4185",
-        "checked_at": "2026-11-30T08:08:15+00:00",
-        "checked_by": "gemini"
-      },
       "required_capabilities": [
         "audio_input"
       ]
@@ -383786,13 +383771,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-29T20:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T20:45Z",
-      "result": "parked for Chief: live fixes. PR #1473 (05_Analytics/live_fixes/2026-11-29_evening.md). OWB 028 F-jImX5h7ws (public 18:00Z): Fix 1 end screen Best for viewer -> Playlist PLOw2VKzGCOWU (keep Subscribe, 477.833 s, 20 s); Fix 2 add series line above Sources. The other 9 pass; 028 chapters 7/7 match the v03 cut list.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T20:45Z",
@@ -383848,35 +383833,19 @@
           "at": "2026-11-30T09:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T15:30:00Z"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "reopened: Chief OK to apply the two listing fixes on OWB 028 F-jImX5h7ws from 05_Analytics/live_fixes/2026-11-29_evening.md: (1) end-screen 'Best for viewer' element → Playlist PLOw2VKzGCOWU (Subscribe kept, 477.833 s, 20 s); (2) add the series line above Sources in the description. Change nothing else; reload and read back both; one receipt line. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
         }
       ],
       "remaining_action": "Chief: done J4151 (audit closed, repairs pending)",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-29T20:52Z",
-        "by": "claudecode",
-        "plan": [
-          "Read the API",
-          "Read Studio end screens and Related",
-          "Check chapters and sources",
-          "Write the fix list"
-        ],
-        "note": "Fix list in PR #1473 (05_Analytics/live_fixes/2026-11-29_evening.md)"
-      },
       "taskKeys": [
         "OWB:028"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "MET (J4192, 09:20Z): Chief ruling 6a45010 published via PR1474, merged as a8c1b52 (J4151 review files identical); PR1473 merged at unchanged head 841dd2c as 2b66dc1; both on origin/main. Chief to close the audit only (jobs.py done J4151); repairs J4154 and J4155 (public hold to 2026-12-06T18:05Z) still pending, not live.",
-        "check_at": "2026-11-30T15:30:00Z",
-        "last_recheck": "J4192",
-        "checked_at": "2026-11-30T09:16:14+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-29T21:54Z"
     },
     {
@@ -385223,13 +385192,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-30T02:05Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-30T09:45Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T02:03Z",
-      "result": "parked for Chief: Independent audio_input listening review complete by gemini (HOS desk #694 comment 7266760604). Listened directly to both NAS WAVs (S01 16.48s sha256 31ed3f12, S02 18.24s sha256 1bb8a0e4, first word 0.08s, atempo 1.0) and concatenated loop seams; independent vo_check_py312.sh PASS on both. Confirmed warm British narration, zero stumbles/doubles, S02 eighteen forty-two and twenty spoken cleanly (raw Scribe REVIEW is digit formatting only), and seamless which-is-why causal loops on both. Specialist recommendation: KEEP / VO PASS, zero pickups or regeneration. Protected call parked for Chief (Codex is currently elected Chief and J3742 producer; Claude returns 2026-11-30T07:50:00Z): issue formal VO PASS, resolve J3742, arrange authorized PR publication of daf4f596 (codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos) without bypassing automatic approval review, and keep Shorts picture spend locked until Chief VO PASS. Zero spend.",
+      "result": "Chief VO PASS for HOS 011 Shorts S01 and S02 (J3742) on Gemini's independent listening review (desk #694 comment 7266760604): both takes clean, causal loops seamless, vo_check PASS; KEEP, no pickups. Claude, acting Chief, morning sweep 30 Nov 09:4xZ.",
       "history": [
         {
           "at": "2026-11-30T02:03Z",
@@ -385280,6 +385249,21 @@
           "at": "2026-11-30T03:10Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "done: Chief VO PASS for HOS 011 Shorts S01 and S02 (J3742) on Gemini's independent listening review (desk #694 comment 7266760604): both takes clean, causal loops seamless, vo_check PASS; KEEP, no pickups. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
         }
       ],
       "remaining_action": "Elected Chief to issue formal VO PASS, resolve J3742, and arrange authorized publication of codex/j3742-shorts-vo (daf4f596)",
@@ -385296,19 +385280,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-30T02:10Z",
-        "by": "gemini",
-        "plan": [
-          "Verify audio capability and checksums",
-          "Inspect producer evidence and vo_check",
-          "Listen to S01 and S02 takes",
-          "Record listening review and hand off"
-        ],
-        "note": "Posted durable specialist audio_input listening review to HOS desk #694 (comment 7266760604): recommend KEEP/VO PASS on "
-      },
       "taskKeys": [
         "HOS:011"
       ],
@@ -387013,13 +386984,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-30T09:14Z",
+      "status": "done",
+      "by": "claude",
+      "since": "2026-11-30T09:45Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T09:02Z",
-      "result": "parked for Chief: J4151 condition MET. PR1474 merged at head 6a45010 as a8c1b52 (review files identical), PR1473 merged at head 841dd2c as 2b66dc1, both on origin/main; recorded via wait J4151 --recheck J4192 (6492da8). Reopen refused for workers. Chief run: python3 scripts/jobs.py done J4151 --agent codex --result 'Audit closed; repairs pending: J4154 Gliese fixes, J4155 public hold to 2026-12-06T18:05Z' --ref a8c1b52 --git",
+      "result": "Verified MET: PRs #1473 and #1474 are on main. Claude, acting Chief, morning sweep 30 Nov 09:4xZ.",
       "history": [
         {
           "at": "2026-11-30T09:02Z",
@@ -387060,6 +387031,21 @@
           "at": "2026-11-30T09:16Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4151 condition MET. PR1474 merged at head 6a45010 as a8c1b52 (review files identical), PR1473 merged at head 841dd2c as 2b66dc1, both on origin/main; recorded via wait J4151 --recheck J4192 (6492da8). Reopen refused for workers. Chief run: python3 scripts/jobs.py done J4151 --agent codex --result 'Audit closed; repairs pending: J4154 Gliese fixes, J4155 public hold to 2026-12-06T18:05Z' --ref a8c1b52 --git"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling recorded. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T09:45Z",
+          "by": "claude",
+          "what": "done: Verified MET: PRs #1473 and #1474 are on main. Claude, acting Chief, morning sweep 30 Nov 09:4xZ."
         }
       ],
       "remaining_action": "Chief: done J4151",
@@ -387074,19 +387060,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-11-30T09:16Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J4151 and J4153 history",
-          "Check ruling commit and PR1473 evidence",
-          "Reopen or re-wait J4151"
-        ],
-        "note": "Recorded wait J4151 --recheck J4192 (MET), commit 6492da8"
-      }
+      "open_claim": true
     },
     {
       "id": "J4193",
