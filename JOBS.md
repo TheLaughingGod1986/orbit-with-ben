@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
-| J4169 | mini | claimed | claudecode | 2026-11-30T03:41Z | review · Verify condition for J3838 |  |
 
 Recently finished:
 
+- J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
 - J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
 - J4167 done: WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order (Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean)
 - J4166 done: WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) (015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean)
@@ -122,4 +122,3 @@ Carry forward
 - J4161 done: Verify condition for J4113 (UNMET: no Chief PASS/FIX on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412) in thread through #7264926289 (2026-11-30T00:03Z), no new J4113 review file/PR/Chief job; NAS mp4 unchanged. J4113 kept blocked, wait renewed with --recheck J4161, check 2026-11-30T08:00Z (2a2995e231).)
 - J4160 done: Verify condition for J3964 (done)
 - J4159 done: Verify condition for J4126 (Condition met: J4126 evidence a41275ed76 inspected whole (no secrets/emails/URLs; local paths only, as on main), already on origin, draft PR #1468 open. jobs.py reopen refused for worker; recorded via wait J4126 --recheck J4159. Chief: release J4126 hold and mark done; merge or keep #1468 at your call.)
-- J4158 done: Verify condition for J4122 (J4122 condition NOT satisfied: J4124 ruled HOLD; OWB1461/HOS834 still open unmerged drafts (CI green); core repair OWB1464/HOS835 open, review J4131 waits for Claude until 07:50Z. J4122 kept blocked with typed wait, next check 2026-11-30T08:30Z. No reopen, merge or approval.)
