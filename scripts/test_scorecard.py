@@ -39,6 +39,18 @@ class Gates(unittest.TestCase):
         self.assertEqual(scorecard.verdict({"search": 2, "competition": 2, "busy": 0}, R), (4, "fail"))
         self.assertEqual(scorecard.verdict({"search": None, "competition": 2, "busy": 2}, R), (None, "unscored"))
 
+    def test_audience(self):
+        self.assertEqual(scorecard.audience("US 40%, GB 12%"), ("english", ["US", "GB"]))
+        self.assertEqual(scorecard.audience("PK 15%, BR 13%, VN 12%")[0], "other")
+        self.assertEqual(scorecard.audience(""), ("unknown", []))
+        self.assertEqual(scorecard.audience("none")[0], "unknown")
+
+    def test_a_non_english_audience_fails_a_full_score(self):
+        item = {"id": "X", "channel": "abc", "score": {"searchMonthly": 200000, "competition": 40, "busyPerDay": 1,
+                                                       "topMarkets": "DE 30%, IN 20%, KE 10%"}}
+        g = scorecard.grade(item, R, {}, dt.date(2026, 11, 30))
+        self.assertEqual((g["total"], g["verdict"], g["audience"]), (6, "fail", "other"))
+
     def test_prediction(self):
         self.assertEqual(scorecard.prediction("pass", "strong"), "as predicted")
         self.assertEqual(scorecard.prediction("pass", "middling"), "worse than predicted")
