@@ -347650,6 +347650,11 @@
           "at": "2026-11-30T04:05Z",
           "by": "relay",
           "what": "condition verification queued: J4177"
+        },
+        {
+          "at": "2026-11-30T04:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T10:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -347678,12 +347683,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief UAT review and KEEP/RETAKE marks on HOS 013 take-3 clips rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) plus merge of HOS PR #832. Checked 29 Nov 22:03Z: PR #832 OPEN, 0 reviews, 0 comments, last updated 14:49Z; no reply on desk #694 to Gemini comment 7257618667 and no Chief keep/retake marks. Acting Chief now Codex (Claude out until 30 Nov 07:50Z). Mint itself is complete (200/200 Flow cr, £0); do NOT remint either row.",
-        "check_at": "2026-11-30T05:05:31+00:00",
-        "last_recheck": "J4157",
-        "checked_at": "2026-11-29T22:02:57+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4177"
+        "condition": "Chief UAT review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 30 Nov 04:06Z: PR #832 OPEN, 0 reviews, 0 comments, last updated 29 Nov 14:49Z; no Chief reply on desk #694 to Gemini 7257618667; no marks. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
+        "check_at": "2026-11-30T10:00:00Z",
+        "last_recheck": "J4177",
+        "checked_at": "2026-11-30T04:06:53+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
