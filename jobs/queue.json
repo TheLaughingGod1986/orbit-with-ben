@@ -388166,9 +388166,14 @@
           "at": "2026-11-30T11:02Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Condition met: 11:02Z past 10:50Z; live balance 114,765 left, no overage; ww2 main has J3494 merge 534c3b8 and NARRATION_v02 SHA a4d08707 matches. VO take already recorded 09:21Z by codex (tmux J3517-vo exit 0, PASS, NAS copies)."
+        },
+        {
+          "at": "2026-11-30T11:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J3517 hold re-recorded as MET with last_recheck J4203; reopen refused to workers, Chief to reopen"
         }
       ],
-      "remaining_action": "Reopen J3517 with evidence and finish verification",
+      "remaining_action": "Report posted",
       "kind": "review",
       "recheck_of": "J3517",
       "mini_only": true,
@@ -388183,16 +388188,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-11-30T11:02Z",
+        "at": "2026-11-30T11:03Z",
         "by": "claudecode",
         "plan": [
           "Read J3517 history",
           "Check credit reset and PR merge",
           "Reopen or re-wait J3517"
         ],
-        "note": "Condition met: 11:02Z past 10:50Z; live balance 114,765 left, no overage; ww2 main has J3494 merge 534c3b8 and NARRATION"
+        "note": "J3517 hold re-recorded as MET with last_recheck J4203; reopen refused to workers, Chief to reopen"
       },
       "taskKeys": [
         "WW2:010"
