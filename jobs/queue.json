@@ -381787,9 +381787,14 @@
           "at": "2026-11-30T07:55Z",
           "by": "relay",
           "what": "condition verification queued: J4184"
+        },
+        {
+          "at": "2026-11-30T08:00Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T08:15:00Z"
         }
       ],
-      "remaining_action": "Claude must independently review both publishing repairs before approval or merge",
+      "remaining_action": "Claude must reopen and independently review both publishing repairs",
       "for": "claude",
       "kind": "chief",
       "plain": "Checking the shared upload repair keeps each channel settings and safeguards",
@@ -381807,12 +381812,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Assigned independent reviewer Claude remains down: chief_relay status on 29 Nov at 22:00 UTC reports out of usage until 2026-11-30T07:50:00Z. Codex authored J4127 and cannot self-approve. Preserve for=claude; resume only after verified Claude UP.",
-        "check_at": "2026-11-30T08:55:45+00:00",
-        "last_recheck": "J4156",
-        "checked_at": "2026-11-29T22:01:21+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4184"
+        "condition": "J4184 verified Claude UP and elected Chief at 07:59 UTC with recent heartbeat and no usage-limit sign. Availability is satisfied, but jobs.py reopen refuses worker Codex: only elected Chief may resume this chief-kind job. Claude must reopen and independently review; for=claude and author self-approval prohibition preserved. Earlier J4184 progress note claiming reopened was incorrect; reopen failed and parent stays blocked.",
+        "check_at": "2026-11-30T08:15:00Z",
+        "last_recheck": "J4184",
+        "checked_at": "2026-11-30T08:00:42+00:00",
+        "checked_by": "codex"
       }
     },
     {
