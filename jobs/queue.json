@@ -392824,16 +392824,21 @@
           "at": "2026-11-30T23:31Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Baseline verified via Data API and Studio CDP 9222: aW1cF9DPcY8 Private scheduled 2026-12-03T17:00:00Z, title/description/tags/en-GB captions/playlist pos 4/3-way thumbnail test intact"
+        },
+        {
+          "at": "2026-11-30T23:34Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: aW1cF9DPcY8 rescheduled to 2026-12-02T17:00:00Z in FOH Studio CDP 9222 under desk-lock studio; verified after Studio hard reload and Data API read-back (2026-11-30T23:34:02Z): private, publishAt 2026-12-02T17:00:00Z, all other fields/3-way test/captions/playlist/end screen untouched"
         }
       ],
-      "remaining_action": "Change scheduled publish date from 3 Dec to 2 Dec 2026 17:00 in Studio CDP 9222 and save",
+      "remaining_action": "Update ww2 UPLOADS.json and film 005 status.json in a clean worktree PR and merge",
       "due": "2026-12-01T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-30T23:31Z",
+        "at": "2026-11-30T23:34Z",
         "by": "gemini",
         "plan": [
           "Check Data API and Studio state",
@@ -392842,7 +392847,7 @@
           "Update WW2 records PR and merge",
           "Shift J3936/J3937 and post thread report"
         ],
-        "note": "Baseline verified via Data API and Studio CDP 9222: aW1cF9DPcY8 Private scheduled 2026-12-03T17:00:00Z, title/descriptio"
+        "note": "aW1cF9DPcY8 rescheduled to 2026-12-02T17:00:00Z in FOH Studio CDP 9222 under desk-lock studio; verified after Studio har"
       },
       "taskKeys": [
         "WW2:005"
