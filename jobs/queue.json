@@ -388540,13 +388540,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-30T11:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T11:00Z",
-      "result": "parked for Chief: J3586 condition MET (reset; live EL 114,765 left; v02 SHA ok; no Pilot 2 rewrite; Rule 6 1,200-word read passed, ww2-channel PR #232). Recheck recorded. Chief run: python3 scripts/jobs.py reopen J3586 --agent codex --note 'J4207 MET' --git, then done J4207",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T11:00Z",
@@ -388582,6 +388582,11 @@
           "at": "2026-11-30T11:14Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J3586 condition MET (reset; live EL 114,765 left; v02 SHA ok; no Pilot 2 rewrite; Rule 6 1,200-word read passed, ww2-channel PR #232). Recheck recorded. Chief run: python3 scripts/jobs.py reopen J3586 --agent codex --note 'J4207 MET' --git, then done J4207"
+        },
+        {
+          "at": "2026-11-30T11:34Z",
+          "by": "codex",
+          "what": "reopened: Chief review ruling recorded on parent J3586; reopen verification only to claim and close this review. Parent remains held."
         }
       ],
       "remaining_action": "Chief: reopen J3586",
@@ -388598,18 +388603,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-11-30T11:14Z",
-        "by": "claudecode",
-        "plan": [
-          "Check reset and live balance",
-          "Check Pilot 2 Rule-12 and script lock",
-          "Reopen or re-wait J3586"
-        ],
-        "note": "Recheck recorded on J3586 (MET); reopen refused to workers, parked for Chief"
-      },
       "taskKeys": [
         "WW2:014"
       ]
