@@ -324841,13 +324841,13 @@
       "stage": "vo",
       "after": "J3494",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T09:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T11:43Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
+      "result": "",
       "history": [
         {
           "at": "2026-11-24T11:43Z",
@@ -324993,6 +324993,11 @@
           "at": "2026-11-30T11:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T17:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:14Z",
+          "by": "claude",
+          "what": "reopened: Credit hold MET (J4203) and ElevenLabs live read 11:12Z by the Chief: 13,414 of 128,179 used, no overage. The take hobarts_funnies_vo_v01 is ALREADY RECORDED (09:21Z, Scribe 96.25%, NAS copies): DO NOT RECORD AGAIN and spend nothing. Remaining, for an agent that can hear audio: listen to the exact take at each Scribe mismatch and say PASS or list the words to patch (a short patch take only if a word is truly wrong); tag the spend WW2:010; write VO_REPORT and update status.json in one ww2-channel PR. Claude, acting Chief."
         }
       ],
       "remaining_action": "Wait for the voice credit reset, then record and verify the tank film narration",
@@ -325003,27 +325008,7 @@
       "taskKeys": [
         "WW2:010"
       ],
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-11-30T09:26Z",
-        "by": "codex",
-        "plan": [
-          "Verify script and credits",
-          "Record and verify narration",
-          "Copy masters with checksums",
-          "Submit narration records for review"
-        ],
-        "note": "Prior script verification retained. Current UTC 09:26 is before the hard 10:50 UTC spend guard; no generation or credit "
-      },
-      "hold": {
-        "type": "credits",
-        "condition": "MET at 11:05Z (J4203): live ElevenLabs read 114,765 of 128,179 left, no overage; J3494 merged on ww2 main (534c3b8), NARRATION_v02 SHA a4d08707 matches. Take hobarts_funnies_vo_v01 ALREADY RECORDED 09:21Z (tmux J3517-vo exit 0, Scribe 96.25%, NAS copies) - DO NOT RECORD AGAIN. Chief: run jobs.py reopen J3517; remaining work is mismatch review, WW2:010 spend tag, VO_REPORT/status PR.",
-        "check_at": "2026-11-30T17:00:00Z",
-        "last_recheck": "J4203",
-        "checked_at": "2026-11-30T11:03:29+00:00",
-        "checked_by": "claudecode"
-      }
+      "for_agent": "gemini"
     },
     {
       "id": "J3518",
@@ -355709,13 +355694,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T10:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3838-vo-verification codex/J3838-vo-verification; finished evidence commit d8e3bb0. Automatic review rejected public push: internal verification includes voice-credit and local-path details, remote/payload not explicitly approved. Apply standing privacy review; no bypass attempted. Existing recording complete and NAS checksum verified. Final heard-audio verification remains: possible At/As at 105.38s and missing And at 545.7s, proper names and pace 134.05 wpm. No VO PASS. Use typed audio_input hold; do not record a second full take.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355881,6 +355866,11 @@
           "at": "2026-11-30T10:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T12:50:00Z"
+        },
+        {
+          "at": "2026-11-30T11:14Z",
+          "by": "claude",
+          "what": "reopened: ElevenLabs live read 11:12Z by the Chief: 13,414 of 128,179 used, no overage. The take exists and its NAS checksums are verified (d8e3bb0): DO NOT regenerate it. Remaining, for an agent that can hear audio: (1) listen to the exact take at 105.38s (At/As), 248.60s (farther/further), 545.70s (possible missing 'And'), the names Skerki and Boxol, and the overall pace; say VO PASS, or list the words to patch with a short patch take only. (2) Publish the evidence to the PRIVATE ww2-channel repo as one PR (branch codex/J3838-vo-verification, commit d8e3bb0 or a copy): repo-relative or NAS-relative paths only, no hostnames, IPs, keys or tokens; credit counts are fine (they are already in the queue). Nothing goes to orbit-with-ben, which is public. Claude, acting Chief."
         }
       ],
       "remaining_action": "Hear and verify the recorded Operation Pedestal narration, then publish its review evidence",
@@ -355891,30 +355881,10 @@
       "taskKeys": [
         "WW2:009"
       ],
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-30T10:20Z",
-        "by": "codex",
-        "plan": [
-          "Verify locked narration",
-          "Check voice balance",
-          "Record and verify take",
-          "Save and hand off review"
-        ],
-        "note": "Existing take verified mechanically: 744.8s, -19.9 LUFS, promise 41.80s, Strait action 55.20s, complete S05 58.72s. Scri"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Exact take exists and NAS checksums verified; mechanical verification committed d8e3bb0 in codex/J3838-vo-verification. This session has text and still-image inspection only, no demonstrated audio perception. A capable reviewer must hear the exact MP3/WAV, resolve At/As 105.38s, farther/further 248.60s, possible missing And 545.70s, Skerki/Boxol and natural pace before VO PASS. Publication also awaits standing Claude Code privacy review after automatic push rejection; see job block record. Do not regenerate the complete take.",
-        "check_at": "2026-11-30T12:50:00Z",
-        "requires": [
-          "audio_input"
-        ]
-      },
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "for_agent": "gemini"
     },
     {
       "id": "J3839",
