@@ -390558,19 +390558,33 @@
           "at": "2026-11-30T16:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T16:37Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4226, read studio rules, thread, board, and 2026-11-30.md Fix 1 spec"
         }
       ],
-      "remaining_action": "Correct one description line and verify the saved result",
+      "remaining_action": "Inspecting existing live-fix conventions and CDP/API scripts",
       "kind": "studio",
       "plain": "Correct the film name in the Gliese comet Short description",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-30T16:36Z",
+        "of": 5,
+        "at": "2026-11-30T16:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect spec and scripts",
+          "Fresh-read API and Studio before state",
+          "Edit description line 1 in Studio",
+          "Reload Studio and read back API",
+          "Commit sanitized receipts and report"
+        ],
+        "note": "Claimed J4226, read studio rules, thread, board, and 2026-11-30.md Fix 1 spec"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
