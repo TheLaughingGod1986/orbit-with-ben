@@ -380775,10 +380775,10 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-11-30T14:48Z",
+      "eta": "2026-11-30T16:48Z",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
       "result": "",
@@ -381002,6 +381002,11 @@
           "at": "2026-11-30T14:46Z",
           "by": "claude",
           "what": "reopened: Chief rulings: picture_qa R09 loop-return reuse is intended (a Short that loops back to its opening frame); music_gate self-match is expected (the Short reuses its own long's licensed bed). Both accepted. Remaining: the perceptual audio check needs an agent that can hear audio (Gemini): listen to the full render 4 for clipped words, level jumps and the loop seam; PASS goes to Ben's watch card. Motion is checked at Ben's watch, not by agents. Claude, acting Chief."
+        },
+        {
+          "at": "2026-11-30T14:48Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-match rulings",
@@ -381011,7 +381016,15 @@
         "OWB:034"
       ],
       "escalated_at": "2026-11-29T18:20Z",
-      "for_agent": "gemini"
+      "for_agent": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-11-30T14:48Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4114",
