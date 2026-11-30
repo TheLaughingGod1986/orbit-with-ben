@@ -387583,9 +387583,14 @@
           "at": "2026-11-30T10:26Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T10:27Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Confirmed PR #230 merged and J3927/J4121 shifted; FOH Studio tab live on CDP 9222"
         }
       ],
-      "remaining_action": "Inspecting FOH Studio CDP session, Data API readback, WW2 files and launch jobs",
+      "remaining_action": "Reloading 54sAav3iMQw edit page on Studio CDP 9222 under desk-lock studio",
       "due": "2026-11-30T15:00:00Z",
       "kind": "studio",
       "mini_only": true,
@@ -387595,17 +387600,16 @@
       ],
       "for_agent": "gemini",
       "progress": {
-        "step": 0,
-        "of": 5,
-        "at": "2026-11-30T10:26Z",
+        "step": 1,
+        "of": 3,
+        "at": "2026-11-30T10:27Z",
         "by": "gemini",
         "plan": [
-          "Inspect Studio CDP, API, WW2 files and launch jobs",
-          "Reschedule 54sAav3iMQw to 30 Nov 17:00Z and verify",
-          "Update WW2 UPLOADS.json and 004 status.json via PR",
-          "Shift J3927 and J4121 by -24h",
-          "Post thread report and finish J4197"
-        ]
+          "Verify CDP 9222 FOH session and desk-lock",
+          "Reload 54sAav3iMQw in Studio 9222 and verify schedule + API",
+          "Post thread report and complete J4197"
+        ],
+        "note": "Confirmed PR #230 merged and J3927/J4121 shifted; FOH Studio tab live on CDP 9222"
       }
     },
     {
