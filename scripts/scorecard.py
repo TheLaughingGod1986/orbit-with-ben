@@ -22,6 +22,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/scores.json"
 STUDIO_READS = {"ww2": "channels/ww2/05_Analytics/studio_read.json"}
+TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
+FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
@@ -144,18 +146,51 @@ def _read(path: pathlib.Path):
         return None
 
 
+def published(root: pathlib.Path) -> list[dict]:
+    """Every published long video the studio has numbers for, newest first (Ben, 30 Nov: "add published video and
+    number here for reference")."""
+    rows: dict[tuple, dict] = {}
+    tracker = _read(root / TRACKER) or {}
+    for ch in tracker.get("channels") or []:
+        slug = ch.get("channel") or ""
+        for v in ch.get("videos") or []:
+            if v.get("format") != "long" or not v.get("id"):
+                continue
+            rows[(slug, v["id"])] = {"channel": slug, "channelName": channel_name(slug), "videoId": v["id"],
+                                     "title": v.get("title", ""), "publishedAt": v.get("publishedAt", ""),
+                                     "views": _num(v.get("views")), "views7d": _num(v.get("d7"))}
+    for slug, rel in FILM_READS.items():
+        for f in (_read(root / rel) or {}).get("films") or []:
+            if not f.get("id"):
+                continue
+            row = rows.setdefault((slug, f["id"]), {"channel": slug, "channelName": channel_name(slug),
+                                                    "videoId": f["id"], "title": f.get("title", ""),
+                                                    "publishedAt": f.get("startDate", "")})
+            if f.get("window") == "48h":
+                row.update(views48h=_num((f.get("metrics") or {}).get("views")),
+                           impressions48h=_num(f.get("impressions")), ctr48h=_num(f.get("ctr")))
+    return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
+
+
 def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
     today = today or dt.datetime.now(dt.timezone.utc).date()
     ledger = _read(root / LEDGER)
     if not isinstance(ledger, dict):
         return {"schemaVersion": 1, "updatedAt": "", "rules": RULES, "items": [],
-                "calibration": calibration([]), "note": "No scores recorded yet."}
+                "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
     rules = {**RULES, **(ledger.get("rules") or {})}
     reads = {ch: _read(root / rel) or {} for ch, rel in STUDIO_READS.items()}
     items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
+    pub = published(root)
+    by_video = {i["videoId"]: i for i in items if i["videoId"]}
+    for row in pub:
+        it = by_video.get(row["videoId"])
+        if it:
+            it["numbers"] = row
+            row.update(scoredId=it["id"], total=it["total"], verdict=it["verdict"])
     return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
-            "calibration": calibration(items), "expect": EXPECT}
+            "calibration": calibration(items), "expect": EXPECT, "published": pub}
 
 
 def main() -> int:
@@ -168,6 +203,8 @@ def main() -> int:
               f"48h={res if res is not None else '-'} {i['prediction'] or ''}  {i['title']}")
     c = data["calibration"]
     print(f"\nscored launches: {c['n']}, as predicted: {c['asPredicted']}")
+    pub = data["published"]
+    print(f"published longs with numbers: {len(pub)} ({sum(1 for r in pub if r.get('scoredId'))} scored)")
     return 0
 
 

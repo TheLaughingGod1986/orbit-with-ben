@@ -78,6 +78,30 @@ class Build(unittest.TestCase):
         self.assertEqual(data["calibration"]["asPredicted"], 2)
         self.assertEqual(data["items"][-1]["id"], "HOS:idea", "ideas sort after dated films")
 
+    def test_published_longs_carry_their_numbers_and_score(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / "05_Analytics/dashboard").mkdir(parents=True)
+            (root / "channels/ww2/05_Analytics").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"items": [
+                {"id": "WW2:001", "channel": "ww2", "air": "2026-11-22", "videoId": "w1",
+                 "score": {"searchMonthly": 20000, "competition": 45, "busyPerDay": 3}}]}))
+            (root / scorecard.TRACKER).write_text(json.dumps({"channels": [{"channel": "abc", "videos": [
+                {"id": "a1", "format": "long", "title": "Long", "publishedAt": "2026-10-01T10:00:00Z", "views": 21, "d7": 6},
+                {"id": "a2", "format": "short", "title": "Short", "publishedAt": "2026-10-02T10:00:00Z", "views": 900}]}]}))
+            (root / scorecard.FILM_READS["ww2"]).write_text(json.dumps({"films": [
+                {"id": "w1", "title": "Mulberry", "window": "48h", "startDate": "2026-11-22",
+                 "metrics": {"views": 32}, "impressions": 1561, "ctr": 0.9}]}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30))
+        pub = {r["videoId"]: r for r in data["published"]}
+        self.assertEqual(set(pub), {"a1", "w1"}, "longs only")
+        self.assertEqual(pub["a1"]["views7d"], 6)
+        self.assertEqual(pub["w1"]["impressions48h"], 1561)
+        self.assertEqual(pub["w1"]["total"], 6)
+        self.assertEqual(data["published"][0]["videoId"], "w1", "newest first")
+        self.assertEqual(data["items"][0]["numbers"]["views48h"], 32)
+
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:
             data = scorecard.build(pathlib.Path(d))

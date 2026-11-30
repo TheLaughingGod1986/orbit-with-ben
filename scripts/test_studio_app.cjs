@@ -1870,5 +1870,14 @@ assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief revie
   t.setScoreCh('all');
   assert(t.scoreTab({}).includes('No scores recorded yet'), 'an empty board says so');
   assert(t.renderTab('score', Object.assign({}, board, sb), NOW).includes('Score'), 'renderTab routes the Score tab');
+  sb.scorecard.published = [
+    {channel: 'ww2', channelName: 'Field Order History', videoId: 'v1', title: 'Pub <i>', publishedAt: '2026-11-22', views48h: 32, impressions48h: 1561, ctr48h: 0.9, total: 6, verdict: 'pass'},
+    {channel: 'hos', channelName: 'History of Science', videoId: 'v2', title: 'Old long', publishedAt: '2026-10-01', views: 21, views7d: 6}];
+  const ph = t.scoreTab(sb);
+  assert(ph.includes('Published long videos') && ph.includes('Pub &lt;i&gt;') && !ph.includes('Pub <i>'), 'published longs are listed and escaped');
+  assert(ph.includes('Score 6/6') && ph.includes('Not scored yet') && ph.includes('in first 7 days'), 'each published long shows its score or that it has none, and its numbers');
+  t.setScoreCh('hos');
+  assert(!t.scoreTab(sb).includes('Pub &lt;i&gt;'), 'the channel filter applies to published longs');
+  t.setScoreCh('all');
 }
 console.log('score tab ok');

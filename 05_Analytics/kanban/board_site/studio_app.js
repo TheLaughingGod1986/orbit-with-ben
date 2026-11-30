@@ -2619,6 +2619,28 @@
     </section>`;
   }
 
+  function scorePublishedRow(r) {
+    const [vcls] = SCORE_VERDICT[r.verdict] || SCORE_VERDICT.unscored;
+    const nums = [
+      r.views != null ? `<span><b>${esc(fmtCompact(r.views))}</b> views</span>` : "",
+      r.views7d != null ? `<span><b>${esc(fmtCompact(r.views7d))}</b> in first 7 days</span>` : "",
+      r.views48h != null ? `<span><b>${esc(fmtCompact(r.views48h))}</b> views in 48 h</span>` : "",
+      r.impressions48h != null ? `<span><b>${esc(fmtCompact(r.impressions48h))}</b> impressions in 48 h</span>` : "",
+      r.ctr48h != null ? `<span><b>${esc(r.ctr48h)}%</b> click rate</span>` : "",
+    ].join("");
+    const score = r.total != null ? `<span class="tag ${vcls}">Score ${esc(r.total)}/6</span>` : '<span class="tag">Not scored yet</span>';
+    return `<article class="mkt-card score-pub">
+      <div class="score-head">
+        <div class="mkt-head">
+          <h3 class="mkt-title">${esc(r.title)}</h3>
+          <p class="meta">${esc(r.channelName || r.channel)} · ${esc(scoreDate(r.publishedAt))}</p>
+        </div>
+        ${score}
+      </div>
+      ${nums ? `<div class="mkt-stats">${nums}</div>` : ""}
+    </article>`;
+  }
+
   function scoreTab(b) {
     const sc = (b && b.scorecard) || {};
     const all = Array.isArray(sc.items) ? sc.items : [];
@@ -2626,6 +2648,7 @@
     const upcoming = items.filter(it => it.stage === "upcoming");
     const out = items.filter(it => it.stage === "out").reverse();
     const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
+    const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => scoreCh === "all" || r.channel === scoreCh);
     const count = v => upcoming.concat(ideas).filter(it => it.verdict === v).length;
     const chips = SCORE_CH.map(([v, label]) => `<button type="button" data-sc="${esc(v)}" class="${scoreCh === v ? "on" : ""}">${esc(label)}</button>`).join("");
     const section = (title, list, empty) => `<section aria-label="${esc(title)}">
@@ -2643,7 +2666,12 @@
       ${scoreCalibration(sc.calibration)}
       ${section("Coming up", upcoming, all.length ? "Nothing scored is waiting to air on this channel." : (sc.note || "No scores recorded yet."))}
       ${section("Out: score against result", out, "No scored video has aired on this channel yet.")}
-      ${ideas.length ? section("Ideas", ideas, "") : ""}`;
+      ${ideas.length ? section("Ideas", ideas, "") : ""}
+      <section aria-label="Published long videos">
+        <h2>Published long videos <span class="n">${pub.length}</span></h2>
+        <p class="meta">For reference: every published long with the numbers we have, newest first. Scoring the older ones (score at launch) is under way.</p>
+        ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
+      </section>`;
   }
 
   function renderTab(tab, b, now) {
