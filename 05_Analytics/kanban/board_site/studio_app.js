@@ -2636,6 +2636,7 @@
       r.views48h != null ? `<span><b>${esc(fmtCompact(r.views48h))}</b> views in 48 h</span>` : "",
       r.impressions48h != null ? `<span><b>${esc(fmtCompact(r.impressions48h))}</b> impressions in 48 h</span>` : "",
       r.ctr48h != null ? `<span><b>${esc(r.ctr48h)}%</b> click rate</span>` : "",
+      r.pending ? `<span>${esc(r.pending)}</span>` : "",
     ].join("");
     const score = r.total != null ? `<span class="tag ${vcls}">Score ${esc(r.total)}/6</span>` : '<span class="tag">Not scored yet</span>';
     return `<article class="mkt-card score-pub">

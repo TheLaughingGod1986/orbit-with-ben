@@ -264,6 +264,13 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
     add_estimates(items)
     pub = published(root)
+    have = {r["videoId"] for r in pub}
+    for it in items:   # a scored video that is live but has no numbers yet still belongs in the list (Ben, 30 Nov: B-29)
+        if it["stage"] == "out" and it["videoId"] and it["videoId"] not in have:
+            due = (dt.date.fromisoformat(it["air"][:10]) + dt.timedelta(days=2)).strftime("%a %-d %b")
+            pub.append({"channel": it["channel"], "channelName": it["channelName"], "videoId": it["videoId"],
+                        "title": it["title"], "publishedAt": it["air"], "pending": f"48-hour read due {due}"})
+    pub.sort(key=lambda r: r.get("publishedAt") or "", reverse=True)
     by_video = {i["videoId"]: i for i in items if i["videoId"]}
     for row in pub:
         it = by_video.get(row["videoId"])
