@@ -381095,9 +381095,14 @@
           "at": "2026-11-30T08:30Z",
           "by": "relay",
           "what": "condition verification queued: J4188"
+        },
+        {
+          "at": "2026-11-30T08:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T14:35:00Z"
         }
       ],
-      "remaining_action": "Independent Chief review J4124 must decide code acceptance and the two recorded blockers",
+      "remaining_action": "Await independent core repair review and merge, then Chief SAR policy approval",
       "kind": "assembly",
       "plain": "Fix the pixel-shape check blocking the Newton apple Short",
       "progress": {
@@ -381119,12 +381124,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Not yet satisfied (checked 2026-11-29T23:09Z by claudecode): independent review J4124 ruled HOLD on paired SAR PRs OWB1461 (head 41357187) and HOS834 (head 0d0cc6f7); both still OPEN drafts, unmerged, CI green. Second blocker in progress: core baseline repair PRs OWB1464 (daf85f5e) and HOS835 (33e97ef9) are open and unmerged; their independent review J4131 waits for Claude (out of usage until 2026-11-30T07:50Z). Exact v04 MAE FAIL confirmed real by J4129 (seg0 timestamp cut one frame early); film repair is J4141. Reopen J4122 only after J4131 approves and merges the core repair and an elected Chief re-reviews and approves OWB1461/HOS834.",
-        "check_at": "2026-11-30T09:30:55+00:00",
-        "last_recheck": "J4158",
-        "checked_at": "2026-11-29T23:09:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4188"
+        "condition": "Verified 2026-11-30 08:34 UTC: core repair OWB1464 daf85f5e and HOS835 33e97ef9 remain OPEN and unmerged; J4131 still blocked awaiting Claude independent review. SAR OWB1461 41357187 and HOS834 0d0cc6f7 remain OPEN drafts, unmerged and without GitHub approvals; J4124 HOLD remains. Displayed checks successful except explicitly SKIPPED OWB core checks and HOS desk reopen checks. J4141 v05 repair remains held for merged SAR policy; original v04 FAIL unchanged. Requires independent core approval/merge and elected-Chief SAR re-review/approval before reopening.",
+        "check_at": "2026-11-30T14:35:00Z",
+        "last_recheck": "J4188",
+        "checked_at": "2026-11-30T08:35:25+00:00",
+        "checked_by": "codex"
       }
     },
     {
