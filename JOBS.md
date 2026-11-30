@@ -94,10 +94,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4229 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) |  |
-| J4231 | mini | claimed | claudecode | 2026-11-30T20:01Z | review · Verify condition for J4229 |  |
 
 Recently finished:
 
+- J4231 done: Verify condition for J4229 (Condition partly met: predecessor J4228 done. Remaining gate unmet: OWB PR #1499 and WW2 PR #239 both OPEN, unmerged. J4229 kept blocked; wait --type input --recheck J4231 recorded, check 2026-12-01T00:00Z. Chief: review/merge both PRs, then jobs.py done J4229. No upload, spend or YouTube change.)
 - J4230 done: First-day check at 6 h: "Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) ("Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) · Orbit With Ben · Short · went live Mon 30 Nov 11:30 London
 At 6 h: views 179 · shown in feed about 572 (from 170 feed views) · stayed to watch 29.7% · average viewed 58.4%
 Usual for this channel: stayed to watch 33.5%, average viewed 70.2%
@@ -126,4 +126,3 @@ Done (2026-11-30T17:08Z, gemini): J4228 read-only Studio 48h check, 30 Nov 17:06
 - J4223 done: Verify condition for J4141 (Condition for J4141 still unmet at 2026-11-30T15:13Z: OWB 1461/HOS 834 OPEN drafts unmerged at same heads; OWB 1464/HOS 835/HOS 837 OPEN; J4131 blocked. J4141 kept blocked, wait recorded with --recheck J4223, next check 2026-11-30T21:15Z. No PASS, upload or spend.)
 - J4222 done: Verify condition for J3838 (J3838 condition not met: ww2-channel PR #236 (pedestal_vo_v06b, fed5baf) still OPEN and unmerged at 15:04Z, no Chief VO PASS. J3838 kept blocked with a dependency hold, recheck 2026-11-30T17:00Z. Nothing recorded, no credits spent.)
 - J4221 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. channel:audit 80/0 errors (pre 15:04Z & post 15:08Z, 46 public); videos.list 15:05Z 51 active (46 public, 5 scheduled), 0 diffs vs J4190; chapters 10/10 PASS; 8/8 external URLs 200; 39/39 YT links valid; 0 /go/, 0 MFK, 0 API paid. Studio CDP 9460 read-only (15:07Z): 10/10 end screens PASS (001 J4094 repair intact); 6 key Shorts PASS (f_-BsKZf8X0/4sYTV_rQcqs/__UtUYdEUwg Related=YqCWYlv_LCY, qOZgess30h0 Altered=Yes + Paid UNSET covered by J4090/J4190 ruling; 009 Shorts Related stays in J3501 for 3 Dec 18:05Z). Record: HOS PR #846 (b7946da8) for Chief review. No Studio/API changes, £0 spend.)
-- J4220 done: Verify condition for J4122 (Verified 2026-11-30T14:44Z: J4122 waiting condition remains unmet. Core repair PRs OWB#1464 (daf85f5e) & HOS#835 (33e97ef9) OPEN/unmerged/0 reviews (J4131 blocked awaiting Claude UP after 17:50Z; Codex cannot self-approve J4127). SAR PRs OWB#1461 (41357187) & HOS#834 (0d0cc6f7) OPEN drafts/unmerged/0 reviews (J4124 HOLD unchanged). J4141 (HOS#837 15a45c8b OPEN) & J3871 remain blocked. Updated J4122 hold via jobs.py wait --recheck J4220 (next check 2026-11-30T18:30:00Z). No approvals, spend, uploads or schedule changes.)
