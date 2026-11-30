@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4174 | mini | claimed | claudecode | 2026-11-30T05:02Z | review · Verify condition for J4141 |  |
 
 Recently finished:
 
+- J4174 done: Verify condition for J4141 (Condition still unmet at 03:03Z: OWB 1461 and HOS 834 remain open unmerged drafts (heads 41357187 / 0d0cc6f7 unchanged); OWB 1464, HOS 835, HOS 837 also still open. J4141 kept blocked with wait recorded (recheck J4174), next check 2026-11-30T09:00Z.)
 - J4173 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. channel:audit 80/0 errors (46 public); videos.list 02:46Z 51 active (46 public, 5 scheduled): 0 paid, 0 MFK, 0 /go/, 0 broken links; chapters 10/10 pass. Studio not reopened (J4090 + J4094/J4143 read-backs carried; 4sYTV_rQcqs Related left to its first-day check). Record: HOS PR #840 for Chief review. No YouTube changes.)
 - J4172 done: Verify condition for J3023 (Condition unmet: PR #1390 (head 04efcac19a) still OPEN at 2026-11-30T02:38Z, mergedAt null, no reviews/comments, head not in origin/main. J3023 kept waiting (type input) with recheck at 2026-11-30T08:40Z.)
 - J4171 done: Verify condition for J3871 (done)
@@ -112,15 +112,3 @@ Recently finished:
 - J4166 done: WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) (015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean)
 - J4165 done: Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477) (done)
 - J4164 done: Studio: first-48-hour impressions and click rate for every published Orbit and HOS long (Score tab calibration) (First-48h Studio reads (impressions, click rate, views) for 19 Orbit + 8 History of Science longs in 05_Analytics/{owb,hos}/studio_read.json; scorecard reads every registered channel and fills the published table; 13 tests pass. Draft PR #1478 for the Chief to review and merge.)
-- J4162 done: First-day check at 6 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) ("What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) · Orbit With Ben · long · went live Sun 29 Nov 18:00 London
-At 6 h: views 2 · Studio rank 2 of 10 · impressions 48 · click rate 0.0% · average viewed 41.0%
-Usual for this channel: click rate 2.2%, average viewed 14.5%
-
-Verdict: AHEAD
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
