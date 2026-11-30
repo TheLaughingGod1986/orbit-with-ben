@@ -392422,22 +392422,27 @@
           "at": "2026-11-30T23:08Z",
           "by": "macbook-2",
           "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-11-30T23:09Z",
+          "by": "macbook-2",
+          "what": "step 2 of 5 done"
         }
       ],
-      "remaining_action": "Parsing pedestal_vo_v06b word timings and creating branch macbook/J4240",
+      "remaining_action": "Rendering baseline 12 code maps locally and fixing M1/M2/M5/M7/M9/M10 defects from PR #245",
       "due": "2026-12-06T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-30T23:08Z",
+        "at": "2026-11-30T23:09Z",
         "by": "macbook-2",
         "plan": [
-          "Parse v06b word timings",
-          "Verify 41 IWM archive photos",
-          "Build & validate shot plan",
-          "Draw & check code maps",
-          "Assemble cut or checkpoint PR"
+          "Inspect checkpoint 2 & map defects",
+          "Fix all 12 maps & visually verify",
+          "Audit shot plan & claims locks",
+          "Write assembly, score & QA scripts",
+          "Push checkpoint 3 PR & report"
         ]
       },
       "taskKeys": [
