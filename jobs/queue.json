@@ -391137,9 +391137,14 @@
           "at": "2026-11-30T18:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T18:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Parked for Chief review and merge of OWB PR #1499 and WW2 PR #239",
+      "remaining_action": "Read J4229 history and check its predecessor",
       "kind": "review",
       "recheck_of": "J4229",
       "due": "2026-11-30T19:00:06+00:00",
@@ -391157,8 +391162,11 @@
         "of": 3,
         "at": "2026-11-30T18:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4229 and its predecessor",
+          "Verify gates and approvals",
+          "Record recheck and finish"
+        ]
       }
     }
   ],
