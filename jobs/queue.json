@@ -1,5 +1,5 @@
 {
-  "next_id": 4233,
+  "next_id": 4234,
   "jobs": [
     {
       "id": "J0001",
@@ -382020,6 +382020,11 @@
           "at": "2026-11-30T14:46Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T18:30:00Z"
+        },
+        {
+          "at": "2026-11-30T18:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J4233"
         }
       ],
       "remaining_action": "Await independent core repair review and merge, then Chief SAR policy approval",
@@ -382045,10 +382050,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified 2026-11-30T14:44Z (J4220): core repair PRs OWB#1464 (daf85f5e) and HOS#835 (33e97ef9) remain OPEN, unmerged, 0 reviews/comments; J4131 remains blocked awaiting Claude independent review (chief_relay status shows Claude DOWN until 2026-11-30T17:50:00Z; elected Chief Codex authored J4127 and may not self-approve). SAR PRs OWB#1461 (41357187) and HOS#834 (0d0cc6f7) remain OPEN drafts, unmerged, 0 reviews/comments; J4124 HOLD remains. Displayed checks are COMPLETED/SUCCESS except explicitly SKIPPED OWB core checks and HOS desk reopen checks. J4141 v05 repair (HOS#837 15a45c8b OPEN) and J3871 remain blocked awaiting merged SAR policy; original v04 FAIL unchanged. Requires independent core approval/merge and elected-Chief SAR re-review/approval before reopening.",
-        "check_at": "2026-11-30T18:30:00Z",
+        "check_at": "2026-11-30T19:47:10+00:00",
         "last_recheck": "J4220",
         "checked_at": "2026-11-30T14:46:03+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4233"
       }
     },
     {
@@ -391343,6 +391349,37 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J4233",
+      "title": "Verify condition for J4122",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4122: Verified 2026-11-30T14:44Z (J4220): core repair PRs OWB#1464 (daf85f5e) and HOS#835 (33e97ef9) remain OPEN, unmerged, 0 reviews/comments; J4131 remains blocked awaiting Claude independent review (chief_relay status shows Claude DOWN until 2026-11-30T17:50:00Z; elected Chief Codex authored J4127 and may not self-approve). SAR PRs OWB#1461 (41357187) and HOS#834 (0d0cc6f7) remain OPEN drafts, unmerged, 0 reviews/comments; J4124 HOLD remains. Displayed checks are COMPLETED/SUCCESS except explicitly SKIPPED OWB core checks and HOS desk reopen checks. J4141 v05 repair (HOS#837 15a45c8b OPEN) and J3871 remain blocked awaiting merged SAR policy; original v04 FAIL unchanged. Requires independent core approval/merge and elected-Chief SAR re-review/approval before reopening.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4122 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T18:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T18:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await independent core repair review and merge, then Chief SAR policy approval",
+      "kind": "review",
+      "recheck_of": "J4122",
+      "due": "2026-11-30T19:47:10+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
