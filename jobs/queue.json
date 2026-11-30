@@ -390295,9 +390295,14 @@
           "at": "2026-11-30T15:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T15:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the SAR rule update so the repaired apple Short can pass its final picture check",
+      "remaining_action": "Checking whether J4122 SAR PRs OWB 1461 / HOS 834 have merged",
       "kind": "review",
       "recheck_of": "J4141",
       "due": "2026-11-30T16:12:24+00:00",
@@ -390315,9 +390320,15 @@
         "of": 3,
         "at": "2026-11-30T15:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check PR states",
+          "Decide condition",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
