@@ -384211,15 +384211,20 @@
           "at": "2026-11-30T01:07Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Reader found: Studio Advanced mode's own totals query (yta_web/join), read-only, per video's first two Pacific dates"
+        },
+        {
+          "at": "2026-11-30T01:09Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Read 19 Orbit + 8 History of Science longs, all HTTP 200 on the right channel; no 48h figure above lifetime"
         }
       ],
-      "remaining_action": "Reading Orbit and History of Science Studio for 27 longs",
+      "remaining_action": "Writing the two read files, wiring them into the scorecard, running its test",
       "due": "2026-12-03T18:00:00Z",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-30T01:07Z",
+        "at": "2026-11-30T01:09Z",
         "by": "claudecode",
         "plan": [
           "Find the videos and the reader",
@@ -384228,10 +384233,11 @@
           "Wire into the scorecard and test",
           "Open the pull request"
         ],
-        "note": "Reader found: Studio Advanced mode's own totals query (yta_web/join), read-only, per video's first two Pacific dates"
+        "note": "Read 19 Orbit + 8 History of Science longs, all HTTP 200 on the right channel; no 48h figure above lifetime"
       },
       "taskKeys": [
-        "OWB:027"
+        "OWB:027",
+        "HOS:007"
       ]
     },
     {
