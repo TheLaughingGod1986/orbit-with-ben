@@ -389126,18 +389126,23 @@
           "at": "2026-11-30T12:55Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: First rehearsal hung at 12:41 (cat-file pipe deadlock, 0% CPU); killed, fixed feeder thread (rehearse.py 768cf634, old kept as rehearse.v1-deadlock.py), restarted 12:57 in tmux j4212-rehearsal, scanning at 100% CPU"
+        },
+        {
+          "at": "2026-11-30T12:57Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Rehearsal done: 0 matches after (9,177 before), 1,596 refs equal, 3,300 commits mapped/0 dropped, fsck ok, main tree unchanged; PR561 2/58 pins differ only from 3 post-pin source commits (pinned commit 58/58 preserved). 63 PRs: unique, 0 content hits. Evidence HOS PR844."
         }
       ],
-      "remaining_action": "Fresh private filter rehearsal running (restarted after deadlock fix); then publish evidence PR and Support draft",
+      "remaining_action": "Chief: accept evidence (HOS PR844), rule on PR561 drift, dispose 63 PRs, set window",
       "due": "2026-12-01T07:30:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Back up and rehearse the History of Science repository cleanup before its planned window",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-30T12:55Z",
+        "at": "2026-11-30T12:57Z",
         "by": "claudecode",
         "plan": [
           "PR inventory",
@@ -389146,7 +389151,7 @@
           "Ops, drain and Support draft",
           "Evidence for Chief"
         ],
-        "note": "First rehearsal hung at 12:41 (cat-file pipe deadlock, 0% CPU); killed, fixed feeder thread (rehearse.py 768cf634, old k"
+        "note": "Rehearsal done: 0 matches after (9,177 before), 1,596 refs equal, 3,300 commits mapped/0 dropped, fsck ok, main tree unc"
       },
       "taskKeys": [
         "HOS:000"
