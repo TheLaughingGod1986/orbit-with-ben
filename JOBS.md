@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J4165.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
-| J4165 | mini | claimed | claudecode | 2026-11-30T01:27Z | Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477) |  |
 
 Recently finished:
 
+- J4165 done: Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477) (done)
 - J4164 done: Studio: first-48-hour impressions and click rate for every published Orbit and HOS long (Score tab calibration) (First-48h Studio reads (impressions, click rate, views) for 19 Orbit + 8 History of Science longs in 05_Analytics/{owb,hos}/studio_read.json; scorecard reads every registered channel and fills the published table; 13 tests pass. Draft PR #1478 for the Chief to review and merge.)
 - J4162 done: First-day check at 6 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) ("What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) · Orbit With Ben · long · went live Sun 29 Nov 18:00 London
 At 6 h: views 2 · Studio rank 2 of 10 · impressions 48 · click rate 0.0% · average viewed 41.0%
@@ -122,4 +122,3 @@ Carry forward
 - J4157 done: Verify condition for J3760 (Condition for J3760 not met at 22:03Z 29 Nov: HOS PR #832 OPEN, 0 reviews, 0 comments (last update 14:49Z); no reply on desk #694 to 7257618667, no Chief keep/retake marks on rows 49/63. J3760 kept blocked; wait recorded (type input, recheck J4157), next check 2026-11-30T04:05Z. Nothing spent, nothing reminted.)
 - J4156 done: Verify condition for J4131 (Condition unmet: relay confirms Claude down until 30 Nov 07:50 UTC. J4131 remains blocked for=claude, next check 30 Nov 07:55 UTC, recheck J4156. No independent approval or merge.)
 - J4154 done: J4151: apply Gliese series end screen and description fixes (done)
-- J4153 done: J4151: publish finished Chief ruling and audit evidence (Published J4151 Chief ruling: PR1474 (codex/j4151-chief @6a45010) squash-merged as a8c1b52 after private-data review (3 prose files, public IDs only). Audit evidence PR1473 reviewed at unchanged head 841dd2c, clean, squash-merged as 2b66dc1; qualifications published alongside in REVIEW.md. No CI checks exist on these data-only PRs; main is unprotected. No YouTube edits, media or spend. J4151 audit is complete, repairs still pending (J4154 open, J4155 public hold to 6 Dec). J4151 is blocked by claudecode, so jobs.py refuses a worker done: handed back to Chief codex for queue closure.)
