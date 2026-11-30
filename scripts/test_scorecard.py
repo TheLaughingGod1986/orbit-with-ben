@@ -75,12 +75,21 @@ class StudioReads(unittest.TestCase):
 
     def test_the_repo_reads_cover_every_published_long(self):
         tracker = json.loads((scorecard.ROOT / scorecard.TRACKER).read_text())
-        reads = {slug: json.loads((scorecard.ROOT / rel).read_text()).get("videos", {})
-                 for slug, rel in scorecard.studio_reads().items() if (scorecard.ROOT / rel).exists()}
+        import channels
+
+        def read_file(slug, rel):
+            """The channel's Studio read: in this checkout, or in the channel's own checkout once the channels are
+            separate repos (the split layout, J2621). None when neither has it."""
+            for base in (scorecard.ROOT, channels.checkout(slug)):
+                if base and (pathlib.Path(base) / rel).exists():
+                    return pathlib.Path(base) / rel
+            return None
+        files = {slug: read_file(slug, rel) for slug, rel in scorecard.studio_reads().items()}
+        reads = {slug: json.loads(f.read_text()).get("videos", {}) for slug, f in files.items() if f}
         for ch in tracker.get("channels") or []:
-            if ch.get("channel") not in ("owb", "hos"):
+            if ch.get("channel") not in ("owb", "hos") or not files.get(ch["channel"]):
                 continue
-            read_at = json.loads((scorecard.ROOT / scorecard.studio_reads()[ch["channel"]]).read_text()).get("readAt", "")
+            read_at = json.loads(files[ch["channel"]].read_text()).get("readAt", "")
             for v in ch.get("videos") or []:
                 # only longs published two days before the read: a newer long has no 48-hour window yet, so the
                 # tracker gaining a video never breaks this test before the next read
