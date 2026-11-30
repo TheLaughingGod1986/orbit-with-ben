@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | claimed | gemini | 2026-11-30T04:05Z | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4171 | mini | open | – | – | review · Verify condition for J3871 |  |
+| J4171 | mini | claimed | claudecode | 2026-11-30T04:07Z | review · Verify condition for J3871 |  |
 
 Recently finished:
 
