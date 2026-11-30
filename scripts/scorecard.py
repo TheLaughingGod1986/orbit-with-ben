@@ -127,8 +127,10 @@ def prediction(v: str, result: str | None) -> str | None:
     return "as predicted" if rank >= want else "worse than predicted"
 
 
-def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
+def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | None = None) -> dict:
     score = item.get("score") or {}
+    if airs is not None and item.get("id") in airs:   # the board's own date for the film wins over the ledger's copy
+        item = {**item, "air": airs[item["id"]] or ""}
     checks = [c for c in (item.get("laneChecks") or []) if isinstance(c, dict)]
     last = checks[-1] if checks else None
     pts = gates(score, rules, last)
@@ -148,7 +150,7 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
         "channelName": channel_name(item.get("channel", "")),
         "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
         "air": air, "aired": aired, "videoId": item.get("videoId", ""),
-        "stage": "idea" if not air else "out" if aired else "upcoming",
+        "stage": ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
         "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
@@ -248,7 +250,9 @@ def published(root: pathlib.Path) -> list[dict]:
     return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
 
 
-def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
+def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | None = None) -> dict:
+    """`airs`: {film key ("WW2:015"): air date or "" for no date}, from the board's tracker, so the Score tab follows
+    every re-plan without a ledger edit (Ben, 30 Nov: "in some form of order")."""
     today = today or dt.datetime.now(dt.timezone.utc).date()
     ledger = _read(root / LEDGER)
     if not isinstance(ledger, dict):
@@ -256,7 +260,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
                 "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
     rules = {**RULES, **(ledger.get("rules") or {})}
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
-    items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
     add_estimates(items)
     pub = published(root)

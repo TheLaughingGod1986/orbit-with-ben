@@ -182,6 +182,20 @@ class Build(unittest.TestCase):
         scorecard.add_estimates(four)
         self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
 
+    def test_board_dates_win_and_a_film_with_no_date_is_held(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"items": [
+                {"id": "WW2:015", "channel": "ww2", "film": "015", "air": "2026-12-29", "score": {"searchMonthly": 21000, "competition": 40, "busyPerDay": 2}},
+                {"id": "WW2:017", "channel": "ww2", "film": "017", "air": "2026-12-08", "score": {"searchMonthly": 21000, "competition": 63, "busyPerDay": 5}},
+                {"id": "HOS:x", "channel": "hos", "title": "An idea", "score": {"searchMonthly": 9000, "competition": 40, "busyPerDay": 1}}]}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30), airs={"WW2:015": "2026-12-08", "WW2:017": ""})
+        by = {i["id"]: i for i in data["items"]}
+        self.assertEqual((by["WW2:015"]["air"], by["WW2:015"]["stage"]), ("2026-12-08", "upcoming"))
+        self.assertEqual(by["WW2:017"]["stage"], "held")
+        self.assertEqual(by["HOS:x"]["stage"], "idea")
+
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:
             data = scorecard.build(pathlib.Path(d))
