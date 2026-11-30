@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
 | J4192 | mini | open | – | – | review · Verify condition for J4151 |  |
-| J4193 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4193 | mini | claimed | macbook-2 | 2026-11-30T11:12Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
