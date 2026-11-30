@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | claimed | gemini | 2026-11-30T04:05Z | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4171 | mini | claimed | claudecode | 2026-11-30T04:07Z | review · Verify condition for J3871 |  |
 
 Recently finished:
 
+- J4171 done: Verify condition for J3871 (done)
 - J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
 - J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
 - J4167 done: WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order (Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean)
@@ -123,4 +123,3 @@ Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J4161 done: Verify condition for J4113 (UNMET: no Chief PASS/FIX on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412) in thread through #7264926289 (2026-11-30T00:03Z), no new J4113 review file/PR/Chief job; NAS mp4 unchanged. J4113 kept blocked, wait renewed with --recheck J4161, check 2026-11-30T08:00Z (2a2995e231).)
 - J4160 done: Verify condition for J3964 (done)
-- J4159 done: Verify condition for J4126 (Condition met: J4126 evidence a41275ed76 inspected whole (no secrets/emails/URLs; local paths only, as on main), already on origin, draft PR #1468 open. jobs.py reopen refused for worker; recorded via wait J4126 --recheck J4159. Chief: release J4126 hold and mark done; merge or keep #1468 at your call.)
