@@ -1,18 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T06:43:56Z",
+  "updatedAt": "2026-11-30T06:45:44Z",
   "watchlistTotal": 88,
-  "farmFilteredCount": 166,
-  "weeklyReport": "05_Analytics/market/weekly/2026-11-25.md",
+  "farmFilteredCount": 271,
+  "weeklyReport": "05_Analytics/market/weekly/2026-11-30.md",
   "quota": {
-    "date": "2026-11-25",
-    "used": 536,
+    "date": "2026-11-30",
+    "used": 133,
     "cap": 1500,
-    "remaining": 964,
     "by_endpoint": {
-      "channels.list": 8,
-      "playlistItems.list": 354,
-      "videos.list": 174
+      "channels.list": 2,
+      "playlistItems.list": 88,
+      "videos.list": 43
     }
   },
   "niches": {
@@ -35,32 +34,94 @@
       "channel": "Field Order History",
       "watchlist": 30,
       "rising": 15,
-      "breakouts": 2
+      "breakouts": 15
     }
   },
   "patterns": {
-    "count": 5,
+    "count": 18,
     "title_openers": [
       {
         "key": "searched_name",
         "label": "Searched subject first",
+        "count": 13,
+        "pct": 72.2
+      },
+      {
+        "key": "other",
+        "label": "Other opener",
         "count": 3,
-        "pct": 60.0
+        "pct": 16.7
       },
       {
         "key": "how_why",
         "label": "How / Why opener",
         "count": 2,
-        "pct": 40.0
+        "pct": 11.1
       }
     ],
-    "thumbnail_traits": [],
-    "avg_word_count": 8.8,
-    "pct_searched_name": 60.0,
-    "pct_how_why": 40.0,
-    "pct_has_number": 40.0
+    "thumbnail_traits": [
+      {
+        "label": "Dark grade",
+        "count": 14,
+        "pct": 77.8
+      },
+      {
+        "label": "Normal grade",
+        "count": 3,
+        "pct": 16.7
+      },
+      {
+        "label": "Bright grade",
+        "count": 1,
+        "pct": 5.6
+      },
+      {
+        "label": "Avg 168px subject fill 38.7%",
+        "count": 18,
+        "pct": null
+      }
+    ],
+    "avg_word_count": 9.3,
+    "pct_searched_name": 72.2,
+    "pct_how_why": 11.1,
+    "pct_has_number": 38.9
   },
   "breakouts": [
+    {
+      "videoId": "GCkqt-f0ZUg",
+      "niche": "ww2",
+      "format": "long",
+      "title": "The 'Machine Gun' American Cruiser Credited With Sinking A Japanese Heavy Cruiser Off Guadalcanal",
+      "thumbnail": "https://i.ytimg.com/vi/GCkqt-f0ZUg/hqdefault.jpg",
+      "channel": "American Naval History",
+      "channelId": "UCJc8uBU1wusMGf2lUlq338w",
+      "subscribers": 1110,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T23:50:02Z",
+      "ageHours": 54.9,
+      "views": 10713,
+      "viewsPerHour": 195.1,
+      "channelMedian": 942.5,
+      "multiple": 11.37,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order long: archive-photo + code-map engineering/logistics breakdown of 'The 'Machine Gun' American Cruiser Credited With' (searched name first, <=50 chars, distinct wording).",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 14
+      },
+      "thumbTags": {
+        "grade": "bright",
+        "fillPct": 89.6,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
     {
       "videoId": "YuE19s4h5eU",
       "niche": "owb",
@@ -72,11 +133,11 @@
       "subscribers": 1730000,
       "tier": "benchmark",
       "publishedAt": "2026-11-22T22:00:19Z",
-      "ageHours": 56.7,
-      "views": 1131139,
-      "viewsPerHour": 19940.1,
-      "channelMedian": 239431.0,
-      "multiple": 4.72,
+      "ageHours": 152.7,
+      "views": 1641035,
+      "viewsPerHour": 10744.6,
+      "channelMedian": 288970.5,
+      "multiple": 5.68,
       "reasons": [
         "3x_median_24h"
       ],
@@ -89,8 +150,8 @@
         "words": 9
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 50.6,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -124,8 +185,43 @@
         "words": 9
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 80.1,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "TRkQvigtdHo",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the Bf 109 – The Most-Built Fighter Ever",
+      "thumbnail": "https://i.ytimg.com/vi/TRkQvigtdHo/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-24T04:00:21Z",
+      "ageHours": 146.7,
+      "views": 1374,
+      "viewsPerHour": 9.4,
+      "channelMedian": 17.0,
+      "multiple": 80.82,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 27.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -142,11 +238,11 @@
       "subscribers": 2690,
       "tier": "rising",
       "publishedAt": "2026-11-21T15:12:23Z",
-      "ageHours": 87.5,
-      "views": 7793,
-      "viewsPerHour": 89.0,
-      "channelMedian": 139.5,
-      "multiple": 55.86,
+      "ageHours": 159.5,
+      "views": 8705,
+      "viewsPerHour": 54.6,
+      "channelMedian": 214.5,
+      "multiple": 40.58,
       "reasons": [
         "3x_median_24h"
       ],
@@ -159,29 +255,169 @@
         "words": 9
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 24.4,
         "words": null,
         "hasFace": null,
         "subject": null
       }
     },
     {
-      "videoId": "TRkQvigtdHo",
+      "videoId": "AN_wh-LOdss",
       "niche": "ww2",
       "format": "short",
-      "title": "POV: Inside the Bf 109 – The Most-Built Fighter Ever",
-      "thumbnail": "https://i.ytimg.com/vi/TRkQvigtdHo/hqdefault.jpg",
+      "title": "POV: Inside HMS Hood, The Pride of the Royal Navy",
+      "thumbnail": "https://i.ytimg.com/vi/AN_wh-LOdss/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 641,
+      "subscribers": 611,
       "tier": "rising",
-      "publishedAt": "2026-11-24T04:00:21Z",
-      "ageHours": 26.7,
-      "views": 1207,
-      "viewsPerHour": 45.2,
-      "channelMedian": 131.5,
-      "multiple": 9.18,
+      "publishedAt": "2026-11-23T19:00:35Z",
+      "ageHours": 131.7,
+      "views": 423,
+      "viewsPerHour": 3.2,
+      "channelMedian": 17.0,
+      "multiple": 24.88,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 26.4,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "IBUxb_vYzn0",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Battleship That Made Every Other Battleship Obsolete",
+      "thumbnail": "https://i.ytimg.com/vi/IBUxb_vYzn0/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T23:00:32Z",
+      "ageHours": 31.7,
+      "views": 399,
+      "viewsPerHour": 12.6,
+      "channelMedian": 17.0,
+      "multiple": 23.47,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Battleship That Made Every Other Battleship', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 8
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 33.0,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "Nw2qeCbGk-0",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the Bf 109, The Most-Built Fighter Ever",
+      "thumbnail": "https://i.ytimg.com/vi/Nw2qeCbGk-0/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T19:00:31Z",
+      "ageHours": 59.7,
+      "views": 385,
+      "viewsPerHour": 6.4,
+      "channelMedian": 17.0,
+      "multiple": 22.65,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 9
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 42.5,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "zwHCOdqQwJo",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the Comet, The First Jetliner Ever Built",
+      "thumbnail": "https://i.ytimg.com/vi/zwHCOdqQwJo/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 624,
+      "tier": "rising",
+      "publishedAt": "2026-11-22T04:00:09Z",
+      "ageHours": 122.7,
+      "views": 317,
+      "viewsPerHour": 2.6,
+      "channelMedian": 17.0,
+      "multiple": 18.65,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 9
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 32.6,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "EtaFAFgZt2I",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the V-2, The First Rocket to Reach Space",
+      "thumbnail": "https://i.ytimg.com/vi/EtaFAFgZt2I/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-23T23:00:26Z",
+      "ageHours": 127.7,
+      "views": 211,
+      "viewsPerHour": 1.7,
+      "channelMedian": 17.0,
+      "multiple": 12.41,
       "reasons": [
         "3x_median_24h"
       ],
@@ -194,8 +430,253 @@
         "words": 10
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 28.3,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "4Iy58LBEl3A",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Pov: The Tank That Shoots Down the Missile Before It Hits",
+      "thumbnail": "https://i.ytimg.com/vi/4Iy58LBEl3A/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T05:22:13Z",
+      "ageHours": 73.4,
+      "views": 172,
+      "viewsPerHour": 2.3,
+      "channelMedian": 17.0,
+      "multiple": 10.12,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Pov', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "normal",
+        "fillPct": 56.8,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "oBrRjMlpA14",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Do You Know the Bomber That Flew 16 Hours to One Runway?",
+      "thumbnail": "https://i.ytimg.com/vi/oBrRjMlpA14/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T19:00:25Z",
+      "ageHours": 35.7,
+      "views": 126,
+      "viewsPerHour": 3.5,
+      "channelMedian": 17.0,
+      "multiple": 7.41,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Do You Know the Bomber That Flew', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": true,
+        "words": 12
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 26.9,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "RxEiWyEmDpc",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the A-10 Warthog, A Plane Built Around One Gun",
+      "thumbnail": "https://i.ytimg.com/vi/RxEiWyEmDpc/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-25T09:00:28Z",
+      "ageHours": 117.7,
+      "views": 121,
+      "viewsPerHour": 1.0,
+      "channelMedian": 17.0,
+      "multiple": 7.12,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 23.3,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "Ij-iLv0sxqg",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the Seawolf, Too Good to Afford",
+      "thumbnail": "https://i.ytimg.com/vi/Ij-iLv0sxqg/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 624,
+      "tier": "rising",
+      "publishedAt": "2026-11-22T09:00:10Z",
+      "ageHours": 117.7,
+      "views": 111,
+      "viewsPerHour": 0.9,
+      "channelMedian": 17.0,
+      "multiple": 6.53,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 8
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 12.5,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "F6AC8PkRjqQ",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV:This Jeep-Mounted Gun Fired A Nuclear Bomb",
+      "thumbnail": "https://i.ytimg.com/vi/F6AC8PkRjqQ/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-26T04:00:39Z",
+      "ageHours": 98.7,
+      "views": 105,
+      "viewsPerHour": 1.1,
+      "channelMedian": 17.0,
+      "multiple": 6.18,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 7
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 54.5,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "IRs2KsBRVUg",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV:The fork tailed devil",
+      "thumbnail": "https://i.ytimg.com/vi/IRs2KsBRVUg/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T01:20:29Z",
+      "ageHours": 53.4,
+      "views": 84,
+      "viewsPerHour": 1.6,
+      "channelMedian": 17.0,
+      "multiple": 4.94,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 4
+      },
+      "thumbTags": {
+        "grade": "normal",
+        "fillPct": 42.0,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "GDkprFHedNY",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Russian Bombers Just Landed in Vietnam. This One Flew in 1952",
+      "thumbnail": "https://i.ytimg.com/vi/GDkprFHedNY/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-29T04:00:08Z",
+      "ageHours": 26.7,
+      "views": 75,
+      "viewsPerHour": 2.8,
+      "channelMedian": 17.0,
+      "multiple": 4.41,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Russian Bombers Just Landed in Vietnam. This', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 21.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -229,8 +710,8 @@
         "words": 7
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 25.3,
         "words": null,
         "hasFace": null,
         "subject": null

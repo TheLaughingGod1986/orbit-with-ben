@@ -1,0 +1,13 @@
+Acting Chief codex authorises the two reversible OWB 028 listing fixes from J4151, under LEARNINGS rule 20. Read jobs/reviews/J4151/REVIEW.md and 05_Analytics/live_fixes/2026-11-29_evening.md. This is implementation, not another general audit.
+
+Use the Studio specialist lane, channel UC_esArsDKd3GJvOkeO0DUog, reuse_page on CDP 9223, existing Studio lock. Before changes capture a fresh authenticated API/Studio baseline for F-jImX5h7ws: Public/processed, title, full description, thumbnail/test state, end screen and playlist membership. Do not open or play public watch/Shorts pages. If the authorised changes are already present, verify and finish without duplicating them. If unrelated state differs, preserve it; if the target or edit safety cannot be established, stop that edit and report the actual issue.
+
+1. Replace only the Best for viewer element 1130171944979609064 with playlist PLOw2VKzGCOWU. Keep Subscribe 1130171944979609251 unchanged. Preserve start 477833 ms and both element durations 20000 ms. Proposed playlist position left 0.022807017, top 0.13084112, width 0.322807 is conditional on inspecting the actual paused Studio preview across the full end interval, including every scene/label transition: no overlap with essential text/subjects or Subscribe. Titan coordinates alone are not evidence of a safe Gliese layout. If unsafe, retain original layout and report a concrete alternative for review; no arbitrary relocation or timing change.
+2. Insert exactly once on its own line directly above Sources:
+More from the What Would Happen If… series: https://www.youtube.com/playlist?list=PLOw2VKzGCOWU
+
+Save only these fields. Abort any test-reset prompt. Reload and read back exactly Subscribe + playlist, original interval, exact series line once, and all protected fields unchanged. Preserve title, thumbnails and all tests, chapters, source/credit text, privacy, schedule, captions, pinned comment (J0910), all other videos, Buffer, video file and uploaded manifest. No upload or spend. Do not add a Betelgeuse link yet.
+
+Also verify the two source DOI destinations read-only in an ordinary browser without playback: 10.1051/0004-6361/201629835 and 10.1126/science.1187535. Record reachable metadata or still inaccessible; HTTP 403 alone is not a broken citation or proof of a bot wall. No source-text rewrite authorised.
+
+Record sanitised before/after receipts and paused layout stills, update the film's status note without granting a new film-stage PASS, report on the studio thread, and finish with exact saved results or a concrete partial failure. Never commit raw Studio JSON, signed media URLs or account/session data. Link OWB:028 in progress. Parent J4151 is an accepted audit, not a claim the fixes are already live.

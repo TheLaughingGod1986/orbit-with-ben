@@ -575,7 +575,7 @@ def ben_gate(text: str) -> bool:
     return bool(BEN_GATE.search(str(text or "")))
 
 
-def set_wait(job, agent, at, hold, action="", recheck=""):
+def set_wait(job, agent, at, hold, action="", recheck="", verifier=False):
     if not str(agent or "").strip():
         raise ValueError("A non-empty --agent is required")
     if hold.get("type") == "ben" and not ben_gate(str(hold.get("condition") or "")):
@@ -588,7 +588,10 @@ def set_wait(job, agent, at, hold, action="", recheck=""):
         _mine(job,agent)
     if job.get("status") not in ("claimed", "blocked"):
         raise ValueError("A hold can only be recorded on a claimed or blocked job")
-    if agent != "relay" and job.get("by") != agent and not chief_relay.elected_for(agent, at, job):
+    # `verifier`: the agent holding this job's own verification task (recheck_of) records that the condition is still
+    # unmet. That keeps the hold and only moves its next check; releasing a hold stays the Chief's. 27 Nov 2026: every
+    # UNMET verification (89 in three days) was parked for the Chief because only the Chief could record it.
+    if agent != "relay" and job.get("by") != agent and not verifier and not chief_relay.elected_for(agent, at, job):
         raise ValueError("Only the holder or elected Chief may update this hold")
     condition = str(hold.get("condition") or "").strip()
     check = workflow.normalize_due(hold.get("check_at"))
@@ -607,7 +610,7 @@ def set_wait(job, agent, at, hold, action="", recheck=""):
     if recheck:
         if workflow.timestamp(check) <= at:
             raise ValueError("A verification retry needs a future --check-at")
-        if not chief_relay.elected_for(agent, at, job):
+        if not verifier and not chief_relay.elected_for(agent, at, job):
             raise ValueError("Only the elected Chief may record a condition check")
         value.update(last_recheck=recheck,checked_at=at.isoformat(),checked_by=agent)
     if job.get("status") == "claimed":
@@ -822,11 +825,16 @@ def can_any_mini_claim(data, job, at, memo: dict | None = None):
 
     role = workflow.role_job(job)
     chain = chief_relay.job_chain(job) if role else None
-    chief = once(("chief", chain), lambda: chief_relay.acting(at, chain)[1]) if role else ""
-    actors = [chief] if role else [job["for"]] if job.get("for") else routing.MINI_WORKERS
+    acted = once(("chief", chain), lambda: chief_relay.acting(at, chain)) if role else None
+    chief = acted[1] if role else ""
+    # J3966: a cloud Chief's Mini role job is claimable by its delegated Chief on the Mini (same acting() result).
+    delegate = once(("delegate", chain, job.get("id")),
+                    lambda: chief_relay.delegate_for(at, job, acted)[0]) if role else ""
+    actors = [chief, delegate] if role else [job["for"]] if job.get("for") else routing.MINI_WORKERS
     execution = once("execution", lambda: chief_relay.current_execution(at))
     capabilities = once("capabilities", chief_relay.worker_capabilities)
-    return any(actor and workflow.claimable(job, data["jobs"], at, actor, chief, MINI_NEEDS, execution, capabilities)
+    return any(actor and workflow.claimable(job, data["jobs"], at, actor, actor if role else chief, MINI_NEEDS,
+                                            execution, capabilities)
                for actor in actors)
 
 
@@ -954,8 +962,10 @@ def do_next(data: dict, agent: str, can: set[str], at: dt.datetime, eta_min: int
     if job.get("by") == agent and job["status"] == "claimed":
         return job
     took, prev = stalled(job, at), job.get("by", "")
+    delegate = chief_relay.delegated_from(agent, at, job)
     job.update(status="claimed", by=agent, since=studio.iso(at), eta=studio.iso(at + dt.timedelta(minutes=eta_min or job.get("eta_min") or DEFAULT_ETA)))
-    log(job, at, agent, f"claimed (took over a stalled claim by {prev})" if took else "claimed")
+    line = f"claimed (took over a stalled claim by {prev})" if took else "claimed"
+    log(job, at, agent, line + (f"; delegated_from: {delegate}" if delegate else ""))
     return job
 
 
@@ -1396,7 +1406,10 @@ def publish_board() -> None:
     whenever a job moves). Fire-and-forget: it never blocks the job or changes its exit code. Off with BOARD_PUBLISH=0,
     and a no-op anywhere without ~/_desk/state (cloud sessions, CI)."""
     script = ROOT / "scripts" / "board_publish.py"
-    if os.environ.get("BOARD_PUBLISH", "1") == "0" or not chief_relay.STATE.is_dir() or not script.exists():
+    # Off by default inside a test process (27 Nov 2026: tests had made ~/_desk/state in a cloud session, so every
+    # queue write there started a real background publish and relay run that launched real agent workers).
+    default = "0" if "unittest" in sys.modules else "1"
+    if os.environ.get("BOARD_PUBLISH", default) == "0" or not chief_relay.STATE.is_dir() or not script.exists():
         return
     try:
         subprocess.Popen([sys.executable, str(script), "--quiet"], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
@@ -1634,10 +1647,12 @@ def main(argv=None) -> int:
             elif args.cmd == "reopen":
                 do_reopen(job, args.agent or "claude", args.note, at)
             elif args.cmd == "wait":
-                if args.recheck and (find(data,args.recheck) or {}).get("recheck_of") != job["id"]:
+                check = find(data, args.recheck) if args.recheck else None
+                if args.recheck and (check or {}).get("recheck_of") != job["id"]:
                     raise ValueError("--recheck must identify this job's verification task")
+                verifier = bool(check and check.get("status") == "claimed" and check.get("by") == args.agent)
                 set_wait(job, args.agent, at, {"type":args.hold_type,"condition":args.condition,"check_at":args.check_at,"requires":args.requires,
-                                                "release":"auto" if args.release_at_time else ""}, args.action, args.recheck)
+                                                "release":"auto" if args.release_at_time else ""}, args.action, args.recheck, verifier=verifier)
             elif args.cmd == "awaits" and args.clear and not args.dropped and job.get("awaits_ben") and (
                     args.ok or job["status"] in ("open", "claimed", "blocked")):
                 # Clearing a held job that goes on = Ben OK'd it (Ben, 25 Oct 14:13): it shows in "Approved, on its
