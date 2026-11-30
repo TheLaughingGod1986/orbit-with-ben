@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4131 | cloud | blocked | codex | – | for claude · chief · Independent review of J4127 paired publishing compatibility repair |  |
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
-| J4151 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4151 | any | claimed | claudecode | 2026-11-30T10:49Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
