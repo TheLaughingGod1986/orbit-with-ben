@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4229 | mini | open (after J4228) | – | – | review · `gemini-argon` · Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) |  |
-| J4230 | mini | open | – | – | studio · First-day check at 6 h: "Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) |  |
+| J4230 | mini | claimed | gemini | 2026-11-30T17:55Z | studio · First-day check at 6 h: "Why Will Gliese 710's Comets Arrive After It Has Gone?" (xvarZP2aYyE) |  |
 
 Recently finished:
 
