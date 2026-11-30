@@ -78,7 +78,7 @@ FULL_EVERY_S = 2 * 60     # a full rebuild at least this often even when no ref 
 CHANNEL_SPARSE = ["/STATUS.md", "/00_Brand/Channel-Setup/kanban/index.html", "/studio-core/CORE_FILES.json"]
 # STUDIO_SPARSE: the studio's own files, read from the repo that carries them.
 STUDIO_SPARSE = ["/scripts/", "/channels/", "/jobs/", "/05_Analytics/kanban/", "/05_Analytics/ai_spend/",
-                 "/05_Analytics/dashboard/data.json", "/05_Analytics/market/board.json",
+                 "/05_Analytics/dashboard/data.json", "/05_Analytics/market/board.json", "/05_Analytics/scorecard/",
                  "/00_Brand/Channel-Setup/social/*/UPLOADS.json"]  # tracker, market intel & social uploads registries
 # A channel that keeps one status file per film also has its upload results beside them (actual schedules,
 # excluding dry runs).
@@ -845,6 +845,7 @@ def run_once(a) -> int:
     add_plan(board, at)
     add_field_order(board)
     add_market(board)
+    add_scorecard(board)
     add_alerts(board, at, dry_run=a.dry_run)
     return finish(a, at, prev, prev_path, key, docs, board, hashes, checks, checks_at, {**checks_meta, **health})
 
@@ -893,6 +894,16 @@ def add_market(board: dict) -> None:
         }
     except (OSError, ValueError):
         board["market"] = {**fallback, "note": "Market intelligence could not be read."}
+
+
+def add_scorecard(board: dict) -> None:
+    """Score tab (Ben, 30 Nov 2026): each video and idea's search, competition and busy score beside its 48-hour result."""
+    try:
+        import scorecard
+        board["scorecard"] = scorecard.build(wt())
+    except Exception as e:  # noqa: BLE001  the board never waits on the score
+        log(f"scorecard not built: {e}")
+        board["scorecard"] = {"schemaVersion": 1, "items": [], "note": "The score could not be read."}
 
 
 def add_plan(board: dict, at: dt.datetime) -> None:

@@ -24,11 +24,11 @@
   const boardFetch = sha => window.__boardUpdates ? window.__boardUpdates(sha, own, fullBoardFetch) : fullBoardFetch(sha);
   const DATA_AT = sha => `https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/${sha}/board.json`;
   const DATA = "https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/board-data/board.json";
-  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["market", "Market", "◈"]];
+  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["market", "Market", "◈"], ["score", "Score", "◎"]];
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
   const POOLS = { elevenlabs: "ElevenLabs", flow: "Flow", vertex: "Vertex", cursor: "Cursor", codex: "Codex" };
-  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all";
+  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all";
   // Videos lane: smart default once per visit unless Ben taps a chip or the hash names a lane (Ben, 7 Nov 2026).
   let videosLaneChosen = false, videosLandingApplied = false;
   const sent = {};  // checkId -> the tick just sent, until board.json shows it
@@ -2544,9 +2544,111 @@
       ${body}`;
   }
 
+  // Score tab (Ben, 30 Nov 2026): every video and idea scored on search, competition and busy (2 points each, out
+  // of 6; needs 6), with each launch's 48-hour result beside its score so we can see whether the score predicts.
+  const SCORE_CH = [["all", "All channels"], ["ww2", "Field Order History"], ["hos", "History of Science"], ["owb", "Orbit"]];
+  const SCORE_VERDICT = { pass: ["green", "Pass"], amber: ["amber", "Amber"], fail: ["red", "Fail"], unscored: ["", "Not scored"] };
+
+  function scoreGate(label, value, pts) {
+    const cls = pts === 2 ? "green" : pts === 1 ? "amber" : pts === 0 ? "red" : "";
+    return `<span class="tag ${cls}">${esc(label)} ${esc(value)}</span>`;
+  }
+
+  function scoreDate(iso) {
+    const d = new Date(String(iso || "").slice(0, 10) + "T12:00:00Z");
+    if (!iso || isNaN(d)) return "";
+    return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  }
+
+  function scoreCard(it) {
+    const p = it.points || {};
+    const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
+    const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
+    const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
+    const when = it.stage === "idea" ? "Idea" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`;
+    const o = it.outcome || {};
+    let result = "";
+    if (it.aired) {
+      if (o.impressions48h != null) {
+        const pcls = it.prediction === "as predicted" ? "green" : it.prediction === "better than predicted" ? "amber" : "red";
+        result = `<div class="mkt-stats">
+          <span><b>${esc(fmtCompact(o.impressions48h))}</b> impressions in 48 h</span>
+          ${o.ctr48h != null ? `<span><b>${esc(o.ctr48h)}%</b> click rate</span>` : ""}
+          ${it.prediction ? `<span class="tag ${pcls}">${esc(it.prediction[0].toUpperCase() + it.prediction.slice(1))}</span>` : ""}
+        </div>`;
+      } else {
+        result = `<div class="mkt-stats"><span>48-hour result pending${o.note ? `: ${esc(o.note)}` : ""}</span></div>`;
+      }
+    } else if (it.expect) {
+      result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
+    }
+    const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    return `<article class="mkt-card score-card">
+      <div class="score-head">
+        <span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>
+        <div class="mkt-head">
+          <h3 class="mkt-title">${esc(it.film ? it.film + " " : "")}${esc(it.title)}</h3>
+          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span></p>
+        </div>
+      </div>
+      <div class="flags score-gates">
+        ${scoreGate("Search", search, p.search)}
+        ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
+        ${scoreGate("Busy", busy, p.busy)}
+      </div>
+      ${result}
+      ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
+    </article>`;
+  }
+
+  function scoreCalibration(c) {
+    const cal = c || {};
+    const by = cal.byVerdict || {};
+    const row = v => {
+      const r = by[v] || {};
+      const [cls, label] = SCORE_VERDICT[v];
+      return `<span><b class="${cls}">${esc(label)}</b> ${r.n ? `${esc(r.n)} launch${r.n === 1 ? "" : "es"}, median ${esc(fmtCompact(r.medianImpressions48h))} impressions` : "no launches yet"}</span>`;
+    };
+    return `<section aria-label="Is the score working">
+      <h2>Is the score working? <span class="n">${esc(cal.n || 0)}</span></h2>
+      <div class="mkt-panel">
+        <p class="meta">Called right: <b>${esc(cal.asPredicted || 0)} of ${esc(cal.n || 0)}</b> launches with a 48-hour read.</p>
+        <div class="mkt-stats">${row("pass")}${row("amber")}${row("fail")}</div>
+        ${cal.note ? `<p class="meta">${esc(cal.note)}</p>` : ""}
+      </div>
+    </section>`;
+  }
+
+  function scoreTab(b) {
+    const sc = (b && b.scorecard) || {};
+    const all = Array.isArray(sc.items) ? sc.items : [];
+    const items = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
+    const upcoming = items.filter(it => it.stage === "upcoming");
+    const out = items.filter(it => it.stage === "out").reverse();
+    const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
+    const count = v => upcoming.concat(ideas).filter(it => it.verdict === v).length;
+    const chips = SCORE_CH.map(([v, label]) => `<button type="button" data-sc="${esc(v)}" class="${scoreCh === v ? "on" : ""}">${esc(label)}</button>`).join("");
+    const section = (title, list, empty) => `<section aria-label="${esc(title)}">
+        <h2>${esc(title)} <span class="n">${list.length}</span></h2>
+        ${list.length ? list.map(scoreCard).join("") : `<p class="empty">${esc(empty)}</p>`}
+      </section>`;
+    return `<div class="top"><h1>Score</h1></div>
+      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. Busy is re-checked 7 days and 2 days before air.</p>
+      <div class="seg">
+        <div><b class="green">${count("pass")}</b><span>Pass</span></div>
+        <div><b class="amber">${count("amber")}</b><span>Amber</span></div>
+        <div><b class="red">${count("fail")}</b><span>Fail</span></div>
+      </div>
+      <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
+      ${scoreCalibration(sc.calibration)}
+      ${section("Coming up", upcoming, all.length ? "Nothing scored is waiting to air on this channel." : (sc.note || "No scores recorded yet."))}
+      ${section("Out: score against result", out, "No scored video has aired on this channel yet.")}
+      ${ideas.length ? section("Ideas", ideas, "") : ""}`;
+  }
+
   function renderTab(tab, b, now) {
     if (!b || !b.tracker) return '<p class="empty">Loading the studio…</p>';
-    return ({ overview, videos, review, agents, schedule: scheduleTab, market }[tab] || overview)(b, now);
+    return ({ overview, videos, review, agents, schedule: scheduleTab, market, score: scoreTab }[tab] || overview)(b, now);
   }
 
   function renderView(b, tab, now, opts) {
@@ -2633,7 +2735,8 @@
       render();
     });
     document.querySelectorAll(".chips button").forEach(btn => btn.onclick = () => {
-      if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
+      if (btn.dataset.sc) scoreCh = btn.dataset.sc;
+      else if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
       else if (btn.dataset.mf === "fmt") marketFormat = btn.dataset.v;
       else if (btn.dataset.f === "ch") filterCh = btn.dataset.v;
       else filterType = filterType === btn.dataset.v ? "all" : btn.dataset.v;

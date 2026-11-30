@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""scorecard.py: the topic score grades search, competition and busy out of 6 and checks itself against launches."""
+import datetime as dt
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import scorecard  # noqa: E402
+
+R = scorecard.RULES
+
+
+class Gates(unittest.TestCase):
+    def test_points(self):
+        self.assertEqual(scorecard.gates({"searchMonthly": 20000, "competition": 45, "busyPerDay": 3}, R),
+                         {"search": 2, "competition": 2, "busy": 2})
+        self.assertEqual(scorecard.gates({"searchMonthly": 6000, "competition": 53, "busyPerDay": 5}, R),
+                         {"search": 1, "competition": 1, "busy": 1})
+        self.assertEqual(scorecard.gates({"searchMonthly": 4000, "competition": 60, "busyPerDay": 7}, R),
+                         {"search": 0, "competition": 0, "busy": 0})
+
+    def test_unmeasured_search_scores_zero_and_unknown_stays_unknown(self):
+        self.assertEqual(scorecard.gates({"searchMonthly": None, "belowFloor": True, "competition": 30, "busyPerDay": 1}, R)["search"], 0)
+        self.assertIsNone(scorecard.gates({"competition": 30, "busyPerDay": 1}, R)["search"])
+
+    def test_big_channel_makes_busy_zero(self):
+        self.assertEqual(scorecard.gates({"searchMonthly": 20000, "competition": 40, "busyPerDay": 1, "bigChannel": True}, R)["busy"], 0)
+
+    def test_lane_check_replaces_busy(self):
+        score = {"searchMonthly": 20000, "competition": 40, "busyPerDay": 1}
+        self.assertEqual(scorecard.gates(score, R, {"busyPerDay": 9})["busy"], 0)
+
+    def test_verdict(self):
+        self.assertEqual(scorecard.verdict({"search": 2, "competition": 2, "busy": 2}, R), (6, "pass"))
+        self.assertEqual(scorecard.verdict({"search": 2, "competition": 1, "busy": 2}, R), (5, "amber"))
+        self.assertEqual(scorecard.verdict({"search": 2, "competition": 2, "busy": 0}, R), (4, "fail"))
+        self.assertEqual(scorecard.verdict({"search": None, "competition": 2, "busy": 2}, R), (None, "unscored"))
+
+    def test_prediction(self):
+        self.assertEqual(scorecard.prediction("pass", "strong"), "as predicted")
+        self.assertEqual(scorecard.prediction("pass", "middling"), "worse than predicted")
+        self.assertEqual(scorecard.prediction("amber", "strong"), "as predicted")
+        self.assertEqual(scorecard.prediction("fail", "flat"), "as predicted")
+        self.assertEqual(scorecard.prediction("fail", "strong"), "better than predicted")
+        self.assertIsNone(scorecard.prediction("pass", None))
+
+
+class Build(unittest.TestCase):
+    def test_build_joins_the_studio_read_and_calibrates(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / "channels/ww2/05_Analytics").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"updatedAt": "x", "items": [
+                {"id": "WW2:001", "channel": "ww2", "film": "001", "title": "A", "air": "2026-11-22", "videoId": "vid1",
+                 "score": {"searchMonthly": 20000, "competition": 45, "busyPerDay": 3}},
+                {"id": "WW2:003", "channel": "ww2", "film": "003", "title": "B", "air": "2026-11-28", "videoId": "vid3",
+                 "score": {"searchMonthly": 60000, "competition": 44, "busyPerDay": 9, "bigChannel": True},
+                 "outcome": {"impressions48h": 40}},
+                {"id": "WW2:015", "channel": "ww2", "film": "015", "title": "C", "air": "2026-12-29",
+                 "score": {"searchMonthly": 21000, "competition": 40, "busyPerDay": 2}},
+                {"id": "HOS:idea", "channel": "hos", "title": "D", "score": {"searchMonthly": 9000, "competition": 40, "busyPerDay": 1}},
+            ]}))
+            (root / scorecard.STUDIO_READS["ww2"]).write_text(json.dumps(
+                {"videos": {"vid1": {"windows": {"48h": {"impressions": 1561, "ctr": 0.9}}}}}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30))
+        by = {i["id"]: i for i in data["items"]}
+        self.assertEqual(by["WW2:001"]["outcome"]["impressions48h"], 1561)
+        self.assertEqual(by["WW2:001"]["prediction"], "as predicted")
+        self.assertEqual(by["WW2:003"]["verdict"], "fail")
+        self.assertEqual(by["WW2:003"]["prediction"], "as predicted")
+        self.assertEqual(by["WW2:015"]["stage"], "upcoming")
+        self.assertEqual(by["HOS:idea"]["stage"], "idea")
+        self.assertEqual(data["calibration"]["n"], 2)
+        self.assertEqual(data["calibration"]["asPredicted"], 2)
+        self.assertEqual(data["items"][-1]["id"], "HOS:idea", "ideas sort after dated films")
+
+    def test_missing_ledger_is_explicit(self):
+        with tempfile.TemporaryDirectory() as d:
+            data = scorecard.build(pathlib.Path(d))
+        self.assertEqual(data["items"], [])
+        self.assertIn("No scores", data["note"])
+
+    def test_the_real_ledger_grades(self):
+        data = scorecard.build()
+        self.assertTrue(data["items"], "the ledger has items")
+        self.assertTrue(all(i["verdict"] in ("pass", "amber", "fail", "unscored") for i in data["items"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
