@@ -392959,22 +392959,28 @@
           "at": "2026-11-30T23:31Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T23:35Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: test_studio_app.cjs + all 11 test_board_*.py pass on c240e1070f"
         }
       ],
-      "remaining_action": "Running board tests on a clean main worktree",
+      "remaining_action": "Building and deploying the board",
       "due": "2026-12-01T09:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T23:31Z",
+        "at": "2026-11-30T23:35Z",
         "by": "claudecode",
         "plan": [
           "Run board tests on clean main",
           "Build",
           "Deploy to Pages",
           "Read back + thread line"
-        ]
+        ],
+        "note": "test_studio_app.cjs + all 11 test_board_*.py pass on c240e1070f"
       }
     },
     {
