@@ -368014,6 +368014,11 @@
           "at": "2026-11-30T03:16Z",
           "by": "relay",
           "what": "condition verification queued: J4175"
+        },
+        {
+          "at": "2026-11-30T03:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T10:00:00Z"
         }
       ],
       "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
@@ -368038,12 +368043,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected-Chief review and merge of HOS PR #822 (head e05d7ad5). Rechecked by J4098 at 2026-11-29T12:5xZ: OWB PR #1425 is now MERGED (2026-11-29T09:45:02Z, merge cf133ef6, head 4a31f383 unchanged) so that half is met; HOS #822 still OPEN, mergedAt null, 0 reviews, no decision, not draft, all CI checks SUCCESS (reopen-desk skipped), head e05d7ad5 unchanged. After HOS merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f..",
-        "check_at": "2026-11-30T04:16:12+00:00",
-        "last_recheck": "J4098",
-        "checked_at": "2026-11-29T11:16:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4175"
+        "condition": "MET (J4175, 2026-11-30): HOS PR #822 MERGED 2026-11-29T14:24:28Z (merge c970fbd9, head e05d7ad5 unchanged) and OWB PR #1425 MERGED 2026-11-29T09:45:02Z (merge cf133ef6, head 4a31f383 unchanged). Elected Chief to reopen J3972 and then reopen J3871 for the same v04 hash 3e21b51f only.",
+        "check_at": "2026-11-30T10:00:00Z",
+        "last_recheck": "J4175",
+        "checked_at": "2026-11-30T03:17:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
