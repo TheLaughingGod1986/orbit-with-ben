@@ -75,12 +75,21 @@ class StudioReads(unittest.TestCase):
 
     def test_the_repo_reads_cover_every_published_long(self):
         tracker = json.loads((scorecard.ROOT / scorecard.TRACKER).read_text())
-        reads = {slug: json.loads((scorecard.ROOT / rel).read_text()).get("videos", {})
-                 for slug, rel in scorecard.studio_reads().items() if (scorecard.ROOT / rel).exists()}
+        import channels
+
+        def read_file(slug, rel):
+            """The channel's Studio read: in this checkout, or in the channel's own checkout once the channels are
+            separate repos (the split layout, J2621). None when neither has it."""
+            for base in (scorecard.ROOT, channels.checkout(slug)):
+                if base and (pathlib.Path(base) / rel).exists():
+                    return pathlib.Path(base) / rel
+            return None
+        files = {slug: read_file(slug, rel) for slug, rel in scorecard.studio_reads().items()}
+        reads = {slug: json.loads(f.read_text()).get("videos", {}) for slug, f in files.items() if f}
         for ch in tracker.get("channels") or []:
-            if ch.get("channel") not in ("owb", "hos"):
+            if ch.get("channel") not in ("owb", "hos") or not files.get(ch["channel"]):
                 continue
-            read_at = json.loads((scorecard.ROOT / scorecard.studio_reads()[ch["channel"]]).read_text()).get("readAt", "")
+            read_at = json.loads(files[ch["channel"]].read_text()).get("readAt", "")
             for v in ch.get("videos") or []:
                 # only longs published two days before the read: a newer long has no 48-hour window yet, so the
                 # tracker gaining a video never breaks this test before the next read
@@ -172,6 +181,32 @@ class Build(unittest.TestCase):
         four = three + [it("d", "pass", 1200)]
         scorecard.add_estimates(four)
         self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
+
+    def test_board_dates_win_and_a_film_with_no_date_is_held(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"items": [
+                {"id": "WW2:015", "channel": "ww2", "film": "015", "air": "2026-12-29", "score": {"searchMonthly": 21000, "competition": 40, "busyPerDay": 2}},
+                {"id": "WW2:017", "channel": "ww2", "film": "017", "air": "2026-12-08", "score": {"searchMonthly": 21000, "competition": 63, "busyPerDay": 5}},
+                {"id": "HOS:x", "channel": "hos", "title": "An idea", "score": {"searchMonthly": 9000, "competition": 40, "busyPerDay": 1}}]}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30), airs={"WW2:015": "2026-12-08", "WW2:017": ""})
+        by = {i["id"]: i for i in data["items"]}
+        self.assertEqual((by["WW2:015"]["air"], by["WW2:015"]["stage"]), ("2026-12-08", "upcoming"))
+        self.assertEqual(by["WW2:017"]["stage"], "held")
+        self.assertEqual(by["HOS:x"]["stage"], "idea")
+
+    def test_a_live_scored_video_without_numbers_is_listed_as_pending(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"items": [
+                {"id": "WW2:003", "channel": "ww2", "film": "003", "title": "B-29", "air": "2026-11-28", "videoId": "b29",
+                 "score": {"searchMonthly": 60000, "competition": 44, "busyPerDay": 9, "bigChannel": True}}]}))
+            data = scorecard.build(root, today=dt.date(2026, 11, 30))
+        row = [r for r in data["published"] if r["videoId"] == "b29"][0]
+        self.assertEqual(row["pending"], "48-hour read due Mon 30 Nov")
+        self.assertEqual(row["total"], 4)
 
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:

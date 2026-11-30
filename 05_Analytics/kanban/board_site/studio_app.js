@@ -29,7 +29,7 @@
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
   const POOLS = { elevenlabs: "ElevenLabs", flow: "Flow", vertex: "Vertex", cursor: "Cursor", codex: "Codex" };
-  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score";
+  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score", scoreSort = "date";
   // Videos lane: smart default once per visit unless Ben taps a chip or the hash names a lane (Ben, 7 Nov 2026).
   let videosLaneChosen = false, videosLandingApplied = false;
   const sent = {};  // checkId -> the tick just sent, until board.json shows it
@@ -2573,7 +2573,7 @@
     const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
     const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
     const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
-    const when = it.stage === "idea" ? "Idea" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`;
+    const when = it.stage === "idea" ? "Idea" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`;
     const o = it.outcome || {};
     let result = "";
     if (it.aired) {
@@ -2636,6 +2636,7 @@
       r.views48h != null ? `<span><b>${esc(fmtCompact(r.views48h))}</b> views in 48 h</span>` : "",
       r.impressions48h != null ? `<span><b>${esc(fmtCompact(r.impressions48h))}</b> impressions in 48 h</span>` : "",
       r.ctr48h != null ? `<span><b>${esc(r.ctr48h)}%</b> click rate</span>` : "",
+      r.pending ? `<span>${esc(r.pending)}</span>` : "",
     ].join("");
     const score = r.total != null ? `<span class="tag ${vcls}">Score ${esc(r.total)}/6</span>` : '<span class="tag">Not scored yet</span>';
     return `<article class="mkt-card score-pub">
@@ -2654,11 +2655,15 @@
     const sc = (b && b.scorecard) || {};
     const all = Array.isArray(sc.items) ? sc.items : [];
     const items = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
-    const upcoming = items.filter(it => it.stage === "upcoming");
+    const byScore = (x, y) => (y.total ?? -1) - (x.total ?? -1) || String(x.air || "9").localeCompare(String(y.air || "9"));
+    const upcoming = items.filter(it => it.stage === "upcoming").sort(scoreSort === "score" ? byScore : (x, y) => String(x.air).localeCompare(String(y.air)));
+    const held = items.filter(it => it.stage === "held").sort(byScore);
     const out = items.filter(it => it.stage === "out").reverse();
     const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
     const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => scoreCh === "all" || r.channel === scoreCh);
-    const count = v => upcoming.concat(ideas).filter(it => it.verdict === v).length;
+    const count = v => upcoming.concat(ideas, held).filter(it => it.verdict === v).length;
+    const sortChips = [["date", "Next first"], ["score", "Best score first"]].map(([v, label]) =>
+      `<button type="button" data-ss="${v}" class="${scoreSort === v ? "on" : ""}" aria-pressed="${scoreSort === v ? "true" : "false"}">${esc(label)}</button>`).join("");
     const chips = SCORE_CH.map(([v, label]) => `<button type="button" data-sc="${esc(v)}" class="${scoreCh === v ? "on" : ""}">${esc(label)}</button>`).join("");
     const section = (title, list, empty) => `<section aria-label="${esc(title)}">
         <h2>${esc(title)} <span class="n">${list.length}</span></h2>
@@ -2672,15 +2677,17 @@
         <div><b class="red">${count("fail")}</b><span>Fail</span></div>
       </div>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
-      ${scoreCalibration(sc.calibration)}
+      <div class="chips mkt-chips" role="group" aria-label="Order">${sortChips}</div>
       ${section("Coming up", upcoming, all.length ? "Nothing scored is waiting to air on this channel." : (sc.note || "No scores recorded yet."))}
+      ${held.length ? section("On hold: score too low", held, "") : ""}
       ${section("Out: score against result", out, "No scored video has aired on this channel yet.")}
       ${ideas.length ? section("Ideas", ideas, "") : ""}
       <section aria-label="Published long videos">
         <h2>Published long videos <span class="n">${pub.length}</span></h2>
         <p class="meta">For reference: every published long with the numbers we have, newest first. Scoring the older ones (score at launch) is under way.</p>
         ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
-      </section>`;
+      </section>
+      ${scoreCalibration(sc.calibration)}`;
   }
 
   // Topics (Ben, 30 Nov 2026: fewer tabs): the Score and Market views behind one tab.
@@ -2780,6 +2787,7 @@
     });
     document.querySelectorAll(".chips button").forEach(btn => btn.onclick = () => {
       if (btn.dataset.tv) topicsView = btn.dataset.tv;
+      else if (btn.dataset.ss) scoreSort = btn.dataset.ss;
       else if (btn.dataset.sc) scoreCh = btn.dataset.sc;
       else if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
       else if (btn.dataset.mf === "fmt") marketFormat = btn.dataset.v;
