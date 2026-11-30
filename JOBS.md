@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4221 | mini | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4222 | mini | open | – | – | review · Verify condition for J3838 |  |
+| J4222 | mini | claimed | claudecode | 2026-11-30T17:01Z | review · Verify condition for J3838 |  |
 
 Recently finished:
 
