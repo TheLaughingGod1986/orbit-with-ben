@@ -384926,9 +384926,14 @@
           "at": "2026-11-30T02:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T02:06Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Demonstrated native audio_input via read_file on both NAS WAVs; verified SHORTS_SCRIPTS_v03.md and all four audio SHA-256 hashes match MANIFEST.json"
         }
       ],
-      "remaining_action": "Testing audio_input capability and verifying locked scripts and WAV checksums",
+      "remaining_action": "Inspecting producer commit daf4f596 and running independent vo_check_py312.sh on both takes",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -384943,7 +384948,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-11-30T02:06Z",
         "by": "gemini",
@@ -384952,7 +384957,8 @@
           "Inspect producer evidence and vo_check",
           "Listen to S01 and S02 takes",
           "Record listening review and hand off"
-        ]
+        ],
+        "note": "Demonstrated native audio_input via read_file on both NAS WAVs; verified SHORTS_SCRIPTS_v03.md and all four audio SHA-25"
       },
       "taskKeys": [
         "HOS:011"
