@@ -391981,22 +391981,28 @@
           "at": "2026-11-30T21:51Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T21:52Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Hook point: chief_relay run_locked tick + idle_reason heartbeat note; existing workflow_handoffs.findings covers board channel only and trusts any 'doing' stage"
         }
       ],
-      "remaining_action": "Finding the relay tick and the existing no-next-job check",
+      "remaining_action": "Writing the air-date no-next-job check",
       "due": "2026-12-03T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-11-30T21:51Z",
+        "at": "2026-11-30T21:52Z",
         "by": "claudecode",
         "plan": [
           "Find relay tick and existing next-job check",
           "Add air-date idle-film check",
           "Tests with fixture film",
           "Open PR for Chief"
-        ]
+        ],
+        "note": "Hook point: chief_relay run_locked tick + idle_reason heartbeat note; existing workflow_handoffs.findings covers board c"
       }
     }
   ],
