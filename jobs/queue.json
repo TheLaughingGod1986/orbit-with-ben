@@ -392312,10 +392312,10 @@
       "stage": "shots",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-11-30T23:05Z",
-      "eta": "2026-12-01T03:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
       "result": "",
@@ -392479,6 +392479,11 @@
           "at": "2026-11-30T23:18Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-11-30T23:19Z",
+          "by": "macbook-2",
+          "what": "released: Checkpoint 3: ww2-channel PR #246 (stacked on #245/#244; branch macbook/J4240-checkpoint3, commit 6fdff2e). Fixed & visually verified all 12 code plates (M1/M2/M4-M10/D1-D3; M9 redrawn as Grand Harbour schematic; fixed clipped TUNISIA on M4-M7 & clipped SICILY on M8; built-in PlateQA guard 12/12 PASS). Split S18 23.5s hold at 300.00s pause (74 shots, 84.4% archive, 7.22s opening code, 0 repeats <60s, max shot 18.52s). Built en-GB captions (186 cues, 0 overlaps, 0 US spellings), 6 chapters, and 07_Edit build/score/QA scripts (dry-run verified 12/12 maps + NAS VO). Did NOT start a duplicate Commons fetch (Mini tmux j4240-fetch running). Next on Mini after j4240-fetch.done: update ARCHIVE_PROVENANCE.md, re-run draw_maps_009.py, run build_film_009_v01.py + build_score_009_v01.py + qa_technical_009_v01.py. Preserves Wed 2 Dec 4/6 decision. All checkouts clean on main."
         }
       ],
       "remaining_action": "Captions, chapters & 07_Edit build/score/QA scripts verified; running channel_check and opening checkpoint 3 PR",
