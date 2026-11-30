@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4215 | mini | claimed | gemini | 2026-12-01T00:56Z | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
+| J4215 | mini | open | – | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4239 | mini | open | – | – | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | claimed | macbook-2 | 2026-12-01T03:05Z | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
