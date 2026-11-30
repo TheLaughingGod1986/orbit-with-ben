@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4197.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4196 | mini | claimed | macbook | 2026-11-30T10:31Z | for claudecode · Rebase PR #1166 (relay idle alarm + pin recovery) onto main again and re-test |  |
+| J4197 | mini | open | – | – | WW2:004 upload · studio · WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London |  |
 
 Recently finished:
 

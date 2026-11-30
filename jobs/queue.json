@@ -1,5 +1,5 @@
 {
-  "next_id": 4197,
+  "next_id": 4198,
   "jobs": [
     {
       "id": "J0001",
@@ -364427,6 +364427,11 @@
           "at": "2026-11-27T16:11Z",
           "by": "claude",
           "what": "condition recorded; next verification 2026-12-01T17:05:00Z"
+        },
+        {
+          "at": "2026-11-30T09:49Z",
+          "by": "claude",
+          "what": "Moves 24 h earlier with J4197: publish now Mon 30 Nov 17:00Z (post-publish check 17:05 today; 48 h read Wed 2 Dec 17:00). Claude, acting Chief, 30 Nov ~10:00Z (Ben: push video 4 out today to get the data earlier)."
         }
       ],
       "remaining_action": "Check WW2 004 went public, then read its first 48 hours",
@@ -381148,6 +381153,11 @@
           "at": "2026-11-29T16:43Z",
           "by": "claude",
           "what": "condition recorded; next verification 2026-12-01T17:20:00Z"
+        },
+        {
+          "at": "2026-11-30T09:49Z",
+          "by": "claude",
+          "what": "Runs after 004 goes public at Mon 30 Nov 17:00Z (24 h earlier than planned). Claude, acting Chief, 30 Nov ~10:00Z (Ben: push video 4 out today to get the data earlier)."
         }
       ],
       "remaining_action": "B-29 end screen + card -> 004 54sAav3iMQw, read back",
@@ -387312,6 +387322,42 @@
           "push and report"
         ]
       }
+    },
+    {
+      "id": "J4197",
+      "title": "WW2 004 Mark 14: move the scheduled publish from Tue 1 Dec 17:00 to TODAY Mon 30 Nov 17:00 London",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 30 Nov ~10:00Z: \"should we push it out today just to get earlier data\").** 004 is finished, Ben-approved (WW2-004 v04 card, 26 Nov) and uploaded Private with every launch item done (J3919: captions, 3-way thumbnail test, end screen, playlist position 3, altered content Yes). Publishing 24 h earlier brings its 48-hour read to Wed 2 Dec 17:00, a day before Thursday's decisions (Mosquito on Sat, the 4/6 films). The pilots launched 48 h apart and both did well, so going out 48 h after B-29 is in line with what worked.\n\n**Do (Mini, FOH Studio on its own CDP port, desk-lock studio; never play a public video):**\n1. Change 54sAav3iMQw's scheduled time from 2026-12-01T17:00:00Z to **2026-11-30T17:00:00Z** (17:00 London). Change nothing else: title, thumbnail test, description, captions and end screen stay exactly as they are. Reload Studio and read it back through the Data API (privacy private, publishAt 2026-11-30T17:00:00Z).\n2. Update UPLOADS.json publishAt and the film's status.json air to 2026-11-30 (ww2-channel, one PR).\n3. Shift the launch jobs by −24 h: J3927 (post-publish check at 17:05 → **today 17:05**, then its 48 h read → Wed 2 Dec 17:00) and J4121 (B-29 end screen and card to 004 → after 17:20 today).\n4. One thread line. If the change can't be made and read back by 16:30 London, leave Tuesday's schedule untouched and say why. £0.",
+      "ref": "",
+      "film": "WW2:004",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T09:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T09:49Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-30T09:49Z",
+          "by": "claude",
+          "what": "Claude, acting Chief, 30 Nov ~10:00Z (Ben: push video 4 out today to get the data earlier)."
+        }
+      ],
+      "remaining_action": "Studio/Data API: publishAt 54sAav3iMQw → 2026-11-30T17:00:00Z, read back; shift J3927/J4121; air 30 Nov",
+      "due": "2026-11-30T15:00:00Z",
+      "kind": "studio",
+      "mini_only": true,
+      "urgent": 6
     }
   ],
   "focus": [
