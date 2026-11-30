@@ -387977,13 +387977,18 @@
           "at": "2026-11-30T10:31Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Cause found: a done approval job whose result says 'Private, publishAt ...' counted as read back, so its OK card got a made-up scheduled slot from airs. Fix in video_tracker: UPLOADS.json row (by file, short id or video id) with publishAt null/unscheduledAt wins; card leaves Schedule. Paused-Short tests added."
+        },
+        {
+          "at": "2026-11-30T10:31Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #1494 opened; tests: approved 19 OK, publish 40 OK, studio_app exit 0"
         }
       ],
-      "remaining_action": "Run the three board test files on the fix",
+      "remaining_action": "Chief to review and merge PR #1494",
       "due": "2026-12-02T18:00:00Z",
       "for": "claudecode",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
         "at": "2026-11-30T10:31Z",
         "by": "claudecode",
@@ -387993,7 +387998,7 @@
           "Add paused-Short test and run tests",
           "Open PR for Chief"
         ],
-        "note": "Cause found: a done approval job whose result says 'Private, publishAt ...' counted as read back, so its OK card got a m"
+        "note": "PR #1494 opened; tests: approved 19 OK, publish 40 OK, studio_app exit 0"
       },
       "taskKeys": [
         "WW2:004"
