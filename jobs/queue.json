@@ -345577,9 +345577,14 @@
           "at": "2026-11-30T09:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-11-30T09:52Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed J4170 Chief VO PASS recorded by Claude at 09:45Z; zero re-recording needed; only PR publication of Codex commit daf4f596 remains"
         }
       ],
-      "remaining_action": "Verifying locked script SHA-256, ElevenLabs balance, and 128/136 priority",
+      "remaining_action": "Privacy-checking full diff of daf4f596 and running HOS checks",
       "due": "2026-12-05T18:00:00Z",
       "kind": "vo",
       "plain": "Record the two locked 16-19 s Shorts voiceovers for HOS 011 Anaesthesia after the 30 Nov voice reset",
@@ -345590,17 +345595,17 @@
         "audio_input"
       ],
       "progress": {
-        "step": 0,
-        "of": 5,
-        "at": "2026-11-30T09:50Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-11-30T09:52Z",
         "by": "gemini",
         "plan": [
-          "Verify script hash, credit and priority",
-          "Record S01 and S02 VO via el_client",
-          "Run vo_check and verify 16-19s runtime",
-          "Commit metadata and status in clean PR",
-          "Report and park for Chief VO PASS"
-        ]
+          "Inspect J4170 Chief VO PASS and commit daf4f596",
+          "Privacy-check full diff and run local CI checks",
+          "Push branch and open HOS PR (zero spend)",
+          "Report on desk and close J3742"
+        ],
+        "note": "Confirmed J4170 Chief VO PASS recorded by Claude at 09:45Z; zero re-recording needed; only PR publication of Codex commi"
       }
     },
     {
