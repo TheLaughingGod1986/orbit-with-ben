@@ -386444,9 +386444,14 @@
           "at": "2026-11-30T08:18Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T08:20Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the tested source-pixel correction and exact-render verification before rerunning the apple Short checks",
+      "remaining_action": "Checking whether the Newton apple Short repair can resume",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-30T09:18:46+00:00",
@@ -386454,11 +386459,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T08:18Z",
+        "at": "2026-11-30T08:20Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read repair history",
+          "Verify current evidence",
+          "Record condition and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
