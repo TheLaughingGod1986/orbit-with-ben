@@ -337701,9 +337701,14 @@
           "at": "2026-11-30T17:13Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Checked detail.json (through 2026-11-28, RqYjADxvJy8 48h window 2026-11-28..2026-11-29 not yet present until 1 Dec 06:40Z API snapshot), J4228 (13 impr / 0 views at 48h06m), and TRIM_PLAN_v01.md."
+        },
+        {
+          "at": "2026-11-30T17:17Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read Studio 48h analytics on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q, tab restored): Since published (48h13m) = 13 impr, 0.0% CTR, 0 views, 0.0h, 0:00 AVD, retention Not enough data; strict Pacific 28-29 Nov = 11 impr (2 on 28 Nov, 9 on 29 Nov; all 11 YT_SEARCH, 0 Browse, 0 Suggested), 0% CTR, 0 views, newViewers null, returningViewers 0; 3-way T&C (A/B/C) Running (NOT_ENOUGH_DATA, untouched); 003-S3 RtEMDrfeKR8 remains Private (0 views)."
         }
       ],
-      "remaining_action": "Reading WW2:003 RqYjADxvJy8 48h Analytics & T&C in Studio (read-only)",
+      "remaining_action": "Validating dated Studio payload against field-order-studio-import.ts schema and checking Rule 8/12",
       "due": "2026-11-30T21:00:00Z",
       "kind": "studio",
       "plain": "Read B-29 film RqYjADxvJy8 48-hour Analytics numbers, check Rule 8 CTR bar, and feed Rule 12 rules review",
@@ -337711,9 +337716,9 @@
         "WW2:003"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-30T17:13Z",
+        "at": "2026-11-30T17:17Z",
         "by": "gemini",
         "plan": [
           "Check API detail & prior 48h reads",
@@ -337722,7 +337727,7 @@
           "Verify Rule 12 rules review queue",
           "Commit receipt & post thread summary"
         ],
-        "note": "Checked detail.json (through 2026-11-28, RqYjADxvJy8 48h window 2026-11-28..2026-11-29 not yet present until 1 Dec 06:40"
+        "note": "Read Studio 48h analytics on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q, tab restored): Since published (48h13m) = 13 impr, 0.0%"
       }
     },
     {
