@@ -390986,6 +390986,11 @@
           "at": "2026-11-30T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J4231"
+        },
+        {
+          "at": "2026-11-30T18:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T00:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of OWB PR #1499 and WW2 PR #239",
@@ -391016,10 +391021,12 @@
         "WW2:003"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-11-30T19:00:06+00:00",
-        "recheck_task": "J4231"
+        "type": "input",
+        "condition": "Predecessor J4228 is done (verified 30 Nov ~19:05Z). Still unmet: Chief review and merge of OWB PR #1499 (05_Analytics/ww2/autopsy/RqYjADxvJy8_48h.md) and WW2 PR #239 (studio/LEARNINGS.md Row #22); both OPEN and unmerged at check. Once merged, Chief completes J4229 with done; no rework needed, live video untouched.",
+        "check_at": "2026-12-01T00:00:00Z",
+        "last_recheck": "J4231",
+        "checked_at": "2026-11-30T18:01:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
