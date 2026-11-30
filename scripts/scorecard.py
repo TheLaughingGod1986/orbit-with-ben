@@ -150,7 +150,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "channelName": channel_name(item.get("channel", "")),
         "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
         "air": air, "aired": aired, "videoId": item.get("videoId", ""),
-        "stage": ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
+        # A film scored after the fact (J4163 backtest, `retro`) is history: it tests the score in the published list and
+        # calibration, never in the schedule.
+        "stage": "history" if item.get("retro") else ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
         "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),

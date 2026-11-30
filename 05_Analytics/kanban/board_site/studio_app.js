@@ -2673,7 +2673,7 @@
     const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
     const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => (scoreCh === "all" || r.channel === scoreCh) &&
       (scoreVerdict === "all" || r.verdict === scoreVerdict));
-    const count = v => inChannel.filter(it => it.stage !== "out" && it.verdict === v).length;
+    const count = v => inChannel.filter(it => !["out", "history"].includes(it.stage) && it.verdict === v).length;
     const verdictChips = [["all", "All"], ["pass", "Pass"], ["amber", "Amber"], ["fail", "Fail"]].map(([v, label]) =>
       `<button type="button" data-sv="${v}" class="${scoreVerdict === v ? "on" : ""}" aria-pressed="${scoreVerdict === v ? "true" : "false"}">${esc(label)}${v === "all" ? "" : ` ${count(v)}`}</button>`).join("");
     // Schedule order (Ben, 30 Nov: "list the ... videos in the order they are scheduled"): one list by air date,
