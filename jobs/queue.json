@@ -390568,15 +390568,20 @@
           "at": "2026-11-30T16:38Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected Fix 1 spec, cdp_tabs.py, and receipt conventions; confirmed Playwright and existing Studio tab on port 9223"
+        },
+        {
+          "at": "2026-11-30T16:42Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Playwright connect_over_cdp timed out on 9223 (extension service workers); switching to direct CDP websocket on existing Studio tab selected via cdp_tabs.page_tabs"
         }
       ],
-      "remaining_action": "Fresh-reading xvarZP2aYyE and F-jImX5h7ws via YouTube Data API and Studio (CDP 9223)",
+      "remaining_action": "Fresh-reading xvarZP2aYyE and F-jImX5h7ws via Data API and Studio CDP 9223 existing tab",
       "kind": "studio",
       "plain": "Correct the film name in the Gliese comet Short description",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-11-30T16:38Z",
+        "at": "2026-11-30T16:42Z",
         "by": "gemini",
         "plan": [
           "Inspect spec and scripts",
@@ -390585,7 +390590,7 @@
           "Reload Studio and read back API",
           "Commit sanitized receipts and report"
         ],
-        "note": "Inspected Fix 1 spec, cdp_tabs.py, and receipt conventions; confirmed Playwright and existing Studio tab on port 9223"
+        "note": "Playwright connect_over_cdp timed out on 9223 (extension service workers); switching to direct CDP websocket on existing"
       },
       "taskKeys": [
         "OWB:028"
