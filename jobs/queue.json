@@ -385366,13 +385366,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-30T03:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T03:16Z",
-      "result": "parked for Chief: condition MET. HOS PR #822 MERGED 2026-11-29T14:24:28Z (merge c970fbd9, head e05d7ad5 unchanged); OWB PR #1425 MERGED 2026-11-29T09:45:02Z (merge cf133ef6). Recorded on J3972 via wait --recheck J4175. Workers can't reopen a verified hold. Chief run: python3 scripts/jobs.py reopen J3972 --agent <chief> --note 'HOS #822 + OWB #1425 merged (J4175)' --git, then reopen J3871 for the same v04 hash 3e21b51f only.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T03:16Z",
@@ -385403,6 +385403,11 @@
           "at": "2026-11-30T03:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. HOS PR #822 MERGED 2026-11-29T14:24:28Z (merge c970fbd9, head e05d7ad5 unchanged); OWB PR #1425 MERGED 2026-11-29T09:45:02Z (merge cf133ef6). Recorded on J3972 via wait --recheck J4175. Workers can't reopen a verified hold. Chief run: python3 scripts/jobs.py reopen J3972 --agent <chief> --note 'HOS #822 + OWB #1425 merged (J4175)' --git, then reopen J3871 for the same v04 hash 3e21b51f only."
+        },
+        {
+          "at": "2026-11-30T03:22Z",
+          "by": "codex",
+          "what": "reopened: Chief review: verify merged-code condition and record superseding repair dependencies; original work holds remain intact."
         }
       ],
       "remaining_action": "Park for Chief to reopen J3972 and report",
@@ -385418,18 +385423,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-30T03:17Z",
-        "by": "claudecode",
-        "plan": [
-          "Check HOS PR 822 state",
-          "Record wait or reopen J3972",
-          "Finish and report"
-        ],
-        "note": "HOS #822 and OWB #1425 both merged, heads unchanged; wait J3972 --recheck J4175 recorded (condition MET)"
-      },
       "taskKeys": [
         "HOS:007"
       ]
