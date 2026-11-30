@@ -391750,9 +391750,14 @@
           "at": "2026-11-30T20:58Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-11-30T21:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: API read 20:59Z: 51 active (46 public, 5 scheduled), 0 diffs vs J4221 on 80 videos; chapters 10/10; 8/8 URLs 200; 39/39 YT links ok"
         }
       ],
-      "remaining_action": "Pulling the live History of Science video listings",
+      "remaining_action": "Running the release-contract audit and writing the record",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -391764,17 +391769,22 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-30T20:58Z",
+        "at": "2026-11-30T21:01Z",
         "by": "claudecode",
         "plan": [
           "Read rules and find past listing audits",
           "Pull live HOS listings",
           "Check chapters, sources, end screens, Related",
           "Write fix list and park"
-        ]
-      }
+        ],
+        "note": "API read 20:59Z: 51 active (46 public, 5 scheduled), 0 diffs vs J4221 on 80 videos; chapters 10/10; 8/8 URLs 200; 39/39 "
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
