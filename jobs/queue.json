@@ -1,5 +1,5 @@
 {
-  "next_id": 4163,
+  "next_id": 4165,
   "jobs": [
     {
       "id": "J0001",
@@ -328703,6 +328703,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T00:57Z",
+          "by": "claude",
+          "what": "Score gate (Ben, 30 Nov): this film scores 3/6 on search, competition and busy (05_Analytics/scorecard/scores.json; needs 6). Voice-over waits until Thursday 3 Dec, when 004's and B-29's 48-hour reads show whether the score predicts. The Chief then re-scores it: release if it passes or the score proves unreliable; otherwise it stays parked and a 6/6 topic takes the slot. No ElevenLabs spend on it before then. Claude, acting Chief, 30 Nov (Ben: only build videos that pass the Score tab)."
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
@@ -328723,7 +328728,8 @@
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, Pilot 2 48h/7d Rule-12 check reviewed, AND elected Chief has merged WW2:017 locked script v02 PR (macbook/J3557) to main",
         "check_at": "2026-11-30T11:00:00Z"
-      }
+      },
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3560",
@@ -353802,6 +353808,11 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T00:57Z",
+          "by": "claude",
+          "what": "Score gate (Ben, 30 Nov): this film scores 2/6 on search, competition and busy (05_Analytics/scorecard/scores.json; needs 6). Voice-over waits until Thursday 3 Dec, when 004's and B-29's 48-hour reads show whether the score predicts. The Chief then re-scores it: release if it passes or the score proves unreliable; otherwise it stays parked and a 6/6 topic takes the slot. No ElevenLabs spend on it before then. Claude, acting Chief, 30 Nov (Ben: only build videos that pass the Score tab)."
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -353813,7 +353824,8 @@
         "condition": "ElevenLabs monthly credit reset at 2026-11-30 10:50Z (no voice credits until then)",
         "check_at": "2026-11-30T10:55:00Z",
         "release": "auto"
-      }
+      },
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3824",
@@ -358363,13 +358375,19 @@
           "at": "2026-11-27T16:17Z",
           "by": "claude",
           "what": "credits rule noted (Ben, 27 Nov: voice until the credits run out; he tops up)"
+        },
+        {
+          "at": "2026-11-30T00:57Z",
+          "by": "claude",
+          "what": "Score gate (Ben, 30 Nov): this film scores 2/6 on search, competition and busy (05_Analytics/scorecard/scores.json; needs 6). Voice-over waits until Thursday 3 Dec, when 004's and B-29's 48-hour reads show whether the score predicts. The Chief then re-scores it: release if it passes or the score proves unreliable; otherwise it stays parked and a 6/6 topic takes the slot. No ElevenLabs spend on it before then. Claude, acting Chief, 30 Nov (Ben: only build videos that pass the Score tab)."
         }
       ],
       "remaining_action": "Wait for the Pilot 2 review and verified voice credits before recording",
       "due": "2026-12-20T18:00:00Z",
       "kind": "vo",
       "plain": "Record the Battle of the Bulge narration after credits and the earlier film review are ready",
-      "mini_only": true
+      "mini_only": true,
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3871",
@@ -384125,6 +384143,64 @@
         "OWB:028"
       ],
       "done_ref": "9b15f38669"
+    },
+    {
+      "id": "J4163",
+      "title": "Score tab: score every published long at launch (search, competition, busy) so the score is tested on history",
+      "needs": "cloud",
+      "repo": "owb",
+      "body": "**Why (Ben, 30 Nov: \"add published video and number here for reference\").** The Score tab lists 29 published longs, but only Field Order History's two pilots are scored. Scoring the rest at launch tests the score on about 30 videos now instead of waiting for 10 new launches.\n\n**Do (cloud Claude, after the vidIQ credit reset on 30 Nov 23:23Z; about 150 credits):** for each published long in `scorecard.build()['published']` without a `scoredId`, pick its searched name, run vidIQ keyword research (search, competition) and a YouTube search with publishedAfter = launch minus 7 days and publishedBefore = launch, then count English longs over 4 min per day and any 100k+ subscriber channel's long. Add one `scores.json` item per video (`videoId`, `air` = launch date, `score.basis` = \"scored after launch\"). Results: tracker first-7-day views now; 48-hour impressions come from the Studio read job below. One PR; then report the call rate on the thread. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T00:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T00:57Z",
+          "by": "claude",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "vidIQ: keyword research + busy in the 7 days before each launch; add rows to scores.json",
+      "due": "2026-12-02T18:00:00Z",
+      "for": "claude"
+    },
+    {
+      "id": "J4164",
+      "title": "Studio: first-48-hour impressions and click rate for every published Orbit and HOS long (Score tab calibration)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 30 Nov: the Score tab should show how each video did against its score).** The score's result measure is impressions in the first 48 hours, which only Field Order History records today. The 27 published Orbit and History of Science longs need the same number so the score can be checked on them.\n\n**Do (Mini, each channel's Studio on its own CDP port, read only; never play a public video):** for each published long (the tracker's `05_Analytics/dashboard/data.json`, format long), open Studio Analytics, Advanced mode, that video, custom range = its publish day and the next day. Record impressions, click rate and views. Save them as `windows.48h` under the video in a `studio_read.json` beside that channel's other analytics, using the same shape as `channels/ww2/05_Analytics/studio_read.json`. Then add the file to `STUDIO_READS` in `scripts/scorecard.py` (take the channel from the registry, not a literal) and run `scripts/test_scorecard.py`. One PR for the Chief. Change nothing in Studio. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T00:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T00:57Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Studio Advanced mode per video, first 2 days: impressions, CTR, views; save to each channel's studio read",
+      "due": "2026-12-03T18:00:00Z",
+      "mini_only": true
     }
   ],
   "focus": [

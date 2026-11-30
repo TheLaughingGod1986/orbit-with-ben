@@ -97,6 +97,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
+| J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
+| J4164 | mini | open | – | – | Studio: first-48-hour impressions and click rate for every published Orbit and HOS long (Score tab calibration) |  |
 
 Recently finished:
 
