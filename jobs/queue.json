@@ -326439,21 +326439,25 @@
           "at": "2026-11-30T12:18Z",
           "by": "relay",
           "what": "condition verification queued: J4211"
+        },
+        {
+          "at": "2026-11-30T12:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-01T08:00:00Z"
         }
       ],
-      "remaining_action": "Verify the protected-history exception, then arrange a fresh controlled rewrite window",
+      "remaining_action": "Complete the fresh backup and rehearsal, then verify the Tuesday cleanup window",
       "due": "2026-11-30T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "mini_only": true,
       "hold": {
-        "type": "input",
-        "condition": "J3894 Chief review: NOT MET. PR1384 merged as ce561a745d after exact evidence review, 13 privacy tests and channel_check. Trusted rulings 7018109147 and 7133511774 still govern: the 24 Nov chat line does not name the irreversible protected HOS hos-desk history rewrite retaining PR180. Fresh replies through OWB7217990843 and HOS7217967394 add no named exception. Keep blocked; reaching 30 Nov does not authorize a push. Question already open; do not ask Ben again. Next verification 30 Nov 12:00 UTC aligned with J2537 under the 72-hour approval backoff. After explicit authorization, resolve ordinary HOS PRs, refresh NAS backup and private rehearsal against current heads, give day-before notice, verify J3012 timing and hold HOS writers before a newly controlled window.",
-        "check_at": "2026-11-30T13:18:10+00:00",
-        "last_recheck": "J3894",
-        "checked_at": "2026-11-27T12:17:57+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4211"
+        "type": "dependency",
+        "condition": "J4211 Chief ruling: protected-history approval SATISFIED by cb8d6a5fed (30 Nov 01:30Z), superseding J3894 approval hold. Readiness NOT YET MET. J4212 (Claude Code) must complete current-head PR disposition, full verified NAS backup, private rehearsal, exact branch/tag allowlist and every-worker fresh-copy plan; elected Chief must accept its evidence. Replacement window Tue 1 Dec 2026 08:00-10:00 London/UTC, day-before notice posted 30 Nov at OWB comment 7278478626. At execution recheck no HOS job or picture run active, hold writers, compare source refs, and verify J3012 done or not due within 24h (currently earliest 5 Dec). Keep PR180 open; no mirror push; preserve old backup. If window or readiness fails, move to a later quiet weekday and post a new day-before notice. No automatic release by clock. J2537 remains after J3532; Orbit history still waits for its separate post-move stage. No repeat Ben approval question.",
+        "check_at": "2026-12-01T08:00:00Z",
+        "last_recheck": "J4211",
+        "checked_at": "2026-11-30T12:28:45+00:00",
+        "checked_by": "codex"
       }
     },
     {
