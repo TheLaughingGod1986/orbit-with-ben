@@ -367786,6 +367786,11 @@
           "at": "2026-11-30T03:20Z",
           "by": "relay",
           "what": "condition verification queued: J4176"
+        },
+        {
+          "at": "2026-11-30T03:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T16:00:00Z"
         }
       ],
       "remaining_action": "Chief: close J3969 and decide on merging HOS PR820/821",
@@ -367808,12 +367813,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-29 11:25 UTC, J3969 still blocked; HOS PR820 and PR821 OPEN, draft, 0 reviews, 0 comments (last update 2026-11-28 06:45Z); HOS PR822 (J3972) open, unmerged, 0 reviews. OWB PR1425 (J3972 OWB source) MERGED 2026-11-29 09:45Z, but that is not a J3969 ruling. No J3969/820/821 ruling on HOS main, studio thread or HOS desk. Worker cannot close a Chief job.",
-        "check_at": "2026-11-30T04:20:30+00:00",
-        "last_recheck": "J4097",
-        "checked_at": "2026-11-29T11:20:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4176"
+        "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-30 04:30 UTC, J3969 still blocked; HOS PR820 and PR821 OPEN, draft, 0 reviews, 0 comments (last update 2026-11-28 06:45Z). HOS PR822 (J3972 gates) MERGED 2026-11-29 14:24Z, but that is not a J3969 ruling and queue job J3972 is still open. No J3969/820/821 ruling on HOS main, studio thread or HOS desk. Worker cannot close a Chief job.",
+        "check_at": "2026-11-30T16:00:00Z",
+        "last_recheck": "J4176",
+        "checked_at": "2026-11-30T03:23:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
