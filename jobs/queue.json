@@ -390961,9 +390961,14 @@
           "at": "2026-11-30T17:53Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified RSI (Showings —/0↓↓, CTR —/0↓↓, Views —/0↓↓, Avg% —/0↓↓ [0-view artifact], 0:30 —/—, Subs/1k —/—) and strict-order funnel: Primary bottleneck is Step 1 Showings (13 impr, 0 views vs Pilots 1-2 1,699/1,211); Steps 2-5 are unmeasured at 0 views / 13 impr"
+        },
+        {
+          "at": "2026-11-30T17:54Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Watched 6 clips (3 proxy windows + join_A, join_B, mid_ch3) with moving video + audio via read_file and recorded capabilities. Found clean full-bleed photos, zero job-ID footers, clean trim joins, but a 22s opening bar-chart (0:00-0:22), 14-23s still holds, near-silent synthetic bed, and no spoken end-screen bridge"
         }
       ],
-      "remaining_action": "Cut 40s proxy watch clips + trim-join inspection clips and watch with moving video + audio",
+      "remaining_action": "Write 05_Analytics/ww2/autopsy/RqYjADxvJy8_48h.md and LEARNINGS.md entry from clean worktrees",
       "due": "2026-12-01T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -390974,9 +390979,9 @@
       "autopsy": "RqYjADxvJy8@48h",
       "plain": "Analyse why viewers stayed or left on \"B-29: Why It Cost More Than the Atomic Bomb\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-30T17:53Z",
+        "at": "2026-11-30T17:54Z",
         "by": "gemini",
         "plan": [
           "Gather 48h analytics and locate B-29 master",
@@ -390985,7 +390990,7 @@
           "Write 48h autopsy report and LEARNINGS update",
           "Commit cleanly, open PR or publish, and report"
         ],
-        "note": "Verified RSI (Showings —/0↓↓, CTR —/0↓↓, Views —/0↓↓, Avg% —/0↓↓ [0-view artifact], 0:30 —/—, Subs/1k —/—) and strict-or"
+        "note": "Watched 6 clips (3 proxy windows + join_A, join_B, mid_ch3) with moving video + audio via read_file and recorded capabil"
       },
       "taskKeys": [
         "WW2:003"
