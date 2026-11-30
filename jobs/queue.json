@@ -392303,15 +392303,20 @@
           "at": "2026-11-30T23:20Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Found and fixed a v02 bug: map place names were commented out (pins with orphan leader lines on route/Normandy/Betio). Fixed, Tarawa label moved inside the map, pushed 55bbd43; re-render running in tmux J4239-render-v02b"
+        },
+        {
+          "at": "2026-11-30T23:28Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: v02b rendered, picture_qa FAIL 72/139 (68 reuse-limit, 4 map-card gutters); NAS picture_build_v02 55 files sha256 OK; QA report pushed 5245562"
         }
       ],
-      "remaining_action": "Read v02b render + picture_qa (tmux J4239-render-v02b), copy to NAS, push QA report to PR #243",
+      "remaining_action": "Chief rulings on PR #243 QA (reuse limit vs WW2 60 s rule; title-over-map gutter flags), then mark ready for the edit",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-30T23:20Z",
+        "at": "2026-11-30T23:28Z",
         "by": "claudecode",
         "plan": [
           "Tarawa + Yokosuka photos",
@@ -392320,7 +392325,7 @@
           "Render + picture_qa",
           "Push to PR #243"
         ],
-        "note": "Found and fixed a v02 bug: map place names were commented out (pins with orphan leader lines on route/Normandy/Betio). F"
+        "note": "v02b rendered, picture_qa FAIL 72/139 (68 reuse-limit, 4 map-card gutters); NAS picture_build_v02 55 files sha256 OK; QA"
       },
       "taskKeys": [
         "WW2:015"
