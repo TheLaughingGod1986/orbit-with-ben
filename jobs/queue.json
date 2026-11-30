@@ -391823,10 +391823,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-11-30T21:44Z",
-      "eta": "2026-12-01T01:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
       "result": "",
@@ -391860,6 +391860,11 @@
           "at": "2026-11-30T21:56Z",
           "by": "codex",
           "what": "step 3 of 4 done: Silent 720p/24fps rough rendered, ffprobe duration 1262.416667 s. Full-video QA remains detached; source QA FAIL retained. Plates verified on NAS. Local branch codex/j4239-higgins-picture at ecc8fb7; push rejected by automatic approval review, no PR. Editorial repairs listed in BUILD_HANDOFF_v01.md."
+        },
+        {
+          "at": "2026-11-30T21:56Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: /Volumes/MiniWork/scratch/j4239-higgins codex/j4239-higgins-picture ecc8fb7. tmux J4239-render runs full-video QA; inspect _desk/logs/J4239-render.done and .log, do not duplicate. tmux J4239-publish verifies NAS copy after QA; inspect matching .done/.log. Local render 21:02.417, 145 shots. Fix Tarawa context and Yokosuka fallback before picture readiness. Source QA FAIL retained. Push rejected by automatic approval review; no retry or alternate publication, no PR. See BUILD_HANDOFF_v01.md. No PASS."
         }
       ],
       "remaining_action": "Read rough-picture QA, fix Tarawa and Yokosuka scene matches, and finish the picture handoff",
