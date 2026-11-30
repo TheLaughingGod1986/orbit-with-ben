@@ -388802,9 +388802,14 @@
           "at": "2026-11-30T12:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T12:05Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After Chief merges PR #1453 and OWB:064 long has a confirmed YouTube ID and publishAt, append the long URL to description line 1, set relatedVideoId, confirm publ",
+      "remaining_action": "Inspect J4102, PR #1390, PR #1453, J3023, J3904, UPLOADS.json, and 2026-11-30 snapshot",
       "kind": "review",
       "recheck_of": "J4102",
       "due": "2026-11-30T13:02:08+00:00",
@@ -388820,11 +388825,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T12:04Z",
+        "at": "2026-11-30T12:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4102, PR #1390/#1453, UPLOADS, snapshot & approvals",
+          "Update J4102 wait/reopen state with verified evidence",
+          "Finish J4209 and post thread report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4210",
