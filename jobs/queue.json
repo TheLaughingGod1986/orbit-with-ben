@@ -337691,9 +337691,14 @@
           "at": "2026-11-30T17:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T17:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run full 48h Studio read, dated import, Rule 8 check and TRIM_PLAN retention read at 2026-11-30T17:05Z",
+      "remaining_action": "Checking detail.json, J4228, and Studio CDP 9224/9222",
       "due": "2026-11-30T21:00:00Z",
       "kind": "studio",
       "plain": "Read B-29 film RqYjADxvJy8 48-hour Analytics numbers, check Rule 8 CTR bar, and feed Rule 12 rules review",
@@ -337702,11 +337707,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-30T17:10Z",
+        "of": 5,
+        "at": "2026-11-30T17:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check API detail & prior 48h reads",
+          "Read Studio 48h analytics & T&C",
+          "Import dated read & check Rule 8",
+          "Verify Rule 12 rules review queue",
+          "Commit receipt & post thread summary"
+        ]
       }
     },
     {
