@@ -386349,23 +386349,29 @@
           "at": "2026-11-30T08:06Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-30T08:07Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: No Chief PASS/FIX on 034 render 4: thread to #7272437566 (08:03Z), reviews/J4113 only the old 031 FIX, no new PR; NAS mp4 sha 1d742fb0c412 unchanged"
         }
       ],
-      "remaining_action": "Checking whether the Chief has ruled on the 034 frozen fossil Short",
+      "remaining_action": "Recording the renewed wait on the Short",
       "kind": "review",
       "recheck_of": "J4113",
       "due": "2026-11-30T09:03:47+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-30T08:06Z",
+        "at": "2026-11-30T08:07Z",
         "by": "claudecode",
         "plan": [
           "Read the waiting job",
           "Check thread and reviews for a Chief ruling",
           "Record result"
-        ]
+        ],
+        "note": "No Chief PASS/FIX on 034 render 4: thread to #7272437566 (08:03Z), reviews/J4113 only the old 031 FIX, no new PR; NAS mp"
       },
       "taskKeys": [
         "OWB:034"
