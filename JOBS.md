@@ -92,10 +92,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4239 | mini | open | – | – | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | open | – | – | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
-| J4242 | mini | claimed | claudecode | 2026-12-01T00:48Z | review · Verify condition for J4126 |  |
 
 Recently finished:
 
+- J4242 done: Verify condition for J4126 (Condition not met: no Chief release of J4126. Branch codex/J4126-frame-diagnosis still a41275ed76; draft PR #1468 open, unmerged, unchanged since 29 Nov 19:51Z; no thread or queue release since J4219. J4126 kept blocked; wait recorded, next check 2026-12-01T05:00Z.)
 - J4238 done: Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation (Chief KEEP: exact PR848 de399aab merged as 2ddfaa29df5d3865a552f58b6fa6068169bb76c1 after green CI, fresh check_all PASS, five live heads and 19 file hashes checked, seven carried files byte/mode identical. Ruling PR848 comment 7293184009; HOS desk 7293218164. J4215 reopened now: verify preservation on main and exact heads before individually supported PR667-671 closures, retain branches, update publication status and counts, continue PR673. Billing/production holds, PR844 amendment and J3532 cleanup hold unchanged.)
 - J4237 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. API 20:59Z: 80 read, 51 active (46 public, 5 scheduled), 0 diffs vs J4221 (15:05Z); channel:audit 80/0 errors; chapters 10/10; 8/8 source URLs 200; 39/39 YT links valid; 0 /go/, 0 MFK, 0 API paid. Studio not reopened (J4221 15:07Z read carried; no state change since). Record: HOS PR #847 for Chief review. No YouTube changes, £0.)
 - J4236 done: Verify condition for J4005 (Condition not met. J4005 stays blocked: no Mini vo + assembly job for Geminids, no brief rewrite (J4005 still says no TTS), no VO or master on NAS, no Chief message since 14:49Z. Hold recorded with recheck J4236, next check 2026-12-01T03:00Z. Chief: add a Mini vo + assembly job (VO 1,200 chars or less, Mini picture pipeline, gates, Ben's watch card by Tue 8 Dec) or rewrite J4005's brief.)
@@ -113,4 +113,3 @@ Verdict: USUAL
 
 Do now
   - Nothing to fix.)
-- J4229 done: Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) (B-29 48 h autopsy merged (orbit-with-ben PR #1499; ww2-channel PR #239 LEARNINGS row 22). Live video untouched.)
