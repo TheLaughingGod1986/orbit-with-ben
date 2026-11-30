@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4177 | mini | claimed | claudecode | 2026-11-30T06:06Z | review · Verify condition for J3760 |  |
 
 Recently finished:
 
+- J4177 done: Verify condition for J3760 (done)
 - J4176 done: Verify condition for J3969 (Condition NOT met. J3969 still blocked; HOS PR820/821 OPEN draft, 0 reviews/comments; no J3969/820/821 ruling on thread, desk or HOS main. PR822 (J3972 gates) merged 2026-11-29 14:24Z, not a J3969 ruling. Kept J3969 blocked: wait --type input --recheck J4176, next check 2026-11-30T16:00Z.)
 - J4175 done: Verify condition for J3972 (Chief ruling: J3972 merge condition MET, both exact-head PRs merged to main; hold released. J3871 already reran under Claude on 29 Nov and newer SAR/correspondence holds supersede stale v04 reopen request. Preserve J4131 independent review at 07:55Z, J3871 check 08:15Z and J4141 check 09:00Z on 30 Nov; J3816 held and J3872 dependent. Correct HOS009 link. Administrative J3972 closure follows; no media PASS, UAT or upload.)
 - J4174 done: Verify condition for J4141 (Condition still unmet at 03:03Z: OWB 1461 and HOS 834 remain open unmerged drafts (heads 41357187 / 0d0cc6f7 unchanged); OWB 1464, HOS 835, HOS 837 also still open. J4141 kept blocked with wait recorded (recheck J4174), next check 2026-11-30T09:00Z.)
@@ -111,4 +111,3 @@ Recently finished:
 - J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
 - J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
 - J4167 done: WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order (Two a week from 8 Dec: 014 19 Dec, 011 22 Dec, 012 26 Dec, 007 29 Dec; 017/008/016/013 undated for the 3 Dec re-score; ww2-channel #228, orbit-with-ben #1482 (stacked on J4166 #227/#1479); J3586/J3989/J3536/J3481/J3577/J3578 dues moved; checks clean)
-- J4166 done: WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) (015 air 8 Dec, 017 air 29 Dec; ww2-channel #227, orbit-with-ben #1479; J3776/J3559/J3729 dues moved; checks clean)
