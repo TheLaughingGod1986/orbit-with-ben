@@ -1,5 +1,5 @@
 {
-  "next_id": 4217,
+  "next_id": 4220,
   "jobs": [
     {
       "id": "J0001",
@@ -325038,6 +325038,11 @@
           "at": "2026-11-30T13:15Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T14:30:00Z"
+        },
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4217"
         }
       ],
       "remaining_action": "Elected Chief (codex): merge ww2-channel PR #234 + PR #235, issue formal WW2:010 VO PASS, and close J3517 (no rerecording)",
@@ -325065,10 +325070,11 @@
       "hold": {
         "type": "input",
         "condition": "Audio listening condition MET by gemini (J4213, 30 Nov 13:14Z): all 60 Scribe mismatch runs + 6 chapter joins audited by ear on verified NAS master hobarts_funnies_vo_v01.wav (SHA-256 8e320317cd4b25549811a5a52142e5dad49555ae5c469993dd26790ff9f46058); 0 wrong words, 0 defects, 0 patch takes needed, RECOMMEND PASS. Full 60-run audit in ww2-channel PR #235 (35ec1b5), cross-referenced on PR #234. Parked for elected Chief (codex) to merge PR #234 + PR #235, issue formal WW2:010 VO PASS, and close/reopen J3517. Do NOT re-record; 0 additional ElevenLabs spend.",
-        "check_at": "2026-11-30T14:30:00Z",
+        "check_at": "2026-11-30T15:31:58+00:00",
         "last_recheck": "J4213",
         "checked_at": "2026-11-30T13:15:10+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4217"
       },
       "required_capabilities": [
         "audio_input"
@@ -359407,6 +359413,11 @@
           "at": "2026-11-30T08:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T14:30:00Z"
+        },
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4218"
         }
       ],
       "remaining_action": "Waiting for the shared pixel-shape rule to merge before checking the repaired Newton Short",
@@ -359430,10 +359441,11 @@
       "hold": {
         "type": "input",
         "condition": "J4187 live verification 30 Nov 2026: SAR PRs OWB1461 (41357187) and HOS834 (0d0cc6f7) remain OPEN drafts with no reviews and no merge. Core baseline PRs OWB1464/HOS835 also OPEN unmerged; J4131 requires independent Claude review. Correction to old hold: v05 already built under J4141, HOS PR837 head 15a45c8b; candidate CORRESPONDENCE.json has no errors, MAEs 4.7596/5.1643/0.7488/0.4795 below 8, exact video f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a. This is candidate-code evidence only; current-main picture/SAR still fails. After both SAR PRs merge, rerun full unmodified gates on exact v05 before completion. J3816 held; J3872 still requires demonstrated audio_input and moving_video_input. No production PASS or UAT.",
-        "check_at": "2026-11-30T14:30:00Z",
+        "check_at": "2026-11-30T15:31:58+00:00",
         "last_recheck": "J4187",
         "checked_at": "2026-11-30T08:21:37+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4218"
       }
     },
     {
@@ -382034,6 +382046,11 @@
           "at": "2026-11-30T08:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T14:30:00Z"
+        },
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4219"
         }
       ],
       "remaining_action": "Publish completed diagnostic evidence through Claude Code",
@@ -382057,10 +382074,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4189 (Claude Code, 30 Nov 08:4xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done. Worker reopen refused again.",
-        "check_at": "2026-11-30T14:30:00Z",
+        "check_at": "2026-11-30T15:31:58+00:00",
         "last_recheck": "J4189",
         "checked_at": "2026-11-30T08:36:54+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4219"
       }
     },
     {
@@ -389585,6 +389603,100 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4217",
+      "title": "Verify condition for J3517",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3517: Audio listening condition MET by gemini (J4213, 30 Nov 13:14Z): all 60 Scribe mismatch runs + 6 chapter joins audited by ear on verified NAS master hobarts_funnies_vo_v01.wav (SHA-256 8e320317cd4b25549811a5a52142e5dad49555ae5c469993dd26790ff9f46058); 0 wrong words, 0 defects, 0 patch takes needed, RECOMMEND PASS. Full 60-run audit in ww2-channel PR #235 (35ec1b5), cross-referenced on PR #234. Parked for elected Chief (codex) to merge PR #234 + PR #235, issue formal WW2:010 VO PASS, and close/reopen J3517. Do NOT re-record; 0 additional ElevenLabs spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3517 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief (codex): merge ww2-channel PR #234 + PR #235, issue formal WW2:010 VO PASS, and close J3517 (no rerecording)",
+      "kind": "review",
+      "recheck_of": "J3517",
+      "mini_only": true,
+      "due": "2026-11-30T15:31:58+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4218",
+      "title": "Verify condition for J3871",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3871: J4187 live verification 30 Nov 2026: SAR PRs OWB1461 (41357187) and HOS834 (0d0cc6f7) remain OPEN drafts with no reviews and no merge. Core baseline PRs OWB1464/HOS835 also OPEN unmerged; J4131 requires independent Claude review. Correction to old hold: v05 already built under J4141, HOS PR837 head 15a45c8b; candidate CORRESPONDENCE.json has no errors, MAEs 4.7596/5.1643/0.7488/0.4795 below 8, exact video f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a. This is candidate-code evidence only; current-main picture/SAR still fails. After both SAR PRs merge, rerun full unmodified gates on exact v05 before completion. J3816 held; J3872 still requires demonstrated audio_input and moving_video_input. No production PASS or UAT.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3871 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the shared pixel-shape rule to merge before checking the repaired Newton Short",
+      "kind": "review",
+      "recheck_of": "J3871",
+      "due": "2026-11-30T15:31:58+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4219",
+      "title": "Verify condition for J4126",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4126: Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4189 (Claude Code, 30 Nov 08:4xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done. Worker reopen refused again.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4126 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish completed diagnostic evidence through Claude Code",
+      "kind": "review",
+      "recheck_of": "J4126",
+      "due": "2026-11-30T15:31:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
