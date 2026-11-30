@@ -1,5 +1,5 @@
 {
-  "next_id": 4167,
+  "next_id": 4168,
   "jobs": [
     {
       "id": "J0001",
@@ -227807,13 +227807,13 @@
       "stage": "",
       "after": "J3532",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-18T23:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-10T19:53Z",
-      "result": "Ben: explicit one-time exception needed for the irreversible rewrite of protected HOS hos-desk history while keeping PR180 open. PR657 records the successful private rehearsal and exact protected-head mapping. Existing Never rule forbids pushing the desk; general cleanup approval does not name this exception. No live rewrite or window notice yet.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-10T19:53Z",
@@ -228399,6 +228399,11 @@
           "at": "2026-11-27T12:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "reopened: Ben's explicit go-ahead recorded. Chief to Ben, 30 Nov ~01:20Z: \"Remove the email addresses from the HOS and Orbit files and git history. This job (J2537) has been stuck for 11 days, and it matters most for Orbit because that repo is public. Clearing the history means rewriting it and force-pushing, which agents never do without your explicit go-ahead. Do you want it done?\" Ben, 30 Nov ~01:25Z: \"Yes to all\". Chief ruling: this is the explicit authorisation the hold asked for, covering the files and the git history of History of Science (including its protected desk branch, PR #180 kept open) and Orbit With Ben. Proceed with the plan as written: stage 4's window still gets a day-before notice to Ben on the thread, every machine re-clones afterwards, and the GitHub support request is drafted for Ben to send. Never print an address. Claude, acting Chief, 30 Nov ~01:30Z (Ben: \"Yes to all\")."
         }
       ],
       "remaining_action": "Check the protected-history authorization at the next review, then prepare a controlled rewrite window",
@@ -228406,27 +228411,12 @@
       "kind": "chief",
       "plain": "Remove email addresses from both channels' repos, including their past versions",
       "for": "codex",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-18T23:38Z",
-        "by": "codex",
-        "note": "Private rehearsal passed: 2885 commits, 1171 refs, zero personal-domain matches, identical main tree and 200 preserved i"
-      },
       "taskKeys": [
         "HOS:005",
         "HOS:008",
         "HOS:011",
         "HOS:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief J3893 ruling: NOT MET. PR1383 merged as 2c340d7f30; exact evidence reviewed and 13 privacy tests passed. Fresh owner comments through OWB7217873683 and HOS7217874281 add no explicit one-time authorization for irreversible protected HOS hos-desk history rewrite retaining PR180. Existing 6faeab492c/6c3dd9bbf1 hold stands; 24 Nov chat line does not establish the named exception. Grok7018109147: question already open, do not ask again. Next check 30 Nov 12:00 UTC under existing 72-hour backoff. After authorization resolve non-desk PRs, refresh NAS backup and private rehearsal against current heads, give day-before notice and hold HOS writers. No live rewrite authorized; J3532 remains held.",
-        "check_at": "2026-11-30T12:00:00Z",
-        "last_recheck": "J3893",
-        "checked_at": "2026-11-27T12:11:19+00:00",
-        "checked_by": "codex"
-      }
+      ]
     },
     {
       "id": "J2538",
@@ -326628,6 +326618,11 @@
           "at": "2026-11-30T01:18Z",
           "by": "claude",
           "what": "Voice credits go in score order after the 30 Nov 10:50Z ElevenLabs reset: 013 Ghost Army scores 5/6, the next best (05_Analytics/scorecard/scores.json). Claude, acting Chief, 30 Nov (Ben: only build videos that pass the score; spend voice credits in score order)."
+        },
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "Score gate: 013 Ghost Army now FAILS the English-audience check (vidIQ top markets DE 30%, IN 20%, KE 10%; Ben 30 Nov yes to the audience check). Voice-over waits for the 3 Dec re-score; no ElevenLabs credits before then. Claude, acting Chief, 30 Nov ~01:30Z (Ben: \"Yes to all\")."
         }
       ],
       "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
@@ -326664,7 +326659,8 @@
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND Pilot 2 48h/7d Rule-12 check reviewed in ww2/studio/LEARNINGS.md and studio/RULES.md (PR #77/#79/#81 already merged to ww2-channel main, NARRATION_v02.txt SHA-256 verified)",
         "check_at": "2026-11-30T11:00:00Z"
       },
-      "urgent": 5
+      "urgent": 5,
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3538",
@@ -384429,6 +384425,34 @@
         "WW2:017"
       ],
       "done_ref": "ww2-channel#227 orbit-with-ben#1479"
+    },
+    {
+      "id": "J4167",
+      "title": "WW2: re-plan to two long films a week (Tue, Sat 17:00) from 8 Dec, in score order",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 30 Nov: \"Yes to all\", including two long films a week until a bank of passing topics exists, and the English-audience check).** `studio/channel.json` and RULES rule 6 now say Tue and Sat 17:00 (ww2-channel, merged 30 Nov). This week stays as scheduled: 004 Tue 1 Dec, 005 Thu 3 Dec, 006 Sat 5 Dec are already on YouTube.\n\n**New dates (the studio's usual re-dating, status.json via the queue and the plan/board if they hold the date):**\n| Date | Film | Score |\n|---|---|---|\n| Tue 8 Dec | 015 Higgins boat (done in J4166) | 6/6 pass |\n| Sat 12 Dec | 009 Operation Pedestal | 4/6, quiet lane |\n| Tue 15 Dec | 010 Hobart's Funnies | 4/6, quiet lane |\n| Sat 19 Dec | 014 Dambusters | 4/6 |\n| Tue 22 Dec | 011 P-51 Mustang | 4/6, lane check decides |\n| Sat 26 Dec | 012 Liberty ships | 4/6, lane check decides |\n| Tue 29 Dec | 007 Ulithi floating dry docks | 4/6 |\n\n**No date (held until the Chief re-scores them on 3 Dec):** 017 Pearl Harbor salvage (3/6; clear the 29 Dec date J4166 gave it), 008 Mincemeat (2/6), 016 Battle of the Bulge (2/6), 013 Ghost Army (fails the audience check). Their voice-over jobs already have not_before 3 Dec; leave their other jobs undated or blocked on that re-score.\n\nMove every open job for these films whose due follows the air date (Shorts are paused for WW2, uploads, checks) by the same shift. Update `05_Analytics/scorecard/scores.json` `air` for each film (remove `air` for the held ones so they show as ideas). Run `scripts/channel_check.py` on ww2-channel and `scripts/test_scorecard.py`; one PR per repo; one thread line. Nothing is uploaded or scheduled on YouTube by this job. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T01:30Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-date the WW2 films per the table; move their jobs' dues; update scores.json air",
+      "due": "2026-12-01T12:00:00Z"
     }
   ],
   "focus": [
