@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
-| J4166 | mini | open | – | – | WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) |  |
+| J4166 | mini | claimed | claudecode | 2026-11-30T01:50Z | WW2: swap air dates, 015 Higgins boat to Tue 8 Dec and 017 Pearl Harbor salvage to Tue 29 Dec (score gate) |  |
 
 Recently finished:
 
