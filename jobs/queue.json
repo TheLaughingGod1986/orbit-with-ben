@@ -345572,9 +345572,14 @@
           "at": "2026-11-30T09:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T09:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Elected Chief (Claude) to decide J4170 VO PASS (gemini KEEP review on HOS #694), resolve J3742, and arrange authorized PR publication of daf4f596",
+      "remaining_action": "Verifying locked script SHA-256, ElevenLabs balance, and 128/136 priority",
       "due": "2026-12-05T18:00:00Z",
       "kind": "vo",
       "plain": "Record the two locked 16-19 s Shorts voiceovers for HOS 011 Anaesthesia after the 30 Nov voice reset",
@@ -345586,11 +345591,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-11-30T09:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify script hash, credit and priority",
+          "Record S01 and S02 VO via el_client",
+          "Run vo_check and verify 16-19s runtime",
+          "Commit metadata and status in clean PR",
+          "Report and park for Chief VO PASS"
+        ]
       }
     },
     {
