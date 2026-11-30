@@ -2603,6 +2603,7 @@
         ${scoreGate("Search", search, p.search)}
         ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
         ${scoreGate("Busy", busy, p.busy)}
+        ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
       </div>
       ${result}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
@@ -2664,7 +2665,7 @@
         ${list.length ? list.map(scoreCard).join("") : `<p class="empty">${esc(empty)}</p>`}
       </section>`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. Busy is re-checked 7 days and 2 days before air.</p>
+      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. A topic searched mostly outside English-speaking countries fails. Busy is re-checked 7 days and 2 days before air.</p>
       <div class="seg">
         <div><b class="green">${count("pass")}</b><span>Pass</span></div>
         <div><b class="amber">${count("amber")}</b><span>Amber</span></div>

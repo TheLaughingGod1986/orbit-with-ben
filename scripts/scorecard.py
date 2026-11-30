@@ -16,6 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import pathlib
+import re
 import statistics
 import sys
 
@@ -26,6 +27,7 @@ TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channel
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
+ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
 
 
@@ -66,6 +68,15 @@ def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
     return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
 
 
+def audience(top_markets) -> tuple[str, list[str]]:
+    """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand; 'other' when
+    it lists markets and none of them is; 'unknown' when it lists none (Ben, 30 Nov 2026: yes to the audience check)."""
+    codes = re.findall(r"\b([A-Z]{2})\b", str(top_markets or ""))
+    if not codes:
+        return "unknown", []
+    return ("english" if any(c in ENGLISH_MARKETS for c in codes) else "other"), codes
+
+
 def outcome(item: dict, reads: dict) -> dict:
     """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
     manual = item.get("outcome") or {}
@@ -103,6 +114,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
     last = checks[-1] if checks else None
     pts = gates(score, rules, last)
     total, v = verdict(pts, rules)
+    aud, markets = audience(score.get("topMarkets"))
+    if aud == "other" and v in ("pass", "amber"):
+        v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
     air = item.get("air") or ""
     try:
         aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
@@ -120,7 +134,8 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
-        "topMarkets": score.get("topMarkets", ""), "basis": score.get("basis", ""), "note": item.get("note", ""),
+        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
+        "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
         "outcome": res, "result": result, "prediction": prediction(v, result),
         "laneChecks": checks,

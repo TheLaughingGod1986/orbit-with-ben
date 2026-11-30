@@ -1863,6 +1863,9 @@ assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief revie
   assert(html.includes('under 750') && html.includes('big channel'), 'unmeasured search and a big channel are named');
   assert(html.includes('Called right: <b>1 of 1</b>'), 'calibration counts the calls');
   assert(html.includes('Ideas'), 'ideas get their own section');
+  sb.scorecard.items[1].audience = 'other'; sb.scorecard.items[1].markets = ['DE', 'IN'];
+  assert(t.scoreTab(sb).includes('not English (DE, IN)'), 'a non-English audience is named on the card');
+  sb.scorecard.items[1].audience = 'unknown';
   t.setScoreCh('hos');
   assert(!t.scoreTab(sb).includes('Higgins Boat'), 'the channel filter hides other channels');
   t.setScoreCh('all');
