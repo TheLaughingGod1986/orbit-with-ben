@@ -355533,9 +355533,14 @@
           "at": "2026-11-30T09:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T09:05Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait until 10:50 UTC, then verify voice balance and record locked narration",
+      "remaining_action": "Verify the locked Operation Pedestal narration and voice budget",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -355545,11 +355550,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-11-30T09:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify locked narration",
+          "Check voice budget",
+          "Record and verify take",
+          "Deliver and hand off"
+        ]
       }
     },
     {
