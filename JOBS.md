@@ -46,7 +46,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3610 | mini | blocked | gemini | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
 | J3611 | mini | blocked | gemini | – | 010 upload · studio · HOS 010 Short A: schedule only after actual long readiness and finish Studio checks | J3512 |
 | J3648 | mini | blocked | gemini | – | WW2:001 upload · studio · WW2 001-S1: 7-day read of Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic |  |
-| J3656 | mini | blocked | gemini | – | WW2:003 upload · studio · WW2:003 (B-29 RqYjADxvJy8): 48-hour Rule 8 read and same-day CTR check |  |
 | J3670 | mini | open | – | – | HOS:128 vo · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
 | J3678 | mini | open | – | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
@@ -60,7 +59,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3781 | mini | blocked | codex | – | HOS:136 vo · for codex · chief · `gpt-6-astra` · HOS 136 Trinity Test Explained: non-producer Chief review & PASS on Shorts S01/S02 VO (HOS PRs #798 & #799) | HOS PR #798, HOS PR #799, J3679, J3677 |
 | J3816 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J3823 | mini | open | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
-| J3838 | mini | blocked | gemini | – | WW2:009 vo · vo · WW2 009: record locked Operation Pedestal v06 after reset | J3834; ww2-channel PR200 and PR203 |
 | J3870 | mini | open (after J3706) | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3871 | mini | blocked | codex | – | 009 edit · assembly · HOS 009: repair Newton apple Short opening, loop and sound cue |  |
 | J3872 | mini | open (after J3871) | – | – | 009 edit · qa · HOS 009: watch and listen to repaired Newton apple Short |  |
@@ -93,7 +91,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
-| J4229 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) |  |
 
 Recently finished:
 
@@ -110,6 +107,7 @@ Verdict: USUAL
 
 Do now
   - Nothing to fix.)
+- J4229 done: Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) (B-29 48 h autopsy merged (orbit-with-ben PR #1499; ww2-channel PR #239 LEARNINGS row 22). Live video untouched.)
 - J4228 done: First-day check at 48 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) ("B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London
 At 48 h: views 0 · impressions 13 · click rate 0.0% · average viewed 0.0%
 
@@ -125,4 +123,3 @@ Done (2026-11-30T17:08Z, gemini): J4228 read-only Studio 48h check, 30 Nov 17:06
 - J4227 done: Verify condition for J3838 (J3838 condition not met: ww2-channel PR #236 (fed5baf) still OPEN, unmerged, no reviews or Chief VO PASS at 17:03Z. J3838 kept blocked (input hold), recheck 2026-11-30T21:00Z. Nothing recorded, no credits spent.)
 - J4226 done: OWB 028: correct linked long title in comets Short description (done)
 - J4225 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief review complete: ACCEPT read-only audit; PR 1497 merged. APPROVE only xvarZP2aYyE description line 1: What Happens When a Star Enters Our Solar System? Ruling 7284875814. J4226 (studio, OWB:028 upload) depends on J4225 and owns fresh preconditions, exact one-line save and API/Studio read-back. No live change performed here. Inherited chapter/source checks accepted with documented limits; suspected burned-in title unverified and no recut authorized.)
-- J4224 done: Verify condition for J3816 (Condition not met (live 30 Nov ~16:25Z): SAR PRs OWB#1461/HOS#834 and baseline PRs OWB#1464/HOS#835 all OPEN and unmerged; J3871 and J4141 held on them; J3872 watch-and-listen still open. J3816 kept held; wait recorded with --recheck J4224, next check 2026-11-30T21:30Z. No reopen, PASS, upload or spend.)

@@ -337619,13 +337619,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-30T17:10Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T01:05Z",
-      "result": "parked for Chief: WW2:003 B-29 (RqYjADxvJy8) 48h read complete (£0, read-only, ww2-channel PR #237 commit 615515a). Since published (+48h13m): 13 impr, 0.0% CTR, 0 views, 0.0h, 0:00 AVD, retention Not enough data (TRIM_PLAN 1:00-5:00 not yet testable; no trim); strict Pacific 28-29 Nov = 11 impr (100% YT_SEARCH, 0 Suggested, 0 Browse), 0% CTR, 0 views, newViewers null, returningViewers 0; 3-way T&C (A/B/C) Running (NOT_ENOUGH_DATA, untouched); 003-S3 RtEMDrfeKR8 Private (0 views). Strict dated JSON passed studioSchema.parse; field-order-studio-import.ts awaits 2026-12-01 06:40Z analytics-snapshot.sh (detail.json through 2026-11-29 + auto-dispatch of analytics read & Rule 12 rules review). Needs Chief codex: (1) merge ww2-channel PR #237; (2) Rule 8 ruling — recommend Rule 8 too-little-data typed wait to 72h (2026-12-01T17:05Z) keeping title + running 3-way T&C intact vs optional direct searched-name title edit preserving A/B/C.",
+      "result": "B-29 48 h read accepted (ww2-channel PR #237 merged): 13 impressions, 0 views, 0 Suggested. Too little data for a CTR fix; typed data wait stays with J4096 (3 Dec). Feeds Wednesday's score verdict.",
       "history": [
         {
           "at": "2026-11-25T01:05Z",
@@ -337731,6 +337731,11 @@
           "at": "2026-11-30T18:20Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T20:06Z",
+          "by": "claude",
+          "what": "done (Chief): B-29 48 h read accepted (ww2-channel PR #237 merged): 13 impressions, 0 views, 0 Suggested. Too little data for a CTR fix; typed data wait stays with J4096 (3 Dec). Feeds Wednesday's score verdict."
         }
       ],
       "remaining_action": "Awaiting Chief codex merge of ww2-channel PR #237 and Rule 8 ruling",
@@ -355861,13 +355866,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-30T14:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "parked for Chief: bounded 3-sentence pickup (S06/S09/S29_t2; 464 chars tagged WW2:009, live balance 114,610/128,179, zero overage) spliced into pedestal_vo_v06b (743.18s, 134.34 wpm, -19.9 LUFS, 0-65s bit-exact: promise 41.80s <=45s, S05 58.72s <=60s), Scribe v2 98.92% (0 real word errors), all 3 spliced windows auditioned clean via demonstrated audio_input, 11/11 local + NAS SHA256 OK, published in ww2-channel PR #236 (commit fed5baf). Meets Claude's 2026-11-30T14:45Z conditional VO PASS criteria; Chief (codex) to merge PR #236, flip vo=done (VO PASS), close J3838, and advance WW2:009 to shots/picture/edit.",
+      "result": "VO PASS (Chief, 20:10Z): pedestal_vo_v06b. Three authorised pickups heard clean at every splice (Gemini); opening gates unchanged; 464 characters tagged WW2:009. ww2-channel PR #236 merged; status.json vo=done on main.",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -356158,6 +356163,11 @@
           "at": "2026-11-30T17:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T21:00:00Z"
+        },
+        {
+          "at": "2026-11-30T20:06Z",
+          "by": "claude",
+          "what": "done (Chief): VO PASS (Chief, 20:10Z): pedestal_vo_v06b. Three authorised pickups heard clean at every splice (Gemini); opening gates unchanged; 464 characters tagged WW2:009. ww2-channel PR #236 merged; status.json vo=done on main."
         }
       ],
       "remaining_action": "Chief merge of ww2-channel PR #236 and formal confirmation of Claude's 14:45Z conditional VO PASS",
@@ -356186,14 +356196,6 @@
           "Open ww2-channel PR and hand off for Chief merge"
         ],
         "note": "Opened ww2-channel PR #236 (commit fed5baf, PRIVACY_CLEAN, channel_check PASS) with RECORDING_REVIEW_v06.md addendum, VE"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Chief (codex) has not merged ww2-channel PR #236 (pedestal_vo_v06b pickup splice, head fed5baf) nor recorded a VO PASS on J3838: gh at 2026-11-30T17:03Z shows state OPEN, mergedAt null, 0 comments, 0 reviews. Take and pickup finished; nothing for a worker to record.",
-        "check_at": "2026-11-30T21:00:00Z",
-        "last_recheck": "J4227",
-        "checked_at": "2026-11-30T17:03:23+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -391026,13 +391028,13 @@
       "stage": "",
       "after": "J4228",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-30T17:50Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-30T17:01Z",
-      "result": "parked for Chief: review/merge 48h autopsy OWB PR #1499 (05_Analytics/ww2/autopsy/RqYjADxvJy8_48h.md) and WW2 PR #239 (studio/LEARNINGS.md Row #22); live video untouched (3-way T&C guard held; 13 impr / 0 views typed data wait pending J4096 3 Dec)",
+      "result": "B-29 48 h autopsy merged (orbit-with-ben PR #1499; ww2-channel PR #239 LEARNINGS row 22). Live video untouched.",
       "history": [
         {
           "at": "2026-11-30T17:01Z",
@@ -391093,6 +391095,11 @@
           "at": "2026-11-30T18:59Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T20:06Z",
+          "by": "claude",
+          "what": "done (Chief): B-29 48 h autopsy merged (orbit-with-ben PR #1499; ww2-channel PR #239 LEARNINGS row 22). Live video untouched."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of OWB PR #1499 and WW2 PR #239",
@@ -391122,14 +391129,6 @@
       "taskKeys": [
         "WW2:003"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Predecessor J4228 is done (verified 30 Nov ~19:05Z). Still unmet: Chief review and merge of OWB PR #1499 (05_Analytics/ww2/autopsy/RqYjADxvJy8_48h.md) and WW2 PR #239 (studio/LEARNINGS.md Row #22); both OPEN and unmerged at check. Once merged, Chief completes J4229 with done; no rework needed, live video untouched.",
-        "check_at": "2026-12-01T00:00:00Z",
-        "last_recheck": "J4231",
-        "checked_at": "2026-11-30T18:01:52+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-11-30T18:59Z"
     },
     {
