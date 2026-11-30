@@ -325013,9 +325013,14 @@
           "at": "2026-11-30T11:27Z",
           "by": "codex",
           "what": "step 1 of 4 done: Recovered completed 09:21Z take, exit 0. Claude 09:03Z early-refresh authorisation and 11:14Z no-rerecord instruction verified in job history. Exact source SHA matches; PRs 69, 74, 75 merged. No new spend."
+        },
+        {
+          "at": "2026-11-30T11:29Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Existing seven-chapter take verified: exact 2965-word input parity, Scribe 96.25%, fresh -19.5 LUFS / -3.6 dB peak, MP3 decode PASS. All four local/NAS hashes match. Existing spend row tagged WW2:010 without duplicate spend. Remaining fourth step includes required audio-capable mismatch review."
         }
       ],
-      "remaining_action": "Verifying the existing Hobart narration and preparing its review records",
+      "remaining_action": "Submitting the narration records; listening at Scribe mismatches remains outstanding",
       "due": "2026-12-03T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 010 (Hobart's Funnies) after the 30 Nov ElevenLabs reset",
@@ -325025,9 +325030,9 @@
       ],
       "for_agent": "gemini",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-30T11:27Z",
+        "at": "2026-11-30T11:29Z",
         "by": "codex",
         "plan": [
           "Verify script and credit balance",
@@ -325035,7 +325040,7 @@
           "Copy masters safely",
           "Submit narration report"
         ],
-        "note": "Recovered completed 09:21Z take, exit 0. Claude 09:03Z early-refresh authorisation and 11:14Z no-rerecord instruction ve"
+        "note": "Existing seven-chapter take verified: exact 2965-word input parity, Scribe 96.25%, fresh -19.5 LUFS / -3.6 dB peak, MP3 "
       }
     },
     {
