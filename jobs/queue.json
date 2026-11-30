@@ -1,5 +1,5 @@
 {
-  "next_id": 4224,
+  "next_id": 4225,
   "jobs": [
     {
       "id": "J0001",
@@ -353682,6 +353682,11 @@
           "at": "2026-11-29T16:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T21:00:00Z"
+        },
+        {
+          "at": "2026-11-30T16:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4224"
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -353706,10 +353711,11 @@
       "hold": {
         "type": "input",
         "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov ~17:10Z): core PRs HOS #822 and OWB #1425 are now merged, but the J3871 exact-v04 rerun after merge gave a new picture FAIL (square source pixels required, source SAR absent); J3871 is held on J4110 (open: decide absent-SAR, then any scoped change must merge before another exact v04 rerun; J3871 check 20:35Z). Exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input). HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-29T21:00:00Z",
+        "check_at": "2026-11-30T17:16:04+00:00",
         "last_recheck": "J4118",
         "checked_at": "2026-11-29T16:16:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4224"
       }
     },
     {
@@ -390354,6 +390360,37 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4224",
+      "title": "Verify condition for J3816",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3816: HOS 009 apple Short still not repaired or passed (checked 29 Nov ~17:10Z): core PRs HOS #822 and OWB #1425 are now merged, but the J3871 exact-v04 rerun after merge gave a new picture FAIL (square source pixels required, source SAR absent); J3871 is held on J4110 (open: decide absent-SAR, then any scoped change must merge before another exact v04 rerun; J3871 check 20:35Z). Exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input). HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3816 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T16:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T16:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the queued apple Short repair and capable review",
+      "kind": "review",
+      "recheck_of": "J3816",
+      "due": "2026-11-30T17:16:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
