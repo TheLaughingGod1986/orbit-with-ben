@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
-| J4173 | any | claimed | claudecode | 2026-11-30T03:44Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J4173 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. channel:audit 80/0 errors (46 public); videos.list 02:46Z 51 active (46 public, 5 scheduled): 0 paid, 0 MFK, 0 /go/, 0 broken links; chapters 10/10 pass. Studio not reopened (J4090 + J4094/J4143 read-backs carried; 4sYTV_rQcqs Related left to its first-day check). Record: HOS PR #840 for Chief review. No YouTube changes.)
 - J4172 done: Verify condition for J3023 (Condition unmet: PR #1390 (head 04efcac19a) still OPEN at 2026-11-30T02:38Z, mergedAt null, no reviews/comments, head not in origin/main. J3023 kept waiting (type input) with recheck at 2026-11-30T08:40Z.)
 - J4171 done: Verify condition for J3871 (done)
 - J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
@@ -123,4 +123,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J4161 done: Verify condition for J4113 (UNMET: no Chief PASS/FIX on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412) in thread through #7264926289 (2026-11-30T00:03Z), no new J4113 review file/PR/Chief job; NAS mp4 unchanged. J4113 kept blocked, wait renewed with --recheck J4161, check 2026-11-30T08:00Z (2a2995e231).)
