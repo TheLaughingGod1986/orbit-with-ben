@@ -95,6 +95,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4227 | mini | open | – | – | review · Verify condition for J3838 |  |
+| J4228 | mini | open | – | – | studio · First-day check at 48 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) |  |
+| J4229 | mini | open (after J4228) | – | – | review · `gemini-argon` · Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) |  |
 
 Recently finished:
 
