@@ -389238,9 +389238,14 @@
           "at": "2026-11-30T13:06Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Checked J3517 history, WW2 rules, and dcf7301 VO_REPORT (60 mismatch runs); gemini relay probe shows audio_input available"
+        },
+        {
+          "at": "2026-11-30T13:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Listened directly via read_file to all 60 Scribe mismatch runs across 27 clips + 2 focus clips + 6 chapter joins; 0 wrong words, 0 patch takes needed; recorded audio_input capability"
         }
       ],
-      "remaining_action": "Extract and listen to Hobart VO audio clips at all 60 Scribe mismatch runs",
+      "remaining_action": "Write 60-run listening audit report, reopen J3517 with evidence, and post studio thread report",
       "kind": "review",
       "recheck_of": "J3517",
       "mini_only": true,
@@ -389258,9 +389263,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-11-30T13:06Z",
+        "at": "2026-11-30T13:10Z",
         "by": "gemini",
         "plan": [
           "Check rules, thread, and J3517 audio evidence",
@@ -389268,7 +389273,7 @@
           "Audit Hobart VO take at 60 Scribe mismatch runs (or record capability result)",
           "Update J3517 hold/reopen, record capabilities, and report"
         ],
-        "note": "Checked J3517 history, WW2 rules, and dcf7301 VO_REPORT (60 mismatch runs); gemini relay probe shows audio_input availab"
+        "note": "Listened directly via read_file to all 60 Scribe mismatch runs across 27 clips + 2 focus clips + 6 chapter joins; 0 wron"
       },
       "taskKeys": [
         "WW2:010"
