@@ -89,13 +89,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | open | – | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
-| J4238 | mini | claimed | codex | 2026-11-30T22:30Z | for codex · Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation |  |
 | J4239 | mini | open | – | – | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | open | – | – | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | claimed | claudecode | 2026-11-30T23:20Z | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 
 Recently finished:
 
+- J4238 done: Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation (Chief KEEP: exact PR848 de399aab merged as 2ddfaa29df5d3865a552f58b6fa6068169bb76c1 after green CI, fresh check_all PASS, five live heads and 19 file hashes checked, seven carried files byte/mode identical. Ruling PR848 comment 7293184009; HOS desk 7293218164. J4215 reopened now: verify preservation on main and exact heads before individually supported PR667-671 closures, retain branches, update publication status and counts, continue PR673. Billing/production holds, PR844 amendment and J3532 cleanup hold unchanged.)
 - J4237 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. API 20:59Z: 80 read, 51 active (46 public, 5 scheduled), 0 diffs vs J4221 (15:05Z); channel:audit 80/0 errors; chapters 10/10; 8/8 source URLs 200; 39/39 YT links valid; 0 /go/, 0 MFK, 0 API paid. Studio not reopened (J4221 15:07Z read carried; no state change since). Record: HOS PR #847 for Chief review. No YouTube changes, £0.)
 - J4236 done: Verify condition for J4005 (Condition not met. J4005 stays blocked: no Mini vo + assembly job for Geminids, no brief rewrite (J4005 still says no TTS), no VO or master on NAS, no Chief message since 14:49Z. Hold recorded with recheck J4236, next check 2026-12-01T03:00Z. Chief: add a Mini vo + assembly job (VO 1,200 chars or less, Mini picture pipeline, gates, Ben's watch card by Tue 8 Dec) or rewrite J4005's brief.)
 - J4235 done: Verify condition for J4131 (done)
@@ -113,15 +113,3 @@ Verdict: USUAL
 Do now
   - Nothing to fix.)
 - J4229 done: Retention autopsy (48h): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) (B-29 48 h autopsy merged (orbit-with-ben PR #1499; ww2-channel PR #239 LEARNINGS row 22). Live video untouched.)
-- J4228 done: First-day check at 48 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) ("B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London
-At 48 h: views 0 · impressions 13 · click rate 0.0% · average viewed 0.0%
-
-Verdict: UNKNOWN
-  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
-
-Do now
-  - Read it again from tomorrow morning's snapshot.
-
-Done (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-23:11Z (6h 10m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9223 via single-tab switch (CDP 9224 returned permission denied on FOH and was restored to Orbit dashboard; CDP 9223 switched back to Orbit With Ben and restored to 6bbbvfCx6zY/editor). Visibility Public (published 28 Nov 2026, 23:49); Content Notices column dash (no copyright claim); Not Made for Kids and no age restriction selected; Altered content Yes; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-23:10): 0 views, 0.0 watch hours, 0 subscribers, 1 thumbnail impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned comment), audience retention processing. No Studio ranking or usual-views baseline displayed; omitted. No settings edited, no spend, 0 faults. Verdict UNKNOWN (<3 earlier 6h checks); read tomorrow morning snapshot and 48h check.
-
-Done (2026-11-30T17:08Z, gemini): J4228 read-only Studio 48h check, 30 Nov 17:06Z (48h 06m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9222 single existing Studio tab (CDP 9224 connect_over_cdp timed out after 15s; 9222 tab restored to 54sAav3iMQw/edit). Visibility Public (published 28 Nov 2026, 23:49); Notices column dash (no copyright claim); Not Made for Kids selected; no age restriction selected; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-30 Nov 17:06): 0 views, 0 engaged views, 0.0 watch hours, 0 subscribers, 0 unique viewers, 13 thumbnail impressions (Reach funnel card 11 impr / 0.0% CTR / 0 engaged views / 0:00 AVD / 0.0 watch hours), 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned), audience retention still processing. No Studio ranking or usual-views baseline displayed; omitted. No settings saved or changed, no spend, 0 faults. Note: 13 impressions / 0 views at 48h vs Pilots 1-2 (1,699 impr / 32 views and 1,211 impr / 30 views); verdict UNKNOWN only because fewer than 3 earlier 48h checks exist.)
