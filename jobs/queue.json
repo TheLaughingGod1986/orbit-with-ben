@@ -381774,16 +381774,21 @@
           "at": "2026-11-30T17:22Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4121; checking rules and FOH Studio CDP 9224"
+        },
+        {
+          "at": "2026-11-30T17:24Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 004 (54sAav3iMQw) is Public via Data API (2026-11-30T17:00:28Z) and FOH Studio (CDP 9222; 9224 lacks FOH access). B-29 last chapter starts at 20:41 (card target ~20:31)."
         }
       ],
-      "remaining_action": "Verify 004 (54sAav3iMQw) is Public and read B-29 live description",
+      "remaining_action": "Update B-29 end screen to point to 004 (54sAav3iMQw)",
       "due": "2026-11-30T19:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-30T17:22Z",
+        "at": "2026-11-30T17:24Z",
         "by": "gemini",
         "plan": [
           "Check 004 public & read B-29 chapters",
@@ -381792,7 +381797,7 @@
           "Reload & verify both changes",
           "Write receipt, update status.json & open ww2 PR"
         ],
-        "note": "Claimed J4121; checking rules and FOH Studio CDP 9224"
+        "note": "Verified 004 (54sAav3iMQw) is Public via Data API (2026-11-30T17:00:28Z) and FOH Studio (CDP 9222; 9224 lacks FOH access"
       },
       "taskKeys": [
         "WW2:003"
