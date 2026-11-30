@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
-| J4226 | mini | open (after J4225) | – | – | 028 upload · studio · OWB 028: correct linked long title in comets Short description | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1497#issuecomment-7284875814 |
+| J4226 | mini | claimed | gemini | 2026-11-30T16:56Z | 028 upload · studio · OWB 028: correct linked long title in comets Short description | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1497#issuecomment-7284875814 |
 
 Recently finished:
 
