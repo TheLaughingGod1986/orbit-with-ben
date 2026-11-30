@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
 | J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
-| J4185 | mini | open | – | – | review · Verify condition for J3742 |  |
+| J4185 | mini | claimed | gemini | 2026-11-30T10:04Z | review · Verify condition for J3742 |  |
 | J4186 | mini | open | – | – | review · Verify condition for J4113 |  |
 
 Recently finished:
