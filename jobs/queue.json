@@ -359564,18 +359564,23 @@
           "at": "2026-11-30T22:20Z",
           "by": "codex",
           "what": "step 1 of 4 done: Latest Claude reopen requires unchanged v04 only; prior repairs and v05 retained. No new render."
+        },
+        {
+          "at": "2026-11-30T22:21Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: v04 hash unchanged. Version-3 SAR check accepted; picture FAIL correspondence MAE 59.44 at 0.758333s. Other five gates PASS. Existing J4141 v05 remains next candidate."
         }
       ],
-      "remaining_action": "Rerunning the unchanged apple Short against the corrected checks",
+      "remaining_action": "Committing the failed exact-file recheck and reporting the existing repair path",
       "kind": "assembly",
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-30T22:20Z",
+        "at": "2026-11-30T22:21Z",
         "by": "codex",
         "plan": [
           "Recover latest repair instructions",
@@ -359583,7 +359588,7 @@
           "Rerun current checks",
           "Commit evidence and hand off"
         ],
-        "note": "Latest Claude reopen requires unchanged v04 only; prior repairs and v05 retained. No new render."
+        "note": "v04 hash unchanged. Version-3 SAR check accepted; picture FAIL correspondence MAE 59.44 at 0.758333s. Other five gates P"
       }
     },
     {
