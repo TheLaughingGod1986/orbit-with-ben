@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
 | J4182 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-11-30 |  |
-| J4183 | mini | claimed | gemini | 2026-11-30T07:58Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J4183 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (20 OWB + 8 HOS longs, 135 Shorts (97 OWB + 38 HOS); CTR hits vs 4%: OWB 3/20 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.9%, Js6EQJ8qDi8 4.3%), HOS 4/8 (wwcjcFfC-5M 13.6%, _C92tIJCk8A 6.1%, VbPubYd6Fbs 6.0%, ETynHpIYLeY 5.5%); commit 80270a0e40; studio_reach morning skipped (30 Nov); board published)
 - J4180 done: Field Order History rules review ek9F61FVYqY 7d (ww2-channel PR #229 open (branch macbook/J4180, Chief to merge alongside J4179 orbit-with-ben PR #1483): evaluated open LEARNINGS.md predictions against J4179 7d read (22-28 Nov Pacific: 1,986 impr, 0.8% CTR, Suggested 26.5% avg viewed, Search 4.0%/0% CTR, API 19.36% avg viewed, uncut 0:30 43.75%, B v02/C/D still Running with 33 views/~7d 2h left/no shares) and J4125 autopsy; sharpened Rule 1 (Row #19: archive-led first 60 s / opening schematics <=8 s, no consecutive stat cards, orphaned-arrow diagram check) and Rule 8 (Row #20: end shareless 3-arm thumbnail test at day 7 or post-retitle <2% CTR and swap directly to strongest close-crop archive thumb); zero live edits made, proposed separate swap job after J3605 (1 Dec). Thread comment 7271243633.)
 - J4178 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open, J4129 done. Reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4178, check 2026-11-30T08:30Z. Chief: release J4126 and mark done; merge or keep #1468.)
 - J4177 done: Verify condition for J3760 (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J4173 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (No live fixes. channel:audit 80/0 errors (46 public); videos.list 02:46Z 51 active (46 public, 5 scheduled): 0 paid, 0 MFK, 0 /go/, 0 broken links; chapters 10/10 pass. Studio not reopened (J4090 + J4094/J4143 read-backs carried; 4sYTV_rQcqs Related left to its first-day check). Record: HOS PR #840 for Chief review. No YouTube changes.)
 - J4172 done: Verify condition for J3023 (Condition unmet: PR #1390 (head 04efcac19a) still OPEN at 2026-11-30T02:38Z, mergedAt null, no reviews/comments, head not in origin/main. J3023 kept waiting (type input) with recheck at 2026-11-30T08:40Z.)
 - J4171 done: Verify condition for J3871 (done)
-- J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
