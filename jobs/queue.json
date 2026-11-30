@@ -387950,13 +387950,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T10:26Z",
-      "eta": "2026-11-30T11:26Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T10:21Z",
-      "result": "",
+      "result": "PR #1494 (awaits Chief merge): a finished approval job whose result text said 'Private, publishAt' counted as read back, so its OK card got a scheduled slot from airs. Now the UPLOADS.json row (matched by file, short id or video id) wins: publishAt null or unscheduledAt means the card is off the Schedule (dropped if the video has its own card, else 'Private on YouTube, not scheduled'). New paused-Short tests. test_board_approved 19 OK, test_board_publish 40 OK, test_studio_app exit 0 (HOME temp). Live check: J3752/J3753 resolve to unscheduled. £0.",
       "history": [
         {
           "at": "2026-11-30T10:21Z",
@@ -387982,6 +387982,11 @@
           "at": "2026-11-30T10:31Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR #1494 opened; tests: approved 19 OK, publish 40 OK, studio_app exit 0"
+        },
+        {
+          "at": "2026-11-30T10:31Z",
+          "by": "claudecode",
+          "what": "done: PR #1494 (awaits Chief merge): a finished approval job whose result text said 'Private, publishAt' counted as read back, so its OK card got a scheduled slot from airs. Now the UPLOADS.json row (matched by file, short id or video id) wins: publishAt null or unscheduledAt means the card is off the Schedule (dropped if the video has its own card, else 'Private on YouTube, not scheduled'). New paused-Short tests. test_board_approved 19 OK, test_board_publish 40 OK, test_studio_app exit 0 (HOME temp). Live check: J3752/J3753 resolve to unscheduled. £0."
         }
       ],
       "remaining_action": "Chief to review and merge PR #1494",
