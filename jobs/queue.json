@@ -1,5 +1,5 @@
 {
-  "next_id": 4199,
+  "next_id": 4200,
   "jobs": [
     {
       "id": "J0001",
@@ -347748,6 +347748,11 @@
           "at": "2026-11-30T04:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T10:00:00Z"
+        },
+        {
+          "at": "2026-11-30T09:54Z",
+          "by": "claude",
+          "what": "Ben, 30 Nov: fine to wait until a free agent who didn't make the clips and can watch moving video reviews them. Don't escalate this to Ben again; it waits for a capable non-producer reviewer. Claude, acting Chief, 30 Nov ~10:05Z."
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -387493,6 +387498,41 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4199",
+      "title": "FOH Pilot 1 Mulberry (ek9F61FVYqY): end the stalled 3-way thumbnail test, set the strongest single thumbnail",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 30 Nov: \"OK to end the thumbnail test, that's perfectly fine\"; FOH RULES rule 2 via PR #229; AGENTS.md exception, PR #1491).** Mulberry's 3-way thumbnail-only test (B v02 / C / D) has run about 7 days with no watch-time shares, at 0.8% CTR on 1,986 impressions, with daily impressions down from 920 to 6 (J4179 7-day read).\n\n**Do (Mini, FOH Studio on its CDP port, desk-lock studio; never play a public video):**\n1. Screenshot and record the test's current state (arms, shares or dashes, days left) in `ww2-channel/05_Analytics/` with the date. This is the evidence the exception requires.\n2. End the thumbnail test and set the **strongest single close-crop archive thumbnail** (FOH rule 2: one real photo filling most of the frame at 168 px, normal or bright grade, 0–3 words on a solid dark band). If none of the three arms is close-crop, pick the one closest and say so; don't make a new design in this job.\n3. Change nothing else (title, description, end screen). Reload and read back the live thumbnail.\n4. Update the thumbnail ledger (`scripts/thumb_ledger.py`) for the ended test, add one LEARNINGS evidence line, and post one thread line. B-29's test is only 2 days old, so leave it alone. £0.",
+      "ref": "",
+      "film": "WW2:001",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T09:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T09:54Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-11-30T09:54Z",
+          "by": "claude",
+          "what": "Claude, acting Chief, 30 Nov ~10:05Z."
+        }
+      ],
+      "remaining_action": "Record the test state, end the thumbnail-only Test & Compare, set one thumbnail, read back",
+      "due": "2026-11-30T16:00:00Z",
+      "kind": "studio",
+      "mini_only": true
     }
   ],
   "focus": [
