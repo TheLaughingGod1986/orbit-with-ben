@@ -389086,9 +389086,14 @@
           "at": "2026-11-30T12:31Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; 18 Nov scratch scripts no longer exist, writing fresh drivers in ~/_desk/jobs/J4212"
+        },
+        {
+          "at": "2026-11-30T12:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: PR inventory taken: 63 ordinary open PRs + PR180 (hos-desk now a2cf0548). Backup in tmux j4212-backup"
         }
       ],
-      "remaining_action": "Start fresh detached NAS backup and inventory open HOS PRs",
+      "remaining_action": "Fresh backup running detached; then fresh rehearsal, ops plan, evidence PR; Chief must dispose 63 open HOS PRs",
       "due": "2026-12-01T07:30:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -389097,7 +389102,7 @@
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-11-30T12:31Z",
+        "at": "2026-11-30T12:32Z",
         "by": "claudecode",
         "plan": [
           "Inventory open HOS PRs",
@@ -389106,8 +389111,11 @@
           "Allowlisted ops and writer-drain plan",
           "Publish evidence for Chief"
         ],
-        "note": "Claimed; 18 Nov scratch scripts no longer exist, writing fresh drivers in ~/_desk/jobs/J4212"
-      }
+        "note": "PR inventory taken: 63 ordinary open PRs + PR180 (hos-desk now a2cf0548). Backup in tmux j4212-backup"
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
