@@ -242,6 +242,12 @@ class Freshness(unittest.TestCase):
         self.assertEqual(self.g("2026-11-29", "2026-12-01", dt.date(2026, 11, 30))["checkDue"], "Pre-launch check due")
         self.assertEqual(self.g("2026-11-30", "2026-12-01", dt.date(2026, 11, 30))["checkDue"], "")
 
+    def test_a_back_scored_film_is_history_not_schedule(self):
+        item = {"id": "OWB:023", "channel": "owb", "film": "023", "title": "T", "air": "2026-10-25", "retro": True,
+                "score": {"at": "2026-11-30", "searchMonthly": 53864, "competition": 46}}
+        g = scorecard.grade(item, R, {}, dt.date(2026, 11, 30))
+        self.assertEqual((g["stage"], g["checkDue"]), ("history", ""))
+
     def test_aired_films_are_never_due(self):
         self.assertEqual(self.g("2026-11-01", "2026-11-10", dt.date(2026, 11, 30))["checkDue"], "")
 
