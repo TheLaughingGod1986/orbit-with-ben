@@ -138,12 +138,13 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 2 d | 5 | 0.0% | too few to judge | - | no read |
-| [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 7 d | 551 | 27.0% | MISS | 64.0% | WATCH |
-| [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 8 d | 96 | 56.9% | too few to judge | 84.0% | too few to judge |
-| [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | 9 d | 33 | 38.5% | too few to judge | - | no read |
-| [How Do Plants Clean the Air?](https://youtu.be/ChbsigHD5_o) | 11 d | 5 | 100.0% | too few to judge | - | no read |
-| [Why Is It Called a Vaccine?](https://youtu.be/xgx2lYHhYZM) | 12 d | 4 | 100.0% | too few to judge | - | no read |
-| [What Is Dalton's Atomic Theory?](https://youtu.be/xzKoHg0E0_U) | 13 d | 267 | 56.0% | WATCH | 63.0% | WATCH |
+| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 20 h (early) | 75 | 25.4% | too few to judge | 91.4% | too few to judge |
+| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 2 d | 6 | 0.0% | too few to judge | 0.0% | too few to judge |
+| [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 7 d | 552 | 27.0% | MISS | 64.8% | WATCH |
+| [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 8 d | 100 | 56.7% | WATCH | 86.4% | PASS |
+| [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | 9 d | 33 | 38.5% | too few to judge | 61.0% | too few to judge |
+| [How Do Plants Clean the Air?](https://youtu.be/ChbsigHD5_o) | 11 d | 5 | 100.0% | too few to judge | 36.1% | too few to judge |
+| [Why Is It Called a Vaccine?](https://youtu.be/xgx2lYHhYZM) | 12 d | 4 | 100.0% | too few to judge | 62.4% | too few to judge |
+| [What Is Dalton's Atomic Theory?](https://youtu.be/xzKoHg0E0_U) | 13 d | 267 | 56.0% | WATCH | 63.1% | WATCH |
 
-Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 0 of 2 at 70%+.
+Stayed to watch: 0 of 3 judged Shorts at 60%+. Average viewed: 1 of 3 at 70%+.

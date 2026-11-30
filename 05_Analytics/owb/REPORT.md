@@ -224,16 +224,16 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 43 h (early) | 400 | 30.7% | MISS | - | no read |
-| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 2 d | 272 | 29.2% | MISS | 77.0% | PASS |
-| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 3 d | 1169 | 34.1% | MISS | 79.0% | PASS |
-| [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 4 d | 1226 | 44.2% | MISS | 86.0% | PASS |
-| [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 6 d | 35 | 40.6% | too few to judge | 59.0% | too few to judge |
+| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 44 h (early) | 516 | 29.5% | MISS | 77.7% | PASS |
+| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 2 d | 279 | 29.1% | MISS | 73.5% | PASS |
+| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 3 d | 1177 | 34.2% | MISS | 78.6% | PASS |
+| [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 4 d | 1224 | 44.3% | MISS | 86.1% | PASS |
+| [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 6 d | 35 | 40.6% | too few to judge | 59.7% | too few to judge |
 | [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 8 d | 283 | 46.1% | WATCH | 74.0% | PASS |
-| [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | 9 d | 1027 | 42.7% | MISS | 81.0% | PASS |
-| [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | 10 d | 99 | 40.9% | too few to judge | 71.0% | too few to judge |
-| [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | 11 d | 27 | 92.3% | too few to judge | 79.0% | too few to judge |
-| [How Far From Earth Is Voyager 1 Right Now?](https://youtu.be/9q_OvQ1Rd8Y) | 12 d | 281 | 27.7% | MISS | 104.0% | LOOP |
-| [If You Can't See the Nearest Star, How Far Away Is It?](https://youtu.be/aEfdxex__Bo) | 13 d | 481 | 37.4% | MISS | 150.0% | LOOP |
+| [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | 9 d | 1027 | 42.7% | MISS | 81.5% | PASS |
+| [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | 10 d | 99 | 40.9% | too few to judge | 71.7% | too few to judge |
+| [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | 11 d | 27 | 92.3% | too few to judge | 79.5% | too few to judge |
+| [How Far From Earth Is Voyager 1 Right Now?](https://youtu.be/9q_OvQ1Rd8Y) | 12 d | 281 | 27.7% | MISS | 104.3% | LOOP |
+| [If You Can't See the Nearest Star, How Far Away Is It?](https://youtu.be/aEfdxex__Bo) | 13 d | 481 | 37.4% | MISS | 150.7% | LOOP |
 
-Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 7 of 7 at 70%+.
+Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 8 of 8 at 70%+.
