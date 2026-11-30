@@ -386099,16 +386099,21 @@
           "at": "2026-11-30T07:22Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Read 20/20 OWB longs + 97/97 OWB Shorts from Studio (9223)"
+        },
+        {
+          "at": "2026-11-30T07:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Read 8/8 HOS longs + 38/38 HOS Shorts from Studio (9460); 0 anomalies on both channels"
         }
       ],
-      "remaining_action": "Read HOS Studio lifetime metrics (8 longs, 38 Shorts) on port 9460 and verify against previous day",
+      "remaining_action": "Copy studio_ctr.json into clean worktree, run studio_reach.py morning, rebuild analytics report and publish board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-30T07:22Z",
+        "at": "2026-11-30T07:27Z",
         "by": "gemini",
         "plan": [
           "Verify Studio sessions & video list",
@@ -386117,7 +386122,7 @@
           "Run studio_reach, rebuild report & board",
           "Commit analytics & finish job"
         ],
-        "note": "Read 20/20 OWB longs + 97/97 OWB Shorts from Studio (9223)"
+        "note": "Read 8/8 HOS longs + 38/38 HOS Shorts from Studio (9460); 0 anomalies on both channels"
       }
     }
   ],
