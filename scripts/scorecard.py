@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Topic score for every video and idea (Ben, 30 Nov 2026): search, competition and busy, out of 6.
+
+Ben: "find a topic with high search, low competition and not too busy" and "keep score of how the current video
+is going against the score so we have an idea of how well the video should perform and can improve over time".
+
+The ledger is 05_Analytics/scorecard/scores.json. The Chief and the weekly search research write the raw numbers;
+this module grades them, uses the latest lane check's busy number when there is one, adds each aired video's
+48-hour result from the channel's Studio read, and says whether the score predicted it. The board's Score tab
+shows the result (board_publish.add_scorecard).
+
+Run `python3 scripts/scorecard.py` for the same table in a terminal.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import pathlib
+import statistics
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LEDGER = "05_Analytics/scorecard/scores.json"
+STUDIO_READS = {"ww2": "channels/ww2/05_Analytics/studio_read.json"}
+TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
+FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
+RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
+         "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
+EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
+
+
+def channel_name(slug: str) -> str:
+    """The channel's display name from the registry (scripts/channels.py); the slug if it isn't registered."""
+    try:
+        import channels
+        return channels.name(slug)
+    except Exception:  # noqa: BLE001  an unknown slug or a missing registry shows the slug
+        return slug
+
+
+def _num(v):
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+
+def gates(score: dict, rules: dict, busy: dict | None = None) -> dict:
+    """Points per gate (2 pass, 1 near, 0 fail, None unknown). `busy` overrides the score's busy number."""
+    busy = busy or score
+    s, c, b = _num(score.get("searchMonthly")), _num(score.get("competition")), _num(busy.get("busyPerDay"))
+    if s is None:
+        search = 0 if score.get("belowFloor") else None
+    else:
+        search = 2 if s >= rules["searchPass"] else 1 if s >= rules["searchNear"] else 0
+    comp = None if c is None else 2 if c <= rules["competitionPass"] else 1 if c <= rules["competitionNear"] else 0
+    if busy.get("bigChannel"):
+        crowd = 0
+    else:
+        crowd = None if b is None else 2 if b <= rules["busyPass"] else 1 if b <= rules["busyNear"] else 0
+    return {"search": search, "competition": comp, "busy": crowd}
+
+
+def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
+    vals = list(points.values())
+    if any(v is None for v in vals):
+        return None, "unscored"
+    total = sum(vals)
+    return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
+
+
+def outcome(item: dict, reads: dict) -> dict:
+    """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
+    manual = item.get("outcome") or {}
+    out = {"impressions48h": _num(manual.get("impressions48h")), "ctr48h": _num(manual.get("ctr48h")),
+           "note": manual.get("note", "")}
+    w = (((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {})
+    w = (w.get("windows") or {}).get("48h") or {}
+    if _num(w.get("impressions")) is not None:
+        out.update(impressions48h=w["impressions"], ctr48h=_num(w.get("ctr")), source="Studio 48-hour read")
+    elif out["impressions48h"] is not None:
+        out["source"] = "ledger"
+    return out
+
+
+def launch(impr, rules: dict) -> str | None:
+    if impr is None:
+        return None
+    return "strong" if impr >= rules["launchStrong"] else "flat" if impr < rules["launchFlat"] else "middling"
+
+
+def prediction(v: str, result: str | None) -> str | None:
+    """Did the score call it? 'as predicted', 'better than predicted' or 'worse than predicted'."""
+    if result is None or v not in EXPECT:
+        return None
+    rank = {"flat": 0, "middling": 1, "strong": 2}[result]
+    want = {"pass": 2, "amber": 1, "fail": 0}[v]
+    if v == "fail":
+        return "as predicted" if rank == 0 else "better than predicted"
+    return "as predicted" if rank >= want else "worse than predicted"
+
+
+def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
+    score = item.get("score") or {}
+    checks = [c for c in (item.get("laneChecks") or []) if isinstance(c, dict)]
+    last = checks[-1] if checks else None
+    pts = gates(score, rules, last)
+    total, v = verdict(pts, rules)
+    air = item.get("air") or ""
+    try:
+        aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
+    except ValueError:
+        aired = False
+    res = outcome(item, reads)
+    result = launch(res.get("impressions48h"), rules)
+    return {
+        "id": item.get("id", ""), "channel": item.get("channel", ""),
+        "channelName": channel_name(item.get("channel", "")),
+        "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
+        "air": air, "aired": aired, "videoId": item.get("videoId", ""),
+        "stage": "idea" if not air else "out" if aired else "upcoming",
+        "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
+        "competition": _num(score.get("competition")),
+        "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
+        "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
+        "topMarkets": score.get("topMarkets", ""), "basis": score.get("basis", ""), "note": item.get("note", ""),
+        "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
+        "outcome": res, "result": result, "prediction": prediction(v, result),
+        "laneChecks": checks,
+    }
+
+
+def calibration(items: list[dict]) -> dict:
+    scored = [i for i in items if i["result"] and i["verdict"] in EXPECT]
+    by = {}
+    for v in ("pass", "amber", "fail"):
+        rows = [i["outcome"]["impressions48h"] for i in scored if i["verdict"] == v]
+        by[v] = {"n": len(rows), "medianImpressions48h": statistics.median(rows) if rows else None}
+    right = sum(1 for i in scored if i["prediction"] == "as predicted")
+    return {"n": len(scored), "asPredicted": right, "byVerdict": by,
+            "note": ("Too few launches to trust the numbers yet: re-tune the rules after about 10 scored launches."
+                     if len(scored) < 10 else "")}
+
+
+def _read(path: pathlib.Path):
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def published(root: pathlib.Path) -> list[dict]:
+    """Every published long video the studio has numbers for, newest first (Ben, 30 Nov: "add published video and
+    number here for reference")."""
+    rows: dict[tuple, dict] = {}
+    tracker = _read(root / TRACKER) or {}
+    for ch in tracker.get("channels") or []:
+        slug = ch.get("channel") or ""
+        for v in ch.get("videos") or []:
+            if v.get("format") != "long" or not v.get("id"):
+                continue
+            rows[(slug, v["id"])] = {"channel": slug, "channelName": channel_name(slug), "videoId": v["id"],
+                                     "title": v.get("title", ""), "publishedAt": v.get("publishedAt", ""),
+                                     "views": _num(v.get("views")), "views7d": _num(v.get("d7"))}
+    for slug, rel in FILM_READS.items():
+        for f in (_read(root / rel) or {}).get("films") or []:
+            if not f.get("id"):
+                continue
+            row = rows.setdefault((slug, f["id"]), {"channel": slug, "channelName": channel_name(slug),
+                                                    "videoId": f["id"], "title": f.get("title", ""),
+                                                    "publishedAt": f.get("startDate", "")})
+            if f.get("window") == "48h":
+                row.update(views48h=_num((f.get("metrics") or {}).get("views")),
+                           impressions48h=_num(f.get("impressions")), ctr48h=_num(f.get("ctr")))
+    return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
+
+
+def build(root: pathlib.Path = ROOT, today: dt.date | None = None) -> dict:
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    ledger = _read(root / LEDGER)
+    if not isinstance(ledger, dict):
+        return {"schemaVersion": 1, "updatedAt": "", "rules": RULES, "items": [],
+                "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
+    rules = {**RULES, **(ledger.get("rules") or {})}
+    reads = {ch: _read(root / rel) or {} for ch, rel in STUDIO_READS.items()}
+    items = [grade(i, rules, reads, today) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
+    pub = published(root)
+    by_video = {i["videoId"]: i for i in items if i["videoId"]}
+    for row in pub:
+        it = by_video.get(row["videoId"])
+        if it:
+            it["numbers"] = row
+            row.update(scoredId=it["id"], total=it["total"], verdict=it["verdict"])
+    return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
+            "calibration": calibration(items), "expect": EXPECT, "published": pub}
+
+
+def main() -> int:
+    data = build()
+    for i in data["items"]:
+        res = i["outcome"].get("impressions48h")
+        print(f"{i['id']:9} {i['air'] or 'idea':10} {i['total'] if i['total'] is not None else '?'}/6 "
+              f"{i['verdict']:8} search={i['searchMonthly'] if i['searchMonthly'] is not None else ('<750' if i['belowFloor'] else '?')} "
+              f"comp={i['competition']} busy={i['busyPerDay']}{'+big' if i['bigChannel'] else ''} "
+              f"48h={res if res is not None else '-'} {i['prediction'] or ''}  {i['title']}")
+    c = data["calibration"]
+    print(f"\nscored launches: {c['n']}, as predicted: {c['asPredicted']}")
+    pub = data["published"]
+    print(f"published longs with numbers: {len(pub)} ({sum(1 for r in pub if r.get('scoredId'))} scored)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -7,7 +7,7 @@ assert(source.includes(hook), 'studio_app.js keeps its test hook');
 const context = {Date, Intl, URLSearchParams, console, location: {hash: ''}, document: {getElementById: () => ({})}, window: {}};
 vm.createContext(context);
 vm.runInContext(source.slice(0, source.indexOf(hook)) + `
-  globalThis.test = {market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
+  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
 })();`, context);
 const t = context.test;
 const NOW = Date.parse('2026-10-28T20:00:00Z');
@@ -1845,3 +1845,39 @@ assert(!fieldHtml.includes('(undefined'));
 }
 
 assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief review (oldest 1 h 20 m)"}},NOW).includes("Idle: 3 waiting on a Chief review"));
+
+// Score tab (Ben, 30 Nov 2026): the score sits beside the 48-hour result and every value is escaped.
+{
+  const sb = {scorecard: {items: [
+    {id: 'WW2:001', channel: 'ww2', channelName: 'Field Order History', film: '001', title: 'Mulberry <b>', stage: 'out', aired: true,
+     air: '2026-11-22', searchMonthly: 20377, competition: 45, busyPerDay: 3, bigChannel: false, points: {search: 2, competition: 2, busy: 2},
+     total: 6, verdict: 'pass', expect: '1,000+ impressions in 48 h', outcome: {impressions48h: 1561, ctr48h: 0.9}, result: 'strong', prediction: 'as predicted'},
+    {id: 'WW2:015', channel: 'ww2', channelName: 'Field Order History', film: '015', title: 'Higgins Boat', stage: 'upcoming', aired: false,
+     air: '2026-12-29', searchMonthly: null, belowFloor: true, competition: 40, busyPerDay: 2.3, bigChannel: true, points: {search: 0, competition: 2, busy: 0},
+     total: 2, verdict: 'fail', expect: 'under 300 impressions in 48 h', outcome: {}, result: null, prediction: null},
+    {id: 'HOS:x', channel: 'hos', channelName: 'History of Science', film: '', title: 'Idea', stage: 'idea', aired: false, air: '',
+     points: {search: null, competition: 2, busy: 2}, total: null, verdict: 'unscored', outcome: {}}],
+    calibration: {n: 1, asPredicted: 1, byVerdict: {pass: {n: 1, medianImpressions48h: 1561}, amber: {n: 0}, fail: {n: 0}}, note: 'Too few launches'}}};
+  t.setScoreCh('all');
+  const html = t.scoreTab(sb);
+  assert(html.includes('Mulberry &lt;b&gt;') && !html.includes('Mulberry <b>'), 'Score tab escapes titles');
+  assert(html.includes('1.6k') && html.includes('As predicted'), 'an aired video shows its 48-hour result and the call');
+  assert(html.includes('under 750') && html.includes('big channel'), 'unmeasured search and a big channel are named');
+  assert(html.includes('Called right: <b>1 of 1</b>'), 'calibration counts the calls');
+  assert(html.includes('Ideas'), 'ideas get their own section');
+  t.setScoreCh('hos');
+  assert(!t.scoreTab(sb).includes('Higgins Boat'), 'the channel filter hides other channels');
+  t.setScoreCh('all');
+  assert(t.scoreTab({}).includes('No scores recorded yet'), 'an empty board says so');
+  assert(t.renderTab('score', Object.assign({}, board, sb), NOW).includes('Score'), 'renderTab routes the Score tab');
+  sb.scorecard.published = [
+    {channel: 'ww2', channelName: 'Field Order History', videoId: 'v1', title: 'Pub <i>', publishedAt: '2026-11-22', views48h: 32, impressions48h: 1561, ctr48h: 0.9, total: 6, verdict: 'pass'},
+    {channel: 'hos', channelName: 'History of Science', videoId: 'v2', title: 'Old long', publishedAt: '2026-10-01', views: 21, views7d: 6}];
+  const ph = t.scoreTab(sb);
+  assert(ph.includes('Published long videos') && ph.includes('Pub &lt;i&gt;') && !ph.includes('Pub <i>'), 'published longs are listed and escaped');
+  assert(ph.includes('Score 6/6') && ph.includes('Not scored yet') && ph.includes('in first 7 days'), 'each published long shows its score or that it has none, and its numbers');
+  t.setScoreCh('hos');
+  assert(!t.scoreTab(sb).includes('Pub &lt;i&gt;'), 'the channel filter applies to published longs');
+  t.setScoreCh('all');
+}
+console.log('score tab ok');

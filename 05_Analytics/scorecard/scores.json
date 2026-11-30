@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30T01:00:00Z",
+  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
+  "rules": {
+    "searchPass": 10000,
+    "searchNear": 5000,
+    "competitionPass": 50,
+    "competitionNear": 55,
+    "busyPass": 3,
+    "busyNear": 6,
+    "passMark": 6,
+    "launchStrong": 1000,
+    "launchFlat": 300
+  },
+  "items": [
+    {
+      "id": "WW2:001", "channel": "ww2", "film": "001", "title": "Mulberry Harbours", "phrase": "mulberry harbour",
+      "air": "2026-11-22", "videoId": "ek9F61FVYqY",
+      "score": {"at": "2026-11-30", "searchMonthly": 20377, "competition": 45, "busyPerDay": 3.0, "bigChannel": false,
+                "basis": "Scored after launch: busy is the 2 days either side of air (12 English longs in 4 days)."}
+    },
+    {
+      "id": "WW2:002", "channel": "ww2", "film": "002", "title": "Battle of the Atlantic: the month U-boats lost",
+      "phrase": "battle of the atlantic", "air": "2026-11-24", "videoId": "qfc6EBStOfo",
+      "score": {"at": "2026-11-30", "searchMonthly": 36867, "competition": 53, "busyPerDay": 1.75, "bigChannel": false,
+                "basis": "Scored after launch: busy is the 2 days either side of air (7 English longs in 4 days)."}
+    },
+    {
+      "id": "WW2:003", "channel": "ww2", "film": "003", "title": "B-29: Why It Cost More Than the Atomic Bomb",
+      "phrase": "b-29 superfortress", "air": "2026-11-28", "videoId": "RqYjADxvJy8",
+      "score": {"at": "2026-11-30", "searchMonthly": 63573, "competition": 44, "busyPerDay": 9.0, "bigChannel": true,
+                "basis": "Scored after launch: 27 English longs in about 3 days around air, two of them from DroneScapes (596k subscribers)."},
+      "outcome": {"impressions48h": null, "note": "3 impressions at 17 h (J4081); the Studio 48-hour read is due 30 Nov 17:00 London."}
+    },
+    {
+      "id": "WW2:004", "channel": "ww2", "film": "004", "title": "Mark 14 Torpedo: Why Perfect Hits Failed",
+      "phrase": "mark 14 torpedo", "air": "2026-12-01", "videoId": "54sAav3iMQw",
+      "score": {"at": "2026-11-30", "searchMonthly": null, "belowFloor": true, "competition": 34, "busyPerDay": 1.2, "bigChannel": false,
+                "basis": "About 11 English longs in 9 days; Shorts on the angle at 14k to 114k views. This launch tests whether search matters."}
+    },
+    {
+      "id": "WW2:005", "channel": "ww2", "film": "005", "title": "St Nazaire Raid: The Ship Turned Into a Bomb",
+      "phrase": "st nazaire raid", "air": "2026-12-03", "videoId": "aW1cF9DPcY8",
+      "score": {"at": "2026-11-30", "searchMonthly": 13292, "competition": 48, "busyPerDay": 3.1, "bigChannel": false,
+                "basis": "Our 'bomb ship' hook used by about 8 videos this week."}
+    },
+    {
+      "id": "WW2:006", "channel": "ww2", "film": "006", "title": "De Havilland Mosquito: Why It Was Made of Wood",
+      "phrase": "de havilland mosquito", "air": "2026-12-05", "videoId": "9YeKm3e2xto",
+      "score": {"at": "2026-11-30", "searchMonthly": null, "belowFloor": true, "competition": 48, "busyPerDay": 4.1, "bigChannel": false,
+                "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."}
+    },
+    {
+      "id": "WW2:017", "channel": "ww2", "film": "017", "title": "Pearl Harbor: How 6 Battleships Returned to War",
+      "phrase": "pearl harbor", "air": "2026-12-08",
+      "score": {"at": "2026-11-30", "searchMonthly": 1139337, "competition": 63, "busyPerDay": 4.9, "bigChannel": false,
+                "topMarkets": "PK 15%, BR 13%, VN 12%", "basis": "Salvage-angle search; 7 Dec anniversary week ahead. Lane check 1 Dec decides a swap with 015."}
+    },
+    {
+      "id": "WW2:008", "channel": "ww2", "film": "008", "title": "Operation Mincemeat: One Briefcase Fooled Hitler",
+      "phrase": "operation mincemeat", "air": "2026-12-10",
+      "score": {"at": "2026-11-30", "searchMonthly": 175888, "competition": 61, "busyPerDay": 6.5, "bigChannel": false,
+                "topMarkets": "IN 15%, PK 10%, BD 10%", "basis": "Plus about 50 copy-paste Shorts in 11 hours on 29 Nov. Lane check 3 Dec decides a swap with 010."}
+    },
+    {
+      "id": "WW2:009", "channel": "ww2", "film": "009", "title": "Operation Pedestal: How SS Ohio Reached Malta",
+      "phrase": "operation pedestal", "air": "2026-12-12",
+      "score": {"at": "2026-11-30", "searchMonthly": 15431, "competition": 60, "busyPerDay": 0.6, "bigChannel": false}
+    },
+    {
+      "id": "WW2:010", "channel": "ww2", "film": "010", "title": "Hobart's Funnies: Why D-Day Needed Custom Tanks",
+      "phrase": "hobart's funnies", "air": "2026-12-15",
+      "score": {"at": "2026-11-30", "searchMonthly": null, "belowFloor": true, "competition": 40, "busyPerDay": 0.4, "bigChannel": false,
+                "basis": "A 550k channel's 44-minute Royal Engineers film on 25 Nov (over 7 days old by air)."}
+    },
+    {
+      "id": "WW2:011", "channel": "ww2", "film": "011", "title": "P-51 Mustang: Why It Needed a British Engine",
+      "phrase": "p51 mustang", "air": "2026-12-17",
+      "score": {"at": "2026-11-30", "searchMonthly": 12586, "competition": 44, "busyPerDay": 7.3, "bigChannel": false,
+                "basis": "Noisy count: model kits, flight sims and edits share the name."}
+    },
+    {
+      "id": "WW2:012", "channel": "ww2", "film": "012", "title": "Liberty Ships: How America Built One in 4 Days",
+      "phrase": "liberty ships", "air": "2026-12-19",
+      "score": {"at": "2026-11-30", "searchMonthly": 24561, "competition": 43, "busyPerDay": 8.3, "bigChannel": false,
+                "basis": "Our 'built in 4 days' hook is hot this week."}
+    },
+    {
+      "id": "WW2:013", "channel": "ww2", "film": "013", "title": "Ghost Army WW2: 93-Pound Tanks Fooled Germany",
+      "phrase": "ghost army", "air": "2026-12-22",
+      "score": {"at": "2026-11-30", "searchMonthly": 207710, "competition": 44, "busyPerDay": 3.1, "bigChannel": false,
+                "topMarkets": "DE 30%, IN 20%, KE 10%", "basis": "About 39 Shorts a day on it."}
+    },
+    {
+      "id": "WW2:014", "channel": "ww2", "film": "014", "title": "Dambusters: How the Bouncing Bomb Worked",
+      "phrase": "dambusters", "air": "2026-12-26",
+      "score": {"at": "2026-11-30", "searchMonthly": 17186, "competition": 52, "busyPerDay": 3.2, "bigChannel": false}
+    },
+    {
+      "id": "WW2:015", "channel": "ww2", "film": "015", "title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day",
+      "phrase": "higgins boat", "air": "2026-12-29",
+      "score": {"at": "2026-11-30", "searchMonthly": 21237, "competition": 40, "busyPerDay": 2.3, "bigChannel": false}
+    },
+    {
+      "id": "WW2:016", "channel": "ww2", "film": "016", "title": "Battle of the Bulge: Patton's 133,000-Vehicle Turn",
+      "phrase": "battle of the bulge", "air": "2026-12-31",
+      "score": {"at": "2026-11-30", "searchMonthly": 210083, "competition": 59, "busyPerDay": 15.6, "bigChannel": true,
+                "topMarkets": "VN 38%, US 13%, IN 9%", "basis": "WW2 Wayfinder (260k subscribers) long film on 29 Nov; 16 Dec anniversary."}
+    },
+    {
+      "id": "WW2:007", "channel": "ww2", "film": "007", "title": "WW2 Floating Dry Docks: Lifting Whole Battleships",
+      "phrase": "ulithi", "air": "2027-01-02",
+      "score": {"at": "2026-11-30", "searchMonthly": null, "belowFloor": true, "competition": 28, "busyPerDay": 0.2, "bigChannel": false}
+    }
+  ]
+}
