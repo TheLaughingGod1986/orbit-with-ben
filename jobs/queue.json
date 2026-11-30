@@ -389829,10 +389829,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-11-30T22:25Z",
-      "eta": "2026-12-01T00:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T13:04Z",
       "result": "",
@@ -389961,6 +389961,11 @@
           "at": "2026-11-30T22:30Z",
           "by": "codex",
           "what": "step 2 of 3 done: PR849 opened from a97940e2; all local required checks pass. Historical HOS009 records only; no film stage change."
+        },
+        {
+          "at": "2026-11-30T22:31Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Codex out of usage; next in its chain: gemini"
         }
       ],
       "remaining_action": "Waiting for preservation checks before closing the four reviewed pull requests",
@@ -389981,7 +389986,15 @@
           "Record outcomes and handoff"
         ],
         "note": "PR849 opened from a97940e2; all local required checks pass. Historical HOS009 records only; no film stage change."
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "codex"
+      },
+      "open_claim": true
     },
     {
       "id": "J4216",
