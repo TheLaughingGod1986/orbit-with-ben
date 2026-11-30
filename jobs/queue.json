@@ -389106,18 +389106,23 @@
           "at": "2026-11-30T12:37Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Backup mirror+bundle built (1.14 GB pack); cp to new NAS dir J4212-20261130 in progress in tmux j4212-backup"
+        },
+        {
+          "at": "2026-11-30T12:41Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Fresh backup exit 0: bundle sha256 ac66d8c7... local=NAS, 1,596 refs, main 83532f7b, hos-desk a2cf0548, new NAS dir J4212-20261130; 18 Nov bundle d88b84f2 re-hashed unchanged"
         }
       ],
-      "remaining_action": "Backup copying bundle to NAS; then fresh filter rehearsal",
+      "remaining_action": "Fresh filter rehearsal running detached (tmux j4212-rehearsal); then ops/drain plan and evidence PR",
       "due": "2026-12-01T07:30:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Back up and rehearse the History of Science repository cleanup before its planned window",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-11-30T12:37Z",
+        "at": "2026-11-30T12:41Z",
         "by": "claudecode",
         "plan": [
           "PR inventory",
@@ -389126,7 +389131,7 @@
           "Ops, drain and Support draft",
           "Evidence for Chief"
         ],
-        "note": "Backup mirror+bundle built (1.14 GB pack); cp to new NAS dir J4212-20261130 in progress in tmux j4212-backup"
+        "note": "Fresh backup exit 0: bundle sha256 ac66d8c7... local=NAS, 1,596 refs, main 83532f7b, hos-desk a2cf0548, new NAS dir J421"
       },
       "taskKeys": [
         "HOS:000"
