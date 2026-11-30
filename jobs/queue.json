@@ -1,5 +1,5 @@
 {
-  "next_id": 4222,
+  "next_id": 4223,
   "jobs": [
     {
       "id": "J0001",
@@ -356067,6 +356067,11 @@
           "at": "2026-11-30T15:00Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: bounded 3-sentence pickup (S06/S09/S29_t2; 464 chars tagged WW2:009, live balance 114,610/128,179, zero overage) spliced into pedestal_vo_v06b (743.18s, 134.34 wpm, -19.9 LUFS, 0-65s bit-exact: promise 41.80s <=45s, S05 58.72s <=60s), Scribe v2 98.92% (0 real word errors), all 3 spliced windows auditioned clean via demonstrated audio_input, 11/11 local + NAS SHA256 OK, published in ww2-channel PR #236 (commit fed5baf). Meets Claude's 2026-11-30T14:45Z conditional VO PASS criteria; Chief (codex) to merge PR #236, flip vo=done (VO PASS), close J3838, and advance WW2:009 to shots/picture/edit."
+        },
+        {
+          "at": "2026-11-30T15:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4222"
         }
       ],
       "remaining_action": "Chief merge of ww2-channel PR #236 and formal confirmation of Claude's 14:45Z conditional VO PASS",
@@ -356095,6 +356100,12 @@
           "Open ww2-channel PR and hand off for Chief merge"
         ],
         "note": "Opened ww2-channel PR #236 (commit fed5baf, PRIVACY_CLEAN, channel_check PASS) with RECORDING_REVIEW_v06.md addendum, VE"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-11-30T16:00:40+00:00",
+        "recheck_task": "J4222"
       }
     },
     {
@@ -390086,6 +390097,38 @@
       "remaining_action": "Check the chapters, sources and links on HOS videos",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes"
+    },
+    {
+      "id": "J4222",
+      "title": "Verify condition for J3838",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3838: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3838 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T15:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T15:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief merge of ww2-channel PR #236 and formal confirmation of Claude's 14:45Z conditional VO PASS",
+      "kind": "review",
+      "recheck_of": "J3838",
+      "mini_only": true,
+      "due": "2026-11-30T16:00:40+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
