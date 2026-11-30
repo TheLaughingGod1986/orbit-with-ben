@@ -364455,10 +364455,10 @@
     },
     {
       "id": "J3927",
-      "title": "WW2 004 (54sAav3iMQw): post-publish check at 17:05 on Tue 1 Dec, then 48 h read on Thu 3 Dec",
+      "title": "WW2 004: post-publish check Mon 30 Nov 17:05, then 48 h read Wed 2 Dec 17:00",
       "needs": "mini",
       "repo": "ww2",
-      "body": "1. **Tue 1 Dec, 17:05 London:** confirm 54sAav3iMQw is Public, its thumbnail test is running, and the end screen, captions and playlist are intact (Data API and Studio on 9223). Never play the public video.\n2. Set Related video on Short 004-S1 (l7P2DdGCr-A, Wed 2 Dec 12:30) to 54sAav3iMQw if J3788 hasn't.\n3. **Thu 3 Dec, 17:05:** record impressions, CTR, views and average viewed in the film's 12_Analytics, plus the retention curve, as for pilots 1 and 2. Flag any stretch where strangers drop out that cuts cleanly (Studio editor trim, as for 003 and pilot 2).\n£0.",
+      "body": "1. **Mon 30 Nov, 17:05 London:** confirm 54sAav3iMQw is Public, its thumbnail test is running, and the end screen, captions and playlist are intact (Data API and FOH Studio on 9224 (verify channel access first)). Never play the public video.\n2. Set Related video on Short 004-S1 (l7P2DdGCr-A, Wed 2 Dec 12:30) to 54sAav3iMQw if J3788 hasn't.\n3. **Wed 2 Dec, 17:00:** record impressions, CTR, views and average viewed in the film's 12_Analytics, plus the retention curve, as for pilots 1 and 2. Flag any stretch where strangers drop out that cuts cleanly (Studio editor trim, as for 003 and pilot 2).\n£0.\nJ4197: Shorts remain paused; do not publish or relink 004-S1 during the pause. This supersedes step 2 until the pause is lifted. Schedule verified via API; Studio 9224 access/reload check remains outstanding and should be checked first.",
       "ref": "",
       "film": "WW2:004",
       "stage": "upload",
@@ -364470,7 +364470,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-27T16:11Z",
-      "result": "Waiting for: WW2 004 goes public at 2026-12-01 17:00 London",
+      "result": "Waiting for: 004 54sAav3iMQw goes public Mon 30 Nov 2026 17:00 London; verify Public before changes",
       "history": [
         {
           "at": "2026-11-27T16:11Z",
@@ -364491,14 +364491,19 @@
           "at": "2026-11-30T09:49Z",
           "by": "claude",
           "what": "Moves 24 h earlier with J4197: publish now Mon 30 Nov 17:00Z (post-publish check 17:05 today; 48 h read Wed 2 Dec 17:00). Claude, acting Chief, 30 Nov ~10:00Z (Ben: push video 4 out today to get the data earlier)."
+        },
+        {
+          "at": "2026-11-30T09:59Z",
+          "by": "codex",
+          "what": "J4197: moved launch check 24 h earlier; Data API private + publishAt 2026-11-30T17:00:00Z verified; Studio reload remains outstanding"
         }
       ],
       "remaining_action": "Check WW2 004 went public, then read its first 48 hours",
       "kind": "studio",
       "hold": {
         "type": "date",
-        "condition": "WW2 004 goes public at 2026-12-01 17:00 London",
-        "check_at": "2026-12-01T17:05:00Z",
+        "condition": "004 54sAav3iMQw goes public Mon 30 Nov 2026 17:00 London; verify Public before changes",
+        "check_at": "2026-11-30T17:05:00Z",
         "release": "auto"
       }
     },
@@ -381184,7 +381189,7 @@
       "title": "FOH B-29: once 004 is public, point its end screen and a card at 004 (keep the long-film chain going)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "**Why (Ben, 29 Nov: \"yes 003 point to 004\").** While new Shorts are paused, each long film should hand its viewers to the next one. The chain today runs pilot 1 → pilot 2 → B-29: pilot 2's end screen and its 17:50 card point to B-29 (J3655). B-29 (RqYjADxvJy8) still points back to pilot 2. Film 004 **Mark 14 Torpedo: Why Perfect Hits Failed** (54sAav3iMQw) goes public **Tue 1 Dec 17:00 London**.\n\n**Do, after 004 is public (Mini, Studio on 9223, Field Order History; never play a public video):**\n1. First check that 004 (54sAav3iMQw) is Public, through the Data API or the Studio content list. If it isn't public yet, put this back on hold and say why.\n2. **B-29's end screen** (the last 20 s, now 23:28:10 to 23:48:10): change the Video element from pilot 2 to **004 (54sAav3iMQw)** and keep Subscribe. Keep it to two elements, as on pilot 2, unless a second Video element fits without covering the picture; if it does, keep pilot 2 as the second one.\n3. **One info card on B-29 about 10 s before its last chapter starts.** Read the chapter time from B-29's live description; don't use a local file. Point it at 004 with a short teaser in the series voice, e.g. \"Next: why America's torpedoes hit and failed\". No clickbait.\n4. Read each change back after a reload. Then write one thread line and record it in `02_Video-Projects/003_*/11_Upload-Package/` (a short receipt: times, elements, card text) and in 003's `status.json` `release.end_screen`, in one ww2-channel PR.\n\n**Guards.** B-29's three-way thumbnail Test & Compare is still running: never touch its title, thumbnail, Test & Compare or description. Don't change 004 or pilot 2. Shorts stay paused: don't touch, publish or relink any Short. £0.",
+      "body": "**Why (Ben, 29 Nov: \"yes 003 point to 004\").** While new Shorts are paused, each long film should hand its viewers to the next one. The chain today runs pilot 1 → pilot 2 → B-29: pilot 2's end screen and its 17:50 card point to B-29 (J3655). B-29 (RqYjADxvJy8) still points back to pilot 2. Film 004 **Mark 14 Torpedo: Why Perfect Hits Failed** (54sAav3iMQw) goes public **Mon 30 Nov 17:00 London**.\n\n**Do, after 004 is public (Mini, FOH Studio on 9224 (verify channel access first), Field Order History; never play a public video):**\n1. First check that 004 (54sAav3iMQw) is Public, through the Data API or the Studio content list. If it isn't public yet, put this back on hold and say why.\n2. **B-29's end screen** (the last 20 s, now 23:28:10 to 23:48:10): change the Video element from pilot 2 to **004 (54sAav3iMQw)** and keep Subscribe. Keep it to two elements, as on pilot 2, unless a second Video element fits without covering the picture; if it does, keep pilot 2 as the second one.\n3. **One info card on B-29 about 10 s before its last chapter starts.** Read the chapter time from B-29's live description; don't use a local file. Point it at 004 with a short teaser in the series voice, e.g. \"Next: why America's torpedoes hit and failed\". No clickbait.\n4. Read each change back after a reload. Then write one thread line and record it in `02_Video-Projects/003_*/11_Upload-Package/` (a short receipt: times, elements, card text) and in 003's `status.json` `release.end_screen`, in one ww2-channel PR.\n\n**Guards.** B-29's three-way thumbnail Test & Compare is still running: never touch its title, thumbnail, Test & Compare or description. Don't change 004 or pilot 2. Shorts stay paused: don't touch, publish or relink any Short. £0.",
       "ref": "",
       "film": "WW2:003",
       "stage": "upload",
@@ -381196,7 +381201,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T16:43Z",
-      "result": "Waiting for: 004 Mark 14 Torpedo (54sAav3iMQw) goes public (Tue 1 Dec 17:00 London)",
+      "result": "Waiting for: 004 54sAav3iMQw goes public Mon 30 Nov 2026 17:00 London; verify Public before changes",
       "history": [
         {
           "at": "2026-11-29T16:43Z",
@@ -381217,16 +381222,21 @@
           "at": "2026-11-30T09:49Z",
           "by": "claude",
           "what": "Runs after 004 goes public at Mon 30 Nov 17:00Z (24 h earlier than planned). Claude, acting Chief, 30 Nov ~10:00Z (Ben: push video 4 out today to get the data earlier)."
+        },
+        {
+          "at": "2026-11-30T09:59Z",
+          "by": "codex",
+          "what": "J4197: moved launch check 24 h earlier; Data API private + publishAt 2026-11-30T17:00:00Z verified; Studio reload remains outstanding"
         }
       ],
       "remaining_action": "B-29 end screen + card -> 004 54sAav3iMQw, read back",
-      "due": "2026-12-01T19:00:00Z",
+      "due": "2026-11-30T19:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "hold": {
         "type": "date",
-        "condition": "004 Mark 14 Torpedo (54sAav3iMQw) goes public (Tue 1 Dec 17:00 London)",
-        "check_at": "2026-12-01T17:20:00Z",
+        "condition": "004 54sAav3iMQw goes public Mon 30 Nov 2026 17:00 London; verify Public before changes",
+        "check_at": "2026-11-30T17:20:00Z",
         "release": "auto"
       }
     },
