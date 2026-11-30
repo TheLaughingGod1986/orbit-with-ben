@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4179 | mini | open | – | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
 | J4180 | any | open | – | – | review · Field Order History rules review ek9F61FVYqY 7d |  |
 | J4181 | mini | open | – | – | studio · Field Order History channel audience read 2026-11-30 |  |
+| J4182 | mini | open | – | – | studio · Field Order History channel totals read 2026-11-30 |  |
 
 Recently finished:
 
