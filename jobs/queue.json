@@ -1,5 +1,5 @@
 {
-  "next_id": 4203,
+  "next_id": 4208,
   "jobs": [
     {
       "id": "J0001",
@@ -324983,6 +324983,11 @@
           "at": "2026-11-30T09:26Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T11:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4203"
         }
       ],
       "remaining_action": "Wait for the voice credit reset, then record and verify the tank film narration",
@@ -325009,7 +325014,8 @@
       "hold": {
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
-        "check_at": "2026-11-30T11:00:00Z"
+        "check_at": "2026-11-30T12:00:40+00:00",
+        "recheck_task": "J4203"
       }
     },
     {
@@ -326735,6 +326741,11 @@
           "at": "2026-11-30T01:34Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-17T18:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4204"
         }
       ],
       "remaining_action": "Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
@@ -326761,7 +326772,8 @@
       "hold": {
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, live balance covers 18,203 chars, and Pilot 2 48h/7d Rule-12 check reviewed (WW2:012 locked NARRATION_v02.txt already merged on ww2-channel main at SHA-256 de2b7565c47a19b4ee315ece77759765f96dee228244ba6720f5ee695b210ddb)",
-        "check_at": "2026-11-30T11:00:00Z"
+        "check_at": "2026-11-30T12:00:40+00:00",
+        "recheck_task": "J4204"
       }
     },
     {
@@ -326827,6 +326839,11 @@
           "at": "2026-11-30T01:30Z",
           "by": "claude",
           "what": "Score gate: 013 Ghost Army now FAILS the English-audience check (vidIQ top markets DE 30%, IN 20%, KE 10%; Ben 30 Nov yes to the audience check). Voice-over waits for the 3 Dec re-score; no ElevenLabs credits before then. Claude, acting Chief, 30 Nov ~01:30Z (Ben: \"Yes to all\")."
+        },
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4205"
         }
       ],
       "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
@@ -326861,7 +326878,8 @@
       "hold": {
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND Pilot 2 48h/7d Rule-12 check reviewed in ww2/studio/LEARNINGS.md and studio/RULES.md (PR #77/#79/#81 already merged to ww2-channel main, NARRATION_v02.txt SHA-256 verified)",
-        "check_at": "2026-11-30T11:00:00Z"
+        "check_at": "2026-11-30T12:00:40+00:00",
+        "recheck_task": "J4205"
       },
       "urgent": 5,
       "not_before": "2026-12-03T18:00Z"
@@ -328919,6 +328937,11 @@
           "at": "2026-11-30T01:22Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-15T18:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4206"
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
@@ -328938,7 +328961,8 @@
       "hold": {
         "type": "credits",
         "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, Pilot 2 48h/7d Rule-12 check reviewed, AND elected Chief has merged WW2:017 locked script v02 PR (macbook/J3557) to main",
-        "check_at": "2026-11-30T11:00:00Z"
+        "check_at": "2026-11-30T12:00:40+00:00",
+        "recheck_task": "J4206"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -331167,6 +331191,11 @@
           "at": "2026-11-30T01:34Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-06T18:00:00Z"
+        },
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4207"
         }
       ],
       "remaining_action": "After 2026-11-30T10:50Z reset, verify live ElevenLabs balance >= 18,011 chars and Pilot 2 Rule-12 check in ww2-channel/studio/LEARNINGS.md, then record NARRATION_v02.txt",
@@ -331193,7 +331222,8 @@
       "hold": {
         "type": "credits",
         "condition": "ElevenLabs monthly reset at 2026-11-30 10:50Z (live balance 7,275 cr at 2026-11-26T07:30Z < 18,011 chars needed for NARRATION_v02.txt) plus Pilot 2 (qfc6EBStOfo) 48h/7d Rule-12 check in ww2-channel/studio/LEARNINGS.md. PR #100 (macbook/J3555) is already merged on ww2-channel main with verified NARRATION_v02.txt SHA-256 4277f27052f8e9fe8d8253e05dcfb67652c0cb0efaaf3c01862b983d30e125e1.",
-        "check_at": "2026-11-30T11:00:00Z"
+        "check_at": "2026-11-30T12:00:40+00:00",
+        "recheck_task": "J4207"
       }
     },
     {
@@ -388085,6 +388115,166 @@
       "taskKeys": [
         "WW2:004"
       ]
+    },
+    {
+      "id": "J4203",
+      "title": "Verify condition for J3517",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3517: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3517 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the voice credit reset, then record and verify the tank film narration",
+      "kind": "review",
+      "recheck_of": "J3517",
+      "mini_only": true,
+      "due": "2026-11-30T12:00:40+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4204",
+      "title": "Verify condition for J3536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3536: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, live balance covers 18,203 chars, and Pilot 2 48h/7d Rule-12 check reviewed (WW2:012 locked NARRATION_v02.txt already merged on ww2-channel main at SHA-256 de2b7565c47a19b4ee315ece77759765f96dee228244ba6720f5ee695b210ddb). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
+      "kind": "review",
+      "recheck_of": "J3536",
+      "mini_only": true,
+      "due": "2026-11-30T12:00:40+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4205",
+      "title": "Verify condition for J3537",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3537: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND Pilot 2 48h/7d Rule-12 check reviewed in ww2/studio/LEARNINGS.md and studio/RULES.md (PR #77/#79/#81 already merged to ww2-channel main, NARRATION_v02.txt SHA-256 verified). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
+      "kind": "review",
+      "recheck_of": "J3537",
+      "mini_only": true,
+      "due": "2026-11-30T12:00:40+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4206",
+      "title": "Verify condition for J3559",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3559: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, Pilot 2 48h/7d Rule-12 check reviewed, AND elected Chief has merged WW2:017 locked script v02 PR (macbook/J3557) to main. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3559 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
+      "kind": "review",
+      "recheck_of": "J3559",
+      "mini_only": true,
+      "due": "2026-11-30T12:00:40+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4207",
+      "title": "Verify condition for J3586",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3586: ElevenLabs monthly reset at 2026-11-30 10:50Z (live balance 7,275 cr at 2026-11-26T07:30Z < 18,011 chars needed for NARRATION_v02.txt) plus Pilot 2 (qfc6EBStOfo) 48h/7d Rule-12 check in ww2-channel/studio/LEARNINGS.md. PR #100 (macbook/J3555) is already merged on ww2-channel main with verified NARRATION_v02.txt SHA-256 4277f27052f8e9fe8d8253e05dcfb67652c0cb0efaaf3c01862b983d30e125e1.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3586 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T11:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T11:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After 2026-11-30T10:50Z reset, verify live ElevenLabs balance >= 18,011 chars and Pilot 2 Rule-12 check in ww2-channel/studio/LEARNINGS.md, then record NARRATION_",
+      "kind": "review",
+      "recheck_of": "J3586",
+      "mini_only": true,
+      "due": "2026-11-30T12:00:40+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
