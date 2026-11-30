@@ -384253,10 +384253,10 @@
     },
     {
       "id": "J4165",
-      "title": "Board: redeploy studio-kanban (Cloudflare Pages) so the new Score tab goes live (PR #1476)",
+      "title": "Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477)",
       "needs": "mini",
       "repo": "owb",
-      "body": "**Why (Ben, 30 Nov: a new board tab that scores every video and idea and keeps score of how each launch does).**\nPR #1476 (merged, Chief-reviewed, tests green) adds the **Score** tab: search, competition and busy, out of 6, beside\neach launch's 48-hour result. The page code needs a Cloudflare Pages redeploy. The data side (`board_publish.add_scorecard`)\ngoes live on the next board publish once the Mini's studio checkout is on main.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads\n   `7edb8e09e97ed634`. If it doesn't, main has changed page files since this job was written: stop, hold the job and say what\n   changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Write down the old and new deployment\n   IDs so it can be rolled back.\n3. Read it back: `/version.json` = `7edb8e09e97ed634`; `/`, `/tracker` and `/ai` return 200 with `X-Robots-Tag: noindex, nofollow`.\n4. Make sure the board publisher runs the new code (pull main into its checkout if needed). After the next publish, the\n   board-data `board.json` must carry a `scorecard` object with 17 items. Opening the Score tab must show\n   \"Is the score working?\" with \"2 of 2\".\n5. One thread line with both deployment IDs and the read-backs.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or variable. Keep open\ntaps off. £0.",
+      "body": "**Why (Ben, 30 Nov: a new board tab that scores every video and idea and keeps score of how each launch does).**\nPRs #1476 and #1477 (merged, Chief-reviewed, tests green) add the **Score** tab (now inside a **Topics** tab with Market) and simplify Home (one Plans card; totals to Agents; monetisation to Channels): search, competition and busy, out of 6, beside\neach launch's 48-hour result. The page code needs a Cloudflare Pages redeploy. The data side (`board_publish.add_scorecard`)\ngoes live on the next board publish once the Mini's studio checkout is on main.\n\n**Do (Mini, which holds the Cloudflare Pages login; free plan, no billing or card changes):**\n1. On clean, up-to-date main: `cd 05_Analytics/kanban/board_site && python3 build.py`. Check `dist/version.json` reads\n   `acdf0a1047c72303`. If it doesn't, main has changed page files since this job was written: stop, hold the job and say what\n   changed. Don't deploy unreviewed page code.\n2. `npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Write down the old and new deployment\n   IDs so it can be rolled back.\n3. Read it back: `/version.json` = `acdf0a1047c72303`; `/`, `/tracker` and `/ai` return 200 with `X-Robots-Tag: noindex, nofollow`.\n4. Make sure the board publisher runs the new code (pull main into its checkout if needed). After the next publish, the\n   board-data `board.json` must carry a `scorecard` object with 17 items. Opening Topics (Score view) must show\n   \"Is the score working?\" with \"2 of 2\".\n5. One thread line with both deployment IDs and the read-backs.\n\n**Guards.** Don't change, rotate or print BOARD_KEY, BOARD_GH_TOKEN or any other Pages secret or variable. Keep open\ntaps off. £0.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -384294,6 +384294,11 @@
           "at": "2026-11-30T01:13Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Built on main b1ab21b581: dist/version.json = 7edb8e09e97ed634 (matches)"
+        },
+        {
+          "at": "2026-11-30T01:13Z",
+          "by": "claude",
+          "what": "Version updated to acdf0a1047c72303 after PR #1477 (simpler board, Ben 30 Nov: 'very busy'); one deploy carries both. If you already built 7edb8e09e97ed634, pull main and rebuild: the expected version is now acdf0a1047c72303. Claude, acting Chief."
         }
       ],
       "remaining_action": "Deploying the built site to Cloudflare Pages",
@@ -384312,7 +384317,8 @@
           "Publisher runs new code"
         ],
         "note": "Built on main b1ab21b581: dist/version.json = 7edb8e09e97ed634 (matches)"
-      }
+      },
+      "action": ""
     }
   ],
   "focus": [

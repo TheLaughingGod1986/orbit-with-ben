@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4151 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
-| J4165 | mini | claimed | claudecode | 2026-11-30T01:27Z | Board: redeploy studio-kanban (Cloudflare Pages) so the new Score tab goes live (PR #1476) |  |
+| J4165 | mini | claimed | claudecode | 2026-11-30T01:27Z | Board: redeploy studio-kanban (Cloudflare Pages) so the Score tab and the simpler board go live (PRs #1476, #1477) |  |
 
 Recently finished:
 
