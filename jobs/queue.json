@@ -390399,9 +390399,14 @@
           "at": "2026-11-30T16:18Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-30T16:18Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J3816 still held on J3871 (blocked, waiting on SAR PRs; next check 20:30Z) and J3872 (open, needs audio+motion input). J4110 ruling done 29 Nov."
         }
       ],
-      "remaining_action": "Checking whether the HOS 009 apple Short blockers have cleared",
+      "remaining_action": "Checking live PR and job state for the apple Short blockers",
       "kind": "review",
       "recheck_of": "J3816",
       "due": "2026-11-30T17:16:04+00:00",
@@ -390415,7 +390420,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-11-30T16:18Z",
         "by": "claudecode",
@@ -390423,7 +390428,8 @@
           "Read J3816 and its blockers",
           "Check J3871/J4110/J3872 and PRs",
           "Record wait or reopen"
-        ]
+        ],
+        "note": "J3816 still held on J3871 (blocked, waiting on SAR PRs; next check 20:30Z) and J3872 (open, needs audio+motion input). J"
       },
       "taskKeys": [
         "HOS:009"
