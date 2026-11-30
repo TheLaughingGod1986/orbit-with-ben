@@ -355310,9 +355310,14 @@
           "at": "2026-11-30T01:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T01:40Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Read latest 30 Nov Chief reopening: early credit refresh supersedes 10:50 date gate, but recording order is 015 then 009. J3776 is blocked and incomplete; no voice credits spent."
         }
       ],
-      "remaining_action": "Wait for recording date, then check live credits and record the locked narration",
+      "remaining_action": "Wait for Higgins Boat narration to preserve the approved voice-credit order",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -355320,11 +355325,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-11-30T01:39Z",
+        "at": "2026-11-30T01:40Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify script and recording order",
+          "Record and check narration",
+          "Save durable copy and hand off"
+        ],
+        "note": "Read latest 30 Nov Chief reopening: early credit refresh supersedes 10:50 date gate, but recording order is 015 then 009"
+      },
+      "taskKeys": [
+        "WW2:009"
+      ]
     },
     {
       "id": "J3839",
