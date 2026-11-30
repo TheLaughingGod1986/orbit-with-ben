@@ -371998,9 +371998,14 @@
           "at": "2026-11-30T20:51Z",
           "by": "relay",
           "what": "condition verification queued: J4236"
+        },
+        {
+          "at": "2026-11-30T20:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T03:00:00Z"
         }
       ],
-      "remaining_action": "Finish Geminids script and footage checks, publish the Chief ruling, and verify the seven-day test",
+      "remaining_action": "Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -372022,9 +372027,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "needs mini: Chief reopened J4005 (30 Nov 14:46Z) for the next stage of the approved Geminids Short (VO, picture, gates, then Ben's watch card by Tue 8 Dec). The MacBook can't do that stage. VO means TTS credit, which the job body forbids (no TTS) and the MacBook's rules don't allow, and the final build is the Mini's picture pipeline. Shot clips (shot1/3/4/5/6), caption, credit and cover are already on the NAS in _dated_shorts/2026-12-14_geminids/j4049_build; there's no VO or master yet. Please route this to the Mini as a vo + assembly job, or rewrite the brief to match the new scope. No files changed.",
-        "check_at": "2026-11-30T21:51:58+00:00",
-        "recheck_task": "J4236"
+        "condition": "Chief must route the approved Geminids Short's next stage (VO 1,200 chars or less, Mini picture assembly, gates, Ben watch card by Tue 8 Dec) as a Mini vo + assembly job, or rewrite J4005's brief, which still says no TTS. Checked 30 Nov 20:56Z: no such job in the queue, no VO or master in NAS _dated_shorts/2026-12-14_geminids (j4049_build has shots, caption, credit, cover only), no Chief message since the 14:49Z block.",
+        "check_at": "2026-12-01T03:00:00Z",
+        "last_recheck": "J4236",
+        "checked_at": "2026-11-30T20:55:31+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
