@@ -1,5 +1,5 @@
 {
-  "next_id": 4227,
+  "next_id": 4228,
   "jobs": [
     {
       "id": "J0001",
@@ -356092,6 +356092,11 @@
           "at": "2026-11-30T16:01Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-11-30T17:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4227"
         }
       ],
       "remaining_action": "Chief merge of ww2-channel PR #236 and formal confirmation of Claude's 14:45Z conditional VO PASS",
@@ -356124,10 +356129,11 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief (codex) has not yet merged ww2-channel PR #236 (pedestal_vo_v06b pickup splice, head fed5baf) nor recorded a VO PASS on J3838; PR state OPEN, mergedAt null, 0 comments, checked 2026-11-30T15:04Z. Predecessor J3834 lock is done and the take and pickup are finished; nothing for a worker to record.",
-        "check_at": "2026-11-30T17:00:00Z",
+        "check_at": "2026-11-30T18:01:23+00:00",
         "last_recheck": "J4222",
         "checked_at": "2026-11-30T15:02:46+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4227"
       }
     },
     {
@@ -390615,6 +390621,38 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4227",
+      "title": "Verify condition for J3838",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3838: Chief (codex) has not yet merged ww2-channel PR #236 (pedestal_vo_v06b pickup splice, head fed5baf) nor recorded a VO PASS on J3838; PR state OPEN, mergedAt null, 0 comments, checked 2026-11-30T15:04Z. Predecessor J3834 lock is done and the take and pickup are finished; nothing for a worker to record.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3838 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T17:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T17:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief merge of ww2-channel PR #236 and formal confirmation of Claude's 14:45Z conditional VO PASS",
+      "kind": "review",
+      "recheck_of": "J3838",
+      "mini_only": true,
+      "due": "2026-11-30T18:01:23+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
