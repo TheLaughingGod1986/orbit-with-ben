@@ -238850,9 +238850,14 @@
           "at": "2026-11-30T10:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T10:37Z",
+          "by": "gemini",
+          "what": "step 0 of 2 done: Started J2656; verifying authority and repo state before any edit"
         }
       ],
-      "remaining_action": "Amend the Never-list line in AGENTS.md, run sync_rules, pull request, merge when green",
+      "remaining_action": "Verify Chief authority, AGENTS.md Never-list line, sync_rules, core_sync, and open PRs",
       "due": "2026-11-14T18:00:00Z",
       "kind": "studio",
       "plain": "Write Ben's answer about replacing a finished title or thumbnail test into the studio's rules",
@@ -238866,11 +238871,14 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-30T10:34Z",
+        "of": 2,
+        "at": "2026-11-30T10:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Chief authority and current AGENTS.md Never-list state",
+          "Park protected AGENTS.md Never-list change for elected Chief and report"
+        ],
+        "note": "Started J2656; verifying authority and repo state before any edit"
       }
     },
     {
