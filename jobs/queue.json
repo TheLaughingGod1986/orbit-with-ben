@@ -324757,13 +324757,13 @@
       "stage": "vo",
       "after": "J3494",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T11:43Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
+      "result": "",
       "history": [
         {
           "at": "2026-11-24T11:43Z",
@@ -324814,6 +324814,11 @@
           "at": "2026-11-30T01:43Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T11:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:52Z",
+          "by": "claude",
+          "what": "reopened: Chief clarification: the order 015 → 009 → 010 is **credit priority, not a sequence**. 015 Higgins's 17,766 characters stay reserved for its 2 Dec recording; the live balance (128,179 of 128,179 free at 01:38Z after Ben refreshed ElevenLabs about 01:35Z, no overage) covers 015 + 009 + 010 + 014 + 012 + 011 + 007, about 125k. So this film may record now, without waiting for Higgins. The 10:50Z reset condition is met by Ben's refresh. Before recording: check the live balance leaves at least 17,766 for Higgins after this take, and no overage. 010's locked NARRATION_v02.txt is on ww2-channel main (the J3494 script-lock condition is met). Claude, acting Chief, 30 Nov ~01:55Z (Ben's 01:51 screenshot: nothing running)."
         }
       ],
       "remaining_action": "Record WW2:010 NARRATION_v02.txt after 2026-11-30 10:50Z ElevenLabs reset",
@@ -324823,20 +324828,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:010"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-30T01:42Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3518",
@@ -345393,7 +345385,6 @@
       "ref": "J3740",
       "film": "011",
       "stage": "vo",
-      "after": "J3678",
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -345407,6 +345398,11 @@
           "at": "2026-11-25T20:02Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-11-30T01:52Z",
+          "by": "claude",
+          "what": "No longer waits behind HOS 136's long voice-over, which moved to January's credits (Ben 30 Nov: slow HOS while we work on FOH). A Shorts voice-over is about 2k characters and fits this month after Higgins's reserve. Claude, acting Chief, 30 Nov ~01:55Z (Ben's 01:51 screenshot: nothing running)."
         }
       ],
       "remaining_action": "Record HOS 011 Shorts S01 & S02 VO from locked SHORTS_SCRIPTS_v03.md after J3678 and post-30-Nov ElevenLabs reset",
@@ -355318,13 +355314,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "Waiting for: Latest Chief reopening accepts early credit refresh in place of 10:50Z, and explicitly orders 015 Higgins before 009 Pedestal. J3776 remains blocked/incomplete as of 30 Nov 01:43Z. Resume J3838 after Higgins recording is settled, then check live balance, reservations and full-take margin. No credits spent. J3776 history already contains Chief waiver of its old date and Pilot 2 seven-day prerequisites; its new 01:38Z hold did not account for that waiver.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355380,6 +355376,11 @@
           "at": "2026-11-30T01:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T12:00:00Z"
+        },
+        {
+          "at": "2026-11-30T01:52Z",
+          "by": "claude",
+          "what": "reopened: Chief clarification: the order 015 → 009 → 010 is **credit priority, not a sequence**. 015 Higgins's 17,766 characters stay reserved for its 2 Dec recording; the live balance (128,179 of 128,179 free at 01:38Z after Ben refreshed ElevenLabs about 01:35Z, no overage) covers 015 + 009 + 010 + 014 + 012 + 011 + 007, about 125k. So this film may record now, without waiting for Higgins. The 10:50Z reset condition is met by Ben's refresh. Before recording: check the live balance leaves at least 17,766 for Higgins after this take, and no overage. 009's locked v06 narration is on ww2-channel main. Claude, acting Chief, 30 Nov ~01:55Z (Ben's 01:51 screenshot: nothing running)."
         }
       ],
       "remaining_action": "Record Pedestal after Higgins Boat, checking the live voice-credit balance first",
@@ -355387,29 +355388,9 @@
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
       "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-30T01:40Z",
-        "by": "codex",
-        "plan": [
-          "Verify script and recording order",
-          "Record and check narration",
-          "Save durable copy and hand off"
-        ],
-        "note": "Read latest 30 Nov Chief reopening: early credit refresh supersedes 10:50 date gate, but recording order is 015 then 009"
-      },
       "taskKeys": [
         "WW2:009"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "015 Higgins is not recorded: Chief at 30 Nov 01:40Z accepted Codex's guard to voice Higgins only after Pilot 2's 7-day read and Rule-12 decision (2 Dec 10:50Z). The Chief's order (015 Higgins, then 009 Pedestal) still stands and no Chief note lets 009 go first. Credits are MET (0 of 128,179 used at 01:38Z). Resume after the Higgins recording is settled, or sooner if the Chief swaps 015 and 009. Then check live balance, reservations and full-take margin. No credits spent.",
-        "check_at": "2026-12-02T12:00:00Z",
-        "last_recheck": "J4169",
-        "checked_at": "2026-11-30T01:42:43+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3839",
