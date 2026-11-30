@@ -99,12 +99,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4170 | mini | blocked | gemini | – | 011 vo · review · HOS 011 Shorts VO: listen to both checked takes and decide PASS | J3742 |
 | J4179 | mini | blocked | gemini | – | studio · Field Order History analytics read ek9F61FVYqY 7d |  |
-| J4180 | mini | claimed | macbook-2 | 2026-11-30T08:45Z | review · Field Order History rules review ek9F61FVYqY 7d |  |
 | J4181 | mini | claimed | gemini | 2026-11-30T08:55Z | studio · Field Order History channel audience read 2026-11-30 |  |
 | J4182 | mini | open | – | – | studio · Field Order History channel totals read 2026-11-30 |  |
 
 Recently finished:
 
+- J4180 done: Field Order History rules review ek9F61FVYqY 7d (ww2-channel PR #229 open (branch macbook/J4180, Chief to merge alongside J4179 orbit-with-ben PR #1483): evaluated open LEARNINGS.md predictions against J4179 7d read (22-28 Nov Pacific: 1,986 impr, 0.8% CTR, Suggested 26.5% avg viewed, Search 4.0%/0% CTR, API 19.36% avg viewed, uncut 0:30 43.75%, B v02/C/D still Running with 33 views/~7d 2h left/no shares) and J4125 autopsy; sharpened Rule 1 (Row #19: archive-led first 60 s / opening schematics <=8 s, no consecutive stat cards, orphaned-arrow diagram check) and Rule 8 (Row #20: end shareless 3-arm thumbnail test at day 7 or post-retitle <2% CTR and swap directly to strongest close-crop archive thumb); zero live edits made, proposed separate swap job after J3605 (1 Dec). Thread comment 7271243633.)
 - J4178 done: Verify condition for J4126 (Condition still met: origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open, J4129 done. Reopen refused (Chief-only); hold re-recorded via wait J4126 --recheck J4178, check 2026-11-30T08:30Z. Chief: release J4126 and mark done; merge or keep #1468.)
 - J4177 done: Verify condition for J3760 (done)
 - J4176 done: Verify condition for J3969 (Condition NOT met. J3969 still blocked; HOS PR820/821 OPEN draft, 0 reviews/comments; no J3969/820/821 ruling on thread, desk or HOS main. PR822 (J3972 gates) merged 2026-11-29 14:24Z, not a J3969 ruling. Kept J3969 blocked: wait --type input --recheck J4176, next check 2026-11-30T16:00Z.)
@@ -114,4 +114,3 @@ Recently finished:
 - J4172 done: Verify condition for J3023 (Condition unmet: PR #1390 (head 04efcac19a) still OPEN at 2026-11-30T02:38Z, mergedAt null, no reviews/comments, head not in origin/main. J3023 kept waiting (type input) with recheck at 2026-11-30T08:40Z.)
 - J4171 done: Verify condition for J3871 (done)
 - J4169 done: Verify condition for J3838 (Condition for J3838 not met: Chief (30 Nov 01:40Z) put 015 Higgins after the 2 Dec 10:50Z Pilot 2 read; no Higgins take exists; the order 015 then 009 still stands. J3838 re-parked (dependency) to 2 Dec 12:00Z. No credits spent.)
-- J4168 done: Board: redeploy studio-kanban so the simpler board (Topics tab, one Plans card) and the audience check go live (PRs #1477, #1480) (done)
