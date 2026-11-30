@@ -80,8 +80,12 @@ class StudioReads(unittest.TestCase):
         for ch in tracker.get("channels") or []:
             if ch.get("channel") not in ("owb", "hos"):
                 continue
+            read_at = json.loads((scorecard.ROOT / scorecard.studio_reads()[ch["channel"]]).read_text()).get("readAt", "")
             for v in ch.get("videos") or []:
-                if v.get("format") == "long":
+                # only longs published two days before the read: a newer long has no 48-hour window yet, so the
+                # tracker gaining a video never breaks this test before the next read
+                if v.get("format") == "long" and (v.get("publishedAt") or "9") < (read_at[:10] or "0") and \
+                        (dt.date.fromisoformat(read_at[:10]) - dt.date.fromisoformat(v["publishedAt"][:10])).days >= 2:
                     w = reads[ch["channel"]].get(v["id"], {}).get("windows", {}).get("48h", {})
                     self.assertIsInstance(w.get("impressions"), int, f"{ch['channel']} {v['id']} has no 48h read")
 
