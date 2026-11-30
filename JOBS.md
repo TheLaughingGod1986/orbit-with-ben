@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4239 | mini | open | – | – | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | open | – | – | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
-| J4242 | mini | open | – | – | review · Verify condition for J4126 |  |
+| J4242 | mini | claimed | claudecode | 2026-12-01T00:48Z | review · Verify condition for J4126 |  |
 
 Recently finished:
 
