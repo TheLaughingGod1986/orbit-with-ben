@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
 | J4192 | mini | blocked | claudecode | – | review · Verify condition for J4151 |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4195 | mini | open | – | – | Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) |  |
+| J4195 | mini | claimed | claudecode | 2026-11-30T09:47Z | Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) |  |
 
 Recently finished:
 
