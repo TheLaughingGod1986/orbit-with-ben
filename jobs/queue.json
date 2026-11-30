@@ -390099,9 +390099,14 @@
           "at": "2026-11-30T23:18Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Reviewed next 10 chronological PRs (743, 750, 752, 761, 788, 797, 798, 803, 805, 809): 2 clean historical review merges (752, 761), 1 archival carry+close (805), 7 retained with specific fixes/independent-review holds"
+        },
+        {
+          "at": "2026-11-30T23:20Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Merged historical HOS 128 review PRs #752 and #761 after current-main integration checks; preparing Batch 6 record & PR805 carry"
         }
       ],
-      "remaining_action": "Verifying PR752, PR761, PR805 and preparing Batch 6 pins & evidence (PR743-PR809)",
+      "remaining_action": "Building Batch 6 evidence PR (pins, PR805 carry, RETAINED_DISPOSITION.md update) and running checks",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390109,9 +390114,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-11-30T23:18Z",
+        "at": "2026-11-30T23:20Z",
         "by": "gemini",
         "plan": [
           "Refresh PR inventory & classify",
@@ -390120,7 +390125,7 @@
           "Verify checks & update J2537 evidence",
           "Commit/push PR & report"
         ],
-        "note": "Reviewed next 10 chronological PRs (743, 750, 752, 761, 788, 797, 798, 803, 805, 809): 2 clean historical review merges "
+        "note": "Merged historical HOS 128 review PRs #752 and #761 after current-main integration checks; preparing Batch 6 record & PR8"
       },
       "rerouted_from": {
         "needs": "mini",
