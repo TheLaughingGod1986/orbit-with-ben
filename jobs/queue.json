@@ -386454,24 +386454,29 @@
           "at": "2026-11-30T08:20Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read original repair scope, approval history and current dependent jobs. v05 already exists; old condition incorrectly implied no numerical correspondence success."
+        },
+        {
+          "at": "2026-11-30T08:21Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Live PR reads: SAR 1461/834 still OPEN drafts at unchanged heads; core 1464/835 OPEN unmerged. PR837 v05 receipt has no numerical correspondence errors, MAEs 4.7596/5.1643/0.7488/0.4795, but explicitly waits for merged SAR policy."
         }
       ],
-      "remaining_action": "Verifying the published repair evidence and outstanding code merges",
+      "remaining_action": "Recording the remaining code-merge dependency for the Newton Short",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-11-30T09:18:46+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-30T08:20Z",
+        "at": "2026-11-30T08:21Z",
         "by": "codex",
         "plan": [
           "Read repair history",
           "Verify current evidence",
           "Record condition and report"
         ],
-        "note": "Read original repair scope, approval history and current dependent jobs. v05 already exists; old condition incorrectly i"
+        "note": "Live PR reads: SAR 1461/834 still OPEN drafts at unchanged heads; core 1464/835 OPEN unmerged. PR837 v05 receipt has no "
       },
       "taskKeys": [
         "HOS:009"
