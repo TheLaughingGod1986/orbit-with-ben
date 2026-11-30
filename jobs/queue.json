@@ -388416,13 +388416,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T11:35Z",
-      "eta": "2026-11-30T13:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T11:00Z",
-      "result": "",
+      "result": "Condition not met. ElevenLabs reset evidenced (ledger 114,765/128,179 at 11:27:55Z), but Pilot 2 7d Rule-12 readout (2 Dec, J3706) not yet logged and acting-Chief score gate holds WW2:013 VO until 3 Dec re-score. J3537 kept blocked: wait --recheck J4205, check-at 2026-12-03T18:00Z. 0 credits spent.",
       "history": [
         {
           "at": "2026-11-30T11:00Z",
@@ -388453,6 +388453,11 @@
           "at": "2026-11-30T11:37Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J3537 kept blocked; wait recorded, next check 2026-12-03T18:00Z"
+        },
+        {
+          "at": "2026-11-30T11:37Z",
+          "by": "claudecode",
+          "what": "done: Condition not met. ElevenLabs reset evidenced (ledger 114,765/128,179 at 11:27:55Z), but Pilot 2 7d Rule-12 readout (2 Dec, J3706) not yet logged and acting-Chief score gate holds WW2:013 VO until 3 Dec re-score. J3537 kept blocked: wait --recheck J4205, check-at 2026-12-03T18:00Z. 0 credits spent."
         }
       ],
       "remaining_action": "Record J3537 wait and finish this check",
