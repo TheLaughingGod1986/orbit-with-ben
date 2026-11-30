@@ -389121,9 +389121,14 @@
           "at": "2026-11-30T12:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T12:55Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: First rehearsal hung at 12:41 (cat-file pipe deadlock, 0% CPU); killed, fixed feeder thread (rehearse.py 768cf634, old kept as rehearse.v1-deadlock.py), restarted 12:57 in tmux j4212-rehearsal, scanning at 100% CPU"
         }
       ],
-      "remaining_action": "Fresh filter rehearsal running detached (tmux j4212-rehearsal); then ops/drain plan and evidence PR",
+      "remaining_action": "Fresh private filter rehearsal running (restarted after deadlock fix); then publish evidence PR and Support draft",
       "due": "2026-12-01T07:30:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -389132,7 +389137,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-11-30T12:41Z",
+        "at": "2026-11-30T12:55Z",
         "by": "claudecode",
         "plan": [
           "PR inventory",
@@ -389141,7 +389146,7 @@
           "Ops, drain and Support draft",
           "Evidence for Chief"
         ],
-        "note": "Fresh backup exit 0: bundle sha256 ac66d8c7... local=NAS, 1,596 refs, main 83532f7b, hos-desk a2cf0548, new NAS dir J421"
+        "note": "First rehearsal hung at 12:41 (cat-file pipe deadlock, 0% CPU); killed, fixed feeder thread (rehearse.py 768cf634, old k"
       },
       "taskKeys": [
         "HOS:000"
