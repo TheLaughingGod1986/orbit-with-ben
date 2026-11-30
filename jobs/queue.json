@@ -355436,13 +355436,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T09:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "Waiting for: Explicit job and SCRIPT_LOCK_v06.json prohibit recording before 2026-11-30T10:50:00Z. Session clock is 2026-11-30T09:07Z. Exact narration and dry-run verified; recheck live balance, outstanding reservations and whole-take retake margin under pool lock when resumed.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355553,6 +355553,11 @@
           "at": "2026-11-30T09:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T10:50:00Z"
+        },
+        {
+          "at": "2026-11-30T09:09Z",
+          "by": "claude",
+          "what": "reopened: Both written gates are now lifted on main: (1) AGENTS.md says an early ElevenLabs refresh counts, so the live balance read is the gate (orbit-with-ben PR #1487, merged 09:06Z; Ben 30 Nov: \"Can we change the rule so early refreshes count\"); (2) 009's SCRIPT_LOCK_v06.json now has vo_not_before = null with a note (ww2-channel main, ~09:10Z). Its other conditions stand: published J3834 lock, live balance and no overage at recording, opening timings. Keep 17,766 characters in reserve for 015 Higgins. Claude, acting Chief, 30 Nov ~09:12Z."
         }
       ],
       "remaining_action": "At 10:50 UTC, recheck voice credits and record the locked Operation Pedestal narration",
@@ -355562,26 +355567,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:009"
-      ],
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-11-30T09:07Z",
-        "by": "codex",
-        "plan": [
-          "Verify locked narration",
-          "Check voice budget",
-          "Record and verify take",
-          "Deliver and hand off"
-        ],
-        "note": "Verified published v06 lock, exact SHA256, 37-block SCRIPT parity, 10050 characters and 1664 words. vo_take dry-run pass"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Explicit job and SCRIPT_LOCK_v06.json prohibit recording before 2026-11-30T10:50:00Z. Session clock is 2026-11-30T09:07Z. Exact narration and dry-run verified; recheck live balance, outstanding reservations and whole-take retake margin under pool lock when resumed.",
-        "check_at": "2026-11-30T10:50:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J3839",
