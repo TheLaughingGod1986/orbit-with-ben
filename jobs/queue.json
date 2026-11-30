@@ -358907,9 +358907,14 @@
           "at": "2026-11-30T08:18Z",
           "by": "relay",
           "what": "condition verification queued: J4187"
+        },
+        {
+          "at": "2026-11-30T08:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T14:30:00Z"
         }
       ],
-      "remaining_action": "Wait for the tested source-pixel correction and exact-render verification before rerunning the apple Short checks",
+      "remaining_action": "Waiting for the shared pixel-shape rule to merge before checking the repaired Newton Short",
       "kind": "assembly",
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
@@ -358929,12 +358934,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Unmet at 2026-11-30T02:10Z: paired shared-core SAR PRs OWB 1461 (head 41357187) and HOS 834 (head 0d0cc6f7) still OPEN drafts, not approved or merged (J4124 HOLD); J4131 core-repair review still blocked (OWB 1464 unmerged, next check 07:55Z); J4141 v05 opening-segment timestamp repair still blocked (next check 03:00Z), so no correspondence PASS on any cut (v04 FAILS MAE 59.44 at 0.758 s). Reopen J3871 only for a full gate rerun after both PRs merge and correspondence passes on v05. J3816 held; J3872 still needs audio_input and moving_video_input.",
-        "check_at": "2026-11-30T09:18:46+00:00",
-        "last_recheck": "J4171",
-        "checked_at": "2026-11-30T02:08:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4187"
+        "condition": "J4187 live verification 30 Nov 2026: SAR PRs OWB1461 (41357187) and HOS834 (0d0cc6f7) remain OPEN drafts with no reviews and no merge. Core baseline PRs OWB1464/HOS835 also OPEN unmerged; J4131 requires independent Claude review. Correction to old hold: v05 already built under J4141, HOS PR837 head 15a45c8b; candidate CORRESPONDENCE.json has no errors, MAEs 4.7596/5.1643/0.7488/0.4795 below 8, exact video f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a. This is candidate-code evidence only; current-main picture/SAR still fails. After both SAR PRs merge, rerun full unmodified gates on exact v05 before completion. J3816 held; J3872 still requires demonstrated audio_input and moving_video_input. No production PASS or UAT.",
+        "check_at": "2026-11-30T14:30:00Z",
+        "last_recheck": "J4187",
+        "checked_at": "2026-11-30T08:21:37+00:00",
+        "checked_by": "codex"
       }
     },
     {
