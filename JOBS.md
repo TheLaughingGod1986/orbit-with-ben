@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4163 | cloud | open | – | – | for claude · Score tab: score every published long at launch (search, competition, busy) so the score is tested on history |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | codex | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
-| J4223 | mini | open | – | – | review · Verify condition for J4141 |  |
+| J4223 | mini | claimed | claudecode | 2026-11-30T17:13Z | review · Verify condition for J4141 |  |
 
 Recently finished:
 
