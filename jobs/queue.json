@@ -328949,6 +328949,11 @@
           "at": "2026-11-30T11:00Z",
           "by": "relay",
           "what": "condition verification queued: J4206"
+        },
+        {
+          "at": "2026-11-30T11:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
@@ -328966,10 +328971,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, Pilot 2 48h/7d Rule-12 check reviewed, AND elected Chief has merged WW2:017 locked script v02 PR (macbook/J3557) to main",
-        "check_at": "2026-11-30T12:00:40+00:00",
-        "recheck_task": "J4206"
+        "type": "input",
+        "condition": "Chief score gate (Ben, 30 Nov; acting Chief 30 Nov 00:57Z): WW2:017 scores 3/6 and needs 6; the Chief re-scores it after the 3 Dec 48-hour reads of 004 and B-29 and releases it only if it passes or the score proves unreliable. Already met at J4206 (30 Nov ~11:35Z): ElevenLabs reset (live API 11:05Z, 114,765 of 128,179 left, covers 18,296 chars), Pilot 2 48h rules review (J3859, ww2 #211), and ww2 PRs #89/#92/#93 (J3557) merged with NARRATION_v02 sha256 8703a537 on main. Pilot 2's 7d read (J3706, 2 Dec) must also show no Rule-12 opening/script change before voicing.",
+        "check_at": "2026-12-03T18:00:00Z",
+        "last_recheck": "J4206",
+        "checked_at": "2026-11-30T11:06:05+00:00",
+        "checked_by": "claudecode"
       },
       "not_before": "2026-12-03T18:00Z"
     },
