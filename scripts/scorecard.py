@@ -22,10 +22,18 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/scores.json"
 STUDIO_READS = {"ww2": "channels/ww2/05_Analytics/studio_read.json"}
-CHANNEL_NAMES = {"ww2": "Field Order History", "hos": "History of Science", "owb": "Orbit With Ben"}
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
+
+
+def channel_name(slug: str) -> str:
+    """The channel's display name from the registry (scripts/channels.py); the slug if it isn't registered."""
+    try:
+        import channels
+        return channels.name(slug)
+    except Exception:  # noqa: BLE001  an unknown slug or a missing registry shows the slug
+        return slug
 
 
 def _num(v):
@@ -102,7 +110,7 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date) -> dict:
     result = launch(res.get("impressions48h"), rules)
     return {
         "id": item.get("id", ""), "channel": item.get("channel", ""),
-        "channelName": CHANNEL_NAMES.get(item.get("channel", ""), item.get("channel", "")),
+        "channelName": channel_name(item.get("channel", "")),
         "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
         "air": air, "aired": aired, "videoId": item.get("videoId", ""),
         "stage": "idea" if not air else "out" if aired else "upcoming",
