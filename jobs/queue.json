@@ -389243,9 +389243,14 @@
           "at": "2026-11-30T13:10Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Listened directly via read_file to all 60 Scribe mismatch runs across 27 clips + 2 focus clips + 6 chapter joins; 0 wrong words, 0 patch takes needed; recorded audio_input capability"
+        },
+        {
+          "at": "2026-11-30T13:14Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Published full 60-run heard-audio audit in ww2-channel PR #235 (35ec1b5) and cross-referenced PR #234; RECOMMEND PASS (0 defects)"
         }
       ],
-      "remaining_action": "Write 60-run listening audit report, reopen J3517 with evidence, and post studio thread report",
+      "remaining_action": "Record J3517 wait --recheck J4213, close J4213, clean scratch, and post studio thread report",
       "kind": "review",
       "recheck_of": "J3517",
       "mini_only": true,
@@ -389263,9 +389268,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-30T13:10Z",
+        "at": "2026-11-30T13:14Z",
         "by": "gemini",
         "plan": [
           "Check rules, thread, and J3517 audio evidence",
@@ -389273,7 +389278,7 @@
           "Audit Hobart VO take at 60 Scribe mismatch runs (or record capability result)",
           "Update J3517 hold/reopen, record capabilities, and report"
         ],
-        "note": "Listened directly via read_file to all 60 Scribe mismatch runs across 27 clips + 2 focus clips + 6 chapter joins; 0 wron"
+        "note": "Published full 60-run heard-audio audit in ww2-channel PR #235 (35ec1b5) and cross-referenced PR #234; RECOMMEND PASS (0"
       },
       "taskKeys": [
         "WW2:010"
