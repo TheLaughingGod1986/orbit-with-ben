@@ -29,7 +29,7 @@
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
   const POOLS = { elevenlabs: "ElevenLabs", flow: "Flow", vertex: "Vertex", cursor: "Cursor", codex: "Codex" };
-  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score", scoreSort = "schedule";
+  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score", scoreSort = "schedule", scoreVerdict = "all";
   // Videos lane: smart default once per visit unless Ben taps a chip or the hash names a lane (Ben, 7 Nov 2026).
   let videosLaneChosen = false, videosLandingApplied = false;
   const sent = {};  // checkId -> the tick just sent, until board.json shows it
@@ -2595,12 +2595,16 @@
       result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
     }
     const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
+    const checked = it.checkedAt ? `Checked ${scoreDate(it.checkedAt)}` : "";
+    const due = it.checkDue ? `<span class="tag amber">${esc(it.checkDue)}</span>` : "";
     return `<article class="mkt-card score-card">
       <div class="score-head">
         <span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>
         <div class="mkt-head">
           <h3 class="mkt-title">${esc(it.film ? it.film + " " : "")}${esc(it.title)}</h3>
-          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span></p>
+          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span>${checked ? ` · ${esc(checked)}` : ""}</p>
+          ${due}
         </div>
       </div>
       <div class="flags score-gates">
@@ -2658,15 +2662,20 @@
   function scoreTab(b) {
     const sc = (b && b.scorecard) || {};
     const all = Array.isArray(sc.items) ? sc.items : [];
-    const items = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
+    const inChannel = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
+    // Ben, 30 Nov: "can we filter with pass, amber and fail".
+    const items = inChannel.filter(it => scoreVerdict === "all" || it.verdict === scoreVerdict);
     const byScore = (x, y) => (y.total ?? -1) - (x.total ?? -1) || String(x.air || "9").localeCompare(String(y.air || "9"));
     const byAir = (x, y) => String(x.air).localeCompare(String(y.air)) || String(x.film || "").localeCompare(String(y.film || ""));
     const upcoming = items.filter(it => it.stage === "upcoming").sort(scoreSort === "score" ? byScore : byAir);
     const held = items.filter(it => it.stage === "held").sort(byScore);
     const out = items.filter(it => it.stage === "out").sort(byAir).reverse();
     const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
-    const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => scoreCh === "all" || r.channel === scoreCh);
-    const count = v => upcoming.concat(ideas, held).filter(it => it.verdict === v).length;
+    const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => (scoreCh === "all" || r.channel === scoreCh) &&
+      (scoreVerdict === "all" || r.verdict === scoreVerdict));
+    const count = v => inChannel.filter(it => it.stage !== "out" && it.verdict === v).length;
+    const verdictChips = [["all", "All"], ["pass", "Pass"], ["amber", "Amber"], ["fail", "Fail"]].map(([v, label]) =>
+      `<button type="button" data-sv="${v}" class="${scoreVerdict === v ? "on" : ""}" aria-pressed="${scoreVerdict === v ? "true" : "false"}">${esc(label)}${v === "all" ? "" : ` ${count(v)}`}</button>`).join("");
     // Schedule order (Ben, 30 Nov: "list the ... videos in the order they are scheduled"): one list by air date,
     // aired films included, the next one to air marked; "Best score first" keeps the sectioned view.
     const sortChips = [["schedule", "Schedule order"], ["score", "Best score first"]].map(([v, label]) =>
@@ -2687,6 +2696,7 @@
         <div><b class="red">${count("fail")}</b><span>Fail</span></div>
       </div>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
+      <div class="chips mkt-chips" role="group" aria-label="Filter by verdict">${verdictChips}</div>
       <div class="chips mkt-chips" role="group" aria-label="Order">${sortChips}</div>
       ${section("In schedule order", dated, all.length ? "Nothing scored has a date on this channel." : (sc.note || "No scores recorded yet."))}
       ${held.length ? section("On hold: no date, score too low", held, "") : ""}
@@ -2706,6 +2716,7 @@
         <div><b class="red">${count("fail")}</b><span>Fail</span></div>
       </div>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
+      <div class="chips mkt-chips" role="group" aria-label="Filter by verdict">${verdictChips}</div>
       <div class="chips mkt-chips" role="group" aria-label="Order">${sortChips}</div>
       ${section("Coming up", upcoming, all.length ? "Nothing scored is waiting to air on this channel." : (sc.note || "No scores recorded yet."))}
       ${held.length ? section("On hold: score too low", held, "") : ""}
@@ -2817,6 +2828,7 @@
     document.querySelectorAll(".chips button").forEach(btn => btn.onclick = () => {
       if (btn.dataset.tv) topicsView = btn.dataset.tv;
       else if (btn.dataset.ss) scoreSort = btn.dataset.ss;
+      else if (btn.dataset.sv) scoreVerdict = btn.dataset.sv;
       else if (btn.dataset.sc) scoreCh = btn.dataset.sc;
       else if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
       else if (btn.dataset.mf === "fmt") marketFormat = btn.dataset.v;
