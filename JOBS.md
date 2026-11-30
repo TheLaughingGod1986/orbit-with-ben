@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4195.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4181 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-11-30 |  |
 | J4192 | mini | blocked | claudecode | – | review · Verify condition for J4151 |  |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4195 | mini | claimed | claudecode | 2026-11-30T09:47Z | Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) |  |
 
 Recently finished:
 
+- J4195 done: Board: redeploy studio-kanban so live videos show in Published, marked 48-hour read due (PR #1489) (done)
 - J4194 done: Board: redeploy studio-kanban so the Score tab order goes live (next film first, On hold section; PR #1488) (done)
 - J4191 done: Verify condition for J4141 (Condition unmet; J4141 kept blocked, wait recorded (recheck J4191, check-at 2026-11-30T15:10Z))
 - J4190 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Chief review complete: corrected HOS PR841 merged after all checks passed. Apply existing J4090 ruling (29 Nov 19:47Z): no changes to 31 legacy Paid promotion UNSET values. J4143 Altered Yes and J4094 end-screen repair verified by J4190 evidence. No new live fixes. Follow-up stays J3501, dependent on wiyfRnsTfTY Public/selectable, next check 2026-12-03T18:05:00Z; unrelated holds unchanged. No Studio mutation or spend.)
@@ -114,4 +114,3 @@ Recently finished:
 - J4186 done: Verify condition for J4113 (done)
 - J4185 done: Verify condition for J3742 (Condition NOT met at 2026-11-30T08:07Z. Audio listening review is now done (J4170: gemini demonstrated native audio_input on both NAS WAVs and posted KEEP recommendation to HOS desk #694 comment 7266760604 at 2026-11-30T02:09:50Z), but two gates remain unmet: (1) Elected Chief (Claude, now UP) formal VO PASS and J3742 resolution on J4170 (still blocked/parked for Chief; no #694 reply after 02:09:50Z; 011 status.json shorts_vo still todo on origin/main); (2) Authorized PR publication of local commit daf4f596 (codex/j3742-shorts-vo in /Volumes/MiniWork/scratch/j3742-hos, 16 files, no media; verified unpushed on origin and no HOS PR opened) without bypassing automatic approval review. Kept J3742 blocked with updated --type input hold (--recheck J4185, next check 2026-11-30T14:10:00Z) and updated remaining_action. Zero spend; no VO PASS, merge, or picture spend authorized.)
 - J4184 done: Verify condition for J4131 (Claude availability verified UP from live relay status. Parent reopen refused by Chief authority guard; recorded this on J4131 with --recheck J4184 for Claude to resume. Parent remains blocked, for=claude, original gates intact. No approval or merge.)
-- J4183 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (20 OWB + 8 HOS longs, 135 Shorts (97 OWB + 38 HOS); CTR hits vs 4%: OWB 3/20 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.9%, Js6EQJ8qDi8 4.3%), HOS 4/8 (wwcjcFfC-5M 13.6%, _C92tIJCk8A 6.1%, VbPubYd6Fbs 6.0%, ETynHpIYLeY 5.5%); commit 80270a0e40; studio_reach morning skipped (30 Nov); board published)
