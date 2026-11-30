@@ -114,6 +114,23 @@ class Build(unittest.TestCase):
         self.assertEqual(data["published"][0]["videoId"], "w1", "newest first")
         self.assertEqual(data["items"][0]["numbers"]["views48h"], 32)
 
+    def test_estimate_needs_three_like_launches_then_gives_a_number(self):
+        def it(i, verdict, impr=None, ch="abc", stage="out"):
+            return {"id": i, "channel": ch, "verdict": verdict, "stage": stage, "outcome": {"impressions48h": impr}}
+        two = [it("a", "pass", 1000), it("b", "pass", 1500)]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(two + [new])
+        self.assertIsNone(new["estimate"])
+        self.assertIn("a number once 3 launches", new["expect"])
+        three = two + [it("c", "pass", 2000, ch="xyz")]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(three + [new])
+        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "all channels"))
+        self.assertIn("about 1,500 impressions", new["expect"])
+        four = three + [it("d", "pass", 1200)]
+        scorecard.add_estimates(four)
+        self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
+
     def test_missing_ledger_is_explicit(self):
         with tempfile.TemporaryDirectory() as d:
             data = scorecard.build(pathlib.Path(d))
