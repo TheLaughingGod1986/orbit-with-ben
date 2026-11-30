@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4205 | mini | open | – | – | review · Verify condition for J3537 |  |
 | J4207 | mini | blocked | claudecode | – | review · Verify condition for J3586 |  |
-| J4208 | mini | open | – | – | review · Verify condition for J3838 |  |
+| J4208 | mini | claimed | claudecode | 2026-11-30T13:24Z | review · Verify condition for J3838 |  |
 
 Recently finished:
 
