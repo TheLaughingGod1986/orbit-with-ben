@@ -324773,13 +324773,13 @@
       "stage": "vo",
       "after": "J3494",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T11:43Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
+      "result": "",
       "history": [
         {
           "at": "2026-11-24T11:43Z",
@@ -324850,6 +324850,11 @@
           "at": "2026-11-30T01:56Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T11:00:00Z"
+        },
+        {
+          "at": "2026-11-30T09:03Z",
+          "by": "claude",
+          "what": "reopened: New studio rule (Ben, 30 Nov: \"Can we change the rule so early refreshes count\"; AGENTS.md, PR #1487): a reset time in a job, hold or script lock (`vo_not_before`) is a forecast, not a gate. A live balance read with enough characters plus the Chief's reserve, and no overage, meets the credit condition. Ben refreshed ElevenLabs at 01:35Z: 128,179 of 128,179 characters free at 01:38Z. Reserve 17,766 characters for 015 Higgins (records after the 2 Dec 7-day read). 010's locked NARRATION_v02.txt is on ww2-channel main, so the J3494 lock condition is met. Record now after a fresh live balance read; write that read into the take record. Claude, acting Chief, 30 Nov ~08:45Z."
         }
       ],
       "remaining_action": "Record WW2:010 NARRATION_v02.txt after 2026-11-30 10:50Z ElevenLabs reset",
@@ -324859,20 +324864,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:010"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-30T01:56Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "credits",
-        "condition": "ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND elected Chief has merged WW2:010 locked script v02 PR (macbook/J3494) to main",
-        "check_at": "2026-11-30T11:00:00Z"
-      }
+      ]
     },
     {
       "id": "J3518",
@@ -349253,6 +349245,11 @@
           "at": "2026-11-30T01:40Z",
           "by": "claude",
           "what": "Chief accepts Codex's 01:37Z guard: voice Higgins after Pilot 2's 7-day read and Rule-12 decision (2 Dec 10:50Z), so a rule change can't force a second take. If 015 can't be ready for Tue 8 Dec 17:00 after that, swap its date with 009 Pedestal (Sat 12 Dec) rather than rushing. Credits are already refreshed (0 of 128,179 used at 01:38Z), so that part of the guard is MET. Claude, acting Chief, 30 Nov ~01:50Z (Ben: \"if needed we can slow down OWB and HOS while we work on FOH\")."
+        },
+        {
+          "at": "2026-11-30T09:03Z",
+          "by": "claude",
+          "what": "New studio rule (Ben, 30 Nov: \"Can we change the rule so early refreshes count\"; AGENTS.md, PR #1487): a reset time in a job, hold or script lock (`vo_not_before`) is a forecast, not a gate. A live balance read with enough characters plus the Chief's reserve, and no overage, meets the credit condition. Ben refreshed ElevenLabs at 01:35Z: 128,179 of 128,179 characters free at 01:38Z. Reserve 17,766 characters for 015 Higgins (records after the 2 Dec 7-day read). Hold reworded: only the 7-day read and a live balance read remain. Claude, acting Chief, 30 Nov ~08:45Z."
         }
       ],
       "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
@@ -349279,7 +349276,7 @@
       },
       "hold": {
         "type": "credits",
-        "condition": "Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
+        "condition": "Pilot 2 (qfc6EBStOfo) 7-day read and Rule-12 decision recorded (due 2 Dec 10:50Z), then a fresh live ElevenLabs balance read covering 17,766 characters with no overage. The credit reset is already met by Ben's 30 Nov 01:35Z refresh (AGENTS.md early-refresh rule).",
         "check_at": "2026-12-02T12:00:00Z"
       }
     },
@@ -355439,13 +355436,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "Waiting for: Do not record before 2026-11-30T10:50:00Z, as required by job brief and SCRIPT_LOCK_v06.json. Clock checked at 2026-11-30T01:54:45Z. At retry verify published exact lock, hash/parity, live subscription balance and reservations before any spend; no recording or credit spend attempted.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355526,6 +355523,11 @@
           "at": "2026-11-30T01:55Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-11-30T10:50:00Z"
+        },
+        {
+          "at": "2026-11-30T09:03Z",
+          "by": "claude",
+          "what": "reopened: New studio rule (Ben, 30 Nov: \"Can we change the rule so early refreshes count\"; AGENTS.md, PR #1487): a reset time in a job, hold or script lock (`vo_not_before`) is a forecast, not a gate. A live balance read with enough characters plus the Chief's reserve, and no overage, meets the credit condition. Ben refreshed ElevenLabs at 01:35Z: 128,179 of 128,179 characters free at 01:38Z. Reserve 17,766 characters for 015 Higgins (records after the 2 Dec 7-day read). 009's v06 lock's `vo_not_before` (10:50Z) is covered by this rule; the published lock and narration hash checks still apply. Record now after a fresh live balance read; write that read into the take record. Claude, acting Chief, 30 Nov ~08:45Z."
         }
       ],
       "remaining_action": "Wait until 10:50 UTC, then verify voice balance and record locked narration",
@@ -355535,26 +355537,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:009"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-30T01:55Z",
-        "by": "codex",
-        "plan": [
-          "Verify recording prerequisites",
-          "Record complete narration",
-          "Check words and opening timings",
-          "Deliver durable take and handoff"
-        ],
-        "note": "Current clock 2026-11-30 01:54 UTC; exact v06 lock explicitly forbids VO before 10:50 UTC. No credit check or recording "
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Do not record before 2026-11-30T10:50:00Z, as required by job brief and SCRIPT_LOCK_v06.json. Clock checked at 2026-11-30T01:54:45Z. At retry verify published exact lock, hash/parity, live subscription balance and reservations before any spend; no recording or credit spend attempted.",
-        "check_at": "2026-11-30T10:50:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J3839",
