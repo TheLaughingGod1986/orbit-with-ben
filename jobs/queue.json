@@ -389210,13 +389210,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-30T13:04Z",
-      "eta": "2026-11-30T15:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T13:00Z",
-      "result": "",
+      "result": "Audio listening condition MET for J3517 (WW2:010 Hobart's Funnies). Verified NAS WAV/MP3 SHA-256 byte-for-byte against nas_manifest.json (WAV 8e320317cd4b25549811a5a52142e5dad49555ae5c469993dd26790ff9f46058; MP3 ba2fd3c4d3b4e616f9587702410ff93e3c2d640c2edf047f888ea8c6fc12abed). Demonstrated session audio_input via read_file across 35 clips (27 mismatch clips + 2 focus clips on Operation Astonia & Fort Montbarey + 6 chapter-join clips) covering all 60 Scribe v2 mismatch runs and all 6 chapter joins (gap_s 0.7): 0 wrong words, 0 dropped words, 0 stumbles, 0 audio glitches, 0 patch takes needed; worker recommendation RECOMMEND PASS (no rerecording, 0 ElevenLabs spend). Published complete 60-run audit in ww2-channel PR #235 (35ec1b5, clean non-conflicting branch) and cross-referenced PR #234. Recorded audio_input capability via chief_relay.py and updated J3517 hold via wait --type input --recheck J4213 (clearing audio_input capability wait) for elected Chief (codex) to merge PR #234 + PR #235, issue formal VO PASS, and close/reopen J3517.",
       "history": [
         {
           "at": "2026-11-30T13:00Z",
@@ -389257,6 +389257,11 @@
           "at": "2026-11-30T13:16Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded MET audio listening audit on J3517 via wait --recheck J4213; published ww2-channel PR #235 and commented on PR #234; closing J4213"
+        },
+        {
+          "at": "2026-11-30T13:16Z",
+          "by": "gemini",
+          "what": "done: Audio listening condition MET for J3517 (WW2:010 Hobart's Funnies). Verified NAS WAV/MP3 SHA-256 byte-for-byte against nas_manifest.json (WAV 8e320317cd4b25549811a5a52142e5dad49555ae5c469993dd26790ff9f46058; MP3 ba2fd3c4d3b4e616f9587702410ff93e3c2d640c2edf047f888ea8c6fc12abed). Demonstrated session audio_input via read_file across 35 clips (27 mismatch clips + 2 focus clips on Operation Astonia & Fort Montbarey + 6 chapter-join clips) covering all 60 Scribe v2 mismatch runs and all 6 chapter joins (gap_s 0.7): 0 wrong words, 0 dropped words, 0 stumbles, 0 audio glitches, 0 patch takes needed; worker recommendation RECOMMEND PASS (no rerecording, 0 ElevenLabs spend). Published complete 60-run audit in ww2-channel PR #235 (35ec1b5, clean non-conflicting branch) and cross-referenced PR #234. Recorded audio_input capability via chief_relay.py and updated J3517 hold via wait --type input --recheck J4213 (clearing audio_input capability wait) for elected Chief (codex) to merge PR #234 + PR #235, issue formal VO PASS, and close/reopen J3517."
         }
       ],
       "remaining_action": "Complete J4213",
