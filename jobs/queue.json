@@ -392042,23 +392042,28 @@
           "at": "2026-11-30T22:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T22:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Resumed PR #243 checkpoint"
         }
       ],
-      "remaining_action": "Fix Tarawa beats 46-51 with real Tarawa archive and beat 61 Yokosuka hold, re-render v02 and re-run picture_qa on PR #243",
+      "remaining_action": "Find real Tarawa photos for beats 46-51 and a Yokosuka hold for beat 61",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 2,
+        "step": 0,
         "of": 4,
-        "at": "2026-11-30T22:23Z",
+        "at": "2026-11-30T22:29Z",
         "by": "claudecode",
         "plan": [
-          "Inspect inputs",
-          "Build picture assets",
-          "Fix scene matching and read QA",
-          "Open review PR"
+          "Find real Tarawa and Yokosuka archive",
+          "Swap beats 46-51 and 61 with provenance",
+          "Rebuild picture-v02 and run picture_qa",
+          "Push to PR 243"
         ],
-        "note": "Pushed codex/j4239-higgins-picture and opened draft ww2-channel PR #243 (checkpoint, not a PASS). Read full-video QA: FA"
+        "note": "Resumed PR #243 checkpoint"
       },
       "taskKeys": [
         "WW2:015"
