@@ -355514,10 +355514,10 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-11-30T09:29Z",
-      "eta": "2026-11-30T11:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
       "result": "",
@@ -355651,6 +355651,11 @@
           "at": "2026-11-30T09:30Z",
           "by": "codex",
           "what": "step 2 of 4 done: Locked hash and 37-block parity verified. Dry run 10050 characters. Live remaining 119410; conservative 18453 ledger lag allowance plus 2010 retake margin fits. Shared recorder lock free. Early refresh permitted by current lock."
+        },
+        {
+          "at": "2026-11-30T09:31Z",
+          "by": "codex",
+          "what": "released: Detached recorder tmux J3838-vo. Log /Users/benjaminoats/_desk/logs/J3838-vo.log; completion /Users/benjaminoats/_desk/logs/J3838-vo.done. Missing done means running: do not start another. First API request rejected at 5000-character limit, no take produced. Prepared existing six chapters with exact full narration parity at /Users/benjaminoats/_desk/state/J3838-recording.md, 10040 billable characters excluding chapter separator newlines, gap 0. Next run inspect exit/log, TAKE JSON, Scribe mismatches, measured opening timings, durable checksums, ledger then queue independent review. Output durable local film 02_Voiceover; no PASS yet. Budget read 119410 remaining; floor 20463 conservatively covers outstanding ledger entry and 20 percent retake margin."
         }
       ],
       "remaining_action": "Record Operation Pedestal narration, then check transcript and opening timings",
