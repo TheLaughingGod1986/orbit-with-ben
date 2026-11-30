@@ -386542,24 +386542,33 @@
           "at": "2026-11-30T08:34Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-11-30T08:35Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Read original scope and review history; fresh GitHub reads confirm all four PRs OPEN and unmerged at unchanged heads, SAR pair still drafts, no GitHub approvals. J4131 remains blocked awaiting Claude independent review. OWB core checks are SKIPPED, other displayed checks successful."
         }
       ],
-      "remaining_action": "Check whether the required reviews and merges are complete",
+      "remaining_action": "Record the unmet approval condition and finish verification",
       "kind": "review",
       "recheck_of": "J4122",
       "due": "2026-11-30T09:30:55+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-11-30T08:34Z",
+        "at": "2026-11-30T08:35Z",
         "by": "codex",
         "plan": [
           "Read the condition and review history",
           "Check current approvals and pull requests",
           "Record the condition and finish verification"
-        ]
-      }
+        ],
+        "note": "Read original scope and review history; fresh GitHub reads confirm all four PRs OPEN and unmerged at unchanged heads, SA"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4189",
