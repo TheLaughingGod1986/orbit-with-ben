@@ -367908,13 +367908,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-28T00:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T00:35Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3972-scale-before-crop codex/J3972-scale-before-crop at 4a31f3835a; /Volumes/MiniWork/scratch/J3972-hos codex/J3972-scale-before-crop at e05d7ad5. Implementation and validation finished. Full privacy review, normal pushes, separate code PRs and elected-Chief review remain. Automatic review rejected Codex public push; no retries or indirect publication. Report /Volumes/MiniWork/scratch/J3972-report.md. Final targeted 47/47 both repos; HOS check_all PASS; OWB 1812-test suite only two unchanged test_gate_upcoming failures reproduced on baseline, 14 skips. J3871 remains held until both code PRs merge; production v04 unchanged and picture FAIL, J3816 held, J3872 dependencies retained. No media PASS/UAT/upload.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T00:35Z",
@@ -368025,36 +368025,20 @@
           "at": "2026-11-30T03:17Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T10:00:00Z"
+        },
+        {
+          "at": "2026-11-30T03:22Z",
+          "by": "codex",
+          "what": "reopened: J4175 Chief verification: OWB1425 merged to main 2026-11-29T09:45:02Z cf133ef6 head 4a31f383; HOS822 merged to main 2026-11-29T14:24:28Z c970fbd9 head e05d7ad5. Claude recorded Chief review and reopened J3871 on 29 Nov. Code implementation complete; close administrative record only. Do not reopen J3871: newer SAR/correspondence repair holds supersede the v04 rerun."
         }
       ],
       "remaining_action": "Chief: review and merge OWB PR #1425 and HOS PR #822",
       "due": "2026-11-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Make the loop check verify the Newton apple Short’s actual framing",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-28T00:53Z",
-        "by": "codex",
-        "plan": [
-          "Inspect contract and regressions",
-          "Implement explicit framing recipe",
-          "Run gates and sync shared code",
-          "Commit and submit for review"
-        ],
-        "note": "Validation finished: final targeted 47/47 in both repos, HOS check_all PASS. OWB full CI partition 1812 tests: only two "
-      },
       "taskKeys": [
         "HOS:009"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4175, 2026-11-30): HOS PR #822 MERGED 2026-11-29T14:24:28Z (merge c970fbd9, head e05d7ad5 unchanged) and OWB PR #1425 MERGED 2026-11-29T09:45:02Z (merge cf133ef6, head 4a31f383 unchanged). Elected Chief to reopen J3972 and then reopen J3871 for the same v04 hash 3e21b51f only.",
-        "check_at": "2026-11-30T10:00:00Z",
-        "last_recheck": "J4175",
-        "checked_at": "2026-11-30T03:17:41+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3973",
