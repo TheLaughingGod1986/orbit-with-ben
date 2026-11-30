@@ -390104,9 +390104,14 @@
           "at": "2026-11-30T23:20Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Merged historical HOS 128 review PRs #752 and #761 after current-main integration checks; preparing Batch 6 record & PR805 carry"
+        },
+        {
+          "at": "2026-11-30T23:21Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Batch 6 branch passed check_all.sh, private-network tests, and channel_check; PR opened for CI verification and merge"
         }
       ],
-      "remaining_action": "Building Batch 6 evidence PR (pins, PR805 carry, RETAINED_DISPOSITION.md update) and running checks",
+      "remaining_action": "Waiting for Batch 6 PR CI, merging, closing preserved PR805, posting PR comments & post-inventory receipt",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390114,9 +390119,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-11-30T23:20Z",
+        "at": "2026-11-30T23:21Z",
         "by": "gemini",
         "plan": [
           "Refresh PR inventory & classify",
@@ -390125,7 +390130,7 @@
           "Verify checks & update J2537 evidence",
           "Commit/push PR & report"
         ],
-        "note": "Merged historical HOS 128 review PRs #752 and #761 after current-main integration checks; preparing Batch 6 record & PR8"
+        "note": "Batch 6 branch passed check_all.sh, private-network tests, and channel_check; PR opened for CI verification and merge"
       },
       "rerouted_from": {
         "needs": "mini",
