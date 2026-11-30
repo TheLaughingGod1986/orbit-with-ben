@@ -1289,7 +1289,9 @@ def main(argv: list[str] | None = None) -> int:
     recent = sorted(({"id": j["id"], "title": j.get("title", ""), "film": j.get("film", ""), "by": j.get("by", ""),
                       "at": next((h["at"] for h in reversed(j.get("history") or []) if str(h.get("what", "")).startswith("done")), "")}
                      for j in alljobs if j.get("status") == "done"), key=lambda r: r["at"], reverse=True)[:5]
-    doc = {**store[queue_slug], "jobs": live, "lanes": lanes, "focus": focus, "runOrder": ro["lines"], "recent": recent,
+    import chief_relay
+    idle = chief_relay.idle_reason(alljobs, datetime.now(timezone.utc))
+    doc = {**store[queue_slug], "jobs": live, "idleReason": idle, "lanes": lanes, "focus": focus, "runOrder": ro["lines"], "recent": recent,
            "jobStates": {j["id"]: {"status": j.get("status", ""), "by": j.get("by", ""),
                                   "at": (j.get("history") or [{}])[-1].get("at", "")} for j in alljobs},
            "estimates": {(", ".join(EST[k][0][:2]) if k >= 0 else "other"): m for k, m in sorted(LEARNED.items())},

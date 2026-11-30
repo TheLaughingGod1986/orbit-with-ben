@@ -7,7 +7,7 @@ assert(source.includes(hook), 'studio_app.js keeps its test hook');
 const context = {Date, Intl, URLSearchParams, console, location: {hash: ''}, document: {getElementById: () => ({})}, window: {}};
 vm.createContext(context);
 vm.runInContext(source.slice(0, source.indexOf(hook)) + `
-  globalThis.test = {market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
+  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},setScoreSort:v=>{scoreSort=v||'date';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
 })();`, context);
 const t = context.test;
 const NOW = Date.parse('2026-10-28T20:00:00Z');
@@ -923,10 +923,8 @@ console.log('Queue forecast checks OK');
     'Active jobs sit above Working on now');
   assert(ov.indexOf('overview-working') < ov.indexOf('overview-last24'),
     'Working on now sits above Last 24 hours');
-  assert(ov.includes('overview-working') && ov.includes('overview-p24-stats'),
-    'Working on now and studio totals are separate sections');
-  assert(ov.indexOf('overview-last24') < ov.indexOf('overview-p24-stats'),
-    'Last 24 hours sits above Studio totals');
+  assert(ov.includes('overview-working') && !ov.includes('overview-p24-stats'),
+    'Working on now stays on Home; Studio totals moved to Agents (Ben, 30 Nov: the board is very busy)');
   assert(!ov.includes('overview-agents') && !ov.includes('overview-feature'),
     'Overview home omits Agents cards and the Ready-for-review feature block');
   assert(!/<details[^>]*p24-check-fold[^>]*\sopen/i.test(ov),
@@ -1384,10 +1382,10 @@ console.log('Jobs running count checks OK');
     {id: 'aaaaaaaaaaa', channel: 'OWB', format: 'short', title: 'Recent', wentLive: '2026-10-28T11:30Z', level: 'ahead', word: 'Strong start', summary: 'Fine.', next: null},
   ]}};
   const home = t.overview(board, NOW);
-  assert(home.includes('Plan: getting our long videos seen'), 'the card names the plan');
+  assert(home.includes('<b>Getting our long videos seen</b>') && home.includes('<h2>Plans</h2>'), 'one Plans card names each plan on its own line');
   assert(home.includes('Next: Journey film, Tue 8 Dec'), 'the card names the next date');
   assert(home.includes('1 thing needs you: lock the every-planet film'), 'the card says what needs Ben');
-  assert(home.includes('No test film is public yet. Best long so far: 230 views'), 'the card gives the score so far');
+  assert(!home.includes('Best long so far'), 'the score so far lives on the plan page, not Home (Ben, 30 Nov: very busy)');
   assert(home.includes('href="#plan"'), 'a tap opens the plan page');
   assert(home.indexOf('aria-label="Plan"') < home.indexOf('aria-label="First day"'), 'the plan card sits above First day');
   assert(!home.includes('J2859') && !home.includes('J2863'), 'the overview card has no job numbers');
@@ -1712,7 +1710,7 @@ assert(!fieldHtml.includes('(undefined'));
   assert(plan.includes('<b>2 long films</b> a week (Wed, Sun 18:00)') && plan.includes('<b>4 Shorts</b> (Mon, Wed, Fri, Sat 11:30)'), plan);
   assert(plan.includes('<b>1 long film</b> a week (Thu 18:00)') && plan.includes('(Tue, Fri, Sat, Sun 11:30)'), plan);
   assert(plan.includes('<b>3 long films</b> a week (Tue, Thu, Sat 17:00) · no Shorts'), plan);
-  assert(plan.includes('In all: 6 long films and 8 Shorts a week'), plan);
+  assert(plan.includes('The plan: 6 long films and 8 Shorts a week') && plan.includes('<details'), 'the weekly plan folds behind its total (Ben, 30 Nov: very busy)');
   assert.strictEqual(t.planOverview({channels:[]}), '');
   const tab=t.renderView({tracker:{videos:[]},owb:{jobs:[]},channels:chans},'schedule',Date.now(),{});
   assert(tab.indexOf('The plan') > tab.indexOf('<h1>Schedule</h1>'), 'plan sits on the Schedule tab');
@@ -1855,3 +1853,78 @@ assert(!fieldHtml.includes('(undefined'));
   assert(pending.includes('Pending first sweep'), 'Pending empty market state renders cleanly');
   console.log('Market tab OK');
 }
+
+assert(t.activityCard({owb:{jobs:[],idleReason:"Idle: 3 waiting on a Chief review (oldest 1 h 20 m)"}},NOW).includes("Idle: 3 waiting on a Chief review"));
+
+// Score tab (Ben, 30 Nov 2026): the score sits beside the 48-hour result and every value is escaped.
+{
+  const sb = {scorecard: {items: [
+    {id: 'WW2:001', channel: 'ww2', channelName: 'Field Order History', film: '001', title: 'Mulberry <b>', stage: 'out', aired: true,
+     air: '2026-11-22', searchMonthly: 20377, competition: 45, busyPerDay: 3, bigChannel: false, points: {search: 2, competition: 2, busy: 2},
+     total: 6, verdict: 'pass', expect: '1,000+ impressions in 48 h', outcome: {impressions48h: 1561, ctr48h: 0.9}, result: 'strong', prediction: 'as predicted'},
+    {id: 'WW2:015', channel: 'ww2', channelName: 'Field Order History', film: '015', title: 'Higgins Boat', stage: 'upcoming', aired: false,
+     air: '2026-12-29', searchMonthly: null, belowFloor: true, competition: 40, busyPerDay: 2.3, bigChannel: true, points: {search: 0, competition: 2, busy: 0},
+     total: 2, verdict: 'fail', expect: 'under 300 impressions in 48 h', outcome: {}, result: null, prediction: null},
+    {id: 'HOS:x', channel: 'hos', channelName: 'History of Science', film: '', title: 'Idea', stage: 'idea', aired: false, air: '',
+     points: {search: null, competition: 2, busy: 2}, total: null, verdict: 'unscored', outcome: {}}],
+    calibration: {n: 1, asPredicted: 1, byVerdict: {pass: {n: 1, medianImpressions48h: 1561}, amber: {n: 0}, fail: {n: 0}}, note: 'Too few launches'}}};
+  t.setScoreCh('all');
+  const html = t.scoreTab(sb);
+  assert(html.includes('Mulberry &lt;b&gt;') && !html.includes('Mulberry <b>'), 'Score tab escapes titles');
+  assert(html.includes('1.6k') && html.includes('As predicted'), 'an aired video shows its 48-hour result and the call');
+  assert(html.includes('under 750') && html.includes('big channel'), 'unmeasured search and a big channel are named');
+  assert(html.includes('Called right: <b>1 of 1</b>'), 'calibration counts the calls');
+  assert(html.includes('Ideas'), 'ideas get their own section');
+  sb.scorecard.items[1].audience = 'other'; sb.scorecard.items[1].markets = ['DE', 'IN'];
+  assert(t.scoreTab(sb).includes('not English (DE, IN)'), 'a non-English audience is named on the card');
+  sb.scorecard.items[1].audience = 'unknown';
+  t.setScoreCh('hos');
+  assert(!t.scoreTab(sb).includes('Higgins Boat'), 'the channel filter hides other channels');
+  t.setScoreCh('all');
+  assert(t.scoreTab({}).includes('No scores recorded yet'), 'an empty board says so');
+  assert(t.renderTab('score', Object.assign({}, board, sb), NOW).includes('Score'), 'renderTab routes the Score tab');
+  sb.scorecard.published = [
+    {channel: 'ww2', channelName: 'Field Order History', videoId: 'v1', title: 'Pub <i>', publishedAt: '2026-11-22', views48h: 32, impressions48h: 1561, ctr48h: 0.9, total: 6, verdict: 'pass'},
+    {channel: 'hos', channelName: 'History of Science', videoId: 'v2', title: 'Old long', publishedAt: '2026-10-01', views: 21, views7d: 6}];
+  const ph = t.scoreTab(sb);
+  assert(ph.includes('Published long videos') && ph.includes('Pub &lt;i&gt;') && !ph.includes('Pub <i>'), 'published longs are listed and escaped');
+  assert(ph.includes('Score 6/6') && ph.includes('Not scored yet') && ph.includes('in first 7 days'), 'each published long shows its score or that it has none, and its numbers');
+  sb.scorecard.published.push({channel: 'ww2', channelName: 'Field Order History', videoId: 'v3', title: 'B-29', publishedAt: '2026-11-28', pending: '48-hour read due Mon 30 Nov', total: 4, verdict: 'fail'});
+  assert(t.scoreTab(sb).includes('48-hour read due Mon 30 Nov'), 'a live video waiting for its read says when it is due');
+  t.setScoreCh('hos');
+  assert(!t.scoreTab(sb).includes('Pub &lt;i&gt;'), 'the channel filter applies to published longs');
+  t.setScoreCh('all');
+}
+console.log('score tab ok');
+
+// Simpler board (Ben, 30 Nov 2026: "very busy"): Topics holds Score and Market; totals and monetisation leave Home.
+{
+  const tb = {tracker: {videos: []}, scorecard: {items: []}, market: {breakouts: []},
+    progress24h: {hours: 24, films: [], videoJobs: 3, jobsDone: 5, milestones: 1, moved: []},
+    fieldOrder: {name: 'Field Order History', targets: [], films: []}};
+  const topics = t.renderTab('topics', tb, NOW);
+  assert(topics.includes('data-tv="score"') && topics.includes('data-tv="market"') && topics.includes('<h1>Score</h1>'), 'Topics opens on Score with a Market switch');
+  const home = t.overview(tb, NOW);
+  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 1,000'), 'Home drops Studio totals and the monetisation card');
+  assert(t.renderTab('agents', tb, NOW).includes('overview-p24-stats'), 'Studio totals sit on Agents');
+  assert(t.channelsPage(tb).includes('pending / 1,000'), 'the monetisation card sits on Channels');
+}
+console.log('simpler board ok');
+
+// Score tab order (Ben, 30 Nov: "I'd like to see the next film 4 ... in some form of order").
+{
+  const mk = (id, air, total, stage) => ({id, channel: 'ww2', channelName: 'FOH', film: id, title: 'Film ' + id, stage, aired: false, air,
+    points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
+  const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming'), mk('004', '2026-12-01', 4, 'upcoming'), mk('015', '2026-12-08', 6, 'upcoming'),
+    mk('017', '', 3, 'held')], calibration: {n: 0}}};
+  t.setScoreCh('all'); t.setScoreSort('date');
+  const h = t.scoreTab(ob);
+  assert(h.indexOf('Film 004') < h.indexOf('Film 015') && h.indexOf('Film 015') < h.indexOf('Film 009'), 'next film first by date');
+  assert(h.includes('On hold: score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under Coming up');
+  assert(h.indexOf('Is the score working?') > h.indexOf('Published long videos'), 'the score check sits at the bottom');
+  t.setScoreSort('score');
+  const s2 = t.scoreTab(ob);
+  assert(s2.indexOf('Film 015') < s2.indexOf('Film 004'), 'best score first when chosen');
+  t.setScoreSort('date');
+}
+console.log('score order ok');

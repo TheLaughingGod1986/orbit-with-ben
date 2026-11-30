@@ -404,7 +404,7 @@ def immediate_dispatch(rows, at, chief, workers, actors, choose_worker, exclude=
                 "yield_monthly":[{"id":old["id"], "by":old.get("by")} for old in owned]}))
     return min(picks, key=lambda x:x[0])[1] if picks else None
 
-def select_dispatch(data, at, chief, workers, choose_worker, review_ids=None, exclude=(), execution=None, include_chief=False, capabilities=None):
+def select_dispatch(data, at, chief, workers, choose_worker, review_ids=None, exclude=(), execution=None, include_chief=False, capabilities=None, delegate=None):
     actors = set(workers) | ({chief} if chief and include_chief else set())
     rows = data.get("jobs", [])
     by_id, due = {j["id"]: j for j in rows}, deadlines(rows)
@@ -424,15 +424,17 @@ def select_dispatch(data, at, chief, workers, choose_worker, review_ids=None, ex
         review = is_review(j)
         if review and state(j, by_id, at) != "review":
             continue
+        override = delegate(j) if delegate else None
+        job_chief = chief if override is None else override
         if review:
-            if chief not in actors or chief in occupied or (review_ids is not None and j["id"] not in review_ids):
+            if job_chief not in actors or job_chief in occupied or (job_chief == chief and review_ids is not None and j["id"] not in review_ids):
                 continue
-            worker = chief
+            worker = job_chief
             if not j.get("capability_escalated") and capability_problem(j, worker, at, capabilities):
                 continue
         else:
             if role_job(j):
-                worker = chief if chief in actors and chief not in occupied else None
+                worker = job_chief if job_chief in actors and job_chief not in occupied else None
             elif j.get("for"):
                 worker = j["for"] if j["for"] in free else None
             else:
@@ -440,12 +442,12 @@ def select_dispatch(data, at, chief, workers, choose_worker, review_ids=None, ex
                 worker = choose_worker(j, eligible) if eligible else None
                 if worker not in eligible:
                     worker = None
-            if not worker or not claimable(j, rows, at, worker, chief, execution=execution, capabilities=capabilities):
+            if not worker or not claimable(j, rows, at, worker, job_chief, execution=execution, capabilities=capabilities):
                 continue
         candidates.append((order(j, due, data.get("focus") or (), at, near_watch(data.get("tracker")), air_dates(data.get("tracker")), rows), {"job": j, "worker": worker, "mode": "chief-inbox" if worker == chief and chief not in workers else "review" if review else "job"}))
     return min(candidates, key=lambda p: p[0])[1] if candidates else None
 
-def snapshot(data, at, chief, workers, choose_worker, active_review=None, review_ids=None, execution=None, include_chief=False, capabilities=None):
+def snapshot(data, at, chief, workers, choose_worker, active_review=None, review_ids=None, execution=None, include_chief=False, capabilities=None, delegate=None):
     actors = set(workers) | ({chief} if chief and include_chief else set())
     rows = data.get("jobs", [])
     by_id = {j["id"]: j for j in rows}
@@ -463,7 +465,7 @@ def snapshot(data, at, chief, workers, choose_worker, active_review=None, review
     if active_review and states.get(active_review.get("job"), {}).get("state") == "running":
         active = [a for a in active if a["id"] != active_review["job"]]
         active.append({**active_review, "id": active_review["job"], "worker": active_review.get("agent"), "mode": "review"})
-    pick = select_dispatch(data, at, chief, workers, choose_worker, review_ids, exclude=[a["id"] for a in active], execution=execution, include_chief=include_chief, capabilities=capabilities)
+    pick = select_dispatch(data, at, chief, workers, choose_worker, review_ids, exclude=[a["id"] for a in active], execution=execution, include_chief=include_chief, capabilities=capabilities, delegate=delegate)
     counts = {k: sum(s["state"] == k for s in states.values()) for k in ("running", "starting", "queued", "review", "waiting", "stalled")}
     # Unavailable workers are waiting, not ready to run.
     for j in rows:
