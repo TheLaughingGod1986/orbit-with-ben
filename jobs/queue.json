@@ -386084,19 +386084,29 @@
           "at": "2026-11-30T07:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-11-30T07:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Verify CDP Studio sessions (OWB 9223, HOS 9222) and list OWB/HOS videos from data.json",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-11-30T07:13Z",
+        "of": 5,
+        "at": "2026-11-30T07:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Studio sessions & video list",
+          "Read OWB Studio lifetime metrics",
+          "Read HOS Studio lifetime metrics",
+          "Run studio_reach, rebuild report & board",
+          "Commit analytics & finish job"
+        ]
       }
     }
   ],
