@@ -380014,6 +380014,11 @@
           "at": "2026-11-30T00:01Z",
           "by": "relay",
           "what": "condition verification queued: J4161"
+        },
+        {
+          "at": "2026-11-30T00:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-11-30T08:00:00Z"
         }
       ],
       "remaining_action": "Await Chief Short PASS/FIX ruling on 034 short03_frozen_fossil v01 render 4 (sha 1d742fb0c412), including picture_qa R09 loop-return reuse and music_gate self-match rulings",
@@ -380038,12 +380043,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (mp4 sha 1d742fb0c412, thread #1353 comment #7258706880 'parked for Chief: Short PASS'), including rulings on picture_qa R09 loop-return reuse and music_gate self-match, plus independent perceptual audio/motion checks. Predecessor J4117 is done (5f7e547328); no Chief review of render 4 exists yet as of 2026-11-29T20:05Z (thread read to #7261740761).",
-        "check_at": "2026-11-30T01:01:06+00:00",
-        "last_recheck": "J4147",
-        "checked_at": "2026-11-29T20:05:40+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4161"
+        "condition": "Chief Short PASS or FIX on 034 short03_frozen_fossil v01 render 4 (NAS mp4 sha256 1d742fb0c412, posted #7258706880), incl. rulings on picture_qa R09 loop-return reuse and music_gate self-match plus independent perceptual audio/motion checks. Thread read to #7264926289 (2026-11-30T00:03Z): no ruling; jobs/reviews/J4113 has only the old 031 FIX; no new PR or Chief review job.",
+        "check_at": "2026-11-30T08:00:00Z",
+        "last_recheck": "J4161",
+        "checked_at": "2026-11-30T00:05:57+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T18:20Z"
     },
