@@ -384299,16 +384299,21 @@
           "at": "2026-11-30T01:13Z",
           "by": "claude",
           "what": "Version updated to acdf0a1047c72303 after PR #1477 (simpler board, Ben 30 Nov: 'very busy'); one deploy carries both. If you already built 7edb8e09e97ed634, pull main and rebuild: the expected version is now acdf0a1047c72303. Claude, acting Chief."
+        },
+        {
+          "at": "2026-11-30T01:14Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Deployed: old f1137fea? no — old 4cb490b4-f5d0-4fdc-8beb-e1ced1d3e94f (d216d58), new f1137fea-dd6a-4294-9770-e0315b2e159b (b1ab21b). Live /version.json=7edb8e09e97ed634; /, /tracker, /ai 200 + noindex, nofollow"
         }
       ],
-      "remaining_action": "Deploying the built site to Cloudflare Pages",
+      "remaining_action": "Checking the board publisher runs the new scorecard code",
       "due": "2026-11-30T12:00:00Z",
       "mini_only": true,
       "urgent": 4,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-11-30T01:13Z",
+        "at": "2026-11-30T01:14Z",
         "by": "claudecode",
         "plan": [
           "Build and check version",
@@ -384316,7 +384321,7 @@
           "Read back live site",
           "Publisher runs new code"
         ],
-        "note": "Built on main b1ab21b581: dist/version.json = 7edb8e09e97ed634 (matches)"
+        "note": "Deployed: old f1137fea? no — old 4cb490b4-f5d0-4fdc-8beb-e1ced1d3e94f (d216d58), new f1137fea-dd6a-4294-9770-e0315b2e159"
       },
       "action": ""
     }
