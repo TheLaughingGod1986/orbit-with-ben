@@ -1,5 +1,5 @@
 {
-  "next_id": 4176,
+  "next_id": 4177,
   "jobs": [
     {
       "id": "J0001",
@@ -367781,6 +367781,11 @@
           "at": "2026-11-29T11:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-29T17:30:00Z"
+        },
+        {
+          "at": "2026-11-30T03:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J4176"
         }
       ],
       "remaining_action": "Chief: close J3969 and decide on merging HOS PR820/821",
@@ -367804,10 +367809,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-29 11:25 UTC, J3969 still blocked; HOS PR820 and PR821 OPEN, draft, 0 reviews, 0 comments (last update 2026-11-28 06:45Z); HOS PR822 (J3972) open, unmerged, 0 reviews. OWB PR1425 (J3972 OWB source) MERGED 2026-11-29 09:45Z, but that is not a J3969 ruling. No J3969/820/821 ruling on HOS main, studio thread or HOS desk. Worker cannot close a Chief job.",
-        "check_at": "2026-11-29T17:30:00Z",
+        "check_at": "2026-11-30T04:20:30+00:00",
         "last_recheck": "J4097",
         "checked_at": "2026-11-29T11:20:35+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4176"
       }
     },
     {
@@ -385427,6 +385433,37 @@
       "taskKeys": [
         "HOS:007"
       ]
+    },
+    {
+      "id": "J4176",
+      "title": "Verify condition for J3969",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3969: Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-29 11:25 UTC, J3969 still blocked; HOS PR820 and PR821 OPEN, draft, 0 reviews, 0 comments (last update 2026-11-28 06:45Z); HOS PR822 (J3972) open, unmerged, 0 reviews. OWB PR1425 (J3972 OWB source) MERGED 2026-11-29 09:45Z, but that is not a J3969 ruling. No J3969/820/821 ruling on HOS main, studio thread or HOS desk. Worker cannot close a Chief job.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3969 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-11-30T03:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T03:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: close J3969 and decide on merging HOS PR820/821",
+      "kind": "review",
+      "recheck_of": "J3969",
+      "due": "2026-11-30T04:20:30+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
