@@ -355273,13 +355273,13 @@
       "stage": "vo",
       "after": "J3834",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-11-30T01:39Z",
-      "eta": "2026-11-30T03:39Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T01:37Z",
-      "result": "",
+      "result": "Waiting for: Latest Chief reopening accepts early credit refresh in place of 10:50Z, and explicitly orders 015 Higgins before 009 Pedestal. J3776 remains blocked/incomplete as of 30 Nov 01:43Z. Resume J3838 after Higgins recording is settled, then check live balance, reservations and full-take margin. No credits spent. J3776 history already contains Chief waiver of its old date and Pilot 2 seven-day prerequisites; its new 01:38Z hold did not account for that waiver.",
       "history": [
         {
           "at": "2026-11-27T01:37Z",
@@ -355315,9 +355315,19 @@
           "at": "2026-11-30T01:40Z",
           "by": "codex",
           "what": "step 0 of 3 done: Read latest 30 Nov Chief reopening: early credit refresh supersedes 10:50 date gate, but recording order is 015 then 009. J3776 is blocked and incomplete; no voice credits spent."
+        },
+        {
+          "at": "2026-11-30T01:40Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Latest Chief reopening accepts early credit refresh in place of 10:50Z, and explicitly orders 015 Higgins before 009 Pedestal. J3776 remains blocked/incomplete as of 30 Nov 01:43Z. Resume J3838 after Higgins recording is settled, then check live balance, reservations and full-take margin. No credits spent. J3776 history already contains Chief waiver of its old date and Pilot 2 seven-day prerequisites; its new 01:38Z hold did not account for that waiver."
+        },
+        {
+          "at": "2026-11-30T01:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-11-30T03:00:00Z"
         }
       ],
-      "remaining_action": "Wait for Higgins Boat narration to preserve the approved voice-credit order",
+      "remaining_action": "Record Pedestal after Higgins Boat, checking the live voice-credit balance first",
       "due": "2026-12-01T18:00:00Z",
       "kind": "vo",
       "plain": "Record the approved Operation Pedestal narration after the voice credit reset",
@@ -355336,7 +355346,12 @@
       },
       "taskKeys": [
         "WW2:009"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Latest Chief reopening accepts early credit refresh in place of 10:50Z, and explicitly orders 015 Higgins before 009 Pedestal. J3776 remains blocked/incomplete as of 30 Nov 01:43Z. Resume J3838 after Higgins recording is settled, then check live balance, reservations and full-take margin. No credits spent. J3776 history already contains Chief waiver of its old date and Pilot 2 seven-day prerequisites; its new 01:38Z hold did not account for that waiver.",
+        "check_at": "2026-11-30T03:00:00Z"
+      }
     },
     {
       "id": "J3839",
