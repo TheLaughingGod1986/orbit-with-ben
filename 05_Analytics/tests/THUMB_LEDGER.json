@@ -2165,6 +2165,57 @@
         "evidence": "jobs/reviews/J4028/REVIEW.md",
         "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
       }
+    },
+    {
+      "id": "T050",
+      "status": "done",
+      "started": "2026-11-23",
+      "channel": "ww2",
+      "video": "ek9F61FVYqY",
+      "title": "Mulberry Harbours: D-Day's Floating Ports",
+      "job": "J3411",
+      "a": {
+        "maker": "house",
+        "file": "10_Thumbnail/ww2_001_thumb_B_floating_port_v02.jpg",
+        "text": "FLOATING PORT",
+        "sha256": "3efc315f1a49b8076b8e3fdfb6665451b16e89826138c78cf337553e92a4762e"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_001_thumb_D_towed_by_tugs_v04.jpg",
+        "text": "TOWED BY TUGS",
+        "sha256": "f6ddddb2f5e415cdfcb1a275b4ad686c58df02d583175aff06ee8639b995407d",
+        "arm": 3
+      },
+      "result": {
+        "impressions": 1986,
+        "winner": "draw",
+        "read": "2026-11-30",
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "views_during_test": 33,
+        "experiment_id": 1,
+        "started_at_utc": "2026-11-23T09:12:00.381280Z",
+        "finished_at_utc": "2026-11-30T10:11:05.066051Z",
+        "state": "CREATOR_EXPERIMENT_STATE_FINISHED",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_STOPPED_BY_USER",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_3",
+        "studio_verdict": "Stopped by user after >7 days with no watch-time shares (em-dash on all 3 arms, 33 views since test start, 6d 23h remaining)",
+        "evidence": "ww2-channel/05_Analytics/packaging/ek9F61FVYqY_2026-11-30_J4199.md",
+        "note": "J4199 (30 Nov 2026, Ben OK / FOH RULES PR #229 / AGENTS.md PR #1491 standing exception): 3-arm Thumbnail-only test (Arm 1 B v02 FLOATING PORT, Arm 2 C no-text close-crop, Arm 3 D TOWED BY TUGS close-crop; started 23 Nov 09:12Z in J3411) ended manually at 2026-11-30T10:11:05Z after >7 days with no watch-time shares (0.8% CTR on 1,986 7d impressions in J4179, daily impr 920->6). Arm 3 (D: TOWED BY TUGS, IWM A 25799 close-crop) set as live single thumbnail and verified via full Studio reload and public CDN maxresdefault.jpg; title, description, privacy, and end screen untouched."
+      },
+      "film": "001",
+      "mode": "thumbnail_only",
+      "c": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_001_thumb_C_phoenix_tow_v04.jpg",
+        "sha256": "a99c6102cdbc1a0dd29e7fce55acc83adeba7fff1813e6cbe3246db6cb68622f",
+        "text": "",
+        "arm": 2
+      },
+      "note": "FOH Pilot 1 Mulberry (ek9F61FVYqY) 3-way Thumbnail-only test (J3411 -> J4199). Ended stalled at day 7 with no watch-time shares; Arm 3 (D: TOWED BY TUGS) set live."
     }
   ]
 }
