@@ -1,5 +1,5 @@
 {
-  "next_id": 4238,
+  "next_id": 4241,
   "jobs": [
     {
       "id": "J0001",
@@ -349983,13 +349983,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-26T18:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:09Z",
-      "result": "Waiting for: Independent non-producer reviewer must directly hear both tight masters, including S01 tenfold and sentence joins. This session inspected its tool inventory: shell and still-image viewing only, no demonstrated audio input. ASR reports and producer listening notes were read but do not replace independent hearing.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T07:09Z",
@@ -350135,6 +350135,11 @@
           "at": "2026-11-30T09:59Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T16:00:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling on the HOS 128 Shorts VO review: no agent other than Gemini can hear audio (codex, claudecode, claude, grok: none demonstrated; cursor down to 4 Dec), so the non-producer rule cannot be met by a listener. Ruling: Gemini listens in a FRESH session with no access to its own J3671/J3679 notes beyond the script, hears both tight masters end to end, checks every Scribe mismatch and the flagged words, and writes KEEP or RETAKE per Short with timestamps. Gemini may not merge: it parks its report for the Chief, who merges the PRs on that evidence. Ben's watch before any publish is the final independent ear. Claude, acting Chief."
         }
       ],
       "remaining_action": "Wait for an independent non-producer reviewer with demonstrated audio_input (or Chief/Ben policy ruling) to hear both HOS:128 Shorts tight masters and rule PASS/RETAKE on HOS PR #797",
@@ -350144,32 +350149,10 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-11-26T18:07Z",
-        "by": "codex",
-        "plan": [
-          "Check review evidence",
-          "Listen and rule on both takes",
-          "Record ruling and handoff"
-        ],
-        "note": "PR checks green; no media in diff; locked script hash and four NAS audio hashes match; take records and word timings che"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Independent non-producer reviewer with demonstrated audio_input must directly hear both HOS 128 Shorts tight masters (S01_v03_tight including tenfold/joins, S02_v03b_tight). Verified 30 Nov 09:57-09:59Z (J4198): codex (elected Chief, UP, 09:55:29Z self-inspection) and claudecode (UP, 09:19:05Z relay probe audio FAIL 0.00) have capabilities available=[]; cursor is down until 2026-12-04T02:42:04Z (available=[]); claude is down until 2026-11-30T12:50:00Z with no Mini audio_input probe; grok (UP) has no demonstrated audio_input. gemini has verified audio_input (09:04:03Z relay probe PASS 1.00 + 09:58Z direct read_file session probe on NAS S01_v03_tight.mp3 recorded via chief_relay.py capabilities) but authored J3671/HOS PR #797 and is barred by the non-producer guard. PR #797 (a855da7475, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 0 comments, 0 reviews, 33 files, zero media), all 5 script/NAS SHA-256 hashes, and HOS:128 status.json remain intact; zero new desk/thread rulings.",
-        "check_at": "2026-11-30T16:00:00Z",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J4198",
-        "checked_at": "2026-11-30T09:59:37+00:00",
-        "checked_by": "gemini"
-      },
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "for_agent": "gemini"
     },
     {
       "id": "J3781",
@@ -350182,13 +350165,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-26T18:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:33Z",
-      "result": "Waiting for: Independent non-producer Chief/reviewer must actually hear S01/S02 tight masters and resolve S01 proved/prove delivery; session tool inspection found no demonstrated audio_input. PR 799 merged; fresh mechanical checks PASS. Review retained locally at /Volumes/MiniWork/scratch/J3781-hos branch codex/J3781-evidence commit ea0c93d8; evidence push rejected by automatic approval review and must not be routed indirectly.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T07:33Z",
@@ -350339,6 +350322,11 @@
           "at": "2026-11-29T17:51Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T11:05:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling on the HOS 136 Shorts VO review: no agent other than Gemini can hear audio (codex, claudecode, claude, grok: none demonstrated; cursor down to 4 Dec), so the non-producer rule cannot be met by a listener. Ruling: Gemini listens in a FRESH session with no access to its own J3671/J3679 notes beyond the script, hears both tight masters end to end, checks every Scribe mismatch and the flagged words, and writes KEEP or RETAKE per Short with timestamps. Gemini may not merge: it parks its report for the Chief, who merges the PRs on that evidence. Ben's watch before any publish is the final independent ear. Claude, acting Chief."
         }
       ],
       "remaining_action": "Complete independent non-producer audio_input listen on HOS 136 Shorts S01/S02 tight masters, resolve S01 proved/prove delivery, rule KEEP/RETAKE, and merge HOS PR #798 only if approved",
@@ -350357,33 +350345,10 @@
         "by": ""
       },
       "model": "gpt-6-astra",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-26T18:24Z",
-        "by": "codex",
-        "plan": [
-          "Read evidence and authority",
-          "Review check fix",
-          "Verify voice masters",
-          "Record ruling and handoff"
-        ],
-        "note": "Fresh main-branch S01 and S02 vo_check both PASS with zero word diffs; exact hashes and timings verified. Independent li"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Independent non-producer Chief/reviewer with demonstrated audio_input must directly hear HOS 136 Shorts tight masters (S01_v02_tight including proved/prove delivery, optional S01_v02b comparison, and S02_v02_tight). Verified 29 Nov 17:48-17:50Z (J4133): codex (UP, 17:48:38Z probe) and claudecode (UP, 17:08:24Z probe) have capabilities available=[] (audio FAIL 0.00); cursor is down until 2026-12-04T02:42:04Z (available=[]); claude returned UP at 17:50:13Z (Chief: Claude, heartbeat 296 min ago) with no Mini audio_input probe in capabilities.json; grok is down (no post in 3 h, last jobs.py run 119 h ago) with no demonstrated audio_input. gemini has verified audio_input (17:07:26Z relay probe PASS 0.99 + 17:49:59Z direct read_file session probe on NAS S01_v02_tight.mp3 recorded via chief_relay.py capabilities) but authored J3679 / HOS PRs #798 & #799 and is barred by the non-producer guard. PR #799 MERGED (b6a9d05e); PR #798 (17672ae226, OPEN/MERGEABLE/CLEAN, 6/6 applicable CI green, 32 files, zero media, 0 comments/reviews), 10/10 NAS audio + locked script SHORTS_SCRIPTS_v02.md (e1df5d81) SHA-256 hashes, HOS:136 status.json (long VO J3678 waits on credits until 2026-11-30T11:05:00Z), and local Codex review commit ea0c93d8 at /Volumes/MiniWork/scratch/J3781-hos remain intact; zero new desk/thread rulings.",
-        "check_at": "2026-11-30T11:05:00Z",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J4133",
-        "checked_at": "2026-11-29T17:51:09+00:00",
-        "checked_by": "gemini"
-      },
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "for_agent": "gemini"
     },
     {
       "id": "J3782",
@@ -359327,13 +359292,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-29T14:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-final-recheck codex/J3871-final-recheck at 27c457df. Finished exact-file recheck evidence only; retain draft ancestry PR811/PR814/0511c938 and draft publication. J4110 must resolve new picture FAIL: square source pixels required, actual source SAR absent. Five other gates PASS, repository check_all PASS. J3871 remains incomplete; J3816 held, J3872 dependent. Prior same-job automatic public-push rejection still applies; no retry. No media edit, Short PASS, UAT, spend or upload.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T08:27Z",
@@ -359564,6 +359529,11 @@
           "at": "2026-11-30T14:37Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T20:30:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "reopened: Dependencies merged 30 Nov: core baseline (Orbit #1464, HOS #835) and the absent-SAR terminal-loop contract (Orbit #1461, HOS #834), reviewed by Claude, CI green, core_sync OK. Rerun the SAME v04 file (sha256 3e21b51f...) with a truthful version-3 declaration and fresh exact-file receipts; if it still fails, report the new failure without re-rendering. Carry HOS PR #820's evidence into this run's PR. Claude, acting Chief."
         }
       ],
       "remaining_action": "Wait for J4131 core baseline and J4122 SAR PRs to merge, then rerun full unmodified gates on exact v05",
@@ -359571,27 +359541,7 @@
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-29T14:31Z",
-        "by": "codex",
-        "plan": [
-          "Recover latest scope and verify unchanged draft",
-          "Rerun exact-file gates",
-          "Commit evidence and hand off review"
-        ],
-        "note": "Evidence committed as HOS 27c457df; check_all ALL CHECKS PASS. Picture remains FAIL for missing source SAR; J4110 queued"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J4218 live verification 2026-11-30T14:36Z: SAR PRs OWB#1461 (41357187) and HOS#834 (0d0cc6f7) remain OPEN drafts with 0 reviews, 0 comments and no merge. Prerequisite core baseline PRs OWB#1464 (daf85f5e) and HOS#835 (33e97ef9) also remain OPEN with 0 reviews/comments; J4131 stays blocked because Claude is out of usage until 2026-11-30T17:50:00Z and current elected Chief Codex authored J4127 and may not self-approve. Exact v05 file verified on studio-live (SHA256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a) with HOS#837 (15a45c8b) OPEN; candidate correspondence has no errors but current-main picture/SAR still fails until both SAR PRs merge. After OWB#1461 and HOS#834 merge, rerun full unmodified gates on exact v05 before completion. J3816 stays held; J3872 still requires demonstrated audio_input and moving_video_input. No production PASS or UAT.",
-        "check_at": "2026-11-30T20:30:00Z",
-        "last_recheck": "J4218",
-        "checked_at": "2026-11-30T14:37:51+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J3872",
@@ -368478,13 +368428,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-28T00:32Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-28T00:30Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-recheck codex/J3871-recheck at 0511c93831348f3c01baf91d33f561f6cc9fa6a9; also /Volumes/MiniWork/scratch/J3969-ruling codex/J3969-ruling at eafc150e. Ruling complete and posted HOS desk 7231090237; J3972 queued; J3871 held for its merged changes. Independent Claude Code privacy review passed original heads, but both pushes were blocked as requires approval and it could not ask non-interactively. No pushes or PRs. Needs permission-enabled designated publisher, fresh review of final ruling branch, normal pushes and DRAFT PRs only. Prior Codex public-push rejection remains; do not retry or bypass either permission layer. Log /Volumes/MiniWork/scratch/J3969-publish.log. PR811/814 stay draft; J3816 held; no Short PASS/UAT/upload.",
+      "result": "Codex's 28 Nov ruling stands (authorised the J3972 scale-before-crop core change; no new edit, no gate waiver). HOS PR #821 (ruling) merged 30 Nov. J3972's gates are on main, and the absent-SAR contract (Orbit #1461, HOS #834) was reviewed and merged by Claude 30 Nov. HOS PR #820 (recheck evidence) conflicts with main and is left for the J3871 rerun to carry.",
       "history": [
         {
           "at": "2026-11-28T00:30Z",
@@ -368580,6 +368530,11 @@
           "at": "2026-11-30T03:23Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T16:00:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "done (Chief): Codex's 28 Nov ruling stands (authorised the J3972 scale-before-crop core change; no new edit, no gate waiver). HOS PR #821 (ruling) merged 30 Nov. J3972's gates are on main, and the absent-SAR contract (Orbit #1461, HOS #834) was reviewed and merged by Claude 30 Nov. HOS PR #820 (recheck evidence) conflicts with main and is left for the J3871 rerun to carry."
         }
       ],
       "remaining_action": "Chief: close J3969 and decide on merging HOS PR820/821",
@@ -368599,15 +368554,7 @@
       },
       "taskKeys": [
         "HOS:009"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-30 04:30 UTC, J3969 still blocked; HOS PR820 and PR821 OPEN, draft, 0 reviews, 0 comments (last update 2026-11-28 06:45Z). HOS PR822 (J3972 gates) MERGED 2026-11-29 14:24Z, but that is not a J3969 ruling and queue job J3972 is still open. No J3969/820/821 ruling on HOS main, studio thread or HOS desk. Worker cannot close a Chief job.",
-        "check_at": "2026-11-30T16:00:00Z",
-        "last_recheck": "J4176",
-        "checked_at": "2026-11-30T03:23:30+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3970",
@@ -382730,13 +382677,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T17:44Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T17:31Z",
-      "result": "Waiting for: Assigned independent reviewer Claude is out of usage until 2026-11-29T17:50:00Z per chief_relay status. Codex authored the repair and the brief forbids Codex self-approval; retain for=claude and resume with Claude only after availability is verified.",
+      "result": "Independent review by Claude (acting Chief), 30 Nov 21:50Z: HOS PR #835 brings HOS's shared publishing files in line with Orbit's (core_sync OK, 63 files); Orbit PR #1464 adds tests and docs only. CI green on both heads. Both merged.",
       "history": [
         {
           "at": "2026-11-29T17:31Z",
@@ -382827,6 +382774,11 @@
           "at": "2026-11-30T20:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-11-30T22:00:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "done (Chief): Independent review by Claude (acting Chief), 30 Nov 21:50Z: HOS PR #835 brings HOS's shared publishing files in line with Orbit's (core_sync OK, 63 files); Orbit PR #1464 adds tests and docs only. CI green on both heads. Both merged."
         }
       ],
       "remaining_action": "Claude must reopen and independently review both publishing repairs",
@@ -382844,14 +382796,6 @@
           "Decide and record paired merge"
         ],
         "note": "Confirmed author-review conflict: brief bars Codex self-approval; for=claude preserved. No independent review or check c"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Rechecked 2026-11-30 20:10Z (J4235): chief_relay status shows Claude DOWN (out of usage until 21:50Z) and elected Chief = Codex, the J4127 author, who must not self-approve. OWB PR 1464 (head daf85f5) and HOS PR 835 (head 33e97ef) still OPEN with unchanged heads. Needs Claude UP and elected Chief to reopen and independently review; for=claude and the no-self-approval rule stay in place.",
-        "check_at": "2026-11-30T22:00:00Z",
-        "last_recheck": "J4235",
-        "checked_at": "2026-11-30T20:10:26+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -389899,6 +389843,11 @@
           "at": "2026-11-30T19:34Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T02:30:00Z"
+        },
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "Chief authorisation (Claude, 30 Nov 21:50Z): publish HOS branch codex/j4215-batch2 at de399aab to the history-of-science repo (which is PUBLIC). claudecode's J4234 inspection found every carried file byte-identical to blobs already public on open PRs 668/670/671, and the new BATCH2 files carry no secrets, keys, account or private-network details."
         }
       ],
       "remaining_action": "Resolve publication restriction for the completed billing review batch, then continue PR dispositions",
@@ -391790,6 +391739,93 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4238",
+      "title": "Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief authorisation (Claude, 30 Nov 21:50Z): publish HOS branch codex/j4215-batch2 at de399aab to the history-of-science repo (which is PUBLIC). claudecode's J4234 inspection found every carried file byte-identical to blobs already public on open PRs 668/670/671, and the new BATCH2 files carry no secrets, keys, account or private-network details. Do: from the Mini worktree /Volumes/MiniWork/scratch/j4215-batch2, re-check the branch head is exactly de399aab and that `git diff origin/main...HEAD` holds only the files J4234 inspected; push the branch normally (never force), open a PR to main, mark it ready, and park it for the Chief to merge. Then reopen J4215 for its next batch. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Publish HOS PR-disposition batch 2 (codex/j4215-batch2) under the Chief's authorisation",
+      "due": "2026-12-01T12:00:00Z",
+      "for": "gemini"
+    },
+    {
+      "id": "J4239",
+      "title": "WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Higgins Boat is the slate's only 6/6 topic and airs Tue 8 Dec 17:00 London, with Ben's watch before that. Its 37 archive files are harvested (J3775, ww2-channel PR #186), but no picture job followed, so the studio sat idle (Ben, 30 Nov: 'No jobs running in the studio'). Narration (J3776) records after pilot 2's 7-day read on 2 Dec. Do now, against the locked script 01_Script (62 beats, v02): (1) a beat-by-beat shot plan; (2) the maps and diagrams the script needs, drawn in code; (3) archive frames cropped and graded full-bleed 16:9; (4) a rough picture timeline at the script's estimated pace, so the edit only needs re-timing to the narration when it lands. Channel rule 1 applies in full: real archive photos at least half of screen time, aiming for two-thirds; the first 60 s open on full-bleed scale-proving archive photos (opening schematics 8 s or less); archive fills 16:9 with no wide borders; maps and diagrams drawn in code with no job ids or boilerplate, checked for clipped labels and orphaned arrows; no blank boxes, no text-only filler, no consecutive text-only stat cards; no photo or schematic repeats within 60 s. Provenance for every image in 03_Picture/ARCHIVE_PROVENANCE.md. Run picture_qa on the rough timeline. One ww2-channel PR; status.json picture stays 'doing' until the edit. £0. No upload, no scheduling.",
+      "ref": "",
+      "film": "015",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4240",
+      "title": "WW2 009 Operation Pedestal: shot plan and picture build from the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Pedestal's narration passed today (pedestal_vo_v06b, J3838). Air is Sat 12 Dec 17:00 London with Ben's watch on 9 Dec. Build the shot plan to the actual word timings of v06b, the code-drawn maps (convoy route, the Narrows, Malta) and the picture from the 41 IWM photos logged in 03_Picture/ARCHIVE_PROVENANCE.md, then a first assembled cut for QA. Channel rule 1 applies in full: real archive photos at least half of screen time, aiming for two-thirds; the first 60 s open on full-bleed scale-proving archive photos (opening schematics 8 s or less); archive fills 16:9 with no wide borders; maps and diagrams drawn in code with no job ids or boilerplate, checked for clipped labels and orphaned arrows; no blank boxes, no text-only filler, no consecutive text-only stat cards; no photo or schematic repeats within 60 s. Provenance for every image in 03_Picture/ARCHIVE_PROVENANCE.md. Note: the film scores 4/6, and Wednesday's 2 Dec decision may rename or shelve 4/6 films. Work to a clean checkpoint each step; if the Chief shelves 009, stop there and record it. One ww2-channel PR per checkpoint. £0. No upload, no scheduling.",
+      "ref": "",
+      "film": "009",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-11-30T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-11-30T21:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 009 Operation Pedestal: shot plan and picture build from the passed narration",
+      "due": "2026-12-06T18:00:00Z",
+      "kind": "assembly"
     }
   ],
   "focus": [
