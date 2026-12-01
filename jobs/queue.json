@@ -393048,13 +393048,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-30T23:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-30T23:28Z",
-      "result": "parked for Chief: J4141 condition MET (OWB 1461 + HOS 834 merged 30 Nov 21:40Z; 1464/835 merged 21:37Z; HOS 837 open 15a45c8b). Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J4141 --agent <chief> --note 'SAR PRs merged; rerun current-main picture/SAR on v05' --git",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T23:28Z",
@@ -393080,6 +393080,11 @@
           "at": "2026-11-30T23:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4141 condition MET (OWB 1461 + HOS 834 merged 30 Nov 21:40Z; 1464/835 merged 21:37Z; HOS 837 open 15a45c8b). Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J4141 --agent <chief> --note 'SAR PRs merged; rerun current-main picture/SAR on v05' --git"
+        },
+        {
+          "at": "2026-12-01T00:28Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini): J4141 condition verified MET and J4141 reopened with merge/hash evidence; reopening J4245 solely to record Chief completion."
         }
       ],
       "remaining_action": "Reopen J4141 with merge evidence",
@@ -393095,17 +393100,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-11-30T23:29Z",
-        "by": "claudecode",
-        "plan": [
-          "Check PR states",
-          "Reopen J4141 and finish"
-        ],
-        "note": "gh pr view 23:3xZ: OWB 1461 MERGED 21:40:30Z (41357187), HOS 834 MERGED 21:40:34Z (0d0cc6f7); core repair OWB 1464/HOS 8"
-      },
       "taskKeys": [
         "HOS:009"
       ]
