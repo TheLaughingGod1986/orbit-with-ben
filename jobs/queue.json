@@ -401099,21 +401099,33 @@
           "at": "2026-12-01T18:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T18:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting 028 upload package and checking F-jImX5h7ws in YouTube Studio (CDP 9223)",
       "due": "2026-12-01T20:01:00Z",
       "kind": "studio",
       "launch": "F-jImX5h7ws@48",
       "plain": "Check how \"What Happens When a Star Enters Our Solar System?\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T18:02Z",
+        "of": 4,
+        "at": "2026-12-01T18:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio status and upload package",
+          "Read 48h Analytics metrics in Studio",
+          "Record 48h reading and run judge",
+          "Post report and close or park job"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4330",
