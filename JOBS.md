@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4281 | mini | blocked | claudecode | – | 015 thumbs · thumb · WW2 015 Higgins Boat (December tentpole): three scored thumbnail concepts and a strict first-30-seconds check |  |
 | J4282 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4284 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
-| J4285 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-2a (J4274): read-only Shorts supply runway & slot-collision audit (Dec 18 – Jan 31) | J4274 |
+| J4285 | mini | open | – | – | review · OWB URG-OWB-NOV-2a (J4274): read-only Shorts supply runway & slot-collision audit (Dec 18 – Jan 31) | J4274 |
 | J4286 | any | blocked | macbook-2 | – | review · OWB Dec experiments (J4274): register OWB-2026-12-E1, E2, E3 specs in tests/LEARNINGS (no private metrics) | J4274 |
 | J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
 | J4288 | mini | blocked | gemini | – | 064 edit · qa · OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate | J4274 |
