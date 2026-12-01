@@ -402567,6 +402567,11 @@
           "at": "2026-12-01T20:10Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Package in PR #1559: youtube:package dry run rc 0 (private, no schedule); listing fields complete"
+        },
+        {
+          "at": "2026-12-01T20:10Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch OWB 032 Titan Short 3 v05 (Why Is Flying on Titan 28 Times Easier Than on Earth?, 25.7 s) before it is uploaded and slotted (by 2026-12-08 18:00 London)"
         }
       ],
       "remaining_action": "Set the watch card (awaits) and report",
@@ -402597,7 +402602,17 @@
       },
       "taskKeys": [
         "OWB:032"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch OWB 032 Titan Short 3 v05 (Why Is Flying on Titan 28 Times Easier Than on Earth?, 25.7 s) before it is uploaded and slotted",
+        "file": "OWB UAT/032_shorts/032_short_flying_28x_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-08T18:00Z",
+        "ifNot": "Keep OWB 032 Short 3 unpublished and unscheduled until you approve it; Chief books the slot after your OK (parent long T3cBBss1F60 is live)",
+        "title": "Why Is Flying on Titan 28 Times Easier Than on Earth?",
+        "number": "032 Short 3",
+        "type": "short"
+      }
     },
     {
       "id": "J4344",
