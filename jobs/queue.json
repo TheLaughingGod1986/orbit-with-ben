@@ -359744,9 +359744,14 @@
           "at": "2026-12-01T04:46Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Read J3864/J3871/J3816/J4141/J4254 records and HOS PR #837; confirmed v05 SHA256 f5b49520... on NAS; demonstrated audio_input and moving_video_input directly via read_file on hos_009_s03_apple_head_v05.mp4, vo.wav, and sfx.wav (relay probe also fresh PASS at 04:43:52Z)"
+        },
+        {
+          "at": "2026-12-01T04:47Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified NAS SHA256 parity for v05 (f5b49520...), vo.wav, sfx.wav, untouched v04/v02, and all 6 unmodified gate scripts on origin/main matching CODE_HASHES.json; all 6 technical gates PASS with recorded warnings"
         }
       ],
-      "remaining_action": "Verifying unmodified checks, hashes, HOS Short rules, and detailed framing/motion/audio review of exact v05",
+      "remaining_action": "Inspecting phone framing, loop seam in motion, audio splice, and scoring all HOS Short rules",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -359762,9 +359767,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T04:46Z",
+        "at": "2026-12-01T04:47Z",
         "by": "gemini",
         "plan": [
           "Read prior rulings and J3871 receipts",
@@ -359773,7 +359778,7 @@
           "Watch and listen to cut and score HOS Short rules",
           "Record KEEP or FIX verdict and post on HOS desk"
         ],
-        "note": "Read J3864/J3871/J3816/J4141/J4254 records and HOS PR #837; confirmed v05 SHA256 f5b49520... on NAS; demonstrated audio_"
+        "note": "Verified NAS SHA256 parity for v05 (f5b49520...), vo.wav, sfx.wav, untouched v04/v02, and all 6 unmodified gate scripts "
       },
       "taskKeys": [
         "HOS:009"
