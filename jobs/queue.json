@@ -401206,16 +401206,21 @@
           "at": "2026-12-01T18:46Z",
           "by": "gemini",
           "what": "step 2 of 5 done: 6/7 gates already PASS (thumb_preview frame0 & cover, sfx_level, music_gate, polish_gate, picture_qa); tuned s02_sphere_dec screen glow (<=2.12x) and s07 Gemini North dome framing for scdet cut1=1.24s PASS"
+        },
+        {
+          "at": "2026-12-01T18:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 7 gates exited 0 (PASS): gate_shorts_open cut1=1.24s dur=16.08s full-bleed 0/17, thumb_preview frame0 & cover PASS, sfx_level PASS, music_gate PASS, polish_gate PASS, picture_qa PASS; visually verified all 8 shots, ESO phone legibility, exact live long title, and 4-word unboxed Teach overlay"
         }
       ],
-      "remaining_action": "Finalising v03 render with crisp s01->s02 cut contrast and verifying all 7 gates PASS",
+      "remaining_action": "Committing assembler + PACK.md in clean worktree, pushing PR, and parking for Chief Short PASS",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T18:46Z",
+        "at": "2026-12-01T18:53Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 & write assembler",
@@ -401224,7 +401229,7 @@
           "Copy to NAS & write PACK.md",
           "Open PR & park for Chief"
         ],
-        "note": "6/7 gates already PASS (thumb_preview frame0 & cover, sfx_level, music_gate, polish_gate, picture_qa); tuned s02_sphere_"
+        "note": "All 7 gates exited 0 (PASS): gate_shorts_open cut1=1.24s dur=16.08s full-bleed 0/17, thumb_preview frame0 & cover PASS, "
       },
       "taskKeys": [
         "OWB:029"
