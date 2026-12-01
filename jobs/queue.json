@@ -383935,18 +383935,23 @@
           "at": "2026-12-01T00:32Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified exact v05 sha256 f5b49520... on scratch and NAS (no re-render); HOS #834 and OWB #1461 merged; terminal_loop.py sha256 matches 1d394803...."
+        },
+        {
+          "at": "2026-12-01T00:33Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Merged HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening and updated terminal_loop.json/cuts.json to v3 absent_sar_and_dar_pixel_array."
         }
       ],
-      "remaining_action": "Merge HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening worktree and update v3 absent-SAR contract",
+      "remaining_action": "Run J4141-verify.py (diagnose.py + merged v3 correspondence) and J4141-gates.py (all 6 gates) on exact v05",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T00:32Z",
+        "at": "2026-12-01T00:33Z",
         "by": "gemini",
         "plan": [
           "Inspect J4141 state, PR #837 & v05 hashes",
@@ -383954,7 +383959,7 @@
           "Rerun diagnose.py, correspondence & all gates on exact v05",
           "Sync NAS receipts, push PR #837, verify CI & post report"
         ],
-        "note": "Verified exact v05 sha256 f5b49520... on scratch and NAS (no re-render); HOS #834 and OWB #1461 merged; terminal_loop.py"
+        "note": "Merged HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening and updated terminal_loop.json/cuts.json to v3"
       }
     },
     {
