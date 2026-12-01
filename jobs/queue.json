@@ -395977,9 +395977,14 @@
           "at": "2026-12-01T10:55Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Condition SATISFIED: gemini is UP with fresh audio_input probe (10:42:51Z), Chief-authorized (30 Nov 14:46Z), and required_capabilities routes J4113 directly to gemini; NAS render 4 sha256 1d742fb0c412 unchanged; 7ca12bd1f2 unmerged audio PASS also verified"
+        },
+        {
+          "at": "2026-12-01T10:57Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Reopened J4113 with verified capability and NAS integrity evidence; updated J4113 remaining_action"
         }
       ],
-      "remaining_action": "Reopen J4113 with verification evidence, update remaining action, close J4271, and post report",
+      "remaining_action": "Close J4271 and post report on studio thread",
       "kind": "review",
       "recheck_of": "J4113",
       "required_capabilities": [
@@ -395996,16 +396001,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-01T10:55Z",
+        "at": "2026-12-01T10:57Z",
         "by": "gemini",
         "plan": [
           "Inspect J4113 history and evidence",
           "Verify audio review capability and authorization",
           "Update J4113 hold or reopen and close J4271"
         ],
-        "note": "Condition SATISFIED: gemini is UP with fresh audio_input probe (10:42:51Z), Chief-authorized (30 Nov 14:46Z), and requir"
+        "note": "Reopened J4113 with verified capability and NAS integrity evidence; updated J4113 remaining_action"
       },
       "taskKeys": [
         "OWB:034"
