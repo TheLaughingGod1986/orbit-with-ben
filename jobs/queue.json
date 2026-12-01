@@ -1,5 +1,5 @@
 {
-  "next_id": 4303,
+  "next_id": 4304,
   "jobs": [
     {
       "id": "J0001",
@@ -398703,6 +398703,47 @@
           "Write fix list",
           "Branch, PR, park"
         ]
+      }
+    },
+    {
+      "id": "J4303",
+      "title": "FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 1 Dec: 'any last options or improvements to make this video a success'. The two pilots still get new viewers every day (Atlantic +8 views on 1 Dec), so a card points some of them at St Nazaire. Do, only after aW1cF9DPcY8 reads Public (FOH Studio CDP 9222, desk-lock studio; never play a public video): add one video card linking to aW1cF9DPcY8 in qfc6EBStOfo (Battle of the Atlantic) where the U-boat bases on the French coast come up, or else 30 s before its end screen; and one in ek9F61FVYqY (Mulberry) 30 s before its end screen. Change nothing else on either film. Reload and read back both cards. One ww2-channel receipt PR. £0.",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "J4301",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T13:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:55Z",
+          "by": "claude",
+          "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-01T13:55Z",
+          "by": "claude",
+          "what": "held until St Nazaire is public (17:10Z)"
+        }
+      ],
+      "remaining_action": "FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public",
+      "due": "2026-12-01T19:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "St Nazaire aW1cF9DPcY8 goes public Tue 1 Dec 17:00 London (J4301); verify Public before changes",
+        "check_at": "2026-12-01T17:10:00Z",
+        "release": "auto"
       }
     }
   ],
