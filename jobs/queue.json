@@ -404143,15 +404143,20 @@
           "at": "2026-12-01T23:20Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Step 1 verified: 7WOH8YGkPgU processed/HD/private scheduled 2026-12-16T18:00:00Z on UC_esArsDKd3GJvOkeO0DUog, videoCreatorExperiment empty, all 3 J3719_v02 SHA-256 hashes match"
+        },
+        {
+          "at": "2026-12-01T23:25Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Step 2 verified: 3-way thumbnail-only T045 armed & saved on 7WOH8YGkPgU (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, INITIALIZED / Ineligible until 2026-12-16T18:00:00Z)"
         }
       ],
-      "remaining_action": "Arm 3-way thumbnail-only Test & Compare T045 in Desktop Studio CDP 9223",
+      "remaining_action": "Update THUMB_LEDGER.json T045, 064 status.json, and J4359 readback via clean worktree PR",
       "due": "2026-12-15T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T23:20Z",
+        "at": "2026-12-01T23:25Z",
         "by": "gemini",
         "plan": [
           "Verify video processing and thumbnail files",
@@ -404159,7 +404164,7 @@
           "Verify readback and merge ledger/status PR",
           "Report on studio thread and finish"
         ],
-        "note": "Step 1 verified: 7WOH8YGkPgU processed/HD/private scheduled 2026-12-16T18:00:00Z on UC_esArsDKd3GJvOkeO0DUog, videoCreat"
+        "note": "Step 2 verified: 3-way thumbnail-only T045 armed & saved on 7WOH8YGkPgU (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3,"
       },
       "taskKeys": [
         "OWB:064"
