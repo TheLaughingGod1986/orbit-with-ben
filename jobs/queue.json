@@ -401179,9 +401179,14 @@
           "at": "2026-12-01T18:24Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW) and J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 STANDS_KEEP_UNSET)."
+        },
+        {
+          "at": "2026-12-01T18:26Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Checked HOS #694 (through #7318672585), OWB #1353 (through #7320826543), open PRs (#832, #1392), and capabilities.json: zero continuous 24-fps playback resolution. Ready to update J3756 capability wait and finish J4328."
         }
       ],
-      "remaining_action": "Check HOS #694, OWB #1353, open PRs, and J3178/J3760/J4280 for any playback-lane resolution",
+      "remaining_action": "Update J3756 typed capability wait, finish J4328, and post OWB #1353 and HOS #694 reports",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -401198,9 +401203,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T18:24Z",
+        "at": "2026-12-01T18:26Z",
         "by": "gemini",
         "plan": [
           "Probe input capabilities",
@@ -401208,7 +401213,7 @@
           "Check threads, PRs, and agent capabilities",
           "Update J3756 wait state and report"
         ],
-        "note": "Verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match RETAKE1_RECEIPT.json (keep=false / PENDING_REVIEW) and J2529 R"
+        "note": "Checked HOS #694 (through #7318672585), OWB #1353 (through #7320826543), open PRs (#832, #1392), and capabilities.json: "
       },
       "taskKeys": [
         "HOS:013"
