@@ -394579,15 +394579,20 @@
           "at": "2026-12-01T05:39Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Built initial v01 draft, identified and fixed 3 gate items (AAC true peak headroom, 03_bells_ring horizontal windowsill seam via in=2.60 cx=1400, cuts.json prescribed_terminal_loop role) plus 2 visual polishes (WHEN card left brick clearance cx=960, caption comma split)."
+        },
+        {
+          "at": "2026-12-01T05:44Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: All 6 unmodified gates PASS (exit 0): open (dur=16.4s, f0diff=2.19, cut1=2.3s, 0/17 & 0/33 padded, loudness & TP PASS), picture + terminal_loop v3 (0/6 fail), polish (0/6 fail), music (PASS 66.7 BPM), sfx (VO -19.4 / SFX -34.9 LUFS, 1 hit), vo_check (PASS 165 wpm). Master SHA-256: 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a."
         }
       ],
-      "remaining_action": "Run all 6 unmodified gates on rebuilt v01 master and inspect full frame sheet",
+      "remaining_action": "Copy master/stems/QA to NAS with SHA-256 verification, run check_all.sh, open draft HOS PR, post desk #180 + studio thread, and block 'parked for Chief: Short PASS'",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T05:39Z",
+        "at": "2026-12-01T05:44Z",
         "by": "gemini",
         "plan": [
           "Select film and unused VO excerpt",
@@ -394596,7 +394601,7 @@
           "Run all 6 gates and inspect frames",
           "Save evidence PR and post desk report"
         ],
-        "note": "Built initial v01 draft, identified and fixed 3 gate items (AAC true peak headroom, 03_bells_ring horizontal windowsill "
+        "note": "All 6 unmodified gates PASS (exit 0): open (dur=16.4s, f0diff=2.19, cut1=2.3s, 0/17 & 0/33 padded, loudness & TP PASS), "
       },
       "taskKeys": [
         "HOS:008"
