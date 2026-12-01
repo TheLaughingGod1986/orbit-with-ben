@@ -114,7 +114,7 @@ FRAME0 = (10.0, GAIA, "ESA Gaia Milky Way in motion, 1.2x push-in", 0.53, GAIA_C
 PLATES = [
     (24.0, SDO, "NASA SDO solar flare, bright limb", 1.78, CROP_9),
     (0.0, G1, "Native 9:16 code graphic: Gliese 710 ahead, field stars streaming outward", 1.0, NATIVE),
-    (40.0, SDO, "NASA SDO solar flare, mid clip", 1.78, CROP_9),
+    (35.0, SDO, "NASA SDO solar flare, mid clip (40 s is a black transition)", 1.78, CROP_9),
     (0.0, G2, "Native 9:16 code graphic: Gliese 710 dead ahead, growing, no drift", 1.0, NATIVE),
     (55.0, SDO, "NASA SDO solar flare, later in the clip", 1.78, CROP_9),
     (0.0, G3, "Native 9:16 code graphic: headlights on a straight night road, growing, no sideways slide", 1.0, NATIVE),
