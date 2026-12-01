@@ -275195,9 +275195,14 @@
           "at": "2026-12-01T02:48Z",
           "by": "relay",
           "what": "condition verification queued: J4250"
+        },
+        {
+          "at": "2026-12-01T03:02Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
+      "remaining_action": "Chief: review and merge PR #1390 at 04efcac19a (no Chief merge job queued), then J3023 puts the finished film on Ben's watch board by Fri 11 Dec 18:00 London",
       "due": "2026-12-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble and check the every-planet film, then put it on Ben’s watch board",
@@ -275222,12 +275227,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief merge of PR #1390 (head 04efcac19a): still OPEN and unmerged at 2026-11-30T02:38Z (gh: state OPEN, mergedAt null, mergeCommit null, no reviews or comments, last updated 2026-11-27T20:15Z; head only on origin/gemini/J3023-owb064-assembly, not in origin/main). After merge, J3023 puts the cut on the watch board by Fri 11 Dec 18:00 London.",
-        "check_at": "2026-12-01T03:48:02+00:00",
-        "last_recheck": "J4172",
-        "checked_at": "2026-11-30T02:38:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4250"
+        "condition": "Chief merge of PR #1390 (head 04efcac19a): still OPEN and unmerged at 2026-12-01T03:01Z (gh: state OPEN, mergedAt null, mergeCommit null, mergeable MERGEABLE, mergeStateStatus CLEAN, Rules check SUCCESS, 0 reviews/comments, last updated 2026-11-27T20:15Z; head only on origin/gemini/J3023-owb064-assembly, not in origin/main; no Chief merge job currently queued). After merge, J3023 puts the cut on Ben's watch board by Fri 11 Dec 18:00 London.",
+        "check_at": "2026-12-01T09:00:00Z",
+        "last_recheck": "J4250",
+        "checked_at": "2026-12-01T03:02:15+00:00",
+        "checked_by": "macbook"
       }
     },
     {
