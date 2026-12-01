@@ -399672,13 +399672,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-01T15:27Z",
-      "eta": "2026-12-01T17:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T15:09Z",
-      "result": "",
+      "result": "Condition for J4005 not met (1 Dec 15:34Z): no Mini vo + assembly job (or chief routing job) for Geminids in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 brief still says no TTS, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Hold recorded on J4005 (input, recheck J4313, next check 2026-12-01T21:30:00Z). Chief (Gemini acting per 15:26Z relay #7315911452; Claude returns after 17:50Z) to route Mini vo + assembly job or rewrite J4005 brief. No repo files changed, no PR, GBP0 spend.",
       "history": [
         {
           "at": "2026-12-01T15:09Z",
@@ -399709,6 +399709,11 @@
           "at": "2026-12-01T15:34Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-01T15:35Z",
+          "by": "macbook",
+          "what": "done: Condition for J4005 not met (1 Dec 15:34Z): no Mini vo + assembly job (or chief routing job) for Geminids in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 brief still says no TTS, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Hold recorded on J4005 (input, recheck J4313, next check 2026-12-01T21:30:00Z). Chief (Gemini acting per 15:26Z relay #7315911452; Claude returns after 17:50Z) to route Mini vo + assembly job or rewrite J4005 brief. No repo files changed, no PR, GBP0 spend."
         }
       ],
       "remaining_action": "Record unmet condition on J4005 and finish J4313",
