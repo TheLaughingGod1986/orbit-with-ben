@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4351 | mini | claimed | claudecode | 2026-12-02T00:36Z | 064 edit · for claudecode · assembly · OWB 064 Short 3 Why Did Mars Freeze? v02 (J4350 FIX): seamless g0/loop, magnetic-field VO answer, clean Earth limb, clean Teach fade, unclipped cover | J4350 |
+| J4351 | mini | blocked | claudecode | – | 064 edit · for claudecode · assembly · OWB 064 Short 3 Why Did Mars Freeze? v02 (J4350 FIX): seamless g0/loop, magnetic-field VO answer, clean Earth limb, clean Teach fade, unclipped cover | J4350 |
 
 Recently finished:
 
