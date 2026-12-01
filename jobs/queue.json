@@ -402416,6 +402416,11 @@
           "at": "2026-12-01T20:04Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Package in PR #1558: youtube:package dry run rc 0 (private, no schedule); listing fields complete"
+        },
+        {
+          "at": "2026-12-01T20:05Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch OWB 029 E1 Short B Betelgeuse v03 (Is Betelgeuse Dying Right Now?, 16.1 s) before it is uploaded and scheduled (by 2026-12-18 18:00 London)"
         }
       ],
       "remaining_action": "Copy the master to OWB UAT, set awaits and report",
@@ -402446,7 +402451,17 @@
       },
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch OWB 029 E1 Short B Betelgeuse v03 (Is Betelgeuse Dying Right Now?, 16.1 s) before it is uploaded and scheduled",
+        "file": "OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4",
+        "version": "v03",
+        "due": "2026-12-18T18:00Z",
+        "ifNot": "Keep OWB 029 E1 Short B unpublished and unscheduled until you approve it (target E1 slot Mon 11 Jan 2027; parent long vP1BbqZ_dnM goes public 6 Dec)",
+        "title": "Is Betelgeuse Dying Right Now?",
+        "number": "029 E1 Short B",
+        "type": "short"
+      }
     },
     {
       "id": "J4342",
