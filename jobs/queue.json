@@ -383813,13 +383813,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T00:29Z",
-      "eta": "2026-12-01T01:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T19:47Z",
-      "result": "",
+      "result": "Exact v05 (sha256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; no re-render; v04 untouched) re-verified under merged HOS #834 / OWB #1461 v3 absent-SAR contract on HOS PR #837 (codex/J4141-opening @ 1420f15b, 5/5 CI green, check_all.sh ALL CHECKS PASS). Unmodified diagnose.py and current-main terminal_loop.py (1d394803...) pass: preflight source_preflight, rendered_correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795] < 8. All 6 gates exit 0 (open, picture, polish, music, sfx, vo) with prior warnings retained; NAS 10_Shorts/J3871/v05/ receipts synced; studio thread and HOS desk posted. No production PASS, watch-and-listen claim, upload or spend; independent Chief review of PR #837, J3872 watch-and-listen and Ben's watch follow.",
       "history": [
         {
           "at": "2026-11-29T19:47Z",
@@ -383950,6 +383950,11 @@
           "at": "2026-12-01T00:40Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Synced updated receipts to NAS, pushed HOS PR #837 (1420f15b, 5/5 CI green), posted studio thread and HOS desk reports."
+        },
+        {
+          "at": "2026-12-01T00:40Z",
+          "by": "gemini",
+          "what": "done: Exact v05 (sha256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; no re-render; v04 untouched) re-verified under merged HOS #834 / OWB #1461 v3 absent-SAR contract on HOS PR #837 (codex/J4141-opening @ 1420f15b, 5/5 CI green, check_all.sh ALL CHECKS PASS). Unmodified diagnose.py and current-main terminal_loop.py (1d394803...) pass: preflight source_preflight, rendered_correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795] < 8. All 6 gates exit 0 (open, picture, polish, music, sfx, vo) with prior warnings retained; NAS 10_Shorts/J3871/v05/ receipts synced; studio thread and HOS desk posted. No production PASS, watch-and-listen claim, upload or spend; independent Chief review of PR #837, J3872 watch-and-listen and Ben's watch follow."
         }
       ],
       "remaining_action": "Done: HOS PR #837 updated at 1420f15b with green CI, NAS receipts synced, and thread/desk posted",
