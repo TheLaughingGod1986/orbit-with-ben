@@ -350523,9 +350523,14 @@
           "at": "2026-12-01T10:27Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified PR #798 settings (Ben Orbit Narrator eleven_v3 speed 1.04), PR #799 Bethe alias on main, audio_input capability recorded, ElevenLabs balance ~114k left"
+        },
+        {
+          "at": "2026-12-01T10:29Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded bounded 80-char pickup hos_136_short_S01_v02_s3_pickup_v01 via vo_take.py (auditioned: 'Betha...prove', rejected); test splice of v02 'Bethe and Konopinski' + v02b 'proved radiation...' (+1.2 dB) auditioned seamless at 18.77s, -19.9 LUFS, atempo=1.00"
         }
       ],
-      "remaining_action": "Record bounded sentence-3 pickup (80 chars) via vo_take.py and audition it",
+      "remaining_action": "Finalize S01 sentence-3 splice (v02 + v02b), run Scribe v2 and vo_check_py312.sh, and audition final master",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350546,9 +350551,9 @@
       "open_claim": true,
       "escalated_at": "2026-12-01T06:08Z",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T10:27Z",
+        "at": "2026-12-01T10:29Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #798 settings and S01 audio",
@@ -350557,7 +350562,7 @@
           "Run vo_check, Scribe, and direct audio listen",
           "Sync NAS, update PR #798, and park for Chief merge"
         ],
-        "note": "Verified PR #798 settings (Ben Orbit Narrator eleven_v3 speed 1.04), PR #799 Bethe alias on main, audio_input capability"
+        "note": "Recorded bounded 80-char pickup hos_136_short_S01_v02_s3_pickup_v01 via vo_take.py (auditioned: 'Betha...prove', rejecte"
       }
     },
     {
