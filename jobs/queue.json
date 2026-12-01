@@ -403657,9 +403657,14 @@
           "at": "2026-12-01T22:46Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4352; verified HOS 009 long wiyfRnsTfTY is already scheduled Thu 3 Dec 18:00Z; inspecting PR #871 draft and J4275 blueprint"
+        },
+        {
+          "at": "2026-12-01T22:47Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS master SHA-256 314ff8d884f7f828... (18.9 s, 952x1692), HOS 009 long wiyfRnsTfTY scheduled Thu 3 Dec 18:00Z, no conflict on Fri 11 Dec 11:30Z, no duplicate live upload"
         }
       ],
-      "remaining_action": "Verify HOS 009 long schedule, master SHA-256, and cadence for 2026-12-11T11:30Z",
+      "remaining_action": "Build Short D listing package, cover.jpg, captions, and run lint/gate/dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403681,9 +403686,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T22:46Z",
+        "at": "2026-12-01T22:47Z",
         "by": "gemini",
         "plan": [
           "Verify master & long schedule",
@@ -403692,7 +403697,7 @@
           "Read back & register in HOS + OWB",
           "Open PRs & park for Chief/Related"
         ],
-        "note": "Claimed J4352; verified HOS 009 long wiyfRnsTfTY is already scheduled Thu 3 Dec 18:00Z; inspecting PR #871 draft and J42"
+        "note": "Verified NAS master SHA-256 314ff8d884f7f828... (18.9 s, 952x1692), HOS 009 long wiyfRnsTfTY scheduled Thu 3 Dec 18:00Z,"
       },
       "taskKeys": [
         "HOS:009"
