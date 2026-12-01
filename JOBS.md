@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4215 | mini | blocked | gemini | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
-| J4254 | mini | claimed | claudecode | 2026-12-01T06:27Z | review · Verify condition for J3871 |  |
+| J4254 | mini | blocked | claudecode | – | review · Verify condition for J3871 |  |
 
 Recently finished:
 

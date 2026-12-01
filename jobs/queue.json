@@ -394037,13 +394037,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-01T04:27Z",
-      "eta": "2026-12-01T06:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T04:23Z",
-      "result": "",
+      "result": "parked for Chief: J3871 condition MET. Codex branch codex/J3871-20261130 at d2218033 pushed; draft HOS PR #860 opened (ancestry PR811 -> 814 -> 820 -> 836 named). v04 unchanged and still picture FAIL (MAE 59.44 at 0.758333s); no render, spend or upload. Chief run: python3 scripts/jobs.py reopen J3871 (or close it against J4141/PR837) and decide on PR #860; then done J4254.",
       "history": [
         {
           "at": "2026-12-01T04:23Z",
@@ -394074,6 +394074,11 @@
           "at": "2026-12-01T04:28Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: wait J3871 --recheck J4254 accepted (last_recheck J4254, check-at 10:30Z)"
+        },
+        {
+          "at": "2026-12-01T04:29Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J3871 condition MET. Codex branch codex/J3871-20261130 at d2218033 pushed; draft HOS PR #860 opened (ancestry PR811 -> 814 -> 820 -> 836 named). v04 unchanged and still picture FAIL (MAE 59.44 at 0.758333s); no render, spend or upload. Chief run: python3 scripts/jobs.py reopen J3871 (or close it against J4141/PR837) and decide on PR #860; then done J4254."
         }
       ],
       "remaining_action": "Post reports; Chief to reopen or close J3871 and decide on draft PR #860",
