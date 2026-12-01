@@ -395974,9 +395974,14 @@
           "at": "2026-12-01T09:30Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Long HOS:009 already scheduled as wiyfRnsTfTY (3 Dec 18:00 London), so no block; target 2026-12-06T11:30Z"
+        },
+        {
+          "at": "2026-12-01T09:32Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Package built (cover = frame 0, long-first description, schedule 6 Dec 11:30Z); dry run PASS; PR opened for Chief to merge"
         }
       ],
-      "remaining_action": "Build PACKAGE_MANIFEST for apple Short v06",
+      "remaining_action": "Upload v06 Private with publishAt 2026-12-06T11:30Z, then read back and register",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -395998,9 +396003,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T09:30Z",
+        "at": "2026-12-01T09:32Z",
         "by": "claudecode",
         "plan": [
           "Build listing package",
@@ -396008,7 +396013,7 @@
           "Upload Private + schedule",
           "Read back + UPLOADS register"
         ],
-        "note": "Long HOS:009 already scheduled as wiyfRnsTfTY (3 Dec 18:00 London), so no block; target 2026-12-06T11:30Z"
+        "note": "Package built (cover = frame 0, long-first description, schedule 6 Dec 11:30Z); dry run PASS; PR opened for Chief to mer"
       },
       "taskKeys": [
         "HOS:009"
