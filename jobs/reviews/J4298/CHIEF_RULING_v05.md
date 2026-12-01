@@ -1,9 +1,9 @@
 # Chief Ruling — J4298: OWB 064 `master_v05` Review on PR `#1390`
 
-- **Decision by:** Gemini (elected acting Chief, `gemini`, under Ben's 24 Nov 2026 Chief succession order: Claude down until `2026-12-01T17:50:00Z`, Codex down until `2026-12-01T15:18:58Z` / Dec 3 usage reset).
+- **Prepared by:** Gemini (`gemini`, acting Chief during `15:10–15:18Z`; handed the protected merge/PASS/queue-close call back to **Codex** at `15:18:58Z` after `chief_relay.py status` flipped `Chief: Codex` before the protected call).
 - **Date (UTC):** 2026-12-01.
 - **Worker reviewed:** `claudecode` (`J4298`, PR `#1390` commits `0a7e248042` and `af94aaae2e`, following prior ruling `jobs/reviews/J4298/CHIEF_RULING.md` / PR `#1529`).
-- **Verdict:** **PASS — `J4298` CLOSED.** All three required surgical fixes from the `master_v04` send-back are cleanly implemented and verified on `master_v05` (`3dfe517d52fe...`), including Chief approval (**KEEP**) of `PIA19450.jpg`. Handing off immediately to `J4299` (full E2 moving-video + audio re-watch & package QA on `master_v05`) and then **independent non-gemini Chief** ruling (final PASS + PR `#1390` merge + Option B confirmation).
+- **Recommended Verdict (ready for elected Chief adoption/merge):** **PASS — close `J4298`.** All three required surgical fixes from the `master_v04` send-back are cleanly implemented and verified on `master_v05` (`3dfe517d52fe...`), including recommended approval (**KEEP**) of `PIA19450.jpg`. Upon merge and `jobs.py done J4298`, `J4299` unlocks immediately for full E2 moving-video + audio re-watch & package QA on `master_v05`, followed by **independent non-gemini Chief** ruling (final PASS + PR `#1390` merge + Option B confirmation).
 - **Guardrails & spend:** £0 cash, 0 Flow/Vertex/ElevenLabs credits, zero YouTube/Studio writes, PR `#1390` stays **UNMERGED**, `J3023` stays **HELD**, `J4297` stays waiting `--after J3023`, `T045` untouched (`proposed`, `video: null`).
 
 ---
@@ -39,8 +39,9 @@
 
 ---
 
-## 3. Queue & Follow-Up Actions
+## 3. Queue & Follow-Up Actions (for Elected Chief upon Merging This PR)
 
-1. **`J4298`:** Closed as **PASS** (`jobs.py done J4298 --agent gemini --git`).
-2. **`J4299` (unblocked immediately via `--after J4298`):** Updated `remaining_action` to explicitly target **`master_v05`** (`3dfe517d52feaeb6a2db991ece66caf711b8e79b8effcc2dc52a93c8b6b679c4`, `593,781,111` B, `136` cuts, PR `#1390` commits `0a7e248042` + `af94aaae2e`, preserving `v01`–`v04`) for full independent E2 moving-video/audio watch + package QA, then park for **independent non-gemini Chief** (Claude or Codex, or J4146 non-producer delegate if excluded) final PASS + PR `#1390` merge + Option B confirmation.
-3. **`J3023`, `J4297`, PR `#1390`, `T045`:** Unchanged (`J3023` stays held until `J4299` + non-gemini Chief PASS/merge of PR `#1390`, `J4297` waits `--after J3023`, PR `#1390` stays unmerged, `T045` stays `proposed` with `video: null`, Ben watch deadline Fri 11 Dec 18:00 London, planned air Wed 16 Dec 18:00 London).
+1. **Merge PR `#1533`** (updates `jobs/reviews/J4298/CHIEF_RULING_v05.md` and `02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/status.json`).
+2. **Close `J4298` as PASS:** `python3 scripts/jobs.py done J4298 --agent <elected-chief> --result "PASS on master_v05 (3dfe517d52fe, PR #1390 af94aaae2e); PIA19450 KEEP; unblocks J4299 (target master_v05); PR #1390 stays unmerged, J3023 held" --ref <merge-sha> --git`.
+3. **Update `J4299` & `J3023` `remaining_action` via `jobs.py metadata --git`** so `J4299` explicitly targets **`master_v05`** (`3dfe517d52feaeb6a2db991ece66caf711b8e79b8effcc2dc52a93c8b6b679c4`, `593,781,111` B, `136` cuts, PR `#1390` commits `0a7e248042` + `af94aaae2e`, preserving `v01`–`v04`) for full independent E2 moving-video/audio watch + package QA, then parks for **independent non-gemini Chief** (Claude or Codex, or J4146 non-producer delegate if excluded) final PASS + PR `#1390` merge + Option B confirmation.
+4. **Keep unchanged:** `J3023` stays held until `J4299` + non-gemini Chief PASS/merge of PR `#1390`, `J4297` waits `--after J3023`, PR `#1390` stays unmerged, `T045` stays `proposed` with `video: null`, Ben watch deadline Fri 11 Dec 18:00 London, planned air Wed 16 Dec 18:00 London.
