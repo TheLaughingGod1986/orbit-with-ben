@@ -1,5 +1,5 @@
 {
-  "next_id": 4333,
+  "next_id": 4334,
   "jobs": [
     {
       "id": "J0001",
@@ -399473,6 +399473,11 @@
           "at": "2026-12-01T15:42Z",
           "by": "gemini",
           "what": "done: Acting Chief PASS (gemini, PR #1535 @37134c0c95): direct native audio+video & full-res frame QA PASS on 033_short03_blue_green_v03.mp4 (SHA-256 2b8787a6e16ee0ccfd35c2ab446c47e6ccc87d5c37671ec90e92727bdd1c5b32, 26.88s, 7/7 gates PASS; Fix 1 smooth C1 navy lift & Fix 2 S033c crescent clear of 49 K teach pill verified). PR #1534 merged (680c057184), superseded PR #1527 closed; R2 Play stream owb-033-s3-v03 uploaded and Ben watch card armed on J4307 via jobs.py awaits (due 2026-12-22 18:00 London; target slot Wed 6 Jan 2027 11:30 London per J4285, parent oASsmqZfWU4 public 9 Dec). £0 spend, zero uploads, v01/v02 untouched on NAS."
+        },
+        {
+          "at": "2026-12-01T19:04Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4333"
         }
       ],
       "remaining_action": "Parked for Chief Short PASS",
@@ -399489,7 +399494,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 033 Short 3 v03 (What Gives Uranus Its Blue-Green Color?, 26.9 s) before packaging and scheduling",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short03_blue_green/06_Final-Exports/033_short03_blue_green_v03.mp4",
         "version": "v03",
@@ -401669,6 +401674,58 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4333",
+      "title": "Package and upload OWB 033 Short 3 short v03 (What Gives Uranus Its Blue-Green Color?) Private, 2027-01-06T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"What Gives Uranus Its Blue-Green Color?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4307; cut: v03.\nApproval/watch job: J4307.\nWatch file: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short03_blue_green/06_Final-Exports/033_short03_blue_green_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T19:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:04Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T19:04Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4307)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short03_blue_green/06_Final-Exports/033_short03_blue_green_v03.mp4",
+        "version": "v03",
+        "airs": "2027-01-06T11:30Z",
+        "title": "Package and upload OWB 033 Short 3 short v03 (What Gives Uranus Its Blue-Green Color?) Private, 2027-01-06T11:30Z",
+        "number": "033 Short 3",
+        "type": "short",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4307",
+        "job": "J4307",
+        "okAt": "2026-12-01T19:05:14.065Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4307",
+        "at": "2026-12-01T19:05:14.065Z",
+        "version": "v03",
+        "handled": true
+      }
     }
   ],
   "focus": [

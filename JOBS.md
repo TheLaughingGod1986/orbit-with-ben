@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4325 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
 | J4327 | mini | blocked | gemini | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler | J4317 |
 | J4332 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4333 | mini | open | – | – | studio · Package and upload OWB 033 Short 3 short v03 (What Gives Uranus Its Blue-Green Color?) Private, 2027-01-06T11:30Z |  |
 
 Recently finished:
 
