@@ -398006,6 +398006,11 @@
           "at": "2026-12-01T12:56Z",
           "by": "relay",
           "what": "condition verification queued: J4296"
+        },
+        {
+          "at": "2026-12-01T12:58Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-01T18:00:00Z"
         }
       ],
       "remaining_action": "Chief ruling on E1 gates; footage paths unverified",
@@ -398039,10 +398044,12 @@
         "OWB:029"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-01T13:56:19+00:00",
-        "recheck_task": "J4296"
+        "type": "input",
+        "condition": "Chief ruling (PASS or redirect) on PR #1522: E1 gate 3 closing-pause ruling and Fri 8/Sat 9 Jan decision (pickup TTS vs leave empty vs scan 021/030-032/064); frame-0 footage and licences still unverified",
+        "check_at": "2026-12-01T18:00:00Z",
+        "last_recheck": "J4296",
+        "checked_at": "2026-12-01T12:58:15+00:00",
+        "checked_by": "macbook"
       }
     },
     {
