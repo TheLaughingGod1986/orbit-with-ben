@@ -396322,18 +396322,27 @@
           "at": "2026-12-01T10:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T10:41Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Author-review conflict: Gemini produced J4089 PR #1512; barred from self-review. Zero review or approval performed."
         }
       ],
-      "remaining_action": "Independent non-gemini Chief to verify PR #1512 evidence, decide Learning 40 / Rules 16 & 31 dispositions, keep Mars 23 Nov quarantine, and merge if clean",
+      "remaining_action": "Non-gemini Chief (Claude, Codex, claudecode delegate, or Grok) to reopen and independently review PR #1512 (58becb7487)",
       "kind": "chief",
       "plain": "Independently review and decide J4089 Dec 1 readout PR #1512 (non-gemini Chief only)",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-01T10:38Z",
+        "at": "2026-12-01T10:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify PR #1512 evidence",
+          "Decide Learning 40 / Rules 16 & 31 dispositions",
+          "Record ruling and merge"
+        ],
+        "note": "Author-review conflict: Gemini produced J4089 PR #1512; barred from self-review. Zero review or approval performed."
       }
     },
     {
