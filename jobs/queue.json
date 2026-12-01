@@ -400316,9 +400316,14 @@
           "at": "2026-12-01T16:30Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-01T16:37Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: API + channel:audit PASS (81 videos, 0 errors; 47 public = videoCount, 6 scheduled; 8/8 ext URLs 200; 41/41 YT links valid; 0 /go/ or OWB links; 53/53 MFK=false, cat=27, API paid=false). Found f_-BsKZf8X0 now public plus 2 newly scheduled Shorts (3QEIJ2I8q9s, G0IcPkqhDCg)."
         }
       ],
-      "remaining_action": "Running read-only YouTube Data API v3, channel:audit, and external URL checks on @HistoryOfScienceYT",
+      "remaining_action": "Reopening HOS YouTube Studio read-only on CDP 9460 under desk-lock studio to verify f_-BsKZf8X0, newly scheduled 3QEIJ2I8q9s & G0IcPkqhDCg, and all 10 active longs",
       "kind": "listing",
       "plain": "Check live HOS chapters, sources, end screens and Related on the Mac mini after f_-BsKZf8X0 went public",
       "mini_only": true,
@@ -400331,19 +400336,21 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T16:30Z",
+        "at": "2026-12-01T16:37Z",
         "by": "gemini",
         "plan": [
           "Read-only API and channel:audit check",
           "Read-only Studio CDP 9460 check",
           "Write report, check_all.sh and open PR",
           "Post desk report and close job"
-        ]
+        ],
+        "note": "API + channel:audit PASS (81 videos, 0 errors; 47 public = videoCount, 6 scheduled; 8/8 ext URLs 200; 41/41 YT links val"
       },
       "taskKeys": [
-        "HOS:008"
+        "HOS:008",
+        "HOS:009"
       ]
     }
   ],
