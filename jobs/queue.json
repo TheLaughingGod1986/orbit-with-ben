@@ -1,5 +1,5 @@
 {
-  "next_id": 4307,
+  "next_id": 4308,
   "jobs": [
     {
       "id": "J0001",
@@ -399134,6 +399134,35 @@
       "taskKeys": [
         "OWB:032"
       ]
+    },
+    {
+      "id": "J4307",
+      "title": "OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 033 Uranus Short 3 (`033_short03_blue_green_v03`) per Acting Chief FIX ruling on J4300 (`jobs/reviews/J4300/CHIEF_RULING.md`). Start from PR #1527 branch `origin/claudecode/j4300-033-short03-v02` (`6aae4c7595`) in a clean worktree on `/Volumes/MiniWork/scratch/` (keep root disk clean). Spend £0 / 0 credits. Never delete v01 or v02 files on the NAS. Never upload, schedule, or add a Ben watch card.\n\nKeep everything that already PASSed in v02 unchanged:\n- Locked VO & audio (`uranus_vo_v01.wav` sentences 030+031+033, 57 words, 26.88 s, `uranus_score_bed_v01.mp3`, house SFX `kit_v01`, `-16.6 LUFS` VO / `-38.6 LUFS` SFX, 5 hits).\n- Soft-feathered `PIA18182.jpg` globe in `make_globe_rgba()` (zero artificial outline ring, zero PIA01488 rim).\n- Shot 5 (`S031d`) colour Hubble plate `GSFC_20171208_Archive_e000100_right_globe.jpg`.\n- Teach pill wording and timing (`TEACH_TEXT = \"49 K = −224.2 °C\"`, `20.40–24.16 s` = `3.76 s <= 3.80 s`, smooth 0.35 s fade in/out, inside `BAND_Y0..BAND_Y1`).\n- `copy_verified()` unlink + SHA-256 verification.\n\nRequired v03 fixes (2 targeted items):\n1. **Eliminate the flat dark-navy posterized blob in `S030a` (`0.00–2.24 s`), `frame0.jpg`, `cover.jpg`, and `S030_loop` (`26.40–26.88 s`):**\n   - Root cause: `lift_navy_floor(arr)` uses a hard discontinuous threshold `np.where(mx < 54.0, np.maximum(arr, NAVY_FLOOR), arr)`. When `render_globe_open()` multiplies dark cloud troughs of `r55_passage_v01_silent.mp4` by the radial `shade` falloff, pixels dipping below `mx < 54.0` snap discontinuously to flat solid `NAVY_FLOOR = (28, 38, 58)`, creating a prominent jagged flat slate-navy cutout behind Uranus's upper-right/upper-left limb on `frame0.jpg`, `0.50–1.60 s`, and under Uranus on `cover.jpg`.\n   - Fix: Replace the discontinuous `np.where` threshold in `lift_navy_floor(arr)` with a **smooth continuous shadow lift** — e.g. affine `NAVY_FLOOR + arr * (255.0 - NAVY_FLOOR) / 255.0` or a smooth C1 soft-knee curve guaranteeing `max(R,G,B) >= 58` (`near_black == 0%`, `visor == 0.0`) with zero flat solid patches or hard tonal contour edges. Visually inspect full-res frames at `0.00 s`, `0.50 s`, `1.10 s`, and `cover.jpg` to confirm smooth cloud shading all around Uranus's limb.\n   - Optional clean-up if framing stays cleanly below any limb/stars: slightly increase the cloud-deck crop height in `render_globe_open()` (e.g. `ch = 960 - 60*u`) so the `S030a` crop upscale drops below `2.15x` and clears the `2.34x` picture_qa warning.\n2. **Clear Teach Pill (`49 K = −224.2 °C`) off Uranus's crescent limb on `S033c` (`21.84–24.16 s`):**\n   - On v02 (`23.10 s`), Uranus's illuminated crescent (`PIA00143.jpg`) passes directly behind and through the yellow `49 K = −224.2 °C` pill, violating `studio/RULES.md` (*Teach on screen* STYLE: *\"text stays off the subject\"*).\n   - Fix: Keep `TEACH_TEXT = \"49 K = −224.2 °C\"` at its rock-steady position inside `BAND_Y0..BAND_Y1` (`20.40–24.16 s`), and reframe `S033c` (`PIA00143.jpg`) upward into the ample empty starfield above the crescent (shifting its vertical centre up ~220–260 px within full-bleed and `<= 2.35x` upscale cap) so the crescent's lower tip stays cleanly above the pill's top border for the entire `21.84–24.16 s` overlap. Visually verify full-res frames at `22.10 s`, `23.10 s`, and `24.00 s` show clean separation between the crescent and the pill.\n\nDeliverables & Gates:\n- Stage `033_short03_blue_green_v03.*` via `copy_verified()` to NAS `10_Shorts/033_short03_blue_green/06_Final-Exports/` and `OWB UAT/033_shorts_v05` (NAS + iCloud). Keep v01 and v02 untouched on NAS.\n- Re-run all 7 gates (`gate_shorts_open.py check`, `thumb_preview.py short` on frame 0 and cover, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`) and inspect all warned frames plus full-res `0.00 s`, `1.10 s`, and `23.10 s`.\n- Commit `_assemble_033_short3_v03.py` on a clean PR branch against `main` (leave PR #1527 untouched/unmerged), open the PR, post the v03 cut path, SHA-256, contact sheet, open sheet, cover preview, and verbatim gate outputs on the active studio thread (`scripts/studio_thread.py`), then block `'parked for Chief: Short PASS'`.\n",
+      "ref": "J4300",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T14:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T14:50Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 033 Short 3 v03 removing the flat dark-navy threshold blob in the open and lifting S033c crescent clear of the teach pill"
     }
   ],
   "focus": [

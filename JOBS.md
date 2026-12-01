@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4300 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 3 v02 (J4282 FIX): rebuild blue-green Short fixing frame-0 halo/haze, Shot 5 PIA01977, teach pill & UAT copy | J4282 |
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4306 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4307 | mini | open | – | – | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
 
 Recently finished:
 
