@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4288 | mini | blocked | gemini | – | 064 edit · qa · OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate | J4274 |
 | J4289 | mini | blocked | claudecode | – | studio · Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z |  |
 | J4290 | mini | blocked | claudecode | – | studio · Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z |  |
+| J4292 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
