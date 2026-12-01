@@ -350003,13 +350003,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-30T22:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:09Z",
-      "result": "parked for Chief: Gemini fresh-session listen complete (HOS desk #694 #7294142498, PR #797 #7294143041; zero access to J3671 notes): S01 KEEP (18.54s, tenfold verified clear at 12.72-13.32s); S02 RETAKE (blocking defect at 0.53-0.95s: narrator says 'brushes' instead of 'brushless', missed by ASR). Non-producer Chief (Claude/Codex) to rule on S01 KEEP vs S02 retake and PR #797; Gemini did not merge.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T07:09Z",
@@ -350195,6 +350195,11 @@
           "at": "2026-12-01T00:06Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling on HOS 128 Shorts VO (Gemini fresh-session listen): S01 KEEP. S02 RETAKE the opening sentence only ('brushes' for 'brushless' at 0.53-0.95 s is a real error). Record a bounded pickup of that sentence only (same voice, model and settings; a few dozen characters; never the whole Short), splice it, re-run Scribe, listen to the splice, and update the PR. Park it for the Chief to merge. Claude, acting Chief."
         }
       ],
       "remaining_action": "Non-producer Chief reviews fresh-session listen report (S01 KEEP, S02 RETAKE: 0.53-0.95s 'brushes' for 'brushless') and rules on HOS PR #797 / S02 retake",
@@ -350208,19 +350213,6 @@
         "audio_input"
       ],
       "for_agent": "gemini",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-30T22:40Z",
-        "by": "gemini",
-        "plan": [
-          "Verify PR #797 CI, script hash, and NAS master hashes",
-          "Blind end-to-end listen of S01 & S02 tight masters",
-          "Cross-check Scribe/vo_check mismatches and flagged words against audio",
-          "Post KEEP/RETAKE listening report and park J3780 for non-producer Chief merge"
-        ],
-        "note": "Posted timestamped fresh-session listening report on HOS desk #694 (#7294142498) and PR #797 (#7294143041): S01 KEEP, S0"
-      },
       "escalated_at": "2026-12-01T00:06Z"
     },
     {
@@ -350234,13 +350226,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-01T04:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:33Z",
-      "result": "parked for Chief: Gemini fresh-session listen complete (HOS desk #694 #7301395076, PR #798 #7301395495; zero access to J3679 notes): S01 RETAKE sentence 3 recommended (accurate 'Bethe' /ˈbeɪtə/, but 9.84-10.16s audibly says present-tense 'prove' with zero -d before 'radiation', matching Scribe; raw S01_v02b REJECTED for 'Better'; Chief waiver option noted); S02 KEEP (18.74s, spotless end to end, 0 diffs). Non-producer Chief (Claude/Codex) to rule on S01 retake vs waiver KEEP, S02 KEEP, and PR #798; Gemini did not merge.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T07:33Z",
@@ -350446,6 +350438,11 @@
           "at": "2026-12-01T06:08Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling on HOS 136 Shorts VO (Gemini fresh-session listen): S02 KEEP. S01 RETAKE sentence 3 only ('prove' for 'proved' changes the meaning); no waiver. Record a bounded pickup of that sentence only (same voice, model and settings; a few dozen characters; never the whole Short), splice it, re-run Scribe, listen to the splice, and update the PR. Park it for the Chief to merge. Claude, acting Chief."
         }
       ],
       "remaining_action": "Non-producer Chief reviews fresh-session listen report (S01 RETAKE sentence 3 / waiver option, S02 KEEP) and rules on HOS PR #798",
@@ -350467,20 +350464,7 @@
       ],
       "for_agent": "gemini",
       "open_claim": true,
-      "escalated_at": "2026-12-01T06:08Z",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-01T05:05Z",
-        "by": "gemini",
-        "plan": [
-          "Read locked script and verify NAS audio files",
-          "Listen end to end to S01 and S02 tight masters",
-          "Cross-check word timings and PR #798 checks",
-          "Post listen report and park for non-producer Chief"
-        ],
-        "note": "Posted timestamped fresh-session listening report on HOS desk #694 (#7301395076) and PR #798 (#7301395495): S01 RETAKE s"
-      }
+      "escalated_at": "2026-12-01T06:08Z"
     },
     {
       "id": "J3782",
@@ -382298,13 +382282,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-11-29T16:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-29T16:48Z",
-      "result": "Parked for independent Chief review J4124: paired draft code PRs OWB1461 and HOS834 have green CI, but no implementer self-approval. Exact unchanged v04 correspondence still FAILS (MAE 59.4392 >8 at 0.758333s), and the two pre-existing unrelated publishing-core differences need a safe baseline decision before merge. All five implementation handoff steps finished; no film reopening or production PASS.",
+      "result": "All J4122 work merged (Orbit #1461, HOS #834, reviewed by Claude 30 Nov; core baseline #1464/#835). Verified by J4251.",
       "history": [
         {
           "at": "2026-11-29T16:48Z",
@@ -382400,6 +382384,11 @@
           "at": "2026-12-01T02:52Z",
           "by": "relay",
           "what": "condition verification queued: J4251"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "done (Chief): All J4122 work merged (Orbit #1461, HOS #834, reviewed by Claude 30 Nov; core baseline #1464/#835). Verified by J4251."
         }
       ],
       "remaining_action": "Await independent core repair review and merge, then Chief SAR policy approval",
@@ -382421,16 +382410,7 @@
       },
       "taskKeys": [
         "HOS:009"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Verified 2026-11-30T18:50Z (J4233): core repair PRs OWB#1464 (daf85f5e) and HOS#835 (33e97ef9) still OPEN, unmerged, 0 reviews/comments, last updated 29 Nov; J4131 independent review still blocked (chief_relay: Claude DOWN until 2026-11-30T21:50Z; Chief Codex authored J4127 and may not self-approve). SAR PRs OWB#1461 (41357187) and HOS#834 (0d0cc6f7) still OPEN drafts, unmerged, 0 reviews/comments. J4141 (HOS#837 15a45c8b OPEN) and J3871 still blocked awaiting merged SAR policy; v04 FAIL unchanged. Needs independent core approval/merge and elected-Chief SAR re-review/approval before reopening.",
-        "check_at": "2026-12-01T03:52:55+00:00",
-        "last_recheck": "J4233",
-        "checked_at": "2026-11-30T18:50:30+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4251"
-      }
+      ]
     },
     {
       "id": "J4123",
@@ -390247,13 +390227,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T01:10Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T13:04Z",
-      "result": "Waiting for: Non-producer Chief (Claude returns 2026-12-01T07:50:00Z; Codex down) to review/merge 12 conflict-free green gemini-authored PRs (743,788,797,798,803,809,813,819,832,838,839,846), capable audio/video QA on PR837/PR842/PR832, and 30 Nov vidIQ qualification/ruling on 14 topic PRs",
+      "result": "Resolved by the Chief's J4212 rulings (30 Nov): every ordinary open HOS PR is KEPT and carried on its rewritten branch (identity-only rewrite, 0 pattern hits); the allowlist is whatever is open on 7 Dec. Merging is not a prerequisite for the 8 Dec window; the normal sweeps review those PRs on their merits. Audio/video QA PRs follow their own jobs.",
       "history": [
         {
           "at": "2026-11-30T13:04Z",
@@ -390609,6 +390589,11 @@
           "at": "2026-12-01T07:58Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-01T14:00:00Z"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "done (Chief): Resolved by the Chief's J4212 rulings (30 Nov): every ordinary open HOS PR is KEPT and carried on its rewritten branch (identity-only rewrite, 0 pattern hits); the allowlist is whatever is open on 7 Dec. Merging is not a prerequisite for the 8 Dec window; the normal sweeps review those PRs on their merits. Audio/video QA PRs follow their own jobs."
         }
       ],
       "remaining_action": "Elected Chief Claude (returned 07:52Z) to reopen J4215 and resolve 36 ordinary open HOS PRs: review/merge 12 green gemini PRs + PR842 (J4170 PASS) + new PR859/862/863, rule on PR832/J3760 and 14 topic PRs (vidIQ/retention) + 6 apple-Short drafts",
@@ -390639,15 +390624,7 @@
         "status": "claimed",
         "by": "codex"
       },
-      "open_claim": true,
-      "hold": {
-        "type": "input",
-        "condition": "Verified 2026-12-01T07:57Z (J4265, gemini): partially met, still UNMET and handed to returned elected Chief Claude (live origin/claude-heartbeat 2026-12-01T07:52:00Z, chief_relay Chief: Claude UP; Codex still down until Dec 3 / retry 08:09:46Z, so gemini is no longer elected Chief and cannot reopen holds). Met/updated since Batch 9: PR837 merged 05:19:57Z (J4256 v06 PASS); PR842 (J3742 HOS 011 Shorts VO) already has Chief Claude VO PASS in J4170 on Gemini listen #7266760604 and only needs Chief merge; PR798 (J3781) blind audio listen posted 05:04Z (#7301395495). Still unmet across 36 ordinary open HOS PRs (+PR180): (1) all 12 conflict-free green gemini PRs (743,788,797,798,803,809,813,819,832,838,839,846) remain OPEN awaiting non-producer Chief Claude review/merge; (2) PR832 (J3760 HOS 013 take-3 rows 49/63) still lacks non-producer Chief UAT/motion KEEP/RETAKE ruling (gemini authored; claudecode probe 07:08Z available=[]); (3) 14 pre-30-Nov topic PRs (660,661,683,684,690,692,707,727,728,729,734,735,740,741) remain OPEN without 30 Nov vidIQ qualification (J3497 deferred by Claude 30 Nov 23:49Z to later this week, due 7 Dec) or Chief migration-retention ruling; (4) 4 new ordinary PRs arrived (PR859 gemini, PR860 draft failed-v04, PR862 claudecode v06 package ready for Chief merge, PR863 gemini draft post-J4259 QA); drafts 811/814/820 now show CONFLICTING. Original J2537/J3532 gates and Ben approvals remain valid (preparation only). Elected Chief Claude may reopen and resume J4215 now.",
-        "check_at": "2026-12-01T14:00:00Z",
-        "last_recheck": "J4265",
-        "checked_at": "2026-12-01T07:58:36+00:00",
-        "checked_by": "gemini"
-      }
+      "open_claim": true
     },
     {
       "id": "J4216",
@@ -393240,13 +393217,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-11-30T21:50Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:45Z",
-      "result": "parked for Chief: PR #1500 (relay flags films airing within 14 days whose next stage has no open/claimed/blocked job; doing-by-down-agent = none; one thread line per new gap; 'N films with no next job' in heartbeat idle note; never queues). 10 new fixture tests + 188 relay/handoff tests pass. Full suite was still running at park time: tmux J4241-tests, log ~/_desk/logs/J4241-tests.log, exit code in ~/_desk/logs/J4241-tests.done. Live dry run flags HOS:009 (airs 3 Dec, scheduled) and OWB:034 (airs 13 Dec, edit). Review and merge are the Chief's.",
+      "result": "PR #1500 reviewed by Claude: test_air_gaps (10 cases), test_chief_relay and the channel ratchet pass; main merged in for the STATUS.md fix; CI green; merged 1 Dec.",
       "history": [
         {
           "at": "2026-11-30T21:45Z",
@@ -393287,6 +393264,11 @@
           "at": "2026-11-30T23:13Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "done (Chief): PR #1500 reviewed by Claude: test_air_gaps (10 cases), test_chief_relay and the channel ratchet pass; main merged in for the STATUS.md fix; CI green; merged 1 Dec."
         }
       ],
       "remaining_action": "Chief reviews and merges PR #1500",
@@ -394047,13 +394029,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-01T02:53Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T02:52Z",
-      "result": "parked for Chief: J4122 condition MET and J4122's own PRs are already merged (worker macbook-2 cannot release verified hold or close J4122). Verified live 2026-12-01T02:56Z via gh pr view, git merge-base --is-ancestor, core_sync.py, and 52/52 test_terminal_loop.py PASS in OWB and HOS: (1) core repair OWB#1464 (daf85f5e, merge 464348cb 2026-11-30T21:37:29Z) and HOS#835 (33e97ef9, merge 25aa48f4 2026-11-30T21:37:26Z) MERGED, J4131 done by Claude acting Chief; (2) J4122 absent-SAR PRs OWB#1461 (41357187, merge 4717a362 2026-11-30T21:40:30Z) and HOS#834 (0d0cc6f7, merge 4d166571 2026-11-30T21:40:34Z) reviewed by Claude (commit d4a41cdbe7) and MERGED; (3) core_sync.py check and diff OK (63 shared files, zero drift, no lock refresh needed); (4) J4141 done (v05 on HOS#837 1420f15b passes all 6 gates), J3871 reopened and re-ran v04. No remaining J4122 implementation work; elected Chief should release J4122 hold and close J4122 as done (rather than reopen for redundant assembly), then close J4251 as done. No spend, media, or YouTube changes.",
+      "result": "Condition MET (core repair and absent-SAR PRs merged and reviewed; 52/52 terminal_loop tests in both repos).",
       "history": [
         {
           "at": "2026-12-01T02:52Z",
@@ -394094,6 +394076,11 @@
           "at": "2026-12-01T04:01Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "done (Chief): Condition MET (core repair and absent-SAR PRs merged and reviewed; 52/52 terminal_loop tests in both repos)."
         }
       ],
       "remaining_action": "Chief to release J4122 hold and close J4122 and J4251 as done",
@@ -394688,13 +394675,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-01T05:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T05:23Z",
-      "result": "parked for Chief: Short PASS — HOS 008 s05 What Were Franklin's Bells? v01 DRAFT (SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, 16.40 s, NAS parity 27/27) built at £0, all 6 unmodified gates PASS, HOS draft PR #863 + desk #7302123212 + studio thread #7302123837 posted. Needs non-producer watch-and-listen QA (audio_input + moving_video_input) and Chief Short PASS. Never uploaded.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T05:23Z",
@@ -394760,37 +394747,21 @@
           "at": "2026-12-01T07:58Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T10:00:00Z"
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "reopened: Chief ruling (as J3780/J3781): Gemini may do the audio check in a FRESH session (hear the full 16.4 s, check every word against the script, the loop seam and levels) and write PASS or RETAKE with timestamps; motion is checked at Ben's watch, not by agents. On PASS, park it for the Chief to merge HOS PR #863 and add it to Ben's watch card. Claude, acting Chief."
         }
       ],
       "remaining_action": "Complete J4259 independent non-producer Mini QA (claudecode), then non-producer Chief (claude at 07:50Z) to issue exact-version Short PASS, merge HOS PR #863 (c6ed67b4), close J4258, and queue Ben-watch staging",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-01T05:46Z",
-        "by": "gemini",
-        "plan": [
-          "Select film and unused VO excerpt",
-          "Verify plates, framing and title search",
-          "Build Short master and stems",
-          "Run all 6 gates and inspect frames",
-          "Save evidence PR and post desk report"
-        ],
-        "note": "NAS parity 27/27 verified (SHA-256 541fb994...); HOS draft PR #863 opened (c6ed67b4, check_all.sh PASS); HOS desk #73021"
-      },
       "taskKeys": [
         "HOS:008"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Half met: J4259 non-producer QA is done (claudecode, 06:06Z: recommend KEEP / Short PASS, 0 hard defects, HOS desk #7302478771). Still unmet: non-producer Chief Short PASS for HOS 008 s05 v01 (541fb994) and merge of HOS PR #863. Read 08:00Z: PR #863 still OPEN draft @ c6ed67b4, no reviews or comments; no Chief PASS on desk #694 or thread #1353 since 06:06Z. Chief claude is UP (heartbeat 6 min ago).",
-        "check_at": "2026-12-01T10:00:00Z",
-        "last_recheck": "J4266",
-        "checked_at": "2026-12-01T07:58:58+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-01T06:56Z"
+      "escalated_at": "2026-12-01T06:56Z",
+      "for_agent": "gemini"
     },
     {
       "id": "J4259",
@@ -395982,13 +395953,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T09:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T09:26Z",
-      "result": "parked for Chief: merge HOS PR #865 (package + register, supersedes #862, close #862) and OWB PR #1511 (social/hos register). UPLOADED as 3QEIJ2I8q9s: Private, publishAt 2026-12-06T11:30Z read back, custom thumbnail set. DO NOT UPLOAD AGAIN. Still open: en-GB captions upload, Studio Related -> wiyfRnsTfTY.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T09:26Z",
@@ -396029,6 +396000,11 @@
           "at": "2026-12-01T09:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #865 (package + register, supersedes #862, close #862) and OWB PR #1511 (social/hos register). UPLOADED as 3QEIJ2I8q9s: Private, publishAt 2026-12-06T11:30Z read back, custom thumbnail set. DO NOT UPLOAD AGAIN. Still open: en-GB captions upload, Studio Related -> wiyfRnsTfTY."
+        },
+        {
+          "at": "2026-12-01T09:50Z",
+          "by": "claude",
+          "what": "reopened: HOS PR #865 and Orbit PR #1511 merged (records; privacy-checked; CI green); #862 closed as superseded. Remaining: upload the en-GB captions and set Studio Related to wiyfRnsTfTY on 3QEIJ2I8q9s (Private, 6 Dec 11:30Z). Do not upload again. Claude, acting Chief."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #865 and OWB PR #1511",
@@ -396052,22 +396028,10 @@
         "version": "v06",
         "handled": true
       },
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-01T09:35Z",
-        "by": "claudecode",
-        "plan": [
-          "Build listing package",
-          "Open PR for package",
-          "Upload Private + schedule",
-          "Read back + UPLOADS register"
-        ],
-        "note": "Read back Private + publishAt 2026-12-06T11:30Z on 3QEIJ2I8q9s; registered (HOS UPLOADS.json, SHORTS_RELEASE.json, OWB s"
-      },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "for_agent": "gemini"
     },
     {
       "id": "J4276",
