@@ -390185,9 +390185,14 @@
           "at": "2026-12-01T00:11Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Integration checks PASS for PR815, PR818 (41/41 vitest), PR823, PR840, PR847 on current main (check_all.sh ALL CHECKS PASS, 5/5 private-network OK, channel_check OK); relay rechecked Chief=Gemini"
+        },
+        {
+          "at": "2026-12-01T00:12Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Merged PR815, PR818, PR823, PR840, PR847 (all 5 source branches verified retained); posted disposition comments on 13 retained PRs; 37 ordinary open PRs remain, 0 awaiting first review"
         }
       ],
-      "remaining_action": "Merge 5 verified non-gemini PRs (815, 818, 823, 840, 847) and post disposition comments on all 18 Batch 7 PRs",
+      "remaining_action": "Write Batch 7 section in RETAINED_DISPOSITION.md, commit pins & inventories in clean worktree, and run all HOS checks",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390195,9 +390200,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T00:11Z",
+        "at": "2026-12-01T00:12Z",
         "by": "gemini",
         "plan": [
           "Refresh PR inventory & classify",
@@ -390206,7 +390211,7 @@
           "Verify checks & update J2537 evidence",
           "Commit/push PR & report"
         ],
-        "note": "Integration checks PASS for PR815, PR818 (41/41 vitest), PR823, PR840, PR847 on current main (check_all.sh ALL CHECKS PA"
+        "note": "Merged PR815, PR818, PR823, PR840, PR847 (all 5 source branches verified retained); posted disposition comments on 13 re"
       },
       "rerouted_from": {
         "needs": "mini",
