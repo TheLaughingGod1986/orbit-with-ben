@@ -350528,9 +350528,14 @@
           "at": "2026-12-01T10:29Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded bounded 80-char pickup hos_136_short_S01_v02_s3_pickup_v01 via vo_take.py (auditioned: 'Betha...prove', rejected); test splice of v02 'Bethe and Konopinski' + v02b 'proved radiation...' (+1.2 dB) auditioned seamless at 18.77s, -19.9 LUFS, atempo=1.00"
+        },
+        {
+          "at": "2026-12-01T10:31Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Final S01 splice hos_136_short_S01_v02_s3splice_tight (18.80s, -20.0 LUFS, atempo=1.00) passed vo_check_py312.sh (PASS, 0 word diffs), Scribe v2 (95.35% PASS, 'Bethe and Konopinski proved'), and direct end-to-end audio listen (seamless)"
         }
       ],
-      "remaining_action": "Finalize S01 sentence-3 splice (v02 + v02b), run Scribe v2 and vo_check_py312.sh, and audition final master",
+      "remaining_action": "Sync new audio files to NAS with SHA-256 verification, update PR #798 metadata/docs, run check_all.sh, push, and park for Chief merge",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350551,9 +350556,9 @@
       "open_claim": true,
       "escalated_at": "2026-12-01T06:08Z",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T10:29Z",
+        "at": "2026-12-01T10:31Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #798 settings and S01 audio",
@@ -350562,7 +350567,7 @@
           "Run vo_check, Scribe, and direct audio listen",
           "Sync NAS, update PR #798, and park for Chief merge"
         ],
-        "note": "Recorded bounded 80-char pickup hos_136_short_S01_v02_s3_pickup_v01 via vo_take.py (auditioned: 'Betha...prove', rejecte"
+        "note": "Final S01 splice hos_136_short_S01_v02_s3splice_tight (18.80s, -20.0 LUFS, atempo=1.00) passed vo_check_py312.sh (PASS, "
       }
     },
     {
