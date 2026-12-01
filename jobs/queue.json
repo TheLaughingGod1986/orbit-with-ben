@@ -402040,15 +402040,20 @@
           "at": "2026-12-01T19:51Z",
           "by": "macbook",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T19:52Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done: Exact NAS master SHA-256 ad398f41 verified; checked PR #1552 receipts"
         }
       ],
-      "remaining_action": "Verify exact file SHA-256 and read PR #1552 receipts",
+      "remaining_action": "Re-run unmodified gates on exact NAS master",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T19:51Z",
+        "at": "2026-12-01T19:52Z",
         "by": "macbook",
         "plan": [
           "Verify SHA & check PR",
@@ -402056,7 +402061,8 @@
           "Listen & watch exact cut",
           "Write QA verdict & PR",
           "Finish & post report"
-        ]
+        ],
+        "note": "Exact NAS master SHA-256 ad398f41 verified; checked PR #1552 receipts"
       }
     },
     {
