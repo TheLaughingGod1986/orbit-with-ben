@@ -1405,11 +1405,16 @@
     const scheduled = j => { const h = j.hold || {}; const c = Date.parse(h.check_at || ''); return ['date', 'public', 'test'].includes(h.type) && Number.isFinite(c) && c > t; };
     const stale = live.filter(j => j.status === 'blocked' && born(j) !== null && t - born(j) > 3 * DAY && !overdue.includes(j) && !scheduled(j))
       .sort((x, y) => born(x) - born(y));
-    return {out, overdue, stale, now: t};
+    // J4109: blocked on Ben with nothing left for him to answer (his OK is in). Same rule as workflow_state.answered_ben_hold.
+    const asks = a => Array.isArray(a) ? a.length > 0 : !!(a && typeof a === 'object' && Object.keys(a).length);
+    const ownRe = /signs?[- ]?(?:back )?in|signed[- ]?in|logs?[- ]?in|password|2fa|two-factor|top-?up|\bbuy\b|purchase|subscri|£\s*[1-9]/i;
+    const answered = live.filter(j => { const h = j.hold || {}; return j.status === 'blocked' && h.type === 'ben' && j.needs !== 'ben' && !asks(j.awaits_ben)
+      && (asks(j.awaits_was) || !ownRe.test(String(h.condition || ''))); });
+    return {out, overdue, stale, answered, now: t};
   }
   function stuckSection(b, now) {
     const m = stuckModel(b, now);
-    const n = m.out.length + m.overdue.length + m.stale.length;
+    const n = m.out.length + m.overdue.length + m.stale.length + m.answered.length;
     if (!n) return '';
     const hrs = ms => { const h = Math.round(ms / 36e5); return h < 48 ? `${h} h` : `${Math.round(h / 24)} days`; };
     const when = ms => new Date(ms).toLocaleString('en-GB', {weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
@@ -1417,8 +1422,9 @@
     const parts = [];
     if (m.out.length) parts.push(`<h3>Agents out</h3><ul class="p24-glance-list att-list">${m.out.map(a => `<li><b>${esc(a.name)}</b> <span class="muted">${a.back ? 'back ' + esc(when(a.back)) : 'no return time'} · ${esc(a.why)}</span></li>`).join('')}</ul>`);
     if (m.overdue.length) parts.push(`<h3>Past their due time (${m.overdue.length})</h3><ul class="p24-glance-list att-list">${m.overdue.slice(0, 8).map(j => jobLine(j, `${hrs(m.now - Date.parse(j.due))} late · ${j.status === 'blocked' ? 'waiting' : 'queued'}`)).join('')}</ul>`);
+    if (m.answered.length) parts.push(`<h3>Blocked on Ben, but his OK is in (${m.answered.length})</h3><ul class="p24-glance-list att-list">${m.answered.slice(0, 8).map(j => jobLine(j, 'nothing left for Ben: the Chief closes or reopens it')).join('')}</ul>`);
     if (m.stale.length) parts.push(`<h3>Waiting more than 3 days (${m.stale.length})</h3><ul class="p24-glance-list att-list">${m.stale.slice(0, 8).map(j => jobLine(j, `waiting ${hrs(m.now - Date.parse(j.created_at))}`)).join('')}</ul>`);
-    const bits = [m.overdue.length ? `${m.overdue.length} late` : '', m.stale.length ? `${m.stale.length} waiting 3+ days` : '', m.out.length ? `${m.out.length} agent${m.out.length === 1 ? '' : 's'} out` : ''].filter(Boolean).join(' · ');
+    const bits = [m.answered.length ? `${m.answered.length} answered by Ben, still held` : '', m.overdue.length ? `${m.overdue.length} late` : '', m.stale.length ? `${m.stale.length} waiting 3+ days` : '', m.out.length ? `${m.out.length} agent${m.out.length === 1 ? '' : 's'} out` : ''].filter(Boolean).join(' · ');
     return `<details class="overview-attention overview-stuck" aria-label="Stuck">
       <summary><span class="att-icon" aria-hidden="true"></span><span class="att-copy"><b>Stuck</b><span>${esc(bits)}</span></span><span class="att-chev" aria-hidden="true">›</span></summary>
       <div class="stuck-body">${parts.join('')}</div>
