@@ -81,7 +81,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4273 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4274 | mini | open | – | – | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
+| J4274 | mini | claimed | gemini | 2026-12-01T13:36Z | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
 | J4275 | mini | blocked | claudecode | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
 | J4276 | any | blocked | gemini | – | chief · Independent Chief review of J4089 PR #1512 (Learning 40 / Rules 16 & 31 readout and Mars anomaly quarantine) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1512 |
 | J4281 | mini | blocked | claudecode | – | 015 thumbs · thumb · WW2 015 Higgins Boat (December tentpole): three scored thumbnail concepts and a strict first-30-seconds check |  |
