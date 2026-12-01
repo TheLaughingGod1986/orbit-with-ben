@@ -383005,9 +383005,14 @@
           "at": "2026-12-01T14:56Z",
           "by": "relay",
           "what": "condition verification queued: J4311"
+        },
+        {
+          "at": "2026-12-01T15:25Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-01T21:30:00Z"
         }
       ],
-      "remaining_action": "Publish completed diagnostic evidence through Claude Code",
+      "remaining_action": "Elected Chief: release J4126 hold and mark done (merge or keep draft PR #1468)",
       "kind": "assembly",
       "plain": "Find why one checked frame in the apple Short does not match its source",
       "progress": {
@@ -383027,12 +383032,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4242 (Claude Code, 30 Nov 22:5xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release on thread or queue yet (elected Chief: Gemini).",
-        "check_at": "2026-12-01T15:56:25+00:00",
-        "last_recheck": "J4242",
-        "checked_at": "2026-11-30T22:49:19+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4311"
+        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4311 (macbook, 1 Dec 15:2xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged (unchanged since 29 Nov 19:51Z), J4129 Chief decision done (downstream J4141/J3871/J3872/J4255-J4257 done); no Chief release on thread #1353, HOS #180, or queue yet (elected Chief: Codex; Claude out until 17:50Z).",
+        "check_at": "2026-12-01T21:30:00Z",
+        "last_recheck": "J4311",
+        "checked_at": "2026-12-01T15:25:57+00:00",
+        "checked_by": "macbook"
       }
     },
     {
