@@ -38,7 +38,7 @@ Fill each column on its date. Views: that day's `05_Analytics/owb/snapshots/<dat
 
 ## Which prepared film goes first
 
-Prepared in J3219 (`jobs/reviews/J3219/`) and follow-up `J3251`: the search-led January every-X draft script (`J3251`, choosing the weakest top-10 gap from `'space mysteries'` 134k/43, `'milky way'` 96k/38 and `'andromeda galaxy'` 55k/37 per Claude's 20 Nov 11:11Z ruling and J3222 steps 2–4; `082 Every Type of Star` was dropped at 6.7k/mo), the Journey 2 outline (*From the Moon to Pluto*, `JOURNEY_AND_SLEEP_2_OUTLINES.md`) and the Sleep 2 outline (*From Titan to the Last Star*, `JOURNEY_AND_SLEEP_2_OUTLINES.md`). Nothing is voiced, built or scheduled before its own format's result.
+Prepared in J3219 (`jobs/reviews/J3219/`) and completed in `J3251`: the winning January search-led every-X draft **`Space Mysteries Explained in 10 Minutes (6 Cosmic Puzzles)`** (`jobs/reviews/J3219/SPACE_MYSTERIES_DRAFT_SCRIPT_v01.md`, `SPACE_MYSTERIES_SOURCES_v01.md`, `SPACE_MYSTERIES_PACKAGING_BRIEF_v01.md`; ranked #1 in `jobs/reviews/J3219/SEARCH_LED_PICK_2027-01.md` from `'space mysteries'` 134k/43 with a 6/10 top-10 gap, 745-sub video at #1, and `Boring Space` 118.6× breakout, ahead of `'milky way'` 96k/38 and `'andromeda galaxy'` 55k/37; `082 Every Type of Star` dropped at 6.7k/mo), the Journey 2 outline (*From the Moon to Pluto*, `JOURNEY_AND_SLEEP_2_OUTLINES.md`) and the Sleep 2 outline (*From Titan to the Last Star*, `JOURNEY_AND_SLEEP_2_OUTLINES.md`). Nothing is voiced, built or scheduled before its own format's result.
 
 **January Style Test (Ben OK, 20 Nov 2026).** Whichever format wins on 22, 26 or 30 Dec, its first January film (Sun 10 Jan 2027, 18:00 London) is built in the **July illustrated style** — the bold explainer look of Orbit 001 (`02_Video-Projects/001_Will-We-Ever-Meet-Aliens`: illustrated, animated art, the Orbit mascot on screen in-film, and an on-screen timestamp; see its `production-status.md` and v06/v07 masters; thumbnails still obey the no-Orbit rule). It is scored on the same 14-day bars (500+ keep style, 230–499 one more film, under 230 drop).
 
@@ -46,10 +46,10 @@ Prepared in J3219 (`jobs/reviews/J3219/`) and follow-up `J3251`: the search-led 
 |---|---|---|---|
 | **Journey** (22 Dec) | Build Journey 2 at once. It needs no new voice, so it is the quickest of the three to finish | Build Journey 2 as the "one more", then decide on both | Journey 2 stays an outline |
 | **Sleep** (26 Dec) | Build Sleep 2 at once (no new voice) | Build Sleep 2 as the "one more" | Sleep 2 stays an outline |
-| **Every-X** (30 Dec) | Lock the `J3251` search-led draft script and start voice and picture (first January film in the July illustrated style). Further January topics come from the weekly search-led research (`J3222`) | Make the prepared search-led film as the "one more" (in the July illustrated style) | The draft stays a draft |
+| **Every-X** (30 Dec) | Lock `jobs/reviews/J3219/SPACE_MYSTERIES_DRAFT_SCRIPT_v01.md` (*Space Mysteries Explained in 10 Minutes (6 Cosmic Puzzles)*) and start voice and picture (first January film in the July illustrated style). Further January topics come from the weekly search-led research (`J3222`, runner-up *Milky Way Galaxy Explained in 10 Minutes*) | Make `SPACE_MYSTERIES_DRAFT_SCRIPT_v01.md` as the "one more" (in the July illustrated style) | The draft stays a draft |
 | **January Style Test** (24 Jan 2027) | Keep the July illustrated style for Orbit longs | Make one more film in the illustrated style, then decide on both | Drop the illustrated style |
 
-**If more than one format passes.** Build in the order the results arrive (Journey, then sleep, then every-X), because the first two need no new voice and can be ready soonest. The search-led every-X draft (`J3251`) is already written, so its voice and picture start on 30 Dec without waiting for them. Journey 2 and Sleep 2 share three films (Titan, Uranus, Pluto): build the first to pass as outlined and swap one shared film out of the second.
+**If more than one format passes.** Build in the order the results arrive (Journey, then sleep, then every-X), because the first two need no new voice and can be ready soonest. The search-led every-X draft (`jobs/reviews/J3219/SPACE_MYSTERIES_DRAFT_SCRIPT_v01.md`, *Space Mysteries Explained in 10 Minutes (6 Cosmic Puzzles)*) is already written, sourced and packaged, so its voice and picture start on 30 Dec without waiting for them. Journey 2 and Sleep 2 share three films (Titan, Uranus, Pluto): build the first to pass as outlined and swap one shared film out of the second.
 
 **All three under 230 (hard branch, Ben/Claude 20 Nov 2026).** If none of the three December format tests reaches 230 views in 14 days:
 1. **No new Orbit long is made except the January style-test film**, built using the **best-scoring December format** as Orbit's last long-form test (scored on the same 500 / 230–499 / <230 bars on 24 Jan 2027).
@@ -71,3 +71,37 @@ On each date the Chief sends one line, in this shape:
 ## Shorts supply (rule 34, item 5)
 
 At each readout, also check how many approved Short cuts are left against 4 a week. If they will run out before the next readout, tell Ben the date they run out.
+
+## December experiments E2 and E3 (Acting Chief `gemini`, `J4274`, 1 Dec 2026 · registered `J4286`)
+
+Approved from the November monthly improvement review (`J4269`). Both add to the bars and branches above and change none of them. **Baseline:** the private `J4269` report on the NAS (`/Volumes/data/studio-live/scratch/J4269/OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`); its November numbers and findings stay private and are not copied into this repo, a PR or the thread (`docs/MONTHLY_CHANNEL_REVIEW.md`).
+
+### E2. `OWB-2026-12-E2`: pre-UAT moving-video and audio watch (`LEARNINGS.md` rule 45)
+
+**Scope.** Two unrendered longs only: `064` (before Ben's watch) and the `10 Jan 2027` style-test long. No rework of approved or scheduled longs (`031`, `029`, `J01`, `033`, Sleep, `034`).
+
+**Change.** Before the UAT handoff, a reviewer with demonstrated `audio_input,moving_video_input` capability watches and listens to `0:00–2:00` and the final 40 s. The handoff is blocked on any of:
+- (a) floating dark-edged starfield inset boxes, or greyscale/monochrome archival stills, in `0:00–2:00`. The approved full-bleed July illustrated art style on the `10 Jan 2027` film is explicitly kept;
+- (b) a still or diagram asset repeated within `0:00–2:00`;
+- (c) a closing spoken handoff with no matching public target video or playlist and no queued publish-day Studio link job.
+
+**Targets** (unsuppressed YouTube Analytics curves, `≥20` views): retention at `0:30` `≥50%` and 7-day average % viewed `≥25%`, read beside click rate.
+
+**Reviews:** `2026-12-30` (`064`) and `2027-01-24` (`10 Jan` long).
+
+**Stop or revise** if 2 compliant longs with `≥50` views fall under 40% at `0:30` or under 18% average viewed.
+
+### E3. `OWB-2026-12-E3`: busy lane, search and clean readouts (operational note, `LEARNINGS.md` rule 46)
+
+**What it does.** Puts three existing rules into practice for December and January:
+- Ben's 30 Nov busy-lane check (`studio/RULES.md`, Topic pick) at 7 days and 48 hours before air on every unaired December long;
+- the rule 37 weekly search research (`J3231` / `J3222`);
+- clean `22 / 26 / 30 Dec` readouts on this sheet, without touching any running `THUMB_LEDGER` test.
+
+**Targets.**
+- At least 1 of the 3 December format tests meets the rule 34 keep bar: `≥500` views in 14 days, with `≥1,300` impressions and `≥2.5%` click rate read beside it.
+- The first 2 January search-led longs reach a median of `≥500` impressions in 14 days, `≥3.0%` click rate and `≥20%` average viewed.
+
+**Reviews:** `2026-12-30`, then `2027-01-24` and `2027-02-14`.
+
+**Stop condition:** the locked hard branch above (*All three under 230*).

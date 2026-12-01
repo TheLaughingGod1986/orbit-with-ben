@@ -166,8 +166,8 @@ The contract is an object with exactly these fields (all paths refer to actual r
 
 ```json
 {
-  "version": 1, "format": "short", "cut": 7, "duration": 24.2,
-  "last_vo_word": 23.2,
+  "version": 1, "format": "short", "cut": 7, "duration": 17.2,
+  "last_vo_word": 16.2,
   "prescription": {"path": "/path/to/approved_build_rule.md", "sha256": "..."},
   "words": {"path": "/path/to/aligned_words.json", "sha256": "..."},
   "vo": {"path": "/path/to/locked_vo.mp3", "sha256": "..."},
@@ -177,11 +177,40 @@ The contract is an object with exactly these fields (all paths refer to actual r
 }
 ```
 
-The example is a schema illustration, not an approved HOS006 crop. `cut` is the zero-based final index; only that row has `role: "prescribed_terminal_loop"`. Renaming a row does not qualify it. Multiple/nonterminal roles, unexpected/missing declaration fields, nonfinite numbers and missing/hash-mismatched evidence fail closed. The complete contiguous timeline must start at zero and last 22–27 seconds. The return is positive, at most one second, and starts at or after the recorded final VO word; it contains no spoken line. The word file is `{ "vo_sha256": "...", "words": [{ "end": 23.2 }] }`, with all aligned word ends in order; its final end must equal `last_vo_word`. The source hashes and interval are checked against actual bytes and ffprobe duration, with source endpoint frames decoded. The prescription is a retained reviewed build instruction, not an agent's boolean claim of approval; the reviewer still checks its authority and the alignment's accuracy.
+The example is a schema illustration, not an approved HOS006 crop. `cut` is the zero-based final index; only that row has `role: "prescribed_terminal_loop"`. Renaming a row does not qualify it. Multiple/nonterminal roles, unexpected/missing declaration fields, nonfinite numbers and missing/hash-mismatched evidence fail closed. The complete contiguous timeline must start at zero and last within this channel’s `gate_shorts_open.py DUR_BAND` (the single duration authority). The return is positive, at most one second, and starts at or after the recorded final VO word; it contains no spoken line. The word file is `{ "vo_sha256": "...", "words": [{ "end": 16.2 }] }`, with all aligned word ends in order; its final end must equal `last_vo_word`. The source hashes and interval are checked against actual bytes and ffprobe duration, with source endpoint frames decoded. The prescription is a retained reviewed build instruction, not an agent's boolean claim of approval; the reviewer still checks its authority and the alignment's accuracy.
 
-Opening and tail must reference the same actual video source and have identical explicit `framing`, containing only `offset`, `crop: [x,y,width,height]`, and `output: [width,height]`. Both offsets equal `source_in`; `source_out - source_in` equals the tail duration. Crop bounds must fit the actual source and output is 9:16. Other transforms/speed changes need a separately reviewed contract; do not disguise footage with path aliases, copies or re-encodes. In opt-in checks, path aliases and byte-identical copies share a reuse identity. Every row, including body rows, must resolve to readable regular-file bytes; absent files, broken links, directories and unreadable files produce non-waivable failures. Explicit footage rows require finite nonnegative source offsets. Missing or invalid offsets cannot downgrade adjacent footage to still handling or suppress within-run replay checks (J2180 FIX, 5 Nov 2026).
+Opening and tail must reference the same actual video source and have explicit `framing`, containing only `offset`, `crop: [x,y,width,height]`, and `output: [width,height]`; crop and output match between the two rows. The tail offset equals `source_in`; `source_out - source_in` equals the tail duration. Its source window must not overlap the opening, and `source_out` must equal the opening offset: this is native pre-roll ending at frame zero (J3874/J3965). Only this validated final row is exempt from SAME_STRETCH against the opening; any body repeat still fails. Crop bounds must fit the actual source and output is 9:16. Other transforms/speed changes need a separately reviewed contract; do not disguise footage with path aliases, copies or re-encodes. In opt-in checks, path aliases and byte-identical copies share a reuse identity. Every row, including body rows, must resolve to readable regular-file bytes; absent files, broken links, directories and unreadable files produce non-waivable failures. Explicit footage rows require finite nonnegative source offsets. Missing or invalid offsets cannot downgrade adjacent footage to still handling or suppress within-run replay checks (J2180 FIX, 5 Nov 2026).
 
-Source-only checks report **PREFLIGHT** (exit 2) if otherwise clean, preserving any body FAIL and explicitly listing pending rendered/pixel and perceptual checks. They never claim rendered-loop PASS. With the final video, the checker verifies dimensions/duration and compares actual opening/tail samples to the cropped source at the start and last source-frame time of the return (96×170 luma, mean absolute error at most 8). The same source interval is intentionally replayed; this does **not** assert the final frame equals frame zero or that motion is seamless. All rendered pixel checks still run; moving/phone and audio review remains required under the studio's current review/UAT rules. A sampled match, metadata or generated output is not KEEP. Rendered overlays that prevent this conservative correspondence check need a separately reviewed approach, not a waiver.
+Source-only checks report **PREFLIGHT** (exit 2) if otherwise clean, preserving any body FAIL and explicitly listing pending rendered/pixel and perceptual checks. They never claim rendered-loop PASS. With the final video, the checker verifies dimensions/duration and compares actual opening and tail samples against their respective cropped source windows at the first and last source-frame times (96×170 luma, mean absolute error at most 8). The pre-roll ends where the opening starts; this does **not** assert the final frame equals frame zero or that motion is seamless. All rendered pixel checks still run; moving/phone and audio review remains required under the studio's current review/UAT rules. A sampled match, metadata or generated output is not KEEP. Rendered overlays that prevent this conservative correspondence check need a separately reviewed approach, not a waiver.
+
+#### Version 2: explicit scale-before-crop (J3972 implementation of J3969)
+
+Version 1 remains the integer source-crop contract above. Version 2 keeps every top-level field and evidence/timeline/reuse protection, changing only `version` to `2` and `framing` to this strictly allowlisted recipe:
+
+```json
+{
+  "operations": [
+    {"op": "scale", "width": 3008, "height": 1692, "interpolation": "lanczos"},
+    {"op": "crop", "x": 1028, "y": 0, "width": 952, "height": 1692},
+    {"op": "setsar", "num": 1, "den": 1},
+    {"op": "fps", "num": 30, "den": 1}
+  ],
+  "output": [952, 1692],
+  "portrait_width": "nearest_even"
+}
+```
+
+Each opening/return row has that same framing plus its explicit `offset`. Operation order, values and types must match exactly. All four operations and every shown field are required; extra fields/operations, filter strings, flips, speed changes, boolean/noninteger pixel or rational parameters, and implicit defaults are rejected. Source pixels must probe square. Scale dimensions must be positive, uniform against the actual probed source, and at most 2.35 times its dimensions. The integer crop must fit the scaled plane; positive even output dimensions must equal the crop dimensions. The only interpolation is Lanczos, SAR is exactly 1:1, and fps is an explicit positive integer numerator/denominator. The rendered fps and SAR must match.
+
+`portrait_width: "exact"` requires exact 9:16. `"nearest_even"` fixes the even output height and requires the nearest even integer to `height * 9/16`, with exact halfway ties choosing the larger even width. Integer formula: `width = 2 * floor((9 * height + 16) / 32)`. Error may not exceed one pixel; there is no percentage tolerance. Thus height 1692 requires width 952, and rejects 950 or 954. The example faithfully represents `scale=3008:1692:flags=lanczos,crop=952:1692:1028:0,setsar=1/1,fps=30/1` for a 1280×720 source; it does not approve production media.
+
+Correspondence reconstruction applies the declared operations in order before the existing 96×170 luma comparison, retaining MAE ≤8. It never substitutes a rounded inverse source crop. Hashes, native pre-roll adjacency, last-word clearance, ≤1-second return, complete timeline, body-repeat failures and all other gates remain required. Source-only output remains PREFLIGHT; correspondence does not establish seamless motion, media KEEP, UAT or upload approval.
+
+#### Version 3: explicit absent source SAR/DAR (J4122, 29 Nov 2026; J4110 implementation scope)
+
+Version 3 retains the version-2 recipe and limits, adding exactly `"source_sar_policy": "absent_sar_and_dar_pixel_array"` to `framing` in the declaration and both opening/return rows. The policy must be present and identical, with strict matching types. It is accepted only when the actual source probe has neither `sample_aspect_ratio` nor `display_aspect_ratio` keys. Present values, including null, empty, booleans, numbers, sentinel strings, explicit square or non-square values, are outside this opt-in policy. Explicit square sources keep version 2. No truthiness fallback or inferred source SAR is allowed.
+
+The ordered scale, crop, setsar=1/1 and fps filters operate on decoded source pixels without changing source metadata or adding a filter. The receipt records the actual source pixel-metadata fields verbatim (an empty mapping means both absent), with the policy separately. Rendered output still requires explicit SAR 1:1 and matching fps, dimensions and duration. All original limits, hashes, sample positions and MAE <=8 remain. Failed correspondence retains every sample error. This schema authorises neither a media change nor film approval: independent paired-code review and exact unchanged-file correspondence precede any fresh complete gate run.
 
 ### Missing footage fallback (Ben, 3 Nov 2026)
 
@@ -288,7 +317,7 @@ Ben, 11 Oct 2026 22:17, sent Astrum's *What Is It Like on the Surface of a Black
 - **Crossfades** of 0.5–1.5 s between scenes, where the move suits (a change of place or time, an awe section). Hard cuts elsewhere; they're not required on every cut. A crossfade never stretches a shot past the 4 s hold or the 4–6 s picture change, and chapter cards keep their ~0.4 s xfade.
 - **Fine film grain** over dark space backgrounds, to stop banding (for example ffmpeg `noise=alls=4:allf=t` before the final encode). It must not trip polish_gate's noise check, and it never rescues a near-black or empty frame.
 - **Depth-of-field blur** for scale where it helps (soft foreground debris, a sharp far body). It's never on the subject the line names, and never heavy.
-- **Corner credit labels** ("CGI", "NASA", "NASA/JPL", "ESO", "Artist's impression") on CGI, agency or artist's-concept picture. They sit bottom-left in small type (about 2.5–3% of frame height), off the subject and clear of the subscribe cue. They're the one exception to the large-type label rule (credit lines stay small), and they don't count as a *Teach on screen* overlay. Shorts carry none.
+- **Corner credit labels** ("CGI", "NASA", "NASA/JPL", "ESO", "Artist's impression") on CGI, agency or artist's-concept picture. They sit bottom-left in small type (about 2.5–3% of frame height), off the subject and clear of the subscribe cue. They're the one exception to the large-type label rule (credit lines stay small), and they don't count as a *Teach on screen* overlay. Shorts carry none. **One-off exception (Codex acting Chief, 28 Nov 2026, J4012):** the Geminids dated Short may carry the full readable `ESO/Gianluca Lombardi (glphoto.it)` credit throughout each ESO segment, clear of captions, meteors and interface controls. ESO explicitly rejects description-only YouTube credit (https://www.eso.org/public/copyright/). Description source/licence links and modification disclosure are also required. If the full credit cannot fit legibly, use other cleared footage. This grants no footage KEEP or production PASS; see `jobs/reviews/J4012/REVIEW.md`.
 
 **Review gate.** Chief adds six items to the frame review and stills check, each scored PASS or FAIL in the pack's review note:
 1. **SFX:** `sfx_kit.py level` PASSes, and the rumbles, whooshes and ticks sit on shots that call for them.

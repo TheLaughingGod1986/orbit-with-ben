@@ -1,0 +1,46 @@
+{
+  "job": "J4306",
+  "film": "OWB:032",
+  "cut": "032_short_flying_28x_v03",
+  "reviewed_at": "2026-12-01T15:56Z",
+  "reviewer": "gemini",
+  "role": "elected acting Chief",
+  "method": "direct native read_file ingestion of NAS MP4 video+audio, full-resolution proof sheets, and extracted full-res frames at 3.5s, 6.3s, 7.5s, 10.0s, 13.8s, 16.5s, 19.6s, 22.9s, and 25.2s",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/06_Final-Exports/032_short_flying_28x_v03.mp4",
+  "master_sha256": "8acb5814acaf880adaa36a0e67cff9771b91e196a76d67047d9f02273473ff27",
+  "frame0_sha256": "8038ae5d6b29b8b45493d88ff8860e9f591613d51057ac965fabc571caee8996",
+  "cover_sha256": "74f029610a414ae2798f0f11a3a41d812e07598245b206291a636d4377b0fe59",
+  "duration_s": 25.7,
+  "audio_verdict": "PASS",
+  "audio_notes": "All 61 spoken words heard clearly across locked 032 VO sentences s68-s71. Clean 0.09-0.11s onset, clean 0.18s joins, no clipped or stumbled syllables, steady mix (VO -16.6 LUFS, bed -35.1 LUFS, SFX -38.6 LUFS, 7 hits, AAC -14.0 LUFS / -2.2 dBTP), calm ~70.6 BPM own-film bed (titan_score_bed_v01.mp3), clean 1.05s tail gap.",
+  "visual_verdict": "FIX",
+  "passing_elements": [
+    "S01_open, frame0.jpg, and cover.jpg full-bleed Dragonfly on dunes, crisp and legible at 168 px",
+    "Exact live parent long title 'What Would Happen If You Landed on Titan? (Seas of Liquid Gas)' (T3cBBss1F60) at 9.0-14.0s and end card 24.7-25.7s",
+    "S04_rotor, S05_lift, S06_weight, S08_sum, S09_gauge_28x (~28x rough sum; benign polish_gate low-edge-density warn 0.0419 < 0.0455), and S10_loop",
+    "7/7 machine gates PASS (gate_shorts_open, thumb_preview x2, sfx_kit level, music_gate, polish_gate, picture_qa)"
+  ],
+  "visual_defects": [
+    {
+      "id": "F1_caption_over_gravity_bar",
+      "window_s": "5.91-8.27",
+      "severity": "hard_fail",
+      "detail": "In S03_gauge_air_gravity (render_lift_gauge), Titan gravity bar sits at y=1308..1348 while burned captions draw at BAND_Y1+42=1306. Full-res frames at 6.3s ('AND GRAVITY ONLY') and 7.5s ('ABOUT ONE-SEVENTH AS') show captions colliding directly across the yellow/outlined gravity bar."
+    },
+    {
+      "id": "F2_s02_pia21434_starfield_wedges",
+      "window_s": "2.77-4.33",
+      "severity": "hard_fail",
+      "detail": "S02_air uses Cassini VIMS seas mosaic PIA21434.jpg (wrong subject for Titan's dense air) with a visible inner square stitch and two sharp straight diagonal borders where star_dark=True fills the top-left and bottom-right corners with bright blue starfield wedges."
+    },
+    {
+      "id": "F3_s07_offcenter_skid_framing",
+      "window_s": "14.90-18.07",
+      "severity": "framing_fix",
+      "detail": "S07_ratio crops SVS20311_DF_Open_1080.mp4 at offset=18.50, x0=200..360, leaving ~95% empty dunes with one awkwardly half-sliced landing skid poking in at the far-left edge above the '4x AIR · 1/7 WEIGHT' teach pill."
+    }
+  ],
+  "overall_ruling": "FIX",
+  "followup_job": "J4315",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final loop feel remains Ben's watch once v04 passes Chief review."
+}

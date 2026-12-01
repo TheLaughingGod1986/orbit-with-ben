@@ -2,9 +2,13 @@
 
 Command-line tools for **Orbit With Ben**. There is no web app and no database: the hosted ops app (Vercel project `orbit-content-ops`, Neon Postgres) was retired on 27 Sep 2026 and lives in `_archive/07_Content-Ops/`.
 
-## Vercel / `/go` door (do not auto-deploy)
+## Vercel / `/go` door: offline, retired (29 Nov 2026)
 
-The live affiliate door is still **https://orbit-content-ops.vercel.app/go** (Vercel project `orbit-content-ops`, root `07_Content-Ops`, Amazon tag `orbitgo-21` in Vercel env only). Git must **not** create deployments for this project: every push used to open a CANCELED Ignored Build Step deploy, and those **count** toward the Hobby `api-deployments-free-per-day` (100/day) quota.
+**The door is offline.** Vercel blocked Ben's team ("exceeded our fair use limits"), and nothing has deployed there since 12 Nov 2026. `https://orbit-content-ops.vercel.app/go` and every `/go/{slug}` answer **402**. No live Orbit long's description carries a `/go/` link: all 19 were checked on 29 Nov 2026. Affiliate links stay paused (`00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` §11). When Ben wants them back, use direct Amazon Associates links in the description. Don't rebuild the redirect. The Chief's recommendation, which Ben OK'd on 29 Nov 2026: move to Cloudflare only what is still used. The board and oppti.dev are already there.
+
+The text below is history. Don't redeploy this project or ask Ben to unblock Vercel for it.
+
+The door was **https://orbit-content-ops.vercel.app/go** (Vercel project `orbit-content-ops`, root `07_Content-Ops`, Amazon tag `orbitgo-21` in Vercel env only). Git must **not** create deployments for this project: every push used to open a CANCELED Ignored Build Step deploy, and those **count** toward the Hobby `api-deployments-free-per-day` (100/day) quota.
 
 - Project: Git Hub `createDeployments` is **disabled**, and `vercel.json` has `"git": { "deploymentEnabled": false }`.
 - `ignoreCommand` / `scripts/vercel-ignore-build.sh` stays as a backstop if git deploys are ever re-enabled.
