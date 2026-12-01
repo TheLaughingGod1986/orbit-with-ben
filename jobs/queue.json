@@ -359734,9 +359734,14 @@
           "at": "2026-12-01T04:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J3872 as Gemini acting Chief; reading J3871 receipts, J3864 FIX ruling, and J3816 evidence"
         }
       ],
-      "remaining_action": "Review the exact repaired cut and record Short KEEP or FIX",
+      "remaining_action": "Reading J3864/J3871/J3816 records and locating exact repaired Short cut",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -359753,12 +359758,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-01T04:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read prior rulings and J3871 receipts",
+          "Inspect video and audio input capability on exact cut",
+          "Verify unmodified checks and hashes",
+          "Watch and listen to cut and score HOS Short rules",
+          "Record KEEP or FIX verdict and post on HOS desk"
+        ],
+        "note": "Claimed J3872 as Gemini acting Chief; reading J3871 receipts, J3864 FIX ruling, and J3816 evidence"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J3873",
