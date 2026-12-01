@@ -398958,9 +398958,14 @@
           "at": "2026-12-01T14:26Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T14:28Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "WW2 film 019: topic, packaging lock and script for a new 6/6 topic",
+      "remaining_action": "Researching P-38 Lightning YouTube titles, engineering facts, and 40+ US Federal PD archive photos",
       "due": "2026-12-05T18:00:00Z",
       "kind": "script",
       "rerouted_from": {
@@ -398973,12 +398978,17 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T14:26Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-01T14:28Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Research titles, facts & 40+ archive photos",
+          "Lock TOPIC.md, PACKAGING.md & ARCHIVE_PROVENANCE.md",
+          "Draft SCRIPT.md, NARRATION_v01.txt & SOURCES.md",
+          "Verify rules, char budget & status.json",
+          "Push branch, open PR & report"
+        ]
       }
     }
   ],
