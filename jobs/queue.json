@@ -394638,13 +394638,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T06:02Z",
-      "eta": "2026-12-01T06:47Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T05:59Z",
-      "result": "",
+      "result": "Non-producer QA: recommend KEEP / Short PASS for J4258 s05 v01 (541fb994). 27/27 NAS parity, 4/6 gates re-run identical, 2 logs read PASS, PR #863 clean (25 files, 0 media, CI green), 0 hard defects; Chief ruling flagged on OPEN (spoken 'Franklin' at 2.57 s, caption carries subject+surprise at frame 0) and 4.8 s title hold. Stills only, no audio/motion input. HOS desk #7302478771.",
       "history": [
         {
           "at": "2026-12-01T05:59Z",
@@ -394675,6 +394675,11 @@
           "at": "2026-12-01T06:04Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Independently re-ran 4 of 6 unmodified gates on NAS master/stems, identical results: open PASS (0/17, 0/33 padded), sfx level PASS (-19.4/-34.9 LUFS, 1 hit), vo_check PASS (165 wpm, -22.5 dB), music PASS (66.7 BPM). picture_qa/polish logs read: PASS 0/6 fail (WARNs: 2.35x upscale; bells_3 low detail)"
+        },
+        {
+          "at": "2026-12-01T06:06Z",
+          "by": "claudecode",
+          "what": "done: Non-producer QA: recommend KEEP / Short PASS for J4258 s05 v01 (541fb994). 27/27 NAS parity, 4/6 gates re-run identical, 2 logs read PASS, PR #863 clean (25 files, 0 media, CI green), 0 hard defects; Chief ruling flagged on OPEN (spoken 'Franklin' at 2.57 s, caption carries subject+surprise at frame 0) and 4.8 s title hold. Stills only, no audio/motion input. HOS desk #7302478771."
         }
       ],
       "remaining_action": "Inspect PR diff, contact sheets, score house rules",
@@ -394698,7 +394703,8 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "done_ref": "7302478771"
     }
   ],
   "focus": [
