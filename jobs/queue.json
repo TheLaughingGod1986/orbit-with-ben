@@ -394739,20 +394739,33 @@
           "at": "2026-12-01T06:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T06:43Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4260 for RqYjADxvJy8 (WW2:003); daily analytics-snapshot.sh currently running"
         }
       ],
-      "remaining_action": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first two days",
+      "remaining_action": "Wait for 06:40 daily API snapshot and verify configured Studio browser channel UCu94mInMFosxu3W0H6jlI6Q",
       "due": "2026-11-30T17:00:16Z",
       "kind": "studio",
       "plain": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first two days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T06:41Z",
+        "of": 4,
+        "at": "2026-12-01T06:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify API snapshot and Studio channel",
+          "Collect 48h Studio reach, viewers and Test & Compare",
+          "Import dated read and commit from clean worktree",
+          "Post thread report and close job"
+        ],
+        "note": "Claimed J4260 for RqYjADxvJy8 (WW2:003); daily analytics-snapshot.sh currently running"
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J4261",
