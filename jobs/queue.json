@@ -403459,15 +403459,20 @@
           "at": "2026-12-01T22:07Z",
           "by": "gemini",
           "what": "step 3 of 5 done: First build passed gate_shorts_open, sfx, music, dark, ocr, cover (113.3 sat, 1% black); fixed 3 polish_gate/picture_qa items (s02 -> PIA24542_full, s07/s08 pure-centre zoom, removed wind streaks over Mars on g0)"
+        },
+        {
+          "at": "2026-12-01T22:11Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: All 7 gates + cover PASS; verified NAS archive/staging SHA-256; PR #1568 opened; report posted on #99"
         }
       ],
-      "remaining_action": "Re-running Short render and 7-gate suite after fixing s02 split seam, s07/s08 pure-centre zooms, and clean g0 Mars open",
+      "remaining_action": "Parked for independent non-producer Chief Short PASS",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-01T22:07Z",
+        "at": "2026-12-01T22:11Z",
         "by": "gemini",
         "plan": [
           "Select 064 Mars stretch & inspect assets",
@@ -403476,7 +403481,7 @@
           "Run all 7 gates, contact sheets & native QA",
           "Archive to NAS, open PR & post #99"
         ],
-        "note": "First build passed gate_shorts_open, sfx, music, dark, ocr, cover (113.3 sat, 1% black); fixed 3 polish_gate/picture_qa "
+        "note": "All 7 gates + cover PASS; verified NAS archive/staging SHA-256; PR #1568 opened; report posted on #99"
       },
       "taskKeys": [
         "OWB:064"
