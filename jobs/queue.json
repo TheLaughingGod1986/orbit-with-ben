@@ -1,5 +1,5 @@
 {
-  "next_id": 4284,
+  "next_id": 4285,
   "jobs": [
     {
       "id": "J0001",
@@ -397111,6 +397111,37 @@
         }
       ],
       "remaining_action": "Wait until 4 Dec 09:00Z, then append private Nov 1-30 YTA addendum on NAS",
+      "due": "2026-12-05T18:00:00Z",
+      "kind": "review",
+      "plain": "Reconcile settled Nov 1-30 OWB YouTube Analytics on Mini into private NAS report",
+      "mini_only": true
+    },
+    {
+      "id": "J4284",
+      "title": "OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED URG-OWB-NOV-1 in J4274 (Orbit With Ben 2026-11 monthly improvement review, J4269, docs/MONTHLY_CHANNEL_REVIEW.md).\n\nPRIVACY HOLD (J1642/J0985, docs/MONTHLY_CHANNEL_REVIEW.md): Analytics stay strictly private. Write all output ONLY to the shared NAS private handoff folder `/Volumes/data/studio-live/scratch/J4269/`. NEVER commit metrics, YTA outputs, or derived findings to git, PRs, or public thread posts.\n\nScope (read-only on Mini after 2026-12-04T09:00:00Z, £0 spend, zero YouTube writes):\n0. TIMING GUARD: If claimed before `2026-12-04T09:00:00Z`, do NOT query YTA early; immediately place this job on a typed date wait (`python3 scripts/jobs.py wait <THIS_JOB_ID> --agent <you> --type date --release-at-time --check-at 2026-12-04T09:00:00Z --condition \"Wait for YTA 2-day settlement of 2026-11-29 and 2026-11-30\" --git`) and stop.\n1. Using `07_Content-Ops/.env` (`YT_ANALYTICS_REFRESH_TOKEN_OWB`) on the Mini, run a read-only YouTube Analytics API query for Orbit With Ben covering the exact full calendar month `2026-11-01` through `2026-11-30` (once Nov 29-30 settle past YTA's 2-day lag):\n   - Channel daily and full-month totals (`2026-11-01..2026-11-30`): views, estimatedMinutesWatched, subscribersGained/Lost, likes, comments, shares; reconcile against the 28-day settled figures in `OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`.\n   - Per-video full-month watch minutes, view-weighted averageViewDuration, APV, and traffic source breakdown (`SHORTS`, `YT_SEARCH`, `SUBSCRIBER`, `RELATED_VIDEO`, `SHORTS_CONTENT_LINKS`, `END_SCREEN`, etc.), separated by Regular Longs, Compilations, and Shorts.\n   - November 2026 audience geography (`country` dimension: US, UK, CA, AU, IE, NZ share and top 10 countries).\n   - Check `iyvWYFP_ETA` full-month and 23 Nov anomaly status (cross-reference `J4089` without altering `J4089`'s quarantine, PR #1512, or any holds).\n2. Append a concise private reconciliation addendum section to `/Volumes/data/studio-live/scratch/J4269/OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`, save the raw JSON in `/Volumes/data/studio-live/scratch/J4269/`, and refresh `EVIDENCE_INDEX_2026-11.json` and `SHA256SUMS.txt` in that folder.\n3. Post a privacy-safe completion note on the studio thread (status, file paths, and SHA-256 hashes only — no metrics or derived findings).\n",
+      "ref": "J4274",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "If before 4 Dec 09:00Z set typed date wait; after 4 Dec 09:00Z append private Nov 1-30 YTA addendum on NAS",
       "due": "2026-12-05T18:00:00Z",
       "kind": "review",
       "plain": "Reconcile settled Nov 1-30 OWB YouTube Analytics on Mini into private NAS report",
