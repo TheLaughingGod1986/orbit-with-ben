@@ -383945,18 +383945,23 @@
           "at": "2026-12-01T00:35Z",
           "by": "gemini",
           "what": "step 3 of 4 done: All 6 gates exit 0 on exact v05 (f5b49520...) under merged HOS #834 v3 contract: picture PASS (0 fail, 6 warnings), open PASS, polish PASS, music PASS, sfx PASS, vo PASS; correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795]."
+        },
+        {
+          "at": "2026-12-01T00:40Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Synced updated receipts to NAS, pushed HOS PR #837 (1420f15b, 5/5 CI green), posted studio thread and HOS desk reports."
         }
       ],
-      "remaining_action": "Run repository checks, sync updated receipts to NAS, push PR #837, verify CI, and post thread/desk report",
+      "remaining_action": "Done: HOS PR #837 updated at 1420f15b with green CI, NAS receipts synced, and thread/desk posted",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-01T00:35Z",
+        "at": "2026-12-01T00:40Z",
         "by": "gemini",
         "plan": [
           "Inspect J4141 state, PR #837 & v05 hashes",
@@ -383964,7 +383969,7 @@
           "Rerun diagnose.py, correspondence & all gates on exact v05",
           "Sync NAS receipts, push PR #837, verify CI & post report"
         ],
-        "note": "All 6 gates exit 0 on exact v05 (f5b49520...) under merged HOS #834 v3 contract: picture PASS (0 fail, 6 warnings), open"
+        "note": "Synced updated receipts to NAS, pushed HOS PR #837 (1420f15b, 5/5 CI green), posted studio thread and HOS desk reports."
       }
     },
     {
