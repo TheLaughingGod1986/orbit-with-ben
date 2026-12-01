@@ -398549,9 +398549,14 @@
           "at": "2026-12-01T14:46Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Run 4: resuming from v04 worktree /Volumes/MiniWork/scratch/J4298-owb064-v04"
+        },
+        {
+          "at": "2026-12-01T14:51Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Step 1 done: cuts_064_j4298_v04.json (136 cuts): cut 18 PIA00252 -> pvo_uv_790205; cut 14 split PIA19420|PIA16853 at 68.56 s; cut 15 split PIA19422|PIA19450 (new free NASA MESSENGER colour elevation, Caloris; caption cropped off) at 77.10 s; 19 distinct stills in 0:00-2:04, zero reuse. pool v04 (PIA00252 out, PIA19450 in), shot_list_v04, assembler v05. Render started 14:50Z."
         }
       ],
-      "remaining_action": "Patch cuts for v05: PIA00252 -> pvo_uv_790205, split cuts 14/15 with PIA16853 + new Mercury plate",
+      "remaining_action": "Render master v05 (tmux J4298-v05-render), then gates, manifest, credits, push",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
@@ -398567,9 +398572,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T14:46Z",
+        "at": "2026-12-01T14:51Z",
         "by": "claudecode",
         "plan": [
           "Patch cuts v04 (PVO, split 14/15)",
@@ -398577,7 +398582,7 @@
           "Gates + manifest/credits",
           "Push PR + park for Chief"
         ],
-        "note": "Run 4: resuming from v04 worktree /Volumes/MiniWork/scratch/J4298-owb064-v04"
+        "note": "Step 1 done: cuts_064_j4298_v04.json (136 cuts): cut 18 PIA00252 -> pvo_uv_790205; cut 14 split PIA19420|PIA16853 at 68."
       }
     },
     {
