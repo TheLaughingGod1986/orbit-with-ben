@@ -1,5 +1,5 @@
 {
-  "next_id": 4287,
+  "next_id": 4288,
   "jobs": [
     {
       "id": "J0001",
@@ -397206,6 +397206,37 @@
       "due": "2026-12-04T18:00:00Z",
       "kind": "review",
       "plain": "Log approved December OWB experiment rules (E1, E2, E3) in tests and LEARNINGS"
+    },
+    {
+      "id": "J4287",
+      "title": "OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064)",
+      "needs": "cloud",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED OWB-2026-12-E3 busy-lane checks in J4274 under Ben's 30 Nov 2026 rule (`studio/RULES.md` \"Busy lane check\").\n\nScope (Claude cloud lane `--cloud-only` for vidIQ, read-only, £0 cash, budget `<=35` vidIQ credits within existing subscription, zero YouTube writes, never touch live videos or running `THUMB_LEDGER` tests):\n1. Run vidIQ YouTube search (English long videos `>4 min`, newest first, last 7 days) + check for any `100k+`-subscriber channel long on the topic in the last 7 days for OWB's unaired December longs:\n   - **Urgent 48h check:** `031` Earth's Magnetic Field (`G5uMANXHtNU`, airs `2026-12-02 18:00Z`)\n   - **7d check:** `J01` Journey film (`ileYnHpLLCU`, airs `2026-12-08 18:00Z`, Format Test 1)\n   - **Current-window baseline + follow-up timing:** `029` Betelgeuse (`6 Dec`), `033` Uranus (`oASsmqZfWU4`, `9 Dec`), `Sleep` (`13q4_EoLEN4`, `12 Dec`, Format Test 2), `034` Pluto (`13 Dec`), and `064` Every Planet (`16 Dec`, Format Test 3).\n2. Score each film per `studio/RULES.md`:\n   - **Green:** `<=3` English longs/day and no `100k+`-sub channel in last 7 days.\n   - **Amber:** `>3` up to `6`/day (verify `<5` videos used the same angle in last 14 days).\n   - **Red:** `>6`/day OR any `100k+`-sub channel long on the topic in last 7 days.\n3. Write the findings and exact 48h follow-up check schedule to `jobs/reviews/<THIS_JOB_ID>/DEC_BUSY_LANE_CHECK.md` in a clean worktree and open a PR for Chief review.\n4. Escalate any **Red** lane immediately to Chief for Private-slot review (moving a locked December format test's date requires explicit Chief/Ben coordination with `studio/plan.json` and `FORMAT_TESTS_READOUT_2026-12.md`). Never modify any YouTube schedule, privacy, or running test in this job.\n5. Note: Rule 37 weekly search-led research (`J3222`, by 7 Dec) is ALREADY open in `J3231` — do not duplicate it here.\n",
+      "ref": "J4274",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Score English long competition for unaired Dec OWB longs via vidIQ and escalate any red lane",
+      "due": "2026-12-02T14:00:00Z",
+      "kind": "review",
+      "plain": "Run vidIQ busy-lane checks on unaired December Orbit long videos",
+      "cloud_only": true
     }
   ],
   "focus": [

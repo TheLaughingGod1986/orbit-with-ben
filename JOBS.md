@@ -89,6 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4284 | mini | open | – | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
 | J4285 | mini | open | – | – | review · OWB URG-OWB-NOV-2a (J4274): read-only Shorts supply runway & slot-collision audit (Dec 18 – Jan 31) | J4274 |
 | J4286 | any | open | – | – | review · OWB Dec experiments (J4274): register OWB-2026-12-E1, E2, E3 specs in tests/LEARNINGS (no private metrics) | J4274 |
+| J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
 
 Recently finished:
 
