@@ -396234,16 +396234,21 @@
           "at": "2026-12-01T10:00Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; fresh job, no prior attempts"
+        },
+        {
+          "at": "2026-12-01T10:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: OWB ledgers edited on branch claudecode/J4278-owb-ledgers; core_sync, sync_rules, unit tests pass"
         }
       ],
-      "remaining_action": "Edit OWB HOS_LONG_TESTS/SHORTS_TESTS/LEARNINGS for E1/E2 move + E-HOS-12-2",
+      "remaining_action": "Update HOS 3 Dec readout refs for E1/E2 to 3 Jan 2027, run check_all.sh",
       "due": "2026-12-03T18:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS E1/E2 readout dates to 2027-01-03 and log December HOS experiment ledgers in OWB and HOS docs",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T10:00Z",
+        "at": "2026-12-01T10:02Z",
         "by": "claudecode",
         "plan": [
           "OWB ledger edits",
@@ -396251,7 +396256,7 @@
           "Run checks both repos",
           "Open PRs + report"
         ],
-        "note": "Claimed; fresh job, no prior attempts"
+        "note": "OWB ledgers edited on branch claudecode/J4278-owb-ledgers; core_sync, sync_rules, unit tests pass"
       },
       "taskKeys": [
         "HOS:008",
