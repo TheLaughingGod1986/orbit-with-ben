@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4122 | mini | blocked | codex | – | 009 edit · assembly · J4110: implement explicit absent-SAR terminal-loop contract in shared core |  |
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4193 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | gemini | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
@@ -90,6 +90,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4267 | mini | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4268 | mini | claimed | claudecode | 2026-12-01T10:30Z | review · Monthly channel improvement review: History of Science — 2026-11 |  |
 | J4269 | mini | open | – | – | review · Monthly channel improvement review: Orbit With Ben — 2026-11 |  |
+| J4270 | mini | open | – | – | review · Verify condition for J4005 |  |
+| J4271 | mini | open | – | – | review · Verify condition for J4113 |  |
 
 Recently finished:
 
