@@ -1,5 +1,5 @@
 {
-  "next_id": 4318,
+  "next_id": 4319,
   "jobs": [
     {
       "id": "J0001",
@@ -399998,6 +399998,35 @@
       "remaining_action": "OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly"
+    },
+    {
+      "id": "J4318",
+      "title": "OWB E1 Fri 8/Sat 9 Jan: ruling 4.2 pickup lines (Mars 025, Sun 022), max 60 credits each",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4293 Chief ruling 4.2 pickups for the Fri 8 / Sat 9 Jan E1 slots (the J4310 scan found fewer than two compliant locked VOs; see jobs/reviews/J4293/E1_JAN4_JAN9_CUT_PLANS.md, PR #1538).\n- First check Rule 35 for Mars and the Sun against the Jan 2-9 slate. If either clashes, skip it and say so.\n- Record ONE pickup line per Short from the existing ElevenLabs plan credits: at most 60 credits each, no top-up, no plan change. Ben Orbit Narrator kDch6ACCIpqgQ0NsU9kk, eleven_v3.\n  1. 025 Mars: \"Mars kills robots slowly.\" (joins to mars_robot_vo_v01 \"It does not melt them...\")\n  2. 022 Sun: \"The Sun is getting brighter.\" (joins to sun_brighter_vo_v01 \"Why does it brighten while it runs down?\")\n- Each line must land noun + surprise by 1.20 s (in-point = first word - 0.04 s). Run vo_check and a blind listen on the join, and write a new words.json covering pickup + locked VO (ruling 5).\n- If a take misses within the 60-credit cap, stop: that slot falls to ruling 4.3 (an ordinary Short outside E1, decided by 18 Dec).\nThen queue one assembly job per passing pickup.\n",
+      "ref": "PR #1538",
+      "film": "025",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-01T16:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T16:02Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB E1 Fri 8/Sat 9 Jan: ruling 4.2 pickup lines (Mars 025, Sun 022), max 60 credits each",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "vo"
     }
   ],
   "focus": [
