@@ -395697,9 +395697,14 @@
           "at": "2026-12-01T09:23Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T09:26Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
+      "remaining_action": "Inspect J4005 history, queue, NAS, PRs, and threads",
       "kind": "review",
       "recheck_of": "J4005",
       "due": "2026-12-01T10:01:07+00:00",
@@ -395713,12 +395718,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T09:13Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-01T09:26Z",
+        "by": "macbook",
+        "plan": [
+          "Inspect J4005 and queue",
+          "Check NAS, PRs, and threads",
+          "Verify condition and update J4005",
+          "Finish job and post thread report"
+        ]
       }
     },
     {
