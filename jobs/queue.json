@@ -404176,13 +404176,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-01T23:20Z",
-      "eta": "2026-12-02T01:20Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T23:17Z",
-      "result": "",
+      "result": "parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360.",
       "history": [
         {
           "at": "2026-12-01T23:17Z",
@@ -404208,6 +404208,11 @@
           "at": "2026-12-01T23:21Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: Condition MET; wait --recheck J4360 recorded on J4322 (last_recheck set, commit 25d8b6c11f); reopen is Chief-only"
+        },
+        {
+          "at": "2026-12-01T23:21Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360."
         }
       ],
       "remaining_action": "Chief to reopen J4322",
