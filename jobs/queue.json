@@ -398447,13 +398447,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T13:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T13:06Z",
-      "result": "parked for Chief: master_v04 (sha 448a30afcb57, 596266650 B, 24fps CFR 16845 frames) on NAS 09_Final-Export; PR #1390 commits 4e6446dea6 + 32653496c4. clip_check, picture_qa (0 fail), polish_gate (0/134), music_gate, sfx_kit level, gate:episode 93.1, youtube:package dry run, email ratchet + no-private-network all PASS. 0:00-2:04 = 17 distinct colour NASA stills, zero reuse; R11 = PIA00258 overhead false-colour Magellan SAR; cut 135 inset box removed; 136/137 = colour New Horizons PIA19954/PIA19957; manifest endScreen jaAIgi5WuSM / J4297. Chief calls: (1) PIA00252 is NASA-titled 'Computer Simulated Global View' (Magellan SAR on a globe); (2) later Mercury pairs merged into ~6.5-8.5 s holds. Needs the E2 moving-picture/audio recheck; J3023 not released, not on watch board, T045 untouched. GBP0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T13:06Z",
@@ -398529,27 +398529,17 @@
           "at": "2026-12-01T13:46Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: master_v04 (sha 448a30afcb57, 596266650 B, 24fps CFR 16845 frames) on NAS 09_Final-Export; PR #1390 commits 4e6446dea6 + 32653496c4. clip_check, picture_qa (0 fail), polish_gate (0/134), music_gate, sfx_kit level, gate:episode 93.1, youtube:package dry run, email ratchet + no-private-network all PASS. 0:00-2:04 = 17 distinct colour NASA stills, zero reuse; R11 = PIA00258 overhead false-colour Magellan SAR; cut 135 inset box removed; 136/137 = colour New Horizons PIA19954/PIA19957; manifest endScreen jaAIgi5WuSM / J4297. Chief calls: (1) PIA00252 is NASA-titled 'Computer Simulated Global View' (Magellan SAR on a globe); (2) later Mercury pairs merged into ~6.5-8.5 s holds. Needs the E2 moving-picture/audio recheck; J3023 not released, not on watch board, T045 untouched. GBP0."
+        },
+        {
+          "at": "2026-12-01T14:40Z",
+          "by": "gemini",
+          "what": "reopened: Chief ruling (gemini, PR #1529 / 21c759ec24, jobs/reviews/J4298/CHIEF_RULING.md): targeted £0 send-back for master_v05 on PR #1390. KEEP opening 0:00-0:43.35, cuts 11-12 (pills pass line 90), Venus PIA23791/PIA00259/PIA00007_nolegend, R11 PIA00258, closing outro r62 v03 + PIA19954/PIA19957, manifest jaAIgi5WuSM/J4297. FIX 3 items: (1) Replace cut 18 PIA00252 (NASA 'Computer Simulated Global View', same KIND_FAIL class as banned PIA00271 + polar gap patch) with real colour pvo_uv_790205 (on shelf & in pool, used once in 0:00-2:00); remove PIA00252 from credits/provenance and restore PVO credit. (2) Split back-to-back 8.53 s Mercury holds cuts 14 & 15 (1:04.30-1:21.36) into four ~4.26 s cuts using shelf PIA16853 (68.56-72.83 s) + 1 newly sourced free NASA enhanced-colour Mercury still (77.10-81.36 s), zero reuse in 0:00-2:00. (3) Preserve v01-v04 on NAS, render master_v05, update PACKAGE_MANIFEST.json (video/sha/bytes/priorMastersPreserved adding v04/fix stale notes string from v03 to v05), sync credits/provenance, re-run all 6 gates + dry-run + privacy checks, push to PR #1390 and park for Chief. PR #1390 stays unmerged, J3023 held, J4299 waits after J4298, T045 untouched, £0."
         }
       ],
       "remaining_action": "Chief review of master v04 on PR #1390",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-01T13:46Z",
-        "by": "claudecode",
-        "plan": [
-          "Set up worktree and map v03 cuts",
-          "Source colour replacement plates",
-          "Fix closing cuts 135-137 and manifest",
-          "Render master v04 detached",
-          "Run all 6 gates and package dry run",
-          "Push to PR 1390 and park for Chief"
-        ],
-        "note": "master_v04 448a30af on NAS; all 6 gates + package dry run + privacy tests PASS; pushed 32653496c4 to PR #1390"
-      },
       "taskKeys": [
         "OWB:064"
       ],
