@@ -402774,9 +402774,14 @@
           "at": "2026-12-01T20:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T20:19Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Draft 025 E1 Mars v02 upload package text, upload exact verified MP4 to R2 watch store, and set jobs.py awaits for Ben's watch",
+      "remaining_action": "Verifying NAS/UAT SHA-256 and reviewing J4341/J4343 packaging patterns",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "plain": "Package metadata, upload verified 025 E1 Mars Short v02 to watch store, and arm Ben's watch card for Fri 8 Jan",
@@ -402790,12 +402795,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T20:18Z",
+        "of": 6,
+        "at": "2026-12-01T20:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS and UAT SHA-256",
+          "Upload exact MP4 to R2 watch store",
+          "Draft 11_Upload-Package metadata",
+          "Run lint and open text-only PR",
+          "Set Ben watch card (awaits)",
+          "Post report and finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:025"
+      ]
     }
   ],
   "focus": [
