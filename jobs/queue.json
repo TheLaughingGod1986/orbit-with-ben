@@ -350235,9 +350235,14 @@
           "at": "2026-12-01T10:15Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Spliced hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, mean -23.2 dB, peak -3.9 dB, atempo=1.00); direct end-to-end WAV listen confirmed crisp 'brushless' and seamless join"
+        },
+        {
+          "at": "2026-12-01T10:16Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Scribe v2 (0 real word diffs), vo_check_py312.sh PASS (0 word diffs, 18.55 s, -23.2 dB mean, -3.9 dB peak), NAS SHA-256 verified on all 4 new files, and direct end-to-end + 0.75x splice-join WAV listen confirmed crisp 'brushless' and seamless splice"
         }
       ],
-      "remaining_action": "Run Scribe v2 and vo_check_py312.sh on spliced S02_v03c_tight master, copy WAV/MP3 to NAS with SHA-256 verification, and perform targeted splice listen",
+      "remaining_action": "Update PR #797 metadata (TAKE.json, stt, vo_check, VO_STATUS.md, production-status.md, status.json), run check_all.sh, and verify CI green with zero media",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews HOS 128 Shorts S01 & S02 VO takes (HOS PR #797), rules PASS/KEEP, and merges PR",
@@ -350250,9 +350255,9 @@
       "for_agent": "gemini",
       "escalated_at": "2026-12-01T00:06Z",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-01T10:15Z",
+        "at": "2026-12-01T10:16Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #797, S02 script, settings & live balance",
@@ -350262,7 +350267,7 @@
           "Update PR #797 & verify CI green with zero media",
           "Post report on HOS desk #694 & park for Chief merge"
         ],
-        "note": "Spliced hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, mean -23.2 dB, peak -3.9 dB, atempo=1.00); direct end-to-end "
+        "note": "Scribe v2 (0 real word diffs), vo_check_py312.sh PASS (0 word diffs, 18.55 s, -23.2 dB mean, -3.9 dB peak), NAS SHA-256 "
       }
     },
     {
