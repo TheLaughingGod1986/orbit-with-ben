@@ -401164,24 +401164,30 @@
           "at": "2026-12-01T18:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T18:32Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4327; verified v02 exports on NAS and MiniWork has 53 GiB free"
         }
       ],
-      "remaining_action": "Finish the v03 assembler (Orion crop with moving label, ESO-only credits, teach fades), then render, gate and open the PR",
+      "remaining_action": "Inspecting v02 metadata, source media, and reference OWB Short assembler",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler",
       "progress": {
         "step": 0,
-        "of": 4,
-        "at": "2026-12-01T18:06Z",
-        "by": "claudecode",
+        "of": 5,
+        "at": "2026-12-01T18:32Z",
+        "by": "gemini",
         "plan": [
-          "Rebuild assembler",
-          "Render v03",
-          "Run gates and proofs",
-          "Open PR and park for Chief"
+          "Inspect v02 & write assembler",
+          "Render v03 & stems",
+          "Run 7 gates & visual QA",
+          "Copy to NAS & write PACK.md",
+          "Open PR & park for Chief"
         ],
-        "note": "draft config block done: /Volumes/MiniWork/scratch/J4327_029_e1_betelgeuse_v03/_assemble_029_e1_betelgeuse_v03.py (parse"
+        "note": "Claimed J4327; verified v02 exports on NAS and MiniWork has 53 GiB free"
       },
       "taskKeys": [
         "OWB:029"
