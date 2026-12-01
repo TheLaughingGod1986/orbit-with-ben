@@ -366137,9 +366137,14 @@
           "at": "2026-12-01T13:48Z",
           "by": "claude",
           "what": "Pending the move job J4301 (St Nazaire to Tue 1 Dec 17:00): once its read-back confirms, this job's check moves to 2026-12-01T17:05:00Z. If the move fails, it stays as it is."
+        },
+        {
+          "at": "2026-12-01T13:59Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-01T17:05:00Z"
         }
       ],
-      "remaining_action": "Check publication on Wed 2 Dec 17:05Z and pin PINNED_COMMENT_v02.txt after release",
+      "remaining_action": "Check publication on Tue 1 Dec 17:05Z and pin PINNED_COMMENT_v02.txt after release",
       "kind": "studio",
       "plain": "Check the St Nazaire film is public and pin its question",
       "progress": {
@@ -366152,8 +366157,8 @@
       },
       "hold": {
         "type": "date",
-        "condition": "Post-publication check becomes due after J4244 moved aW1cF9DPcY8 publishAt 24 h earlier to 2026-12-02T17:00:00Z (ww2-channel PR #248 df85670); verify Public before posting or pinning",
-        "check_at": "2026-12-02T17:05:00Z",
+        "condition": "Post-publication check becomes due after J4301 moved aW1cF9DPcY8 publishAt 24 h earlier to 2026-12-01T17:00:00Z (ww2-channel PR #253 5829a9e); verify Public before posting or pinning",
+        "check_at": "2026-12-01T17:05:00Z",
         "release": "auto"
       }
     },
