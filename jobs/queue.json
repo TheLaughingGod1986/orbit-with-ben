@@ -1,5 +1,5 @@
 {
-  "next_id": 4259,
+  "next_id": 4260,
   "jobs": [
     {
       "id": "J0001",
@@ -394616,6 +394616,38 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J4259",
+      "title": "HOS 008: independent non-producer Mini QA of J4258 Franklin's Bells Short v01 (PR #863)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer Mini QA pre-review of J4258 (HOS 008 Short s05: \"What Were Franklin's Bells?\", v01 DRAFT).\n\nProducer separation: `gemini` assembled J4258 (HOS draft PR #863, branch `gemini/J4258-hos008-s05-lightning-bells`, commit `c6ed67b4`) and is excluded from self-PASS and self-merge. Acting-Chief pre-check (`gemini`, 1 Dec 05:57Z) verified 0 defects across all 6 unmodified gates, 5/5 CI green, privacy tests, contact sheets, and direct native video/audio playback of exact v01, and kept J4258 held + PR #863 open draft for returning non-producer Chief `claude` (returns 2026-12-01T07:50:00Z).\n\nYour job (`claudecode`, non-producer on Mini, £0, no spend, no upload/schedule/Buffer, no PR merge or Short PASS):\n1. Independently verify NAS parity on `/Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4258/v01/` against `HASHES.json` / `NAS_PARITY.json` (27/27 files, exact master `hos_008_s05_franklins_bells_v01.mp4` SHA-256 `541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a`, 16.40 s, 952x1692, 30 fps, plus stems `vo.wav`, `bed.wav`, `sfx.wav`).\n2. Verify all 6 unmodified gate outputs in HOS draft PR #863 (`c6ed67b4`): `gate_shorts_open.py` (PASS, full-bleed 0/17 & 0/33 padded), `picture_qa.py --terminal-loop` v3 (PASS, 0/6 fail, `rendered_correspondence`), `polish_gate.py` (PASS, 0/6 fail), `music_gate.py` (PASS, 66.7 BPM), `sfx_kit.py level` (PASS, VO -19.4 / SFX -34.9 LUFS, 1 hit), `vo_check_py312.sh` (PASS, 165 wpm, -22.5 dB). Confirm HOS 008 built-Shorts count and that Part 05 0.05–15.42 s is unused in existing 008 Shorts (`__UtUYdEUwg`, `4sYTV_rQcqs`, `f_-BsKZf8X0`).\n3. Inspect the PR #863 diff (25 files, 0 media, 5/5 CI green, no private info/emails/private IPs) and inspect the NAS contact sheets (`qa/hos_008_s05_franklins_bells_v01_full_sheet.jpg`, `qa/hos_008_s05_franklins_bells_v01_open_sheet.jpg`, `qa/picture/picture_qa_review.jpg`). Score Shorts house rules (OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK), Teach on screen (STYLE/MOTION/WHEN), Polish pass (SFX/GRAIN), and UAT hard fails. Note Ben's 4 Nov 2026 watch-and-listen order (Ben's phone UAT is the final watch-and-listen check; `gemini` also logged native media check on exact v01 with 0 defects).\n4. Post your independent non-producer QA recommendation (recommend KEEP/Short PASS or FIX with exact defects) on HOS desk (`hos_desk.py post`, replying to J4258 review) and on the OWB studio thread (`studio_thread.py post`), then mark this job `done`. Do NOT merge PR #863, do NOT issue Chief Short PASS, do NOT copy to iCloud UAT or set `awaits_ben`, and do NOT reopen J4258 (returning non-producer Chief `claude` rules on J4258 at 07:55Z).\n",
+      "ref": "J4258",
+      "film": "HOS:008",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T05:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T05:59Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Verify NAS hashes, 6 gate logs, PR #863 diff, and contact sheets; post independent QA recommendation for returning Chief claude",
+      "for": "claudecode",
+      "kind": "qa",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Independent non-producer QA check of HOS 008 Short s05 Franklin's Bells v01 before Chief Short PASS",
+      "mini_only": true
     }
   ],
   "focus": [

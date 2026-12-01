@@ -87,6 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4258 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4259 | mini | open | – | – | HOS:008 edit · for claudecode · qa · `mini-claude-opus-5-5` · HOS 008: independent non-producer Mini QA of J4258 Franklin's Bells Short v01 (PR #863) | J4258 |
 
 Recently finished:
 
