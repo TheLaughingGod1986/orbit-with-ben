@@ -397883,15 +397883,20 @@
           "at": "2026-12-01T12:41Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Previous run killed mid-render (mp4 had no moov atom); re-rendering detached in tmux J4292-render, log ~/_desk/logs/J4292-render.log"
+        },
+        {
+          "at": "2026-12-01T12:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: r1 rendered: 5/6 gates pass; open gate failed (first cut 5.0s>3s, -14.6 LUFS). Added reframe cut at 2.90s + loudnorm -13.6; re-rendering in tmux J4292-render"
         }
       ],
-      "remaining_action": "Render HOS 009 s04 Newton's cannon and run the 6 gates",
+      "remaining_action": "Re-render HOS 009 s04 after open-gate fix and rerun the 6 gates",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
-        "step": 2,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T12:41Z",
+        "at": "2026-12-01T12:43Z",
         "by": "claudecode",
         "plan": [
           "Pick film + stretch",
@@ -397900,7 +397905,7 @@
           "Open draft PR + desk #180 post",
           "Park for Chief Short PASS"
         ],
-        "note": "Previous run killed mid-render (mp4 had no moov atom); re-rendering detached in tmux J4292-render, log ~/_desk/logs/J429"
+        "note": "r1 rendered: 5/6 gates pass; open gate failed (first cut 5.0s>3s, -14.6 LUFS). Added reframe cut at 2.90s + loudnorm -13"
       },
       "taskKeys": [
         "HOS:009"
