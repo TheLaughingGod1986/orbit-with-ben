@@ -400828,16 +400828,21 @@
           "at": "2026-12-01T17:28Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: S07 plate chosen: NASA_Dragonfly_BannerFactSheet_2024.jpg (unused in this Short; whole rotorcraft flying over dunes, all rotor pairs visible). SVS video stretches with the whole craft all sit <10 s from S01/S04 offsets, so they would fail stretch-reuse."
+        },
+        {
+          "at": "2026-12-01T17:29Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v05 assembler written: only S07 changed (still_flyer kind: whole craft upper frame, same-art dunes below, soft blend). Probe: no polish seams, full-bleed kind None at z 1.0-1.035."
         }
       ],
-      "remaining_action": "Porting v04 assembler to v05 with the new S07 plate",
+      "remaining_action": "Rendering v05 and running the 7 gates (tmux J4325-render)",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v05: S07 only, show the whole Dragonfly instead of an undercarriage close-up",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T17:28Z",
+        "at": "2026-12-01T17:29Z",
         "by": "claudecode",
         "plan": [
           "Pick S07 Dragonfly plate",
@@ -400846,7 +400851,7 @@
           "Export NAS + PR",
           "Report + park"
         ],
-        "note": "S07 plate chosen: NASA_Dragonfly_BannerFactSheet_2024.jpg (unused in this Short; whole rotorcraft flying over dunes, all"
+        "note": "v05 assembler written: only S07 changed (still_flyer kind: whole craft upper frame, same-art dunes below, soft blend). P"
       },
       "taskKeys": [
         "OWB:032"
