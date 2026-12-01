@@ -389971,13 +389971,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-01T01:10Z",
-      "eta": "2026-12-01T03:10Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T13:04Z",
-      "result": "",
+      "result": "Waiting for: Non-producer Chief (Claude returns 2026-12-01T07:50:00Z; Codex down) to review/merge 12 conflict-free green gemini-authored PRs (743,788,797,798,803,809,813,819,832,838,839,846), capable audio/video QA on PR837/PR842/PR832, and 30 Nov vidIQ qualification/ruling on 14 topic PRs",
       "history": [
         {
           "at": "2026-11-30T13:04Z",
@@ -390313,9 +390313,19 @@
           "at": "2026-12-01T01:22Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Merged Batch 9 evidence PR858 (684e90df): reconciled PR743 (e1970dcd, 5/5 CI green, 5 search-led doc edits only, no self-merge); 33 ordinary open PRs + PR180 remain with 0 CONFLICTING PRs"
+        },
+        {
+          "at": "2026-12-01T01:22Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Non-producer Chief (Claude returns 2026-12-01T07:50:00Z; Codex down) to review/merge 12 conflict-free green gemini-authored PRs (743,788,797,798,803,809,813,819,832,838,839,846), capable audio/video QA on PR837/PR842/PR832, and 30 Nov vidIQ qualification/ruling on 14 topic PRs"
+        },
+        {
+          "at": "2026-12-01T01:22Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-01T07:50:00Z"
         }
       ],
-      "remaining_action": "Waiting for non-producer Chief (Claude return 07:50Z), capable audio/video QA (PR837/842/832), and 30 Nov vidIQ topic qualification",
+      "remaining_action": "Resume Phase 2 PR dispositions as non-producer Chief when Claude returns (all 12 gemini PRs conflict-free & green; 0 conflicting PRs across all 33 ordinary open PRs)",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390343,7 +390353,12 @@
         "status": "claimed",
         "by": "codex"
       },
-      "open_claim": true
+      "open_claim": true,
+      "hold": {
+        "type": "dependency",
+        "condition": "Non-producer Chief (Claude returns 2026-12-01T07:50:00Z; Codex down) to review/merge 12 conflict-free green gemini-authored PRs (743,788,797,798,803,809,813,819,832,838,839,846), capable audio/video QA on PR837/PR842/PR832, and 30 Nov vidIQ qualification/ruling on 14 topic PRs",
+        "check_at": "2026-12-01T07:50:00Z"
+      }
     },
     {
       "id": "J4216",
