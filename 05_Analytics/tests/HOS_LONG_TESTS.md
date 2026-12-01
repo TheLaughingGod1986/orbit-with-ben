@@ -35,4 +35,4 @@ Applies to new History of Science longs packaged from `011` / the December build
 
 **Guardrail:** long average percentage viewed at least 25% on the eligible longs. Below that, the chain is reviewed before it is applied to the next long.
 
-**Readout:** 3 Jan 2027 (`2027-01-03`), on the studio thread, from `05_Analytics/hos/REPORT.md`. Learnings row 44.
+**Readout:** 3 Jan 2027 (`2027-01-03`), on the studio thread, from `05_Analytics/hos/REPORT.md`. Learnings row 47.

@@ -7,3 +7,13 @@ Chief sweep 14:41Z. Rule: English long videos (over 4 min) on the topic per day 
 | 031 What Happens When Earth's Magnetic Field Flips? | Wed 2 Dec | 2 | earth's magnetic field | about 4.3 (about 30 in 7 days, mostly channels under 1k subscribers; largest 12.4k) | none | amber | date kept |
 
 Score at this check: search 73,971 a month (2), competition 56 (0), busy 4.3 (1) = 3 of 6. It was scheduled before the score existed, so it airs as planned; its 48-hour read goes into the Score tab as a data point for the score.
+
+## 1 Dec 2026
+
+| Film | Air | Days before | Searched name | Longs per day | 100k+ channel | Lane | Action |
+|---|---|---|---|---|---|---|---|
+| J01 Space Documentary: A Calm 600-Light-Year Journey From Earth | Tue 8 Dec | 7 | space documentary for sleep | 8+ (50 journey documentaries over 20 min in 6 days, 29 titled sleep/calm) | Sufiyan Alam, 1.3M, 29 Nov | red | to the 3 Dec score decision |
+| HOS 009 How Isaac Newton Proved Gravity Using the Moon | Thu 3 Dec | 2 | newton gravity | about 2.5 (about 19 in 7.6 days; largest on-topic channel under 400) | none | green | date and title kept |
+
+- **J01:** search 53,740 a month (2), competition 43 (2), busy 0 because of the 1.3M channel: **4 of 6, fail**. It was scheduled before the score existed. Thursday's score decision says whether 4/6 films keep their slot.
+- **HOS 009:** search 31,120 a month (2), competition 37 (2), busy 2.5 (2): **6 of 6**. Hook check: no rival title uses "proved gravity using the Moon". Four use "Why doesn't the Moon fall", two use "The Moon is falling" and five use Newton's apple, so the title stands.
