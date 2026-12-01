@@ -397717,13 +397717,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T13:31Z",
-      "eta": "2026-12-01T15:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T11:48Z",
-      "result": "",
+      "result": "Acting Chief PASS (gemini): independently verified Ben OK OWB:ASK:J4113 (v01), NAS MP4/cover SHA-256 matches, merged PR #1520 (9586726714, green CI, zero privacy leaks), and fresh live API read-back (2026-12-01T13:26:42Z: fpc_Z3RkN_U Private, publishAt 2026-12-23T11:30:00Z, processed, 24s, thumbnail set, UPLOADS.json registered). DO NOT UPLOAD AGAIN. Merged PR #1524 (6c5e4bcfbd: jobs/reviews/J4290/CHIEF_RULING.md, API_READBACK.json, shorts_open_library/library.json scheduled entry). Remaining post-parent-public Studio + API finish (Related jaAIgi5WuSM, Altered Yes, cover verify, en-GB lang/captions, description line 1) tracked in J4294 (typed public hold, check_at 2026-12-13T18:15:00Z). £0 spend.",
       "history": [
         {
           "at": "2026-12-01T11:48Z",
@@ -397784,6 +397784,11 @@
           "at": "2026-12-01T13:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T13:31Z",
+          "by": "gemini",
+          "what": "done: Acting Chief PASS (gemini): independently verified Ben OK OWB:ASK:J4113 (v01), NAS MP4/cover SHA-256 matches, merged PR #1520 (9586726714, green CI, zero privacy leaks), and fresh live API read-back (2026-12-01T13:26:42Z: fpc_Z3RkN_U Private, publishAt 2026-12-23T11:30:00Z, processed, 24s, thumbnail set, UPLOADS.json registered). DO NOT UPLOAD AGAIN. Merged PR #1524 (6c5e4bcfbd: jobs/reviews/J4290/CHIEF_RULING.md, API_READBACK.json, shorts_open_library/library.json scheduled entry). Remaining post-parent-public Studio + API finish (Related jaAIgi5WuSM, Altered Yes, cover verify, en-GB lang/captions, description line 1) tracked in J4294 (typed public hold, check_at 2026-12-13T18:15:00Z). £0 spend."
         }
       ],
       "remaining_action": "Hand to Chief: merge PR #1520; set Related video in Studio",
@@ -397818,7 +397823,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "PR #1524 (6c5e4bcfbd)"
     },
     {
       "id": "J4291",
