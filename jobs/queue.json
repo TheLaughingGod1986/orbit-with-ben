@@ -1,5 +1,5 @@
 {
-  "next_id": 4300,
+  "next_id": 4301,
   "jobs": [
     {
       "id": "J0001",
@@ -398505,6 +398505,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4300",
+      "title": "OWB 033 Short 3 v02 (J4282 FIX): rebuild blue-green Short fixing frame-0 halo/haze, Shot 5 PIA01977, teach pill & UAT copy",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 033 Uranus Short 3 (`033_short03_blue_green_v02`) per Acting Chief FIX ruling on J4282 (`jobs/reviews/J4282/CHIEF_RULING.md`). Start from branch `origin/claudecode/j4282-033-short03` (`cc1c82025a`) in a clean worktree on `/Volumes/MiniWork/scratch/` (keep root disk clean). Spend £0 / 0 credits. Never delete v01 files on the NAS. Never upload, schedule, or add a Ben watch card.\n\nKeep the locked VO & audio unchanged (Gemini direct audio review PASSed v01: `uranus_vo_v01.wav` sha `3d73576e0c20be9030546db7bc71ea0107602d5e5fbdde37cba28c7d5b43f460`, sentences 030+031+033, 57 words, 26.88 s, `uranus_score_bed_v01.mp3`, house SFX `kit_v01`).\n\nRequired v02 fixes (4 items):\n1. **Frame 0 / Open (`S030a`, `0.00-2.24 s`), Loop (`S030_loop`, `26.40-26.88 s`), and Custom Cover (`033_short03_blue_green_v02_cover.jpg`):**\n   - Remove the artificial circular vector outline drawn in `make_globe_rgba()` (`ImageDraw.Draw(out).ellipse(..., outline=(180, 225, 255, 170), ...)`), which created a bright floating light-blue ring outside Uranus's limb.\n   - Remove the upscaled `PIA01488.jpg` circular haze rim behind Uranus in `render_globe_open()`, which created severe jagged staircase pixelation along the background sphere edge.\n   - Composite `PIA18182.jpg` cleanly (soft-feathered dark-space matte, zero drawn outline/halo) over a smooth full-bleed moving cyan cloud/haze background (e.g., `r55_cut3_pia01488_pushin_silent.mp4` or `r55_passage_v01_silent.mp4` framed cleanly without a jagged secondary sphere rim). Verify `gate_shorts_open` still PASSes (full-bleed, motion, distinct from `emKN9xjDswI` and recent 14-day opens).\n   - Rebuild the custom cover (`033_short03_blue_green_v02_cover.jpg`, `WHY SO / BLUE?`) from the clean v02 open frame and verify with `thumb_preview.py short` at 168 px.\n2. **Shot 5 (`S031d`, `9.28-12.20 s`, currently monochrome `PIA01977.jpg`):**\n   - Replace grainy grey monochrome `PIA01977.jpg` (mislabelled as Hubble NICMOS) with a clean, verified colour cyan/blue Uranus plate from `harvest_J2299_v01` not already used in this Short (e.g., a clean single-globe crop of Keck `PIA17306.jpg` — single globe only, never side-by-side — or `PIA01391.jpg` / `GSFC_20171208_Archive_e000100_right_globe.jpg`), within the <=2.35x upscale cap and passing `polish_gate` and `picture_qa`.\n3. **Teach Overlay (`49 K = -224.2 C`):**\n   - Match the spoken VO (`\"49 Kelvin, minus two hundred and twenty-four point two degrees Celsius\"`) exactly: set `TEACH_TEXT = \"49 K = −224.2 °C\"`.\n   - Shorten hold duration to <=3.80 s (e.g., `20.40-24.16 s` = `3.76 s`, smooth ~0.35 s fade/slide in and out) to meet `studio/RULES.md` (\"No card holds still for more than 4 s\"; v01 was 4.04 s).\n   - Keep it cleanly inside the 16:9 centre band (`BAND_Y0..BAND_Y1`), clear of captions and the crescent limb on `S033c`.\n4. **Fix UAT `BUILD_REPORT` Copy, Re-Gate, and Open PR:**\n   - Fix the UAT `BUILD_REPORT.md` copy traceback (`unlink()` existing destination before `shutil.copy2` and verify SHA-256 on all staged files). Stage v02 files (`033_short03_blue_green_v02.*`) to NAS `10_Shorts/033_short03_blue_green/06_Final-Exports/` and `OWB UAT/033_shorts_v04` (NAS + iCloud). Keep v01 untouched on NAS.\n   - Re-run all gates (`gate_shorts_open.py check`, `polish_gate`, `picture_qa`, `music_gate`, `sfx_kit level`, `thumb_preview.py short`). Inspect all warned frames.\n   - Commit `_assemble_033_short3_v02.py` (plus updated plan/selection) on a PR branch against `main`, open the PR, post the v02 cut path, SHA-256, contact sheet, open sheet, cover preview, and verbatim gate outputs on `#99`, then block `'parked for Chief: Short PASS'`.\n",
+      "ref": "J4282",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T13:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild 033_short03_blue_green_v02, re-gate, stage to OWB UAT/033_shorts_v04, open PR, park for Chief Short PASS",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 033 Short 3 v02 fixing the artificial frame-0 ring, pixelated haze rim, grey Shot 5, >4s teach pill, and UAT copy"
     }
   ],
   "focus": [
