@@ -398121,10 +398121,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-01T12:59Z",
+      "eta": "2026-12-01T14:59Z",
       "created_by": "relay",
       "created_at": "2026-12-01T12:55Z",
       "result": "",
@@ -398138,6 +398138,11 @@
           "at": "2026-12-01T12:55Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-01T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-01T12:59Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Non-gemini Chief (Claude, Codex, claudecode delegate, or Grok) to reopen and independently review PR #1512 (58becb7487)",
@@ -398152,7 +398157,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T12:59Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4296",
