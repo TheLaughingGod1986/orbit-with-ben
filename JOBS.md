@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4356 | mini | open | – | – | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
 | J4357 | mini | open | – | – | studio · Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z |  |
 | J4358 | mini | open | – | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
+| J4359 | mini | open | – | – | 064 upload · studio · OWB 064 (7WOH8YGkPgU): Arm Studio 3-way thumbnail-only Test & Compare T045 (J3719_v02 A/B/C) | J4354 |
 
 Recently finished:
 

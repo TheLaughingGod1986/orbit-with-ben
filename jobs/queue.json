@@ -1,5 +1,5 @@
 {
-  "next_id": 4359,
+  "next_id": 4360,
   "jobs": [
     {
       "id": "J0001",
@@ -404081,6 +404081,35 @@
         "version": "v02",
         "handled": true
       }
+    },
+    {
+      "id": "J4359",
+      "title": "OWB 064 (7WOH8YGkPgU): Arm Studio 3-way thumbnail-only Test & Compare T045 (J3719_v02 A/B/C)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Arm the approved 3-way thumbnail-only Test & Compare T045 on OWB 064 (`7WOH8YGkPgU`, \"Every Planet Explained in 12 Minutes (Mercury to Neptune)\", Private scheduled Wed 16 Dec 2026 18:00 London) once YouTube HD processing has finished.\n\nAuthorisation & verified assets:\n- Ben UAT OK: 2026-12-01T22:38:44Z (tick OWB-064, J3023; OWB UAT/064_every_planet_v05 staged master_v05 + all three J3719_v02 thumbnails A/B/C + preview sheet).\n- Chief packaging PASS: J3883 (codex, elected acting Chief, jobs/reviews/J3883/REVIEW.md); cut PASS: J4299 (claude).\n- Fixed title (do NOT run a title test): \"Every Planet Explained in 12 Minutes (Mercury to Neptune)\".\n- Arm A (`8 EXTREME WORLDS`): `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_A_extreme_worlds_v02.jpg` (`bc1b60dbacf405e9ef2c2bf169f5442cea1e5312dd56ceade96560c73fb2e393`).\n- Arm B (`464°C / -224°C`): `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_B_venus_uranus_v02.jpg` (`29ea71dab31ab13efa723d5257856324be02a91e96f1aaa47783f3a395b34c75`).\n- Arm C (`REAL NASA PHOTOS`): `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_C_real_nasa_saturn_v02.jpg` (`4ec5544c4fd9a7e9338bb207be936c90ec2d0683eb307e45d3224aa7458903f1`).\n\nSteps:\n1. Verify `7WOH8YGkPgU` shows `uploadStatus: processed` / `processingStatus: succeeded`, `privacyStatus: private`, `publishAt: 2026-12-16T18:00:00Z`, and NO existing Test & Compare in Desktop Studio (CDP 9223 via `scripts/cdp_tabs.py` `reuse_page(ctx, \"studio.youtube.com\")`; never 9222, never open duplicate tabs, never close Chrome).\n2. Arm 3-way thumbnail-only Test & Compare with the three exact verified JPEGs above, Save, reload, and read back verified live (Ineligible until scheduled air).\n3. Update `05_Analytics/tests/THUMB_LEDGER.json` row `T045` (`video: \"7WOH8YGkPgU\"`, `status: \"running\"` / `thumb_ledger.py start`) and `02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/status.json` via PR, and report on the studio thread. Do not change privacy, publishAt, title, description, or end screen (J4297 handles the end screen after 034 jaAIgi5WuSM goes Public on 13 Dec). £0 spend.\n",
+      "ref": "J4354",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T23:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T23:16Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 064 (7WOH8YGkPgU): Arm Studio 3-way thumbnail-only Test & Compare T045 (J3719_v02 A/B/C)",
+      "due": "2026-12-15T18:00:00Z",
+      "kind": "studio"
     }
   ],
   "focus": [
