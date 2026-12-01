@@ -400996,13 +400996,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T17:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T17:03Z",
-      "result": "parked for Chief: Short PASS (v02 cut 302edfac…, PR #1544, all 7 gates PASS, PACK jobs/reviews/J4324/PACK.md)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T17:03Z",
@@ -401038,26 +401038,17 @@
           "at": "2026-12-01T18:59Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Re-rendering tides graphic + v02 cut after polish fix",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 027 E1 Short A Earth v02 fixing live long title, real Moon graphic, Cut 1 timing, corner credits and Teach overlay",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-01T17:13Z",
-        "by": "claudecode",
-        "plan": [
-          "Port v01 assembler to v02 with 5 fixes",
-          "Real-Moon tides graphic",
-          "Render v02 and run 7 gates",
-          "Inspect frames, export to NAS",
-          "PR, thread post, park for Chief"
-        ],
-        "note": "First v02 render: gate_shorts_open/thumb/sfx/music PASS, cut1=2.6s, no mirror warn; polish/picture_qa FAILed on solid gr"
-      },
       "taskKeys": [
         "OWB:027"
       ],
