@@ -393712,9 +393712,14 @@
           "at": "2026-12-01T02:56Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T02:58Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: review and merge PR #1390 at 04efcac19a, then J3023 puts the finished film on Ben's watch board",
+      "remaining_action": "Check PR #1390 merge status, J3023 history, and studio rules",
       "kind": "review",
       "recheck_of": "J3023",
       "due": "2026-12-01T03:48:02+00:00",
@@ -393728,12 +393733,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-01T02:52Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-01T02:58Z",
+        "by": "macbook",
+        "plan": [
+          "Read rules and J3023",
+          "Check PR 1390 and git state",
+          "Update J3023 and finish J4250"
+        ]
       }
     },
     {
