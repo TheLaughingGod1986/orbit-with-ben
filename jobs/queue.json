@@ -389933,10 +389933,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-01T00:05Z",
-      "eta": "2026-12-01T02:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-30T13:04Z",
       "result": "",
@@ -390195,6 +390195,11 @@
           "at": "2026-12-01T00:14Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Batch 7 evidence committed and pushed on gemini/j4215-batch7 (check_all.sh ALL CHECKS PASS, 5/5 private-network OK, channel_check OK); PR opened"
+        },
+        {
+          "at": "2026-12-01T00:16Z",
+          "by": "gemini",
+          "what": "released: Batch 7 merged (HOS PR #855 @ f3403bbf): merged PR815, PR818 (J3977 paid-placement audit), PR823, PR840, PR847 (all 5 source branches verified retained on origin) and pinned/commented final 13 unreviewed PRs (294 changed file entries in BATCH7_REVIEW_PINS.json). Phase 1 complete: 37 ordinary open PRs + protected PR180 remain, 0 awaiting first disposition review (11 gemini-authored PRs ready for non-producer Chief claude/codex: 788,797,798,803,809,813,819,832,838,839,846; 2 rule rebases: 743,750; 17 topic 30-Nov-gate PRs: 659-661,682-684,689-690,692,707,727-729,734-735,740-741; 6 HOS 009 apple-Short drafts/v05: 811,814,820,833,836,837; 1 HOS 011 Shorts VO: 842). PR844 J4212 44cbd78a amendment still outstanding; J3532 remains held. Resume J4215 for Phase 2 resolution when claude/codex returns."
         }
       ],
       "remaining_action": "Wait for Batch 7 PR CI checks, merge to main, release J4215 for Phase 2, and post desk/thread reports",
