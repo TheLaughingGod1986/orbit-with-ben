@@ -403444,15 +403444,20 @@
           "at": "2026-12-01T21:55Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Chose OWB:064 (fewest built Shorts at 2; 031 audited exhausted in J4113); selected Mars stretch [026]+[029]+[032] (~24s)"
+        },
+        {
+          "at": "2026-12-01T21:58Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Audited 064 Mars VO RMS bounds (S26+S29+S32 = 23.88s, Mars@0.48s, freeze@1.12s, payoff -59C@20.3s=85%) and verified clean NASA Mars stills + Curiosity video stretches (41.5s, 66.5s)"
         }
       ],
-      "remaining_action": "Inspecting 064 Mars assets and exact VO cut bounds for short03_why_mars_froze",
+      "remaining_action": "Writing native 9:16 graphics & Short assembler for 064 short03_why_mars_froze",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T21:55Z",
+        "at": "2026-12-01T21:58Z",
         "by": "gemini",
         "plan": [
           "Select 064 Mars stretch & inspect assets",
@@ -403461,7 +403466,7 @@
           "Run all 7 gates, contact sheets & native QA",
           "Archive to NAS, open PR & post #99"
         ],
-        "note": "Chose OWB:064 (fewest built Shorts at 2; 031 audited exhausted in J4113); selected Mars stretch [026]+[029]+[032] (~24s)"
+        "note": "Audited 064 Mars VO RMS bounds (S26+S29+S32 = 23.88s, Mars@0.48s, freeze@1.12s, payoff -59C@20.3s=85%) and verified clea"
       },
       "taskKeys": [
         "OWB:064"
