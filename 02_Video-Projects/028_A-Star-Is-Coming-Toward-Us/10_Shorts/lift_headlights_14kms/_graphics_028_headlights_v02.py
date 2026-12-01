@@ -23,8 +23,8 @@ from pathlib import Path
 import numpy as np
 
 W, H, FPS = 1080, 1920, 30
-NAVY_TOP = np.array([14, 22, 46], np.float32)
-NAVY_BOT = np.array([30, 40, 72], np.float32)
+NAVY_TOP = np.array([28, 38, 70], np.float32)
+NAVY_BOT = np.array([40, 52, 88], np.float32)
 ORANGE = np.array([255, 178, 96], np.float32)
 WARM = np.array([255, 236, 200], np.float32)
 
@@ -123,16 +123,16 @@ def g3_headlights(dest: Path, secs: float) -> None:
     rng = np.random.default_rng(7103)
     n = round(secs * FPS)
     vx, vy = 540.0, 600.0  # vanishing point, above the 16:9 centre band
-    base = sky(np.array([16, 24, 50], np.float32), np.array([26, 34, 58], np.float32))
+    base = sky(np.array([30, 40, 72], np.float32), np.array([40, 48, 76], np.float32))
     # Soft horizon: land below vy fades in over 90 px (no hard horizontal seam).
     land = np.clip((YY - vy) / 90.0, 0, 1)[..., None]
-    base = base * (1 - land * 0.25) + land * np.array([22, 26, 38], np.float32) * 0.25
+    base = base * (1 - land * 0.25) + land * np.array([38, 42, 56], np.float32) * 0.25
     # Road: a straight wedge to the vanishing point, edges softened by distance, not blur.
     depth = np.clip(YY - vy, 1, None)
     half = 0.78 * depth  # road half-width grows toward the viewer
     edge = np.abs(XX - vx) - half
     road = np.clip(-edge / (2 + depth * 0.02), 0, 1) * (YY > vy)
-    base = base * (1 - road[..., None] * 0.35) + road[..., None] * np.array([40, 44, 58], np.float32) * 0.35
+    base = base * (1 - road[..., None] * 0.35) + road[..., None] * np.array([54, 58, 72], np.float32) * 0.35
     # Centre dashes (static: no sideways move).
     dash = (np.abs(XX - vx) < 1.2 + depth * 0.012) & ((np.log(depth) * 6.0) % 2 < 1) & (YY > vy + 30)
     base[dash] = base[dash] * 0.4 + np.array([200, 196, 170], np.float32) * 0.6 * np.clip(depth[dash] / 900, 0.25, 1)[..., None]
