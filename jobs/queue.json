@@ -401211,16 +401211,21 @@
           "at": "2026-12-01T18:53Z",
           "by": "gemini",
           "what": "step 3 of 5 done: All 7 gates exited 0 (PASS): gate_shorts_open cut1=1.24s dur=16.08s full-bleed 0/17, thumb_preview frame0 & cover PASS, sfx_level PASS, music_gate PASS, polish_gate PASS, picture_qa PASS; visually verified all 8 shots, ESO phone legibility, exact live long title, and 4-word unboxed Teach overlay"
+        },
+        {
+          "at": "2026-12-01T18:54Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: PR #1550 open (e4012218ab: _assemble_029_e1_betelgeuse_v03.py + jobs/reviews/J4327/PACK.md); all NAS exports and proof sheets verified (mp4 sha256 4d551d774503...); 7/7 gates PASS"
         }
       ],
-      "remaining_action": "Committing assembler + PACK.md in clean worktree, pushing PR, and parking for Chief Short PASS",
+      "remaining_action": "Parked for non-producer Chief Short PASS and merge of PR #1550",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T18:53Z",
+        "at": "2026-12-01T18:54Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 & write assembler",
@@ -401229,7 +401234,7 @@
           "Copy to NAS & write PACK.md",
           "Open PR & park for Chief"
         ],
-        "note": "All 7 gates exited 0 (PASS): gate_shorts_open cut1=1.24s dur=16.08s full-bleed 0/17, thumb_preview frame0 & cover PASS, "
+        "note": "PR #1550 open (e4012218ab: _assemble_029_e1_betelgeuse_v03.py + jobs/reviews/J4327/PACK.md); all NAS exports and proof s"
       },
       "taskKeys": [
         "OWB:029"
