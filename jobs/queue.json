@@ -397802,18 +397802,29 @@
           "at": "2026-12-01T12:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T12:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading J4258 (008 s05) method to reuse"
         }
       ],
-      "remaining_action": "Prepare the next HOS Short from approved existing material",
+      "remaining_action": "Pick the locked HOS long with fewest built Shorts",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T12:18Z",
+        "of": 5,
+        "at": "2026-12-01T12:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick film + stretch",
+          "Build 9:16 Short from existing VO+picture",
+          "Run house gates",
+          "Open draft PR + desk #180 post",
+          "Park for Chief Short PASS"
+        ],
+        "note": "Claimed; reading J4258 (008 s05) method to reuse"
       }
     }
   ],
