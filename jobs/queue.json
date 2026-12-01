@@ -1,5 +1,5 @@
 {
-  "next_id": 4256,
+  "next_id": 4257,
   "jobs": [
     {
       "id": "J0001",
@@ -394195,6 +394195,39 @@
       "remaining_action": "Rebuild HOS 009 Newton apple Short as v06 fixing the four J3872 defects, re-run all 6 unmodified gates, verify NAS hashes, and open a HOS evidence PR",
       "kind": "assembly",
       "plain": "Fix Newton's framing, the music loop cut, and card styling on the Newton apple Short"
+    },
+    {
+      "id": "J4256",
+      "title": "HOS 009: watch and listen to repaired Newton apple Short v06",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow J4255 no-spend v06 repair of HOS 009 Newton apple Short. Read J3872 FIX ruling (v05 SHA256 f5b49520...), J3864 FIX ruling, J3816 failed-v02 evidence, and J4255 v06 hashes/receipts. Verify all 6 unmodified gates (gate_shorts_open.py, picture_qa.py + terminal_loop.py v3, polish_gate.py, music_gate.py, sfx_kit.py level, vo_check_py312.sh) PASS on exact v06. Demonstrate audio_input and moving_video_input directly on exact v06 (including a loop-seam check across 17.10 s -> 0.00 s and 9:16 phone framing), verifying all four J3872 defects are resolved: (1) Old Newton full head/face/hand cleanly framed from 0.80 s with no 4.94 s or 11.54 s horizontal jump-cuts and hook caption clear of face; (2) smooth music bed across the 17.10 s -> 0.00 s loop seam; (3) HOS house-style white Didot italic with dark outline and no dark UI boxes on WHO/title/caption cards, WHO card clear of Newton's face and hands inside the 16:9 band; (4) natural breath at the \"wonder.\" -> \"Many years later,\" VO splice. Score OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK plus Teach on screen (STYLE/MOTION/WHO) and Polish pass (SFX/GRAIN). Issue KEEP or FIX with exact evidence on HOS desk and studio thread. Keep J3816 held until exact-version Short PASS is recorded under channel rules; non-producer Chief separation applies for any approval/PR merge. No upload, spend, schedule or Buffer change; Ben watch only after PASS. Existing long and approved Shorts remain unchanged.\n",
+      "ref": "",
+      "film": "HOS:009",
+      "stage": "edit",
+      "after": "J4255",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T04:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T04:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Watch and listen to exact v06 in motion with audio and score OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Watch and listen to the v06 Newton apple Short before Ben watches it"
     }
   ],
   "focus": [
