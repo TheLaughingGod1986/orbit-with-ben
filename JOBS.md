@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4282 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4284 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
 | J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
-| J4288 | mini | open | – | – | 064 edit · qa · OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate | J4274 |
+| J4288 | mini | claimed | gemini | 2026-12-01T15:09Z | 064 edit · qa · OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate | J4274 |
 | J4289 | mini | blocked | claudecode | – | studio · Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z |  |
 | J4290 | mini | blocked | claudecode | – | studio · Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z |  |
 | J4292 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
