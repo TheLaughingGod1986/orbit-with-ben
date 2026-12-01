@@ -397434,9 +397434,14 @@
           "at": "2026-12-01T11:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T11:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Fresh job (no earlier upload in history). Ben-OK'd master v02 99f840df on NAS J4258/v02; long YqCWYlv_LCY is live; slot 2026-12-08T11:30Z free"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Build the listing package for HOS 008 s05 v02 and open its PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -397459,12 +397464,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T11:55Z",
+        "of": 4,
+        "at": "2026-12-01T11:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build listing package + PR",
+          "Upload Private + schedule",
+          "Read back + register",
+          "Captions + Studio Related"
+        ],
+        "note": "Fresh job (no earlier upload in history). Ben-OK'd master v02 99f840df on NAS J4258/v02; long YqCWYlv_LCY is live; slot "
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4290",
