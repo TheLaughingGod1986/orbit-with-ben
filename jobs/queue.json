@@ -1,5 +1,5 @@
 {
-  "next_id": 4301,
+  "next_id": 4302,
   "jobs": [
     {
       "id": "J0001",
@@ -366132,6 +366132,11 @@
           "at": "2026-11-30T23:43Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T17:05:00Z"
+        },
+        {
+          "at": "2026-12-01T13:48Z",
+          "by": "claude",
+          "what": "Pending the move job J4301 (St Nazaire to Tue 1 Dec 17:00): once its read-back confirms, this job's check moves to 2026-12-01T17:05:00Z. If the move fails, it stays as it is."
         }
       ],
       "remaining_action": "Check publication on Wed 2 Dec 17:05Z and pin PINNED_COMMENT_v02.txt after release",
@@ -366205,6 +366210,11 @@
           "at": "2026-12-01T00:29Z",
           "by": "claude",
           "what": "Change (Ben, 1 Dec: 'Yes hold the posts until Friday'): no launch posts before this read, so it is the clean test of the 6/6 score (predicts 1,000+ impressions in 48 h). Report impressions, click rate and traffic sources as usual; External should be near zero. The posts go out after this read. Claude, acting Chief."
+        },
+        {
+          "at": "2026-12-01T13:48Z",
+          "by": "claude",
+          "what": "Pending the move job J4301 (St Nazaire to Tue 1 Dec 17:00): once its read-back confirms, this job's check moves to 2026-12-03T17:05:00Z. If the move fails, it stays as it is."
         }
       ],
       "remaining_action": "Read 48-hour viewer and External traffic results on Fri 4 Dec 17:05Z",
@@ -398571,6 +398581,36 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J4301",
+      "title": "WW2 005 St Nazaire: move the scheduled publish from Wed 2 Dec 17:00 to TODAY Tue 1 Dec 17:00 London",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Why (Ben, 1 Dec ~13:40Z: 'After almost 24 hours now 004 looks the same as 003 ... be best to test the better score 005 tonight'). Mark 14 (4/6) is already reading like B-29, so the overlap with its last 24 h no longer matters, and St Nazaire (6/6) gives the score's answer a day sooner (48-hour read Thu 3 Dec 17:00). URGENT, time-boxed. Do (FOH Studio on CDP 9222, desk-lock studio; never play a public video): (1) change aW1cF9DPcY8's scheduled time from 2026-12-02T17:00:00Z to 2026-12-01T17:00:00Z; change NOTHING else (title 'St Nazaire Raid: Disguised as a German Warship', thumbnails and the saved 3-way test, description, captions, end screen, playlist stay as they are). Reload Studio and read back through the Data API (private, publishAt 2026-12-01T17:00:00Z). (2) Update UPLOADS.json publishAt and status.json air/release to 2026-12-01 in one ww2-channel PR. (3) Shift J3936 (post-publication check) to today 17:05 and J3937 (48-hour read) to Thu 3 Dec 17:05. HARD STOP: if it can't be changed and read back by 16:30Z, leave Wednesday's schedule untouched and say why on the thread. £0.",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T13:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 005 St Nazaire: move the scheduled publish from Wed 2 Dec 17:00 to TODAY Tue 1 Dec 17:00 London",
+      "due": "2026-12-01T16:30:00Z",
+      "for": "gemini",
+      "kind": "studio"
     }
   ],
   "focus": [
