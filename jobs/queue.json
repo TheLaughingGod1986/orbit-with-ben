@@ -1,5 +1,5 @@
 {
-  "next_id": 4278,
+  "next_id": 4279,
   "jobs": [
     {
       "id": "J0001",
@@ -396157,6 +396157,36 @@
       "due": "2026-12-05T18:00:00Z",
       "kind": "review",
       "plain": "Analyse already-fetched HOS Oct/Nov per-video search and suggested JSON privately and append R1 addendum + wAVD correction to J4268 report"
+    },
+    {
+      "id": "J4278",
+      "title": "HOS E-HOS-12-3 / R2 (J4272): move E1/E2 readout to 2027-01-03 + log Dec experiment ledgers",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED E-HOS-12-3 / R2 and ledger updates from J4272 (HOS 2026-11 monthly improvement review, J4268). No spend (£0), no live-video, publishing, schedule, or running-test changes. GHZDsiH7L7A Test B stays locked.\n\nPRIVACY HOLD (J1642/J0985, docs/MONTHLY_CHANNEL_REVIEW.md): Do NOT copy private monthly scorecard metrics or derived findings from `/Users/benjaminoats/_desk/handoff/J4268/` into public git files, PRs, or desk posts. Record operational rules, dates, pass/stop criteria, and already-public repo citations only.\n\nDo (clean worktrees, PRs for Chief merge):\n1) Orbit With Ben (`05_Analytics/tests/HOS_LONG_TESTS.md`, `05_Analytics/tests/SHORTS_TESTS.md`, `05_Analytics/LEARNINGS.md`):\n   - Move the `HOS-2026-11-E1` (anomaly-first Short opens, 008–010) and `HOS-2026-11-E2` (proof-first first 30 s, 008–010) readout dates from `2026-12-03` to `2027-01-03` (preserving all existing E1/E2 build rules, pass/stop criteria, and `008–010` scope; noting `010` moved to 4 Feb 2027 per J3734 and noting that the 2027-01-03 E2 readout must verify on-screen treatment fidelity because `008` `YqCWYlv_LCY` did not meet E2's on-screen gates per J4038).\n   - Register `E-HOS-12-2` (long-to-long end screen + 1–2 post-1:00 Info Cards chain on new HOS longs from `011` / December builds onward; readout `2027-01-03`, target >=30 combined suggested + end-screen/card long views plus separate internal HOS-to-HOS count, guardrail long APV >=25%; existing live longs and verified `009` end screen untouched) in `05_Analytics/tests/HOS_LONG_TESTS.md` and `05_Analytics/LEARNINGS.md`.\n   - Record a concise cross-reference in `05_Analytics/tests/SHORTS_TESTS.md` / `05_Analytics/LEARNINGS.md` noting that `E-HOS-12-1` is folded into existing Test B / Rules 32, 41, and 43 as a `2027-01-03` monthly benchmark (>=1.3x Nov new-Short search views/Short, min 6 settled D0–D13 Shorts, median D0–D6 guardrail >=40; baseline in private J4268 R1 addendum) without adding a duplicate title rule, and noting tightened `U1` spacing (14-day near-duplicate angle cooldown + Rule 35 spacing on HOS).\n2) History of Science (`studio/RULES.md`, `00_Brand/Channel-Setup/HOS_STRATEGY.md`, `.cursor/rules/hos-build-shorts.mdc`, `.cursor/rules/hos-studio.mdc`, `docs/RETENTION_LEARNINGS.md`, plus run `python3 scripts/sync_rules.py` if present and `00_Brand/Channel-Setup/tools/check_all.sh`):\n   - Update the `3 Dec 2026` readout references for `HOS-2026-11-E1` and `HOS-2026-11-E2` to `3 Jan 2027` (`2027-01-03`), keeping all build rules unchanged.\n3) Run repo checks in both repos (`check_all.sh` in HOS; relevant tests in OWB) and open clean PRs for Chief merge.\n",
+      "ref": "J4272",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T09:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T09:58Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Update E1/E2 readout dates to 2027-01-03 and log E-HOS-12-1/2 and U1 in OWB/HOS test docs via clean PRs",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Update HOS E1/E2 readout dates to 2027-01-03 and log December HOS experiment ledgers in OWB and HOS docs"
     }
   ],
   "focus": [
