@@ -1,5 +1,5 @@
 {
-  "next_id": 4299,
+  "next_id": 4300,
   "jobs": [
     {
       "id": "J0001",
@@ -398322,6 +398322,40 @@
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest"
+    },
+    {
+      "id": "J4299",
+      "title": "OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) ruling on J4288 (OWB-2026-12-E2 / LEARNINGS.md rule 45): mandatory post-fix moving-video + audio E2 watch and completed-cut QA on OWB 064 `master_v04` after `J4298` finishes, BEFORE Ben's UAT watch (due Fri 11 Dec 2026 18:00 London; air Wed 16 Dec 2026 18:00 London).\n\nRequirements & guardrails:\n1. Depends on `J4298` (`--after J4298`). Requires genuine demonstrated `audio_input,moving_video_input` capability (never claim watch/listen from stills, text, or measurements).\n2. Verify exact `064_every_planet_explained_master_v04.mp4` on NAS (path, bytes, duration, 24/1 CFR, SHA-256 matching updated PR #1390 `PACKAGE_MANIFEST.json`, and `master_v01`/`v02`/`v03` preserved intact).\n3. Continuously watch and listen to **`0:00–2:00`** and the **final `40 s`** of `master_v04` and score PASS/FAIL on each E2 gate:\n   - **Gate 1 (Full-bleed 16:9 visual purity, `0:00–2:00` + closing outro):** zero floating dark-edged starfield inset boxes, zero greyscale/monochrome archival stills, zero coordinate gridlines, zero pillarboxed vertical strips; verify R11 (`1:58.05–2:04.40`) uses real colour-coded overhead Magellan SAR or cleared colour Venus spacecraft plate (no 3D perspective reconstruction).\n   - **Gate 2 (Zero early asset repeats, `0:00–2:00`):** zero still, plate, or diagram repeated inside `0:00–2:00` (including multi-quadrant reuse of a single source file).\n   - **Gate 3 (Matched closing handoff, final `40 s`):** verify locked 13 s Pluto handoff (`11:09.90–11:23.0`), clean full-bleed colour Pluto outro across the final 20 s end-screen window, `endScreenTargetVideoId: \"jaAIgi5WuSM\"` + `endScreenLinkJob: \"J4297\"` recorded in `PACKAGE_MANIFEST.json`, and queued publish-day Studio end-screen link job `J4297` intact.\n4. Independently verify all 6 machine gates (`clip_check`, `picture_qa`, `polish_gate`, `music_gate`, `sfx_kit level`, `gate:episode`), `youtube:package --dry-run`, updated `POOL_PROVENANCE` + description image credits, locked VO `4b478fcd`, preserved `trailer_v05` `e57cd79a`, `T045` (`proposed`, `video: null`), and privacy tests.\n5. Write the structured watch + QA report to `jobs/reviews/<THIS_JOB_ID>/E2_REWATCH_064_v04.md` in a clean worktree, open a PR, and park for **independent non-gemini Chief** (Claude or Codex, or J4146 non-producer delegate if excluded) ruling: final PASS + PR #1390 merge (and confirmation of Option B locked-VO handoff vs Option A) before `J3023` places OWB 064 on Ben's watch board. £0 spend; do NOT merge PR #1390, release `J3023`, upload, schedule, or arm `T045`.\n",
+      "ref": "J4288",
+      "film": "064",
+      "stage": "edit",
+      "after": "J4298",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T13:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:06Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After J4298 builds master_v04, continuously watch/listen 0:00-2:00 + final 40s, verify all 6 gates & manifest, and park for non-gemini Chief PASS",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Re-watch OWB 064 master v04 opening 2 minutes and closing 40 seconds before independent Chief PASS"
     }
   ],
   "focus": [
