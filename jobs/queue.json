@@ -403662,9 +403662,14 @@
           "at": "2026-12-01T22:47Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS master SHA-256 314ff8d884f7f828... (18.9 s, 952x1692), HOS 009 long wiyfRnsTfTY scheduled Thu 3 Dec 18:00Z, no conflict on Fri 11 Dec 11:30Z, no duplicate live upload"
+        },
+        {
+          "at": "2026-12-01T22:49Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built s04_halleys_comet_v02 package (cover=frame 0, sha256 277b612c..., long wiyfRnsTfTY line 1, 7 tags, en-GB SRT); lint:package PASS, check_all.sh ALL CHECKS PASS, youtube:package --dry-run PASS"
         }
       ],
-      "remaining_action": "Build Short D listing package, cover.jpg, captions, and run lint/gate/dry-run",
+      "remaining_action": "Upload Short D v02 Private (2026-12-11T11:30Z) via youtube:package and upload en-GB captions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403686,9 +403691,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T22:47Z",
+        "at": "2026-12-01T22:49Z",
         "by": "gemini",
         "plan": [
           "Verify master & long schedule",
@@ -403697,7 +403702,7 @@
           "Read back & register in HOS + OWB",
           "Open PRs & park for Chief/Related"
         ],
-        "note": "Verified NAS master SHA-256 314ff8d884f7f828... (18.9 s, 952x1692), HOS 009 long wiyfRnsTfTY scheduled Thu 3 Dec 18:00Z,"
+        "note": "Built s04_halleys_comet_v02 package (cover=frame 0, sha256 277b612c..., long wiyfRnsTfTY line 1, 7 tags, en-GB SRT); lin"
       },
       "taskKeys": [
         "HOS:009"
