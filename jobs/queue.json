@@ -395855,9 +395855,14 @@
           "at": "2026-12-01T09:53Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified J4268 data/script SHA-256 hashes (5/5 match; report MD hash shifted after J4272 action-register edit), read HOS/OWB rules, docs/MONTHLY_CHANNEL_REVIEW.md, and J1866 October Chief ruling."
+        },
+        {
+          "at": "2026-12-01T09:55Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Cross-checked raw YTA JSON (found analyze.py avd_s bug: true wAVD is 13.8->19.5s Shorts and 133.8->170.5s Longs), verified monthly Studio Reach totals, and checked SHORTS_TESTS/HOS_LONG_TESTS/LEARNINGS overlap (Rules 30, 32, 35, 38, 41, 43)."
         }
       ],
-      "remaining_action": "Cross-check J4268 metrics against raw YTA JSON, Studio Reach monthly files, and existing HOS experiment ledgers",
+      "remaining_action": "Finalize Chief decisions on U1, E-HOS-12-1, E-HOS-12-2, E-HOS-12-3, and R1",
       "due": "2026-12-03T09:00:00Z",
       "kind": "chief",
       "rerouted_from": {
@@ -395869,9 +395874,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T09:53Z",
+        "at": "2026-12-01T09:55Z",
         "by": "gemini",
         "plan": [
           "Verify J4268 evidence and prior rules",
@@ -395880,7 +395885,7 @@
           "Record ruling and queue linked jobs",
           "Post privacy-safe reports and close J4272"
         ],
-        "note": "Verified J4268 data/script SHA-256 hashes (5/5 match; report MD hash shifted after J4272 action-register edit), read HOS"
+        "note": "Cross-checked raw YTA JSON (found analyze.py avd_s bug: true wAVD is 13.8->19.5s Shorts and 133.8->170.5s Longs), verifi"
       }
     },
     {
