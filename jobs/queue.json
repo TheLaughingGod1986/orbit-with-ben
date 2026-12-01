@@ -400193,18 +400193,31 @@
           "at": "2026-12-01T16:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed. LISTEN.md (J4318) is CLEAN, no join to fix. Real-camera candidates found in the 025 NASA pool archive (2026-11-05): Perseverance descent/touchdown onboard video, Curiosity arm-at-sunset GIF PIA26673, billion-pixel pan."
         }
       ],
-      "remaining_action": "OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join",
+      "remaining_action": "Checking the real-camera Mars frame-0 clip, its licence, and that words.json matches the join VO",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T16:12Z",
+        "of": 4,
+        "at": "2026-12-01T16:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Frame-0 clip, licence, words.json check",
+          "Assembler + shot plan",
+          "Render + gates (last 10 Shorts)",
+          "Pack, NAS copy, park for Chief"
+        ],
+        "note": "Claimed. LISTEN.md (J4318) is CLEAN, no join to fix. Real-camera candidates found in the 025 NASA pool archive (2026-11-"
+      },
+      "taskKeys": [
+        "OWB:025"
+      ]
     }
   ],
   "focus": [
