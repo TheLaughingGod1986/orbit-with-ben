@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | gemini | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
-| J4249 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4249 | any | claimed | claudecode | 2026-12-01T02:48Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
