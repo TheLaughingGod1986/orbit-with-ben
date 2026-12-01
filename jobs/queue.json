@@ -402674,10 +402674,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-01T20:13Z",
-      "eta": "2026-12-01T22:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "macbook",
       "created_at": "2026-12-01T20:02Z",
       "result": "",
@@ -402706,6 +402706,11 @@
           "at": "2026-12-01T20:17Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Graphics built (G1 approach, G2 dead-ahead, G3 headlights, native 1080x1920, no gblur, sky lifted after a black-frame stop); assembler on branch j4344-028-headlights-v02; render started detached"
+        },
+        {
+          "at": "2026-12-01T20:17Z",
+          "by": "claudecode",
+          "what": "released: Render detached: tmux j4344-render, log ~/_desk/logs/j4344-render.log, exit code in ~/_desk/logs/j4344-render.done (missing = still running). Worktree /Volumes/MiniWork/scratch/j4344-wt, branch j4344-028-headlights-v02 (pushed). Outputs land in that worktree's 06_Final-Exports; publish() copies them to the NAS working folder and youtube-staging/028/lift_headlights_14kms_v02 (sha-checked). Next run: read .done; if 0, open a PR from that branch with the outputs and post the gates; if non-zero, fix from the log and rerun. Card is 7.27-8.75 s in the G1 shot."
         }
       ],
       "remaining_action": "v02 render and gates running in tmux j4344-render; then check gates, cover, stems, PR and park for QA",
