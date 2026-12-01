@@ -401972,18 +401972,28 @@
           "at": "2026-12-01T19:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:50Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verify exact SHA-256 and re-run all 7 unmodified gates on v05",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T19:49Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-01T19:50Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify SHA-256 and re-run 7 gates",
+          "Direct audio+video watch and frame inspection",
+          "Record QA evidence and review ruling",
+          "Stage UAT copy and follow-up job if clean",
+          "Open PR, report thread, finish job"
+        ]
       }
     },
     {
