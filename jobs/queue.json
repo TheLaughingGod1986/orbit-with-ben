@@ -390175,9 +390175,14 @@
           "at": "2026-12-01T00:06Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Starting Batch 7: 42 ordinary open PRs + PR180 (24 already dispositioned, 18 awaiting first review)"
+        },
+        {
+          "at": "2026-12-01T00:09Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Reviewed all 18 unreviewed PRs (PR811-PR847): 5 non-gemini candidates to test-merge (815,818,823,840,847), 6 gemini-authored retained for non-producer Chief (813,819,832,838,839,846), 6 HOS 009 apple-Short drafts/v05 retained (811,814,820,833,836,837), 1 HOS 011 Shorts VO retained (842)"
         }
       ],
-      "remaining_action": "Inspect and review remaining 18 unreviewed HOS PRs (PR811-PR847) for Batch 7",
+      "remaining_action": "Test current-main integration of PR815/818/823/840/847 and build Batch 7 pin inventory for all 18 remaining unreviewed PRs",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390185,9 +390190,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T00:06Z",
+        "at": "2026-12-01T00:09Z",
         "by": "gemini",
         "plan": [
           "Refresh PR inventory & classify",
@@ -390196,7 +390201,7 @@
           "Verify checks & update J2537 evidence",
           "Commit/push PR & report"
         ],
-        "note": "Starting Batch 7: 42 ordinary open PRs + PR180 (24 already dispositioned, 18 awaiting first review)"
+        "note": "Reviewed all 18 unreviewed PRs (PR811-PR847): 5 non-gemini candidates to test-merge (815,818,823,840,847), 6 gemini-auth"
       },
       "rerouted_from": {
         "needs": "mini",
