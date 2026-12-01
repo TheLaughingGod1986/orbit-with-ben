@@ -398567,13 +398567,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T19:14Z",
-      "eta": "2026-12-01T21:14Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T13:06Z",
-      "result": "",
+      "result": "PASS (Acting Chief gemini, PR #1533 6a394ca26e): master_v05 3dfe517d52fe (593781111 B, 24/1 CFR, 136 cuts, PR #1390 af94aaae2e) verified via NAS checksums + 5-slice moving-video/audio watch; pvo_uv_790205 replaces PIA00252, R08 split via PIA16853 + approved PIA19450, 19/19 distinct early stills, all 6 gates + dry-run PASS; unblocks J4299 targeting master_v05; PR #1390 stays unmerged & J3023 held for non-gemini Chief PASS; £0",
       "history": [
         {
           "at": "2026-12-01T13:06Z",
@@ -398709,6 +398709,11 @@
           "at": "2026-12-01T19:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:14Z",
+          "by": "gemini",
+          "what": "done: PASS (Acting Chief gemini, PR #1533 6a394ca26e): master_v05 3dfe517d52fe (593781111 B, 24/1 CFR, 136 cuts, PR #1390 af94aaae2e) verified via NAS checksums + 5-slice moving-video/audio watch; pvo_uv_790205 replaces PIA00252, R08 split via PIA16853 + approved PIA19450, 19/19 distinct early stills, all 6 gates + dry-run PASS; unblocks J4299 targeting master_v05; PR #1390 stays unmerged & J3023 held for non-gemini Chief PASS; £0"
         }
       ],
       "remaining_action": "Parked for Chief review of master_v05",
@@ -398734,7 +398739,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "6a394ca26e"
     },
     {
       "id": "J4299",
