@@ -392669,15 +392669,20 @@
           "at": "2026-12-01T00:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T00:21Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Found the stale caption cause: build_film_009_v01.py reuses any existing segment file, so caption edits never re-render; adding a content check to the cache"
         }
       ],
-      "remaining_action": "Re-render the first cut with the three corrected captions, then run technical QA",
+      "remaining_action": "Re-render the 3 shots with corrected captions, then run technical QA and update PR #250",
       "due": "2026-12-06T18:00:00Z",
       "kind": "assembly",
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2026-12-01T00:17Z",
+        "at": "2026-12-01T00:21Z",
         "by": "claudecode",
         "plan": [
           "Timed shot plan",
@@ -392686,7 +392691,7 @@
           "First cut assembled",
           "Technical QA and PR"
         ],
-        "note": "First cut v01 built and all 12 tool checks pass (ww2 PR #250, commit 43ef57a); 3 caption fixes not yet showing in the re"
+        "note": "Found the stale caption cause: build_film_009_v01.py reuses any existing segment file, so caption edits never re-render;"
       },
       "taskKeys": [
         "WW2:009"
