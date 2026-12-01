@@ -402799,8 +402799,8 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-01T20:33Z",
       "eta": "",
       "created_by": "macbook",
@@ -402856,6 +402856,11 @@
           "at": "2026-12-01T20:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v02 is PR #1562, all 7 gates PASS (G3 low-detail WARN on polish/picture_qa). Needs non-producer QA (watch + listen) and a Chief Short PASS/merge. AIR is a placeholder (2026-12-14) for the Chief to set. Suggested title: Why Doesn't This Approaching Star Seem to Move?"
+        },
+        {
+          "at": "2026-12-01T21:03Z",
+          "by": "gemini",
+          "what": "cancelled: Acting Chief (gemini) non-producer QA FIX (DO NOT PASS) on v02 (sha b6388dc846f9...; PR #1562 left unmerged; review PR #1565 merged ab5c46fc3a, jobs/reviews/J4344/REVIEW.md). Audio PASS (-14.3 LUFS); 5 visual/timing/cover defects (V1-V5). Superseded by v03 rebuild J4348."
         }
       ],
       "remaining_action": "Waiting for non-producer QA and Chief Short PASS on PR #1562",
