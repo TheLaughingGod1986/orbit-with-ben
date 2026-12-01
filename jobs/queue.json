@@ -402557,9 +402557,14 @@
           "at": "2026-12-01T20:07Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: NAS v05 SHA-256 571a43cd...7863 matches (25.700 s, 1080x1920, 30/1); cover 74f02961... and frame0 8038ae5d... match"
+        },
+        {
+          "at": "2026-12-01T20:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Copied master + cover to OWB UAT/032_shorts/ on iCloud + NAS (SHA-256 re-checked on both); uploaded to R2 watch store as owb-032-s3-v05"
         }
       ],
-      "remaining_action": "Copy master + cover to OWB UAT and the watch store",
+      "remaining_action": "Draft upload package, dry run it and open the PR",
       "kind": "listing",
       "plain": "Stage passed Titan Short 3 v05 to OWB UAT + R2 watch store and set Ben watch card",
       "mini_only": true,
@@ -402572,9 +402577,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T20:07Z",
+        "at": "2026-12-01T20:09Z",
         "by": "claudecode",
         "plan": [
           "Verify passed master",
@@ -402583,7 +402588,7 @@
           "Set awaits",
           "Report"
         ],
-        "note": "NAS v05 SHA-256 571a43cd...7863 matches (25.700 s, 1080x1920, 30/1); cover 74f02961... and frame0 8038ae5d... match"
+        "note": "Copied master + cover to OWB UAT/032_shorts/ on iCloud + NAS (SHA-256 re-checked on both); uploaded to R2 watch store as"
       },
       "taskKeys": [
         "OWB:032"
