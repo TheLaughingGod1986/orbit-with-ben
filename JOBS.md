@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4257 | mini | claimed | claudecode | 2026-12-01T07:24Z | HOS:009 edit · listing · HOS 009: package and stage passed Newton apple Short v06 for Ben watch |  |
-| J4258 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4258 | mini | claimed | gemini | 2026-12-01T07:25Z | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
