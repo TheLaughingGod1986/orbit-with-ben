@@ -403808,9 +403808,14 @@
           "at": "2026-12-01T22:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T22:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4354 as acting Chief (gemini)"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Inspecting OWB 064 assets, script, sources, thumbnail, and package requirements",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403833,12 +403838,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-01T22:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 064 v05 assets and rules",
+          "Build and check listing package",
+          "Merge listing package PR",
+          "Upload 064 v05 Private for 16 Dec 18:00Z",
+          "Read back Studio state and update UPLOADS.json"
+        ],
+        "note": "Claimed J4354 as acting Chief (gemini)"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4355",
