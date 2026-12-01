@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4289 | mini | blocked | claudecode | – | studio · Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z |  |
 | J4290 | mini | blocked | claudecode | – | studio · Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z |  |
 | J4292 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4293 | mini | open (after J4286) | – | – | review · OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs | J4285 |
 
 Recently finished:
 

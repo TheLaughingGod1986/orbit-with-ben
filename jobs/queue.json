@@ -1,5 +1,5 @@
 {
-  "next_id": 4293,
+  "next_id": 4294,
   "jobs": [
     {
       "id": "J0001",
@@ -397869,6 +397869,36 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4293",
+      "title": "OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) ruling from J4285 (OWB Dec 18 – Jan 31 Shorts runway & slot-collision audit, `jobs/reviews/J4285/CHIEF_RULING.md`) and J4274 (`OWB-2026-12-E1`, `LEARNINGS.md` rule 34 item 5).\n\nGoal (read-only cut planning, £0 spend, zero TTS, zero Flow/Vertex, zero YouTube writes, zero single-question longs restarted):\nPlan the **4-Short `OWB-2026-12-E1` cohort** needed to bridge the **Mon 4 Jan – Sat 9 Jan 2027** runway gap (4 empty slots before the first January search-led long airs Sun 10 Jan 18:00 London) and feed the 10 Jan 2027 E1 readout.\n\nRequirements:\n1. Read `05_Analytics/tests/SHORTS_TESTS.md` (Section E1, merged via `J4286`) and `jobs/reviews/J4285/CHIEF_RULING.md`.\n2. Select **4 distinct, non-Uranus / non-Pluto subjects** from finished/locked OWB longs (`021–032`, `J01`, or `064` — e.g. Moon, Sun, Mars, Jupiter, Saturn, Venus, Europa, Earth, Betelgeuse, Gliese, Milky Way) that:\n   - Use **existing locked VO + existing real-camera NASA/ESA/ESO moving footage** only (£0 spend, zero AI-only/stills at frame 0).\n   - Satisfy every **OWB-2026-12-E1** gate: native real-camera moving footage at frame 0 (no blurred/padded bands, full-bleed 9:16), subject noun + surprise spoken by `<= 1.20 s`, no VO silence `> 0.35 s` in `0–6 s`, Cut 1 by `<= 2.6 s`, total duration **16.0–19.0 s**, loop tail `<= 1.0 s`, no spoken CTA, one question in title & line 1 (Keeper score), Teach on screen (at most one clean overlay inside the 16:9 centre band, clear of 0–2 s and 9–14 s title).\n   - Satisfy **Rule 35** same-subject spacing against Sat 2 Jan (`J4102` 064 S2 Venus vs Uranus) and conditional Wed 6 Jan (`J4282` 033 Uranus S3 if approved): assign tentative target slots **Mon 4 Jan**, **Wed 6 Jan** (or **Mon 11 Jan** if `J4282` takes Wed 6 Jan), **Fri 8 Jan**, **Sat 9 Jan**.\n   - Avoid reusing any opening background from the last 10 Shorts (`gate_shorts_open.py`).\n3. Verify exact NAS/archive file paths for each cut's locked VO stem/transcript (`words.json`) and real-camera source clips so assembly jobs can run sequentially without searching or spending.\n4. Write the 4 cut plans (exact timestamps, spoken lines, frame-0 clip & licence/credit check, cut list, Teach-on-screen overlay, draft question title, target slot) to `jobs/reviews/<THIS_JOB_ID>/E1_JAN4_JAN9_CUT_PLANS.md` in a clean worktree, open a PR, and park for Chief PASS (so sequential assembly jobs reach Ben's watch batch by Tue 22 Dec before the 24–27 Dec break).\n\nDo NOT render, upload, spend credits, or release any other job's holds.\n",
+      "ref": "J4285",
+      "film": "",
+      "stage": "",
+      "after": "J4286",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T12:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T12:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Select 4 distinct-subject 16-19s E1 Short cuts from finished longs 021-032/J01 and write cut plans for Chief PASS",
+      "due": "2026-12-10T18:00:00Z",
+      "kind": "review",
+      "plain": "Plan 4 zero-spend E1 Shorts from finished longs to bridge Jan 4–9 slots"
     }
   ],
   "focus": [
