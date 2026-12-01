@@ -395436,9 +395436,14 @@
           "at": "2026-12-01T09:09Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; disk 2.9 GB free, NAS offload had nothing eligible"
+        },
+        {
+          "at": "2026-12-01T09:12Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: API read 09:10:29Z: 80 read, 51 active (46 public, 5 scheduled), 0 diffs vs J4252; chapters 10/10; 8/8 URLs 200; 39/39 YT links ok"
         }
       ],
-      "remaining_action": "Pull live HOS listings and compare against the 03:02Z audit",
+      "remaining_action": "Run channel audit, write record and close",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -395450,9 +395455,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T09:09Z",
+        "at": "2026-12-01T09:12Z",
         "by": "claudecode",
         "plan": [
           "Read rules and past listing audits",
@@ -395460,8 +395465,11 @@
           "Check chapters, sources, end screens, Related",
           "Write fix list and close or park"
         ],
-        "note": "Claimed; disk 2.9 GB free, NAS offload had nothing eligible"
-      }
+        "note": "API read 09:10:29Z: 80 read, 51 active (46 public, 5 scheduled), 0 diffs vs J4252; chapters 10/10; 8/8 URLs 200; 39/39 Y"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4268",
