@@ -399201,19 +399201,32 @@
           "at": "2026-12-01T14:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T14:58Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verifying rules, PR #870 diff, Halley portrait caption, and exact NAS SHA-256",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T14:57Z",
+        "of": 5,
+        "at": "2026-12-01T14:58Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check rules, PR #870 & portrait caption",
+          "Re-run 6 unmodified gates on exact NAS sha",
+          "Direct audio & moving-video review",
+          "Merge PR #870, copy to UAT & queue staging (or FIX)",
+          "Post desk & thread report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4309",
