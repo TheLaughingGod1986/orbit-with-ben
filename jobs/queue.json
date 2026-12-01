@@ -394584,15 +394584,20 @@
           "at": "2026-12-01T05:44Z",
           "by": "gemini",
           "what": "step 4 of 5 done: All 6 unmodified gates PASS (exit 0): open (dur=16.4s, f0diff=2.19, cut1=2.3s, 0/17 & 0/33 padded, loudness & TP PASS), picture + terminal_loop v3 (0/6 fail), polish (0/6 fail), music (PASS 66.7 BPM), sfx (VO -19.4 / SFX -34.9 LUFS, 1 hit), vo_check (PASS 165 wpm). Master SHA-256: 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a."
+        },
+        {
+          "at": "2026-12-01T05:46Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: NAS parity 27/27 verified (SHA-256 541fb994...); HOS draft PR #863 opened (c6ed67b4, check_all.sh PASS); HOS desk #7302123212 and studio thread #7302123837 posted; parking J4258 for Chief Short PASS."
         }
       ],
-      "remaining_action": "Copy master/stems/QA to NAS with SHA-256 verification, run check_all.sh, open draft HOS PR, post desk #180 + studio thread, and block 'parked for Chief: Short PASS'",
+      "remaining_action": "Awaiting non-producer watch-and-listen QA and Chief Short PASS",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-01T05:44Z",
+        "at": "2026-12-01T05:46Z",
         "by": "gemini",
         "plan": [
           "Select film and unused VO excerpt",
@@ -394601,7 +394606,7 @@
           "Run all 6 gates and inspect frames",
           "Save evidence PR and post desk report"
         ],
-        "note": "All 6 unmodified gates PASS (exit 0): open (dur=16.4s, f0diff=2.19, cut1=2.3s, 0/17 & 0/33 padded, loudness & TP PASS), "
+        "note": "NAS parity 27/27 verified (SHA-256 541fb994...); HOS draft PR #863 opened (c6ed67b4, check_all.sh PASS); HOS desk #73021"
       },
       "taskKeys": [
         "HOS:008"
