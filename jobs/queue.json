@@ -395644,7 +395644,7 @@
     {
       "id": "J4272",
       "title": "Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Chief: review the HOS 2026-11 monthly improvement report (J4268) and decide December's experiments.\n\nPrivate report: /Users/benjaminoats/_desk/handoff/J4268/HOS_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md (sha256 39f83dc002a4d487daa79167a0ab24bc2ce727ebc4c355f862f0a22d934c093b)\nEvidence index: /Users/benjaminoats/_desk/handoff/J4268/EVIDENCE_INDEX_2026-11.json\nAnalytics stay private (J1642/J0985 hold). Do not publish metrics.\n\nDecide and record: U1 (no sibling-topic Shorts within 14 days), E-HOS-12-1 (search-question titles on new Shorts, HOS 009+), E-HOS-12-2 (long-to-long end screen/card chain on new longs), E-HOS-12-3 (move E1/E2 readout to 2027-01-03; keep rules), R1 (analyse per-video search/suggested detail already fetched). On approval create linked implementation jobs and note their IDs in the report's action register. No live-video, publishing, test or spend change is authorised by the report itself. GHZDsiH7L7A Test B stays locked.\n",
       "ref": "",
@@ -395664,11 +395664,24 @@
           "at": "2026-12-01T09:04Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-01T09:05Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Codex out of usage; next in its chain: gemini"
         }
       ],
       "remaining_action": "Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments",
       "due": "2026-12-03T09:00:00Z",
-      "kind": "chief"
+      "kind": "chief",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
