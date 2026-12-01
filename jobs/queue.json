@@ -1,5 +1,5 @@
 {
-  "next_id": 4275,
+  "next_id": 4276,
   "jobs": [
     {
       "id": "J0001",
@@ -394586,6 +394586,11 @@
           "at": "2026-12-01T05:30Z",
           "by": "claudecode",
           "what": "done: HOS 009 apple Short v06 staged for Ben's watch: NAS SHA-256 360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44 verified; Test B package 'Did an Apple Fall on Newton's Head?' in HOS PR #862 (lint:package 0 errors, check_all ALL PASS); copied to HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s03_apple_head_v06.mp4 (SHA re-checked); awaits set (009 Short C, due 3 Dec 18:00 London). No upload, schedule, Buffer or spend."
+        },
+        {
+          "at": "2026-12-01T09:26Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4275"
         }
       ],
       "remaining_action": "None: waiting for Chief review of HOS PR #862 and Ben's watch",
@@ -394616,7 +394621,8 @@
       "taskKeys": [
         "HOS:009"
       ],
-      "awaits_ben": {
+      "done_ref": "e961c7b6",
+      "awaits_was": {
         "what": "Watch the HOS 009 Newton apple Short v06 (17 s), Did an Apple Fall on Newton's Head?, before it is uploaded",
         "file": "HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s03_apple_head_v06.mp4",
         "version": "v06",
@@ -394625,8 +394631,7 @@
         "title": "Did an Apple Fall on Newton's Head?",
         "number": "009 Short C",
         "type": "short"
-      },
-      "done_ref": "e961c7b6"
+      }
     },
     {
       "id": "J4258",
@@ -395906,6 +395911,58 @@
       "remaining_action": "Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments",
       "due": "2026-12-03T09:00:00Z",
       "kind": "chief"
+    },
+    {
+      "id": "J4275",
+      "title": "Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Did an Apple Fall on Newton's Head?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nIts long (HOS:009) is not on YouTube yet: build the package now, then schedule this Short after the long's publish time; if the long has none yet, block 'waiting for HOS:009 to be scheduled'.\nApproved board card: HOS:ASK:J4257; cut: v06.\nApproval/watch job: J4257.\nWatch file: HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s03_apple_head_v06.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T09:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T09:26Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T09:26Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v06 (asked in J4257)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s03_apple_head_v06.mp4",
+        "version": "v06",
+        "title": "Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z",
+        "number": "009 Short C",
+        "type": "short",
+        "airs": "2026-12-06T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4257",
+        "job": "J4257",
+        "okAt": "2026-12-01T09:18:07.560Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4257",
+        "at": "2026-12-01T09:18:07.560Z",
+        "version": "v06",
+        "handled": true
+      }
     }
   ],
   "focus": [
