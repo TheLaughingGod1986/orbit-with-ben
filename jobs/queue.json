@@ -396319,9 +396319,14 @@
           "at": "2026-12-01T11:36Z",
           "by": "gemini",
           "what": "claimed; delegated_from: gemini"
+        },
+        {
+          "at": "2026-12-01T11:37Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4274 as delegated Chief"
         }
       ],
-      "remaining_action": "Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments",
+      "remaining_action": "Verifying J4269 private report, studio rules, and existing locks",
       "due": "2026-12-03T09:00:00Z",
       "kind": "chief",
       "rerouted_from": {
@@ -396335,11 +396340,17 @@
       "escalated_at": "2026-12-01T10:43Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T11:36Z",
+        "of": 5,
+        "at": "2026-12-01T11:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify J4269 files and rules",
+          "Read report and evidence index",
+          "Cross-check queue, locks and rules",
+          "Record private ruling and create linked jobs",
+          "Post privacy-safe thread summary and finish"
+        ],
+        "note": "Claimed J4274 as delegated Chief"
       }
     },
     {
