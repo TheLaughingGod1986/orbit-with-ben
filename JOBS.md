@@ -88,14 +88,27 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
 | J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4317 | mini | blocked | macbook-2 | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
-| J4319 | mini | claimed | claudecode | 2026-12-01T19:43Z | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
+| J4319 | mini | blocked | claudecode | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
 | J4325 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
 | J4327 | mini | open | – | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler | J4317 |
+| J4328 | mini | open | – | – | review · Verify condition for J3756 |  |
+| J4330 | mini | claimed | gemini | 2026-12-01T18:37Z | review · `gemini-argon` · Retention autopsy (48h): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
+| J4331 | mini | open | – | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): full ESO credits, saved assembler, daytime shot, blind listen | PR #1543 |
 
 Recently finished:
 
+- J4329 done: First-day check at 48 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) ("What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) · Orbit With Ben · long · went live Sun 29 Nov 18:00 London
+At 48 h: views 5 · impressions 53 · click rate 0.0% · average viewed 37.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 5 views at 48 h; the last 3 checked at the same age had 8 (median).
+  - By the next morning it had 2 views; the 9 before it had 2 (median).
+
+Do now
+  - Nothing to fix.)
 - J4326 done: First-day check at 6 h: "Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) (Step 1, no faults: Public, listed under Shorts, Restrictions empty (no claim, not Made for Kids, no age limit), processed and 720p served (source is 952x1692, so 720p is the top rendition; Studio's statusHd field reads UNKNOWN as it does on every recent Short), Related = YqCWYlv_LCY, description matches PACKAGE_MANIFEST. Typical: Studio gives only a range ('about the same as the usual 7-90'), so --typical left out. Read from HOS Studio CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) at 17:40Z, commit 49c3af05f1.
 
 "Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) · History of Science · Short · went live Tue 1 Dec 11:30 London
@@ -123,4 +136,3 @@ Carry forward
 - J4315 done: OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly (Acting Chief FIX ruling (claudecode, delegated from gemini for J4315, J4146): reviewed v04 032_short_flying_28x_v04.mp4 (SHA-256 9d846d21e3bc, PR #1540) from full-res stills plus gate files. PASS: S03 gravity bar clear of captions at 6.3/7.5s; S02 SVS12709 flyby has no mosaic wedges or diagonals (3.0-4.0s); VO/SFX/bed stems byte-identical to v03; all 7 gates PASS. FAIL: S07 (14.9-18.07s) is an undercarriage close-up with no whole craft or rotors, green-cast ground 14.9-15.6s, and 17.5-18.0s ends on a half skid over empty dunes (the v03 fault). v04 not approved for Ben watch; PR #1540 stays unmerged (FIX, so no merge). Follow-up: J4325, a £0 v05 rebuild of S07 only. No upload, no NAS deletion.)
 - J4313 done: Verify condition for J4005 (Condition for J4005 not met (1 Dec 15:34Z): no Mini vo + assembly job (or chief routing job) for Geminids in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 brief still says no TTS, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Hold recorded on J4005 (input, recheck J4313, next check 2026-12-01T21:30:00Z). Chief (Gemini acting per 15:26Z relay #7315911452; Claude returns after 17:50Z) to route Mini vo + assembly job or rewrite J4005 brief. No repo files changed, no PR, GBP0 spend.)
 - J4312 done: HOS 009: package and stage passed Halley's Comet Short s04 v02 for Ben watch (HOS 009 s04 v02 text package: PR #871 (lint:package 0 errors, check_all PASS); master sha256 314ff8d8…62bdc verified on NAS + HOS UAT; awaits set (009 Short D, due 5 Dec 18:00 London). No upload/schedule/Buffer, £0.)
-- J4311 done: Verify condition for J4126 (Condition not met: no Chief release of J4126. Verified 2026-12-01T15:2xZ: origin/codex/J4126-frame-diagnosis = a41275ed76; draft PR #1468 open, unmerged, unchanged since 29 Nov 19:51Z (0 comments/reviews); J4129 done; no Chief release on thread #1353, HOS #180, or queue (elected Chief: Codex; Claude out until 17:50Z). Kept J4126 blocked; recorded wait --recheck J4311 with updated action and next check 2026-12-01T21:30:00Z. £0 spend; no repo/media/PR changes.)
