@@ -1,5 +1,5 @@
 {
-  "next_id": 4325,
+  "next_id": 4326,
   "jobs": [
     {
       "id": "J0001",
@@ -400744,6 +400744,36 @@
       "taskKeys": [
         "OWB:027"
       ]
+    },
+    {
+      "id": "J4325",
+      "title": "OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 032 Titan Short 3 as `032_short_flying_28x_v05`. This follows the Acting Chief FIX ruling on J4315 (claudecode, delegated from gemini, J4146), made after reviewing v04 (`032_short_flying_28x_v04.mp4`, SHA-256 9d846d21e3bc…, PR #1540).\n\nStart from the v04 branch `origin/j4315-032-short3-flying-28x-v04` in a clean worktree on `/Volumes/MiniWork/scratch/`. Spend £0 and 0 credits. Never delete v01–v04 on the NAS. Never upload, schedule or add a Ben watch card. Leave PR #1536 and PR #1540 unmerged.\n\nKeep everything that PASSed in v04 exactly as it is: locked VO/SFX/bed (the stems are byte-identical to v03), frame 0 and cover, S01, S02 (the SVS12709 flyby: PASS, no wedges), S03 (the gauge blocks moved up: PASS, gravity bar clear of the captions at 6.3 and 7.5 s), S04–S06, S08–S10, the exact parent title at 9.0–14.0 s and on the end card, the teach pill, and the 66% caption cap.\n\nFix one item: **S07_ratio (14.900–18.067 s) still fails.**\n- What is wrong in v04: `SVS20311_DF_Open_1080.mp4` at offset 13.05, x0 180→0, is a macro pass along Dragonfly's undercarriage (side panel, skids, legs). You never see the whole craft or its rotors. From 14.9 to about 15.6 s the ground has a green cast that is off-palette for Titan. By 17.5–18.0 s the pan has moved off the craft and leaves a half skid poking in at the top over empty dunes, which is the same fault as v03.\n- What PASS means: for the whole of 14.9–18.067 s, Dragonfly reads as the whole rotorcraft, with its body and at least one rotor pair clearly visible, framed in the upper half above the teach pill (y=1190..1248) and the captions. No green-cast ground, and no frame that is mostly empty dunes with a sliced skid.\n- How to get there, worker's choice: (a) find a different stretch or source framing in the existing 032 pool where the whole craft is in shot. Fit or scale it down with a clean blurred or dark-amber surround rather than a tight crop, and stay at least 10 s clear of S04's DF_Open offset 3.00–6.13 so picture_qa stretch-reuse stays PASS. Or (b) use another existing 032 Dragonfly flying or hover plate that has not been used elsewhere in this Short. No new generation, and nothing from the barred assets PIA14925/PIA06230/PIA09739/PIA21625.\n- Inspect full-res frames at 15.0, 16.5 and 18.0 s and say what each one shows.\n\nDeliverables: export `032_short_flying_28x_v05.*` to the same NAS `06_Final-Exports/` folder (keep v03 and v04). Re-run all 7 machine gates and post them verbatim. Commit `_assemble_032_short3_flying_28x_v05.py` on a clean PR branch against main and open the PR. Post the cut path, SHA-256, contact sheet, open sheet and the S07 frames on the studio thread. Then block with 'parked for Chief: Short PASS'.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-01T17:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T17:23Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reframe S07 Dragonfly, render v05, run gates, park for Chief",
+      "kind": "assembly",
+      "plain": "Rebuild Titan Short 3 (flying_28x) v05: S07 only, show the whole Dragonfly instead of an undercarriage close-up",
+      "mini_only": true
     }
   ],
   "focus": [
