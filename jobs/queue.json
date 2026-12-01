@@ -399377,22 +399377,28 @@
           "at": "2026-12-01T15:23Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-01T15:26Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified v02 SHA c00963e1db80 via direct native audio+video playback: audio PASS, confirmed 2 visual defects (00:00-00:01 dark-navy clamp blob, 00:22-00:23 crescent/pill overlap) already FIX-ruled by PR #1530 and rebuilt as v03 in J4307 (PR #1534)."
         }
       ],
-      "remaining_action": "Checking rules, thread context, PR #1527, and testing direct video/audio input capability",
+      "remaining_action": "Post worker QA report to studio thread and close superseded J4309",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T15:23Z",
+        "at": "2026-12-01T15:26Z",
         "by": "gemini",
         "plan": [
           "Check rules, context and video/audio input capability",
           "Listen and watch exact v02 master",
           "Inspect PR #1527 and verify gates/sha",
           "Post QA findings and park PASS/merge or queue FIX"
-        ]
+        ],
+        "note": "Verified v02 SHA c00963e1db80 via direct native audio+video playback: audio PASS, confirmed 2 visual defects (00:00-00:0"
       },
       "taskKeys": [
         "OWB:033"
