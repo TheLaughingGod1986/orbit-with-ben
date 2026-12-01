@@ -392492,9 +392492,14 @@
           "at": "2026-12-01T00:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T00:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Resuming per Chief FIX ruling (00:47Z): building v03 on PR #243"
         }
       ],
-      "remaining_action": "Build v03 on PR #243 per Chief ruling: harvest ~15-20 PD photos, cap <=3 apps (>=60s), rework B14/B53/B20/B10 graphics & B58.02/B59.02/B61.01, render+QA+NAS.",
+      "remaining_action": "Harvest 15-20 new public-domain photos (Normandy first) for v03",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
@@ -392502,11 +392507,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T00:49Z",
+        "of": 5,
+        "at": "2026-12-01T00:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Harvest 15-20 new PD photos",
+          "Rework maps and drawings",
+          "Rebuild timeline v03",
+          "Render v03 + picture_qa + NAS",
+          "Hand back for Chief review"
+        ],
+        "note": "Resuming per Chief FIX ruling (00:47Z): building v03 on PR #243"
       }
     },
     {
