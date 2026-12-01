@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4306 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4310 | mini | claimed | claudecode | 2026-12-01T17:24Z | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
 | J4314 | mini | claimed | macbook | 2026-12-01T16:49Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4315 | mini | open | – | – | 032 edit · assembly · OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly |  |
 
 Recently finished:
 

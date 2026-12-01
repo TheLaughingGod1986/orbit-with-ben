@@ -1,5 +1,5 @@
 {
-  "next_id": 4315,
+  "next_id": 4316,
   "jobs": [
     {
       "id": "J0001",
@@ -399889,6 +399889,35 @@
           "Open PR and report"
         ]
       }
+    },
+    {
+      "id": "J4315",
+      "title": "OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 032 Titan Short 3 (`032_short_flying_28x_v04`) per Acting Chief FIX ruling on J4306 (`jobs/reviews/J4306/CHIEF_RULING.md`). Start from PR #1536 branch `origin/j4306-032-short3-flying-28x` in a clean worktree on `/Volumes/MiniWork/scratch/` (keep root disk clean; `/` is near 10 GB free). Spend £0 / 0 credits. Never delete v01–v03 files on the NAS. Never upload, schedule, or add a Ben watch card.\n\nKeep everything that already PASSed in v03 unchanged:\n- Locked VO & audio (`titan_landing_vo_v02b.wav` verbatim `s68–s71`, 61 words, `25.700 s` at `30/1` CFR, `titan_score_bed_v01.mp3`, house SFX `kit_v01`, `VO -16.6 LUFS`, `SFX -38.6 LUFS`, 7 hits, `AAC -14.0 LUFS / -2.2 dBTP`).\n- Frame 0 / `S01_open` hook (`28× EASIER / TO FLY`), custom cover (`28× EASIER / TO FLY?`), `S04_rotor`, `S05_lift`, `S06_weight`, `S08_sum`, `S09_gauge_28x` (`≈28×` rough sum), and `S10_loop`.\n- Exact live parent long title `What Would Happen If You Landed on Titan? (Seas of Liquid Gas)` (`T3cBBss1F60`) at `9.0–14.0 s` and on the end card (`24.7–25.7 s`).\n- Teach pill `4× AIR · 1/7 WEIGHT` (`15.00–17.95 s`, inside `BAND_Y0..BAND_Y1`) and the 66% caption width cap (`W * 0.66`).\n\nRequired v04 fixes (3 targeted items):\n1. **Clear `S03_gauge_air_gravity` (`4.333–8.267 s`) Titan gravity bar above burned captions (HARD VISUAL FAIL in v03):**\n   - Root cause: `render_lift_gauge()` places the Titan gravity bar at `y=1308..1348`, colliding directly with burned captions drawn at `BAND_Y1 + 42 = 1306` (`\"AND GRAVITY ONLY\"` at `6.3 s` and `\"ABOUT ONE-SEVENTH AS\"` at `7.5 s` sit dead-centre across the yellow/outlined gravity bar).\n   - Fix: Shift both gauge blocks upward in `render_lift_gauge()` (there is currently a 352 px gap between `y=648` and `y=1000`): e.g. AIR header `y=240` → Titan air bar `y=548..588`, GRAVITY header `y=760` → Earth bar `y=960..1000`, Titan label `y=1020`, Titan gravity bar `y=1068..1108`, leaving `>= 190 px` of clean dark-amber separation above the caption band (`y=1306+`). Visually inspect full-res frames at `6.3 s` and `7.5 s` to confirm zero overlap.\n2. **Replace `S02_air` (`2.767–4.333 s`, currently `PIA21434.jpg` slanted mosaic with blue starfield wedges — HARD VISUAL FAIL in v03):**\n   - Root cause: `PIA21434.jpg` is a slanted Cassini VIMS sea mosaic (wrong subject for *\"air about four times denser\"*) with an inner square stitch and two sharp straight diagonal borders where `star_dark=True` fills the top-left and bottom-right corners with bright blue starfield wedges.\n   - Fix: Replace `S02_air` with a clean existing `032` Titan atmosphere/haze plate (zero barred assets `PIA14925/PIA06230/PIA09739/PIA21625`, £0): either **`PIA21890.jpg`** (*A Last Look at Titan* — golden hazy limb, rendered cleanly via `still_orb` on clean starfield, `<= 1.1×` upscale, zero diagonal edges) OR **`SVS12709_Cassini_Titan_Flyby_260_264_1080.mp4`** (`03_Reference-Material/harvest_J3865_v01/`, NASA GSFC Cassini flyby across Titan's hazy golden globe, `1.78×` upscale — verify `polish_gate` / `picture_qa` seams and edge density). Visually inspect full-res frame at `3.5 s` to confirm zero straight mosaic borders or corner wedges.\n3. **Reframe `S07_ratio` (`14.900–18.067 s`, off-centre cut-off skid in v03):**\n   - Root cause: `SVS20311_DF_Open_1080.mp4` at `offset=18.50`, `x0=200→360` crops Dragonfly off the left edge, leaving ~95% empty dunes and a single half-sliced landing skid poking in at the far left.\n   - Fix: Reframe `S07_ratio` onto a Dragonfly-centred stretch of `SVS20311_DF_Open_1080.mp4` (e.g. `offset=14.0` to `15.0` with `x0=0→140`, staying `>= 10 s` clear of `S04_rotor`'s `offset=3.00–6.13 s` stretch so `picture_qa` stretch-reuse stays PASS) so Dragonfly's body and rotors are cleanly framed in the upper half above the `4× AIR · 1/7 WEIGHT` teach pill (`y=1190..1248`) and captions. Visually inspect full-res frame at `16.5 s`.\n\nDeliverables & Gates:\n- Export and copy `032_short_flying_28x_v04.*` to NAS `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/06_Final-Exports/` (keep `v03` untouched on NAS).\n- Re-run all 7 machine gates (`gate_shorts_open.py check`, `thumb_preview.py short` on frame 0 and cover, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`) and inspect full-res frames at `3.5 s`, `6.3 s`, `7.5 s`, `16.5 s`, and any warned frames.\n- Commit `_assemble_032_short3_flying_28x_v04.py` on a clean PR branch against `main` (leave PR #1536 untouched/unmerged), open the PR, post the v04 cut path, SHA-256, contact sheet, open sheet, cover preview, and verbatim gate outputs on the active studio thread (`scripts/studio_thread.py`), then block `'parked for Chief: Short PASS'`.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T15:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T15:55Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly",
+      "kind": "assembly",
+      "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing"
     }
   ],
   "focus": [
