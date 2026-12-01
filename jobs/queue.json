@@ -394217,10 +394217,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-01T04:54Z",
-      "eta": "2026-12-01T05:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T04:52Z",
       "result": "",
@@ -394244,6 +394244,11 @@
           "at": "2026-12-01T05:00Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: v06 draft 1 rendered (fde424ee), not yet passing own check"
+        },
+        {
+          "at": "2026-12-01T05:00Z",
+          "by": "claudecode",
+          "what": "released: Stopped at 25-min limit, clean point. Branch claude/J4255-v06 (HOS, 9ff5a41d) has _build_s03_apple_head_v06.py; worktree /Volumes/MiniWork/scratch/J4255-hos, scratch /Volumes/MiniWork/scratch/J4255-build-v06 (draft 1 fde424ee..., contact_9x16.jpg). Done in draft 1: Newton 0.80-8.24 one crop x=745 (source 0-7.44, no 4.94 jump); bench 8.24-16.20 one crop x=1300 (1028 put the head on the right edge; source 0-7.96, no 11.54 jump); apple_1/apple_6 segs copied byte-for-byte from v05; VO +0.17 s breath at wonder./Many (tail gap 1.33->1.16, 17.10 s); bed tail 15.6-17.1 qsin crossfades into score 138.5-140.0 so wrap continues into head at 140.0; WHO/title/captions white Didot italic, outline + drop shadow, no panels. Still open: (a) the hook caption (0-1.65 s) covers Old Newton's face after the 0.80 cut; the face sits about 0.19-0.33H and the hook gate band is 0.15-0.44H. Needs a choice: end the hook at 0.80, or a smaller hook in 0.15-0.19H; (b) the en dash in 1642-1727 does not render in Didot italic (index 1), so use Bold or a hyphen; (c) the WHO card sits close to the captions, so move it up in the band. Then run the 6 gates + diagnose (adapt J4141-gates.py v05->v06), NAS mirror, PR to the codex/J4141-opening ancestry. Mini disk 2.2 GB free; nas_offload found nothing eligible in /private/tmp (24h)."
         }
       ],
       "remaining_action": "Fix hook-over-face at 0.80-1.65 s and WHO en dash, then run gates",
