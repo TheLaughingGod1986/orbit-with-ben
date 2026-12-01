@@ -393955,9 +393955,14 @@
           "at": "2026-12-01T03:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T03:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
+      "remaining_action": "Check whether Chief routed the Geminids VO + assembly job",
       "kind": "review",
       "recheck_of": "J4005",
       "due": "2026-12-01T04:01:55+00:00",
@@ -393975,8 +393980,11 @@
         "of": 3,
         "at": "2026-12-01T03:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check queue for a Geminids job",
+          "Check NAS folder and Chief thread",
+          "Record result on J4005"
+        ]
       }
     }
   ],
