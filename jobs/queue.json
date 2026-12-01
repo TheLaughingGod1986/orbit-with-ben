@@ -402405,9 +402405,14 @@
           "at": "2026-12-01T20:00Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: NAS v03 master SHA-256 4d551d77...a9502 matches the brief"
+        },
+        {
+          "at": "2026-12-01T20:04Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Package in PR #1558: youtube:package dry run rc 0 (private, no schedule); listing fields complete"
         }
       ],
-      "remaining_action": "Write the upload package, open the PR, stage the watch copy and report",
+      "remaining_action": "Copy the master to OWB UAT, set awaits and report",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "plain": "Stage the passed Betelgeuse Short for Ben's phone watch",
@@ -402420,9 +402425,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T20:00Z",
+        "at": "2026-12-01T20:04Z",
         "by": "claudecode",
         "plan": [
           "Verify master SHA",
@@ -402431,7 +402436,7 @@
           "Copy to UAT + awaits",
           "Report"
         ],
-        "note": "NAS v03 master SHA-256 4d551d77...a9502 matches the brief"
+        "note": "Package in PR #1558: youtube:package dry run rc 0 (private, no schedule); listing fields complete"
       },
       "taskKeys": [
         "OWB:029"
