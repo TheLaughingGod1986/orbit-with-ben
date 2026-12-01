@@ -400637,20 +400637,34 @@
           "at": "2026-12-01T17:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Worktree /Volumes/MiniWork/scratch/J4324-027-e1 on PR #1541 branch; J4316 scratch present"
         }
       ],
-      "remaining_action": "Build 027_e1_earth_slowing_v02 with all 5 J4316 Chief visual/rule fixes reusing Chief-PASSED VO",
+      "remaining_action": "Porting v01 assembler with the five Chief fixes",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 027 E1 Short A Earth v02 fixing live long title, real Moon graphic, Cut 1 timing, corner credits and Teach overlay",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T17:05Z",
+        "of": 5,
+        "at": "2026-12-01T17:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Port v01 assembler to v02 with 5 fixes",
+          "Real-Moon tides graphic",
+          "Render v02 and run 7 gates",
+          "Inspect frames, export to NAS",
+          "PR, thread post, park for Chief"
+        ],
+        "note": "Worktree /Volumes/MiniWork/scratch/J4324-027-e1 on PR #1541 branch; J4316 scratch present"
+      },
+      "taskKeys": [
+        "OWB:027"
+      ]
     }
   ],
   "focus": [
