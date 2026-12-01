@@ -398349,16 +398349,21 @@
           "at": "2026-12-01T13:11Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-01T13:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: Step 1 done: worktree /Volumes/MiniWork/scratch/J4298-owb064-v04 (detached at origin/gemini/J3023-owb064-assembly 04efcac19a). v03 cuts in 0:00-2:04 needing a new unique colour plate: idx 0,1,2,3,4,6,8,9,11,12,13,14,16,17,18,19,22,24,25,27 (R11 Magellan colour SAR); 20 slots, so about 15-20 distinct sources. Closing: idx 135 graphic inset, 136 and 137 Pluto. Shelf check: harvest_J3022_v01 has only the 6 rejected Mercury plates plus Venera13_surface and PIA23791; 036/023/061/073 have no PIA stills on studio-live or archive; 034 has colour Pluto PIA19932-19948, PIA19710, PIA19842/19856. Mercury and Venus colour plates must be fetched from NASA Photojournal (free) next."
         }
       ],
-      "remaining_action": "Set up a clean worktree on the 064 branch and map which v03 cuts need new pictures",
+      "remaining_action": "Download about 15 distinct colour Mercury and Venus NASA pictures and 2 colour Pluto pictures, then fix the closing graphic and render",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-01T13:11Z",
+        "at": "2026-12-01T13:13Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree and map v03 cuts",
@@ -398367,7 +398372,8 @@
           "Render master v04 detached",
           "Run all 6 gates and package dry run",
           "Push to PR 1390 and park for Chief"
-        ]
+        ],
+        "note": "Step 1 done: worktree /Volumes/MiniWork/scratch/J4298-owb064-v04 (detached at origin/gemini/J3023-owb064-assembly 04efca"
       },
       "taskKeys": [
         "OWB:064"
