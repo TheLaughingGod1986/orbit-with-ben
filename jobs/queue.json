@@ -398344,20 +398344,34 @@
           "at": "2026-12-01T13:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T13:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Replace monochrome/repeated 0:00-2:00 plates and closing inset/greyscale shots, add jaAIgi5WuSM/J4297 to manifest, render master_v04, pass all 6 gates on PR #1390",
+      "remaining_action": "Set up a clean worktree on the 064 branch and map which v03 cuts need new pictures",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-01T13:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Set up worktree and map v03 cuts",
+          "Source colour replacement plates",
+          "Fix closing cuts 135-137 and manifest",
+          "Render master v04 detached",
+          "Run all 6 gates and package dry run",
+          "Push to PR 1390 and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4299",
