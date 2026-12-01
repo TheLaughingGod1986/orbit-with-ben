@@ -394594,9 +394594,14 @@
           "at": "2026-12-01T05:46Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Short PASS — HOS 008 s05 What Were Franklin's Bells? v01 DRAFT (SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, 16.40 s, NAS parity 27/27) built at £0, all 6 unmodified gates PASS, HOS draft PR #863 + desk #7302123212 + studio thread #7302123837 posted. Needs non-producer watch-and-listen QA (audio_input + moving_video_input) and Chief Short PASS. Never uploaded."
+        },
+        {
+          "at": "2026-12-01T06:00Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-01T07:55:00Z"
         }
       ],
-      "remaining_action": "Awaiting non-producer watch-and-listen QA and Chief Short PASS",
+      "remaining_action": "Complete J4259 independent non-producer Mini QA (claudecode), then non-producer Chief (claude at 07:50Z) to issue exact-version Short PASS, merge HOS PR #863 (c6ed67b4), close J4258, and queue Ben-watch staging",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -394615,7 +394620,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Non-producer QA (J4259, claudecode) and non-producer Chief Short PASS / PR #863 merge required: gemini produced J4258 (HOS 008 s05 v01, SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, draft HOS PR #863 @ c6ed67b4) and is excluded from self-PASS/self-merge. Acting-Chief pre-check confirmed 0 defects, 6/6 unmodified gates PASS, 27/27 NAS parity, 5/5 CI green, privacy checks PASS, and clean direct native video/audio inspection; awaiting J4259 non-producer Mini QA + returning non-producer Chief claude (returns 2026-12-01T07:50:00Z; Ben's phone UAT serves as final watch-and-listen check per 4 Nov order).",
+        "check_at": "2026-12-01T07:55:00Z"
+      }
     },
     {
       "id": "J4259",
