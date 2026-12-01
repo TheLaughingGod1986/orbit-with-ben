@@ -72,7 +72,7 @@ STEM = "033_short03_blue_green_v01"
 SHORT_SLUG = "033_short03_blue_green"
 SHORT_TITLE = "What Gives Uranus Its Blue-Green Color?"
 ALT_TITLE = "Why Is Uranus Blue-Green?"
-AIR_DATE = ""  # slot set by Chief
+AIR_DATE = "2026-12-12"  # placeholder for the gate lookback; slot set by Chief
 LONG_TITLE = "Why Knocked-Sideways Uranus Has 21-Year Winters"
 
 TITLE_ROWS = [  # the long's exact title on screen at 9-14 s (brief J4282, STUDIO_PLAYBOOK)
@@ -361,6 +361,9 @@ def render_globe_open(dur_s: float, dest: Path, save_f0: Path) -> float:
     haze = NAS_CLIPS / "J2334_fix" / "r55_cut3_pia01488_pushin_silent.mp4"
     raw = load_raw_video_frames(haze, offset=1.0, frames_n=frames_n, sw=1920, sh=1080, speed=1.6)
     globe_full = make_globe_rgba(NAS_HARV / "PIA18182.jpg", 980)
+    haze_still = Image.open(NAS_HARV / "PIA01488.jpg").convert("RGB")
+    haze_still = ImageOps.fit(haze_still, (1400, 2200), Image.Resampling.LANCZOS)
+    hw = 1000.0
     frames = []
     for i, im in enumerate(raw):
         u = i / max(1, frames_n - 1)
@@ -370,12 +373,15 @@ def render_globe_open(dur_s: float, dest: Path, save_f0: Path) -> float:
         x0 = (1920.0 - cw) * (0.30 + 0.30 * u)
         y0 = (1080.0 - ch) * 0.5
         bg = im.transform((W, H), Image.Transform.EXTENT, (x0, y0, x0 + cw, y0 + ch), resample=Image.Resampling.BICUBIC)
-        a_bg = np.asarray(bg, dtype=np.float32) * 0.45
+        hx0 = 120.0 + 260.0 * u
+        hy0 = 80.0 + 140.0 * u
+        hz = haze_still.transform((W, H), Image.Transform.EXTENT, (hx0, hy0, hx0 + hw, hy0 + hw * H / W), resample=Image.Resampling.BICUBIC)
+        a_bg = np.asarray(bg, dtype=np.float32) * 0.55 + np.asarray(hz, dtype=np.float32) * 0.70
         base = Image.fromarray(lift_navy_floor(a_bg).clip(0, 255).astype(np.uint8)).convert("RGBA")
         d = int(round(700 + 420 * e))
         g = globe_full.resize((d, d), Image.Resampling.LANCZOS).rotate(-14.0 * u, resample=Image.Resampling.BICUBIC)
-        gx = W // 2 - d // 2 + int(round(60 - 120 * u))
-        gy = 960 - d // 2 + int(round(40 - 80 * u))
+        gx = int(W * 0.42) - d // 2 + int(round(60 - 120 * u))
+        gy = 1040 - d // 2 + int(round(40 - 80 * u))
         base.alpha_composite(g, (gx, gy))
         frame = base.convert("RGB")
         if i == 0:
