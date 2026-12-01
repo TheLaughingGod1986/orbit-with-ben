@@ -402841,16 +402841,21 @@
           "at": "2026-12-01T20:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T20:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Run 1 stopped at a black-plate check: SDO @40 s is a 100% black transition. Moved that plate to 35 s (clean 34-39.3 s, 11 s from the 24 s plate), committed + pushed, render restarted"
         }
       ],
-      "remaining_action": "v02 render and gates running in tmux j4344-render; then check gates, cover, stems, PR and park for QA",
+      "remaining_action": "v02 render rerunning in tmux j4344-render; then gates, cover, stems, PR and park for QA",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixing visuals, captions, framing, cover and audio stems on the Gliese 710 headlights Short",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-01T20:17Z",
+        "at": "2026-12-01T20:34Z",
         "by": "claudecode",
         "plan": [
           "Read v01 assembler and review",
@@ -402860,7 +402865,7 @@
           "Run the seven gates",
           "PR, report and park for QA"
         ],
-        "note": "Graphics built (G1 approach, G2 dead-ahead, G3 headlights, native 1080x1920, no gblur, sky lifted after a black-frame st"
+        "note": "Run 1 stopped at a black-plate check: SDO @40 s is a 100% black transition. Moved that plate to 35 s (clean 34-39.3 s, 1"
       },
       "taskKeys": [
         "OWB:028"
