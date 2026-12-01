@@ -397712,13 +397712,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T12:15Z",
-      "eta": "2026-12-01T14:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T12:03Z",
-      "result": "",
+      "result": "Condition unmet, J4102 kept blocked: PR #1390 OPEN at 04efcac19a and PR #1453 OPEN at ae1e1d2302 (gh pr view), J3023 still blocked; no OWB:064 entry in UPLOADS.json or 2026-12-01T06:40Z OWB snapshot (private oASsmqZfWU4 is film 033). Wait re-recorded with --recheck J4291, next check 2026-12-02T12:00Z.",
       "history": [
         {
           "at": "2026-12-01T12:03Z",
@@ -397739,6 +397739,11 @@
           "at": "2026-12-01T12:16Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Unmet: PR #1390 OPEN at 04efcac19a, PR #1453 OPEN at ae1e1d2302, J3023 still blocked; 0 OWB:064 entries in UPLOADS.json (3 hits are sha256 substrings) and 0 in 2026-12-01T06:40Z snapshot (private Uranus oASsmqZfWU4 is film 033)"
+        },
+        {
+          "at": "2026-12-01T12:16Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet, J4102 kept blocked: PR #1390 OPEN at 04efcac19a and PR #1453 OPEN at ae1e1d2302 (gh pr view), J3023 still blocked; no OWB:064 entry in UPLOADS.json or 2026-12-01T06:40Z OWB snapshot (private oASsmqZfWU4 is film 033). Wait re-recorded with --recheck J4291, next check 2026-12-02T12:00Z."
         }
       ],
       "remaining_action": "Record J4102 wait with recheck and finish J4291",
