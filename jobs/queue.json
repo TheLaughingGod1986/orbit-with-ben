@@ -403254,6 +403254,11 @@
           "at": "2026-12-01T21:41Z",
           "by": "gemini",
           "what": "rerouted to gemini: Acting Chief closing J4348 after PASS"
+        },
+        {
+          "at": "2026-12-01T21:43Z",
+          "by": "gemini",
+          "what": "no longer waits on Ben"
         }
       ],
       "remaining_action": "Waiting for non-producer QA + Chief Short PASS on PR #1566",
@@ -403263,7 +403268,14 @@
       "taskKeys": [
         "OWB:028"
       ],
-      "awaits_ben": {
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "awaits_was": {
         "what": "Watch OWB 028 Short lift headlights v03 (Why Doesn't This Approaching Star Seem to Move?, 26.7 s) before it is uploaded and slotted",
         "file": "OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
         "version": "v03",
@@ -403272,13 +403284,6 @@
         "title": "Why Doesn't This Approaching Star Seem to Move?",
         "number": "028 Short",
         "type": "short"
-      },
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "claudecode",
-        "model": "",
-        "status": "open",
-        "by": ""
       }
     }
   ],
