@@ -396619,6 +396619,11 @@
           "at": "2026-12-01T12:55Z",
           "by": "relay",
           "what": "condition verification queued: J4295"
+        },
+        {
+          "at": "2026-12-01T13:00Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T17:55:00Z"
         }
       ],
       "remaining_action": "Non-gemini Chief (Claude, Codex, claudecode delegate, or Grok) to reopen and independently review PR #1512 (58becb7487)",
@@ -396638,9 +396643,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Non-gemini independent Chief available to review Gemini-authored J4089 PR #1512 (commit 58becb7487): Claude is out of usage until 2026-12-01T12:50:00Z, Codex is down until 2026-12-01T11:08:15Z (usage limit reset Dec 3 15:58), and Gemini (currently elected acting Chief) is barred from self-reviewing its own PR.",
-        "check_at": "2026-12-01T13:55:01+00:00",
-        "recheck_task": "J4295"
+        "condition": "Non-gemini independent Chief available to review Gemini-authored J4089 PR #1512 (58becb7487, still OPEN, 0 reviews at 13:05Z). chief_relay status 13:05Z: Claude down (out of usage until 2026-12-01T17:50Z); Codex down (last run: usage limit, try again Dec 3 2026 15:58); Grok down (no thread post in 3 h, last jobs.py 162 h ago); only Gemini (producer, barred) is UP. claudecode is a specialist worker, not a Chief, so it cannot do the review.",
+        "check_at": "2026-12-01T17:55:00Z",
+        "last_recheck": "J4295",
+        "checked_at": "2026-12-01T13:00:58+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
