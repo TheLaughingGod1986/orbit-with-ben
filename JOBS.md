@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4239 | mini | open | – | – | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | claimed | claudecode | 2026-12-01T04:20Z | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
-| J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
+| J4243 | mini | open | – | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
 
 Recently finished:
