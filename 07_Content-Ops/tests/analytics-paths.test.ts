@@ -19,6 +19,10 @@ function fixture(resident = false) {
     fs.mkdirSync(path.join(checkout, "studio"), { recursive: true });
     fs.mkdirSync(path.join(checkout, "05_Analytics", slug, "snapshots"), { recursive: true });
     fs.writeFileSync(path.join(checkout, "studio/channel.json"), JSON.stringify(manifest));
+    if (resident && slug === "owb") {
+      fs.mkdirSync(path.join(engine, "studio"), { recursive: true });
+      fs.writeFileSync(path.join(engine, "studio/channel.json"), JSON.stringify(manifest));
+    }
     fs.mkdirSync(path.join(engine, "channels", slug), { recursive: true });
     fs.writeFileSync(path.join(engine, "channels", slug, "channel.json"), JSON.stringify(manifest));
   }

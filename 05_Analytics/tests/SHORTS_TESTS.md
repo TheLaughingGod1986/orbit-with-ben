@@ -52,6 +52,32 @@ It starts with 025, after the Familiar Danger four-week test (12 Oct – 6 Nov) 
    - **Design & listing note for 9 Dec:** All three `025` Shorts aired inside the **same** `Mon 9 – Sun 15 Nov` calendar week, so a Mon–Sun weekly total cannot separate sibling Shorts when >0. Also, `Related video = Js6EQJ8qDi8` was set two days late on `iyvWYFP_ETA` (`Tue 10 Nov 14:03Z`, `J2504`, after its day-1 feed burst), whereas `B1z2dv7m7Vk` and `RT-ec4_GcOk` carried `Related video = Js6EQJ8qDi8` from go-public (`Js6EQJ8qDi8`'s `RELATED_VIDEO` ["Suggested"] count rose from `1` through `13 Nov` to `5` on `14 Nov` and `6` on `15 Nov`, distinct from `SHORTS` / `SHORTS_CONTENT_LINKS`).
 3. **Extra same-week Mars Short confounder:** A fourth `025` Short — the one-off `55 s` length test `uhZSRcvngvE` (*How Did Martian Wind Keep a 90-Day Rover Alive for 14 Years?*, `Thu 12 Nov 11:30:13Z`) — also ran in `9–15 Nov` (`57` views, `42.6%` day-1 feed share [`23 / 54`], `52.35%` YTA APV; `SHORT_LENGTH_TEST_2026-11/TEST_LOG.md`, Learning 33).
 
+## E1. `OWB-2026-12-E1`: native moving footage at frame 0, surprise by 1.20 s (Orbit With Ben)
+
+Approved by Acting Chief `gemini` in `J4274` (1 Dec 2026, from the November monthly improvement review `J4269`); registered in `J4286`. `05_Analytics/LEARNINGS.md` rule 44. It adds to Test A, `OWB-2026-11-E1` and the locked December tests and changes none of them.
+
+**Scope.** The next 4 **unbuilt** OWB Shorts that air after 21 Dec 2026, and only those. No rework of the Shorts scheduled 2–21 Dec, or of cuts Ben has approved (such as `J3964` / `J4102`).
+
+**Change: a pre-render and QA gate.** Each of the 4 Shorts must show all of these before it goes to UAT:
+1. Frame 0 is native moving footage from a real camera, telescope or spacecraft. No still push, no composite on a still, and no 3D CGI render at `0.0 s`.
+2. The word-timestamp JSON shows the subject noun and a concrete physical surprise complete by `≤1.20 s`, with the first word's onset at `≤0.12 s`.
+3. No VO silence longer than `0.35 s` anywhere in `0–6 s`.
+4. Cut 1 at `≤2.6 s`, to a distinct visual scene. Length `16.0–19.0 s` (Ben's 19 Nov duration gate; authorised for this 4-Short test). Loop tail `≤1.0 s`. No spoken CTA.
+
+Record each item's measured value in the cut's pack. A general gate PASS does not prove these tighter limits; check them one by one.
+
+**Baseline.** The private `J4269` report on the NAS: `/Volumes/data/studio-live/scratch/J4269/OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`. Its November numbers and findings stay private and are not copied into this repo, a PR or the thread (`docs/MONTHLY_CHANNEL_REVIEW.md`).
+
+**Targets.** Read each Short at `≥48 h` in Studio and at 7 days settled in YouTube Analytics. A Short under 100 views is described, not counted towards the verdict.
+- Cohort median stayed-to-watch `≥50.0%`.
+- At least 1 of the 4 at `≥60.0%` stayed.
+- Median average % viewed `≥75.0%`.
+- Subscriber yield `≥1.0` per 1,000 views.
+
+**Review:** `2027-01-10`.
+
+**Stop condition.** Pause and re-diagnose at once if 2 fully compliant Shorts in a row with `≥100` views score under 35% stayed or under 65% average viewed.
+
 ## B. History of Science: fewer feed Shorts, more search-titled ones
 
 **Change, from HOS 007 (airs 12 Nov):**
@@ -75,6 +101,12 @@ For the HOS longs: search share and impressions at 28 days.
 **Readouts:**
 - First: about 10 Dec (007's Shorts at 28 days).
 - Final: early January (010).
+
+**E-HOS-12-1 benchmark (Acting Chief `gemini`, J4272, 1 Dec 2026).** Folded into this test and Learnings Rules 32, 41 and 43, with no new or duplicate title rule. Benchmark read on 3 Jan 2027 (`2027-01-03`): new HOS Shorts get at least 1.3× November's search views per new Short, over at least 6 settled D0–D13 Shorts, with a median D0–D6 guardrail of at least 40. The November baseline stays in the private J4268 R1 addendum. Learnings row 45.
+
+**Tightened U1 spacing on HOS (same ruling).** A 14-day cooldown on near-duplicate angles (same mechanism, sub-question or core noun phrase), plus Rule 35 same-subject spacing. It is not a blanket freeze on distinct angles from the same film, and live or scheduled Shorts are not changed. Rule text: J4279.
+
+**HOS-2026-11-E1** (anomaly-first Short opens on 008–010, History of Science #552) has its readout moved from 3 Dec 2026 to 3 Jan 2027 (E-HOS-12-3 / R2, J4278), with its build rules, pass and stop criteria and scope unchanged. `010` airs 4 Feb 2027 (J3734).
 
 ## Where the numbers come from
 
