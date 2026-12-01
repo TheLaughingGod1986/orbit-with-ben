@@ -395850,9 +395850,14 @@
           "at": "2026-12-01T09:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T09:53Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified J4268 data/script SHA-256 hashes (5/5 match; report MD hash shifted after J4272 action-register edit), read HOS/OWB rules, docs/MONTHLY_CHANNEL_REVIEW.md, and J1866 October Chief ruling."
         }
       ],
-      "remaining_action": "Verify J4268 hashes, rules, privacy hold (J1642/J0985), and prior October Chief ruling (J1866)",
+      "remaining_action": "Cross-check J4268 metrics against raw YTA JSON, Studio Reach monthly files, and existing HOS experiment ledgers",
       "due": "2026-12-03T09:00:00Z",
       "kind": "chief",
       "rerouted_from": {
@@ -395864,9 +395869,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T09:51Z",
+        "at": "2026-12-01T09:53Z",
         "by": "gemini",
         "plan": [
           "Verify J4268 evidence and prior rules",
@@ -395874,7 +395879,8 @@
           "Decide U1, E-HOS-12-1/2/3 and R1",
           "Record ruling and queue linked jobs",
           "Post privacy-safe reports and close J4272"
-        ]
+        ],
+        "note": "Verified J4268 data/script SHA-256 hashes (5/5 match; report MD hash shifted after J4272 action-register edit), read HOS"
       }
     },
     {
