@@ -400839,16 +400839,21 @@
           "at": "2026-12-01T17:29Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: v05 assembler written: only S07 changed (still_flyer kind: whole craft upper frame, same-art dunes below, soft blend). Probe: no polish seams, full-bleed kind None at z 1.0-1.035."
+        },
+        {
+          "at": "2026-12-01T17:35Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v05 rendered; all 7 gates rc 0; NAS copy sha 571a43cd2b28…; stems byte-identical to v04; S07 frames 15.0/16.5/18.0 show the whole craft with both rotor pairs above the pill."
         }
       ],
-      "remaining_action": "Rendering v05 and running the 7 gates (tmux J4325-render)",
+      "remaining_action": "Committing the v05 assembler and opening the PR",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v05: S07 only, show the whole Dragonfly instead of an undercarriage close-up",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T17:29Z",
+        "at": "2026-12-01T17:35Z",
         "by": "claudecode",
         "plan": [
           "Pick S07 Dragonfly plate",
@@ -400857,7 +400862,7 @@
           "Export NAS + PR",
           "Report + park"
         ],
-        "note": "v05 assembler written: only S07 changed (still_flyer kind: whole craft upper frame, same-art dunes below, soft blend). P"
+        "note": "v05 rendered; all 7 gates rc 0; NAS copy sha 571a43cd2b28…; stems byte-identical to v04; S07 frames 15.0/16.5/18.0 show "
       },
       "taskKeys": [
         "OWB:032"
