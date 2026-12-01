@@ -1,5 +1,5 @@
 {
-  "next_id": 4266,
+  "next_id": 4267,
   "jobs": [
     {
       "id": "J0001",
@@ -394615,6 +394615,11 @@
           "at": "2026-12-01T06:56Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T07:56Z",
+          "by": "relay",
+          "what": "condition verification queued: J4266"
         }
       ],
       "remaining_action": "Complete J4259 independent non-producer Mini QA (claudecode), then non-producer Chief (claude at 07:50Z) to issue exact-version Short PASS, merge HOS PR #863 (c6ed67b4), close J4258, and queue Ben-watch staging",
@@ -394640,7 +394645,8 @@
       "hold": {
         "type": "input",
         "condition": "Non-producer QA (J4259, claudecode) and non-producer Chief Short PASS / PR #863 merge required: gemini produced J4258 (HOS 008 s05 v01, SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, draft HOS PR #863 @ c6ed67b4) and is excluded from self-PASS/self-merge. Acting-Chief pre-check confirmed 0 defects, 6/6 unmodified gates PASS, 27/27 NAS parity, 5/5 CI green, privacy checks PASS, and clean direct native video/audio inspection; awaiting J4259 non-producer Mini QA + returning non-producer Chief claude (returns 2026-12-01T07:50:00Z; Ben's phone UAT serves as final watch-and-listen check per 4 Nov order).",
-        "check_at": "2026-12-01T07:55:00Z"
+        "check_at": "2026-12-01T08:56:19+00:00",
+        "recheck_task": "J4266"
       },
       "escalated_at": "2026-12-01T06:56Z"
     },
@@ -395239,6 +395245,37 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4266",
+      "title": "Verify condition for J4258",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4258: Non-producer QA (J4259, claudecode) and non-producer Chief Short PASS / PR #863 merge required: gemini produced J4258 (HOS 008 s05 v01, SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, draft HOS PR #863 @ c6ed67b4) and is excluded from self-PASS/self-merge. Acting-Chief pre-check confirmed 0 defects, 6/6 unmodified gates PASS, 27/27 NAS parity, 5/5 CI green, privacy checks PASS, and clean direct native video/audio inspection; awaiting J4259 non-producer Mini QA + returning non-producer Chief claude (returns 2026-12-01T07:50:00Z; Ben's phone UAT serves as final watch-and-listen check per 4 Nov order).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4258 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T07:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T07:56Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J4259 independent non-producer Mini QA (claudecode), then non-producer Chief (claude at 07:50Z) to issue exact-version Short PASS, merge HOS PR #863 (c6e",
+      "kind": "review",
+      "recheck_of": "J4258",
+      "due": "2026-12-01T08:56:19+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
