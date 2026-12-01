@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4250 | mini | claimed | macbook | 2026-12-01T04:56Z | review · Verify condition for J3023 |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4252 | any | claimed | gemini | 2026-12-01T04:00Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4253 | mini | open | – | – | review · Verify condition for J4005 |  |
 
 Recently finished:
 
