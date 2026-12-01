@@ -398915,20 +398915,36 @@
           "at": "2026-12-01T17:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:11Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4303; checking St Nazaire visibility, Atlantic U-boat base timestamp, and Mulberry end-screen timestamp."
         }
       ],
-      "remaining_action": "FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public",
+      "remaining_action": "Check whether aW1cF9DPcY8 reads Public in FOH Studio and find card timestamps for Atlantic and Mulberry",
       "due": "2026-12-01T19:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T17:10Z",
+        "of": 5,
+        "at": "2026-12-01T17:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check St Nazaire Public status and pilot timestamps",
+          "Add St Nazaire card to Atlantic pilot",
+          "Add St Nazaire card to Mulberry pilot",
+          "Reload and verify both cards",
+          "Publish WW2 receipt PR"
+        ],
+        "note": "Claimed J4303; checking St Nazaire visibility, Atlantic U-boat base timestamp, and Mulberry end-screen timestamp."
+      },
+      "taskKeys": [
+        "WW2:005",
+        "WW2:002",
+        "WW2:001"
+      ]
     },
     {
       "id": "J4304",
