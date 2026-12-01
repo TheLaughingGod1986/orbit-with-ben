@@ -383925,9 +383925,14 @@
           "at": "2026-12-01T00:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T00:30Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4141; OWB #1461 and HOS #834 are both merged on main."
         }
       ],
-      "remaining_action": "Waiting for the SAR rule update so the repaired apple Short can pass its final picture check",
+      "remaining_action": "Inspect J4126 diagnosis, existing NAS J3871/v04 & v05 files, and builder script",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
@@ -383935,11 +383940,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T00:29Z",
+        "of": 4,
+        "at": "2026-12-01T00:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect v04 inputs & J4126 diagnosis",
+          "Rebuild seg0 with 24 frames & re-concat v05",
+          "Run diagnose.py, correspondence check & all gates",
+          "Publish receipts PR and thread report"
+        ],
+        "note": "Claimed J4141; OWB #1461 and HOS #834 are both merged on main."
       }
     },
     {
