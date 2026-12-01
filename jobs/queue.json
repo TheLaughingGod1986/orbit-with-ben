@@ -398544,9 +398544,14 @@
           "at": "2026-12-01T14:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T14:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Run 4: resuming from v04 worktree /Volumes/MiniWork/scratch/J4298-owb064-v04"
         }
       ],
-      "remaining_action": "Apply Chief ruling PR #1529 fixes (replace PIA00252 with pvo_uv_790205, split 8.53s Mercury holds cuts 14-15, sync manifest/credits) and render master v05 on PR #1390",
+      "remaining_action": "Patch cuts for v05: PIA00252 -> pvo_uv_790205, split cuts 14/15 with PIA16853 + new Mercury plate",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
@@ -398563,11 +398568,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T14:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Patch cuts v04 (PVO, split 14/15)",
+          "Render master v05",
+          "Gates + manifest/credits",
+          "Push PR + park for Chief"
+        ],
+        "note": "Run 4: resuming from v04 worktree /Volumes/MiniWork/scratch/J4298-owb064-v04"
       }
     },
     {
