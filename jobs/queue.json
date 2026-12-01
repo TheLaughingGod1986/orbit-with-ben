@@ -396680,13 +396680,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-01T10:32Z",
-      "eta": "2026-12-01T12:32Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-01T10:29Z",
-      "result": "",
+      "result": "Waiting for: First-30-seconds stranger check (brief item 4) needs 015's narration (J3776, not recorded yet; Chief set it after Pilot 2's 7-day read, 2 Dec 10:50Z) and a cut. Thumbnails done in ww2-channel PR #252 (awaiting Chief merge). The check needs a worker that can watch moving video and hear audio; this Claude Code session has neither.",
       "history": [
         {
           "at": "2026-12-01T10:29Z",
@@ -396717,9 +396717,19 @@
           "at": "2026-12-01T10:38Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Step 5 of the plan done early: ww2-channel PR #252 open (three thumbnails on the NAS 10_Thumbnail with SHA256SUMS_J4281.txt; vidIQ C 93, B 88, A 60). Left: the first-30-seconds check, waiting on J3776 narration"
+        },
+        {
+          "at": "2026-12-01T10:39Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: First-30-seconds stranger check (brief item 4) needs 015's narration (J3776, not recorded yet; Chief set it after Pilot 2's 7-day read, 2 Dec 10:50Z) and a cut. Thumbnails done in ww2-channel PR #252 (awaiting Chief merge). The check needs a worker that can watch moving video and hear audio; this Claude Code session has neither."
+        },
+        {
+          "at": "2026-12-01T10:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
         }
       ],
-      "remaining_action": "First-30-seconds check of 015 once its narration and cut exist",
+      "remaining_action": "Watch 015's first 30 seconds as a stranger once narration and cut exist",
       "due": "2026-12-05T18:00:00Z",
       "kind": "thumb",
       "progress": {
@@ -396738,7 +396748,12 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "First-30-seconds stranger check (brief item 4) needs 015's narration (J3776, not recorded yet; Chief set it after Pilot 2's 7-day read, 2 Dec 10:50Z) and a cut. Thumbnails done in ww2-channel PR #252 (awaiting Chief merge). The check needs a worker that can watch moving video and hear audio; this Claude Code session has neither.",
+        "check_at": "2026-12-03T12:00:00Z"
+      }
     }
   ],
   "focus": [
