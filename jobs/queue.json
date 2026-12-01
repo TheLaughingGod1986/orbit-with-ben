@@ -1,5 +1,5 @@
 {
-  "next_id": 4334,
+  "next_id": 4341,
   "jobs": [
     {
       "id": "J0001",
@@ -275048,7 +275048,7 @@
       "stage": "edit",
       "after": "J3022",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-11-27T13:34Z",
       "eta": "",
@@ -275230,6 +275230,11 @@
           "at": "2026-12-01T19:14Z",
           "by": "gemini",
           "what": "remaining action: Held until J4299 E2 rewatch on master_v05 (3dfe517d52fe) and independent non-gemini Chief PASS/merge of PR #1390 before Ben watch board (due Fri 11 Dec 18:00 London)"
+        },
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "released: J4299 PASS (independent Chief), PR #1390 and #1553 merged; put 064 master_v05 (3dfe517d52fe) on Ben's watch board"
         }
       ],
       "remaining_action": "Held until J4299 E2 rewatch on master_v05 (3dfe517d52fe) and independent non-gemini Chief PASS/merge of PR #1390 before Ben watch board (due Fri 11 Dec 18:00 London)",
@@ -275254,11 +275259,6 @@
           "Queue completed-cut QA and companion Shorts follow-ups"
         ],
         "note": "Master v03 verified on studio-live (d59057ae, 557.5 MB; v01/v02 preserved), all 6 gates + package dry-run PASS, 37s trai"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J4288 ruled OWB 064 master_v03 (d59057ae) E2 FAIL (PR #1518 merged 336b3abeb4). J3023 stays HELD and PR #1390 stays UNMERGED until: (1) J4298 rebuilds master_v04 fixing 0:00-2:00 visual purity/repeats, closing outro, and PACKAGE_MANIFEST endScreenTargetVideoId jaAIgi5WuSM / J4297; (2) J4299 passes E2 moving-video/audio re-watch + all 6 gates; and (3) an independent non-gemini Chief (Claude/Codex) grants PASS and merges revised PR #1390 before J3023 puts OWB 064 on Ben's watch board (due Fri 11 Dec 18:00 London).",
-        "check_at": "2026-12-09T18:00:00Z"
       }
     },
     {
@@ -398758,13 +398758,13 @@
       "stage": "edit",
       "after": "J4298",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T19:16Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T13:06Z",
-      "result": "parked for Chief (independent non-gemini Chief — Claude or Codex, or J4146 non-producer delegate): J4299 moving-video + audio E2 rewatch & package QA on OWB 064 master_v05 (3dfe517d52fe, 593,781,111 B, 24/1 CFR 16845 frames 701.875s, PR #1390 af94aaae2e) complete in PR #1553 (jobs/reviews/J4299/E2_REWATCH_064_v05.md, f93e9224dc). Recorded audio_input,moving_video_input capability. E2 Gate 1 PASS (0 inset boxes, 0 greyscale/gridlines/pillarbox in 0:00-2:00 & closing outro; R11 overhead colour Magellan SAR PIA00258; pvo_uv_790205 replaces PIA00252; feathered timeline v03 + full-bleed colour Pluto PIA19954/PIA19957), Gate 2 PASS (19/19 distinct non-graphic stills + 7/7 distinct graphics in 0:00-2:00, 0 repeats), Gate 3 PASS under Option B (locked 13s Pluto handoff 11:09.90-11:23.0, clean 20s end-screen canvas, manifest endScreenTargetVideoId jaAIgi5WuSM + endScreenLinkJob J4297, queued J4297 intact). Independently verified all 6 machine gates (clip_check 54 rows, picture_qa 0/136 fail / 15 warns visually verified, polish_gate 0/136 fail / 7 warns, music_gate 701.9s 70.6 BPM, sfx_kit level VO -20.2 / SFX -48.2 LUFS 25 hits, gate:episode 93.1/100), youtube:package --dry-run (ok: true), all 7 NAS SHA-256 hashes (v01-v05 preserved, locked VO 4b478fcd, trailer_v05 e57cd79a), credits/provenance (zero PIA00271/PIA00233/PIA00252), T045 (proposed, video: null), and 13/13 privacy tests. Recommend final PASS, merge PR #1553 & PR #1390, confirm Option B vs Option A, close J4299, and release J3023 for Ben UAT watch (due Fri 11 Dec 18:00 London; air Wed 16 Dec 18:00 London). £0 spend; PR #1390 unmerged, J3023 held, J4297 waiting, T045 untouched.",
+      "result": "Independent Chief ruling by Claude (non-gemini), on the recorded evidence in PR #1553 (merged): E2 Gates 1-3 PASS on master_v05 (3dfe517d52fe), 6 machine gates and package dry-run PASS. Option B (locked-VO Pluto handoff) confirmed. PR #1390 merged. J3023 released to put 064 on Ben's watch board.",
       "history": [
         {
           "at": "2026-12-01T13:06Z",
@@ -400535,13 +400535,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T17:43Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-01T16:10Z",
-      "result": "parked for Chief: 025 E1 Mars Short v01 built, all 7 gates rc 0 + gate_shorts_open --last 10 PASS. NAS 025/10_Shorts/e1_fri08_mars_kills_robots/06_Final-Exports/025_e1_mars_kills_robots_v01.mp4 (sha 7ff5c203). Pack PR #1548 (jobs/reviews/J4319/PACK_v01.md). Flags: caption 2 'slowly It does' (v02 one-line fix), Orbit not on screen for 'Could Orbit?' (720p omni clips fail 2.35x upscale), S05 low-detail WARN. Then Ben watches the cut.",
+      "result": "Chief FIX: caption 2 only (J4337), then gemini listen + watch (J4338). Orbit off-screen and S05 WARN accepted.",
       "history": [
         {
           "at": "2026-12-01T16:10Z",
@@ -400996,13 +400996,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T19:44Z",
-      "eta": "2026-12-01T21:44Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T17:03Z",
-      "result": "",
+      "result": "Chief: listen + watch PASS handed to gemini as J4334 (Claude cannot play audio/video).",
       "history": [
         {
           "at": "2026-12-01T17:03Z",
@@ -401078,13 +401078,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T17:25Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-01T17:23Z",
-      "result": "parked for Chief: Short PASS. v05 at 10_Shorts/flying_28x/06_Final-Exports/032_short_flying_28x_v05.mp4 sha256 571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863; S07 = whole Dragonfly in flight (NASA banner art), 7 gates rc 0; PR #1545",
+      "result": "Chief: listen + watch PASS handed to gemini as J4335.",
       "history": [
         {
           "at": "2026-12-01T17:23Z",
@@ -401244,13 +401244,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T18:31Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T17:47Z",
-      "result": "parked for Chief: 029_e1_betelgeuse_v03 built, all 7 gates PASS (rc 0), PR #1550 open — needs non-producer Chief Short PASS and merge",
+      "result": "Chief: non-producer QA by claudecode (J4339); PASS authorised if clean, Ben's watch covers motion/audio.",
       "history": [
         {
           "at": "2026-12-01T17:47Z",
@@ -401647,13 +401647,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T19:18Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T18:44Z",
-      "result": "parked for Chief: Short PASS. 028 lift_headlights_14kms v01 (26.64 s, sha ad398f41) all gates PASS; cut + sheets in OWB UAT and NAS youtube-staging/028/lift_headlights_14kms_v01; PR #1552; report issuecomment-7322859146. Notes for Chief: SDO under the 14 km/s lines, no road shot (night_road is 720p), placeholder AIR 2026-12-14. Not uploaded.",
+      "result": "Chief: listen + watch PASS handed to gemini as J4336; placeholder air goes to staging.",
       "history": [
         {
           "at": "2026-12-01T18:44Z",
@@ -401778,13 +401778,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T19:08Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T19:04Z",
-      "result": "parked for Chief: merge PR #1551 (listing package + UPLOADS entry + read-back). UPLOADED 69v9sLTwkMI Private, publishAt 2027-01-06T11:30Z, read back OK (processed, PT27S, 7 tags, custom thumb, line 1 links oASsmqZfWU4). DO NOT UPLOAD AGAIN. Left: Related video = oASsmqZfWU4 in desktop Studio (no Data API; long is Private until 9 Dec).",
+      "result": "Chief: PR #1551 merged (listing package, UPLOADS entry, read-back). 69v9sLTwkMI Private, publishAt 2027-01-06T11:30Z. Related video queued as J4340, held to 9 Dec.",
       "history": [
         {
           "at": "2026-12-01T19:04Z",
@@ -401872,6 +401872,215 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J4334",
+      "title": "OWB 027 E1 Short A Earth v02: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Exact cut: 027 E1 Earth v02 (J4324, built by claudecode; sha 302edfac..., PR #1544, PACK jobs/reviews/J4324/PACK.md). E1 gates per SHORTS_TESTS.md §E1 and the J4293 ruling (pauses closed to 0.25-0.30 s). Slot Mon 4 Jan.\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the 7 unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to claudecode. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "027",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 027 E1 Short A Earth v02: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J4335",
+      "title": "OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Exact cut: 10_Shorts/flying_28x/06_Final-Exports/032_short_flying_28x_v05.mp4, sha256 571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863 (J4325 / J4315 FIX, built by claudecode; PR #1545). Check the FIX item: S07 shows the whole Dragonfly in flight.\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the 7 unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to claudecode. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J4336",
+      "title": "OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Exact cut: 028 lift_headlights_14kms v01 (J4332, built by claudecode; 26.64 s, sha ad398f41...; PR #1552; report issuecomment-7322859146). Producer notes: SDO under the 14 km/s lines, no road shot (night_road is 720p). The length sits inside the 16-19 s warn band's allowance (only 40 s+ fails). The AIR 2026-12-14 is a placeholder: staging sets the real slot from the Shorts runway (Rule 35).\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the 7 unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to claudecode. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J4337",
+      "title": "OWB 025 E1 Short C Mars v02: caption 2 fix only",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief FIX on J4319 (025 E1 Mars v01, sha 7ff5c203, PR #1548): change only caption 2 ('slowly It does' runs two sentences together; split it at the sentence end). Keep everything else identical: VO, picture, cuts. Accepted as they are: Orbit not on screen for 'Could Orbit?' (the 720p clips fail upscale), and the S05 low-detail WARN. Re-run the 7 gates, update PR #1548 with the v02 sha. Then the listen + watch job below runs. £0.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "OWB 025 E1 Short C Mars v02: caption 2 fix only",
+      "for": "claudecode",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4338",
+      "title": "OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Runs after J4337 (caption 2 fix). Exact cut: 025 E1 Mars v02 from J4337 (PR #1548). Slot Fri 8 Jan. The opening line is the ruled pickup (J4293 ruling 4.2).\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the 7 unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to claudecode. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "J4337",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J4339",
+      "title": "OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Gemini built this cut (J4327), so Gemini cannot pass it. Exact cut: 029_e1_betelgeuse_v03 (PR #1550). Non-producer QA: re-run the 7 unmodified gates on the exact sha. Check frame sheets at 0.0 s, at each cut and at the loop seam: Betelgeuse visible in Orion from frame 0 and the BETELGEUSE label from 0.0 s (J4293 ruling 2). Check captions against words.json, plus the credits (ESO CC BY 4.0) and the exact live long title.\nIf all clean: Claude acting Chief authorises Short PASS. Merge PR #1550 and queue staging for Ben's watch (pattern J4257); Ben's phone watch covers motion and audio. Slot Mon 11 Jan (033 Short 3 took Wed 6 Jan).\nIf anything fails: FIX with timestamps, back to gemini. £0. Never upload.",
+      "ref": "",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS",
+      "for": "claudecode",
+      "kind": "qa"
+    },
+    {
+      "id": "J4340",
+      "title": "OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "From J4333: set the Short 69v9sLTwkMI's Related video to oASsmqZfWU4 in desktop Studio (there is no Data API for it). Wait until the long is public: it airs Wed 9 Dec 18:00Z. Read it back. Change nothing else; the Short stays Private until its 6 Jan slot.",
+      "ref": "",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 15,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T19:44Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public",
+      "for": "gemini",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "033 long oASsmqZfWU4 goes public Wed 9 Dec 18:00Z",
+        "check_at": "2026-12-09T18:30:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
