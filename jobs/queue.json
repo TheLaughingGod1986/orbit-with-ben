@@ -400823,16 +400823,21 @@
           "at": "2026-12-01T17:26Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T17:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: S07 plate chosen: NASA_Dragonfly_BannerFactSheet_2024.jpg (unused in this Short; whole rotorcraft flying over dunes, all rotor pairs visible). SVS video stretches with the whole craft all sit <10 s from S01/S04 offsets, so they would fail stretch-reuse."
         }
       ],
-      "remaining_action": "Choosing a whole-craft Dragonfly stretch for S07",
+      "remaining_action": "Porting v04 assembler to v05 with the new S07 plate",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v05: S07 only, show the whole Dragonfly instead of an undercarriage close-up",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T17:26Z",
+        "at": "2026-12-01T17:28Z",
         "by": "claudecode",
         "plan": [
           "Pick S07 Dragonfly plate",
@@ -400840,7 +400845,8 @@
           "Render + 7 gates",
           "Export NAS + PR",
           "Report + park"
-        ]
+        ],
+        "note": "S07 plate chosen: NASA_Dragonfly_BannerFactSheet_2024.jpg (unused in this Short; whole rotorcraft flying over dunes, all"
       },
       "taskKeys": [
         "OWB:032"
