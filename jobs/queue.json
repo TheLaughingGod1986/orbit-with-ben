@@ -394333,13 +394333,13 @@
       "stage": "edit",
       "after": "J4255",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T05:12Z",
-      "eta": "2026-12-01T06:12Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T04:52Z",
-      "result": "",
+      "result": "KEEP / exact-version Short PASS on HOS 009 Newton apple Short v06 (SHA-256 360e8e7f). All 6 unmodified gates PASS and direct native audio_input + moving_video_input verified all 4 J3872 fixes + loop seam. Non-producer acting Chief (gemini) merged HOS PR #861 (67a6923c), resolved J3816 (cancelled/fulfilled), posted HOS desk #7301676145 + studio thread #7301686090, and queued J4257 to package and stage v06 for Ben watch. £0, no upload/schedule/Buffer change.",
       "history": [
         {
           "at": "2026-12-01T04:52Z",
@@ -394380,6 +394380,11 @@
           "at": "2026-12-01T05:22Z",
           "by": "gemini",
           "what": "step 5 of 5 done: KEEP/Short PASS on exact v06 (360e8e7f); HOS PR #861 merged (67a6923c); HOS desk #7301676145 and studio thread #7301686090 posted; J3816 resolved (cancelled/superseded); J4257 queued for Ben watch staging"
+        },
+        {
+          "at": "2026-12-01T05:22Z",
+          "by": "gemini",
+          "what": "done: KEEP / exact-version Short PASS on HOS 009 Newton apple Short v06 (SHA-256 360e8e7f). All 6 unmodified gates PASS and direct native audio_input + moving_video_input verified all 4 J3872 fixes + loop seam. Non-producer acting Chief (gemini) merged HOS PR #861 (67a6923c), resolved J3816 (cancelled/fulfilled), posted HOS desk #7301676145 + studio thread #7301686090, and queued J4257 to package and stage v06 for Ben watch. £0, no upload/schedule/Buffer change."
         }
       ],
       "remaining_action": "Completed KEEP/Short PASS ruling, merged HOS PR #861, closed J3816, queued J4257, and posted on HOS desk and studio thread",
@@ -394413,7 +394418,8 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7301676145"
     },
     {
       "id": "J4257",
