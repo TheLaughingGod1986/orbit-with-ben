@@ -399958,15 +399958,20 @@
           "at": "2026-12-01T16:06Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Wrote _assemble_032_short3_flying_28x_v04.py with all 3 J4306 fixes"
+        },
+        {
+          "at": "2026-12-01T16:11Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Dry build passed all 7 gates; inspected full-res frames at 3.0s, 3.5s, 4.0s, 6.3s, 7.5s, 15.3s, 16.5s, 17.5s, 22.9s, review_10shots, open_sheet, frame0/cover previews, and picture_qa_review"
         }
       ],
-      "remaining_action": "Running dry build (--no-nas) of 032_short_flying_28x_v04 and all 7 machine gates",
+      "remaining_action": "Running final v04 export and SHA-256 verified copy to NAS (keeping v03 untouched)",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-01T16:06Z",
+        "at": "2026-12-01T16:11Z",
         "by": "gemini",
         "plan": [
           "Inspect v03 script & candidate media",
@@ -399976,7 +399981,7 @@
           "Copy v04 exports to NAS",
           "Commit PR, post report & park for Chief"
         ],
-        "note": "Wrote _assemble_032_short3_flying_28x_v04.py with all 3 J4306 fixes"
+        "note": "Dry build passed all 7 gates; inspected full-res frames at 3.0s, 3.5s, 4.0s, 6.3s, 7.5s, 15.3s, 16.5s, 17.5s, 22.9s, rev"
       },
       "taskKeys": [
         "OWB:032"
