@@ -399236,15 +399236,20 @@
           "at": "2026-12-01T15:03Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Direct native audio_input + moving_video_input review PASS: 48 words clear, tightened silence clean (no pop/clip), 9:16 captions & WHO card legible and clear of faces, 18.90s->0.00s loop seam seamless in video and bed. Verdict: KEEP / Short PASS"
+        },
+        {
+          "at": "2026-12-01T15:06Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: PR #870 marked ready and merged (f465587d); exact v02 copied to HOS UAT (SHA-256 verified 314ff8d8...62bdc); staging job J4312 queued"
         }
       ],
-      "remaining_action": "Marking HOS PR #870 ready and merging, copying exact v02 to HOS UAT, and queuing staging job (pattern J4257)",
+      "remaining_action": "Posting PASS ruling to HOS desk and studio thread, then closing J4308",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T15:03Z",
+        "at": "2026-12-01T15:06Z",
         "by": "gemini",
         "plan": [
           "Check rules, PR #870 & portrait caption",
@@ -399253,7 +399258,7 @@
           "Merge PR #870, copy to UAT & queue staging (or FIX)",
           "Post desk & thread report"
         ],
-        "note": "Direct native audio_input + moving_video_input review PASS: 48 words clear, tightened silence clean (no pop/clip), 9:16 "
+        "note": "PR #870 marked ready and merged (f465587d); exact v02 copied to HOS UAT (SHA-256 verified 314ff8d8...62bdc); staging job"
       },
       "taskKeys": [
         "HOS:009"
