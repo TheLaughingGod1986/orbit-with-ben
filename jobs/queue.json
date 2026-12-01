@@ -399982,13 +399982,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-01T16:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T15:55Z",
-      "result": "parked for Chief: Short PASS",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T15:55Z",
@@ -400034,26 +400034,16 @@
           "at": "2026-12-01T16:18Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Short PASS"
+        },
+        {
+          "at": "2026-12-01T17:24Z",
+          "by": "claudecode",
+          "what": "reopened: Chief review: reopened only so the delegated reviewer can claim and record the FIX ruling; follow-up is J4325"
         }
       ],
       "remaining_action": "Parked for independent Chief Short PASS review",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-01T16:18Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect v03 script & candidate media",
-          "Edit v04 script for 3 fixes",
-          "Render v04 & verify full-res frames",
-          "Run all 7 machine gates",
-          "Copy v04 exports to NAS",
-          "Commit PR, post report & park for Chief"
-        ],
-        "note": "PR #1540 opened (4b471a7516); thread #1353 comment 7317383136 posted; NAS 032_short_flying_28x_v04.mp4 SHA-256 9d846d21e"
-      },
       "taskKeys": [
         "OWB:032"
       ]
