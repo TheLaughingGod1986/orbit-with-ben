@@ -399521,9 +399521,14 @@
           "at": "2026-12-01T15:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T15:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Run 2: 021 Saturn Whisper finished (exit 0); scoring now"
         }
       ],
-      "remaining_action": "Verify Earth 027 frame-0 clip, licence, words.json; start Whisper scans",
+      "remaining_action": "Score 021 Whisper, then frame-0 clip + licence and closed-pause length for Earth 027",
       "kind": "review",
       "rerouted_from": {
         "needs": "mini",
@@ -399536,18 +399541,20 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-01T15:44Z",
+        "at": "2026-12-01T15:55Z",
         "by": "claudecode",
         "plan": [
           "Earth 027 checks + cut list",
           "Betelgeuse 029 checks + cut list",
           "Whisper 021/030/031/032/064 + score",
           "PR + assembly jobs"
-        ]
+        ],
+        "note": "Run 2: 021 Saturn Whisper finished (exit 0); scoring now"
       },
       "taskKeys": [
         "OWB:027",
-        "OWB:029"
+        "OWB:029",
+        "OWB:021"
       ]
     },
     {
