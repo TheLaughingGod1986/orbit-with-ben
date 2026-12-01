@@ -400684,9 +400684,14 @@
           "at": "2026-12-01T17:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on qfc6EBStOfo, watch 3 steepest drop windows with video+audio, write 05_Analytics/ww2/autopsy/qfc6EBStOfo_7d.md",
+      "remaining_action": "Inspecting 7d RSI metrics, 48h autopsy, and Studio telemetry for qfc6EBStOfo",
       "due": "2026-12-02T05:03:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -400698,12 +400703,20 @@
       "plain": "Analyse why viewers stayed or left on \"Battle of the Atlantic: The Month U-Boats Lost\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T17:26Z",
+        "of": 5,
+        "at": "2026-12-01T17:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run RSI inspector & gather 7d telemetry",
+          "Locate master MP4 & cut watch clips",
+          "Watch 3 drop clips with video and audio",
+          "Write 7d autopsy & update LEARNINGS",
+          "Publish PR and post thread report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     },
     {
       "id": "J4324",
