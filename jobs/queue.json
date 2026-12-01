@@ -399206,15 +399206,20 @@
           "at": "2026-12-01T14:58Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T15:00Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS sha 314ff8d8...62bdc, PR #870 CI green, and confirmed 08_halley_visit_t1 left figure is Edmond Halley (3D cartoon KEEP plate, script L85 / FACT_NOTES L90 & L114) matching WHO card Edmond Halley 1656 to 1742"
         }
       ],
-      "remaining_action": "Verifying rules, PR #870 diff, Halley portrait caption, and exact NAS SHA-256",
+      "remaining_action": "Re-running all 6 unmodified gates on exact NAS master and stems",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T14:58Z",
+        "at": "2026-12-01T15:00Z",
         "by": "gemini",
         "plan": [
           "Check rules, PR #870 & portrait caption",
@@ -399222,7 +399227,8 @@
           "Direct audio & moving-video review",
           "Merge PR #870, copy to UAT & queue staging (or FIX)",
           "Post desk & thread report"
-        ]
+        ],
+        "note": "Verified NAS sha 314ff8d8...62bdc, PR #870 CI green, and confirmed 08_halley_visit_t1 left figure is Edmond Halley (3D c"
       },
       "taskKeys": [
         "HOS:009"
