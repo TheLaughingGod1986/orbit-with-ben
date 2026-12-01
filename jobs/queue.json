@@ -402421,9 +402421,14 @@
           "at": "2026-12-01T20:05Z",
           "by": "claudecode",
           "what": "waits on Ben: Watch OWB 029 E1 Short B Betelgeuse v03 (Is Betelgeuse Dying Right Now?, 16.1 s) before it is uploaded and scheduled (by 2026-12-18 18:00 London)"
+        },
+        {
+          "at": "2026-12-01T20:05Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Copied to OWB UAT/029_e1_shorts/ (iCloud + NAS), SHA-256 re-checked 4d551d77...a9502 on both; awaits set (029 E1 Short B, due 18 Dec 18:00 London); PR #1558 open"
         }
       ],
-      "remaining_action": "Copy the master to OWB UAT, set awaits and report",
+      "remaining_action": "Report on the studio thread",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "plain": "Stage the passed Betelgeuse Short for Ben's phone watch",
@@ -402436,9 +402441,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T20:04Z",
+        "at": "2026-12-01T20:05Z",
         "by": "claudecode",
         "plan": [
           "Verify master SHA",
@@ -402447,7 +402452,7 @@
           "Copy to UAT + awaits",
           "Report"
         ],
-        "note": "Package in PR #1558: youtube:package dry run rc 0 (private, no schedule); listing fields complete"
+        "note": "Copied to OWB UAT/029_e1_shorts/ (iCloud + NAS), SHA-256 re-checked 4d551d77...a9502 on both; awaits set (029 E1 Short B"
       },
       "taskKeys": [
         "OWB:029"
