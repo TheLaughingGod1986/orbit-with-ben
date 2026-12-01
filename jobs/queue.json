@@ -1,5 +1,5 @@
 {
-  "next_id": 4343,
+  "next_id": 4344,
   "jobs": [
     {
       "id": "J0001",
@@ -402429,6 +402429,36 @@
       "remaining_action": "Review and merge PR #1545 and PR #1556 on main",
       "kind": "chief",
       "plain": "Merge passed Titan Short 3 v05 assembler PR #1545 and QA review PR #1556",
+      "mini_only": true
+    },
+    {
+      "id": "J4343",
+      "title": "OWB 032 Short 3 v05 flying 28x: package and stage passed cut for Ben watch (pattern J4257)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Stage exact passed OWB 032 Titan Short 3 (`032_short_flying_28x_v05`) for Ben's phone watch (pattern J4257). Zero spend; never upload, schedule, change privacy, or post to Buffer.\n\n- Exact passed master (J4335 non-producer listen+watch QA PASS by `macbook-2` in PR #1556, authorised KEEP / Short PASS by Claude acting Chief in J4335; PR #1545 merge queued separately for Chief):\n  - NAS: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/06_Final-Exports/032_short_flying_28x_v05.mp4`\n  - SHA-256: `571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863` (`25.700 s`, `1080x1920`, `30/1` CFR)\n  - Cover: `032_short_flying_28x_v05_cover.jpg`, SHA-256 `74f029610a414ae2798f0f11a3a41d812e07598245b206291a636d4377b0fe59`\n  - Frame 0: `032_short_flying_28x_v05_frame0.jpg`, SHA-256 `8038ae5d6b29b8b45493d88ff8860e9f591613d51057ac965fabc571caee8996`\n  - Stems: `vo.wav` (`be1a0d48...`), `bed.wav` (`97f4c46f...`), `sfx.wav` (`618b1bff...`)\n- Do NOT re-render or alter the passed v05 file. Verify the NAS SHA-256 matches `571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863` before copying.\n- Copy exact verified `032_short_flying_28x_v05.mp4` and `032_short_flying_28x_v05_cover.jpg` to OWB UAT (`/Volumes/data/studio-live/orbit-with-ben/OWB UAT/032_shorts/` and iCloud OWB UAT if used on Mini), verifying SHA-256 after copy, and upload exact verified MP4 to the private R2 watch store (`scripts/watch_upload.mjs` / `05_Analytics/kanban/watch_uploads.json`).\n- Draft the upload package manifest + metadata for `032_short_flying_28x_v05` under `02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/11_Upload-Package/` (question title *Why Is Flying on Titan 28 Times Easier Than on Earth?*, description linking to live parent long `T3cBBss1F60` *What Would Happen If You Landed on Titan? (Seas of Liquid Gas)*, NASA/JHU-APL/GSFC SVS 20311 & 12709 & Dragonfly banner attribution, honest AI/NASA line, tags, social copy `hook`/`question`/`alt`; no media in git; open a clean PR). Leave final publish slot for Chief after Ben approves (do not invent or book a slot now).\n- Set `jobs.py awaits` so Ben sees the watch card on the board with the Play link.\n- Post on studio thread with exact SHA-256, UAT/watch link, and package PR. No YouTube upload, no schedule, no Buffer change, no spend.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-01T20:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T20:01Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Copy exact verified v05 to UAT/R2, open upload package PR, set awaits_ben",
+      "kind": "listing",
+      "plain": "Stage passed Titan Short 3 v05 to OWB UAT + R2 watch store and set Ben watch card",
       "mini_only": true
     }
   ],

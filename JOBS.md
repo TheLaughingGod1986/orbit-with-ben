@@ -89,6 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4341 | mini | claimed | claudecode | 2026-12-01T22:00Z | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
 | J4342 | mini | open | – | – | 032 edit · chief · OWB 032 Short 3 v05 flying 28x: Chief merge PR #1545 and J4335 QA PASS PR #1556 |  |
+| J4343 | mini | open | – | – | 032 edit · listing · OWB 032 Short 3 v05 flying 28x: package and stage passed cut for Ben watch (pattern J4257) |  |
 
 Recently finished:
 
