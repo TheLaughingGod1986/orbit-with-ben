@@ -404131,15 +404131,20 @@
           "at": "2026-12-01T23:18Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4359; inspecting video status, assets, and Studio arming script"
+        },
+        {
+          "at": "2026-12-01T23:20Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Step 1 verified: 7WOH8YGkPgU processed/HD/private scheduled 2026-12-16T18:00:00Z on UC_esArsDKd3GJvOkeO0DUog, videoCreatorExperiment empty, all 3 J3719_v02 SHA-256 hashes match"
         }
       ],
-      "remaining_action": "Verify 7WOH8YGkPgU processing status, thumbnail SHA-256 hashes, and Studio state",
+      "remaining_action": "Arm 3-way thumbnail-only Test & Compare T045 in Desktop Studio CDP 9223",
       "due": "2026-12-15T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T23:18Z",
+        "at": "2026-12-01T23:20Z",
         "by": "gemini",
         "plan": [
           "Verify video processing and thumbnail files",
@@ -404147,7 +404152,7 @@
           "Verify readback and merge ledger/status PR",
           "Report on studio thread and finish"
         ],
-        "note": "Claimed J4359; inspecting video status, assets, and Studio arming script"
+        "note": "Step 1 verified: 7WOH8YGkPgU processed/HD/private scheduled 2026-12-16T18:00:00Z on UC_esArsDKd3GJvOkeO0DUog, videoCreat"
       },
       "taskKeys": [
         "OWB:064"
