@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4215 | mini | blocked | gemini | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
-| J4250 | mini | open | – | – | review · Verify condition for J3023 |  |
+| J4250 | mini | claimed | macbook | 2026-12-01T04:56Z | review · Verify condition for J3023 |  |
 | J4251 | mini | claimed | macbook-2 | 2026-12-01T04:53Z | review · Verify condition for J4122 |  |
 
 Recently finished:
