@@ -404191,9 +404191,14 @@
           "at": "2026-12-01T23:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T23:20Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Mini checks: ffmpeg 9.0.1 runs, faster_whisper imports, NAS master_v04 (531.1 s) and part03 v02b VO present, MiniWork 48 GB free"
         }
       ],
-      "remaining_action": "Verify readiness: Write the builder for HOS 007 part03 James Phipps Short",
+      "remaining_action": "Reopen J4322 and finish verification",
       "kind": "review",
       "recheck_of": "J4322",
       "due": "2026-12-02T00:17:09+00:00",
@@ -404207,13 +404212,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-01T23:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Mini can render",
+          "Reopen J4322 and finish"
+        ],
+        "note": "Mini checks: ffmpeg 9.0.1 runs, faster_whisper imports, NAS master_v04 (531.1 s) and part03 v02b VO present, MiniWork 48"
+      },
+      "taskKeys": [
+        "HOS:007"
+      ]
     }
   ],
   "focus": [
