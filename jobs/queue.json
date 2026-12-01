@@ -398584,6 +398584,11 @@
           "at": "2026-12-01T15:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: master_v05 3dfe517d52fe (593781111 B, 24/1 CFR, 16845 frames, 701.875 s) checksum-verified on NAS 09_Final-Export; v01-v04 untouched (v04 448a30af re-hashed). PR #1390 commits 0a7e248042 (inputs) + af94aaae2e (render/gates). Fixes per CHIEF_RULING: (1) cut 18 PIA00252 -> pvo_uv_790205 (f9d45efa), PIA00252 out of cuts/pool/provenance/credits, PVO credit restored; (2) R08 split into four beats 64.30-68.56 PIA19420 (ALMOST NO TILT) | 68.56-72.83 PIA16853 | 72.83-77.10 PIA19422 (MAR 2011-APR 2015) | 77.10-81.36 PIA19450 (new free NASA MESSENGER MDIS+MLA colour elevation over Caloris, downscale-only crop drops its caption); 19 distinct stills in 0:00-2:04, zero reuse; (3) manifest video/sha/bytes, v04 added to priorMastersPreserved, notes now master_v05, endScreen jaAIgi5WuSM/J4297 kept. Gates: clip_check, picture_qa 0/136 fail, polish_gate 0/136, music_gate, sfx level, gate:episode 93.1, youtube:package dry run, email ratchet + no-private-network all PASS. Chief call: PIA19450 is an MLA-coloured perspective draped on a DEM (same class as kept PIA19422, not 'Computer Simulated'). New WARNs only on untouched PIA01492 (low detail, film p5 shift). Needs E2 moving-picture/audio recheck (J4299). J3023 held, not on watch board, T045 untouched, GBP0."
+        },
+        {
+          "at": "2026-12-01T16:51Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for Chief review of master_v05",
@@ -398613,7 +398618,8 @@
           "Push PR + park for Chief"
         ],
         "note": "Pushed 0a7e248042 + af94aaae2e to PR #1390; gate:episode 93.1 and youtube:package dry run PASS; privacy tests OK."
-      }
+      },
+      "escalated_at": "2026-12-01T16:51Z"
     },
     {
       "id": "J4299",
