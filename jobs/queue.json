@@ -1,5 +1,5 @@
 {
-  "next_id": 4289,
+  "next_id": 4291,
   "jobs": [
     {
       "id": "J0001",
@@ -381756,6 +381756,11 @@
           "at": "2026-12-01T11:09Z",
           "by": "gemini",
           "what": "done: done"
+        },
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4290"
         }
       ],
       "remaining_action": "Completed native Gemini audio PASS on 034 Short 3 render 4, opened PR #1515, and added cut to Ben's watch card",
@@ -381783,7 +381788,7 @@
         ],
         "note": "Direct native read_file audio review PASS on NAS render 4 (sha 1d742fb0c412); reconciled 7ca12bd1f2 + claudecode/j4113-s"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 034 Short 3 (Was Pluto a Frozen Fossil Where Nothing Changes?, 23.8 s) before scheduling",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/06_Final-Exports/034_short03_frozen_fossil_v01.mp4",
         "version": "v01",
@@ -395002,6 +395007,11 @@
           "at": "2026-12-01T11:33Z",
           "by": "gemini",
           "what": "done: Chief Short PASS (Gemini, acting Chief) on exact HOS 008 s05 What Were Franklin's Bells? v02 (SHA-256 99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357, 16.40 s). Ruled -14 dB tick PASS (within 10:48Z ruling limits: sfx.wav -26.0 dBFS <= -22, master 2.40-2.52 s -19.1 dBFS <= -18; all 6 unmodified gates exit 0; blind Gemini listen PASS + direct Chief audio listen PASS) and OPEN PASS. NAS parity 27/27 verified; HOS PR #863 merged (6e97696e); exact v02 copied to HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v02.mp4 (SHA-256 verified); Ben watch card armed via awaits_ben (008 Short s05, v02, due 2026-12-06 18:00 London). Motion verified at Ben's watch per Claude 09:50Z ruling. Desk #7309773916, PR #863 #7309772704. £0, never uploaded."
+        },
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4289"
         }
       ],
       "remaining_action": "Parked for Chief: Short PASS on v02",
@@ -395020,7 +395030,8 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7309773916",
+      "awaits_was": {
         "what": "Watch HOS 008 Short s05 (16.4 s): What Were Franklin's Bells?, before it is uploaded",
         "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v02.mp4",
         "version": "v02",
@@ -395029,8 +395040,7 @@
         "title": "What Were Franklin's Bells?",
         "number": "008 Short s05",
         "type": "short"
-      },
-      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7309773916"
+      }
     },
     {
       "id": "J4259",
@@ -397348,6 +397358,110 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4289",
+      "title": "Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"What Were Franklin's Bells?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4258; cut: v02.\nApproval/watch job: J4258.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T11:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4258)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v02.mp4",
+        "version": "v02",
+        "title": "Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z",
+        "number": "008 Short s05",
+        "type": "short",
+        "airs": "2026-12-08T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4258",
+        "job": "J4258",
+        "okAt": "2026-12-01T11:45:45.458Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4258",
+        "at": "2026-12-01T11:45:45.458Z",
+        "version": "v02",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4290",
+      "title": "Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Was Pluto a Frozen Fossil Where Nothing Changes?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4113; cut: v01.\nApproval/watch job: J4113.\nWatch file: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/06_Final-Exports/034_short03_frozen_fossil_v01.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T11:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T11:48Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v01 (asked in J4113)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/06_Final-Exports/034_short03_frozen_fossil_v01.mp4",
+        "version": "v01",
+        "title": "Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z",
+        "number": "034 Short 3",
+        "type": "short",
+        "airs": "2026-12-23T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4113",
+        "job": "J4113",
+        "okAt": "2026-12-01T11:46:14.616Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4113",
+        "at": "2026-12-01T11:46:14.616Z",
+        "version": "v01",
+        "handled": true
+      }
     }
   ],
   "focus": [

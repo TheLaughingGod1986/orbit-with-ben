@@ -90,6 +90,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4286 | any | claimed | macbook-2 | 2026-12-01T13:50Z | review · OWB Dec experiments (J4274): register OWB-2026-12-E1, E2, E3 specs in tests/LEARNINGS (no private metrics) | J4274 |
 | J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
 | J4288 | mini | open | – | – | 064 edit · qa · OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate | J4274 |
+| J4289 | mini | open | – | – | studio · Package and upload HOS 008 Short s05 short v02 (What Were Franklin's Bells?) Private, 2026-12-08T11:30Z |  |
+| J4290 | mini | open | – | – | studio · Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z |  |
 
 Recently finished:
 
