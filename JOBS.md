@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4260 | mini | blocked | gemini | – | studio · Field Order History analytics read RqYjADxvJy8 48h |  |
 | J4261 | mini | blocked | claudecode | – | review · Field Order History rules review RqYjADxvJy8 48h |  |
 | J4262 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-01 |  |
+| J4263 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
