@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4327 | mini | open | – | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler | J4317 |
 | J4328 | mini | open | – | – | review · Verify condition for J3756 |  |
 | J4330 | mini | claimed | gemini | 2026-12-01T18:37Z | review · `gemini-argon` · Retention autopsy (48h): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
+| J4331 | mini | open | – | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): full ESO credits, saved assembler, daytime shot, blind listen | PR #1543 |
 
 Recently finished:
 

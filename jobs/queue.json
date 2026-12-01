@@ -1,5 +1,5 @@
 {
-  "next_id": 4331,
+  "next_id": 4332,
   "jobs": [
     {
       "id": "J0001",
@@ -401274,6 +401274,35 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4331",
+      "title": "OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): full ESO credits, saved assembler, daytime shot, blind listen",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4317 acting-Chief FIX (jobs/reviews/J4317/CHIEF_RULING.md, PR #1543). Build 029_e1_betelgeuse_v03 for Wed 6 Jan (Mon 11 Jan if J4282 takes Wed 6). Keep all that passed in v02: the VO edit (4.54-21.40 s, gaps 0.28/0.28/0.29, 0.62 s after \"Betelgeuse.\"), 16.08 s length, cut 1 at 1.24 s, frame 0 orion_rise_vlt crop x 240-848, the BETELGEUSE label and its tracking (checked by eye: correct star), the ruling-2 gate text and the teach overlay.\nFix:\n1. Credits: take off the bare ESO/NASA corner stamps. Each ESO, NOIRLab or CC BY segment carries its full readable credit string, small, bottom-left, clear of captions and the label. Orion shot: \"ESO/B. Tafreshi (twanight.org)\". NASA public-domain shots carry none. The description gets the source and licence links plus a note that the footage was modified. This is an exception for this Short only, on the J4012 pattern.\n2. Rebuild the assembler from ~/_desk/scratch/029_e1_betelgeuse_work_v01/ and the latest Short assembler. Save it as 10_Shorts/029_e1_betelgeuse_v03/_assemble_029_e1_betelgeuse_v03.py on the NAS and put its sha256 in the pack.\n3. Check the 13.00 s Gemini dome shot. If its sky reads as dusk, swap in a cleared shot with a real daytime sky.\n4. Blind listen on every VO join, by an agent with demonstrated audio_input. Record a verdict per join. If no such agent is available, use a typed capability hold.\n5. Re-run gate_shorts_open.py against the last 10 Shorts and the polish, picture QA, music and SFX gates. Write the v03 pack. Do not reuse the title of emKN9xjDswI.\nLeave v01 and v02 on the NAS. £0. No YouTube writes. Park for Chief review; Ben watches only after a Chief PASS.\n",
+      "ref": "PR #1543",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-01T18:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T18:15Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): full ESO credits, saved assembler, daytime shot, blind listen",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "assembly"
     }
   ],
   "focus": [
