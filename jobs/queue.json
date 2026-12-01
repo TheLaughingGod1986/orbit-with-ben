@@ -403050,9 +403050,14 @@
           "at": "2026-12-01T20:45Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Opened PR #1563 (b9475ea85f): jobs/reviews/J4346/REVIEW.md + reconciled 064 status.json edit=done (Claude J4299 PASS c26c77e4db + J3023 UAT 000a7807b9); workflow_handoffs count=0, 41/41 tests PASS"
+        },
+        {
+          "at": "2026-12-01T20:47Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Merged PR #1563 (020ecde7b8), verified workflow_handoffs count=0 on main, repaired NAS UAT mirror 5/5 SHA-256 OK, and posted resolution report to studio thread"
         }
       ],
-      "remaining_action": "Waiting for PR #1563 CI checks, merging to main, posting studio thread report, and closing J4346",
+      "remaining_action": "Closing J4346 after PR #1563 merge and studio thread report",
       "kind": "chief",
       "handoff": {
         "film": "064",
@@ -403061,9 +403066,9 @@
         "signature": "e8b4217fa18b5e3b7784"
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-01T20:45Z",
+        "at": "2026-12-01T20:47Z",
         "by": "gemini",
         "plan": [
           "Inspect 064 edit status and approval history",
@@ -403071,7 +403076,7 @@
           "Reconcile 064 status.json edit stage and handoff gap",
           "Report resolution on studio thread and close J4346"
         ],
-        "note": "Opened PR #1563 (b9475ea85f): jobs/reviews/J4346/REVIEW.md + reconciled 064 status.json edit=done (Claude J4299 PASS c26"
+        "note": "Merged PR #1563 (020ecde7b8), verified workflow_handoffs count=0 on main, repaired NAS UAT mirror 5/5 SHA-256 OK, and po"
       },
       "taskKeys": [
         "OWB:064"
