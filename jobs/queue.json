@@ -359371,10 +359371,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T04:41Z",
+      "eta": "2026-12-01T06:41Z",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
       "result": "",
@@ -359673,6 +359673,11 @@
           "at": "2026-12-01T04:41Z",
           "by": "gemini",
           "what": "reopened: Acting Chief (gemini, J4254) verified publication condition MET: codex/J3871-20261130 at d2218033 pushed and open as draft HOS PR #860 (5/5 CI green, privacy-clean; carries PR #820 evidence and names ancestry #811->#814->#820->#836). Unchanged v04 (sha256 3e21b51f...) remains picture FAIL (MAE 59.44 at 0.758333s) while J4141 (done 2026-12-01T00:40Z) already completed the v05 repair (sha256 f5b49520..., HOS PR #837 @ 1420f15b, all 6 unmodified technical gates exit 0 on current main). Reopening to close J3871 as superseded by J4141 v05 with no duplicate render."
+        },
+        {
+          "at": "2026-12-01T04:41Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for evidence publication and the existing corrected-opening recheck",
@@ -359680,7 +359685,15 @@
       "plain": "Repair the opening and ending of the Newton apple Short",
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T04:41Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3872",
