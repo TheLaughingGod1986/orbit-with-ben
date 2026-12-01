@@ -390268,9 +390268,14 @@
           "at": "2026-12-01T01:03Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Opened Batch 8 evidence PR857 (292668fe, check_all PASS, 5/5 private-network OK, channel_check PASS; 139 file pins across 8 PRs)"
+        },
+        {
+          "at": "2026-12-01T01:06Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Merged PR856 (b0869d85, PR750 Chief-chain sync) & PR857 (e51c2a62, Batch 8 evidence/139 pins); closed PR750, PR659, PR682, PR689 (all 4 branches retained); reconciled PR803/809/813/819 (all green CI, no self-merge); refreshed PR837 pin (1420f15b); 33 ordinary open + PR180 remain"
         }
       ],
-      "remaining_action": "Waiting for Batch 8 evidence PR857 CI, merging PR857, closing superseded PR659/682/689, releasing J4215 and posting reports",
+      "remaining_action": "Batch 8 complete; releasing J4215 for Phase 2 non-producer Chief resolution of remaining 33 ordinary PRs",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390278,9 +390283,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-01T01:03Z",
+        "at": "2026-12-01T01:06Z",
         "by": "gemini",
         "plan": [
           "Refresh live PR inventory and diff vs Batch 7",
@@ -390289,7 +390294,7 @@
           "Reconcile conflicts on gemini record PRs (803/809/813/819)",
           "Pin updated heads, verify checks and merge Batch 8 evidence"
         ],
-        "note": "Opened Batch 8 evidence PR857 (292668fe, check_all PASS, 5/5 private-network OK, channel_check PASS; 139 file pins acros"
+        "note": "Merged PR856 (b0869d85, PR750 Chief-chain sync) & PR857 (e51c2a62, Batch 8 evidence/139 pins); closed PR750, PR659, PR68"
       },
       "rerouted_from": {
         "needs": "mini",
