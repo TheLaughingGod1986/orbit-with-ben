@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4317 | mini | claimed | macbook-2 | 2026-12-01T18:08Z | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
 | J4319 | mini | open | – | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
 | J4322 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4323 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Battle of the Atlantic: The Month U-Boats Lost" (qfc6EBStOfo) |  |
 
 Recently finished:
 
