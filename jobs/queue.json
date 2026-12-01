@@ -392882,13 +392882,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T00:23Z",
-      "eta": "2026-12-01T00:43Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-30T23:07Z",
-      "result": "",
+      "result": "Acting-Chief (gemini, delegated Chief for J4243) ruling: 6 h check ACCEPTED (0 faults, read-only, £0; worker commit 5ebf4b7cc5; Chief note recorded in 05_Analytics/ww2/launch/54sAav3iMQw.json at f304c20564). HOLD all live edits (zero title, description, thumbnail-test, or Shorts changes).\n\nJudge output (launch_check.py judge 54sAav3iMQw):\n\"Mark 14 Torpedo: Why Perfect Hits Failed\" (54sAav3iMQw) · Field Order History · long · went live Mon 30 Nov 17:00 London\nAt 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed no figure yet\nVerdict: BEHIND, not shown — 0 views at 6 h; the last 3 checked at the same age had 1 (median).\n\nRuling & why:\n- Tiny-sample baseline: 3 earlier FOH longs at 6 h had 1, 5, and 0 views (median 1); Pilot 1 had 1 view / 10 impr at 6 h before reaching 1,699 impr at 48 h, though 1 impr at 6 h mirrors B-29 and warrants watching inside the active test.\n- Generic launch_check.py listing advice checked against ww2/studio/RULES.md (OWB LEARNINGS rule 26 does not apply to FOH): (1) title \"Mark 14 Torpedo: Why Perfect Hits Failed\" (40 chars) already leads with exact searched phrase (Rule 2); (2) DESCRIPTION_v03.txt line 1 already repeats \"Mark 14 torpedo\" plus tag #1 and #Mark14Torpedo; (3) Short 004-S1 (l7P2DdGCr-A) MUST stay paused Private under WW2 Rule 1 and J4095/J4096/J4101 Shorts-pause test; (4) 3-way Thumbnail Test & Compare (A/B/C) stays Running untouched per WW2 Rule 8 (data wait on <100 impr / 6 h; never auto-edit before ~1,000 impr or 48 h).\n- Follow-up (all already scheduled; no duplicate job queued, no other holds released): Tue 1 Dec 06:40Z daily snapshot; Wed 2 Dec 17:00Z full 48 h read (J3927) + auto-queued 48 h launch check & retention autopsy; then J4096 Shorts-test verdict and J4101 channel verdict (scores.json already records WW2:004 belowFloor:true search test).",
       "history": [
         {
           "at": "2026-11-30T23:07Z",
@@ -392929,6 +392929,11 @@
           "at": "2026-12-01T00:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T00:23Z",
+          "by": "gemini",
+          "what": "done: Acting-Chief (gemini, delegated Chief for J4243) ruling: 6 h check ACCEPTED (0 faults, read-only, £0; worker commit 5ebf4b7cc5; Chief note recorded in 05_Analytics/ww2/launch/54sAav3iMQw.json at f304c20564). HOLD all live edits (zero title, description, thumbnail-test, or Shorts changes).\n\nJudge output (launch_check.py judge 54sAav3iMQw):\n\"Mark 14 Torpedo: Why Perfect Hits Failed\" (54sAav3iMQw) · Field Order History · long · went live Mon 30 Nov 17:00 London\nAt 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed no figure yet\nVerdict: BEHIND, not shown — 0 views at 6 h; the last 3 checked at the same age had 1 (median).\n\nRuling & why:\n- Tiny-sample baseline: 3 earlier FOH longs at 6 h had 1, 5, and 0 views (median 1); Pilot 1 had 1 view / 10 impr at 6 h before reaching 1,699 impr at 48 h, though 1 impr at 6 h mirrors B-29 and warrants watching inside the active test.\n- Generic launch_check.py listing advice checked against ww2/studio/RULES.md (OWB LEARNINGS rule 26 does not apply to FOH): (1) title \"Mark 14 Torpedo: Why Perfect Hits Failed\" (40 chars) already leads with exact searched phrase (Rule 2); (2) DESCRIPTION_v03.txt line 1 already repeats \"Mark 14 torpedo\" plus tag #1 and #Mark14Torpedo; (3) Short 004-S1 (l7P2DdGCr-A) MUST stay paused Private under WW2 Rule 1 and J4095/J4096/J4101 Shorts-pause test; (4) 3-way Thumbnail Test & Compare (A/B/C) stays Running untouched per WW2 Rule 8 (data wait on <100 impr / 6 h; never auto-edit before ~1,000 impr or 48 h).\n- Follow-up (all already scheduled; no duplicate job queued, no other holds released): Tue 1 Dec 06:40Z daily snapshot; Wed 2 Dec 17:00Z full 48 h read (J3927) + auto-queued 48 h launch check & retention autopsy; then J4096 Shorts-test verdict and J4101 channel verdict (scores.json already records WW2:004 belowFloor:true search test)."
         }
       ],
       "remaining_action": "Parked for Chief: BEHIND verdict",
