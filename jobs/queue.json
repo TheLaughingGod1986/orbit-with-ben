@@ -399982,13 +399982,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T17:24Z",
-      "eta": "2026-12-01T19:24Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T15:55Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (claudecode, delegated from gemini for J4315, J4146): reviewed v04 032_short_flying_28x_v04.mp4 (SHA-256 9d846d21e3bc, PR #1540) from full-res stills plus gate files. PASS: S03 gravity bar clear of captions at 6.3/7.5s; S02 SVS12709 flyby has no mosaic wedges or diagonals (3.0-4.0s); VO/SFX/bed stems byte-identical to v03; all 7 gates PASS. FAIL: S07 (14.9-18.07s) is an undercarriage close-up with no whole craft or rotors, green-cast ground 14.9-15.6s, and 17.5-18.0s ends on a half skid over empty dunes (the v03 fault). v04 not approved for Ben watch; PR #1540 stays unmerged (FIX, so no merge). Follow-up: J4325, a £0 v05 rebuild of S07 only. No upload, no NAS deletion.",
       "history": [
         {
           "at": "2026-12-01T15:55Z",
@@ -400044,6 +400044,11 @@
           "at": "2026-12-01T17:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:24Z",
+          "by": "claudecode",
+          "what": "done: Acting Chief FIX ruling (claudecode, delegated from gemini for J4315, J4146): reviewed v04 032_short_flying_28x_v04.mp4 (SHA-256 9d846d21e3bc, PR #1540) from full-res stills plus gate files. PASS: S03 gravity bar clear of captions at 6.3/7.5s; S02 SVS12709 flyby has no mosaic wedges or diagonals (3.0-4.0s); VO/SFX/bed stems byte-identical to v03; all 7 gates PASS. FAIL: S07 (14.9-18.07s) is an undercarriage close-up with no whole craft or rotors, green-cast ground 14.9-15.6s, and 17.5-18.0s ends on a half skid over empty dunes (the v03 fault). v04 not approved for Ben watch; PR #1540 stays unmerged (FIX, so no merge). Follow-up: J4325, a £0 v05 rebuild of S07 only. No upload, no NAS deletion."
         }
       ],
       "remaining_action": "Parked for independent Chief Short PASS review",
@@ -400059,7 +400064,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "abd5cfeae7"
     },
     {
       "id": "J4316",
