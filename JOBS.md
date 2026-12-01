@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
 | J4311 | mini | open | – | – | review · Verify condition for J4126 |  |
 | J4312 | mini | open | – | – | HOS:009 edit · listing · HOS 009: package and stage passed Halley's Comet Short s04 v02 for Ben watch |  |
+| J4313 | mini | open | – | – | review · Verify condition for J4005 |  |
 
 Recently finished:
 
