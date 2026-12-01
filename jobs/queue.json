@@ -400427,9 +400427,14 @@
           "at": "2026-12-01T16:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 30 Nov 13:00 UTC, then resolve draft PR490.",
+      "remaining_action": "Inspect J2040/J4120 records, studio rules, and prior verification evidence",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-01T17:45:56+00:00",
@@ -400444,11 +400449,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T16:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J2040/J4120 history and rules",
+          "Check Mini ~/.codex version and file hashes",
+          "Check PR #490 and OWB/HOS threads for operator evidence",
+          "Update J2040 wait state, finish J4321, and report"
+        ]
       }
     }
   ],
