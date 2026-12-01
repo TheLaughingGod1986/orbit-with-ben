@@ -1,0 +1,228 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Users/benjaminoats/_desk/J4348/wt/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/06_Final-Exports/028_short_lift_headlights_14kms_v03.mp4",
+  "edge_floor": 0.0148,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s02_sdo_solar_flare",
+      "cut": 1,
+      "t": 4.24,
+      "source": "sdo_solar_flare.mp4",
+      "why": [
+        "low detail: edge density 0.0142 < film p5 0.0148"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_gaia_motion",
+      "source": "gaia_motion_1_6my.mp4",
+      "t": 1.27,
+      "std": 59.52,
+      "mean": 121.81,
+      "p95": 229.0,
+      "edge": 0.4937,
+      "hf": 26.43,
+      "lf": 44.44,
+      "std8": 47.58,
+      "edge8": 0.5265,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 4.24,
+      "std": 43.0,
+      "mean": 59.48,
+      "p95": 148.0,
+      "edge": 0.0142,
+      "hf": 7.65,
+      "lf": 39.58,
+      "std8": 40.55,
+      "edge8": 0.2108,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0142 < film p5 0.0148"
+      ]
+    },
+    {
+      "cut": 2,
+      "row": "s03_g1_approach",
+      "source": "g1_approach.mp4",
+      "t": 7.56,
+      "std": 27.52,
+      "mean": 51.51,
+      "p95": 99.0,
+      "edge": 0.0907,
+      "hf": 14.77,
+      "lf": 17.48,
+      "std8": 19.48,
+      "edge8": 0.1304,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 10.83,
+      "std": 51.62,
+      "mean": 70.09,
+      "p95": 180.0,
+      "edge": 0.0387,
+      "hf": 15.1,
+      "lf": 44.87,
+      "std8": 46.32,
+      "edge8": 0.2587,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "s05_g2_dead_ahead",
+      "source": "g2_dead_ahead.mp4",
+      "t": 14.15,
+      "std": 25.72,
+      "mean": 50.85,
+      "p95": 78.0,
+      "edge": 0.0564,
+      "hf": 12.55,
+      "lf": 17.56,
+      "std8": 19.15,
+      "edge8": 0.0809,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 17.42,
+      "std": 35.93,
+      "mean": 60.32,
+      "p95": 120.0,
+      "edge": 0.0157,
+      "hf": 7.64,
+      "lf": 32.28,
+      "std8": 33.07,
+      "edge8": 0.1849,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_neowise_pushin",
+      "source": "neowise_dc.tif",
+      "t": 20.67,
+      "std": 26.73,
+      "mean": 54.04,
+      "p95": 77.0,
+      "edge": 0.0304,
+      "hf": 10.19,
+      "lf": 20.72,
+      "std8": 21.57,
+      "edge8": 0.0642,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.001,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.009,
+        "reversals": 0,
+        "frames": 71,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 7,
+      "row": "s08_g3_headlights",
+      "source": "g3_headlights.mp4",
+      "t": 23.98,
+      "std": 23.37,
+      "mean": 43.31,
+      "p95": 67.0,
+      "edge": 0.0307,
+      "hf": 11.8,
+      "lf": 15.86,
+      "std8": 17.17,
+      "edge8": 0.074,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_gaia_motion.mp4",
+      "t": 26.14,
+      "std": 53.14,
+      "mean": 119.55,
+      "p95": 218.0,
+      "edge": 0.5238,
+      "hf": 24.22,
+      "lf": 42.96,
+      "std8": 44.36,
+      "edge8": 0.4815,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
