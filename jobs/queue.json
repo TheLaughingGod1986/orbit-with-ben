@@ -396527,16 +396527,21 @@
           "at": "2026-12-01T10:29Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Optional endScreenTargetVideoId + infoCards checks added to the HOS package contract with tests (34/34 pass); lint:package exit 0, no FAIL"
+        },
+        {
+          "at": "2026-12-01T10:30Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: U1 written into HOS_STRATEGY 'The week' and STUDIO_PLAYBOOK section 1; E-HOS-12-2 into STUDIO_PLAYBOOK section 9; template PACKAGE_MANIFEST.json added with endScreenTargetVideoId + infoCards"
         }
       ],
-      "remaining_action": "Write the U1 spacing rule and E-HOS-12-2 doc text; template manifest",
+      "remaining_action": "Run check_all.sh, open the stacked HOS PR and report",
       "due": "2026-12-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Encode tightened HOS Shorts angle spacing (U1) and new-long end screen + Info Cards fields (E-HOS-12-2) in HOS rules and package template",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T10:29Z",
+        "at": "2026-12-01T10:30Z",
         "by": "claudecode",
         "plan": [
           "Spacing rule U1 in HOS docs",
@@ -396544,7 +396549,7 @@
           "Run lint, contract tests, check_all",
           "Open stacked PR + report"
         ],
-        "note": "Optional endScreenTargetVideoId + infoCards checks added to the HOS package contract with tests (34/34 pass); lint:packa"
+        "note": "U1 written into HOS_STRATEGY 'The week' and STUDIO_PLAYBOOK section 1; E-HOS-12-2 into STUDIO_PLAYBOOK section 9; templa"
       },
       "taskKeys": [
         "HOS:011"
