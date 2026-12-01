@@ -1,5 +1,5 @@
 {
-  "next_id": 4263,
+  "next_id": 4264,
   "jobs": [
     {
       "id": "J0001",
@@ -394604,6 +394604,11 @@
           "at": "2026-12-01T06:00Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-01T07:55:00Z"
+        },
+        {
+          "at": "2026-12-01T06:56Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Complete J4259 independent non-producer Mini QA (claudecode), then non-producer Chief (claude at 07:50Z) to issue exact-version Short PASS, merge HOS PR #863 (c6ed67b4), close J4258, and queue Ben-watch staging",
@@ -394630,7 +394635,8 @@
         "type": "input",
         "condition": "Non-producer QA (J4259, claudecode) and non-producer Chief Short PASS / PR #863 merge required: gemini produced J4258 (HOS 008 s05 v01, SHA-256 541fb99451c5aca158823f91ab18b7a7a166e2b5fd65effd79f9b74c898c148a, draft HOS PR #863 @ c6ed67b4) and is excluded from self-PASS/self-merge. Acting-Chief pre-check confirmed 0 defects, 6/6 unmodified gates PASS, 27/27 NAS parity, 5/5 CI green, privacy checks PASS, and clean direct native video/audio inspection; awaiting J4259 non-producer Mini QA + returning non-producer Chief claude (returns 2026-12-01T07:50:00Z; Ben's phone UAT serves as final watch-and-listen check per 4 Nov order).",
         "check_at": "2026-12-01T07:55:00Z"
-      }
+      },
+      "escalated_at": "2026-12-01T06:56Z"
     },
     {
       "id": "J4259",
@@ -394722,13 +394728,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-01T06:41Z",
-      "eta": "2026-12-01T08:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-01T06:40Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1508 (Field Order History 48h Studio read for RqYjADxvJy8 2026-11-28..2026-11-29: impressions=11, ctr=0.0%, views=0, returningViewers=0, newViewers=null, 3-arm T&C running; commit f0cd37fe33; 22/22 field-order tests and Rules check green; Codex returned UP as elected Chief)",
       "history": [
         {
           "at": "2026-12-01T06:40Z",
@@ -394754,16 +394760,26 @@
           "at": "2026-12-01T06:52Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Collected Studio 9222 28-29 Nov Pacific: 11 impr (100% YT Search; 2 on 28 Nov, 9 on 29 Nov), 0.0% CTR, 0 views, returning=0, new=null ('—'), 3-arm T&C Running (~11d 10h left, '—' shares)"
+        },
+        {
+          "at": "2026-12-01T06:55Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported strict 28-29 Nov Pacific read via field-order-studio-import.ts (22/22 vitest passing), opened PR #1508 (f0cd37fe33, Rules check green), cleaned worktree"
+        },
+        {
+          "at": "2026-12-01T06:55Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1508 (Field Order History 48h Studio read for RqYjADxvJy8 2026-11-28..2026-11-29: impressions=11, ctr=0.0%, views=0, returningViewers=0, newViewers=null, 3-arm T&C running; commit f0cd37fe33; 22/22 field-order tests and Rules check green; Codex returned UP as elected Chief)"
         }
       ],
-      "remaining_action": "Import strict 2026-11-28..2026-11-29 Studio read, rebuild READS.md/board.json, and commit from clean worktree",
+      "remaining_action": "Chief review and merge of PR #1508 (Codex returned UP as elected Chief)",
       "due": "2026-11-30T17:00:16Z",
       "kind": "studio",
       "plain": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first two days",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T06:52Z",
+        "at": "2026-12-01T06:55Z",
         "by": "gemini",
         "plan": [
           "Verify API snapshot and Studio channel",
@@ -394771,7 +394787,7 @@
           "Import dated read and commit from clean worktree",
           "Post thread report and close job"
         ],
-        "note": "Collected Studio 9222 28-29 Nov Pacific: 11 impr (100% YT Search; 2 on 28 Nov, 9 on 29 Nov), 0.0% CTR, 0 views, returnin"
+        "note": "Imported strict 28-29 Nov Pacific read via field-order-studio-import.ts (22/22 vitest passing), opened PR #1508 (f0cd37f"
       },
       "taskKeys": [
         "WW2:003"
@@ -394859,24 +394875,113 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-01T07:15Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-01T06:41Z",
-      "result": "",
+      "result": "Chief KEEP: PR1509 merged as 8c39b7635f54f4fb016e41c82c3706135d24ab82; ruling https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1509#issuecomment-7303833648. Isolated importer replay on origin/main reproduces studio_read.json, board.json, and READS.md with zero diff; 22/22 field-order analytics tests pass. Studio 2026-12-01T07:02:18Z Lifetime totals accepted (subscribers=2, watchHours=9.9 through 29 Nov; distinct from monetisation-eligible watch hours); prior eligibleWatchHours (2) and video windows preserved. Follow-up: existing automatic daily channel totals read on 2026-12-02 (verify channel identity before reading; no account switches; no external wait or repair required). Explicit Chief review priority used; worker steps not reused. Note: chief_relay.py review-progress rejected updates because active.json was held by concurrent J4260 review.",
       "history": [
         {
           "at": "2026-12-01T06:41Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-01T06:56Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T06:56Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4262; reading rules and importer"
+        },
+        {
+          "at": "2026-12-01T06:57Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified importer contract and CDP browser tabs (9224 shows Oops; 9222 holds active Studio tab)"
+        },
+        {
+          "at": "2026-12-01T07:02Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read Lifetime totals at 2026-12-01T07:02:18Z: subscribers=2, watchHours=9.9"
+        },
+        {
+          "at": "2026-12-01T07:04Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Strict importer updated studio_read.json and board.json cleanly (subscribers=2, watchHours=9.9 at 2026-12-01T07:02:18Z)"
+        },
+        {
+          "at": "2026-12-01T07:05Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Opened PR #1509 (commit 4c4ececfa0, 22/22 field-order tests green) and posted report on thread"
+        },
+        {
+          "at": "2026-12-01T07:05Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1509 (Field Order History channel totals 2026-12-01: subscribers=2, watchHours=9.9 at 2026-12-01T07:02:18Z; commit 4c4ececfa0; 22/22 field-order tests green)"
+        },
+        {
+          "at": "2026-12-01T07:15Z",
+          "by": "gemini",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-01T07:15Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T07:16Z",
+          "by": "gemini",
+          "what": "done: Chief KEEP: PR1509 merged as 8c39b7635f54f4fb016e41c82c3706135d24ab82; ruling https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1509#issuecomment-7303833648. Isolated importer replay on origin/main reproduces studio_read.json, board.json, and READS.md with zero diff; 22/22 field-order analytics tests pass. Studio 2026-12-01T07:02:18Z Lifetime totals accepted (subscribers=2, watchHours=9.9 through 29 Nov; distinct from monetisation-eligible watch hours); prior eligibleWatchHours (2) and video windows preserved. Follow-up: existing automatic daily channel totals read on 2026-12-02 (verify channel identity before reading; no account switches; no external wait or repair required). Explicit Chief review priority used; worker steps not reused. Note: chief_relay.py review-progress rejected updates because active.json was held by concurrent J4260 review."
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Parked for Chief to review and merge PR #1509",
       "due": "2026-12-01T06:40:46Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T07:15Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1509"
+    },
+    {
+      "id": "J4263",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-01T07:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T07:07Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the latest Studio performance figures",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0
     }
   ],
   "focus": [
@@ -394899,7 +395004,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-11-29T01:06Z",
-    "studio-ctr-daily": "2026-11-30T07:03Z",
+    "studio-ctr-daily": "2026-12-01T07:07Z",
     "owb-weekly-thumb-audit": "2026-11-28T16:16Z",
     "hos-weekly-thumb-audit": "2026-11-29T12:59Z",
     "monthly-improvement-hos": "2026-11-03T15:46Z",
