@@ -86,7 +86,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | open (after J3023) | – | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4298 | mini | blocked | claudecode | – | 064 edit · assembly · OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390 | J4288 |
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
-| J4303 | mini | claimed | gemini | 2026-12-01T17:40Z | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4317 | mini | blocked | macbook-2 | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
 | J4319 | mini | open | – | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
