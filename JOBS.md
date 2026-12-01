@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4274 | mini | open | – | – | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
 | J4275 | mini | blocked | claudecode | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
 | J4276 | any | open | – | – | chief · Independent Chief review of J4089 PR #1512 (Learning 40 / Rules 16 & 31 readout and Mars anomaly quarantine) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1512 |
-| J4279 | any | open (after J4278) | – | – | assembly · HOS U1 + E-HOS-12-2 (J4272): Shorts angle spacing & new-long end screen/Info Card template | J4272 |
+| J4279 | any | claimed | claudecode | 2026-12-01T12:27Z | assembly · HOS U1 + E-HOS-12-2 (J4272): Shorts angle spacing & new-long end screen/Info Card template | J4272 |
 
 Recently finished:
 
