@@ -403794,9 +403794,14 @@
           "at": "2026-12-01T23:38Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS/UAT v05 SHA-256 (571a43cd...) and cover (74f02961...); gate_shorts_open PASS (25.7s), thumb_preview PASS (sat 165.8, black 2%); API pre-check: 0 duplicates, 0 collisions on 2026-12-25, parent T3cBBss1F60 Public"
+        },
+        {
+          "at": "2026-12-01T23:40Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Merged listing package PR #1577 (superseded PR #1559); package live on main"
         }
       ],
-      "remaining_action": "Creating listing package worktree, complete en-GB SRT, and dry-running youtube:package",
+      "remaining_action": "Uploading verified v05 cut Private scheduled 2026-12-25T11:30Z via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403818,9 +403823,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T23:38Z",
+        "at": "2026-12-01T23:40Z",
         "by": "gemini",
         "plan": [
           "Verify approved v05 files & PR #1559",
@@ -403829,7 +403834,7 @@
           "Set Related video & read back Studio state",
           "Record UPLOADS/gate/board & merge"
         ],
-        "note": "Verified NAS/UAT v05 SHA-256 (571a43cd...) and cover (74f02961...); gate_shorts_open PASS (25.7s), thumb_preview PASS (s"
+        "note": "Merged listing package PR #1577 (superseded PR #1559); package live on main"
       },
       "taskKeys": [
         "OWB:032"
