@@ -395420,9 +395420,14 @@
           "at": "2026-12-01T09:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T09:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; disk 2.9 GB free, NAS offload had nothing eligible"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Pull live HOS listings and compare against the 03:02Z audit",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -395435,11 +395440,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T09:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and past listing audits",
+          "Pull live HOS listings",
+          "Check chapters, sources, end screens, Related",
+          "Write fix list and close or park"
+        ],
+        "note": "Claimed; disk 2.9 GB free, NAS offload had nothing eligible"
       }
     },
     {
