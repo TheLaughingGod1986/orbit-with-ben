@@ -400093,13 +400093,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T16:04Z",
-      "eta": "2026-12-01T18:04Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-01T16:02Z",
-      "result": "",
+      "result": "Mars 025 pickup PASS gate 2 (robots 1.10 s), join e1_mars_pickup_join_v01 (16.38 s) + words.json, Gemini blind listen CLEAN; Sun 022 pickup FAIL (brighter 1.88 s) -> ruling 4.3, no retake. 53 plan credits. Rule 35 OK. Assembly queued J4319. PR #1539 for Chief.",
       "history": [
         {
           "at": "2026-12-01T16:02Z",
@@ -400125,6 +400125,11 @@
           "at": "2026-12-01T16:10Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Mars PASS + join + Gemini listen CLEAN; Sun FAIL -> ruling 4.3; J4319 queued; PR #1539"
+        },
+        {
+          "at": "2026-12-01T16:11Z",
+          "by": "claudecode",
+          "what": "done: Mars 025 pickup PASS gate 2 (robots 1.10 s), join e1_mars_pickup_join_v01 (16.38 s) + words.json, Gemini blind listen CLEAN; Sun 022 pickup FAIL (brighter 1.88 s) -> ruling 4.3, no retake. 53 plan credits. Rule 35 OK. Assembly queued J4319. PR #1539 for Chief."
         }
       ],
       "remaining_action": "Done: Chief to review PR #1539",
@@ -400147,7 +400152,8 @@
       "taskKeys": [
         "OWB:025",
         "OWB:022"
-      ]
+      ],
+      "done_ref": "PR #1539"
     },
     {
       "id": "J4319",
