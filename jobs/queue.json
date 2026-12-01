@@ -398635,17 +398635,22 @@
           "at": "2026-12-01T13:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Changed aW1cF9DPcY8 in FOH Studio CDP 9222 to 1 Dec 2026 17:00 (no Premiere), saved, and confirmed 1 Dec 2026 17:00 after hard reload"
+        },
+        {
+          "at": "2026-12-01T13:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Data API readback confirmed private, publishAt 2026-12-01T17:00:00Z, title/description/tags/captions/playlist/3-way test/altered-content/MFK/end screen intact"
         }
       ],
-      "remaining_action": "Verify Data API readback and check all Studio settings intact",
+      "remaining_action": "Open ww2-channel PR updating UPLOADS.json, 005 status.json, and J4301_RESCHEDULE_READBACK.json",
       "due": "2026-12-01T16:30:00Z",
       "for": "gemini",
       "kind": "studio",
       "urgent": 6,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T13:56Z",
+        "at": "2026-12-01T13:57Z",
         "by": "gemini",
         "plan": [
           "Reschedule aW1cF9DPcY8 in Studio CDP 9222",
@@ -398653,7 +398658,7 @@
           "Update ww2 UPLOADS.json + status.json PR",
           "Shift J3936 and J3937 holds"
         ],
-        "note": "Changed aW1cF9DPcY8 in FOH Studio CDP 9222 to 1 Dec 2026 17:00 (no Premiere), saved, and confirmed 1 Dec 2026 17:00 afte"
+        "note": "Data API readback confirmed private, publishAt 2026-12-01T17:00:00Z, title/description/tags/captions/playlist/3-way test"
       },
       "taskKeys": [
         "WW2:005"
