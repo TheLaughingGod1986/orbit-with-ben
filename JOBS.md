@@ -92,10 +92,28 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
 | J4325 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
-| J4326 | mini | claimed | claudecode | 2026-12-01T17:57Z | studio · First-day check at 6 h: "Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) |  |
 
 Recently finished:
 
+- J4326 done: First-day check at 6 h: "Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) (Step 1, no faults: Public, listed under Shorts, Restrictions empty (no claim, not Made for Kids, no age limit), processed and 720p served (source is 952x1692, so 720p is the top rendition; Studio's statusHd field reads UNKNOWN as it does on every recent Short), Related = YqCWYlv_LCY, description matches PACKAGE_MANIFEST. Typical: Studio gives only a range ('about the same as the usual 7-90'), so --typical left out. Read from HOS Studio CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) at 17:40Z, commit 49c3af05f1.
+
+"Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) · History of Science · Short · went live Tue 1 Dec 11:30 London
+At 6 h: views 70 · Studio rank 3 of 10 · shown in feed about 944 (from 68 feed views) · stayed to watch 7.2% · average viewed 56.9%
+Usual for this channel: stayed to watch 29.6%, average viewed 72.6%
+
+Verdict: AHEAD
+  - 70 views at 6 h; the last 8 checked at the same age had 33 (median).
+  - Studio ranks it 3 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is 17 s long; the last 10 Shorts were 23 to 26 s.
+  - The title starts with "Why", like 4 earlier Shorts: they had 14 views by the next morning (median), against 72 for all Shorts.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J4323 done: Retention autopsy (7d): "Battle of the Atlantic: The Month U-Boats Lost" (qfc6EBStOfo) (done)
 - J4321 done: Verify condition for J2040 (CONDITION NOT MET. All eight Mini ~/.codex hashes unchanged from J3423/J3798/J4120 (codex-cli 0.160.0); PR490 still OPEN draft f521bcd3f1 (last update 17 Nov); no operator confirmation or fresh-session scoped acceptance/refusal evidence on OWB #1353 through 7318278253, OWB #954/#219, HOS #694 through 7318156900, HOS #180, or WW2 issues. J2040 kept blocked; wait recorded with --recheck J4321, next check 2026-12-02T13:00:00Z. Nothing changed in ~/.codex, PR490, YouTube, Buffer or the NAS. £0.)
 - J4320 done: Backlog HOS: listing check on live videos (post-11:30Z f_-BsKZf8X0 Studio + API, Mini-only) (Read-only post-11:30Z HOS listing check complete (API + Studio CDP 9460); zero live fixes needed. Pre/post channel:audit PASS (81 videos, 0 errors; 47 public = videoCount, 6 scheduled). f_-BsKZf8X0 verified PUBLIC, Altered=YES, Paid=NO, Related=YqCWYlv_LCY. All 10 long end screens and running tests (YqCWYlv_LCY STARTED, wiyfRnsTfTY INITIALIZED) unchanged vs J4221. Newly scheduled Shorts G0IcPkqhDCg (J4289, Related=YqCWYlv_LCY, Altered=YES) and 3QEIJ2I8q9s (J4275, Altered=YES, Related waiting on wiyfRnsTfTY 3 Dec 18:00Z) verified; non-blocking advisory noted on their Studio paid UNSET (API false). Report: HOS PR #872 (https://github.com/TheLaughingGod1986/history-of-science/pull/872, check_all.sh ALL CHECKS PASS). Desk post: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7318156900. Spend: £0, zero Studio/API/Buffer changes.)
@@ -105,4 +123,3 @@ Recently finished:
 - J4313 done: Verify condition for J4005 (Condition for J4005 not met (1 Dec 15:34Z): no Mini vo + assembly job (or chief routing job) for Geminids in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 brief still says no TTS, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Hold recorded on J4005 (input, recheck J4313, next check 2026-12-01T21:30:00Z). Chief (Gemini acting per 15:26Z relay #7315911452; Claude returns after 17:50Z) to route Mini vo + assembly job or rewrite J4005 brief. No repo files changed, no PR, GBP0 spend.)
 - J4312 done: HOS 009: package and stage passed Halley's Comet Short s04 v02 for Ben watch (HOS 009 s04 v02 text package: PR #871 (lint:package 0 errors, check_all PASS); master sha256 314ff8d8…62bdc verified on NAS + HOS UAT; awaits set (009 Short D, due 5 Dec 18:00 London). No upload/schedule/Buffer, £0.)
 - J4311 done: Verify condition for J4126 (Condition not met: no Chief release of J4126. Verified 2026-12-01T15:2xZ: origin/codex/J4126-frame-diagnosis = a41275ed76; draft PR #1468 open, unmerged, unchanged since 29 Nov 19:51Z (0 comments/reviews); J4129 done; no Chief release on thread #1353, HOS #180, or queue (elected Chief: Codex; Claude out until 17:50Z). Kept J4126 blocked; recorded wait --recheck J4311 with updated action and next check 2026-12-01T21:30:00Z. £0 spend; no repo/media/PR changes.)
-- J4310 done: OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling (Cut plans appended in PR #1538 (needs Chief review/merge). A Earth 027: words.json = final master; frame 0 = DSCOVR EPIC spin (NASA PD, rebuild for £0, old /tmp render gone); ~18.6 s with pauses closed. B Betelgeuse 029: words.json = master; frame 0 = ESO orion_rise_vlt CC BY 4.0, Betelgeuse visible from frame 0 (orion_over_paranal rejected: Betelgeuse out of frame); ~16.0 s. Fri 8/Sat 9: 021 (Whisper), 031, 032, 064 FAIL gate 2; 030 has no long VO; so ruling 4.2 pickups planned (Mars 25 cr, Sun 28 cr). Queued J4316 (027 assembly), J4317 (029 assembly), J4318 (pickup vo).)
