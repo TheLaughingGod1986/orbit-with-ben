@@ -372112,6 +372112,11 @@
           "at": "2026-12-01T03:01Z",
           "by": "relay",
           "what": "condition verification queued: J4253"
+        },
+        {
+          "at": "2026-12-01T03:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T09:00:00Z"
         }
       ],
       "remaining_action": "Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
@@ -372136,12 +372141,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief must route the approved Geminids Short's next stage (VO 1,200 chars or less, Mini picture assembly, gates, Ben watch card by Tue 8 Dec) as a Mini vo + assembly job, or rewrite J4005's brief, which still says no TTS. Checked 30 Nov 20:56Z: no such job in the queue, no VO or master in NAS _dated_shorts/2026-12-14_geminids (j4049_build has shots, caption, credit, cover only), no Chief message since the 14:49Z block.",
-        "check_at": "2026-12-01T04:01:55+00:00",
-        "last_recheck": "J4236",
-        "checked_at": "2026-11-30T20:55:31+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4253"
+        "condition": "Chief must route the approved Geminids Short's next stage (VO 1,200 chars or less, GBP0, Mini picture assembly, gates, Ben watch card by Tue 8 Dec, never scheduled before his OK) as a Mini vo + assembly job, or rewrite J4005's brief, which still says no TTS. Checked 1 Dec 03:10Z: no such job in the queue (Geminids jobs J4006-J4148 all done/cancelled; J4236 done), J4005 body unchanged, NAS _dated_shorts/2026-12-14_geminids has only j4049_build (shots, caption, credit, cover) and panel_j4015 with nothing changed since 30 Nov 20:00, no VO or master, and no Chief message on Geminids since the 30 Nov 20:55Z hold. Chief is now Codex (Claude out until 07:50Z).",
+        "check_at": "2026-12-01T09:00:00Z",
+        "last_recheck": "J4253",
+        "checked_at": "2026-12-01T03:06:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
