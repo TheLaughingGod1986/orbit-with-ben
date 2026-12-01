@@ -399948,15 +399948,20 @@
           "at": "2026-12-01T16:02Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4315; checked disk space and J4306 Chief ruling"
+        },
+        {
+          "at": "2026-12-01T16:05Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Inspected v03 script, PIA21890, SVS12709 flyby, and DF_Open timeline; selected SVS12709 for S02 and DF_Open offset=13.05 for S07"
         }
       ],
-      "remaining_action": "Creating clean worktree on MiniWork and inspecting v03 assembly script & candidate media",
+      "remaining_action": "Writing _assemble_032_short3_flying_28x_v04.py with S03 lift-gauge shift, S02 SVS12709 flyby swap, and S07 Dragonfly reframe",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-01T16:02Z",
+        "at": "2026-12-01T16:05Z",
         "by": "gemini",
         "plan": [
           "Inspect v03 script & candidate media",
@@ -399966,7 +399971,7 @@
           "Copy v04 exports to NAS",
           "Commit PR, post report & park for Chief"
         ],
-        "note": "Claimed J4315; checked disk space and J4306 Chief ruling"
+        "note": "Inspected v03 script, PIA21890, SVS12709 flyby, and DF_Open timeline; selected SVS12709 for S02 and DF_Open offset=13.05"
       },
       "taskKeys": [
         "OWB:032"
