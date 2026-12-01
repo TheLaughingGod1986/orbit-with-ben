@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4258 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4271 | mini | open | – | – | review · Verify condition for J4113 |  |
-| J4272 | mini | open | – | – | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
+| J4272 | mini | claimed | gemini | 2026-12-01T11:51Z | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
 | J4273 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4274 | mini | open | – | – | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
 | J4275 | mini | open | – | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
