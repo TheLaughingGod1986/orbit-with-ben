@@ -1,5 +1,5 @@
 {
-  "next_id": 4257,
+  "next_id": 4258,
   "jobs": [
     {
       "id": "J0001",
@@ -394404,6 +394404,35 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4257",
+      "title": "HOS 009: package and stage passed Newton apple Short v06 for Ben watch",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Stage exact Chief-passed HOS 009 Newton apple Short v06 for Ben's phone watch. Zero spend; never upload, schedule, change privacy, or post to Buffer.\n\n- Exact approved master (J4256 acting-Chief Gemini KEEP / Short PASS, non-producer separation verified; HOS PR #861 merged):\n  - NAS: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/hos_009_s03_apple_head_v06.mp4`\n  - SHA-256: `360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44` (`17.100 s`, `952x1692`, 30 fps CFR)\n  - Stems on NAS (`10_Shorts/J3871/v06/stems/`): `vo.wav` (`895ea0d7...`), `sfx.wav` (`4f79565a...`), `bed.wav` (`f6e9407a...`).\n- Do NOT re-render or alter the passed v06 file.\n- Verify the NAS SHA-256 matches `360e8e7ffc3b0966a35ebe147f347c225c3ab6b9c4bf66a6e3c5a3af0c881c44` before copying.\n- Draft the Test B search-shaped title (no copy of live titles, no hashtags/series suffix/hedging), description (answering the title, linking to HOS 009 long `wiyfRnsTfTY` *How Isaac Newton Proved Gravity Using the Moon*, sources, altered-content line), tags, social copy (`hook`, `question`, `alt`), and upload package manifest for `hos_009_s03_apple_head_v06` under `02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/11_Upload-Package/` (without touching existing approved Shorts `OhdDVA9kWBk` / `9ETHUOUH5-A` or long `wiyfRnsTfTY`).\n- Run `npm run lint:package` (must PASS 0 errors) and `check_all.sh` in a clean HOS worktree; open a clean PR for the text package only (no media in git).\n- Copy exact verified `hos_009_s03_apple_head_v06.mp4` to HOS UAT / board watch store (verifying SHA-256 after copy) and set `jobs.py awaits` so Ben sees the watch card on the board.\n- Post on HOS desk and studio thread with exact SHA-256 and package details. No upload, no schedule, no Buffer change, no spend.\n",
+      "ref": "",
+      "film": "HOS:009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T05:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T05:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify v06 SHA-256, draft Test B search-shaped package, copy to UAT watch store, and set awaits for Ben",
+      "kind": "listing",
+      "plain": "Prepare title, package, and watch copy for Ben to review the Newton apple Short"
     }
   ],
   "focus": [
