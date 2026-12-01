@@ -350513,9 +350513,14 @@
           "at": "2026-12-01T10:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T10:25Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J3781 under Claude 09:50Z Chief ruling: S02 KEEP, S01 RETAKE sentence 3 only"
         }
       ],
-      "remaining_action": "Non-producer Chief reviews fresh-session listen report (S01 RETAKE sentence 3 / waiver option, S02 KEEP) and rules on HOS PR #798",
+      "remaining_action": "Inspect PR #798 take settings, S01 audio, and ElevenLabs balance before recording bounded sentence-3 pickup",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350537,11 +350542,17 @@
       "escalated_at": "2026-12-01T06:08Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T10:23Z",
+        "of": 5,
+        "at": "2026-12-01T10:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR #798 settings and S01 audio",
+          "Record bounded S01 sentence-3 pickup",
+          "Splice S01 pickup and match house loudness/length",
+          "Run vo_check, Scribe, and direct audio listen",
+          "Sync NAS, update PR #798, and park for Chief merge"
+        ],
+        "note": "Claimed J3781 under Claude 09:50Z Chief ruling: S02 KEEP, S01 RETAKE sentence 3 only"
       }
     },
     {
