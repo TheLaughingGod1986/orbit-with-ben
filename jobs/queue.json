@@ -394670,18 +394670,23 @@
           "at": "2026-12-01T06:03Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Gate logs read (6/6 PASS as briefed). Overlap: A v04 & C v07 use dedicated vo_v02 Shorts VO; s04 uses part05 60.12-74.88s; s05 part05 0.05-15.42s unused. 008 built Shorts = 3 uploaded; s05 = 4th"
+        },
+        {
+          "at": "2026-12-01T06:04Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Independently re-ran 4 of 6 unmodified gates on NAS master/stems, identical results: open PASS (0/17, 0/33 padded), sfx level PASS (-19.4/-34.9 LUFS, 1 hit), vo_check PASS (165 wpm, -22.5 dB), music PASS (66.7 BPM). picture_qa/polish logs read: PASS 0/6 fail (WARNs: 2.35x upscale; bells_3 low detail)"
         }
       ],
-      "remaining_action": "Re-run gates on NAS master",
+      "remaining_action": "Inspect PR diff, contact sheets, score house rules",
       "for": "claudecode",
       "kind": "qa",
       "model": "mini-claude-opus-5-5",
       "plain": "Independent non-producer QA check of HOS 008 Short s05 Franklin's Bells v01 before Chief Short PASS",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T06:03Z",
+        "at": "2026-12-01T06:04Z",
         "by": "claudecode",
         "plan": [
           "NAS parity",
@@ -394689,7 +394694,7 @@
           "PR diff + contact sheets + scoring",
           "Post QA reports"
         ],
-        "note": "Gate logs read (6/6 PASS as briefed). Overlap: A v04 & C v07 use dedicated vo_v02 Shorts VO; s04 uses part05 60.12-74.88"
+        "note": "Independently re-ran 4 of 6 unmodified gates on NAS master/stems, identical results: open PASS (0/17, 0/33 padded), sfx "
       },
       "taskKeys": [
         "HOS:008"
