@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4281 | mini | blocked | claudecode | – | 015 thumbs · thumb · WW2 015 Higgins Boat (December tentpole): three scored thumbnail concepts and a strict first-30-seconds check |  |
 | J4284 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
 | J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
-| J4292 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4292 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4293 | mini | blocked | claudecode | – | review · OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs | J4285 |
 | J4294 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
 | J4297 | mini | open (after J3023) | – | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
