@@ -91,10 +91,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4357 | mini | open | – | – | studio · Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z |  |
 | J4358 | mini | open | – | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4360 | mini | blocked | claudecode | – | review · Verify condition for J4322 |  |
-| J4362 | mini | claimed | claudecode | 2026-12-02T01:37Z | review · Verify condition for J4005 |  |
 
 Recently finished:
 
+- J4362 done: Verify condition for J4005 (Condition NOT met: no Chief routing of the Geminids VO + assembly stage (no new job, J4005 brief unchanged, NAS unchanged since 29 Nov, no Chief Geminids message on #1353 since 15:35Z). J4005 kept blocked; input wait recorded, next check 2026-12-02T08:30Z (after Claude returns 07:50Z). Watch card due Tue 8 Dec.)
 - J4361 done: First-day check at 6 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) ("St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) · Field Order History · long · went live Tue 1 Dec 17:00 London
 At 6 h: views 1 · Studio rank 2 of 5 · impressions 9 · click rate 0.0% · average viewed 14.0%
 
@@ -116,4 +116,3 @@ Done (2026-12-01T23:33Z, gemini): J4361 read-only Studio 6h check, 1 Dec 23:31-2
 - J4347 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Last 10 live listings unchanged since J4264; no fixes. Report 05_Analytics/live_fixes/2026-12-01_evening.md, PR #1564 (unmerged, for Chief).)
 - J4346 done: Chief: resolve 064 edit orphan-review (PASS (Acting Chief gemini, PR #1563 merged 020ecde7b8, jobs/reviews/J4346/REVIEW.md): Resolved OWB 064 edit orphan-review (e8b4217fa18b5e3b7784, workflow_handoffs count=0, 41/41 tests PASS). Confirmed Claude (independent non-gemini Chief) already passed J4299 master_v05 (3dfe517d52fe, Option B) and merged PR #1553/#1390 (c26c77e4db); J3023 (claudecode, 68794e95b5) mechanically bounced edit to review after Ben UAT watch staging. Independently verified NAS master_v05 sha, iCloud+NAS OWB UAT/064_every_planet_v05 5/5 SHA256SUMS (repaired missing NAS UAT mirror), PHONE proxy playback via read_file (b736bb24), live board card OWB:064 Play 302, T045 proposed/null, and J4297 typed wait. Reconciled status.json edit=done and updated next text. £0 spend; zero YouTube/Studio writes.)
 - J4345 done: OWB 025 E1 Short C Mars v02: package and stage passed Short for Ben watch (Fri 8 Jan) (done)
-- J4344 cancelled: OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover (parked for Chief: v02 is PR #1562, all 7 gates PASS (G3 low-detail WARN on polish/picture_qa). Needs non-producer QA (watch + listen) and a Chief Short PASS/merge. AIR is a placeholder (2026-12-14) for the Chief to set. Suggested title: Why Doesn't This Approaching Star Seem to Move?)
