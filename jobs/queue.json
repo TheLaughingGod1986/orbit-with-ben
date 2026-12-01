@@ -350518,9 +350518,14 @@
           "at": "2026-12-01T10:25Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J3781 under Claude 09:50Z Chief ruling: S02 KEEP, S01 RETAKE sentence 3 only"
+        },
+        {
+          "at": "2026-12-01T10:27Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified PR #798 settings (Ben Orbit Narrator eleven_v3 speed 1.04), PR #799 Bethe alias on main, audio_input capability recorded, ElevenLabs balance ~114k left"
         }
       ],
-      "remaining_action": "Inspect PR #798 take settings, S01 audio, and ElevenLabs balance before recording bounded sentence-3 pickup",
+      "remaining_action": "Record bounded sentence-3 pickup (80 chars) via vo_take.py and audition it",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350541,9 +350546,9 @@
       "open_claim": true,
       "escalated_at": "2026-12-01T06:08Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T10:25Z",
+        "at": "2026-12-01T10:27Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #798 settings and S01 audio",
@@ -350552,7 +350557,7 @@
           "Run vo_check, Scribe, and direct audio listen",
           "Sync NAS, update PR #798, and park for Chief merge"
         ],
-        "note": "Claimed J3781 under Claude 09:50Z Chief ruling: S02 KEEP, S01 RETAKE sentence 3 only"
+        "note": "Verified PR #798 settings (Ben Orbit Narrator eleven_v3 speed 1.04), PR #799 Bethe alias on main, audio_input capability"
       }
     },
     {
