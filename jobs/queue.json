@@ -392325,13 +392325,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-01T00:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
-      "result": "parked for Chief: WW2 015 picture v03 complete on draft ww2-channel PR #243 (codex/j4239-higgins-picture @0c3a0ea) per Acting Chief FIX ruling (#7296735642). 51 active verified official US Federal PD archive photos (+3 v03b on NAS archive_add_v03b: 57 80-G-57359 Tarawa, 58 NARA 513192, 59 LoC fsa.8b07671; SHA-256 OK), 15 reworked/new Natural Earth 1:50m maps & textured schematics (B14 Pacific-centered route, B53 Normandy 1:50m, B10 tunnel in water, B20 ramp/winch leaders, B61 Tokyo Bay map + 36 Yokosuka, plus B06/B26/B28/B31/B34/B36/B42/B47/B48/B49), 126 cuts, 21:02.42 est, 88.5% archive (100% archive first 60s), max 3 appearances (zero 4+), min gap 64.4s, max hold <=14.5s, Normandy/Tarawa/Yokosuka fixes applied. Full-video picture_qa: raw QA (PICTURE_QA_v03_RAW.md, zero 4+ repeats, zero code-graphic low-detail WARNs, zero >15s WARNs) + hash-pinned picture_qa_reviewed_ok_v03.json -> scoped picture_qa PASS (0/126 fail, 6 archive sea/horizon low-detail WARNs). NAS 015/03_Picture/picture_build_v03 verified 75/75 files SHA-256 OK. status.json picture stays doing; no PASS, no merge, £0.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T21:42Z",
@@ -392627,6 +392627,11 @@
           "at": "2026-12-01T01:24Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: WW2 015 picture v03 complete on draft ww2-channel PR #243 (codex/j4239-higgins-picture @0c3a0ea) per Acting Chief FIX ruling (#7296735642). 51 active verified official US Federal PD archive photos (+3 v03b on NAS archive_add_v03b: 57 80-G-57359 Tarawa, 58 NARA 513192, 59 LoC fsa.8b07671; SHA-256 OK), 15 reworked/new Natural Earth 1:50m maps & textured schematics (B14 Pacific-centered route, B53 Normandy 1:50m, B10 tunnel in water, B20 ramp/winch leaders, B61 Tokyo Bay map + 36 Yokosuka, plus B06/B26/B28/B31/B34/B36/B42/B47/B48/B49), 126 cuts, 21:02.42 est, 88.5% archive (100% archive first 60s), max 3 appearances (zero 4+), min gap 64.4s, max hold <=14.5s, Normandy/Tarawa/Yokosuka fixes applied. Full-video picture_qa: raw QA (PICTURE_QA_v03_RAW.md, zero 4+ repeats, zero code-graphic low-detail WARNs, zero >15s WARNs) + hash-pinned picture_qa_reviewed_ok_v03.json -> scoped picture_qa PASS (0/126 fail, 6 archive sea/horizon low-detail WARNs). NAS 015/03_Picture/picture_build_v03 verified 75/75 files SHA-256 OK. status.json picture stays doing; no PASS, no merge, £0."
+        },
+        {
+          "at": "2026-12-01T01:35Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "v03 built, scoped picture_qa PASS (0/126 fail), NAS picture_build_v03 75/75 SHA-256 OK, pushed to draft PR #243 @0c3a0ea; parking for Chief review",
@@ -392634,20 +392639,7 @@
       "kind": "assembly",
       "taskKeys": [
         "WW2:015"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-01T01:24Z",
-        "by": "macbook-2",
-        "plan": [
-          "Harvest 15-20 new PD photos",
-          "Rework maps and drawings",
-          "Rebuild timeline v03",
-          "Render v03 + picture_qa + NAS",
-          "Hand back for Chief review"
-        ]
-      }
+      ]
     },
     {
       "id": "J4240",
