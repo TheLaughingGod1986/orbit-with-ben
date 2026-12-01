@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4306 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4307 | mini | open | – | – | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
+| J4307 | mini | claimed | gemini | 2026-12-01T17:42Z | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
 
 Recently finished:
