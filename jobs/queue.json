@@ -395964,9 +395964,14 @@
           "at": "2026-12-01T09:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T09:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Long HOS:009 already scheduled as wiyfRnsTfTY (3 Dec 18:00 London), so no block; target 2026-12-06T11:30Z"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Build PACKAGE_MANIFEST for apple Short v06",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -395989,12 +395994,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T09:29Z",
+        "of": 4,
+        "at": "2026-12-01T09:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build listing package",
+          "Open PR for package",
+          "Upload Private + schedule",
+          "Read back + UPLOADS register"
+        ],
+        "note": "Long HOS:009 already scheduled as wiyfRnsTfTY (3 Dec 18:00 London), so no block; target 2026-12-06T11:30Z"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
