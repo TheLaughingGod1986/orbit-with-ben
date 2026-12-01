@@ -396954,9 +396954,14 @@
           "at": "2026-12-01T11:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T11:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Selected OWB:033 Uranus (2 Shorts built; 031 exhausted per J4117, 020 shelved, 030 has no long)"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Choose a self-contained 22-27 s passage from the Uranus long for a third Short",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "rerouted_from": {
@@ -396969,12 +396974,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T11:29Z",
+        "of": 5,
+        "at": "2026-12-01T11:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Choose the passage",
+          "Cut the voice track",
+          "Build and render the picture",
+          "Run the checks",
+          "Post and park for Chief"
+        ],
+        "note": "Selected OWB:033 Uranus (2 Shorts built; 031 exhausted per J4117, 020 shelved, 030 has no long)"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
