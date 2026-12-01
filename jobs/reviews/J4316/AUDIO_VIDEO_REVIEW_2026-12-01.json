@@ -1,0 +1,66 @@
+{
+  "job": "J4316",
+  "film": "OWB:027",
+  "cut": "027_e1_earth_slowing_v01",
+  "reviewed_at": "2026-12-01T17:04Z",
+  "reviewer": "gemini",
+  "role": "elected acting Chief",
+  "method": "direct native read_file ingestion of NAS WAV VO (027_e1_earth_slowing_v01_vo.wav) and NAS MP4 video+audio (027_e1_earth_slowing_v01.mp4), full-resolution proof sheets (review_10shots.jpg, open_sheet.jpg, cover.jpg, cover_preview.jpg, frame0_preview.jpg, picture_qa_review.jpg), f32le 10-20ms RMS onset/tail verification, and extracted 1080x1920 frames at 0.0s, 3.9s, 5.8s, 7.9s, 12.6s, 13.6s, 16.6s, and 18.6s",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v01.mp4",
+  "master_sha256": "e401d2bc60722f355697fc32dd90afb099e642dcef33c0639f03748f41ce1d5a",
+  "vo_sha256": "9124e7c069b776b138281e34880b9e2cd164f59b6d2636005098612f1f010b1c",
+  "frame0_sha256": "f6928e943ae4c395015e5eae3225cd8752e263c4be2f6d2d17be6d62b52734f0",
+  "cover_sha256": "04318fa127ac960ac44ff67170b8969f3a4fb0f9a856058bed7f80f66f9657e0",
+  "duration_s": 18.967,
+  "audio_verdict": "PASS",
+  "audio_notes": "Blind listen PASS (J4293 ruling 1 satisfied): directly heard all 48 spoken words across e1_earth_vo_v01.wav (src_in=267.535s) and mixed MP4. Clean unclipped attack on 'Earth' (acoustic onset ~0.01s, <=0.12s). All 3 closed-gap sentence joins (2.845s, 6.605s, 14.925s; 0.28s gaps) sound completely natural with zero clipped breaths, zero lost word tails, and zero clicks/pops. Mix clean (VO -17.3 LUFS, bed -35.6 LUFS, SFX -45.9 LUFS / 5 hits, AAC -14.1 LUFS / -2.2 dBTP, own 027 bed ~80 BPM, 0.842s tail gap). Reuse e1_earth_vo_v01.wav verbatim in v02.",
+  "e1_gate2_ruling": {
+    "verdict": "ACCEPTED_WITH_TOLERANCE",
+    "measured_surprise_end_s": 1.225,
+    "nominal_limit_s": 1.2,
+    "tolerance_s": 0.025,
+    "rationale": "10ms f32le RMS confirms 'Earth' rises acoustically at 0.005-0.010s (-55.2 dB -> -38.1 dB -> -15.8 dB); words.json lagged acoustic onset by ~75ms. Cutting at J4310's 267.58s would clip 40ms off 'Earth' (violating ruling 1). Clean cut at 267.535s places nominal words.json 'down' end at 1.225s (+25ms, <1 frame at 30fps). Accepted for E1 cohort with documented measurement."
+  },
+  "visual_verdict": "FIX",
+  "passing_elements": [
+    "Locked VO e1_earth_vo_v01.wav blind listen PASS + E1 Gate 2 1.225s accepted (+25ms tolerance)",
+    "Frame 0 DSCOVR EPIC whole-Earth spin (21 Jun 2025, NASA PD), smooth visible rotation, full-bleed 9:16 (0/19 padded at 1fps), clean loop back to frame 0",
+    "Custom cover EARTH / SLOWING DOWN? readable at 168px; S02_moon (as11-44-6667.jpg) and S05_iss_flats (iss026e005121.jpg) crisp full-bleed NASA photographs",
+    "Duration 18.967s (16.0-19.0s), tail_gap 0.842s (<=1.0s), no spoken CTA, near_opens=[] vs last 10 Shorts"
+  ],
+  "visual_defects": [
+    {
+      "id": "F1_wrong_parent_long_title",
+      "window_s": "9.00-14.00 & 18.20-18.97",
+      "severity": "hard_fail",
+      "detail": "Burned deleted-T008 title 'Earth Is Losing Its Spin (And the Moon Is Taking It)' from stale PACKAGE_MANIFEST.json onto 9-14s title banner and 18.2-19.0s end card. Verified in 05_Analytics/owb/snapshots/2026-12-01.json and THUMB_LEDGER.json (T028, public 22 Nov) that live 6bbbvfCx6zY listing title is 'What If Earth Stopped Spinning? (It's Already Slowing Down)' (violates studio/RULES.md §Shorts feed: end on exact listing title)."
+    },
+    {
+      "id": "F2_flat_disc_moon_and_banding",
+      "window_s": "6.57-9.17 & 12.20-14.90",
+      "severity": "hard_fail",
+      "detail": "S04_tides_cg and S06_tides_cg2 render the orbiting Moon as a flat untextured solid light-grey circle (Circle patch, violating studio/RULES.md Lesson 7 / Teach on screen / Polish pass §3: real bodies, never flat discs) over a sparse concentric-banded dark-navy backdrop that also tripped picture_qa/polish_gate low-detail WARN (0.0209) and gate_shorts_open 12-13s (mirror) warn."
+    },
+    {
+      "id": "F3_e1_cut1_over_limit",
+      "window_s": "0.00-2.77",
+      "severity": "hard_fail",
+      "detail": "Cut 1 lands at 2.767s, exceeding SHORTS_TESTS.md §E1 item 4 strict limit (<=2.6s) by 0.167s (5 frames). Acoustic RMS of 'now.' is already down at -32 dB by 2.60s; moving visual Cut 1 and HOOK_END to 2.600s meets E1 strictly without touching locked VO."
+    },
+    {
+      "id": "F4_corner_credits_on_short",
+      "window_s": "0.00-18.97",
+      "severity": "hard_fail",
+      "detail": "Top-left corner credit labels ('NASA', 'Dylan Kereluk CC BY 2.0', 'CGI') stamped on every shot, violating studio/RULES.md Polish pass §5 ('Corner credit labels ... Shorts carry none'; only ESO has the J4012 on-screen exception). Keep full attribution/CC BY 2.0 links in PACK.md and upload description."
+    },
+    {
+      "id": "F5_teach_overlay_wordcount_and_placement",
+      "window_s": "2.90-6.40",
+      "severity": "hard_fail",
+      "detail": "Teach overlay 'THE MOON'S PULL IS / BRAKING EARTH'S SPIN' is 7 words (violates studio/RULES.md Teach on screen <=4-word label limit) and crashes directly across the moored fishing boats on S03_tide_in right above white captions. Shorten to <=4 words ('MOON BRAKES EARTH'S SPIN') and confine cleanly to S02_moon (2.70-4.85s, 2.15s with 0.30s fades)."
+    }
+  ],
+  "overall_ruling": "FIX",
+  "followup_job": "J4324",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final loop feel remains Ben's watch once v02 passes Chief review."
+}
