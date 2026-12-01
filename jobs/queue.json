@@ -401201,16 +401201,21 @@
           "at": "2026-12-01T18:39Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified v02 VO SHA-256 verbatim, checked all 7 harvest_v01 media assets and font metrics, and wrote _assemble_029_e1_betelgeuse_v03.py in clean MiniWork worktree"
+        },
+        {
+          "at": "2026-12-01T18:46Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: 6/7 gates already PASS (thumb_preview frame0 & cover, sfx_level, music_gate, polish_gate, picture_qa); tuned s02_sphere_dec screen glow (<=2.12x) and s07 Gemini North dome framing for scdet cut1=1.24s PASS"
         }
       ],
-      "remaining_action": "Rendering 029_e1_betelgeuse_v03 video, stems, proof sheets, and running all 7 gates on MiniWork",
+      "remaining_action": "Finalising v03 render with crisp s01->s02 cut contrast and verifying all 7 gates PASS",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T18:39Z",
+        "at": "2026-12-01T18:46Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 & write assembler",
@@ -401219,7 +401224,7 @@
           "Copy to NAS & write PACK.md",
           "Open PR & park for Chief"
         ],
-        "note": "Verified v02 VO SHA-256 verbatim, checked all 7 harvest_v01 media assets and font metrics, and wrote _assemble_029_e1_be"
+        "note": "6/7 gates already PASS (thumb_preview frame0 & cover, sfx_level, music_gate, polish_gate, picture_qa); tuned s02_sphere_"
       },
       "taskKeys": [
         "OWB:029"
