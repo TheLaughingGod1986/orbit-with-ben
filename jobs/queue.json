@@ -400311,9 +400311,14 @@
           "at": "2026-12-01T16:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:30Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Run read-only HOS Data API, channel:audit, and Mini Studio CDP 9460 check (incl. f_-BsKZf8X0 post-11:30Z)",
+      "remaining_action": "Running read-only YouTube Data API v3, channel:audit, and external URL checks on @HistoryOfScienceYT",
       "kind": "listing",
       "plain": "Check live HOS chapters, sources, end screens and Related on the Mac mini after f_-BsKZf8X0 went public",
       "mini_only": true,
@@ -400327,12 +400332,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T16:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read-only API and channel:audit check",
+          "Read-only Studio CDP 9460 check",
+          "Write report, check_all.sh and open PR",
+          "Post desk report and close job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
