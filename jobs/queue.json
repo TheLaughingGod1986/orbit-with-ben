@@ -401241,9 +401241,14 @@
           "at": "2026-12-01T18:12Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4330 for OWB:028 (F-jImX5h7ws); ran retention_autopsy.py inspect"
+        },
+        {
+          "at": "2026-12-01T18:14Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified 48h RSI (53 impr, 0.0% CTR, 5 views, 37.8% avg%, curve suppressed), master SHA-256 a9780e54 match, and J0894/J4070/J4154/J4329 Studio records"
         }
       ],
-      "remaining_action": "Inspecting 48h RSI metrics, launch record, Test & Compare state, and master MP4",
+      "remaining_action": "Extracting and watching 40s source-proxy clips with moving video and audio",
       "due": "2026-12-02T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -401254,9 +401259,9 @@
       "autopsy": "F-jImX5h7ws@48h",
       "plain": "Analyse why viewers stayed or left on \"What Happens When a Star Enters Our Solar System?\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T18:12Z",
+        "at": "2026-12-01T18:14Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & funnel",
@@ -401264,7 +401269,7 @@
           "Draft autopsy & LEARNINGS check",
           "Commit, PR & merge"
         ],
-        "note": "Claimed J4330 for OWB:028 (F-jImX5h7ws); ran retention_autopsy.py inspect"
+        "note": "Verified 48h RSI (53 impr, 0.0% CTR, 5 views, 37.8% avg%, curve suppressed), master SHA-256 a9780e54 match, and J0894/J4"
       },
       "taskKeys": [
         "OWB:028"
