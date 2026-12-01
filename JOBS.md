@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4258 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4260 | mini | blocked | gemini | – | studio · Field Order History analytics read RqYjADxvJy8 48h |  |
 | J4261 | mini | blocked | claudecode | – | review · Field Order History rules review RqYjADxvJy8 48h |  |
-| J4262 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-01 |  |
+| J4262 | mini | claimed | gemini | 2026-12-01T08:56Z | studio · Field Order History channel totals read 2026-12-01 |  |
 
 Recently finished:
 
