@@ -390481,9 +390481,14 @@
           "at": "2026-12-01T07:50Z",
           "by": "relay",
           "what": "condition verification queued: J4265"
+        },
+        {
+          "at": "2026-12-01T07:58Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-01T14:00:00Z"
         }
       ],
-      "remaining_action": "Resume Phase 2 PR dispositions as non-producer Chief when Claude returns (all 12 gemini PRs conflict-free & green; 0 conflicting PRs across all 33 ordinary open PRs)",
+      "remaining_action": "Elected Chief Claude (returned 07:52Z) to reopen J4215 and resolve 36 ordinary open HOS PRs: review/merge 12 green gemini PRs + PR842 (J4170 PASS) + new PR859/862/863, rule on PR832/J3760 and 14 topic PRs (vidIQ/retention) + 6 apple-Short drafts",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390513,10 +390518,12 @@
       },
       "open_claim": true,
       "hold": {
-        "type": "dependency",
-        "condition": "Non-producer Chief (Claude returns 2026-12-01T07:50:00Z; Codex down) to review/merge 12 conflict-free green gemini-authored PRs (743,788,797,798,803,809,813,819,832,838,839,846), capable audio/video QA on PR837/PR842/PR832, and 30 Nov vidIQ qualification/ruling on 14 topic PRs",
-        "check_at": "2026-12-01T08:50:49+00:00",
-        "recheck_task": "J4265"
+        "type": "input",
+        "condition": "Verified 2026-12-01T07:57Z (J4265, gemini): partially met, still UNMET and handed to returned elected Chief Claude (live origin/claude-heartbeat 2026-12-01T07:52:00Z, chief_relay Chief: Claude UP; Codex still down until Dec 3 / retry 08:09:46Z, so gemini is no longer elected Chief and cannot reopen holds). Met/updated since Batch 9: PR837 merged 05:19:57Z (J4256 v06 PASS); PR842 (J3742 HOS 011 Shorts VO) already has Chief Claude VO PASS in J4170 on Gemini listen #7266760604 and only needs Chief merge; PR798 (J3781) blind audio listen posted 05:04Z (#7301395495). Still unmet across 36 ordinary open HOS PRs (+PR180): (1) all 12 conflict-free green gemini PRs (743,788,797,798,803,809,813,819,832,838,839,846) remain OPEN awaiting non-producer Chief Claude review/merge; (2) PR832 (J3760 HOS 013 take-3 rows 49/63) still lacks non-producer Chief UAT/motion KEEP/RETAKE ruling (gemini authored; claudecode probe 07:08Z available=[]); (3) 14 pre-30-Nov topic PRs (660,661,683,684,690,692,707,727,728,729,734,735,740,741) remain OPEN without 30 Nov vidIQ qualification (J3497 deferred by Claude 30 Nov 23:49Z to later this week, due 7 Dec) or Chief migration-retention ruling; (4) 4 new ordinary PRs arrived (PR859 gemini, PR860 draft failed-v04, PR862 claudecode v06 package ready for Chief merge, PR863 gemini draft post-J4259 QA); drafts 811/814/820 now show CONFLICTING. Original J2537/J3532 gates and Ben approvals remain valid (preparation only). Elected Chief Claude may reopen and resume J4215 now.",
+        "check_at": "2026-12-01T14:00:00Z",
+        "last_recheck": "J4265",
+        "checked_at": "2026-12-01T07:58:36+00:00",
+        "checked_by": "gemini"
       }
     },
     {
