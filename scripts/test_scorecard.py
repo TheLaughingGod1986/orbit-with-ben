@@ -218,6 +218,38 @@ class Build(unittest.TestCase):
         data = scorecard.build()
         self.assertTrue(data["items"], "the ledger has items")
         self.assertTrue(all(i["verdict"] in ("pass", "amber", "fail", "unscored") for i in data["items"]))
+        self.assertTrue(all("checkedAt" in i and "checkDue" in i for i in data["items"]))
+
+
+class Freshness(unittest.TestCase):
+    """Ben, 30 Nov: 'time stamp these and check them regularly, definitely before launch'."""
+    def g(self, score_at, air, today, checks=None):
+        item = {"id": "WW2:900", "channel": "ww2", "film": "900", "title": "T", "air": air,
+                "score": {"at": score_at, "searchMonthly": 20000, "competition": 40, "busyPerDay": 1}}
+        if checks:
+            item["laneChecks"] = checks
+        return scorecard.grade(item, R, {}, today)
+
+    def test_dates_come_from_the_score_and_the_latest_lane_check(self):
+        g = self.g("2026-11-20", "2026-12-20", dt.date(2026, 11, 30), [{"at": "2026-11-27", "busyPerDay": 2}])
+        self.assertEqual((g["scoredAt"], g["checkedAt"], g["checkDue"]), ("2026-11-20", "2026-11-27", ""))
+
+    def test_a_week_old_check_is_due_again(self):
+        g = self.g("2026-11-20", "2026-12-20", dt.date(2026, 11, 30))
+        self.assertTrue(g["checkDue"].startswith("Re-check due"), g["checkDue"])
+
+    def test_the_last_two_days_before_air_need_a_fresh_check(self):
+        self.assertEqual(self.g("2026-11-29", "2026-12-01", dt.date(2026, 11, 30))["checkDue"], "Pre-launch check due")
+        self.assertEqual(self.g("2026-11-30", "2026-12-01", dt.date(2026, 11, 30))["checkDue"], "")
+
+    def test_a_back_scored_film_is_history_not_schedule(self):
+        item = {"id": "OWB:023", "channel": "owb", "film": "023", "title": "T", "air": "2026-10-25", "retro": True,
+                "score": {"at": "2026-11-30", "searchMonthly": 53864, "competition": 46}}
+        g = scorecard.grade(item, R, {}, dt.date(2026, 11, 30))
+        self.assertEqual((g["stage"], g["checkDue"]), ("history", ""))
+
+    def test_aired_films_are_never_due(self):
+        self.assertEqual(self.g("2026-11-01", "2026-11-10", dt.date(2026, 11, 30))["checkDue"], "")
 
 
 if __name__ == "__main__":

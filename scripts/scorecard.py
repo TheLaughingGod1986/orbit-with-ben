@@ -150,7 +150,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "channelName": channel_name(item.get("channel", "")),
         "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
         "air": air, "aired": aired, "videoId": item.get("videoId", ""),
-        "stage": ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
+        # A film scored after the fact (J4163 backtest, `retro`) is history: it tests the score in the published list and
+        # calibration, never in the schedule.
+        "stage": "history" if item.get("retro") else ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
         "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
@@ -160,7 +162,38 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
         "outcome": res, "result": result, "prediction": prediction(v, result),
         "laneChecks": checks,
+        **freshness(item, score, last, air, aired, today),
     }
+
+
+RECHECK_DAYS = 7     # Ben, 30 Nov: "the topic score seems very dynamic ... time stamp these and check them regularly"
+PRELAUNCH_DAYS = 2   # "... definitely before launch": a film this close to air needs a check within the last day
+
+
+def _day(value) -> dt.date | None:
+    try:
+        return dt.date.fromisoformat(str(value or "")[:10])
+    except ValueError:
+        return None
+
+
+def freshness(item: dict, score: dict, last: dict | None, air: str, aired: bool, today: dt.date) -> dict:
+    """When the score was taken and last checked, and whether a re-check is due. Aired films are history: they keep
+    their dates and are never due. Unaired films are due a week after their last check, and daily in the last two
+    days before air (the 2-day lane check and the launch-morning check)."""
+    scored = _day(score.get("at"))
+    checked = max([d for d in (scored, _day((last or {}).get("at"))) if d], default=None)
+    due = ""
+    if not aired and score:
+        air_day = _day(air)
+        if checked is None:
+            due = "Never checked"
+        elif air_day and 0 <= (air_day - today).days <= PRELAUNCH_DAYS and (today - checked).days >= 1:
+            due = "Pre-launch check due"
+        elif (today - checked).days > RECHECK_DAYS:
+            due = f"Re-check due: last checked {(today - checked).days} days ago"
+    return {"scoredAt": scored.isoformat() if scored else "", "checkedAt": checked.isoformat() if checked else "",
+            "checkDue": due}
 
 
 MIN_LIKE = 3   # launches needed before the score gives a number instead of a range
