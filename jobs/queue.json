@@ -399198,15 +399198,20 @@
           "at": "2026-12-01T15:16Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T15:18Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: v03 assembler patched: C1 soft-knee navy lift, deck crop ch=960-60u (2.13x), S033c lifted 250 px"
         }
       ],
-      "remaining_action": "Patching navy lift and S033c framing in v03 assembler",
+      "remaining_action": "Rendering v03 (tmux J4307-render)",
       "kind": "assembly",
       "plain": "Rebuild OWB 033 Short 3 v03 removing the flat dark-navy threshold blob in the open and lifting S033c crescent clear of the teach pill",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T15:16Z",
+        "at": "2026-12-01T15:18Z",
         "by": "claudecode",
         "plan": [
           "Patch v02 assembler into v03",
@@ -399214,7 +399219,8 @@
           "Run 7 gates + inspect frames",
           "Open PR",
           "Post report + park for Chief"
-        ]
+        ],
+        "note": "v03 assembler patched: C1 soft-knee navy lift, deck crop ch=960-60u (2.13x), S033c lifted 250 px"
       },
       "taskKeys": [
         "OWB:033"
