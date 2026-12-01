@@ -400397,14 +400397,19 @@
           "at": "2026-12-01T17:56Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Dry build 3 passed all 7 gates; S07 moved to pan 166.2 s to drop a burned-in NASA arrow; final render running (tmux J4319-render)"
+        },
+        {
+          "at": "2026-12-01T18:00Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: v01 on NAS (sha 7ff5c203…), all gates PASS incl. --last 10; pack PR #1548"
         }
       ],
-      "remaining_action": "Final render + gates, NAS copy, --last 10 check, pack, park for Chief",
+      "remaining_action": "Chief review of v01",
       "kind": "assembly",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T17:56Z",
+        "at": "2026-12-01T18:00Z",
         "by": "claudecode",
         "plan": [
           "Frame-0 clip, licence, words.json check",
@@ -400412,7 +400417,7 @@
           "Render + gates (last 10 Shorts)",
           "Pack, NAS copy, park for Chief"
         ],
-        "note": "Dry build 3 passed all 7 gates; S07 moved to pan 166.2 s to drop a burned-in NASA arrow; final render running (tmux J431"
+        "note": "v01 on NAS (sha 7ff5c203…), all gates PASS incl. --last 10; pack PR #1548"
       },
       "taskKeys": [
         "OWB:025"
