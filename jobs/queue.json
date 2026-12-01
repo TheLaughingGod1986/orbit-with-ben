@@ -401917,19 +401917,32 @@
           "at": "2026-12-01T19:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB 027 E1 Short A Earth v02: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verify exact NAS file SHA-256 and re-run all 7 unmodified machine gates on 027 E1 Earth v02",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T19:47Z",
+        "of": 5,
+        "at": "2026-12-01T19:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify SHA & re-run 7 gates",
+          "Direct audio+video & frame QA",
+          "Write Chief ruling & check PR",
+          "Stage UAT copy & watch queue",
+          "Post report & close J4334"
+        ]
+      },
+      "taskKeys": [
+        "OWB:027"
+      ]
     },
     {
       "id": "J4335",
