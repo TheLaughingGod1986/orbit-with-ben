@@ -1,5 +1,5 @@
 {
-  "next_id": 4352,
+  "next_id": 4359,
   "jobs": [
     {
       "id": "J0001",
@@ -275260,6 +275260,11 @@
           "at": "2026-12-01T20:27Z",
           "by": "claudecode",
           "what": "done: 064 master_v05 (sha 3dfe517d52fe, NAS re-verified) on Ben's board: card OWB:064 lane ready-for-Ben, Play 302 (board_check 20:26:59Z); PHONE proxy b736bb24 + T045 v02 thumbs A/B/C in OWB UAT/064_every_planet_v05 (iCloud+NAS sha OK); R2 owb-064-v05; watch due Fri 11 Dec 18:00, airs Wed 16 Dec 18:00; delivery via approved_deliver after Ben OK; no upload/schedule/spend"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4354"
         }
       ],
       "remaining_action": "Confirm the 064 card shows on Ben's board with a working Play link",
@@ -275285,7 +275290,8 @@
         ],
         "note": "awaits_ben set on OWB:064 (v05, due Fri 11 Dec 18:00, airs Wed 16 Dec 18:00); NAS master sha 3dfe517d52fe re-verified; P"
       },
-      "awaits_ben": {
+      "done_ref": "000a7807b9",
+      "awaits_was": {
         "what": "Watch 064 Every Planet long master v05 (11m 42s, Chief PASS on J4299) and its three thumbnails A/B/C in the same folder",
         "file": "OWB UAT/064_every_planet_v05/064_every_planet_explained_master_v05_PHONE.mp4",
         "version": "v05",
@@ -275296,8 +275302,7 @@
         "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
         "number": "064",
         "type": "long"
-      },
-      "done_ref": "000a7807b9"
+      }
     },
     {
       "id": "J3024",
@@ -400038,6 +400043,11 @@
           "at": "2026-12-01T15:15Z",
           "by": "claudecode",
           "what": "done: HOS 009 s04 v02 text package: PR #871 (lint:package 0 errors, check_all PASS); master sha256 314ff8d8…62bdc verified on NAS + HOS UAT; awaits set (009 Short D, due 5 Dec 18:00 London). No upload/schedule/Buffer, £0."
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4352"
         }
       ],
       "remaining_action": "Posting reports on HOS desk and studio thread",
@@ -400068,7 +400078,8 @@
       "taskKeys": [
         "HOS:009"
       ],
-      "awaits_ben": {
+      "done_ref": "history-of-science#871",
+      "awaits_was": {
         "what": "Watch the HOS 009 Halley's Comet Short v02 (19 s), When Did Halley's Comet Come Back?, before it is uploaded",
         "file": "HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s04_halleys_comet_v02.mp4",
         "version": "v02",
@@ -400077,8 +400088,7 @@
         "title": "When Did Halley's Comet Come Back?",
         "number": "009 Short D",
         "type": "short"
-      },
-      "done_ref": "history-of-science#871"
+      }
     },
     {
       "id": "J4313",
@@ -401126,6 +401136,11 @@
           "at": "2026-12-01T19:45Z",
           "by": "gemini",
           "what": "waits on Ben: Watch OWB 027 E1 Short A Earth v02 (Is Earth slowing down right now?, 19.0 s) before packaging and scheduling (by 2026-12-18 18:00 London)"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4356"
         }
       ],
       "remaining_action": "Re-rendering tides graphic + v02 cut after polish fix",
@@ -401144,7 +401159,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 027 E1 Short A Earth v02 (Is Earth slowing down right now?, 19.0 s) before packaging and scheduling",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v02.mp4",
         "version": "v02",
@@ -402534,6 +402549,11 @@
           "at": "2026-12-01T20:05Z",
           "by": "claudecode",
           "what": "done: OWB 029 E1 Short B Betelgeuse v03 staged for Ben's watch: NAS SHA-256 4d551d7745036469d558fdf3cd08a8761b43968a8acddd072c1d855e7e8a9502 verified; package 'Is Betelgeuse Dying Right Now?' in PR #1558 (youtube:package dry run rc 0, private, no schedule; listing fields complete); copied to OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4 on iCloud + NAS (SHA re-checked); awaits set (029 E1 Short B, due 18 Dec 18:00 London, slot Mon 11 Jan). No upload, schedule, Buffer or spend."
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4357"
         }
       ],
       "remaining_action": "None: waiting for Chief review of PR #1558 and Ben's watch",
@@ -402565,7 +402585,8 @@
       "taskKeys": [
         "OWB:029"
       ],
-      "awaits_ben": {
+      "done_ref": "1558",
+      "awaits_was": {
         "what": "Watch OWB 029 E1 Short B Betelgeuse v03 (Is Betelgeuse Dying Right Now?, 16.1 s) before it is uploaded and scheduled",
         "file": "OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4",
         "version": "v03",
@@ -402574,8 +402595,7 @@
         "title": "Is Betelgeuse Dying Right Now?",
         "number": "029 E1 Short B",
         "type": "short"
-      },
-      "done_ref": "1558"
+      }
     },
     {
       "id": "J4342",
@@ -402745,6 +402765,11 @@
           "at": "2026-12-01T20:11Z",
           "by": "claudecode",
           "what": "done: OWB 032 Short 3 v05 flying 28x staged for Ben's watch: NAS SHA-256 571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863 verified; package 'Why Is Flying on Titan 28 Times Easier Than on Earth?' in PR #1559 (youtube:package dry run rc 0, private, no schedule; listing fields complete); copied to OWB UAT/032_shorts/ on iCloud + NAS (SHA re-checked); R2 watch id owb-032-s3-v05; awaits set (032 Short 3, due 8 Dec 18:00 London). No upload, schedule, Buffer or spend; merge and slot left for Chief."
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4353"
         }
       ],
       "remaining_action": "None: waiting for Chief review of PR #1559 and Ben's watch",
@@ -402776,7 +402801,8 @@
       "taskKeys": [
         "OWB:032"
       ],
-      "awaits_ben": {
+      "done_ref": "1559",
+      "awaits_was": {
         "what": "Watch OWB 032 Titan Short 3 v05 (Why Is Flying on Titan 28 Times Easier Than on Earth?, 25.7 s) before it is uploaded and slotted",
         "file": "OWB UAT/032_shorts/032_short_flying_28x_v05.mp4",
         "version": "v05",
@@ -402785,8 +402811,7 @@
         "title": "Why Is Flying on Titan 28 Times Easier Than on Earth?",
         "number": "032 Short 3",
         "type": "short"
-      },
-      "done_ref": "1559"
+      }
     },
     {
       "id": "J4344",
@@ -402964,6 +402989,11 @@
           "at": "2026-12-01T20:28Z",
           "by": "gemini",
           "what": "done: done"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4358"
         }
       ],
       "remaining_action": "Marking J4345 done",
@@ -402996,7 +403026,7 @@
       "taskKeys": [
         "OWB:025"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 025 E1 Short C Mars v02 (Why Does Mars Kill Robots Slowly?, 17.3 s) before it is uploaded and scheduled",
         "file": "OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02.mp4",
         "version": "v02",
@@ -403274,6 +403304,11 @@
           "at": "2026-12-01T21:43Z",
           "by": "gemini",
           "what": "done: Acting Chief (gemini, non-producer) Short PASS on v03 (sha e455d81ac2b67a54, PR #1566 merged 5623d4b875; PR #1567 ruling/R2 merged e24a7245f3; PR #1562 closed). Independent audio_input + moving_video_input + 7 unmodified gates PASS (V1-V5 fixed; benign s02 SDO p5 WARN inspected full-res and accepted). Staged to NAS + iCloud UAT (SHA-256 OK), R2 watch owb-028-headlights-v03 uploaded, Ben watch card armed (awaits_ben due 2026-12-12 18:00 London). After Ben OK, Chief queues packaging + Private upload on open post-19 Dec slot. £0 / 0 credits."
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4355"
         }
       ],
       "remaining_action": "Waiting for non-producer QA + Chief Short PASS on PR #1566",
@@ -403307,16 +403342,6 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "awaits_ben": {
-        "what": "Watch OWB 028 Short lift headlights v03 (Why Doesn't This Approaching Star Seem to Move?, 26.7 s) before it is uploaded and slotted",
-        "file": "OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
-        "version": "v03",
-        "due": "2026-12-12T18:00Z",
-        "ifNot": "Keep OWB 028 headlights Short unpublished and unscheduled until you approve it; Chief books an open post-19 Dec slot after your OK (parent long F-jImX5h7ws is already Public)",
-        "title": "Why Doesn't This Approaching Star Seem to Move?",
-        "number": "028 Short",
-        "type": "short"
       },
       "done_ref": "e24a7245f3"
     },
@@ -403593,6 +403618,370 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4352",
+      "title": "Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"When Did Halley's Comet Come Back?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nIts long (HOS:009) is not on YouTube yet: build the package now, then schedule this Short after the long's publish time; if the long has none yet, block 'waiting for HOS:009 to be scheduled'.\nApproved board card: HOS:ASK:J4312; cut: v02.\nApproval/watch job: J4312.\nWatch file: HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s04_halleys_comet_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4312)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s04_halleys_comet_v02.mp4",
+        "version": "v02",
+        "title": "Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z",
+        "number": "009 Short D",
+        "type": "short",
+        "airs": "2026-12-11T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4312",
+        "job": "J4312",
+        "okAt": "2026-12-01T22:37:49.596Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4312",
+        "at": "2026-12-01T22:37:49.596Z",
+        "version": "v02",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4353",
+      "title": "Package and upload OWB 032 Short 3 short v05 (Why Is Flying on Titan 28 Times Easier Than on Earth?) Private, 2026-12-25T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Is Flying on Titan 28 Times Easier Than on Earth?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4343; cut: v05.\nApproval/watch job: J4343.\nWatch file: OWB UAT/032_shorts/032_short_flying_28x_v05.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J4343)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/032_shorts/032_short_flying_28x_v05.mp4",
+        "version": "v05",
+        "title": "Package and upload OWB 032 Short 3 short v05 (Why Is Flying on Titan 28 Times Easier Than on Earth?) Private, 2026-12-25T11:30Z",
+        "number": "032 Short 3",
+        "type": "short",
+        "airs": "2026-12-25T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4343",
+        "job": "J4343",
+        "okAt": "2026-12-01T22:38:18.903Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4343",
+        "at": "2026-12-01T22:38:18.903Z",
+        "version": "v05",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4354",
+      "title": "Package and upload OWB 064 long v05 (Every Planet Explained in 12 Minutes (Mercury to Neptune)) Private, 2026-12-16T18:00Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Every Planet Explained in 12 Minutes (Mercury to Neptune)\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:064; cut: v05.\nApproval/watch job: J3023.\nWatch file: OWB UAT/064_every_planet_v05/064_every_planet_explained_master_v05_PHONE.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J3023)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/064_every_planet_v05/064_every_planet_explained_master_v05_PHONE.mp4",
+        "version": "v05",
+        "airs": "2026-12-16T18:00Z",
+        "card": "OWB:064",
+        "title": "Package and upload OWB 064 long v05 (Every Planet Explained in 12 Minutes (Mercury to Neptune)) Private, 2026-12-16T18:00Z",
+        "number": "064",
+        "type": "long",
+        "channel": "OWB",
+        "job": "J3023",
+        "okAt": "2026-12-01T22:38:44.213Z"
+      },
+      "board_ok": {
+        "id": "OWB-064",
+        "at": "2026-12-01T22:38:44.213Z",
+        "version": "v05",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4355",
+      "title": "Package and upload OWB 028 Short short v03 (Why Doesn't This Approaching Star Seem to Move?) Private, 2026-12-26T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Doesn't This Approaching Star Seem to Move?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4348; cut: v03.\nApproval/watch job: J4348.\nWatch file: OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4348)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload OWB 028 Short short v03 (Why Doesn't This Approaching Star Seem to Move?) Private, 2026-12-26T11:30Z",
+        "number": "028 Short",
+        "type": "short",
+        "airs": "2026-12-26T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4348",
+        "job": "J4348",
+        "okAt": "2026-12-01T22:38:58.357Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4348",
+        "at": "2026-12-01T22:38:58.357Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4356",
+      "title": "Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Is Earth slowing down right now?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4324; cut: v02.\nApproval/watch job: J4324.\nWatch file: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4324)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v02.mp4",
+        "version": "v02",
+        "airs": "2027-01-04T11:30Z",
+        "title": "Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z",
+        "number": "027 E1 Short A",
+        "type": "short",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4324",
+        "job": "J4324",
+        "okAt": "2026-12-01T22:39:05.311Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4324",
+        "at": "2026-12-01T22:39:05.311Z",
+        "version": "v02",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4357",
+      "title": "Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Is Betelgeuse Dying Right Now?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4341; cut: v03.\nApproval/watch job: J4341.\nWatch file: OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4341)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z",
+        "number": "029 E1 Short B",
+        "type": "short",
+        "airs": "2026-12-28T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4341",
+        "job": "J4341",
+        "okAt": "2026-12-01T22:39:11.675Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4341",
+        "at": "2026-12-01T22:39:11.675Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4358",
+      "title": "Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Does Mars Kill Robots Slowly?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4345; cut: v02.\nApproval/watch job: J4345.\nWatch file: OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T22:39Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4345)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02.mp4",
+        "version": "v02",
+        "title": "Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z",
+        "number": "025 E1 Short C",
+        "type": "short",
+        "airs": "2026-12-30T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4345",
+        "job": "J4345",
+        "okAt": "2026-12-01T22:39:18.583Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4345",
+        "at": "2026-12-01T22:39:18.583Z",
+        "version": "v02",
+        "handled": true
+      }
     }
   ],
   "focus": [
