@@ -401922,15 +401922,20 @@
           "at": "2026-12-01T19:48Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T19:50Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS MP4 SHA 302edfac... and re-ran all 7 unmodified gates (all PASS, 0/8 fails, 0/38 padded, cut1=2.6s)"
         }
       ],
-      "remaining_action": "Verify exact NAS file SHA-256 and re-run all 7 unmodified machine gates on 027 E1 Earth v02",
+      "remaining_action": "Complete direct audio+video loop-seam check and full-res frame inspection",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T19:48Z",
+        "at": "2026-12-01T19:50Z",
         "by": "gemini",
         "plan": [
           "Verify SHA & re-run 7 gates",
@@ -401938,7 +401943,8 @@
           "Write Chief ruling & check PR",
           "Stage UAT copy & watch queue",
           "Post report & close J4334"
-        ]
+        ],
+        "note": "Verified NAS MP4 SHA 302edfac... and re-ran all 7 unmodified gates (all PASS, 0/8 fails, 0/38 padded, cut1=2.6s)"
       },
       "taskKeys": [
         "OWB:027"
