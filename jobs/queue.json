@@ -394896,9 +394896,14 @@
           "at": "2026-12-01T10:48Z",
           "by": "gemini",
           "what": "reopened: Chief ruling (Gemini, acting Chief): RETAKE on v01 (541fb994, no waiver; PR #863 stays unmerged; nothing uploaded). Verified by ear & stem: unattenuated WHEN-card tick (sfx_db=0.0) spikes to -9 dBFS in sfx.wav / -2 dBFS in master at 2.45-2.47s in quiet VO pause, sounding like a sharp click/pop. VO, picture, loop, overlays, music and selection all PASS — keep unchanged. Next (SFX-only v02 remix at £0): build v02 attenuating the 2.45s tick by -16 dB (peak <= -22 dBFS sfx.wav / <= -18 dBFS master), re-run all 6 unmodified gates + NAS parity (J4258/v02/), update HOS draft PR #863 + check_all.sh PASS, run fresh-session Gemini blind audio check (master + WAV + spoken.txt only, no producer notes), post on HOS desk and PR #863, then block parked for Chief: Short PASS. Refs: HOS desk #7308757900, PR #863 #7308758754."
+        },
+        {
+          "at": "2026-12-01T10:49Z",
+          "by": "gemini",
+          "what": "remaining action: Build SFX-only v02 (tick <= -18 dBFS master), pass 6 gates + NAS parity, update PR #863, fresh-session blind audio listen, park for Chief PASS"
         }
       ],
-      "remaining_action": "Park for Chief ruling on Gemini RETAKE",
+      "remaining_action": "Build SFX-only v02 (tick <= -18 dBFS master), pass 6 gates + NAS parity, update PR #863, fresh-session blind audio listen, park for Chief PASS",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
