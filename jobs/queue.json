@@ -398549,9 +398549,14 @@
           "at": "2026-12-01T14:52Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Render running; changed cuts 14-17 and 20 checked on stills: cards on PIA19420/PIA19422, PIA16853 + PIA19450 colour, PVO UV globe. Credits + provenance v04 written."
+        },
+        {
+          "at": "2026-12-01T15:04Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: master_v05 3dfe517d (593781111 B, 24/1 CFR, 16845 frames, 701.875 s) checksum-verified on NAS; clip_check, picture_qa (0/136 fail), polish_gate (0/136), music_gate, sfx_kit level PASS; manifest updated (v04 kept in priorMastersPreserved, notes fixed)."
         }
       ],
-      "remaining_action": "Render master v05 (tmux J4298-v05-render), then gates, manifest, push",
+      "remaining_action": "gate:episode + youtube:package dry run, then push to PR #1390 and park for Chief",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
@@ -398567,9 +398572,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T14:52Z",
+        "at": "2026-12-01T15:04Z",
         "by": "claudecode",
         "plan": [
           "Patch cuts v04 (PVO, split 14/15)",
@@ -398577,7 +398582,7 @@
           "Gates + manifest/credits",
           "Push PR + park for Chief"
         ],
-        "note": "Render running; changed cuts 14-17 and 20 checked on stills: cards on PIA19420/PIA19422, PIA16853 + PIA19450 colour, PVO"
+        "note": "master_v05 3dfe517d (593781111 B, 24/1 CFR, 16845 frames, 701.875 s) checksum-verified on NAS; clip_check, picture_qa (0"
       }
     },
     {
