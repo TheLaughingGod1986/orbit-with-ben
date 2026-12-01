@@ -1,5 +1,5 @@
 {
-  "next_id": 4319,
+  "next_id": 4320,
   "jobs": [
     {
       "id": "J0001",
@@ -400143,6 +400143,34 @@
         "OWB:025",
         "OWB:022"
       ]
+    },
+    {
+      "id": "J4319",
+      "title": "OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "E1 cut C (J4293 Chief ruling 4.2; pickup recorded in J4318, see jobs/reviews/J4318/PICKUP_GATE.md). Build the Mars 025 E1 Short for Fri 8 Jan (Sat 9 Jan is free too: the Sun pickup failed gate 2 and that slot falls to ruling 4.3).\n- VO: NAS 025_Could-A-Robot-Survive-On-Mars/02_Voiceover/e1_mars_pickup_join_v01.wav (16.38 s, sha256 b355d5a0...), with e1_mars_pickup_join_v01_words.json. That file is the pickup \"Mars kills robots slowly.\" plus the locked mars_robot_vo_v01 from \"It does not melt them.\" to \"Could Orbit?\", with the pauses already closed to 0.28 s. Gate 2: \"Mars kills robots\" is complete at 1.10 s. Pick the end inside 16-19 s (it ends at about 15.3 s after \"Mars?\", 16.38 s after \"Could Orbit?\"; hold the music tail if needed). Read LISTEN.md first: fix or flag any join it calls audible. Do not re-voice anything.\n- Frame 0 (ruling 5, not optional): a real-camera moving Mars clip (rover camera / NASA JPL) from 025's own sources, with its licence checked and written into the pack. The label MARS shows from 0.0 s.\n- Copy the latest OWB Short assembler (real AIR_DATE, textured frame 0, caption <=66% W). Run gate_shorts_open.py against the last 10 Shorts.\n- £0. No YouTube writes. Park for Chief review; Ben watches the finished cut.\n",
+      "ref": "PR #1539",
+      "film": "025",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-01T16:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T16:10Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join",
+      "kind": "assembly"
     }
   ],
   "focus": [
