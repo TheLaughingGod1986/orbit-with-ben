@@ -1,5 +1,5 @@
 {
-  "next_id": 4294,
+  "next_id": 4295,
   "jobs": [
     {
       "id": "J0001",
@@ -397938,6 +397938,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4294",
+      "title": "OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from Acting Chief ruling on J4290 (PR #1520 merged). fpc_Z3RkN_U is ALREADY uploaded Private, scheduled for 2026-12-23T11:30:00Z. DO NOT RE-UPLOAD and DO NOT change its publishAt.\\n\\n1. Verify via YouTube Data API that parent long jaAIgi5WuSM (OWB 034 Pluto, 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)') is Public (scheduled 2026-12-13T18:00:00Z). If not yet Public, re-wait and stop.\\n2. Desktop Studio on Mini (CDP 9223, reuse_page, UC_esArsDKd3GJvOkeO0DUog) for fpc_Z3RkN_U:\\n   - Set Related video = jaAIgi5WuSM ('Why Does Pluto Have a Heart? (And Why It Has Zero Craters)').\\n   - Set Altered content = Yes.\\n   - Visually verify custom cover FROZEN / FOSSIL? (034_short03_frozen_fossil_v01_cover.jpg, sha256 f4192ee39783bbaef92273cafd1ccf3d5008dfbc896ce50768bc54ae648f4e84); upload/save in Studio if thumbnails.set did not stick on the Shorts cover.\\n   - Reload the Studio edit page and verify all three persisted.\\n3. YouTube Data API metadata + captions update on fpc_Z3RkN_U (no video re-upload):\\n   - Set defaultLanguage = en-GB and defaultAudioLanguage = en-GB.\\n   - Upload standard en-GB captions track from 02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/07_Upload-Package/Captions/034_short03_frozen_fossil_v01_en-GB.srt (isDraft: false) and verify captions.list serves en-GB.\\n   - Update description line 1 on YouTube and in 02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/07_Upload-Package/PACKAGE_MANIFEST.json to match jaAIgi5WuSM's exact live listing title: 'Watch the full film: Why Does Pluto Have a Heart? (And Why It Has Zero Craters) https://youtu.be/jaAIgi5WuSM'. Keep the rest of the description, title, tags, privacy=private, and publishAt=2026-12-23T11:30:00Z unchanged.\\n4. Confirm fpc_Z3RkN_U stays Private + 2026-12-23T11:30:00Z + processed + madeForKids=false, commit the manifest update and fresh API/Studio read-back via PR, and park for Chief merge. £0 spend.",
+      "ref": "",
+      "film": "034",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T12:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T12:32Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for jaAIgi5WuSM to go Public on 13 Dec 18:00Z, then set Related video, Altered content, cover verify, en-GB lang/captions, and description line 1 on fpc_Z3RkN_U",
+      "due": "2026-12-15T18:00:00Z",
+      "kind": "studio",
+      "plain": "Finish YouTube Studio and metadata items on OWB 034 Short 3 (fpc_Z3RkN_U) once the Pluto long film goes public on 13 Dec"
     }
   ],
   "focus": [
