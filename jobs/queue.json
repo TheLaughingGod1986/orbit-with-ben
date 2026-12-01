@@ -400911,21 +400911,33 @@
           "at": "2026-12-01T17:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:37Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Check video health in Studio",
       "due": "2026-12-01T19:36:00Z",
       "kind": "studio",
       "launch": "f_-BsKZf8X0@6",
       "plain": "Check how \"Why Did Franklin Never Patent the Lightning Rod?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T17:37Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check video health in Studio",
+          "Read analytics numbers",
+          "Record and judge",
+          "Close or park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
