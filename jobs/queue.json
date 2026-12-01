@@ -403454,15 +403454,20 @@
           "at": "2026-12-01T22:01Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Wrote _graphics_064_mars_froze_v01.py and _assemble_064_mars_froze_v01.py in isolated SSD worktree"
+        },
+        {
+          "at": "2026-12-01T22:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: First build passed gate_shorts_open, sfx, music, dark, ocr, cover (113.3 sat, 1% black); fixed 3 polish_gate/picture_qa items (s02 -> PIA24542_full, s07/s08 pure-centre zoom, removed wind streaks over Mars on g0)"
         }
       ],
-      "remaining_action": "Rendering native 9:16 graphics, NASA Mars plates, VO/bed/SFX mix and 7 gates on MiniWork",
+      "remaining_action": "Re-running Short render and 7-gate suite after fixing s02 split seam, s07/s08 pure-centre zooms, and clean g0 Mars open",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T22:01Z",
+        "at": "2026-12-01T22:07Z",
         "by": "gemini",
         "plan": [
           "Select 064 Mars stretch & inspect assets",
@@ -403471,7 +403476,7 @@
           "Run all 7 gates, contact sheets & native QA",
           "Archive to NAS, open PR & post #99"
         ],
-        "note": "Wrote _graphics_064_mars_froze_v01.py and _assemble_064_mars_froze_v01.py in isolated SSD worktree"
+        "note": "First build passed gate_shorts_open, sfx, music, dark, ocr, cover (113.3 sat, 1% black); fixed 3 polish_gate/picture_qa "
       },
       "taskKeys": [
         "OWB:064"
