@@ -1,5 +1,5 @@
 {
-  "next_id": 4298,
+  "next_id": 4299,
   "jobs": [
     {
       "id": "J0001",
@@ -398292,6 +398292,36 @@
       "due": "2026-12-16T18:30:00Z",
       "kind": "studio",
       "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload"
+    },
+    {
+      "id": "J4298",
+      "title": "OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) ruling on J4288 (OWB-2026-12-E2 / LEARNINGS.md rule 45 FAIL on master_v03 d59057ae; PR #1518 merged 336b3abeb4): rebuild OWB 064 (`Every Planet Explained in 12 Minutes (Mercury to Neptune)`) as `064_every_planet_explained_master_v04.mp4` on PR #1390 branch (`gemini/J3023-owb064-assembly`) in a clean worktree on `/Volumes/MiniWork/scratch/` (or NAS scratch). £0 cash, 0 Flow/Vertex/ElevenLabs credits.\n\nPreserve intact (never overwrite or delete):\n- Prior masters on NAS: `master_v01` (`3fb6a311`), `master_v02` (`2543bb94`), and `master_v03` (`d59057ae`).\n- Locked VO v01 (`4b478fcd`), locked script v04 (`556f3c8d`), `trailer_v05` (`e57cd79a`), `T045` (`proposed`, `video: null`), `PIA18033` full Suomi NPP credit, and zero `PIA00271`/`PIA00233`.\n\nRequired fixes for `master_v04` (see `jobs/reviews/J4288/E2_PRE_UAT_WATCH_064.md` and `jobs/reviews/J4288/CHIEF_RULING.md`):\n1. **Gate 1 — Full-bleed 16:9 visual purity (`0:00–2:00`, zero greyscale/monochrome archival stills, zero inset boxes):**\n   - Replace `PIA16523.jpg` (`0:07.10–0:11.45`, monochrome + white lat/lon gridlines) and `PIA19411.jpg` (`0:18.80–0:22.10` and `1:04.30–1:12.83`, monochrome polar mosaic) with verified free NASA/MESSENGER colour-mapped polar illumination/topography or enhanced-colour Mercury imagery (zero coordinate gridlines, zero greyscale).\n   - Replace `PIA15162.jpg` (`0:00.00–0:03.50` frame 0 and `0:43.35–0:49.90`) and `PIA11364.jpg` (`0:25.70–0:29.25` and `0:49.90–0:57.10`) with distinct verified free NASA/MESSENGER enhanced-colour Mercury globes/mosaics (full-bleed 16:9, zero greyscale, zero dark rectangular inset boxes).\n   - **R11 (`1:58.05–2:04.40`, currently monochrome `PIA00215.jpg`):** Acting Chief ruling supersedes `J3883`'s monochrome `PIA00215` hash lock ONLY for a verified real NASA/JPL **colour-coded overhead Magellan SAR mosaic** of Venus (golden-orange radar backscatter / false-colour Magellan SAR mosaic, strictly overhead/plan-view — NEVER a 3D perspective reconstruction, artist's impression, or diagram; zero black data borders after crop; verified NASA Photojournal ID + URL + credit; `picture_qa` PASS). If no clean full-bleed overhead colour-coded Magellan SAR plate fits `118.05–124.40 s`, fall back to a verified colour Venus spacecraft image (such as shelf `Venera13_surface.jpg` if upscale/framing/picture_qa PASS, or Akatsuki/Mariner 10/Magellan global colour SAR).\n2. **Gate 2 — Zero early asset repeats (`0:00–2:00`):**\n   - Eliminate all 5 exact identical-plate repeats (`PIA17386`, `PIA15162`, `PIA19411`, `PIA16853`, `pvo_uv_790205`) AND the `PIA11364` multi-quadrant source-file reuse inside `0:00–2:00`. Every non-graphic still/plate appearing anywhere in `0:00–2:00` MUST be a distinct, unique verified colour NASA/agency source file (zero source-file reuse inside `0:00–2:00`, while keeping full-film `picture_qa` PASS across all cuts).\n3. **Gate 3 & closing visual purity (`11:23.86–11:41.88`) — Option B (£0, locked-VO preserved):**\n   - Keep locked VO v01 (`4b478fcd`) and its 13 s closing Pluto handoff (`11:09.90–11:23.0`) intact (£0, zero ElevenLabs spend).\n   - Fix cut `135` (`11:23.86–11:31.86`, `code_graphic_064_r62_solar_comparison_timeline.mp4`): remove the floating hard-edged black rectangular inset box on the left (key/feather crescent planet seamlessly onto the cosmic navy backdrop, or redesign cleanly without any dark rectangular inset box).\n   - Replace cut `136` (`11:31.86–11:36.86`, vertical monochrome pillarboxed `File_Sputnik_Planum_floating_hills_-_unannotated.jpg.jpg`) and cut `137` (`11:36.86–11:41.88`, greyscale flyby tail) with full-bleed 16:9 colour New Horizons Pluto imagery (e.g., `PIA19952` / colour Sputnik Planitia / New Horizons colour mosaics from `034` shelf or NASA Photojournal; zero pillarbox/blur strip, zero greyscale, clean 20 s canvas for YouTube's native end-screen overlay, no goodbye or subscribe card).\n   - Record `endScreenTargetVideoId: \"jaAIgi5WuSM\"` (OWB `034`, airs Sun 13 Dec 18:00 UTC) and `endScreenLinkJob: \"J4297\"` in `11_Upload-Package/PACKAGE_MANIFEST.json`.\n4. **Sync records & re-run all gates:**\n   - Update `cuts_064_j3023_v02.json` (or versioned `v03` cut/pool/provenance synchronized cleanly), `POOL_PROVENANCE`, `Descriptions/every_planet_explained_long_description_v01.txt` image credits for every newly added NASA/agency asset, and `PACKAGE_MANIFEST.json` (`video`, `videoSha256`, `videoBytes`, `priorMastersPreserved` adding `master_v03`, `endScreenTargetVideoId`, `endScreenLinkJob`).\n   - Re-run CFR 24 fps assembly (start detached in `tmux` with `.log`/`.done` if render >15 min), verify checksum on NAS `09_Final-Export/064_every_planet_explained_master_v04.mp4`, and re-run ALL 6 machine gates (`clip_check`, `picture_qa`, `polish_gate`, `music_gate`, `sfx_kit level`, `gate:episode`) + `youtube:package --dry-run` + privacy tests (`test_email_ratchet.py`, `test_no_private_network.py`). Inspect all warned frames.\n   - Push updated branch to PR #1390. Do NOT merge PR #1390, do NOT release J3023, do NOT put on Ben's watch board, and do NOT upload/schedule/arm T045.\n",
+      "ref": "J4288",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T13:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:06Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Replace monochrome/repeated 0:00-2:00 plates and closing inset/greyscale shots, add jaAIgi5WuSM/J4297 to manifest, render master_v04, pass all 6 gates on PR #1390",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest"
     }
   ],
   "focus": [
