@@ -404148,15 +404148,20 @@
           "at": "2026-12-01T23:25Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Step 2 verified: 3-way thumbnail-only T045 armed & saved on 7WOH8YGkPgU (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, INITIALIZED / Ineligible until 2026-12-16T18:00:00Z)"
+        },
+        {
+          "at": "2026-12-01T23:27Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Step 3 done: PR #1576 merged into main (T045 running on 7WOH8YGkPgU, 064 status.json updated, jobs/readbacks/J4359.json recorded); worktree cleaned"
         }
       ],
-      "remaining_action": "Update THUMB_LEDGER.json T045, 064 status.json, and J4359 readback via clean worktree PR",
+      "remaining_action": "Post J4359 completion report on studio thread and close job",
       "due": "2026-12-15T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T23:25Z",
+        "at": "2026-12-01T23:27Z",
         "by": "gemini",
         "plan": [
           "Verify video processing and thumbnail files",
@@ -404164,7 +404169,7 @@
           "Verify readback and merge ledger/status PR",
           "Report on studio thread and finish"
         ],
-        "note": "Step 2 verified: 3-way thumbnail-only T045 armed & saved on 7WOH8YGkPgU (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3,"
+        "note": "Step 3 done: PR #1576 merged into main (T045 running on 7WOH8YGkPgU, 064 status.json updated, jobs/readbacks/J4359.json "
       },
       "taskKeys": [
         "OWB:064"
