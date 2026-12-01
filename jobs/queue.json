@@ -1,5 +1,5 @@
 {
-  "next_id": 4288,
+  "next_id": 4289,
   "jobs": [
     {
       "id": "J0001",
@@ -397237,6 +397237,40 @@
       "kind": "review",
       "plain": "Run vidIQ busy-lane checks on unaired December Orbit long videos",
       "cloud_only": true
+    },
+    {
+      "id": "J4288",
+      "title": "OWB 064 (OWB-2026-12-E2 / J4274): pre-UAT 0:00-2:00 + final-40s moving-video & audio visual-purity gate",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED OWB-2026-12-E2 in J4274: mandatory £0 pre-UAT moving-video + audio visual-purity and matched-handoff gate on OWB 064 (`Every Planet Explained in 10 Minutes`) once `J3023` produces the assembled v02 master and BEFORE Ben's UAT watch (due Fri 11 Dec 18:00 London; air Wed 16 Dec 18:00 London).\n\nRequirements & guardrails:\n- INPUT GUARD: Check whether `J3023` has finished rendering the assembled OWB `064` v02 master cut on `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/`. If the v02 assembled master does not exist yet, do NOT fail or touch `J3023`; immediately place this job on a typed input wait (`python3 scripts/jobs.py wait <THIS_JOB_ID> --agent <you> --type input --check-at 2026-12-08T12:00:00Z --condition \"J3023 must produce assembled OWB 064 v02 master cut on NAS before E2 pre-UAT watch gate runs\" --git`) and stop.\n- Requires genuine demonstrated `audio_input,moving_video_input` capability (never claim watch/listen from stills, text, or measurements).\n- Does NOT release `J3023`'s holds, does NOT upload, schedule, arm `T045`, or spend cash/credits (£0).\n- Scope: exact assembled v02 master file for `064` on `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/` (record exact file path, bytes, duration, and SHA-256).\n- Watch and listen continuously to **`0:00–2:00`** and the **final `40 s`** and score PASS/FAIL on each E2 gate:\n  1. **Full-bleed 16:9 visual purity (`0:00–2:00`):** zero floating dark-edged starfield inset boxes and zero greyscale/monochrome archival stills.\n  2. **Zero early asset repeats (`0:00–2:00`):** no still, plate, or diagram repeated inside the opening two minutes.\n  3. **Matched closing handoff (final `40 s`):** explicit 10–15 s spoken bridge matched to an already-public OWB video/playlist (or an already-queued publish-day Studio link job before UAT sign-off).\n- Write the structured watch report to `jobs/reviews/<THIS_JOB_ID>/E2_PRE_UAT_WATCH_064.md` in a clean worktree and open a PR for Chief review.\n- On FAIL: list exact timestamps and required visual/handoff fixes so `J3023` resolves them before Ben watch. On PASS: confirm E2 visual-purity clearance alongside `J3023`'s standard gates before Ben watch.\n",
+      "ref": "J4274",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check J3023 v02 master cut on NAS (or set typed input wait), then run E2 watch gate before Ben UAT",
+      "due": "2026-12-11T12:00:00Z",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Watch OWB 064 opening 2 minutes and closing 40 seconds before Ben UAT"
     }
   ],
   "focus": [
