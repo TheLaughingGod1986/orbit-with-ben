@@ -393870,15 +393870,20 @@
           "at": "2026-12-01T03:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Starting J4252 read-only HOS live and scheduled listing check"
+        },
+        {
+          "at": "2026-12-01T03:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read rules and prior audits (J4090, J4190, J4221 PR #846, merged J4237 PR #847)"
         }
       ],
-      "remaining_action": "Inspect recent HOS listing audits, open PRs, and rules",
+      "remaining_action": "Pull live and scheduled HOS YouTube listings via Data API and channel:audit",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T03:01Z",
+        "at": "2026-12-01T03:02Z",
         "by": "gemini",
         "plan": [
           "Read recent HOS listing audits and rules",
@@ -393886,8 +393891,12 @@
           "Audit chapters, sources, end screens, and Related",
           "Write report/fix list PR and finish or park for Chief"
         ],
-        "note": "Starting J4252 read-only HOS live and scheduled listing check"
-      }
+        "note": "Read rules and prior audits (J4090, J4190, J4221 PR #846, merged J4237 PR #847)"
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009"
+      ]
     },
     {
       "id": "J4253",
