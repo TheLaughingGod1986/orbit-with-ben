@@ -404126,19 +404126,32 @@
           "at": "2026-12-01T23:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T23:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4359; inspecting video status, assets, and Studio arming script"
         }
       ],
-      "remaining_action": "OWB 064 (7WOH8YGkPgU): Arm Studio 3-way thumbnail-only Test & Compare T045 (J3719_v02 A/B/C)",
+      "remaining_action": "Verify 7WOH8YGkPgU processing status, thumbnail SHA-256 hashes, and Studio state",
       "due": "2026-12-15T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T23:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify video processing and thumbnail files",
+          "Arm T045 3-way thumbnail test in Studio",
+          "Verify readback and merge ledger/status PR",
+          "Report on studio thread and finish"
+        ],
+        "note": "Claimed J4359; inspecting video status, assets, and Studio arming script"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4360",
