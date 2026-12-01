@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4300 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 3 v02 (J4282 FIX): rebuild blue-green Short fixing frame-0 halo/haze, Shot 5 PIA01977, teach pill & UAT copy | J4282 |
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4305 | mini | claimed | macbook | 2026-12-01T18:26Z | 019 topic · for gemini · script · `gemini-argon` · WW2 film 019: topic, packaging lock and script for a new 6/6 topic |  |
-| J4306 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4306 | mini | claimed | claudecode | 2026-12-01T16:39Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
