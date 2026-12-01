@@ -359663,6 +359663,11 @@
           "at": "2026-12-01T04:23Z",
           "by": "relay",
           "what": "condition verification queued: J4254"
+        },
+        {
+          "at": "2026-12-01T04:28Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T10:30:00Z"
         }
       ],
       "remaining_action": "Waiting for evidence publication and the existing corrected-opening recheck",
@@ -359686,9 +359691,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-20261130 codex/J3871-20261130 at d2218033. Exact unchanged v04 rerun finished per latest Claude reopen; truthful v3 source SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s. Open/polish/music/VO/SFX PASS; check_all 009 ALL CHECKS PASS. PR820 evidence carried; publish as draft, preserve PR811 ancestry. Existing J4141/PR837 v05 repair needs current-main v3 rerun; do not duplicate render. J3816 held, J3872 dependent. Prior same-job automatic public-push rejection applies; no retry. No Short PASS/UAT/upload/spend.",
-        "check_at": "2026-12-01T05:23:48+00:00",
-        "recheck_task": "J4254"
+        "condition": "MET (J4254, Claude Code): publication done. codex/J3871-20261130 at d2218033 pushed; draft HOS PR #860 open, naming PR811 ancestry (811 -> 814 -> 820 -> 836) and supersession. Content unchanged: v04 sha 3e21b51f still picture FAIL (terminal-loop correspondence MAE 59.44 at 0.758333s); open/polish/music/VO/SFX PASS. Chief: reopen or close J3871 and decide on #860 (draft, unmerged). Next repair candidate stays J4141/PR837 v05; do not duplicate the render. No Short PASS/UAT/upload/spend.",
+        "check_at": "2026-12-01T10:30:00Z",
+        "last_recheck": "J4254",
+        "checked_at": "2026-12-01T04:28:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
