@@ -398426,16 +398426,21 @@
           "at": "2026-12-01T13:36Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Step 3 done: cuts_064_j4298_v03.json (134 cuts, 17 distinct colour stills in 0:00-2:04, zero reuse), r62 graphic v03 without inset box, Pluto 136/137 -> PIA19954/PIA19957, pool/shot list v03, credits. Render running in tmux J4298-render."
+        },
+        {
+          "at": "2026-12-01T13:46Z",
+          "by": "claudecode",
+          "what": "step 6 of 6 done: master_v04 448a30af on NAS; all 6 gates + package dry run + privacy tests PASS; pushed 32653496c4 to PR #1390"
         }
       ],
-      "remaining_action": "Render master v04 (tmux J4298-render), then gates and push",
+      "remaining_action": "Chief review of master v04 on PR #1390",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
       "progress": {
-        "step": 3,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-01T13:36Z",
+        "at": "2026-12-01T13:46Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree and map v03 cuts",
@@ -398445,7 +398450,7 @@
           "Run all 6 gates and package dry run",
           "Push to PR 1390 and park for Chief"
         ],
-        "note": "Step 3 done: cuts_064_j4298_v03.json (134 cuts, 17 distinct colour stills in 0:00-2:04, zero reuse), r62 graphic v03 wit"
+        "note": "master_v04 448a30af on NAS; all 6 gates + package dry run + privacy tests PASS; pushed 32653496c4 to PR #1390"
       },
       "taskKeys": [
         "OWB:064"
