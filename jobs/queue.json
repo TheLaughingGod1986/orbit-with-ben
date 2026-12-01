@@ -402784,9 +402784,14 @@
           "at": "2026-12-01T20:19Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-01T20:20Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: NAS master, NAS UAT, and iCloud UAT MP4 (08544a78...f411) and cover (f89c7c8e...bd1) SHA-256 all match"
         }
       ],
-      "remaining_action": "Verifying NAS/UAT SHA-256 and reviewing J4341/J4343 packaging patterns",
+      "remaining_action": "Uploading verified MP4 to private R2 watch store and checking 025 existing Shorts metadata",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "plain": "Package metadata, upload verified 025 E1 Mars Short v02 to watch store, and arm Ben's watch card for Fri 8 Jan",
@@ -402799,9 +402804,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-01T20:19Z",
+        "at": "2026-12-01T20:20Z",
         "by": "gemini",
         "plan": [
           "Verify NAS and UAT SHA-256",
@@ -402810,7 +402815,8 @@
           "Run lint and open text-only PR",
           "Set Ben watch card (awaits)",
           "Post report and finish"
-        ]
+        ],
+        "note": "NAS master, NAS UAT, and iCloud UAT MP4 (08544a78...f411) and cover (f89c7c8e...bd1) SHA-256 all match"
       },
       "taskKeys": [
         "OWB:025"
