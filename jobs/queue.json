@@ -1,5 +1,5 @@
 {
-  "next_id": 4286,
+  "next_id": 4287,
   "jobs": [
     {
       "id": "J0001",
@@ -397176,6 +397176,36 @@
       "due": "2026-12-12T18:00:00Z",
       "kind": "review",
       "plain": "Audit OWB Shorts supply runway and slot collisions for Dec 18 through Jan 31"
+    },
+    {
+      "id": "J4286",
+      "title": "OWB Dec experiments (J4274): register OWB-2026-12-E1, E2, E3 specs in tests/LEARNINGS (no private metrics)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED OWB-2026-12-E1, OWB-2026-12-E2 (with illustrated-style refinement), and OWB-2026-12-E3 operational specs in J4274 (Orbit With Ben 2026-11 monthly improvement review, J4269).\n\nPRIVACY HOLD (J1642/J0985, docs/MONTHLY_CHANNEL_REVIEW.md): Do NOT copy private November scorecard metrics or derived findings from `/Volumes/data/studio-live/scratch/J4269/` into public git files, PRs, or thread posts. Record operational rules, scope, targets, review dates, stop conditions, and private-report baseline pointers only.\n\nScope (clean OWB worktree, PR for Chief merge, £0 spend, zero live-video/schedule/test/spend changes):\n1. Preserve all locked tests and active rules untouched: do NOT modify `LEARNINGS.md` rows 16, 17 (already dropped in d6f607479c), 26 (7 Dec readout), 31, 34, 35, 37, 38, 39, or 40; do NOT alter `J4276` (non-gemini Chief review of J4089 PR #1512 for Rules 16/31/40); preserve all locked December format tests (`J01`, Sleep, `064`), running `THUMB_LEDGER` tests, `Test A` (9 Dec & early Jan readouts), and `OWB-2026-11-E1` (3 Dec readout).\n2. Register **`OWB-2026-12-E1`** in `05_Analytics/tests/SHORTS_TESTS.md` and add an additive test row in `05_Analytics/LEARNINGS.md`:\n   - Scope: next 4 **unbuilt** post-Dec 21 OWB Shorts ONLY (zero rework on scheduled Dec 2–21 Shorts or Ben-approved cuts such as `J3964` / `J4102`).\n   - Exact change (pre-render + QA gate): (1) Frame 0 is native real-camera/telescope/spacecraft moving footage (zero still push, zero composite-on-still, zero 3D CGI render at `0.0 s`); (2) word-timestamp JSON confirms subject noun + concrete physical surprise completed `<=1.20 s` (`onset <=0.12 s`); (3) zero `>0.35 s` VO silence in `0–6 s`; (4) Cut 1 `<=2.6 s` to a distinct visual scene, authorised 4-Short test duration `16.0–19.0 s` (matching Ben's 19 Nov duration gate), loop tail `<=1.0 s`, zero spoken CTA.\n   - Baseline pointer: private `J4269` report (`/Volumes/data/studio-live/scratch/J4269/OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`).\n   - Success targets (`>=48h` Studio + 7d settled YTA per Short; `<100`v descriptive only): cohort median stayed-to-watch `>=50.0%`, `>=1/4` clearing `>=60.0%` stayed, median APV `>=75.0%`, sub yield `>=1.0/1k`.\n   - Review date: `2027-01-10`. Stop condition: pause/re-diagnose immediately if 2 consecutive fully compliant `>=100`v Shorts score `<35%` stayed or `<65%` APV.\n3. Register **`OWB-2026-12-E2`** in `05_Analytics/tests/FORMAT_TESTS_READOUT_2026-12.md` (brief additive section) and `05_Analytics/LEARNINGS.md`:\n   - Scope: pre-UAT moving-video + audio watch gate (`0:00–2:00` and final `40 s`) on unrendered longs `064` (before Ben's watch) and the `10 Jan 2027` style-test long ONLY; zero rework on approved/scheduled longs (`031`, `029`, `J01`, `033`, Sleep, `034`).\n   - Exact change: requires demonstrated `audio_input,moving_video_input` capability; blocks UAT handoff on (a) floating dark-edged starfield inset boxes or greyscale/monochrome archival stills in `0:00–2:00` (explicitly preserving the approved full-bleed July illustrated art style on the `10 Jan 2027` film), (b) repeated still/diagram assets within `0:00–2:00`, or (c) an unmatched closing spoken handoff lacking a public target video/playlist or queued publish-day Studio link job.\n   - Targets (unsuppressed YTA curves `>=20`v): `0:30` retention `>=50%` AND 7d APV `>=25%` (balanced with CTR). Review dates: `2026-12-30` (`064`) and `2027-01-24` (`10 Jan` long). Stop/revise if 2 compliant `>=50`v longs fall `<40%` at `0:30` or `<18%` APV.\n4. Register **`OWB-2026-12-E3`** operational note in `05_Analytics/tests/FORMAT_TESTS_READOUT_2026-12.md` and `05_Analytics/LEARNINGS.md`:\n   - Operationalises Ben's 30 Nov 7d/48h busy-lane check on unaired December longs + Rule 37 weekly search research (`J3231` / `J3222`) + clean `22/26/30 Dec` readouts without touching running `THUMB_LEDGER` tests.\n   - Targets: `>=1/3` Dec format test meets Rule 34 keep bar (`>=500` 14d views, `>=1,300` impressions, `>=2.5%` w-CTR); first 2 Jan search-led longs achieve median 14d impressions `>=500`, w-CTR `>=3.0%`, APV `>=20%`. Review dates `2026-12-30` and `2027-01-24` / `2027-02-14`; stop condition follows the locked hard branch in `FORMAT_TESTS_READOUT_2026-12.md`.\n5. Run repo sanity tests (`python3 -m unittest tests/test_email_ratchet.py tests/test_no_private_network.py` and any applicable docs/board checks) and open a clean PR for Chief merge.\n",
+      "ref": "J4274",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Open clean PR registering OWB-2026-12-E1, E2, and E3 operational specs with no private metrics",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "review",
+      "plain": "Log approved December OWB experiment rules (E1, E2, E3) in tests and LEARNINGS"
     }
   ],
   "focus": [
