@@ -399963,15 +399963,20 @@
           "at": "2026-12-01T16:11Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Dry build passed all 7 gates; inspected full-res frames at 3.0s, 3.5s, 4.0s, 6.3s, 7.5s, 15.3s, 16.5s, 17.5s, 22.9s, review_10shots, open_sheet, frame0/cover previews, and picture_qa_review"
+        },
+        {
+          "at": "2026-12-01T16:16Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Verified NAS export 032_short_flying_28x_v04.mp4 (SHA-256 9d846d21e3bc...) and all 7 machine gates PASS; v03 untouched"
         }
       ],
-      "remaining_action": "Running final v04 export and SHA-256 verified copy to NAS (keeping v03 untouched)",
+      "remaining_action": "Committing _assemble_032_short3_flying_28x_v04.py on PR branch, posting thread report, and parking for Chief Short PASS",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-01T16:11Z",
+        "at": "2026-12-01T16:16Z",
         "by": "gemini",
         "plan": [
           "Inspect v03 script & candidate media",
@@ -399981,7 +399986,7 @@
           "Copy v04 exports to NAS",
           "Commit PR, post report & park for Chief"
         ],
-        "note": "Dry build passed all 7 gates; inspected full-res frames at 3.0s, 3.5s, 4.0s, 6.3s, 7.5s, 15.3s, 16.5s, 17.5s, 22.9s, rev"
+        "note": "Verified NAS export 032_short_flying_28x_v04.mp4 (SHA-256 9d846d21e3bc...) and all 7 machine gates PASS; v03 untouched"
       },
       "taskKeys": [
         "OWB:032"
