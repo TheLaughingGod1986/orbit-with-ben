@@ -390308,9 +390308,14 @@
           "at": "2026-12-01T01:20Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Batch 9 evidence committed and pushed on gemini/j4215-batch9 (PR743 e1970dcd 5/5 CI green, 0 conflicting PRs across 33 ordinary open PRs; check_all PASS, 5/5 private-network OK, channel_check PASS)"
+        },
+        {
+          "at": "2026-12-01T01:22Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Merged Batch 9 evidence PR858 (684e90df): reconciled PR743 (e1970dcd, 5/5 CI green, 5 search-led doc edits only, no self-merge); 33 ordinary open PRs + PR180 remain with 0 CONFLICTING PRs"
         }
       ],
-      "remaining_action": "Waiting for Batch 9 evidence PR CI, rechecking Chief relay, merging evidence PR, and setting dependency wait for Claude return (07:50Z)",
+      "remaining_action": "Waiting for non-producer Chief (Claude return 07:50Z), capable audio/video QA (PR837/842/832), and 30 Nov vidIQ topic qualification",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390318,9 +390323,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-01T01:20Z",
+        "at": "2026-12-01T01:22Z",
         "by": "gemini",
         "plan": [
           "Refresh live PR inventory & inspect PR743 and topic PRs",
@@ -390329,7 +390334,7 @@
           "Pin updated heads, run checks & publish Batch 9 evidence",
           "Hand off cleanly for non-producer Chief resolution"
         ],
-        "note": "Batch 9 evidence committed and pushed on gemini/j4215-batch9 (PR743 e1970dcd 5/5 CI green, 0 conflicting PRs across 33 o"
+        "note": "Merged Batch 9 evidence PR858 (684e90df): reconciled PR743 (e1970dcd, 5/5 CI green, 5 search-led doc edits only, no self"
       },
       "rerouted_from": {
         "needs": "mini",
