@@ -394469,6 +394469,11 @@
           "at": "2026-12-01T05:28Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Package drafted (title, description with sources and the made-with line, tags, social, en-GB captions, manifest); lint:package exit 0; check_all ALL PASS; youtube:package dry run resolved (private, no schedule)"
+        },
+        {
+          "at": "2026-12-01T05:29Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the HOS 009 Newton apple Short v06 (17 s), Did an Apple Fall on Newton's Head?, before it is uploaded (by 2026-12-03 18:00 London)"
         }
       ],
       "remaining_action": "Commit and open the text-only PR, then copy the master to HOS UAT and set awaits",
@@ -394498,7 +394503,17 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the HOS 009 Newton apple Short v06 (17 s), Did an Apple Fall on Newton's Head?, before it is uploaded",
+        "file": "HOS UAT/009_The-Falling-Moon-Gravity/10_Shorts/hos_009_s03_apple_head_v06.mp4",
+        "version": "v06",
+        "due": "2026-12-03T18:00Z",
+        "ifNot": "This Short is not uploaded or scheduled until you approve it; the HOS 009 long must be public first",
+        "title": "Did an Apple Fall on Newton's Head?",
+        "number": "009 Short C",
+        "type": "short"
+      }
     },
     {
       "id": "J4258",
