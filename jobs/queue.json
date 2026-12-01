@@ -400213,14 +400213,19 @@
           "at": "2026-12-01T16:16Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed. LISTEN.md (J4318) is CLEAN, no join to fix. Real-camera candidates found in the 025 NASA pool archive (2026-11-05): Perseverance descent/touchdown onboard video, Curiosity arm-at-sunset GIF PIA26673, billion-pixel pan."
+        },
+        {
+          "at": "2026-12-01T16:19Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Step 1 done (branch claudecode/j4319-mars-e1-preassembly, jobs/reviews/J4319/PRE_ASSEMBLY.md): LISTEN CLEAN; master sha matches; whisper 47/47 words (words.json says 'tire', captions must say 'tyre'); words.json only on unmerged J4318 branch; frame 0 = Curiosity billion-pixel pan JPL-20200303-MSLf-0001 src 9.0-11.5 s (0-8.5 s has burned-in titles), NASA/JPL-Caltech/MSSS, mute audio, no NASA logo."
         }
       ],
-      "remaining_action": "Checking the real-camera Mars frame-0 clip, its licence, and that words.json matches the join VO",
+      "remaining_action": "Copy the 033 short2 assembler onto the join VO and the Mars shot plan",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T16:16Z",
+        "at": "2026-12-01T16:19Z",
         "by": "claudecode",
         "plan": [
           "Frame-0 clip, licence, words.json check",
@@ -400228,7 +400233,7 @@
           "Render + gates (last 10 Shorts)",
           "Pack, NAS copy, park for Chief"
         ],
-        "note": "Claimed. LISTEN.md (J4318) is CLEAN, no join to fix. Real-camera candidates found in the 025 NASA pool archive (2026-11-"
+        "note": "Step 1 done (branch claudecode/j4319-mars-e1-preassembly, jobs/reviews/J4319/PRE_ASSEMBLY.md): LISTEN CLEAN; master sha "
       },
       "taskKeys": [
         "OWB:025"
