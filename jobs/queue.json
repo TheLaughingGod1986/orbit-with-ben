@@ -398607,9 +398607,14 @@
           "at": "2026-12-01T20:31Z",
           "by": "macbook",
           "what": "blocked: Prerequisites 1a/1b/1c unmet (064 on Ben UAT watch J3023, not yet uploaded in UPLOADS.json, and 034 jaAIgi5WuSM private until 2026-12-13T18:00:00Z); setting typed public wait"
+        },
+        {
+          "at": "2026-12-01T20:31Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-13T18:15:00Z"
         }
       ],
-      "remaining_action": "Prerequisites 1a/1b/1c unmet; releasing 064 upload claim and recording typed wait",
+      "remaining_action": "Once OWB 064 has a YouTube video ID in UPLOADS.json and jaAIgi5WuSM is Public, set Subscribe + jaAIgi5WuSM end screen on 064's final 20 s via CDP 9223 and verify live",
       "due": "2026-12-16T18:30:00Z",
       "kind": "studio",
       "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload",
@@ -398624,9 +398629,9 @@
         ]
       },
       "hold": {
-        "type": "input",
-        "condition": "Prerequisites 1a/1b/1c unmet (064 on Ben UAT watch J3023, not yet uploaded in UPLOADS.json, and 034 jaAIgi5WuSM private until 2026-12-13T18:00:00Z); setting typed public wait",
-        "check_at": "2026-12-02T02:31:15+00:00"
+        "type": "public",
+        "condition": "All three J4297 prerequisites unmet at 2026-12-01T20:31Z: (a) OWB 064 master_v05 (3dfe517d52fe) is awaiting Ben's UAT watch on J3023 (card OWB:064, due 2026-12-11T18:00Z); (b) OWB 064 is not yet uploaded Private/scheduled for Wed 16 Dec 2026 18:00 London and has no YouTube video ID in UPLOADS.json; (c) OWB 034 (jaAIgi5WuSM) is privacy=private, publishAt=2026-12-13T18:00:00Z in 05_Analytics/owb/snapshots/2026-12-01.json. Reopen once OWB 064 is uploaded/recorded in UPLOADS.json after Ben UAT and jaAIgi5WuSM is confirmed Public on YouTube.",
+        "check_at": "2026-12-13T18:15:00Z"
       }
     },
     {
