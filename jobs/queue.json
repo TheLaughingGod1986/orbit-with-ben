@@ -348093,6 +348093,11 @@
           "at": "2026-12-01T10:04Z",
           "by": "relay",
           "what": "condition verification queued: J4280"
+        },
+        {
+          "at": "2026-12-01T10:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T18:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -348121,12 +348126,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief UAT review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 30 Nov ~19:45Z by claudecode (J4232): PR #832 OPEN, 0 reviews, 0 comments (0 inline), last updated 29 Nov 14:49Z; no Codex/Chief desk #694 reply on film 013 since Gemini 7257618667; J4215 PR-disposition inventory lists #832 (head 49ce5a6) with no disposition yet; no marks on main. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
-        "check_at": "2026-12-01T11:04:52+00:00",
-        "last_recheck": "J4232",
-        "checked_at": "2026-11-30T18:04:22+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4280"
+        "condition": "Chief UAT/motion review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 1 Dec ~10:15Z by claudecode (J4280): PR #832 OPEN, head 49ce5a6, 0 reviews; only comment is gemini J4215 Batch 7 disposition (1 Dec 00:12Z) RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW (gemini authored, no moving_video_input); no desk #694 Chief ruling on film 013; no marks on main (e3e6fd92). Elected Chief Claude is UP since 07:52Z and is the reviewer. Both t3 mp4s + receipts present on NAS archive_v01_retake2. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
+        "check_at": "2026-12-01T18:00:00Z",
+        "last_recheck": "J4280",
+        "checked_at": "2026-12-01T10:07:09+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
