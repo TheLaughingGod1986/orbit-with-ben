@@ -401,11 +401,12 @@ def of_path(path) -> str:
 
 
 def analytics_dir(slug: str) -> pathlib.Path:
-    """Where the channel's numbers are kept: the daily snapshots, the Studio reads, the first-day checks. While one
-    channel's content lives in the studio's root, every channel's numbers are a folder each beside the board there.
-    With no home channel each channel keeps its own, in its checkout (where that would be when it is not on this
-    machine)."""
+    """Shared destination for snapshot writers, Studio reads and first-day checks. In the resident layout, OWB
+    and HOS live under 05_Analytics/<slug>; WW2 lives under channels/ww2/05_Analytics. With no home channel, each
+    channel keeps its own 05_Analytics/<slug> in its checkout (or where that checkout would be)."""
     own = get(slug)["slug"]
+    if home() and own == "ww2":
+        return DIR / own / "05_Analytics"
     return (ROOT if home() else checkout(own) or repo_path(own)) / "05_Analytics" / own
 
 
