@@ -398785,9 +398785,14 @@
           "at": "2026-12-01T19:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:17Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Watch/listen 0:00-2:00 + final 40s of master_v05 (3dfe517d52fe, PR #1390 af94aaae2e), verify 6 gates & manifest (E2_REWATCH_064_v05.md), park for non-gemini Chief PASS",
+      "remaining_action": "Reading J4298 ruling, PR #1390, OWB RULES.md, and verifying NAS master files",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -398805,12 +398810,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T19:16Z",
+        "of": 5,
+        "at": "2026-12-01T19:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4298 ruling, PR #1390 & NAS master_v05",
+          "Probe moving_video & audio capability",
+          "Watch & listen 0:00-2:00 & final 40s (E2 Gates 1-3)",
+          "Verify 6 machine gates, dry-run, credits, VO, trailer, T045 & tests",
+          "Write E2 report PR, park for non-gemini Chief & post"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4300",
