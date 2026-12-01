@@ -87,6 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4281 | mini | blocked | claudecode | – | 015 thumbs · thumb · WW2 015 Higgins Boat (December tentpole): three scored thumbnail concepts and a strict first-30-seconds check |  |
 | J4282 | mini | claimed | claudecode | 2026-12-01T13:36Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4284 | mini | open | – | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
+| J4285 | mini | open | – | – | review · OWB URG-OWB-NOV-2a (J4274): read-only Shorts supply runway & slot-collision audit (Dec 18 – Jan 31) | J4274 |
 
 Recently finished:
 

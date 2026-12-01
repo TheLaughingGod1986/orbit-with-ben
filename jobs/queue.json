@@ -1,5 +1,5 @@
 {
-  "next_id": 4285,
+  "next_id": 4286,
   "jobs": [
     {
       "id": "J0001",
@@ -397146,6 +397146,36 @@
       "kind": "review",
       "plain": "Reconcile settled Nov 1-30 OWB YouTube Analytics on Mini into private NAS report",
       "mini_only": true
+    },
+    {
+      "id": "J4285",
+      "title": "OWB URG-OWB-NOV-2a (J4274): read-only Shorts supply runway & slot-collision audit (Dec 18 – Jan 31)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) APPROVED URG-OWB-NOV-2a in J4274 (Orbit With Ben 2026-11 monthly improvement review, J4269, Rule 34 item 5).\n\nScope (read-only operational inventory, £0 spend, zero YouTube writes, zero uploads, zero schedule moves, do NOT release any other job's holds):\n1. Inventory all currently scheduled OWB Shorts (`00_Brand/Channel-Setup/social/UPLOADS.json`, `05_Analytics/owb/UPCOMING_SHORTS_GATE.md`), all blocked/queued Short upload jobs (`J2895`, `J2896`, `J3065`, `J3066`, `J3964`, `J4102`, plus any others in `jobs/queue.json`), and all in-flight Short builds (`J4005`, `J4282`, and ready approved cuts on NAS/board) across `2026-12-18` through `2027-01-31`.\n2. Map every scheduled and planned Short against OWB's 4-Shorts-per-week cadence (1 Short/day max, never before its parent long is public, Rule 35 same-subject spacing).\n3. Explicitly list every slot collision among blocked upload jobs (e.g., overlapping 18/19/21/23 Dec planned slots) and identify the exact date on which ready approved cuts run out if supply falls short of `2027-01-31` or the `2026-12-30` / `2027-01-24` format readouts (Rule 34 item 5: prepare the one-line warning date for Ben if short).\n4. Write a clean operational runway report (zero private J4269 analytics metrics) to `jobs/reviews/<THIS_JOB_ID>/SHORTS_RUNWAY_DEC18_JAN31.md` in a clean worktree and open a PR for Chief review.\n\nCoordination notes (do not duplicate):\n- `T3cBBss1F60` (032 Titan) -> `oASsmqZfWU4` (033 Uranus) 9 Dec end-screen wiring is ALREADY covered and authorised in `J4000` (preserve `J4000`'s hold).\n- Manual `en-GB` `.srt` backfill on live November videos (`Js6EQJ8qDi8`, `93JL_IK57EM`) is DEFERRED per J4274 (enforce `en-GB` `.srt` on all new upload packages).\n",
+      "ref": "J4274",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T11:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inventory scheduled, blocked, and ready OWB Shorts through 31 Jan and flag any run-out date",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "review",
+      "plain": "Audit OWB Shorts supply runway and slot collisions for Dec 18 through Jan 31"
     }
   ],
   "focus": [
