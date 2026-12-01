@@ -401937,15 +401937,20 @@
           "at": "2026-12-01T19:54Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Confirmed J4324 KEEP/Short PASS (PR #1544 & #1554 already merged on main; OWB:ASK:J4324 live on board UAT with play=302)"
+        },
+        {
+          "at": "2026-12-01T19:55Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Copied exact verified v02 MP4 (302edfac...) and cover (04318fa1...) to iCloud OWB UAT/027_e1_shorts/ matching NAS UAT and live OWB:ASK:J4324 board watch card"
         }
       ],
-      "remaining_action": "Copy exact verified v02 MP4 + cover to iCloud OWB UAT/027_e1_shorts and verify SHA-256",
+      "remaining_action": "Post studio thread report and close J4334 done",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T19:54Z",
+        "at": "2026-12-01T19:55Z",
         "by": "gemini",
         "plan": [
           "Verify SHA & re-run 7 gates",
@@ -401954,7 +401959,7 @@
           "Stage UAT copy & watch queue",
           "Post report & close J4334"
         ],
-        "note": "Confirmed J4324 KEEP/Short PASS (PR #1544 & #1554 already merged on main; OWB:ASK:J4324 live on board UAT with play=302)"
+        "note": "Copied exact verified v02 MP4 (302edfac...) and cover (04318fa1...) to iCloud OWB UAT/027_e1_shorts/ matching NAS UAT an"
       },
       "taskKeys": [
         "OWB:027"
