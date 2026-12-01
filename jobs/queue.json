@@ -394464,9 +394464,14 @@
           "at": "2026-12-01T05:26Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: NAS v06 SHA-256 360e8e7f...1c44 matches the brief; title 'Did an Apple Fall on Newton's Head?' is an exact YouTube autocomplete hit"
+        },
+        {
+          "at": "2026-12-01T05:28Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Package drafted (title, description with sources and the made-with line, tags, social, en-GB captions, manifest); lint:package exit 0; check_all ALL PASS; youtube:package dry run resolved (private, no schedule)"
         }
       ],
-      "remaining_action": "Draft the Test B package (title, description, tags, social, manifest)",
+      "remaining_action": "Commit and open the text-only PR, then copy the master to HOS UAT and set awaits",
       "kind": "listing",
       "plain": "Prepare title, package, and watch copy for Ben to review the Newton apple Short",
       "rerouted_from": {
@@ -394478,9 +394483,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T05:26Z",
+        "at": "2026-12-01T05:28Z",
         "by": "claudecode",
         "plan": [
           "Verify v06 SHA on NAS",
@@ -394489,7 +394494,7 @@
           "Copy to UAT + awaits",
           "Report"
         ],
-        "note": "NAS v06 SHA-256 360e8e7f...1c44 matches the brief; title 'Did an Apple Fall on Newton's Head?' is an exact YouTube autoc"
+        "note": "Package drafted (title, description with sources and the made-with line, tags, social, en-GB captions, manifest); lint:p"
       },
       "taskKeys": [
         "HOS:009"
