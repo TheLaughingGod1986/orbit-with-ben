@@ -402058,13 +402058,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-01T19:49Z",
-      "eta": "2026-12-01T20:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-01T19:44Z",
-      "result": "",
+      "result": "FIX (DO NOT PASS) on OWB 028 Short lift_headlights_14kms v01 (sha ad398f41...; PR #1552 left unmerged). Direct audio_input PASS (-14.29 LUFS, clean joins + loop seam); direct moving_video_input + 12 full-res frames caught 6 defects (F1 cropped 'Gl'/irrelevant '60% Sun's mass' 15.81-19.02s, F2 blurred r05 'Our night sky' collision 11.5-12.48s & gblur=2 graphics, F3 Teach card crosses 5.936s cut & duplicates caption, F4 Gaia oval dark bands & motion 8.36<10, F5 uncredited ESO + headlights visual mismatch, F6 missing pack stems & custom cover). Review PR #1557 opened; v02 rebuild queued back to claudecode as J4344. £0; nothing uploaded or staged.",
       "history": [
         {
           "at": "2026-12-01T19:44Z",
@@ -402090,6 +402090,11 @@
           "at": "2026-12-01T19:57Z",
           "by": "macbook",
           "what": "step 3 of 5 done: Re-ran unmodified gates & completed direct audio+video+frame inspection: clear FIX verdict"
+        },
+        {
+          "at": "2026-12-01T20:03Z",
+          "by": "macbook",
+          "what": "done: FIX (DO NOT PASS) on OWB 028 Short lift_headlights_14kms v01 (sha ad398f41...; PR #1552 left unmerged). Direct audio_input PASS (-14.29 LUFS, clean joins + loop seam); direct moving_video_input + 12 full-res frames caught 6 defects (F1 cropped 'Gl'/irrelevant '60% Sun's mass' 15.81-19.02s, F2 blurred r05 'Our night sky' collision 11.5-12.48s & gblur=2 graphics, F3 Teach card crosses 5.936s cut & duplicates caption, F4 Gaia oval dark bands & motion 8.36<10, F5 uncredited ESO + headlights visual mismatch, F6 missing pack stems & custom cover). Review PR #1557 opened; v02 rebuild queued back to claudecode as J4344. £0; nothing uploaded or staged."
         }
       ],
       "remaining_action": "Write J4336 QA review & open PR on macbook/J4336",
