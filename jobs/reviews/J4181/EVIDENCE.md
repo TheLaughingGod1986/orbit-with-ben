@@ -1,0 +1,18 @@
+# J4181: Field Order History Channel Audience Read (`2026-11-30`)
+
+Gemini covering (worker; Codex is Chief for Field Order History). Read-only, £0.
+
+- **Channel verification:** First inspected configured CDP port `9224` (existing tab `74FECFA13977943574DFB62C5E2B7C00`), which is signed into `UC_esArsDKd3GJvOkeO0DUog` (left untouched). Reused the existing YouTube Studio tab `E0DC33404240E17D12E265B4274271F8` on CDP port `9222` via direct page-target CDP WebSocket (zero new tabs created), which was already signed into `UCu94mInMFosxu3W0H6jlI6Q`. Verified `ytcfg.get('CHANNEL_ID') === 'UCu94mInMFosxu3W0H6jlI6Q'` and sidebar channel label `Field Order History` on every visited page, then restored the tab to `https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q`. No account switch, sign-in, settings save, test creation, or public change occurred.
+- **Earn (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/monetization`):**
+  - `Showing data as of: 24 Nov 2026`
+  - **`2 qualified watch hours`** (`last 365 days`, toward `3,000` / `4,000` milestones) — recorded as `eligibleWatchHours: 2` (`eligibleWatchHoursReadAt: 2026-11-30T06:58:30Z`), kept separate from the API watch-hour estimate.
+  - Also displayed on Earn: `2 subscribers`, `3 video uploads` (`last 90 days`), `0 qualified Shorts views` (`last 90 days`).
+- **Audience (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_audience`):**
+  - Period: `Last 28 days` (`1 Nov 2026` – `28 Nov 2026`). Monthly audience: `497`, Subscribers: `+2`, New viewers `100.0%` / Casual `0.0%` / Regular `0.0%`.
+  - **`When your viewers are on YouTube`:** `Your local time (GMT+00:00) • Last 28 days` → **`Not enough data`**. No weekday/hour/activity cells available; `whenViewersTimezone` retained as `GMT+00:00` and `missing.whenViewers` recorded without inventing values.
+  - **Demographics (`Views • Last 28 days`):** Now populated on Studio Audience — Top geographies: United Kingdom `28.6%`, United States `13.4%`, Canada `4.7%`, Germany `3.3%`, Netherlands `3.3%`; Age: 13–17 `0.0%`, 18–24 `7.5%`, 25–34 `17.5%`, 35–44 `14.3%`, 45–54 `10.9%`, 55–64 `19.6%`, 65+ `30.1%`; Gender: Female `0.0%`, Male `100.0%`, User specified `0.0%`. (`Subscribers with notifications`, `Watch time from subscribers`, `Videos growing your audience`, `Channels that your audience watches`, and `What your audience watches` remain `Not enough data`.)
+- **Public-film Test & Compare check (`Details` + `Reach` tabs on all 3 public longs):**
+  - `ek9F61FVYqY` (*Mulberry Harbours: D-Day's Floating Ports*): Reach A/B test card shows `Watch time share • Running` (`33 views since test start`, 3 variants), with no watch-time share percentages or winner reported yet.
+  - `qfc6EBStOfo` (*Battle of the Atlantic: The Month U-Boats Lost*): Single uploaded thumbnail on Details and no A/B test card on Reach (no active Test & Compare or results).
+  - `RqYjADxvJy8` (*B-29: Why It Cost More Than the Atomic Bomb*): Details shows `Thumbnail ... Running`; Reach A/B test card shows `Watch time share • Running` (3 variants, 11 impressions / 0 views since published), with no watch-time share percentages or winner reported yet.
+- **Import & verification:** Imported `jobs/reviews/J4181/studio_read_2026-11-30.json` using `07_Content-Ops/scripts/field-order-studio-import.ts` in a clean worktree branched from `origin/main`, preserving existing `channelTotals` (`channelTotalsReadAt: 2026-11-29T06:46:34Z`) and both existing 48h film windows (`ek9F61FVYqY`, `qfc6EBStOfo`), and rebuilding `channels/ww2/05_Analytics/studio_read.json`, `channels/ww2/05_Analytics/board.json`, and `channels/ww2/05_Analytics/READS.md`.

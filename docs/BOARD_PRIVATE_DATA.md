@@ -52,23 +52,24 @@ How the cost is kept down:
   is not kept, so invented commits cannot spend the token's allowance.
 - GitHub sees at most about 320 reads an hour from one running copy of the function. A token is allowed 5,000 an hour.
 
-**The free plan of the host.** The worst case above is far below what I understand the host's free plan to include
-(about a million function requests and 100 GB of data a month). I could not read the plan's current figures in the
-session that wrote this, so check the project's Usage page in Vercel after the first week on the private repo and
-compare it with the table. The likely case is under one per cent of either figure.
+**The free plan of the host.** The board is on Cloudflare Pages' free plan, not Vercel (that project is retired and
+blocked). Its function requests count against Cloudflare's free Workers allowance, which is daily, not monthly. Check
+the current figure and the `studio-kanban` usage in the Cloudflare dashboard (Workers & Pages) after the first week on
+the private repo, and compare them with the table. One person's board should stay far below it.
 
 ## Ben's step at the move
 
 The server's token (`BOARD_GH_TOKEN`) can only comment today. Reading a private repo needs read access to its files.
-Do this once, when the `studio` repo exists. Never paste the token anywhere but Vercel's own field.
+Do this once, when the `studio` repo exists. Never paste the token anywhere but Cloudflare's own secret field.
 
 1. GitHub: Settings, Developer settings, Personal access tokens, Fine-grained tokens. Open the board's token.
 2. **Repository access:** add the `studio` repo to the selected repositories.
 3. **Repository permissions:** set **Contents** to **Read-only**. Metadata is set to Read-only with it. Leave
    **Issues** on Read and write: the board posts your ticks with it.
-4. Save. If GitHub shows a new token value, put it in Vercel: project `studio-kanban`, Settings, Environment
-   Variables, `BOARD_GH_TOKEN`.
-5. In the same place add `BOARD_DATA_REPO` with the value `TheLaughingGod1986/studio`, then redeploy.
+4. Save. If GitHub shows a new token value, put it in Cloudflare: Workers & Pages, project `studio-kanban`,
+   Settings, Variables and Secrets (Production), secret `BOARD_GH_TOKEN`.
+5. Nothing else is Ben's. The Chief changes `BOARD_DATA_REPO` to `TheLaughingGod1986/studio` in
+   `05_Analytics/kanban/board_site/wrangler.jsonc` and redeploys (`docs/STUDIO_MOVE.md`).
 
 If the token turns out to be the older "classic" kind, replace it with a fine-grained one set up as above. A classic
 token can only read a private repo with the `repo` scope, which also lets it write to every repo you own.
