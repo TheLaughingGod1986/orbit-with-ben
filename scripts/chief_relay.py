@@ -847,7 +847,7 @@ def stale_dispatch_delegate(at, job, data, available):
     return agent
 
 
-def idle_reason(rows, at):
+def idle_reason(rows, at, air_gaps=None):
     chief = [j for j in rows if j.get("status") in ("open", "blocked")
              and (workflow.role_job(j) or workflow.is_review(j))]
     parts = []
@@ -859,6 +859,10 @@ def idle_reason(rows, at):
         count = sum(j.get("status") in ("open", "blocked") and (j.get("hold") or {}).get("type") == kind for j in rows)
         if count:
             parts.append(f"{count} waiting on {label}")
+    # J4241: films airing within 14 days whose next stage has no live job (written by check_air_gaps each tick)
+    gaps = (read_json(d("air-gaps.json")) or {}).get("gaps", []) if air_gaps is None else air_gaps
+    if gaps:
+        parts.append(f"{len(gaps)} film{'s' if len(gaps) != 1 else ''} with no next job")
     return "Idle: " + (", ".join(parts) or "no eligible work; see queue holds and worker availability")
 
 
@@ -2126,6 +2130,27 @@ def check_idle_alarm(at):
         write_json(path, spell)
 
 
+def check_air_gaps(at, post=None) -> list:
+    """J4241 (Ben, 30 Nov 2026): every channel film with an air date in the next 14 days whose next stage has no open,
+    claimed or blocked job (a stage marked doing by a down agent counts as none). One thread line per new gap; the
+    count goes in the heartbeat's idle note. Never queues production."""
+    post = post or notify
+    path = d("air-gaps.json")
+    state = read_json(path) or {}
+    data = read_json(STUDIO / "jobs" / "queue.json") or {}
+    gaps = handoffs.air_gaps(data, handoffs.channel_records(HOME), at, workers_up(at))
+    posted = {k: v for k, v in (state.get("posted") or {}).items() if any(g["signature"] == k for g in gaps)}
+    new = [g for g in gaps if g["signature"] not in posted]
+    if new:
+        msg = ("Chief relay: " + str(len(new)) + " film" + ("s" if len(new) != 1 else "") + " airing within 14 days with no next job: "
+               + "; ".join(handoffs.describe_gap(g) for g in new) + ". Not queued by the relay: the Chief queues the next stage.")
+        if post(msg):
+            posted.update({g["signature"]: iso(at) for g in new})
+            log(msg)
+    write_json(path, {"checked": iso(at), "gaps": gaps, "posted": posted})
+    return gaps
+
+
 def reroute_work(at: dt.datetime) -> list:
     """Walk the fallback chains (routing.CHAINS; Ben, 11 Oct 23:40 and 23:47). If Claude is out of usage, each waiting
     Claude job goes to the next worker up in its chain (Cursor on the Claude model, then Gemini, then Codex). A job
@@ -2577,6 +2602,10 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             log("guest chain: " + " | ".join(f"{a}={'UP' if up else 'down'} ({why})" for a, up, why in guest_rows)
                 + f" chief={guest_who}")
         check_idle_alarm(at)
+        try:
+            check_air_gaps(at)
+        except Exception as e:  # noqa: BLE001  a film check never stops dispatch
+            log(f"air-date check failed: {e.__class__.__name__}: {e}")
         up = workers_up(at)
         worker_only = False
         if who is None:
