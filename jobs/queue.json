@@ -399846,9 +399846,14 @@
           "at": "2026-12-01T15:49Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T15:53Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Inspecting baseline reports and checking available read-only sources (Studio CDP 9222, snapshots, public YouTube)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -399860,12 +399865,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T15:49Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-01T15:53Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check baseline and tools",
+          "Read live and scheduled metadata",
+          "Inspect HOS Studio (CDP 9222) read-only",
+          "Write audit report and run checks",
+          "Open PR and report"
+        ]
       }
     }
   ],
