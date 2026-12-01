@@ -7,7 +7,7 @@ assert(source.includes(hook), 'studio_app.js keeps its test hook');
 const context = {Date, Intl, URLSearchParams, console, location: {hash: ''}, document: {getElementById: () => ({})}, window: {}};
 vm.createContext(context);
 vm.runInContext(source.slice(0, source.indexOf(hook)) + `
-  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},setScoreSort:v=>{scoreSort=v||'date';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
+  globalThis.test = {scoreTab,scoreCard,setScoreCh:c=>{scoreCh=c||'all';},setScoreSort:v=>{scoreSort=v||'schedule';},setScoreVerdict:v=>{scoreVerdict=v||'all';},market,marketPatternsCard,marketBreakoutCard,setMarketFilter:(n,f)=>{marketNiche=n||'all';marketFormat=f||'all';},planOverview,stuckModel,stuckSection,slotsText,urgentBannerHtml,renderView,fieldOrderCard,agentReason,parseWeeklyReset,normalizeCut,kind,unconfirmedCut,reviewQueueInfo,activityVideoContext,stageExplanation, stageExplanationHtml, milestoneCard, blockerJobs, blockerModel, blockerGuide, blockerReason, currentStageCard, videoProductionRow, activityCard, recordedTaskProgress, overviewModel, scheduledThisWeek, uniqueVideos, producingVideos, weekDates, progressStats, currentProduction, stageView, forecastView, sortVideos, videoUpdated, conciseEvidence, uatOutlook, milestoneProgress, productionDetail, renderTab, summary, schedule, progressOf, forBen, stage, tickDoc, canTick, uat, agentLight, readiness, videoGroups, videoLane, listingLine, isScheduledNotPublic, isQa, needsBenWatch, doing, detail, etaOf, etaText, macbookState, meterless, poolMeter, jobGroups, inProgress, thumb, overview, forecastLine, machinesCard, qWhen, p24FilmCard, p24FilmHasActiveWork, p24MergeFilms, workingOnNow, last24Section, p24Totals, p24HydrateFilmItems, p24SortFilmItems, videoHasActiveWork, partitionProgressVideos, videoFilmKey, videoProgressDelta, VIDEO_LANE_COPY, videosHashParams, videosLaneFromHash, videosFocusFromHash, videosJumpHref, defaultVideosLane, ensureVideosLanding, channelsSection, channelsPage, channelCard, channelLight, channelFacts, firstDayCard, firstDaySection, firstDayPage, firstDayNext, planCard, planSection, planPage, jobPage, jobRow, jobPlain, jobWaiting, jobQueueLine, jobStateLine, agentQueue, jobCard, agents, setBoard: b => { board = b; }, setSeg: s => { seg = s; videosLaneChosen = true; }, resetVideosLanding: () => { videosLaneChosen = false; videosLandingApplied = false; seg = 'all'; }, getSeg: () => seg};
 })();`, context);
 const t = context.test;
 const NOW = Date.parse('2026-10-28T20:00:00Z');
@@ -1917,14 +1917,52 @@ console.log('simpler board ok');
     points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
   const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming'), mk('004', '2026-12-01', 4, 'upcoming'), mk('015', '2026-12-08', 6, 'upcoming'),
     mk('017', '', 3, 'held')], calibration: {n: 0}}};
-  t.setScoreCh('all'); t.setScoreSort('date');
+  t.setScoreCh('all'); t.setScoreSort('schedule');
   const h = t.scoreTab(ob);
   assert(h.indexOf('Film 004') < h.indexOf('Film 015') && h.indexOf('Film 015') < h.indexOf('Film 009'), 'next film first by date');
-  assert(h.includes('On hold: score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under Coming up');
+  assert(h.includes('On hold: no date, score too low') && h.indexOf('Film 017') > h.indexOf('Film 009'), 'held films sit under the schedule');
   assert(h.indexOf('Is the score working?') > h.indexOf('Published long videos'), 'the score check sits at the bottom');
   t.setScoreSort('score');
   const s2 = t.scoreTab(ob);
   assert(s2.indexOf('Film 015') < s2.indexOf('Film 004'), 'best score first when chosen');
-  t.setScoreSort('date');
+  t.setScoreSort('schedule');
 }
 console.log('score order ok');
+
+// Schedule order (Ben, 30 Nov: "list the topic score tab video in the order they are scheduled").
+{
+  const mk = (id, air, total, stage, aired) => ({id, channel: 'ww2', channelName: 'FOH', film: id, title: 'Film ' + id, stage, aired, air,
+    points: {search: 2, competition: 2, busy: 2}, total, verdict: total >= 6 ? 'pass' : 'fail', outcome: {}});
+  const ob = {scorecard: {items: [mk('009', '2026-12-12', 4, 'upcoming', false), mk('001', '2026-11-22', 6, 'out', true),
+    mk('005', '2026-12-02', 5, 'upcoming', false), mk('003', '2026-11-28', 4, 'out', true), mk('017', '', 3, 'held', false)], calibration: {n: 0}}};
+  t.setScoreCh('all'); t.setScoreSort('schedule');
+  const h = t.scoreTab(ob);
+  const at = f => h.indexOf('Film ' + f);
+  assert(h.includes('In schedule order') && at('001') < at('003') && at('003') < at('005') && at('005') < at('009'), 'aired and coming films in one list by air date');
+  assert(at('017') > at('009'), 'films with no date come after the schedule');
+  assert(/Next · Airs 2 Dec[\s\S]*Film 009|Film 005[\s\S]*Next · Airs 2 Dec/.test(h) && (h.match(/Next · /g) || []).length === 1, 'only the next film to air is marked Next');
+  assert(h.includes('Aired 22 Nov'), 'aired films keep their aired date');
+}
+console.log('schedule order ok');
+
+// Verdict filter and check dates (Ben, 30 Nov: "filter with pass, amber and fail"; "time stamp these and check them regularly").
+{
+  const mk = (id, air, total, verdict, extra) => Object.assign({id, channel: 'ww2', channelName: 'FOH', film: id, title: 'Film ' + id,
+    stage: 'upcoming', aired: false, air, points: {search: 2, competition: 2, busy: 2}, total, verdict, outcome: {}}, extra || {});
+  const vb = {scorecard: {items: [mk('015', '2026-12-08', 6, 'pass', {checkedAt: '2026-11-30'}),
+    mk('005', '2026-12-02', 5, 'amber', {checkedAt: '2026-11-29', checkDue: 'Pre-launch check due'}),
+    mk('009', '2026-12-12', 4, 'fail', {checkedAt: '2026-11-20', checkDue: 'Re-check due: last checked 10 days ago'})],
+    published: [{title: 'Pub pass', channel: 'ww2', verdict: 'pass', total: 6}, {title: 'Pub none', channel: 'ww2'}], calibration: {n: 0}}};
+  t.setScoreCh('all'); t.setScoreSort('schedule'); t.setScoreVerdict('all');
+  const all = t.scoreTab(vb);
+  assert(all.includes('data-sv="pass"') && all.includes('data-sv="amber"') && all.includes('data-sv="fail"') && all.includes('Pass 1'), 'verdict chips with counts');
+  assert(all.includes('Checked 30 Nov') && all.includes('Pre-launch check due') && all.includes('Re-check due: last checked 10 days ago'), 'cards show when they were checked and what is due');
+  t.setScoreVerdict('pass');
+  const pass = t.scoreTab(vb);
+  assert(pass.includes('Film 015') && !pass.includes('Film 005') && !pass.includes('Film 009'), 'Pass shows only passing films');
+  assert(pass.includes('Pub pass') && !pass.includes('Pub none'), 'the verdict filter applies to published longs');
+  t.setScoreVerdict('fail');
+  assert(t.scoreTab(vb).includes('Film 009') && !t.scoreTab(vb).includes('Film 015'), 'Fail shows only failing films');
+  t.setScoreVerdict('all');
+}
+console.log('verdict filter ok');
