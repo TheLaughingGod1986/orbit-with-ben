@@ -403013,13 +403013,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T20:35Z",
-      "eta": "2026-12-01T22:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T20:27Z",
-      "result": "",
+      "result": "PASS (Acting Chief gemini, PR #1563 merged 020ecde7b8, jobs/reviews/J4346/REVIEW.md): Resolved OWB 064 edit orphan-review (e8b4217fa18b5e3b7784, workflow_handoffs count=0, 41/41 tests PASS). Confirmed Claude (independent non-gemini Chief) already passed J4299 master_v05 (3dfe517d52fe, Option B) and merged PR #1553/#1390 (c26c77e4db); J3023 (claudecode, 68794e95b5) mechanically bounced edit to review after Ben UAT watch staging. Independently verified NAS master_v05 sha, iCloud+NAS OWB UAT/064_every_planet_v05 5/5 SHA256SUMS (repaired missing NAS UAT mirror), PHONE proxy playback via read_file (b736bb24), live board card OWB:064 Play 302, T045 proposed/null, and J4297 typed wait. Reconciled status.json edit=done and updated next text. £0 spend; zero YouTube/Studio writes.",
       "history": [
         {
           "at": "2026-12-01T20:27Z",
@@ -403055,6 +403055,11 @@
           "at": "2026-12-01T20:47Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Merged PR #1563 (020ecde7b8), verified workflow_handoffs count=0 on main, repaired NAS UAT mirror 5/5 SHA-256 OK, and posted resolution report to studio thread"
+        },
+        {
+          "at": "2026-12-01T20:47Z",
+          "by": "gemini",
+          "what": "done: PASS (Acting Chief gemini, PR #1563 merged 020ecde7b8, jobs/reviews/J4346/REVIEW.md): Resolved OWB 064 edit orphan-review (e8b4217fa18b5e3b7784, workflow_handoffs count=0, 41/41 tests PASS). Confirmed Claude (independent non-gemini Chief) already passed J4299 master_v05 (3dfe517d52fe, Option B) and merged PR #1553/#1390 (c26c77e4db); J3023 (claudecode, 68794e95b5) mechanically bounced edit to review after Ben UAT watch staging. Independently verified NAS master_v05 sha, iCloud+NAS OWB UAT/064_every_planet_v05 5/5 SHA256SUMS (repaired missing NAS UAT mirror), PHONE proxy playback via read_file (b736bb24), live board card OWB:064 Play 302, T045 proposed/null, and J4297 typed wait. Reconciled status.json edit=done and updated next text. £0 spend; zero YouTube/Studio writes."
         }
       ],
       "remaining_action": "Closing J4346 after PR #1563 merge and studio thread report",
@@ -403080,7 +403085,8 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "done_ref": "020ecde7b8"
     },
     {
       "id": "J4347",
