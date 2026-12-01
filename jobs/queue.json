@@ -1,5 +1,5 @@
 {
-  "next_id": 4255,
+  "next_id": 4256,
   "jobs": [
     {
       "id": "J0001",
@@ -394166,6 +394166,35 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/860#issuecomment-7300990051"
+    },
+    {
+      "id": "J4255",
+      "title": "HOS 009: repair Newton apple Short v06 framing, music loop seam, and house-style overlays (J3872 FIX)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J3872 acting-Chief FIX ruling on HOS 009 Newton apple Short v05 (NAS 10_Shorts/J3871/v05/hos_009_s03_apple_head_v05.mp4, SHA256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; HOS PR #837 @ 1420f15b). No-spend internal assembly repair only; parent J3816 stays held, no Short PASS, no Ben UAT, no upload, schedule, privacy, Buffer or credit spend. Existing long (wiyfRnsTfTY) and two approved Shorts (OhdDVA9kWBk, 9ETHUOUH5-A) remain unchanged.\n\nStart from J4141/PR #837 v05 inputs on the NAS/scratch in your own clean worktree and create a new version v06 under 02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J3871/v06/. Keep v02 (fe38f08f...), v04 (3e21b51f...), and v05 (f5b49520...) untouched with their failed evidence preserved. Keep the passing 24-frame opening apple_1 (0.00-0.80 s, 08_the_apple_t1.mp4 in=0.90, crop_x=1028) and terminal return apple_6 (16.20-17.10 s, 08_the_apple_t1.mp4 in=0.00, crop_x=1028) intact so terminal_loop v3 correspondence (MAEs < 8) and gate_shorts_open (f0diff=1.68) remain green.\n\nFix all four J3872 observed defects (zero spend, existing approved clips/VO/bed only):\n1. Phone framing and jump-cuts (OPEN / framing FAIL): Re-frame apple_2 and apple_3 (06_old_newton_tells_t1.mp4, 0.80-8.24 s) with one steady portrait crop around crop_x=700 to 760 (verified on source 0.0-7.44 s) so Old Newton's entire head, face, hair and gesturing hand remain cleanly inside the 9:16 frame from 0.80 s onward, eliminating both the left-edge half-face clipping at 0.80-3.00 s and the jarring 78 px horizontal jump-cut at 4.94 s (1028 -> 950). Also unify apple_4 and apple_5 (07_orchard_bench_t1.mp4, 8.24-16.20 s) to one steady portrait crop (e.g. crop_x=1028) to remove the 12 px horizontal micro-jump at 11.54 s. Verify the 0.00-1.62 s hook caption sits cleanly above Old Newton's face after cut 1 at 0.80 s.\n2. Audio loop seam (LOOP audio FAIL): Smooth the music bed across the 17.10 s -> 0.00 s loop boundary so the prominent low cello/bass swell in 15.8-17.1 s does not abruptly hard-cut into a quieter phrase on loop wrap (match head/tail energy or apply a seamless short head/tail bed crossfade/selection while keeping continuous full-length music under R8 and music_gate PASS).\n3. HOS house-style overlays (Teach on screen STYLE FAIL): Remove the dark translucent rectangular UI boxes behind the Isaac Newton 1642-1727 WHO card (5.0-8.0 s), the 9-14 s promoted long title (How Isaac Newton Proved Gravity Using the Moon), and body captions. Render them in HOS house white Didot italic with dark outline/drop-shadow directly over the moving picture (matching Ben-approved HOS 009 Shorts A & B and studio/RULES.md: no flat poster or UI panel). Place the WHO card clear of Newton's face and hands inside the 16:9 centre band, retaining the house ink-tick SFX cue leveled to PASS.\n4. VO splice cadence: Give the splice between \"wonder.\" (4.84 s) and \"Many years later,\" (5.00 s) a natural ~0.30-0.35 s breath instead of 0.16 s, borrowing ~0.15-0.20 s from the 1.33 s tail gap so total runtime stays 17.10 s (16-19 s band), locked whole sentences remain untouched, apple_1/apple_6 remain untouched, and the spoken loop (\"when an apple fell from a tree.\" -> \"The apple didn't hit him on the head.\") tightens naturally.\n\nRe-run all 6 unmodified gates on exact v06 (gate_shorts_open.py, picture_qa.py + terminal_loop.py v3, polish_gate.py, music_gate.py, sfx_kit.py level, vo_check_py312.sh) plus unmodified diagnose.py. Save hashes, source windows, gate outputs and a 9:16 phone-framing contact sheet; mirror master/stems/receipts to NAS 10_Shorts/J3871/v06/ and verify SHA-256 parity. Commit text-only evidence on a new HOS PR preserving failed-draft ancestry (#811 -> #814 -> #820 -> #836 -> #860 -> #837). Publish via Claude Code if Codex push is refused. Post to HOS desk and studio thread. No Short PASS or Ben watch until the dependent watch-and-listen QA job passes.\n",
+      "ref": "",
+      "film": "HOS:009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T04:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T04:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild HOS 009 Newton apple Short as v06 fixing the four J3872 defects, re-run all 6 unmodified gates, verify NAS hashes, and open a HOS evidence PR",
+      "kind": "assembly",
+      "plain": "Fix Newton's framing, the music loop cut, and card styling on the Newton apple Short"
     }
   ],
   "focus": [
