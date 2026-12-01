@@ -381454,10 +381454,10 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T10:58Z",
+      "eta": "2026-12-01T12:58Z",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
       "result": "",
@@ -381721,6 +381721,11 @@
           "at": "2026-12-01T10:56Z",
           "by": "gemini",
           "what": "remaining action: Run native Gemini audio review on 034 Pluto Short render 4, reconcile 7ca12bd1f2 artifacts, and add to Ben's watch card"
+        },
+        {
+          "at": "2026-12-01T10:58Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run native Gemini audio review on 034 Pluto Short render 4, reconcile 7ca12bd1f2 artifacts, and add to Ben's watch card",
@@ -381733,7 +381738,15 @@
       "for_agent": "gemini",
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T10:58Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4114",
