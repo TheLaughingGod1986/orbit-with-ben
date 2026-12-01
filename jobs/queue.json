@@ -1,5 +1,5 @@
 {
-  "next_id": 4344,
+  "next_id": 4345,
   "jobs": [
     {
       "id": "J0001",
@@ -402491,6 +402491,36 @@
       "kind": "listing",
       "plain": "Stage passed Titan Short 3 v05 to OWB UAT + R2 watch store and set Ben watch card",
       "mini_only": true
+    },
+    {
+      "id": "J4344",
+      "title": "OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 028 Short `lift_headlights_14kms` as `v02` (`028_short_lift_headlights_14kms_v02.mp4`) per non-producer QA FIX review in J4336 (PR #1557, `jobs/reviews/J4336/REVIEW.md`). Start from PR #1552's `_assemble_028_headlights_14kms_v01.py` in a clean worktree on `/Volumes/MiniWork/scratch/` (or NAS working store); keep `v01` untouched everywhere. Spend £0 / 0 credits. Never upload, schedule, or add a Ben watch card.\n\nKeep what PASSED direct audio_input listen in v01:\n- **VO & mix recipe PASS:** Keep the 16-segment VO splice (`78.98–109.26 s`, 66 spoken words, `SEGMENTS`/`GAPS`), `gliese_score_bed_v03.mp3`, house SFX `kit_v01` (frame-0 whoosh + 2 subtle ticks), `-14.1` to `-14.3 LUFS / -1.9 dBTP`, and exact live parent long title `What Happens When a Star Enters Our Solar System?` (`F-jImX5h7ws`, 9.0–14.0 s).\n\nRequired v02 fixes (6 concrete defects from direct video/frame QA on exact sha `ad398f41...`):\n1. **`F1_cropped_irrelevant_kdwarf_graphic` (`15.812–19.024 s`, HARD FAIL):** Remove `code_graphic_028_r07_kdwarf_v02.mp4` completely. Its 9:16 crop slices both stars in half at left/right borders, chops `\"Gliese 710\"` mid-word to `\"Gl\"`, slices the bottom bars, and flashes irrelevant blurred `\"60% Sun's mass\"` / `\"Mass\"` over *\"keeps getting closer, it is heading for you, like a car\"*.\n2. **`F2_blurred_r05_our_night_sky_collision` (`9.188–12.480 s` & `2.544–5.936 s`, HARD FAIL):** Remove the blurred 16:9 cropped `r09`/`r05`/`r07` graphics (`gblur=sigma=2` softened them, and `r05` flashed `\"Our night sky\"` at `11.5–12.48 s` colliding with the 9–14 s parent title + `\"IS SIDEWAYS\"` caption). Replace with sharp, purpose-built native `1080×1920` 9:16 code graphic(s) (no `gblur`, lifted-navy sky with fine grain, real star glow, zero leftover long-form text, never two code graphics back-to-back).\n3. **`F3_teach_card_crosses_cut_and_duplicates_caption` (`4.666–7.056 s`, HARD FAIL):** `14 KM / EVERY SECOND` sat on top of the orange Gliese 710 disc (`5.00 s`), straddled the hard cut at `5.936 s` onto SDO, and duplicated the simultaneous `\"EVERY SECOND\"` bottom caption (`6.10 s`). Confine `14 KM / EVERY SECOND` cleanly to a single shot inside the 16:9 centre band, clear of the central subject, clear of scene cuts, clear of `0–2 s` / `9–14 s`, and clear of captions (`<= 4.0 s` with `0.30 s` smooth fades).\n4. **`F4_gaia_oval_dark_bands_and_low_open_motion` (`0.000–2.544 s`, `22.316–26.640 s`):** Zoom/crop ESA Gaia (`gaia_motion_1_6my.mp4`) by ~18–22% (`~1.05–1.10x`, well under `2.35x`) so star-field fills 100% of `1080×1920` top-to-bottom with zero dark curved Mollweide oval bands at top/bottom, and add smooth push-in/faster clean offset so `gate_shorts_open` first-second `motion >= 10`.\n5. **`F5_uncredited_eso_and_headlights_picture_mismatch` (`12.480–15.812 s`, `19.024–25.640 s`):** Drop `eso_lasilla_ntt.mp4` (ESO rejects description-only YouTube credit per `studio/RULES.md` Polish pass §5, and Shorts carry no corner credits; also dark dome roof covered half the frame). Replace SDO/Gaia under *\"like a car on a long, straight road at night. Its headlights do not slide left or right. They just grow.\"* with a clean native 9:16 code graphic (separated from any other code graphic by real NASA/ESA footage) illustrating approaching night-road headlights / growing star glow with zero sideways drift.\n6. **`F6_missing_pack_stems_and_custom_cover`:**\n   - Copy `stem_vo.wav`, `stem_sfx.wav`, and `stem_bed.wav` into `stems/` in both the NAS working folder (`/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/06_Final-Exports/stems/`) and staging pack with SHA-256 hashes in `sha256_manifest.json` so non-producer QA can re-run `sfx_kit.py level` and VO-stem checks.\n   - Build and score a custom cover (`028_short_lift_headlights_14kms_v02_cover.jpg`) with `thumb_preview.py short ... --score`.\n   - Suggest a question-shaped planned title per Keeper score (e.g. `Why Doesn't This Approaching Star Seem to Move?` or `How Fast Is Gliese 710 Coming Toward Us?`).\n\nDeliverables:\n- Export `v02` + `_PHONE.mp4` + `stems/` + `_cover.jpg` + contact sheets to NAS working folder and staging (leave `v01` untouched).\n- Re-run all 7 unmodified gates (`gate_shorts_open`, `thumb_preview` on open + cover, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`, `dark_run` + `ocr`), open a clean PR against `main`, post verbatim gate outputs + SHA-256 on the studio thread, and park for non-producer QA + Chief Short PASS.\n",
+      "ref": "J4336",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook",
+      "created_at": "2026-12-01T20:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T20:02Z",
+          "by": "macbook",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild OWB 028 headlights Short v02 fixing F1-F6 from J4336 QA review, re-run all 7 gates, open PR and park for Chief Short PASS",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fixing visuals, captions, framing, cover and audio stems on the Gliese 710 headlights Short"
     }
   ],
   "focus": [
