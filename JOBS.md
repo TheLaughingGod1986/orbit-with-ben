@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4306 | mini | claimed | claudecode | 2026-12-01T17:26Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4307 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
-| J4313 | mini | open | – | – | review · Verify condition for J4005 |  |
+| J4313 | mini | claimed | macbook | 2026-12-01T17:27Z | review · Verify condition for J4005 |  |
 
 Recently finished:
 
