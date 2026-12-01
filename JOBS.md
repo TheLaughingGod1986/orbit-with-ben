@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4258 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4270 | mini | open | – | – | review · Verify condition for J4005 |  |
+| J4270 | mini | claimed | macbook | 2026-12-01T11:23Z | review · Verify condition for J4005 |  |
 | J4271 | mini | open | – | – | review · Verify condition for J4113 |  |
 | J4272 | mini | open | – | – | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
 | J4273 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |

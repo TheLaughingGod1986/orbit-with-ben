@@ -395665,10 +395665,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2026-12-01T09:23Z",
+      "eta": "2026-12-01T11:23Z",
       "created_by": "relay",
       "created_at": "2026-12-01T09:01Z",
       "result": "",
@@ -395692,6 +395692,11 @@
           "at": "2026-12-01T09:18Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 0) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-01T11:18:26Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-01T09:23Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
