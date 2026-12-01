@@ -403652,9 +403652,14 @@
           "at": "2026-12-01T22:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T22:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4352; verified HOS 009 long wiyfRnsTfTY is already scheduled Thu 3 Dec 18:00Z; inspecting PR #871 draft and J4275 blueprint"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify HOS 009 long schedule, master SHA-256, and cadence for 2026-12-11T11:30Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403677,12 +403682,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T22:44Z",
+        "of": 5,
+        "at": "2026-12-01T22:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master & long schedule",
+          "Build & lint Short D package",
+          "Upload Private 11 Dec 11:30Z & captions",
+          "Read back & register in HOS + OWB",
+          "Open PRs & park for Chief/Related"
+        ],
+        "note": "Claimed J4352; verified HOS 009 long wiyfRnsTfTY is already scheduled Thu 3 Dec 18:00Z; inspecting PR #871 draft and J42"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4353",
