@@ -86,12 +86,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4335 | mini | claimed | macbook-2 | 2026-12-01T20:29Z | 032 edit · for gemini · qa · OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS |  |
 | J4336 | mini | claimed | macbook | 2026-12-01T20:29Z | 028 edit · for gemini · qa · OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS |  |
 | J4338 | mini | open (after J4337) | – | – | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
-| J4339 | mini | claimed | claudecode | 2026-12-01T20:33Z | 029 edit · for claudecode · qa · OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4341 | mini | open | – | – | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
 
 Recently finished:
 
+- J4339 done: OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS (Short PASS 029_e1_betelgeuse_v03 (sha 4d551d77). 7/7 gates rc 0 re-run unmodified; frames/captions/ESO credits/live title clean. PR #1550 merged (40e07c6d), ruling PR #1555 merged. Staging for Ben's watch queued as J4341 (Mon 11 Jan).)
 - J4337 done: OWB 025 E1 Short C Mars v02: caption 2 fix only (025 E1 Mars v02 on NAS (06_Final-Exports/025_e1_mars_kills_robots_v02.mp4, sha 08544a78). Caption 2 split into 'slowly' | 'It does'; nothing else changed (VO/bed/SFX/cuts byte-identical, frames from 4.0 s bit-identical). All 7 gates rc 0 + last-10 PASS. PR #1548 updated (PACK_v02.md). Not a PASS: Chief review, then the listen + watch job.)
 - J4334 done: OWB 027 E1 Short A Earth v02: non-producer listen + watch, then Short PASS (done)
 - J4333 done: Package and upload OWB 033 Short 3 short v03 (What Gives Uranus Its Blue-Green Color?) Private, 2027-01-06T11:30Z (Chief: PR #1551 merged (listing package, UPLOADS entry, read-back). 69v9sLTwkMI Private, publishAt 2027-01-06T11:30Z. Related video queued as J4340, held to 9 Dec.)
@@ -110,22 +110,3 @@ Do now
   - Nothing to fix.)
 - J4328 done: Verify condition for J3756 (Condition UNMET for J3756 (HOS 013 6 take-2 plates: rows 3, 10, 24, 28, 47, 54). Direct read_file probe on NAS P01_03a_unlabelled_birds_t2.mp4 (1280x720, 7.917s, 24 fps, 190 frames, used 0.00-4.00s) in agy 1.5.21 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps playback (audio_input demonstrated on hos_013_pickup_shaping_v01.mp3 and image_input demonstrated; recorded via chief_relay.py capabilities; codex/claudecode/cursor available=[]; claude down until 21:50Z; Grok Bot no verified 24-fps playback). Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json and J3756 (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 STANDS_KEEP_UNSET); HOS PR #832 (J3760 take-3 rows 49 & 63) open and separate; zero new 013 continuous-playback evidence on HOS #694 (through #7318672585) or OWB #1353 (through #7320826543). Updated J3756 typed capability hold (--type capability --requires moving_video_input --recheck J4328 --check-at 2026-12-02T18:00:00Z); posted OWB #1353 (#7320972197) and HOS #694 (#7320973020). £0 / 0 credits, no playback PASS claimed, no YouTube/schedule/NAS changes.)
 - J4327 done: OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler (Chief: non-producer QA by claudecode (J4339); PASS authorised if clean, Ben's watch covers motion/audio.)
-- J4326 done: First-day check at 6 h: "Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) (Step 1, no faults: Public, listed under Shorts, Restrictions empty (no claim, not Made for Kids, no age limit), processed and 720p served (source is 952x1692, so 720p is the top rendition; Studio's statusHd field reads UNKNOWN as it does on every recent Short), Related = YqCWYlv_LCY, description matches PACKAGE_MANIFEST. Typical: Studio gives only a range ('about the same as the usual 7-90'), so --typical left out. Read from HOS Studio CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) at 17:40Z, commit 49c3af05f1.
-
-"Why Did Franklin Never Patent the Lightning Rod?" (f_-BsKZf8X0) · History of Science · Short · went live Tue 1 Dec 11:30 London
-At 6 h: views 70 · Studio rank 3 of 10 · shown in feed about 944 (from 68 feed views) · stayed to watch 7.2% · average viewed 56.9%
-Usual for this channel: stayed to watch 29.6%, average viewed 72.6%
-
-Verdict: AHEAD
-  - 70 views at 6 h; the last 8 checked at the same age had 33 (median).
-  - Studio ranks it 3 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is 17 s long; the last 10 Shorts were 23 to 26 s.
-  - The title starts with "Why", like 4 earlier Shorts: they had 14 views by the next morning (median), against 72 for all Shorts.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
