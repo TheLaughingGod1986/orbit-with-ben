@@ -400792,20 +400792,33 @@
           "at": "2026-12-01T17:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Reframe S07 Dragonfly, render v05, run gates, park for Chief",
+      "remaining_action": "Choosing a whole-craft Dragonfly stretch for S07",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v05: S07 only, show the whole Dragonfly instead of an undercarriage close-up",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T17:25Z",
+        "of": 5,
+        "at": "2026-12-01T17:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Pick S07 Dragonfly plate",
+          "Port v04 assembler to v05",
+          "Render + 7 gates",
+          "Export NAS + PR",
+          "Report + park"
+        ]
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     }
   ],
   "focus": [
