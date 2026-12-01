@@ -392358,24 +392358,28 @@
           "at": "2026-11-30T23:53Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T00:00Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Chief rulings on PR #243 QA (reuse limit vs WW2 60 s rule; title-over-map gutter flags), then mark ready for the edit",
+      "remaining_action": "Building v03 shot plan and code graphics to resolve all picture_qa FAILs/WARNs and editorial weak spots",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 4,
+        "step": 1,
         "of": 5,
-        "at": "2026-11-30T23:28Z",
-        "by": "claudecode",
+        "at": "2026-12-01T00:00Z",
+        "by": "macbook",
         "plan": [
-          "Tarawa + Yokosuka photos",
-          "v02 build script fixes",
-          "Provenance rows 38+",
-          "Render + picture_qa",
-          "Push to PR #243"
-        ],
-        "note": "v02b rendered, picture_qa FAIL 72/139 (68 reuse-limit, 4 map-card gutters); NAS picture_build_v02 55 files sha256 OK; QA"
+          "Inspect v02b & QA",
+          "Build v03 shot plan & code graphics",
+          "Render v03 rough & run picture_qa",
+          "Copy v03 to NAS & verify SHA-256",
+          "Push PR & report"
+        ]
       },
       "taskKeys": [
         "WW2:015"
