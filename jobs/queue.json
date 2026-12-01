@@ -390248,9 +390248,14 @@
           "at": "2026-12-01T00:53Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Starting Phase 2 Batch 8: 37 ordinary open PRs + PR180; PR837 head moved 15a45c8b->1420f15b (J4141)"
+        },
+        {
+          "at": "2026-12-01T00:56Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Refreshed live inventory (37 ordinary + PR180; PR837 moved 15a45c8b->1420f15b); verified PR659/682/689 baseline coverage; opened reconciled PR856 for PR750 (sync_rules + check_all PASS)"
         }
       ],
-      "remaining_action": "Refreshing live PR inventory, checking PR750 diff against main and verifying baseline topic PR coverage",
+      "remaining_action": "Waiting on PR856 (PR750 Chief-chain sync) CI, then merging and closing PR750; inspecting PR803/809/813/819 conflicts",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390258,9 +390263,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T00:53Z",
+        "at": "2026-12-01T00:56Z",
         "by": "gemini",
         "plan": [
           "Refresh live PR inventory and diff vs Batch 7",
@@ -390269,7 +390274,7 @@
           "Reconcile conflicts on gemini record PRs (803/809/813/819)",
           "Pin updated heads, verify checks and merge Batch 8 evidence"
         ],
-        "note": "Starting Phase 2 Batch 8: 37 ordinary open PRs + PR180; PR837 head moved 15a45c8b->1420f15b (J4141)"
+        "note": "Refreshed live inventory (37 ordinary + PR180; PR837 moved 15a45c8b->1420f15b); verified PR659/682/689 baseline coverage"
       },
       "rerouted_from": {
         "needs": "mini",
