@@ -399146,6 +399146,11 @@
           "at": "2026-12-01T14:45Z",
           "by": "claudecode",
           "what": "released: Render detached: tmux J4306-render, log ~/_desk/logs/J4306-render.log, exit code in ~/_desk/logs/J4306-render.done (missing = still running; do not start a second copy). Assembler (not yet committed): /Volumes/MiniWork/scratch/J4306_assemble_032_short3_flying_28x_v01.py; it belongs at 032/10_Shorts/_assemble_032_short3_flying_28x_v01.py (REPO path is derived from that location). It runs gate_shorts_open + sfx/music/polish/picture_qa and copies to NAS 10_Shorts/flying_28x/06_Final-Exports only on all-PASS. Next: read .done + log; if PASS, commit the assembler from a clean worktree, post cut + contact sheet + gate output on #99, block 'parked for Chief: Short PASS'. If a gate fails, fix constants and bump to v02. AIR_DATE 2026-12-26 is a placeholder check date. Never upload."
+        },
+        {
+          "at": "2026-12-01T15:26Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Codex out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Building 032 Titan 'flying 28x easier' Short from s68-s71",
@@ -399167,7 +399172,15 @@
       },
       "taskKeys": [
         "OWB:032"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4307",
