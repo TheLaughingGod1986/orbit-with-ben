@@ -398421,16 +398421,21 @@
           "at": "2026-12-01T13:28Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Run 3 claimed 13:27Z. Step 2 done: plates in /Volumes/MiniWork/scratch/J4298-owb064-v04_pool (SHORTLIST_J4298.md). Now: Pluto 136/137, cut 135, patch script."
+        },
+        {
+          "at": "2026-12-01T13:36Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Step 3 done: cuts_064_j4298_v03.json (134 cuts, 17 distinct colour stills in 0:00-2:04, zero reuse), r62 graphic v03 without inset box, Pluto 136/137 -> PIA19954/PIA19957, pool/shot list v03, credits. Render running in tmux J4298-render."
         }
       ],
-      "remaining_action": "Fix closing cuts 135-137, patch cuts and render v04",
+      "remaining_action": "Render master v04 (tmux J4298-render), then gates and push",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 064 master v04 fixing opening visual purity, early repeats, closing outro, and end-screen manifest",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-01T13:28Z",
+        "at": "2026-12-01T13:36Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree and map v03 cuts",
@@ -398440,7 +398445,7 @@
           "Run all 6 gates and package dry run",
           "Push to PR 1390 and park for Chief"
         ],
-        "note": "Run 3 claimed 13:27Z. Step 2 done: plates in /Volumes/MiniWork/scratch/J4298-owb064-v04_pool (SHORTLIST_J4298.md). Now: "
+        "note": "Step 3 done: cuts_064_j4298_v03.json (134 cuts, 17 distinct colour stills in 0:00-2:04, zero reuse), r62 graphic v03 wit"
       },
       "taskKeys": [
         "OWB:064"
