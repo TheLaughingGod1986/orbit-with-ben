@@ -397263,9 +397263,14 @@
           "at": "2026-12-01T12:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T12:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reading UPLOADS.json, shorts gate and queue"
         }
       ],
-      "remaining_action": "Inventory scheduled, blocked, and ready OWB Shorts through 31 Jan and flag any run-out date",
+      "remaining_action": "Inventory scheduled, blocked and in-flight OWB Shorts 18 Dec - 31 Jan",
       "due": "2026-12-12T18:00:00Z",
       "kind": "review",
       "plain": "Audit OWB Shorts supply runway and slot collisions for Dec 18 through Jan 31",
@@ -397279,11 +397284,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T12:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory scheduled and queued Shorts",
+          "Map against cadence rules",
+          "Find collisions and run-out date",
+          "Write report and open PR"
+        ],
+        "note": "Claimed; reading UPLOADS.json, shorts gate and queue"
       }
     },
     {
