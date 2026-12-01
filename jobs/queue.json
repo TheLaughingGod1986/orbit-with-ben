@@ -397631,9 +397631,14 @@
           "at": "2026-12-01T12:10Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Fresh job, no earlier upload in history"
+        },
+        {
+          "at": "2026-12-01T12:11Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Package built: manifest, cover (sha matches meta), en-GB captions from words.json, schedule 2026-12-23T11:30Z, Related jaAIgi5WuSM"
         }
       ],
-      "remaining_action": "Build the Short 3 listing package (title, cover, description, tags)",
+      "remaining_action": "Dry-run the upload, open the PR, then upload Private + schedule",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -397655,9 +397660,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T12:10Z",
+        "at": "2026-12-01T12:11Z",
         "by": "claudecode",
         "plan": [
           "Build listing package",
@@ -397666,7 +397671,7 @@
           "Read back",
           "Record UPLOADS"
         ],
-        "note": "Fresh job, no earlier upload in history"
+        "note": "Package built: manifest, cover (sha matches meta), en-GB captions from words.json, schedule 2026-12-23T11:30Z, Related j"
       },
       "taskKeys": [
         "OWB:034"
