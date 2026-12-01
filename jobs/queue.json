@@ -1,5 +1,5 @@
 {
-  "next_id": 4254,
+  "next_id": 4255,
   "jobs": [
     {
       "id": "J0001",
@@ -359658,6 +359658,11 @@
           "at": "2026-11-30T22:22Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J3871-20261130 codex/J3871-20261130 at d2218033. Exact unchanged v04 rerun finished per latest Claude reopen; truthful v3 source SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s. Open/polish/music/VO/SFX PASS; check_all 009 ALL CHECKS PASS. PR820 evidence carried; publish as draft, preserve PR811 ancestry. Existing J4141/PR837 v05 repair needs current-main v3 rerun; do not duplicate render. J3816 held, J3872 dependent. Prior same-job automatic public-push rejection applies; no retry. No Short PASS/UAT/upload/spend."
+        },
+        {
+          "at": "2026-12-01T04:23Z",
+          "by": "relay",
+          "what": "condition verification queued: J4254"
         }
       ],
       "remaining_action": "Waiting for evidence publication and the existing corrected-opening recheck",
@@ -359682,7 +359687,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3871-20261130 codex/J3871-20261130 at d2218033. Exact unchanged v04 rerun finished per latest Claude reopen; truthful v3 source SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s. Open/polish/music/VO/SFX PASS; check_all 009 ALL CHECKS PASS. PR820 evidence carried; publish as draft, preserve PR811 ancestry. Existing J4141/PR837 v05 repair needs current-main v3 rerun; do not duplicate render. J3816 held, J3872 dependent. Prior same-job automatic public-push rejection applies; no retry. No Short PASS/UAT/upload/spend.",
-        "check_at": "2026-12-01T04:22:55+00:00"
+        "check_at": "2026-12-01T05:23:48+00:00",
+        "recheck_task": "J4254"
       }
     },
     {
@@ -394012,6 +394018,37 @@
           "Record result on J4005"
         ]
       }
+    },
+    {
+      "id": "J4254",
+      "title": "Verify condition for J3871",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3871: publish via Claude Code: /Volumes/MiniWork/scratch/J3871-20261130 codex/J3871-20261130 at d2218033. Exact unchanged v04 rerun finished per latest Claude reopen; truthful v3 source SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s. Open/polish/music/VO/SFX PASS; check_all 009 ALL CHECKS PASS. PR820 evidence carried; publish as draft, preserve PR811 ancestry. Existing J4141/PR837 v05 repair needs current-main v3 rerun; do not duplicate render. J3816 held, J3872 dependent. Prior same-job automatic public-push rejection applies; no retry. No Short PASS/UAT/upload/spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3871 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T04:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T04:23Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for evidence publication and the existing corrected-opening recheck",
+      "kind": "review",
+      "recheck_of": "J3871",
+      "due": "2026-12-01T05:23:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
