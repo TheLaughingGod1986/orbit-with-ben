@@ -396219,20 +396219,36 @@
           "at": "2026-12-01T10:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T10:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; fresh job, no prior attempts"
         }
       ],
-      "remaining_action": "Update E1/E2 readout dates to 2027-01-03 and log E-HOS-12-1/2 and U1 in OWB/HOS test docs via clean PRs",
+      "remaining_action": "Edit OWB HOS_LONG_TESTS/SHORTS_TESTS/LEARNINGS for E1/E2 move + E-HOS-12-2",
       "due": "2026-12-03T18:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS E1/E2 readout dates to 2027-01-03 and log December HOS experiment ledgers in OWB and HOS docs",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T10:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "OWB ledger edits",
+          "HOS readout date edits",
+          "Run checks both repos",
+          "Open PRs + report"
+        ],
+        "note": "Claimed; fresh job, no prior attempts"
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009",
+        "HOS:010",
+        "HOS:011"
+      ]
     },
     {
       "id": "J4279",
