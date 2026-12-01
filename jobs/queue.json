@@ -394765,13 +394765,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-01T06:42Z",
-      "eta": "2026-12-01T08:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-01T06:40Z",
-      "result": "",
+      "result": "Waiting for: J4260 (Field Order History analytics read RqYjADxvJy8 48h, claimed by gemini 06:41Z) has imported B-29's 48h row into channels/ww2/05_Analytics/READS.md / studio_read.json; at 06:43Z READS.md was still 'through 2026-11-28' with no RqYjADxvJy8 row and detail.json windows {}. Only the pre-import Gemini J3656 note (13 impr, 0 views, 100% search) exists; brief says wait, not guess.",
       "history": [
         {
           "at": "2026-12-01T06:40Z",
@@ -394787,9 +394787,19 @@
           "at": "2026-12-01T06:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T06:43Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J4260 (Field Order History analytics read RqYjADxvJy8 48h, claimed by gemini 06:41Z) has imported B-29's 48h row into channels/ww2/05_Analytics/READS.md / studio_read.json; at 06:43Z READS.md was still 'through 2026-11-28' with no RqYjADxvJy8 row and detail.json windows {}. Only the pre-import Gemini J3656 note (13 impr, 0 views, 100% search) exists; brief says wait, not guess."
+        },
+        {
+          "at": "2026-12-01T06:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first two days taught us",
+      "remaining_action": "Run the B-29 48h rules review once J4260's numbers are in READS.md",
       "due": "2026-12-01T05:00:16Z",
       "kind": "review",
       "plain": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first two days taught us",
@@ -394808,6 +394818,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J4260 (Field Order History analytics read RqYjADxvJy8 48h, claimed by gemini 06:41Z) has imported B-29's 48h row into channels/ww2/05_Analytics/READS.md / studio_read.json; at 06:43Z READS.md was still 'through 2026-11-28' with no RqYjADxvJy8 row and detail.json windows {}. Only the pre-import Gemini J3656 note (13 impr, 0 views, 100% search) exists; brief says wait, not guess.",
+        "check_at": "2026-12-01T09:00:00Z"
       }
     },
     {
