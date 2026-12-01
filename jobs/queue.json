@@ -1,5 +1,5 @@
 {
-  "next_id": 4328,
+  "next_id": 4329,
   "jobs": [
     {
       "id": "J0001",
@@ -347480,6 +347480,11 @@
           "at": "2026-11-29T17:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-30T00:00:00Z"
+        },
+        {
+          "at": "2026-12-01T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4328"
         }
       ],
       "remaining_action": "Continuous 24-fps moving_video_input playback review of 6 visually clean take-2 HOS 013 retake plates (rows 3, 10, 24, 28, 47, 54)",
@@ -347508,13 +347513,14 @@
       "hold": {
         "type": "capability",
         "condition": "J4132 verification (2026-11-29T17:45Z, worker gemini, PR #1401 verifier wait-update): condition UNMET. Direct read_file probe on NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, 190 frames, used 0.00-4.00s) in agy 1.5.20 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 / J3756 (audio_input demonstrated on hos_013_pickup_shaping_v01.mp3 and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 17:07:26Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 17:43:21Z probe), Claude Code (UP, 17:08:24Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-29T17:50:00Z (cloud-only); Grok Bot down (no verified 24-fps moving_video_input). Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json and J3756 (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 STANDS_KEEP_UNSET); HOS PR #832 (J3760 take-3 rows 49 & 63) is separate and does not touch rows 3, 10, 24, 28, 47, 54; zero new 013 continuous-playback evidence or Claude/Ben playback-lane resolution on HOS #694 (through #7259876915), OWB #1353 (through #7259838575), or PRs (open J3807 #1347, J3840 #1363, J3906 #1392 unmerged). Keep J3756 held pending continuous 24-fps moving_video_input review of take-2 rows 3, 10, 24, 28, 47, 54 alongside J3178 (rows 56-62, 64-66); no playback PASS claimed, no minting or assembly authorised.",
-        "check_at": "2026-11-30T00:00:00Z",
+        "check_at": "2026-12-01T19:01:41+00:00",
         "requires": [
           "moving_video_input"
         ],
         "last_recheck": "J4132",
         "checked_at": "2026-11-29T17:45:56+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4328"
       }
     },
     {
@@ -401030,6 +401036,40 @@
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler"
+    },
+    {
+      "id": "J4328",
+      "title": "Verify condition for J3756",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3756: J4132 verification (2026-11-29T17:45Z, worker gemini, PR #1401 verifier wait-update): condition UNMET. Direct read_file probe on NAS take-2 clip P01_03a_unlabelled_birds_t2.mp4 (7.917s, 24 fps, 190 frames, used 0.00-4.00s) in agy 1.5.20 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 / J3756 (audio_input demonstrated on hos_013_pickup_shaping_v01.mp3 and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 17:07:26Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 17:43:21Z probe), Claude Code (UP, 17:08:24Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-29T17:50:00Z (cloud-only); Grok Bot down (no verified 24-fps moving_video_input). Freshly verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match History Of Science/jobs/reviews/J3747/RETAKE1_RECEIPT.json and J3756 (keep=false / PENDING_REVIEW); J2529 REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE / 10 STANDS_KEEP_UNSET); HOS PR #832 (J3760 take-3 rows 49 & 63) is separate and does not touch rows 3, 10, 24, 28, 47, 54; zero new 013 continuous-playback evidence or Claude/Ben playback-lane resolution on HOS #694 (through #7259876915), OWB #1353 (through #7259838575), or PRs (open J3807 #1347, J3840 #1363, J3906 #1392 unmerged). Keep J3756 held pending continuous 24-fps moving_video_input review of take-2 rows 3, 10, 24, 28, 47, 54 alongside J3178 (rows 56-62, 64-66); no playback PASS claimed, no minting or assembly authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3756 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Continuous 24-fps moving_video_input playback review of 6 visually clean take-2 HOS 013 retake plates (rows 3, 10, 24, 28, 47, 54)",
+      "kind": "review",
+      "recheck_of": "J3756",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "due": "2026-12-01T19:01:41+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
