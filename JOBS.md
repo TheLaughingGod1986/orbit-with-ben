@@ -58,7 +58,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3823 | mini | open | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3870 | mini | open (after J3706) | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3927 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004: post-publish check Mon 30 Nov 17:05, then 48 h read Wed 2 Dec 17:00 |  |
-| J3936 | mini | blocked | codex | – | WW2:005 upload · studio · WW2 005: post-publication check and pinned comment |  |
+| J3936 | mini | open (after J3920) | – | – | WW2:005 upload · studio · WW2 005: post-publication check and pinned comment |  |
 | J3937 | mini | blocked | codex | – | WW2:005 upload · studio · WW2 005: first 48-hour performance and music test read |  |
 | J3946 | mini | blocked | – | – | WW2:006 upload · studio · WW2 006: public-state check and pinned comment |  |
 | J3947 | mini | blocked | – | – | WW2:006 upload · studio · WW2 006: 48-hour stranger-performance read and rules-review handoff |  |
@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | open (after J3023) | – | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4298 | mini | blocked | claudecode | – | 064 edit · assembly · OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390 | J4288 |
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
-| J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
+| J4303 | mini | open (after J4301) | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4315 | mini | blocked | gemini | – | 032 edit · assembly · OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly |  |
 | J4317 | mini | blocked | macbook-2 | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
