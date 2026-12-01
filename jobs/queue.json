@@ -397275,13 +397275,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T12:23Z",
-      "eta": "2026-12-01T14:23Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T11:47Z",
-      "result": "",
+      "result": "Acting Chief PASS (gemini): merged PR #1519 (4c74bb8776) and CHIEF_RULING.md PR #1521 (0088b3aab6). Verified 26 cadence slots, 10 ready cuts, zero private metrics; updated live state for post-12:08Z J4290 upload (fpc_Z3RkN_U booked Wed 23 Dec 11:30Z). Locked collision-free slots via jobs.py metadata (holds unchanged): J2896 Fri 25 Dec, J3964 Sat 26 Dec, J3066 Mon 28 Dec, J2895 Wed 30 Dec, J3065 Fri 1 Jan, J4102 Sat 2 Jan (fallback if 064 slips fills all Dec slots through Wed 30 Dec; first empty Fri 1 Jan). Posted Ben Rule 34 item 5 run-out heads-up (first empty Mon 4 Jan, 16/26 empty) and queued £0 E1 4-Short Jan 4-9 bridge cut-plan job J4293 (after J4286, due 10 Dec).",
       "history": [
         {
           "at": "2026-12-01T11:47Z",
@@ -397327,6 +397327,11 @@
           "at": "2026-12-01T12:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T12:23Z",
+          "by": "gemini",
+          "what": "done: Acting Chief PASS (gemini): merged PR #1519 (4c74bb8776) and CHIEF_RULING.md PR #1521 (0088b3aab6). Verified 26 cadence slots, 10 ready cuts, zero private metrics; updated live state for post-12:08Z J4290 upload (fpc_Z3RkN_U booked Wed 23 Dec 11:30Z). Locked collision-free slots via jobs.py metadata (holds unchanged): J2896 Fri 25 Dec, J3964 Sat 26 Dec, J3066 Mon 28 Dec, J2895 Wed 30 Dec, J3065 Fri 1 Jan, J4102 Sat 2 Jan (fallback if 064 slips fills all Dec slots through Wed 30 Dec; first empty Fri 1 Jan). Posted Ben Rule 34 item 5 run-out heads-up (first empty Mon 4 Jan, 16/26 empty) and queued £0 E1 4-Short Jan 4-9 bridge cut-plan job J4293 (after J4286, due 10 Dec)."
         }
       ],
       "remaining_action": "Chief review and merge of PR #1519; Chief sets slots for the colliding Short upload jobs",
@@ -397354,7 +397359,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "1521"
     },
     {
       "id": "J4286",
