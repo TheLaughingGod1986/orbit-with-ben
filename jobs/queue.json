@@ -392235,13 +392235,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T00:28Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-30T21:42Z",
-      "result": "parked for Chief: WW2 015 rough v02b (draft ww2-channel PR #243, 5245562; NAS 015/03_Picture/picture_build_v02, 55 files sha256 OK) gets picture_qa FAIL on 72/139 cuts. Two calls needed. (1) REUSE: 68 cuts fail the Orbit cap of two appearances per photo (worst: LoC fsa.8b04645 x6, fsa.8b04630 x5, NH 46879 x5). Every repeat is more than 60 s after the last one, so WW2 RULES rule 1 passes. The WW2 002 ruling kept 41 reuse fails as real, but those repeats were seconds apart. Rule: does the two-appearance cap apply to WW2? If yes, v03 needs more photos (only 37 harvested; Normandy has 7) or longer holds plus more code drawings, and archive must stay at 2/3 or more (now 91.6%). If no, a reviewed-ok entry like 002's. (2) GUTTER: 4 horizontal-gutter flags on title-over-map cards (B14 route, B47 Betio, B49 amtrac, B53 Normandy) look like the 002 map-card false positives. Reviewed-ok, or rework? Weak shots either way: B58.02 Slapton rehearsal and B59.02 1942 freighter under Normandy beats, B61.01 Yokosuka held 16 s. Status.json picture stays doing. No PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-30T21:42Z",
@@ -392472,25 +392472,16 @@
           "at": "2026-12-01T00:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: WW2 015 rough v02b (draft ww2-channel PR #243, 5245562; NAS 015/03_Picture/picture_build_v02, 55 files sha256 OK) gets picture_qa FAIL on 72/139 cuts. Two calls needed. (1) REUSE: 68 cuts fail the Orbit cap of two appearances per photo (worst: LoC fsa.8b04645 x6, fsa.8b04630 x5, NH 46879 x5). Every repeat is more than 60 s after the last one, so WW2 RULES rule 1 passes. The WW2 002 ruling kept 41 reuse fails as real, but those repeats were seconds apart. Rule: does the two-appearance cap apply to WW2? If yes, v03 needs more photos (only 37 harvested; Normandy has 7) or longer holds plus more code drawings, and archive must stay at 2/3 or more (now 91.6%). If no, a reviewed-ok entry like 002's. (2) GUTTER: 4 horizontal-gutter flags on title-over-map cards (B14 route, B47 Betio, B49 amtrac, B53 Normandy) look like the 002 map-card false positives. Reviewed-ok, or rework? Weak shots either way: B58.02 Slapton rehearsal and B59.02 1942 freighter under Normandy beats, B61.01 Yokosuka held 16 s. Status.json picture stays doing. No PASS."
+        },
+        {
+          "at": "2026-12-01T00:47Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini) ruling on WW2:015 J4239 v02b (ww2-channel PR #243 @ 5245562, comment #7296735642): FIX — PR #243 stays draft/unmerged, status.json picture stays doing, no PASS. (1) REUSE: WW2 cap is <=3 appearances & >=60s gap with honest callback (not Orbit 2-app cap); v02b actually has 13 photos at 4-9x (worst 23_LoC-fsa-8b04645 x9, three at x8), so no blanket waiver. Harvest ~15-20 verified US Federal PD / UK Crown-expired photos (Normandy/Higgins/Tarawa/Pacific), rebalance archive vs code graphics (>=70% archive, first 60s 100% full-bleed photos), eliminate all 4+ repeats; compliant <=3/>=60s entries go in scoped hash-pinned picture_qa_reviewed_ok_v03.json. (2) GUTTER: 4 horizontal-gutter flags (B14, B47, B49, B53) verified at 1920x1080 as split-panel false positives (eligible for scoped reviewed-ok in v03), but rework crude artwork: B14 Pacific-centered route map with route line, B53 finer Normandy coastline, B20/B10 pointer/hull fixes, and raise drafting detail across low-detail WARN plates. (3) WEAK SHOTS: replace B58.02 Slapton rehearsal and B59.02 1942 freighter under Normandy beats with Normandy photos, and split 16.1s B61.01 Yokosuka hold. Build v03 on PR #243, render+picture_qa+NAS sha256, return for Chief review. £0, no upload/scheduling."
         }
       ],
       "remaining_action": "Chief ruling on picture_qa reuse cap and map-card gutters, then v03 or PR ready",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-01T00:30Z",
-        "by": "claudecode",
-        "plan": [
-          "Inspect v02b & QA",
-          "Build v03 shot plan & code graphics",
-          "Render v03 rough & run picture_qa",
-          "Copy v03 to NAS & verify SHA-256",
-          "Push PR & report"
-        ],
-        "note": "Resumed: Gemini's 00:00-00:22 MacBook run left no commits; v02b on PR #243 (5245562) is the latest. Parked the two QA qu"
-      },
       "taskKeys": [
         "WW2:015"
       ]
