@@ -394350,9 +394350,14 @@
           "at": "2026-12-01T05:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T05:13Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4256 as acting Chief (Gemini); starting step 1"
         }
       ],
-      "remaining_action": "Watch and listen to exact v06 in motion with audio and score OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK",
+      "remaining_action": "Reading HOS/OWB rules, J3816/J3864/J3872 rulings, and J4255 v06 PR #861",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -394369,12 +394374,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T05:12Z",
+        "of": 5,
+        "at": "2026-12-01T05:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and prior rulings",
+          "Verify v06 hashes and 6 gates",
+          "Watch video and listen to audio",
+          "Score Short rubric and fixes",
+          "Post ruling and close job"
+        ],
+        "note": "Claimed J4256 as acting Chief (Gemini); starting step 1"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
