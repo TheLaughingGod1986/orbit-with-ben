@@ -396532,14 +396532,19 @@
           "at": "2026-12-01T10:30Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: U1 written into HOS_STRATEGY 'The week' and STUDIO_PLAYBOOK section 1; E-HOS-12-2 into STUDIO_PLAYBOOK section 9; template PACKAGE_MANIFEST.json added with endScreenTargetVideoId + infoCards"
+        },
+        {
+          "at": "2026-12-01T10:30Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: HOS PR #868 open (stacked on #867); check_all ALL CHECKS PASS; contract tests 40/40"
         }
       ],
-      "remaining_action": "Run check_all.sh, open the stacked HOS PR and report",
+      "remaining_action": "None: waiting for Chief to merge #867 then #868",
       "due": "2026-12-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Encode tightened HOS Shorts angle spacing (U1) and new-long end screen + Info Cards fields (E-HOS-12-2) in HOS rules and package template",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
         "at": "2026-12-01T10:30Z",
         "by": "claudecode",
@@ -396549,7 +396554,7 @@
           "Run lint, contract tests, check_all",
           "Open stacked PR + report"
         ],
-        "note": "U1 written into HOS_STRATEGY 'The week' and STUDIO_PLAYBOOK section 1; E-HOS-12-2 into STUDIO_PLAYBOOK section 9; templa"
+        "note": "HOS PR #868 open (stacked on #867); check_all ALL CHECKS PASS; contract tests 40/40"
       },
       "taskKeys": [
         "HOS:011"
