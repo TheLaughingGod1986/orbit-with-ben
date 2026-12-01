@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4363.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4357 | mini | open | – | – | studio · Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z |  |
 | J4358 | mini | open | – | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4360 | mini | blocked | claudecode | – | review · Verify condition for J4322 |  |
+| J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
 
 Recently finished:
 

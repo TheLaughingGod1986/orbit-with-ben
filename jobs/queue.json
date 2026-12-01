@@ -1,5 +1,5 @@
 {
-  "next_id": 4363,
+  "next_id": 4364,
   "jobs": [
     {
       "id": "J0001",
@@ -404483,6 +404483,36 @@
         ],
         "note": "J4005 kept blocked; typed input wait recorded, next check 2026-12-02T08:30Z"
       }
+    },
+    {
+      "id": "J4363",
+      "title": "WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 1 Dec 23:50: 'How do we get this new video in Suggested?' YouTube learns which videos belong together partly from links between them. St Nazaire (aW1cF9DPcY8, public since 1 Dec 17:00) is linked from the pilots by one card each (J4303), and from nothing else.\nDo this in FOH Studio (CDP 9222, desk-lock studio). Never play a public video. Never touch any film, title, thumbnail or the running 3-way thumbnail test.\n1. End screens on qfc6EBStOfo (Atlantic), ek9F61FVYqY (Mulberry), RqYjADxvJy8 (B-29) and 54sAav3iMQw (Mark 14): ADD one 'Video: choose specific video' element pointing to aW1cF9DPcY8. Keep the existing Subscribe and playlist elements and the end screen's timing.\n2. Cards: add one video card to aW1cF9DPcY8 in RqYjADxvJy8 and in 54sAav3iMQw, 30 s before each end screen. The pilots already have theirs.\n3. Series playlist PLPPi-oWEDYtA: move aW1cF9DPcY8 to position 1. Change nothing else in the playlist.\nReload and read back every change (Studio plus Data API where it exists), then record a receipt in ww2-channel 02_Video-Projects/005_*/11_Upload-Package/ via a PR. £0. The launch posts stay held until the 48-hour read (Ben).",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-01T23:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T23:51Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top)",
+      "for": "gemini",
+      "kind": "studio",
+      "urgent": 6
     }
   ],
   "focus": [
