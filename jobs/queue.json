@@ -404203,9 +404203,14 @@
           "at": "2026-12-01T23:20Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Mini checks: ffmpeg 9.0.1 runs, faster_whisper imports, NAS master_v04 (531.1 s) and part03 v02b VO present, MiniWork 48 GB free"
+        },
+        {
+          "at": "2026-12-01T23:21Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: Condition MET; wait --recheck J4360 recorded on J4322 (last_recheck set, commit 25d8b6c11f); reopen is Chief-only"
         }
       ],
-      "remaining_action": "Reopen J4322 and finish verification",
+      "remaining_action": "Chief to reopen J4322",
       "kind": "review",
       "recheck_of": "J4322",
       "due": "2026-12-02T00:17:09+00:00",
@@ -404219,15 +404224,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-01T23:20Z",
+        "at": "2026-12-01T23:21Z",
         "by": "claudecode",
         "plan": [
           "Check Mini can render",
           "Reopen J4322 and finish"
         ],
-        "note": "Mini checks: ffmpeg 9.0.1 runs, faster_whisper imports, NAS master_v04 (531.1 s) and part03 v02b VO present, MiniWork 48"
+        "note": "Condition MET; wait --recheck J4360 recorded on J4322 (last_recheck set, commit 25d8b6c11f); reopen is Chief-only"
       },
       "taskKeys": [
         "HOS:007"
