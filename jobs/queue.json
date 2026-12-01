@@ -350291,10 +350291,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T10:23Z",
+      "eta": "2026-12-01T12:23Z",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:33Z",
       "result": "",
@@ -350508,6 +350508,11 @@
           "at": "2026-12-01T09:50Z",
           "by": "claude",
           "what": "reopened: Chief ruling on HOS 136 Shorts VO (Gemini fresh-session listen): S02 KEEP. S01 RETAKE sentence 3 only ('prove' for 'proved' changes the meaning); no waiver. Record a bounded pickup of that sentence only (same voice, model and settings; a few dozen characters; never the whole Short), splice it, re-run Scribe, listen to the splice, and update the PR. Park it for the Chief to merge. Claude, acting Chief."
+        },
+        {
+          "at": "2026-12-01T10:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Non-producer Chief reviews fresh-session listen report (S01 RETAKE sentence 3 / waiver option, S02 KEEP) and rules on HOS PR #798",
@@ -350529,7 +350534,15 @@
       ],
       "for_agent": "gemini",
       "open_claim": true,
-      "escalated_at": "2026-12-01T06:08Z"
+      "escalated_at": "2026-12-01T06:08Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T10:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3782",
