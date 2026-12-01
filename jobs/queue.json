@@ -1,5 +1,5 @@
 {
-  "next_id": 4351,
+  "next_id": 4352,
   "jobs": [
     {
       "id": "J0001",
@@ -403491,6 +403491,36 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4351",
+      "title": "OWB 064 Short 3 Why Did Mars Freeze? v02 (J4350 FIX): seamless g0/loop, magnetic-field VO answer, clean Earth limb, clean Teach fade, unclipped cover",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 064 Short 3 (\"Why Did Mars Freeze?\") as `v02` (`064_short03_why_mars_froze_v02.mp4`), fixing all 5 Acting Chief FIX items (`V1`–`V5`) from `jobs/reviews/J4350/CHIEF_RULING.md`.\n\n**Constraints:** £0 spend, 0 credits. Use only existing locked 064 VO (`every_planet_explained_vo_v01.wav`), locked 064 score bed (`every_planet_score_bed_v01.mp3`), locked 064 house SFX kit (`kit_v01`), locked NASA assets on NAS, and native 1080×1920 Python code graphics. Keep all `v01` files untouched on NAS (`10_Shorts/short03_why_mars_froze/06_Final-Exports/` and `youtube-staging/064/short03_why_mars_froze_v01/` — never delete NAS files). Never upload, schedule, copy to iCloud UAT, or add a Ben watch card.\n\nStart from the `v01` scripts on `origin/gemini/j4350-064-short03-mars-froze` (`02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short03_why_mars_froze/_graphics_064_mars_froze_v01.py` and `_assemble_064_mars_froze_v01.py`), saving clean `v02` copies (`_graphics_064_mars_froze_v02.py`, `_assemble_064_mars_froze_v02.py`) in an isolated worktree on `/Volumes/MiniWork/scratch/`.\n\n### Required `v02` Fixes (`V1`–`V5`)\n1. **`V1` — Remove `np.roll` seam on `g0_mars_open` & `s_loop`, lift Frame-0 motion >= 10.5:**\n   - Remove `np.roll(np.roll(bg_arr, shift_y, axis=0), shift_x, axis=1)` in `g0_mars_open()` (wrapping a non-tileable vertical gradient + off-centre nebula created razor-sharp top and right rectangular seams on `0:00–0:02.37` and `s_loop`).\n   - Instead, crop/pan smoothly from an oversized seamless sky canvas (`W+320 × H+320`) or drift individual stars over a smooth stationary gradient. Slightly brisken Frame-0 push-in/star parallax so `gate_shorts_open.py` reports `motion >= 10.5`, `f0diff >= 2.2`, zero seams anywhere on `g0` or `s_loop`, and `loop_diff_masked <= 8`.\n2. **`V2` — Restore the locked Mars magnetic-field VO sentence so the Short actually answers \"Why did Mars freeze?\":**\n   - Replace the orbital-distance/width lines (`251.98–260.94 s`) with the locked 064 VO sentence right before Mars's thin atmosphere (`~266.28–272.30 s` on `every_planet_explained_vo_v01.wav`, verified against 20 ms RMS envelope so zero syllables clip):\n     - *\"Why did Mars freeze?\"* (`~242.58–244.28 s`)\n     - *\"Mars has no global magnetic field today, though its crust preserves traces from four billion years ago.\"* (`~266.28–272.30 s`)\n     - *\"Its thin atmosphere has a mean surface pressure of six point three six millibars, under one percent of Earth's, and an average temperature of minus fifty-nine degrees Celsius.\"* (`~273.14–285.36 s`)\n   - Use clean room-tone sentence/comma gaps (`~0.35–0.45 s` between sentences, `~0.22–0.26 s` at commas) + `1.00 s` seamless loop tail so total runtime lands cleanly in **`22.0–23.0 s`** (strictly `>= 22.0 s` Keeper-score floor, ~51 spoken words, zero speed change, zero new words, payoff `-59 °C` at `>= 70%`).\n   - Keep the exact locked parent long title `\"Every Planet Explained in 12 Minutes (Mercury to Neptune)\"` at `9.0–14.0 s` over real NASA Mars footage (`PIA00300.jpg` / `JPL-20200303-MSLf-0001.mp4`), strictly clear of `g2` and the Teach card after `14.0 s`.\n3. **`V3` — Eliminate black space halo ring around Earth (`PIA18033.jpg`):**\n   - `PIA18033.jpg`'s lit Earth disc spans only `~0.835–0.85` of the image (`x=41..558, y=41..543` at 600×600), so `limb_frac=0.915` leaked a thick black space ring around Earth.\n   - Crop `PIA18033.jpg` to the actual lit Earth bounding box (or trim `limb_frac <= 0.825` cleanly inside the lit limb with soft feathered alpha) and confirm zero dark ring around Earth on full-res `1080×1920` frames.\n4. **`V4` — Fix Teach card opaque black stroke ghost & enforce single-overlay Short rule:**\n   - Fix `centred()` in the assembler so `stroke_fill=(0, 0, 0, alpha)` fades smoothly with `fill` alpha (eliminating the dark hollow-outline ghost on `card_frames()` fade-in/out).\n   - Keep **at most one** Teach overlay/data graphic for the whole Short (`studio/RULES.md`):\n     - On `s03` (`g1`, during *\"Mars has no global magnetic field today, though its crust preserves traces from four billion years ago\"*): render a **text-free** native 9:16 visual explainer of real Viking Mars (`PIA00407.jpg`) whose faint glowing cyan dipole magnetic field lines weaken and fade away over its ancient crust (zero text labels on `g1`, flanked by real NASA Mars imagery — never two code graphics back-to-back).\n     - On `s06` (`g2_mars_pressure`, strictly after `14.0 s`, `<= 3.8 s`, synced to *\"six point three six millibars, under one percent of Earth's\"*): clean halo-free Earth vs Mars globes + animated comparison bars labelled simply `EARTH` and `MARS` (no duplicate `< 1%` on the bar) paired with the single synced Teach card **`6.36 MBAR / < 1% OF EARTH`** inside the 16:9 centre band (`0.30 s` smooth fill+stroke fades, clear of captions).\n5. **`V5` — Fix cover 16:9 crop Mars clipping & text clearance (`064_short03_why_mars_froze_v02_cover.jpg`):**\n   - Size and position Mars cleanly inside the lower 16:9 centre band (`r ≈ 195–205`, `cy ≈ BAND_Y0 + 382`) with clear breathing room below `MARS FROZE` (`y ≈ BAND_Y0 + 26`, font `~108–112`) so the full Mars globe + icy polar cap + glow fits unclipped inside both 9:16 and 16:9 crops and passes `thumb_preview.py short --score` (`sat >= 100`, `near_black <= 15%`).\n\n### Keep & Verify\n- Keep the passing NASA Mars footage/plates (`PIA24542_full.jpg`, `PIA00300.jpg`, `JPL-20200303-MSLf-0001.mp4`, `PIA19803.jpg`, `PIA19400.jpg`), locked 064 bed, house SFX kit, and `-14.0 LUFS / <= -1.6 dBTP` mix.\n- Run all 7 unmodified gates (`gate_shorts_open.py check`, `sfx_kit.py level`, `music_gate.py`, `polish_gate.py`, `picture_qa.py`, `thumb_preview.py short --score`, `dark_run` + `ocr`), inspect all contact sheets + warned frames + full-res key frames (`t=1.2 s`, `s03`, `s06` fade-in & steady, `s_loop`, `cover_preview`), verify SHA-256 across NAS working folder and `/Volumes/data/mac-mini-archive/youtube-staging/064/short03_why_mars_froze_v02/`.\n- Commit text/scripts/gate reports only (no media in git) on a fresh PR branch against `main`, open the PR, post the cut path, SHA-256, contact sheets, and verbatim gate outputs on the studio thread, then block `'parked for Chief: Short PASS'`. Never upload.\n",
+      "ref": "J4350",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T22:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T22:24Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build OWB 064 Short 3 v02 fixing V1-V5, run all 7 gates, archive to NAS, open PR and park for non-producer Chief Short PASS",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Rebuilding OWB 064 Short 3 (Why Did Mars Freeze?) as v02 fixing g0 wrap seam, missing magnetic-field VO answer, Earth black ring, Teach fade ghost, and cover crop"
     }
   ],
   "focus": [

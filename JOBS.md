@@ -84,6 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4350 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4351 | mini | open | – | – | 064 edit · for claudecode · assembly · OWB 064 Short 3 Why Did Mars Freeze? v02 (J4350 FIX): seamless g0/loop, magnetic-field VO answer, clean Earth limb, clean Teach fade, unclipped cover | J4350 |
 
 Recently finished:
 
