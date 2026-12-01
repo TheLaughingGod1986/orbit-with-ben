@@ -401932,15 +401932,20 @@
           "at": "2026-12-01T19:51Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Direct audio_input + moving_video_input on v02 MP4, loop_seam.mp4, v02_sfx.wav and 10+ full-res frames PASS; all 5 J4316 fixes verified clean"
+        },
+        {
+          "at": "2026-12-01T19:54Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Confirmed J4324 KEEP/Short PASS (PR #1544 & #1554 already merged on main; OWB:ASK:J4324 live on board UAT with play=302)"
         }
       ],
-      "remaining_action": "Check Chief status, write Chief KEEP/Short PASS ruling, and locate exact OWB UAT + staging paths",
+      "remaining_action": "Copy exact verified v02 MP4 + cover to iCloud OWB UAT/027_e1_shorts and verify SHA-256",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T19:51Z",
+        "at": "2026-12-01T19:54Z",
         "by": "gemini",
         "plan": [
           "Verify SHA & re-run 7 gates",
@@ -401949,7 +401954,7 @@
           "Stage UAT copy & watch queue",
           "Post report & close J4334"
         ],
-        "note": "Direct audio_input + moving_video_input on v02 MP4, loop_seam.mp4, v02_sfx.wav and 10+ full-res frames PASS; all 5 J4316"
+        "note": "Confirmed J4324 KEEP/Short PASS (PR #1544 & #1554 already merged on main; OWB:ASK:J4324 live on board UAT with play=302)"
       },
       "taskKeys": [
         "OWB:027"
