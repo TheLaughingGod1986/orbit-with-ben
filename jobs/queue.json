@@ -404291,21 +404291,33 @@
           "at": "2026-12-01T23:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T23:30Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting WW2 005 upload package and connecting to CDP 9224 Studio",
       "due": "2026-12-02T01:25:00Z",
       "kind": "studio",
       "launch": "aW1cF9DPcY8@6",
       "plain": "Check how \"St Nazaire Raid: Disguised as a German Warship\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T23:29Z",
+        "of": 4,
+        "at": "2026-12-01T23:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect upload package & CDP 9224",
+          "Check Studio Content & Details for faults",
+          "Read Studio Analytics 6h numbers",
+          "Record metrics, judge & close/park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
