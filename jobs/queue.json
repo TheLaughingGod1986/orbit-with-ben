@@ -402542,9 +402542,14 @@
           "at": "2026-12-01T20:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T20:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; starting"
         }
       ],
-      "remaining_action": "Copy exact verified v05 to UAT/R2, open upload package PR, set awaits_ben",
+      "remaining_action": "Verify NAS v05 SHA-256",
       "kind": "listing",
       "plain": "Stage passed Titan Short 3 v05 to OWB UAT + R2 watch store and set Ben watch card",
       "mini_only": true,
@@ -402558,12 +402563,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-01T20:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify passed master",
+          "Copy to UAT + watch store",
+          "Draft package + PR",
+          "Set awaits",
+          "Report"
+        ],
+        "note": "Claimed; starting"
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J4344",
