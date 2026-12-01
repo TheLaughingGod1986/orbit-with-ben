@@ -379332,9 +379332,14 @@
           "at": "2026-12-01T09:04Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T09:07Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 done: inspected 2026-12-01.json (through 2026-11-29, last channel_daily 2026-11-28), studio_ctr.json (07:43Z), verified MScK2CK2ZFg SHA-256 64e148d4 & ffprobe 17.065690s, confirmed iyvWYFP_ETA 23 Nov spike persists (5v/9m/583s/2242.75%)"
         }
       ],
-      "remaining_action": "Inspecting 1 Dec YTA snapshot, daily Studio CTR, channel_daily, and cut provenance for Learning 40, Rules 16/31, Moon-Jupiter, and iyvWYFP_ETA",
+      "remaining_action": "Capturing bounded read-only YTA per-day series and fresh Studio CDP 9223 evidence for Learning 40, Moon-Jupiter, and iyvWYFP_ETA",
       "due": "2026-12-01T09:00:00Z",
       "kind": "review",
       "plain": "Check the three dated space Shorts and recheck unusual Mars viewing figures",
@@ -379348,9 +379353,9 @@
       "open_claim": true,
       "not_before": "2026-12-01T09:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T09:04Z",
+        "at": "2026-12-01T09:07Z",
         "by": "gemini",
         "plan": [
           "Inspect settled YTA, Studio daily & cut provenance",
@@ -379358,7 +379363,8 @@
           "Verify Learning 40, Rules 16/31 & Mars anomaly",
           "Write readout, evidence JSON/MD & lab updates on branch",
           "Run checks, push PR & park/wait per disposition"
-        ]
+        ],
+        "note": "Step 1 done: inspected 2026-12-01.json (through 2026-11-29, last channel_daily 2026-11-28), studio_ctr.json (07:43Z), ve"
       },
       "taskKeys": [
         "OWB:025",
