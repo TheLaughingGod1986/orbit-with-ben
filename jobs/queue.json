@@ -1,5 +1,5 @@
 {
-  "next_id": 4362,
+  "next_id": 4363,
   "jobs": [
     {
       "id": "J0001",
@@ -372583,6 +372583,11 @@
           "at": "2026-12-01T15:34Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-01T21:30:00Z"
+        },
+        {
+          "at": "2026-12-01T23:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J4362"
         }
       ],
       "remaining_action": "Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
@@ -372608,10 +372613,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief must route the approved Geminids Short next stage (VO 1,200 chars or less, GBP0, Mini picture assembly, gates, Ben watch card by Tue 8 Dec, never scheduled before his OK) as a Mini vo + assembly job, or rewrite J4005 brief, which still says no TTS. Checked 1 Dec 15:34Z: no Geminids vo/assembly/chief job in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 body unchanged, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Acting Chief per 15:26Z relay (#7315911452) is Gemini (Claude out until 17:50Z, Codex hit usage limit).",
-        "check_at": "2026-12-01T21:30:00Z",
+        "check_at": "2026-12-02T00:36:01+00:00",
         "last_recheck": "J4313",
         "checked_at": "2026-12-01T15:34:57+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J4362"
       }
     },
     {
@@ -404353,6 +404359,37 @@
         "WW2:005"
       ],
       "done_ref": "channels/ww2/05_Analytics/launch/aW1cF9DPcY8.json"
+    },
+    {
+      "id": "J4362",
+      "title": "Verify condition for J4005",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4005: Chief must route the approved Geminids Short next stage (VO 1,200 chars or less, GBP0, Mini picture assembly, gates, Ben watch card by Tue 8 Dec, never scheduled before his OK) as a Mini vo + assembly job, or rewrite J4005 brief, which still says no TTS. Checked 1 Dec 15:34Z: no Geminids vo/assembly/chief job in queue (J4006-J4148, J4236, J4253, J4270 all done/cancelled; Rule 16 weekly slot confirmed kept by J4276 PR #1512), J4005 body unchanged, NAS _dated_shorts/2026-12-14_geminids unchanged (only j4049_build newest 29 Nov 20:31 and panel_j4015, no VO or master; no UPLOADS.json entry), open Geminids PRs (#1432/#1441-#1443/#1451/#1469/#1471) untouched (0 comments), and no Chief message on Geminids on thread #1353 since 09:30Z (#7306798581). Acting Chief per 15:26Z relay (#7315911452) is Gemini (Claude out until 17:50Z, Codex hit usage limit).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4005 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T23:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T23:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
+      "kind": "review",
+      "recheck_of": "J4005",
+      "due": "2026-12-02T00:36:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
