@@ -383930,26 +383930,31 @@
           "at": "2026-12-01T00:30Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4141; OWB #1461 and HOS #834 are both merged on main."
+        },
+        {
+          "at": "2026-12-01T00:32Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified exact v05 sha256 f5b49520... on scratch and NAS (no re-render); HOS #834 and OWB #1461 merged; terminal_loop.py sha256 matches 1d394803...."
         }
       ],
-      "remaining_action": "Inspect J4126 diagnosis, existing NAS J3871/v04 & v05 files, and builder script",
+      "remaining_action": "Merge HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening worktree and update v3 absent-SAR contract",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T00:30Z",
+        "at": "2026-12-01T00:32Z",
         "by": "gemini",
         "plan": [
-          "Inspect v04 inputs & J4126 diagnosis",
-          "Rebuild seg0 with 24 frames & re-concat v05",
-          "Run diagnose.py, correspondence check & all gates",
-          "Publish receipts PR and thread report"
+          "Inspect J4141 state, PR #837 & v05 hashes",
+          "Merge origin/main into PR #837 & update v3 absent-SAR contract",
+          "Rerun diagnose.py, correspondence & all gates on exact v05",
+          "Sync NAS receipts, push PR #837, verify CI & post report"
         ],
-        "note": "Claimed J4141; OWB #1461 and HOS #834 are both merged on main."
+        "note": "Verified exact v05 sha256 f5b49520... on scratch and NAS (no re-render); HOS #834 and OWB #1461 merged; terminal_loop.py"
       }
     },
     {
