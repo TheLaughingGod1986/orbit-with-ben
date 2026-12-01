@@ -350411,9 +350411,14 @@
           "at": "2026-12-01T04:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:59Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Fresh session started under Claude 30 Nov ruling (zero access to J3679 notes; demonstrated audio_input via read_file)"
         }
       ],
-      "remaining_action": "Complete independent non-producer audio_input listen on HOS 136 Shorts S01/S02 tight masters, resolve S01 proved/prove delivery, rule KEEP/RETAKE, and merge HOS PR #798 only if approved",
+      "remaining_action": "Read locked HOS 136 Shorts script and verify NAS audio hashes before blind listen",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350435,11 +350440,16 @@
       "escalated_at": "2026-11-30T22:57Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T04:58Z",
+        "of": 4,
+        "at": "2026-12-01T04:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read locked script and verify NAS audio files",
+          "Listen end to end to S01 and S02 tight masters",
+          "Cross-check word timings and PR #798 checks",
+          "Post listen report and park for non-producer Chief"
+        ],
+        "note": "Fresh session started under Claude 30 Nov ruling (zero access to J3679 notes; demonstrated audio_input via read_file)"
       }
     },
     {
