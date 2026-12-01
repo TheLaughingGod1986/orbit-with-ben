@@ -76,6 +76,12 @@ For the HOS longs: search share and impressions at 28 days.
 - First: about 10 Dec (007's Shorts at 28 days).
 - Final: early January (010).
 
+**E-HOS-12-1 benchmark (Acting Chief `gemini`, J4272, 1 Dec 2026).** Folded into this test and Learnings Rules 32, 41 and 43, with no new or duplicate title rule. Benchmark read on 3 Jan 2027 (`2027-01-03`): new HOS Shorts get at least 1.3× November's search views per new Short, over at least 6 settled D0–D13 Shorts, with a median D0–D6 guardrail of at least 40. The November baseline stays in the private J4268 R1 addendum. Learnings row 45.
+
+**Tightened U1 spacing on HOS (same ruling).** A 14-day cooldown on near-duplicate angles (same mechanism, sub-question or core noun phrase), plus Rule 35 same-subject spacing. It is not a blanket freeze on distinct angles from the same film, and live or scheduled Shorts are not changed. Rule text: J4279.
+
+**HOS-2026-11-E1** (anomaly-first Short opens on 008–010, History of Science #552) has its readout moved from 3 Dec 2026 to 3 Jan 2027 (E-HOS-12-3 / R2, J4278), with its build rules, pass and stop criteria and scope unchanged. `010` airs 4 Feb 2027 (J3734).
+
 ## Where the numbers come from
 
 The channel tracker's daily snapshot (`05_Analytics/owb|hos/snapshots/`, traffic sources per video). Claude posts each readout as a table on #99 and puts the headline on the board.
