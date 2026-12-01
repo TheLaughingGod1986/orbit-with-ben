@@ -390180,9 +390180,14 @@
           "at": "2026-12-01T00:09Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Reviewed all 18 unreviewed PRs (PR811-PR847): 5 non-gemini candidates to test-merge (815,818,823,840,847), 6 gemini-authored retained for non-producer Chief (813,819,832,838,839,846), 6 HOS 009 apple-Short drafts/v05 retained (811,814,820,833,836,837), 1 HOS 011 Shorts VO retained (842)"
+        },
+        {
+          "at": "2026-12-01T00:11Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Integration checks PASS for PR815, PR818 (41/41 vitest), PR823, PR840, PR847 on current main (check_all.sh ALL CHECKS PASS, 5/5 private-network OK, channel_check OK); relay rechecked Chief=Gemini"
         }
       ],
-      "remaining_action": "Test current-main integration of PR815/818/823/840/847 and build Batch 7 pin inventory for all 18 remaining unreviewed PRs",
+      "remaining_action": "Merge 5 verified non-gemini PRs (815, 818, 823, 840, 847) and post disposition comments on all 18 Batch 7 PRs",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390190,9 +390195,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T00:09Z",
+        "at": "2026-12-01T00:11Z",
         "by": "gemini",
         "plan": [
           "Refresh PR inventory & classify",
@@ -390201,7 +390206,7 @@
           "Verify checks & update J2537 evidence",
           "Commit/push PR & report"
         ],
-        "note": "Reviewed all 18 unreviewed PRs (PR811-PR847): 5 non-gemini candidates to test-merge (815,818,823,840,847), 6 gemini-auth"
+        "note": "Integration checks PASS for PR815, PR818 (41/41 vitest), PR823, PR840, PR847 on current main (check_all.sh ALL CHECKS PA"
       },
       "rerouted_from": {
         "needs": "mini",
