@@ -394454,9 +394454,14 @@
           "at": "2026-12-01T05:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T05:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; starting"
         }
       ],
-      "remaining_action": "Verify v06 SHA-256, draft Test B search-shaped package, copy to UAT watch store, and set awaits for Ben",
+      "remaining_action": "Verify the v06 master SHA-256 on the NAS",
       "kind": "listing",
       "plain": "Prepare title, package, and watch copy for Ben to review the Newton apple Short",
       "rerouted_from": {
@@ -394469,12 +394474,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-01T05:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v06 SHA on NAS",
+          "Draft Test B package",
+          "Lint, checks, PR",
+          "Copy to UAT + awaits",
+          "Report"
+        ],
+        "note": "Claimed; starting"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4258",
