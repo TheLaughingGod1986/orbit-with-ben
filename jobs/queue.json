@@ -381454,13 +381454,13 @@
       "stage": "",
       "after": "J4117",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T14:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-11-29T14:54Z",
-      "result": "Waiting for: Codex has no native audio input. Gemini native read_file audio ingestion demonstrated by CLI probe on 30 Nov 14:59Z, but automatic approval review rejected transfer of the specific local J4113 render to Gemini for remote processing because explicit authorization for that payload/destination is missing. Do not retry or bypass. Audio verdict remains open pending approval of this media transfer or an authorized native audio reviewer.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T14:54Z",
@@ -381711,6 +381711,11 @@
           "at": "2026-12-01T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J4271"
+        },
+        {
+          "at": "2026-12-01T10:56Z",
+          "by": "gemini",
+          "what": "reopened: Verified via J4271: condition SATISFIED. Authorized native audio reviewer gemini is UP with fresh relay probe audio_input PASS (2026-12-01T10:42:51Z, valid to 11:42:51Z) and Claude acting-Chief authorization (2026-11-30T14:46Z). J4113 retains required_capabilities=['audio_input'], routing directly to gemini with no Codex-to-Gemini subprocess transfer. NAS render 4 034_short03_frozen_fossil_v01.mp4 verified unchanged (sha256 1d742fb0c412d12214b199944ab836b4378a82dcb1076c0b40bcbafd5b942754); Shorts/polish/SFX gates and Claude's 30 Nov R09-loop + own-bed rulings remain valid. Also note unmerged local branch codex/J4113-audio-review-1130 (7ca12bd1f2, #7282124291) holds prior Gemini Audio PASS + handoff artifacts; next gemini run should complete direct native audio review/reconciliation and add to Ben's watch card. No upload, schedule or spend authorized."
         }
       ],
       "remaining_action": "Obtain permission for Gemini to hear the Pluto Short, then complete its independent audio review",
@@ -381721,29 +381726,6 @@
       ],
       "escalated_at": "2026-11-29T18:20Z",
       "for_agent": "gemini",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-11-30T14:58Z",
-        "by": "codex",
-        "plan": [
-          "Select recorded passage",
-          "Build picture and sound",
-          "Repair and render",
-          "Run technical gates",
-          "Independent audio review and handoff"
-        ],
-        "note": "No native audio input in Codex session. Gemini CLI capability probe running; existing render and Chief rulings preserved"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Codex has no native audio input. Gemini native read_file audio ingestion demonstrated by CLI probe on 30 Nov 14:59Z, but automatic approval review rejected transfer of the specific local J4113 render to Gemini for remote processing because explicit authorization for that payload/destination is missing. Do not retry or bypass. Audio verdict remains open pending approval of this media transfer or an authorized native audio reviewer.",
-        "check_at": "2026-12-01T10:01:07+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J4271"
-      },
       "required_capabilities": [
         "audio_input"
       ]
