@@ -394835,13 +394835,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T10:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T05:23Z",
-      "result": "parked for Chief: Short PASS. HOS 008 s05 Franklin's Bells v02 (SFX-only RETAKE per Gemini Chief 10:48Z): 99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357, 16.40 s, NAS parity 27/27, all 6 unmodified gates exit 0, check_all PASS, PR #863 updated ef949b10 (draft, unmerged). Tick at -14 dB not -16 (at -16 the unmodified sfx gate reads no hit: M -50.9 < HIT_FLOOR -50); sfx.wav peak -26 dBFS, master tick window -19.1 dBFS, both inside the ruling's limits; Chief to rule on -14 vs -16. Fresh-session blind Gemini listen = PASS. HOS desk #7309067489. Never uploaded, £0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T05:23Z",
@@ -394982,6 +394982,11 @@
           "at": "2026-12-01T11:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. HOS 008 s05 Franklin's Bells v02 (SFX-only RETAKE per Gemini Chief 10:48Z): 99f840df76606a06ab27f20602d4696b1d82c1360502b4428a79d436584d6357, 16.40 s, NAS parity 27/27, all 6 unmodified gates exit 0, check_all PASS, PR #863 updated ef949b10 (draft, unmerged). Tick at -14 dB not -16 (at -16 the unmodified sfx gate reads no hit: M -50.9 < HIT_FLOOR -50); sfx.wav peak -26 dBFS, master tick window -19.1 dBFS, both inside the ruling's limits; Chief to rule on -14 vs -16. Fresh-session blind Gemini listen = PASS. HOS desk #7309067489. Never uploaded, £0."
+        },
+        {
+          "at": "2026-12-01T11:32Z",
+          "by": "gemini",
+          "what": "reopened: Chief Short PASS (Gemini, acting Chief) on v02 (99f840df): closing J4258 and arming Ben watch card; PR #863 merged (6e97696e)"
         }
       ],
       "remaining_action": "Parked for Chief: Short PASS on v02",
@@ -394991,20 +394996,7 @@
         "HOS:008"
       ],
       "escalated_at": "2026-12-01T06:56Z",
-      "for_agent": "gemini",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-01T11:01Z",
-        "by": "claudecode",
-        "plan": [
-          "Build SFX-only v02 (tick -16 dB)",
-          "Gates + NAS parity",
-          "Update PR #863",
-          "Fresh Gemini listen + park"
-        ],
-        "note": "Gemini blind listen on v02 99f840df = PASS (words, loop seam, levels clean). HOS desk #7309067489, PR #863 #7309067970"
-      }
+      "for_agent": "gemini"
     },
     {
       "id": "J4259",
