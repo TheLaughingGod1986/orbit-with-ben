@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4269 | mini | claimed | macbook | 2026-12-01T10:34Z | review · Monthly channel improvement review: Orbit With Ben — 2026-11 |  |
 | J4270 | mini | open | – | – | review · Verify condition for J4005 |  |
 | J4271 | mini | open | – | – | review · Verify condition for J4113 |  |
+| J4272 | any | open | – | – | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
 
 Recently finished:
 
