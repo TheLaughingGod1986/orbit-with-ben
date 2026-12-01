@@ -396232,9 +396232,14 @@
           "at": "2026-12-01T10:09Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-01T10:10Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inputs read: perVideoMonthly Oct/Nov, cohort traffic windows, 2026-12-01 snapshot; details private in handoff"
         }
       ],
-      "remaining_action": "Reading the private J4268 analytics JSON and report",
+      "remaining_action": "Computing R1 tables (search terms, Nov new-Short search baseline, suggesting videos, wAVD)",
       "due": "2026-12-05T18:00:00Z",
       "kind": "review",
       "plain": "Analyse already-fetched HOS Oct/Nov per-video search and suggested JSON privately and append R1 addendum + wAVD correction to J4268 report",
@@ -396247,16 +396252,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T10:09Z",
+        "at": "2026-12-01T10:10Z",
         "by": "claudecode",
         "plan": [
           "Read inputs",
           "Compute R1 tables",
           "Append addendum + register",
           "Refresh evidence index + close"
-        ]
+        ],
+        "note": "Inputs read: perVideoMonthly Oct/Nov, cohort traffic windows, 2026-12-01 snapshot; details private in handoff"
       }
     },
     {
