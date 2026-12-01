@@ -396517,16 +396517,21 @@
           "at": "2026-12-01T10:28Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; history read: macbook/codex run released at 10:05 with no work. R2 (HOS #867) still open, so this PR is stacked on its branch."
+        },
+        {
+          "at": "2026-12-01T10:29Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Optional endScreenTargetVideoId + infoCards checks added to the HOS package contract with tests (34/34 pass); lint:package exit 0, no FAIL"
         }
       ],
-      "remaining_action": "Write the U1 Shorts spacing rule into HOS_STRATEGY and STUDIO_PLAYBOOK",
+      "remaining_action": "Write the U1 spacing rule and E-HOS-12-2 doc text; template manifest",
       "due": "2026-12-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Encode tightened HOS Shorts angle spacing (U1) and new-long end screen + Info Cards fields (E-HOS-12-2) in HOS rules and package template",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T10:28Z",
+        "at": "2026-12-01T10:29Z",
         "by": "claudecode",
         "plan": [
           "Spacing rule U1 in HOS docs",
@@ -396534,7 +396539,7 @@
           "Run lint, contract tests, check_all",
           "Open stacked PR + report"
         ],
-        "note": "Claimed; history read: macbook/codex run released at 10:05 with no work. R2 (HOS #867) still open, so this PR is stacked"
+        "note": "Optional endScreenTargetVideoId + infoCards checks added to the HOS package contract with tests (34/34 pass); lint:packa"
       },
       "taskKeys": [
         "HOS:011"
