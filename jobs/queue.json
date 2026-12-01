@@ -403422,13 +403422,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-01T21:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T21:46Z",
-      "result": "parked for Chief: Short PASS (OWB 064 Short 3 v01 'Why Did Mars Freeze?' PR #1568, NAS sha256 verified, all 7 gates + cover PASS, needs non-producer listen+watch PASS)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T21:46Z",
@@ -403469,25 +403469,16 @@
           "at": "2026-12-01T22:11Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Short PASS (OWB 064 Short 3 v01 'Why Did Mars Freeze?' PR #1568, NAS sha256 verified, all 7 gates + cover PASS, needs non-producer listen+watch PASS)"
+        },
+        {
+          "at": "2026-12-01T22:24Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for independent non-producer Chief Short PASS",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-01T22:11Z",
-        "by": "gemini",
-        "plan": [
-          "Select 064 Mars stretch & inspect assets",
-          "Build VO/SFX/music stems & native 9:16 graphics",
-          "Assemble Short v01 & cover on MiniWork",
-          "Run all 7 gates, contact sheets & native QA",
-          "Archive to NAS, open PR & post #99"
-        ],
-        "note": "All 7 gates + cover PASS; verified NAS archive/staging SHA-256; PR #1568 opened; report posted on #99"
-      },
       "taskKeys": [
         "OWB:064"
       ]
