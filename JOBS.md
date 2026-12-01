@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4272 | mini | claimed | gemini | 2026-12-01T11:51Z | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
 | J4273 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4274 | mini | open | – | – | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
-| J4275 | mini | claimed | claudecode | 2026-12-01T11:52Z | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
+| J4275 | mini | blocked | claudecode | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
 | J4276 | any | open | – | – | chief · Independent Chief review of J4089 PR #1512 (Learning 40 / Rules 16 & 31 readout and Mars anomaly quarantine) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1512 |
 | J4277 | mini | open | – | – | review · HOS R1 (J4268/J4272): private per-video search/suggested addendum + wAVD fix | J4272 |
 | J4278 | any | open | – | – | assembly · HOS E-HOS-12-3 / R2 (J4272): move E1/E2 readout to 2027-01-03 + log Dec experiment ledgers | J4272 |
