@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | open (after J3023) | – | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4298 | mini | blocked | claudecode | – | 064 edit · assembly · OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390 | J4288 |
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
-| J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4314 | mini | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4319 | mini | blocked | claudecode | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |

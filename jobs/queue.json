@@ -399979,13 +399979,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-01T15:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T15:45Z",
-      "result": "parked for Chief: needs mini (--mini-only). Not a duplicate of J4267 (09:10Z): f_-BsKZf8X0 went public at 2026-12-01T11:30:00Z and J4267 flagged reopening Studio post-11:30Z for its Related (expected YqCWYlv_LCY) and live state. MacBook lacks 07_Content-Ops/.env for channel:audit/Data API, and MacBook HOS Chrome CDP 9222 redirected to accounts.google.com sign-in (signed out; no sign-in attempted, tab closed). Reopen pinned to Mini (CDP 9460 + HOS .env). Nothing changed in Studio; no files changed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T15:45Z",
@@ -400016,6 +400016,11 @@
           "at": "2026-12-01T17:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T18:30Z",
+          "by": "claudecode",
+          "what": "reopened: Acting Chief (J4146 delegate from gemini) reopening only to close: superseded by J4320"
         }
       ],
       "remaining_action": "Inspecting baseline reports and checking available read-only sources (Studio CDP 9222, snapshots, public YouTube)",
@@ -400029,19 +400034,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-01T15:53Z",
-        "by": "macbook",
-        "plan": [
-          "Check baseline and tools",
-          "Read live and scheduled metadata",
-          "Inspect HOS Studio (CDP 9222) read-only",
-          "Write audit report and run checks",
-          "Open PR and report"
-        ]
-      },
       "escalated_at": "2026-12-01T17:04Z"
     },
     {
