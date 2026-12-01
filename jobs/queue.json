@@ -1,5 +1,5 @@
 {
-  "next_id": 4297,
+  "next_id": 4298,
   "jobs": [
     {
       "id": "J0001",
@@ -398262,6 +398262,36 @@
           "Block with wait command + report"
         ]
       }
+    },
+    {
+      "id": "J4297",
+      "title": "OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) ruling on J4288 (OWB-2026-12-E2 / LEARNINGS.md rule 45(c)): mandatory queued publish-day Studio end-screen link job for OWB 064 (`Every Planet Explained in 12 Minutes (Mercury to Neptune)`), matching the locked closing Pluto handoff (`11:09.90-11:23.0`) to OWB 034 (`jaAIgi5WuSM`, \"Why Does Pluto Have a Heart? (And Why It Has Zero Craters)\", scheduled Sun 13 Dec 2026 18:00 UTC — public 3 days before 064 airs Wed 16 Dec 2026 18:00 London).\n\nPrerequisites & guardrails:\n1. Depends on J3023 (`--after J3023`) AND requires: (a) Ben's UAT approval of OWB 064, (b) OWB 064 uploaded Private & scheduled for Wed 16 Dec 2026 18:00 London with its YouTube video ID recorded in `UPLOADS.json`, and (c) OWB 034 (`jaAIgi5WuSM`) confirmed Public on YouTube (on or after Sun 13 Dec 2026 18:00 UTC). If any prerequisite is unmet when claimed, place this job on a typed wait (`jobs.py wait ... --type public` or `--type input`) and stop.\n2. Desktop Studio browser only (CDP port 9223 via `scripts/cdp_tabs.py` `reuse_page(ctx, \"studio.youtube.com\")`; never 9222, never open duplicate tabs, never close Chrome).\n3. On OWB 064's Studio Editor -> End screen: set a Subscribe element + Video element linking to `jaAIgi5WuSM` (*Why Does Pluto Have a Heart? (And Why It Has Zero Craters)*) across the final 20 seconds (`11:21.88-11:41.88` or exact final 20 s of the approved `master_v04` cut), Save, reload the page, and read back both elements verified live.\n4. Do NOT upload, schedule, change privacy, retitle, touch description, or alter/delete any Test & Compare (`T045`). £0 spend.\n5. Record the verified end-screen timestamps and read-back on the studio thread and close this job.\n",
+      "ref": "J4288",
+      "film": "064",
+      "stage": "upload",
+      "after": "J3023",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T13:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T13:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until OWB 064 is uploaded after Ben watch and 034 (jaAIgi5WuSM) is Public, then save and reload-verify end screen in Studio",
+      "due": "2026-12-16T18:30:00Z",
+      "kind": "studio",
+      "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload"
     }
   ],
   "focus": [
