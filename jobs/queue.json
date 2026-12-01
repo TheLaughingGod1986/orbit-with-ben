@@ -399927,19 +399927,34 @@
           "at": "2026-12-01T16:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:02Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4315; checked disk space and J4306 Chief ruling"
         }
       ],
-      "remaining_action": "OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly",
+      "remaining_action": "Creating clean worktree on MiniWork and inspecting v03 assembly script & candidate media",
       "kind": "assembly",
       "plain": "Rebuild Titan Short 3 (flying_28x) v04 fixing the caption-over-bar collision, slanted S02 mosaic corners, and S07 framing",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-01T16:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v03 script & candidate media",
+          "Edit v04 script for 3 fixes",
+          "Render v04 & verify full-res frames",
+          "Run all 7 machine gates",
+          "Copy v04 exports to NAS",
+          "Commit PR, post report & park for Chief"
+        ],
+        "note": "Claimed J4315; checked disk space and J4306 Chief ruling"
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J4316",
