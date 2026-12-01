@@ -222,15 +222,16 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 2 d | 516 | 29.5% | MISS | 77.7% | PASS |
-| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 3 d | 279 | 29.1% | MISS | 73.5% | PASS |
-| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 4 d | 1177 | 34.2% | MISS | 78.6% | PASS |
-| [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 5 d | 1224 | 44.3% | MISS | 86.1% | PASS |
+| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 20 h (early) | 313 | 31.9% | MISS | 61.9% | WATCH |
+| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 2 d | 525 | 29.7% | MISS | 76.9% | PASS |
+| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 3 d | 281 | 29.4% | MISS | 74.0% | PASS |
+| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 4 d | 1195 | 35.1% | MISS | 77.8% | PASS |
+| [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 5 d | 1228 | 44.4% | MISS | 86.2% | PASS |
 | [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 7 d | 35 | 40.6% | too few to judge | 59.7% | too few to judge |
-| [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 9 d | 283 | 46.1% | WATCH | 74.0% | PASS |
+| [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 9 d | 284 | 46.0% | WATCH | 74.0% | PASS |
 | [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | 10 d | 1027 | 42.7% | MISS | 81.5% | PASS |
 | [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | 11 d | 99 | 40.9% | too few to judge | 71.7% | too few to judge |
-| [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | 12 d | 27 | 92.3% | too few to judge | 79.5% | too few to judge |
+| [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | 12 d | 29 | 92.9% | too few to judge | 81.1% | too few to judge |
 | [How Far From Earth Is Voyager 1 Right Now?](https://youtu.be/9q_OvQ1Rd8Y) | 13 d | 281 | 27.7% | MISS | 104.3% | LOOP |
 
-Stayed to watch: 0 of 7 judged Shorts at 60%+. Average viewed: 7 of 7 at 70%+.
+Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 7 of 8 at 70%+.
