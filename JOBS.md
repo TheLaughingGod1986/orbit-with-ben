@@ -93,10 +93,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4243 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4245 | mini | blocked | claudecode | – | review · Verify condition for J4141 |  |
-| J4248 | mini | claimed | gemini | 2026-12-01T01:22Z | assembly · Score backtest: count how busy each published long's topic was in the week before it launched |  |
 
 Recently finished:
 
+- J4248 done: Score backtest: count how busy each published long's topic was in the week before it launched (done)
 - J4247 done: WW2 005 St Nazaire: change the title to the Ben-approved 'Disguised as a German Warship' (done)
 - J4246 done: Board: redeploy studio-kanban so the Score tab opens in schedule order (PR #1502) (Board redeployed: ff08e014 (was 151a6141), version 49e37170079f6928 = build.app_version() on c240e1070f; all board tests pass; Score tab defaults to Schedule order)
 - J4244 done: WW2 005 St Nazaire: move the scheduled publish from Thu 3 Dec 17:00 to Wed 2 Dec 17:00 London (Acting Chief (gemini) PASS and completion: aW1cF9DPcY8 rescheduled Private 2026-12-03T17:00:00Z -> 2026-12-02T17:00:00Z (no Premiere; all other fields and saved 3-way thumbnail test untouched, verified via Studio CDP 9222 hard reload + Data API read-back 2026-11-30T23:34:02Z); merged ww2-channel PR #248 (df85670); shifted J3936 auto-release date hold to 2026-12-02T17:05:00Z and J3937 auto-release date hold to 2026-12-04T17:05:00Z. £0.)
@@ -106,4 +106,3 @@ Recently finished:
 - J4236 done: Verify condition for J4005 (Condition not met. J4005 stays blocked: no Mini vo + assembly job for Geminids, no brief rewrite (J4005 still says no TTS), no VO or master on NAS, no Chief message since 14:49Z. Hold recorded with recheck J4236, next check 2026-12-01T03:00Z. Chief: add a Mini vo + assembly job (VO 1,200 chars or less, Mini picture pipeline, gates, Ben's watch card by Tue 8 Dec) or rewrite J4005's brief.)
 - J4235 done: Verify condition for J4131 (done)
 - J4234 done: Verify condition for J4215 (Condition not yet met: J4215 stays blocked. I inspected the batch-2 diff (de399aab, 10 files) independently: the 7 carried files are byte-identical to blobs already public on PR668/670/671; the new pins and disposition notes contain no secrets or private details; the destination is the public HOS repo. Publishing still needs an elected-Chief OK (a worker cannot give it). Wait recorded on J4215, next check 2026-12-01T02:30Z.)
-- J4233 done: Verify condition for J4122 (J4122 condition NOT met at 2026-11-30T18:50Z: OWB#1464/HOS#835 core repair and OWB#1461/HOS#834 SAR drafts all OPEN, unmerged, 0 reviews; HOS#837 OPEN; J4131, J4141, J3871 still blocked; Claude down until 21:50Z. J4122 kept blocked; wait recorded with --recheck J4233, check-at 2026-11-30T22:30Z (after Claude returns for the J4131 independent review). No reopen, no merge, no media or YouTube change.)
