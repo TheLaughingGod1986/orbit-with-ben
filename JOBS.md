@@ -84,6 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4349 | mini | claimed | claudecode | 2026-12-01T22:46Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4350 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
