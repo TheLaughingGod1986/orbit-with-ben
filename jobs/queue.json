@@ -403422,13 +403422,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T22:24Z",
-      "eta": "2026-12-02T00:24Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T21:46Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (gemini, PR #1569 @719d505317, jobs/reviews/J4350/CHIEF_RULING.md): direct native audio_input + moving_video_input + full-res 1080x1920 frame review of 064_short03_why_mars_froze_v01 (5a841bae989c, 23/23 NAS parity) rejected v01 on V1-V5 (V1 np.roll wrap seam on g0/loop + motion 9.88<10; V2 VO omits Mars magnetic-field answer 266.28-272.30s; V3 PIA18033 black ring around Earth; V4 Teach card opaque black stroke ghost + 2 data overlays / pre-spoil; V5 cover 16:9 Mars clip & text touch). PR #1568 left unmerged, v01 kept untouched on NAS, zero Ben UAT/upload, queued J4351 (v02 rebuild for non-gemini producer claudecode).",
       "history": [
         {
           "at": "2026-12-01T21:46Z",
@@ -403479,6 +403479,11 @@
           "at": "2026-12-01T22:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T22:24Z",
+          "by": "gemini",
+          "what": "done: Acting Chief FIX ruling (gemini, PR #1569 @719d505317, jobs/reviews/J4350/CHIEF_RULING.md): direct native audio_input + moving_video_input + full-res 1080x1920 frame review of 064_short03_why_mars_froze_v01 (5a841bae989c, 23/23 NAS parity) rejected v01 on V1-V5 (V1 np.roll wrap seam on g0/loop + motion 9.88<10; V2 VO omits Mars magnetic-field answer 266.28-272.30s; V3 PIA18033 black ring around Earth; V4 Teach card opaque black stroke ghost + 2 data overlays / pre-spoil; V5 cover 16:9 Mars clip & text touch). PR #1568 left unmerged, v01 kept untouched on NAS, zero Ben UAT/upload, queued J4351 (v02 rebuild for non-gemini producer claudecode)."
         }
       ],
       "remaining_action": "Parked for independent non-producer Chief Short PASS",
@@ -403494,7 +403499,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "719d505317"
     },
     {
       "id": "J4351",
