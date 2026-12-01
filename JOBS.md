@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4275 | mini | blocked | claudecode | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
 | J4276 | any | blocked | gemini | – | chief · Independent Chief review of J4089 PR #1512 (Learning 40 / Rules 16 & 31 readout and Mars anomaly quarantine) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1512 |
 | J4281 | mini | blocked | claudecode | – | 015 thumbs · thumb · WW2 015 Higgins Boat (December tentpole): three scored thumbnail concepts and a strict first-30-seconds check |  |
-| J4282 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4282 | mini | claimed | gemini | 2026-12-01T15:50Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4284 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
 | J4287 | cloud | open | – | – | review · OWB-2026-12-E3 (J4274): vidIQ 7d/48h busy-lane checks on unaired Dec longs (031/029/J01/033/Sleep/034/064) | J4274 |
 | J4292 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
