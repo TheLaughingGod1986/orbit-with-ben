@@ -394355,9 +394355,14 @@
           "at": "2026-12-01T05:13Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4256 as acting Chief (Gemini); starting step 1"
+        },
+        {
+          "at": "2026-12-01T05:14Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read HOS/OWB/WW2 rules, J3816/J3864/J3872 FIX rulings, J4255 receipts, and HOS PR #861 (73681f61)"
         }
       ],
-      "remaining_action": "Reading HOS/OWB rules, J3816/J3864/J3872 rulings, and J4255 v06 PR #861",
+      "remaining_action": "Independently verifying v06 SHA-256 hashes and re-running all 6 unmodified gates on exact NAS v06",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -394373,9 +394378,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T05:13Z",
+        "at": "2026-12-01T05:14Z",
         "by": "gemini",
         "plan": [
           "Read rules and prior rulings",
@@ -394384,7 +394389,7 @@
           "Score Short rubric and fixes",
           "Post ruling and close job"
         ],
-        "note": "Claimed J4256 as acting Chief (Gemini); starting step 1"
+        "note": "Read HOS/OWB/WW2 rules, J3816/J3864/J3872 FIX rulings, J4255 receipts, and HOS PR #861 (73681f61)"
       },
       "taskKeys": [
         "HOS:009"
