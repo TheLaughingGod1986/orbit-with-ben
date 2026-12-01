@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4336 | mini | claimed | macbook | 2026-12-01T20:29Z | 028 edit · for gemini · qa · OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS |  |
 | J4338 | mini | open (after J4337) | – | – | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4341 | mini | open | – | – | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
+| J4341 | mini | claimed | claudecode | 2026-12-01T22:00Z | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
 
 Recently finished:
 
