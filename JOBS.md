@@ -86,6 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4342 | mini | open | – | – | 032 edit · chief · OWB 032 Short 3 v05 flying 28x: Chief merge PR #1545 and J4335 QA PASS PR #1556 |  |
 | J4344 | mini | open | – | – | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover | J4336 |
 | J4345 | mini | claimed | gemini | 2026-12-01T22:18Z | 025 edit · listing · OWB 025 E1 Short C Mars v02: package and stage passed Short for Ben watch (Fri 8 Jan) | J4338 |
+| J4346 | mini | open | – | – | chief · Chief: resolve 064 edit orphan-review |  |
 
 Recently finished:
 
