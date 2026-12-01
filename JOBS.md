@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4298 | mini | blocked | claudecode | – | 064 edit · assembly · OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390 | J4288 |
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
 | J4300 | mini | claimed | claudecode | 2026-12-01T15:47Z | 033 edit · assembly · OWB 033 Short 3 v02 (J4282 FIX): rebuild blue-green Short fixing frame-0 halo/haze, Shot 5 PIA01977, teach pill & UAT copy | J4282 |
-| J4301 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: move the scheduled publish from Wed 2 Dec 17:00 to TODAY Tue 1 Dec 17:00 London |  |
+| J4301 | mini | claimed | gemini | 2026-12-01T14:21Z | 005 upload · for gemini · studio · WW2 005 St Nazaire: move the scheduled publish from Wed 2 Dec 17:00 to TODAY Tue 1 Dec 17:00 London |  |
 | J4302 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:

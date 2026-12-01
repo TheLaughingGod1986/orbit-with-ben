@@ -398608,10 +398608,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T13:51Z",
+      "eta": "2026-12-01T14:21Z",
       "created_by": "claude",
       "created_at": "2026-12-01T13:48Z",
       "result": "",
@@ -398620,13 +398620,26 @@
           "at": "2026-12-01T13:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-01T13:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2 005 St Nazaire: move the scheduled publish from Wed 2 Dec 17:00 to TODAY Tue 1 Dec 17:00 London",
       "due": "2026-12-01T16:30:00Z",
       "for": "gemini",
       "kind": "studio",
-      "urgent": 6
+      "urgent": 6,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T13:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4302",
