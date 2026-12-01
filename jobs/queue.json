@@ -393889,15 +393889,20 @@
           "at": "2026-12-01T03:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read rules and prior audits (J4090, J4190, J4221 PR #846, merged J4237 PR #847)"
+        },
+        {
+          "at": "2026-12-01T03:03Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: API read 03:02:28Z (80 total, 51 active: 46 public, 5 scheduled), 0 diffs vs J4237; channel:audit 03:03Z 80/0 errors"
         }
       ],
-      "remaining_action": "Pull live and scheduled HOS YouTube listings via Data API and channel:audit",
+      "remaining_action": "Verify chapters, sources, URLs, and Studio-only state against J4221/J4237 baseline",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-01T03:02Z",
+        "at": "2026-12-01T03:03Z",
         "by": "gemini",
         "plan": [
           "Read recent HOS listing audits and rules",
@@ -393905,7 +393910,7 @@
           "Audit chapters, sources, end screens, and Related",
           "Write report/fix list PR and finish or park for Chief"
         ],
-        "note": "Read rules and prior audits (J4090, J4190, J4221 PR #846, merged J4237 PR #847)"
+        "note": "API read 03:02:28Z (80 total, 51 active: 46 public, 5 scheduled), 0 diffs vs J4237; channel:audit 03:03Z 80/0 errors"
       },
       "taskKeys": [
         "HOS:008",
