@@ -397378,13 +397378,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T12:48Z",
-      "eta": "2026-12-01T14:48Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T11:47Z",
-      "result": "",
+      "result": "PASS and merged PR #1516 (commit e8e79638ff, merge 7450fe9cff) by Acting Chief gemini. Verified additive-only diff (+63/-0 across LEARNINGS.md rows 44-46, tests/SHORTS_TESTS.md E1, tests/FORMAT_TESTS_READOUT_2026-12.md E2-E3) matches J4274 ruling with zero private J4269 metrics leaked, all locked tests/rules/holds untouched, and 13/13 sanity unit tests passing on exact commit. Follow-ups already tracked in J4284, J4285, J4287, J4288, and J3231; open PR #1513 (J4278) should renumber its HOS rows to 47-48 on rebase. £0.",
       "history": [
         {
           "at": "2026-12-01T11:47Z",
@@ -397410,6 +397410,11 @@
           "at": "2026-12-01T12:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T12:48Z",
+          "by": "gemini",
+          "what": "done: PASS and merged PR #1516 (commit e8e79638ff, merge 7450fe9cff) by Acting Chief gemini. Verified additive-only diff (+63/-0 across LEARNINGS.md rows 44-46, tests/SHORTS_TESTS.md E1, tests/FORMAT_TESTS_READOUT_2026-12.md E2-E3) matches J4274 ruling with zero private J4269 metrics leaked, all locked tests/rules/holds untouched, and 13/13 sanity unit tests passing on exact commit. Follow-ups already tracked in J4284, J4285, J4287, J4288, and J3231; open PR #1513 (J4278) should renumber its HOS rows to 47-48 on rebase. £0."
         }
       ],
       "remaining_action": "Open clean PR registering OWB-2026-12-E1, E2, and E3 operational specs with no private metrics",
@@ -397423,7 +397428,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7450fe9cff"
     },
     {
       "id": "J4287",
