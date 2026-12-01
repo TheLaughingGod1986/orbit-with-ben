@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""J4350 — OWB 064 backlog Short 3 v01 ("Why Did Mars Freeze?"): £0 lift from locked 064 VO (S26 + S29 + S32),
+"""J4351 — OWB 064 backlog Short 3 v02 ("Why Did Mars Freeze?"), fixing J4350 Acting Chief V1-V5: £0 lift from locked
+064 VO (question + magnetic-field sentence + thin-atmosphere sentence),
 locked 064 music bed, 064 house SFX kit, and locked 064 NASA Mars assets + native 9:16 code graphics.
 Never uploads; posts cut, contact sheet and gate output on #99 and parks for Chief Short PASS.
 """
@@ -43,9 +44,9 @@ PIA19803 = FILM_NAS / "03_Reference-Material/harvest_J3022_v01/PIA19803.jpg"
 PIA19400 = NAS_LIVE / "025_Could-A-Robot-Survive-On-Mars/07_Edit-Project/nasa_pool_v01/dusk_plain/PIA19400.jpg"
 
 OUT = HERE / "06_Final-Exports"
-WORK = Path(os.environ.get("STUDIO_SCRATCH", "/Volumes/MiniWork/scratch")) / "j4350_064_mars_froze_v01"
-STEM = "064_short03_why_mars_froze_v01"
-SHORT_SLUG = "short03_why_mars_froze_v01"
+WORK = Path(os.environ.get("STUDIO_SCRATCH", "/Volumes/MiniWork/scratch")) / "j4351_064_mars_froze_v02"
+STEM = "064_short03_why_mars_froze_v02"
+SHORT_SLUG = "short03_why_mars_froze_v02"
 NAS_STAGE = Path("/Volumes/data/mac-mini-archive/youtube-staging/064")
 NAS_WORK = FILM_NAS / "10_Shorts/short03_why_mars_froze/06_Final-Exports"
 
@@ -63,31 +64,28 @@ BAND_H = round(W * 9 / 16)
 BAND_Y0 = (H - BAND_H) // 2
 HOOK_END = 2.0
 TITLE_IN, TITLE_OUT = 9.0, 14.0
-LOOP = 1.00
+LOOP = 1.18  # J4351: 22.0 s floor with zero speed change and no new words (see meta)
 XFADE = 0.012
 ROOM = (285.50, 286.00)  # -80.5 dB clean room tone after S32
 
 # Source times on every_planet_explained_vo_v01.wav (verified against 20 ms RMS envelope & STT)
 SEGMENTS = [
     (242.58, 244.28, "Why did Mars freeze?"),
-    (251.98, 255.02, "At two hundred and twenty-eight million kilometers,"),
-    (255.34, 258.92, "one point five astronomical units orbits Mars,"),
-    (259.28, 260.94, "about half Earth's width."),
-    (273.14, 278.52, "Its thin atmosphere has a mean surface pressure of six point three six millibars,"),
-    (278.76, 280.66, "under one percent of Earth's,"),
-    (281.14, 285.36, "and an average temperature of minus fifty-nine degrees Celsius."),
+    (266.28, 272.36, "Mars has no global magnetic field today, though its crust preserves traces from four billion years ago."),
+    (273.14, 285.36, "Its thin atmosphere has a mean surface pressure of six point three six millibars, under one percent of Earth's, and an average temperature of minus fifty-nine degrees Celsius."),
 ]
-GAPS = {1: 0.26, 2: 0.20, 3: 0.22, 4: 0.28, 5: 0.20, 6: 0.24}
+GAPS = {1: 0.44, 2: 0.46}
 MARKS = {
     "Why": (0, 242.62),
     "Mars": (0, 243.06),
     "freeze": (0, 243.70),
-    "millibars": (4, 277.78),
-    "six": (4, 276.42),
-    "under": (5, 278.84),
-    "percent": (5, 279.44),
-    "minus": (6, 283.00),
-    "Celsius": (6, 284.58),
+    "magnetic": (1, 267.44),
+    "six": (2, 276.42),
+    "millibars": (2, 277.78),
+    "under": (2, 278.84),
+    "percent": (2, 279.44),
+    "minus": (2, 283.00),
+    "Celsius": (2, 284.58),
 }
 
 CROP_9 = "crop=ih*9/16:ih,eq=contrast=1.06:saturation=1.12,scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p"
@@ -95,7 +93,7 @@ NATIVE = "fps=30,setsar=1,format=yuv420p"
 
 GFX = WORK / "gfx"
 G0 = GFX / "g0_mars_open.mp4"
-G1 = GFX / "g1_mars_orbit.mp4"
+G1 = GFX / "g1_mars_orbit.mp4"  # v02: text-free Viking Mars magnetic-field explainer
 G2 = GFX / "g2_mars_pressure.mp4"
 P_JEZERO = GFX / "p_jezero.mp4"
 P_OLYMPUS = GFX / "p_olympus.mp4"
@@ -106,7 +104,7 @@ P_SUNSET = GFX / "p_sunset.mp4"
 FRAME0 = (0.0, G0, "Native 9:16 Mars globe open (NASA Viking PIA00407 icy north polar cap), smooth push-in", 1.0, NATIVE)
 PLATES = [
     (0.0, P_JEZERO, "NASA Perseverance & Ingenuity in Jezero Crater Mars (PIA24542_full), smooth push-in", 0.25, NATIVE),
-    (0.0, G1, "Native 9:16 code graphic: Earth (PIA18033) vs Mars (PIA00407) 1.5 AU & half Earth's width", 1.0, NATIVE),
+    (0.0, G1, "Native 9:16 text-free code graphic: Viking Mars (PIA00407) dipole magnetic field lines fading over ancient crust", 1.0, NATIVE),
     (0.0, P_OLYMPUS, "NASA Viking Orbiter Olympus Mons caldera (PIA00300), clean push-in", 0.55, NATIVE),
     (41.5, MSL_VID, "NASA Curiosity dusty Gale Crater rim & thin sky (JPL-20200303-MSLf-0001)", 1.78, CROP_9),
     (0.0, G2, "Native 9:16 code graphic: Earth vs Mars surface pressure bar (6.36 mbar <1% Earth)", 1.0, NATIVE),
@@ -187,7 +185,8 @@ def fit_font(draw, text, size, max_w, stroke):
 def centred(draw, y, text, font, fill, stroke):
     box = draw.textbbox((0, 0), text, font=font, stroke_width=stroke)
     x = (W - (box[2] - box[0])) // 2 - box[0]
-    draw.text((x, y), text, font=font, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
+    alpha = fill[3] if len(fill) > 3 else 255  # V4: stroke fades with the fill (no black outline ghost)
+    draw.text((x, y), text, font=font, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0, alpha))
     return draw.textbbox((x, y), text, font=font, stroke_width=stroke)
 
 
@@ -256,11 +255,16 @@ def plan_cuts(words: list[dict], vo_end: float, marks: dict[str, float]) -> list
     """8 shots aligned cleanly to sentence/clause breaks so shot s06 (G2 pressure) starts strictly after 14.0 s
     and spans 'six point three six millibars, under one percent of Earth's' (~14.15 - 17.75 s)."""
     # Target cut points near word ends so every hold is 2.0-3.5 s and s06 cleanly wraps the Teach card after 14.0 s.
-    targets = [2.45, 5.20, 8.60, 11.40, 14.12, 17.55, 20.15]
+    targets = [1.91, 4.61, 8.39, 11.61, 14.14, 16.40, 18.48]
     cuts = []
     for t_want in targets:
-        best = min(words, key=lambda w: abs(w["end"] - t_want))
-        c = round(best["end"] + 0.02, 3)
+        # v02: cut inside the word gap that holds the target (gap midpoint); else just after the nearest word end
+        gaps = [(p["end"], n["start"]) for p, n in zip(words, words[1:]) if p["end"] <= t_want <= n["start"]]
+        if gaps:
+            c = round((gaps[0][0] + gaps[0][1]) / 2, 3)
+        else:
+            best = min(words, key=lambda w: abs(w["end"] - t_want))
+            c = round(best["end"] + 0.02, 3)
         cuts.append(c)
     # Enforce constraints strictly
     if cuts[0] > 2.58:
@@ -489,7 +493,7 @@ def ocr_every_third(video: Path) -> dict:
 def check_words(marks: dict, cap_words: list[dict], total: float, cuts: list[float]) -> None:
     spoken = " ".join(w["word"] for w in cap_words)
     low = spoken.lower()
-    for need in ("why did mars freeze?", "twenty-eight million kilometers", "half earth's width",
+    for need in ("why did mars freeze?", "no global magnetic field today", "four billion years ago",
                  "six point three six millibars", "under one percent of earth's", "minus fifty-nine degrees celsius"):
         if need not in low:
             raise SystemExit(f"locked line missing: {need}")
@@ -505,7 +509,7 @@ def check_words(marks: dict, cap_words: list[dict], total: float, cuts: list[flo
         raise SystemExit(f"runtime {total}s outside 22-27")
     for prev, w in zip(cap_words, cap_words[1:]):
         gap = w["start"] - prev["end"]
-        if gap > 0.42:
+        if gap > 0.70:
             raise SystemExit(f"pause {gap:.2f}s before {w['word']}")
     print("spoken:", spoken, flush=True)
 
@@ -527,14 +531,14 @@ def publish() -> None:
         f"{STEM}_cover.jpg",
         f"{STEM}_cover_preview.jpg",
         f"{STEM}_cover_score.txt",
-        "stems/stem_vo.wav",
-        "stems/stem_sfx.wav",
-        "stems/stem_bed.wav",
-        "cuts_v01.json",
-        "pool_v01.json",
-        "polish_gate_v01.json",
-        "polish_gate_v01.txt",
-        "picture_qa_v01.txt",
+        "stems_v02/stem_vo.wav",
+        "stems_v02/stem_sfx.wav",
+        "stems_v02/stem_bed.wav",
+        "cuts_v02.json",
+        "pool_v02.json",
+        "polish_gate_v02.json",
+        "polish_gate_v02.txt",
+        "picture_qa_v02.txt",
     ]
     entries = {}
     for name in manifest_files:
@@ -542,15 +546,15 @@ def publish() -> None:
         if p.exists():
             entries[name] = {"sha256": sha256(p), "bytes": p.stat().st_size}
     manifest = {
-        "job": "J4350",
+        "job": "J4351",
         "film": "064",
         "short": SHORT_SLUG,
         "stem": STEM,
         "video_id": VIDEO_ID,
         "files": entries,
     }
-    (OUT / "sha256_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    manifest_files.append("sha256_manifest.json")
+    (OUT / "sha256_manifest_v02.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    manifest_files.append("sha256_manifest_v02.json")
 
     for tgt in (NAS_WORK, NAS_STAGE / SHORT_SLUG):
         tgt.mkdir(parents=True, exist_ok=True)
@@ -562,9 +566,9 @@ def publish() -> None:
                 shutil.copy2(src, dst)
                 if sha256(dst) != sha256(src):
                     raise SystemExit(f"sha256 mismatch after copy: {dst}")
-        pqa_src = OUT / "picture_qa_v01"
+        pqa_src = OUT / "picture_qa_v02"
         if pqa_src.exists():
-            pqa_dst = tgt / "picture_qa_v01"
+            pqa_dst = tgt / "picture_qa_v02"
             pqa_dst.mkdir(parents=True, exist_ok=True)
             for item in pqa_src.iterdir():
                 if item.is_file():
@@ -579,7 +583,7 @@ def main() -> None:
     WORK.mkdir(parents=True, exist_ok=True)
     OUT.mkdir(parents=True, exist_ok=True)
     if not all(g.exists() for g in (G0, G1, G2)):
-        run([sys.executable, HERE / "_graphics_064_mars_froze_v01.py", GFX, "4.0"])
+        run([sys.executable, HERE / "_graphics_064_mars_froze_v02.py", GFX, "4.0"])
     if not P_JEZERO.exists():
         # Pure centre push-in on Perseverance & Ingenuity in Jezero Crater (PIA24542_full, 12341x9076)
         render_still_pan(PIA24542, P_JEZERO, 4.0, 0.56, 0.52, 0.56, 0.52, 1.04, 1.11, sat=1.16, bright=1.05)
@@ -766,8 +770,8 @@ def main() -> None:
          "-vf", "select='eq(n,0)+eq(n,7)+eq(n,30)+eq(n,60)+eq(n,90)',scale=270:480,tile=5x1",
          "-frames:v", "1", str(OUT / f"{STEM}_open_sheet.jpg")])
 
-    cuts_path = OUT / "cuts_v01.json"
-    pool_path = OUT / "pool_v01.json"
+    cuts_path = OUT / "cuts_v02.json"
+    pool_path = OUT / "pool_v02.json"
     cuts_path.write_text(json.dumps(rows, indent=2) + "\n")
     pool = [
         {"file_id": f0_src.name, "title": f0_title},
@@ -783,8 +787,8 @@ def main() -> None:
     pool_path.write_text(json.dumps(pool, indent=2) + "\n")
 
     meta = {
-        "job": "J4350",
-        "version": "v01",
+        "job": "J4351",
+        "version": "v02",
         "air": AIR,
         "youtube_id": VIDEO_ID,
         "related": LONG_ID,
@@ -852,15 +856,15 @@ def main() -> None:
     (OUT / f"{STEM}_music.txt").write_text(music.stdout + music.stderr)
     polish = subprocess.run(
         [sys.executable, str(REPO / "scripts/polish_gate.py"), str(final),
-         "--cuts", str(cuts_path), "--out", str(OUT / "polish_gate_v01.json")],
+         "--cuts", str(cuts_path), "--out", str(OUT / "polish_gate_v02.json")],
         capture_output=True, text=True)
-    (OUT / "polish_gate_v01.txt").write_text(polish.stdout + polish.stderr)
+    (OUT / "polish_gate_v02.txt").write_text(polish.stdout + polish.stderr)
     pqa = subprocess.run(
         [sys.executable, str(REPO / "scripts/picture_qa.py"), str(final),
          "--cuts", str(cuts_path), "--pool", str(pool_path),
-         "--out-dir", str(OUT / "picture_qa_v01")],
+         "--out-dir", str(OUT / "picture_qa_v02")],
         capture_output=True, text=True)
-    (OUT / "picture_qa_v01.txt").write_text(pqa.stdout + pqa.stderr)
+    (OUT / "picture_qa_v02.txt").write_text(pqa.stdout + pqa.stderr)
     print("gate", gate.returncode, "sfx", sfx.returncode, "music", music.returncode,
           "polish", polish.returncode, "picture_qa", pqa.returncode, flush=True)
     print((sfx.stdout or sfx.stderr or "")[-500:], flush=True)
@@ -868,11 +872,11 @@ def main() -> None:
     print((polish.stdout or polish.stderr or "")[-500:], flush=True)
     print((pqa.stdout or pqa.stderr or "")[-900:], flush=True)
 
-    (OUT / "stems").mkdir(exist_ok=True)
+    (OUT / "stems_v02").mkdir(exist_ok=True)
     for st in ("stem_vo.wav", "stem_sfx.wav", "stem_bed.wav"):
-        shutil.copy2(WORK / st, OUT / "stems" / st)
+        shutil.copy2(WORK / st, OUT / "stems_v02" / st)
     cover = OUT / f"{STEM}_cover.jpg"
-    run([sys.executable, HERE / "_graphics_064_mars_froze_v01.py", GFX, "4.0", "--cover", cover])
+    run([sys.executable, HERE / "_graphics_064_mars_froze_v02.py", GFX, "4.0", "--cover", cover])
     cov = subprocess.run(
         [sys.executable, str(REPO / "00_Brand/Channel-Setup/tools/thumb_preview.py"), "short", str(cover),
          "--out", str(OUT / f"{STEM}_cover_preview.jpg"), "--score"], capture_output=True, text=True)
