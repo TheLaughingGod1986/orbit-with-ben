@@ -400063,19 +400063,34 @@
           "at": "2026-12-01T16:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Rule 35 OK: Jan 1-11 slate is 064 Venus/Uranus, 034 Pluto 3, 027 Earth (E1 A), 033 Uranus S3 / 029 Betelgeuse; no Mars or Sun Short in the window"
         }
       ],
-      "remaining_action": "OWB E1 Fri 8/Sat 9 Jan: ruling 4.2 pickup lines (Mars 025, Sun 022), max 60 credits each",
+      "remaining_action": "Record the Mars and Sun pickup lines (<=60 credits each) and check the 1.20 s gate",
       "due": "2026-12-18T18:00:00Z",
       "kind": "vo",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T16:04Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-01T16:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Rule 35 check",
+          "Record Mars pickup",
+          "Record Sun pickup",
+          "Gate + listen + words.json",
+          "Queue assembly, report"
+        ],
+        "note": "Rule 35 OK: Jan 1-11 slate is 064 Venus/Uranus, 034 Pluto 3, 027 Earth (E1 A), 033 Uranus S3 / 029 Betelgeuse; no Mars o"
+      },
+      "taskKeys": [
+        "OWB:025",
+        "OWB:022"
+      ]
     }
   ],
   "focus": [
