@@ -1,5 +1,5 @@
 {
-  "next_id": 4327,
+  "next_id": 4328,
   "jobs": [
     {
       "id": "J0001",
@@ -400985,6 +400985,36 @@
         "HOS:008"
       ],
       "done_ref": "49c3af05f1"
+    },
+    {
+      "id": "J4327",
+      "title": "OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 029 E1 Short B Betelgeuse (`029_e1_betelgeuse_v03`, Wed 6 Jan 2027 E1 slot; Mon 11 Jan if J4282 / 033 Short 3 takes Wed 6) per Acting Chief (`gemini`) FIX ruling on J4317 (`jobs/reviews/J4317/CHIEF_RULING.md`). Work in a clean worktree on `/Volumes/MiniWork/scratch/` (keep root disk clean; `/` is ~11 GB free). Spend £0 / 0 credits. Keep `v01` and `v02` files untouched on the NAS. Never upload, schedule, or add a Ben watch card.\n\nKeep everything that already PASSed Chief review in `v02`:\n- **VO verbatim:** Reuse `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/029_e1_betelgeuse_v02/06_Final-Exports/029_e1_betelgeuse_v02_vo.wav` (SHA-256 `e187f7ac59b1dc664a6a0c44997b655a093ec3ea90ad4be7d24a2bbb6217488e`) and `029_e1_betelgeuse_v02_words.json` verbatim. Chief blind listen PASSed the onset and all 3 closed-gap joins (`0.28 / 0.28 / 0.29 s`, max acoustic silence `0.315 s <= 0.35 s`) plus the preserved `0.62 s` gap (`7.17-7.79 s`). Do NOT re-cut or re-time the VO.\n- **Frame 0 & astronomy:** Keep `orion_rise_vlt.mp4` (`ESO/B. Tafreshi (twanight.org)`, CC BY 4.0), 9:16 crop `x=240-848`, `BETELGEUSE` label from `0.0 s` tracking Betelgeuse `(652.6, 1348.1) -> (621.5, 1284.3)`, `cut_1 <= 1.24 s` (`<= 2.6 s`), `duration >= 16.0 s` (`16.08 s`, tail `0.85 s`), own 029 bed `betelgeuse_score_bed_v01.mp3`, and J4293 ruling-2 wording next to the gate-2 measurement (`vo_onset 0.06 s`, `\"dying.\"` `1.18 s`). `gemini_earth_sky.jpg` (`s07_daytime_sky`) and `sphere_dec.jpg` (`s02_sphere_dec`) are accepted as-is.\n\nApply these 5 required fixes in `v03`:\n1. **Exact live parent long title (`F1`):** Burn `vP1BbqZ_dnM`'s exact live YouTube listing title **`Is Betelgeuse About to Explode? (We'd See It in the Daytime Sky)`** (wrapped cleanly on 2-3 lines, e.g. `Is Betelgeuse About to Explode?` / `(We'd See It in the Daytime Sky)`) on both the `9.0-12.5 s` mid-Short title banner (inside `9-14 s`, never starting at `8.0 s` and clear of the Teach overlay) and the `15.28-16.08 s` end card. Update `_meta.json`, `_summary.json`, and `PACK.md`.\n2. **Short corner credits + ESO compliance (`F2`):** Remove ALL non-ESO corner credits (`NASA/CXC`, `NASA/GSFC`, `NOIRLab/NSF/AURA` — Shorts carry none; keep full credits, URLs, licences, and edit disclosures in `PACK.md` and the upload description). On ESO segments ONLY (`s01`/`s08` `orion_rise_vlt`, `s02`/`s04` `sphere_dec`/`sphere_jan`, `s03` `lasilla_mw`), display the **full unaltered ESO credit** legibly in small bottom-left type clear of captions, subject, and Shorts UI (per Acting Chief ruling extending J4012's ESO copyright compliance): `ESO/B. Tafreshi (twanight.org)` on s01/s08, `ESO/M. Montargès et al.` on s02/s04, `ESO/S. Brunier` on s03. Verify legibility at phone size and include full ESO credits + source URLs + CC BY 4.0 + modification note in `PACK.md`.\n3. **Teach overlay <= 4 words & clean single-shot placement (`F3`):** Replace the 9-word dark-boxed `\"When it goes, you could see it in daylight\"` with **`VISIBLE IN DAYTIME SKY`** (4 words, yellow outlined house type, no dark slab box, inside 16:9 centre band, clear of captions, `0-2 s`, and the `9-14 s` title) confined cleanly to `s07_daytime_sky` at **`13.10-15.10 s`** (`2.00 s` with `0.25 s` fades, never crossing a cut or colliding with the Moon on `s06`).\n4. **Commit reproducible assembler source (`F4`):** Write `_assemble_029_e1_betelgeuse_v03.py` (modeled on `027/10_Shorts/e1_mon04_earth_slowing/_assemble_027_e1_earth_v02.py` or latest OWB Short assembler) and save it in BOTH git (in the PR under `02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/029_e1_betelgeuse_v03/` or `scripts/`) and NAS `10_Shorts/029_e1_betelgeuse_v03/`.\n5. **Differentiate draft Short listing title (`F5`):** Set draft Short listing title in `_meta.json` and `PACK.md` to **`Is Betelgeuse Dying Right Now?`** (one question, matches line 1, distinct from `emKN9xjDswI` `\"Is Betelgeuse Really About to Explode?\"` scheduled 11 Dec).\n\nRun all 7 gates (`gate_shorts_open.py --air-date 2027-01-06`, `thumb_preview.py` frame0 & cover, `sfx_kit.py level`, `music_gate.py`, `polish_gate.py`, `picture_qa.py`), generate full proof sheets, open a clean PR against `main` with `jobs/reviews/<job_id>/PACK.md` + assembler script, and park for Chief Short PASS.\n",
+      "ref": "J4317",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T17:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T17:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write _assemble_029_e1_betelgeuse_v03.py reusing Chief-PASSED v02 VO verbatim and render v03 with all 5 J4317 fixes",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 029 Betelgeuse Short v03 with exact live long title, ESO-only full credits, 4-word Teach overlay, and saved assembler"
     }
   ],
   "focus": [
