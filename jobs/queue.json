@@ -396512,20 +396512,33 @@
           "at": "2026-12-01T10:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T10:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; history read: macbook/codex run released at 10:05 with no work. R2 (HOS #867) still open, so this PR is stacked on its branch."
         }
       ],
-      "remaining_action": "Encode tightened U1 Shorts spacing and E-HOS-12-2 long template fields in HOS repo via clean PR",
+      "remaining_action": "Write the U1 Shorts spacing rule into HOS_STRATEGY and STUDIO_PLAYBOOK",
       "due": "2026-12-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Encode tightened HOS Shorts angle spacing (U1) and new-long end screen + Info Cards fields (E-HOS-12-2) in HOS rules and package template",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T10:05Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 4,
+        "at": "2026-12-01T10:28Z",
+        "by": "claudecode",
+        "plan": [
+          "Spacing rule U1 in HOS docs",
+          "End screen + Info Card template fields",
+          "Run lint, contract tests, check_all",
+          "Open stacked PR + report"
+        ],
+        "note": "Claimed; history read: macbook/codex run released at 10:05 with no work. R2 (HOS #867) still open, so this PR is stacked"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4280",
