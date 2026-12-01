@@ -400104,15 +400104,20 @@
           "at": "2026-12-01T16:05Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Rule 35 OK: Jan 1-11 slate is 064 Venus/Uranus, 034 Pluto 3, 027 Earth (E1 A), 033 Uranus S3 / 029 Betelgeuse; no Mars or Sun Short in the window"
+        },
+        {
+          "at": "2026-12-01T16:08Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Mars pickup PASS gate 2 (robots ends 1.10 s); Sun pickup FAIL (brighter 1.88 s) -> ruling 4.3, no retake; Mars join 16.38 s, no silence >0.30 s, words.json written"
         }
       ],
-      "remaining_action": "Record the Mars and Sun pickup lines (<=60 credits each) and check the 1.20 s gate",
+      "remaining_action": "Blind listen on the Mars join (Gemini agy, running), then commit, queue Mars assembly, report",
       "due": "2026-12-18T18:00:00Z",
       "kind": "vo",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T16:05Z",
+        "at": "2026-12-01T16:08Z",
         "by": "claudecode",
         "plan": [
           "Rule 35 check",
@@ -400121,7 +400126,7 @@
           "Gate + listen + words.json",
           "Queue assembly, report"
         ],
-        "note": "Rule 35 OK: Jan 1-11 slate is 064 Venus/Uranus, 034 Pluto 3, 027 Earth (E1 A), 033 Uranus S3 / 029 Betelgeuse; no Mars o"
+        "note": "Mars pickup PASS gate 2 (robots ends 1.10 s); Sun pickup FAIL (brighter 1.88 s) -> ruling 4.3, no retake; Mars join 16.3"
       },
       "taskKeys": [
         "OWB:025",
