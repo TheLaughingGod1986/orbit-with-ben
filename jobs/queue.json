@@ -1,5 +1,5 @@
 {
-  "next_id": 4311,
+  "next_id": 4312,
   "jobs": [
     {
       "id": "J0001",
@@ -382994,6 +382994,11 @@
           "at": "2026-11-30T22:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T05:00:00Z"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "condition verification queued: J4311"
         }
       ],
       "remaining_action": "Publish completed diagnostic evidence through Claude Code",
@@ -383017,10 +383022,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4242 (Claude Code, 30 Nov 22:5xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release on thread or queue yet (elected Chief: Gemini).",
-        "check_at": "2026-12-01T05:00:00Z",
+        "check_at": "2026-12-01T15:56:25+00:00",
         "last_recheck": "J4242",
         "checked_at": "2026-11-30T22:49:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4311"
       }
     },
     {
@@ -399178,10 +399184,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T14:57Z",
+      "eta": "2026-12-01T15:42Z",
       "created_by": "claude",
       "created_at": "2026-12-01T14:51Z",
       "result": "",
@@ -399190,11 +399196,37 @@
           "at": "2026-12-01T14:51Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-01T14:57Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T14:58Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verifying rules, PR #870 diff, Halley portrait caption, and exact NAS SHA-256",
       "for": "gemini",
-      "kind": "qa"
+      "kind": "qa",
+      "progress": {
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-01T14:58Z",
+        "by": "gemini",
+        "plan": [
+          "Check rules, PR #870 & portrait caption",
+          "Re-run 6 unmodified gates on exact NAS sha",
+          "Direct audio & moving-video review",
+          "Merge PR #870, copy to UAT & queue staging (or FIX)",
+          "Post desk & thread report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4309",
@@ -399248,10 +399280,67 @@
           "at": "2026-12-01T14:51Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-01T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling",
-      "kind": "review"
+      "kind": "review",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
+    },
+    {
+      "id": "J4311",
+      "title": "Verify condition for J4126",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4126: Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4242 (Claude Code, 30 Nov 22:5xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release on thread or queue yet (elected Chief: Gemini).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4126 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T14:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-01T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish completed diagnostic evidence through Claude Code",
+      "kind": "review",
+      "recheck_of": "J4126",
+      "due": "2026-12-01T15:56:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
