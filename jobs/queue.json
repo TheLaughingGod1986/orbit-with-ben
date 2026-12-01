@@ -1,5 +1,5 @@
 {
-  "next_id": 4348,
+  "next_id": 4349,
   "jobs": [
     {
       "id": "J0001",
@@ -403165,6 +403165,36 @@
         "note": "Report written, PR #1564"
       },
       "done_ref": "a7a597f73a"
+    },
+    {
+      "id": "J4348",
+      "title": "OWB 028 Short lift headlights 14 km/s v03 (J4344 FIX): clean cover, synced Teach card, headlights on payoff, distinct Explainer G1/G2, detailed G3",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 028 Short `lift_headlights_14kms` as `v03` (`028_short_lift_headlights_14kms_v03.mp4`) per Acting Chief + non-producer QA FIX review of `J4344` (`jobs/reviews/J4344/REVIEW.md`). Start from PR #1562's `_assemble_028_headlights_14kms_v02.py` and `_graphics_028_headlights_v02.py` in a clean worktree on `/Volumes/MiniWork/scratch/`; leave `v01` and `v02` untouched everywhere. Spend £0 / 0 credits. Never upload, schedule, or add a Ben watch card.\n\nKeep what PASSED direct `audio_input` + `moving_video_input` QA in `v02`:\n- Exact 16-segment VO splice (`SEGMENTS`/`GAPS`, 66 words), `gliese_score_bed_v03.mp3`, house SFX `kit_v01`, `-14.0 ± 0.5 LUFS / <= -1.6 dBTP`, Gaia `1.20x -> ~1.30x` full-bleed push-in (motion >= 10), live parent title `What Happens When a Star Enters Our Solar System?` (`F-jImX5h7ws`, 9.0–14.0 s), zero ESO footage, and `stems/` (`stem_vo.wav`, `stem_sfx.wav`, `stem_bed.wav`) in NAS working folder + staging with `sha256_manifest.json`.\n- Locked planned title (Chief decision): `Why Doesn't This Approaching Star Seem to Move?` (update `SHORT_TITLE` so `meta.json` matches).\n\nRequired `v03` fixes (5 concrete defects from `jobs/reviews/J4344/REVIEW.md` on exact `v02` sha `b6388dc846f9...`):\n1. **`V1_cover_has_stray_caption_and_empty_16x9_crop` (HARD FAIL):** Do NOT grab `_cover.jpg` from a subtitled frame of the rendered MP4. Render `028_short_lift_headlights_14kms_v03_cover.jpg` cleanly as a dedicated caption-free `1080×1920` Short cover (zero burnt-in subtitle fragments), placing both the high-impact star/approach visual (e.g. graded NASA SDO / textured orange Gliese 710 in a rich starfield) and crisp 2–3 word hook text (yellow hook word + white rest) inside the 16:9 safe centre band so both the 9:16 and 16:9 previews in `thumb_preview.py short --score` look sharp, balanced, and deliberate.\n2. **`V2_teach_card_late_and_contradicts_spoken_number` (HARD FAIL):** Never show `14 KM / EVERY SECOND` while the VO and bottom caption say `MORE THAN 50,000`. Match the single Teach card word-for-word to the exact line spoken while it is visible: either (a) display `50,000+ KM/H` (or `50,000 KM/H`) cleanly inside `s03` during `7.55–8.85 s` while *\"more than 50,000 kilometers an hour\"* is spoken (inside the 16:9 band, clear of the star, clear of cuts, clear of `0–2 s` / `9–14 s`, `0.30 s` fades), OR (b) adjust the `s02`/`s03` cut boundary so `14 KM / EVERY SECOND` sits inside one shot while *\"14 kilometers every second\"* is spoken (`~4.8–6.9 s`) without colliding with `\"EVERY SECOND\"` in the caption.\n3. **`V3_headlights_graphic_cuts_away_before_headlights_payoff` (HARD FAIL):** Time the upgraded headlights graphic (`G3`) so it stays on screen through the climax ***\"Its headlights do not slide left or right. They just grow.\"*** (`~22.316–25.640 s`, `<= 3.50 s` hold), followed directly by the `1.0 s` Gaia `s_loop` (`25.64–26.64 s`) back to frame-0 Gaia (`0.00 s`). Put real NASA/ESA night-sky footage in the preceding slot (`~19.024–22.316 s`, e.g. graded smooth push-in on `neowise_dc.tif` or `sts083_hale_bopp.jpg` from `028_harvest_v01`, upscale `<= 1.5x`) so real footage separates every pair of code graphics and breaks up the 3x `sdo_solar_flare.mp4` repetition.\n4. **`V4_g1_and_g2_visually_indistinguishable_generic_dots` (HARD FAIL):** Replace the bare Gaussian orange dot in `G1` and `G2` with a real graded NASA star texture (`07_Edit-Project/code_graphics_v02/assets/sun_sdo.jpg`, tinted warm K-dwarf orange + subtle corona) and make `G1` and `G2` visually distinct and readable with the sound off in the house Explainer style (lifted navy, thin glowing coordinate/reticle lines, crisp detail across the full 9:16 frame so `gate_shorts_open` reports 0 blur-pad/mirror warnings):\n   - `G1`: Textured orange K-dwarf star with dynamic outward radial star-streak parallax / subtle speed rings conveying rapid approach.\n   - `G2`: Thin glowing astronomical coordinate crosshair/grid centered dead-on the textured star with fixed reference ticks/stars proving zero sideways drift as the star visibly swells straight toward camera (keep center clear of the `9–14 s` parent title).\n5. **`V5_g3_headlights_low_detail_warn_and_flat_look` (polish_gate + picture_qa WARN `0.0116 < 0.0126`):** Upgrade `G3` to pass `polish_gate` and `picture_qa` with **0 WARNs**: crisp perspective road edge/shoulder lines, textured dark asphalt grain, volumetric headlight beam cones illuminating the road ahead, subtle distant ridge/tree-line horizon silhouette, richer night starfield above, and a subtle center-axis alignment cue proving zero sideways drift as the twin headlights grow steadily larger and brighter straight toward the viewer. Keep lower caption zone (`y ~ 0.78 H`) cleanly readable over muted road dashes.\n\nDeliverables:\n- Export `v03` + `_PHONE.mp4` + `stems/` + dedicated `_cover.jpg` + contact sheets to NAS working folder and `youtube-staging/028/lift_headlights_14kms_v03` (leave `v01` and `v02` untouched).\n- Re-run all 7 unmodified gates (`gate_shorts_open`, `thumb_preview` on open + cover, `sfx_kit level`, `music_gate`, `polish_gate` 0 fail / 0 warn, `picture_qa` 0 fail / 0 warn, `dark_run` + `ocr`), open a clean PR against `main`, post verbatim gate outputs + SHA-256 on the studio thread, and park for non-producer QA + Chief Short PASS.\n",
+      "ref": "J4344",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-01T21:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T21:00Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "OWB 028 Short lift headlights 14 km/s v03 (J4344 FIX): clean cover, synced Teach card, headlights on payoff, distinct Explainer G1/G2, detailed G3",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Rebuilding the Gliese 710 headlights Short as v03 with clean cover, synced Teach card, headlights on the payoff line, and upgraded graphics"
     }
   ],
   "focus": [
