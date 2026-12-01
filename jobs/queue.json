@@ -394206,19 +394206,32 @@
           "at": "2026-12-01T04:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; v05 build script read; scratch on /Volumes/MiniWork (Mini disk 2.2 GB, nas_offload found nothing eligible)"
         }
       ],
-      "remaining_action": "Rebuild HOS 009 Newton apple Short as v06 fixing the four J3872 defects, re-run all 6 unmodified gates, verify NAS hashes, and open a HOS evidence PR",
+      "remaining_action": "Building v06: steady crops, bed seam, no-box overlays, VO breath",
       "kind": "assembly",
       "plain": "Fix Newton's framing, the music loop cut, and card styling on the Newton apple Short",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T04:54Z",
+        "of": 4,
+        "at": "2026-12-01T04:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v06 render",
+          "Run 6 gates + diagnose",
+          "NAS mirror + evidence",
+          "HOS PR + reports"
+        ],
+        "note": "Claimed; v05 build script read; scratch on /Volumes/MiniWork (Mini disk 2.2 GB, nas_offload found nothing eligible)"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4256",
