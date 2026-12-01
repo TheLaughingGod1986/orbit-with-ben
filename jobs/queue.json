@@ -401713,9 +401713,14 @@
           "at": "2026-12-01T19:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started: long oASsmqZfWU4, v03 sha 2b8787a6e1, cover 2f7e2f8f91"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Build the listing package for 033 Short 3 v03",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -401746,12 +401751,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T19:08Z",
+        "of": 4,
+        "at": "2026-12-01T19:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build listing package",
+          "Merge package PR",
+          "Upload Private + schedule",
+          "Read back + UPLOADS"
+        ],
+        "note": "Started: long oASsmqZfWU4, v03 sha 2b8787a6e1, cover 2f7e2f8f91"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
