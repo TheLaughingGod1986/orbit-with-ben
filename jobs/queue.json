@@ -402547,9 +402547,14 @@
           "at": "2026-12-01T20:07Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; starting"
+        },
+        {
+          "at": "2026-12-01T20:07Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: NAS v05 SHA-256 571a43cd...7863 matches (25.700 s, 1080x1920, 30/1); cover 74f02961... and frame0 8038ae5d... match"
         }
       ],
-      "remaining_action": "Verify NAS v05 SHA-256",
+      "remaining_action": "Copy master + cover to OWB UAT and the watch store",
       "kind": "listing",
       "plain": "Stage passed Titan Short 3 v05 to OWB UAT + R2 watch store and set Ben watch card",
       "mini_only": true,
@@ -402562,7 +402567,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-01T20:07Z",
         "by": "claudecode",
@@ -402573,7 +402578,7 @@
           "Set awaits",
           "Report"
         ],
-        "note": "Claimed; starting"
+        "note": "NAS v05 SHA-256 571a43cd...7863 matches (25.700 s, 1080x1920, 30/1); cover 74f02961... and frame0 8038ae5d... match"
       },
       "taskKeys": [
         "OWB:032"
