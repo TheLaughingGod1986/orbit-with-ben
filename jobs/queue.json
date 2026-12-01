@@ -393764,9 +393764,14 @@
           "at": "2026-12-01T02:53Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T02:55Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await independent core repair review and merge, then Chief SAR policy approval",
+      "remaining_action": "Reading rules, J4122 history, and related jobs",
       "kind": "review",
       "recheck_of": "J4122",
       "due": "2026-12-01T03:52:55+00:00",
@@ -393780,12 +393785,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T02:53Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-01T02:55Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and job history",
+          "Check PRs and related jobs",
+          "Update J4122 status",
+          "Finish job and post thread report"
+        ]
       }
     }
   ],
