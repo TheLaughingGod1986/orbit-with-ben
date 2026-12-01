@@ -403513,10 +403513,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-01T22:36Z",
+      "eta": "2026-12-02T00:36Z",
       "created_by": "gemini",
       "created_at": "2026-12-01T22:24Z",
       "result": "",
@@ -403545,6 +403545,11 @@
           "at": "2026-12-01T22:30Z",
           "by": "claudecode",
           "what": "released: Released at clean point (25-min run limit). Done: _graphics_064_mars_froze_v02.py (V1 big_sky crop, no wrap; V3 Earth lit-disc crop EARTH_LIMB 0.885; V4 text-free g1 dipole field lines fading, g2 bars EARTH/MARS only; V5 cover r=200 cy=BAND_Y0+382 font 110) on pushed branch claudecode/j4351-064-short03-v02, worktree /Volumes/MiniWork/scratch/j4351-wt. Next: patch _assemble_..._v02.py. VO plan from STT+RMS: seg0 242.58-244.28; seg1 266.28-272.36 (whole magnetic sentence, natural today/though pause); seg2 273.14-285.36 contiguous (natural 0.44/0.64 comma pauses); room gaps 0.44 and 0.46; LOOP 1.18 -> total ~22.06 s (22.0 floor is infeasible with the brief's 0.35-0.45/0.22-0.26 pause bands + 1.00 s tail: max ~21.0-21.6 s; tail gap 1.26 < gate 1.5). Cut targets (gap midpoints) ~[1.91,4.61,8.39,11.61,14.14,16.40,18.48]; s03=g1, s06=g2 card ~14.26-16.28 (6.36 MBAR is spoken 11.9-13.9, before the 14 s title clear, so card syncs to 'under one percent of Earth's'). Also: centred() stroke alpha = fill alpha; v02 names; manifest/stems renamed (sha256_manifest_v02.json, stems_v02/) so v01 files in shared NAS 06_Final-Exports are not overwritten; check_words needs list + pause cap 0.70; MARKS seg indices."
+        },
+        {
+          "at": "2026-12-01T22:36Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Patch assembler v02 (VO segments, cuts, card stroke fade, v02 names), then render + gates",
