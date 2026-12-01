@@ -402223,15 +402223,20 @@
           "at": "2026-12-01T20:02Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T20:04Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS v02 mp4 SHA-256 08544a78... matches PR #1548; recorded demonstrated audio_input,moving_video_input capabilities"
         }
       ],
-      "remaining_action": "Inspecting PR #1548, NAS file SHA-256, and session audio/video capabilities",
+      "remaining_action": "Re-running all 7 unmodified gates + --last 10 on exact v02 file",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-01T20:02Z",
+        "at": "2026-12-01T20:04Z",
         "by": "gemini",
         "plan": [
           "Verify NAS file & PR #1548",
@@ -402239,7 +402244,8 @@
           "Direct audio + moving-video listen & watch",
           "Acting-Chief ruling, merge & UAT/staging",
           "Post thread report & close J4338"
-        ]
+        ],
+        "note": "Verified NAS v02 mp4 SHA-256 08544a78... matches PR #1548; recorded demonstrated audio_input,moving_video_input capabili"
       },
       "taskKeys": [
         "OWB:025"
