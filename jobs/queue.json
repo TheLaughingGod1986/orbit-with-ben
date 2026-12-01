@@ -403239,6 +403239,11 @@
           "at": "2026-12-01T21:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v03 built (PR #1566, sha e455d81ac2b6), all 7 gates exit 0, one p5 WARN on s02 SDO (J4324 precedent); needs non-producer QA (audio_input + moving_video_input) and Chief Short PASS. Thread: issues/1353#issuecomment-7326124766"
+        },
+        {
+          "at": "2026-12-01T21:40Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch OWB 028 Short lift headlights v03 (Why Doesn't This Approaching Star Seem to Move?, 26.7 s) before it is uploaded and slotted (by 2026-12-12 18:00 London)"
         }
       ],
       "remaining_action": "Waiting for non-producer QA + Chief Short PASS on PR #1566",
@@ -403261,7 +403266,17 @@
       },
       "taskKeys": [
         "OWB:028"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch OWB 028 Short lift headlights v03 (Why Doesn't This Approaching Star Seem to Move?, 26.7 s) before it is uploaded and slotted",
+        "file": "OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
+        "version": "v03",
+        "due": "2026-12-12T18:00Z",
+        "ifNot": "Keep OWB 028 headlights Short unpublished and unscheduled until you approve it; Chief books an open post-19 Dec slot after your OK (parent long F-jImX5h7ws is already Public)",
+        "title": "Why Doesn't This Approaching Star Seem to Move?",
+        "number": "028 Short",
+        "type": "short"
+      }
     }
   ],
   "focus": [
