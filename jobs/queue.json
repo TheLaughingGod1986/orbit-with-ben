@@ -275048,13 +275048,13 @@
       "stage": "edit",
       "after": "J3022",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-01T20:19Z",
-      "eta": "2026-12-01T22:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-17T23:36Z",
-      "result": "Waiting for: Independent completed-cut/package QA (J3902) PASS and Chief merge of PR #1390 required before setting jobs.py awaits on Ben's watch board (deadline Fri 11 Dec 18:00 London) and queueing approved-delivery handoff for Wed 16 Dec 18:00 London.",
+      "result": "064 master_v05 (sha 3dfe517d52fe, NAS re-verified) on Ben's board: card OWB:064 lane ready-for-Ben, Play 302 (board_check 20:26:59Z); PHONE proxy b736bb24 + T045 v02 thumbs A/B/C in OWB UAT/064_every_planet_v05 (iCloud+NAS sha OK); R2 owb-064-v05; watch due Fri 11 Dec 18:00, airs Wed 16 Dec 18:00; delivery via approved_deliver after Ben OK; no upload/schedule/spend",
       "history": [
         {
           "at": "2026-11-17T23:36Z",
@@ -275255,6 +275255,11 @@
           "at": "2026-12-01T20:24Z",
           "by": "claudecode",
           "what": "step 7 of 7 done: awaits_ben set on OWB:064 (v05, due Fri 11 Dec 18:00, airs Wed 16 Dec 18:00); NAS master sha 3dfe517d52fe re-verified; PHONE proxy b736bb24 + T045 v02 thumbs A/B/C staged in iCloud+NAS OWB UAT/064_every_planet_v05 (sha OK); R2 watch owb-064-v05 registered 000a7807b9; Shorts J3903/J3904 done, uploads J3964/J4102 queued"
+        },
+        {
+          "at": "2026-12-01T20:27Z",
+          "by": "claudecode",
+          "what": "done: 064 master_v05 (sha 3dfe517d52fe, NAS re-verified) on Ben's board: card OWB:064 lane ready-for-Ben, Play 302 (board_check 20:26:59Z); PHONE proxy b736bb24 + T045 v02 thumbs A/B/C in OWB UAT/064_every_planet_v05 (iCloud+NAS sha OK); R2 owb-064-v05; watch due Fri 11 Dec 18:00, airs Wed 16 Dec 18:00; delivery via approved_deliver after Ben OK; no upload/schedule/spend"
         }
       ],
       "remaining_action": "Confirm the 064 card shows on Ben's board with a working Play link",
@@ -275291,7 +275296,8 @@
         "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
         "number": "064",
         "type": "long"
-      }
+      },
+      "done_ref": "000a7807b9"
     },
     {
       "id": "J3024",
