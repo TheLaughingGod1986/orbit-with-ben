@@ -400057,18 +400057,29 @@
           "at": "2026-12-01T16:08Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T16:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan",
+      "remaining_action": "Inspecting 029 assets, VO timings, and 033 Short 3 v03 assembler",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T16:08Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-01T16:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect 029 assets & assembler",
+          "Build & verify tightened VO",
+          "Write Betelgeuse E1 assembler",
+          "Render cut & run all gates",
+          "Verify NAS copy & visual QA",
+          "Open PR & report on thread"
+        ]
       }
     },
     {
