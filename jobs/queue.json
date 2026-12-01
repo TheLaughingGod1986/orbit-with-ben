@@ -398888,10 +398888,10 @@
       "stage": "upload",
       "after": "J4301",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T17:10Z",
+      "eta": "2026-12-01T17:40Z",
       "created_by": "claude",
       "created_at": "2026-12-01T13:55Z",
       "result": "",
@@ -398910,12 +398910,25 @@
           "at": "2026-12-01T17:10Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-01T17:10:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-01T17:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public",
       "due": "2026-12-01T19:00:00Z",
       "for": "gemini",
-      "kind": "studio"
+      "kind": "studio",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T17:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4304",
