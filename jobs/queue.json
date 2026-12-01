@@ -403449,15 +403449,20 @@
           "at": "2026-12-01T21:58Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Audited 064 Mars VO RMS bounds (S26+S29+S32 = 23.88s, Mars@0.48s, freeze@1.12s, payoff -59C@20.3s=85%) and verified clean NASA Mars stills + Curiosity video stretches (41.5s, 66.5s)"
+        },
+        {
+          "at": "2026-12-01T22:01Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Wrote _graphics_064_mars_froze_v01.py and _assemble_064_mars_froze_v01.py in isolated SSD worktree"
         }
       ],
-      "remaining_action": "Writing native 9:16 graphics & Short assembler for 064 short03_why_mars_froze",
+      "remaining_action": "Rendering native 9:16 graphics, NASA Mars plates, VO/bed/SFX mix and 7 gates on MiniWork",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T21:58Z",
+        "at": "2026-12-01T22:01Z",
         "by": "gemini",
         "plan": [
           "Select 064 Mars stretch & inspect assets",
@@ -403466,7 +403471,7 @@
           "Run all 7 gates, contact sheets & native QA",
           "Archive to NAS, open PR & post #99"
         ],
-        "note": "Audited 064 Mars VO RMS bounds (S26+S29+S32 = 23.88s, Mars@0.48s, freeze@1.12s, payoff -59C@20.3s=85%) and verified clea"
+        "note": "Wrote _graphics_064_mars_froze_v01.py and _assemble_064_mars_froze_v01.py in isolated SSD worktree"
       },
       "taskKeys": [
         "OWB:064"
