@@ -402004,9 +402004,14 @@
           "at": "2026-12-01T19:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T19:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "OWB 025 E1 Short C Mars v02: caption 2 fix only",
+      "remaining_action": "Split caption 2 and render v02",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -402014,9 +402019,15 @@
         "of": 3,
         "at": "2026-12-01T19:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Caption 2 split in assembler, render v02",
+          "Run 7 gates + last-10 open gate",
+          "Update PR #1548, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:025"
+      ]
     },
     {
       "id": "J4338",
