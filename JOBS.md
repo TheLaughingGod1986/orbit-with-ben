@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
 | J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4317 | mini | blocked | macbook-2 | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
-| J4319 | mini | open | – | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
+| J4319 | mini | claimed | claudecode | 2026-12-01T19:43Z | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
 | J4325 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
