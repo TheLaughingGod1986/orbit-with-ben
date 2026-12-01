@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
 | J4325 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
-| J4327 | mini | claimed | claudecode | 2026-12-01T20:05Z | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler | J4317 |
+| J4327 | mini | open | – | – | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): exact live long title, ESO-only full credits, <=4w Teach overlay & commit assembler | J4317 |
 | J4328 | mini | open | – | – | review · Verify condition for J3756 |  |
 | J4329 | mini | claimed | gemini | 2026-12-01T18:22Z | studio · First-day check at 48 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 | J4330 | mini | open (after J4329) | – | – | review · `gemini-argon` · Retention autopsy (48h): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |

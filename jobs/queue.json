@@ -401018,10 +401018,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-01T18:05Z",
-      "eta": "2026-12-01T20:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T17:47Z",
       "result": "",
@@ -401045,6 +401045,11 @@
           "at": "2026-12-01T18:06Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: draft config block done: /Volumes/MiniWork/scratch/J4327_029_e1_betelgeuse_v03/_assemble_029_e1_betelgeuse_v03.py (parses, not run)"
+        },
+        {
+          "at": "2026-12-01T18:07Z",
+          "by": "claudecode",
+          "what": "released: 25-min cap. v02 assembler never existed here (macbook-2 scratch only), so v03 is rebuilt from the 027 E1 assembler. DRAFT at /Volumes/MiniWork/scratch/J4327_029_e1_betelgeuse_v03/_assemble_029_e1_betelgeuse_v03.py: config adapted (paths, VO+words reused from v02 with sha, exact long title rows, Short title 'Is Betelgeuse Dying Right Now?', teach VISIBLE IN DAYTIME SKY 13.10-15.10, title 9.00-12.50, ESO_CREDIT map, SHOT_PLAN with v02 cut times; sources in 029/07_Edit-Project/harvest_v01). NOT RUN. Still to do: add 'orion' shot kind (crop x240-848, BETELGEUSE label tracking per BETEL_TRACK), make_credit bottom-left on ESO rows only, teach fades, main() VO reuse (drop VO cut, check VO_SHA256), then render, 7 gates, PR, park for Chief. No NAS v03 folder written yet; v01/v02 untouched. GBP0."
         }
       ],
       "remaining_action": "Finish the v03 assembler (Orion crop with moving label, ESO-only credits, teach fades), then render, gate and open the PR",
