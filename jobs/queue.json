@@ -402217,15 +402217,20 @@
           "at": "2026-12-01T19:54Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-01T19:55Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: MP4 sha 4d551d77 matches pack; 7/7 gates rc 0 re-run on main 3bc4a940 (air-date 2027-01-11); same warns as pack; sfx_kit counts 4 hits vs pack's 5"
         }
       ],
-      "remaining_action": "Verifying the exact v03 export against PR #1550",
+      "remaining_action": "Checking frame sheets, captions, credits and title",
       "for": "claudecode",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T19:54Z",
+        "at": "2026-12-01T19:55Z",
         "by": "claudecode",
         "plan": [
           "Verify exact cut sha",
@@ -402233,7 +402238,8 @@
           "Frame sheets + captions",
           "Credits + title check",
           "Ruling, merge, staging"
-        ]
+        ],
+        "note": "MP4 sha 4d551d77 matches pack; 7/7 gates rc 0 re-run on main 3bc4a940 (air-date 2027-01-11); same warns as pack; sfx_kit"
       },
       "taskKeys": [
         "OWB:029"
