@@ -88,6 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4258 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4264 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4265 | mini | open | – | – | review · Verify condition for J4215 |  |
 
 Recently finished:
 
