@@ -1,0 +1,73 @@
+{
+  "job": "J4336",
+  "source_job": "J4332",
+  "source_pr": 1552,
+  "film": "OWB:028",
+  "cut": "028_short_lift_headlights_14kms_v01",
+  "reviewed_at": "2026-12-01T19:56Z",
+  "reviewer": "macbook",
+  "model": "Gemini",
+  "role": "non-producer QA worker (J4332 built by claudecode)",
+  "method": "direct native read_file ingestion of exact NAS MP4 video+audio (028_short_lift_headlights_14kms_v01.mp4, 26.667s, 1080x1920 30fps CFR H.264 + 48kHz stereo AAC), extracted stereo mix WAV (mix_audio.wav), concatenated loop-seam clip (24.17-26.67s -> 0.00-2.50s), J4332 contact sheets (_open.jpg, _2fps.jpg, _PHONE.jpg, picture_qa_review.jpg), 12 freshly extracted full-res 1080x1920 frames (0.00, 2.55, 5.00, 6.10, 10.50, 12.10, 14.00, 16.50, 18.00, 20.50, 24.50, 26.55s), SHA-256 verification, and independent re-runs of unmodified gate_shorts_open.py, thumb_preview.py, polish_gate.py, picture_qa.py, music_gate.py, dark_run, and ffmpeg loudnorm",
+  "master_path": "/Volumes/data/mac-mini-archive/youtube-staging/028/lift_headlights_14kms_v01/028_short_lift_headlights_14kms_v01.mp4",
+  "master_sha256": "ad398f4150406b4986f9da1fcc7c738254cf463aedef2755e5fecdd945c5bef8",
+  "phone_sha256": "7625834e1efcb24316da39293f9e20569c2656ee6c593b909ee729ddd0e217ba",
+  "duration_s": 26.667,
+  "parent_long": {
+    "video_id": "F-jImX5h7ws",
+    "live_title": "What Happens When a Star Enters Our Solar System?",
+    "snapshot": "05_Analytics/owb/snapshots/2026-12-01.json",
+    "title_match": true
+  },
+  "audio_verdict": "PASS",
+  "audio_notes": "Direct native playback of exact MP4, extracted mix_audio.wav, and 24.17-26.67s -> 0.00-2.50s loop_seam.mp4 confirms all 66 spoken words are crisp, unclipped, and cleanly paced across all 15 pause-tightening joins (0.04s pre / 0.06s post margins verified against gliese_words_list.json). Integrated loudness -14.29 LUFS, true peak -1.89 dBTP, LRA 3.10 LU. Frame-0 whoosh and 2 subtle ticks sit cleanly under VO; music bed loops smoothly across 26.67s -> 0.00s. Keep VO splice recipe and mix in v02, and export stem_vo.wav / stem_sfx.wav / stem_bed.wav to the NAS/staging pack.",
+  "visual_verdict": "FIX",
+  "defects": [
+    {
+      "id": "F1_cropped_irrelevant_kdwarf_graphic",
+      "severity": "HARD_FAIL",
+      "timestamps": "15.812-19.024s (frames 16.50s, 18.00s)",
+      "detail": "9:16 centre crop of 16:9 code_graphic_028_r07_kdwarf_v02.mp4 slices both stars in half at left/right borders, chops 'Gliese 710' mid-word to 'Gl' at the right edge, slices both bottom bars, and shows blurred '60% Sun's mass' + 'Mass' unrelated to the spoken line ('keeps getting closer, it is heading for you, like a car'). Remove completely."
+    },
+    {
+      "id": "F2_blurred_r05_our_night_sky_collision",
+      "severity": "HARD_FAIL",
+      "timestamps": "9.188-12.480s (frame 12.10s) and 2.544-5.936s (frame 2.55s)",
+      "detail": "r05 burns in yellow 'Our night sky' at 11.5-12.48s (<1s before cut), colliding with the 9-14s parent long title and bottom 'IS SIDEWAYS' caption while VO discusses sideways drift. All three reused 16:9 graphics (r09/r05/r07) are visibly blurred via gblur=sigma=2 workaround. Replace with sharp native 1080x1920 9:16 code graphic(s)."
+    },
+    {
+      "id": "F3_teach_card_crosses_cut_and_duplicates_caption",
+      "severity": "HARD_FAIL",
+      "timestamps": "4.666-7.056s (frames 5.00s, 6.10s; cut at 5.936s)",
+      "detail": "Teach card '14 KM / EVERY SECOND' sits directly over the orange Gliese 710 disc at 5.00s, straddles the hard cut at 5.936s onto SDO solar flare, and duplicates the simultaneous 'EVERY SECOND' bottom caption at 6.10s. Confine cleanly to one shot inside the 16:9 band off the subject and clear of cuts/captions."
+    },
+    {
+      "id": "F4_gaia_oval_dark_bands_and_low_open_motion",
+      "severity": "FAIL",
+      "timestamps": "0.000-2.544s and 22.316-26.640s (frames 0.00s, 24.50s, 26.55s)",
+      "detail": "ESA Gaia Mollweide oval cropped at 0.89x leaves solid dark curved bands above top edge (behind 'THIS STAR IS') and below bottom edge; gate_shorts_open also warns motion=8.36 < 10 in first second. Zoom ~18-22% (~1.05-1.10x, well under 2.35x) for true full-bleed 9:16 and increase opening motion >= 10."
+    },
+    {
+      "id": "F5_uncredited_eso_and_headlights_picture_mismatch",
+      "severity": "FAIL",
+      "timestamps": "12.480-15.812s (frame 14.00s) and 19.024-25.640s (frames 20.50s, 24.50s)",
+      "detail": "s05_eso_lasilla_ntt uses ESO footage with zero on-screen credit (ESO rejects description-only YouTube credit, studio/RULES.md Polish pass s5; Shorts carry no corner credits), with dark dome roof covering lower-left half. Under the 'car on a long straight road at night / headlights do not slide left or right, they just grow' payoff, SDO Sun flare and Gaia oval map fail to illustrate the analogy. Replace ESO and build clean native 9:16 graphic(s) alternating with NASA/ESA footage."
+    },
+    {
+      "id": "F6_missing_pack_stems_and_custom_cover",
+      "severity": "FAIL",
+      "timestamps": "pack-level",
+      "detail": "stem_vo.wav, stem_sfx.wav, and stem_bed.wav were left in Mini scratch only and omitted from NAS/staging pack (preventing independent sfx_kit.py level re-run); no custom cover JPG was built or scored with thumb_preview.py short."
+    }
+  ],
+  "machine_gates": {
+    "gate_shorts_open": "PASS (2 warns: dur=26.67s outside 16.0-19.0s band [allowed by 22-27s brief]; motion=8.36 < 10 in first second; cut1=2.53s; 0/27 1fps & 0/54 2fps padded)",
+    "thumb_preview_open": "PASS (saturation=42.3, near_black=16%); custom cover MISSING",
+    "polish_gate": "PASS (0/9 fail; 1 benign warn s03_sdo_solar_flare 0.0158 < p5 0.0166; note gblur=sigma=2 softened r09/r05/r07)",
+    "picture_qa": "PASS (0/9 fail; 1 benign warn s03_sdo_solar_flare at 0:08)",
+    "music_gate": "PASS (gliese_score_bed_v03.mp3, 497.8s, ~70.6 BPM, brief 64-74 BPM)",
+    "sfx_kit_level": "UNVERIFIABLE_ON_PACK (stems omitted from NAS/staging pack; producer receipt VO -20.7 LUFS, SFX -38.7 LUFS, 3 hits; independent ffmpeg loudnorm -14.29 LUFS / -1.89 dBTP)",
+    "dark_run_and_ocr": "dark_run PASS (800 frames, worst_run=0); producer ocr receipt PASS (267 frames, 0 hits)"
+  },
+  "overall_ruling": "FIX"
+}
