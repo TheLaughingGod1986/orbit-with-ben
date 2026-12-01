@@ -350225,9 +350225,14 @@
           "at": "2026-12-01T10:12Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified PR #797 clean, locked SHORTS_SCRIPTS_v03.md hash (1132ad9f...), NAS S02_v03b hash (5a8f2b25...), exact hos_voice settings, and live ElevenLabs balance 114,312/128,179 remaining (no overage); dry-run confirmed 59 chars"
+        },
+        {
+          "at": "2026-12-01T10:13Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Recorded 59-char pickup hos_128_short_S02_v03c_pickup_s1 (4.32 s, -20.9 LUFS, Scribe 100.0% 0 mismatches, direct listen confirmed crisp 'brushless')"
         }
       ],
-      "remaining_action": "Record bounded 59-char pickup of S02 opening sentence via vo_take.py (Ben Orbit Narrator, eleven_v3, speed 1.04)",
+      "remaining_action": "Splice verified S02 sentence-1 pickup into S02_v03b segments 1+2 inside 16.0-19.0 s band (atempo=1.00) and verify hashes on NAS",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews HOS 128 Shorts S01 & S02 VO takes (HOS PR #797), rules PASS/KEEP, and merges PR",
@@ -350240,9 +350245,9 @@
       "for_agent": "gemini",
       "escalated_at": "2026-12-01T00:06Z",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-01T10:12Z",
+        "at": "2026-12-01T10:13Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #797, S02 script, settings & live balance",
@@ -350252,7 +350257,7 @@
           "Update PR #797 & verify CI green with zero media",
           "Post report on HOS desk #694 & park for Chief merge"
         ],
-        "note": "Verified PR #797 clean, locked SHORTS_SCRIPTS_v03.md hash (1132ad9f...), NAS S02_v03b hash (5a8f2b25...), exact hos_voic"
+        "note": "Recorded 59-char pickup hos_128_short_S02_v03c_pickup_s1 (4.32 s, -20.9 LUFS, Scribe 100.0% 0 mismatches, direct listen "
       }
     },
     {
