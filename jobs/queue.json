@@ -399340,19 +399340,31 @@
           "at": "2026-12-01T15:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T15:23Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Checking rules, thread context, PR #1527, and testing direct video/audio input capability",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T15:22Z",
+        "of": 4,
+        "at": "2026-12-01T15:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check rules, context and video/audio input capability",
+          "Listen and watch exact v02 master",
+          "Inspect PR #1527 and verify gates/sha",
+          "Post QA findings and park PASS/merge or queue FIX"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J4310",
