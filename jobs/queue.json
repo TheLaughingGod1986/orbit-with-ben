@@ -383940,18 +383940,23 @@
           "at": "2026-12-01T00:33Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Merged HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening and updated terminal_loop.json/cuts.json to v3 absent_sar_and_dar_pixel_array."
+        },
+        {
+          "at": "2026-12-01T00:35Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: All 6 gates exit 0 on exact v05 (f5b49520...) under merged HOS #834 v3 contract: picture PASS (0 fail, 6 warnings), open PASS, polish PASS, music PASS, sfx PASS, vo PASS; correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795]."
         }
       ],
-      "remaining_action": "Run J4141-verify.py (diagnose.py + merged v3 correspondence) and J4141-gates.py (all 6 gates) on exact v05",
+      "remaining_action": "Run repository checks, sync updated receipts to NAS, push PR #837, verify CI, and post thread/desk report",
       "due": "2026-12-01T18:00:00Z",
       "kind": "assembly",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T00:33Z",
+        "at": "2026-12-01T00:35Z",
         "by": "gemini",
         "plan": [
           "Inspect J4141 state, PR #837 & v05 hashes",
@@ -383959,7 +383964,7 @@
           "Rerun diagnose.py, correspondence & all gates on exact v05",
           "Sync NAS receipts, push PR #837, verify CI & post report"
         ],
-        "note": "Merged HOS origin/main (f3403bbf, with HOS #834) into codex/J4141-opening and updated terminal_loop.json/cuts.json to v3"
+        "note": "All 6 gates exit 0 on exact v05 (f5b49520...) under merged HOS #834 v3 contract: picture PASS (0 fail, 6 warnings), open"
       }
     },
     {
