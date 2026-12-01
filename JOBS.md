@@ -85,13 +85,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4338 | mini | claimed | gemini | 2026-12-01T20:41Z | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4341 | mini | claimed | claudecode | 2026-12-01T22:00Z | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
 | J4342 | mini | open | – | – | 032 edit · chief · OWB 032 Short 3 v05 flying 28x: Chief merge PR #1545 and J4335 QA PASS PR #1556 |  |
 | J4343 | mini | open | – | – | 032 edit · listing · OWB 032 Short 3 v05 flying 28x: package and stage passed cut for Ben watch (pattern J4257) |  |
 | J4344 | mini | open | – | – | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover | J4336 |
 
 Recently finished:
 
+- J4341 done: OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) (OWB 029 E1 Short B Betelgeuse v03 staged for Ben's watch: NAS SHA-256 4d551d7745036469d558fdf3cd08a8761b43968a8acddd072c1d855e7e8a9502 verified; package 'Is Betelgeuse Dying Right Now?' in PR #1558 (youtube:package dry run rc 0, private, no schedule; listing fields complete); copied to OWB UAT/029_e1_shorts/029_e1_betelgeuse_v03.mp4 on iCloud + NAS (SHA re-checked); awaits set (029 E1 Short B, due 18 Dec 18:00 London, slot Mon 11 Jan). No upload, schedule, Buffer or spend.)
 - J4339 done: OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS (Short PASS 029_e1_betelgeuse_v03 (sha 4d551d77). 7/7 gates rc 0 re-run unmodified; frames/captions/ESO credits/live title clean. PR #1550 merged (40e07c6d), ruling PR #1555 merged. Staging for Ben's watch queued as J4341 (Mon 11 Jan).)
 - J4337 done: OWB 025 E1 Short C Mars v02: caption 2 fix only (025 E1 Mars v02 on NAS (06_Final-Exports/025_e1_mars_kills_robots_v02.mp4, sha 08544a78). Caption 2 split into 'slowly' | 'It does'; nothing else changed (VO/bed/SFX/cuts byte-identical, frames from 4.0 s bit-identical). All 7 gates rc 0 + last-10 PASS. PR #1548 updated (PACK_v02.md). Not a PASS: Chief review, then the listen + watch job.)
 - J4336 done: OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS (FIX (DO NOT PASS) on OWB 028 Short lift_headlights_14kms v01 (sha ad398f41...; PR #1552 left unmerged). Direct audio_input PASS (-14.29 LUFS, clean joins + loop seam); direct moving_video_input + 12 full-res frames caught 6 defects (F1 cropped 'Gl'/irrelevant '60% Sun's mass' 15.81-19.02s, F2 blurred r05 'Our night sky' collision 11.5-12.48s & gblur=2 graphics, F3 Teach card crosses 5.936s cut & duplicates caption, F4 Gaia oval dark bands & motion 8.36<10, F5 uncredited ESO + headlights visual mismatch, F6 missing pack stems & custom cover). Review PR #1557 opened; v02 rebuild queued back to claudecode as J4344. £0; nothing uploaded or staged.)
@@ -101,13 +101,3 @@ Recently finished:
 - J4332 done: Backlog OWB: next Short cut from a locked long (existing VO + picture only) (Chief: listen + watch PASS handed to gemini as J4336; placeholder air goes to staging.)
 - J4331 cancelled: OWB 029 E1 Short B Betelgeuse v03 (J4317 FIX): full ESO credits, saved assembler, daytime shot, blind listen ()
 - J4330 done: Retention autopsy (48h): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) (48h retention autopsy for OWB:028 (F-jImX5h7ws) merged via PR #1549 (a30721f97c): 05_Analytics/owb/autopsy/F-jImX5h7ws_48h.md + LEARNINGS.md Rule 38 evidence. Verbatim RSI: Showings 85↑↑/0↓↓ · CTR 0↓↓/0↓↓ · Views 50→/0↓↓ · Avg% 66↑/52→ · 0:30 —/— · Subs/1k —/— (53 impr, 0.0% CTR, 5 views, 37.8%/3:08 studio_ctr [37.0% J4329], 0 YTA rows/curve). Primary bottleneck: Step 1 Showings. Watched 4x 40s source-proxy clips with moving video + audio from verified master 028_Gliese710_full_master_v03.mp4 (SHA-256 a9780e54); flagged 10s Gaia hold, 10s agenda (0:31-0:41), 0:42 Ch1, repeated navy-grid canvas, and 29s unnarrated outro (7:48-8:17) with silent visual-only Betelgeuse card (7:53-7:55). Read-only on YouTube; J0894 3-arm T&C untouched; £0.)
-- J4329 done: First-day check at 48 h: "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) ("What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) · Orbit With Ben · long · went live Sun 29 Nov 18:00 London
-At 48 h: views 5 · impressions 53 · click rate 0.0% · average viewed 37.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 5 views at 48 h; the last 3 checked at the same age had 8 (median).
-  - By the next morning it had 2 views; the 9 before it had 2 (median).
-
-Do now
-  - Nothing to fix.)
