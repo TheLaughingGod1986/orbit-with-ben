@@ -397717,13 +397717,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T12:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T11:48Z",
-      "result": "parked for Chief: merge PR #1520 (listing package + UPLOADS entry + read-back). UPLOADED fpc_Z3RkN_U Private, publishAt 2026-12-23T11:30Z, read back OK. DO NOT UPLOAD AGAIN. Left: Related video = jaAIgi5WuSM in desktop Studio (no Data API).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T11:48Z",
@@ -397774,6 +397774,11 @@
           "at": "2026-12-01T13:15Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T13:30Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Hand to Chief: merge PR #1520; set Related video in Studio",
@@ -397796,20 +397801,6 @@
         "at": "2026-12-01T11:46:14.616Z",
         "version": "v01",
         "handled": true
-      },
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-01T12:14Z",
-        "by": "claudecode",
-        "plan": [
-          "Build listing package",
-          "Open + merge-ready PR",
-          "Upload Private + schedule",
-          "Read back",
-          "Record UPLOADS"
-        ],
-        "note": "Read-back OK: fpc_Z3RkN_U Private, publishAt 2026-12-23T11:30Z, processed. UPLOADS entry in PR #1520. DO NOT UPLOAD AGAI"
       },
       "taskKeys": [
         "OWB:034"
