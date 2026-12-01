@@ -402097,22 +402097,27 @@
           "at": "2026-12-01T19:47Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Assembler v02: caption 2 split to 'slowly' | 'It does'; other 13 captions unchanged; rendering"
+        },
+        {
+          "at": "2026-12-01T19:52Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: v02 on NAS sha 08544a78; all 7 gates rc 0 + last-10 PASS; VO/bed/SFX stems and cuts.json byte-identical to v01; frames from 4.0 s on bit-identical"
         }
       ],
-      "remaining_action": "Render v02 (tmux J4337-render), then gates",
+      "remaining_action": "Update PR #1548 with v02 pack, park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-01T19:47Z",
+        "at": "2026-12-01T19:52Z",
         "by": "claudecode",
         "plan": [
           "Caption 2 split in assembler, render v02",
           "Run 7 gates + last-10 open gate",
           "Update PR #1548, park for Chief"
         ],
-        "note": "Assembler v02: caption 2 split to 'slowly' | 'It does'; other 13 captions unchanged; rendering"
+        "note": "v02 on NAS sha 08544a78; all 7 gates rc 0 + last-10 PASS; VO/bed/SFX stems and cuts.json byte-identical to v01; frames f"
       },
       "taskKeys": [
         "OWB:025"
