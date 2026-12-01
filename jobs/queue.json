@@ -1,5 +1,5 @@
 {
-  "next_id": 4317,
+  "next_id": 4318,
   "jobs": [
     {
       "id": "J0001",
@@ -399967,6 +399967,35 @@
         }
       ],
       "remaining_action": "OWB 027 E1 Short A Earth (Mon 4 Jan): assemble per J4310 cut plan",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4317",
+      "title": "OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "E1 cut B (J4293 Chief ruling 2). Build the Betelgeuse 029 E1 Short for Wed 6 Jan (Mon 11 Jan if J4282 / 033 Short 3 takes Wed 6), exactly as in jobs/reviews/J4293/E1_JAN4_JAN9_CUT_PLANS.md \"J4310 results / B Betelgeuse\" (PR #1538).\n- VO: betelgeuse_vo_v01.wav 4.54-21.40 s. Close the gaps in 0-6 s to 0.25-0.30 s and keep the 0.62 s gap after 6 s. Blind listen on every join. Re-measure: target about 16.0 s (hold the music tail so the cut is >=16.0 s).\n- Frame 0: 029 07_Edit-Project/harvest_v01/orion_rise_vlt.mp4 (ESO/B. Tafreshi, CC BY 4.0), 9:16 crop x 240-848. Betelgeuse must be visible from frame 0. Label BETELGEUSE from 0.0 s, pointing at the star and tracking its drift. NOT orion_over_paranal (Betelgeuse is out of frame). Corner credit ESO.\n- Pack: write the ruling-2 text next to the gate-2 measurement (wording in the doc). Teach overlay per the doc.\n- Copy the latest OWB Short assembler. Run gate_shorts_open.py against the last 10 Shorts.\n£0. No YouTube writes. Park for Chief review; Ben watches the finished cut.\n",
+      "ref": "PR #1538",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-01T16:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T16:02Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly"
     }
