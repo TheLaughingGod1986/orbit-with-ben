@@ -399222,13 +399222,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T15:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T14:50Z",
-      "result": "parked for Chief: Short PASS — v03 033_short03_blue_green_v03.mp4 (SHA 2b8787a6…5b32), 7/7 gates PASS, PR #1534, report issuecomment-7315873363",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T14:50Z",
@@ -399264,25 +399264,16 @@
           "at": "2026-12-01T15:25Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS — v03 033_short03_blue_green_v03.mp4 (SHA 2b8787a6…5b32), 7/7 gates PASS, PR #1534, report issuecomment-7315873363"
+        },
+        {
+          "at": "2026-12-01T15:42Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini) PASS on 033_short03_blue_green_v03 (SHA 2b8787a6...5b32, PR #1534 merged 680c057184, ruling PR #1535 merged 37134c0c95): arming Ben watch card via jobs.py awaits and closing J4307."
         }
       ],
       "remaining_action": "Parked for Chief Short PASS",
       "kind": "assembly",
       "plain": "Rebuild OWB 033 Short 3 v03 removing the flat dark-navy threshold blob in the open and lifting S033c crescent clear of the teach pill",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-01T15:25Z",
-        "by": "claudecode",
-        "plan": [
-          "Patch v02 assembler into v03",
-          "Render v03",
-          "Run 7 gates + inspect frames",
-          "Open PR",
-          "Post report + park for Chief"
-        ],
-        "note": "Report posted on #1353; PR #1534"
-      },
       "taskKeys": [
         "OWB:033"
       ]
