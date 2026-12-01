@@ -403530,20 +403530,34 @@
           "at": "2026-12-01T22:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T22:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading J4350 ruling and v01 scripts"
         }
       ],
-      "remaining_action": "Build OWB 064 Short 3 v02 fixing V1-V5, run all 7 gates, archive to NAS, open PR and park for non-producer Chief Short PASS",
+      "remaining_action": "Set up isolated worktree and copy v01 scripts to v02",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuilding OWB 064 Short 3 (Why Did Mars Freeze?) as v02 fixing g0 wrap seam, missing magnetic-field VO answer, Earth black ring, Teach fade ghost, and cover crop",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-01T22:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Set up worktree + v02 scripts",
+          "Fix V1-V5 in code",
+          "Render v02 + 7 gates",
+          "Inspect frames, archive + SHA",
+          "PR, report, park for Chief"
+        ],
+        "note": "Claimed; reading J4350 ruling and v01 scripts"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
