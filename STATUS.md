@@ -85,5 +85,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
 | 033 | upload | claudecode | 2026-11-18T11:13Z | 2026-11-18T13:12Z | J2986 Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |
+| 064 | edit | claudecode | 2026-12-01T13:27Z | 2026-12-01T15:26Z | J4298 OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390 |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
