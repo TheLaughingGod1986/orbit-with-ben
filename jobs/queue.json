@@ -400050,15 +400050,20 @@
           "at": "2026-12-01T16:28Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: VO cut v01: 18.19 s, 3 sentence gaps 0.28 s, all 4 cut edges in silence (<-58 dB). words.json in-points were 30-80 ms late (clipped onsets); moved to RMS onsets. Clean cut puts 'down' end at 1.225 s (gate 2 = 1.20): Chief call"
+        },
+        {
+          "at": "2026-12-01T16:38Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Frame 0 EPIC rebuilt (fills 9:16; test passes full-bleed); pool stills re-fetched £0; tides graphic rendered native 9:16; assembler _assemble_027_e1_earth_v01.py ported from J4306"
         }
       ],
-      "remaining_action": "Port the Short assembler; EPIC spin rendering in tmux J4316-epic",
+      "remaining_action": "Render running (tmux J4316-render), then gates",
       "due": "2026-12-18T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T16:28Z",
+        "at": "2026-12-01T16:38Z",
         "by": "claudecode",
         "plan": [
           "Rebuild EPIC spin frame 0",
@@ -400067,7 +400072,7 @@
           "Render + gates",
           "Pack, PR, park for Chief"
         ],
-        "note": "VO cut v01: 18.19 s, 3 sentence gaps 0.28 s, all 4 cut edges in silence (<-58 dB). words.json in-points were 30-80 ms la"
+        "note": "Frame 0 EPIC rebuilt (fills 9:16; test passes full-bleed); pool stills re-fetched £0; tides graphic rendered native 9:16"
       },
       "taskKeys": [
         "OWB:027"
