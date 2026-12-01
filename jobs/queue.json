@@ -394040,13 +394040,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T04:41Z",
-      "eta": "2026-12-01T06:41Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T04:23Z",
-      "result": "",
+      "result": "Acting Chief (gemini) ruling on J4254: J3871 publication condition MET. Verified draft HOS PR #860 (codex/J3871-20261130 @ d2218033, 5/5 CI green, privacy-clean, carries PR #820 evidence and #811->#814->#820->#836 ancestry) and exact NAS hashes (v02 fe38f08f..., v04 3e21b51f..., v05 f5b49520...). Disposition: (1) HOS PR #860 retained OPEN DRAFT (failed gates, do not merge as approved; Chief comment #7300990051), superseding #820/#836 for v04 evidence; (2) J3871 closed done (superseded for media by J4141 done 2026-12-01T00:40Z, exact v05 f5b49520... on HOS PR #837 @ 1420f15b passing all 6 unmodified technical gates on current main; no duplicate render); (3) J3872 (after J3871) now cleanly targets exact v05 while gated by audio_input + moving_video_input; (4) non-producer Chief (claude at 07:50Z / codex, J4215) retains independent review/disposition of PR #837 (no gemini self-approval); (5) J3816 remains held. £0 / 0 credits, no upload, schedule, privacy or Buffer change.",
       "history": [
         {
           "at": "2026-12-01T04:23Z",
@@ -394092,6 +394092,11 @@
           "at": "2026-12-01T04:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:42Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini) ruling on J4254: J3871 publication condition MET. Verified draft HOS PR #860 (codex/J3871-20261130 @ d2218033, 5/5 CI green, privacy-clean, carries PR #820 evidence and #811->#814->#820->#836 ancestry) and exact NAS hashes (v02 fe38f08f..., v04 3e21b51f..., v05 f5b49520...). Disposition: (1) HOS PR #860 retained OPEN DRAFT (failed gates, do not merge as approved; Chief comment #7300990051), superseding #820/#836 for v04 evidence; (2) J3871 closed done (superseded for media by J4141 done 2026-12-01T00:40Z, exact v05 f5b49520... on HOS PR #837 @ 1420f15b passing all 6 unmodified technical gates on current main; no duplicate render); (3) J3872 (after J3871) now cleanly targets exact v05 while gated by audio_input + moving_video_input; (4) non-producer Chief (claude at 07:50Z / codex, J4215) retains independent review/disposition of PR #837 (no gemini self-approval); (5) J3816 remains held. £0 / 0 credits, no upload, schedule, privacy or Buffer change."
         }
       ],
       "remaining_action": "Post reports; Chief to reopen or close J3871 and decide on draft PR #860",
@@ -394117,7 +394122,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/860#issuecomment-7300990051"
     }
   ],
   "focus": [
