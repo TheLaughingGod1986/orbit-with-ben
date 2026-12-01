@@ -394665,9 +394665,14 @@
           "at": "2026-12-01T06:02Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: NAS parity: 27/27 SHA-256 match vs HASHES.json, 0 extra files; master 541fb994 16.40s 952x1692 30fps h264/aac 48k; 3 stems 16.40s 48k stereo"
+        },
+        {
+          "at": "2026-12-01T06:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Gate logs read (6/6 PASS as briefed). Overlap: A v04 & C v07 use dedicated vo_v02 Shorts VO; s04 uses part05 60.12-74.88s; s05 part05 0.05-15.42s unused. 008 built Shorts = 3 uploaded; s05 = 4th"
         }
       ],
-      "remaining_action": "Verify 6 gate outputs and Part 05 overlap",
+      "remaining_action": "Re-run gates on NAS master",
       "for": "claudecode",
       "kind": "qa",
       "model": "mini-claude-opus-5-5",
@@ -394676,7 +394681,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-01T06:02Z",
+        "at": "2026-12-01T06:03Z",
         "by": "claudecode",
         "plan": [
           "NAS parity",
@@ -394684,7 +394689,7 @@
           "PR diff + contact sheets + scoring",
           "Post QA reports"
         ],
-        "note": "NAS parity: 27/27 SHA-256 match vs HASHES.json, 0 extra files; master 541fb994 16.40s 952x1692 30fps h264/aac 48k; 3 ste"
+        "note": "Gate logs read (6/6 PASS as briefed). Overlap: A v04 & C v07 use dedicated vo_v02 Shorts VO; s04 uses part05 60.12-74.88"
       },
       "taskKeys": [
         "HOS:008"
