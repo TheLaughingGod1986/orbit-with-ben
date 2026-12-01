@@ -1926,13 +1926,16 @@
     },
     {
       "id": "T045",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-12-01",
       "channel": "owb",
       "film": "064",
-      "video": null,
+      "video": "7WOH8YGkPgU",
       "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
-      "job": "J3817",
+      "job": "J4359",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "readBack": "2026-12-01",
       "tags": [
         "rule14",
         "rule18",
@@ -1940,7 +1943,7 @@
         "rule26"
       ],
       "result": null,
-      "note": "Proposed 3-way thumbnail-only Test & Compare for OWB:064 (pre-assembly; planned air Wed 16 Dec 2026 18:00 London, Ben UAT deadline Fri 11 Dec). Logged by J3719 packaging panel DECISION.md (2-of-2 consensus from codex.md J3716 + gemini.md J3717; cursor.md J3718 missing/cancelled after 24 h cutoff). Rebuilt as J3719_v02 under J3817 by gemini (fallback lane 2 on --kind thumb, £0 Pillow/verified NASA plates): replaced simulated PIA00271 with Mariner 10 PIA23791 right globe, replaced Neptune with Voyager 2 Uranus PIA18182 on B (sat 161.5), replaced 3-panel triptych on C with single uncropped Cassini Saturn PIA11141 + NASA/NOAA Suomi NPP Blue Marble 2012 Earth scale inset & pointer. All three PASS thumb_preview.py --score (sat 172.3 / 161.5 / 180.6; near-black 18.1% / 19.5% / 18.1%). Awaits J3818 exact-file QA and Chief PASS; not armed until after Ben UAT and upload. J3835 preserves exact pixels/hashes and corrects attribution; independent J3818 re-review required after J3829 FIX.",
+      "note": "Armed 1 Dec 2026 (J4359, after Ben UAT OK 2026-12-01T22:38:44Z via J3023, Chief packaging PASS J3883, independent cut PASS J4299, and J4354 Private upload): 3-way thumbnail-only Test & Compare in YouTube Studio CDP 9223 on 7WOH8YGkPgU (Private scheduled Wed 16 Dec 2026 18:00 London / 18:00Z) with fixed 57-char title 'Every Planet Explained in 12 Minutes (Mercury to Neptune)'. Slot 1 (A): 064_thumb_A_extreme_worlds_v02.jpg (8 EXTREME WORLDS, sha256 bc1b60db); Slot 2 (B): 064_thumb_B_venus_uranus_v02.jpg (464°C / -224°C, sha256 29ea71da); Slot 3 (C): 064_thumb_C_real_nasa_saturn_v02.jpg (REAL NASA PHOTOS, sha256 4ec5544c). No prior test existed. Reloaded Studio edit page verified 3-way split preview (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, CREATOR_EXPERIMENT_STATE_INITIALIZED / Ineligible until scheduled air), fixed title, description (3914 chars), 18 tags, and Scheduled Private visibility unchanged. Evidence: jobs/readbacks/J4359.json. (Built as J3719_v02 under J3817/J3835 by gemini on --kind thumb fallback.)",
       "a": {
         "maker": "gemini",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_A_extreme_worlds_v02.jpg",
