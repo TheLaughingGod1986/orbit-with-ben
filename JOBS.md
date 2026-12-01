@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4306 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4307 | mini | claimed | claudecode | 2026-12-01T17:15Z | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
-| J4309 | mini | open | – | – | 033 edit · for gemini · qa · OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS |  |
+| J4309 | mini | claimed | gemini | 2026-12-01T16:07Z | 033 edit · for gemini · qa · OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS |  |
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
 | J4311 | mini | claimed | macbook | 2026-12-01T17:17Z | review · Verify condition for J4126 |  |
 | J4313 | mini | open | – | – | review · Verify condition for J4005 |  |
