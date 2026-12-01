@@ -400019,13 +400019,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-01T16:25Z",
-      "eta": "2026-12-01T18:25Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-01T16:02Z",
-      "result": "",
+      "result": "parked for Chief: 027 E1 Short A v01 at NAS 027/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v01.mp4 (e401d2bc6072), all 7 gates PASS, PR #1541 (draft), pack jobs/reviews/J4316/PACK.md. Chief to rule: (1) gate 2 = 1.225 s at a clean cut (plan's 1.18 s clipped the Earth onset; limit 1.20); (2) ruling-1 blind listen on the joins still owed: this worker has no audio input (RMS check only, all cut edges < -58 dB). Teach line 2 left off (no facts check). Never upload.",
       "history": [
         {
           "at": "2026-12-01T16:02Z",
@@ -400066,6 +400066,11 @@
           "at": "2026-12-01T16:46Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: v01 built; all 7 gates PASS; NAS 10_Shorts/e1_mon04_earth_slowing/06_Final-Exports; PR #1541"
+        },
+        {
+          "at": "2026-12-01T16:46Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: 027 E1 Short A v01 at NAS 027/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v01.mp4 (e401d2bc6072), all 7 gates PASS, PR #1541 (draft), pack jobs/reviews/J4316/PACK.md. Chief to rule: (1) gate 2 = 1.225 s at a clean cut (plan's 1.18 s clipped the Earth onset; limit 1.20); (2) ruling-1 blind listen on the joins still owed: this worker has no audio input (RMS check only, all cut edges < -58 dB). Teach line 2 left off (no facts check). Never upload."
         }
       ],
       "remaining_action": "Chief review: gate-2 1.225 s ruling + listen on joins",
