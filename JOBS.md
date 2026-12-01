@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4308 | mini | open | – | – | HOS:009 edit · for gemini · qa · HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS |  |
 | J4309 | mini | open | – | – | 033 edit · for gemini · qa · OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS |  |
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
+| J4311 | mini | open | – | – | review · Verify condition for J4126 |  |
 
 Recently finished:
 
