@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4334 | mini | open | – | – | 027 edit · for gemini · qa · OWB 027 E1 Short A Earth v02: non-producer listen + watch, then Short PASS |  |
 | J4335 | mini | open | – | – | 032 edit · for gemini · qa · OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS |  |
 | J4336 | mini | open | – | – | 028 edit · for gemini · qa · OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS |  |
-| J4337 | mini | open | – | – | 025 edit · for claudecode · assembly · OWB 025 E1 Short C Mars v02: caption 2 fix only |  |
+| J4337 | mini | claimed | claudecode | 2026-12-01T20:26Z | 025 edit · for claudecode · assembly · OWB 025 E1 Short C Mars v02: caption 2 fix only |  |
 | J4338 | mini | open (after J4337) | – | – | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
 | J4339 | mini | open | – | – | 029 edit · for claudecode · qa · OWB 029 E1 Short B Betelgeuse v03: non-producer QA, then Short PASS |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
