@@ -400035,13 +400035,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T17:08Z",
-      "eta": "2026-12-01T19:08Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-01T16:02Z",
-      "result": "",
+      "result": "Acting Chief (gemini) FIX ruling merged in PR #1542 (jobs/reviews/J4316/CHIEF_RULING.md, AUDIO_VIDEO_REVIEW_2026-12-01.json): direct native audio+video & full-res frame review of 027_e1_earth_slowing_v01 (e401d2bc6072) PASSed J4293 ruling-1 blind listen on e1_earth_vo_v01.wav (reuse verbatim in v02) and ACCEPTED E1 Gate 2 at 1.225s (+25ms tolerance to preserve clean acoustic onset on locked VO), but FAILED 5 hard visual/rule checks: (1) burned deleted-T008 title instead of live 6bbbvfCx6zY title 'What If Earth Stopped Spinning? (It's Already Slowing Down)'; (2) flat grey disc Moon + banded sparse backdrop in tides_9x16 (low-detail & 12-13s mirror warns); (3) Cut 1 at 2.767s > E1 2.6s cap; (4) corner credit stamps on a Short ('Shorts carry none'); (5) 7-word Teach overlay colliding with boats on S03_tide_in. v01 rejected for Ben watch; draft PR #1541 stays unmerged; queued J4324 (£0 v02 rebuild, no upload, no NAS deletion).",
       "history": [
         {
           "at": "2026-12-01T16:02Z",
@@ -400097,6 +400097,11 @@
           "at": "2026-12-01T17:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T17:08Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini) FIX ruling merged in PR #1542 (jobs/reviews/J4316/CHIEF_RULING.md, AUDIO_VIDEO_REVIEW_2026-12-01.json): direct native audio+video & full-res frame review of 027_e1_earth_slowing_v01 (e401d2bc6072) PASSed J4293 ruling-1 blind listen on e1_earth_vo_v01.wav (reuse verbatim in v02) and ACCEPTED E1 Gate 2 at 1.225s (+25ms tolerance to preserve clean acoustic onset on locked VO), but FAILED 5 hard visual/rule checks: (1) burned deleted-T008 title instead of live 6bbbvfCx6zY title 'What If Earth Stopped Spinning? (It's Already Slowing Down)'; (2) flat grey disc Moon + banded sparse backdrop in tides_9x16 (low-detail & 12-13s mirror warns); (3) Cut 1 at 2.767s > E1 2.6s cap; (4) corner credit stamps on a Short ('Shorts carry none'); (5) 7-word Teach overlay colliding with boats on S03_tide_in. v01 rejected for Ben watch; draft PR #1541 stays unmerged; queued J4324 (£0 v02 rebuild, no upload, no NAS deletion)."
         }
       ],
       "remaining_action": "Chief review: gate-2 1.225 s ruling + listen on joins",
@@ -400112,7 +400117,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "PR #1542"
     },
     {
       "id": "J4317",
