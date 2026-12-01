@@ -71,3 +71,37 @@ On each date the Chief sends one line, in this shape:
 ## Shorts supply (rule 34, item 5)
 
 At each readout, also check how many approved Short cuts are left against 4 a week. If they will run out before the next readout, tell Ben the date they run out.
+
+## December experiments E2 and E3 (Acting Chief `gemini`, `J4274`, 1 Dec 2026 · registered `J4286`)
+
+Approved from the November monthly improvement review (`J4269`). Both add to the bars and branches above and change none of them. **Baseline:** the private `J4269` report on the NAS (`/Volumes/data/studio-live/scratch/J4269/OWB_MONTHLY_IMPROVEMENT_REVIEW_2026-11.md`); its November numbers and findings stay private and are not copied into this repo, a PR or the thread (`docs/MONTHLY_CHANNEL_REVIEW.md`).
+
+### E2. `OWB-2026-12-E2`: pre-UAT moving-video and audio watch (`LEARNINGS.md` rule 45)
+
+**Scope.** Two unrendered longs only: `064` (before Ben's watch) and the `10 Jan 2027` style-test long. No rework of approved or scheduled longs (`031`, `029`, `J01`, `033`, Sleep, `034`).
+
+**Change.** Before the UAT handoff, a reviewer with demonstrated `audio_input,moving_video_input` capability watches and listens to `0:00–2:00` and the final 40 s. The handoff is blocked on any of:
+- (a) floating dark-edged starfield inset boxes, or greyscale/monochrome archival stills, in `0:00–2:00`. The approved full-bleed July illustrated art style on the `10 Jan 2027` film is explicitly kept;
+- (b) a still or diagram asset repeated within `0:00–2:00`;
+- (c) a closing spoken handoff with no matching public target video or playlist and no queued publish-day Studio link job.
+
+**Targets** (unsuppressed YouTube Analytics curves, `≥20` views): retention at `0:30` `≥50%` and 7-day average % viewed `≥25%`, read beside click rate.
+
+**Reviews:** `2026-12-30` (`064`) and `2027-01-24` (`10 Jan` long).
+
+**Stop or revise** if 2 compliant longs with `≥50` views fall under 40% at `0:30` or under 18% average viewed.
+
+### E3. `OWB-2026-12-E3`: busy lane, search and clean readouts (operational note, `LEARNINGS.md` rule 46)
+
+**What it does.** Puts three existing rules into practice for December and January:
+- Ben's 30 Nov busy-lane check (`studio/RULES.md`, Topic pick) at 7 days and 48 hours before air on every unaired December long;
+- the rule 37 weekly search research (`J3231` / `J3222`);
+- clean `22 / 26 / 30 Dec` readouts on this sheet, without touching any running `THUMB_LEDGER` test.
+
+**Targets.**
+- At least 1 of the 3 December format tests meets the rule 34 keep bar: `≥500` views in 14 days, with `≥1,300` impressions and `≥2.5%` click rate read beside it.
+- The first 2 January search-led longs reach a median of `≥500` impressions in 14 days, `≥3.0%` click rate and `≥20%` average viewed.
+
+**Reviews:** `2026-12-30`, then `2027-01-24` and `2027-02-14`.
+
+**Stop condition:** the locked hard branch above (*All three under 230*).
