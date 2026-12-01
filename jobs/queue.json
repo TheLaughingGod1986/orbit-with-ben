@@ -350230,9 +350230,14 @@
           "at": "2026-12-01T10:13Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Recorded 59-char pickup hos_128_short_S02_v03c_pickup_s1 (4.32 s, -20.9 LUFS, Scribe 100.0% 0 mismatches, direct listen confirmed crisp 'brushless')"
+        },
+        {
+          "at": "2026-12-01T10:15Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Spliced hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, mean -23.2 dB, peak -3.9 dB, atempo=1.00); direct end-to-end WAV listen confirmed crisp 'brushless' and seamless join"
         }
       ],
-      "remaining_action": "Splice verified S02 sentence-1 pickup into S02_v03b segments 1+2 inside 16.0-19.0 s band (atempo=1.00) and verify hashes on NAS",
+      "remaining_action": "Run Scribe v2 and vo_check_py312.sh on spliced S02_v03c_tight master, copy WAV/MP3 to NAS with SHA-256 verification, and perform targeted splice listen",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews HOS 128 Shorts S01 & S02 VO takes (HOS PR #797), rules PASS/KEEP, and merges PR",
@@ -350245,9 +350250,9 @@
       "for_agent": "gemini",
       "escalated_at": "2026-12-01T00:06Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-01T10:13Z",
+        "at": "2026-12-01T10:15Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #797, S02 script, settings & live balance",
@@ -350257,7 +350262,7 @@
           "Update PR #797 & verify CI green with zero media",
           "Post report on HOS desk #694 & park for Chief merge"
         ],
-        "note": "Recorded 59-char pickup hos_128_short_S02_v03c_pickup_s1 (4.32 s, -20.9 LUFS, Scribe 100.0% 0 mismatches, direct listen "
+        "note": "Spliced hos_128_short_S02_v03c_tight (18.55 s, -20.6 LUFS, mean -23.2 dB, peak -3.9 dB, atempo=1.00); direct end-to-end "
       }
     },
     {
