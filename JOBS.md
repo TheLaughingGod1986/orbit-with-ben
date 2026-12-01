@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4344 | mini | claimed | claudecode | 2026-12-01T22:33Z | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover | J4336 |
+| J4344 | mini | blocked | claudecode | – | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover | J4336 |
 | J4346 | mini | claimed | gemini | 2026-12-01T22:35Z | chief · Chief: resolve 064 edit orphan-review |  |
 
 Recently finished:
