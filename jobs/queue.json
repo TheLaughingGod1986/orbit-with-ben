@@ -402676,20 +402676,35 @@
           "at": "2026-12-01T20:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T20:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed; starting from PR #1552 assembler"
         }
       ],
-      "remaining_action": "Rebuild OWB 028 headlights Short v02 fixing F1-F6 from J4336 QA review, re-run all 7 gates, open PR and park for Chief Short PASS",
+      "remaining_action": "Reading the v01 assembler and the QA review before building v02",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixing visuals, captions, framing, cover and audio stems on the Gliese 710 headlights Short",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-01T20:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v01 assembler and review",
+          "Build native 9:16 graphics",
+          "Rebuild v02 with Gaia zoom and teach card fix",
+          "Stems, cover and NAS copy",
+          "Run the seven gates",
+          "PR, report and park for QA"
+        ],
+        "note": "Claimed; starting from PR #1552 assembler"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
