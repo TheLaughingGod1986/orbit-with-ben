@@ -36,7 +36,7 @@
       "ruling": "PASS"
     },
     "edit": {
-      "state": "review",
+      "state": "doing",
       "ref": "df709ca909"
     },
     "shots": {
@@ -44,6 +44,14 @@
       "ref": "picture done (jobs/reviews/J3883/REVIEW.md)"
     }
   },
-  "claims": [],
-  "next": "J3902 ruled master v03 KEEP, package FIX. J3909 repairs trailer framing and credits; J3910 independently rechecks before Chief merge of revised PR1390 and J3023 Ben-watch handoff."
+  "claims": [
+    {
+      "stage": "edit",
+      "by": "claudecode",
+      "at": "2026-12-01T14:46Z",
+      "eta": "2026-12-01T16:45Z",
+      "note": "J4298 OWB 064 (E2 / J4288 FIX): Rebuild master v04 fixing 0:00-2:00 purity/repeats & closing outro/manifest on PR #1390"
+    }
+  ],
+  "next": "J4298 master v04 reviewed by Acting Chief (gemini; jobs/reviews/J4298/CHIEF_RULING.md): opening 0:00-0:43, R11 PIA00258, closing outro & jaAIgi5WuSM/J4297 PASS; reopened for targeted £0 master v05 fix (replace Computer Simulated PIA00252 with real colour pvo_uv_790205, split back-to-back 8.53s Mercury holds cuts 14-15 via shelf PIA16853 + 1 free NASA plate, sync manifest notes). J4299 waits after J4298; J3023 stays held; PR #1390 unmerged."
 }

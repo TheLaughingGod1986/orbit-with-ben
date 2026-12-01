@@ -461,4 +461,128 @@ class ScaleBeforeCrop(TerminalLoop):
             self.assertIsNone(loop.validate(c,d)['eligible_cut'])
 
 
+
+class AbsentSourceSAR(TerminalLoop):
+    """Real encoded absent metadata, with all inherited v1 evidence safeguards."""
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.absent = cls.root/'absent.mkv'
+        cls.square = cls.root/'square.mkv'
+        cls.nonsquare = cls.root/'nonsquare.mkv'
+        for path, sar in ((cls.absent, '0'), (cls.square, '1'), (cls.nonsquare, '2')):
+            subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i',
+                'testsrc2=size=1280x720:rate=24','-vf','setsar='+sar,
+                '-t','4','-c:v','libx264','-preset','ultrafast',str(path)],check=True)
+        cls.absent_probe = loop.probe(cls.absent)
+        assert 'sample_aspect_ratio' not in cls.absent_probe['streams'][0]
+        assert 'display_aspect_ratio' not in cls.absent_probe['streams'][0]
+        assert loop.probe(cls.square)['streams'][0]['sample_aspect_ratio'] == '1:1'
+        assert loop.probe(cls.nonsquare)['streams'][0]['sample_aspect_ratio'] == '2:1'
+
+    match_rows = ScaleBeforeCrop.match_rows
+
+    def v3_recipe(self):
+        c,d=self.setup_recipe()
+        d.update(version=3, source=dict(path=str(self.absent),sha256=loop.digest(self.absent)))
+        d['framing']=dict(source_sar_policy=loop.ABSENT_SAR_POLICY,
+            operations=[dict(op='scale',width=3008,height=1692,interpolation='lanczos'),
+                        dict(op='crop',x=1028,y=0,width=952,height=1692),
+                        dict(op='setsar',num=1,den=1),dict(op='fps',num=30,den=1)],
+            output=[952,1692],portrait_width='nearest_even')
+        for row in (c[0],c[-1]): row['source']=str(self.absent)
+        self.match_rows(c,d)
+        return c,d
+
+    def test_absence_policy_and_probe_values_fail_closed(self):
+        c,d=self.v3_recipe(); before=copy.deepcopy(self.absent_probe)
+        r=loop.validate(c,d)
+        self.assertEqual(r['status'],'source_preflight',r)
+        self.assertEqual(r['evidence']['source_pixel_metadata'],{})
+        self.assertEqual(r['evidence']['source_sar_policy'],loop.ABSENT_SAR_POLICY)
+        self.assertEqual(before,self.absent_probe)
+        for key in ('sample_aspect_ratio','display_aspect_ratio'):
+            for value in (None,'',True,1,0,'N/A','0:0','0:1','bad','1:1','2:1','16:9'):
+                stream=copy.deepcopy(before['streams'][0]);stream[key]=value
+                with self.subTest(key=key,value=value):
+                    self.assertRaises(ValueError,loop.scale_before_crop,d['framing'],stream,3)
+        for path in (self.square,self.nonsquare):
+            self.assertRaises(ValueError,loop.scale_before_crop,d['framing'],loop.probe(path)['streams'][0],3)
+        f=copy.deepcopy(d['framing']);f.pop('source_sar_policy')
+        self.assertRaises(ValueError,loop.scale_before_crop,f,before['streams'][0],3)
+        for mode in ('missing','wrong','mismatch','boolean','version2'):
+            c,d=self.v3_recipe()
+            if mode=='missing': d['framing'].pop('source_sar_policy');self.match_rows(c,d)
+            if mode=='wrong': d['framing']['source_sar_policy']='assume_square';self.match_rows(c,d)
+            if mode=='boolean': d['framing']['source_sar_policy']=True;self.match_rows(c,d)
+            if mode=='mismatch': c[-1]['framing']['source_sar_policy']='assume_square'
+            if mode=='version2':
+                d['version']=2;d['framing'].pop('source_sar_policy');self.match_rows(c,d)
+            self.assertIsNone(loop.validate(c,d)['eligible_cut'],mode)
+
+    def test_actual_absent_source_render_and_negatives(self):
+        c,d=self.v3_recipe()
+        _,filters=loop.scale_before_crop(d['framing'],self.absent_probe['streams'][0],3)
+        good=self.root/'v3_good.mp4'
+        subprocess.run(['ffmpeg','-v','error','-y','-i',str(self.absent),'-filter_complex',
+            '[0:v]split=2[a][b];[a]trim=start=1:duration=2,setpts=PTS-STARTPTS,'+
+            ','.join(filters)+',tpad=stop_mode=clone:stop_duration=15[x];'
+            '[b]trim=duration=1,setpts=PTS-STARTPTS,'+','.join(filters)+
+            '[y];[x][y]concat=n=2:v=1:a=0','-c:v','libx264','-preset','ultrafast',
+            '-crf','12','-pix_fmt','yuv420p',str(good)],check=True)
+        r=loop.validate(c,d,good)
+        self.assertEqual(r['status'],'rendered_correspondence',r)
+        self.assertEqual(len(r['evidence']['rendered_frame_mae']),4)
+        for mode in ('offset','order','crop','interpolation','fps','dimensions','policy','hash',
+                     'overlap','second','lastword','longtail','adjacency','bool'):
+            bc,bd=copy.deepcopy(c),copy.deepcopy(d)
+            ops=bd['framing']['operations']
+            if mode=='offset': bc[0]['framing']['offset']=1.5
+            if mode=='order': ops.reverse()
+            if mode=='crop': ops[1]['x']=0
+            if mode=='interpolation': ops[0]['interpolation']='bilinear'
+            if mode=='fps': ops[3]['num']=25
+            if mode=='dimensions': ops[1]['width']=950;bd['framing']['output'][0]=950
+            if mode=='policy': bd['framing'].pop('source_sar_policy')
+            if mode=='hash': bd['source']['sha256']='0'*64
+            if mode=='overlap': bc[0]['framing']['offset']=.5
+            if mode=='second': bc[1]['role']='prescribed_terminal_loop'
+            if mode=='lastword': bd['last_vo_word']=17.1
+            if mode=='longtail': bc[-1]['timeline_in']=16.9;bc[1]['timeline_out']=16.9
+            if mode=='adjacency': bd['source_in']=.1;bd['source_out']=1.1;bc[-1]['framing']['offset']=.1
+            if mode=='bool': ops[2]['num']=True
+            self.match_rows(bc,bd)
+            with self.subTest(mode=mode):self.assertIsNone(loop.validate(bc,bd,good)['eligible_cut'])
+        for label, sar in (('absent', '0'), ('nonsquare', '2')):
+            encoded=self.root/('render_'+label+'.mkv')
+            subprocess.run(['ffmpeg','-v','error','-i',str(good),'-vf','setsar='+sar,
+                '-c:v','libx264','-preset','ultrafast',str(encoded)],check=True)
+            metadata=loop.probe(encoded)['streams'][0]
+            if label=='absent':
+                self.assertNotIn('sample_aspect_ratio',metadata)
+                self.assertNotIn('display_aspect_ratio',metadata)
+            else: self.assertEqual(metadata['sample_aspect_ratio'],'2:1')
+            self.assertIsNone(loop.validate(c,d,encoded)['eligible_cut'])
+        original_probe=loop.probe
+        for value in ('absent','2:1',None,'N/A'):
+            def changed(path):
+                info=original_probe(path)
+                if Path(path)==good:
+                    if value=='absent': info['streams'][0].pop('sample_aspect_ratio',None)
+                    else: info['streams'][0]['sample_aspect_ratio']=value
+                return info
+            with patch.object(loop,'probe',side_effect=changed):
+                self.assertIsNone(loop.validate(c,d,good)['eligible_cut'])
+        wrong=self.root/'wrong.mp4'
+        subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','color=white:size=952x1692:rate=30',
+            '-t','18','-c:v','libx264','-preset','ultrafast',str(wrong)],check=True)
+        r=loop.validate(c,d,wrong)
+        self.assertIsNone(r['eligible_cut'])
+        self.assertEqual(len(r['evidence']['rendered_frame_mae']),4)
+        # Body repeats and aliases stay failures after a valid v3 preflight.
+        bc=copy.deepcopy(c);bc[1]['source']=str(self.absent)
+        rows=qa.source_checks(bc,{},loop.validate(bc,d))
+        self.assertTrue(any('replays frames' in e for e in rows[1]['fail']))
+
+
 if __name__=='__main__': unittest.main()

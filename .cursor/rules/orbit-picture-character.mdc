@@ -28,3 +28,5 @@ Missing or unsuitable footage: follow **AGENTS.md → Missing footage fallback**
   - **Reject:** twins, a second face, blank eyes, legs, belly glow, text on the body, side thrusters, a melted or void face.
   - Spot-check the start, middle and end of every Omni take.
 - **Dosage:** longs 1–2 acting beats; Shorts from about 1 s, never frame 0; thumbnails never.
+
+- **J4122 (29 Nov 2026):** terminal-loop version 3 explicitly opts into `absent_sar_and_dar_pixel_array` in matching declaration/opening/return framing, only when both source SAR/DAR keys are genuinely absent. Never infer square source pixels or patch metadata. Explicit square output, original limits, hashes and MAE remain required. See STUDIO_PLAYBOOK.md §5 version 3. Code and exact-file receipts need independent Chief review; no film approval.
