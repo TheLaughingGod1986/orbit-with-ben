@@ -570,7 +570,7 @@ def publish() -> None:
             for item in pqa_src.iterdir():
                 if item.is_file():
                     shutil.copy2(item, pqa_dst / item.name)
-    print("published to UAT and NAS", flush=True)
+    print("published to NAS working folder and staging", flush=True)
 
 
 def main() -> None:
