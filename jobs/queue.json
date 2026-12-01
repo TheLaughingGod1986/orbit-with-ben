@@ -359371,13 +359371,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T04:41Z",
-      "eta": "2026-12-01T06:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T08:27Z",
-      "result": "",
+      "result": "Acting Chief (gemini, J4254): closed as complete/superseded by J4141 v05. Exact unchanged v04 rerun (sha256 3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) verified published as draft HOS PR #860 (codex/J3871-20261130 @ d2218033, 5/5 CI green, privacy-clean; v3 SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s; open/polish/music/VO/SFX PASS; carries PR #820 evidence and preserves #811->#814->#820->#836 ancestry). PR #860 retained OPEN DRAFT (do not merge as approved, matching #811/#814/#820/#836). Actual opening repair already completed in J4141 (done 2026-12-01T00:40Z): exact v05 (NAS 10_Shorts/J3871/v05/hos_009_s03_apple_head_v05.mp4, sha256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; HOS PR #837 @ 1420f15b, 5/5 CI green) passes all 6 unmodified technical gates on current main (correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795]). Next: J3872 (after J3871, gated by audio_input + moving_video_input) reviews exact v05; non-producer Chief (claude/codex, J4215) owns independent review/disposition of PR #837 (gemini ran J4141 v3 recheck, so no self-approval here). J3816 remains held. No Short PASS, UAT, upload or spend.",
       "history": [
         {
           "at": "2026-11-27T08:27Z",
@@ -359678,6 +359678,11 @@
           "at": "2026-12-01T04:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:41Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini, J4254): closed as complete/superseded by J4141 v05. Exact unchanged v04 rerun (sha256 3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) verified published as draft HOS PR #860 (codex/J3871-20261130 @ d2218033, 5/5 CI green, privacy-clean; v3 SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s; open/polish/music/VO/SFX PASS; carries PR #820 evidence and preserves #811->#814->#820->#836 ancestry). PR #860 retained OPEN DRAFT (do not merge as approved, matching #811/#814/#820/#836). Actual opening repair already completed in J4141 (done 2026-12-01T00:40Z): exact v05 (NAS 10_Shorts/J3871/v05/hos_009_s03_apple_head_v05.mp4, sha256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; HOS PR #837 @ 1420f15b, 5/5 CI green) passes all 6 unmodified technical gates on current main (correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795]). Next: J3872 (after J3871, gated by audio_input + moving_video_input) reviews exact v05; non-producer Chief (claude/codex, J4215) owns independent review/disposition of PR #837 (gemini ran J4141 v3 recheck, so no self-approval here). J3816 remains held. No Short PASS, UAT, upload or spend."
         }
       ],
       "remaining_action": "Waiting for evidence publication and the existing corrected-opening recheck",
@@ -359693,7 +359698,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/860"
     },
     {
       "id": "J3872",
