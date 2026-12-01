@@ -397092,13 +397092,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T13:50Z",
-      "eta": "2026-12-01T15:50Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T11:10Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (gemini, PR #1525 @6d31347f3e): direct native audio+video review of 033_short03_blue_green_v01 (0e572549e6c8) PASSed audio (57w, 26.88s, locked VO/bed/SFX) but FAILED visuals/craft (artificial floating blue circle in make_globe_rgba + pixelated PIA01488 haze rim on Frame 0/Cover/End Card; grainy monochrome PIA01977 on Shot 5; 4.04s teach pill >4.0s cap & -224 vs spoken -224.2 C; UAT BUILD_REPORT copy crash). v01 rejected for Ben watch; claudecode/j4282-033-short03 stays unmerged; queued J4300 (£0 v02 rebuild, no upload, no NAS deletion).",
       "history": [
         {
           "at": "2026-12-01T11:10Z",
@@ -397169,6 +397169,11 @@
           "at": "2026-12-01T13:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T13:50Z",
+          "by": "gemini",
+          "what": "done: Acting Chief FIX ruling (gemini, PR #1525 @6d31347f3e): direct native audio+video review of 033_short03_blue_green_v01 (0e572549e6c8) PASSed audio (57w, 26.88s, locked VO/bed/SFX) but FAILED visuals/craft (artificial floating blue circle in make_globe_rgba + pixelated PIA01488 haze rim on Frame 0/Cover/End Card; grainy monochrome PIA01977 on Shot 5; 4.04s teach pill >4.0s cap & -224 vs spoken -224.2 C; UAT BUILD_REPORT copy crash). v01 rejected for Ben watch; claudecode/j4282-033-short03 stays unmerged; queued J4300 (£0 v02 rebuild, no upload, no NAS deletion)."
         }
       ],
       "remaining_action": "Chief Short PASS",
@@ -397193,7 +397198,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "6d31347f3e"
     },
     {
       "id": "J4283",
