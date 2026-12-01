@@ -401164,9 +401164,14 @@
           "at": "2026-12-01T18:23Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4328; starting verification of J3756 continuous 24-fps moving_video_input waiting condition."
+        },
+        {
+          "at": "2026-12-01T18:24Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Probed read_file in agy 1.5.21: audio_input and image_input demonstrated; P01_03a_unlabelled_birds_t2.mp4 still returns only 8 discrete 1-fps static frames (00:00..00:07), not continuous 24-fps playback; recorded via chief_relay.py capabilities. Verified 6/6 archive_v01_retake1 NAS SHA-256 hashes match."
         }
       ],
-      "remaining_action": "Probe actual read_file video/audio input capabilities and record via chief_relay.py",
+      "remaining_action": "Verify J2529 REVIEW_STATE.json, RETAKE1_RECEIPT.json, and related HOS 013 jobs/PRs",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -401183,9 +401188,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-01T18:23Z",
+        "at": "2026-12-01T18:24Z",
         "by": "gemini",
         "plan": [
           "Probe input capabilities",
@@ -401193,7 +401198,7 @@
           "Check threads, PRs, and agent capabilities",
           "Update J3756 wait state and report"
         ],
-        "note": "Claimed J4328; starting verification of J3756 continuous 24-fps moving_video_input waiting condition."
+        "note": "Probed read_file in agy 1.5.21: audio_input and image_input demonstrated; P01_03a_unlabelled_birds_t2.mp4 still returns "
       },
       "taskKeys": [
         "HOS:013"
