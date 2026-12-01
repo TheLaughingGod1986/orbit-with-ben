@@ -398580,13 +398580,13 @@
       "stage": "upload",
       "after": "J3023",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-01T20:27Z",
-      "eta": "2026-12-01T22:27Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T13:05Z",
-      "result": "",
+      "result": "Prerequisites 1a/1b/1c unmet (064 on Ben UAT watch J3023, not yet uploaded in UPLOADS.json, and 034 jaAIgi5WuSM private until 2026-12-13T18:00:00Z); setting typed public wait",
       "history": [
         {
           "at": "2026-12-01T13:05Z",
@@ -398602,6 +398602,11 @@
           "at": "2026-12-01T20:30Z",
           "by": "macbook",
           "what": "step 1 of 2 done"
+        },
+        {
+          "at": "2026-12-01T20:31Z",
+          "by": "macbook",
+          "what": "blocked: Prerequisites 1a/1b/1c unmet (064 on Ben UAT watch J3023, not yet uploaded in UPLOADS.json, and 034 jaAIgi5WuSM private until 2026-12-13T18:00:00Z); setting typed public wait"
         }
       ],
       "remaining_action": "Prerequisites 1a/1b/1c unmet; releasing 064 upload claim and recording typed wait",
@@ -398617,6 +398622,11 @@
           "Verify J4297 prerequisites",
           "Record typed wait and report"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Prerequisites 1a/1b/1c unmet (064 on Ben UAT watch J3023, not yet uploaded in UPLOADS.json, and 034 jaAIgi5WuSM private until 2026-12-13T18:00:00Z); setting typed public wait",
+        "check_at": "2026-12-02T02:31:15+00:00"
       }
     },
     {
