@@ -397268,9 +397268,14 @@
           "at": "2026-12-01T12:04Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; reading UPLOADS.json, shorts gate and queue"
+        },
+        {
+          "at": "2026-12-01T12:07Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Inventory done: 3 booked Shorts in window (18/19/21 Dec), 7 Ben-OK'd unbooked cuts, 1 awaiting Chief PASS. Collisions: 18 Dec (Uranus S1 vs Titan), 21 Dec (Pluto S1 vs Titan), 23 Dec (Uranus S2 + 064 S1 + Pluto S3). Ready cuts run out after Sat 2 Jan; first empty slot Mon 4 Jan"
         }
       ],
-      "remaining_action": "Inventory scheduled, blocked and in-flight OWB Shorts 18 Dec - 31 Jan",
+      "remaining_action": "Write runway report and open PR for Chief review",
       "due": "2026-12-12T18:00:00Z",
       "kind": "review",
       "plain": "Audit OWB Shorts supply runway and slot collisions for Dec 18 through Jan 31",
@@ -397283,9 +397288,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T12:04Z",
+        "at": "2026-12-01T12:07Z",
         "by": "claudecode",
         "plan": [
           "Inventory scheduled and queued Shorts",
@@ -397293,8 +397298,14 @@
           "Find collisions and run-out date",
           "Write report and open PR"
         ],
-        "note": "Claimed; reading UPLOADS.json, shorts gate and queue"
-      }
+        "note": "Inventory done: 3 booked Shorts in window (18/19/21 Dec), 7 Ben-OK'd unbooked cuts, 1 awaiting Chief PASS. Collisions: 1"
+      },
+      "taskKeys": [
+        "OWB:032",
+        "OWB:033",
+        "OWB:034",
+        "OWB:064"
+      ]
     },
     {
       "id": "J4286",
