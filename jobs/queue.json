@@ -395030,16 +395030,21 @@
           "at": "2026-12-01T07:31Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 2026-12-01 snapshots (20 OWB longs + 98 shorts; 8 HOS longs + 38 shorts) and CDP ports 9223 & 9460"
+        },
+        {
+          "at": "2026-12-01T07:45Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 20 OWB + 8 HOS longs and 98 OWB + 38 HOS Shorts (136 Shorts total) via read-only yta_web/join"
         }
       ],
-      "remaining_action": "Reading OWB (port 9223) and HOS (port 9460) lifetime Studio metrics",
+      "remaining_action": "Running 1st-of-month studio_reach.py morning archive and November 2026 monthly scrape",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T07:31Z",
+        "at": "2026-12-01T07:45Z",
         "by": "gemini",
         "plan": [
           "Check CDP Studio sessions and video lists",
@@ -395048,7 +395053,7 @@
           "Rebuild analytics report and publish board",
           "Commit tracker updates and close J4263"
         ],
-        "note": "Verified 2026-12-01 snapshots (20 OWB longs + 98 shorts; 8 HOS longs + 38 shorts) and CDP ports 9223 & 9460"
+        "note": "Read 20 OWB + 8 HOS longs and 98 OWB + 38 HOS Shorts (136 Shorts total) via read-only yta_web/join"
       }
     }
   ],
