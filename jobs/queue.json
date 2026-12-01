@@ -394052,9 +394052,14 @@
           "at": "2026-12-01T04:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T04:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Starting: J3871 waits on Claude Code publishing codex/J3871-20261130 at d2218033"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for evidence publication and the existing corrected-opening recheck",
+      "remaining_action": "Publish Codex's J3871 evidence branch as a draft HOS PR",
       "kind": "review",
       "recheck_of": "J3871",
       "due": "2026-12-01T05:23:48+00:00",
@@ -394069,12 +394074,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T04:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check branch and diff",
+          "Push and open draft PR",
+          "Record recheck on J3871",
+          "Report"
+        ],
+        "note": "Starting: J3871 waits on Claude Code publishing codex/J3871-20261130 at d2218033"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
