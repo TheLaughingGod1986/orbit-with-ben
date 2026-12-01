@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4290 | mini | blocked | claudecode | – | studio · Package and upload OWB 034 Short 3 short v01 (Was Pluto a Frozen Fossil Where Nothing Changes?) Private, 2026-12-23T11:30Z |  |
 | J4292 | mini | claimed | claudecode | 2026-12-01T14:30Z | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4293 | mini | open (after J4286) | – | – | review · OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs | J4285 |
-| J4294 | mini | open | – | – | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
+| J4294 | mini | claimed | gemini | 2026-12-01T14:33Z | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
 
 Recently finished:
 
