@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4344 | mini | blocked | claudecode | – | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v02 (J4336 FIX): native 9:16 graphics, clean Teach card, full-bleed Gaia, drop ESO, add stems + cover | J4336 |
-| J4348 | mini | open | – | – | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v03 (J4344 FIX): clean cover, synced Teach card, headlights on payoff, distinct Explainer G1/G2, detailed G3 | J4344 |
+| J4348 | mini | claimed | claudecode | 2026-12-01T23:02Z | 028 edit · for claudecode · assembly · OWB 028 Short lift headlights 14 km/s v03 (J4344 FIX): clean cover, synced Teach card, headlights on payoff, distinct Explainer G1/G2, detailed G3 | J4344 |
 
 Recently finished:
 
