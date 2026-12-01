@@ -397374,9 +397374,14 @@
           "at": "2026-12-01T11:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T11:56Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4288; confirmed master v03 exists on NAS (557502349 bytes, 701.875s); probing audio/video perception capability"
         }
       ],
-      "remaining_action": "Check J3023 v02 master cut on NAS (or set typed input wait), then run E2 watch gate before Ben UAT",
+      "remaining_action": "Test genuine audio_input and moving_video_input perception and verify OWB 064 master v03",
       "due": "2026-12-11T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -397394,12 +397399,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T11:55Z",
+        "of": 5,
+        "at": "2026-12-01T11:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Probe moving-video/audio capability",
+          "Verify 064 master v03 file & PR #1390 context",
+          "Watch/listen 0:00-2:00 for E2 visual purity & zero repeats",
+          "Watch/listen final 40s for matched closing handoff",
+          "Write E2 report, open PR & report on thread"
+        ],
+        "note": "Claimed J4288; confirmed master v03 exists on NAS (557502349 bytes, 701.875s); probing audio/video perception capability"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4289",
