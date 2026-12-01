@@ -1,7 +1,7 @@
 {
   "verdict": "PASS",
   "terminal_loop": null,
-  "video": "/Volumes/MiniWork/scratch/j4344-wt/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/06_Final-Exports/028_short_lift_headlights_14kms_v02.mp4",
+  "video": "/Users/benjaminoats/_desk/J4348/wt/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/06_Final-Exports/028_short_lift_headlights_14kms_v03.mp4",
   "rules": {
     "kind_fail": "computer[- ]?(reconstruction|model|generated|simulation|graphic)|\\bsimulation\\b|\\bdiagram|\\bchart\\b|\\bgraph\\b|\\bschematic|\\bannotated\\b|\\blabell?ed\\b|\\bscreen ?shot|\\bwireframe|\\bcad\\b|\\binfographic",
     "kind_warn": "\\bartist|\\billustration|\\bconcept\\b|\\brender|\\banimation\\b|\\bmap\\b|\\bmosaic\\b|\\bcomposite\\b",
@@ -15,17 +15,17 @@
   "failed": [],
   "warn": [
     {
-      "cut": 6,
-      "row": "s07_g3_headlights",
-      "source": "g3_headlights.mp4",
-      "title": "Native 9:16 code graphic: headlights on a straight night road, growing, no sideways slide",
-      "t": 20.67,
-      "at": "0:21",
+      "cut": 1,
+      "row": "s02_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "title": "NASA SDO solar flare, bright limb",
+      "t": 4.24,
+      "at": "0:04",
       "fail": [],
       "warn": [
-        "low detail: edge density 0.0116 < film p5 0.0126"
+        "low detail: edge density 0.0142 < film p5 0.0148"
       ],
-      "offset": 0.0
+      "offset": 24.0
     }
   ],
   "rows": [
@@ -48,7 +48,9 @@
       "t": 4.24,
       "at": "0:04",
       "fail": [],
-      "warn": [],
+      "warn": [
+        "low detail: edge density 0.0142 < film p5 0.0148"
+      ],
       "offset": 24.0
     },
     {
@@ -97,27 +99,25 @@
     },
     {
       "cut": 6,
-      "row": "s07_g3_headlights",
-      "source": "g3_headlights.mp4",
-      "title": "Native 9:16 code graphic: headlights on a straight night road, growing, no sideways slide",
+      "row": "s07_neowise_pushin",
+      "source": "neowise_dc.tif",
+      "title": "NASA C/2020 F3 NEOWISE over Washington DC (still), slow centre push-in 1.00-1.06x",
       "t": 20.67,
       "at": "0:21",
       "fail": [],
-      "warn": [
-        "low detail: edge density 0.0116 < film p5 0.0126"
-      ],
-      "offset": 0.0
+      "warn": [],
+      "offset": null
     },
     {
       "cut": 7,
-      "row": "s08_gaia_motion_1_6my",
-      "source": "gaia_motion_1_6my.mp4",
-      "title": "ESA Gaia Milky Way in motion, 1.2x push-in",
+      "row": "s08_g3_headlights",
+      "source": "g3_headlights.mp4",
+      "title": "Native 9:16 code graphic: headlights on a straight night road, growing, no sideways slide",
       "t": 23.98,
       "at": "0:24",
       "fail": [],
       "warn": [],
-      "offset": 20.0
+      "offset": 0.0
     },
     {
       "cut": 8,
@@ -132,7 +132,7 @@
     }
   ],
   "polish": {
-    "edge_floor": 0.0126,
+    "edge_floor": 0.0148,
     "low_detail_floor": {
       "std": 13.44,
       "edge": 0.0259,

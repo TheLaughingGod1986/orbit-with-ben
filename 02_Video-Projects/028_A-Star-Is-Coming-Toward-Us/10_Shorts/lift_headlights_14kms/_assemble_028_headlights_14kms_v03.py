@@ -579,20 +579,24 @@ def publish() -> None:
     (OUT / "sha256_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     manifest_files.append("sha256_manifest.json")
 
-    # J4344 brief: NAS working folder + staging only (no UAT, no watch card). v01 files are left as they are.
+    # J4348 brief: NAS working folder + staging only (no UAT, no watch card). v01/v02 files are left as they are.
     targets = [NAS_WORK, NAS_STAGE / SHORT_SLUG]
     for tgt in targets:
         tgt.mkdir(parents=True, exist_ok=True)
+        # The NAS working folder is shared with v01/v02, whose stems/, manifest and gate reports use the same
+        # names: v03's copies of those go to <STEM>_pack/ there so v02 is never overwritten (J4348).
+        pack = tgt / f"{STEM}_pack" if tgt == NAS_WORK else tgt
         for name in manifest_files:
             src = OUT / name
+            dst = (tgt if name.startswith(STEM) else pack) / name
             if src.exists():
-                (tgt / name).parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(src, tgt / name)
-                if sha256(tgt / name) != sha256(src):
-                    raise SystemExit(f"sha256 mismatch after copy: {tgt / name}")
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst)
+                if sha256(dst) != sha256(src):
+                    raise SystemExit(f"sha256 mismatch after copy: {dst}")
         pqa_src = OUT / "picture_qa_v03"
         if pqa_src.exists():
-            pqa_dst = tgt / "picture_qa_v03"
+            pqa_dst = pack / "picture_qa_v03"
             pqa_dst.mkdir(parents=True, exist_ok=True)
             for item in pqa_src.iterdir():
                 if item.is_file():
@@ -804,10 +808,11 @@ def main() -> None:
     ]
     seen = {f0_src.name, "loop_gaia_motion.mp4"}
     for _ss, source, title, _up, _vf in chosen:
-        if source.name in seen:
+        name = NEO_SRC.name if source in STILLS else source.name  # rows name the still's source file
+        if name in seen:
             continue
-        seen.add(source.name)
-        pool.append({"file_id": source.name, "title": title})
+        seen.add(name)
+        pool.append({"file_id": name, "title": title})
     pool_path.write_text(json.dumps(pool, indent=2) + "\n")
 
     meta = {
@@ -817,7 +822,7 @@ def main() -> None:
         "youtube_id": VIDEO_ID,
         "related": LONG_ID,
         "planned_title": SHORT_TITLE,
-        "replaces_for_review": "v01 (J4332), rebuilt per J4336 non-producer QA FIX (F1-F6)",
+        "replaces_for_review": "v02 (J4344), rebuilt per J4344 non-producer QA FIX (V1-V5)",
         "file": str(final.relative_to(WT)),
         "phone_file": str(phone_mp4.relative_to(WT)),
         "sha256": sha256(final),
