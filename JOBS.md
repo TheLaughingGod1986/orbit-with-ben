@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4276 | any | open | – | – | chief · Independent Chief review of J4089 PR #1512 (Learning 40 / Rules 16 & 31 readout and Mars anomaly quarantine) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1512 |
 | J4277 | mini | open | – | – | review · HOS R1 (J4268/J4272): private per-video search/suggested addendum + wAVD fix | J4272 |
 | J4278 | any | open | – | – | assembly · HOS E-HOS-12-3 / R2 (J4272): move E1/E2 readout to 2027-01-03 + log Dec experiment ledgers | J4272 |
+| J4279 | any | open (after J4278) | – | – | assembly · HOS U1 + E-HOS-12-2 (J4272): Shorts angle spacing & new-long end screen/Info Card template | J4272 |
 
 Recently finished:
 
