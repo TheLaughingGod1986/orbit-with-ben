@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4335 | mini | claimed | macbook-2 | 2026-12-01T20:29Z | 032 edit · for gemini · qa · OWB 032 Short 3 v05 flying 28x: non-producer listen + watch, then Short PASS |  |
 | J4336 | mini | claimed | macbook | 2026-12-01T20:29Z | 028 edit · for gemini · qa · OWB 028 Short lift headlights 14 km/s v01: non-producer listen + watch, then Short PASS |  |
-| J4338 | mini | open (after J4337) | – | – | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
+| J4338 | mini | claimed | gemini | 2026-12-01T20:41Z | 025 edit · for gemini · qa · OWB 025 E1 Short C Mars v02: non-producer listen + watch, then Short PASS |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4341 | mini | claimed | claudecode | 2026-12-01T22:00Z | 029 edit · listing · OWB 029 E1 Short B Betelgeuse v03: package and stage passed Short for Ben watch (Mon 11 Jan) |  |
 | J4342 | mini | open | – | – | 032 edit · chief · OWB 032 Short 3 v05 flying 28x: Chief merge PR #1545 and J4335 QA PASS PR #1556 |  |
