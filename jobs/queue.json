@@ -394660,16 +394660,21 @@
           "at": "2026-12-01T06:02Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; starting NAS parity check"
+        },
+        {
+          "at": "2026-12-01T06:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: NAS parity: 27/27 SHA-256 match vs HASHES.json, 0 extra files; master 541fb994 16.40s 952x1692 30fps h264/aac 48k; 3 stems 16.40s 48k stereo"
         }
       ],
-      "remaining_action": "Verify NAS hashes for J4258 v01",
+      "remaining_action": "Verify 6 gate outputs and Part 05 overlap",
       "for": "claudecode",
       "kind": "qa",
       "model": "mini-claude-opus-5-5",
       "plain": "Independent non-producer QA check of HOS 008 Short s05 Franklin's Bells v01 before Chief Short PASS",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-01T06:02Z",
         "by": "claudecode",
@@ -394679,7 +394684,7 @@
           "PR diff + contact sheets + scoring",
           "Post QA reports"
         ],
-        "note": "Claimed; starting NAS parity check"
+        "note": "NAS parity: 27/27 SHA-256 match vs HASHES.json, 0 extra files; master 541fb994 16.40s 952x1692 30fps h264/aac 48k; 3 ste"
       },
       "taskKeys": [
         "HOS:008"
