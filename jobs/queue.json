@@ -402811,9 +402811,14 @@
           "at": "2026-12-01T20:21Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Uploaded verified 025_e1_mars_kills_robots_v02.mp4 (31,172,146 bytes) to private R2 watch store: https://board.oppti.dev/api/watch?v=owb-025-e1-mars-v02"
+        },
+        {
+          "at": "2026-12-01T20:23Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Drafted 11_Upload-Package/PACKAGE_MANIFEST.json, Captions/025_e1_mars_kills_robots_v02_en-GB.srt, and watch_uploads.json registration for owb-025-e1-mars-v02"
         }
       ],
-      "remaining_action": "Drafting 11_Upload-Package manifest, full en-GB.srt, and watch_uploads.json entry in clean worktree",
+      "remaining_action": "Running youtube:package --dry-run, listing_package check, and unit tests in clean worktree",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "plain": "Package metadata, upload verified 025 E1 Mars Short v02 to watch store, and arm Ben's watch card for Fri 8 Jan",
@@ -402826,9 +402831,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-01T20:21Z",
+        "at": "2026-12-01T20:23Z",
         "by": "gemini",
         "plan": [
           "Verify NAS and UAT SHA-256",
@@ -402838,7 +402843,7 @@
           "Set Ben watch card (awaits)",
           "Post report and finish"
         ],
-        "note": "Uploaded verified 025_e1_mars_kills_robots_v02.mp4 (31,172,146 bytes) to private R2 watch store: https://board.oppti.dev"
+        "note": "Drafted 11_Upload-Package/PACKAGE_MANIFEST.json, Captions/025_e1_mars_kills_robots_v02_en-GB.srt, and watch_uploads.json"
       },
       "taskKeys": [
         "OWB:025"
