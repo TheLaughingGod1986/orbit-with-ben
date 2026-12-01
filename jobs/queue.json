@@ -390258,9 +390258,14 @@
           "at": "2026-12-01T00:58Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Merged PR856 (b0869d85) carrying reconciled PR750 Chief-chain sync (5/5 CI green) and closed PR750 unmerged (macbook/J3522 retained at bba66f42); 36 ordinary open + PR180"
+        },
+        {
+          "at": "2026-12-01T01:01Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Resolved merge conflicts on PR803 (756e4d77), PR809 (35cfe497), PR813 (82bf62ef), PR819 (441abc27) against main b0869d85 (all check_all + private-network PASS; no self-merge)"
         }
       ],
-      "remaining_action": "Reconciling merge conflicts on gemini-authored PR803, PR809, PR813, PR819 against main for non-producer Chief review",
+      "remaining_action": "Generating Batch 8 inventory, updated pins for PR803/809/813/819/837, and RETAINED_DISPOSITION.md update",
       "due": "2026-12-04T17:00:00Z",
       "kind": "chief",
       "plain": "Preserve and resolve outstanding History of Science changes before repository cleanup",
@@ -390268,9 +390273,9 @@
         "HOS:009"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T00:58Z",
+        "at": "2026-12-01T01:01Z",
         "by": "gemini",
         "plan": [
           "Refresh live PR inventory and diff vs Batch 7",
@@ -390279,7 +390284,7 @@
           "Reconcile conflicts on gemini record PRs (803/809/813/819)",
           "Pin updated heads, verify checks and merge Batch 8 evidence"
         ],
-        "note": "Merged PR856 (b0869d85) carrying reconciled PR750 Chief-chain sync (5/5 CI green) and closed PR750 unmerged (macbook/J35"
+        "note": "Resolved merge conflicts on PR803 (756e4d77), PR809 (35cfe497), PR813 (82bf62ef), PR819 (441abc27) against main b0869d85"
       },
       "rerouted_from": {
         "needs": "mini",
