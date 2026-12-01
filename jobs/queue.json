@@ -402242,15 +402242,20 @@
           "at": "2026-12-01T19:55Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: MP4 sha 4d551d77 matches pack; 7/7 gates rc 0 re-run on main 3bc4a940 (air-date 2027-01-11); same warns as pack; sfx_kit counts 4 hits vs pack's 5"
+        },
+        {
+          "at": "2026-12-01T19:56Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Frame sheets clean (f0 label+Orion+ESO credit; all 7 cuts; loop seam f401->f0 same shot, label within ~12px); captions verbatim from words.json (sha = v02); title exact vs 2026-12-01 snapshot; ESO-only credits"
         }
       ],
-      "remaining_action": "Checking frame sheets, captions, credits and title",
+      "remaining_action": "Writing PASS ruling, merging PR #1550, queuing staging",
       "for": "claudecode",
       "kind": "qa",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-01T19:55Z",
+        "at": "2026-12-01T19:56Z",
         "by": "claudecode",
         "plan": [
           "Verify exact cut sha",
@@ -402259,7 +402264,7 @@
           "Credits + title check",
           "Ruling, merge, staging"
         ],
-        "note": "MP4 sha 4d551d77 matches pack; 7/7 gates rc 0 re-run on main 3bc4a940 (air-date 2027-01-11); same warns as pack; sfx_kit"
+        "note": "Frame sheets clean (f0 label+Orion+ESO credit; all 7 cuts; loop seam f401->f0 same shot, label within ~12px); captions v"
       },
       "taskKeys": [
         "OWB:029"
