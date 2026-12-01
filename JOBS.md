@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4141 | mini | blocked | codex | – | HOS:009 picture · assembly · HOS 009 apple Short: rebuild the opening segment with a timestamp reset so seg0 holds 24 frames (J4129) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4193 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4215 | mini | open | – | – | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
+| J4215 | mini | claimed | gemini | 2026-12-01T02:05Z | chief · Resolve HOS pull-request dispositions before history cleanup | 7279169562 |
 | J4239 | mini | claimed | macbook | 2026-12-01T03:53Z | 015 picture · assembly · WW2 015 Higgins Boat: build the picture (shot plan, code-drawn maps, archive frames) ready for the edit |  |
 | J4240 | mini | open | – | – | 009 shots · assembly · WW2 009 Operation Pedestal: shot plan and picture build from the passed narration |  |
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
