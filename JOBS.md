@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4271 | mini | open | – | – | review · Verify condition for J4113 |  |
 | J4272 | mini | open | – | – | chief · Chief: review HOS 2026-11 monthly improvement report (J4268) and decide December experiments |  |
 | J4273 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4274 | mini | open | – | – | chief · Chief: review OWB 2026-11 monthly improvement report (J4269) and decide December experiments |  |
 
 Recently finished:
 
