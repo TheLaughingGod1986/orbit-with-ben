@@ -398365,6 +398365,11 @@
           "at": "2026-12-01T13:13Z",
           "by": "claudecode",
           "what": "released: Clean stop at 25-min limit after step 1 of 6 (worktree + cut map; see progress note). Nothing rendered, nothing pushed, no spend. Next run: reuse worktree /Volumes/MiniWork/scratch/J4298-owb064-v04, fetch colour Mercury/Venus plates from NASA Photojournal, use 034 shelf for Pluto 136/137, then write patch_j3023_v04_fixes.py + _assemble_064_full_master_v04.py and render detached in tmux."
+        },
+        {
+          "at": "2026-12-01T13:17Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Codex out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Download about 15 distinct colour Mercury and Venus NASA pictures and 2 colour Pluto pictures, then fix the closing graphic and render",
@@ -398388,7 +398393,15 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4299",
