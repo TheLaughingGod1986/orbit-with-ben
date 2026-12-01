@@ -1,5 +1,5 @@
 {
-  "next_id": 4360,
+  "next_id": 4361,
   "jobs": [
     {
       "id": "J0001",
@@ -400957,6 +400957,11 @@
           "at": "2026-12-01T17:17Z",
           "by": "macbook",
           "what": "blocked: needs mini: the MacBook's unattended run cannot run ffmpeg or any Python builder/gate (both refused 1 Dec 18:1xZ), so the HOS 007 part03 James Phipps Short can't be rendered or gated here. Plan stands from claudecode's run (step 1 of 5 done; plan file ~/_desk/logs/J4322-plan.md on the Mini; lift picture from locked master_v04_J0925, VO part03 v02b). Nothing built, nothing committed, £0, never uploaded."
+        },
+        {
+          "at": "2026-12-01T23:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J4360"
         }
       ],
       "remaining_action": "Write the builder for HOS 007 part03 James Phipps Short",
@@ -400982,7 +400987,8 @@
       "hold": {
         "type": "input",
         "condition": "needs mini: the MacBook's unattended run cannot run ffmpeg or any Python builder/gate (both refused 1 Dec 18:1xZ), so the HOS 007 part03 James Phipps Short can't be rendered or gated here. Plan stands from claudecode's run (step 1 of 5 done; plan file ~/_desk/logs/J4322-plan.md on the Mini; lift picture from locked master_v04_J0925, VO part03 v02b). Nothing built, nothing committed, £0, never uploaded.",
-        "check_at": "2026-12-01T23:17:02+00:00"
+        "check_at": "2026-12-02T00:17:09+00:00",
+        "recheck_task": "J4360"
       }
     },
     {
@@ -404120,6 +404126,37 @@
       "remaining_action": "OWB 064 (7WOH8YGkPgU): Arm Studio 3-way thumbnail-only Test & Compare T045 (J3719_v02 A/B/C)",
       "due": "2026-12-15T18:00:00Z",
       "kind": "studio"
+    },
+    {
+      "id": "J4360",
+      "title": "Verify condition for J4322",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4322: needs mini: the MacBook's unattended run cannot run ffmpeg or any Python builder/gate (both refused 1 Dec 18:1xZ), so the HOS 007 part03 James Phipps Short can't be rendered or gated here. Plan stands from claudecode's run (step 1 of 5 done; plan file ~/_desk/logs/J4322-plan.md on the Mini; lift picture from locked master_v04_J0925, VO part03 v02b). Nothing built, nothing committed, £0, never uploaded.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4322 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T23:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T23:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Write the builder for HOS 007 part03 James Phipps Short",
+      "kind": "review",
+      "recheck_of": "J4322",
+      "due": "2026-12-02T00:17:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
