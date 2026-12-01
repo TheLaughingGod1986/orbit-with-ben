@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:25:00Z",
+  "updatedAt": "2026-12-01T00:05:00Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -352,9 +352,9 @@
         "at": "2026-11-30",
         "searchMonthly": 3710,
         "competition": 60,
-        "busyPerDay": null,
+        "busyPerDay": 1.3,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 60 raw English results; largest 7k)."
       }
     },
     {
@@ -370,9 +370,9 @@
         "at": "2026-11-30",
         "searchMonthly": 48748,
         "competition": 45,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 5.1,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 36 on-topic English longs >4 min (5.1/day; 180 raw English results; 100k+ channel: WKYC Channel 3 (577k))."
       }
     },
     {
@@ -388,9 +388,9 @@
         "at": "2026-11-30",
         "searchMonthly": 529185,
         "competition": 68,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "busyPerDay": 15.0,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 105 on-topic English longs >4 min (15.0/day; 188 raw English results; 100k+ channel: DJLovesEverything (457k)).",
         "topMarkets": "IN 25%, PK 18%, VN 6%"
       }
     },
@@ -407,9 +407,9 @@
         "at": "2026-11-30",
         "searchMonthly": 119999,
         "competition": 57,
-        "busyPerDay": null,
+        "busyPerDay": 11.6,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 81 on-topic English longs >4 min (11.6/day; 167 raw English results; largest 94k).",
         "topMarkets": "US 36%, IN 18%, CM 9%"
       }
     },
@@ -426,9 +426,9 @@
         "at": "2026-11-30",
         "searchMonthly": 43889,
         "competition": 50,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 2.4,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 17 on-topic English longs >4 min (2.4/day; 82 raw English results; 100k+ channel: Beyond The Stars (117k))."
       }
     },
     {
@@ -444,9 +444,9 @@
         "at": "2026-11-30",
         "searchMonthly": 70820,
         "competition": 36,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 12.0,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 84 on-topic English longs >4 min (12.0/day; 177 raw English results; 100k+ channel: Space Matters (343k), The Sleepy Scientist (216k) +1 more)."
       }
     },
     {
@@ -462,9 +462,9 @@
         "at": "2026-11-30",
         "searchMonthly": 53864,
         "competition": 46,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 15.9,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 111 on-topic English longs >4 min (15.9/day; 194 raw English results; 100k+ channel: HISTORY (15.6M), Ridddle (5.8M) +1 more)."
       }
     },
     {
@@ -480,9 +480,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": null,
-        "busyPerDay": null,
+        "busyPerDay": 0.0,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 0 on-topic English longs >4 min (0.0/day; 96 raw English results; no 100k+ channels).",
         "belowFloor": true
       }
     },
@@ -499,9 +499,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 25,
-        "busyPerDay": null,
+        "busyPerDay": 0.6,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 94 raw English results; largest 7k).",
         "belowFloor": true
       }
     },
@@ -518,9 +518,9 @@
         "at": "2026-11-30",
         "searchMonthly": 8999,
         "competition": 42,
-        "busyPerDay": null,
+        "busyPerDay": 1.0,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 7 on-topic English longs >4 min (1.0/day; 13 raw English results; largest 99k)."
       }
     },
     {
@@ -536,9 +536,9 @@
         "at": "2026-11-30",
         "searchMonthly": 7204,
         "competition": 40,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 6.0,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 42 on-topic English longs >4 min (6.0/day; 108 raw English results; 100k+ channel: BRIGHT SIDE Series (393k))."
       }
     },
     {
@@ -554,9 +554,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 47,
-        "busyPerDay": null,
+        "busyPerDay": 2.9,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 81 raw English results; largest 2k).",
         "belowFloor": true
       }
     },
@@ -564,7 +564,7 @@
       "id": "OWB:013",
       "channel": "owb",
       "film": "013",
-      "title": "Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone",
+      "title": "Why the Moon Is Slowly Leaving Us \u2014 and What Happens When It's Gone",
       "phrase": "moon moving away from earth",
       "air": "2026-09-17",
       "videoId": "2fsQcea-voM",
@@ -573,9 +573,9 @@
         "at": "2026-11-30",
         "searchMonthly": 22136,
         "competition": 53,
-        "busyPerDay": null,
+        "busyPerDay": 0.6,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 53 raw English results; largest 1k)."
       }
     },
     {
@@ -591,9 +591,9 @@
         "at": "2026-11-30",
         "searchMonthly": 205964,
         "competition": 58,
-        "busyPerDay": null,
+        "busyPerDay": 4.7,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 33 on-topic English longs >4 min (4.7/day; 95 raw English results; largest 40k).",
         "topMarkets": "US 23%, IN 23%, VN 15%"
       }
     },
@@ -610,9 +610,9 @@
         "at": "2026-11-30",
         "searchMonthly": 25183,
         "competition": 42,
-        "busyPerDay": null,
+        "busyPerDay": 2.9,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 78 raw English results; largest 1k)."
       }
     },
     {
@@ -628,9 +628,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 40,
-        "busyPerDay": null,
+        "busyPerDay": 0.7,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 93 raw English results; largest 7k).",
         "belowFloor": true
       }
     },
@@ -647,9 +647,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 45,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "busyPerDay": 4.9,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 34 on-topic English longs >4 min (4.9/day; 111 raw English results; 100k+ channel: Late Science (145k), Cosmicus (102k)).",
         "belowFloor": true
       }
     },
@@ -666,9 +666,9 @@
         "at": "2026-11-30",
         "searchMonthly": 15429,
         "competition": 47,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 1.7,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 12 on-topic English longs >4 min (1.7/day; 86 raw English results; 100k+ channel: Peekaboo Kidz (8.0M))."
       }
     },
     {
@@ -684,9 +684,9 @@
         "at": "2026-11-30",
         "searchMonthly": 25487,
         "competition": 58,
-        "busyPerDay": null,
+        "busyPerDay": 10.3,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 72 on-topic English longs >4 min (10.3/day; 89 raw English results; largest 32k)."
       }
     },
     {
@@ -702,9 +702,9 @@
         "at": "2026-11-30",
         "searchMonthly": 224121,
         "competition": 72,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "busyPerDay": 8.0,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 56 on-topic English longs >4 min (8.0/day; 135 raw English results; 100k+ channel: Dr Brian Keating (438k), StarTalk Plus (367k)).",
         "topMarkets": "IN 16%, PK 16%, DE 13%"
       }
     },
@@ -721,9 +721,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 45,
-        "busyPerDay": null,
+        "busyPerDay": 2.0,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 60 raw English results; largest 1k).",
         "belowFloor": true
       }
     },
@@ -740,9 +740,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 48,
-        "busyPerDay": null,
+        "busyPerDay": 0.7,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 85 raw English results; largest 89k).",
         "belowFloor": true
       }
     },
@@ -759,9 +759,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": null,
-        "busyPerDay": null,
+        "busyPerDay": 0.3,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 4 raw English results; largest 496).",
         "belowFloor": true
       }
     },
@@ -778,9 +778,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 7,
-        "busyPerDay": null,
+        "busyPerDay": 0.3,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 8 raw English results; largest 74).",
         "belowFloor": true
       }
     },
@@ -797,9 +797,9 @@
         "at": "2026-11-30",
         "searchMonthly": null,
         "competition": 42,
-        "busyPerDay": null,
+        "busyPerDay": 1.9,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch).",
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 13 on-topic English longs >4 min (1.9/day; 169 raw English results; largest 9k).",
         "belowFloor": true
       }
     },
@@ -816,9 +816,9 @@
         "at": "2026-11-30",
         "searchMonthly": 5274,
         "competition": 33,
-        "busyPerDay": null,
+        "busyPerDay": 2.0,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 80 raw English results; largest 46k)."
       }
     },
     {
@@ -834,9 +834,9 @@
         "at": "2026-11-30",
         "searchMonthly": 10337,
         "competition": 39,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "busyPerDay": 2.3,
+        "bigChannel": true,
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 16 on-topic English longs >4 min (2.3/day; 61 raw English results; 100k+ channel: Periodic Videos (1.6M))."
       }
     },
     {
@@ -852,9 +852,9 @@
         "at": "2026-11-30",
         "searchMonthly": 24265,
         "competition": 52,
-        "busyPerDay": null,
+        "busyPerDay": 1.3,
         "bigChannel": false,
-        "basis": "Scored after launch (J4163 backtest): search and competition are today's vidIQ figures; busy at launch is counted by J4248 (YouTube Data API, 7 days before launch)."
+        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 123 raw English results; largest 12k)."
       }
     },
     {
