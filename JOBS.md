@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4292 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4293 | mini | claimed | claudecode | 2026-12-01T14:52Z | review · OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs | J4285 |
 | J4294 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
+| J4295 | any | open | – | – | review · Verify condition for J4276 |  |
 
 Recently finished:
 
