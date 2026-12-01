@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | macbook | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4323 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Battle of the Atlantic: The Month U-Boats Lost" (qfc6EBStOfo) |  |
 | J4324 | mini | blocked | claudecode | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
-| J4325 | mini | open | – | – | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
+| J4325 | mini | claimed | claudecode | 2026-12-01T19:25Z | 032 edit · assembly · OWB 032 Short 3 v05 (J4315 FIX): reframe S07 so the whole Dragonfly with rotors is in shot, no green ground |  |
 
 Recently finished:
 
