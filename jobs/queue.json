@@ -401986,13 +401986,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-01T19:49Z",
-      "eta": "2026-12-01T20:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-01T19:44Z",
-      "result": "",
+      "result": "Non-producer listen+watch QA KEEP / Short PASS on exact OWB 032 Short 3 v05 (571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863, PR #1545). Re-ran all 7 unmodified gates (7/7 rc 0 PASS) and verified direct audio_input + moving_video_input + 14 full-res frames + loop seam clip: J4315 S07 fix PASS (whole Dragonfly in flight over amber dunes, both rotor pairs visible, no green ground/sliced skid), clean VO/mix/joins/captions/9:16 framing/live parent title T3cBBss1F60. Opened QA evidence PR #1556 (macbook/J4335); per MacBook worker rules did not merge PR #1545 or write outside film folder on NAS. Queued J4342 (Chief merge PR #1545 + PR #1556) and J4343 (Mini J4257-pattern OWB UAT + R2 watch staging + package PR + awaits_ben). £0 spend; zero upload/schedule.",
       "history": [
         {
           "at": "2026-12-01T19:44Z",
@@ -402023,6 +402023,11 @@
           "at": "2026-12-01T20:00Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-01T20:01Z",
+          "by": "macbook-2",
+          "what": "done: Non-producer listen+watch QA KEEP / Short PASS on exact OWB 032 Short 3 v05 (571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863, PR #1545). Re-ran all 7 unmodified gates (7/7 rc 0 PASS) and verified direct audio_input + moving_video_input + 14 full-res frames + loop seam clip: J4315 S07 fix PASS (whole Dragonfly in flight over amber dunes, both rotor pairs visible, no green ground/sliced skid), clean VO/mix/joins/captions/9:16 framing/live parent title T3cBBss1F60. Opened QA evidence PR #1556 (macbook/J4335); per MacBook worker rules did not merge PR #1545 or write outside film folder on NAS. Queued J4342 (Chief merge PR #1545 + PR #1556) and J4343 (Mini J4257-pattern OWB UAT + R2 watch staging + package PR + awaits_ben). £0 spend; zero upload/schedule."
         }
       ],
       "remaining_action": "Queue Chief PR merge and Mini J4257 watch-staging follow-up jobs",
