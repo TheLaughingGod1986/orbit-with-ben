@@ -393859,18 +393859,28 @@
           "at": "2026-12-01T03:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T03:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J4252 read-only HOS live and scheduled listing check"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Inspect recent HOS listing audits, open PRs, and rules",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T03:00Z",
+        "of": 4,
+        "at": "2026-12-01T03:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read recent HOS listing audits and rules",
+          "Pull live and scheduled HOS YouTube listings",
+          "Audit chapters, sources, end screens, and Related",
+          "Write report/fix list PR and finish or park for Chief"
+        ],
+        "note": "Starting J4252 read-only HOS live and scheduled listing check"
       }
     }
   ],
