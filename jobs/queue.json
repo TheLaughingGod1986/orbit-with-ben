@@ -401236,9 +401236,14 @@
           "at": "2026-12-01T18:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T18:12Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4330 for OWB:028 (F-jImX5h7ws); ran retention_autopsy.py inspect"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on F-jImX5h7ws, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/F-jImX5h7ws_48h.md",
+      "remaining_action": "Inspecting 48h RSI metrics, launch record, Test & Compare state, and master MP4",
       "due": "2026-12-02T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -401250,12 +401255,20 @@
       "plain": "Analyse why viewers stayed or left on \"What Happens When a Star Enters Our Solar System?\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-01T18:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & funnel",
+          "Cut & watch 3 clips with audio",
+          "Draft autopsy & LEARNINGS check",
+          "Commit, PR & merge"
+        ],
+        "note": "Claimed J4330 for OWB:028 (F-jImX5h7ws); ran retention_autopsy.py inspect"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
