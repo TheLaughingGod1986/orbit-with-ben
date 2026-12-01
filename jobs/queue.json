@@ -350013,10 +350013,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T10:09Z",
+      "eta": "2026-12-01T12:09Z",
       "created_by": "gemini",
       "created_at": "2026-11-26T07:09Z",
       "result": "",
@@ -350210,6 +350210,11 @@
           "at": "2026-12-01T09:50Z",
           "by": "claude",
           "what": "reopened: Chief ruling on HOS 128 Shorts VO (Gemini fresh-session listen): S01 KEEP. S02 RETAKE the opening sentence only ('brushes' for 'brushless' at 0.53-0.95 s is a real error). Record a bounded pickup of that sentence only (same voice, model and settings; a few dozen characters; never the whole Short), splice it, re-run Scribe, listen to the splice, and update the PR. Park it for the Chief to merge. Claude, acting Chief."
+        },
+        {
+          "at": "2026-12-01T10:09Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Non-producer Chief reviews fresh-session listen report (S01 KEEP, S02 RETAKE: 0.53-0.95s 'brushes' for 'brushless') and rules on HOS PR #797 / S02 retake",
@@ -350223,7 +350228,15 @@
         "audio_input"
       ],
       "for_agent": "gemini",
-      "escalated_at": "2026-12-01T00:06Z"
+      "escalated_at": "2026-12-01T00:06Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-01T10:09Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3781",
