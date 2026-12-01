@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4319 | mini | open | – | – | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
 | J4322 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4323 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Battle of the Atlantic: The Month U-Boats Lost" (qfc6EBStOfo) |  |
+| J4324 | mini | open | – | – | 027 edit · assembly · OWB 027 E1 Short A Earth v02 (J4316 FIX): exact live long title, real Moon in tides graphic, Cut 1 <=2.6s, remove Short corner credits & tighten Teach overlay | J4316 |
 
 Recently finished:
 
