@@ -397278,13 +397278,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-01T11:50Z",
-      "eta": "2026-12-01T13:50Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T11:47Z",
-      "result": "",
+      "result": "parked for Chief: the MacBook run on claude ended (exit 0) with its work pushed and the job still open. Branch macbook/J4286 in orbit-with-ben is 1 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1516. Review and merge it and close the job, or reopen the job with a note.",
       "history": [
         {
           "at": "2026-12-01T11:47Z",
@@ -397295,6 +397295,11 @@
           "at": "2026-12-01T11:50Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T11:59Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: the MacBook run on claude ended (exit 0) with its work pushed and the job still open. Branch macbook/J4286 in orbit-with-ben is 1 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1516. Review and merge it and close the job, or reopen the job with a note."
         }
       ],
       "remaining_action": "Open clean PR registering OWB-2026-12-E1, E2, and E3 operational specs with no private metrics",
