@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4299 | mini | open (after J4298) | – | – | 064 edit · qa · OWB 064 (E2 / J4288 recheck): Moving-video & audio E2 + package QA on master v04 before non-gemini Chief PASS | J4288 |
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4314 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4315 | mini | claimed | gemini | 2026-12-01T18:02Z | 032 edit · assembly · OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly |  |
+| J4315 | mini | blocked | gemini | – | 032 edit · assembly · OWB 032 Short 3 v04 (J4306 FIX): clear S03 gravity bar from captions, swap S02 PIA21434 starfield wedges & reframe S07 Dragonfly |  |
 | J4316 | mini | open | – | – | 027 edit · assembly · OWB 027 E1 Short A Earth (Mon 4 Jan): assemble per J4310 cut plan | PR #1538 |
 | J4317 | mini | claimed | macbook-2 | 2026-12-01T18:08Z | 029 edit · assembly · OWB 029 E1 Short B Betelgeuse (Wed 6 / Mon 11 Jan): assemble per J4310 cut plan | PR #1538 |
 | J4319 | mini | claimed | claudecode | 2026-12-01T18:12Z | 025 edit · assembly · OWB 025 E1 Short C Mars (Fri 8 Jan): assemble on the J4318 pickup join | PR #1539 |
