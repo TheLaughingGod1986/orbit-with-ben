@@ -379327,9 +379327,14 @@
           "at": "2026-12-01T09:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T09:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "After the evidence review, read the three dated Shorts on December 1 and recheck the Mars anomaly",
+      "remaining_action": "Inspecting 1 Dec YTA snapshot, daily Studio CTR, channel_daily, and cut provenance for Learning 40, Rules 16/31, Moon-Jupiter, and iyvWYFP_ETA",
       "due": "2026-12-01T09:00:00Z",
       "kind": "review",
       "plain": "Check the three dated space Shorts and recheck unusual Mars viewing figures",
@@ -379344,12 +379349,21 @@
       "not_before": "2026-12-01T09:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-01T09:02Z",
+        "of": 5,
+        "at": "2026-12-01T09:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect settled YTA, Studio daily & cut provenance",
+          "Capture fresh read-only Studio CDP 9223 evidence",
+          "Verify Learning 40, Rules 16/31 & Mars anomaly",
+          "Write readout, evidence JSON/MD & lab updates on branch",
+          "Run checks, push PR & park/wait per disposition"
+        ]
+      },
+      "taskKeys": [
+        "OWB:025",
+        "OWB:027"
+      ]
     },
     {
       "id": "J4090",
