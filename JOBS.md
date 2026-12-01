@@ -90,9 +90,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4303 | mini | blocked | – | – | 005 upload · for gemini · studio · FOH pilots: add a card to St Nazaire in the Mulberry and Atlantic films once it is public |  |
 | J4306 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4307 | mini | open | – | – | 033 edit · assembly · OWB 033 Short 3 v03 (J4300 FIX): smooth lift_navy_floor on open/cover & clear teach pill off S033c crescent | J4300 |
-| J4308 | mini | open | – | – | HOS:009 edit · for gemini · qa · HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS |  |
+| J4308 | mini | claimed | gemini | 2026-12-01T15:42Z | HOS:009 edit · for gemini · qa · HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS |  |
 | J4309 | mini | open | – | – | 033 edit · for gemini · qa · OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS |  |
 | J4310 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
+| J4311 | mini | open | – | – | review · Verify condition for J4126 |  |
 
 Recently finished:
 
@@ -106,39 +107,3 @@ Recently finished:
 - J4293 done: OWB Jan 4–9 Shorts bridge (OWB-2026-12-E1 / J4285): plan 4 distinct-subject £0 cuts from finished longs (Chief ruling written: jobs/reviews/J4293/CHIEF_RULING.md (pauses may close to 0.25-0.30 s; 'That star' accepted with a BETELGEUSE label at 0.0 s; Fri 8/Sat 9: Whisper scan first, then a capped pickup). Remaining steps queued as J4310.)
 - J4292 done: Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) (Chief rulings by Claude: 4th plate accepted, pen-path frame 0 accepted, Halley crop OK if labelled. Final listen + watch PASS handed to gemini as J4308 (Claude cannot play audio or moving video).)
 - J4291 done: Verify condition for J4102 (Condition unmet, J4102 kept blocked: PR #1390 OPEN at 04efcac19a and PR #1453 OPEN at ae1e1d2302 (gh pr view), J3023 still blocked; no OWB:064 entry in UPLOADS.json or 2026-12-01T06:40Z OWB snapshot (private oASsmqZfWU4 is film 033). Wait re-recorded with --recheck J4291, next check 2026-12-02T12:00Z.)
-
-| J3990 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4000 | mini | blocked | macbook-2 | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
-| J4003 | mini | blocked | claudecode | – | review · J3997 mature Moon-Jupiter and anomalous metrics read |  |
-| J4005 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J4024 | mini | open | – | – | for codex · review · Packaging panel (codex): J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
-| J4027 | mini | open (after J4024) | – | – | review · Packaging panel decision: J4021 weekly OWB B drafts T047 Venus (VBaYRPp85Sw VENUS LOST WATER), T048 Saturn (55AEQwvs36g SATURN'S RING RAIN), T049 Sun (h8HGfyShEHI SUN RUNS LOW) + Round-2 Title Bs |  |
-| J4028 | cloud | open (after J4027) | – | – | chief · Chief review: J4021 OWB weekly thumb audit PR #1436 + exact-file PASS for T047-T049 |  |
-| J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
-| J4046 | mini | open | – | – | for codex · review · Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4048 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4049 | mini | open (after J4048) | – | – | review · Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy |  |
-| J4052 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4060 | mini | claimed | claudecode | 2026-11-29T03:03Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-
-Recently finished:
-
-- J4059 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN).)
-- J4058 done: Verify condition for J3760 (Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z.)
-- J4057 done: Verify condition for J3816 (done)
-- J4056 done: Verify condition for J3964 (Condition for J3964 NOT met (checked 2026-11-29 ~00:02Z): PR #1390 OPEN at 04efcac19a, PR #1419 OPEN at 88a4c2e9cd, J3023 still blocked before Ben's watch, no 064 YouTube ID/publishAt in social/UPLOADS.json or the 28 Nov snapshot. J3964 kept blocked with jobs.py wait (type input, recheck J4056), next check 2026-11-30T00:00Z. No upload, schedule or spend.)
-- J4055 done: First-day check at 6 h: "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) ("B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London
-At 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed 0.0%
-
-Verdict: UNKNOWN
-  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
-
-Do now
-  - Read it again from tomorrow morning's snapshot.
-
-Done (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-23:11Z (6h 10m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9223 via single-tab switch (CDP 9224 returned permission denied on FOH and was restored to Orbit dashboard; CDP 9223 switched back to Orbit With Ben and restored to 6bbbvfCx6zY/editor). Visibility Public (published 28 Nov 2026, 23:49); Content Notices column dash (no copyright claim); Not Made for Kids and no age restriction selected; Altered content Yes; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-23:10): 0 views, 0.0 watch hours, 0 subscribers, 1 thumbnail impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned comment), audience retention processing. No Studio ranking or usual-views baseline displayed; omitted. No settings edited, no spend, 0 faults. Verdict UNKNOWN (<3 earlier 6h checks); read tomorrow morning snapshot and 48h check.)
-- J4054 done: Verify condition for J3871 (Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z.)
-- J4053 done: J4052 follow-up: verify and correct four HOS end screens (done)
-- J4051 done: Verify condition for J3972 (Condition unmet: OWB PR #1425 and HOS PR #822 both OPEN, unmerged, no reviews at 2026-11-28T21:02Z. J3972 kept waiting (type input, recheck J4051, check-at 2026-11-29T03:02Z). Needs elected-Chief code review + merge.)
-- J4050 done: Verify condition for J3969 (Condition unmet at 2026-11-28 20:58 UTC: J3969 blocked, HOS PR820/821 open drafts with 0 reviews/comments, PR822 open unmerged, no Chief ruling on studio thread or HOS desk. J3969 re-parked (wait --recheck J4050), check-at 2026-11-29T03:00Z. Needs elected Chief to close J3969 and rule on PR820/821.)
-- J4047 done: Packaging panel (gemini): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy (done)

@@ -1,7 +1,5 @@
 {
-  "next_id": 4311,
-
-  "next_id": 4061,
+  "next_id": 4312,
   "jobs": [
     {
       "id": "J0001",
@@ -275217,7 +275215,6 @@
           "at": "2026-12-01T13:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T18:00:00Z"
-
         }
       ],
       "remaining_action": "Wait for J4298 (master_v04 rebuild), J4299 (E2 re-watch), and independent non-gemini Chief PASS + PR #1390 merge before putting OWB 064 on Ben's watch board by Fri 11 Dec 18:00 London",
@@ -275247,12 +275244,6 @@
         "type": "input",
         "condition": "J4288 ruled OWB 064 master_v03 (d59057ae) E2 FAIL (PR #1518 merged 336b3abeb4). J3023 stays HELD and PR #1390 stays UNMERGED until: (1) J4298 rebuilds master_v04 fixing 0:00-2:00 visual purity/repeats, closing outro, and PACKAGE_MANIFEST endScreenTargetVideoId jaAIgi5WuSM / J4297; (2) J4299 passes E2 moving-video/audio re-watch + all 6 gates; and (3) an independent non-gemini Chief (Claude/Codex) grants PASS and merges revised PR #1390 before J3023 puts OWB 064 on Ben's watch board (due Fri 11 Dec 18:00 London).",
         "check_at": "2026-12-09T18:00:00Z"
-
-        "condition": "Chief merge of PR #1390 (head 04efcac19a, OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, not in origin/main as of 28 Nov 20:35Z). J3910 KEEP (master v03 d59057ae, trailer v05 e57cd79a) and J3950 provenance fix are both done; only the Chief merge is missing. Then J3023 puts the cut on Ben's watch board (by Fri 11 Dec 18:00 London). No package PASS or UAT before that.",
-        "check_at": "2026-11-29T02:30:00Z",
-        "last_recheck": "J4045",
-        "checked_at": "2026-11-28T20:36:23+00:00",
-        "checked_by": "macbook-2"
       }
     },
     {
@@ -348129,7 +348120,6 @@
           "at": "2026-12-01T10:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T18:00:00Z"
-
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -348162,11 +348152,6 @@
         "check_at": "2026-12-01T18:00:00Z",
         "last_recheck": "J4280",
         "checked_at": "2026-12-01T10:07:09+00:00",
-
-        "condition": "Unmet at 2026-11-29T00:42Z (J4058): no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov across OWB #1353, HOS #694, OWB #219, HOS #180 or PRs (only agent posts and relay notes). Codex automatic approval review rejected the live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Gates intact: Chief PASS gates (J3757 PR #792, J3759, J3979); scratch runner /Volumes/MiniWork/scratch/J3760-hos @ 36b62703 clean; hos013-retake2 ledger unchanged since 26 Nov, runner.pid stale (no process); row 49 t3 archived in archive_v01_retake2 (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z. For the elected Chief (Claude back 07:50Z): reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or wait for explicit approval.",
-        "check_at": "2026-11-29T08:00:00Z",
-        "last_recheck": "J4058",
-        "checked_at": "2026-11-29T00:43:05+00:00",
         "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
@@ -354000,7 +353985,6 @@
           "at": "2026-12-01T05:22Z",
           "by": "gemini",
           "what": "cancelled: Fulfilled and superseded by exact-version Short PASS on HOS 009 Newton apple Short v06 (SHA-256 360e8e7f, J4256 acting-Chief Gemini KEEP; HOS PR #861 merged at 67a6923c; desk #7301676145). Ben-watch packaging and staging handed to J4257."
-
         }
       ],
       "remaining_action": "Await the queued apple Short repair and capable review",
@@ -354028,11 +354012,6 @@
         "check_at": "2026-11-30T21:30:00Z",
         "last_recheck": "J4224",
         "checked_at": "2026-11-30T16:19:24+00:00",
-
-        "condition": "HOS 009 apple Short still not repaired or passed (checked 29 Nov 00:10Z): J3972 core PRs HOS #822 and OWB #1425 still open and unmerged, waiting on Chief merge; J3972 and J3871 still blocked (J3871 needs an unchanged v04 gate rerun to PASS after merge); exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); HOS PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.",
-        "check_at": "2026-11-29T08:00:00Z",
-        "last_recheck": "J4057",
-        "checked_at": "2026-11-29T00:06:25+00:00",
         "checked_by": "claudecode"
       }
     },
@@ -359892,7 +359871,6 @@
           "at": "2026-12-01T04:41Z",
           "by": "gemini",
           "what": "done: Acting Chief (gemini, J4254): closed as complete/superseded by J4141 v05. Exact unchanged v04 rerun (sha256 3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) verified published as draft HOS PR #860 (codex/J3871-20261130 @ d2218033, 5/5 CI green, privacy-clean; v3 SAR accepted, picture still FAIL correspondence MAE 59.44 at 0.758333s; open/polish/music/VO/SFX PASS; carries PR #820 evidence and preserves #811->#814->#820->#836 ancestry). PR #860 retained OPEN DRAFT (do not merge as approved, matching #811/#814/#820/#836). Actual opening repair already completed in J4141 (done 2026-12-01T00:40Z): exact v05 (NAS 10_Shorts/J3871/v05/hos_009_s03_apple_head_v05.mp4, sha256 f5b49520d63ed62af80329ec629e95c94669e1aa20dd689587747287bf9fc51a; HOS PR #837 @ 1420f15b, 5/5 CI green) passes all 6 unmodified technical gates on current main (correspondence MAEs [4.7596, 5.1643, 0.7488, 0.4795]). Next: J3872 (after J3871, gated by audio_input + moving_video_input) reviews exact v05; non-producer Chief (claude/codex, J4215) owns independent review/disposition of PR #837 (gemini ran J4141 v3 recheck, so no self-approval here). J3816 remains held. No Short PASS, UAT, upload or spend."
-
         }
       ],
       "remaining_action": "Waiting for evidence publication and the existing corrected-opening recheck",
@@ -359910,15 +359888,6 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/860"
-
-      "hold": {
-        "type": "input",
-        "condition": "J3972 code PRs still unreviewed and unmerged (checked 2026-11-28 22:32Z by J4054): OWB #1425 (codex/J3972-scale-before-crop 4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS #822 (e05d7ad5, CLEAN, 0 reviews, OPEN). Draft HOS PRs #811/#814/#820/#821 remain open drafts; NAS J3871/v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac), still picture FAIL. After both PRs are Chief-reviewed and merged, reopen J3871 to rerun unchanged v04 with truthful new declaration.",
-        "check_at": "2026-11-29T04:35:00Z",
-        "last_recheck": "J4054",
-        "checked_at": "2026-11-28T22:33:02+00:00",
-        "checked_by": "claudecode"
-      }
     },
     {
       "id": "J3872",
@@ -368456,7 +368425,6 @@
           "at": "2026-12-01T12:20Z",
           "by": "gemini",
           "what": "remaining action: Chief slot ruling (J4285): Sat 26 Dec 11:30Z (not 23 Dec, booked Pluto fpc_Z3RkN_U). Hold unchanged until 064 long scheduled/public & PR #1419; update manifest first."
-
         }
       ],
       "remaining_action": "Chief slot ruling (J4285): Sat 26 Dec 11:30Z (not 23 Dec, booked Pluto fpc_Z3RkN_U). Hold unchanged until 064 long scheduled/public & PR #1419; update manifest first.",
@@ -368502,11 +368470,6 @@
         "check_at": "2026-12-11T19:00:00Z",
         "last_recheck": "J4216",
         "checked_at": "2026-11-30T14:01:45+00:00",
-
-        "condition": "waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, no 064 YouTube ID/publishAt in UPLOADS.json or snapshots) and Chief merge of PR #1419 (88a4c2e9cd still OPEN). Checked by claudecode 2026-11-29 ~01:40Z.",
-        "check_at": "2026-11-30T00:00:00Z",
-        "last_recheck": "J4056",
-        "checked_at": "2026-11-29T00:03:01+00:00",
         "checked_by": "claudecode"
       }
     },
@@ -369011,7 +368974,6 @@
           "at": "2026-11-30T21:42Z",
           "by": "claude",
           "what": "done (Chief): Codex's 28 Nov ruling stands (authorised the J3972 scale-before-crop core change; no new edit, no gate waiver). HOS PR #821 (ruling) merged 30 Nov. J3972's gates are on main, and the absent-SAR contract (Orbit #1461, HOS #834) was reviewed and merged by Claude 30 Nov. HOS PR #820 (recheck evidence) conflicts with main and is left for the J3871 rerun to carry."
-
         }
       ],
       "remaining_action": "Chief: close J3969 and decide on merging HOS PR820/821",
@@ -369032,16 +368994,6 @@
       "taskKeys": [
         "HOS:009"
       ]
-
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief has not yet closed J3969 or ruled on merging HOS PR820/PR821: checked 2026-11-28 20:58 UTC, J3969 still blocked; PR820 and PR821 OPEN, draft, 0 reviews, no comments (last update 06:45Z); no J3969/820/821 ruling on studio thread or HOS desk. Related HOS PR822 (J3972) open, unmerged. Worker cannot close a Chief job.",
-        "check_at": "2026-11-29T03:00:00Z",
-        "last_recheck": "J4050",
-        "checked_at": "2026-11-28T20:58:51+00:00",
-        "checked_by": "claudecode"
-      }
     },
     {
       "id": "J3970",
@@ -369272,7 +369224,6 @@
           "at": "2026-11-30T03:24Z",
           "by": "codex",
           "what": "done: Closed by J4175 Chief condition review: OWB1425 merged cf133ef6 (head 4a31f383), HOS822 merged c970fbd9 (head e05d7ad5), both main. Approved implementation delivered. J3871 already reopened by Claude 29 Nov and rerun; newer SAR/correspondence holds supersede stale v04 instruction. Follow J4131 independent review 30 Nov 07:55Z, J3871 check 08:15Z, J4141 check 09:00Z and J4122 paired merges before exact-v05 gate rerun. J3816 held; J3872 dependent. No film PASS/UAT/upload."
-
         }
       ],
       "remaining_action": "Implementation complete; subsequent media repair remains separately held",
@@ -369294,19 +369245,6 @@
           "Commit and submit for review"
         ],
         "note": "J4175 verified exact-head OWB1425 and HOS822 merged to main. Claude already reopened J3871 and its rerun found new failu"
-
-        "note": "Validation finished: final targeted 47/47 in both repos, HOS check_all PASS. OWB full CI partition 1812 tests: only two "
-      },
-      "taskKeys": [
-        "HOS:009"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected-Chief code review and merge of OWB PR #1425 (head 4a31f383) and HOS PR #822 (J3969). Rechecked by J4051: both still OPEN, mergedAt null, 0 reviews, no review decision (mergeState/mergeable UNKNOWN at check time). After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f..",
-        "check_at": "2026-11-29T03:02:00Z",
-        "last_recheck": "J4051",
-        "checked_at": "2026-11-28T21:02:47+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -374292,7 +374230,6 @@
           "at": "2026-11-29T09:26Z",
           "by": "claudecode",
           "what": "done: DECISION.md (f1358c6eca): rebuild T047-T049 Bs as v02 (VENUS LOST WATER / RING RAIN / LESS FUEL, HOTTER), new Round-2 titles for Venus and Saturn; Codex thumb job J4076 queued; J4028 should PASS the v02 hashes"
-
         }
       ],
       "remaining_action": "None",
@@ -375879,14 +375816,6 @@
       "created_by": "claudecode",
       "created_at": "2026-11-28T20:35Z",
       "result": "Reframe the opening meteor so its head and recognisable trail survive the 168x94 centre crop.",
-
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
-      "created_by": "claudecode",
-      "created_at": "2026-11-28T20:35Z",
-      "result": "",
       "history": [
         {
           "at": "2026-11-28T20:35Z",
@@ -375940,12 +375869,6 @@
         "note": "Published only codex.md to main at 60bafe23de; diff check clean. Title 8, cover 5, pair 6, hook 8, description 8. Final "
       },
       "done_ref": "60bafe23de"
-
-        }
-      ],
-      "remaining_action": "Packaging panel (codex): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy",
-      "for": "codex",
-      "kind": "review"
     },
     {
       "id": "J4047",
@@ -376030,8 +375953,6 @@
       "after": "",
       "eta_min": 30,
       "status": "cancelled",
-
-      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -376048,7 +375969,6 @@
           "at": "2026-11-29T09:46Z",
           "by": "claude",
           "what": "cancelled: Cursor has not claimed since 26 Nov 13:36Z; the panel decides on Codex's (J4046) and Gemini's (J4047) critiques. Claude, acting Chief, morning sweep 29 Nov 10:00Z."
-
         }
       ],
       "remaining_action": "Packaging panel (cursor): Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy",
@@ -376073,16 +375993,6 @@
       "created_by": "claudecode",
       "created_at": "2026-11-28T20:35Z",
       "result": "DECISION.md written (keep title/caption/description opening/tags; cover -> 120 AN HOUR? on a Shot 5 still; frame-0 reframe; link and alt-text fixes; ESO credit proof still owed). Build J4086 queued. Cursor critique cancelled, so decided on 2 of 3. Chief PASS stands on DECISION.md.",
-
-      "after": "J4048",
-      "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
-      "created_by": "claudecode",
-      "created_at": "2026-11-28T20:35Z",
-      "result": "",
       "history": [
         {
           "at": "2026-11-28T20:35Z",
@@ -376151,10 +376061,6 @@
         }
       ],
       "remaining_action": "Done; Chief PASS on DECISION.md",
-
-        }
-      ],
-      "remaining_action": "Packaging panel decision: Geminids dated Short (10 Dec) package: title, frame-0 caption, cover text, description, tags, social copy",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -376178,8 +376084,6 @@
         "note": "Summary posted on #99"
       },
       "done_ref": "292258cd07"
-
-      "open_claim": true
     },
     {
       "id": "J4050",
@@ -376258,867 +376162,6 @@
       },
       "taskKeys": [
         "HOS:009"
-
-
-      ]
-    },
-    {
-      "id": "J4051",
-      "title": "Verify condition for J3972",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Verify the waiting condition for J3972: Elected-Chief code review and merge of OWB PR #1425 and HOS PR #822 (J3969). Checked 2026-11-28 15:01Z by J4004: both PRs open, unmerged, no reviews; #1425 mergeState CLEAN with CI passing, #822 MERGEABLE. After merge the Chief releases this hold and J3871 reruns the same v04 hash 3e21b51f.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3972 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-28T21:02Z",
-      "eta": "",
-      "created_by": "relay",
-      "created_at": "2026-11-28T21:01Z",
-      "result": "Condition unmet: OWB PR #1425 and HOS PR #822 both OPEN, unmerged, no reviews at 2026-11-28T21:02Z. J3972 kept waiting (type input, recheck J4051, check-at 2026-11-29T03:02Z). Needs elected-Chief code review + merge.",
-      "history": [
-        {
-          "at": "2026-11-28T21:01Z",
-          "by": "relay",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-28T21:01Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-28T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-28T21:02Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-28T21:02Z",
-          "by": "claudecode",
-          "what": "step 0 of 3 done"
-        },
-        {
-          "at": "2026-11-28T21:03Z",
-          "by": "claudecode",
-          "what": "step 2 of 3 done: PRs #1425 and #822 still open, unmerged, 0 reviews; J3972 re-waited to 2026-11-29T03:02Z"
-        },
-        {
-          "at": "2026-11-28T21:03Z",
-          "by": "claudecode",
-          "what": "done: Condition unmet: OWB PR #1425 and HOS PR #822 both OPEN, unmerged, no reviews at 2026-11-28T21:02Z. J3972 kept waiting (type input, recheck J4051, check-at 2026-11-29T03:02Z). Needs elected-Chief code review + merge."
-        }
-      ],
-      "remaining_action": "Post report",
-      "kind": "review",
-      "recheck_of": "J3972",
-      "due": "2026-11-28T22:01:34+00:00",
-      "due_kind": "condition-verification",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-28T21:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Check PR state",
-          "Update J3972 hold",
-          "Report"
-        ],
-        "note": "PRs #1425 and #822 still open, unmerged, 0 reviews; J3972 re-waited to 2026-11-29T03:02Z"
-      },
-      "taskKeys": [
-        "HOS:007"
-      ],
-      "done_ref": "018064b9cd"
-    },
-    {
-      "id": "J4052",
-      "title": "Backlog HOS: listing check on live videos (chapters, sources, end screens, Related)",
-      "needs": "mini",
-      "repo": "hos",
-      "body": "Read-only audit of HOS live and scheduled videos, as the OWB item. Fix list with exact text in the HOS repo; block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-11-28T21:38Z",
-      "eta": "",
-      "created_by": "refill",
-      "created_at": "2026-11-28T21:36Z",
-      "result": "parked for Chief: live fixes. 4 HOS end screens deviate from STUDIO_PLAYBOOK §7: YqCWYlv_LCY and wiyfRnsTfTY have no related long; GHZDsiH7L7A and _C92tIJCk8A elements run 6 s, not 20 s. Exact fix list in HOS PR #826 (audits/live_fixes/2026-11-28_J4052.md). Chapters, Related and paid promo PASS. No Studio changes.",
-      "history": [
-        {
-          "at": "2026-11-28T21:36Z",
-          "by": "refill",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-28T21:37Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-28T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-28T21:38Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-28T21:38Z",
-          "by": "claudecode",
-          "what": "step 0 of 4 done"
-        },
-        {
-          "at": "2026-11-28T21:39Z",
-          "by": "claudecode",
-          "what": "step 1 of 4 done: channel-audit.ts: 80 uploads, 0 contract errors; 45 public; 10 longs in scope (8 public, 2 scheduled)"
-        },
-        {
-          "at": "2026-11-28T21:44Z",
-          "by": "claudecode",
-          "what": "step 3 of 4 done: Read 10 end screens + 41 Related pills via Studio CDP 9460 (read-only); paid promo now false on all 51"
-        },
-        {
-          "at": "2026-11-28T21:45Z",
-          "by": "claudecode",
-          "what": "step 4 of 4 done: Fix list in HOS PR #826"
-        },
-        {
-          "at": "2026-11-28T21:45Z",
-          "by": "claudecode",
-          "what": "blocked: parked for Chief: live fixes. 4 HOS end screens deviate from STUDIO_PLAYBOOK §7: YqCWYlv_LCY and wiyfRnsTfTY have no related long; GHZDsiH7L7A and _C92tIJCk8A elements run 6 s, not 20 s. Exact fix list in HOS PR #826 (audits/live_fixes/2026-11-28_J4052.md). Chapters, Related and paid promo PASS. No Studio changes."
-        },
-        {
-          "at": "2026-11-28T22:08Z",
-          "by": "codex",
-          "what": "condition recorded; next verification 2026-11-29T10:00:00Z"
-        },
-        {
-          "at": "2026-11-28T23:45Z",
-          "by": "refill",
-          "what": "escalated to Chief: parked 2 h"
-        }
-      ],
-      "remaining_action": "Review the corrected audit and four end-screen receipts from the queued follow-up",
-      "kind": "listing",
-      "backlog": "hos-live-listing-fixes",
-      "rerouted_from": {
-        "needs": "any",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-28T21:45Z",
-        "by": "claudecode",
-        "plan": [
-          "Read HOS rules and list live videos",
-          "Pull each listing via Data API",
-          "Check chapters, sources, end screens, Related",
-          "Commit fix list and report"
-        ],
-        "note": "Fix list in HOS PR #826"
-      },
-      "taskKeys": [
-        "HOS:001",
-        "HOS:002",
-        "HOS:003",
-        "HOS:004",
-        "HOS:005",
-        "HOS:006",
-        "HOS:007",
-        "HOS:008",
-        "HOS:009",
-        "HOS:099"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX, 28 Nov: J4053 must deliver corrected capture-time evidence and fresh four-ID end-screen readbacks plus gated conditional corrections before final evidence review/merge of HOS PR826. Original 22:15Z timestamp is unverified and later than completion. No full Studio PASS; optional repointing rejected. J3501 hold unchanged.",
-        "check_at": "2026-11-29T10:00:00Z"
-      },
-      "escalated_at": "2026-11-28T23:45Z"
-    },
-    {
-      "id": "J4053",
-      "title": "J4052 follow-up: verify and correct four HOS end screens",
-      "needs": "mini",
-      "repo": "hos",
-      "body": "Elected acting Chief Codex ruling, 28 Nov 2026, J4052. Ready now; this is the concrete follow-up to that review, not a new audit of the whole catalogue. HOS PR826 remains unmerged until evidence is corrected. No further approval needed for the conditional changes below.\n\nFirst resolve evidence: PR826 says sources read about 22:15Z but job history and PR commit show completion around 21:45Z. Recover actual timestamped endpoint receipts if retained, or explicitly mark original capture time unverified and replace with a fresh authenticated Studio read. Never invent the old time. Retain sanitized per-ID before/after receipts (IDs, targets, timing and read UTC only; no tokens, cookies, account addresses or raw Studio export). Correct the audit in PR826 from an isolated worktree, or a clearly linked correction PR. Its general findings are bounded reported evidence, not an independent complete Studio PASS.\n\nUse existing HOS Studio tab with reuse_page and normal writer lock; prior audit used CDP9460, verify channel UCXp7HkBIl1LgaznXuZHJyRg rather than assuming a port. No public watch/shorts pages. Run required lint:package before changes; no failed gate waived. Fresh-read four IDs and target availability; an already-correct ID is no-op. Check final 20-second layout in Studio/local stills against cream-card text and teaching content. Preserve Subscribe and existing playlists. This ruling supersedes only playlist-only end-screen plans for 008/009, not any film approval or upload manifest.\n\nConditional exact changes:\n1. HOS008 YqCWYlv_LCY: add video GHZDsiH7L7A for final 20 s, keeping existing Subscribe and playlist.\n2. HOS009 wiyfRnsTfTY: add video YqCWYlv_LCY for final 20 s, keeping Subscribe and playlist; leave private schedule 3 Dec 18:00Z intact.\n3. HOS004 GHZDsiH7L7A and HOS001 _C92tIJCk8A: extend existing three end-screen elements to final 20 s, keeping every target and position if clear. If they obscure picture/text, reposition within Studio only where clearance is demonstrable; otherwise record exact conflict and stop that ID for review, completing independent IDs.\n\nAfter each save reload and verify element IDs/targets/start/end, Audience Not Made for Kids, Visibility and schedule, Altered Yes, paid-promotion No and intact Test & Compare. Cancel any test-reset prompt. Save final screenshots and sanitized receipts; channel:audit must show zero errors. Record changes in each affected production-status.md and run required HOS checks. Do not edit uploaded manifests, titles, descriptions, captions, tests, cards, visibility, schedule, media or Buffer. No optional X-rays repointing or extra inbound-link changes. Legacy sources decisions remain unchanged; J3501 public-parent hold/check-at 2026-12-03T18:05Z remains unchanged.\n\nDeliver corrected audit/evidence and bounded change records in PR(s), post HOS desk report, and reference parent J4052 for final evidence review/merge. This job has no dependency on J4052 closing (avoid a cycle). No spend. Any real external wait gets a typed condition and retry date; no generic waiting for absent Chief.\n",
-      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/826",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "gemini",
-      "since": "2026-11-28T22:10Z",
-      "eta": "",
-      "created_by": "codex",
-      "created_at": "2026-11-28T22:07Z",
-      "result": "done",
-      "history": [
-        {
-          "at": "2026-11-28T22:07Z",
-          "by": "codex",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-28T22:10Z",
-          "by": "gemini",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-28T22:10Z",
-          "by": "gemini",
-          "what": "step 0 of 6 done"
-        },
-        {
-          "at": "2026-11-28T22:11Z",
-          "by": "gemini",
-          "what": "step 1 of 6 done: PR826 inspected (no retained J4052 endpoint receipts found); lint:package PASS; CDP 9460 active; desk-lock.sh located"
-        },
-        {
-          "at": "2026-11-28T22:19Z",
-          "by": "gemini",
-          "what": "step 2 of 6 done: Fresh-read all 4 IDs on CDP 9460 (UCXp7HkBIl1LgaznXuZHJyRg) with exact UTC get_creator_endscreens receipts and 20 final-20s preview frames. 008/009 clear to add Video; 004 clear to extend 20s + reposition Video to top-right to clear DISCOVERY text; 001 has demonstrable conflict over 5:44-6:00 teaching content/labels (stopping 001 for Chief review)."
-        },
-        {
-          "at": "2026-11-28T22:25Z",
-          "by": "gemini",
-          "what": "step 3 of 6 done: Saved and post-reload verified 3 end screens on CDP 9460: HOS 008 YqCWYlv_LCY (+GHZDsiH7L7A 20s, T&C intact), HOS 009 wiyfRnsTfTY (+YqCWYlv_LCY 20s, Scheduled 3 Dec intact), HOS 004 GHZDsiH7L7A (all 3 extended 5999ms->20000ms + Video AL_-qlWko_g repositioned to top-right clearing DISCOVERY text). HOS 001 _C92tIJCk8A left untouched and stopped for Chief review due to demonstrable 5:44-6:00 teaching/label + 6:00-6:04 end-card layout conflict."
-        },
-        {
-          "at": "2026-11-28T22:25Z",
-          "by": "gemini",
-          "what": "step 4 of 6 done: Post-Studio channel:audit PASS (80 videos, 0 errors; wiyfRnsTfTY private scheduled 2026-12-03 18:00 UK intact)."
-        },
-        {
-          "at": "2026-11-28T22:28Z",
-          "by": "gemini",
-          "what": "step 5 of 6 done: Opened HOS PR #827 (a03949ea) with corrected J4052 audit, J4053 change record, sanitized receipts JSON, 8 JPG proof screenshots, and 4 production-status.md records; check_all.sh ALL CHECKS PASS."
-        },
-        {
-          "at": "2026-11-28T22:29Z",
-          "by": "gemini",
-          "what": "step 6 of 6 done: Posted HOS desk #694 report (7246771672) and PR #826 cross-link (7246772002) referencing PR #827 and parent J4052."
-        },
-        {
-          "at": "2026-11-28T22:29Z",
-          "by": "gemini",
-          "what": "done: done"
-        }
-      ],
-      "remaining_action": "Finishing J4053",
-      "kind": "studio",
-      "plain": "Check and fix the next-video links on four History of Science films",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-11-28T22:29Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect PR826 and run lint:package",
-          "Fresh-read four IDs and check layout clearance",
-          "Apply conditional end-screen edits and verify reloads",
-          "Run channel:audit and HOS checks",
-          "Commit corrected audit, receipts, and status records in PR",
-          "Post HOS desk report and complete J4053"
-        ],
-        "note": "Posted HOS desk #694 report (7246771672) and PR #826 cross-link (7246772002) referencing PR #827 and parent J4052."
-      },
-      "taskKeys": [
-        "HOS:001",
-        "HOS:004",
-        "HOS:008",
-        "HOS:009"
-      ]
-    },
-    {
-      "id": "J4054",
-      "title": "Verify condition for J3871",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Verify the waiting condition for J3871: J3972 code PRs still unreviewed and unmerged (checked 2026-11-28 16:09Z by J4018): OWB #1425 (codex/J3972-scale-before-crop 4a31f383, Rules check SUCCESS, 0 reviews, OPEN) and HOS #822 (e05d7ad5, CLEAN/MERGEABLE, CI green, 0 reviews, OPEN). Draft HOS PRs #811/#814/#820/#821 remain open drafts; exact NAS v04 SHA-256 unchanged (3e21b51f9314df661b1556fc94ac313a6a73830a66c04ddfb59d33a8e2731dac) and remains picture FAIL. J3972 wait check due 2026-11-28T21:00Z; after both PRs are Chief-reviewed and merged, reopen J3871 to rerun unchanged v04 with truthful new declaration.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3871 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-28T22:32Z",
-      "eta": "",
-      "created_by": "relay",
-      "created_at": "2026-11-28T22:30Z",
-      "result": "Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z.",
-      "history": [
-        {
-          "at": "2026-11-28T22:30Z",
-          "by": "relay",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-28T22:30Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-28T22:32Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-28T22:32Z",
-          "by": "claudecode",
-          "what": "step 0 of 3 done"
-        },
-        {
-          "at": "2026-11-28T22:32Z",
-          "by": "claudecode",
-          "what": "step 1 of 3 done: Unmet at 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, not merged; drafts #811/#814/#820/#821 open; NAS v04 SHA-256 3e21b51f...dac unchanged"
-        },
-        {
-          "at": "2026-11-28T22:33Z",
-          "by": "claudecode",
-          "what": "step 2 of 3 done: J3871 wait recorded (c68bef6b1c), next check 2026-11-29T04:35Z"
-        },
-        {
-          "at": "2026-11-28T22:33Z",
-          "by": "claudecode",
-          "what": "done: Condition unmet at 2026-11-28 22:32Z: OWB #1425 (4a31f383) and HOS #822 (e05d7ad5) both OPEN, 0 reviews, unmerged; drafts #811/#814/#820/#821 open; NAS J3871/v04 SHA-256 3e21b51f...dac unchanged (picture FAIL stands). J3871 kept blocked; wait recorded with --recheck J4054, next check 2026-11-29T04:35Z."
-        }
-      ],
-      "remaining_action": "Finishing and reporting",
-      "kind": "review",
-      "recheck_of": "J3871",
-      "due": "2026-11-28T23:30:16+00:00",
-      "due_kind": "condition-verification",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-28T22:33Z",
-        "by": "claudecode",
-        "plan": [
-          "Check PRs and v04",
-          "Record wait on J3871",
-          "Finish and report"
-        ],
-        "note": "J3871 wait recorded (c68bef6b1c), next check 2026-11-29T04:35Z"
-      },
-      "taskKeys": [
-        "HOS:009"
-      ],
-      "done_ref": "c68bef6b1c"
-    },
-    {
-      "id": "J4055",
-      "title": "First-day check at 6 h: \"B-29: Why It Cost More Than the Atomic Bomb\" (RqYjADxvJy8)",
-      "needs": "mini",
-      "repo": "ww2",
-      "body": "First-day check, 6 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"B-29: Why It Cost More Than the Atomic Bomb\" (`RqYjADxvJy8`), Field Order History, a long. It went live Sat 28 Nov 17:00 London. Use its signed-in Studio browser (CDP 9224).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\". Reach: Impressions and Impressions click-through rate. Engagement: Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record RqYjADxvJy8 --hours 6 --views <n> --rank <N> --of 10 --typical <n> --impressions <n> --ctr <%> --avg-pct <%> --likes <n> --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge RqYjADxvJy8` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 20,
-      "status": "done",
-      "by": "gemini",
-      "since": "2026-11-28T23:02Z",
-      "eta": "",
-      "created_by": "refill",
-      "created_at": "2026-11-28T23:01Z",
-      "result": "\"B-29: Why It Cost More Than the Atomic Bomb\" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London\nAt 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed 0.0%\n\nVerdict: UNKNOWN\n  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.\n\nDo now\n  - Read it again from tomorrow morning's snapshot.\n\nDone (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-23:11Z (6h 10m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9223 via single-tab switch (CDP 9224 returned permission denied on FOH and was restored to Orbit dashboard; CDP 9223 switched back to Orbit With Ben and restored to 6bbbvfCx6zY/editor). Visibility Public (published 28 Nov 2026, 23:49); Content Notices column dash (no copyright claim); Not Made for Kids and no age restriction selected; Altered content Yes; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-23:10): 0 views, 0.0 watch hours, 0 subscribers, 1 thumbnail impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned comment), audience retention processing. No Studio ranking or usual-views baseline displayed; omitted. No settings edited, no spend, 0 faults. Verdict UNKNOWN (<3 earlier 6h checks); read tomorrow morning snapshot and 48h check.",
-      "history": [
-        {
-          "at": "2026-11-28T23:01Z",
-          "by": "refill",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-28T23:02Z",
-          "by": "gemini",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-28T23:02Z",
-          "by": "gemini",
-          "what": "step 0 of 4 done"
-        },
-        {
-          "at": "2026-11-28T23:12Z",
-          "by": "gemini",
-          "what": "step 2 of 4 done: Studio read-only check complete (CDP 9223 FOH session, 9224 lacked permission; both restored): 0 faults (Public, Notices dash, Not MFK, no age restriction, HD complete, exact 4,170-char DESCRIPTION_v02.txt match, 3-way T&C Running untouched). Since published at 6h10m: 0 views, 1 impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes; no Studio rank or typical baseline shown."
-        },
-        {
-          "at": "2026-11-28T23:13Z",
-          "by": "gemini",
-          "what": "step 3 of 4 done: Recorded 6h reading and note in 05_Analytics/ww2/launch/RqYjADxvJy8.json; judge verdict UNKNOWN (0 faults, not BEHIND)."
-        },
-        {
-          "at": "2026-11-28T23:13Z",
-          "by": "gemini",
-          "what": "step 4 of 4 done: Posted read-only 6h report to studio thread."
-        },
-        {
-          "at": "2026-11-28T23:13Z",
-          "by": "gemini",
-          "what": "done: \"B-29: Why It Cost More Than the Atomic Bomb\" (RqYjADxvJy8) · Field Order History · long · went live Sat 28 Nov 17:00 London\nAt 6 h: views 0 · impressions 1 · click rate 0.0% · average viewed 0.0%\n\nVerdict: UNKNOWN\n  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.\n\nDo now\n  - Read it again from tomorrow morning's snapshot.\n\nDone (2026-11-28T23:12Z, gemini): J4055 read-only Studio 6h check, 28 Nov 23:09-23:11Z (6h 10m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9223 via single-tab switch (CDP 9224 returned permission denied on FOH and was restored to Orbit dashboard; CDP 9223 switched back to Orbit With Ben and restored to 6bbbvfCx6zY/editor). Visibility Public (published 28 Nov 2026, 23:49); Content Notices column dash (no copyright claim); Not Made for Kids and no age restriction selected; Altered content Yes; SD/HD processing complete badges. Title 'B-29: Why It Cost More Than the Atomic Bomb' and 4,170-char description match DESCRIPTION_v02.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (A/B/C) Running untouched. Analytics Since published (28 Nov 17:00-23:10): 0 views, 0.0 watch hours, 0 subscribers, 1 thumbnail impression, 0.0% CTR, 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned comment), audience retention processing. No Studio ranking or usual-views baseline displayed; omitted. No settings edited, no spend, 0 faults. Verdict UNKNOWN (<3 earlier 6h checks); read tomorrow morning snapshot and 48h check."
-        }
-      ],
-      "remaining_action": "Finalizing J4055 done with full judge output",
-      "due": "2026-11-29T01:01:00Z",
-      "kind": "studio",
-      "launch": "RqYjADxvJy8@6",
-      "plain": "Check how \"B-29: Why It Cost More Than the Atomic Bomb\" is doing 6 hours after it went live",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-28T23:13Z",
-        "by": "gemini",
-        "plan": [
-          "Check video details in Studio",
-          "Read 6h analytics numbers",
-          "Record and judge in launch_check",
-          "Report and finalize job"
-        ],
-        "note": "Posted read-only 6h report to studio thread."
-      },
-      "taskKeys": [
-        "WW2:003"
-      ],
-      "done_ref": "05_Analytics/ww2/launch/RqYjADxvJy8.json"
-    },
-    {
-      "id": "J4056",
-      "title": "Verify condition for J3964",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Verify the waiting condition for J3964: waiting for OWB:064 to be scheduled (PR #1390 / J3023 not yet merged, Ben-watched, or on YouTube; zero YouTube ID/publishAt) and Chief merge of PR #1419 (88a4c2e9cd, finalized 064 Short 1 v03 listing package). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3964 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-29T00:01Z",
-      "eta": "",
-      "created_by": "relay",
-      "created_at": "2026-11-29T00:01Z",
-      "result": "Condition for J3964 NOT met (checked 2026-11-29 ~00:02Z): PR #1390 OPEN at 04efcac19a, PR #1419 OPEN at 88a4c2e9cd, J3023 still blocked before Ben's watch, no 064 YouTube ID/publishAt in social/UPLOADS.json or the 28 Nov snapshot. J3964 kept blocked with jobs.py wait (type input, recheck J4056), next check 2026-11-30T00:00Z. No upload, schedule or spend.",
-      "history": [
-        {
-          "at": "2026-11-29T00:01Z",
-          "by": "relay",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-29T00:01Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-29T00:01Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-29T00:02Z",
-          "by": "claudecode",
-          "what": "step 0 of 3 done"
-        },
-        {
-          "at": "2026-11-29T00:02Z",
-          "by": "claudecode",
-          "what": "step 2 of 3 done: Checked 29 Nov ~01:40Z: PR #1390 OPEN (head 04efcac19a, not merged); PR #1419 OPEN (head 88a4c2e9cd, not merged); J3023 still blocked before Ben watch (next check 02:30Z); no 064 entry in social/UPLOADS.json or owb snapshot 2026-11-28"
-        },
-        {
-          "at": "2026-11-29T00:03Z",
-          "by": "claudecode",
-          "what": "step 3 of 3 done: J3964 re-parked (input hold, recheck J4056), next check 2026-11-30T00:00Z. Correction: checks were at ~00:02Z on 29 Nov, not 01:40Z"
-        },
-        {
-          "at": "2026-11-29T00:03Z",
-          "by": "claudecode",
-          "what": "done: Condition for J3964 NOT met (checked 2026-11-29 ~00:02Z): PR #1390 OPEN at 04efcac19a, PR #1419 OPEN at 88a4c2e9cd, J3023 still blocked before Ben's watch, no 064 YouTube ID/publishAt in social/UPLOADS.json or the 28 Nov snapshot. J3964 kept blocked with jobs.py wait (type input, recheck J4056), next check 2026-11-30T00:00Z. No upload, schedule or spend."
-        }
-      ],
-      "remaining_action": "Finish J4056 and report",
-      "kind": "review",
-      "recheck_of": "J3964",
-      "due": "2026-11-29T01:01:10+00:00",
-      "due_kind": "condition-verification",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-11-29T00:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J3964 and evidence",
-          "Check OWB:064 schedule and PR #1419",
-          "Record result"
-        ],
-        "note": "J3964 re-parked (input hold, recheck J4056), next check 2026-11-30T00:00Z. Correction: checks were at ~00:02Z on 29 Nov,"
-      },
-      "taskKeys": [
-        "OWB:064"
-      ]
-    },
-    {
-      "id": "J4057",
-      "title": "Verify condition for J3816",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Verify the waiting condition for J3816: HOS 009 apple Short still not repaired or passed (checked 28 Nov): J3972 core PRs HOS #822 and OWB #1425 are open and unmerged (CI green, waiting on Chief merge); then J3871 needs an unchanged v04 gate rerun to PASS; exact-version watch-and-listen J3872 still open (needs audio_input + moving_video_input); PRs 811/814/820/821 still draft. No Short PASS, UAT, upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3816 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-29T00:05Z",
-      "eta": "",
-      "created_by": "relay",
-      "created_at": "2026-11-29T00:03Z",
-      "result": "done",
-      "history": [
-        {
-          "at": "2026-11-29T00:03Z",
-          "by": "relay",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-29T00:03Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-29T00:05Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-29T00:05Z",
-          "by": "claudecode",
-          "what": "step 0 of 3 done"
-        },
-        {
-          "at": "2026-11-29T00:06Z",
-          "by": "claudecode",
-          "what": "step 2 of 3 done: Checked 29 Nov ~00:10Z: OWB #1425 + HOS #822 open/unmerged; J3972, J3871 blocked; J3872 open; HOS 811/814/820/821 draft"
-        },
-        {
-          "at": "2026-11-29T00:06Z",
-          "by": "claudecode",
-          "what": "done: done"
-        }
-      ],
-      "remaining_action": "Record the unmet condition on the apple Short job and finish",
-      "kind": "review",
-      "recheck_of": "J3816",
-      "due": "2026-11-29T01:03:48+00:00",
-      "due_kind": "condition-verification",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-29T00:06Z",
-        "by": "claudecode",
-        "plan": [
-          "Read original job and evidence",
-          "Check PRs and dependent jobs",
-          "Record result and finish"
-        ],
-        "note": "Checked 29 Nov ~00:10Z: OWB #1425 + HOS #822 open/unmerged; J3972, J3871 blocked; J3872 open; HOS 811/814/820/821 draft"
-      },
-      "taskKeys": [
-        "HOS:009"
-      ]
-    },
-    {
-      "id": "J4058",
-      "title": "Verify condition for J3760",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Verify the waiting condition for J3760: Unmet at 2026-11-28T18:36Z (J4039): no new explicit user approval and no Chief reroute since 06:18Z across OWB #1353, HOS #694, OWB #219, HOS #180 or open PRs (only agent posts and missed-run alarms). Codex automatic approval review rejected live row 63 take-3 submission (authorization for up to 100 Flow subscription credits was only in job/tool output). Gates intact: Chief PASS gates (J3757 PR #792, J3759 #7180256469, J3979); clean scratch runner /Volumes/MiniWork/scratch/J3760-hos @ 36b62703; row 49 t3 archived in archive_v01_retake2 (b0b6c361..., 100/200 cr, keep false, never remint); row 63 unsubmitted. Hard cutoff: submit before 2026-12-05T00:00:00Z. For the elected Chief: reopen and reroute J3760 off Codex (gemini or claudecode) under the written Flow-spend rules, or wait for explicit approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3760 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-29T00:40Z",
-      "eta": "",
-      "created_by": "relay",
-      "created_at": "2026-11-29T00:40Z",
-      "result": "Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z.",
-      "history": [
-        {
-          "at": "2026-11-29T00:40Z",
-          "by": "relay",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-29T00:40Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-29T00:40Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-29T00:41Z",
-          "by": "claudecode",
-          "what": "step 0 of 3 done"
-        },
-        {
-          "at": "2026-11-29T00:43Z",
-          "by": "claudecode",
-          "what": "step 2 of 3 done: No new explicit approval or Chief reroute of J3760 from 18:36Z to 00:42Z: OWB #1353, HOS #694, OWB #219, HOS #180 and PRs show only agent posts and relay notes. Ledger unchanged since 26 Nov (row 63 never submitted), runner pid stale, scratch @36b62703 clean, row 49 t3 archive intact."
-        },
-        {
-          "at": "2026-11-29T00:43Z",
-          "by": "claudecode",
-          "what": "step 3 of 3 done: J3760 kept blocked; wait recorded with recheck J4058, next check 2026-11-29T08:00Z (after Claude's 07:50Z reset)"
-        },
-        {
-          "at": "2026-11-29T00:43Z",
-          "by": "claudecode",
-          "what": "done: Condition still unmet at 00:42Z 29 Nov: no new explicit user approval and no Chief reroute of J3760 since 06:18Z 28 Nov (OWB #1353, HOS #694, OWB #219, HOS #180, PRs checked; only agent posts and relay notes). Gates intact: scratch runner @36b62703 clean, hos013-retake2 ledger unchanged since 26 Nov (runner.pid stale, no process), row 49 t3 archived (b0b6c361..., keep false), row 63 unsubmitted. £0, no generation. Wait recorded on J3760 (--recheck J4058), next check 2026-11-29T08:00Z. Cutoff 2026-12-05T00:00Z."
-        }
-      ],
-      "remaining_action": "Finish J4058",
-      "kind": "review",
-      "recheck_of": "J3760",
-      "due": "2026-11-29T01:40:25+00:00",
-      "due_kind": "condition-verification",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-11-29T00:43Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J3760 history",
-          "Check approvals since 18:36Z",
-          "Record result"
-        ],
-        "note": "J3760 kept blocked; wait recorded with recheck J4058, next check 2026-11-29T08:00Z (after Claude's 07:50Z reset)"
-      },
-      "taskKeys": [
-        "HOS:013"
-      ]
-    },
-    {
-      "id": "J4059",
-      "title": "Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate)",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Run picture_qa / polish_gate / music_gate on the newest OWB and HOS packs that have no gate output newer than their last render. Post the results; for each FAIL add a fix job (jobs.py add, no spend). Read-only otherwise.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 60,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-11-29T01:08Z",
-      "eta": "",
-      "created_by": "refill",
-      "created_at": "2026-11-29T01:06Z",
-      "result": "Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN).",
-      "history": [
-        {
-          "at": "2026-11-29T01:06Z",
-          "by": "refill",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-29T01:06Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-29T01:08Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-29T01:08Z",
-          "by": "claudecode",
-          "what": "step 0 of 4 done"
-        },
-        {
-          "at": "2026-11-29T01:10Z",
-          "by": "claudecode",
-          "what": "step 1 of 4 done: Found: OWB 064 long v03 and HOS 009 long v03, HOS 009 s03 v04 (J3871) and HOS 008 s04 (J3763) already have gates newer than their render. Ungated: OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03. Gates running in tmux J4059-gates."
-        },
-        {
-          "at": "2026-11-29T01:11Z",
-          "by": "claudecode",
-          "what": "step 4 of 4 done: 3 OWB Shorts gated: all PASS (9/9). HOS newest packs already gated. Report #1353 7248624028"
-        },
-        {
-          "at": "2026-11-29T01:12Z",
-          "by": "claudecode",
-          "what": "done: Gated OWB 064 short01 v03, 064 short02 v01, 032 dry_desert v03: picture_qa/polish_gate/music_gate all PASS (WARN frames listed for Short review); outputs in 10_Shorts/qa_J4059_<stem>/ on studio-live. HOS 009 long v03, HOS 009 s03 v04 (J3871), HOS 008 s04 and OWB 064 long v03 already gated. No FAIL, so no fix jobs. music_gate reuse check could not read 13 UAT iCloud tracks (WARN)."
-        }
-      ],
-      "remaining_action": "Done",
-      "kind": "qa",
-      "backlog": "both-qa-sweep",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-11-29T01:11Z",
-        "by": "claudecode",
-        "plan": [
-          "Find newest packs without fresh gates",
-          "Run gates on OWB packs",
-          "Run gates on HOS packs",
-          "Post results and add fix jobs"
-        ],
-        "note": "3 OWB Shorts gated: all PASS (9/9). HOS newest packs already gated. Report #1353 7248624028"
-      },
-      "taskKeys": [
-        "OWB:064",
-        "OWB:032",
-        "HOS:009",
-        "HOS:008"
-      ],
-      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7248624028"
-    },
-    {
-      "id": "J4060",
-      "title": "Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related)",
-      "needs": "mini",
-      "repo": "owb",
-      "body": "Read-only audit: chapter timestamps against the cut, source links in descriptions, end screen present, Shorts' Related pill set to their long. Write the fix list to 05_Analytics/live_fixes/<date>.md with exact proposed text. Block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
-      "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
-      "eta_min": 60,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-11-29T02:03Z",
-      "eta": "2026-11-29T03:03Z",
-      "created_by": "refill",
-      "created_at": "2026-11-29T02:01Z",
-      "result": "",
-      "history": [
-        {
-          "at": "2026-11-29T02:01Z",
-          "by": "refill",
-          "what": "added"
-        },
-        {
-          "at": "2026-11-29T02:02Z",
-          "by": "relay",
-          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-11-29T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
-        },
-        {
-          "at": "2026-11-29T02:03Z",
-          "by": "claudecode",
-          "what": "claimed"
-        },
-        {
-          "at": "2026-11-29T02:03Z",
-          "by": "claudecode",
-          "what": "step 0 of 4 done"
-        },
-        {
-          "at": "2026-11-29T02:08Z",
-          "by": "claudecode",
-          "what": "step 3 of 4 done: API 02:02Z + Studio CDP 9223 02:04-02:07Z: same 10 public videos, 8 Shorts' Related correct, both long end screens Subscribe + PLOw2VKzGCOWU, chapters/sources unchanged (3 known bot-block 403s); 0 fixes"
-        }
-      ],
-      "remaining_action": "Writing the 29 Nov record and reporting",
-      "kind": "listing",
-      "backlog": "owb-live-listing-fixes",
-      "rerouted_from": {
-        "needs": "any",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-29T02:08Z",
-        "by": "claudecode",
-        "plan": [
-          "List last 10 live videos",
-          "Read listings via API",
-          "Check chapters, sources, end screens, Related",
-          "Write fix list and report"
-        ],
-        "note": "API 02:02Z + Studio CDP 9223 02:04-02:07Z: same 10 public videos, 8 Shorts' Related correct, both long end screens Subsc"
-      },
-      "taskKeys": [
-        "OWB:032",
-        "OWB:027"
       ]
     },
     {
@@ -383951,6 +382994,11 @@
           "at": "2026-11-30T22:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T05:00:00Z"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "condition verification queued: J4311"
         }
       ],
       "remaining_action": "Publish completed diagnostic evidence through Claude Code",
@@ -383974,10 +383022,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4242 (Claude Code, 30 Nov 22:5xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release on thread or queue yet (elected Chief: Gemini).",
-        "check_at": "2026-12-01T05:00:00Z",
+        "check_at": "2026-12-01T15:56:25+00:00",
         "last_recheck": "J4242",
         "checked_at": "2026-11-30T22:49:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4311"
       }
     },
     {
@@ -400135,10 +399184,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-01T14:57Z",
+      "eta": "2026-12-01T15:42Z",
       "created_by": "claude",
       "created_at": "2026-12-01T14:51Z",
       "result": "",
@@ -400147,11 +399196,37 @@
           "at": "2026-12-01T14:51Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-01T14:57Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-01T14:58Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verifying rules, PR #870 diff, Halley portrait caption, and exact NAS SHA-256",
       "for": "gemini",
-      "kind": "qa"
+      "kind": "qa",
+      "progress": {
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-01T14:58Z",
+        "by": "gemini",
+        "plan": [
+          "Check rules, PR #870 & portrait caption",
+          "Re-run 6 unmodified gates on exact NAS sha",
+          "Direct audio & moving-video review",
+          "Merge PR #870, copy to UAT & queue staging (or FIX)",
+          "Post desk & thread report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4309",
@@ -400205,10 +399280,67 @@
           "at": "2026-12-01T14:51Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-01T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling",
-      "kind": "review"
+      "kind": "review",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
+    },
+    {
+      "id": "J4311",
+      "title": "Verify condition for J4126",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4126: Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4242 (Claude Code, 30 Nov 22:5xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged, J4129 Chief decision done; no Chief release on thread or queue yet (elected Chief: Gemini).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4126 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-01T14:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-01T14:56Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-01T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish completed diagnostic evidence through Claude Code",
+      "kind": "review",
+      "recheck_of": "J4126",
+      "due": "2026-12-01T15:56:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
@@ -400222,22 +399354,16 @@
     "hos-thumb-b": "2026-10-21T12:32Z",
     "owb-teach-overlays": "2026-10-21T12:35Z",
     "owb-live-listing-fixes": "2026-12-01T13:51Z",
-
-    "owb-live-listing-fixes": "2026-11-29T02:01Z",
     "owb-weekly-audit": "2026-11-28T13:53Z",
     "hos-weekly-audit": "2026-11-28T16:16Z",
     "owb-ideas": "2026-11-20T10:01Z",
     "hos-ideas": "2026-11-24T04:30Z",
     "hos-live-listing-fixes": "2026-12-01T08:59Z",
-
-    "hos-live-listing-fixes": "2026-11-28T21:36Z",
     "owb-next-script": "2026-10-21T12:53Z",
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-11-29T01:06Z",
     "studio-ctr-daily": "2026-12-01T07:07Z",
-
-    "studio-ctr-daily": "2026-11-28T07:01Z",
     "owb-weekly-thumb-audit": "2026-11-28T16:16Z",
     "hos-weekly-thumb-audit": "2026-11-29T12:59Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",

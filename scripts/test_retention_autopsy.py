@@ -96,6 +96,33 @@ class FunnelDiagnosisTests(unittest.TestCase):
         self.assertEqual(d5["primary"]["step"], 5)
 
 
+class ResidentSnapshotPathTests(unittest.TestCase):
+    def test_ww2_autopsy_reads_resident_fixture_through_real_resolver(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            folder = root / "channels" / "ww2" / "05_Analytics" / "snapshots"
+            folder.mkdir(parents=True)
+            doc = {
+                "date": "2026-11-22", "takenAt": "2026-11-22T17:00:00Z",
+                "videos": [{"id": "fixtureLong", "title": "Fixture long", "format": "long",
+                            "privacy": "public", "publishedAt": "2026-11-15T17:00:00Z",
+                            "seconds": 1500, "views": 123}],
+                "analytics": {"lifetime": {"fixtureLong": {"avgViewPct": 25.0}}},
+            }
+            (folder / "2026-11-22.json").write_text(json.dumps(doc))
+            with mock.patch.object(ra.channels, "ROOT", root), \
+                 mock.patch.object(ra.channels, "DIR", root / "channels"), \
+                 mock.patch.object(ra.channels, "home", return_value="owb"):
+                self.assertEqual(ra.channels.analytics_dir("owb"), root / "05_Analytics" / "owb")
+                self.assertEqual(ra.channels.analytics_dir("hos"), root / "05_Analytics" / "hos")
+                ctx = ra.video_context("ww2", "fixtureLong", "7d")
+                self.assertEqual(ctx["snapshot_date"], "2026-11-22")
+                self.assertEqual(ctx["metrics"]["views"], 123)
+                self.assertEqual(ctx["metrics"]["avg_pct"], 25.0)
+                self.assertIn("Fixture long", ra.inspect_text("ww2", "fixtureLong", "7d"))
+                self.assertFalse((root / "05_Analytics" / "ww2").exists())
+
+
 class AutopsyQueueWiringTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
