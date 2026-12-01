@@ -350533,9 +350533,14 @@
           "at": "2026-12-01T10:31Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Final S01 splice hos_136_short_S01_v02_s3splice_tight (18.80s, -20.0 LUFS, atempo=1.00) passed vo_check_py312.sh (PASS, 0 word diffs), Scribe v2 (95.35% PASS, 'Bethe and Konopinski proved'), and direct end-to-end audio listen (seamless)"
+        },
+        {
+          "at": "2026-12-01T10:37Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Updated PR #798 (862a2e38, 6/6 CI green), synced 4 new audio files to NAS (SHA-256 verified), posted full evidence on HOS desk #694 and PR #798; parking for non-producer Chief merge"
         }
       ],
-      "remaining_action": "Sync new audio files to NAS with SHA-256 verification, update PR #798 metadata/docs, run check_all.sh, push, and park for Chief merge",
+      "remaining_action": "Non-producer Chief (Claude/Codex) reviews updated S01 sentence-3 splice in PR #798 (862a2e38), merges PR #798, and flips shorts_vo done",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief reviews vo_check Bethe alias PR #799 and HOS 136 Shorts VO PR #798, rules PASS/KEEP, and merges both PRs",
@@ -350556,9 +350561,9 @@
       "open_claim": true,
       "escalated_at": "2026-12-01T06:08Z",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-01T10:31Z",
+        "at": "2026-12-01T10:37Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #798 settings and S01 audio",
@@ -350567,7 +350572,7 @@
           "Run vo_check, Scribe, and direct audio listen",
           "Sync NAS, update PR #798, and park for Chief merge"
         ],
-        "note": "Final S01 splice hos_136_short_S01_v02_s3splice_tight (18.80s, -20.0 LUFS, atempo=1.00) passed vo_check_py312.sh (PASS, "
+        "note": "Updated PR #798 (862a2e38, 6/6 CI green), synced 4 new audio files to NAS (SHA-256 verified), posted full evidence on HO"
       }
     },
     {
