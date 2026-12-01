@@ -401163,17 +401163,22 @@
           "at": "2026-12-01T18:09Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Read 48h Since published Studio metrics (29 Nov 18:00 -> 1 Dec 18:08): views=5 (typical range 4-9, no single N-more/less or N-of-10 rank shown), impressions=53, CTR=0.0%, avg view duration 3:08 (37%), likes=0"
+        },
+        {
+          "at": "2026-12-01T18:10Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Recorded 48h reading in 05_Analytics/owb/launch/F-jImX5h7ws.json via launch_check.py record --git; verdict is USUAL (5 views vs 8 median, 53 impressions, 0.0% CTR, 37.0% avg viewed, 0 likes; 0 faults)"
         }
       ],
-      "remaining_action": "Recording 48h reading via launch_check.py record --git and running launch_check.py judge",
+      "remaining_action": "Posting thread report and closing J4329 as done",
       "due": "2026-12-01T20:01:00Z",
       "kind": "studio",
       "launch": "F-jImX5h7ws@48",
       "plain": "Check how \"What Happens When a Star Enters Our Solar System?\" is doing 48 hours after it went live",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-01T18:09Z",
+        "at": "2026-12-01T18:10Z",
         "by": "gemini",
         "plan": [
           "Verify Studio status and upload package",
@@ -401181,7 +401186,7 @@
           "Record 48h reading and run judge",
           "Post report and close or park job"
         ],
-        "note": "Read 48h Since published Studio metrics (29 Nov 18:00 -> 1 Dec 18:08): views=5 (typical range 4-9, no single N-more/less"
+        "note": "Recorded 48h reading in 05_Analytics/owb/launch/F-jImX5h7ws.json via launch_check.py record --git; verdict is USUAL (5 v"
       },
       "taskKeys": [
         "OWB:028"
