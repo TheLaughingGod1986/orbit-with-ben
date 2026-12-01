@@ -403667,9 +403667,14 @@
           "at": "2026-12-01T22:49Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Built s04_halleys_comet_v02 package (cover=frame 0, sha256 277b612c..., long wiyfRnsTfTY line 1, 7 tags, en-GB SRT); lint:package PASS, check_all.sh ALL CHECKS PASS, youtube:package --dry-run PASS"
+        },
+        {
+          "at": "2026-12-01T22:51Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: UPLOADED as FZTj5Pt8ae4 (Private, publishAt 2026-12-11T11:30Z, processed, custom frame-0 thumbnail set, en-GB captions serving). DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Upload Short D v02 Private (2026-12-11T11:30Z) via youtube:package and upload en-GB captions",
+      "remaining_action": "Register FZTj5Pt8ae4 in HOS UPLOADS.json, SHORTS_RELEASE.json, manifest, and OWB social/hos/UPLOADS.json; run lint/audit",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403691,9 +403696,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T22:49Z",
+        "at": "2026-12-01T22:51Z",
         "by": "gemini",
         "plan": [
           "Verify master & long schedule",
@@ -403702,7 +403707,7 @@
           "Read back & register in HOS + OWB",
           "Open PRs & park for Chief/Related"
         ],
-        "note": "Built s04_halleys_comet_v02 package (cover=frame 0, sha256 277b612c..., long wiyfRnsTfTY line 1, 7 tags, en-GB SRT); lin"
+        "note": "UPLOADED as FZTj5Pt8ae4 (Private, publishAt 2026-12-11T11:30Z, processed, custom frame-0 thumbnail set, en-GB captions s"
       },
       "taskKeys": [
         "HOS:009"
