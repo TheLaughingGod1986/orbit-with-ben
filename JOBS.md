@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4241 | mini | blocked | claudecode | – | assembly · Relay: flag a film with an air date in the next 14 days whose next stage has no live job |  |
 | J4251 | mini | blocked | macbook-2 | – | review · Verify condition for J4122 |  |
 | J4252 | any | claimed | gemini | 2026-12-01T04:00Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4253 | mini | open | – | – | review · Verify condition for J4005 |  |
+| J4253 | mini | claimed | claudecode | 2026-12-01T05:05Z | review · Verify condition for J4005 |  |
 
 Recently finished:
 
