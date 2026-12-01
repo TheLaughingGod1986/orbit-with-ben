@@ -397379,9 +397379,14 @@
           "at": "2026-12-01T11:56Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4288; confirmed master v03 exists on NAS (557502349 bytes, 701.875s); probing audio/video perception capability"
+        },
+        {
+          "at": "2026-12-01T11:58Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded demonstrated audio_input,moving_video_input via read_file probe; verified master v03 d59057ae (557502349 bytes, 701.875s) matches PR #1390 PACKAGE_MANIFEST.json; sliced 0:00-2:00 and 11:00-11:42 on MiniWork"
         }
       ],
-      "remaining_action": "Test genuine audio_input and moving_video_input perception and verify OWB 064 master v03",
+      "remaining_action": "Watch and listen continuously to 0:00-2:00 of OWB 064 master v03 for E2 visual purity and zero early repeats",
       "due": "2026-12-11T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -397398,9 +397403,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-01T11:56Z",
+        "at": "2026-12-01T11:58Z",
         "by": "gemini",
         "plan": [
           "Probe moving-video/audio capability",
@@ -397409,7 +397414,7 @@
           "Watch/listen final 40s for matched closing handoff",
           "Write E2 report, open PR & report on thread"
         ],
-        "note": "Claimed J4288; confirmed master v03 exists on NAS (557502349 bytes, 701.875s); probing audio/video perception capability"
+        "note": "Recorded demonstrated audio_input,moving_video_input via read_file probe; verified master v03 d59057ae (557502349 bytes,"
       },
       "taskKeys": [
         "OWB:064"
