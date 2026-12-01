@@ -399216,15 +399216,20 @@
           "at": "2026-12-01T15:01Z",
           "by": "gemini",
           "what": "step 2 of 5 done: All 6 unmodified gates exited 0 on exact NAS master 314ff8d8...62bdc and NAS stems (sfx, open, picture+terminal_loop, polish, music, vo_check_py312)"
+        },
+        {
+          "at": "2026-12-01T15:03Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Direct native audio_input + moving_video_input review PASS: 48 words clear, tightened silence clean (no pop/clip), 9:16 captions & WHO card legible and clear of faces, 18.90s->0.00s loop seam seamless in video and bed. Verdict: KEEP / Short PASS"
         }
       ],
-      "remaining_action": "Checking tightened-silence VO join, 9:16 phone captions/cards, and 18.90s->0.00s loop seam via direct audio/video input",
+      "remaining_action": "Marking HOS PR #870 ready and merging, copying exact v02 to HOS UAT, and queuing staging job (pattern J4257)",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-01T15:01Z",
+        "at": "2026-12-01T15:03Z",
         "by": "gemini",
         "plan": [
           "Check rules, PR #870 & portrait caption",
@@ -399233,7 +399238,7 @@
           "Merge PR #870, copy to UAT & queue staging (or FIX)",
           "Post desk & thread report"
         ],
-        "note": "All 6 unmodified gates exited 0 on exact NAS master 314ff8d8...62bdc and NAS stems (sfx, open, picture+terminal_loop, po"
+        "note": "Direct native audio_input + moving_video_input review PASS: 48 words clear, tightened silence clean (no pop/clip), 9:16 "
       },
       "taskKeys": [
         "HOS:009"
