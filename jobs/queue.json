@@ -396249,9 +396249,14 @@
           "at": "2026-12-01T10:10Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Inputs read: perVideoMonthly Oct/Nov, cohort traffic windows, 2026-12-01 snapshot; details private in handoff"
+        },
+        {
+          "at": "2026-12-01T10:10Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: R1 tables computed by r1_addendum.py into private handoff (r1_addendum.md, r1_summary.json)"
         }
       ],
-      "remaining_action": "Computing R1 tables (search terms, Nov new-Short search baseline, suggesting videos, wAVD)",
+      "remaining_action": "Appending the addendum to the private report and marking R1 done in its Action Register",
       "due": "2026-12-05T18:00:00Z",
       "kind": "review",
       "plain": "Analyse already-fetched HOS Oct/Nov per-video search and suggested JSON privately and append R1 addendum + wAVD correction to J4268 report",
@@ -396264,7 +396269,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-01T10:10Z",
         "by": "claudecode",
@@ -396274,7 +396279,7 @@
           "Append addendum + register",
           "Refresh evidence index + close"
         ],
-        "note": "Inputs read: perVideoMonthly Oct/Nov, cohort traffic windows, 2026-12-01 snapshot; details private in handoff"
+        "note": "R1 tables computed by r1_addendum.py into private handoff (r1_addendum.md, r1_summary.json)"
       }
     },
     {
