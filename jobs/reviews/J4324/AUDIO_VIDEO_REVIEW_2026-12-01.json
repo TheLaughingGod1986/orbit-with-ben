@@ -1,0 +1,60 @@
+{
+  "job": "J4324",
+  "film": "OWB:027",
+  "cut": "027_e1_earth_slowing_v02",
+  "reviewed_at": "2026-12-01T19:38Z",
+  "reviewer": "gemini",
+  "role": "elected acting Chief (delegated Chief for J4324, J4146; Chief: Gemini)",
+  "method": "direct native read_file ingestion of NAS MP4 video+audio (027_e1_earth_slowing_v02.mp4, 18.967s, 1080x1920 30fps CFR H.264 + 48kHz stereo AAC), full-resolution proof sheets (frame0.jpg, cover.jpg, open_sheet.jpg, review_10shots.jpg, cover_preview.jpg, frame0_preview.jpg, picture_qa_review.jpg, inspect10.jpg), SHA-256 verification of v02 master/VO/cover and untouched v01 master, and 7 full-resolution 1080x1920 frames extracted directly from the NAS MP4 at 2.60s, 3.80s, 5.80s, 7.90s, 10.70s, 13.60s, and 18.60s",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v02.mp4",
+  "master_sha256": "302edfac58d03e9eec12cbd58d232f4f15677bcc852e1cf78067b46d583ac45a",
+  "uat_copy_path": "/Volumes/data/studio-live/orbit-with-ben/OWB UAT/027_e1_shorts/027_e1_earth_slowing_v02.mp4",
+  "vo_source_sha256": "9124e7c069b776b138281e34880b9e2cd164f59b6d2636005098612f1f010b1c",
+  "vo_export_stem_sha256": "5bd236b574e532bac88faaf62aa828e7f128c74c3a84852b0395f77f8ad77f33",
+  "frame0_sha256": "0fcbd335ad946a7112ad96462f2073eb342ba54b91d3c5ba24c7f0ebd919289d",
+  "cover_sha256": "04318fa127ac960ac44ff67170b8969f3a4fb0f9a856058bed7f80f66f9657e0",
+  "r2_watch_id": "owb-027-e1-earth-v02",
+  "r2_watch_url": "https://board.oppti.dev/api/watch?v=owb-027-e1-earth-v02",
+  "duration_s": 18.967,
+  "audio_verdict": "PASS",
+  "audio_notes": "Direct native playback of 027_e1_earth_slowing_v02.mp4 confirms all 48 spoken words are crystal clear, unclipped, and cleanly paced. Exported VO stem 027_e1_earth_slowing_v02_vo.wav (SHA-256 5bd236b574e532bac88faaf62aa828e7f128c74c3a84852b0395f77f8ad77f33) is byte-identical to Chief-PASSED v01 (source e1_earth_vo_v01.wav 9124e7c069...; J4316 ruling §1.1 blind listen PASS and §1.2 E1 Gate 2 1.225s +25ms tolerance preserved verbatim). Re-timed teach tick SFX at 2.70s sits subtly under the mix with zero clicks, pops, or distortion (VO -17.3 LUFS, bed -35.6 LUFS, SFX -45.9 LUFS / 5 hits, AAC -14.1 LUFS / -2.2 dBTP, own 027 bed ~80.0 BPM, 0.842s tail gap).",
+  "visual_verdict": "PASS",
+  "j4316_fixes_verified": [
+    {
+      "id": "F1_wrong_parent_long_title",
+      "verdict": "PASS",
+      "detail": "Verified 6bbbvfCx6zY live title in 05_Analytics/owb/snapshots/2026-12-01.json ('What If Earth Stopped Spinning? (It's Already Slowing Down)'). Full-res frames 10.70s, 13.60s, and 18.60s plus moving video confirm exact 2-line wrap inside safe zone on both 9.0-14.0s banner and 18.2-18.97s end card; meta.json, summary.json, and PACK.md match verbatim."
+    },
+    {
+      "id": "F2_flat_disc_moon_and_banding",
+      "verdict": "PASS",
+      "detail": "Full-res frames 7.90s (S04_tides_cg) and 13.60s (S06_tides_cg2) plus moving video confirm real Apollo 11 Moon (as11-44-6667.jpg) with anti-aliased limb and soft limb shading orbiting Blue Marble Earth with tidal bulge over lifted-navy linear gradient, faint dashed grid, multi-size starfield, and grain. Zero flat disc, zero concentric banding, zero split-panel seams; polish_gate/picture_qa S04 & S06 ok; gate_shorts_open 0/19 (1fps), 0/38 (2fps) padded and zero 12-13s (mirror) warn. Benign low-detail warn on untouched real NASA ISS photo S05_iss_flats (0.0535 < film p5 0.0589) inspected full-res at 10.70s and accepted."
+    },
+    {
+      "id": "F3_e1_cut1_over_limit",
+      "verdict": "PASS",
+      "detail": "Cut 1 (S01_epic_open -> S02_moon) and HOOK_END moved to 2.600s (frame 78, <=2.60s; gate_shorts_open cut1=2.6s). Verified directly on full-res 2.60s frame (cleanly on S02_moon while 'now.' decays at -38.5 dB, VO untouched)."
+    },
+    {
+      "id": "F4_corner_credits_on_short",
+      "verdict": "PASS",
+      "detail": "All make_credit() overlays removed; verified zero corner credit stamps across all 8 shots on full-res frames, contact sheets, and moving video. Full NASA PD, Dylan Kereluk CC BY 2.0 (Wikimedia Commons URL), and Stephenson et al. (2016) attribution preserved in PACK.md and description metadata."
+    },
+    {
+      "id": "F5_teach_overlay_wordcount_and_placement",
+      "verdict": "PASS",
+      "detail": "Replaced with 4-word yellow outlined house overlay 'MOON BRAKES / EARTH'S SPIN' strictly inside 16:9 centre band (bbox [290, 1070, 790, 1212]), 2.70-4.85s (2.15s <=4.0s, 0.30s fades) on S02_moon only. Verified on 3.80s and 5.80s full-res frames: crisp above captions, never crosses a cut, completely off the moored boats on S03_tide_in, clear of 0-2s and 9-14s."
+    }
+  ],
+  "machine_gates": {
+    "gate_shorts_open": "PASS (dur=18.97s, cut1=2.6s, vo_onset=0.00s, tail_gap=0.84s, 0/19 1fps & 0/38 2fps padded, no mirror warn, air-date 2027-01-04)",
+    "thumb_preview_frame0": "PASS (sat=41.3, near_black=9%, legible at 168px)",
+    "thumb_preview_cover": "PASS (sat=57.2, near_black=10%, EARTH / SLOWING DOWN? legible at 168px)",
+    "sfx_kit_level": "PASS (VO -17.3 LUFS, SFX -45.9 LUFS, 5 hits)",
+    "music_gate": "PASS (earth-spin_score_take2_straight_v01j.wav, 446.3s, ~80.0 BPM, brief 76-88 BPM)",
+    "polish_gate": "PASS (0/8 fail; 1 benign look-at S05_iss_flats p5 edge 0.0535 < 0.0589)",
+    "picture_qa": "PASS (0/8 fail; 1 benign look-at S05_iss_flats inspected & accepted)"
+  },
+  "overall_ruling": "PASS",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final loop feel and approval remain Ben's UAT watch via the armed board watch card."
+}
