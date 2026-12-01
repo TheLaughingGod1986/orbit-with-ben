@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4357 | mini | open | – | – | studio · Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z |  |
 | J4358 | mini | open | – | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4360 | mini | blocked | claudecode | – | review · Verify condition for J4322 |  |
-| J4361 | mini | open | – | – | studio · First-day check at 6 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
+| J4361 | mini | claimed | gemini | 2026-12-01T23:49Z | studio · First-day check at 6 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 
 Recently finished:
 
