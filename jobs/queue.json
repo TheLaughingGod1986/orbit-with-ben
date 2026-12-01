@@ -397092,13 +397092,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T11:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T11:10Z",
-      "result": "parked for Chief: Short PASS. 033_short03_blue_green_v01 in 10_Shorts/033_short03_blue_green/06_Final-Exports (NAS) and OWB UAT/033_shorts_v03; gate_shorts_open PASS; branch claudecode/j4282-033-short03 @cc1c82025a; report #99 comment 7310241063",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T11:10Z",
@@ -397159,6 +397159,11 @@
           "at": "2026-12-01T13:11Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-01T13:50Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief Short PASS",
@@ -397172,20 +397177,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-01T11:51Z",
-        "by": "claudecode",
-        "plan": [
-          "Choose passage",
-          "Time the voice and overlays",
-          "Write the assembler",
-          "Render the Short",
-          "Run checks and post"
-        ],
-        "note": "Built 033_short03_blue_green_v01 (26.88 s, sha 0e572549e6c8...). gate_shorts_open PASS (duration warn only), polish/pict"
-      },
       "taskKeys": [
         "OWB:033"
       ],
