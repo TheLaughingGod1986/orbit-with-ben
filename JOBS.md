@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4429 | any | claimed | codex | 2026-12-02T17:40Z | 031 script · chief · OWB 031 Hubble: decide new Short script and recording scope after facts | J4425 |
 | J4431 | any | open | – | – | chief · Chief: route or close the approved Geminids dated Short (J4005) before the 5 Dec lock deadline |  |
 | J4432 | gemini | open (after J4429) | – | – | 031 sources · facts · OWB 031 Hubble: verify corrected 47-word Short v02 | J4429 |
+| J4433 | any | open (after J4432) | – | – | 031 script · chief · OWB 031 Hubble: lock exact revised Short or return precise fixes | J4429 |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 4433,
+  "next_id": 4434,
   "jobs": [
     {
       "id": "J0001",
@@ -411363,6 +411363,35 @@
       "remaining_action": "Verify each revised Hubble line against primary sources",
       "kind": "facts",
       "plain": "Check the corrected Hubble Short facts before recording"
+    },
+    {
+      "id": "J4433",
+      "title": "OWB 031 Hubble: lock exact revised Short or return precise fixes",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Finish the exact Hubble Short script decision after the fresh v02 claims check. Read jobs/reviews/J4429/REVIEW.md and HUBBLE_SHORT_SCRIPT_v02.md (47 words, sha256 30cd10ad8ec8fc17deea0161e9c2bafeb9f8550592a024e7d67df4be753bb928), J4428 and the dependency facts report. Resolve flags and decide lock or exact rewrite, not a generic hold. Check whether pausing is clear enough for a stranger, the so-to-question loop, and natural delivery feasibility: projected 23.443 s assumes 2.7 words/s opener and 2.1 body, not old long speed; faster body can violate 22 s floor and banner timing. Explicitly settle telescope subject adaptation and NEW recording scope (22-24 s, <=50 words), not a lift exemption or full E1 no-TTS compliance. Check Chief status before authority/spend scope. If locked, queue ONE bounded Ben Orbit Narrator eleven_v3 take through vo_take.py API, dry-run then live balance/no-overage/no-top-up within explicit character/credit cap, followed by separate recording review of exact words, Scribe timing, first word <=0.15, completed surprise <=1.5, pauses, >=70% answer, duration and <1.2 s loop. Do not reopen J4423 until exact recording path/hash is approved and its source scope is explicitly amended from existing VO to this new take. Preserve locked long and all existing media, no render/YouTube/Buffer changes in this review. No request to Ben for editorial decisions.\n",
+      "ref": "J4429",
+      "film": "031",
+      "stage": "script",
+      "after": "J4432",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T15:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T15:48Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Resolve revised facts and natural timing before approving a bounded recording",
+      "kind": "chief",
+      "plain": "Decide whether the corrected Hubble Short is ready to record"
     }
   ],
   "focus": [
