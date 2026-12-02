@@ -410743,9 +410743,14 @@
           "at": "2026-12-02T15:10Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
+        },
+        {
+          "at": "2026-12-02T15:36Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T15:00:00Z"
         }
       ],
-      "remaining_action": "Await the exact usable opening from the linked Hubble editorial task",
+      "remaining_action": "Wait for the Hubble science check, script decision and an approved measured voice source",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -410766,8 +410771,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4425 must deliver a Chief-approved, measured existing-VO opening and usable source sequence. An unlocked new-text draft alone does not release assembly. Local source evidence: /Volumes/MiniWork/scratch/J4423-work, codex/j4423-short, 527264d6fa. No cut or gate PASS.",
-        "check_at": "2026-12-02T18:00:00Z"
+        "condition": "J4425 SOURCE FIX accepted; J4428 independent facts then J4429 Chief script decision. Keep 1/4 held until script lock, separately authorised and approved measured VO, and explicit amended assembly scope. Closing J4425 alone never releases assembly. Ruling 7fb4734599.",
+        "check_at": "2026-12-03T15:00:00Z"
       }
     },
     {
