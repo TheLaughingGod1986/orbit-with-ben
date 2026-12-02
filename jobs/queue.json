@@ -414863,13 +414863,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T19:17Z",
-      "eta": "2026-12-02T21:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T19:16Z",
-      "result": "",
+      "result": "parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged.",
       "history": [
         {
           "at": "2026-12-02T19:16Z",
@@ -414895,6 +414895,11 @@
           "at": "2026-12-02T19:18Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Condition MET: run 46938520985 success on exact head, PR CLEAN. Reopen refused: only the elected Chief may release a verified hold"
+        },
+        {
+          "at": "2026-12-02T19:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged."
         }
       ],
       "remaining_action": "Chief: reopen J4444, then finish J4473",
