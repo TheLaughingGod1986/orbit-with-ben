@@ -407765,9 +407765,14 @@
           "at": "2026-12-02T10:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T10:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4392 as non-producer gemini reviewer; PR #875 head f1c84202 CI green (6 SUCCESS, reopen-desk SKIPPED)"
         }
       ],
-      "remaining_action": "Waiting on J4391 (v03 VO splice repair) before non-producer direct listen + watch QA",
+      "remaining_action": "Verify v03 NAS master, stems, and PR #875 commit hashes plus v01/v02 preservation",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -407777,12 +407782,21 @@
       "plain": "Listen to and watch HOS 008 Short s06 v03 after the audio splice fix, then pass and stage for Ben watch if clean",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T10:07Z",
+        "of": 5,
+        "at": "2026-12-02T10:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v03 NAS + PR #875 hashes and v01/v02 integrity",
+          "Re-run all 6 unmodified gates on exact v03 master and stems",
+          "Direct native audio + moving video QA on v03 MP4, VO stem, and loop seam",
+          "Score Shorts house rules, Teach on screen, and Polish pass",
+          "Record verdict, handle authorised merge/UAT/staging or FIX, and post reports"
+        ],
+        "note": "Claimed J4392 as non-producer gemini reviewer; PR #875 head f1c84202 CI green (6 SUCCESS, reopen-desk SKIPPED)"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
