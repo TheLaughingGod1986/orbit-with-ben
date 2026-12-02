@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4489 | mini | blocked | codex | – | chief · Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436) |  |
 | J4490 | mini | blocked | gemini | – | review · Review Geminids Short v01 final cut before Ben's 8 Dec watch |  |
-| J4492 | any | open | – | – | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
+| J4492 | any | claimed | codex | 2026-12-03T00:26Z | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
 
 Recently finished:
 
