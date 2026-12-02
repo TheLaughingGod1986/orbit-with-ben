@@ -65,6 +65,21 @@ class Extract(unittest.TestCase):
         payload = {"primaryContent": {"metric": "VIDEO_THUMBNAIL_IMPRESSIONS_VTR", "total": "3.2%"}}
         self.assertEqual(reach.key_metric_totals(payload)["VIDEO_THUMBNAIL_IMPRESSIONS_VTR"], 3.2)
 
+    def test_join_rows_extracts_long_and_short_and_skips_undefined(self):
+        table = {
+            "dimensionColumns": [{"dimension": {"type": "VIDEO"}, "strings": {"values": ["L1", "S1", "S2"]}}],
+            "metricColumns": [
+                {"metric": {"type": "VIDEO_THUMBNAIL_IMPRESSIONS"}, "counts": {"values": [808, 100, 0]}},
+                {"metric": {"type": "VIDEO_THUMBNAIL_IMPRESSIONS_VTR"}, "percentages": {"values": [1.11, 0.5, 0]}},
+                {"metric": {"type": "SHORTS_FEED_IMPRESSIONS_VTR"}, "percentages": {"values": [0, 40.73, 0]}, "undefinedValueIndices": [0, 2]},
+            ],
+        }
+        rows = reach.join_rows_from_table(table, {"L1": "long", "S1": "short", "S2": "short"})
+        self.assertEqual(rows, {
+            "L1": {"format": "long", "impressions": 808, "impressionsCtr": 1.11},
+            "S1": {"format": "short", "stayedToWatch": 40.73},
+        })
+
 
 class Files(unittest.TestCase):
     def test_archive_is_immutable_and_only_on_the_first(self):

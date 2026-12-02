@@ -134,6 +134,11 @@ def went_live(slug: str, now: dt.datetime, days: float = 4) -> list[dict]:
         public = v.get("privacy") == "public"
         when = v.get("publishedAt") if public else v.get("publishAt")
         entry = reg.get(vid) or {}
+        if not public and (entry.get("publishedAt") or entry.get("publishAt")):
+            # The register is written on every reschedule and at go-live, so for a video still private in the
+            # snapshot it is the fresher record. 1 Dec 2026: St Nazaire was moved a day earlier after the 06:40
+            # snapshot, which still said 2 Dec, and its 6 h check was never queued.
+            when = entry.get("publishedAt") or entry.get("publishAt")
         pulled = entry.get("unscheduledAt")
         if not public and (any(entry.get(k) for k in GONE) or (pulled and studio.parse(pulled) > snap[0])):
             continue   # taken off the schedule since the snapshot

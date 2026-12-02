@@ -253,8 +253,14 @@ def _receipt_title(root: Path, package_dir: str) -> str:
 
 
 def uploads_index(root: Path | None = None) -> dict:
-    """Map film key / short id → upload meta from UPLOADS.json (+ receipt privacy)."""
-    root = root or ROOT
+    """Map film key / short id → upload meta from each channel's UPLOADS.json (+ receipt privacy)."""
+    if root is None:
+        combined = {}
+        for slug in channels.slugs():
+            base = channels.checkout(slug)
+            if base is not None:
+                combined.update(uploads_index(base))
+        return combined
     path = root / "00_Brand" / "Channel-Setup" / "social" / "UPLOADS.json"
     try:
         vids = json.loads(path.read_text()).get("videos", {})
@@ -759,24 +765,47 @@ def _release_dates(root: Path) -> dict:
     return out
 
 
+def _register_label(path: Path, root: Path) -> str:
+    """The channel label of an upload register: social/<slug>/ names it; else the checkout it sits in."""
+    parent = path.parent.name
+    if parent in channels.slugs():
+        return channels.label(parent).upper()
+    try:
+        return channels.label(channels.of_path(path.parents[3] if len(path.parents) > 3 else root)).upper()
+    except (KeyError, ValueError, IndexError):
+        return ""
+
+
 def upload_files(root: Path | None = None) -> dict:
-    """{"file": {basename: row}, "id": {videoId: row}} for every live upload (not retired, not swapped out)."""
+    """{"file": {basename: row}, "id": {videoId: row}, "short": {"<CH>:<short_id>": row}} for every live upload (not
+    retired, not swapped out). A row unscheduled on YouTube (publishAt recorded as null, or unscheduledAt set) carries
+    `unscheduled` and no publishAt: that null is a read-back, never filled from a release file (J4202)."""
     root = root or ROOT
     dates = _release_dates(root)
-    out: dict = {"file": {}, "id": {}}
+    out: dict = {"file": {}, "id": {}, "short": {}}
     for path in _register_paths(root):
         try:
             vids = json.loads(path.read_text()).get("videos", {})
         except (OSError, ValueError, AttributeError):
             continue
+        label = None
         for vid, meta in vids.items():
             if not isinstance(meta, dict) or meta.get("retired") or meta.get("supersededBy") or vid in out["id"]:
                 continue
-            row = {"videoId": vid, "kind": meta.get("kind") or "long", "publishAt": meta.get("publishAt") or dates.get(vid) or "",
-                   "privacyStatus": meta.get("privacyStatus") or meta.get("privacy") or ""}
+            unscheduled = bool(meta.get("unscheduledAt")) or ("publishAt" in meta and meta.get("publishAt") is None)
+            privacy = meta.get("privacyStatus") or meta.get("privacy") or ""
+            row = {"videoId": vid, "kind": meta.get("kind") or "long",
+                   "publishAt": "" if unscheduled else (meta.get("publishAt") or dates.get(vid) or ""),
+                   "privacyStatus": privacy}
+            if unscheduled and privacy != "public":
+                row["unscheduled"] = True
             out["id"][vid] = row
             if meta.get("file"):
                 out["file"].setdefault(Path(str(meta["file"])).name, row)
+            if meta.get("short_id"):
+                label = _register_label(path, root) if label is None else label
+                if label:
+                    out["short"].setdefault(f"{label}:{meta['short_id']}", row)
     return out
 
 
@@ -800,6 +829,41 @@ def matched_upload(e: dict, files: dict | None, result: str = "") -> dict | None
     if row and (row.get("privacyStatus") == "public" or row.get("publishAt")):
         return row
     return None
+
+
+def registered_upload(e: dict, files: dict | None, result: str = "") -> dict | None:
+    """The registered upload of this OK'd cut, scheduled or not: by the cut's file name, by its card's short id
+    (WW2:004-S1), or by the one video id of the right kind the delivering job's result names. The register is the
+    truth about the slot; the OK's planned `airs` and the job's old read-back text are not (J4202: FOH Short 004-S1
+    sat on the Schedule for its 30 Nov slot after it was unscheduled to Private on 29 Nov)."""
+    files = files or {}
+    by_file = files.get("file") or {}
+    row = by_file.get(_cut_name(e.get("file") or ""))
+    if row is None and e.get("type") == "short":
+        shorts = files.get("short") or {}
+        ch = str(e.get("channel") or "").upper()
+        card = str(e.get("card") or "")
+        row = shorts.get(card) or (shorts.get(f"{ch}:{e['number']}") if ch and e.get("number") else None)
+    if row is None and result:
+        ids = {x for x in re.findall(r"(?<![A-Za-z0-9_-])[A-Za-z0-9_-]{11}(?![A-Za-z0-9_-])", result)}
+        rows = [(files.get("id") or {}).get(x) for x in ids]
+        rows = [r for r in rows if r and r.get("kind") == (e.get("type") or r.get("kind"))]
+        row = rows[0] if len(rows) == 1 else None
+    return row
+
+
+def settle_unscheduled(videos: list[dict], card: dict, row: dict) -> None:
+    """An OK'd cut that is on YouTube but unscheduled (Private, no publishAt): it is off the Schedule. The job-keyed OK
+    card is dropped when the video has a card of its own; otherwise it shows Private, not scheduled."""
+    vid = row["videoId"]
+    if str(card.get("key") or "").split(":")[1:2] in (["ASK"], ["OK"]) and \
+            any(v is not card and (v.get("youtube") or {}).get("videoId") == vid for v in videos):
+        videos.remove(card)
+        return
+    card.update(lane="done", readyFor="", waitingOn="YouTube", flags=[], okNote="", collapsed=False,
+                youtube=youtube_state(None, row), air="", airText="", line="Private on YouTube, not scheduled.")
+    card.pop("ask", None)
+    card.pop("approved", None)
 
 
 def settle_uploaded(videos: list[dict], card: dict, row: dict, now: datetime) -> None:
@@ -1046,6 +1110,17 @@ def add_approved(videos: list[dict], entries: list[dict], jobs_by_id: dict, now:
         if card is not None and card.get("lane") == "ready" and card.get("readyFor") == "Ben" and \
                 (card.get("ask") or {}).get("version") not in ("", None, e.get("version")):
             continue  # a newer cut of the same video asks Ben again: that ask wins
+        reg = registered_upload(e, files, e.get("result") or "") if e.get("jobStatus") == "done" else None
+        if reg and reg.get("unscheduled"):
+            # The register says unscheduled: neither the OK's planned slot nor the job's old read-back puts it back.
+            if card is None:
+                card = approved_card(e)
+                videos.append(card)
+                by_key[card["key"]] = card
+            settle_unscheduled(videos, card, reg)
+            if card not in videos:
+                by_key.pop(card["key"], None)
+            continue
         row = matched_upload(e, files, e.get("result") or "") if e.get("jobStatus") == "done" else None
         if row and (not read_back(e, card) or not ((card or {}).get("youtube") or {}).get("publishAt")):
             if card is None:

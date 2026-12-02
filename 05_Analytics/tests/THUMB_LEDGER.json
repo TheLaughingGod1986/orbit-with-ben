@@ -30,7 +30,7 @@
     },
     {
       "id": "T002",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-10",
       "channel": "owb",
       "film": "002",
@@ -61,8 +61,18 @@
         "title": "Fall Into a Black Hole and Your Friends See You Freeze (Forever)",
         "text": "TIME STOPS"
       },
-      "result": null,
-      "readBack": "2026-11-12",
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-10T02:01:12Z",
+        "finished_at_utc": "2026-11-24T02:02:04Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-10T02:01:12Z to 2026-11-24T02:02:04Z); Option A kept live; finished report preserved untouched."
+      },
+      "readBack": "2026-11-28",
       "note": "Armed 10 Nov 2026 at ~01:57Z (J2449, J2447 text + J2448 images): 3-arm Title and thumbnail Test & Compare in YouTube Studio on 3xrxdmaOwJI (Public, privacy/schedule/description unchanged). Slot 1 (current): 'What Happens If You Fall Into a Black Hole?' + live NO WAY OUT thumbnail; Slot 2 (Package A): 'We Photographed a Black Hole's Shadow (Not the Hole Itself)' + 002_blackhole_package_A_real-photo_3xrxdmaOwJI.jpg (REAL PHOTO, eso1907a M87*, sha256 86ba41ae59e4d278); Slot 3 (Package B): 'Fall Into a Black Hole and Your Friends See You Freeze (Forever)' + 002_blackhole_package_B_time-stops_3xrxdmaOwJI.jpg (TIME STOPS, eso2208a Sgr A*, sha256 187b34d56fe0a71e). Studio read-back at 2026-11-10T03:37Z: Title and thumbnail A/B test report shows Test running… with all 3 arms, Estimated time remaining: 13 days 22 hours… | J2449 12 Nov about 00:10Z: three title-and-thumbnail arms still Test running, 12 days 1 hour left; left untouched. Screenshot /Users/benjaminoats/_desk/jobs/J2449/blackhole-running.png."
     },
     {
@@ -111,21 +121,13 @@
         "file": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/08_Thumbnail/j0143_v02/024_panel_b_7_years_gone.jpg"
       },
       "result": {
-        "read": "2026-11-27",
-        "readAt": "2026-11-27T19:36:52Z",
         "winner": "draw",
-        "studioVerdict": "Not enough impressions to declare a winner",
-        "visible_to_all": "a",
         "wt_a": null,
         "wt_b": null,
-        "ran_from": "2026-11-01 18:00",
-        "ran_to": "2026-11-15 18:39",
-        "screenshot": "/Users/benjaminoats/_desk/jobs/J3309/04_t004_report_modal_20261127T193652Z.png",
-        "note": "J3309 Studio CDP 9224 fresh read-back (27 Nov 2026 19:36:52Z) prior to successor T042: Test finished. Ran from 1 November 2026 at 18:00 to 15 November 2026 at 18:39. Studio verdict: 'Not enough impressions to declare a winner'; both watch-time shares shown as em dashes; Option A ('YOU: 1 YEAR / EARTH: 7 YEARS') 'Now visible to all viewers'. Preserved in jobs/reviews/J3309/rVqgtkBV3jc_T004_preserved_report.txt before New test/Continue under Chief J3382 authorization."
+        "note": "J4021 Studio CDP readback 2026-11-28: prior experimentId=1 completed and superseded by active experimentId=2 (T042, started 2026-11-27T19:45:29Z); live A retained prior to T042."
       },
-      "readBack": "2026-11-27",
-      "note": "Armed 22 Oct by J0206, thumbnail only. A is the live answer cover (YOU: 1 YEAR / EARTH: 7 YEARS). B is 7 YEARS GONE. Title unchanged. Scheduled; Studio shows Ineligible until it airs. | J2680 check 12 Nov 2026 08:01Z–08:03Z (Orbit Studio CDP 9223 on the MacBook, Public since 1 Nov 18:00Z): Video details > Thumbnail shows 'Running…' (split preview A 'YOU: 1 YEAR / EARTH: 7 YEARS' vs B '7 YEARS GONE'); Analytics > Reach A/B test card shows 'Watch time share • Running' with both arms active. Since published Reach (1 Nov 18:00–12 Nov 08:02): 41 key-metric thumbnail impressions (40 funnel impressions), 0.0% CTR, 0 views, 0 engaged views. Expected 14-day test completion ~2026-11-15T18:00Z. Read-only: no new test queued or set. | J3309 read-back 27 Nov 2026: finished inconclusive draw (2026-11-01 18:00 to 2026-11-15 18:39; A visible to all; report preserved before successor T042).",
-      "ended": "2026-11-15"
+      "readBack": "2026-11-28",
+      "note": "Armed 22 Oct by J0206, thumbnail only. A is the live answer cover (YOU: 1 YEAR / EARTH: 7 YEARS). B is 7 YEARS GONE. Title unchanged. Scheduled; Studio shows Ineligible until it airs. | J2680 check 12 Nov 2026 08:01Z–08:03Z (Orbit Studio CDP 9223 on the MacBook, Public since 1 Nov 18:00Z): Video details > Thumbnail shows 'Running…' (split preview A 'YOU: 1 YEAR / EARTH: 7 YEARS' vs B '7 YEARS GONE'); Analytics > Reach A/B test card shows 'Watch time share • Running' with both arms active. Since published Reach (1 Nov 18:00–12 Nov 08:02): 41 key-metric thumbnail impressions (40 funnel impressions), 0.0% CTR, 0 views, 0 engaged views. Expected 14-day test completion ~2026-11-15T18:00Z. Read-only: no new test queued or set."
     },
     {
       "id": "T005",
@@ -536,7 +538,7 @@
     },
     {
       "id": "T019",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-01",
       "channel": "owb",
       "video": "h8HGfyShEHI",
@@ -550,8 +552,18 @@
         "maker": "codex",
         "file": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnail/tc_B_j0963/sun_tc_B_v02_10pct-brighter_h8HGfyShEHI.jpg"
       },
-      "result": null,
-      "readBack": "2026-11-15",
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-01T18:50:38Z",
+        "finished_at_utc": "2026-11-15T19:04:11Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-01T18:50:38Z to 2026-11-15T19:04:11Z); Option A kept live; finished report preserved untouched."
+      },
+      "readBack": "2026-11-28",
       "note": "Armed 1 Nov 2026 (J0969 / J0963 Chief PASS c54/c57). Thumbnail only. A house live winner BURNING HARDER (sun_thumb_A_burning-harder.png). B codex J0963 v02 10% BRIGHTER (1280x720, sha256 e7247c5232a3ec78). Prior 18 Oct–1 Nov thumbnail-only A/B/C test (T012) finished inconclusive (no winner, A visible to all; Reach 18 Oct–1 Nov: 118 impressions, 4.2% CTR, 9 views, 5 engaged views). Studio read-back after reload: Thumbnail Running…, Estimated time remaining: 13 days 23 hours…, Title Is the Sun Getting Brighter? and Public unchanged."
     },
     {
@@ -763,14 +775,24 @@
     },
     {
       "id": "T025",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-12",
       "channel": "owb",
       "film": "007",
       "video": "Yk1tLh23rko",
       "title": "What Happens If You Get Near a Neutron Star or Pulsar?",
       "job": "J2702",
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-12T12:41:28Z",
+        "finished_at_utc": "2026-11-26T13:00:28Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T12:41:28Z to 2026-11-26T13:00:28Z); Option A kept live; finished report preserved untouched."
+      },
       "note": "J2702: current live A versus exact J2701-approved B_v02, thumbnail only. Saved and reloaded: Test running, estimated 13 days 23 hours. Title unchanged. Rollback A retained. Read back 2026-11-26; do not replace the test.",
       "a": {
         "maker": "house",
@@ -816,7 +838,8 @@
           }
         }
       ],
-      "read_back": "2026-11-26"
+      "read_back": "2026-11-26",
+      "readBack": "2026-11-28"
     },
     {
       "id": "T026",
@@ -996,7 +1019,7 @@
     },
     {
       "id": "T030",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-12",
       "channel": "owb",
       "video": "-jmMROGoZCM",
@@ -1013,10 +1036,20 @@
         "title": "Jupiter Has No Surface (A Probe Fell 58 Minutes and Never Hit One)",
         "sha256": "85768b75e995878eeaf30cef6bd82ec66d50509ec965a07a30ae7c4662fedff1"
       },
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 4,
+        "started_at_utc": "2026-11-12T00:08:06Z",
+        "finished_at_utc": "2026-11-26T00:54:52Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:08:06Z to 2026-11-26T00:54:52Z); Option A kept live; finished report preserved untouched."
+      },
       "film": "020",
       "startedAt": "2026-11-12T00:08:00Z",
-      "readBack": "2026-11-12",
+      "readBack": "2026-11-28",
       "readAt": "2026-11-12T00:09:00Z",
       "type": "title_and_thumbnail",
       "c": {
@@ -1029,7 +1062,7 @@
     },
     {
       "id": "T031",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-13",
       "channel": "owb",
       "video": "ojk-dfOpAmw",
@@ -1051,9 +1084,19 @@
         "title": "Milky Way Andromeda Collision (What Happens to Our Sun?)",
         "text": "STARS RARELY HIT"
       },
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-13T03:27:58Z",
+        "finished_at_utc": "2026-11-27T04:26:25Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-13T03:27:58Z to 2026-11-27T04:26:25Z); Option A kept live; finished report preserved untouched."
+      },
       "startedAt": "2026-11-13T03:27:41Z",
-      "readBack": "2026-11-13",
+      "readBack": "2026-11-28",
       "readAt": "2026-11-13T03:30:25Z",
       "note": "J2449 after J2737 exact-file PASS. Fresh Studio read 2026-11-13T03:23:54Z of finished T017 (thumbnail only, not enough impressions, 28 Oct 21:33 to 11 Nov 22:32) saved before Continue. New two-arm title-and-thumbnail test set and saved 03:27Z. Studio read-back 03:30:25Z: Title and thumbnail, Test running, exactly two arms, about 13 days 23 hours left. Arm 1 unchanged baseline title and THIS IS ANDROMEDA. Arm 2 approved title and STARS RARELY HIT. Third slot left empty. Description, privacy, schedule and video unchanged. Black Hole T002 and Jupiter T030 not opened. Screenshot: /Users/benjaminoats/_desk/jobs/J2449/j2449-running-20261113T033025Z.png."
     },
@@ -1117,7 +1160,7 @@
     },
     {
       "id": "T034",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-12",
       "channel": "owb",
       "film": "023",
@@ -1135,12 +1178,23 @@
         "sha256": "c1c80951ab2c84826c7d103284aa006384a79f372223d8b03386ad2b4848477b",
         "text": "465°C"
       },
-      "result": null,
-      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J1198 after J2488 KEEP and T011 draw): Thumbnail-only Test & Compare running on VBaYRPp85Sw (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T032 to T034 after main added T032/T033.)"
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-12T00:46:46Z",
+        "finished_at_utc": "2026-11-26T01:46:42Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:46:46Z to 2026-11-26T01:46:42Z); Option A kept live; finished report preserved untouched."
+      },
+      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J1198 after J2488 KEEP and T011 draw): Thumbnail-only Test & Compare running on VBaYRPp85Sw (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T032 to T034 after main added T032/T033.)",
+      "readBack": "2026-11-28"
     },
     {
       "id": "T035",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-12",
       "channel": "owb",
       "film": "021",
@@ -1157,12 +1211,23 @@
         "file": "Ben Saturn mockup (J0244/J0275)",
         "text": "RINGS VANISHING?"
       },
-      "result": null,
-      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J0275 after T013 draw): Thumbnail-only Test & Compare running on 55AEQwvs36g (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T033 to T035 after main added T032/T033.)"
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 3,
+        "started_at_utc": "2026-11-12T00:37:25Z",
+        "finished_at_utc": "2026-11-26T01:10:36Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z); Option A kept live; finished report preserved untouched."
+      },
+      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J0275 after T013 draw): Thumbnail-only Test & Compare running on 55AEQwvs36g (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T033 to T035 after main added T032/T033.)",
+      "readBack": "2026-11-28"
     },
     {
       "id": "T036",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-10",
       "channel": "owb",
       "film": "025",
@@ -1177,8 +1242,19 @@
         "maker": "house",
         "file": "3-arm Title & Thumbnail test (J2459, Ben 9 Nov one-video exception)"
       },
-      "result": null,
-      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed by J2459 under AGENTS.md one-video exception): 3-arm Title and thumbnail Test & Compare running on Js6EQJ8qDi8 (11 views since test start; Estimated time remaining: 9 days 7 hours at 16:30Z). Slot 1: 'Could a Robot Survive on Mars? (One Lasted 14 Years)'; Slot 2: 'NASA Built This Robot to Last 90 Days on Mars. It Lasted 14 Years.'; Slot 3: 'The Mars Robot Meant to Die in 90 Days (It Lasted 14 Years)'. Preserved untouched. (Reconciled from J2834 draft T034 to T036 after main added T032/T033.)"
+      "result": {
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 2,
+        "started_at_utc": "2026-11-09T23:43:29Z",
+        "finished_at_utc": "2026-11-24T00:33:29Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-09T23:43:29Z to 2026-11-24T00:33:29Z); Option A kept live; finished report preserved untouched."
+      },
+      "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed by J2459 under AGENTS.md one-video exception): 3-arm Title and thumbnail Test & Compare running on Js6EQJ8qDi8 (11 views since test start; Estimated time remaining: 9 days 7 hours at 16:30Z). Slot 1: 'Could a Robot Survive on Mars? (One Lasted 14 Years)'; Slot 2: 'NASA Built This Robot to Last 90 Days on Mars. It Lasted 14 Years.'; Slot 3: 'The Mars Robot Meant to Die in 90 Days (It Lasted 14 Years)'. Preserved untouched. (Reconciled from J2834 draft T034 to T036 after main added T032/T033.)",
+      "readBack": "2026-11-28"
     },
     {
       "id": "T037",
@@ -1482,14 +1558,14 @@
     },
     {
       "id": "T041",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-27",
       "channel": "owb",
       "film": "006",
       "video": "NbW5G1BpPY0",
       "title": "Could Life Exist Under The Ice Of Europa?",
       "title_b": "Why Europa's Hidden Ocean Could Hold Alien Life",
-      "job": "J3381",
+      "job": "J3308",
       "a": {
         "maker": "house",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/006_Could-Life-Exist-Under-The-Ice-Of-Europa/08_Thumbnails/repackage_2026-11/J3302_v01/NbW5G1BpPY0_live_A.jpg",
@@ -1503,7 +1579,7 @@
         "text": "2× EARTH'S WATER"
       },
       "result": null,
-      "note": "J3382 exact v03 PASS and conditional one-test successor permission. Still proposed, not running. J3307 publication/completion remains required. Round 2 titles parked.",
+      "note": "Armed 27 Nov 2026 at 18:15:26Z (J3308, after J3307 done and J3382 exact-file PASS + one-test successor authorization over finished inconclusive T006). Thumbnail-only A vs B on NbW5G1BpPY0 (Orbit With Ben UC_esArsDKd3GJvOkeO0DUog; accessed via reused Studio tab on CDP 9224 after 26 Nov port swap, as 9223 holds FOH). Prior finished T006 report (15 Oct 10:49 to 29 Oct 10:07, inconclusive, A visible to all) verified and preserved before New test/Continue. Slot 1: unchanged live A (A HIDDEN OCEAN, sha256 3f035015...dad698); Slot 2: exact approved codex v03 B (2× EARTH'S WATER, sha256 aaaaef79...be91f); Slot 3 empty. Saved, reloaded and verified at 2026-11-27T18:15:39Z: 'Thumbnail only / A/B test report / Test running… Estimated time remaining: 13 days 23 hours…'. Title ('Could Life Exist Under The Ice Of Europa?'), description, Public visibility and audience unchanged. Round 2 titles remain parked. Evidence: jobs/reviews/J3308/REPORT.md. Read back 2026-12-11; do not replace the running test.",
       "history": [
         {
           "recorded": "2026-11-22",
@@ -1589,6 +1665,16 @@
         "prior_test": "T006",
         "evidence": "jobs/reviews/J3382/REVIEW.md",
         "conditions": "J3307 completed; fresh matching finished report and no running test; unchanged live A and title"
+      },
+      "readBack": "2026-12-11",
+      "studio_arm": {
+        "armed_utc": "2026-11-27T18:15:26Z",
+        "verified_utc": "2026-11-27T18:15:39Z",
+        "channel_id": "UC_esArsDKd3GJvOkeO0DUog",
+        "test_type": "thumbnail_only",
+        "prior_report_preserved": "jobs/reviews/J3308/NbW5G1BpPY0_T006_preserved_report.txt",
+        "armed_report": "jobs/reviews/J3308/NbW5G1BpPY0_T041_armed_report.txt",
+        "evidence": "jobs/reviews/J3308/REPORT.md"
       }
     },
     {
@@ -1714,8 +1800,8 @@
     },
     {
       "id": "T043",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-27",
       "channel": "owb",
       "film": "005",
       "video": "REXYxuLOBoI",
@@ -1735,7 +1821,7 @@
         "text": "OUTLIVES OUR SUN"
       },
       "result": null,
-      "note": "J3382 exact v03 PASS and conditional one-test successor permission. Still proposed, not running. J3307 publication/completion remains required. Round 2 titles parked.",
+      "note": "J3382 exact v03 PASS and conditional one-test successor permission. Still proposed, not running. J3307 publication/completion remains required. Round 2 titles parked. | J4021 Studio CDP readback 2026-11-28: confirmed STARTED (experimentId=2, started 2026-11-27T19:28:22Z).",
       "history": [
         {
           "recorded": "2026-11-22",
@@ -1821,19 +1907,20 @@
         "prior_test": "T016",
         "evidence": "jobs/reviews/J3382/REVIEW.md",
         "conditions": "J3307 completed; fresh matching finished report and no running test; unchanged live A and title"
-      }
+      },
+      "readBack": "2026-11-28"
     },
     {
       "id": "T044",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-28",
       "channel": "owb",
       "film": "034",
-      "video": null,
+      "video": "jaAIgi5WuSM",
       "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
-      "job": "J3114",
+      "job": "J3119",
       "result": null,
-      "note": "J3115 exact-file PASS on three J3105_v02 concepts. Fixed search-first title; thumbnail-only test. Ben long v02 OK recorded in J3119 approved_from. J3119 arms only when no test is set; remains proposed and unstarted.",
+      "note": "Armed 28 Nov 2026 (J3119, after Ben long v02 UAT OK 18 Nov 22:16Z in J2868 and Chief J3115 exact-file PASS): 3-way thumbnail-only Test & Compare in YouTube Studio on jaAIgi5WuSM (Private scheduled for 2026-12-13T18:00:00Z) with fixed 58-char search-first title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'. Slot 1 (A): 034_pluto_A_j3105_v02.jpg (NITROGEN GLACIER, sha256 8f567360); Slot 2 (B): 034_pluto_B_j3105_v02.jpg (ICE MOUNTAINS, sha256 3b17f4c7); Slot 3 (C): 034_pluto_C_j3105_v02.jpg (FLOWING ICE, sha256 c23a7420). No prior test existed. Reloaded Studio edit page verified 3-way split preview with Ineligible status (scheduled Private until air), fixed title, and Scheduled visibility unchanged.",
       "a": {
         "maker": "codex",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/08_Thumbnail/J3105_v02/034_pluto_A_j3105_v02.jpg",
@@ -1851,17 +1938,22 @@
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/08_Thumbnail/J3105_v02/034_pluto_C_j3105_v02.jpg",
         "sha256": "c23a742058756337b7ee56e3e2aafe526763e5cccc3369f439cefd2f6a501aa3",
         "text": "FLOWING ICE"
-      }
+      },
+      "test_type": "thumbnail_only",
+      "readBack": "2026-11-28"
     },
     {
       "id": "T045",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-12-01",
       "channel": "owb",
       "film": "064",
-      "video": null,
+      "video": "7WOH8YGkPgU",
       "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
-      "job": "J3817",
+      "job": "J4359",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "readBack": "2026-12-01",
       "tags": [
         "rule14",
         "rule18",
@@ -1869,7 +1961,7 @@
         "rule26"
       ],
       "result": null,
-      "note": "Proposed 3-way thumbnail-only Test & Compare for OWB:064 (pre-assembly; planned air Wed 16 Dec 2026 18:00 London, Ben UAT deadline Fri 11 Dec). Logged by J3719 packaging panel DECISION.md (2-of-2 consensus from codex.md J3716 + gemini.md J3717; cursor.md J3718 missing/cancelled after 24 h cutoff). Rebuilt as J3719_v02 under J3817 by gemini (fallback lane 2 on --kind thumb, £0 Pillow/verified NASA plates): replaced simulated PIA00271 with Mariner 10 PIA23791 right globe, replaced Neptune with Voyager 2 Uranus PIA18182 on B (sat 161.5), replaced 3-panel triptych on C with single uncropped Cassini Saturn PIA11141 + NASA/NOAA Suomi NPP Blue Marble 2012 Earth scale inset & pointer. All three PASS thumb_preview.py --score (sat 172.3 / 161.5 / 180.6; near-black 18.1% / 19.5% / 18.1%). Awaits J3818 exact-file QA and Chief PASS; not armed until after Ben UAT and upload. J3835 preserves exact pixels/hashes and corrects attribution; independent J3818 re-review required after J3829 FIX.",
+      "note": "Armed 1 Dec 2026 (J4359, after Ben UAT OK 2026-12-01T22:38:44Z via J3023, Chief packaging PASS J3883, independent cut PASS J4299, and J4354 Private upload): 3-way thumbnail-only Test & Compare in YouTube Studio CDP 9223 on 7WOH8YGkPgU (Private scheduled Wed 16 Dec 2026 18:00 London / 18:00Z) with fixed 57-char title 'Every Planet Explained in 12 Minutes (Mercury to Neptune)'. Slot 1 (A): 064_thumb_A_extreme_worlds_v02.jpg (8 EXTREME WORLDS, sha256 bc1b60db); Slot 2 (B): 064_thumb_B_venus_uranus_v02.jpg (464°C / -224°C, sha256 29ea71da); Slot 3 (C): 064_thumb_C_real_nasa_saturn_v02.jpg (REAL NASA PHOTOS, sha256 4ec5544c). No prior test existed. Reloaded Studio edit page verified 3-way split preview (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, CREATOR_EXPERIMENT_STATE_INITIALIZED / Ineligible until scheduled air), fixed title, description (3914 chars), 18 tags, and Scheduled Private visibility unchanged. Evidence: jobs/readbacks/J4359.json. (Built as J3719_v02 under J3817/J3835 by gemini on --kind thumb fallback.)",
       "a": {
         "maker": "gemini",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_A_extreme_worlds_v02.jpg",
@@ -1932,6 +2024,219 @@
         "note": "Studio: Not enough impressions to declare a winner. Both watch-time shares displayed as em dashes; no experiment CTR or impressions shown. A remains visible to all viewers. Finished report preserved. Exact 28-day reach (70 impressions / 4.3% CTR) is separate and cannot establish a test winner. Drafted as T044 in J3372 PR #1197 on 22 Nov and T045 in the 25 Nov PR #1170 revision; numbered T046 here because main assigned T044 to OWB 034 Pluto on 25 Nov (J3530) and T045 to OWB 064 on 26 Nov (PR #1357).",
         "evidence": "05_Analytics/weekly_thumb_audit/HOS/2026-11-22_evidence/J3372_studio_readback.json"
       }
+    },
+    {
+      "id": "T047",
+      "status": "proposed",
+      "started": null,
+      "channel": "owb",
+      "film": "023",
+      "video": "VBaYRPp85Sw",
+      "title": "What Happened to Venus?",
+      "title_b": "Why Is Venus So Hot? (Earth's Twin Explained)",
+      "job": "J4082",
+      "a": {
+        "maker": "house",
+        "file": "live thumbnail",
+        "text": "MELTS LEAD"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v02/VBaYRPp85Sw_B_v02.jpg",
+        "sha256": "3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14",
+        "text": "VENUS LOST WATER"
+      },
+      "result": null,
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/08_Thumbnails/repackage_2026-11/J4021_v01/VBaYRPp85Sw_B_v01.jpg",
+            "sha256": "2358ba3a72f9b3b58f8ecdef94d6cf280a5b9b66f880bb85051584a0a17db15d",
+            "text": "VENUS LOST WATER"
+          },
+          "previous_title_b": "How Did Venus Lose All Its Water? (Earth's Scorched Twin)"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T034",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
+    },
+    {
+      "id": "T048",
+      "status": "proposed",
+      "started": null,
+      "channel": "owb",
+      "film": "021",
+      "video": "55AEQwvs36g",
+      "title": "How Long Do Saturn's Rings Have Left?",
+      "title_b": "How Long Until Saturn Has No Rings?",
+      "job": "J4083",
+      "a": {
+        "maker": "house",
+        "file": "live thumbnail",
+        "text": "HOW LONG?"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v02/55AEQwvs36g_B_v02.jpg",
+        "sha256": "95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d",
+        "text": "RING RAIN"
+      },
+      "result": null,
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/08_Thumbnails/repackage_2026-11/J4021_v01/55AEQwvs36g_B_v01.jpg",
+            "sha256": "fd48eb2dcec547e03d1af44f6855db229e9817f827470dff8c25e520233182cd",
+            "text": "SATURN'S RING RAIN"
+          },
+          "previous_title_b": "Why Are Saturn's Rings Raining Into the Planet?"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T035",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
+    },
+    {
+      "id": "T049",
+      "status": "proposed",
+      "started": null,
+      "channel": "owb",
+      "film": "022",
+      "video": "h8HGfyShEHI",
+      "title": "Is the Sun Getting Brighter?",
+      "title_b": "Why the Sun Gets Brighter as It Runs Out of Fuel",
+      "job": "J4084",
+      "a": {
+        "maker": "house",
+        "file": "live thumbnail",
+        "text": "BURNING HARDER"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v02/h8HGfyShEHI_B_v02.jpg",
+        "sha256": "93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b",
+        "text": "LESS FUEL, HOTTER"
+      },
+      "result": null,
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "history": [
+        {
+          "recorded": "2026-11-29",
+          "by": "codex",
+          "job": "J4028",
+          "event": "v01 rejected by panel J4027; v02 reviewed and approved",
+          "previous_b": {
+            "maker": "gemini",
+            "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/022_Is-the-Sun-Getting-Brighter/08_Thumbnails/repackage_2026-11/J4021_v01/h8HGfyShEHI_B_v01.jpg",
+            "sha256": "44239fac1c0a238c98c88259f811aa72b2cc00fc3fa7a45ddbf9022f78e72aa6",
+            "text": "SUN RUNS LOW"
+          },
+          "previous_title_b": "Why the Sun Gets Brighter as It Runs Out of Fuel"
+        }
+      ],
+      "approval": {
+        "by": "codex",
+        "role": "elected acting Chief",
+        "job": "J4028",
+        "date": "2026-11-29",
+        "file_sha256": "93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b",
+        "evidence": "jobs/reviews/J4028/REVIEW.md"
+      },
+      "successor_authorization": {
+        "by": "codex",
+        "job": "J4028",
+        "prior_test": "T019",
+        "evidence": "jobs/reviews/J4028/REVIEW.md",
+        "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
+      }
+    },
+    {
+      "id": "T050",
+      "status": "done",
+      "started": "2026-11-23",
+      "channel": "ww2",
+      "video": "ek9F61FVYqY",
+      "title": "Mulberry Harbours: D-Day's Floating Ports",
+      "job": "J3411",
+      "a": {
+        "maker": "house",
+        "file": "10_Thumbnail/ww2_001_thumb_B_floating_port_v02.jpg",
+        "text": "FLOATING PORT",
+        "sha256": "3efc315f1a49b8076b8e3fdfb6665451b16e89826138c78cf337553e92a4762e"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_001_thumb_D_towed_by_tugs_v04.jpg",
+        "text": "TOWED BY TUGS",
+        "sha256": "f6ddddb2f5e415cdfcb1a275b4ad686c58df02d583175aff06ee8639b995407d",
+        "arm": 3
+      },
+      "result": {
+        "impressions": 1986,
+        "winner": "draw",
+        "read": "2026-11-30",
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "views_during_test": 33,
+        "experiment_id": 1,
+        "started_at_utc": "2026-11-23T09:12:00.381280Z",
+        "finished_at_utc": "2026-11-30T10:11:05.066051Z",
+        "state": "CREATOR_EXPERIMENT_STATE_FINISHED",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_STOPPED_BY_USER",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_3",
+        "studio_verdict": "Stopped by user after >7 days with no watch-time shares (em-dash on all 3 arms, 33 views since test start, 6d 23h remaining)",
+        "evidence": "ww2-channel/05_Analytics/packaging/ek9F61FVYqY_2026-11-30_J4199.md",
+        "note": "J4199 (30 Nov 2026, Ben OK / FOH RULES PR #229 / AGENTS.md PR #1491 standing exception): 3-arm Thumbnail-only test (Arm 1 B v02 FLOATING PORT, Arm 2 C no-text close-crop, Arm 3 D TOWED BY TUGS close-crop; started 23 Nov 09:12Z in J3411) ended manually at 2026-11-30T10:11:05Z after >7 days with no watch-time shares (0.8% CTR on 1,986 7d impressions in J4179, daily impr 920->6). Arm 3 (D: TOWED BY TUGS, IWM A 25799 close-crop) set as live single thumbnail and verified via full Studio reload and public CDN maxresdefault.jpg; title, description, privacy, and end screen untouched."
+      },
+      "film": "001",
+      "mode": "thumbnail_only",
+      "c": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_001_thumb_C_phoenix_tow_v04.jpg",
+        "sha256": "a99c6102cdbc1a0dd29e7fce55acc83adeba7fff1813e6cbe3246db6cb68622f",
+        "text": "",
+        "arm": 2
+      },
+      "note": "FOH Pilot 1 Mulberry (ek9F61FVYqY) 3-way Thumbnail-only test (J3411 -> J4199). Ended stalled at day 7 with no watch-time shares; Arm 3 (D: TOWED BY TUGS) set live."
     }
   ]
 }

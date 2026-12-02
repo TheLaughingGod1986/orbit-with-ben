@@ -1,0 +1,58 @@
+{
+  "job_id": "J4338",
+  "date_utc": "2026-12-01",
+  "reviewer": "gemini",
+  "non_producer": true,
+  "producer_jobs": ["J4319", "J4337"],
+  "producer_agent": "claudecode",
+  "authorisation": "Claude acting Chief explicit Short PASS & merge authorisation in J4338",
+  "verdict": "KEEP / Short PASS",
+  "film": "OWB:025",
+  "target_slot": "2027-01-08 11:30 Europe/London",
+  "parent_long": {
+    "id": "Js6EQJ8qDi8",
+    "title": "Could a Robot Survive on Mars? (One Lasted 14 Years)"
+  },
+  "exact_file": {
+    "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/e1_fri08_mars_kills_robots/06_Final-Exports/025_e1_mars_kills_robots_v02.mp4",
+    "sha256": "08544a78177b11cb0577128b2a3c10bbf3485f5947fb300fa105e6fadbf0f411",
+    "bytes": 31172146,
+    "duration_s": 17.3,
+    "resolution": "1080x1920",
+    "fps": 30
+  },
+  "cover_sha256": "f89c7c8e8fdd8cec39a4196090557723eed822bf8b6a32c8ac1b0e441bc01bd1",
+  "frame0_sha256": "738be4a51614e0ad214d656ed003922af4ce924b7840af7b61145a8ced829874",
+  "stems_sha256": {
+    "vo": "3b03c48e1d6fecf38eb6102f66791eb42065131b7fcb56a39195998b3128bcac",
+    "bed": "b4b8f001350e0dfbb2828ecb2d56ed3f9f851abd816220640d01f2cfab0637cc",
+    "sfx": "a69b754ba6824809431f549f03b03143ad95e48e1eeb7c570a8d53db0a9c65ab",
+    "source_bed_mp3": "12bb9a2fc53fb4397af74ace10c2f10a3d2fb656d7058965457865980f5148e5"
+  },
+  "capabilities_demonstrated": ["audio_input", "moving_video_input"],
+  "direct_media_inspected": [
+    "025_e1_mars_kills_robots_v02.mp4 (native video/mp4 full playback)",
+    "mixed_audio.wav (native audio/wav extracted from exact v02 mp4)",
+    "loop_seam.mp4 (native video/mp4 synthesized 15.2-17.3s -> 0.0-2.5s loop probe)",
+    "full-res 1080x1920 frames at 0.00, 1.50, 1.98, 3.50, 8.40, 14.20, 15.90, 16.80, 17.10s",
+    "proof sheets: frame0_preview.jpg, cover_preview.jpg, review_10shots.jpg"
+  ],
+  "gates_rerun_rc": {
+    "gate_shorts_open": 0,
+    "gate_shorts_open_last10": 0,
+    "thumb_preview_frame0": 0,
+    "thumb_preview_cover": 0,
+    "sfx_kit_level": 0,
+    "music_gate": 0,
+    "polish_gate": 0,
+    "picture_qa": 0
+  },
+  "uat_copies_verified": [
+    "/Volumes/data/studio-live/orbit-with-ben/OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02.mp4",
+    "/Volumes/data/studio-live/orbit-with-ben/OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02_cover.jpg",
+    "iCloud/OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02.mp4",
+    "iCloud/OWB UAT/025_e1_shorts/025_e1_mars_kills_robots_v02_cover.jpg"
+  ],
+  "pr_merged": 1548,
+  "spend_gbp": 0
+}

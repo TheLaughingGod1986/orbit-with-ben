@@ -1,0 +1,82 @@
+{
+  "job": "J4335",
+  "film": "OWB:032",
+  "cut": "032_short_flying_28x_v05",
+  "reviewed_at": "2026-12-01T19:54Z",
+  "reviewer": "macbook-2",
+  "role": "non-producer QA reviewer (MacBook worker; Claude acting Chief authorised KEEP / Short PASS in J4335 if clean)",
+  "producer_separation": "claudecode built J4325 / PR #1545; macbook-2 independently re-ran all 7 unmodified gates and performed direct audio_input and moving_video_input review",
+  "method": "direct native read_file ingestion of exact NAS MP4 video+audio, 4.0s loop-seam clip (23.70-25.70s + 0.00-2.00s), 14 full-resolution 1080x1920 frames extracted from the exact MP4 (0.00, 2.75, 3.50, 6.30, 7.50, 10.00, 13.80, 15.00, 16.50, 18.00, 19.60, 22.90, 25.20, 25.66s), and freshly generated gate preview/review sheets",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/06_Final-Exports/032_short_flying_28x_v05.mp4",
+  "master_sha256": "571a43cd2b2864d9b03e1ee26c3b88296e37776c199e01c23746c08ce3507863",
+  "master_bytes": 29266295,
+  "frame0_sha256": "8038ae5d6b29b8b45493d88ff8860e9f591613d51057ac965fabc571caee8996",
+  "cover_sha256": "74f029610a414ae2798f0f11a3a41d812e07598245b206291a636d4377b0fe59",
+  "vo_sha256": "be1a0d48acba7a98cd1b1f2c046ce00ab27264791637c6d6c3ef97f60b483d18",
+  "bed_sha256": "97f4c46f96702f6f38a0d719e5e881d4f38dc27508ad7973cd847f5d585f0038",
+  "sfx_sha256": "618b1bff6d9c75a07e0d8354571374142860b0bc6001e7e6e0d467927dde135c",
+  "stream_spec": {
+    "video": "h264 1080x1920 30/1 CFR 771 frames",
+    "audio": "aac 48000 Hz stereo",
+    "duration_s": 25.7
+  },
+  "gates": {
+    "gate_shorts_open": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "dur=25.7s, audio=-16.9dB, motion=12.51, f0diff=3.07, cut1=2.77s, vo_onset=0.09s, tail_gap=1.05s, dhash=0c97aec75daadc81, visor=0.0; 2/26 at 1fps and 3/52 at 2fps soft no-edge warn at 3-4s (benign Titan haze around Cassini in S02_air, verified full-bleed); 25.70s outside 16-19s warn expected for 22-27s Keeper Short"
+    },
+    "thumb_preview_frame0": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "saturation=134.8, near_black=1%, crisp 28x EASIER / TO FLY at 168 px"
+    },
+    "thumb_preview_cover": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "saturation=165.8, near_black=2%, crisp 28x EASIER / TO FLY? at 168 px"
+    },
+    "sfx_kit_level": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "VO -16.6 LUFS, SFX -38.6 LUFS, 7 hits"
+    },
+    "music_gate": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "titan_score_bed_v01.mp3, 585.4 s, about 70.6 BPM, brief Pace: 68-78 BPM"
+    },
+    "polish_gate": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "0 of 10 rows failed, 1 to look at: S09_gauge_28x edge density 0.0419 < film p5 0.0455 (inspected full-res at 22.90s and accepted)"
+    },
+    "picture_qa": {
+      "rc": 0,
+      "status": "PASS",
+      "detail": "0 of 10 cuts fail, 1 to look at: S09_gauge_28x low detail 0.0419 < 0.0455 (inspected on picture_qa_review.jpg and accepted)"
+    }
+  },
+  "audio_verdict": "PASS",
+  "audio_notes": "All 61 spoken words from locked 032 VO s68-s71 heard clearly in Ben Orbit Narrator voice with crisp 0.09-0.11s onset, clean sentence joins, zero clipped or stumbled syllables, steady mix (VO -16.6 LUFS, bed -35.1 LUFS, SFX -38.6 LUFS, 7 restrained hits, AAC -14.0 LUFS / -2.2 dBTP), full-runtime ~70.6 BPM own-film Titan bed, and clean 1.05s tail into the 25.70s->0.00s loop seam.",
+  "visual_verdict": "PASS",
+  "fix_item_verified": {
+    "id": "J4315_S07_whole_dragonfly_in_flight",
+    "window_s": "14.900-18.067",
+    "status": "PASS",
+    "detail": "Verified on moving video and full-res 15.00s, 16.50s, and 18.00s frames: NASA_Dragonfly_BannerFactSheet_2024.jpg (unique in this Short, 0.41x downscale) cleanly frames the whole Dragonfly rotorcraft in flight with body, tail fins, and both coaxial rotor pairs clearly visible in the upper half over warm golden-amber Titan dunes with a smooth 1.035x push-in. Zero green-cast ground, zero sliced skids, zero straight seam (140 px soft blend reads naturally as atmospheric haze). Teach pill '4x AIR · 1/7 WEIGHT' (15.00-17.95s, y=1190..1248) sits cleanly inside the 16:9 centre band above burned captions and well below the craft."
+  },
+  "passing_elements": [
+    "Frame 0 (0.00s) and custom cover: full-bleed golden Dragonfly on dunes, no Orbit, crisp outlined hook text legible at 168 px",
+    "S02_air (2.767-4.333s): full-bleed SVS12709 Cassini Titan flyby; gate_shorts_open 3-4s soft no-edge warn confirmed benign golden haze around Cassini",
+    "S03_gauge_air_gravity (4.333-8.267s): animated Titan air and gravity bars sit well above burned captions at 6.30s and 7.50s with zero overlap",
+    "Exact live parent long title 'What Would Happen If You Landed on Titan? (Seas of Liquid Gas)' (T3cBBss1F60, verified Public 2026-11-25T18:00:24Z in 05_Analytics/owb/snapshots/2026-12-01.json) clean at 9.0-14.0s and on 24.7-25.7s end card",
+    "S07_ratio (14.900-18.067s): J4315 FIX resolved — whole Dragonfly in flight over amber dunes, both rotor pairs visible, teach pill and captions crisp",
+    "S09_gauge_28x (21.033-24.700s): animated ~28x rough-sum counter clear above captions; benign low-edge-density warn 0.0419 < 0.0455 inspected and accepted",
+    "S10_loop (24.700-25.700s): clean visual return to frame 0 (f0diff=3.07) and smooth audio loop transition across 25.70s->0.00s verified on loop_seam_check.mp4",
+    "Captions legible throughout at 9:16 phone framing inside 66% width cap, clear of graphics and subject; zero corner credits; zero faces obscured"
+  ],
+  "visual_defects": [],
+  "overall_ruling": "KEEP / Short PASS (verified clean by non-producer macbook-2 under Claude acting Chief authorisation in J4335; PR #1545 merge and UAT/R2 watch staging handed off to Mini/Chief per MacBook worker rules)",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final phone loop feel remains Ben's watch during UAT. MacBook worker does not merge PRs or write outside the film folder on NAS / upload to R2."
+}
