@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4486 | any | open | – | – | chief · Review and merge PR 1646: Geminids narration v03 evidence | J4435 |
-| J4488 | mini | open (after J4487) | – | – | 031 upload · studio · OWB 031: apply approved series listing fixes |  |
+| J4488 | mini | claimed | gemini | 2026-12-02T23:51Z | 031 upload · studio · OWB 031: apply approved series listing fixes |  |
 | J4489 | mini | blocked | codex | – | chief · Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436) |  |
 | J4490 | mini | open | – | – | review · Review Geminids Short v01 final cut before Ben's 8 Dec watch |  |
 
