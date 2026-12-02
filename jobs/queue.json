@@ -412464,13 +412464,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T16:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T16:44Z",
-      "result": "Waiting for: Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T16:44Z",
@@ -412521,6 +412521,11 @@
           "at": "2026-12-02T17:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T20:00:00Z"
+        },
+        {
+          "at": "2026-12-02T18:15Z",
+          "by": "codex",
+          "what": "reopened: J4457 Chief ruling: original outage condition is MET. GitHub Rules check run 46930127748 succeeded on exact head 4b4448b570cb4afa404e9b668686ab72b40a22c3 at 2026-12-02T16:57:30Z; PR #1624 is OPEN and CONFLICTING. Claude Code remains assigned: merge current main into the branch, resolve both append-only ledgers preserving all rows including WW2:014, no force-push; re-read resolved diff for privacy, require green Rules check on the NEW exact head, then merge and record SHA. This is actionable repair, not an external wait. No close/reopen trigger needed. J4435 and J4436 remain held; no VO PASS, new spend or live changes."
         }
       ],
       "remaining_action": "Chief reopens J4444; then resolve the two ledger conflicts, get a green check on the new head, merge PR #1624, record merge SHA",
@@ -412528,28 +412533,7 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Check the Geminids voiceover evidence branch for private details and publish its FIX record",
-      "mini_only": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-02T16:49Z",
-        "by": "claudecode",
-        "plan": [
-          "Read whole diff for private data",
-          "Push branch and open PR",
-          "CI green and merge",
-          "Record results"
-        ],
-        "note": "PR #1624 CLEAN; 04_Audio ledger is in Rules-check scope but no run has appeared yet, so waiting"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Original condition MET: Rules check run 46930127748 succeeded on exact head 4b4448b570 (PR #1624, 16:57Z). Now unmet: PR #1624 is CONFLICTING on two append-only ledgers (04_Audio/elevenlabs_ledger.jsonl, 05_Analytics/ai_spend/ledger.jsonl; main gained 4 WW2:014 rows). Chief must reopen J4444; the worker then merges main into the branch keeping all rows, no force-push, and needs a green Rules check on the new head before merge.",
-        "check_at": "2026-12-02T20:00:00Z",
-        "last_recheck": "J4457",
-        "checked_at": "2026-12-02T17:56:36+00:00",
-        "checked_by": "claudecode"
-      }
+      "mini_only": true
     },
     {
       "id": "J4445",
