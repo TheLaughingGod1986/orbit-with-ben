@@ -409651,9 +409651,14 @@
           "at": "2026-12-02T13:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T13:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Inspect the completed branch for private content and publish a cleared review request",
+      "remaining_action": "Inspect J4408 branch diff for private content",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Check and share the finished Leyden jar Short records for review",
@@ -409662,9 +409667,15 @@
         "of": 3,
         "at": "2026-12-02T13:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect full diff for private content",
+          "Push branch and open HOS review PR",
+          "Record PR on J4408 and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4412",
