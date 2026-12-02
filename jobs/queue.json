@@ -414653,9 +414653,14 @@
           "at": "2026-12-02T19:07Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Starting J4470: verified Ben OK'd NAS master v03 SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, checking PR #880 listing draft and live slots"
+        },
+        {
+          "at": "2026-12-02T19:10Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Built s06_marly_lightning_v03 PACKAGE_MANIFEST.json (long-first desc, 2026-12-12T11:30:00Z), en-GB SRT (7 cues), search evidence, and frame-0 cover.jpg (sha256 1fe8f577, archived to NAS J4470_cover_archive with preview & style sheets)"
         }
       ],
-      "remaining_action": "Build s06_marly_lightning_v03 listing package, frame-0 cover, and en-GB captions",
+      "remaining_action": "Run lint:package, gate_shorts_open, and youtube:package --dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414677,9 +414682,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T19:07Z",
+        "at": "2026-12-02T19:10Z",
         "by": "gemini",
         "plan": [
           "Build listing package & frame-0 cover",
@@ -414688,7 +414693,7 @@
           "API readback, captions & Studio Related/Altered verify",
           "Register UPLOADS, open HOS+OWB PRs & park for Chief"
         ],
-        "note": "Starting J4470: verified Ben OK'd NAS master v03 SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a38"
+        "note": "Built s06_marly_lightning_v03 PACKAGE_MANIFEST.json (long-first desc, 2026-12-12T11:30:00Z), en-GB SRT (7 cues), search "
       },
       "taskKeys": [
         "HOS:008"
