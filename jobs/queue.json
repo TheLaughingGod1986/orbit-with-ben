@@ -401102,9 +401102,14 @@
           "at": "2026-12-02T08:33Z",
           "by": "relay",
           "what": "condition verification queued: J4385"
+        },
+        {
+          "at": "2026-12-02T08:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T14:40:00Z"
         }
       ],
-      "remaining_action": "Waiting for the independent narration and edit check of the repaired lightning Short",
+      "remaining_action": "Chief records final acceptance of the reviewed lightning Short and prepares its final watch",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -401125,10 +401130,12 @@
         "note": "v02 repair committed 60fb0084 and pushed to existing HOS PR875; NAS master/stems verified, review sheets saved. Assembly"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief HOLD recorded HOS desk 7336717561 / PR875 comment 7336717177: hook timing fixed; verify inherited Marly approval 6036029465 against exact recut before acceptance. J4375 open for independent claudecode source/audio-provenance and editorial review; no new VO, spend, merge, upload or premature Ben watch. KEEP or precise FIX required.",
-        "check_at": "2026-12-02T09:33:54+00:00",
-        "recheck_task": "J4385"
+        "type": "input",
+        "condition": "parked for Chief: final Short acceptance of exact v02 is not recorded. J4375 independent KEEP is complete (review commit 516e33da56; OWNER desk 7336846212 and PR875 7336846550); unchanged source phrase covered by documented rule d, raw VO FAIL remains visible. PR875 head 60fb008489d8a88d0ddf95bf2e45e754af4c6be1 is open/unmerged. Chief to rule and prepare Ben watch; no assembly retry, spend, upload or premature watch.",
+        "check_at": "2026-12-02T14:40:00Z",
+        "last_recheck": "J4385",
+        "checked_at": "2026-12-02T08:37:10+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-02T07:33Z"
     },
