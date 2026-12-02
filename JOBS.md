@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4441 | any | blocked | codex | – | chief · Chief: rule on Geminids footage clearance (PR 1623, J4434) |  |
 | J4444 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
-| J4447 | mini | open | – | – | review · Verify condition for J3586 |  |
+| J4447 | mini | claimed | claudecode | 2026-12-02T19:01Z | review · Verify condition for J3586 |  |
 | J4448 | mini | open | – | – | studio · First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 
