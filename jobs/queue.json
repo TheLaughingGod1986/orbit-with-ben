@@ -408264,22 +408264,28 @@
           "at": "2026-12-02T10:53Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T10:53Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Recovered prior completed steps from job history: inventory 92dcb16a2a and selection f0cce1f507; previous 0/4 update was an incorrect reset. Preserve completed selection."
         }
       ],
-      "remaining_action": "Compare existing Shorts and locate a usable locked source",
+      "remaining_action": "Build the selected Pluto and Charon Short from the saved handover",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
         "at": "2026-12-02T10:53Z",
         "by": "codex",
         "plan": [
-          "Choose the least-covered locked film",
-          "Build the Short from existing media",
-          "Check the cut and cover",
+          "Inventory locked films and Shorts",
+          "Select unused sourced passage",
+          "Build and check the Short",
           "Post the review pack"
-        ]
+        ],
+        "note": "Recovered prior completed steps from job history: inventory 92dcb16a2a and selection f0cce1f507; previous 0/4 update was"
       },
       "taskKeys": [
         "OWB:034"
