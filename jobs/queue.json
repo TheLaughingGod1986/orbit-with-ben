@@ -413436,9 +413436,14 @@
           "at": "2026-12-02T18:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge PR #1630 (Field Order History captions, hashtags, Facebook link posts). Check: isAiGenerated false is now refused; Buffer has no AI label for Facebook; a single caption over 3 hashtags is refused. £0, nothing posted."
+        },
+        {
+          "at": "2026-12-02T18:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief reviews and merges the pull request",
+      "remaining_action": "Waiting for the caption and AI-label fixes in J4467, then Chief re-review",
       "for": "claudecode",
       "progress": {
         "step": 4,
@@ -413452,6 +413457,11 @@
           "Open PR and park for Chief"
         ],
         "note": "PR #1630 open: tests, typecheck and lint pass; nothing posted"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX at PR 1630 head 89c634e1c5: J4467 must enforce required hashtags and block Facebook clips lacking the required AI-info label, then return tested evidence for Chief re-review. 298 tests, typecheck and lint passed; no merge or social posting approved.",
+        "check_at": "2026-12-03T09:00:00Z"
       }
     },
     {
