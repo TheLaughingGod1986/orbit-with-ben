@@ -22,3 +22,5 @@ Social watch approvals carry their own destination from the watch entry through 
 With no caption/disclosure recorded, a social approval waits ("Needs social caption, social disclosure") and the 12 h alert raises it. It does not queue a caption-writing job, so nothing can post without that evidence.
 
 Queue/JOBS changes are dropped from this branch (main's files are used unchanged). Nothing posted, uploaded or scheduled; zero spend. Chief review and merge remain outstanding.
+
+Validation (amended head): listing/delivery 39, board OK handoff 14, jobs 73, answered ask 9, prelaunch board 5, all pass; tracker suite passes (1 skipped).
