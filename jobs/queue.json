@@ -416524,13 +416524,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T21:47Z",
-      "eta": "2026-12-02T23:47Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T21:41Z",
-      "result": "",
+      "result": "J4485 ruling published: PR 1649 merged a6b60197c8 (REVIEW.md + FOLLOWUP.md, identical to f7fd675ab6; privacy read clean). J4488 unblocked; J4485 stays held. J4485 hold text not updated: jobs.py allows only holder/elected Chief, so Chief to add the PR ref at its next check.",
       "history": [
         {
           "at": "2026-12-02T21:41Z",
@@ -416551,6 +416551,11 @@
           "at": "2026-12-02T21:48Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Full diff read; nothing private. Audit already on main byte-identical; only the two ruling files remain"
+        },
+        {
+          "at": "2026-12-02T21:50Z",
+          "by": "claudecode",
+          "what": "done: J4485 ruling published: PR 1649 merged a6b60197c8 (REVIEW.md + FOLLOWUP.md, identical to f7fd675ab6; privacy read clean). J4488 unblocked; J4485 stays held. J4485 hold text not updated: jobs.py allows only holder/elected Chief, so Chief to add the PR ref at its next check."
         }
       ],
       "remaining_action": "Open the PR and merge it when checks are green",
@@ -416572,7 +416577,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "done_ref": "a6b60197c8"
     },
     {
       "id": "J4488",
