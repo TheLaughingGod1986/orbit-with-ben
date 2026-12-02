@@ -408397,13 +408397,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T11:09Z",
-      "eta": "2026-12-02T13:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T11:03Z",
-      "result": "",
+      "result": "Condition UNMET for J3178 (HOS 013 pass-1 rows 56-62, 64-66). Direct read_file probes in agy 1.5.22 on Gemini 4 Neon (High) confirmed audio_input (hos_013_pickup_shaping_v01.wav) and image_input PASS, but NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving_video_input (recorded honest capabilities audio_input,image_input via chief_relay.py; relay 10:37:31Z colour-block probe false-positives). Codex (Chief), Claude Code, and Cursor all have available=[]; Claude down until 2026-12-02T12:50:00Z; Grok Bot UP with no verified 24-fps playback. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #694 (thru #7343032225), OWB #1353 (thru #7343437234), or open PRs (HOS PR #832 is separate J3760 take-3 rows 49/63). Recorded typed capability hold on J3178 (--type capability --requires moving_video_input --recheck J4398, next check 2026-12-02T18:00:00Z). Reports posted: OWB #1353 #7343642448, HOS #694 #7343643052. £0 / 0 credits spent.",
       "history": [
         {
           "at": "2026-12-02T11:03Z",
@@ -408444,6 +408444,11 @@
           "at": "2026-12-02T11:15Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded J3178 typed capability hold (--recheck J4398, next check 2026-12-02T18:00:00Z); posted OWB #1353 #7343642448 and HOS #694 #7343643052"
+        },
+        {
+          "at": "2026-12-02T11:15Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET for J3178 (HOS 013 pass-1 rows 56-62, 64-66). Direct read_file probes in agy 1.5.22 on Gemini 4 Neon (High) confirmed audio_input (hos_013_pickup_shaping_v01.wav) and image_input PASS, but NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving_video_input (recorded honest capabilities audio_input,image_input via chief_relay.py; relay 10:37:31Z colour-block probe false-positives). Codex (Chief), Claude Code, and Cursor all have available=[]; Claude down until 2026-12-02T12:50:00Z; Grok Bot UP with no verified 24-fps playback. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #694 (thru #7343032225), OWB #1353 (thru #7343437234), or open PRs (HOS PR #832 is separate J3760 take-3 rows 49/63). Recorded typed capability hold on J3178 (--type capability --requires moving_video_input --recheck J4398, next check 2026-12-02T18:00:00Z). Reports posted: OWB #1353 #7343642448, HOS #694 #7343643052. £0 / 0 credits spent."
         }
       ],
       "remaining_action": "Closing J4398 after recording J3178 typed capability hold and posting OWB/HOS reports",
