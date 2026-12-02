@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4462 | mini | blocked | gemini | – | studio · Package and upload WW2 Social 1 short v01 (St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)) Private, 2026-12-04T12:30Z |  |
 | J4463 | mini | open | – | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
-| J4464 | mini | open | – | – | review · Verify condition for J3776 |  |
+| J4464 | mini | claimed | gemini | 2026-12-02T20:32Z | review · Verify condition for J3776 |  |
 
 Recently finished:
 
