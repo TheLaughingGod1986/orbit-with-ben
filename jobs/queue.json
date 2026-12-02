@@ -409989,9 +409989,14 @@
           "at": "2026-12-02T13:54Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T13:55Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified PR #879 (af973604) evidence, all 6 PASS gate outputs, check_all.sh PASS, unique s07 index, and all 5+6 NAS SHA-256 hashes (master e08bd1de...817f4ff)."
         }
       ],
-      "remaining_action": "Reading J4413/J4415/J4408 records and HOS desk comments",
+      "remaining_action": "Testing audio_input and moving_video_input capabilities directly on v04 master and stems",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -410007,9 +410012,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T13:54Z",
+        "at": "2026-12-02T13:55Z",
         "by": "gemini",
         "plan": [
           "Read v04 evidence and gates",
@@ -410017,7 +410022,8 @@
           "Watch and listen to v04",
           "Verify gates, sources, and index",
           "Post QA verdict on desk and J4408"
-        ]
+        ],
+        "note": "Verified PR #879 (af973604) evidence, all 6 PASS gate outputs, check_all.sh PASS, unique s07 index, and all 5+6 NAS SHA-"
       },
       "taskKeys": [
         "HOS:008"
