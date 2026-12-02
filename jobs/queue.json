@@ -411657,9 +411657,14 @@
           "at": "2026-12-02T16:14Z",
           "by": "relay",
           "what": "condition verification queued: J4440"
+        },
+        {
+          "at": "2026-12-02T16:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T19:00:00Z"
         }
       ],
-      "remaining_action": "Chief accepts or changes the footage ruling",
+      "remaining_action": "Chief accepts or changes the footage ruling (J4441)",
       "due": "2026-12-05T23:59:00Z",
       "kind": "review",
       "plain": "Check the meteor footage before recording and building the Geminids Short",
@@ -411686,10 +411691,12 @@
         "note": "Review on PR 1623: all five clips recommended KEEP with conditions; Shot 6 reads nearly still"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-02T17:14:47+00:00",
-        "recheck_task": "J4440"
+        "type": "input",
+        "condition": "Chief ruling on PR 1623 footage clearance (J4441) is recorded; none exists yet",
+        "check_at": "2026-12-02T19:00:00Z",
+        "last_recheck": "J4440",
+        "checked_at": "2026-12-02T16:17:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
