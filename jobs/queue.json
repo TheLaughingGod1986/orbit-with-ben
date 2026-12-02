@@ -411203,19 +411203,30 @@
           "at": "2026-12-02T15:40Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:41Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "OWB 031 Hubble: decide new Short script and recording scope after facts",
+      "remaining_action": "Check the independent science report and current Short length rules",
       "kind": "chief",
       "plain": "Approve or fix the Hubble Short script after the science check",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T15:40Z",
+        "at": "2026-12-02T15:41Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check facts and current rules",
+          "Decide corrected script and scope",
+          "Verify and queue next step"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4430",
