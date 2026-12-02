@@ -414367,19 +414367,32 @@
           "at": "2026-12-02T19:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reading the routing code"
         }
       ],
-      "remaining_action": "Keep each watch card on its own destination, test mixed YouTube/social cards, and return the corrected pull request for review",
+      "remaining_action": "Trace how the social destination is lost",
       "kind": "assembly",
       "plain": "Keep Facebook and Instagram approvals going to the right accounts",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T19:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Trace routing",
+          "Fix propagation",
+          "Tests and audit",
+          "PR for Chief"
+        ],
+        "note": "Claimed; reading the routing code"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4466",
