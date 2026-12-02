@@ -412923,13 +412923,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T17:24Z",
-      "eta": "2026-12-02T17:44Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T17:03Z",
-      "result": "",
+      "result": "parked for Chief: Waiting for: waiting for Ben to add BUFFER_WW2_API_KEY on the Mac: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env prints 1 (printed 0 at 2026-12-02 17:25Z) (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
       "history": [
         {
           "at": "2026-12-02T17:03Z",
@@ -412945,9 +412945,19 @@
           "at": "2026-12-02T17:25Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Presence check run: key not in .env yet"
+        },
+        {
+          "at": "2026-12-02T17:25Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: Waiting for: waiting for Ben to add BUFFER_WW2_API_KEY on the Mac: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env prints 1 (printed 0 at 2026-12-02 17:25Z) (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-12-02T17:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T23:25:00Z"
         }
       ],
-      "remaining_action": "Waiting on the WW2 Buffer key",
+      "remaining_action": "Link, confirm two channels, dry-run check, PR with BUFFER_CHANNELS.json only",
       "for": "claudecode",
       "progress": {
         "step": 0,
@@ -412961,6 +412971,11 @@
           "Commit the ids PR"
         ],
         "note": "Presence check run: key not in .env yet"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "waiting for Ben to add BUFFER_WW2_API_KEY on the Mac: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env prints 1 (printed 0 at 2026-12-02 17:25Z)",
+        "check_at": "2026-12-02T23:25:00Z"
       }
     }
   ],
