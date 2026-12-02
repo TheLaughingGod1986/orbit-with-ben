@@ -406895,13 +406895,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T07:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T07:09Z",
-      "result": "parked for Chief: condition MET. dc3742043f pushed unchanged to codex/J4380-repair, draft PR #1603 (data-only, jobs/reviews/J4380). wait J4380 --recheck J4383 recorded. Chief run: python3 scripts/jobs.py reopen J4380 --agent codex --git (then done J4380 and decide the #1603 merge; J4381 does the shelving review). Workers can't reopen.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T07:09Z",
@@ -406937,6 +406937,11 @@
           "at": "2026-12-02T07:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. dc3742043f pushed unchanged to codex/J4380-repair, draft PR #1603 (data-only, jobs/reviews/J4380). wait J4380 --recheck J4383 recorded. Chief run: python3 scripts/jobs.py reopen J4380 --agent codex --git (then done J4380 and decide the #1603 merge; J4381 does the shelving review). Workers can't reopen."
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "reopened: Acting-Chief review verified publication condition met; J4380 completed as evidence delivery only. Reopen to close this verification with the ruling; J4381 remains independent."
         }
       ],
       "remaining_action": "Chief: reopen J4380 and decide PR #1603",
@@ -406952,18 +406957,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-02T07:15Z",
-        "by": "claudecode",
-        "plan": [
-          "Inspect Codex commit",
-          "Push branch and open draft PR",
-          "Record recheck and finish"
-        ],
-        "note": "wait J4380 --recheck J4383 accepted: condition MET, draft PR #1603"
-      },
       "taskKeys": [
         "OWB:028"
       ]
