@@ -412307,9 +412307,14 @@
           "at": "2026-12-02T16:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T16:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; starting privacy read"
         }
       ],
-      "remaining_action": "Privacy-review, push, open PR and merge J4435 FIX evidence branch codex/j4435-geminids-vo (4b4448b570)",
+      "remaining_action": "Read whole diff for private data",
       "due": "2026-12-03T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -412317,11 +412322,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T16:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read whole diff for private data",
+          "Push branch and open PR",
+          "CI green and merge",
+          "Record results"
+        ],
+        "note": "Claimed; starting privacy read"
       }
     },
     {
