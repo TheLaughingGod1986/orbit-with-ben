@@ -406216,16 +406216,21 @@
           "at": "2026-12-02T06:13Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Fresh review; no earlier claudecode work on J4375"
+        },
+        {
+          "at": "2026-12-02T06:15Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Source mp3 sha 94ca02f7 matches; vo.wav bit-identical to source decode 3.261-15.69 s (Marly 6.78-7.22 s), diffs only inside the two 15 ms fades; rule (d) receipts found (Cursor 6036025459, ruling 6036029465)"
         }
       ],
-      "remaining_action": "Verify the Marly source hash, receipts and the recut window",
+      "remaining_action": "Check the edit, upscale and low-detail warnings, captions and overlays",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the lightning Short against its approved narration before the final watch",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T06:13Z",
+        "at": "2026-12-02T06:15Z",
         "by": "claudecode",
         "plan": [
           "Verify Marly source hash and window",
@@ -406233,7 +406238,7 @@
           "Write REVIEW.md and post to PR875/desk",
           "Update J4322 hold and finish"
         ],
-        "note": "Fresh review; no earlier claudecode work on J4375"
+        "note": "Source mp3 sha 94ca02f7 matches; vo.wav bit-identical to source decode 3.261-15.69 s (Marly 6.78-7.22 s), diffs only ins"
       },
       "taskKeys": [
         "HOS:008"
