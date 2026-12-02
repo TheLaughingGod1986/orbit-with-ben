@@ -1,0 +1,228 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/j4374-wt/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_scholz_70k/06_Final-Exports/028_short_lift_scholz_70k_v02.mp4",
+  "edge_floor": 0.0218,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s08_sdo_solar_flare",
+      "cut": 7,
+      "t": 22.03,
+      "source": "sdo_solar_flare.mp4",
+      "why": [
+        "low detail: edge density 0.0156 < film p5 0.0218"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_gaia_motion",
+      "source": "gaia_motion_1_6my.mp4",
+      "t": 1.18,
+      "std": 67.07,
+      "mean": 139.3,
+      "p95": 251.0,
+      "edge": 0.2231,
+      "hf": 22.39,
+      "lf": 51.83,
+      "std8": 56.08,
+      "edge8": 0.6151,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_code_graphic_028_r33_traffic_v02",
+      "source": "code_graphic_028_r33_traffic_v02.mp4",
+      "t": 3.9,
+      "std": 30.6,
+      "mean": 83.51,
+      "p95": 122.0,
+      "edge": 0.0346,
+      "hf": 9.63,
+      "lf": 24.24,
+      "std8": 25.78,
+      "edge8": 0.136,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "s03_neowise_pushin",
+      "source": "neowise_dc.tif",
+      "t": 6.91,
+      "std": 27.01,
+      "mean": 53.98,
+      "p95": 77.0,
+      "edge": 0.031,
+      "hf": 10.38,
+      "lf": 20.84,
+      "std8": 21.7,
+      "edge8": 0.0651,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.0,
+        "trend_y": 0.0,
+        "max_off_trend_px": 0.008,
+        "reversals": 0,
+        "frames": 62,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 9.96,
+      "std": 50.55,
+      "mean": 69.43,
+      "p95": 176.0,
+      "edge": 0.0346,
+      "hf": 14.06,
+      "lf": 45.01,
+      "std8": 46.21,
+      "edge8": 0.2415,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "s05_eso_lasilla_ntt",
+      "source": "eso_lasilla_ntt.mp4",
+      "t": 13.14,
+      "std": 33.05,
+      "mean": 73.12,
+      "p95": 119.0,
+      "edge": 0.073,
+      "hf": 14.87,
+      "lf": 22.76,
+      "std8": 25.15,
+      "edge8": 0.1441,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 16.28,
+      "std": 48.56,
+      "mean": 60.36,
+      "p95": 166.0,
+      "edge": 0.0322,
+      "hf": 12.74,
+      "lf": 41.3,
+      "std8": 43.38,
+      "edge8": 0.2441,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_gaia_motion_1_6my",
+      "source": "gaia_motion_1_6my.mp4",
+      "t": 19.11,
+      "std": 55.18,
+      "mean": 114.89,
+      "p95": 220.0,
+      "edge": 0.454,
+      "hf": 22.65,
+      "lf": 46.11,
+      "std8": 47.37,
+      "edge8": 0.4543,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 7,
+      "row": "s08_sdo_solar_flare",
+      "source": "sdo_solar_flare.mp4",
+      "t": 22.03,
+      "std": 35.7,
+      "mean": 60.49,
+      "p95": 120.0,
+      "edge": 0.0156,
+      "hf": 7.85,
+      "lf": 32.28,
+      "std8": 33.06,
+      "edge8": 0.1836,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0156 < film p5 0.0218"
+      ]
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_gaia_motion.mp4",
+      "t": 24.15,
+      "std": 62.52,
+      "mean": 138.02,
+      "p95": 244.0,
+      "edge": 0.2048,
+      "hf": 16.78,
+      "lf": 53.07,
+      "std8": 55.46,
+      "edge8": 0.5844,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
