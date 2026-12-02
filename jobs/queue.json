@@ -407438,15 +407438,20 @@
           "at": "2026-12-02T09:50Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS master SHA-256 d59f517f...c2a43810 and all 3 stem hashes against PR #875 (60fb0084) NAS_PARITY.json"
+        },
+        {
+          "at": "2026-12-02T09:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Re-ran all 6 unmodified gates on exact NAS master (5 PASS, 1 FAIL on small.en Marly->Mali). Direct audio_input + moving_video_input caught blocking VO splice bug: source cut at 36.08s split the /s/ of 'sparks' into a chopped 'sp-' fragment at 15.55-15.70s and clipped 'sparks' onset at 0.00s. Marly pronunciation + on-screen spelling PASS; all visual cuts/captions/overlays/loop video clean."
         }
       ],
-      "remaining_action": "Re-running all 6 unmodified media gates on exact NAS master d59f517f",
+      "remaining_action": "Recording FIX ruling with exact timestamps, queueing v03 repair back to codex, and posting reports",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T09:50Z",
+        "at": "2026-12-02T09:53Z",
         "by": "gemini",
         "plan": [
           "Verify provenance & SHA-256",
@@ -407455,7 +407460,7 @@
           "Verdict & PR/UAT action",
           "Post desk & thread reports"
         ],
-        "note": "Verified NAS master SHA-256 d59f517f...c2a43810 and all 3 stem hashes against PR #875 (60fb0084) NAS_PARITY.json"
+        "note": "Re-ran all 6 unmodified gates on exact NAS master (5 PASS, 1 FAIL on small.en Marly->Mali). Direct audio_input + moving_"
       },
       "taskKeys": [
         "HOS:008"
