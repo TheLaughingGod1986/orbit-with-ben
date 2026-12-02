@@ -331424,6 +331424,11 @@
           "at": "2026-12-02T11:03Z",
           "by": "relay",
           "what": "condition verification queued: J4399"
+        },
+        {
+          "at": "2026-12-02T11:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T17:00:00Z"
         }
       ],
       "remaining_action": "Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
@@ -331448,13 +331453,12 @@
         "WW2:014"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling on J4207: NOT fully met. Preserve Claude 30 Nov 01:31Z explicit pilots seven-day hold. Pilot 2 J3706 is still date-held until 2 Dec 10:50Z; obtain its read and resulting Rule-12 script-impact decision before releasing narration. Script SHA matches main; worker credit read and 48h review accepted as evidence only, not authority to bypass seven-day hold. Recheck live whole-film balance plus retake margin in approved score order at recording. Rule-6 evidence is open WW2 PR232.",
-        "check_at": "2026-12-02T12:03:56+00:00",
-        "last_recheck": "J4207",
-        "checked_at": "2026-11-30T11:33:44+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4399"
+        "type": "input",
+        "condition": "Pilot 2 7-day read now exists (J3706 done 2 Dec 11:03Z: clean post-change CTR 1.12% overall / 1.21% Suggested, LEARNINGS #9 FAILED; ww2-channel PR #262 still unmerged), but no Rule-12 script-impact decision for 014 has been recorded: Chief job J4397 (PR #262 review, Pilot 2 title fix or hold) is open and no rules review rules on whether 014 NARRATION_v02 needs an opening or script change. Release narration only after Chief merges or rules on PR #262 and records that 014 needs no script change (or parks a rewrite). At recording, recheck the live whole-film balance plus retake margin in approved score order.",
+        "check_at": "2026-12-02T17:00:00Z",
+        "last_recheck": "J4399",
+        "checked_at": "2026-12-02T11:06:04+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
