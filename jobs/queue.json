@@ -404923,16 +404923,21 @@
           "at": "2026-12-02T04:22Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4363; checking FOH Studio tab on CDP 9222 and pre-edit video/playlist state."
+        },
+        {
+          "at": "2026-12-02T04:24Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Pre-edit state verified in FOH Studio (CDP 9222, UCu94mInMFosxu3W0H6jlI6Q) and Data API: all 4 longs have 2 existing end screen elements (Subscribe + 1 video/playlist); B-29 has 1 card at 20:31:00, Mark 14 has 0 cards; PLPPi-oWEDYtA has aW1cF9DPcY8 at position 4 (5th)."
         }
       ],
-      "remaining_action": "Verify FOH Studio CDP 9222 access, desk-lock studio, and pre-edit Data API state",
+      "remaining_action": "Add specific-video end screen element (aW1cF9DPcY8) on all 4 FOH longs",
       "for": "gemini",
       "kind": "studio",
       "urgent": 6,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T04:22Z",
+        "at": "2026-12-02T04:24Z",
         "by": "gemini",
         "plan": [
           "Verify Studio/Data API state",
@@ -404941,7 +404946,7 @@
           "Move St Nazaire to playlist position 1",
           "Reload-verify and open receipt PR"
         ],
-        "note": "Claimed J4363; checking FOH Studio tab on CDP 9222 and pre-edit video/playlist state."
+        "note": "Pre-edit state verified in FOH Studio (CDP 9222, UCu94mInMFosxu3W0H6jlI6Q) and Data API: all 4 longs have 2 existing end"
       },
       "taskKeys": [
         "WW2:005"
