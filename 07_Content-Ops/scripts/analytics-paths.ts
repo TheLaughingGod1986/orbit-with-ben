@@ -12,21 +12,20 @@ export function channelRoot(key: ChannelKey, engine = ENGINE_ROOT): string {
   if (!registry.channels.some((entry: { slug: string }) => entry.slug === key)) {
     throw new Error(`Analytics channel is not registered: ${key}`);
   }
-  // Preserve the running resident timer until its separate cutover.
-  if (registry.channels.some((entry: { home?: boolean }) => entry.home)) {
-    return key === "ww2" ? path.join(engine, "channels/ww2/05_Analytics") : path.join(engine, "05_Analytics", key);
-  }
-  // Use the same loader as the board. Never guess a missing detached data checkout.
+  // Readers and writers share the Python registry resolver, including resident timer paths.
   const probe = `import json, pathlib, sys
 sys.path.insert(0, sys.argv[1])
 import channels
 key = sys.argv[2]
+folder = channels.analytics_dir(key).resolve()
+if channels.home():
+    print(json.dumps(str(folder)))
+    raise SystemExit(0)
 co = channels.checkout(key)
 if co is None:
     raise SystemExit("Analytics requires the channel record checkout")
 if json.loads((co / "studio/channel.json").read_text()).get("slug") != key:
     raise SystemExit("Analytics checkout identity mismatch")
-folder = channels.analytics_dir(key).resolve()
 if not folder.is_dir() or not (folder / "snapshots").is_dir():
     raise SystemExit("Analytics history must be staged before cutover")
 if co.resolve() == channels.ROOT.resolve() or channels.ROOT.resolve() in folder.parents:

@@ -99,6 +99,18 @@ class WhatWentLive(Fixture):
         live = lc.went_live("aaa", t("2026-11-10T12:00"))
         self.assertEqual([(v["id"], v["title"], v["format"]) for v in live], [("late", "Added at nine", "short")])
 
+    def test_a_video_moved_earlier_since_the_snapshot_is_timed_from_the_register(self):
+        self.snapshot("2026-11-10T06:40:00Z", [video("moved", fmt="long", privacy="private", live="2026-11-11T17:00:00Z")])
+        self.register({"moved": {"kind": "long", "publishAt": "2026-11-10T11:30:00Z"}})
+        live = lc.went_live("aaa", t("2026-11-10T12:00"))
+        self.assertEqual([(v["id"], v["at"]) for v in live], [("moved", dt.datetime(2026, 11, 10, 11, 30, tzinfo=UTC))])
+
+    def test_a_go_live_recorded_in_the_register_beats_a_private_snapshot(self):
+        self.snapshot("2026-11-10T06:40:00Z", [video("went", fmt="long", privacy="private", live="2026-11-11T17:00:00Z")])
+        self.register({"went": {"kind": "long", "publishAt": "2026-11-10T11:30:00Z", "publishedAt": "2026-11-10T11:30:04Z"}})
+        live = lc.went_live("aaa", t("2026-11-10T12:00"))
+        self.assertEqual(live[0]["at"], dt.datetime(2026, 11, 10, 11, 30, 4, tzinfo=UTC))
+
     def test_an_upload_taken_off_the_schedule_since_the_snapshot_is_not_checked(self):
         self.snapshot("2026-11-10T06:40:00Z", [video(v, privacy="private", live="2026-11-10T11:30:00Z")
                                                for v in ("replaced", "pulled", "back-on")])

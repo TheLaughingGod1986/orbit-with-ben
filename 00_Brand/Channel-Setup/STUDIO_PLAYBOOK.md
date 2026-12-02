@@ -206,6 +206,12 @@ Each opening/return row has that same framing plus its explicit `offset`. Operat
 
 Correspondence reconstruction applies the declared operations in order before the existing 96×170 luma comparison, retaining MAE ≤8. It never substitutes a rounded inverse source crop. Hashes, native pre-roll adjacency, last-word clearance, ≤1-second return, complete timeline, body-repeat failures and all other gates remain required. Source-only output remains PREFLIGHT; correspondence does not establish seamless motion, media KEEP, UAT or upload approval.
 
+#### Version 3: explicit absent source SAR/DAR (J4122, 29 Nov 2026; J4110 implementation scope)
+
+Version 3 retains the version-2 recipe and limits, adding exactly `"source_sar_policy": "absent_sar_and_dar_pixel_array"` to `framing` in the declaration and both opening/return rows. The policy must be present and identical, with strict matching types. It is accepted only when the actual source probe has neither `sample_aspect_ratio` nor `display_aspect_ratio` keys. Present values, including null, empty, booleans, numbers, sentinel strings, explicit square or non-square values, are outside this opt-in policy. Explicit square sources keep version 2. No truthiness fallback or inferred source SAR is allowed.
+
+The ordered scale, crop, setsar=1/1 and fps filters operate on decoded source pixels without changing source metadata or adding a filter. The receipt records the actual source pixel-metadata fields verbatim (an empty mapping means both absent), with the policy separately. Rendered output still requires explicit SAR 1:1 and matching fps, dimensions and duration. All original limits, hashes, sample positions and MAE <=8 remain. Failed correspondence retains every sample error. This schema authorises neither a media change nor film approval: independent paired-code review and exact unchanged-file correspondence precede any fresh complete gate run.
+
 ### Missing footage fallback (Ben, 3 Nov 2026)
 
 <!-- SYNC: AGENTS.md#Missing footage fallback -->

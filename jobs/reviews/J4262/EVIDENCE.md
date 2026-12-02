@@ -1,0 +1,10 @@
+# J4262: Field Order History Channel Totals Read (`2026-12-01`)
+
+Gemini covering (worker; Codex is Chief for Field Order History). Read-only, £0.
+
+- **Channel verification:** First checked configured CDP port `9224` (`~/.ww2-chrome-youtube-studio`, existing tab `74FECFA13977943574DFB62C5E2B7C00`), whose `/json/list` entry showed title `"Oops"` on `https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q` and timed out on CDP websocket connect (left untouched). Reused the existing YouTube Studio tab (`52D451D1`) on CDP port `9222` via `scripts/cdp_tabs.py` `reuse_page(ctx, "studio.youtube.com")` (zero new tabs created), which was already signed into `UCu94mInMFosxu3W0H6jlI6Q`. Verified `ytcfg.get('CHANNEL_ID') === 'UCu94mInMFosxu3W0H6jlI6Q'` and sidebar channel label `Field Order History` before and after switching the period. No account switching, setting saves, sign-ins, or public changes occurred.
+- **Studio view & period:** Channel insights / Analytics Overview (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview`), Key metrics period explicitly switched via `More` to **`Lifetime`** (`18 Nov 2026` – `29 Nov 2026`, `aria-selected="true"` on `Lifetime` button).
+- **Observed totals (`readAt`: `2026-12-01T07:02:18Z`):**
+  - **Total subscribers:** `2` (`Total subscribers` card: `2`; Lifetime `Subscribers` card for `18 Nov 2026` – `29 Nov 2026`: `+2`)
+  - **Total watch time (hours):** `9.9` (`Watch time (hours)` Lifetime card: `9.9`; `Views` Lifetime card: `966`; `48-hour views`: `18`)
+- **Import & rebuild:** Imported `jobs/reviews/J4262/studio_read_channel_totals_2026-12-01.json` with `07_Content-Ops/scripts/field-order-studio-import.ts`, updating `channels/ww2/05_Analytics/studio_read.json` (`readAt`, `channelTotals`, and `channelTotalsReadAt`, preserving prior `eligibleWatchHours`, channel `missing`, `whenViewersTimezone`, and video windows) and rebuilding `channels/ww2/05_Analytics/board.json` and `channels/ww2/05_Analytics/READS.md`.
