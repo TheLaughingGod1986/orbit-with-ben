@@ -1,5 +1,5 @@
 {
-  "next_id": 4367,
+  "next_id": 4368,
   "jobs": [
     {
       "id": "J0001",
@@ -405116,6 +405116,36 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J4367",
+      "title": "OWB 064 Short 3 Why Did Mars Freeze? v03 (J4351 FIX): uniform bt709 picture concat fixing 11.467s 2-frame title/caption blackout + record LONG_ID 7WOH8YGkPgU",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Surgical `v03` rebuild of OWB 064 Short 3 (\"Why Did Mars Freeze?\", `064_short03_why_mars_froze_v03.mp4`) fixing the single remaining defect (`V6`) from `jobs/reviews/J4351/CHIEF_RULING.md`.\n\nAll 5 `J4350` fixes (`V1`–`V5`) **PASSED** independent non-producer watch+listen review on `v02` (`PR #1570`, `claudecode/j4351-064-short03-v02`) — keep them intact!\n\n**Constraints:** £0 spend, 0 credits. Keep all `v01` and `v02` files untouched on NAS (`10_Shorts/short03_why_mars_froze/06_Final-Exports/` and `youtube-staging/064/short03_why_mars_froze_v0{1,2}/` — never delete NAS files). Never upload, schedule, copy to iCloud UAT, or add a Ben watch card.\n\nStart from `origin/claudecode/j4351-064-short03-v02` (`_graphics_064_mars_froze_v02.py` and `_assemble_064_mars_froze_v02.py`). Save clean `v03` script copy (`_assemble_064_mars_froze_v03.py`; reuse `_graphics_064_mars_froze_v02.py` unchanged) in an isolated worktree on `/Volumes/MiniWork/scratch/`.\n\n### Required Surgical `v03` Fix (`V6` + Metadata)\n1. **`V6` — Eliminate 2-frame (`11.467–11.500 s`, 67 ms) title + caption blackout flash:**\n   - Root cause verified on `v02` `picture.mp4`: `-f concat -safe 0 -i list.txt -c copy` stitched `s03.mp4` (`P_OLYMPUS`) and `s04.mp4` (`JPL-20200303-MSLf-0001.mp4`) with mismatched H.264 stream color metadata, causing ffmpeg's overlay filtergraph to tear down and re-init mid-stream at `11.5 s` (`Parsed_showinfo_0` instance swap, `n: 344 -> n: 0`), dropping both `Every Planet Explained in 12 Minutes (Mercury to Neptune)` and `SURFACE PRESSURE OF` for frames `344–345` (`67 ms`).\n   - **Fix:** Normalize stream color metadata in `cut_plate()` (`-colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv`) AND **re-encode `picture.mp4`** instead of `-c copy` (`-vf \"fps=30,format=yuv420p,setpts=PTS-STARTPTS\" -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv`).\n   - Verify `ffmpeg -v info -i picture.mp4 -vf showinfo -f null -` keeps one single `Parsed_showinfo_0` instance from `n: 0` through `n: 661` (zero mid-stream re-init).\n   - Add an automated frame-level continuity guard in `_assemble_064_mars_froze_v03.py` asserting zero title dropouts across `9.2–13.8 s` (`min_white > 100`) and zero 1–3 frame caption blinks across all 662 frames of the final `v03` mp4.\n2. **Record uploaded parent long ID in metadata:**\n   - Set `LONG_ID = \"7WOH8YGkPgU\"` in `_assemble_064_mars_froze_v03.py` so `064_short03_why_mars_froze_v03_meta.json` carries the exact uploaded 064 long video ID (`J4354`, Private scheduled Wed 16 Dec 2026 18:00 London).\n\n### Keep & Verify\n- Keep all passing `V1`–`V5` assets, graphics (`g0`, `g1`, `g2`), cover (`v03` copy of identical passing `v02` cover), VO splice (`stems_v03/stem_vo.wav`), locked 064 bed, house SFX kit, and `-14 LUFS / <= -1.6 dBTP` mix. Use `v03` filenames (`064_short03_why_mars_froze_v03.*`, `stems_v03/`, `sha256_manifest_v03.json`, `cuts_v03.json`, `pool_v03.json`, `polish_gate_v03.*`, `picture_qa_v03*`) so `v01`/`v02` are untouched in the shared NAS folder.\n- Run all 7 unmodified gates (`gate_shorts_open.py check`, `sfx_kit.py level`, `music_gate.py`, `polish_gate.py`, `picture_qa.py`, `thumb_preview.py short --score`, `dark_run` + `ocr`), inspect full-res frames `11.433 / 11.467 / 11.500 / 11.533 s` + contact sheets, verify 23/23 SHA-256 parity across NAS working folder and `/Volumes/data/mac-mini-archive/youtube-staging/064/short03_why_mars_froze_v03/`.\n- Commit text/scripts/gate reports only (no media in git) on a fresh PR branch against `main`, open the PR, post cut path, SHA-256, frame-continuity verification, and verbatim gate outputs on `#99`, then block `'parked for Chief: Short PASS'`. Never upload.\n",
+      "ref": "J4351",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T02:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T02:02Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Re-encode picture.mp4 with uniform bt709 color tags, assert zero overlay dropouts, re-run 7 gates, open PR, park for Chief Short PASS",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Re-encoding OWB 064 Short 3 Why Did Mars Freeze? as v03 to eliminate the 2-frame title and caption flash at 11.47s"
     }
   ],
   "focus": [
