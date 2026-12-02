@@ -1,5 +1,5 @@
 {
-  "next_id": 4369,
+  "next_id": 4370,
   "jobs": [
     {
       "id": "J0001",
@@ -405400,6 +405400,36 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4369",
+      "title": "OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief FIX rebuild (ref J4366, ruling in jobs/reviews/J4366/CHIEF_RULING.md, PR #1591). Zero spend (£0 / 0 credits). Keep all v01 files untouched on NAS; do NOT merge PR #1587 (will be closed once v02 passes); do NOT stage to OWB UAT or upload.\n\n**KEEP VERBATIM (AUDIO PASS):**\n- Reuse the exact passing v01 audio stems verbatim: `stem_vo.wav` (SHA-256 `8ccd9a78a794f6814bf445b71649e0deef1a70f7fd236009c21af0f8a3455ae2`), `stem_bed.wav` (`betelgeuse_score_bed_v01.mp3`), and `stem_sfx.wav` (all 52 spoken words + loop seam passed direct native audio_input listen; -13.8 LUFS / -1.9 dBTP; SFX PASS).\n\n**REQUIRED SURGICAL v02 FIXES (V1–V7):**\n1. **V5 — New distinct opener + dynamic motion (`motion >= 10`):** Replace `orion_rise_vlt.mp4` on `s01` and `s_loop` (which reused `029_e1_betelgeuse_v03` `pFLlK5T4ABk`'s opening background and warned `motion=6.32 < 10`) with an unused cleared Betelgeuse plate already in `029/07_Edit-Project/harvest_v01/` — recommended `mass_ejection.jpg` (NASA/ESA/STScI red supergiant Betelgeuse; zero ESO credit needed; distinct from all 5 prior 029 Shorts) with smooth push-in/motion passing `gate_shorts_open.py` with `motion >= 10` and clean loop-back on `s_loop`.\n2. **V1 — Zero letterbox bars & Betelgeuse/supernova second-half payoff:** Remove `lasilla_startrails.mp4` (had 29 px pure-black top and 29–30 px pure-black bottom letterbox bars across 6.09 s / 26.7% of the Short) or crop bars completely to verified `0 px` black border, and use cleared 029 Betelgeuse/supernova NASA/ESA/ESO plates (`crab.jpg`, `betelgeuse_surface.jpg`, `dust_impression.jpg`, `sphere_dec.jpg`, `gemini_dome.jpg`, `lasilla_mw.mp4`) so `10.0–21.6 s` (\"a hundred thousand years left. Not in our lifetimes, almost certainly.\") shows Betelgeuse and supernova scale rather than only observatory domes.\n3. **V3 + V4 — Drop reused 16:9 baked-text astrolabe clip & fix Teach card fade ghost:** Do NOT crop `code_graphic_029_r29_span_astrolabe_v01.mp4` into 9:16 (clipped `B` of `Betelgeuse` at `x=0` on `s02`, triggered low-detail WARN, and baked out-of-sync yellow `late Middle Ages` / `five hundred years` colliding with captions on `s04`). Replace `s02` and `s04` with clean text-free real plates or native `1080×1920` graphics. Keep at most ONE clean animated Teach overlay (`500+ / YEARS` at `7.44–8.85 s`, inside `y = 656..1264`, clear of `0–2 s` and `9–14 s` title) rendered opaque RGBA and faded by whole-layer alpha so there is zero dark-outline fade ghost at `7.5 s` (pattern J4367).\n4. **V2 — Caption vs ESO credit separation:** Raise captions to **`y = 1350..1430`** (matching approved `029_e1_betelgeuse_v03`), keeping `ESO_CREDIT_X = 42, ESO_CREDIT_Y = 1505, ESO_CREDIT_FONT_PX = 36` ONLY on ESO shots (zero non-ESO corner credits; assert zero overlapping pixels between captions and credit across all frames).\n5. **V6 — Custom cover inside 16:9 safe centre band:** Rebuild `029_short_lift_when_explode_100k_v02_cover.jpg` on the new Betelgeuse opener plate with `WHEN WILL IT / EXPLODE?` (yellow `EXPLODE?`) and the glowing Betelgeuse subject BOTH cleanly framed inside `y = 656..1264` in `_cover_preview.jpg` (`saturation >= 100`, `near_black <= 30%`).\n6. **V7 — Uniform bt709 stream, continuity & 100% SHA-256 parity:** Re-encode `picture.mp4` uniformly (`30/1 fps` CFR, `bt709/bt709/bt709/tv`, single `showinfo` instance), assert `0 px` black top/bottom bars and `0` title/caption dropouts across all frames, write canonical NAS paths (never `/Volumes/MiniWork/scratch`) in `meta.json`, and generate `sha256_manifest.json` LAST after final script edits so 100% of files verify byte-identical across NAS working folder + `/Volumes/data/mac-mini-archive/youtube-staging/029/lift_when_explode_100k_v02/` + fresh PR against `main`.\n\nRun all 7 unmodified gates (`gate_shorts_open`, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`, `dark`/`ocr`, `thumb_preview --score`), post on studio thread `#1353`, and block `'parked for Chief: Short PASS'`. Never upload.\n",
+      "ref": "J4366",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T02:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T02:51Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build v02 fixing V1-V7 visual/pack defects (keep v01 audio), re-run 7 gates, open PR, park for Chief Short PASS",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 029 Short lift_when_explode_100k v02 fixing V1-V7 visual/pack defects while keeping passing v01 audio verbatim"
     }
   ],
   "focus": [
