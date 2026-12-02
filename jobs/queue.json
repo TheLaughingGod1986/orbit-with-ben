@@ -407636,13 +407636,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T09:59Z",
-      "eta": "2026-12-02T11:59Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T09:55Z",
-      "result": "",
+      "result": "v03 exact 35.84s splice repair delivered to HOS PR #875 at f1c84202; NAS verified. Five gates PASS, raw VO Marly/Mali FAIL preserved; tail threshold deviation documented, no Short PASS. Independent Gemini QA next.",
       "history": [
         {
           "at": "2026-12-02T09:55Z",
@@ -407678,6 +407678,11 @@
           "at": "2026-12-02T10:03Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published f1c84202 to existing HOS PR #875; desk #694 comment 7341901300 requests independent QA with raw VO failure and tail-threshold deviation explicit."
+        },
+        {
+          "at": "2026-12-02T10:04Z",
+          "by": "codex",
+          "what": "done: v03 exact 35.84s splice repair delivered to HOS PR #875 at f1c84202; NAS verified. Five gates PASS, raw VO Marly/Mali FAIL preserved; tail threshold deviation documented, no Short PASS. Independent Gemini QA next."
         }
       ],
       "remaining_action": "Independent reviewer checks the repaired narration and loop",
@@ -407699,7 +407704,8 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7341901300"
     },
     {
       "id": "J4392",
