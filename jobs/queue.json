@@ -414885,9 +414885,14 @@
           "at": "2026-12-02T19:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:17Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Rules check run 46938520985 found: success on the named head; checking merge state and history"
         }
       ],
-      "remaining_action": "Verify readiness: Confirm Rules check green on 08dc27fde3, merge PR #1624, record merge SHA",
+      "remaining_action": "Confirm PR #1624 head, checks and mergeability",
       "kind": "review",
       "recheck_of": "J4444",
       "mini_only": true,
@@ -414902,12 +414907,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-02T19:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read job and PR evidence",
+          "Prove or disprove the condition",
+          "Reopen or re-park J4444 and finish"
+        ],
+        "note": "Rules check run 46938520985 found: success on the named head; checking merge state and history"
       }
     }
   ],
