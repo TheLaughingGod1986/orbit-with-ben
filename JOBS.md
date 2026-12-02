@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
 | J4455 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
-| J4457 | mini | open | – | – | review · Verify condition for J4444 |  |
+| J4457 | mini | claimed | codex | 2026-12-02T20:15Z | review · Verify condition for J4444 |  |
 | J4460 | mini | open | – | – | review · Verify condition for J3586 |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4462 | mini | claimed | gemini | 2026-12-02T20:14Z | studio · Package and upload WW2 Social 1 short v01 (St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)) Private, 2026-12-04T12:30Z |  |
