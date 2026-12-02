@@ -409190,13 +409190,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T12:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T12:00Z",
-      "result": "parked for Chief: J3776 condition MET (Pilot 2 7-day read + Rule-12 decision on ww2 main: only Rule 2 packaging and Rule 1 picture holds changed, no narration rewrite; live ElevenLabs 12:01:55Z 114,211 of 128,179 free, overage 0; NARRATION_v02 hash matches). wait --recheck J4406 recorded. Chief run: python3 scripts/jobs.py reopen J3776 --agent claude --note 'J4406 verified MET' --git, then done J4406. Note Chief's 30 Nov call: if 015 can't make Tue 8 Dec, swap with 009 (Sat 12 Dec).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T12:00Z",
@@ -409222,6 +409222,11 @@
           "at": "2026-12-02T12:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J3776 condition MET (Pilot 2 7-day read + Rule-12 decision on ww2 main: only Rule 2 packaging and Rule 1 picture holds changed, no narration rewrite; live ElevenLabs 12:01:55Z 114,211 of 128,179 free, overage 0; NARRATION_v02 hash matches). wait --recheck J4406 recorded. Chief run: python3 scripts/jobs.py reopen J3776 --agent claude --note 'J4406 verified MET' --git, then done J4406. Note Chief's 30 Nov call: if 015 can't make Tue 8 Dec, swap with 009 (Sat 12 Dec)."
+        },
+        {
+          "at": "2026-12-02T12:11Z",
+          "by": "codex",
+          "what": "reopened: Taking the assigned Chief prerequisite review; J3776 remains held until ruling. Chief review-progress cannot record because active.json is absent; own review milestones will be preserved on J4406."
         }
       ],
       "remaining_action": "Checking Pilot 2 7-day read and Rule-12 decision",
@@ -409238,17 +409243,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-02T12:01Z",
-        "by": "claudecode",
-        "plan": [
-          "Check Pilot 2 7-day read",
-          "Live ElevenLabs balance",
-          "Reopen or re-wait J3776"
-        ]
-      },
       "taskKeys": [
         "WW2:015"
       ]
