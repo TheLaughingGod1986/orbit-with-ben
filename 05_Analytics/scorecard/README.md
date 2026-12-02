@@ -12,6 +12,11 @@ over time."*
   less is not made. The latest lane check's busy number replaces the score's. It then adds each aired video's
   48-hour impressions from the channel's Studio read (or `outcome` in the ledger) and says whether the score
   called it. Run `python3 scripts/scorecard.py` for a terminal table.
+- **28-day views (Ben, 2 Dec: "justify that higher score does mean higher views").** Each aired film also gets its
+  total views from the tracker's daily snapshot taken in the 24 hours after it had been out 28 days (`views28d`,
+  with the snapshot's day in `views28dAt`). Blank when the film is younger or no snapshot covers that moment (they
+  start on 6 Oct 2026), never 0 for a missing read. `calibration.correlation` gives the score's rank correlation
+  with 48-hour impressions and with 28-day views, each with its film count; under 5 films it stays blank.
 - **The board's Score tab** shows it, through `board_publish.add_scorecard`.
 
 **Impression estimate (Ben, 30 Nov: "worth estimating the impressions we will get"):** once 3 launches with the
