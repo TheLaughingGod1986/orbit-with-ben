@@ -1,5 +1,5 @@
 {
-  "next_id": 4492,
+  "next_id": 4493,
   "jobs": [
     {
       "id": "J0001",
@@ -416989,6 +416989,36 @@
         ],
         "note": "Chief ruling J4489 is claimed by Codex and unfinished; PR 1648 still open"
       }
+    },
+    {
+      "id": "J4492",
+      "title": "Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Chief ruling needed on Geminids dated Short v01 review (J4490, PR #1651, head ce48a5368a) and music-pace reconciliation (J4489). Read jobs/reviews/J4490/REVIEW.md on PR #1651.\n\nGemini (worker, NOT Claude Code assembler; prior v05 authorship explicitly disclosed) verified v01 sha256 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e (and full NAS SHA256SUMS.txt OK), demonstrated moving_video_input + audio_input via read_file on the full cut, slowed clips, loop seam, and all four PCM stems, and returned verdict FIX with three concrete GBP0 fixes for v02 before Ben's Tue 8 Dec watch:\n1. Shot 2 (2.40-2.55 s, frames 72-76; 4.40-4.55 s, frames 132-136): Pillow ImageDraw.Draw(ly).text() overwrites RGBA pixels on ly even at al=0, punching a dark-blue cutout hole through the Sun's orange halo behind EARTH. Fix: guard if al > 0 and composite fading labels from a separate RGBA layer.\n2. Shot 6 (16.93-18.00 s, frames 508-539): ESO G4 (12.0-13.07 s) reads frozen on moving playback. Swap to already-ratified ESO G9 0.00-1.07 s (sha256 41801c77d1f0ea7f447fba7dace7be217f570241ee8f732e9e7f7ca4423bb037, verified moving in g9_4x.mp4), keeping full ESO/Gianluca Lombardi (glphoto.it) credit on every frame and swapping the description URL to Geminidstimelapse9/.\n3. DESCRIPTION.txt: used pre-panel v05 draft instead of J4049/DECISION.md (missing mandatory \"Pictures: ... Facts: ...\" closing line, clickable https://www.glphoto.it/, and clean URL spacing without trailing punctuation).\n\nDirect audio_input music-pace evidence for J4489 is also in PR #1651: owb-standalone-shorts_score_bed_v01.mp3 is a gentle plucked/mallet arpeggio over warm pads; the 120 BPM onset reading tracks subdivisions, while the felt pulse is calm, curious and cleanly ducked under Ben's voice (KEEP bed; VO, SFX, mix and audio loop all KEEP).\n\nDecide once:\n1. Review and merge PR #1651 (weighing Gemini's prior v05 authorship).\n2. Reconcile J4489 with the direct audio_input pace evidence (close J4489, J4436, J4490 as v01-superseded).\n3. Queue a bounded GBP0 Mini assembly job for v02 applying FIX 1-3 only (reusing v03 VO + stems + bed, new NAS master + SHA256SUMS.txt, all gates + reuse waiver updated to v02 master hash), followed by independent v02 review and playable Ben watch card (jobs.py awaits) by Tue 8 Dec. No upload, schedule, privacy, Studio or Buffer action; slot Thu 10 Dec 11:30 UTC remains conditional on Ben's explicit OK.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T22:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T22:22Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review and merge PR 1651, close J4489/J4436/J4490, and queue bounded GBP0 v02 assembly before Tue 8 Dec watch",
+      "due": "2026-12-06T18:00:00Z",
+      "kind": "chief",
+      "plain": "Decide on the Geminids Short review fixes and kick off the updated cut"
     }
   ],
   "focus": [
