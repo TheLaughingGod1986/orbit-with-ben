@@ -404918,20 +404918,34 @@
           "at": "2026-12-02T04:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T04:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4363; checking FOH Studio tab on CDP 9222 and pre-edit video/playlist state."
         }
       ],
-      "remaining_action": "WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top)",
+      "remaining_action": "Verify FOH Studio CDP 9222 access, desk-lock studio, and pre-edit Data API state",
       "for": "gemini",
       "kind": "studio",
       "urgent": 6,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T04:21Z",
+        "of": 5,
+        "at": "2026-12-02T04:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio/Data API state",
+          "Update 4 end screens",
+          "Add 2 video cards",
+          "Move St Nazaire to playlist position 1",
+          "Reload-verify and open receipt PR"
+        ],
+        "note": "Claimed J4363; checking FOH Studio tab on CDP 9222 and pre-edit video/playlist state."
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4364",
