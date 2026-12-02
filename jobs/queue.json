@@ -405116,15 +405116,20 @@
           "at": "2026-12-02T01:59Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Cut planner fixed: cuts 1.40/3.60/6.97/10.00/13.23/15.71/18.27, total 22.80 s, 500+ YEARS card 7.44-8.85 s. Render started in tmux j4366-render, log ~/_desk/logs/j4366-render.log"
+        },
+        {
+          "at": "2026-12-02T02:06Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v01 rendered, all gates PASS (open gate, SFX, music, polish, picture QA, dark, OCR, cover). Fixes: frame 0 tighter orion_rise_vlt crop with Betelgeuse tracked frame-to-frame (opening no longer matches pFLlK5T4ABk); lasilla_mw replaces jittery JWST still and the reused code-graphic stretch."
         }
       ],
-      "remaining_action": "Render running (tmux j4366-render), then gates",
+      "remaining_action": "Commit evidence in a PR, post on #99, park for Chief",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T01:59Z",
+        "at": "2026-12-02T02:06Z",
         "by": "claudecode",
         "plan": [
           "Pick the film and stretch",
@@ -405133,7 +405138,7 @@
           "Commit evidence in a PR",
           "Post on #99 and park for Chief"
         ],
-        "note": "Cut planner fixed: cuts 1.40/3.60/6.97/10.00/13.23/15.71/18.27, total 22.80 s, 500+ YEARS card 7.44-8.85 s. Render start"
+        "note": "v01 rendered, all gates PASS (open gate, SFX, music, polish, picture QA, dark, OCR, cover). Fixes: frame 0 tighter orion"
       },
       "taskKeys": [
         "OWB:029"
