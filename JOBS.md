@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4387 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4392 | mini | blocked | gemini | – | HOS:008 edit · for gemini · qa · HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS | J4388 |
-| J4396 | mini | claimed | codex | 2026-12-02T12:52Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4396 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4397 | any | open | – | – | WW2:002 thumbs · chief · WW2 pilot 2: review J3706 PR #262 and decide title-only fix or hold | https://github.com/TheLaughingGod1986/ww2-channel/pull/262 |
 | J4398 | mini | claimed | gemini | 2026-12-02T13:09Z | review · Verify condition for J3178 |  |
 
