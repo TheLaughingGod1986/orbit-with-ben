@@ -408662,13 +408662,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T11:36Z",
-      "eta": "2026-12-02T13:36Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T11:33Z",
-      "result": "",
+      "result": "Waiting for: J4402 must deliver a sharp moving Uranus input with independent picture review before repair can resume; three existing crop approaches rejected, report commit 4d30b26a91.",
       "history": [
         {
           "at": "2026-12-02T11:33Z",
@@ -408694,9 +408694,19 @@
           "at": "2026-12-02T11:42Z",
           "by": "codex",
           "what": "step 2 of 4 done: All three bounded source/crop probes rejected; findings committed at 4d30b26a91. No full cut or gate PASS. Direct push rejected; standing Claude Code privacy-review route required."
+        },
+        {
+          "at": "2026-12-02T11:42Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4402 must deliver a sharp moving Uranus input with independent picture review before repair can resume; three existing crop approaches rejected, report commit 4d30b26a91."
+        },
+        {
+          "at": "2026-12-02T11:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T09:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for a suitable sharp moving Uranus input before rebuilding",
+      "remaining_action": "Waiting for the new Uranus picture and its review before rebuilding the Short",
       "kind": "assembly",
       "plain": "Repairing the opening and moving pictures in the Uranus sideways Short",
       "progress": {
@@ -408714,7 +408724,12 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4402 must deliver a sharp moving Uranus input with independent picture review before repair can resume; three existing crop approaches rejected, report commit 4d30b26a91.",
+        "check_at": "2026-12-03T09:00:00Z"
+      }
     },
     {
       "id": "J4401",
