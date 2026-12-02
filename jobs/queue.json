@@ -410290,13 +410290,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T14:35Z",
-      "eta": "2026-12-02T16:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T14:34Z",
-      "result": "",
+      "result": "parked for Chief: run jobs.py reopen J3989 (all recorded conditions verified 2 Dec 14:37Z, evidence in its hold), or hold it because scores.json has 011 busy 7.3/day over the limit of 6 (noisy count). Then close J4418. Not finished as done because J4409 was, and nothing told the Chief.",
       "history": [
         {
           "at": "2026-12-02T14:34Z",
@@ -410327,6 +410327,11 @@
           "at": "2026-12-02T14:37Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Gates verified; worker reopen refused; evidence recorded on J3989"
+        },
+        {
+          "at": "2026-12-02T14:37Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: run jobs.py reopen J3989 (all recorded conditions verified 2 Dec 14:37Z, evidence in its hold), or hold it because scores.json has 011 busy 7.3/day over the limit of 6 (noisy count). Then close J4418. Not finished as done because J4409 was, and nothing told the Chief."
         }
       ],
       "remaining_action": "Elected Chief: reopen J3989 or hold it on the score gate",
