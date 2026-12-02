@@ -415551,10 +415551,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-02T20:37Z",
+      "eta": "2026-12-02T21:07Z",
       "created_by": "claude",
       "created_at": "2026-12-02T19:52Z",
       "result": "",
@@ -415608,6 +415608,11 @@
           "at": "2026-12-02T20:36Z",
           "by": "codex",
           "what": "deadline: 2026-12-02T20:35:00Z"
+        },
+        {
+          "at": "2026-12-02T20:37Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief merges PR #1638 and releases J4433",
@@ -415625,7 +415630,15 @@
       },
       "model": "gpt-6-astra",
       "due": "2026-12-02T20:35:00Z",
-      "urgent": 6
+      "urgent": 6,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T20:37Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4479",

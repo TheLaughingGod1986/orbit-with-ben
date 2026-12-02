@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4476 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
 | J4477 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
-| J4478 | mini | open | – | – | for codex · assembly · `gpt-6-astra` · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
+| J4478 | mini | claimed | codex | 2026-12-02T21:07Z | for codex · assembly · `gpt-6-astra` · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
 | J4479 | mini | blocked | claudecode | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
 
 Recently finished:
