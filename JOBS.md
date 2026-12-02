@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4463 | mini | open | – | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
 | J4464 | mini | claimed | gemini | 2026-12-02T20:32Z | review · Verify condition for J3776 |  |
 | J4465 | any | open | – | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
+| J4466 | mini | open | – | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
 
 Recently finished:
 

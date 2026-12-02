@@ -1,5 +1,5 @@
 {
-  "next_id": 4466,
+  "next_id": 4467,
   "jobs": [
     {
       "id": "J0001",
@@ -414216,6 +414216,38 @@
       "remaining_action": "Fix destination propagation and add regression coverage",
       "kind": "assembly",
       "plain": "Keep Facebook and Instagram approvals going to the right accounts"
+    },
+    {
+      "id": "J4466",
+      "title": "Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Publish the finished J3776 WW2:015 Higgins Boat narration report/status and ElevenLabs spend ledger records through Ben's 24 Nov 2026 standing Claude Code route (`AGENTS.md`, \"Codex's refused pushes go to Claude Code\").\n\n**Verified local worktrees and commits (inspected in J4464, 2026-12-02 ~18:35Z):**\n1. **WW2 repo (`ww2-channel`):**\n   - Worktree: `/Volumes/MiniWork/scratch/J3776-ww2-wt`\n   - Branch: `codex/J3776-higgins-vo`\n   - Commit: `d97351a380fdb52dc29ca24cb56205dedac1f011` (`d97351a`; 9 text/JSON/MD/SRT files, 0 media; clean working tree; zero overlapping changes on `ww2 origin/main` `04cf1d8` under `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/`).\n   - Contents: `VO_REPORT.md`, `higgins_boat_vo_v01_TAKE.json`, `input_chapters.json`, `nas_manifest.json`, `preflight.json`, `postflight.json`, `stt/higgins_boat_vo_v01/stt_raw.json`, `stt/higgins_boat_vo_v01/words.srt`, and `status.json` (`vo: review`, no VO PASS claimed).\n2. **OWB ledger repo (`orbit-with-ben`):**\n   - Worktree: `/Volumes/MiniWork/scratch/J3776-owb-ledger`\n   - Branch: `codex/J3776-voice-ledger`\n   - Commit: `9dcefd38834620df0fe7bafdcbe5481b46a3406d` (`9dcefd3883`; 2 files, +3 append-only rows; clean working tree):\n     - `04_Audio/elevenlabs_ledger.jsonl` (+1 row: `higgins_boat_vo_v01`, `17754` chars, `remaining_before: 114211`)\n     - `05_Analytics/ai_spend/ledger.jsonl` (+2 rows: `17754.0` spend for `WW2:015`, `105990.0` post-take live balance)\n   - **Conflict note:** `orbit-with-ben origin/main` (`b9e1091fb1`) appended newer rows since base `a1188744a9` (including PR #1625 `c04e1d6fb7` for J3586 Dambusters and `5ce74fc725`). Merge current `origin/main` into `codex/J3776-voice-ledger`, preserve **all** existing rows plus the 3 J3776 rows, do not force-push, and re-read the resolved diff for privacy.\n\n**Steps:**\n1. Perform the required whole-diff privacy review on both branches (`AGENTS.md`: refuse any email or account address, token, key, password, revenue/payment figure, personal detail, or raw Studio export beyond the channel numbers these repos already record). If anything fails privacy review, stop and park for Chief without pushing.\n2. If clean, push `codex/J3776-higgins-vo` to `ww2-channel`, open a PR against `main`, and merge once CI checks are green (`vo: review` handoff only — same as PR #266 for J3586; holds no PASS, final OK, new spend, or irreversible action).\n3. Resolve the append-only ledger conflict on `codex/J3776-voice-ledger` against current `orbit-with-ben origin/main` (keeping all rows, no force-push), re-read the resolved diff for privacy, push, open a PR against `main`, and merge once Rules check is green (same as PR #1625 for J3586).\n4. Record both PR numbers, merge SHAs, and the privacy check outcome on this job and the studio thread.\n\n**Guards:**\n- Do not retry through Codex (Codex automatic review rejected the ledger push).\n- No new TTS generation, GBP 0 / 0 credits spent, no listening verdict, no VO PASS, no upload/schedule/Buffer change.\n- NAS masters and metadata verified 8/8 SHA-256 OK in J4464 (`/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/02_Voiceover/`).\n- After publication, `WW2:015` narration (`higgins_boat_vo_v01`) remains in `vo: review` awaiting independent `audio_input` listening review (64 Scribe mismatch runs including `spoonbill / spoon billed`, `photographs / photograph`, `light / lights`, `Polymnia / Palymnia`) and Chief VO PASS.\n",
+      "ref": "J3776,J4464",
+      "film": "015",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T18:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:38Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish codex/J3776-higgins-vo (ww2) and codex/J3776-voice-ledger (owb) via Claude Code",
+      "due": "2026-12-02T22:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Privacy-review and publish J3776 WW2:015 Higgins Boat VO report PR and OWB ElevenLabs ledger PR via Claude Code",
+      "mini_only": true
     }
   ],
   "focus": [
