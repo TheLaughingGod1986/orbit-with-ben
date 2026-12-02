@@ -85,6 +85,8 @@ export type LedgerEntry = {
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
    */
   media?: string | string[];
+  /** A social clip that is not on YouTube (`post`), and the long it points to. YouTube never reconciles it. */
+  clip?: { long: string };
 };
 
 export type Ledger = { version: 1; videos: Record<string, LedgerEntry> };
@@ -106,6 +108,8 @@ export type Plan = {
   actions: PlanAction[];
   errors: string[];
   warnings: string[];
+  /** Set for a clip that is not on YouTube. */
+  clip?: { long: string };
 };
 
 export type PlanOptions = {
@@ -496,10 +500,107 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions, errors, warnings };
 }
 
+export type ClipOptions = {
+  /** clipId() of the mp4. */
+  id: string;
+  mediaUrl?: string;
+  caption: string;
+  /** The --at value: ISO with a timezone. */
+  at: string;
+  long: YouTubeVideo;
+  channelIds: ChannelIds;
+  channels: readonly BufferChannel[];
+  ledger: Ledger;
+  now: Date;
+};
+
+/** A clip's record id: the same file always gets the same one, so it is never posted twice. 11 characters, like a YouTube id. */
+export function clipId(sha256: string): string {
+  return `c${sha256.slice(0, 10)}`;
+}
+
+/** The caption exactly as written, with the long's link at the end unless it already has it. */
+export function clipText(caption: string, longId: string): string {
+  const link = `https://youtu.be/${longId}`;
+  const text = caption.trim();
+  return text.includes(link) ? text : `${text}\n\nFull film on YouTube: ${link}`;
+}
+
+/** Plan a social clip that is not on YouTube (J4416). Scheduled only, and never before its long is public. */
+export function planClipPost(opts: ClipOptions): Plan {
+  const { id, long, ledger, now } = opts;
+  const errors: string[] = [];
+  const actions: PlanAction[] = [];
+  const clip = { long: long.id };
+  const entry = ledger.videos[id];
+  const at = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/.test(opts.at) ? Date.parse(opts.at) : NaN;
+  const caption = opts.caption.trim();
+  const text = clipText(caption, long.id);
+  const title = caption.split("\n")[0].slice(0, 100);
+
+  if (Number.isNaN(at)) errors.push("--at must be an ISO time with a timezone, e.g. 2026-12-05T18:00:00Z");
+  else if (at - now.getTime() < MIN_LEAD_MS) errors.push("--at must be at least 10 minutes away");
+  const dueAt = Number.isNaN(at) ? "" : new Date(at).toISOString();
+  if (!caption) errors.push("the caption file is empty");
+  if (/\bREPLACE\b/.test(caption)) errors.push("the caption still holds the template placeholder");
+  const links = [...text.matchAll(/https?:\/\/(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/g)];
+  if (links.some((m) => m[1] !== long.id)) errors.push(`the caption links to a video that is not --long ${long.id}`);
+  const tags = (text.match(/#[\p{L}\p{N}_]+/gu) ?? []).length;
+  for (const c of opts.channels) {
+    // The caption is approved wording: refuse one that doesn't fit, never cut it.
+    if (text.length > TEXT_LIMIT[c]) errors.push(`the caption is ${text.length} characters; ${c} takes ${TEXT_LIMIT[c]}`);
+    if (c === "instagram" && tags > HASHTAG_LIMIT.instagram) errors.push(`the caption has ${tags} hashtags; instagram takes ${HASHTAG_LIMIT.instagram}`);
+  }
+  if (isShort(long)) errors.push(`${long.id} is not a long film`);
+  const longAt = long.privacyStatus === "public" ? (long.publishedAt ?? now.toISOString()) : long.privacyStatus === "private" ? long.publishAt : null;
+  if (!longAt) errors.push(`Long ${long.id} is not public or scheduled; a clip never goes out before its long`);
+  else if (at < Date.parse(longAt)) errors.push(`the clip would go out before its long ${long.id} is public`);
+  const mediaErr = checkPublicUrl(opts.mediaUrl, "--media");
+  if (mediaErr) errors.push(mediaErr);
+  if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
+  if (entry && entry.clip?.long !== long.id && entry.clip) errors.push(`this clip is already recorded for long ${entry.clip.long}`);
+  if (entry && entry.dueAt !== dueAt && opts.channels.some((c) => entry.channels[c])) {
+    errors.push(`this clip is already in Buffer for ${entry.dueAt}; use that --at to add a missing network, or move the posts first`);
+  }
+
+  for (const channel of opts.channels) {
+    if (entry?.channels[channel]) {
+      actions.push({ action: "skip", channel, reason: "already in Buffer for this clip" });
+      continue;
+    }
+    const channelId = opts.channelIds[channel];
+    if (!channelId) {
+      errors.push(`No Buffer channel id for ${channel} in BUFFER_CHANNELS.json`);
+      continue;
+    }
+    const video: Record<string, unknown> = { url: opts.mediaUrl };
+    if (channel === "instagram") video.metadata = { thumbnailOffset: DEFAULT_COVER_MS };
+    if (channel === "facebook") video.metadata = { title };
+    actions.push({
+      action: "create_post",
+      channel,
+      input: {
+        channelId,
+        schedulingType: "automatic",
+        mode: "customScheduled",
+        dueAt,
+        text,
+        assets: [{ video }],
+        metadata:
+          channel === "instagram"
+            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: long.containsSyntheticMedia } }
+            : { facebook: { type: "reel" } },
+      },
+    });
+  }
+  const timing: Plan["timing"] = dueAt ? { mode: "customScheduled", dueAt } : { mode: "none", reason: "no valid --at" };
+  return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings: [], clip };
+}
+
 /** Record what Buffer returned, so the same video is never posted twice. */
 export function recordPost(
   ledger: Ledger,
-  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing">,
+  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">,
   channel: BufferChannel,
   postId: string | null,
   now: Date,
@@ -520,6 +621,7 @@ export function recordPost(
       mode: plan.timing.mode === "shareNow" ? "shareNow" : prev?.mode ?? "customScheduled",
       channels,
       ...(prev?.media ? { media: prev.media } : {}),
+      ...(plan.clip ?? prev?.clip ? { clip: plan.clip ?? prev?.clip } : {}),
     };
   }
   return { ...ledger, videos };
@@ -545,6 +647,7 @@ export const MEDIA_MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
  * Buffer posts, and a video that no longer goes public takes them down.
  */
 export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
+  if (entry.clip) return []; // Not on YouTube: absence there must never take its posts down.
   const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
   const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
   if (alreadyOut) return [];

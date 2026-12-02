@@ -48,6 +48,8 @@ npm run youtube:auth      # sign in as Orbit With Ben; saves YOUTUBE_REFRESH_TOK
 | `npm run buffer:mirror -- --video <id> --long <longId> --media <mp4>` | Mirror an upload made another way to Buffer |
 | `npm run buffer:check` | Keep Buffer in step with Studio, and mirror scheduled uploads not in Buffer yet (the Mac runs it daily: `launchd/dev.orbit.buffer-check.plist`) |
 | `npx tsx scripts/buffer-mirror.ts register --video <id> --media <mp4> --long <longId>` | Tell the daily check which file a hand-made upload came from |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2` | Field Order History: read its Buffer org and channel ids into `social/ww2/BUFFER_CHANNELS.json` (once `BUFFER_WW2_API_KEY` is in `.env`) |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --at <iso> [--dry-run]` | Field Order History: schedule a clip that is not on YouTube to Instagram and Facebook |
 | `npm run diagnose:youtube -- --file <metrics.json>` / `npm run brief:next` | Growth diagnostics and next-episode brief |
 | `npm test` / `npm run typecheck` / `npm run lint` | Checks |
 

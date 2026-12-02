@@ -30,6 +30,14 @@
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts check --channel hos [--dry-run]
  *   npx tsx scripts/buffer-mirror.ts register --channel hos --video <shortId> --media <short.mp4> --long <longId>
  *
+ * Field Order History (J4416): --channel ww2. Instagram and Facebook only, in FOH's own Buffer account
+ * (BUFFER_WW2_API_KEY), with its record in social/ww2/. Plans only until it is linked and Ben has passed the first
+ * clip (firstClipWatch in social/ww2/BUFFER_CHANNELS.json).
+ *   # Once the key is in .env: read the org and channel ids from Buffer into social/ww2/BUFFER_CHANNELS.json
+ *   npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2
+ *   # Schedule a clip that is NOT on YouTube to both networks, with its caption and the long's link
+ *   npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --at <iso> [--dry-run]
+ *
  * Needs .env: GOOGLE_CLIENT_ID/SECRET, YOUTUBE_REFRESH_TOKEN (scripts/youtube-auth.ts),
  * BUFFER_API_KEY, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_PUBLIC_URL. Without the Buffer key it
  * plans only; without the R2 keys it stops with an error (no Vercel Blob fallback since 29 Oct 2026).
@@ -39,15 +47,17 @@
  * --hook / --question / --alt / --cover-ms (social copy; mirror uses UPLOADS.json's when not given).
  */
 import { ensureDeskLock } from "./with-desk-lock";
+import { createHash } from "node:crypto";
 import fs from "fs";
 import { execFileSync } from "node:child_process";
 import path from "path";
 import { ALL_BUFFER_CHANNELS, type BufferChannel, type Plan } from "../src/lib/publishing/buffer-mirror";
-import { ENGINE_ROOT, REPO_ROOT, createMirrorDeps } from "../src/lib/publishing/buffer-deps";
-import { PROFILES, getProfile, profileFiles } from "../src/lib/publishing/buffer-profile";
+import { ENGINE_ROOT, REPO_ROOT, createMirrorDeps, postingHold, readChannelsFile } from "../src/lib/publishing/buffer-deps";
+import { fetchBufferChannels } from "../src/lib/publishing/buffer-api";
+import { PROFILES, getProfile, linkChannels, profileFiles } from "../src/lib/publishing/buffer-profile";
 import { loadRegistry, registerUpload } from "../src/lib/publishing/media-finder";
 import type { SocialCopy } from "../src/lib/publishing/buffer-mirror";
-import { mirrorVideo, runBufferCheck } from "../src/lib/publishing/buffer-runner";
+import { mirrorVideo, postClip, runBufferCheck } from "../src/lib/publishing/buffer-runner";
 
 function arg(name: string): string | undefined {
   const idx = process.argv.indexOf(`--${name}`);
@@ -56,12 +66,14 @@ function arg(name: string): string | undefined {
 }
 const flag = (name: string) => process.argv.includes(`--${name}`);
 
-// --channel owb|hos picks the YouTube channel. `record` used to take the network as --channel; that still works.
+// --channel owb|hos|ww2 picks the YouTube channel. `record` used to take the network as --channel; that still works.
 const channelArg = arg("channel");
 const PROFILE = getProfile(channelArg && channelArg in PROFILES ? channelArg : "owb");
 const FILES = profileFiles(PROFILE, REPO_ROOT);
 const PLANS_DIR = FILES.plans;
 const UPLOADS_FILE = FILES.uploads;
+
+const hold = () => postingHold(PROFILE, readChannelsFile(FILES.channels));
 
 function localFile(p: string | undefined): string | null {
   if (!p) return null;
@@ -94,7 +106,8 @@ async function mirror(dryRun: boolean) {
   const videoId = arg("video");
   if (!videoId) throw new Error("needs --video <youtube id>");
   const deps = createMirrorDeps({ profile: PROFILE });
-  if (!dryRun && !deps.client) console.error(`${PROFILE.keyEnv} not set: planning only.`);
+  const held = hold();
+  if (held && (!dryRun || PROFILE.linked)) console.error(held);
   const registered = loadRegistry(UPLOADS_FILE).videos[videoId];
   const given = socialArgs();
   const social = given || registered?.social ? { ...registered?.social, ...given } : undefined;
@@ -122,7 +135,52 @@ async function mirror(dryRun: boolean) {
   if (failed) process.exit(1);
 }
 
+/** Read the org and channel ids from Buffer into BUFFER_CHANNELS.json. Read-only in Buffer. */
+async function link() {
+  const key = process.env[PROFILE.keyEnv];
+  if (!key) throw new Error(`${PROFILE.keyEnv} not set: nothing to link yet`);
+  const cfg = linkChannels(PROFILE, await fetchBufferChannels(key), readChannelsFile(FILES.channels));
+  fs.mkdirSync(FILES.dir, { recursive: true });
+  fs.writeFileSync(FILES.channels, JSON.stringify(cfg, null, 2) + "\n");
+  console.log(JSON.stringify({ linked: PROFILE.id, organizationId: cfg.organizationId, channels: cfg.channels }, null, 2));
+}
+
+/** A clip that is not on YouTube. */
+async function post() {
+  if (!PROFILE.clips) throw new Error("post is for a channel with off-YouTube clips: add --channel ww2");
+  const media = localFile(arg("media"));
+  const captionFile = localFile(arg("caption-file"));
+  const longId = arg("long");
+  const at = arg("at");
+  if (!media || !captionFile || !longId || !at) throw new Error("post needs --media <mp4> --long <longId> --caption-file <txt> --at <iso>");
+  const dryRun = flag("dry-run");
+  const held = hold();
+  if (held) console.error(held);
+  const outcome = await postClip(
+    {
+      mediaPath: media,
+      sha256: createHash("sha256").update(fs.readFileSync(media)).digest("hex"),
+      longId,
+      caption: fs.readFileSync(captionFile, "utf8"),
+      at,
+      dryRun,
+    },
+    createMirrorDeps({ profile: PROFILE }),
+  );
+  const savedPlan = savePlan(outcome.plan);
+  console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
+  // Asked to post and couldn't: never look like success.
+  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
+}
+
 async function check() {
+  if (PROFILE.linked && !process.env[PROFILE.keyEnv]) {
+    // Not set up yet: nothing can be in Buffer, so there is nothing to check and the daily run is not failed.
+    console.log(JSON.stringify({ channel: PROFILE.id, skipped: hold(), sent: false }));
+    return;
+  }
+  const held = PROFILE.linked ? hold() : null;
+  if (held) console.error(held);
   const deps = createMirrorDeps({ profile: PROFILE });
   const outcome = await runBufferCheck(deps, { dryRun: flag("dry-run") });
   for (const c of outcome.changes) {
@@ -197,10 +255,12 @@ async function main() {
   if (cmd === "mirror") await mirror(flag("dry-run"));
   else if (cmd === "plan") await mirror(true);
   else if (cmd === "check") await check();
+  else if (cmd === "link") await link();
+  else if (cmd === "post") await post();
   else if (cmd === "record") await record();
   else if (cmd === "register") register();
   else {
-    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record  (see the header of this file)");
+    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record|link|post  (see the header of this file)");
     process.exit(1);
   }
 }
