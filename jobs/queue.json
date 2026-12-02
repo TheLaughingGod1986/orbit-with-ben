@@ -409264,13 +409264,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T12:02Z",
-      "eta": "2026-12-02T14:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T12:00Z",
-      "result": "",
+      "result": "Condition partially met, J4102 kept blocked (verified 2026-12-02T12:05Z): OWB:064 long IS now scheduled as 7WOH8YGkPgU (Private, 2026-12-16T18:00:00Z; PR #1390 merged 2026-12-01T19:44Z, J3023 & J4354 done, PR #1574 merged 59bef75a4d, verified in UPLOADS.json and 2026-12-02 snapshot; Ben OK OWB-J3904, J3957 KEEP PR #1417, and canonical NAS hashes mp4 4eb7d943/cover b9e390f1/srt 2197ea8c remain valid). Remaining blocker: PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs Chief J4285 slot Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Re-recorded J4102 input wait with --recheck J4407, next check 2026-12-03T12:00:00Z, for Chief disposition of PR #1453 and J4102 reopen. No upload, schedule change, merge, or spend.",
       "history": [
         {
           "at": "2026-12-02T12:00Z",
@@ -409306,6 +409306,11 @@
           "at": "2026-12-02T12:06Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J4102 input wait with --recheck J4407 (next check 2026-12-03T12:00:00Z)"
+        },
+        {
+          "at": "2026-12-02T12:06Z",
+          "by": "gemini",
+          "what": "done: Condition partially met, J4102 kept blocked (verified 2026-12-02T12:05Z): OWB:064 long IS now scheduled as 7WOH8YGkPgU (Private, 2026-12-16T18:00:00Z; PR #1390 merged 2026-12-01T19:44Z, J3023 & J4354 done, PR #1574 merged 59bef75a4d, verified in UPLOADS.json and 2026-12-02 snapshot; Ben OK OWB-J3904, J3957 KEEP PR #1417, and canonical NAS hashes mp4 4eb7d943/cover b9e390f1/srt 2197ea8c remain valid). Remaining blocker: PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs Chief J4285 slot Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Re-recorded J4102 input wait with --recheck J4407, next check 2026-12-03T12:00:00Z, for Chief disposition of PR #1453 and J4102 reopen. No upload, schedule change, merge, or spend."
         }
       ],
       "remaining_action": "Close J4407 and post studio thread report",
