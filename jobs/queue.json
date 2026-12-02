@@ -405225,16 +405225,21 @@
           "at": "2026-12-02T02:20Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: v03 assembler written: bt709 on all segment encodes, picture.mp4 re-encoded + showinfo single-instance check, frame-level title/caption continuity guard, LONG_ID 7WOH8YGkPgU, publish only after all gates pass"
+        },
+        {
+          "at": "2026-12-02T02:24Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v03 rendered; showinfo picture 1 instance n0-661 no resets; continuity PASS (title min_white 30240, 0 caption blinks); all 7 gates exit 0; published NAS + staging"
         }
       ],
-      "remaining_action": "Rendering v03 with bt709 tags and re-encoded picture",
+      "remaining_action": "Verifying frames and NAS SHA parity, then PR",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Re-encoding OWB 064 Short 3 Why Did Mars Freeze? as v03 to eliminate the 2-frame title and caption flash at 11.47s",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T02:20Z",
+        "at": "2026-12-02T02:24Z",
         "by": "claudecode",
         "plan": [
           "Set up v03 worktree and assembler",
@@ -405243,7 +405248,7 @@
           "Stage NAS + verify SHA parity",
           "Commit PR, post #99, park for Chief"
         ],
-        "note": "v03 assembler written: bt709 on all segment encodes, picture.mp4 re-encoded + showinfo single-instance check, frame-leve"
+        "note": "v03 rendered; showinfo picture 1 instance n0-661 no resets; continuity PASS (title min_white 30240, 0 caption blinks); a"
       },
       "taskKeys": [
         "OWB:064"
