@@ -406211,20 +406211,33 @@
           "at": "2026-12-02T06:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T06:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Fresh review; no earlier claudecode work on J4375"
         }
       ],
-      "remaining_action": "Verify the approved place name survives the recut and review the finished lightning Short",
+      "remaining_action": "Verify the Marly source hash, receipts and the recut window",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the lightning Short against its approved narration before the final watch",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T06:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Marly source hash and window",
+          "Check edit, warnings and gates",
+          "Write REVIEW.md and post to PR875/desk",
+          "Update J4322 hold and finish"
+        ],
+        "note": "Fresh review; no earlier claudecode work on J4375"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
