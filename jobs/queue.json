@@ -415080,9 +415080,14 @@
           "at": "2026-12-02T20:33Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS/staging v03 MP4 (52755475585d) & cover (3763220a9047), live YouTube API shows 2027-01-01 taken by Xxql0289nJQ, 2027-01-02 reserved by Chief J4285 for J4102, 2027-01-04/06 taken; selected uncontested locked-cadence slot 2027-01-08T11:30:00Z (gate_shorts_open PASS)"
+        },
+        {
+          "at": "2026-12-02T20:35Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB.srt in clean worktree; listing_package missing_fields=[] and youtube:package --dry-run PASS (gate_shorts_open PASS for 2027-01-08)"
         }
       ],
-      "remaining_action": "Building 064 Short 3 v03 listing package (PACKAGE_MANIFEST.json + en-GB.srt) and running dry-run in clean worktree",
+      "remaining_action": "Uploading 064 Short 3 v03 ONCE via youtube:package (Private, 2027-01-08T11:30:00Z), setting en-GB captions/language, and verifying in Studio",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -415104,9 +415109,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T20:33Z",
+        "at": "2026-12-02T20:35Z",
         "by": "gemini",
         "plan": [
           "Inspect 064 Short 3 & cadence",
@@ -415115,7 +415120,7 @@
           "Register UPLOADS & open PR",
           "Post report & park merge for Chief"
         ],
-        "note": "Verified NAS/staging v03 MP4 (52755475585d) & cover (3763220a9047), live YouTube API shows 2027-01-01 taken by Xxql0289n"
+        "note": "Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB.srt in clean worktree; listing_package missing_fields=[] and youtu"
       },
       "taskKeys": [
         "OWB:064"
