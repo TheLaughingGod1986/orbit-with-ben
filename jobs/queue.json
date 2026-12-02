@@ -410854,9 +410854,14 @@
           "at": "2026-12-02T15:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:13Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check exact recorded words or prepare an unlocked draft without spending credit",
+      "remaining_action": "Reading J4423 SOURCE_SELECTION.md, J4113 repair, OWB 031 script/sources/timestamps and Short rules",
       "kind": "review",
       "plain": "Find a clear opening for a new Short about Hubble over the South Atlantic",
       "rerouted_from": {
@@ -410869,12 +410874,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T15:12Z",
+        "of": 5,
+        "at": "2026-12-02T15:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4423/J4113/031 sources & timestamps",
+          "Audit up to 3 new recorded VO arrangements",
+          "Draft unlocked SAA Short if no recorded pass",
+          "Commit J4425 review & open PR",
+          "Report on thread & park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
