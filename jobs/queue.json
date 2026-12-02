@@ -416630,15 +416630,20 @@
           "at": "2026-12-02T21:54Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Preflight PASS (21:53:42Z API, 21:53:53Z-21:54:04Z Studio): channel UC_esArsDKd3GJvOkeO0DUog, G5uMANXHtNU public/4486 chars rollback SHA match, T021 3-arm running, not in PLOw2VKzGCOWU (13 items), Titan T3cBBss1F60 public in playlist, endscreen 550720ms Subscribe+BFV"
+        },
+        {
+          "at": "2026-12-02T21:55Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Private-master v02 end-screen layout check PASS across 9 frames (550.8-570.0s, R53a/R53b/R54a/R54b): upper-left playlist box clear of all bottom-left credits (NASA, NASA/JPL-Caltech/SSI, NASA/JPL-Caltech/Univ. of Idaho) and Subscribe"
         }
       ],
-      "remaining_action": "Inspect private-master end-screen frames (550.72-570.72 s) for credits clearance",
+      "remaining_action": "Add G5uMANXHtNU to series playlist PLOw2VKzGCOWU",
       "kind": "studio",
       "plain": "Connect the magnetic-field film to its series and Titan",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-02T21:54Z",
+        "at": "2026-12-02T21:55Z",
         "by": "gemini",
         "plan": [
           "Fresh API and Studio preflight",
@@ -416648,7 +416653,7 @@
           "Insert exact series and Titan description lines",
           "Reload-verify all fixes and publish receipt PR"
         ],
-        "note": "Preflight PASS (21:53:42Z API, 21:53:53Z-21:54:04Z Studio): channel UC_esArsDKd3GJvOkeO0DUog, G5uMANXHtNU public/4486 ch"
+        "note": "Private-master v02 end-screen layout check PASS across 9 frames (550.8-570.0s, R53a/R53b/R54a/R54b): upper-left playlist"
       },
       "taskKeys": [
         "OWB:031"
