@@ -413181,15 +413181,20 @@
           "at": "2026-12-02T17:37Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Reading launch_check and its callers"
+        },
+        {
+          "at": "2026-12-02T17:38Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Cause: cebd5c8125 (29 Nov) moved WW2's folder to channels/ww2/05_Analytics but left launch, autopsy and benchmark files behind"
         }
       ],
-      "remaining_action": "Trace why launch history is split and fix the path",
+      "remaining_action": "Fix where first-day history is read and move the old records",
       "kind": "assembly",
       "plain": "Restore the earlier launch checks used to compare Field Order History films",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T17:37Z",
+        "at": "2026-12-02T17:38Z",
         "by": "claudecode",
         "plan": [
           "Trace the split",
@@ -413198,7 +413203,7 @@
           "Regression tests",
           "Checks and PR"
         ],
-        "note": "Reading launch_check and its callers"
+        "note": "Cause: cebd5c8125 (29 Nov) moved WW2's folder to channels/ww2/05_Analytics but left launch, autopsy and benchmark files "
       },
       "taskKeys": [
         "WW2:001"
