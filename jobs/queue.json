@@ -404190,9 +404190,14 @@
           "at": "2026-12-02T00:30Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4357 as acting Chief; checking OWB 029 E1 Short B v03 master and existing Short package layout"
+        },
+        {
+          "at": "2026-12-02T00:33Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS master SHA 4d551d77...9502, cover SHA a7c00e9b...d7d9, gate_shorts_open PASS for 2026-12-28, thumb_preview PASS (sat=101.1, near_black=3%), slot 2026-12-28T11:30Z free on live YouTube API (14d after last 029 Short, 22d after parent long vP1BbqZ_dnM)"
         }
       ],
-      "remaining_action": "Inspecting approved v03 master, 029 Short packages, and 2026-12-28 cadence",
+      "remaining_action": "Creating final listing package PR (superseding draft PR #1558) with 2026-12-28T11:30Z schedule and verifying dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404214,9 +404219,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T00:30Z",
+        "at": "2026-12-02T00:33Z",
         "by": "gemini",
         "plan": [
           "Inspect master, cadence & 029 packages",
@@ -404225,7 +404230,7 @@
           "Verify API/Studio readback & captions",
           "Register UPLOADS.json, merge PR & report"
         ],
-        "note": "Claimed J4357 as acting Chief; checking OWB 029 E1 Short B v03 master and existing Short package layout"
+        "note": "Verified NAS master SHA 4d551d77...9502, cover SHA a7c00e9b...d7d9, gate_shorts_open PASS for 2026-12-28, thumb_preview "
       },
       "taskKeys": [
         "OWB:029"
