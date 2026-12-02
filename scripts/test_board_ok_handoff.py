@@ -202,7 +202,10 @@ class BoardOK(unittest.TestCase):
             release.parent.mkdir(parents=True)
             release.write_text(json.dumps({'shorts': [{'id': '__UtUYdEUwg', 'airDate': '2026-11-27T11:30:00Z'},
                                                       {'id': '', 'airDate': '2026-11-30T11:30:00Z'}]}))
-            with mock.patch.object(ad.channels, 'checkout', side_effect=lambda s: hos if s == 'hos' else None):
+            # taken_cadence_days also reads the channel's own UPLOADS.json through channels.repo_path, which in the
+            # split layout (J2621) points at the real HOS checkout and its real December bookings: isolate both.
+            with mock.patch.object(ad.channels, 'checkout', side_effect=lambda s: hos if s == 'hos' else None), \
+                    mock.patch.object(ad.channels, 'repo_path', side_effect=lambda s: hos if s == 'hos' else None):
                 self.assertEqual(ad.listing_root('owb', root), root)
                 self.assertEqual(ad.listing_root('hos', root), hos)  # never Orbit's own film 008
                 self.assertEqual(ad.listing_root('ww2', root), ad.NO_CHECKOUT)
