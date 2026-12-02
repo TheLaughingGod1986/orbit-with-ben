@@ -1,0 +1,66 @@
+{
+  "job": "J4354",
+  "film": "OWB:064",
+  "agent": "gemini",
+  "recorded_at": "2026-12-01T23:14:00Z",
+  "authorisation": {
+    "ben_uat_ok": "2026-12-01T22:38:44Z (tick OWB-064, J3023, long master v05 + T045 v02 thumbs A/B/C)",
+    "chief_packaging_pass": "J3883 (codex, elected acting Chief, jobs/reviews/J3883/REVIEW.md)",
+    "chief_cut_pass": "J4299 (claude, independent non-gemini Chief PASS c26c77e4db; PR #1390/#1553 merged 1 Dec 19:44Z)"
+  },
+  "listing_package_prs": [
+    "PR #1572 (inline description, 18 tags, playlistId PLdoEpeiktw_Y, fixed titleAbc; listing_package complete=true)",
+    "PR #1573 (replaced two disallowed '>' angle brackets in Sources line with 'over 2,000' / 'over 8-km' after YouTube API 400 invalidDescription)"
+  ],
+  "verified_hashes": {
+    "master_v05": "3dfe517d52feaeb6a2db991ece66caf711b8e79b8effcc2dc52a93c8b6b679c4",
+    "trailer_v05": "e57cd79a668d558e2ee451f31b85bb81b515d3169150484112b73bd2b57646ce",
+    "thumb_A_extreme_worlds_v02": "bc1b60dbacf405e9ef2c2bf169f5442cea1e5312dd56ceade96560c73fb2e393",
+    "thumb_B_venus_uranus_v02": "29ea71dab31ab13efa723d5257856324be02a91e96f1aaa47783f3a395b34c75",
+    "thumb_C_real_nasa_saturn_v02": "4ec5544c4fd9a7e9338bb207be936c90ec2d0683eb307e45d3224aa7458903f1"
+  },
+  "gates": {
+    "listing_package": "complete=true, missing=[]",
+    "gate_episode": "PASS (93.1/100)",
+    "privacy_and_listing_tests": "8/8 email_ratchet + 5/5 no_private_network + 26/26 listing_package OK",
+    "youtube_package_dry_run": "PASS (ok=true, private, 2026-12-16T18:00:00.000Z)"
+  },
+  "youtube": {
+    "videoId": "7WOH8YGkPgU",
+    "url": "https://youtu.be/7WOH8YGkPgU",
+    "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-16T18:00:00Z",
+    "categoryId": "28",
+    "defaultLanguage": "en-GB",
+    "defaultAudioLanguage": "en-GB",
+    "tagCount": 18,
+    "descriptionChars": 3914,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "alteredContentStudioRadio": "VIDEO_HAS_ALTERED_CONTENT_YES (checked=true)",
+    "primaryThumbnailApi": "set (064_thumb_A_extreme_worlds_v02.jpg; default/medium/high/standard/maxres/fhd)",
+    "captions": {
+      "id": "AUieDaajlE0ZWs5KgUwX3dqK-iZSaAdR8x5cmmhMXk7qgUZ9NmJuXrKZktMr5OaQhAQ",
+      "language": "en-GB",
+      "name": "English (UK)",
+      "status": "serving"
+    },
+    "playlist": {
+      "id": "PLdoEpeiktw_Y",
+      "title": "Real Worlds: Solar System, Moons and Alien Planets Explained",
+      "playlistItemId": "UExkb0VwZWlrdHdfWS4zMDg5MkQ5MEVDMEM1NTg2"
+    },
+    "endScreen": "Pending J4297 (Subscribe + OWB 034 jaAIgi5WuSM once 034 is Public on Sun 13 Dec 18:00Z)",
+    "testAndCompare": "T045 remains proposed (video: null) in THUMB_LEDGER.json; queued for Studio arming after HD processing completes"
+  },
+  "buffer": {
+    "sent": false,
+    "deferred": "goes public 2026-12-16T18:00:00.000Z, beyond Buffer's 7-day window: the daily check schedules it nearer the time",
+    "registeredInUploadsJson": true
+  },
+  "post_public_pending": {
+    "pinned_comment": "Wait until 7WOH8YGkPgU goes Public on Wed 16 Dec 2026 18:00Z; entry added to PINNED_COMMENTS.json with commentId=''.",
+    "shorts": "J3964 and J4102 public-parent holds preserved untouched; relatedVideoId='7WOH8YGkPgU' recorded in both Short PACKAGE_MANIFEST.json files."
+  }
+}

@@ -243,11 +243,14 @@ class History(unittest.TestCase):
             split.record(log, self.res("2026-11-11", 0))
             split.record(log, self.res("2026-11-12", 4))
             split.record(log, self.res("2026-11-12", 0))          # a later run the same day replaces that day's line
+            self.assertEqual(split.streak(log, dt.date(2026, 11, 12)), 1)
+            split.record(log, self.res("2026-11-12", 0))  # repeated passes preserve the reset
+            self.assertEqual(split.streak(log, dt.date(2026, 11, 12)), 1)
             split.record(log, self.res("2026-11-13", 0))
             rows = [json.loads(line) for line in log.read_text().splitlines()]
             self.assertEqual([r["day"] for r in rows], ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13"])
-            self.assertEqual(split.streak(log, dt.date(2026, 11, 13)), 3)
-            self.assertEqual(split.streak(log, dt.date(2026, 11, 14)), 3)   # today not run yet: yesterday still counts
+            self.assertEqual(split.streak(log, dt.date(2026, 11, 13)), 2)
+            self.assertEqual(split.streak(log, dt.date(2026, 11, 14)), 2)   # today not run yet: yesterday still counts
             self.assertEqual(split.streak(log, dt.date(2026, 11, 15)), 0)   # a missed day ends it
             split.record(log, self.res("2026-11-14", 0, tests="not run"))   # a pass without its tests is not a pass
             self.assertEqual(split.streak(log, dt.date(2026, 11, 14)), 0)
