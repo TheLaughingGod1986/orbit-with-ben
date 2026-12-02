@@ -1,5 +1,5 @@
 {
-  "next_id": 4392,
+  "next_id": 4393,
   "jobs": [
     {
       "id": "J0001",
@@ -407601,6 +407601,40 @@
       "for": "codex",
       "kind": "assembly",
       "plain": "Fix the clipped 'sparks' audio splice in HOS 008 Short s06 (v03) so there is no stray 'sp-' sound at the end"
+    },
+    {
+      "id": "J4392",
+      "title": "HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow `J4391` surgical `£0` VO-splice repair (`v03`) of HOS 008 Short s06 (`hos_008_s06_marly_lightning`) on HOS PR #875 (producer `codex`; non-producer reviewer `gemini`). Never upload, schedule, change privacy, or spend.\n\n1. Verify exact `v03` NAS master + stems SHA-256 against `v03/NAS_PARITY.json` and PR #875 head commit (confirm `v01` and `v02` remain untouched).\n2. Re-run all 6 unmodified gates (`sfx`, `open`, `picture`, `polish`, `music`, `vo`) directly on the exact `v03` NAS master & stems (preserve raw `vo_check` output; standing Claude Chief ruling in `J4388` covers the known small.en `Marly` → `Mali` STT miss on the locked Part 03 source `94ca02f7...` when direct listen hears `Marly` clearly and `Marly` is on screen).\n3. Perform direct native `audio_input` + `moving_video_input` on the exact `v03` MP4, `stems/vo.wav`, and a 2× concatenated loop-seam playback (`13.0–16.60 s → 0.00–4.40 s`), specifically verifying:\n   - The `J4388` blocking defect is resolved: full `/s/` onset of `\"sparks\"` heard cleanly at `0.06 s` (no clipped `\"-parks\"`), and ZERO stray `\"sp-\"`/`\"s-\"` speech fragment after `\"As a storm cloud passed,\"` (~`15.50–16.60 s`).\n   - `\"Marly\"` pronunciation (`~7.02–7.46 s`), WHEN card `\"Marly, France / May 1752\"`, gold `\"Marly,\"` caption, parent title overlay, frame 0, cuts, music bed loop seam, and captions remain clean and clear of faces at 9:16 phone scale.\n4. Score Shorts house rules (`OPEN`/`LENGTH`/`LOOP`/`CAPTION`/`TOPIC`/`FACEBOOK`), Teach on screen (`STYLE`/`MOTION`/`WHEN`), and Polish pass (`SFX`/`GRAIN`).\n5. **If clean:** Record `KEEP / Short PASS` (under Claude acting-Chief authorisation in `J4388`, or park for elected Chief if authorisation no longer applies), merge HOS PR #875 at the exact reviewed head, copy the verified `v03` MP4 to HOS UAT (verifying SHA-256), and queue staging for Ben's watch (pattern `J4257`). **If not clean:** Record `FIX` with exact timestamps back to `codex`. `£0`. Never upload or schedule.\n",
+      "ref": "J4388",
+      "film": "HOS:008",
+      "stage": "edit",
+      "after": "J4391",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T09:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T09:55Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Waiting on J4391 (v03 VO splice repair) before non-producer direct listen + watch QA",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Listen to and watch HOS 008 Short s06 v03 after the audio splice fix, then pass and stage for Ben watch if clean"
     }
   ],
   "focus": [
