@@ -412429,6 +412429,11 @@
           "at": "2026-12-02T16:52Z",
           "by": "relay",
           "what": "condition verification queued: J4446"
+        },
+        {
+          "at": "2026-12-02T16:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T17:55:00Z"
         }
       ],
       "remaining_action": "Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
@@ -412450,10 +412455,12 @@
         "WW2:005"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created.",
-        "check_at": "2026-12-02T17:52:38+00:00",
-        "recheck_task": "J4446"
+        "type": "input",
+        "condition": "BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Rechecked 2 Dec 2026 16:57Z with node --env-file: absent (the OWB and HOS Buffer keys are present); social/ww2/BUFFER_CHANNELS.json not created. Creating the Buffer access token is an account sign-in step, so only Ben (or a key already placed locally) can clear it. All J4445 gates unchanged: exact link --channel ww2, clip disclosure evidence, public FOH-owned parent via API, dry-run only, firstClipWatch null; the J4417 watch card is separate and still open.",
+        "check_at": "2026-12-03T17:55:00Z",
+        "last_recheck": "J4446",
+        "checked_at": "2026-12-02T16:56:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
