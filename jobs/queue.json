@@ -406297,9 +406297,14 @@
           "at": "2026-12-02T06:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T06:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Select a compliant existing-voice excerpt or recommend shelving this cut",
+      "remaining_action": "Searching the 028 VO for a self-contained 22-27 s stretch that opens on a question",
       "kind": "review",
       "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
       "rerouted_from": {
@@ -406313,11 +406318,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T06:23Z",
+        "at": "2026-12-02T06:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Lock a compliant VO excerpt or rule it out",
+          "Rebuild the Short and re-run gates",
+          "Update J4374 and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
