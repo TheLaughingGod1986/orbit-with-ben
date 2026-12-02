@@ -404185,9 +404185,14 @@
           "at": "2026-12-02T00:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T00:30Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4357 as acting Chief; checking OWB 029 E1 Short B v03 master and existing Short package layout"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Inspecting approved v03 master, 029 Short packages, and 2026-12-28 cadence",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404210,12 +404215,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T00:29Z",
+        "of": 5,
+        "at": "2026-12-02T00:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect master, cadence & 029 packages",
+          "Build & validate listing package PR",
+          "Upload Private scheduled via youtube:package",
+          "Verify API/Studio readback & captions",
+          "Register UPLOADS.json, merge PR & report"
+        ],
+        "note": "Claimed J4357 as acting Chief; checking OWB 029 E1 Short B v03 master and existing Short package layout"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J4358",
