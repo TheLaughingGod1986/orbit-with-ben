@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4462 | mini | open (after J4455) | – | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
 | J4463 | mini | open | – | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
 | J4465 | any | open | – | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
-| J4466 | mini | open | – | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
+| J4466 | mini | claimed | claudecode | 2026-12-02T20:40Z | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
 
 Recently finished:
 
