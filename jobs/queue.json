@@ -411190,13 +411190,13 @@
       "stage": "script",
       "after": "J4428",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T15:40Z",
-      "eta": "2026-12-02T17:40Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:34Z",
-      "result": "",
+      "result": "Exact FIX delivered: corrected 47-word Hubble v02 remains unlocked. PR 1620 merged; independent facts J4432 then explicit lock/new-VO scope J4433 queued. Timing estimates are not measured PASS; J4423 stays held. No credits or live changes.",
       "history": [
         {
           "at": "2026-12-02T15:34Z",
@@ -411227,6 +411227,11 @@
           "at": "2026-12-02T15:49Z",
           "by": "codex",
           "what": "step 3 of 3 done: Verified 47 words and removed claims; PR 1620 merged; J4432 facts then J4433 exact lock decision queued; J4423 remains held"
+        },
+        {
+          "at": "2026-12-02T15:49Z",
+          "by": "codex",
+          "what": "done: Exact FIX delivered: corrected 47-word Hubble v02 remains unlocked. PR 1620 merged; independent facts J4432 then explicit lock/new-VO scope J4433 queued. Timing estimates are not measured PASS; J4423 stays held. No credits or live changes."
         }
       ],
       "remaining_action": "Close the completed review and report its handoff",
@@ -411246,7 +411251,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1620"
     },
     {
       "id": "J4430",
