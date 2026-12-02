@@ -414660,9 +414660,14 @@
           "at": "2026-12-02T19:10Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Built s06_marly_lightning_v03 PACKAGE_MANIFEST.json (long-first desc, 2026-12-12T11:30:00Z), en-GB SRT (7 cues), search evidence, and frame-0 cover.jpg (sha256 1fe8f577, archived to NAS J4470_cover_archive with preview & style sheets)"
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Pre-flight PASS: gate_shorts_open PASS (16.6s, 0/34 padded), lint:package PASS, youtube:package --dry-run exit 0, channel:audit 82 videos 0 errors (YqCWYlv_LCY Public, 0 collisions, 2026-12-12T11:30Z slot free)"
         }
       ],
-      "remaining_action": "Run lint:package, gate_shorts_open, and youtube:package --dry-run",
+      "remaining_action": "Upload s06 v03 Private (2026-12-12T11:30Z) via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414684,9 +414689,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T19:10Z",
+        "at": "2026-12-02T19:11Z",
         "by": "gemini",
         "plan": [
           "Build listing package & frame-0 cover",
@@ -414695,7 +414700,7 @@
           "API readback, captions & Studio Related/Altered verify",
           "Register UPLOADS, open HOS+OWB PRs & park for Chief"
         ],
-        "note": "Built s06_marly_lightning_v03 PACKAGE_MANIFEST.json (long-first desc, 2026-12-12T11:30:00Z), en-GB SRT (7 cues), search "
+        "note": "Pre-flight PASS: gate_shorts_open PASS (16.6s, 0/34 padded), lint:package PASS, youtube:package --dry-run exit 0, channe"
       },
       "taskKeys": [
         "HOS:008"
