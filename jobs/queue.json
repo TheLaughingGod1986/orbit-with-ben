@@ -405701,7 +405701,7 @@
     {
       "id": "J4372",
       "title": "Backlog HOS: listing check on live videos (chapters, sources, end screens, Related)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Read-only audit of HOS live and scheduled videos, as the OWB item. Fix list with exact text in the HOS repo; block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
       "ref": "",
@@ -405741,6 +405741,11 @@
           "at": "2026-12-02T04:00Z",
           "by": "claudecode",
           "what": "released: Scratch ~/_desk/J4372 (api.json, analyze.log, channel_audit.log, ids.txt incl. FZTj5Pt8ae4, studio_read.py ready). Next run: retry studio_read.py under desk-lock studio (or raw-websocket read per memory), check FZTj5Pt8ae4 Altered=Yes + Related, compare end screens with J4349, then write 00_Brand/Channel-Setup/audits/live_fixes/2026-12-02_J4372.md + PR. API side: no fixes found."
+        },
+        {
+          "at": "2026-12-02T04:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Studio read (CDP 9460) still to do, then compare and report",
@@ -405758,7 +405763,15 @@
           "Commit report, close or park"
         ],
         "note": "API read 03:51Z: 82 videos, 54 active (47 public, 7 scheduled); 1 diff vs J4349 = new Short FZTj5Pt8ae4 (Halley, sched 1"
-      }
+      },
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
