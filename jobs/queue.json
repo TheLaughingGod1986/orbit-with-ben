@@ -1,5 +1,5 @@
 {
-  "next_id": 4462,
+  "next_id": 4464,
   "jobs": [
     {
       "id": "J0001",
@@ -406450,6 +406450,11 @@
           "at": "2026-12-02T04:57Z",
           "by": "gemini",
           "what": "done: Acting Chief Short PASS (gemini, non-producer, PR #1597 @b45b5adb08, jobs/reviews/J4373/CHIEF_RULING.md): verified 29/29 NAS+staging & 18/18 PR #1596 SHA-256 parity (b2c5018ccd379174...), v01 audio stems byte-identical (-13.97 LUFS/-1.88 dBTP), F1-F3 all PASS (max upscale 1.88x on approved s06_casa, eso0927e.tif opener/loop 0.83x + westerlund.jpg s04 0.54x + single un-pasted full-bleed cover 0.43x sat 143.3 nb 2%), 1 single showinfo instance (685 frames, 30/1 CFR, bt709x3/tv, 0 px bars), all 7 unmodified gates PASS (relative p5 WARN on approved s06_casa 0.0585<0.0643 accepted), direct native audio_input + moving_video_input watch/listen PASS incl. loop_seam.mp4. Merged PR #1596 (41424be386), closed superseded PRs #1593/#1587, preserved v01/v02 on NAS, staged & SHA-256 verified v03 master+cover in NAS + iCloud OWB UAT/029_shorts/, uploaded private R2 watch stream owb-029-when-explode-v03, and armed Ben phone watch card on J4373 (due 2027-01-06 18:00 London). £0 spend; zero YouTube upload/schedule/Buffer post."
+        },
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4463"
         }
       ],
       "remaining_action": "Waiting for Chief Short PASS",
@@ -406474,7 +406479,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 029 Short, When Will Betelgeuse Explode? (22.8 s, v03), before upload packaging",
         "file": "OWB UAT/029_shorts/029_short_lift_when_explode_100k_v03.mp4",
         "version": "v03",
@@ -410416,6 +410421,11 @@
           "at": "2026-12-02T17:53Z",
           "by": "claude",
           "what": "Growth playbook (2 Dec): replace the single caption with the worked example in ww2-channel 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md (a Facebook text with the link, an Instagram text with 'link in bio', a question, hashtags and the disclosure). Schedule: clip 1 at 18:00 London the day after Ben's watch OK; Facebook link post as soon as J4455 lands."
+        },
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4462"
         }
       ],
       "remaining_action": "Ben's watch, then the Buffer ww2 job posts it",
@@ -410438,7 +410448,8 @@
       "taskKeys": [
         "WW2:005"
       ],
-      "awaits_ben": {
+      "done_ref": "ww2#263",
+      "awaits_was": {
         "what": "St Nazaire first Facebook/Instagram clip (52 s vertical from the locked film, burned captions, 2 s end card) and its caption text beside it: OK to post via Buffer",
         "file": "WW2 UAT/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/ww2_005_st_nazaire_social_01_v01.mp4",
         "version": "v01",
@@ -410447,8 +410458,7 @@
         "title": "St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)",
         "number": "Social 1",
         "type": "short"
-      },
-      "done_ref": "ww2#263"
+      }
     },
     {
       "id": "J4418",
@@ -413826,6 +413836,110 @@
         "type": "dependency",
         "condition": "The elected Chief must record the 3 Dec 18:31 score decision for WW2:012 (currently 4/6, busy 8.3/day). J4418 explicitly includes every 4/6 film. If shelved, close J4461 and cancel J3536; if retained, perform the current Rule 6 first-1200-word read and rule on Pilot 2 script impact before reopening J3536. No decision is established merely by reaching the date. J3536 retains its 3 Dec 19:30 check and live whole-film balance plus retake-margin guard.",
         "check_at": "2026-12-03T19:00:00Z"
+      }
+    },
+    {
+      "id": "J4462",
+      "title": "Package and upload WW2 Social 1 short v01 (St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)) Private, 2026-12-04T12:30Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:ASK:J4417; cut: v01.\nApproval/watch job: J4417.\nWatch file: WW2 UAT/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/ww2_005_st_nazaire_social_01_v01.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v01 (asked in J4417)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/ww2_005_st_nazaire_social_01_v01.mp4",
+        "version": "v01",
+        "title": "Package and upload WW2 Social 1 short v01 (St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)) Private, 2026-12-04T12:30Z",
+        "number": "Social 1",
+        "type": "short",
+        "airs": "2026-12-04T12:30Z",
+        "channel": "WW2",
+        "card": "WW2:ASK:J4417",
+        "job": "J4417",
+        "okAt": "2026-12-02T18:10:11.588Z"
+      },
+      "board_ok": {
+        "id": "WW2-J4417",
+        "at": "2026-12-02T18:10:11.588Z",
+        "version": "v01",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4463",
+      "title": "Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"When Will Betelgeuse Explode?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4373; cut: v03.\nApproval/watch job: J4373.\nWatch file: OWB UAT/029_shorts/029_short_lift_when_explode_100k_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:13Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4373)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/029_shorts/029_short_lift_when_explode_100k_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z",
+        "number": "029 Short",
+        "type": "short",
+        "airs": "2027-01-01T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4373",
+        "job": "J4373",
+        "okAt": "2026-12-02T18:10:42.812Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4373",
+        "at": "2026-12-02T18:10:42.812Z",
+        "version": "v03",
+        "handled": true
       }
     }
   ],
