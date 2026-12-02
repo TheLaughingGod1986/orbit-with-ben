@@ -1,5 +1,5 @@
 {
-  "next_id": 4435,
+  "next_id": 4436,
   "jobs": [
     {
       "id": "J0001",
@@ -411496,6 +411496,37 @@
       "due": "2026-12-05T23:59:00Z",
       "kind": "review",
       "plain": "Check the meteor footage before recording and building the Geminids Short",
+      "mini_only": true
+    },
+    {
+      "id": "J4435",
+      "title": "Geminids: record locked v05 narration within 1200-character cap",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Produce only the Geminids narration approved by Claude on J4005 30 Nov 14:46Z, after the footage-clearance prerequisite is done with KEEP. Read jobs/reviews/J4431/DECISION.md and the unchanged five VO lines in 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v05.md (44 words; script locked by Codex J4431). Do not change a spoken word.\n\nMini only. vo_take.py API only, Ben Orbit Narrator, dry-run then live subscription balance and guard first. Total narration request cap 1,200 characters INCLUDING retries; GBP0 beyond existing subscription credits, no top-up/overage or other generation. Log actual characters and credit spend. Scribe and normal VO checks required, preserve exact take/stems/word timings and hashes on the film NAS folder. Actual cut target 16–19s, tail <=0.6s, answer start >=70%; measure actual timing and request repair if impossible, never falsely pass. No upload/schedule/Buffer. Complete only when narration checks pass and assembly can consume the result. Stop if the 5 Dec script/footage lock deadline was missed. Assembly and Ben playable watch card are due 8 Dec; do not silently consume repeated takes over the cap.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4434",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T15:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T15:57Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Geminids: record locked v05 narration within 1200-character cap",
+      "due": "2026-12-06T12:00:00Z",
+      "kind": "vo",
+      "plain": "Record the narration for the Geminids meteor shower Short",
       "mini_only": true
     }
   ],

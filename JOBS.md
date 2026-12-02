@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4432 | gemini | claimed | gemini | 2026-12-02T17:52Z | 031 sources · facts · OWB 031 Hubble: verify corrected 47-word Short v02 | J4429 |
 | J4433 | any | open (after J4432) | – | – | 031 script · chief · OWB 031 Hubble: lock exact revised Short or return precise fixes | J4429 |
 | J4434 | mini | open (after J4431) | – | – | review · Geminids: clear exact v05 footage for bounded narration and assembly |  |
+| J4435 | mini | open (after J4434) | – | – | vo · Geminids: record locked v05 narration within 1200-character cap |  |
 
 Recently finished:
 
