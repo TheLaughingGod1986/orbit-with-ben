@@ -410584,15 +410584,20 @@
           "at": "2026-12-02T14:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4422; verifying capabilities and NAS v08 manifest"
+        },
+        {
+          "at": "2026-12-02T14:53Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Recorded audio_input+moving_video_input via direct read_file; verified all 40 NAS v08 SHA-256 hashes (MP4 13d77f01...b9fa)"
         }
       ],
-      "remaining_action": "Verify audio/video input capabilities, check PR #1608 and NAS v08 SHA-256",
+      "remaining_action": "Re-run all 7 unmodified gates on exact NAS v08 SHA-256 and check ffmpeg ebur128",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T14:50Z",
+        "at": "2026-12-02T14:53Z",
         "by": "gemini",
         "plan": [
           "Verify tools and v08 SHA",
@@ -410601,7 +410606,7 @@
           "Inspect frames, cover, and Rule 35",
           "Record verdict and complete handoff"
         ],
-        "note": "Claimed J4422; verifying capabilities and NAS v08 manifest"
+        "note": "Recorded audio_input+moving_video_input via direct read_file; verified all 40 NAS v08 SHA-256 hashes (MP4 13d77f01...b9f"
       },
       "taskKeys": [
         "OWB:064"
