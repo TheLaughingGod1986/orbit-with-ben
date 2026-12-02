@@ -1,5 +1,5 @@
 {
-  "next_id": 4447,
+  "next_id": 4448,
   "jobs": [
     {
       "id": "J0001",
@@ -331433,6 +331433,11 @@
           "at": "2026-12-02T11:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T17:00:00Z"
+        },
+        {
+          "at": "2026-12-02T17:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4447"
         }
       ],
       "remaining_action": "Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
@@ -331459,10 +331464,11 @@
       "hold": {
         "type": "input",
         "condition": "Pilot 2 7-day read now exists (J3706 done 2 Dec 11:03Z: clean post-change CTR 1.12% overall / 1.21% Suggested, LEARNINGS #9 FAILED; ww2-channel PR #262 still unmerged), but no Rule-12 script-impact decision for 014 has been recorded: Chief job J4397 (PR #262 review, Pilot 2 title fix or hold) is open and no rules review rules on whether 014 NARRATION_v02 needs an opening or script change. Release narration only after Chief merges or rules on PR #262 and records that 014 needs no script change (or parks a rewrite). At recording, recheck the live whole-film balance plus retake margin in approved score order.",
-        "check_at": "2026-12-02T17:00:00Z",
+        "check_at": "2026-12-02T18:00:46+00:00",
         "last_recheck": "J4399",
         "checked_at": "2026-12-02T11:06:04+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4447"
       }
     },
     {
@@ -365548,13 +365554,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-30T18:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-27T16:11Z",
-      "result": "Waiting for: Waiting for WW2:004 (54sAav3iMQw, public 2026-11-30T17:00:28Z) 48-hour window at Wed 2 Dec 2026 17:00 London; step 1 post-publish check verified via Data API + Studio 9222 in ww2-channel PR #240; step 2 Shorts remain paused per J4197",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T16:11Z",
@@ -365645,6 +365651,11 @@
           "at": "2026-11-30T18:36Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T17:00:00Z"
+        },
+        {
+          "at": "2026-12-02T17:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-02T17:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Complete 48-hour analytics read in 12_Analytics on Wed 2 Dec 17:00 London (Studio 9222 + Data API/Analytics)",
@@ -365652,26 +365663,7 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "for_agent": "gemini",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-30T18:36Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect Codex API receipt & repo state",
-          "Verify thumbnail test & end screen on FOH Studio 9222",
-          "Publish post-publish receipt & status to private ww2 repo",
-          "Complete 48-hour read on Wed 2 Dec 17:00"
-        ],
-        "note": "Published Codex da5ea02 + Gemini FOH Studio 9222 post-publish verification receipt and status.json in private ww2-channe"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Waiting for WW2:004 (54sAav3iMQw, public 2026-11-30T17:00:28Z) 48-hour window at Wed 2 Dec 2026 17:00 London; step 1 post-publish check verified via Data API + Studio 9222 in ww2-channel PR #240; step 2 Shorts remain paused per J4197",
-        "check_at": "2026-12-02T17:00:00Z",
-        "release": "auto"
-      }
+      "for_agent": "gemini"
     },
     {
       "id": "J3928",
@@ -412545,6 +412537,38 @@
       "taskKeys": [
         "WW2:005"
       ]
+    },
+    {
+      "id": "J4447",
+      "title": "Verify condition for J3586",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3586: Pilot 2 7-day read now exists (J3706 done 2 Dec 11:03Z: clean post-change CTR 1.12% overall / 1.21% Suggested, LEARNINGS #9 FAILED; ww2-channel PR #262 still unmerged), but no Rule-12 script-impact decision for 014 has been recorded: Chief job J4397 (PR #262 review, Pilot 2 title fix or hold) is open and no rules review rules on whether 014 NARRATION_v02 needs an opening or script change. Release narration only after Chief merges or rules on PR #262 and records that 014 needs no script change (or parks a rewrite). At recording, recheck the live whole-film balance plus retake margin in approved score order.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3586 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T17:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
+      "kind": "review",
+      "recheck_of": "J3586",
+      "mini_only": true,
+      "due": "2026-12-02T18:00:46+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
