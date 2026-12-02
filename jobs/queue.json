@@ -407411,13 +407411,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T09:47Z",
-      "eta": "2026-12-02T10:27Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T09:46Z",
-      "result": "",
+      "result": "FIX on HOS 008 Short s06 v02 (d59f517f, PR #875 @ 60fb0084): 5/6 unmodified gates pass (small.en Marly->Mali fail preserved); direct audio_input + moving_video_input passed Marly pronunciation/spelling, visuals, captions, overlays, and music bed, but caught blocking VO splice bug at source 36.08s splitting 'sparks' in half (chopped 'sp-' fragment at 15.55-15.70s + clipped /s/ onset at 0.00-0.05s; clean silence valley 35.68-35.88s). PR #875 kept open/unmerged; no PASS/UAT/upload/spend. Queued J4391 (codex surgical v03 split at 35.84s) and J4392 (dependent gemini listen+watch QA). Posted PR #875 #7341725292, desk #694 #7341725867, thread #1353 #7341726746.",
       "history": [
         {
           "at": "2026-12-02T09:46Z",
@@ -407448,6 +407448,11 @@
           "at": "2026-12-02T09:57Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted FIX review on PR #875 (#7341725292), HOS desk #694 (#7341725867), studio thread #1353 (#7341726746); queued J4391 (codex v03 VO splice fix) and J4392 (dependent gemini listen+watch QA)."
+        },
+        {
+          "at": "2026-12-02T09:57Z",
+          "by": "gemini",
+          "what": "done: FIX on HOS 008 Short s06 v02 (d59f517f, PR #875 @ 60fb0084): 5/6 unmodified gates pass (small.en Marly->Mali fail preserved); direct audio_input + moving_video_input passed Marly pronunciation/spelling, visuals, captions, overlays, and music bed, but caught blocking VO splice bug at source 36.08s splitting 'sparks' in half (chopped 'sp-' fragment at 15.55-15.70s + clipped /s/ onset at 0.00-0.05s; clean silence valley 35.68-35.88s). PR #875 kept open/unmerged; no PASS/UAT/upload/spend. Queued J4391 (codex surgical v03 split at 35.84s) and J4392 (dependent gemini listen+watch QA). Posted PR #875 #7341725292, desk #694 #7341725867, thread #1353 #7341726746."
         }
       ],
       "remaining_action": "Closing J4388 with FIX verdict and queued J4391/J4392",
@@ -407469,7 +407474,8 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7341725867"
     },
     {
       "id": "J4389",
