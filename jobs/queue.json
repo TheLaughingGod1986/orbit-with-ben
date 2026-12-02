@@ -416596,13 +416596,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T21:43Z",
-      "eta": "2026-12-02T23:43Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-02T21:42Z",
-      "result": "",
+      "result": "Waiting for: Reuse-only waiver is written and music_gate exits 0; PR1648 merged and J4436 assembly closed. Remaining required pace listening: measured 120 BPM versus brief 84-96 on exact v01 master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and its music stem. Session tool inspection provides text and still images only, no demonstrated audio perception. A capable reviewer must listen and record suitability; no film PASS or Ben watch card yet. Independent final review J4490 remains queued.",
       "history": [
         {
           "at": "2026-12-02T21:42Z",
@@ -416628,6 +416628,16 @@
           "at": "2026-12-02T21:47Z",
           "by": "codex",
           "what": "step 2 of 3 done: PR1648 merged at 670685a720; 13 security tests pass, JSON/Python valid, NAS bed/master hashes match. Reuse-only waiver and exit-0 music gate saved on NAS. J4436 closed as assembly-only; J4490 remains independent review. No numbered film key."
+        },
+        {
+          "at": "2026-12-02T21:47Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Reuse-only waiver is written and music_gate exits 0; PR1648 merged and J4436 assembly closed. Remaining required pace listening: measured 120 BPM versus brief 84-96 on exact v01 master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and its music stem. Session tool inspection provides text and still images only, no demonstrated audio perception. A capable reviewer must listen and record suitability; no film PASS or Ben watch card yet. Independent final review J4490 remains queued."
+        },
+        {
+          "at": "2026-12-02T21:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
         }
       ],
       "remaining_action": "Listen to the Geminids music pace with demonstrated audio input",
@@ -416645,7 +416655,18 @@
           "Listen to pace warning and record decision"
         ],
         "note": "PR1648 merged at 670685a720; 13 security tests pass, JSON/Python valid, NAS bed/master hashes match. Reuse-only waiver a"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "Reuse-only waiver is written and music_gate exits 0; PR1648 merged and J4436 assembly closed. Remaining required pace listening: measured 120 BPM versus brief 84-96 on exact v01 master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and its music stem. Session tool inspection provides text and still images only, no demonstrated audio perception. A capable reviewer must listen and record suitability; no film PASS or Ben watch card yet. Independent final review J4490 remains queued.",
+        "check_at": "2026-12-02T23:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
+      ]
     },
     {
       "id": "J4490",
