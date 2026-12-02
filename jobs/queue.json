@@ -349939,9 +349939,14 @@
           "at": "2026-12-02T12:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T12:15Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
+      "remaining_action": "Checking the locked Higgins boat script and voice credit balance",
       "due": "2026-12-01T12:00:00Z",
       "kind": "vo",
       "plain": "Record locked v02 narration in Ben's voice for WW2 film 015 Higgins boat strictly after 30 Nov reset, Pilot 2 48h/7d Rule-12 check, and Chief merge",
@@ -349952,11 +349957,15 @@
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T12:14Z",
+        "of": 4,
+        "at": "2026-12-02T12:15Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify script and credit guards",
+          "Record and check narration",
+          "Preserve masters on NAS",
+          "Commit report and handoff"
+        ]
       }
     },
     {
