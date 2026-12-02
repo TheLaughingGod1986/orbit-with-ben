@@ -413244,15 +413244,20 @@
           "at": "2026-12-02T17:39Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: History merged: 5 records in one folder, 48h judged against 30 views/1211 impressions"
+        },
+        {
+          "at": "2026-12-02T17:47Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR open; regression fails on main and passes here"
         }
       ],
-      "remaining_action": "Run the repo checks and open the pull request",
+      "remaining_action": "Wait for the pull request checks, then hand to the Chief to merge",
       "kind": "assembly",
       "plain": "Restore the earlier launch checks used to compare Field Order History films",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-02T17:39Z",
+        "at": "2026-12-02T17:47Z",
         "by": "claudecode",
         "plan": [
           "Trace the split",
@@ -413261,7 +413266,7 @@
           "Regression tests",
           "Checks and PR"
         ],
-        "note": "History merged: 5 records in one folder, 48h judged against 30 views/1211 impressions"
+        "note": "PR open; regression fails on main and passes here"
       },
       "taskKeys": [
         "WW2:001"
