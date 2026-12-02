@@ -411106,9 +411106,14 @@
           "at": "2026-12-02T15:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Starting independent claims check"
         }
       ],
-      "remaining_action": "OWB 031 Hubble: independent claims check of new Short draft",
+      "remaining_action": "Fetch primary NASA, STScI and BGS pages",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Check the science in the new Hubble Short before its script is approved",
@@ -411117,9 +411122,16 @@
         "of": 3,
         "at": "2026-12-02T15:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch primary pages",
+          "Check each claim",
+          "Write and deliver report"
+        ],
+        "note": "Starting independent claims check"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4429",
