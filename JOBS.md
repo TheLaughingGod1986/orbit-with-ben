@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4486 | any | open | – | – | chief · Review and merge PR 1646: Geminids narration v03 evidence | J4435 |
+| J4486 | any | claimed | gemini | 2026-12-02T23:29Z | chief · Review and merge PR 1646: Geminids narration v03 evidence | J4435 |
 
 Recently finished:
 
