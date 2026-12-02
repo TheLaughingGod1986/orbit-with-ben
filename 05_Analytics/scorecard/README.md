@@ -19,7 +19,10 @@ same verdict have a 48-hour read (same channel first, else all channels), each u
 impressions in 48 h" with the range; until then it shows the verdict's range. Each aired launch is checked against
 the others' estimate, and the median error appears in the calibration (`estimateErrorPct`).
 
-Re-tune the numbers in `rules` once about 10 scored launches have a 48-hour read; the tab's "Is the score working?"
+**Re-tune it continually (Ben, 2 Dec: "keep adjusting it dynamically ... every 2 or 3 days we run a full audit, we
+benchmark against what the score is currently doing and we try to tweak").** A score audit runs Mon, Wed and Fri: it
+benchmarks the score against every aired long, tests one or two new inputs, and changes at most one thing when the
+data clearly backs it. Each audit is logged in `AUDIT_LOG.md`; the first baseline is `WEIGHTS_2026-12.md`. The tab's "Is the score working?"
 panel shows how often the score was right.
 
 Rules: `ww2-channel` `00_Brand/PLAYBOOK.md` §7 step 5; HOS and Orbit `studio/RULES.md`.
