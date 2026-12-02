@@ -72,7 +72,7 @@ async function get(token: string, url: string) {
 
 type ApiVideo = {
   id: string;
-  snippet?: { title?: string; description?: string; tags?: string[]; publishedAt?: string };
+  snippet?: { channelId?: string; title?: string; description?: string; tags?: string[]; publishedAt?: string };
   status?: { privacyStatus?: string; publishAt?: string; containsSyntheticMedia?: boolean };
   contentDetails?: { duration?: string };
 };
@@ -80,6 +80,7 @@ type ApiVideo = {
 export function toYouTubeVideo(item: ApiVideo): YouTubeVideo {
   return {
     id: item.id,
+    channelId: item.snippet?.channelId ?? null,
     title: item.snippet?.title ?? "",
     description: item.snippet?.description ?? "",
     tags: item.snippet?.tags ?? [],
@@ -91,7 +92,7 @@ export function toYouTubeVideo(item: ApiVideo): YouTubeVideo {
   };
 }
 
-/** Videos by id. Ids YouTube doesn't return (deleted, not ours) are absent from the map. */
+/** Videos by id. Ids YouTube doesn't return (deleted or inaccessible) are absent from the map. */
 export async function fetchYouTubeVideos(token: string, ids: string[]): Promise<Map<string, YouTubeVideo>> {
   const out = new Map<string, YouTubeVideo>();
   const unique = [...new Set(ids)];

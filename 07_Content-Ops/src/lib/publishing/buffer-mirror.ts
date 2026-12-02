@@ -50,6 +50,8 @@ export const LATE_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 export type YouTubeVideo = {
   id: string;
+  /** Owner from snippet.channelId; missing ownership must never authorize a clip. */
+  channelId?: string | null;
   title: string;
   description: string;
   tags: string[];
@@ -85,8 +87,8 @@ export type LedgerEntry = {
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
    */
   media?: string | string[];
-  /** A social clip that is not on YouTube (`post`), and the long it points to. YouTube never reconciles it. */
-  clip?: { long: string };
+  /** A social clip kept separate from uploads; reconcile only its parent long. */
+  clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
 export type Ledger = { version: 1; videos: Record<string, LedgerEntry> };
@@ -109,7 +111,7 @@ export type Plan = {
   errors: string[];
   warnings: string[];
   /** Set for a clip that is not on YouTube. */
-  clip?: { long: string };
+  clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
 export type PlanOptions = {
@@ -500,7 +502,12 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions, errors, warnings };
 }
 
+export type ClipDisclosure = { isAiGenerated: boolean; decision: string };
+
 export type ClipOptions = {
+  /** Explicit decision about this exact clip, independent of its parent. */
+  disclosure: ClipDisclosure;
+  expectedChannelId: string;
   /** clipId() of the mp4. */
   id: string;
   mediaUrl?: string;
@@ -526,12 +533,25 @@ export function clipText(caption: string, longId: string): string {
   return text.includes(link) ? text : `${text}\n\nFull film on YouTube: ${link}`;
 }
 
+function entryDisclosureChanged(previous: ClipDisclosure | undefined, next: ClipDisclosure | undefined): boolean {
+  return Boolean(previous && previous.isAiGenerated !== next?.isAiGenerated);
+}
+
 /** Plan a social clip that is not on YouTube (J4416). Scheduled only, and never before its long is public. */
 export function planClipPost(opts: ClipOptions): Plan {
   const { id, long, ledger, now } = opts;
   const errors: string[] = [];
   const actions: PlanAction[] = [];
-  const clip = { long: long.id };
+  const clip = { long: long.id, disclosure: opts.disclosure };
+  if (typeof opts.disclosure?.isAiGenerated !== "boolean" || typeof opts.disclosure?.decision !== "string" || !opts.disclosure.decision.trim()) {
+    errors.push("a recorded clip disclosure decision with isAiGenerated true/false and a decision reference is required");
+  }
+  if (!opts.expectedChannelId || !long.channelId || long.channelId !== opts.expectedChannelId) {
+    errors.push(`Long ${long.id} has foreign or missing channel ownership`);
+  }
+  if (entryDisclosureChanged(ledger.videos[id]?.clip?.disclosure, opts.disclosure)) {
+    errors.push("this clip already has a different disclosure decision in Buffer");
+  }
   const entry = ledger.videos[id];
   const at = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/.test(opts.at) ? Date.parse(opts.at) : NaN;
   const caption = opts.caption.trim();
@@ -552,9 +572,8 @@ export function planClipPost(opts: ClipOptions): Plan {
     if (c === "instagram" && tags > HASHTAG_LIMIT.instagram) errors.push(`the caption has ${tags} hashtags; instagram takes ${HASHTAG_LIMIT.instagram}`);
   }
   if (isShort(long)) errors.push(`${long.id} is not a long film`);
-  const longAt = long.privacyStatus === "public" ? (long.publishedAt ?? now.toISOString()) : long.privacyStatus === "private" ? long.publishAt : null;
-  if (!longAt) errors.push(`Long ${long.id} is not public or scheduled; a clip never goes out before its long`);
-  else if (at < Date.parse(longAt)) errors.push(`the clip would go out before its long ${long.id} is public`);
+  if (long.privacyStatus !== "public") errors.push(`Long ${long.id} must be public before scheduling a clip`);
+  if (long.publishedAt && at < Date.parse(long.publishedAt)) errors.push(`the clip would go out before its long ${long.id} is public`);
   const mediaErr = checkPublicUrl(opts.mediaUrl, "--media");
   if (mediaErr) errors.push(mediaErr);
   if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
@@ -588,7 +607,7 @@ export function planClipPost(opts: ClipOptions): Plan {
         assets: [{ video }],
         metadata:
           channel === "instagram"
-            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: long.containsSyntheticMedia } }
+            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } }
             : { facebook: { type: "reel" } },
       },
     });
@@ -647,10 +666,15 @@ export const MEDIA_MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
  * Buffer posts, and a video that no longer goes public takes them down.
  */
 export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
-  if (entry.clip) return []; // Not on YouTube: absence there must never take its posts down.
   const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
   const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
   if (alreadyOut) return [];
+  if (entry.clip) {
+    if (video && video.id !== entry.clip.long) throw new Error(`reconcile: ${video.id} is not parent ${entry.clip.long}`);
+    // Withdraw pending clips if their parent ceases to be public, even if it has a new schedule.
+    if (video?.privacyStatus === "public") return [];
+    return recorded.map((channel) => ({ action: "delete_post", channel, input: { postId: entry.channels[channel]!.postId } }));
+  }
   if (video && video.id !== videoId) throw new Error(`reconcile: ${video.id} is not ${videoId}`);
   if (video?.privacyStatus === "public") return [];
   if (video?.privacyStatus === "private" && video.publishAt) {

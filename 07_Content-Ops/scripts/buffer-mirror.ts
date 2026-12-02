@@ -36,7 +36,7 @@
  *   # Once the key is in .env: read the org and channel ids from Buffer into social/ww2/BUFFER_CHANNELS.json
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2
  *   # Schedule a clip that is NOT on YouTube to both networks, with its caption and the long's link
- *   npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --at <iso> [--dry-run]
+ *   npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso> [--dry-run]
  *
  * Needs .env: GOOGLE_CLIENT_ID/SECRET, YOUTUBE_REFRESH_TOKEN (scripts/youtube-auth.ts),
  * BUFFER_API_KEY, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_PUBLIC_URL. Without the Buffer key it
@@ -151,13 +151,15 @@ async function post() {
   const media = localFile(arg("media"));
   const captionFile = localFile(arg("caption-file"));
   const longId = arg("long");
+  const disclosureFile = localFile(arg("disclosure-file"));
   const at = arg("at");
-  if (!media || !captionFile || !longId || !at) throw new Error("post needs --media <mp4> --long <longId> --caption-file <txt> --at <iso>");
+  if (!media || !captionFile || !disclosureFile || !longId || !at) throw new Error("post needs --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso>");
   const dryRun = flag("dry-run");
   const held = hold();
   if (held) console.error(held);
   const outcome = await postClip(
     {
+      disclosure: JSON.parse(fs.readFileSync(disclosureFile, "utf8")),
       mediaPath: media,
       sha256: createHash("sha256").update(fs.readFileSync(media)).digest("hex"),
       longId,
