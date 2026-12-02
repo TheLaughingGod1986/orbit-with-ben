@@ -1,5 +1,5 @@
 {
-  "next_id": 4406,
+  "next_id": 4408,
   "jobs": [
     {
       "id": "J0001",
@@ -349919,6 +349919,11 @@
           "at": "2026-11-30T09:03Z",
           "by": "claude",
           "what": "New studio rule (Ben, 30 Nov: \"Can we change the rule so early refreshes count\"; AGENTS.md, PR #1487): a reset time in a job, hold or script lock (`vo_not_before`) is a forecast, not a gate. A live balance read with enough characters plus the Chief's reserve, and no overage, meets the credit condition. Ben refreshed ElevenLabs at 01:35Z: 128,179 of 128,179 characters free at 01:38Z. Reserve 17,766 characters for 015 Higgins (records after the 2 Dec 7-day read). Hold reworded: only the 7-day read and a live balance read remain. Claude, acting Chief, 30 Nov ~08:45Z."
+        },
+        {
+          "at": "2026-12-02T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4406"
         }
       ],
       "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
@@ -349946,7 +349951,8 @@
       "hold": {
         "type": "credits",
         "condition": "Pilot 2 (qfc6EBStOfo) 7-day read and Rule-12 decision recorded (due 2 Dec 10:50Z), then a fresh live ElevenLabs balance read covering 17,766 characters with no overage. The credit reset is already met by Ben's 30 Nov 01:35Z refresh (AGENTS.md early-refresh rule).",
-        "check_at": "2026-12-02T12:00:00Z"
+        "check_at": "2026-12-02T13:00:04+00:00",
+        "recheck_task": "J4406"
       }
     },
     {
@@ -370926,13 +370932,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claude",
-      "since": "2026-11-28T09:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-28T09:12Z",
-      "result": "Waiting for: After the 30 Nov ElevenLabs reset and both pilots' 7-day reads (J3605 1 Dec, J3706 2 Dec)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T09:12Z",
@@ -370958,18 +370964,17 @@
           "at": "2026-11-30T01:34Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-09T18:00:00Z"
+        },
+        {
+          "at": "2026-12-02T12:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-02T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Record WW2 011's narration in Ben's voice from the locked v02 (not before 2 Dec 12:00)",
       "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "After the 30 Nov ElevenLabs reset and both pilots' 7-day reads (J3605 1 Dec, J3706 2 Dec)",
-        "check_at": "2026-12-02T12:00:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J3990",
@@ -380931,6 +380936,11 @@
           "at": "2026-12-01T12:20Z",
           "by": "gemini",
           "what": "remaining action: Chief slot ruling (J4285): Sat 2 Jan 11:30Z (not 23/30 Dec; Pluto 1 Jan separates it from Uranus 30 Dec). Hold unchanged until 064 long scheduled & PR #1453."
+        },
+        {
+          "at": "2026-12-02T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4407"
         }
       ],
       "remaining_action": "Chief slot ruling (J4285): Sat 2 Jan 11:30Z (not 23/30 Dec; Pluto 1 Jan separates it from Uranus 30 Dec). Hold unchanged until 064 long scheduled & PR #1453.",
@@ -380973,10 +380983,11 @@
       "hold": {
         "type": "input",
         "condition": "waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, 0 OWB:064 entries in UPLOADS.json or 2026-12-01 snapshot) and Chief merge of PR #1453 (ae1e1d2302 still OPEN/unmerged, finalized 064 Short 2 v01 listing package). Verified 2026-12-01T12:20Z by claudecode (J4291).",
-        "check_at": "2026-12-02T12:00:00Z",
+        "check_at": "2026-12-02T13:00:04+00:00",
         "last_recheck": "J4291",
         "checked_at": "2026-12-01T12:16:32+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4407"
       }
     },
     {
@@ -409105,6 +409116,69 @@
         "OWB:064"
       ],
       "done_ref": "7219ebb22c"
+    },
+    {
+      "id": "J4406",
+      "title": "Verify condition for J3776",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3776: Pilot 2 (qfc6EBStOfo) 7-day read and Rule-12 decision recorded (due 2 Dec 10:50Z), then a fresh live ElevenLabs balance read covering 17,766 characters with no overage. The credit reset is already met by Ben's 30 Nov 01:35Z refresh (AGENTS.md early-refresh rule).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3776 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
+      "kind": "review",
+      "recheck_of": "J3776",
+      "mini_only": true,
+      "due": "2026-12-01T12:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4407",
+      "title": "Verify condition for J4102",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4102: waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, 0 OWB:064 entries in UPLOADS.json or 2026-12-01 snapshot) and Chief merge of PR #1453 (ae1e1d2302 still OPEN/unmerged, finalized 064 Short 2 v01 listing package). Verified 2026-12-01T12:20Z by claudecode (J4291).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4102 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief slot ruling (J4285): Sat 2 Jan 11:30Z (not 23/30 Dec; Pluto 1 Jan separates it from Uranus 30 Dec). Hold unchanged until 064 long scheduled & PR #1453.",
+      "kind": "review",
+      "recheck_of": "J4102",
+      "due": "2026-12-02T13:00:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
