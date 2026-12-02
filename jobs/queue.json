@@ -416647,9 +416647,14 @@
           "at": "2026-12-02T21:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
+        },
+        {
+          "at": "2026-12-02T21:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
         }
       ],
-      "remaining_action": "Listen to the Geminids music pace with demonstrated audio input",
+      "remaining_action": "Listen to the Geminids music pace, then close the assembly record",
       "due": "2026-12-05T12:00:00Z",
       "kind": "chief",
       "plain": "Deciding whether the Geminids Short may use our existing music",
@@ -416667,7 +416672,7 @@
       },
       "hold": {
         "type": "capability",
-        "condition": "Reuse-only waiver is written and music_gate exits 0; PR1648 merged and J4436 assembly closed. Remaining required pace listening: measured 120 BPM versus brief 84-96 on exact v01 master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and its music stem. Session tool inspection provides text and still images only, no demonstrated audio perception. A capable reviewer must listen and record suitability; no film PASS or Ben watch card yet. Independent final review J4490 remains queued.",
+        "condition": "Reuse-only waiver written; music_gate exits 0 with pace warning retained. PR1648 merged at 670685a720. CORRECTION to prior progress/hold: closing J4436 was rejected because it remains blocked under claudecode; it is NOT closed. After actual pace listening, reconcile parent ownership and close assembly without film PASS. Required listen: exact master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and music stem, measured 120 BPM versus brief 84-96. Tool inspection shows text/still input only, no demonstrated audio perception. Independent J4490 motion/audio review and explicit Ben watch OK still required.",
         "check_at": "2026-12-02T23:00:00Z",
         "requires": [
           "audio_input"
