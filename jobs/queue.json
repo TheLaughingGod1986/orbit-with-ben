@@ -413754,13 +413754,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T18:07Z",
-      "eta": "2026-12-02T20:07Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-02T18:05Z",
-      "result": "",
+      "result": "Waiting for: The elected Chief must record the 3 Dec 18:31 score decision for WW2:012 (currently 4/6, busy 8.3/day). J4418 explicitly includes every 4/6 film. If shelved, close J4461 and cancel J3536; if retained, perform the current Rule 6 first-1200-word read and rule on Pilot 2 script impact before reopening J3536. No decision is established merely by reaching the date. J3536 retains its 3 Dec 19:30 check and live whole-film balance plus retake-margin guard.",
       "history": [
         {
           "at": "2026-12-02T18:05Z",
@@ -413781,9 +413781,19 @@
           "at": "2026-12-02T18:09Z",
           "by": "codex",
           "what": "step 1 of 3 done: J4418 explicitly holds every 4/6 film until the 3 Dec 18:31 score decision. J3536 remains blocked. Current Rule 6 contains the first-1200-word read requirement (brief calls it Rule 7)."
+        },
+        {
+          "at": "2026-12-02T18:09Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The elected Chief must record the 3 Dec 18:31 score decision for WW2:012 (currently 4/6, busy 8.3/day). J4418 explicitly includes every 4/6 film. If shelved, close J4461 and cancel J3536; if retained, perform the current Rule 6 first-1200-word read and rule on Pilot 2 script impact before reopening J3536. No decision is established merely by reaching the date. J3536 retains its 3 Dec 19:30 check and live whole-film balance plus retake-margin guard."
+        },
+        {
+          "at": "2026-12-02T18:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the 3 December score decision before the Liberty Ships opening review",
+      "remaining_action": "Await the Liberty Ships score ruling, then review its opening before narration",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the Liberty Ships script is ready to voice after tomorrow's score decision",
@@ -413801,7 +413811,12 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "The elected Chief must record the 3 Dec 18:31 score decision for WW2:012 (currently 4/6, busy 8.3/day). J4418 explicitly includes every 4/6 film. If shelved, close J4461 and cancel J3536; if retained, perform the current Rule 6 first-1200-word read and rule on Pilot 2 script impact before reopening J3536. No decision is established merely by reaching the date. J3536 retains its 3 Dec 19:30 check and live whole-film balance plus retake-margin guard.",
+        "check_at": "2026-12-03T19:00:00Z"
+      }
     }
   ],
   "focus": [
