@@ -1187,7 +1187,9 @@
         "started_at_utc": "2026-11-12T00:46:46Z",
         "finished_at_utc": "2026-11-26T01:46:42Z",
         "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
-        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:46:46Z to 2026-11-26T01:46:42Z); Option A kept live; finished report preserved untouched."
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:46:46Z to 2026-11-26T01:46:42Z); Option A kept live; finished report preserved untouched.",
+        "preserved_report": "jobs/reviews/J4082/VBaYRPp85Sw_T034_preserved_report.txt",
+        "preserved_api": "jobs/reviews/J4082/VBaYRPp85Sw_T034_preserved_api.json"
       },
       "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J1198 after J2488 KEEP and T011 draw): Thumbnail-only Test & Compare running on VBaYRPp85Sw (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T032 to T034 after main added T032/T033.)",
       "readBack": "2026-11-28"
@@ -2036,8 +2038,8 @@
     },
     {
       "id": "T047",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-29",
       "channel": "owb",
       "film": "023",
       "video": "VBaYRPp85Sw",
@@ -2047,7 +2049,9 @@
       "a": {
         "maker": "house",
         "file": "live thumbnail",
-        "text": "MELTS LEAD"
+        "text": "MELTS LEAD",
+        "sha256": "2d0de6a45f8663c1d707aaa0b936d84d4f8c6ef115db29d977b20e565ee9f049",
+        "evidence": "jobs/reviews/J4082/VBaYRPp85Sw_T047_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2056,7 +2060,7 @@
         "text": "VENUS LOST WATER"
       },
       "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4082 armed 2026-11-29T14:34:07Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A MELTS LEAD sha256 2d0de6a4...9f049 vs approved v02 B VENUS LOST WATER sha256 3780b549...bbaa14; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T034 exp 2 preserved in jobs/reviews/J4082/; 14-day readback queued as J4111 for 2026-12-13).",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2086,7 +2090,15 @@
         "prior_test": "T034",
         "evidence": "jobs/reviews/J4028/REVIEW.md",
         "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
-      }
+      },
+      "started_at_utc": "2026-11-29T14:34:07Z",
+      "experiment_id": 3,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-13",
+      "readback_job": "J4111",
+      "evidence": "jobs/reviews/J4082/REPORT.md"
     },
     {
       "id": "T048",
