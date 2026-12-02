@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4358 | mini | blocked | claudecode | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4360 | mini | blocked | claudecode | – | review · Verify condition for J4322 |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
-| J4365 | mini | open | – | – | 034 edit · review · J4364 FIX: OWB 034 short03_frozen_fossil v01 picture_qa FAIL (R09 terminal-loop reuse on uploaded fpc_Z3RkN_U) |  |
+| J4365 | mini | claimed | gemini | 2026-12-02T03:29Z | 034 edit · review · J4364 FIX: OWB 034 short03_frozen_fossil v01 picture_qa FAIL (R09 terminal-loop reuse on uploaded fpc_Z3RkN_U) |  |
 
 Recently finished:
 
