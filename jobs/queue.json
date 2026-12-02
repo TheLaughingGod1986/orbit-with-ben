@@ -404149,9 +404149,14 @@
           "at": "2026-12-02T01:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T01:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading rules and earlier 027 Short packages"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Build the listing package, then upload Private",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404174,12 +404179,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-02T01:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and sibling packages",
+          "Build listing package + PR",
+          "Upload Private + schedule",
+          "Read back Private + scheduled",
+          "Record in UPLOADS + report"
+        ],
+        "note": "Claimed; reading rules and earlier 027 Short packages"
+      },
+      "taskKeys": [
+        "OWB:027"
+      ]
     },
     {
       "id": "J4357",
