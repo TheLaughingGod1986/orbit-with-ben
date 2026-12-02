@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4465 | any | claimed | macbook | 2026-12-02T20:43Z | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
 | J4466 | mini | blocked | claudecode | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
 | J4467 | any | open | – | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
+| J4468 | any | open (after J4454) | – | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
 
 Recently finished:
 
