@@ -405431,13 +405431,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T03:00Z",
-      "eta": "2026-12-02T05:00Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T02:51Z",
-      "result": "",
+      "result": "parked for Chief: Short PASS (v02 PR #1593; all 7 gates PASS; V7 0 px bars, bt709 CFR; manifest verified NAS+archive+PR; casa.jpg substituted for sphere_dec, needs Chief OK)",
       "history": [
         {
           "at": "2026-12-02T02:51Z",
@@ -405473,6 +405473,11 @@
           "at": "2026-12-02T03:09Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Fixed: loop seam (masked 10.44), V6 cover inside 656-1264 (sat 118.7, PASS), meta NAS paths. Try 5: gate/sfx/music/dark/ocr PASS; polish+picture_qa FAIL on zoompan push jitter, replaced with PIL sub-pixel push"
+        },
+        {
+          "at": "2026-12-02T03:20Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: Short PASS (v02 PR #1593; all 7 gates PASS; V7 0 px bars, bt709 CFR; manifest verified NAS+archive+PR; casa.jpg substituted for sphere_dec, needs Chief OK)"
         }
       ],
       "remaining_action": "Render v02 try 6 (sub-pixel still pushes), then V7 checks, manifest, archive copy, PR",

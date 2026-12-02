@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4356 | mini | blocked | claudecode | – | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
-| J4369 | mini | claimed | claudecode | 2026-12-02T05:00Z | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
+| J4369 | mini | blocked | claudecode | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
 
 Recently finished:
 
