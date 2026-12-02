@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
-| J4373 | mini | blocked | claudecode | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v03 surgical FIX rebuild (F1-F3: high-res opener/s04 + un-pasted cover) | J4369 |
+| J4373 | mini | open | – | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v03 surgical FIX rebuild (F1-F3: high-res opener/s04 + un-pasted cover) | J4369 |
 | J4374 | mini | claimed | claudecode | 2026-12-02T06:41Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:

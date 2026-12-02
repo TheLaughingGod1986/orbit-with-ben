@@ -405885,13 +405885,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T04:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T04:11Z",
-      "result": "parked for Chief: Short PASS. v03 PR #1596; 7 gates PASS; max upscale 1.88; NAS+youtube-staging sha parity (manifest 52503dff). Flag: relative low-detail WARN on approved s06_casa plate kept verbatim.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T04:11Z",
@@ -405947,27 +405947,17 @@
           "at": "2026-12-02T04:27Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. v03 PR #1596; 7 gates PASS; max upscale 1.88; NAS+youtube-staging sha parity (manifest 52503dff). Flag: relative low-detail WARN on approved s06_casa plate kept verbatim."
+        },
+        {
+          "at": "2026-12-02T04:56Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Waiting for Chief Short PASS",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-02T04:27Z",
-        "by": "claudecode",
-        "plan": [
-          "Port v02 assembler to v03",
-          "Pick and probe new plates",
-          "Rebuild cover",
-          "Render and run 7 gates",
-          "Publish NAS+archive and verify manifest",
-          "PR, post, park for Chief"
-        ],
-        "note": "PR #1596 opened (17 files match manifest), posted #1353"
-      },
       "taskKeys": [
         "OWB:029"
       ]
