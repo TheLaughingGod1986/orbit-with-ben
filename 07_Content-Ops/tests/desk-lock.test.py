@@ -80,7 +80,7 @@ class DeskLockTests(unittest.TestCase):
             self.assertIn('absolute TEST_RECORDS', result.stderr)
             self.assertFalse((base/'locks').exists())
 
-    def test_daily_wrapper_reaches_both_locked_clis_without_self_deadlock(self):
+    def test_daily_wrapper_reaches_all_locked_clis_without_self_deadlock(self):
         with tempfile.TemporaryDirectory(prefix='buffer-daily-success-') as root:
             repo = Path(root)/'repo'
             ops = repo/'07_Content-Ops'
@@ -88,7 +88,7 @@ class DeskLockTests(unittest.TestCase):
             prepare_timer_repo(repo)
             (ops/'node_modules').symlink_to(OPS/'node_modules',target_is_directory=True)
             calls = Path(root)/'calls'
-            fixture = "import fs from 'node:fs';\nimport {ensureDeskLock} from " + repr(str(OPS/'scripts/with-desk-lock.ts')) + ";\nif(process.argv[2]==='record-root'){console.log(process.env.ORBIT_REPO);process.exit(0)}\nensureDeskLock();\nfs.appendFileSync(process.env.RUN_LOG!,process.argv.includes('hos')?'hos\\n':'owb\\n');\n"
+            fixture = "import fs from 'node:fs';\nimport {ensureDeskLock} from " + repr(str(OPS/'scripts/with-desk-lock.ts')) + ";\nif(process.argv[2]==='record-root'){console.log(process.env.ORBIT_REPO);process.exit(0)}\nensureDeskLock();\nfs.appendFileSync(process.env.RUN_LOG!,process.argv.includes('ww2')?'ww2\\n':process.argv.includes('hos')?'hos\\n':'owb\\n');\n"
             (ops/'scripts/buffer-mirror.ts').write_text(fixture)
             subprocess.run(['git','init','-q',str(repo)],check=True)
             subprocess.run(['git','-C',str(repo),'checkout','-qb','offline-test'],check=True)
@@ -97,7 +97,7 @@ class DeskLockTests(unittest.TestCase):
             env={**os.environ,'ORBIT_REPO':str(repo),'STUDIO_REPO':str(repo),'DESK_LOCK_ROOT':str(Path(root)/'locks'),'RUN_LOG':str(calls)}
             result=subprocess.run(['bash',str(BUFFER_CHECK)],env=env,capture_output=True,text=True,timeout=30)
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-            self.assertEqual(calls.read_text().splitlines(),['owb','hos'])
+            self.assertEqual(calls.read_text().splitlines(),['owb','hos','ww2'])
             self.assertFalse((Path(root)/'locks/youtube-buffer.lock').exists())
 
     def test_npx_tsx_cli_owns_one_real_lock_without_outer_wrapper(self):

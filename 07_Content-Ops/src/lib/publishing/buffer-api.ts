@@ -34,6 +34,31 @@ const GET_POST = `query OrbitGetPost($input: PostInput!) { post(input: $input) {
 
 type Fetch = typeof fetch;
 
+/** Every organisation the key can see, with its channels (read-only; `buffer-mirror.ts link`). */
+export async function fetchBufferChannels(apiKey: string, fetchImpl: Fetch = fetch) {
+  const ask = async (query: string, variables: Record<string, unknown> = {}) => {
+    const res = await fetchImpl(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
+      body: JSON.stringify({ query, variables }),
+    });
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok || body.errors?.length || !body.data) {
+      throw new Error(`Buffer API ${res.status}: ${body.errors?.map((e: { message?: string }) => e.message).join("; ") || "no data"}`);
+    }
+    return body.data;
+  };
+  const orgs: { id: string }[] = (await ask("query OrbitOrgs { account { organizations { id } } }")).account.organizations;
+  const out: { id: string; channels: { id: string; service: string; name: string }[] }[] = [];
+  for (const o of orgs) {
+    const d = await ask("query OrbitChannels($input: ChannelsInput!) { channels(input: $input) { id name service } }", {
+      input: { organizationId: o.id },
+    });
+    out.push({ id: o.id, channels: d.channels });
+  }
+  return out;
+}
+
 /** MCP-shaped create_post input → GraphQL CreatePostInput. */
 export function toCreatePostInput(input: Record<string, unknown>): Record<string, unknown> {
   return { needsApproval: false, source: "orbit-with-ben", ...input, assets: input.assets ?? [] };

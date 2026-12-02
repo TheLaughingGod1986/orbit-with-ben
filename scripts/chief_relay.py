@@ -2483,6 +2483,24 @@ def capped_runs_in_a_row(job: dict, runs: list) -> int:
     return count
 
 
+def flag_answered_ben_holds(jobs: list, post: bool = True) -> list:
+    """J4109: jobs blocked on a `ben` hold with nothing left for Ben to answer (workflow.answered_ben_hold). A ben hold
+    is never re-checked, so J3853 sat two days after Ben's OK and the Mini went idle. Logged every pass; posted once
+    per job on the studio thread (remembered in chief/answered_ben.json). Returns the flagged ids."""
+    ids = [j["id"] for j in jobs if workflow.answered_ben_hold(j)]
+    if not ids:
+        return ids
+    log("stuck: blocked on Ben with nothing left for him to answer: " + ", ".join(ids))
+    seen_path = d("answered_ben.json")
+    seen = set((read_json(seen_path) or {}).get("posted") or [])
+    new = [i for i in ids if i not in seen]
+    if post and new and notify("Chief relay: " + ", ".join(new) + (" is" if len(new) == 1 else " are")
+                               + " blocked on Ben, but Ben has nothing left to answer (his OK is in). The Chief closes "
+                               "or reopens " + ("it" if len(new) == 1 else "them") + " (J4109)."):
+        write_json(seen_path, {"posted": sorted((seen & set(ids)) | set(new))})
+    return ids
+
+
 def stuck_runs(job: dict) -> int:
     try:
         lines = d("runs.jsonl").read_text().splitlines()[-400:]
@@ -2544,6 +2562,10 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
     refresh_probes(at)
     if (STUDIO / "scripts" / "refill.py").exists():
         escalate_stale()
+    try:  # J4109: before any early "nothing queued" return, which is exactly when a hidden ben hold idles the Mini
+        flag_answered_ben_holds((read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs") or [])
+    except Exception as e:  # noqa: BLE001 - a flag must never stop the relay
+        log(f"stuck: answered-ben check failed: {e}")
     cap = int(os.environ.get("CHIEF_CAP_S", "1500"))
     # A worker that says it's out of credit is retried after 1 h, not 3 (Ben, 14 Oct 2026: "no worker has credit. I
     # don't believe this"; a 429, or one model's pool read as the whole agent out for 3 h, left the Mini idle). A real

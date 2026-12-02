@@ -115,15 +115,28 @@ def tempo(x: np.ndarray) -> float | None:
     return round(60 * 20 / k, 1) if ac[k] > 0.1 * ac[0] else None
 
 
+def _same_film(film_dir: Path, other_bed: Path) -> bool:
+    """True when other_bed belongs to the same film as film_dir, including NAS studio-live vs local checkout copies."""
+    resolved = film_dir.resolve()
+    rp = other_bed.resolve()
+    if resolved in rp.parents:
+        return True
+    return (
+        rp.parent.name == "05_Music"
+        and rp.parent.parent.name == resolved.name
+        and rp.parent.parent.parent.name == resolved.parent.name
+    )
+
+
 def others_default(film_dir: Path) -> list[Path]:
     """The beds to compare against: the other films of this film's own channel, plus that channel's UAT folder."""
     slug = channels.of_path(film_dir)
     base = channels.checkout(slug)
     out = [p for p in base.joinpath("02_Video-Projects").glob("*/05_Music/*") if p.suffix.lower() in AUDIO
-           and film_dir.resolve() not in p.resolve().parents] if base else []
+           and not p.name.startswith("._") and not _same_film(film_dir, p)] if base else []
     uat = ICLOUD / ((channels.get(slug).get("uat_dir") or {}).get("icloud") or "")
     if uat != ICLOUD and uat.is_dir():
-        out += [p for p in uat.glob("*") if p.suffix.lower() in AUDIO]
+        out += [p for p in uat.glob("*") if p.suffix.lower() in AUDIO and not p.name.startswith("._")]
     return out
 
 

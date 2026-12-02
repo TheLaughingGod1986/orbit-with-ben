@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:05:00Z",
+  "updatedAt": "2026-12-01",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -93,7 +93,7 @@
       "film": "005",
       "title": "St Nazaire Raid: Disguised as a German Warship",
       "phrase": "st nazaire raid",
-      "air": "2026-12-02",
+      "air": "2026-12-01",
       "videoId": "aW1cF9DPcY8",
       "score": {
         "at": "2026-11-30",
@@ -111,6 +111,14 @@
           "bigChannel": false,
           "lane": "green",
           "basis": "About 13 English longs over 4 min in 5.5 days to 30 Nov; largest channel about 3.5k. Hook crowded: 26 of the 50 newest titles use bomb/explosive/rammed; fresh title recommended to Ben (vidIQ 93 vs 92)."
+        },
+        {
+          "at": "2026-12-01",
+          "daysBefore": 0,
+          "busyPerDay": 2.1,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "Launch-morning check (moved to Tue 1 Dec 17:00, Ben): 15 English 4-20 min videos on the raid 24 Nov-1 Dec, largest channel 2.3k; none use the disguise in the title."
         }
       ],
       "previousTitles": [
@@ -148,7 +156,17 @@
         "competition": 40,
         "busyPerDay": 2.3,
         "bigChannel": false
-      }
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-01",
+          "daysBefore": 7,
+          "busyPerDay": 1.2,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "7-day check: 9 English Higgins boat videos of 4-20 min, 24 Nov-1 Dec (vidIQ, newest first); largest English channel 1.3k (Spanish CurioPulso 3.1k). Hook: one rival uses our angle ('How America Built 23,000 Landing Craft So Fast — And Why They Were Made of Plywood', Warship Archives, 43 subs, 19 views); 3 use 'Eisenhower said he won the war'. Title kept; re-check at the 2-day hook check (6 Dec)."
+        }
+      ]
     },
     {
       "id": "WW2:008",
@@ -336,6 +354,14 @@
           "bigChannel": false,
           "lane": "amber",
           "basis": "About 30 English videos over 4 min on Earth's magnetic field, poles or flips, 23-30 Nov (vidIQ, newest first); largest channel 12.4k subscribers. Amber: date kept."
+        },
+        {
+          "at": "2026-12-02",
+          "daysBefore": 0,
+          "busyPerDay": 20,
+          "bigChannel": false,
+          "lane": "red",
+          "basis": "Launch-morning check: about 17 English 4-20 min videos on Earth's magnetic field in 19 hours (1 Dec 14:00 to 2 Dec 09:30; vidIQ caps at 50), mostly faceless 'What if Earth lost its magnetic field' films. Every one is from a channel under 800 subscribers with near-zero views; 0 would count under re-tune (a) (1k+ subscribers or 100+ views). Date kept by the Chief: busy-by-count is the score part the backtest doubts, this film is the Orbit data point for the 3 Dec score decision, and a week back lands on 033's 9 Dec slot."
         }
       ]
     },
@@ -564,7 +590,7 @@
       "id": "OWB:013",
       "channel": "owb",
       "film": "013",
-      "title": "Why the Moon Is Slowly Leaving Us \u2014 and What Happens When It's Gone",
+      "title": "Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone",
       "phrase": "moon moving away from earth",
       "air": "2026-09-17",
       "videoId": "2fsQcea-voM",
@@ -915,6 +941,209 @@
         "busyPerDay": null,
         "bigChannel": false,
         "basis": "Weekly search research (J3231). Competition 56 fails. Busy not measured yet."
+      }
+    },
+    {
+      "id": "WW2:018",
+      "channel": "ww2",
+      "film": "018",
+      "title": "Ju 87 Stuka: how the automatic dive pull-out worked",
+      "phrase": "ju 87 stuka",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 40984,
+        "competition": 46,
+        "busyPerDay": 1.0,
+        "bigChannel": false,
+        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 7 English documentary longs on the Stuka in 7 days to 1 Dec, none from a 100k+ channel; small-channel hits on it this week (a 17-subscriber channel's Rudel film at 6,859 views, an 82-subscriber Italian film at 10,956). No top markets listed."
+      }
+    },
+    {
+      "id": "WW2:019",
+      "channel": "ww2",
+      "film": "019",
+      "title": "P-38 Lightning: twin booms, turbochargers and the dive problem",
+      "phrase": "p-38 lightning",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 45875,
+        "competition": 42,
+        "busyPerDay": 2.3,
+        "bigChannel": false,
+        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 15 English longs on the P-38 in 6.5 days to 1 Dec, none from a 100k+ channel; a 6k-subscriber channel's Yamamoto shoot-down film reached 16,528 views. Search trend -40%.",
+        "topMarkets": "ID 15%, US 15%, VN 8%"
+      }
+    },
+    {
+      "id": "WW2:idea-yamato",
+      "channel": "ww2",
+      "film": "",
+      "title": "Yamato: the biggest battleship ever built",
+      "phrase": "yamato battleship",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 123636,
+        "competition": 45,
+        "busyPerDay": 4.6,
+        "bigChannel": false,
+        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 16 English longs on Yamato in 3.5 days to 1 Dec (amber), none from a 100k+ channel; a 4.5k-subscriber channel's 3D gun film reached 18,419 views.",
+        "topMarkets": "US 24%, BR 13%, TR 13%"
+      }
+    },
+    {
+      "id": "HOS:009",
+      "channel": "hos",
+      "film": "009",
+      "title": "How Isaac Newton Proved Gravity Using the Moon",
+      "phrase": "newton gravity",
+      "air": "2026-12-03",
+      "videoId": "wiyfRnsTfTY",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 31120,
+        "competition": 37,
+        "busyPerDay": 2.5,
+        "bigChannel": false,
+        "basis": "Added at its 2-day lane check; scheduled before the score existed. vidIQ 'newton gravity' 31,120/mo at 37, no top markets listed."
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-01",
+          "daysBefore": 2,
+          "busyPerDay": 2.5,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "About 19 English 4-20 min videos on Newton, the Moon and gravity, 24 Nov-1 Dec; largest on-topic channel under 400 subs. Hook check: no rival title uses 'proved gravity using the Moon'; 4 use 'Why doesn't the Moon fall', 2 'The Moon is falling', 5 Newton's apple. Title stays."
+        }
+      ]
+    },
+    {
+      "id": "OWB:J01",
+      "channel": "owb",
+      "film": "J01",
+      "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
+      "phrase": "space documentary for sleep",
+      "air": "2026-12-08",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 53740,
+        "competition": 43,
+        "busyPerDay": 8.3,
+        "bigChannel": true,
+        "topMarkets": "VN 38%, GB 13%, BD 6%",
+        "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-01",
+          "daysBefore": 7,
+          "busyPerDay": 8.3,
+          "bigChannel": true,
+          "lane": "red",
+          "basis": "50 space journey documentaries over 20 min in 6 days to 1 Dec (vidIQ caps at 50), 29 titled sleep/calm; Sufiyan Alam (1.3M) posted a Voyager journey 29 Nov. Busy scores 0, so 4/6 (fail). Goes to the Thursday 3 Dec score decision."
+        }
+      ]
+    },
+    {
+      "id": "OWB:029",
+      "channel": "owb",
+      "film": "029",
+      "title": "Is Betelgeuse About to Explode?",
+      "phrase": "betelgeuse",
+      "air": "2026-12-06",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 252358,
+        "competition": 58,
+        "busyPerDay": 12,
+        "bigChannel": false,
+        "topMarkets": "PH 19%, ID 11%, US 10%",
+        "basis": "Added at its lane check (7-day check was due 29 Nov; done 1 Dec). Scheduled before the score existed. Demand +39%: a Betelgeuse news spike."
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-01",
+          "daysBefore": 5,
+          "busyPerDay": 12,
+          "bigChannel": false,
+          "lane": "red",
+          "basis": "vidIQ caps at 50 results: 50 videos of 4-20 min in 2.5 days (29 Nov-1 Dec), 42 on Betelgeuse, about 30 in English, so 12+ a day. Largest channel 32.3k ('Our Sky Is About To Flash Blue. Betelgeuse Is Swallowing a Star'). Explode/supernova hook used by most. Red: the date move is decided at the 3 Dec score decision."
+        }
+      ]
+    },
+    {
+      "id": "OWB:033",
+      "channel": "owb",
+      "film": "033",
+      "title": "Why Knocked-Sideways Uranus Has 21-Year Winters",
+      "phrase": "uranus",
+      "air": "2026-12-09",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 445211,
+        "competition": 71,
+        "busyPerDay": 12,
+        "bigChannel": false,
+        "topMarkets": "PK 14%, IN 10%, US 9%",
+        "basis": "Added at its 7-day lane check. Scheduled before the score existed."
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-01",
+          "daysBefore": 8,
+          "busyPerDay": 12,
+          "bigChannel": false,
+          "lane": "red",
+          "basis": "50 videos of 4-20 min in about 1.5 days, 25 on the planet (the rest astrology), so 12+ a day; largest on-topic channel 420. The sideways angle is crowded: 'Why Does Uranus Spin On Its Side?', 'Why Does Uranus Roll on Its Side?', 'Uranus: The Sideways Planet'. Red: decided at the 3 Dec score decision."
+        }
+      ]
+    },
+    {
+      "id": "OWB:SLEEP01",
+      "channel": "owb",
+      "film": "_sleep_video_01",
+      "title": "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda",
+      "phrase": "space documentary for sleep",
+      "air": "2026-12-12",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 53740,
+        "competition": 43,
+        "busyPerDay": 8.3,
+        "bigChannel": true,
+        "topMarkets": "VN 38%, GB 13%, BD 6%",
+        "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
+      }
+    },
+    {
+      "id": "OWB:034",
+      "channel": "owb",
+      "film": "034",
+      "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
+      "phrase": "pluto heart",
+      "air": "2026-12-13",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 750,
+        "competition": 47,
+        "bigChannel": false,
+        "basis": "vidIQ: 'pluto heart' under 750 searches a month (volume 0), competition 47, no top markets. Busy is measured at the 7-day check (6 Dec)."
+      }
+    },
+    {
+      "id": "OWB:064",
+      "channel": "owb",
+      "film": "064",
+      "title": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
+      "phrase": "planets explained",
+      "air": "2026-12-16",
+      "score": {
+        "at": "2026-12-01",
+        "searchMonthly": 52123,
+        "competition": 40,
+        "bigChannel": false,
+        "topMarkets": "PK 27%, IN 20%, JO 13%",
+        "basis": "vidIQ: 'planets explained' 52,123 a month at 40, but top markets PK/IN/JO with no English market, so it fails the audience gate. Busy at the 7-day check (9 Dec). Format Test 3."
       }
     }
   ]

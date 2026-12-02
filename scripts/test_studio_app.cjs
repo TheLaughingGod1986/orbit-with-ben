@@ -1787,6 +1787,15 @@ assert(!fieldHtml.includes('(undefined'));
   assert.strictEqual(t.stuckSection({models: {models: []}, owb: {jobs: []}}, at), '', 'nothing stuck: no panel');
   const full = {...board, models: sb.models, owb: {...(board.owb || {}), jobs: [...((board.owb || {}).jobs || []), ...sb.owb.jobs]}};
   assert(t.renderView(full, 'overview', at).includes('overview-stuck'), 'Overview shows the panel');
+  // J4109: blocked on Ben with nothing left for him to answer (J3853 sat two days after his OK).
+  const sb2 = {models: {models: []}, owb: {jobs: [
+    {id: 'J3853', status: 'blocked', title: 'Next Short cut', created_at: '2026-11-24T08:00Z', hold: {type: 'ben', condition: 'Waiting for Ben\'s watch'}, awaits_was: {what: 'watch v02'}},
+    {id: 'J3854', status: 'blocked', title: 'Still asking', created_at: '2026-11-24T08:00Z', hold: {type: 'ben', condition: 'watch'}, awaits_ben: {what: 'watch v03'}},
+    {id: 'J3855', status: 'blocked', title: 'His sign-in', created_at: '2026-11-24T08:00Z', hold: {type: 'ben', condition: 'Ben signs in to Studio'}}]}};
+  const m2 = t.stuckModel(sb2, at);
+  assert.deepStrictEqual(m2.answered.map(j => j.id), ['J3853'], 'only a ben hold with nothing left to answer');
+  const html2 = t.stuckSection(sb2, at);
+  assert(html2.includes('1 answered by Ben, still held') && html2.includes('href="#job=J3853"'));
   console.log('Stuck panel OK');
 }
 

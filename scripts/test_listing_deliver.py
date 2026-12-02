@@ -486,5 +486,165 @@ class AnyChannel(unittest.TestCase):
             self.assertEqual((actions[0]["op"], actions[0]["film"], actions[0]["stage"]), ("create", "J01", "upload"))
 
 
+
+class SocialApprovalRegression(unittest.TestCase):
+    def test_watch_approval_queue_roundtrip(self):
+        import video_tracker as vt
+        import jobs as J
+        import copy
+        source = {"id": "J4417", "status": "done", "repo": "ww2",
+                  "body": "Social only, NOT a YouTube Short (FOH Shorts stay paused)",
+                  "awaits_ben": {"what": "OK to post via Buffer", "type": "short", "number": "Social 1",
+                                 "title": "St Nazaire (FB/IG clip)", "version": "v01", "file": "clip.mp4"}}
+        with tempfile.TemporaryDirectory() as d:
+            for flags in ({}, {"destination": "buffer"}, {"deliverTo": "social"}, {"socialOnly": True}):
+                with self.subTest(flags=flags):
+                    src = copy.deepcopy(source)
+                    src["awaits_ben"].update(flags)
+                    if flags:
+                        src["body"] = "A watch card"
+                        src["awaits_ben"].update(what="Watch this cut", title="Clip")
+                    e = vt.ask_entries([src])[0]
+                    self.assertEqual(e["destination"], "social")
+                    card = vt.apply_ask(vt.ask_card(e), e, {vt.ask_check_id(e): {"verdict": "ok", "version": "v01", "at": NOW.isoformat()}}, NOW)
+                    self.assertEqual(lp.for_video(card, Path(d))["missing"], ["social caption", "social disclosure"])
+                    card["social"] = {"caption": "Watch the full film", "isAiGenerated": True}
+                    with mock.patch.object(ad, "next_cadence_slot", side_effect=AssertionError("social must not allocate YouTube slot")):
+                        actions = ad.plan_actions([card], [], now=NOW, root=Path(d))
+                    action = actions[0]
+                    self.assertEqual(action["op"], "create")
+                    self.assertEqual(action["destination"], "social")
+                    self.assertEqual(action["airs"], "")
+                    follow = {"id": "J4462", "status": "open"}
+                    ad.link_approval(follow, action, {"J4417": src}, agent="macbook", at=NOW)
+                    self.assertEqual(follow["approved_from"]["job"], "J4417")
+                    self.assertEqual(follow["approved_from"]["destination"], "social")
+                    self.assertEqual(vt.approved_entries([follow])[0]["destination"], "social")
+
+    def test_mirrored_youtube_is_not_social_only(self):
+        for doc in ({"body": "Upload to YouTube and mirror through Buffer"},
+                    {"social": {"hook": "hello", "question": "why?", "alt": "space"}},
+                    {"what": "YouTube Short with Facebook/Instagram Buffer mirroring"}):
+            self.assertEqual(lp.destination_of(doc), "youtube")
+
+    def test_social_readiness_ignores_youtube_fields(self):
+        with tempfile.TemporaryDirectory() as d:
+            ready = lp.inspect({"destination": "buffer", "social": {"caption": "hello", "isAiGenerated": False}}, root=Path(d))
+            self.assertTrue(ready["complete"])
+            self.assertEqual(ready["status"], "Ready to post")
+            missing = lp.inspect({"destination": "social", "title": "x", "thumbnail": "/x", "description": "x", "tags": ["x"]}, root=Path(d))
+            self.assertFalse(missing["complete"])
+
+    def mixed(self, order):
+        cuts = {"yt": {"what": "Watch this Short", "title": "YouTube short", "destination": "youtube", "type": "short",
+                       "file": "yt.mp4", "version": "v01"},
+                "fb": {"what": "Watch this clip", "title": "Facebook clip", "destination": "social", "type": "short",
+                       "file": "fb.mp4", "version": "v01"}}
+        return {"id": "J9", "status": "done", "repo": "ww2", "awaits_ben": [dict(cuts[k]) for k in order]}
+
+    def test_mixed_watch_list_keeps_each_cut_on_its_own_destination(self):
+        import video_tracker as vt
+        import jobs as J
+        want = {"yt": "youtube", "fb": "social"}
+        for order in (("yt", "fb"), ("fb", "yt")):
+            src = self.mixed(order)
+            self.assertEqual([e["destination"] for e in vt.ask_entries([src])], [want[k] for k in order])
+            for n, k in enumerate(order, 1):
+                for start in ("awaits_ben", "awaits_was"):
+                    with self.subTest(order=order, entry=n, start=start):
+                        src = self.mixed(order)
+                        src[start] = src.pop("awaits_ben")
+                        job = {"id": "J10", "status": "open"}
+                        J.do_approved(job, src, "relay", NOW, entry=n)
+                        self.assertEqual(job["approved_from"]["destination"], want[k])
+                        self.assertEqual(vt.approved_entries([job, src])[0]["destination"], want[k])
+
+    def test_mixed_watch_list_through_plan_and_link(self):
+        import video_tracker as vt
+        want = {"yt": "youtube", "fb": "social"}
+        with tempfile.TemporaryDirectory() as d:
+            for order in (("yt", "fb"), ("fb", "yt")):
+                src = self.mixed(order)
+                for e, k in zip(vt.ask_entries([src]), order):
+                    card = vt.apply_ask(vt.ask_card(e), e, {vt.ask_check_id(e): {"verdict": "ok", "version": "v01", "at": NOW.isoformat()}}, NOW)
+                    card["social"] = {"caption": "x", "isAiGenerated": True}
+                    action = ad.plan_actions([card], [], now=NOW, root=Path(d))[0]
+                    self.assertEqual((action["op"], action["destination"]), ("create", want[k]))
+                    self.assertEqual("publishAt in the locked" in action["body"], k == "yt")
+                    job = {"id": "J10", "status": "open"}
+                    ad.link_approval(job, action, {"J9": self.mixed(order)}, agent="relay", at=NOW)
+                    self.assertEqual((job["approved_from"]["destination"], job["approved_from"]["file"]), (want[k], k + ".mp4"))
+
+    def test_silent_entry_does_not_inherit_a_sibling_or_a_brief_about_it(self):
+        import video_tracker as vt
+        src = {"id": "J9", "status": "done", "body": "Cut A is the Short. Cut B is social only.", "awaits_ben": [
+            {"what": "Watch the Short", "file": "a.mp4"}, {"what": "Watch the clip (FB/IG clip)", "file": "b.mp4"}]}
+        self.assertEqual([e["destination"] for e in vt.ask_entries([src])], ["", "social"])
+        both = {"id": "J9", "status": "done", "body": "Social only.", "awaits_ben": [{"what": "one"}, {"what": "two"}]}
+        self.assertEqual([e["destination"] for e in vt.ask_entries([both])], ["social", "social"])
+
+    def test_explicit_youtube_beats_legacy_wording(self):
+        e = {"what": "OK to post via Buffer", "title": "x (FB/IG clip)", "destination": "youtube"}
+        self.assertEqual(lp.destination_of(e), "youtube")
+        self.assertEqual(lp.entry_destination({"body": "Social only", "awaits_ben": e}, e), "youtube")
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(lp.for_video({"destination": "youtube", "type": "short", "listing": {
+                "missing": [], "destination": "social"}}, Path(d))["destination"], "youtube")
+
+    def test_negated_and_mirrored_wording_stays_youtube(self):
+        for what in ("This Short is not social-only", "Not a social only clip", "YouTube Short, then OK to post via Buffer",
+                     "Upload to YouTube; mirror to Facebook and Instagram through Buffer"):
+            self.assertEqual(lp.destination_of({"what": what}), "youtube", what)
+
+    def test_shared_card_drops_another_cuts_destination(self):
+        import video_tracker as vt
+        card = {"destination": "social", "social": {"caption": "x"}}
+        vt.carry_destination(card, {"waiting": True})
+        self.assertEqual(card["destination"], "social")
+        vt.carry_destination(card, {"destination": "", "social": {}})
+        self.assertEqual(card, {})
+
+    def test_j4462_relink_keeps_chief_correction(self):
+        import copy
+        import video_tracker as vt
+        rec = {"what": "Ben-approved Facebook/Instagram-only clip: schedule through Buffer", "version": "v01",
+               "number": "Social 1", "type": "short", "airs": "2026-12-03T18:00:00Z", "channel": "WW2",
+               "card": "WW2:ASK:J4417", "job": "J4417", "okAt": "2026-12-02T18:10:11.588Z", "destination": "social",
+               "socialOnly": True}
+        job = {"id": "J4462", "status": "open", "after": "J4455", "approved_from": copy.deepcopy(rec)}
+        self.assertEqual(vt.approved_entries([job])[0]["destination"], "social")
+        ad.link_approval(job, {"key": "WW2:ASK:J4417", "version": "v01", "destination": "youtube"}, {}, agent="relay", at=NOW)
+        self.assertEqual(job["approved_from"]["destination"], "social")
+        self.assertEqual(job["after"], "J4455")
+
+    def test_legacy_approval_resolves_from_its_own_cut(self):
+        src = {"id": "J4417", "body": "Social only, NOT a YouTube Short", "awaits_was": {"what": "Watch", "file": "c.mp4", "version": "v01"}}
+        self.assertEqual(lp.approved_destination({"file": "c.mp4", "version": "v01"}, {}, src), "social")
+        self.assertEqual(lp.approved_destination({"file": "other.mp4"}, {}, src), "")
+
+    def test_social_files_from_awaits_flags_make_it_ready(self):
+        import jobs as J
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "cap.txt").write_text("caption")
+            (root / "dis.json").write_text(json.dumps({"isAiGenerated": True, "decision": "this cut"}))
+            job = {"id": "J1", "status": "open"}
+            J.do_awaits(job, "x", NOW, what="Watch", file="c.mp4", destination="social",
+                        caption_file="cap.txt", disclosure_file="dis.json")
+            e = job["awaits_ben"]
+            self.assertTrue(lp.for_video({"type": "short", **e}, root)["complete"])
+            (root / "dis.json").write_text(json.dumps({"isAiGenerated": True, "decision": " "}))
+            self.assertEqual(lp.for_video({"type": "short", **e}, root)["missing"], ["social disclosure"])
+
+    def test_social_clip_never_borrows_the_films_youtube_short_package(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            sp = root / "02_Video-Projects" / "005_X" / "10_Shorts" / "A" / "11_Upload-Package"
+            sp.mkdir(parents=True)
+            (sp / "PACKAGE_MANIFEST.json").write_text(json.dumps({"title": "S", "social": {"caption": "other cut", "disclosure": "x"}}))
+            out = lp.for_video({"number": "005", "type": "short", "destination": "social"}, root)
+            self.assertEqual(out["missing"], ["social caption", "social disclosure"])
+
+
 if __name__ == "__main__":
     unittest.main()
