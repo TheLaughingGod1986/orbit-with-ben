@@ -177,9 +177,11 @@ async function post() {
     createMirrorDeps({ profile: PROFILE }),
   );
   const savedPlan = savePlan(outcome.plan);
-  console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
-  // Asked to post and couldn't: never look like success.
-  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
+  const capabilityHold = outcome.plan.actions.find((a) => a.action === "skip" && a.reason.startsWith("Capability hold:"));
+  const clipHold = held ?? (capabilityHold?.action === "skip" ? capabilityHold.reason : null);
+  console.log(JSON.stringify({ ...outcome, held: clipHold, savedPlan }, null, 2));
+  // A partial delivery with a held destination must not look like complete success.
+  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (clipHold && !dryRun)) process.exit(1);
 }
 
 /** A long's Facebook link post for launch day. */

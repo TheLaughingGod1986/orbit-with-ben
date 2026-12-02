@@ -557,10 +557,10 @@ const tagsIn = (text: string): string[] => text.replace(URL_RE, "").match(/#[\p{
 /** Other spellings of #WW2 and #WorldWar2: never worth one of five places. */
 const SAME_WAR = new Set(["#ww2", "#wwii", "#worldwar2", "#worldwarii", "#worldwartwo", "#secondworldwar"]);
 
-/** Hashtags for a caption that has none: #WW2, then the long's own tags (Instagram also gets #WorldWar2, and #MilitaryHistory if short). */
+/** Defaults always include #WW2 and #WorldWar2, then film tags; Instagram gets a third tag even without film tags. */
 export function clipHashtags(long: YouTubeVideo, channel: ClipChannel, context = ""): string[] {
   const film = hashtags(long.tags, 50, [long.title, context].join(" ")).filter((h) => !SAME_WAR.has(h.toLowerCase()) && h.toLowerCase() !== "#militaryhistory");
-  const all = channel === "instagram" ? ["#WW2", "#WorldWar2", ...film, "#MilitaryHistory"] : ["#WW2", ...film];
+  const all = ["#WW2", "#WorldWar2", ...film, ...(channel === "instagram" ? ["#MilitaryHistory"] : [])];
   return all.slice(0, CLIP_HASHTAGS[channel][1]);
 }
 
@@ -621,8 +621,9 @@ function captionProblems(caption: ClipCaption, channel: ClipChannel, text: strin
   const [least, most] = CLIP_HASHTAGS[channel];
   const tags = tagsIn(text);
   if (tags.length > most) errors.push(`the caption has ${tags.length} hashtags; ${channel} takes ${most} (a caption JSON can give each network its own)`);
-  if (tags.length < least) warnings.push(`${channel}: ${tags.length} hashtags, the playbook asks for ${least}-${most}`);
-  if (tags.length && tags[0].toLowerCase() !== "#ww2") warnings.push(`${channel}: the hashtags don't start with #WW2`);
+  if (tags.length < least) errors.push(`${channel}: ${tags.length} hashtags, the playbook requires ${least}-${most}`);
+  if (tags.length && tags[0].toLowerCase() !== "#ww2") errors.push(`${channel}: the hashtags must start with #WW2`);
+  if (!tags.some((t) => ["#worldwar2", "#militaryhistory"].includes(t.toLowerCase()))) errors.push(`${channel}: include #WorldWar2 or #MilitaryHistory alongside #WW2`);
   if (!text.replace(URL_RE, "").includes("?")) warnings.push(`${channel}: no question to start comments`);
   return { errors, warnings };
 }
@@ -689,6 +690,10 @@ export function planClipPost(opts: ClipOptions): Plan {
   }
 
   for (const channel of opts.channels) {
+    if (channel === "facebook") {
+      actions.push({ action: "skip", channel, reason: "Capability hold: Buffer Facebook cannot set the required Meta AI info label; caption disclosure alone is insufficient" });
+      continue;
+    }
     if (entry?.channels[channel]) {
       actions.push({ action: "skip", channel, reason: "already in Buffer for this clip" });
       continue;
@@ -700,7 +705,6 @@ export function planClipPost(opts: ClipOptions): Plan {
     }
     const video: Record<string, unknown> = { url: opts.mediaUrl };
     if (channel === "instagram") video.metadata = { thumbnailOffset: DEFAULT_COVER_MS };
-    if (channel === "facebook") video.metadata = { title };
     actions.push({
       action: "create_post",
       channel,
@@ -711,10 +715,7 @@ export function planClipPost(opts: ClipOptions): Plan {
         dueAt,
         text: texts.get(channel),
         assets: [{ video }],
-        metadata:
-          channel === "instagram"
-            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } }
-            : { facebook: { type: "reel" } },
+        metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } },
       },
     });
   }
