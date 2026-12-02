@@ -1,0 +1,67 @@
+{
+  "job": "J4348",
+  "film": "OWB:028",
+  "cut": "028_short_lift_headlights_14kms_v03",
+  "reviewed_at": "2026-12-01T21:35Z",
+  "reviewer": "gemini",
+  "role": "elected acting Chief (Chief: Gemini; non-producer of claudecode v03)",
+  "method": "direct native read_file ingestion of 028_short_lift_headlights_14kms_v03_PHONE.mp4 (video/mp4 with synchronised moving frames + audio), stems/stem_vo.wav (audio/wav), concatenated loop_seam.mp4 (24.13-26.67s -> 0.00-2.50s), full-resolution cover/preview/contact sheets (_cover.jpg, _cover_preview.jpg, _open.jpg, _open_sheet.jpg, _2fps.jpg, _PHONE.jpg, picture_qa_review.jpg), SHA-256 verification across NAS working folder, staging, NAS UAT, and iCloud UAT (plus untouched v01/v02 check), and 8 full-resolution 1080x1920 frames extracted directly from the exact v03 master at 0.10s, 4.20s, 8.10s, 13.50s, 15.00s, 20.50s, 23.50s, and 25.20s",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/06_Final-Exports/028_short_lift_headlights_14kms_v03.mp4",
+  "master_sha256": "e455d81ac2b67a54c1bd3eed3179f01824e617675988b96712473eb7efb3d0ef",
+  "staging_path": "/Volumes/data/mac-mini-archive/youtube-staging/028/lift_headlights_14kms_v03/028_short_lift_headlights_14kms_v03.mp4",
+  "uat_copy_path": "/Volumes/data/studio-live/orbit-with-ben/OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
+  "icloud_uat_path": "OWB UAT/028_shorts/028_short_lift_headlights_14kms_v03.mp4",
+  "vo_export_stem_sha256": "79efb847eba87b7d2dc520cc53cf011a4c55e2e3de1c94391672c7a13eb6187a",
+  "sfx_export_stem_sha256": "437f07a98d7c0a1f31ec8ad228a28240f5f5c380812edaa5b970db485dabcb0d",
+  "bed_export_stem_sha256": "2032a358c546fb89b34d5d03f2573c4bfb3a3a2f174efaa941236a9b3259b2cb",
+  "cover_sha256": "5a87491f1e5077b054ed40d418338c418be0881ae187823f927a085ba6209904",
+  "r2_watch_id": "owb-028-headlights-v03",
+  "r2_watch_url": "https://board.oppti.dev/api/watch?v=owb-028-headlights-v03",
+  "duration_s": 26.667,
+  "planned_title": "Why Doesn't This Approaching Star Seem to Move?",
+  "parent_long_id": "F-jImX5h7ws",
+  "parent_long_title": "What Happens When a Star Enters Our Solar System?",
+  "audio_verdict": "PASS",
+  "audio_notes": "Direct native playback of 028_short_lift_headlights_14kms_v03_PHONE.mp4, stems/stem_vo.wav, and loop_seam.mp4 confirms all 66 spoken words are crisp, unclipped, and smoothly joined across all 15 splices (stem_vo.wav byte-identical to v02). Mix measured independently via ffmpeg loudnorm at -14.3 LUFS / -1.9 dBTP (LRA 3.1 LU); sfx_kit level PASS (VO -20.7 LUFS, SFX -38.7 LUFS, 3 hits); music_gate PASS (gliese_score_bed_v03.mp3, 497.8s, ~70.6 BPM, brief 64-74 BPM); loop seam ('They just grow.' -> 1.0s Gaia beat -> 'Gliese 710 hardly drifts at all.') is smooth and click-free.",
+  "visual_verdict": "PASS",
+  "j4344_fixes_verified": [
+    {
+      "id": "V1_cover_has_stray_caption_and_empty_16x9_crop",
+      "verdict": "PASS",
+      "detail": "Dedicated caption-free 1080x1920 cover (5a87491f1e5077b0...) renders DEAD AHEAD (white/yellow) over the textured orange K-dwarf star in a glowing cyan reticle on a lifted navy starfield grid. Zero stray subtitle fragments; both 9:16 and 16:9 crops in _cover_preview.jpg frame star + hook text cleanly; thumb_preview PASS (sat=143.1, near_black=1%)."
+    },
+    {
+      "id": "V2_teach_card_late_and_contradicts_spoken_number",
+      "verdict": "PASS",
+      "detail": "Single Teach card shows '50,000+ / KM/H' inside s03_g1_approach (7.558-8.85s, 0.30s fades) inside the 16:9 safe band while VO and bottom caption say 'more than 50,000 kilometers an hour' ('MORE THAN 50,000'). Verified on full-res 8.10s frame and moving video: exact word-for-word match, zero conflict, clear of 0-2s and 9-14s."
+    },
+    {
+      "id": "V3_headlights_graphic_cuts_away_before_headlights_payoff",
+      "verdict": "PASS",
+      "detail": "Real NASA Comet NEOWISE over Washington D.C. at night (s07_neowise_pushin, neowise_dc.tif, smooth 1.00->1.06x push-in, 19.024-22.316s) separates G2 and G3 over 'like a car on a long, straight road at night'. Upgraded G3 headlights (s08_g3_headlights, 22.316-25.640s, 3.32s <= 3.50s) holds across the full payoff 'Its headlights do not slide left or right. They just grow.', followed directly by 1.0s Gaia s_loop back to frame 0."
+    },
+    {
+      "id": "V4_g1_and_g2_visually_indistinguishable_generic_dots",
+      "verdict": "PASS",
+      "detail": "Both G1 (8.10s) and G2 (13.50s, 15.00s) use graded NASA SDO texture (sun_sdo.jpg) tinted warm K-dwarf orange + subtle corona. G1 adds outward radial star-streak parallax & speed rings; G2 adds glowing coordinate crosshair/reticle, tick marks, dashed navy grid, and bracketed fixed reference stars proving zero sideways drift as the star swells toward camera. gate_shorts_open full-bleed padding warnings dropped from 5/54 to 0/54 (padded stretches: none)."
+    },
+    {
+      "id": "V5_g3_headlights_low_detail_warn_and_flat_look",
+      "verdict": "PASS",
+      "detail": "Full-res 23.50s and 25.20s frames confirm crisp perspective white shoulder lines, textured dark asphalt grain, volumetric headlight beam cones, distant tree-line horizon silhouette, rich starfield, and cyan center-axis alignment brackets proving zero sideways drift as twin headlights grow steadily brighter/larger. polish_gate and picture_qa now score s08_g3_headlights ok (0 WARN)."
+    }
+  ],
+  "machine_gates": {
+    "gate_shorts_open": "PASS (dur=26.67s, audio=-16.7dB, motion=15.66, f0diff=2.37, cut1=2.47s, vo_onset=0.06s, tail_gap=1.09s, 0/27 1fps & 0/54 2fps padded, padded stretches: none; expected duration warn on locked 22-27s lift)",
+    "thumb_preview_cover": "PASS (sat=143.1, near_black=1%, DEAD AHEAD + star crisp in 9:16 and 16:9)",
+    "thumb_preview_open": "PASS (sat=40.0, near_black=3%)",
+    "sfx_kit_level": "PASS (VO -20.7 LUFS, SFX -38.7 LUFS, 3 hits)",
+    "music_gate": "PASS (gliese_score_bed_v03.mp3, 497.8s, ~70.6 BPM, brief 64-74 BPM)",
+    "polish_gate": "PASS (0/9 fail; 1 benign look-at s02_sdo_solar_flare 0:04 p5 edge 0.0142 < 0.0148; G1/G2/G3 all ok)",
+    "picture_qa": "PASS (0/9 fail; same benign s02_sdo_solar_flare p5 look-at inspected full-res at 4.20s and accepted per J4324 precedent)",
+    "loudnorm": "PASS (-14.3 LUFS, -1.9 dBTP, LRA 3.1 LU)",
+    "dark_run_and_ocr": "PASS (worst_run=0, ocr hits=0)"
+  },
+  "overall_ruling": "PASS",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final loop feel and approval remain Ben's UAT watch via the armed board watch card."
+}

@@ -233,9 +233,9 @@ def do_escalate(data: dict, at: dt.datetime, hours: float = STALE_H,
     recent = studio.iso(at - dt.timedelta(hours=ESCALATE_EVERY_H))
     posted = {j["backlog"] for j in data["jobs"] if j.get("backlog") and j.get("escalated_at", "") > recent}
     for j in data["jobs"]:
-        if j in out or not parked_for_chief(j):
+        if j in out or not (parked_for_chief(j) or (workflow.role_job(j) and j.get("status") == "open")):
             continue
-        since = parked_since(j)
+        since = jobs.chief_relay.chief_wait_since(j)
         if not since or at - since < dt.timedelta(hours=hours) or j.get("escalated_at", "") >= studio.iso(since):
             continue
         if j.get("backlog") in posted:
@@ -278,7 +278,7 @@ def run(cmd: str, git: bool, min_ready: int = MIN_READY, hours: float = STALE_H)
         msg = "jobs: refill from backlog by relay"
     else:
         caps = jobs.chief_relay.worker_capabilities()
-        apply = lambda d: ([j["id"] + " " + j["title"][:80] for j in do_escalate(d, at, hours, capabilities=caps)], None, [])  # noqa: E731
+        apply = lambda d: ([j["id"] + " " + j["title"][:80] + "; handed to " + (jobs.chief_relay.stale_chief_delegate(at, j, d, capabilities=caps) or "no free capable independent delegate") for j in do_escalate(d, at, hours, capabilities=caps)], None, [])  # noqa: E731
         msg = "jobs: escalate stale Chief reviews by relay"
     if git:
         out, err = jobs.with_git(apply, msg)

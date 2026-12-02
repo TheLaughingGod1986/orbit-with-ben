@@ -828,7 +828,7 @@ def can_any_mini_claim(data, job, at, memo: dict | None = None):
     acted = once(("chief", chain), lambda: chief_relay.acting(at, chain)) if role else None
     chief = acted[1] if role else ""
     # J3966: a cloud Chief's Mini role job is claimable by its delegated Chief on the Mini (same acting() result).
-    delegate = once(("delegate", chain, job.get("needs")),
+    delegate = once(("delegate", chain, job.get("id")),
                     lambda: chief_relay.delegate_for(at, job, acted)[0]) if role else ""
     actors = [chief, delegate] if role else [job["for"]] if job.get("for") else routing.MINI_WORKERS
     execution = once("execution", lambda: chief_relay.current_execution(at))
@@ -858,8 +858,10 @@ def do_watch(data: dict, at: dt.datetime, quiet_h: float = 3) -> dict:
             since = j["history"][-1]["at"] if j.get("history") else ""
             ben.append({"id": j["id"], "title": j["title"], "status": j["status"], "since": since,
                         "why": (j.get("result") if j["status"] == "blocked" else "") or j.get("body", "")[:200]})
+    # J4109: blocked on a ben hold with nothing left for Ben to answer: a Chief call, not Ben's.
+    answered = [j["id"] for j in data["jobs"] if workflow.answered_ben_hold(j)]
     return {"quiet": quiet, "last_mini_activity": studio.iso(last) if last else None, "waiting_mini": waiting,
-            "live_claims": live, "ben": ben}
+            "live_claims": live, "ben": ben, "answered_ben_holds": answered}
 
 
 def urgent_rank(job: dict) -> int:
@@ -1261,6 +1263,47 @@ def do_approved(job: dict, src: dict, agent: str, at: dt.datetime, *, entry: int
         + (f" (asked in {src['id']})" if src is not job else ""))
 
 
+def asking_job(data: dict, job: dict) -> dict | None:
+    """The job that asked Ben about the cut `job` delivers (its approved_from.job), when that is another job."""
+    src_id = (job.get("approved_from") or {}).get("job")
+    src = find(data, src_id) if src_id and src_id != job.get("id") else None
+    return src
+
+
+def close_answered_ask(data: dict, job: dict, agent: str, at: dt.datetime) -> dict | None:
+    """J4109: a delivery job (`approved_from.job == src`) is done, so the job that asked Ben is finished too, unless it
+    still waits on him for another cut (a multi-cut ask). J3853 sat blocked on its ben hold for two days after Ben's
+    OK while J3889 uploaded the Short, so the backlog never refilled the next OWB Short cut. Returns src if closed."""
+    src = asking_job(data, job)
+    if not src or src.get("status") != "blocked" or (src.get("hold") or {}).get("type") != "ben" or src.get("awaits_ben"):
+        return None
+    rec = job.get("approved_from") or {}
+    what = " ".join(x for x in (rec.get("what") or rec.get("title") or "the cut", rec.get("version") or "") if x)
+    result = f"Delivered: Ben OK'd {what}; {job['id']} finished"
+    src.pop("hold", None)
+    src.update(status="done", result=result, eta="")
+    log(src, at, agent, "done: " + result)
+    return src
+
+
+def reopen_answered_ask(data: dict, job: dict, agent: str, at: dt.datetime) -> dict | None:
+    """J4109: the delivery job was cancelled, so Ben's OK'd cut is not on its way. The asking job stays open, and its
+    hold becomes a Chief call with a check due now (a ben hold is never re-checked: workflow.hold_due), so the Chief
+    re-queues the delivery or closes the ask. Returns src if its hold was reopened."""
+    src = asking_job(data, job)
+    hold = (src or {}).get("hold") or {}
+    if not src or src.get("status") != "blocked" or hold.get("type") != "ben":
+        return None
+    rec = job.get("approved_from") or {}
+    what = " ".join(x for x in (rec.get("what") or rec.get("title") or "the cut", rec.get("version") or "") if x)
+    src["hold"] = {**hold, "type": "input", "check_at": at.isoformat(), "delivery_cancelled": job["id"],
+                   "condition": f"Ben OK'd {what}, but its delivery {job['id']} was cancelled: the Chief re-queues the "
+                                f"delivery or closes this job (was: {hold.get('condition') or 'waiting on Ben'})"}
+    src["hold"].pop("recheck_task", None)
+    log(src, at, agent, f"delivery {job['id']} cancelled: Ben's OK'd cut is not on its way; back to the Chief")
+    return src
+
+
 def do_cancel(job: dict, agent: str, note: str, at: dt.datetime) -> None:
     require_chief(job,agent,at)
     if job["status"] == "done":
@@ -1631,6 +1674,7 @@ def main(argv=None) -> int:
                 handoffs.check_completion(job, data, list(handoffs.records(studio.FILMS)), at)
                 do_done(job, args.agent, args.result or "done", at, args.ref)
                 board_release(job, args.agent, "review", args.ref)
+                close_answered_ask(data, job, args.agent, at)
             elif args.cmd == "block":
                 do_block(job, args.agent, args.reason or args.result, at)
                 board_release(job, args.agent, "blocked")
@@ -1675,6 +1719,7 @@ def main(argv=None) -> int:
                                   "card": args.card, "title": args.title, "number": args.number, "type": args.vtype})
             elif args.cmd == "cancel":
                 do_cancel(job, args.agent or "claude", args.note, at)
+                reopen_answered_ask(data, job, args.agent or "claude", at)
             elif args.cmd == "handback":
                 do_handback(job, args.agent or "relay", args.note, at)
             elif args.cmd == "stuck":
