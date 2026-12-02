@@ -21,10 +21,12 @@ import {
   type PlanAction,
   type SocialCopy,
   type YouTubeVideo,
+  clipId,
   MEDIA_MAX_AGE_MS,
   entryMedia,
   isShort,
   planBufferMirror,
+  planClipPost,
   reconcileEntry,
 } from "@/lib/publishing/buffer-mirror";
 
@@ -109,7 +111,7 @@ export type MirrorOutcome = { plan: Plan; results: ActionResult[]; sent: boolean
 const DRY_HOST = "https://dry-run.invalid/social";
 
 export async function executeActions(
-  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "actions">,
+  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "actions" | "clip">,
   client: BufferClient,
   store: BufferStore,
   refuseChannel?: MirrorDeps["refuseChannel"],
@@ -255,6 +257,43 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
   return { plan, results, sent: true, hosted };
 }
 
+export type ClipRequest = { mediaPath: string; sha256: string; longId: string; caption: string; at: string; dryRun?: boolean };
+
+/** Schedule a social clip that is not on YouTube to the profile's networks (`post`, J4416). */
+export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<MirrorOutcome> {
+  const ext = path.extname(req.mediaPath).toLowerCase();
+  if (ext !== ".mp4") throw new Error("--media must be an mp4");
+  const token = await deps.youtubeToken();
+  const long = (await deps.fetchVideos(token, [req.longId])).get(req.longId);
+  if (!long) throw new Error(`long ${req.longId} not found on the channel`);
+  const id = clipId(req.sha256);
+  const ledger = await deps.store.load();
+  const planWith = (mediaUrl: string) =>
+    planClipPost({ id, mediaUrl, caption: req.caption, at: req.at, long, channelIds: deps.channelIds, channels: deps.networks ?? [], ledger, now: deps.now() });
+  let plan = planWith(`${DRY_HOST}/${id}${ext}`);
+  const creates = plan.actions.some((a) => a.action === "create_post");
+  if (plan.errors.length || req.dryRun || !deps.client || !creates) return { plan, results: [], sent: false, hosted: [] };
+  if (!deps.host) {
+    plan = { ...plan, actions: [], errors: ["No R2 media host (set R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_PUBLIC_URL), so the media can't be hosted"] };
+    return { plan, results: [], sent: false, hosted: [] };
+  }
+  const url = await deps.host(req.mediaPath, `${deps.mediaPrefix ?? "social/"}${id}${ext}`);
+  const drop = async () => void (await deps.deleteMedia?.(url).catch(() => undefined));
+  plan = planWith(url);
+  const problem = await deps.checkUrl(url, "video");
+  if (problem) plan = { ...plan, actions: [], errors: [...plan.errors, problem] };
+  if (plan.errors.length) {
+    await drop();
+    return { plan, results: [], sent: false, hosted: [] };
+  }
+  const results = await executeActions(plan, deps.client, deps.store, deps.refuseChannel);
+  if (results.some((r) => r.ok && r.action === "create_post")) {
+    const current = await deps.store.load();
+    await deps.store.setMedia(id, [...entryMedia(current.videos[id]), url]);
+  } else await drop();
+  return { plan, results, sent: true, hosted: [url] };
+}
+
 export type CheckOutcome = {
   checked: number;
   changes: { videoId: string; kind: "short" | "long"; title: string; timing: Plan["timing"]; actions: PlanAction[]; results: ActionResult[] }[];
@@ -366,9 +405,10 @@ async function takeDownBrokenMedia(deps: MirrorDeps, now: Date, send: boolean): 
       const problem = await deps.checkUrl(url, /\.(mp4|mov)$/i.test(new URL(url).pathname) ? "video" : "image");
       if (!problem) continue;
       const row = { videoId: id, title: entry.title, url, problem };
-      const hint = deps.findMedia?.(id);
+      // A clip is never re-made by this check, so its posts are never taken down here: a person re-posts it.
+      const hint = entry.clip ? null : deps.findMedia?.(id);
       if (!hint || hint.sourceError) {
-        out.push({ ...row, removed: false, error: hint?.sourceError || "no local file recorded, so its posts are left in place" });
+        out.push({ ...row, removed: false, error: hint?.sourceError || (entry.clip ? "a clip that is not on YouTube; its posts are left in place, so re-host it before it is due" : "no local file recorded, so its posts are left in place") });
       } else if (!send) {
         out.push({ ...row, removed: false });
       } else {
@@ -392,7 +432,8 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   const token = await deps.youtubeToken();
   const ledger = await deps.store.load();
   const now = deps.now();
-  const ids = Object.keys(ledger.videos);
+  // Clips (`post`) are not on YouTube, so there is nothing there to keep them in step with.
+  const ids = Object.keys(ledger.videos).filter((id) => !ledger.videos[id].clip);
   const videos = ids.length ? await deps.fetchVideos(token, ids) : new Map<string, YouTubeVideo>();
   const send = !opts.dryRun && Boolean(deps.client);
   const changes: CheckOutcome["changes"] = [];

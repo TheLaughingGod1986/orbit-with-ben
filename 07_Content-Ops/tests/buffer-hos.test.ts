@@ -194,7 +194,7 @@ describe("org guard: an Orbit post never reaches HOS, or the reverse", () => {
     }
     expect(getProfile(undefined)).toBe(OWB);
     expect(getProfile("HOS")).toBe(HOS);
-    expect(() => getProfile("threads")).toThrow(/use owb or hos/);
+    expect(() => getProfile("threads")).toThrow(/use owb, hos or ww2/);
   });
 });
 
