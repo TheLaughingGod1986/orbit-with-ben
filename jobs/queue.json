@@ -1,5 +1,5 @@
 {
-  "next_id": 4416,
+  "next_id": 4418,
   "jobs": [
     {
       "id": "J0001",
@@ -410115,6 +410115,63 @@
         "HOS:008"
       ],
       "done_ref": "11bebd870c"
+    },
+    {
+      "id": "J4416",
+      "title": "Buffer mirror: add Field Order History (--channel ww2) to Facebook and Instagram",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben set up FOH socials on 2 Dec 2026: a Facebook Page 'Field Order History' and an Instagram creator account 'fieldorderhistory', linked together and connected to a NEW, separate Buffer account (free plan, Facebook Page + Instagram).\nExtend 07_Content-Ops/scripts/buffer-mirror.ts and src/lib/publishing/buffer-mirror.ts so that --channel ww2 works the way --channel hos does (J0817):\n1. Buffer key from BUFFER_WW2_API_KEY. Ben adds it to 07_Content-Ops/.env on the Mac himself; never ask for it in chat, never print it. With no key, a dry run says so plainly.\n2. Networks: facebook and instagram only. No TikTok, no Threads.\n3. Registers under 00_Brand/Channel-Setup/social/ww2/: BUFFER_CHANNELS.json (ids read from the Buffer org once the key exists; ids are not secret), BUFFER_POSTS.json and UPLOADS.json.\n4. NEW: FOH YouTube Shorts are paused, so add a command that posts a social clip which is NOT on YouTube: 'post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --at <iso>'. It schedules the clip to both networks with the caption and the long's link, and records it in BUFFER_POSTS.json.\n5. Tests beside the existing buffer-mirror tests. The daily 07:05 check also runs '--channel ww2'.\nOpen a PR, then park for Chief review. £0. Post nothing live until the first clip has passed Ben's watch.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T14:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T14:11Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Buffer mirror: add Field Order History (--channel ww2) to Facebook and Instagram",
+      "for": "claudecode"
+    },
+    {
+      "id": "J4417",
+      "title": "WW2 005 St Nazaire: first Facebook/Instagram clip (45-60 s vertical, from the locked film)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The first post for the new FOH Facebook Page and Instagram (fieldorderhistory). Social only, NOT a YouTube Short (FOH Shorts stay paused).\nCut one 45-60 s 9:16 clip from St Nazaire's locked v05 picture and narration: the strongest self-contained stretch, e.g. Campbeltown disguised and packed with explosive (05:06 'Making a Destroyer into a Bomb'). Open on a real archive photo, not a map.\nBurn in captions throughout (most people watch muted), and use no music that isn't already in the film's cleared bed. End card, 2 s: 'Full film: Field Order History on YouTube'.\nWrite the caption file: 2-3 lines in the film's voice, the AI-narration disclosure ('Narrated with an AI version of my voice'), and the long's link https://youtu.be/aW1cF9DPcY8.\nRun the house gates that apply to a vertical cut. Copy it to WW2 UAT and add a Ben watch card: Ben watches before anything posts. £0. Don't post; the Buffer --channel ww2 job posts it after Ben's OK.",
+      "ref": "",
+      "film": "005",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T14:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T14:11Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "WW2 005 St Nazaire: first Facebook/Instagram clip (45-60 s vertical, from the locked film)",
+      "for": "claudecode",
+      "kind": "video"
     }
   ],
   "focus": [
