@@ -96,6 +96,65 @@ class FunnelDiagnosisTests(unittest.TestCase):
         self.assertEqual(d5["primary"]["step"], 5)
 
 
+class AverageViewedBaselineTests(unittest.TestCase):
+    """J4479: a film nobody watched is unmeasured, not 0% average viewed."""
+
+    def baseline(self, lifetime, studio_ctr=None, views=None):
+        views = views or {}
+        doc = {
+            "videos": [
+                {"id": vid, "format": "long", "privacy": "public", "seconds": 600,
+                 "publishedAt": "2026-11-01T18:00:00Z", "views": views.get(vid, (row or {}).get("views", 0))}
+                for vid, row in lifetime.items()
+            ],
+            "analytics": {"lifetime": {vid: row for vid, row in lifetime.items() if row is not None}, "retention": {}},
+        }
+        with mock.patch.object(ra, "_all_snapshots", return_value=[(t("2026-12-01T06:40:00"), doc)]), \
+                mock.patch.object(lc, "_json", return_value={"videos": studio_ctr or {}}), \
+                mock.patch.object(lc, "records", return_value=[]):
+            base = ra.channel_baseline("ww2", "48h")
+        return base["values"]["avg_pct"], base["basis"]["avg_pct"]
+
+    def test_zero_view_film_is_left_out_of_the_average_and_n(self):
+        value, basis = self.baseline({
+            "a": {"views": 52, "avgViewPct": 16.0},
+            "b": {"views": 42, "avgViewPct": 22.0},
+            "c": {"views": 10, "avgViewPct": 30.0},
+            "zero": {"views": 0, "avgViewPct": 0},
+        })
+        self.assertEqual(value, 22.0)
+        self.assertIn("(n=3)", basis)
+
+    def test_two_measured_films_and_one_zero_view_film_are_not_three(self):
+        # The FOH case: printed 16.18% (n=3) with only two films measured.
+        value, basis = self.baseline({
+            "a": {"views": 52, "avgViewPct": 16.18},
+            "b": {"views": 42, "avgViewPct": 21.57},
+            "zero": {"views": 0, "avgViewPct": 0},
+            "unread": None,
+        }, views={"unread": 1})
+        self.assertIsNone(value)
+        self.assertIn("insufficient history", basis)
+        self.assertIn("n=2", basis)
+
+    def test_zero_view_studio_reading_does_not_hide_a_measured_one(self):
+        three = {v: {"views": 5, "avgViewPct": 20.0} for v in "abc"}
+        value, basis = self.baseline(three, studio_ctr={"a": {"views": 0, "avgViewPct": 0}})
+        self.assertEqual(value, 20.0)
+        self.assertIn("(n=3)", basis)
+
+    def test_reading_without_its_own_views_uses_the_public_count(self):
+        rows = {v: {"avgViewPct": 20.0} for v in "abc"} | {"zero": {"avgViewPct": 0}}
+        value, basis = self.baseline(rows, views={"a": 5, "b": 5, "c": 5, "zero": 0})
+        self.assertEqual(value, 20.0)
+        self.assertIn("(n=3)", basis)
+
+    def test_watched_film_with_a_zero_reading_still_counts(self):
+        value, basis = self.baseline({v: {"views": 5, "avgViewPct": p} for v, p in (("a", 0), ("b", 10.0), ("c", 20.0))})
+        self.assertEqual(value, 10.0)
+        self.assertIn("(n=3)", basis)
+
+
 class ResidentSnapshotPathTests(unittest.TestCase):
     def test_ww2_autopsy_reads_resident_fixture_through_real_resolver(self):
         with tempfile.TemporaryDirectory() as tmp:
