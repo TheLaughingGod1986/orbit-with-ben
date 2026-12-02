@@ -414291,13 +414291,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-02T18:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:36Z",
-      "result": "parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J4465 in orbit-with-ben is 3 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1634. Review and merge it and close the job, or reopen the job with a note.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T18:36Z",
@@ -414313,19 +414313,16 @@
           "at": "2026-12-02T18:52Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J4465 in orbit-with-ben is 3 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1634. Review and merge it and close the job, or reopen the job with a note."
+        },
+        {
+          "at": "2026-12-02T19:02Z",
+          "by": "codex",
+          "what": "reopened: Codex covering — J4465 Chief review: FIX, do not merge PR #1634 at c4e481582fda244ebc0bacd2c538bfc6acbd8175.\n\nThe original J4417/J4462 social-routing case is covered, but the new recursive destination lookup leaks a sibling watch card's destination. Reproduced in an isolated checkout: one done job with awaits_ben=[{title: YouTube short, destination: youtube, type: short, file: yt.mp4, version: v01}, {title: Facebook clip, destination: social, type: short, file: fb.mp4, version: v01}]. video_tracker.ask_entries returns social/social; expected youtube/social. listing_package.destination_of traverses every awaits_ben entry, and ignores an explicit youtube destination. This can send an approved YouTube cut down the wrong delivery route.\n\nConcrete follow-up: reopen J4465 for the code lane. Scope destination resolution to the selected watch/approval entry; respect that entry's explicit destination before legacy text fallback; do not inherit sibling destinations. Add regression tests for mixed-destination watch lists in both orders and selected-entry jobs.do_approved linkage, while preserving the J4417 legacy case and normal YouTube Buffer mirroring. Re-run listing/delivery, board handoff and tracker tests. Reconcile the PR's stale queue/JOBS changes against current main, preserving the Chief review history and leaving J4465 pending review rather than silently done. Return the amended PR for Chief review before merge. No external wait or retry date is needed: this is ready code work.\n\nRead-only live delivery audit independently found only J4462 (source J4417, explicit social destination, after J4455); its approval, Buffer destination and dependency are unchanged. No unrelated hold was reopened. No upload, post, schedule change or spend.\n\nReview bookkeeping: the ordinary review-progress CLI rejected the update because it reads active.json, while this dispatched session has a valid active-1.json lease. Recorded steps against that exact slot-1 lease using the existing review_progress function with its election, job, expiry and monotonic-step checks intact. No authority gate was relaxed.\n\nThread read to #7355421639.\n"
         }
       ],
       "remaining_action": "Fix destination propagation and add regression coverage",
       "kind": "assembly",
-      "plain": "Keep Facebook and Instagram approvals going to the right accounts",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-02T18:43Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "plain": "Keep Facebook and Instagram approvals going to the right accounts"
     },
     {
       "id": "J4466",
