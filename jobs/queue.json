@@ -404325,9 +404325,14 @@
           "at": "2026-12-02T01:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T01:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Package already merged in PR #1561 (J4345); missing_fields=[]; 30 Dec 11:30Z slot free"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "verifying master hash, then uploading",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404350,12 +404355,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T01:17Z",
+        "of": 4,
+        "at": "2026-12-02T01:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check package and master",
+          "Upload Private, scheduled 30 Dec",
+          "Read back and register in UPLOADS PR",
+          "Park merge for Chief and report"
+        ],
+        "note": "Package already merged in PR #1561 (J4345); missing_fields=[]; 30 Dec 11:30Z slot free"
+      },
+      "taskKeys": [
+        "OWB:025"
+      ]
     },
     {
       "id": "J4359",
