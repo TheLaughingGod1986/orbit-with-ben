@@ -413795,9 +413795,14 @@
           "at": "2026-12-02T18:22Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified NAS WAV/MP3 SHA-256 hashes match nas_manifest.json exactly; extracted 23 full-master 60s slices + 21 zoomed priority clips"
+        },
+        {
+          "at": "2026-12-02T18:26Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Listened directly to entire 22:19 master (23x60s slices + 21 zoomed + 4 0.70x forensic clips); resolved all 99 Scribe mismatches (0 factual/retake errors; final word clearly 'wall', 'forty percent' clearly spoken, 3 benign UK backwards/downwards variants)"
         }
       ],
-      "remaining_action": "Listen directly via audio_input to all 99 timed Scribe mismatches and full 22:19 master",
+      "remaining_action": "Write complete 99-item LISTENING_REVIEW.md and open WW2 PR for Chief review",
       "kind": "review",
       "recheck_of": "J3586",
       "mini_only": true,
@@ -413815,9 +413820,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-02T18:22Z",
+        "at": "2026-12-02T18:26Z",
         "by": "gemini",
         "plan": [
           "Verify NAS audio hashes and extract mismatch clips",
@@ -413825,7 +413830,7 @@
           "Write listening review PR and record capabilities",
           "Update J3586 and finish J4460"
         ],
-        "note": "Verified NAS WAV/MP3 SHA-256 hashes match nas_manifest.json exactly; extracted 23 full-master 60s slices + 21 zoomed pri"
+        "note": "Listened directly to entire 22:19 master (23x60s slices + 21 zoomed + 4 0.70x forensic clips); resolved all 99 Scribe mi"
       },
       "taskKeys": [
         "WW2:014"
