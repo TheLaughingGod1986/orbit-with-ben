@@ -413640,9 +413640,14 @@
           "at": "2026-12-02T18:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4459 and ran retention_autopsy.py inspect T3cBBss1F60 --window 7d --channel owb"
+        },
+        {
+          "at": "2026-12-02T18:05Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Gathered 7d metrics (snapshot 156.7h, studio_ctr 157.3h, live API 168.1h: 21 impr, 0% CTR, 5 views, 4.1% avg%, 0 YTA curve pts, BLCuJ4EKic4 live 473v), verified master SHA-256 51986972..., extracted 3x40s clips"
         }
       ],
-      "remaining_action": "Gather 7d snapshot, Studio CTR, launch record, YTA & linked Shorts data",
+      "remaining_action": "Watch all 3 extracted 40s clips with video+audio and record demonstrated capabilities",
       "due": "2026-12-03T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -413653,9 +413658,9 @@
       "autopsy": "T3cBBss1F60@7d",
       "plain": "Analyse why viewers stayed or left on \"What Would Happen If You Landed on Titan? (Seas of Liqui\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T18:03Z",
+        "at": "2026-12-02T18:05Z",
         "by": "gemini",
         "plan": [
           "Gather 7d metrics & linked Shorts",
@@ -413664,7 +413669,7 @@
           "Write 7d autopsy & update LEARNINGS",
           "Run checks, open PR & post report"
         ],
-        "note": "Claimed J4459 and ran retention_autopsy.py inspect T3cBBss1F60 --window 7d --channel owb"
+        "note": "Gathered 7d metrics (snapshot 156.7h, studio_ctr 157.3h, live API 168.1h: 21 impr, 0% CTR, 5 views, 4.1% avg%, 0 YTA cur"
       },
       "taskKeys": [
         "OWB:032"
