@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4374 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4377 | mini | blocked | gemini | – | studio · Field Order History analytics read qfc6EBStOfo 7d |  |
 | J4384 | mini | blocked | gemini | – | studio · Correct J4377 Atlantic seven-day Studio evidence before merge |  |
-| J4387 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4387 | mini | claimed | gemini | 2026-12-02T11:11Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
