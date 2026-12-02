@@ -407428,19 +407428,32 @@
           "at": "2026-12-02T09:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T09:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 008 Short s06 spark v02: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Inspecting PR #875 commits, NAS master hash, and studio thread ruling",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T09:47Z",
+        "of": 5,
+        "at": "2026-12-02T09:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify provenance & SHA-256",
+          "Re-run unmodified gates",
+          "Direct audio + moving-video review",
+          "Verdict & PR/UAT action",
+          "Post desk & thread reports"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4389",
