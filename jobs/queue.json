@@ -1,5 +1,5 @@
 {
-  "next_id": 4487,
+  "next_id": 4488,
   "jobs": [
     {
       "id": "J0001",
@@ -416479,6 +416479,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4487",
+      "title": "Publish J4485 Chief ruling after privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Publish via Claude Code: /Volumes/MiniWork/scratch/j4485-chief-review codex/j4485-chief-review (finished commit f7fd675ab6). Codex direct push was refused by automatic review; use Ben standing 24 Nov publication handoff. Read entire diff against current main and reject private material (no account addresses, secrets, private network details, finance or raw Studio exports). Audit PR 1647 is already merged; publish only remaining ruling/FOLLOWUP documents. Push branch, open PR and merge if checks green under standing handoff authority; no new protected decision. Record PR/commit on J4485. The ruling authorizes only the bounded three live listing fixes; this publishing job makes no live change. Then the dependent studio job applies them. Keep J4485 held until live readbacks, with existing retry. Do not start unrelated work.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T21:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T21:41Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Publish J4485 Chief ruling after privacy review",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publish the reviewed magnetic-field listing decision"
     }
   ],
   "focus": [
