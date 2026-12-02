@@ -413476,6 +413476,11 @@
           "at": "2026-12-02T18:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T09:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Waiting for the caption and AI-label fixes in J4467, then Chief re-review",
@@ -413497,7 +413502,8 @@
         "type": "dependency",
         "condition": "Chief FIX at PR 1630 head 89c634e1c5: J4467 must enforce required hashtags and block Facebook clips lacking the required AI-info label, then return tested evidence for Chief re-review. 298 tests, typecheck and lint passed; no merge or social posting approved.",
         "check_at": "2026-12-03T09:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-02T19:16Z"
     },
     {
       "id": "J4456",
