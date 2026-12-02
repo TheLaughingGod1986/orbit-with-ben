@@ -416461,6 +416461,11 @@
           "at": "2026-12-02T21:42Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T00:00:00Z"
+        },
+        {
+          "at": "2026-12-02T22:25Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the delegated magnetic-field listing fixes and verify all three readbacks",
@@ -416490,7 +416495,8 @@
         "type": "dependency",
         "condition": "Chief codex KEEP audit; fixes 1-3 approved under rule 20, two-element end screen only. PR 1647 merged. J4487 publishes finished ruling after privacy review; J4488 depends on J4487 and applies the three fixes with fresh Studio preflight and readbacks. Close original audit only after J4488 done and evidence verified.",
         "check_at": "2026-12-03T00:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-02T22:25Z"
     },
     {
       "id": "J4486",
