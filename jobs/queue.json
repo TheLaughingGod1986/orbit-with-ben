@@ -409516,13 +409516,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T13:01Z",
-      "eta": "2026-12-02T15:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T13:00Z",
-      "result": "",
+      "result": "Prerequisites and audio_input worker availability PROVEN MET for J3989 (WW2:011 P-51 Mustang VO). Verified 2026-12-02 13:04Z: (1) gemini is UP and freshly relay-probed audio_input PASS (12:28:51Z, match 0.99, expires 13:28:51Z); J3989 retains required_capabilities=[audio_input] so reopening routes directly to gemini (not codex/claudecode, both audio FAIL 0.00); (2) ww2 main (30058b6) NARRATION_v02.txt matches 2,974 words, 18,863 chars (<=21,000), exact SHA-256 ee9d680fa09d76d0d0658cebfbf7e375c17a9ff0fb9df1f06832c91292858511, all 10 named pronunciation checkpoints present, no NAS audio yet; (3) pilots 7-day reads and Rule-12 reviews merged on ww2 main (J3605 PR #259 120f035, J4378 PR #261 b22ffe1/a711bac, J3706/J4397 PR #262 996b768) with RULES.md changes only to Rules 1, 2, 8 (no spoken-text revision); (4) live read-only ElevenLabs GET /v1/user/subscription (13:04Z): creator active, 22,189/128,179 used, 105,990 remaining, overage disabled, next reset 30 Dec — covers 014 (18,011) + 011 (18,863) + 012 (18,203) = 55,077 plus ~50.9k margin (009/010 vo=done, 015 recorded in J3776, HOS waits for Jan, held films wait for 3 Dec re-score). Worker reopen of a held job is refused by jobs.py; updated J3989 hold via wait --type input --recheck J4409 (next check 2026-12-02T14:30:00Z) so elected Chief (codex) can run jobs.py reopen J3989. Note: status.json air is Tue 22 Dec 17:00 London / Ben watch Sat 19 Dec (J4167). £0 spent, no TTS called, no YouTube changes.",
       "history": [
         {
           "at": "2026-12-02T13:00Z",
@@ -409558,6 +409558,11 @@
           "at": "2026-12-02T13:08Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J3989 wait --type input --recheck J4409 (required_capabilities=[audio_input] preserved); ready for Chief reopen"
+        },
+        {
+          "at": "2026-12-02T13:08Z",
+          "by": "gemini",
+          "what": "done: Prerequisites and audio_input worker availability PROVEN MET for J3989 (WW2:011 P-51 Mustang VO). Verified 2026-12-02 13:04Z: (1) gemini is UP and freshly relay-probed audio_input PASS (12:28:51Z, match 0.99, expires 13:28:51Z); J3989 retains required_capabilities=[audio_input] so reopening routes directly to gemini (not codex/claudecode, both audio FAIL 0.00); (2) ww2 main (30058b6) NARRATION_v02.txt matches 2,974 words, 18,863 chars (<=21,000), exact SHA-256 ee9d680fa09d76d0d0658cebfbf7e375c17a9ff0fb9df1f06832c91292858511, all 10 named pronunciation checkpoints present, no NAS audio yet; (3) pilots 7-day reads and Rule-12 reviews merged on ww2 main (J3605 PR #259 120f035, J4378 PR #261 b22ffe1/a711bac, J3706/J4397 PR #262 996b768) with RULES.md changes only to Rules 1, 2, 8 (no spoken-text revision); (4) live read-only ElevenLabs GET /v1/user/subscription (13:04Z): creator active, 22,189/128,179 used, 105,990 remaining, overage disabled, next reset 30 Dec — covers 014 (18,011) + 011 (18,863) + 012 (18,203) = 55,077 plus ~50.9k margin (009/010 vo=done, 015 recorded in J3776, HOS waits for Jan, held films wait for 3 Dec re-score). Worker reopen of a held job is refused by jobs.py; updated J3989 hold via wait --type input --recheck J4409 (next check 2026-12-02T14:30:00Z) so elected Chief (codex) can run jobs.py reopen J3989. Note: status.json air is Tue 22 Dec 17:00 London / Ben watch Sat 19 Dec (J4167). £0 spent, no TTS called, no YouTube changes."
         }
       ],
       "remaining_action": "Closing J4409 and posting thread report for Chief Codex to reopen J3989",
