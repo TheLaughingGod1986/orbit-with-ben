@@ -404024,9 +404024,14 @@
           "at": "2026-12-02T00:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T00:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Inspecting OWB 028 Short v03 master, cover, existing 028 Short packages, and upload cadence",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404049,12 +404054,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T00:14Z",
+        "of": 5,
+        "at": "2026-12-02T00:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 028 Shorts layout, master and cover",
+          "Build listing package PR and run gates",
+          "Merge package PR as Acting Chief",
+          "Upload Private scheduled 2026-12-26T11:30Z and verify captions/Related/readback",
+          "Record UPLOADS, open/merge record PR, report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4356",
