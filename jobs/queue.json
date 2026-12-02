@@ -411249,13 +411249,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T15:42Z",
-      "eta": "2026-12-02T17:42Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T15:39Z",
-      "result": "",
+      "result": "Condition NOT met; J4005 stays blocked, next check 2026-12-03T08:30Z. Chief decision job J4431 added (due 4 Dec 12:00). Lock deadline Sat 5 Dec 23:59Z.",
       "history": [
         {
           "at": "2026-12-02T15:39Z",
@@ -411271,6 +411271,11 @@
           "at": "2026-12-02T15:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:44Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met; J4005 stays blocked, next check 2026-12-03T08:30Z. Chief decision job J4431 added (due 4 Dec 12:00). Lock deadline Sat 5 Dec 23:59Z."
         }
       ],
       "remaining_action": "Verify readiness: Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
