@@ -406833,16 +406833,21 @@
           "at": "2026-12-02T07:22Z",
           "by": "gemini",
           "what": "step 2 of 5 done: OWB complete (118/118). HOS Chrome on 9460 is up (browser CDP responds), but its single Studio tab (FZTj5Pt8ae4/edit) has an unresponsive renderer; checking safe recovery."
+        },
+        {
+          "at": "2026-12-02T07:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS complete via raw CDP temp tab (closed cleanly): 47/47 videos (8 longs, 39 Shorts), 0 errors. Total read: 20 OWB + 8 HOS longs, 137 Shorts."
         }
       ],
-      "remaining_action": "Diagnose and recover hung HOS Studio tab on CDP 9460",
+      "remaining_action": "Run studio_reach morning, rebuild analytics-report and board_publish",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T07:22Z",
+        "at": "2026-12-02T07:27Z",
         "by": "gemini",
         "plan": [
           "Check browsers and Studio tools",
@@ -406851,7 +406856,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and publish"
         ],
-        "note": "OWB complete (118/118). HOS Chrome on 9460 is up (browser CDP responds), but its single Studio tab (FZTj5Pt8ae4/edit) ha"
+        "note": "HOS complete via raw CDP temp tab (closed cleanly): 47/47 videos (8 longs, 39 Shorts), 0 errors. Total read: 20 OWB + 8 "
       }
     },
     {
