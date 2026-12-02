@@ -1,5 +1,5 @@
 {
-  "next_id": 4371,
+  "next_id": 4372,
   "jobs": [
     {
       "id": "J0001",
@@ -405590,6 +405590,37 @@
       "taskKeys": [
         "OWB:025"
       ]
+    },
+    {
+      "id": "J4371",
+      "title": "OWB 027 E1 Short A (Dq4ixsL5GW8): Studio finish (Related -> 6bbbvfCx6zY, Altered Yes, Paid No, 9:16 cover verify)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from Chief review of J4356 (PR #1584 merged at d8e50d7dc8). OWB 027 E1 Short A v02 (Is Earth slowing down right now?) is already uploaded and registered as Dq4ixsL5GW8 (Private, scheduled 2027-01-04T11:30:00Z, en-GB standard captions serving). DO NOT UPLOAD AGAIN.\n\nIn YouTube Studio (CDP port 9223, reusing existing Studio tab via scripts/cdp_tabs.py reuse_page):\n1. Open https://studio.youtube.com/video/Dq4ixsL5GW8/edit.\n2. Set Related video to public parent long 6bbbvfCx6zY (What If Earth Stopped Spinning? (It's Already Slowing Down), Public since 2026-11-22T18:00:06Z).\n3. Verify Altered content = Yes (containsSyntheticMedia) and Paid promotion = No; set/save if needed.\n4. Check the Shorts thumbnail / 9:16 cover in Studio (API read-back showed maxres/qhd without shortsAspectRatio). If the custom 1080x1920 cover (/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/06_Final-Exports/027_e1_earth_slowing_v02_cover.jpg, SHA-256 04318fa127ac960ac44ff67170b8969f3a4fb0f9a856058bed7f80f66f9657e0) is not shown as the Shorts cover, set it in Studio and save.\n5. Leave privacyStatus=private and publishAt=2027-01-04T11:30:00Z untouched. Never touch TtgHNLXfDSs or k9pXeeJvLpc. No new Short pinned comment.\n6. Reload Studio edit page and confirm Related=6bbbvfCx6zY, Altered=Yes, Paid=No, Private + 2027-01-04T11:30Z, and cover persist. Confirm via read-only API read-back.\n7. Open a clean PR updating 00_Brand/Channel-Setup/social/UPLOADS.json for Dq4ixsL5GW8 (relatedStatus: set_studio, coverStatus, readbackAt) and saving read-back evidence.\n",
+      "ref": "J4356",
+      "film": "027",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T03:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T03:25Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set Related video -> 6bbbvfCx6zY and verify Altered=Yes, Paid=No, 9:16 cover on Dq4ixsL5GW8 in Studio (CDP 9223)",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "studio",
+      "plain": "Set Related video to the public Earth Spin long 6bbbvfCx6zY and verify Altered content, Paid promotion, and custom 9:16 Shorts cover on Dq4ixsL5GW8 in YouTube Studio",
+      "mini_only": true
     }
   ],
   "focus": [
