@@ -411406,15 +411406,20 @@
           "at": "2026-12-02T15:53Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4432; verified SHA-256 30cd10ad... on HUBBLE_SHORT_SCRIPT_v02.md and read J4429/REVIEW.md + J4428/CLAIMS_CHECK.md"
+        },
+        {
+          "at": "2026-12-02T15:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read v02 (47 words, SHA-256 30cd10ad... matched), J4429/REVIEW.md, J4429/HANDOFF.md, and J4428/CLAIMS_CHECK.md"
         }
       ],
-      "remaining_action": "Verify v02 lines against live STScI, NASA, BGS, and ESA primary sources",
+      "remaining_action": "Fetch and inspect live STScI Cycle 34, NASA, BGS, and ESA primary sources",
       "kind": "facts",
       "plain": "Check the corrected Hubble Short facts before recording",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T15:53Z",
+        "at": "2026-12-02T15:54Z",
         "by": "gemini",
         "plan": [
           "Read v02, J4429 review, and J4428 claims check",
@@ -411422,7 +411427,7 @@
           "Write J4432 claims check and open PR",
           "Post report and finish J4432"
         ],
-        "note": "Claimed J4432; verified SHA-256 30cd10ad... on HUBBLE_SHORT_SCRIPT_v02.md and read J4429/REVIEW.md + J4428/CLAIMS_CHECK."
+        "note": "Read v02 (47 words, SHA-256 30cd10ad... matched), J4429/REVIEW.md, J4429/HANDOFF.md, and J4428/CLAIMS_CHECK.md"
       },
       "taskKeys": [
         "OWB:031"
