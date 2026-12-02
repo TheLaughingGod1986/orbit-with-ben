@@ -412242,9 +412242,14 @@
           "at": "2026-12-02T21:42Z",
           "by": "relay",
           "what": "condition verification queued: J4491"
+        },
+        {
+          "at": "2026-12-02T21:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T00:00:00Z"
         }
       ],
-      "remaining_action": "Chief music-reuse waiver",
+      "remaining_action": "Chief music-reuse waiver, music_gate rerun and PR 1648 merge (J4489)",
       "due": "2026-12-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the Geminids Short for Ben to watch",
@@ -412265,10 +412270,12 @@
         "note": "v01 built; every gate passes except music reuse; NAS hashes verified; review queued"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-02T22:42:53+00:00",
-        "recheck_task": "J4491"
+        "type": "input",
+        "condition": "J4489 unfinished (claimed by Codex): no Chief music-reuse waiver in the NAS 05_Music folder, so music_gate still fails on reused, and PR 1648 is not merged",
+        "check_at": "2026-12-03T00:00:00Z",
+        "last_recheck": "J4491",
+        "checked_at": "2026-12-02T21:44:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
