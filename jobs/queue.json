@@ -404330,9 +404330,14 @@
           "at": "2026-12-02T01:18Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Package already merged in PR #1561 (J4345); missing_fields=[]; 30 Dec 11:30Z slot free"
+        },
+        {
+          "at": "2026-12-02T01:19Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Master 08544a78…f411 and cover f89c7c8e…1bd1 match manifest; gate_shorts_open PASS 17.3s, thumb_preview PASS"
         }
       ],
-      "remaining_action": "verifying master hash, then uploading",
+      "remaining_action": "uploading v02 Private with publishAt 2026-12-30T11:30Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404354,9 +404359,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T01:18Z",
+        "at": "2026-12-02T01:19Z",
         "by": "claudecode",
         "plan": [
           "Check package and master",
@@ -404364,7 +404369,7 @@
           "Read back and register in UPLOADS PR",
           "Park merge for Chief and report"
         ],
-        "note": "Package already merged in PR #1561 (J4345); missing_fields=[]; 30 Dec 11:30Z slot free"
+        "note": "Master 08544a78…f411 and cover f89c7c8e…1bd1 match manifest; gate_shorts_open PASS 17.3s, thumb_preview PASS"
       },
       "taskKeys": [
         "OWB:025"
