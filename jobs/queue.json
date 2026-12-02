@@ -410867,13 +410867,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T15:37Z",
-      "eta": "2026-12-02T17:37Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:10Z",
-      "result": "",
+      "result": "Chief review complete: SOURCE FIX accepted; verified alignment hash and 2.38/2.40s late surprise timings. Evidence PR #1617 and ruling PR #1618 merged. New draft stays unlocked. J4428 independent facts is actionable; J4429 Chief script decision follows J4428. J4423 stays held at 1/4 pending script lock, separately authorised approved measured VO and explicit amended assembly scope, check 2026-12-03T15:00Z. No spend or production PASS. Review-progress CLI could not record steps because active.json lease is missing; separate milestones preserved in CHIEF_REVIEW.md.",
       "history": [
         {
           "at": "2026-12-02T15:10Z",
@@ -410934,6 +410934,11 @@
           "at": "2026-12-02T15:37Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:37Z",
+          "by": "codex",
+          "what": "done: Chief review complete: SOURCE FIX accepted; verified alignment hash and 2.38/2.40s late surprise timings. Evidence PR #1617 and ruling PR #1618 merged. New draft stays unlocked. J4428 independent facts is actionable; J4429 Chief script decision follows J4428. J4423 stays held at 1/4 pending script lock, separately authorised approved measured VO and explicit amended assembly scope, check 2026-12-03T15:00Z. No spend or production PASS. Review-progress CLI could not record steps because active.json lease is missing; separate milestones preserved in CHIEF_REVIEW.md."
         }
       ],
       "remaining_action": "Awaiting elected Chief review/merge of PR #1617 and SOURCE FIX / J4423 routing decision",
@@ -410957,7 +410962,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7fb4734599"
     },
     {
       "id": "J4426",
