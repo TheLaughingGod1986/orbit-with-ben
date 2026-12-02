@@ -413606,9 +413606,14 @@
           "at": "2026-12-02T18:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4459 and ran retention_autopsy.py inspect T3cBBss1F60 --window 7d --channel owb"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on T3cBBss1F60, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/T3cBBss1F60_7d.md",
+      "remaining_action": "Gather 7d snapshot, Studio CTR, launch record, YTA & linked Shorts data",
       "due": "2026-12-03T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -413620,12 +413625,21 @@
       "plain": "Analyse why viewers stayed or left on \"What Would Happen If You Landed on Titan? (Seas of Liqui\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T18:02Z",
+        "of": 5,
+        "at": "2026-12-02T18:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gather 7d metrics & linked Shorts",
+          "Verify master & extract 3 clips",
+          "Watch 3 clips with video+audio",
+          "Write 7d autopsy & update LEARNINGS",
+          "Run checks, open PR & post report"
+        ],
+        "note": "Claimed J4459 and ran retention_autopsy.py inspect T3cBBss1F60 --window 7d --channel owb"
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J4460",
