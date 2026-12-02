@@ -1,5 +1,5 @@
 {
-  "next_id": 4468,
+  "next_id": 4476,
   "jobs": [
     {
       "id": "J0001",
@@ -405873,6 +405873,11 @@
           "at": "2026-12-02T02:40Z",
           "by": "gemini",
           "what": "done: Acting Chief Short PASS (gemini, non-producer, PR #1589 @b3e842a237, jobs/reviews/J4367/CHIEF_RULING.md): verified 24/24 NAS/staging SHA-256 parity (52755475585de53b...), V6 blackout fixed (1 single showinfo instance n:0..661, uniform bt709, 0 dropouts across frames 343-347 and all 662 frames), all 7 unmodified gates PASS, direct native audio_input + moving_video_input watch+listen PASS, LONG_ID=7WOH8YGkPgU. Merged PR #1588 (d00fb80110), closed superseded PRs #1570/#1568, preserved v01/v02 on NAS, copied & SHA-256 verified v03 master+cover in OWB UAT/, and registered Ben phone watch card on J4367 (due 2026-12-15 18:00 London). Zero upload/schedule/spend; must not upload or air before 064 long 7WOH8YGkPgU is Public on Wed 16 Dec 18:00 London."
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4471"
         }
       ],
       "remaining_action": "Waiting on Chief Short PASS for v03",
@@ -405897,7 +405902,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 064 Short 3, Why Did Mars Freeze? (22 s), before it is uploaded",
         "file": "OWB UAT/064_short03_why_mars_froze_v03.mp4",
         "version": "v03",
@@ -410772,6 +410777,11 @@
           "at": "2026-12-02T14:51Z",
           "by": "claudecode",
           "what": "done: HOS 008 s06 v03 staged for Ben's watch: NAS + UAT SHA-256 ca4e890b verified; listing draft 'Who Proved Lightning Is Electricity?' in HOS PR #880 (check_all ALL PASS); awaits set (008 Short s06, v03, due 7 Dec 18:00 London). No upload, schedule or spend."
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4470"
         }
       ],
       "remaining_action": "Post the report",
@@ -410793,7 +410803,8 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "awaits_ben": {
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/880",
+      "awaits_was": {
         "what": "Watch HOS 008 Short s06 (16.6 s): Who Proved Lightning Is Electricity?, before it is uploaded",
         "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4",
         "version": "v03",
@@ -410802,8 +410813,7 @@
         "title": "Who Proved Lightning Is Electricity?",
         "number": "008 Short s06",
         "type": "short"
-      },
-      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/880"
+      }
     },
     {
       "id": "J4422",
@@ -411978,9 +411988,24 @@
           "at": "2026-12-02T16:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T19:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J4469"
+        },
+        {
+          "at": "2026-12-02T19:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
         }
       ],
-      "remaining_action": "Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing J4436",
+      "remaining_action": "Publish the narration evidence and repair ruling, then record the single pronunciation repair",
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
@@ -412000,11 +412025,8 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.",
-        "check_at": "2026-12-02T19:00:00Z",
-        "last_recheck": "J4443",
-        "checked_at": "2026-12-02T16:45:08+00:00",
-        "checked_by": "gemini"
+        "condition": "J4472 decided option A on 2 Dec: one synthesis-only Phaethon -> FAY-uh-thon full take, max273 requested characters; cumulative max811/1200, no second take. Exact input and decision committed ab7a5d96cb in /Volumes/MiniWork/scratch/j4472-work, branch codex/j4472-geminids-ruling. Repair ruling publication follows the recorded Claude Code handoff; PR1624/J4444 evidence publication also remains unmerged at last read. Once both evidence and ruling are published, elected Chief reopens J4435 for this repair, not after the repair already passes. Preserve all words/settings and failed takes; repeat Scribe, direct Gemini hearing, 16-19s, answer>=70%, tail<=0.6s. J4436 remains dependent on passing J4435.",
+        "check_at": "2026-12-02T23:00:00Z"
       }
     },
     {
@@ -412569,6 +412591,11 @@
           "at": "2026-12-02T18:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T19:15:00Z"
+        },
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4473"
         }
       ],
       "remaining_action": "Confirm Rules check green on 08dc27fde3, merge PR #1624, record merge SHA",
@@ -412592,7 +412619,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.",
-        "check_at": "2026-12-02T19:15:00Z"
+        "check_at": "2026-12-02T20:16:24+00:00",
+        "recheck_task": "J4473"
       }
     },
     {
@@ -413318,13 +413346,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T17:37Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-02T18:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T17:34Z",
-      "result": "parked for Chief: review and merge PR #1629 once its check is green (GitHub Actions major outage at 17:53Z, no check started; re-trigger when back). Local: 98/100 test files pass, test_chief_handoff fails identically on main, test_video_tracker exceeded the 200 s limit. J4449 should re-run inspect after merge.",
+      "result": "Chief KEEP; PR #1629 merged as ec10dc7b2704c1587bbc4c2b96eb6325ed05b89a. Green CI and 173 affected local tests; all readings/notes/faults from seven source files preserved; board/judge agree on 30 views/1211 impressions. Ruling: PR comment 7355159134. J4468 after J4454 refreshes J4449 calculations; J4452 data wait and J4096 rules checkpoint unchanged. No live changes or spend.",
       "history": [
         {
           "at": "2026-12-02T17:34Z",
@@ -413360,28 +413388,41 @@
           "at": "2026-12-02T17:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge PR #1629 once its check is green (GitHub Actions major outage at 17:53Z, no check started; re-trigger when back). Local: 98/100 test files pass, test_chief_handoff fails identically on main, test_video_tracker exceeded the 200 s limit. J4449 should re-run inspect after merge."
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded on PR #1629 comment 7355159134; merged ec10dc7b2704c1587bbc4c2b96eb6325ed05b89a. Release review hold solely to close completed repair; follow-up J4468 depends on J4454."
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "codex",
+          "what": "step 5 of 5 done: Chief KEEP recorded; PR 1629 merged with green CI, 173 affected local tests pass, historical records preserved. J4468 owns report refresh."
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "codex",
+          "what": "done: Chief KEEP; PR #1629 merged as ec10dc7b2704c1587bbc4c2b96eb6325ed05b89a. Green CI and 173 affected local tests; all readings/notes/faults from seven source files preserved; board/judge agree on 30 views/1211 impressions. Ruling: PR comment 7355159134. J4468 after J4454 refreshes J4449 calculations; J4452 data wait and J4096 rules checkpoint unchanged. No live changes or spend."
         }
       ],
-      "remaining_action": "Wait for the pull request checks, then hand to the Chief to merge",
+      "remaining_action": "Record the completed repair and follow-up review",
       "kind": "assembly",
       "plain": "Restore the earlier launch checks used to compare Field Order History films",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-02T17:47Z",
-        "by": "claudecode",
-        "plan": [
-          "Trace the split",
-          "Fix path resolution",
-          "Merge records",
-          "Regression tests",
-          "Checks and PR"
-        ],
-        "note": "PR open; regression fails on main and passes here"
-      },
       "taskKeys": [
-        "WW2:001"
-      ]
+        "WW2:004"
+      ],
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-02T18:48Z",
+        "by": "codex",
+        "note": "Chief KEEP recorded; PR 1629 merged with green CI, 173 affected local tests pass, historical records preserved. J4468 ow"
+      }
     },
     {
       "id": "J4455",
@@ -413436,9 +413477,19 @@
           "at": "2026-12-02T18:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge PR #1630 (Field Order History captions, hashtags, Facebook link posts). Check: isAiGenerated false is now refused; Buffer has no AI label for Facebook; a single caption over 3 hashtags is refused. £0, nothing posted."
+        },
+        {
+          "at": "2026-12-02T18:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T09:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Chief reviews and merges the pull request",
+      "remaining_action": "Waiting for the caption and AI-label fixes in J4467, then Chief re-review",
       "for": "claudecode",
       "progress": {
         "step": 4,
@@ -413452,7 +413503,13 @@
           "Open PR and park for Chief"
         ],
         "note": "PR #1630 open: tests, typecheck and lint pass; nothing posted"
-      }
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX at PR 1630 head 89c634e1c5: J4467 must enforce required hashtags and block Facebook clips lacking the required AI-info label, then return tested evidence for Chief re-review. 298 tests, typecheck and lint passed; no merge or social posting approved.",
+        "check_at": "2026-12-03T09:00:00Z"
+      },
+      "escalated_at": "2026-12-02T19:16Z"
     },
     {
       "id": "J4456",
@@ -414073,13 +414130,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-02T18:43Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T18:13Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #1635 (029 Short lift_when_explode_100k v03 listing package + UPLOADS.json + shorts_open_library + J4463 readbacks), include Xxql0289nJQ in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4463 (DO NOT UPLOAD AGAIN — Xxql0289nJQ is live Private scheduled 2027-01-01T11:30Z, 1080x1920 cover + Altered=Yes + Paid=No + en-GB captions serving verified after fresh reload)",
       "history": [
         {
           "at": "2026-12-02T18:13Z",
@@ -414090,9 +414147,44 @@
           "at": "2026-12-02T18:13Z",
           "by": "relay",
           "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4373)"
+        },
+        {
+          "at": "2026-12-02T18:43Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:45Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4463 as worker (Chief: codex); starting verification"
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS/staging v03 master (b2c5018c...) & cover (3651617c...) SHA-256, gate_shorts_open PASS (2027-01-01, 22.83s), thumb_preview PASS (sat 143.3, black 2%), parent long vP1BbqZ_dnM Private scheduled 2026-12-06T18:00Z, 0 duplicates, 2027-01-01T11:30Z slot free"
+        },
+        {
+          "at": "2026-12-02T18:50Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built listing package (PACKAGE_MANIFEST.json + en-GB SRT), verified listing_package complete=true, 13/13 privacy/network tests OK, youtube:package --dry-run PASS; opened PR on gemini/j4463-029-when-explode-v03"
+        },
+        {
+          "at": "2026-12-02T18:52Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: UPLOADED ONCE as Xxql0289nJQ (Private, publishAt 2027-01-01T11:30:00Z, thumbnail set). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-02T18:59Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Studio finish & API read-back verified on Xxql0289nJQ: Private scheduled 2027-01-01T11:30:00Z, processed, PT23S, en-GB lang + en-GB standard captions serving, 1080x1920 shortsAspectRatio cover (WHEN WILL IT / EXPLODE?) + Altered=Yes + Paid=No verified after fresh reload; Related picker confirmed empty while vP1BbqZ_dnM is Private until 6 Dec 18:00Z (joins J0923)"
+        },
+        {
+          "at": "2026-12-02T19:02Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: merge PR #1635 (029 Short lift_when_explode_100k v03 listing package + UPLOADS.json + shorts_open_library + J4463 readbacks), include Xxql0289nJQ in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4463 (DO NOT UPLOAD AGAIN — Xxql0289nJQ is live Private scheduled 2027-01-01T11:30Z, 1080x1920 cover + Altered=Yes + Paid=No + en-GB captions serving verified after fresh reload)"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Updating UPLOADS.json, shorts_open_library/library.json, and J4463 readbacks in PR #1635, running tests, and parking merge for Chief",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414112,7 +414204,24 @@
         "at": "2026-12-02T18:10:42.812Z",
         "version": "v03",
         "handled": true
-      }
+      },
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-12-02T18:59Z",
+        "by": "gemini",
+        "plan": [
+          "Verify 029 v03 files, gates and YouTube slot",
+          "Build listing package and run gates/dry-run",
+          "Upload Private scheduled 2027-01-01T11:30Z",
+          "Verify Studio settings and API read-back",
+          "Open PR with package/UPLOADS/readback and park for Chief"
+        ],
+        "note": "Studio finish & API read-back verified on Xxql0289nJQ: Private scheduled 2027-01-01T11:30:00Z, processed, PT23S, en-GB l"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J4464",
@@ -414221,23 +414330,89 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-02T19:19Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:36Z",
-      "result": "",
+      "result": "parked for Chief: review and merge amended orbit-with-ben PR #1634 (sibling-destination FIX answered with both-order mixed-list tests; suites pass; audit finds only J4417/J4462, unchanged). Worker has not merged.",
       "history": [
         {
           "at": "2026-12-02T18:36Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:43Z",
+          "by": "macbook",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:52Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J4465 in orbit-with-ben is 3 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1634. Review and merge it and close the job, or reopen the job with a note."
+        },
+        {
+          "at": "2026-12-02T19:02Z",
+          "by": "codex",
+          "what": "reopened: Codex covering — J4465 Chief review: FIX, do not merge PR #1634 at c4e481582fda244ebc0bacd2c538bfc6acbd8175.\n\nThe original J4417/J4462 social-routing case is covered, but the new recursive destination lookup leaks a sibling watch card's destination. Reproduced in an isolated checkout: one done job with awaits_ben=[{title: YouTube short, destination: youtube, type: short, file: yt.mp4, version: v01}, {title: Facebook clip, destination: social, type: short, file: fb.mp4, version: v01}]. video_tracker.ask_entries returns social/social; expected youtube/social. listing_package.destination_of traverses every awaits_ben entry, and ignores an explicit youtube destination. This can send an approved YouTube cut down the wrong delivery route.\n\nConcrete follow-up: reopen J4465 for the code lane. Scope destination resolution to the selected watch/approval entry; respect that entry's explicit destination before legacy text fallback; do not inherit sibling destinations. Add regression tests for mixed-destination watch lists in both orders and selected-entry jobs.do_approved linkage, while preserving the J4417 legacy case and normal YouTube Buffer mirroring. Re-run listing/delivery, board handoff and tracker tests. Reconcile the PR's stale queue/JOBS changes against current main, preserving the Chief review history and leaving J4465 pending review rather than silently done. Return the amended PR for Chief review before merge. No external wait or retry date is needed: this is ready code work.\n\nRead-only live delivery audit independently found only J4462 (source J4417, explicit social destination, after J4455); its approval, Buffer destination and dependency are unchanged. No unrelated hold was reopened. No upload, post, schedule change or spend.\n\nReview bookkeeping: the ordinary review-progress CLI rejected the update because it reads active.json, while this dispatched session has a valid active-1.json lease. Recorded steps against that exact slot-1 lease using the existing review_progress function with its election, job, expiry and monotonic-step checks intact. No authority gate was relaxed.\n\nThread read to #7355421639.\n"
+        },
+        {
+          "at": "2026-12-02T19:02Z",
+          "by": "codex",
+          "what": "remaining action: Keep each watch card on its own destination, test mixed YouTube/social cards, and return the corrected pull request for review"
+        },
+        {
+          "at": "2026-12-02T19:19Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reading the routing code"
+        },
+        {
+          "at": "2026-12-02T19:22Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Earlier PR 1634 was sent back with FIX; amending it"
+        },
+        {
+          "at": "2026-12-02T19:25Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Sibling leak fixed; 39 listing and 14 handoff tests pass; tracker suite running"
+        },
+        {
+          "at": "2026-12-02T19:26Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR 1634 amended and pushed; all tests pass"
+        },
+        {
+          "at": "2026-12-02T19:26Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review and merge amended orbit-with-ben PR #1634 (sibling-destination FIX answered with both-order mixed-list tests; suites pass; audit finds only J4417/J4462, unchanged). Worker has not merged."
         }
       ],
-      "remaining_action": "Fix destination propagation and add regression coverage",
+      "remaining_action": "Chief review and merge of pull request 1634",
       "kind": "assembly",
-      "plain": "Keep Facebook and Instagram approvals going to the right accounts"
+      "plain": "Keep Facebook and Instagram approvals going to the right accounts",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-02T19:26Z",
+        "by": "claudecode",
+        "plan": [
+          "Trace routing",
+          "Fix propagation",
+          "Tests and audit",
+          "PR for Chief"
+        ],
+        "note": "PR 1634 amended and pushed; all tests pass"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4466",
@@ -414250,13 +414425,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T18:40Z",
-      "eta": "2026-12-02T20:40Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T18:38Z",
-      "result": "",
+      "result": "parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review.",
       "history": [
         {
           "at": "2026-12-02T18:38Z",
@@ -414272,25 +414447,35 @@
           "at": "2026-12-02T18:40Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Starting privacy review"
+        },
+        {
+          "at": "2026-12-02T18:42Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Privacy review clean on both branches; ww2 PR 269 and the ledger PR opened; waiting on checks"
+        },
+        {
+          "at": "2026-12-02T18:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review."
         }
       ],
-      "remaining_action": "Privacy review, then publish the Higgins Boat voice report and spend records",
+      "remaining_action": "Confirm checks, then merge both pull requests",
       "due": "2026-12-02T22:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Privacy-review and publish J3776 WW2:015 Higgins Boat VO report PR and OWB ElevenLabs ledger PR via Claude Code",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-02T18:40Z",
+        "at": "2026-12-02T18:42Z",
         "by": "claudecode",
         "plan": [
           "Privacy review of both branches",
           "Publish the voice report",
           "Publish the spend ledger"
         ],
-        "note": "Starting privacy review"
+        "note": "Privacy review clean on both branches; ww2 PR 269 and the ledger PR opened; waiting on checks"
       },
       "taskKeys": [
         "WW2:015"
@@ -414307,23 +414492,670 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-02T18:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:41Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review.",
       "history": [
         {
           "at": "2026-12-02T18:41Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:51Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:52Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-02T18:54Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Inspected the posting planner and FOH social rules; fixes are isolated to FOH clip and link-post paths."
+        },
+        {
+          "at": "2026-12-02T18:54Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Caption enforcement and explicit per-network Facebook clip hold implemented; all 309 tests, TypeScript and ESLint passed."
+        },
+        {
+          "at": "2026-12-02T18:56Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Code and validation complete at a5f0ee514b in /Volumes/MiniWork/scratch/J4467, branch codex/J4467-caption-guards. Automatic approval review rejected GitHub code push; preserved local commit for authorized publishing."
+        },
+        {
+          "at": "2026-12-02T18:56Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review."
         }
       ],
-      "remaining_action": "Fix the two Chief review findings and return the corrected pull request for review",
+      "remaining_action": "Publishing the finished fixes to the existing pull request for Chief review",
       "kind": "assembly",
-      "plain": "Fixing the checks on Field Order History social captions and AI labels"
+      "plain": "Fixing the checks on Field Order History social captions and AI labels",
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T18:56Z",
+        "by": "codex",
+        "plan": [
+          "Inspect existing implementation",
+          "Fix guards and regression tests",
+          "Validate and return for review"
+        ],
+        "note": "Code and validation complete at a5f0ee514b in /Volumes/MiniWork/scratch/J4467, branch codex/J4467-caption-guards. Automa"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review.",
+        "check_at": "2026-12-03T00:56:35+00:00"
+      }
+    },
+    {
+      "id": "J4468",
+      "title": "Refresh J4449 calculations after WW2 launch history repair",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up to J4454 Chief KEEP / PR #1629 merged. Refresh J4449 calculations with repaired launch history and WW2 niche benchmarks. Run retention_autopsy.py inspect 54sAav3iMQw --window 48h --channel ww2 on current main. Update J4449's existing autopsy report PR #1628 and linked WW2 PR #267 recommendations if needed; if already merged, use a small correction PR. Preserve original dated Studio readings and Gemini's media findings; no new watch claim. Explain snapshot-derived views median versus same-age launch median; zero-view retention remains unavailable. Check board/judge agreement after merge. No new Studio read (J4452 owns 3 Dec 17:05Z), no duplicate rules checkpoint (J4096 owns it), no live changes, no Shorts unpause, no spend. Record exact corrections or verified no-change evidence and PR links. This is immediate ready text review after J4454, not a data wait.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4454",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-02T19:27Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T18:47Z",
+      "result": "parked for Chief: merge OWB PR #1628 and WW2 PR #267 (refreshed, both MERGEABLE). Board/judge/board-data agree BEHIND not shown. Corrected 15.4% avg-viewed median to unavailable (n=2 measured); recommendations unchanged. Optional follow-up: retention_autopsy lt_avg counts zero-view 0%.",
+      "history": [
+        {
+          "at": "2026-12-02T18:47Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:49Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T19:27Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Inspect run on current main"
+        },
+        {
+          "at": "2026-12-02T19:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Repaired inspect and judge both run: 5 vs 1211 impressions; views 0 vs 23 (37.7 h snapshots) and 30 (48 h launch)"
+        },
+        {
+          "at": "2026-12-02T19:29Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Both PRs corrected: OWB fbc3984dec, WW2 fd03c78"
+        },
+        {
+          "at": "2026-12-02T19:29Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Board, judge and published board-data agree: BEHIND, not shown"
+        },
+        {
+          "at": "2026-12-02T19:29Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge OWB PR #1628 and WW2 PR #267 (refreshed, both MERGEABLE). Board/judge/board-data agree BEHIND not shown. Corrected 15.4% avg-viewed median to unavailable (n=2 measured); recommendations unchanged. Optional follow-up: retention_autopsy lt_avg counts zero-view 0%."
+        },
+        {
+          "at": "2026-12-02T19:29Z",
+          "by": "relay",
+          "what": "condition verification queued: J4474"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T01:35:00Z"
+        }
+      ],
+      "remaining_action": "Chief merges #1628 and WW2 #267 (J4475)",
+      "kind": "review",
+      "plain": "Refresh the torpedo film review with its restored comparison history",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-02T19:29Z",
+        "by": "claudecode",
+        "plan": [
+          "Run refreshed inspect",
+          "Correct the OWB report",
+          "Correct the WW2 learnings row",
+          "Verify board and hand back"
+        ],
+        "note": "Board, judge and published board-data agree: BEHIND, not shown"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Chief must merge OWB #1628 (head 4120fde781) and WW2 #267 (head fd03c78); both OPEN, MERGEABLE/CLEAN when checked at about 19:35Z 2 Dec. Predecessor J4454 is done; merge is queued as J4475",
+        "check_at": "2026-12-03T01:35:00Z",
+        "last_recheck": "J4474",
+        "checked_at": "2026-12-02T19:32:45+00:00",
+        "checked_by": "claudecode"
+      }
+    },
+    {
+      "id": "J4469",
+      "title": "Verify condition for J4435",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4435: J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4435 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-02T19:04Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T19:03Z",
+      "result": "UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change.",
+      "history": [
+        {
+          "at": "2026-12-02T19:03Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T19:03Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T19:04Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-02T19:05Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: Unmet: PR #1624 green but unmerged; Chief repair ruling queued as J4472"
+        },
+        {
+          "at": "2026-12-02T19:06Z",
+          "by": "claudecode",
+          "what": "done: UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change."
+        }
+      ],
+      "remaining_action": "Check the J4435 publication and pronunciation repair state",
+      "kind": "review",
+      "recheck_of": "J4435",
+      "mini_only": true,
+      "due": "2026-12-02T20:03:13+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 2,
+        "of": 2,
+        "at": "2026-12-02T19:05Z",
+        "by": "claudecode",
+        "plan": [
+          "Check PR, CI, J4444 and repair route",
+          "Record the verdict on J4435"
+        ],
+        "note": "Unmet: PR #1624 green but unmerged; Chief repair ruling queued as J4472"
+      }
+    },
+    {
+      "id": "J4470",
+      "title": "Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Who Proved Lightning Is Electricity?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4421; cut: v03.\nApproval/watch job: J4421.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-02T19:05Z",
+      "eta": "2026-12-02T21:05Z",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4421)"
+        },
+        {
+          "at": "2026-12-02T19:05Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J4470: verified Ben OK'd NAS master v03 SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, checking PR #880 listing draft and live slots"
+        },
+        {
+          "at": "2026-12-02T19:10Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Built s06_marly_lightning_v03 PACKAGE_MANIFEST.json (long-first desc, 2026-12-12T11:30:00Z), en-GB SRT (7 cues), search evidence, and frame-0 cover.jpg (sha256 1fe8f577, archived to NAS J4470_cover_archive with preview & style sheets)"
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Pre-flight PASS: gate_shorts_open PASS (16.6s, 0/34 padded), lint:package PASS, youtube:package --dry-run exit 0, channel:audit 82 videos 0 errors (YqCWYlv_LCY Public, 0 collisions, 2026-12-12T11:30Z slot free)"
+        },
+        {
+          "at": "2026-12-02T19:12Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: UPLOADED as Q06JznmpgyE (Private, publishAt 2026-12-12T11:30:00Z, custom frame-0 cover set, registered in OWB worktree social/hos/UPLOADS.json). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4470; checking J4352 precedent, NAS v03 master SHA-256, and HOS 008 Short s05/s06 files."
+        },
+        {
+          "at": "2026-12-02T19:33Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Resumed J4470: confirmed Q06JznmpgyE already uploaded (Private, 2026-12-12T11:30Z, processed, custom thumb, en-GB captions serving in API_READBACK_J4470.json). DO NOT UPLOAD AGAIN. Proceeding to Studio CDP 9460 finish."
+        }
+      ],
+      "remaining_action": "Set Related video YqCWYlv_LCY and reload-verify Altered=YES, Not Made for Kids, Scheduled 2026-12-12 11:30 UK in Studio CDP 9460",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z",
+        "number": "008 Short s06",
+        "type": "short",
+        "airs": "2026-12-12T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4421",
+        "job": "J4421",
+        "okAt": "2026-12-02T18:57:30.731Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4421",
+        "at": "2026-12-02T18:57:30.731Z",
+        "version": "v03",
+        "handled": true
+      },
+      "progress": {
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-02T19:33Z",
+        "by": "gemini",
+        "plan": [
+          "Build listing package & frame-0 cover",
+          "Pre-flight lint, gate & channel slot check",
+          "Upload Private via youtube:package",
+          "API readback, captions & Studio Related/Altered verify",
+          "Register UPLOADS, open HOS+OWB PRs & park for Chief"
+        ],
+        "note": "Resumed J4470: confirmed Q06JznmpgyE already uploaded (Private, 2026-12-12T11:30Z, processed, custom thumb, en-GB captio"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
+    },
+    {
+      "id": "J4471",
+      "title": "Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Did Mars Freeze?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4367; cut: v03.\nApproval/watch job: J4367.\nWatch file: OWB UAT/064_short03_why_mars_froze_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4367)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/064_short03_why_mars_froze_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z",
+        "number": "064 Short 3",
+        "type": "short",
+        "airs": "2027-01-01T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4367",
+        "job": "J4367",
+        "okAt": "2026-12-02T18:57:58.970Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4367",
+        "at": "2026-12-02T18:57:58.970Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4472",
+      "title": "Chief: rule on Geminids narration pronunciation repair (J4435)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Added by Claude Code from condition check J4469. One Chief ruling is needed on the Geminids narration. It is missing: J4435 and its checks J4443 and J4469 all say a \"Chief-routed concrete bounded pronunciation repair\" is required, but no job asked the Chief for one.\n\nEvidence: jobs/reviews/J4435/REVIEW.md on PR #1624 (head 08dc27fde3, branch codex/j4435-geminids-vo; same files on the NAS film folder 2026-12-14_geminids/02_Voiceover/j4435_v01_v02/). Locked script: 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v05.md (44 words; line 51 locks Phaethon as FAY-uh-thon).\n- v01: all 44 words right, 18.08 s, answer at 74.6%, tail 0.06 s. Only fault: Gemini heard \"FAY-thon\" (two syllables).\n- v02, same text: \"FAY-thon\" again, and \"and\" missing.\n- 538 of 1,200 narration characters requested, 662 remain: at most two more 269-character takes.\n\nDecide once:\nA. One more take with a synthesis-only respelling of the single word Phaethon in the text sent to vo_take.py. The spoken words, captions, title and locked script stay \"Phaethon\". Precedent for a synthesis-only respelling: year tokens in 00_Brand/Channel-Setup/audits/APOPHIS_REPLICATION_TEST_2026-10/02_Voiceover/VO_REPORT.md. Counter-precedent: J2343 kept \"phonetic spelling\" out of a 034 pickup, so this needs your explicit yes and the exact spelling. State the take cap; nothing over 662 characters in total.\nB. Accept v01 by name with FAY-thon, as an explicit change to the script's pronunciation note.\nC. Close the candidate no-go.\nRecommendation (advice only, claudecode cannot hear audio): A, one take, v01 kept as it is.\n\nIf A: record the exact text and cap, reopen J4435 for the vo chain with the same checks (Scribe, direct Gemini hearing, 16-19 s, answer >=70%, tail <=0.6 s). If B or C: record it and close J4435/J4436 to match. J4436 stays held until J4435 is done.\n\nDeadline: J4435 is due 6 Dec; J4436 and Ben's watch are due 8 Dec. This job itself spends nothing, and gives no upload, schedule, Buffer or Studio action.\n",
+      "ref": "J4435,J4444",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-02T19:07Z",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-02T19:05Z",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job.",
+      "history": [
+        {
+          "at": "2026-12-02T19:05Z",
+          "by": "claudecode",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T19:07Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:08Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Standalone dated Geminids Short has no numbered film key; no invented film link. No audio perception claimed."
+        },
+        {
+          "at": "2026-12-02T19:09Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read prior thread decisions through 7355623298; no repair ruling exists. Reviewed exact J4435 evidence, locked 44 words, Apophis precedent and J2343 restriction. PR1624 still open."
+        },
+        {
+          "at": "2026-12-02T19:10Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Option A recorded in ab7a5d96cb: one FAY-uh-thon synthesis-only request, max273 characters, cumulative max811/1200. Inverse substitution proves locked 44 words unchanged. Direct push rejected; no retry."
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Ruling complete locally at ab7a5d96cb; 13 privacy tests and inverse-text check PASS. J4435 hold now names the exact repair and outstanding publication prerequisites; J4436 remains gated. No spend or public video change."
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job."
+        }
+      ],
+      "remaining_action": "Publish the finished Geminids repair ruling through the recorded review handoff",
+      "due": "2026-12-04T12:00:00Z",
+      "kind": "chief",
+      "plain": "Decide how to fix the way the narration says the asteroid's name in the Geminids Short",
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T19:11Z",
+        "by": "codex",
+        "plan": [
+          "Check prior decisions and evidence",
+          "Record bounded repair ruling",
+          "Reopen narration and report"
+        ],
+        "note": "Ruling complete locally at ab7a5d96cb; 13 privacy tests and inverse-text check PASS. J4435 hold now names the exact repa"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job.",
+        "check_at": "2026-12-03T01:11:24+00:00"
+      }
+    },
+    {
+      "id": "J4473",
+      "title": "Verify condition for J4444",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4444: Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4444 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-02T19:17Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T19:16Z",
+      "result": "parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged.",
+      "history": [
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T19:17Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:17Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Rules check run 46938520985 found: success on the named head; checking merge state and history"
+        },
+        {
+          "at": "2026-12-02T19:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Condition MET: run 46938520985 success on exact head, PR CLEAN. Reopen refused: only the elected Chief may release a verified hold"
+        },
+        {
+          "at": "2026-12-02T19:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged."
+        }
+      ],
+      "remaining_action": "Chief: reopen J4444, then finish J4473",
+      "kind": "review",
+      "recheck_of": "J4444",
+      "mini_only": true,
+      "due": "2026-12-02T20:16:24+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 2,
+        "of": 3,
+        "at": "2026-12-02T19:18Z",
+        "by": "claudecode",
+        "plan": [
+          "Read job and PR evidence",
+          "Prove or disprove the condition",
+          "Reopen or re-park J4444 and finish"
+        ],
+        "note": "Condition MET: run 46938520985 success on exact head, PR CLEAN. Reopen refused: only the elected Chief may release a ver"
+      }
+    },
+    {
+      "id": "J4474",
+      "title": "Verify condition for J4468",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4468: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4468 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-02T19:31Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T19:29Z",
+      "result": "Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.",
+      "history": [
+        {
+          "at": "2026-12-02T19:29Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T19:30Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T19:31Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Claimed; reading J4468"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J4454 done; PRs still open; figures reproduced; merge queued as J4475"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change."
+        }
+      ],
+      "remaining_action": "None; J4468 waits on J4475",
+      "kind": "review",
+      "recheck_of": "J4468",
+      "due": "2026-12-02T20:29:59+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T19:32Z",
+        "by": "claudecode",
+        "plan": [
+          "Read original job and history",
+          "Verify predecessor and gates",
+          "Record verdict"
+        ],
+        "note": "J4454 done; PRs still open; figures reproduced; merge queued as J4475"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
+    },
+    {
+      "id": "J4475",
+      "title": "Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Chief decision for J4468 (parked for Chief; worker cannot merge). Review and merge, or return exact fixes:\n- OWB PR #1628, head 4120fde7810d8dbd1e911ce42d316547b18b49dc (one added report, 05_Analytics/ww2/autopsy/54sAav3iMQw_48h.md)\n- WW2 PR #267, head fd03c78a0d35e50fdbe0c32bb58c321e9191aa79 (one row, studio/LEARNINGS.md; repo TheLaughingGod1986/ww2-channel)\nBoth OPEN, MERGEABLE/CLEAN, checked live by J4474 on 2 Dec 2026 19:35Z. Neither has any CI run (data/text only). J4474 re-ran inspect on main: 5 vs 1211 impressions, 0 vs 23 views, Avg% printed 16.18% (n=3), matching the refreshed report.\nThen rule on the optional tool defect: retention_autopsy.channel_baseline lt_avg counts film 003's zero-view 0%, so inspect prints 16.18% (n=3) with only 2 measured; queue a small fix job if wanted.\nAfter merging, record the result and both SHAs on J4468 and close it. J4452 (3 Dec 17:05Z read) and J4096 stay unchanged. No upload, live change, Shorts unpause or spend.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-02T19:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief reviews both PRs, merges them or returns exact fixes",
+      "kind": "chief",
+      "plain": "Chief reviews and merges the corrected torpedo film report"
     }
   ],
   "focus": [

@@ -93,23 +93,31 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4444 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
-| J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
 | J4455 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
 | J4460 | mini | blocked | gemini | – | review · Verify condition for J3586 |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4462 | mini | open (after J4455) | – | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
-| J4463 | mini | open | – | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
-| J4465 | any | open | – | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
-| J4466 | mini | claimed | claudecode | 2026-12-02T20:40Z | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
-| J4467 | any | open | – | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
+| J4463 | mini | blocked | gemini | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
+| J4465 | any | blocked | claudecode | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
+| J4466 | mini | blocked | claudecode | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
+| J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
+| J4468 | mini | blocked | claudecode | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
+| J4470 | mini | claimed | gemini | 2026-12-02T21:05Z | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
+| J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
+| J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
+| J4473 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
+| J4475 | any | open | – | – | chief · Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) |  |
 
 Recently finished:
 
+- J4474 done: Verify condition for J4468 (Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.)
+- J4469 done: Verify condition for J4435 (UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change.)
 - J4464 done: Verify condition for J3776 (Verified J3776 waiting condition UNMET (worker verification; no Chief call, GBP 0 / 0 credits, no push/merge/upload/schedule/Buffer change). Neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger exists on origin, no PR exists in ww2-channel or orbit-with-ben, ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and has vo=todo, and owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode, WW2:015) to run whole-diff privacy review and publish both PRs; kept J3776 blocked via jobs.py wait --type input --recheck J4464 (check-at 2026-12-02T20:00:00Z). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7354944865)
 - J4459 done: Retention autopsy (7d): "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)" (T3cBBss1F60) (done)
 - J4458 done: Verify condition for J3536 (Condition NOT fully met; J3536 stays blocked, next check 3 Dec 19:30Z. Met: J3706 done, ww2 #261/#262 merged, Chief packaging HOLD (J4397), RULES.md diff adds no spoken-script requirement, narration SHA matches. Unmet: 012 is 4/6 so waits on 3 Dec 18:31 score decision; no Rule-7 1,200-word read found (1940 background starts word 114); no Chief script ruling for 012. Added Chief job J4461. Live balance not read (nothing recorded). 0 spend, no YouTube or schedule change.)
 - J4457 done: Verify condition for J4444 (Chief review complete: Rules check run 46930127748 SUCCESS on exact PR #1624 head 4b4448b570. J4444 reopened with recorded ruling; assigned Claude Code resolves both ledger conflicts preserving all rows, rechecks privacy and green CI on the new head, then merges and records SHA. No external wait remains. J4435/J4436 holds and VO FIX remain unchanged.)
 - J4456 done: Verify condition for J4402 (Publication condition verified: receipt 9b9ad20605 is in origin/main via PR 1612 merge 7219ebb22c; J4405 confirms privacy review. Parent updated with --recheck J4456 and kept blocked for Chief closure of the completed rejected input test. J4404 rejects geometry; J4400 remains held. No retry or production approval.)
+- J4454 done: Repair split WW2 launch history used by judge and board (Chief KEEP; PR #1629 merged as ec10dc7b2704c1587bbc4c2b96eb6325ed05b89a. Green CI and 173 affected local tests; all readings/notes/faults from seven source files preserved; board/judge agree on 30 views/1211 impressions. Ruling: PR comment 7355159134. J4468 after J4454 refreshes J4449 calculations; J4452 data wait and J4096 rules checkpoint unchanged. No live changes or spend.)
 - J4453 done: First-day check at 6 h: "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) (PR #1627 (branch macbook/J4453; 05_Analytics/owb/launch/BLCuJ4EKic4.json, 77/77 launch_check tests OK; read-only Studio check on CDP 9223, 0 faults).
 
 "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) · Orbit With Ben · Short · went live Wed 2 Dec 11:30 London
@@ -134,24 +142,3 @@ Do now
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J4451 done: Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env (Chief: PR #1626 merged. FOH Buffer linked: facebook 'Field Order History' and instagram 'fieldorderhistory' (ids only, no key in git). Key present once and well-formed in the record-root .env. check --channel ww2 --dry-run exit 0, nothing sent. Posting waits on firstClipWatch (Ben's watch of the J4417 clip).)
-- J4450 done: WW2:014 Chief ruling: does the Pilot 2 seven-day read change the Dambusters script before voicing (Completed: KEEP exact Dambusters v02 unchanged; WW2 PR #264 merged (3c337e7). J3586 reopened in approved score order with live whole-film balance plus retake margin required; no J4105 wait. Report #7352988102. Hash/JSON/diff checks passed; zero spend.)
-- J4449 done: Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) (done)
-- J4448 done: First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) (Chief ACCEPT (codex): read-only 48h check complete, zero faults. Exposure BEHIND versus verified legacy median 30 views/1211 impressions; five impressions cannot judge packaging, zero views cannot judge retention. No live changes. J4454 owns history repair; J4452 (after J3927) retains typed input retry 2026-12-03T17:05:00Z. J4096 owns rules/Shorts decision; J4101 unchanged. Ruling https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7353454547. Review progress separate from worker history. Full judge output:
-
-"Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) · Field Order History · long · went live Mon 30 Nov 17:00 London
-At 48 h: views 0 · impressions 5 · click rate 0.0% · average viewed 0.0%
-
-Verdict: UNKNOWN
-  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
-  - By the next morning it had 0 views; the 3 before it had 7 (median).
-
-What is different about this one
-  - It is 1296 s long; the last 3 longs were 1348 to 1657 s.
-
-Do now
-  - Read it again from tomorrow morning's snapshot.
-
-Done (2026-12-02T17:08Z, gemini): J4448 read-only Studio 48h check, 2 Dec 17:05-17:06Z (48h 05m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on existing CDP 9222 Studio tab under desk-lock studio (CDP 9224 holds Orbit With Ben UC_esArsDKd3GJvOkeO0DUog; zero new tabs opened, Save disabled). Visibility Public (published 30 Nov 2026, 21:36); Content Notices column dash (no copyright claim); set to not Made for Kids; no age restriction; SD/HD processing complete badges. Title 'Mark 14 Torpedo: Why Perfect Hits Failed' and 2,249-char description (sha256 7bdbac4fa08c0952e75295e01cc3acbb5b92638e6cedb6312b17862fc2104c85) match PACKAGE_MANIFEST.json / DESCRIPTION_v03.txt byte-for-byte; playlist How WW2 Was Engineered, Supplied and Fought set; long video has no Related video field and upload package specifies none; 3-way Thumbnail Test & Compare (PERFECT HIT / NO EXPLOSION / FAILED WEAPON) Running untouched. Analytics Since published (30 Nov 17:00 - 2 Dec 17:05): 0 views (Content 0, 48h views 0), 0.0 watch hours, 0 subscribers, 0 unique viewers, 5 thumbnail impressions, 0.0% CTR (0 engaged views from impressions), 0:00 (0%) avg viewed, 0 likes, 0 shares, 0 comments (no pinned comment live), traffic sources Not enough data, audience retention still processing. No Studio ranking or usual-views figure displayed for 54sAav3iMQw (dashboard shows newer St Nazaire Raid 3 of 5); omitted. Zero faults, nothing edited, £0 spend. Path-split note for Chief: launch_check.py wrote channels/ww2/05_Analytics/launch/54sAav3iMQw.json, so judge returned UNKNOWN because the 3 prior FOH longs' 48h records (ek9F61FVYqY 32v/1699i, qfc6EBStOfo 30v/1211i, RqYjADxvJy8 0v/13i; medians 30 views / 1,211 impr) and 54sAav3iMQw's 6h reading still sit in legacy 05_Analytics/ww2/launch/; against that true 3-long median, 0 views / 5 impr is BEHIND, not shown.
-
-Done (2026-12-02T17:34Z, codex): J4448 Chief ruling (codex): ACCEPT the completed read-only 48h check, zero faults. Independently verified legacy 48h comparison: 32/30/0 views and 1699/1211/13 impressions, medians 30 views and 1211 impressions. Exposure is BEHIND/not shown; displayed UNKNOWN is a history-path defect, not evidence of normal performance. Five impressions cannot establish packaging failure; zero-view 0% average viewed is not a retention finding. Keep exact title and running three-arm thumbnail test; no live edit, trim or spend. J4454 repairs history resolution with regression tests. Existing J4452 (after J3927) has typed input wait until 2026-12-03T17:05:00Z for fresh dated Studio metrics and real snapshot availability. J4096 owns immediate Rule 12/Shorts-pause assessment; J4101 retains its multi-film hold; paused Shorts unchanged pending that decision. J4449 may proceed with honest unavailable-metrics and media-capability limits.
-)

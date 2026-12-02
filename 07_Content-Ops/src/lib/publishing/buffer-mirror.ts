@@ -87,7 +87,7 @@ export type LedgerEntry = {
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
    */
   media?: string | string[];
-  /** A social clip kept separate from uploads; reconcile only its parent long. */
+  /** A social clip or link post kept separate from uploads; reconcile only its parent long. */
   clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
@@ -110,7 +110,7 @@ export type Plan = {
   actions: PlanAction[];
   errors: string[];
   warnings: string[];
-  /** Set for a clip that is not on YouTube. */
+  /** Set for a clip that is not on YouTube, or a link post: the long it belongs to. */
   clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
@@ -154,6 +154,7 @@ export function parseIsoDuration(value: string | undefined | null): number {
 }
 
 const URL_RE = /https?:\/\/\S+/gi;
+const YOUTUBE_LINK = /https?:\/\/(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/g;
 
 /** The description's opening paragraph, without links, chapters or source lists. */
 export function openingParagraph(description: string): string {
@@ -511,7 +512,7 @@ export type ClipOptions = {
   /** clipId() of the mp4. */
   id: string;
   mediaUrl?: string;
-  caption: string;
+  caption: ClipCaption;
   /** The --at value: ISO with a timezone. */
   at: string;
   long: YouTubeVideo;
@@ -526,11 +527,120 @@ export function clipId(sha256: string): string {
   return `c${sha256.slice(0, 10)}`;
 }
 
-/** The caption exactly as written, with the long's link at the end unless it already has it. */
-export function clipText(caption: string, longId: string): string {
-  const link = `https://youtu.be/${longId}`;
-  const text = caption.trim();
-  return text.includes(link) ? text : `${text}\n\nFull film on YouTube: ${link}`;
+/** One caption for every network, or approved wording for each. */
+export type ClipCaption = string | { facebook: string; instagram: string };
+
+/** A --caption-file's contents: plain text, or JSON holding exactly `facebook` and `instagram`. */
+export function parseClipCaption(raw: string): ClipCaption {
+  if (!raw.trim().startsWith("{")) return raw;
+  let data: unknown;
+  try {
+    data = JSON.parse(raw);
+  } catch {
+    throw new Error("the caption file starts like JSON but doesn't parse");
+  }
+  const fields = Object.entries(data as Record<string, unknown>);
+  const ok = fields.length === 2 && fields.every(([k, v]) => (k === "facebook" || k === "instagram") && typeof v === "string" && v.trim());
+  if (!ok) throw new Error('a caption JSON needs exactly two texts: {"facebook": "…", "instagram": "…"}');
+  return data as ClipCaption;
+}
+
+/** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md). */
+export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
+/** Fewest and most hashtags on a Field Order History post. */
+export const CLIP_HASHTAGS = { instagram: [3, 5], facebook: [1, 3] } as const;
+export type ClipChannel = keyof typeof CLIP_HASHTAGS;
+
+const captionFor = (caption: ClipCaption, channel: ClipChannel) => (typeof caption === "string" ? caption : caption[channel]).trim();
+/** Hashtags in a text. "#1" is a number, and a URL's fragment is not a hashtag. */
+const tagsIn = (text: string): string[] => text.replace(URL_RE, "").match(/#[\p{N}_]*\p{L}[\p{L}\p{N}_]*/gu) ?? [];
+/** Other spellings of #WW2 and #WorldWar2: never worth one of five places. */
+const SAME_WAR = new Set(["#ww2", "#wwii", "#worldwar2", "#worldwarii", "#worldwartwo", "#secondworldwar"]);
+
+/** Hashtags for a caption that has none: #WW2, then the long's own tags (Instagram also gets #WorldWar2, and #MilitaryHistory if short). */
+export function clipHashtags(long: YouTubeVideo, channel: ClipChannel, context = ""): string[] {
+  const film = hashtags(long.tags, 50, [long.title, context].join(" ")).filter((h) => !SAME_WAR.has(h.toLowerCase()) && h.toLowerCase() !== "#militaryhistory");
+  const all = channel === "instagram" ? ["#WW2", "#WorldWar2", ...film, "#MilitaryHistory"] : ["#WW2", ...film];
+  return all.slice(0, CLIP_HASHTAGS[channel][1]);
+}
+
+/** A line whose only job is the link: the URL alone, or a short lead ending in a colon before it. */
+const LINK_LINE = /^(?:[^:\n]{1,80}:\s*)?https?:\/\/\S+$/i;
+
+/**
+ * The post's text on one network. Wording is kept as written. Added only when missing: the way to the film (Facebook
+ * the clickable link; Instagram, where caption links don't click, the link in bio, in place of any link line), the
+ * AI-voice line on a clip, and hashtags. Trailing hashtags stay last.
+ */
+export function clipText(caption: ClipCaption, channel: ClipChannel, long: YouTubeVideo, opts: { disclosure?: boolean } = {}): string {
+  const link = `https://youtu.be/${long.id}`;
+  const minutes = Math.round(long.durationSeconds / 60);
+  let text = captionFor(caption, channel);
+  const given = tagsIn(text);
+  let pointed: boolean;
+  let lead: string;
+  if (channel === "instagram") {
+    lead = `Full ${minutes}-minute film: link in bio (Field Order History on YouTube).`;
+    text = text.split("\n").map((l) => (LINK_LINE.test(l.trim()) && l.includes(long.id) ? lead : l)).join("\n");
+    pointed = /link in bio/i.test(text);
+  } else {
+    lead = `Full ${minutes}-minute film on YouTube: ${link}`;
+    pointed = [...text.matchAll(YOUTUBE_LINK)].some((m) => m[1] === long.id);
+  }
+  const body = text.split(/\n\s*\n/).filter((p) => p.trim());
+  const tail: string[] = [];
+  const onlyTags = (p: string) => /^#\S+(\s+#\S+)*$/.test(p.trim());
+  while (body.length && onlyTags(body[body.length - 1])) tail.unshift(body.pop()!.trim());
+  // Keep the disclosure after the link, as the playbook's example has it.
+  const ownLine = body.length && /^narrated with an ai version of my voice\.?$/i.test(body[body.length - 1].trim()) ? body.pop()!.trim() : "";
+  if (!pointed) body.push(lead);
+  if (ownLine) body.push(ownLine);
+  else if (opts.disclosure !== false && !/narrated with an ai version of my voice/i.test(body.join("\n"))) body.push(CLIP_DISCLOSURE_LINE);
+  if (!given.length) tail.push(clipHashtags(long, channel, body.join(" ")).join(" "));
+  return [...body, ...tail].join("\n\n");
+}
+
+/** What is wrong with one network's caption and final text, and what is only worth a warning. */
+function captionProblems(caption: ClipCaption, channel: ClipChannel, text: string, long: YouTubeVideo): { errors: string[]; warnings: string[] } {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const raw = captionFor(caption, channel);
+  if (!raw) errors.push("the caption file is empty");
+  if (/\bREPLACE\b/.test(raw)) errors.push("the caption still holds the template placeholder");
+  if ([...raw.matchAll(YOUTUBE_LINK)].some((m) => m[1] !== long.id)) errors.push(`the caption links to a video that is not --long ${long.id}`);
+  const minutes = Math.round(long.durationSeconds / 60);
+  for (const m of text.matchAll(/\bfull (\d+)[- ]minute film/gi)) {
+    if (Number(m[1]) !== minutes) errors.push(`the caption says ${m[1]} minutes; the film is ${minutes}`);
+  }
+  if (channel === "instagram" && /https?:\/\/|youtu\.be\/|youtube\.com\//i.test(text)) {
+    errors.push("instagram links don't click: put the link on its own line, or use a caption JSON with an instagram text");
+  }
+  if (channel === "facebook" && /link in bio/i.test(text)) errors.push("facebook has the clickable link, not a link in bio: use a caption JSON");
+  // The caption is approved wording: refuse one that doesn't fit, never cut it.
+  if (text.length > TEXT_LIMIT[channel]) errors.push(`the caption is ${text.length} characters; ${channel} takes ${TEXT_LIMIT[channel]}`);
+  const [least, most] = CLIP_HASHTAGS[channel];
+  const tags = tagsIn(text);
+  if (tags.length > most) errors.push(`the caption has ${tags.length} hashtags; ${channel} takes ${most} (a caption JSON can give each network its own)`);
+  if (tags.length < least) warnings.push(`${channel}: ${tags.length} hashtags, the playbook asks for ${least}-${most}`);
+  if (tags.length && tags[0].toLowerCase() !== "#ww2") warnings.push(`${channel}: the hashtags don't start with #WW2`);
+  if (!text.replace(URL_RE, "").includes("?")) warnings.push(`${channel}: no question to start comments`);
+  return { errors, warnings };
+}
+
+/** The gates every post about a long shares: the --at time, who owns the long, and that it is public. */
+function longGates(o: { at: string; now: Date; long: YouTubeVideo; expectedChannelId: string; what: string }): { errors: string[]; dueAt: string } {
+  const { long, what } = o;
+  const errors: string[] = [];
+  if (!o.expectedChannelId || !long.channelId || long.channelId !== o.expectedChannelId) {
+    errors.push(`Long ${long.id} has foreign or missing channel ownership`);
+  }
+  const at = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/.test(o.at) ? Date.parse(o.at) : NaN;
+  if (Number.isNaN(at)) errors.push("--at must be an ISO time with a timezone, e.g. 2026-12-05T18:00:00Z");
+  else if (at - o.now.getTime() < MIN_LEAD_MS) errors.push("--at must be at least 10 minutes away");
+  if (isShort(long)) errors.push(`${long.id} is not a long film`);
+  if (long.privacyStatus !== "public") errors.push(`Long ${long.id} must be public before scheduling a ${what}`);
+  if (long.publishedAt && at < Date.parse(long.publishedAt)) errors.push(`the ${what} would go out before its long ${long.id} is public`);
+  return { errors, dueAt: Number.isNaN(at) ? "" : new Date(at).toISOString() };
 }
 
 function entryDisclosureChanged(previous: ClipDisclosure | undefined, next: ClipDisclosure | undefined): boolean {
@@ -546,34 +656,30 @@ export function planClipPost(opts: ClipOptions): Plan {
   if (typeof opts.disclosure?.isAiGenerated !== "boolean" || typeof opts.disclosure?.decision !== "string" || !opts.disclosure.decision.trim()) {
     errors.push("a recorded clip disclosure decision with isAiGenerated true/false and a decision reference is required");
   }
-  if (!opts.expectedChannelId || !long.channelId || long.channelId !== opts.expectedChannelId) {
-    errors.push(`Long ${long.id} has foreign or missing channel ownership`);
-  }
+  // Every Field Order History clip has the cloned voice, so every one carries the AI label (SOCIAL_PLAYBOOK.md).
+  if (opts.disclosure?.isAiGenerated === false) errors.push("isAiGenerated must be true: every clip is narrated with an AI version of Ben's voice");
+  const gates = longGates({ at: opts.at, now, long, expectedChannelId: opts.expectedChannelId, what: "clip" });
+  errors.push(...gates.errors);
+  const { dueAt } = gates;
   if (entryDisclosureChanged(ledger.videos[id]?.clip?.disclosure, opts.disclosure)) {
     errors.push("this clip already has a different disclosure decision in Buffer");
   }
   const entry = ledger.videos[id];
-  const at = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/.test(opts.at) ? Date.parse(opts.at) : NaN;
-  const caption = opts.caption.trim();
-  const text = clipText(caption, long.id);
-  const title = caption.split("\n")[0].slice(0, 100);
-
-  if (Number.isNaN(at)) errors.push("--at must be an ISO time with a timezone, e.g. 2026-12-05T18:00:00Z");
-  else if (at - now.getTime() < MIN_LEAD_MS) errors.push("--at must be at least 10 minutes away");
-  const dueAt = Number.isNaN(at) ? "" : new Date(at).toISOString();
-  if (!caption) errors.push("the caption file is empty");
-  if (/\bREPLACE\b/.test(caption)) errors.push("the caption still holds the template placeholder");
-  const links = [...text.matchAll(/https?:\/\/(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/g)];
-  if (links.some((m) => m[1] !== long.id)) errors.push(`the caption links to a video that is not --long ${long.id}`);
-  const tags = (text.match(/#[\p{L}\p{N}_]+/gu) ?? []).length;
+  const texts = new Map<BufferChannel, string>();
+  const warnings: string[] = [];
   for (const c of opts.channels) {
-    // The caption is approved wording: refuse one that doesn't fit, never cut it.
-    if (text.length > TEXT_LIMIT[c]) errors.push(`the caption is ${text.length} characters; ${c} takes ${TEXT_LIMIT[c]}`);
-    if (c === "instagram" && tags > HASHTAG_LIMIT.instagram) errors.push(`the caption has ${tags} hashtags; instagram takes ${HASHTAG_LIMIT.instagram}`);
+    if (c !== "instagram" && c !== "facebook") {
+      errors.push(`clips go to Instagram and Facebook only, not ${c}`);
+      continue;
+    }
+    const text = clipText(opts.caption, c, long);
+    const problems = captionProblems(opts.caption, c, text, long);
+    texts.set(c, text);
+    errors.push(...problems.errors.filter((e) => !errors.includes(e)));
+    warnings.push(...problems.warnings);
   }
-  if (isShort(long)) errors.push(`${long.id} is not a long film`);
-  if (long.privacyStatus !== "public") errors.push(`Long ${long.id} must be public before scheduling a clip`);
-  if (long.publishedAt && at < Date.parse(long.publishedAt)) errors.push(`the clip would go out before its long ${long.id} is public`);
+  const title = captionFor(opts.caption, "facebook").split("\n")[0].slice(0, 100);
+
   const mediaErr = checkPublicUrl(opts.mediaUrl, "--media");
   if (mediaErr) errors.push(mediaErr);
   if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
@@ -603,7 +709,7 @@ export function planClipPost(opts: ClipOptions): Plan {
         schedulingType: "automatic",
         mode: "customScheduled",
         dueAt,
-        text,
+        text: texts.get(channel),
         assets: [{ video }],
         metadata:
           channel === "instagram"
@@ -613,7 +719,55 @@ export function planClipPost(opts: ClipOptions): Plan {
     });
   }
   const timing: Plan["timing"] = dueAt ? { mode: "customScheduled", dueAt } : { mode: "none", reason: "no valid --at" };
-  return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings: [], clip };
+  return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings, clip };
+}
+
+export type LinkPostOptions = Omit<ClipOptions, "disclosure" | "id" | "mediaUrl" | "caption" | "channels"> & { caption: string };
+
+/** A link post's record id: one per long, and longer than any YouTube or clip id, so it can't meet one. */
+export function linkPostId(longId: string): string {
+  return `link-${longId}`;
+}
+
+/** Plan a long's Facebook link post for launch day (J4455): Facebook shows the film's thumbnail card. Same gates as a clip. */
+export function planLinkPost(opts: LinkPostOptions): Plan {
+  const { long, ledger, now } = opts;
+  const id = linkPostId(long.id);
+  const youtubeUrl = `https://youtu.be/${long.id}`;
+  const gates = longGates({ at: opts.at, now, long, expectedChannelId: opts.expectedChannelId, what: "link post" });
+  const { errors, dueAt } = gates;
+  const text = clipText(opts.caption, "facebook", long, { disclosure: false });
+  const { errors: bad, warnings } = captionProblems(opts.caption, "facebook", text, long);
+  errors.push(...bad);
+  if (dueAt && long.publishedAt && Date.parse(dueAt) - Date.parse(long.publishedAt) > LATE_WINDOW_MS) {
+    warnings.push("a link post is for launch day, about 1 hour after the long goes public; this is more than a day later");
+  }
+  const actions: PlanAction[] = [];
+  const entry = ledger.videos[id];
+  const channelId = opts.channelIds.facebook;
+  if (entry?.channels.facebook) {
+    if (entry.dueAt !== dueAt) errors.push(`this long's link post is already in Buffer for ${entry.dueAt}`);
+    actions.push({ action: "skip", channel: "facebook", reason: "this long's link post is already in Buffer" });
+  } else if (!channelId) {
+    errors.push("No Buffer channel id for facebook in BUFFER_CHANNELS.json");
+  } else {
+    actions.push({
+      action: "create_post",
+      channel: "facebook",
+      input: {
+        channelId,
+        schedulingType: "automatic",
+        mode: "customScheduled",
+        dueAt,
+        text,
+        assets: [],
+        metadata: { facebook: { type: "post", linkAttachment: { url: youtubeUrl } } },
+      },
+    });
+  }
+  const timing: Plan["timing"] = dueAt ? { mode: "customScheduled", dueAt } : { mode: "none", reason: "no valid --at" };
+  // `clip` ties it to its long, so the daily check takes it down if the long stops being public.
+  return { videoId: id, kind: "long", title: opts.caption.trim().split("\n")[0].slice(0, 100), youtubeUrl, timing, actions: errors.length ? [] : actions, errors, warnings, clip: { long: long.id } };
 }
 
 /** Record what Buffer returned, so the same video is never posted twice. */
