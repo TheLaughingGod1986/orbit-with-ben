@@ -1,5 +1,5 @@
 {
-  "next_id": 4455,
+  "next_id": 4456,
   "jobs": [
     {
       "id": "J0001",
@@ -410377,6 +410377,11 @@
           "at": "2026-12-02T14:22Z",
           "by": "claudecode",
           "what": "done: v01 52.4 s 1080x1920 FB/IG clip from locked v05 (film 5:42-5:58 + 6:09-6:44), burned captions, 2 s end card; gates pass (decode, -15.6 LUFS/-1.6 dBTP, holds <=11.4 s, no repeats, 65% archive, opens on IWM A 952). WW2 UAT/005_.../ww2_005_st_nazaire_social_01_v01.mp4 + _CAPTION.txt; NAS 005/Social/social_01_v01; sha256 c6507aca...; Ben watch card set; nothing posted; build record ww2 PR #263 (unmerged, for Chief)"
+        },
+        {
+          "at": "2026-12-02T17:53Z",
+          "by": "claude",
+          "what": "Growth playbook (2 Dec): replace the single caption with the worked example in ww2-channel 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md (a Facebook text with the link, an Instagram text with 'link in bio', a question, hashtags and the disclosure). Schedule: clip 1 at 18:00 London the day after Ben's watch OK; Facebook link post as soon as J4455 lands."
         }
       ],
       "remaining_action": "Ben's watch, then the Buffer ww2 job posts it",
@@ -413271,6 +413276,34 @@
       "taskKeys": [
         "WW2:001"
       ]
+    },
+    {
+      "id": "J4455",
+      "title": "Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 2 Dec: set Buffer up to really grow Field Order History and send people to the YouTube films. The spec is ww2-channel 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md. Read it first.\nChange 07_Content-Ops buffer-mirror for --channel ww2 only (OWB and HOS stay as they are):\n1. Per-network text for clips (planClipPost/clipText): Facebook keeps the clickable YouTube link. On Instagram, the link line becomes 'Full 15-minute film: link in bio (Field Order History on YouTube).' (use the film's real length), because caption links don't click there. Either take a caption JSON with facebook/instagram fields, or derive the Instagram text from one caption.\n2. Hashtags: honour hashtags already in the caption. If there are none, append from the long's YouTube tags using the existing hashtags() helper (Instagram 3-5, Facebook 1-3), always starting with #WW2.\n3. New 'link-post --channel ww2 --long <id> --caption-file <txt> --at <iso>': a Facebook link post (Buffer link attachment) for launch day. Same gates as clips: long public, ownership, firstClipWatch.\n4. Keep isAiGenerated true on every FOH clip, plus the disclosure line.\n5. Tests in tests/buffer-ww2.test.ts for each rule. Update the docblock and the 07_Content-Ops README.\nThen open a PR and park for Chief review. £0. Post nothing.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T17:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:53Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook)",
+      "for": "claudecode"
     }
   ],
   "focus": [
