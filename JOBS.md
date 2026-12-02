@@ -85,6 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4389 | mini | open | – | – | 028 edit · for gemini · qa · OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS |  |
 | J4390 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4392 | mini | blocked | gemini | – | HOS:008 edit · for gemini · qa · HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS | J4388 |
+| J4395 | any | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
