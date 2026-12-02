@@ -1,5 +1,5 @@
 {
-  "next_id": 4458,
+  "next_id": 4459,
   "jobs": [
     {
       "id": "J0001",
@@ -326947,6 +326947,11 @@
           "at": "2026-11-30T11:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
+        },
+        {
+          "at": "2026-12-02T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4458"
         }
       ],
       "remaining_action": "Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
@@ -326973,10 +326978,11 @@
       "hold": {
         "type": "input",
         "condition": "Pilot 2 (qfc6EBStOfo) 7-day after-check J3706 (due 2 Dec 10:50Z) and its Rule-12 rules review show no opening/script change for WW2:012 v02. Already MET on 30 Nov: credits reset (Claude live read 01:38Z, 0 of 128,179 used) and NARRATION_v02.txt on ww2 main matches SHA-256 de2b7565...ddb. Spend order (acting Chief, 30 Nov): 015, 009, 010, HOS 128, 136, 014 before 012; re-read live balance before recording.",
-        "check_at": "2026-12-02T18:00:00Z",
+        "check_at": "2026-12-02T19:01:38+00:00",
         "last_recheck": "J4204",
         "checked_at": "2026-11-30T11:08:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4458"
       }
     },
     {
@@ -413505,6 +413511,38 @@
         ],
         "note": "Rules check green on 4b4448b570; PR now has append-only ledger conflicts"
       }
+    },
+    {
+      "id": "J4458",
+      "title": "Verify condition for J3536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3536: Pilot 2 (qfc6EBStOfo) 7-day after-check J3706 (due 2 Dec 10:50Z) and its Rule-12 rules review show no opening/script change for WW2:012 v02. Already MET on 30 Nov: credits reset (Claude live read 01:38Z, 0 of 128,179 used) and NARRATION_v02.txt on ww2 main matches SHA-256 de2b7565...ddb. Spend order (acting Chief, 30 Nov): 015, 009, 010, HOS 128, 136, 014 before 012; re-read live balance before recording.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
+      "kind": "review",
+      "recheck_of": "J3536",
+      "mini_only": true,
+      "due": "2026-12-02T19:01:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
