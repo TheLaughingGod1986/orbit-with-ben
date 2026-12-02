@@ -1,5 +1,5 @@
 {
-  "next_id": 4398,
+  "next_id": 4400,
   "jobs": [
     {
       "id": "J0001",
@@ -288778,6 +288778,11 @@
           "at": "2026-11-29T10:58Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-11-29T17:00:00Z"
+        },
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J4398"
         }
       ],
       "remaining_action": "Review ten unresolved HOS 013 pass-1 plates (rows 56-62, 64-66) in a session with demonstrated continuous 24-fps moving_video_input playback and return to elected Chief for per-row marks",
@@ -288808,13 +288813,14 @@
       "hold": {
         "type": "capability",
         "condition": "J4087 verification (2026-11-29T10:58Z, worker gemini, verifier wait-update): condition UNMET. Direct read_file probe on NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) in agy 1.5.20 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static JPEG frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 (audio_input demonstrated on hos_013_pickup_shaping_v01.wav and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 10:39:40Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 10:54:27Z self), Claude Code (UP, 10:40:47Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-29T12:50:00Z (cloud-only); Grok Bot UP last in chain with no verified 24-fps moving_video_input. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #180 (capped 2,500) / #694 (thru #7254706991), OWB #954 (capped 2,500) / #1353 (thru #7254716111), or open PRs. Keep J3178 held pending continuous 24-fps moving_video_input review of rows 56-62, 64-66; no playback PASS claimed, no minting or assembly authorised.",
-        "check_at": "2026-11-29T17:00:00Z",
+        "check_at": "2026-12-02T12:03:56+00:00",
         "requires": [
           "moving_video_input"
         ],
         "last_recheck": "J4087",
         "checked_at": "2026-11-29T10:58:48+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4398"
       }
     },
     {
@@ -331413,6 +331419,11 @@
           "at": "2026-11-30T11:33Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T11:00:00Z"
+        },
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J4399"
         }
       ],
       "remaining_action": "Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
@@ -331439,10 +331450,11 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling on J4207: NOT fully met. Preserve Claude 30 Nov 01:31Z explicit pilots seven-day hold. Pilot 2 J3706 is still date-held until 2 Dec 10:50Z; obtain its read and resulting Rule-12 script-impact decision before releasing narration. Script SHA matches main; worker credit read and 48h review accepted as evidence only, not authority to bypass seven-day hold. Recheck live whole-film balance plus retake margin in approved score order at recording. Rule-6 evidence is open WW2 PR232.",
-        "check_at": "2026-12-02T11:00:00Z",
+        "check_at": "2026-12-02T12:03:56+00:00",
         "last_recheck": "J4207",
         "checked_at": "2026-11-30T11:33:44+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4399"
       }
     },
     {
@@ -408350,6 +408362,72 @@
       "remaining_action": "Reviewing J3706 PR #262 and deciding Pilot 2 title-only change vs hold",
       "kind": "chief",
       "plain": "Review Pilot 2 seven-day after-check PR #262 and decide whether to apply the proposed title-only change or hold"
+    },
+    {
+      "id": "J4398",
+      "title": "Verify condition for J3178",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3178: J4087 verification (2026-11-29T10:58Z, worker gemini, verifier wait-update): condition UNMET. Direct read_file probe on NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) in agy 1.5.20 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static JPEG frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 (audio_input demonstrated on hos_013_pickup_shaping_v01.wav and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 10:39:40Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 10:54:27Z self), Claude Code (UP, 10:40:47Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-29T12:50:00Z (cloud-only); Grok Bot UP last in chain with no verified 24-fps moving_video_input. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #180 (capped 2,500) / #694 (thru #7254706991), OWB #954 (capped 2,500) / #1353 (thru #7254716111), or open PRs. Keep J3178 held pending continuous 24-fps moving_video_input review of rows 56-62, 64-66; no playback PASS claimed, no minting or assembly authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3178 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T11:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Review ten unresolved HOS 013 pass-1 plates (rows 56-62, 64-66) in a session with demonstrated continuous 24-fps moving_video_input playback and return to elected",
+      "kind": "review",
+      "recheck_of": "J3178",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "due": "2026-12-02T12:03:56+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4399",
+      "title": "Verify condition for J3586",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3586: Chief ruling on J4207: NOT fully met. Preserve Claude 30 Nov 01:31Z explicit pilots seven-day hold. Pilot 2 J3706 is still date-held until 2 Dec 10:50Z; obtain its read and resulting Rule-12 script-impact decision before releasing narration. Script SHA matches main; worker credit read and 48h review accepted as evidence only, not authority to bypass seven-day hold. Recheck live whole-film balance plus retake margin in approved score order at recording. Rule-6 evidence is open WW2 PR232.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3586 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T11:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
+      "kind": "review",
+      "recheck_of": "J3586",
+      "mini_only": true,
+      "due": "2026-12-02T12:03:56+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
