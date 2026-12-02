@@ -1,5 +1,5 @@
 {
-  "next_id": 4391,
+  "next_id": 4392,
   "jobs": [
     {
       "id": "J0001",
@@ -407562,6 +407562,36 @@
         "by": "codex"
       },
       "open_claim": true
+    },
+    {
+      "id": "J4391",
+      "title": "HOS 008 Short s06 v03: move VO split 36.08s -> 35.84s to fix clipped sparks",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Surgical £0 VO-splice repair (`v03`) for HOS 008 Short s06 (`hos_008_s06_marly_lightning`) on existing HOS PR #875 (keep `v01` and `v02` untouched on NAS and in git). Never upload, schedule, copy to UAT, or spend.\n\n### Why `v02` (`d59f517f37824efc0e5373f4a93cdad9992b022dc63f7ca924e2f7c4c2a43810`) failed J4388 direct listen + watch\nEverything visual, musical, caption/overlay placement, and the `\"Marly\"` pronunciation + on-screen spelling (`Marly, France / May 1752` + `Marly,` caption) **PASSED** direct `audio_input` + `moving_video_input`.\n\nOne blocking audio splice bug failed `LOOP` / `OPEN`:\n- In `_build_short_s06_marly_lightning_v02.py` line 28, `VO_SEGMENTS = [(36.08, 39.32), (23.62, 36.08)]` cuts at source **`36.08 s`**, which lands inside the `/p/` stop-closure silence of `\"sparks\"` (`36.08–36.12 s`), splitting the word in half:\n  - **Source waveform (`hos_008_part03_a_kite_in_the_storm_v01.mp3`, `94ca02f7...`):** `\"passed\"` ends cleanly at `35.64 s`; deep silence valley runs **`35.68–35.88 s`** (`-71.0` to `-79.4 dBFS` at `35.86 s`); the `/s/` sibilant of `\"sparks\"` starts at **`35.90 s`** (`-55.8` to `-26.9 dBFS` across `35.90–36.06 s`); `/p/` closure is `36.08–36.12 s`; `/pɑːrks/` burst begins `36.14 s`.\n  - **Heard in `v02`:**\n    1. **`15.55–15.70 s` (tail):** A stray chopped **`\"sp-\"` / `\"s-\"`** hiss (`-34.0 / -29.0 / -29.6 dBFS` in `stems/vo.wav`) plays right after `\"As a storm cloud passed,\"` and is abruptly cut by the 15 ms fade at `15.70 s`.\n    2. **`0.00–0.05 s` (opening):** The leading `/s/` of `\"sparks\"` is amputated, opening on a clipped `\"-parks jumped from the rod\"`.\n- The other two source boundaries (`23.62 s` and `39.32 s`) are clean in deep silence; do not move them.\n\n### Exact surgical repair (`v03`)\n1. Copy `_build_short_s06_marly_lightning_v02.py` to `_build_short_s06_marly_lightning_v03.py` (preserve `v01` and `v02` unchanged in git and on NAS).\n2. Change `VO_SEGMENTS` split point from `36.08 s` to **`35.84 s`** (center of the `-75.6` to `-79.4 dBFS` silence valley, ~`60 ms` before `/s/` onset at `35.90 s`): `VO_SEGMENTS = [(35.84, 39.32), (23.62, 35.84)]`.\n   - Total VO length stays `15.70 s`, total runtime stays `16.60 s`, `atempo = 1.00`, same locked Part 03 MP3 (`94ca02f7...`) and same 5 approved plates.\n   - Verify in `stems/vo.wav`: zero energy `> -60 dBFS` after `\"passed,\"` ends (~`15.50 s`), and full `/s/` onset of `\"sparks\"` present at `0.06–0.22 s` before the `/p/` release.\n3. Recompute `words.json` and caption chunks for the `+0.24 s` shift on Segment 2; check `CARD_IN, CARD_OUT` (shift to ~`4.24, 7.24` or `4.25, 7.35` so `\"Marly, France / May 1752\"` stays visible across `\"Marly,\"` at `7.02–7.46 s`, keeping card hold `<= 4.0 s`) and confirm `TITLE_IN, TITLE_OUT` (`9.20–13.80` or `9.40–13.90`) stays inside `9–14 s` with zero overlap and `cut1` stays within `gate_shorts_open.py` limits.\n4. Archive `v03` master, meta, sheets and stems on NAS under `10_Shorts/J4322/v03/` with `NAS_PARITY.json`.\n5. Run all 6 unmodified gates (`sfx`, `open`, `picture`, `polish`, `music`, `vo`), `status_board.py --check`, and `check_all.sh`. Preserve raw `vo_check` output verbatim (do not edit gates/transcripts).\n6. Push `v03` evidence to existing HOS PR #875 (`gemini/J4322-hos008-s06-marly`) and post on HOS desk #694. Do not merge PR #875, copy to UAT, upload, or schedule — dependent non-producer `gemini` listen+watch QA runs next.\n",
+      "ref": "J4388",
+      "film": "HOS:008",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T09:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T09:55Z",
+          "by": "gemini",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Rebuild HOS 008 Short s06 v03 with VO split at 35.84s, verify NAS parity and all 6 unmodified gates, push to PR #875",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Fix the clipped 'sparks' audio splice in HOS 008 Short s06 (v03) so there is no stray 'sp-' sound at the end"
     }
   ],
   "focus": [
