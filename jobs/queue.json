@@ -415123,13 +415123,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T20:56Z",
-      "eta": "2026-12-02T22:56Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T18:58Z",
-      "result": "",
+      "result": "Chief ACCEPT: PR1642 merged e0d0bcf5cf; full diff/CI reviewed, 13 privacy tests passed, approved v03 master and cover hashes independently match J4367 and Ben board OK. Retain NTVD6GWjVrU Private scheduled 2027-01-08T11:30Z; cover SET, captions serving, no re-upload. Related follow-up J4484 depends on J4471 and holds for parent 7WOH8YGkPgU Public, check 2026-12-16T18:15Z. Buffer registered for daily 7-day-window mirror. Separate Chief review steps 1 inputs/approval, 2 evidence/ruling, 3 merged ruling/follow-up complete; review-progress CLI rejects unrelated active J4096, not overwritten. Ruling thread7358580661. No spend or live change in this review.",
       "history": [
         {
           "at": "2026-12-02T18:58Z",
@@ -415190,6 +415190,11 @@
           "at": "2026-12-02T20:56Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:57Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: PR1642 merged e0d0bcf5cf; full diff/CI reviewed, 13 privacy tests passed, approved v03 master and cover hashes independently match J4367 and Ben board OK. Retain NTVD6GWjVrU Private scheduled 2027-01-08T11:30Z; cover SET, captions serving, no re-upload. Related follow-up J4484 depends on J4471 and holds for parent 7WOH8YGkPgU Public, check 2026-12-16T18:15Z. Buffer registered for daily 7-day-window mirror. Separate Chief review steps 1 inputs/approval, 2 evidence/ruling, 3 merged ruling/follow-up complete; review-progress CLI rejects unrelated active J4096, not overwritten. Ruling thread7358580661. No spend or live change in this review."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR #1642 and job close (DO NOT UPLOAD AGAIN — NTVD6GWjVrU live Private 2027-01-08T11:30Z)",
@@ -415224,7 +415229,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7358580661"
     },
     {
       "id": "J4472",

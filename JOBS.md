@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4471.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -93,7 +93,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4462 | mini | blocked | gemini | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4470 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
-| J4471 | mini | claimed | codex | 2026-12-02T22:56Z | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4476 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
 | J4477 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
@@ -110,7 +109,7 @@ Recently finished:
 - J4475 done: Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) (Merged OWB #1628 (7a6ff53969) and WW2 #267 (ce4a0d8); recorded on J4468. Ruling on the optional defect: yes, a zero-view film's average viewed is unmeasured, not 0%; queued the small fix.)
 - J4474 done: Verify condition for J4468 (Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.)
 - J4473 done: Verify condition for J4444 (Condition met and acted on: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc) after its Rules check passed on 08dc27fde3. J4444 closed.)
+- J4471 done: Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z (Chief ACCEPT: PR1642 merged e0d0bcf5cf; full diff/CI reviewed, 13 privacy tests passed, approved v03 master and cover hashes independently match J4367 and Ben board OK. Retain NTVD6GWjVrU Private scheduled 2027-01-08T11:30Z; cover SET, captions serving, no re-upload. Related follow-up J4484 depends on J4471 and holds for parent 7WOH8YGkPgU Public, check 2026-12-16T18:15Z. Buffer registered for daily 7-day-window mirror. Separate Chief review steps 1 inputs/approval, 2 evidence/ruling, 3 merged ruling/follow-up complete; review-progress CLI rejects unrelated active J4096, not overwritten. Ruling thread7358580661. No spend or live change in this review.)
 - J4469 done: Verify condition for J4435 (UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change.)
 - J4468 done: Refresh J4449 calculations after WW2 launch history repair (Chief (claude) merged orbit-with-ben PR #1628 (7a6ff53969) and ww2-channel PR #267 (ce4a0d8). Refreshed 004 autopsy on record; BEHIND, not shown.)
 - J4466 done: Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review (Chief (claude) merged ww2-channel PR #269 (d1d08e5) and orbit-with-ben PR #1633 (559db82634, ledger conflicts resolved keeping all rows). VO stays review: J3776 now waits on audio_input listening at all 64 mismatch runs.)
-- J4465 done: Fix social watch approvals becoming YouTube upload jobs (Chief (claude) reviewed and merged orbit-with-ben PR #1634 (4057973afb): social destination survives watch card -> approval -> delivery; social delivery skips YouTube cadence and needs caption + disclosure, not a YouTube package. CI green.)
