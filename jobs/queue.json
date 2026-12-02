@@ -405440,13 +405440,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T03:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T02:51Z",
-      "result": "parked for Chief: Short PASS (v02 PR #1593; all 7 gates PASS; V7 0 px bars, bt709 CFR; manifest verified NAS+archive+PR; casa.jpg substituted for sphere_dec, needs Chief OK)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T02:51Z",
@@ -405487,27 +405487,17 @@
           "at": "2026-12-02T03:20Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS (v02 PR #1593; all 7 gates PASS; V7 0 px bars, bt709 CFR; manifest verified NAS+archive+PR; casa.jpg substituted for sphere_dec, needs Chief OK)"
+        },
+        {
+          "at": "2026-12-02T04:12Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Render v02 try 6 (sub-pixel still pushes), then V7 checks, manifest, archive copy, PR",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v02 fixing V1-V7 visual/pack defects while keeping passing v01 audio verbatim",
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-02T03:09Z",
-        "by": "claudecode",
-        "plan": [
-          "Copy v01 assembler and plates",
-          "Apply V1-V5 picture fixes",
-          "Render v02 (detached)",
-          "Cover + 7 gates",
-          "Pack, manifest, NAS + PR",
-          "Report and park for Chief"
-        ],
-        "note": "Fixed: loop seam (masked 10.44), V6 cover inside 656-1264 (sat 118.7, PASS), meta NAS paths. Try 5: gate/sfx/music/dark/"
-      },
       "taskKeys": [
         "OWB:029"
       ]
