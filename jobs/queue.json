@@ -1,5 +1,5 @@
 {
-  "next_id": 4481,
+  "next_id": 4482,
   "jobs": [
     {
       "id": "J0001",
@@ -414205,6 +414205,11 @@
           "at": "2026-12-02T20:21Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge OWB PR #1641 (social/ww2 BUFFER_CHANNELS.json firstClipWatch + BUFFER_POSTS.json + buffer-plans) and WW2 PR #271 (captions, disclosure & Buffer delivery receipt), then mark J4462 done. All 3 Buffer posts are scheduled and read-back verified: IG clip 1 (6b107d44b6b3a83225b00ffb) & FB clip 1 (6b107d4506e10dd98ff77e63) for 2026-12-03T18:00:00Z; FB link-post (6b107d47b6b3a83225b010b5) for 2026-12-02T21:00:00Z. Zero YouTube changes, zero spend."
+        },
+        {
+          "at": "2026-12-02T20:22Z",
+          "by": "relay",
+          "what": "condition verification queued: J4481"
         }
       ],
       "remaining_action": "Parked for Chief merge of OWB PR #1641 and WW2 PR #271",
@@ -414250,7 +414255,13 @@
       "plain": "Schedule the approved St Nazaire clip on Facebook and Instagram",
       "destination": "social",
       "socialOnly": true,
-      "due": "2026-12-03T17:30:00Z"
+      "due": "2026-12-03T17:30:00Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-12-02T21:22:11+00:00",
+        "recheck_task": "J4481"
+      }
     },
     {
       "id": "J4463",
@@ -415683,6 +415694,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4481",
+      "title": "Verify condition for J4462",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4462: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4462 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T20:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T20:22Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Parked for Chief merge of OWB PR #1641 and WW2 PR #271",
+      "kind": "review",
+      "recheck_of": "J4462",
+      "due": "2026-12-02T21:22:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
