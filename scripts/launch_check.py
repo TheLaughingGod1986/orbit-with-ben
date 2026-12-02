@@ -172,15 +172,54 @@ def record_path(slug: str, vid: str) -> pathlib.Path:
     return channels.analytics_dir(slug) / "launch" / f"{vid}.json"
 
 
+def _same(a: dict, b: dict) -> bool:
+    return all(a.get(k) == b.get(k) for k in set(a) | set(b))
+
+
+def merged(current: dict | None, older: dict) -> dict:
+    """One record of a video from two copies of it, when its channel's numbers folder has moved. Every note, fault
+    and reading of both is kept once. One reading counts per age: the current copy's, with a different one from the
+    older copy kept under `earlierReadings`. Merging the same copies again changes nothing."""
+    if not current:
+        return dict(older)
+    rec = {**older, **{k: v for k, v in current.items() if v not in (None, "")}}
+    readings = list(current.get("readings") or [])
+    earlier = list(current.get("earlierReadings") or [])
+    for r in [*(older.get("readings") or []), *(older.get("earlierReadings") or [])]:
+        if any(_same(r, kept) for kept in readings + earlier):
+            continue
+        (earlier if any(kept.get("hours") == r.get("hours") for kept in readings) else readings).append(r)
+    rec["readings"] = sorted(readings, key=lambda r: r["hours"])
+    if earlier:
+        rec["earlierReadings"] = earlier
+    rec["faults"] = list(dict.fromkeys([*(older.get("faults") or []), *(current.get("faults") or [])]))
+    notes = []
+    for n in [*(older.get("notes") or []), *(current.get("notes") or [])]:
+        if not any(_same(n, kept) for kept in notes):
+            notes.append(n)
+    rec["notes"] = sorted(notes, key=lambda n: n.get("at") or "")
+    return rec
+
+
+def record_files(slug: str, name: str) -> list[pathlib.Path]:
+    """This channel's record files matching `name`, from the current folder first, then any folder it moved from."""
+    return [path for base in [channels.analytics_dir(slug), *channels.legacy_analytics_dirs(slug)]
+            for path in sorted((base / "launch").glob(name))]
+
+
+def records(slug: str, name: str = "*.json") -> list[dict]:
+    """Every checked video of the channel, once each, oldest first. `judge`, `due`, the report and the board's panel
+    all read this, so none of them can see a different history."""
+    out = {}
+    for path in record_files(slug, name):
+        doc = _json(path)
+        if isinstance(doc, dict) and doc.get("id"):
+            out[doc["id"]] = merged(out.get(doc["id"]), doc)
+    return sorted(out.values(), key=lambda r: (r.get("wentLive") or "", r["id"]))
+
+
 def load_record(slug: str, vid: str) -> dict | None:
-    doc = _json(record_path(slug, vid))
-    return doc if isinstance(doc, dict) else None
-
-
-def records(slug: str) -> list[dict]:
-    out = [doc for path in sorted((channels.analytics_dir(slug) / "launch").glob("*.json"))
-           if isinstance(doc := _json(path), dict) and doc.get("id")]
-    return sorted(out, key=lambda r: (r.get("wentLive") or "", r["id"]))
+    return next(iter(records(slug, f"{vid}.json")), None)
 
 
 def with_reading(rec: dict | None, slug: str, video: dict, reading: dict, faults=()) -> dict:
@@ -294,6 +333,12 @@ def autopsy_path(slug: str, vid: str, label: str) -> pathlib.Path:
     return channels.analytics_dir(slug) / "autopsy" / f"{vid}_{label}.md"
 
 
+def autopsy_written(slug: str, vid: str, label: str) -> bool:
+    """A report counts wherever it was written: a job queued before the channel's folder moved names the old one."""
+    return any((base / "autopsy" / f"{vid}_{label}.md").is_file()
+               for base in [channels.analytics_dir(slug), *channels.legacy_analytics_dirs(slug)])
+
+
 def _matching_read_job(queue: dict | None, vid: str, hours: int, label: str) -> str:
     """If the video's 48 h or 7 d read job is in the queue and not finished yet, return its job id so the autopsy
     queues strictly after it."""
@@ -324,7 +369,7 @@ def autopsy_due(now: dt.datetime, queue: dict | None = None) -> list[dict]:
                 if not (start <= now <= start + dt.timedelta(hours=AUTOPSY_LATE_H)):
                     continue
                 key = f"{v['id']}@{label}"
-                if key in asked or autopsy_path(slug, v["id"], label).is_file():
+                if key in asked or autopsy_written(slug, v["id"], label):
                     continue
                 after = _matching_read_job(queue, v["id"], hours, label)
                 out.append({**v, "channel": slug, "hours": hours, "label": label, "after": after})
@@ -337,7 +382,8 @@ def autopsy_job_spec(item: dict) -> dict:
     slug = item["channel"]
     vid = item["id"]
     label = item["label"]
-    out_rel = f"05_Analytics/{slug}/autopsy/{vid}_{label}.md"
+    out = autopsy_path(slug, vid, label)
+    out_rel = out.relative_to(channels.ROOT) if channels.ROOT in out.parents else f"05_Analytics/{slug}/autopsy/{out.name}"
     body = f"""Retention autopsy at {label} ({item['hours']} h after publish; Ben, 20 Nov 2026; J3256). Read-only on YouTube except listing fixes our rules already allow (Test & Compare only where none is running). £0.
 
 Video: "{name}" (`{vid}`), {channels.name(slug)}, long. Went live {_when(item['at'])} London.
@@ -415,6 +461,11 @@ def history(slug: str, fmt: str) -> list[dict]:
     return sorted(seen.values(), key=lambda h: (h["at"], h["id"]))
 
 
+def avg_viewed(reading: dict):
+    """Average percentage viewed, or None when nobody watched: Studio's 0% at 0 views measures no one's retention."""
+    return None if reading.get("views") == 0 else reading.get("avgPct")
+
+
 def _median(values) -> float | None:
     values = [v for v in values if isinstance(v, (int, float)) and not isinstance(v, bool)]
     return statistics.median(values) if len(values) >= MIN_TO_COMPARE else None
@@ -424,7 +475,7 @@ def same_age(slug: str, fmt: str, hours: int, before: str, exclude: str) -> dict
     """Medians of each figure at the same age, over the last ten earlier videos of this format that were checked."""
     rows = [r for rec in records(slug) if rec.get("format") == fmt and rec["id"] != exclude
             and (rec.get("wentLive") or "") < before for r in rec.get("readings", []) if r.get("hours") == hours]
-    rows = rows[-LOOK_BACK:]
+    rows = [{**r, "avgPct": avg_viewed(r)} for r in rows[-LOOK_BACK:]]
     out = {k: m for k in COMPARED if (m := _median(r.get(k) for r in rows)) is not None}
     if out:
         out["n"] = len(rows)
@@ -573,7 +624,7 @@ def _stage(fmt: str, reading: dict, base: dict, usual: dict) -> str:
         return ""
     if shown < (BEHIND * usual_shown if usual_shown else SHOWN_MIN):
         return "not shown"
-    avg = reading.get("avgPct")
+    avg = avg_viewed(reading)
     usual_avg = base.get("avgPct") or usual.get("avgPct")
     if fmt == "short":
         if _below(reading.get("stayed"), base.get("stayed") or usual.get("stayed"), 10):
@@ -660,7 +711,8 @@ def _figures_line(fmt: str, r: dict) -> str:
         parts.append(show("stayed", "stayed to watch", "%"))
     else:
         parts += [show("impressions", "impressions"), show("ctr", "click rate", "%")]
-    parts.append(show("avgPct", "average viewed", "%"))
+    parts.append("average viewed not measured (no views)" if r.get("views") == 0
+                 else show("avgPct", "average viewed", "%"))
     return " · ".join(parts)
 
 

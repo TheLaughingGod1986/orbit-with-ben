@@ -1184,7 +1184,8 @@ def do_handback(job: dict, agent: str, note: str, at: dt.datetime) -> None:
 
 def do_awaits(job: dict, agent: str, at: dt.datetime, *, what: str = "", file: str = "", version: str = "", due: str = "",
               airs: str = "", if_not: str = "", card: str = "", title: str = "", number: str = "", vtype: str = "",
-              add: bool = False, clear: bool = False, prev: list | None = None, fixed: list | None = None) -> None:
+              add: bool = False, clear: bool = False, prev: list | None = None, fixed: list | None = None,
+              destination: str = "", caption_file: str = "", disclosure_file: str = "") -> None:
     """Mark a job as waiting on Ben (Ben, 25 Oct 2026: every cut he has to OK shows on the board, with Play and its
     deadline). `awaits_ben` is the one signal the Studio Kanban builds Ready for OK cards from (video_tracker.py
     ask_entries); scripts/board_check.py checks every entry reached the published board. --add appends another cut to
@@ -1202,6 +1203,11 @@ def do_awaits(job: dict, agent: str, at: dt.datetime, *, what: str = "", file: s
                  ("ifNot", if_not), ("card", card), ("title", title), ("number", number), ("type", vtype)):
         if v:
             entry[k] = v
+    if destination:
+        entry["destination"] = destination
+    social = {k: v for k, v in (("captionFile", caption_file), ("disclosureFile", disclosure_file)) if v}
+    if social:
+        entry["social"] = social
     # A re-sent cut names Ben's earlier tick(s) it answers and what was changed, so the watch page lists the past
     # problems under the player (Ben, 8 Nov 2026).
     if prev:
@@ -1238,12 +1244,16 @@ def do_approved(job: dict, src: dict, agent: str, at: dt.datetime, *, entry: int
         base = items[0] if items else {}
     rec = {k: str(base.get(k) or "") for k in APPROVED_FIELDS if base.get(k)}
     import listing_package
-    rec["destination"] = listing_package.destination_of(src, approved=base)
+    dest = listing_package.entry_destination(src, base)  # this cut's own, never a sibling entry's (J4465)
+    if dest:
+        rec["destination"] = dest
     if base.get("social"):
         rec["social"] = base["social"]
     for k, v in (over or {}).items():
         if v:
             rec[k] = parse_not_before(v) if k == "airs" else v
+    if dest:
+        rec["destination"] = dest  # what the watch entry said beats what a caller inferred
     if not rec.get("what") and not rec.get("title"):
         raise ValueError(f"nothing to say what Ben approved: {src['id']} has no awaits entry; give --what (and --version, --airs)")
     repo = src.get("repo") or job.get("repo")
@@ -1559,6 +1569,11 @@ def main(argv=None) -> int:
     aw.add_argument("--title", default="", help="card title (new cards)")
     aw.add_argument("--number", default="", help="film number or S2 etc. shown on the card")
     aw.add_argument("--type", dest="vtype", default="", choices=["", "long", "short"])
+    aw.add_argument("--destination", default="", choices=["", "youtube", "social"],
+                    help="social = Facebook/Instagram through Buffer only, never a YouTube upload; default youtube")
+    aw.add_argument("--caption-file", dest="caption_file", default="", help="social: the caption file, from the channel's repo")
+    aw.add_argument("--disclosure-file", dest="disclosure_file", default="",
+                    help='social: JSON for this exact clip, {"isAiGenerated": true, "decision": "..."}')
     aw.add_argument("--add", action="store_true", help="add another cut to this job's list instead of replacing it")
     aw.add_argument("--prev", action="append", default=[], help="a re-sent cut: the board check id of Ben's earlier change "
                     f"tick it answers, e.g. {channels.labels()[0]}-J2395.3 (repeatable); his old notes show under the new cut")
@@ -1713,7 +1728,8 @@ def main(argv=None) -> int:
             elif args.cmd == "awaits":
                 do_awaits(job, args.agent or "chief", at, what=args.what, file=args.file, version=args.version, due=args.due,
                           airs=args.airs, if_not=args.if_not, card=args.card, title=args.title, number=args.number,
-                          vtype=args.vtype, add=args.add, clear=args.clear, prev=args.prev, fixed=args.fixed)
+                          vtype=args.vtype, add=args.add, clear=args.clear, prev=args.prev, fixed=args.fixed,
+                          destination=args.destination, caption_file=args.caption_file, disclosure_file=args.disclosure_file)
             elif args.cmd == "approved":
                 src = find(data, args.from_job) if args.from_job else job
                 if not src:
