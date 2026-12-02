@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4448 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4451 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
+| J4452 | mini | open (after J3927) | – | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 
 Recently finished:
 

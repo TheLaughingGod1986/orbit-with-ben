@@ -1,5 +1,5 @@
 {
-  "next_id": 4452,
+  "next_id": 4453,
   "jobs": [
     {
       "id": "J0001",
@@ -412983,6 +412983,35 @@
         "condition": "waiting for Ben to add BUFFER_WW2_API_KEY on the Mac: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env prints 1 (printed 0 at 2026-12-02 17:25Z)",
         "check_at": "2026-12-02T23:25:00Z"
       }
+    },
+    {
+      "id": "J4452",
+      "title": "WW2 004: 72-hour exposure read and dated import verification",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J3927 Chief ruling https://github.com/TheLaughingGod1986/ww2-channel/pull/265#issuecomment-7353345076. At or after 2026-12-03T17:05Z obtain a fresh read-only Studio/Data API read of 54sAav3iMQw on verified Field Order History channel. Reuse existing tab; no public playback. Record completed Pacific dates separately from since-published totals: impressions, Search/Suggested/Browse, CTR, views, watch time, AVD, retention availability and thumbnail test state/shares. Prior read: 5 Search impressions, zero views, zero Suggested/Browse. Keep title, running test and paused Private Short untouched. A zero-view zero AVD display is not a retention failure.\nVerify actual daily snapshot detail.json availability and import the existing dated 30 Nov–1 Dec payload from merged WW2 PR 265 only when its exact window exists. Do not assume the 06:40 job succeeded. Coordinate with any automatically queued 48h import/rules-review task; do not duplicate it. Return evidence for Rule 8 ruling; if too little data, record a typed input hold with a concrete retry. No automatic live edit, no new credits or spend. J4096 owns the immediate Rule 12/Shorts assessment; J4101 owns the later films 004–006 verdict. Update film status next with the actual follow-up and ruling.\n",
+      "ref": "",
+      "film": "WW2:004",
+      "stage": "upload",
+      "after": "J3927",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T17:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:29Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 004: 72-hour exposure read and dated import verification",
+      "kind": "studio",
+      "plain": "Check whether the torpedo film is reaching new viewers after three days"
     }
   ],
   "focus": [
