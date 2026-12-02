@@ -342536,20 +342536,33 @@
           "at": "2026-12-02T10:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T10:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J3706 after 2 Dec 10:50Z window; starting baseline and Studio/API read"
         }
       ],
-      "remaining_action": "Judge pilot 2's change at 7 days",
+      "remaining_action": "Reading baseline files and pulling live Studio/Data API numbers for qfc6EBStOfo",
       "due": "2026-12-02T18:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T10:52Z",
+        "of": 4,
+        "at": "2026-12-02T10:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read baseline & Studio/API 7-day metrics",
+          "Analyse clean post-change window vs baseline & rules",
+          "Draft verdict, title proposal & update status/report",
+          "Post report and hand off to Chief"
+        ],
+        "note": "Claimed J3706 after 2 Dec 10:50Z window; starting baseline and Studio/API read"
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     },
     {
       "id": "J3707",
