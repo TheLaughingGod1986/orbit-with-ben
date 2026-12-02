@@ -414422,21 +414422,27 @@
           "at": "2026-12-02T18:52Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-02T18:54Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Inspected the posting planner and FOH social rules; fixes are isolated to FOH clip and link-post paths."
         }
       ],
-      "remaining_action": "Checking the social posting guards before fixing caption validation and the Facebook clip hold",
+      "remaining_action": "Adding caption rejection tests and verifying the Facebook clip capability hold",
       "kind": "assembly",
       "plain": "Fixing the checks on Field Order History social captions and AI labels",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-02T18:52Z",
+        "at": "2026-12-02T18:54Z",
         "by": "codex",
         "plan": [
           "Inspect existing implementation",
           "Fix guards and regression tests",
           "Validate and return for review"
-        ]
+        ],
+        "note": "Inspected the posting planner and FOH social rules; fixes are isolated to FOH clip and link-post paths."
       }
     },
     {
