@@ -129,6 +129,26 @@ class MusicGate(unittest.TestCase):
         res = mg.judge(self.film, self.film / "05_Music/mars_score_bed_v01.mp3", video=cut, others=[])
         self.assertTrue(any(f.startswith("length:") for f in res["fail"]))
 
+    def test_others_default_skips_same_film_across_nas_and_checkout_and_appledouble(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            co = root / "checkout"
+            nas = root / "studio-live"
+            co_same = co / "02_Video-Projects/034_Pluto/05_Music/pluto_score_bed_v01.mp3"
+            co_other = co / "02_Video-Projects/033_Uranus/05_Music/uranus_score_bed_v01.mp3"
+            co_dot = co / "02_Video-Projects/033_Uranus/05_Music/._uranus_score_bed_v01.mp3"
+            nas_same = nas / "02_Video-Projects/034_Pluto"
+            for p in (co_same, co_other, co_dot):
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_bytes(b"")
+            (nas_same / "05_Music").mkdir(parents=True, exist_ok=True)
+            with patch.object(mg.channels, "of_path", return_value="owb"), \
+                 patch.object(mg.channels, "checkout", return_value=co), \
+                 patch.object(mg.channels, "get", return_value={}):
+                found = mg.others_default(nas_same)
+            self.assertEqual(found, [co_other])
+
 
 if __name__ == "__main__":
     unittest.main()
