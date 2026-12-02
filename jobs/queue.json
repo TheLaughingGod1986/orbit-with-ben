@@ -416401,9 +416401,14 @@
           "at": "2026-12-02T21:40Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T00:00:00Z"
+        },
+        {
+          "at": "2026-12-02T21:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T00:00:00Z"
         }
       ],
-      "remaining_action": "Publish the reviewed ruling through Claude Code, then verify the three approved magnetic-field listing fixes",
+      "remaining_action": "Await the delegated magnetic-field listing fixes and verify all three readbacks",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -416428,7 +416433,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling completed; publication via Claude Code and delegated live-fix readbacks required before audit closure. Audit PR 1647 merged; preserve live state pending scoped follow-up.",
+        "condition": "Chief codex KEEP audit; fixes 1-3 approved under rule 20, two-element end screen only. PR 1647 merged. J4487 publishes finished ruling after privacy review; J4488 depends on J4487 and applies the three fixes with fresh Studio preflight and readbacks. Close original audit only after J4488 done and evidence verified.",
         "check_at": "2026-12-03T00:00:00Z"
       }
     },
