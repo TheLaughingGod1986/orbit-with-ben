@@ -1,5 +1,5 @@
 {
-  "next_id": 4420,
+  "next_id": 4421,
   "jobs": [
     {
       "id": "J0001",
@@ -410392,6 +410392,35 @@
       "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes"
+    },
+    {
+      "id": "J4420",
+      "title": "Repair FOH Buffer parent guards and clip disclosure from J4416 review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex covering: J4416 Chief review — CHANGES REQUIRED on PR #1614 at 020cdb9211b3ddf965e0382dbc47f5f4170c2313. Do not merge or post from this revision.\n\nInputs checked: full brief, result/history, owner-authored same-repo PR against main, complete diff, CI, and studio thread through #7348859427. No prior Chief ruling found. Codex is elected; Claude remains unavailable until 17:50Z. Authorization covers code and review, not bypassing the first clip watch.\n\nEvidence: 68 existing focused Buffer tests passed locally (WW2, HOS and runner). A further mocked reproduction passed, confirming that postClip creates both posts for a private scheduled parent, and runBufferCheck never fetches that parent or changes the posts when its date moves beyond the clip date. CI Rules and Content Ops checks are green; this missing case is not covered by them. No live service writes or media hosting performed.\n\nRuling and required repair:\n1. Parent availability: refuse social scheduling until the parent is actually Public. Reconcile pending clip posts against clip.long (not the synthetic clip id): if the parent is subsequently private, missing or delayed, prevent the pending clip from airing under the existing cancellation policy. Keep clip records separate from YouTube upload records. Add tests for a private scheduled parent, delayed/withdrawn parent and a still-public parent.\n2. Parent ownership: getChannelAccessToken validates the login, but videos.list(id=...) does not restrict results to that channel. data-api.ts drops snippet.channelId, and postClip checks only that a video was returned. Preserve and compare channelId with FOH before hosting or posting; reject foreign/missing ownership. Test a public OWB/HOS parent and a valid FOH parent. API reference: https://developers.google.com/youtube/data/reference/rest/v3/videos/list (id filter, snippet.channelId).\n3. AI disclosure: require a recorded decision for the actual clip and pass its explicit value into the Instagram payload; do not silently copy the parent flag. A clip can differ from its parent. Test both directions. Retain the caption's approved AI-voice disclosure.\n\nEditorial decisions: keep the long URL in both captions exactly as the brief asks; do not claim a bio link unless it has been verified. Keep strict account-name/org matching; mismatches require investigation, never bypass. The firstClipWatch value stays null until the exact first cut has passed Ben's watch (J4417). No key values in reports. No paid operations.\n\nNext: a linked code-repair job must update PR #1614 and return it for Chief review. J4416 stays held on that dependency. After repair acceptance, configure the separate key/link only through the approved local workflow; live posting still depends on the recorded watch. Nothing merged, scheduled or posted by this review.\n\nReview progress tooling limitation: review-progress steps 1 and 2 were attempted at the correct milestones, but rejected because chief/active.json is absent despite status reporting Chief: Codex. No lease was fabricated and no worker steps were overwritten. This report preserves the review milestones; step 3 will be attempted after queue ruling/follow-up are recorded.\n\nDisk check: 6.3 GB free; authorized nas_offload.py --apply found no eligible old scratch, moved nothing. Test worktree is on MiniWork. WW2 checkout has no AGENTS.md; its studio/RULES.md and studio safety rules were read.\n\nThread read to #7348859427\n\nRepair scope only: no service writes, no key or watch bypass, no unrelated cleanup. Add regressions and rerun existing Buffer and desk-lock/timer tests. Update the existing PR branch, then block for Chief with evidence and exact head.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T14:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T14:42Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix parent availability, channel ownership and clip disclosure; update the Buffer pull request for review",
+      "kind": "assembly",
+      "plain": "Fix safety checks before Field Order History clips can be scheduled on Facebook and Instagram"
     }
   ],
   "focus": [
