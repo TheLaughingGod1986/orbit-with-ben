@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4476 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
-| J4477 | mini | claimed | claudecode | 2026-12-02T20:33Z | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
+| J4477 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
 | J4478 | mini | open | – | – | for claudecode · assembly · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
 | J4479 | mini | open | – | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
 | J4480 | mini | open | – | – | review · Verify condition for J4433 |  |
