@@ -414128,9 +414128,14 @@
           "at": "2026-12-02T18:48Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS/staging v03 master (b2c5018c...) & cover (3651617c...) SHA-256, gate_shorts_open PASS (2027-01-01, 22.83s), thumb_preview PASS (sat 143.3, black 2%), parent long vP1BbqZ_dnM Private scheduled 2026-12-06T18:00Z, 0 duplicates, 2027-01-01T11:30Z slot free"
+        },
+        {
+          "at": "2026-12-02T18:50Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built listing package (PACKAGE_MANIFEST.json + en-GB SRT), verified listing_package complete=true, 13/13 privacy/network tests OK, youtube:package --dry-run PASS; opened PR on gemini/j4463-029-when-explode-v03"
         }
       ],
-      "remaining_action": "Building listing package (PACKAGE_MANIFEST.json + en-GB SRT) and running dry-run/gates",
+      "remaining_action": "Uploading 029 Short v03 Private scheduled 2027-01-01T11:30Z via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414152,9 +414157,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T18:48Z",
+        "at": "2026-12-02T18:50Z",
         "by": "gemini",
         "plan": [
           "Verify 029 v03 files, gates and YouTube slot",
@@ -414163,7 +414168,7 @@
           "Verify Studio settings and API read-back",
           "Open PR with package/UPLOADS/readback and park for Chief"
         ],
-        "note": "Verified NAS/staging v03 master (b2c5018c...) & cover (3651617c...) SHA-256, gate_shorts_open PASS (2027-01-01, 22.83s),"
+        "note": "Built listing package (PACKAGE_MANIFEST.json + en-GB SRT), verified listing_package complete=true, 13/13 privacy/network"
       },
       "taskKeys": [
         "OWB:029"
