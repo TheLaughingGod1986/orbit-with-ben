@@ -1,5 +1,5 @@
 {
-  "next_id": 4381,
+  "next_id": 4382,
   "jobs": [
     {
       "id": "J0001",
@@ -406596,6 +406596,35 @@
       "remaining_action": "Inspect existing encounter footage, then repair the opening and date graphic",
       "kind": "assembly",
       "plain": "Fix the star encounter Short opening and match its date graphic to the narration"
+    },
+    {
+      "id": "J4381",
+      "title": "028 Short: independently review encounter repair or shelving",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Independently review J4380 after it completes. J4376 ruled v03 FIX, retaining the selected existing words. Check corrected encounter opening and loop, spoken-number overlay timing, actual VO edit alignment, title timing, final metadata, full-frame stills, normal gates and exact master hash. Never accept a generic Sun-flare opening as evidence of a passing star. If the bounded existing-assets search failed, decide shelving rather than starting another unchanged search. Record KEEP or FIX with exact evidence and concrete next action; update original J4374 through elected Chief if required. No upload, UAT approval, scheduling, merge, new VO, generation or spend. Producer must not review own output. PRs 1598 and 1600 remain unmerged; 1600 currently targets the older worker branch, not main. Detailed prior review is locally committed as 6a7242e7d9 on codex/j4376-chief-review; its direct push was rejected by automatic approval review and must not be retried or bypassed.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J4380",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T06:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T06:58Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the corrected Short or decide whether to shelve it",
+      "kind": "review",
+      "plain": "Check the repaired star encounter Short before it can move forward"
     }
   ],
   "focus": [
