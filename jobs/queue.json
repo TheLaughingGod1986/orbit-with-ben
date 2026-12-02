@@ -1,5 +1,5 @@
 {
-  "next_id": 4373,
+  "next_id": 4374,
   "jobs": [
     {
       "id": "J0001",
@@ -405796,6 +405796,36 @@
         "HOS:014"
       ],
       "done_ref": "HOS PR #876"
+    },
+    {
+      "id": "J4373",
+      "title": "OWB 029 Short lift_when_explode_100k v03 surgical FIX rebuild (F1-F3: high-res opener/s04 + un-pasted cover)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief FIX rebuild (ref J4369, ruling in jobs/reviews/J4369/CHIEF_RULING.md, PR #1595 @008e2d8f8b). Zero spend (£0 / 0 credits). Keep all v01 and v02 files untouched on NAS; do NOT merge PR #1587 or PR #1593 (both will be closed once v03 passes); do NOT stage to OWB UAT or upload.\n\n**KEEP VERBATIM FROM v02 (ALREADY PASSED):**\n- Reuse the exact passing v01 audio stems verbatim: `stem_vo.wav` (SHA-256 `8ccd9a78a794f6814bf445b71649e0deef1a70f7fd236009c21af0f8a3455ae2`), `stem_bed.wav`, `stem_sfx.wav` (-13.8 LUFS / -1.9 dBTP; SFX PASS; music PASS).\n- Keep `s02` (`gemini_dome.jpg`), `s03`/`s07` (`lasilla_mw.mp4`, `ESO/S. Brunier`), `s05`/`s08` (`crab.jpg`), and **`s06` (`casa.jpg`, NASA PIA03519, peak 1.88x — APPROVED by Acting Chief)**.\n- Keep captions at `y = 1350..1430`, ESO credit `(42, 1505)` 36 px ONLY on ESO shots (assert zero pixel overlap), `500+ / YEARS` opaque-RGBA whole-layer alpha fade (`7.444-8.85 s`, inside `y = 656..1264`), exact long title (`9.0-14.0 s`), sub-pixel PIL pushes, uniform `30/1` CFR `bt709/bt709/bt709/tv`, `0 px` top/bottom black bars, canonical NAS paths in `meta.json`, and `sha256_manifest.json` written LAST.\n\n**REQUIRED SURGICAL v03 FIXES (F1-F3):**\n1. **F1 — Eliminate all `> 2.35x` upscales & record true peak upscale programmatically in `cuts_v03.json`:** `mass_ejection.jpg` (3840x2160) is a 4-panel brightness-curve infographic (`489x870` per panel); v02 hit `3.42x` (`s01`), `2.48x` (`s04`), and `2.98x` (`s_loop`) while hardcoding `\"upscale\": 1.0` in `cuts_v02.json`. Remove `mass_ejection.jpg` from `s01`, `s04`, and `s_loop`. Compute `round(max(1080 / min_crop_w, 1920 / min_crop_h), 2)` programmatically from the actual crop geometry for EVERY row in `cuts_v03.json` (including `s06_casa` = `1.88`), and assert `max_upscale <= 2.35` (target `<= 2.00` so zero sharpness WARNs).\n2. **F2 — Replace `s01`+`s_loop` and `s04` with true high-res cleared 029 plates (zero low-detail WARNs, crisp 00:01 caption):**\n   - **`s01` + `s_loop` (opener + loop):** Use `029/03_Footage/eso0927e.tif` (`7106x5332`, real ESO/Digitized Sky Survey 2 wide-field photo of Betelgeuse already on NAS; e.g. `2025x3600 -> 1237x2200` eased push-in = `0.53x -> 0.87x` downscale, crisp starfield motion `>= 10`, distinct from all 5 prior 029 Shorts, warm Betelgeuse colour grade keeping `near_black <= 20%`, verbatim ESO credit `ESO/Digitized Sky Survey 2` at `(42, 1505)` 36 px on `s01` and `s_loop`, clear of captions at `y = 1350..1430`, crisp legibility of `BETELGEUSE TAKES CENTURIES` at `00:01` with zero white-glare collision), OR another verified cleared 029 Betelgeuse plate staying `<= 2.35x` peak upscale (target `<= 2.00x`) with `motion >= 10`.\n   - **`s04` (`6.968-10.000 s`, holding `500+ / YEARS`):** Replace the smeared blurry `mass_ejection.jpg` Mar 2020 panel (`WARN 0:08 low detail`) with a sharp high-res cleared `029/07_Edit-Project/harvest_v01/` plate at `<= 2.00x` peak upscale — recommended `westerlund.jpg` (`8919x6683`, `0.29x`, NASA/ESA Hubble massive star cluster, zero ESO credit needed) or `m42.jpg` (`18000x18000`, `0.11x`, Hubble Orion Nebula, zero ESO credit needed) or `tarantula.jpg` (`3204x2602`, `0.74x`, `1.2%` black; requires `ESA/NASA, ESO and Danny LaCrue` credit if used). Achieve **0** `polish_gate` / `picture_qa` low-detail WARNs.\n3. **F3 — Rebuild `_cover.jpg` as a single un-pasted, full-bleed, aspect-correct high-res frame:** Build `029_short_lift_when_explode_100k_v03_cover.jpg` directly from one single aspect-correct high-resolution crop of the new `v03` Betelgeuse opener plate (`eso0927e.tif` warm-graded, `<= 2.00x` upscale). **Zero pasted cutout inset, zero stretched blurred backdrop, zero rectangular seams** (v02 had 22-29 luminance jump around the `400x426` paste box on a `4.57x` vertically stretched background). Frame Betelgeuse and `WHEN WILL IT / EXPLODE?` (yellow `EXPLODE?`) BOTH cleanly inside `y = 656..1264` in `_cover_preview.jpg`, passing `thumb_preview.py short --score` (`saturation >= 100`, `near_black <= 30%`).\n\nRun all 7 unmodified gates (`gate_shorts_open`, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`, `dark`/`ocr`, `thumb_preview --score`), verify 100% SHA-256 parity across NAS working folder + `/Volumes/data/mac-mini-archive/youtube-staging/029/lift_when_explode_100k_v03/` + fresh PR against `main`, post on studio thread `#1353`, and block `'parked for Chief: Short PASS'`. Never upload.\n",
+      "ref": "J4369",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T04:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T04:11Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Replace mass_ejection cuts (s01/s04/s_loop) with <=2.0x high-res plates, compute true upscale, rebuild un-pasted cover, run 7 gates",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)"
     }
   ],
   "focus": [
