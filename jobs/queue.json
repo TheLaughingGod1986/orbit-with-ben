@@ -413785,9 +413785,14 @@
           "at": "2026-12-02T18:21Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4460; read J3586, VO_REPORT.md, nas_manifest.json, and all 99 entries in MISMATCH_REVIEW.json"
+        },
+        {
+          "at": "2026-12-02T18:22Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS WAV/MP3 SHA-256 hashes match nas_manifest.json exactly; extracted 23 full-master 60s slices + 21 zoomed priority clips"
         }
       ],
-      "remaining_action": "Verify exact NAS dambusters_vo_v02 hashes and prepare listening clips for all 99 mismatches",
+      "remaining_action": "Listen directly via audio_input to all 99 timed Scribe mismatches and full 22:19 master",
       "kind": "review",
       "recheck_of": "J3586",
       "mini_only": true,
@@ -413805,9 +413810,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T18:21Z",
+        "at": "2026-12-02T18:22Z",
         "by": "gemini",
         "plan": [
           "Verify NAS audio hashes and extract mismatch clips",
@@ -413815,7 +413820,7 @@
           "Write listening review PR and record capabilities",
           "Update J3586 and finish J4460"
         ],
-        "note": "Claimed J4460; read J3586, VO_REPORT.md, nas_manifest.json, and all 99 entries in MISMATCH_REVIEW.json"
+        "note": "Verified NAS WAV/MP3 SHA-256 hashes match nas_manifest.json exactly; extracted 23 full-master 60s slices + 21 zoomed pri"
       },
       "taskKeys": [
         "WW2:014"
