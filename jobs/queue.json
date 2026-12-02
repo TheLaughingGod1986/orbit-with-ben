@@ -406342,9 +406342,14 @@
           "at": "2026-12-02T06:42Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Run 3: dark_run cause found: SDO source fades to black from 45.5 s (and hard cut at 43.67). Frame 0 moved to the clean 43.72-45.50 s flare stretch, slowed 1.25x (test cut: no dark frames, sharp limb + flare). Re-render running in tmux j4376-render"
+        },
+        {
+          "at": "2026-12-02T06:49Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: v03 rebuilt, all gates PASS (dark_run 0, OCR 0 hits, polish 0/9, picture QA 0/9); published as v03 names to NAS 028/10_Shorts/lift_scholz_70k and staging lift_scholz_70k_v03; evidence d2d1d0f080 on draft PR #1600"
         }
       ],
-      "remaining_action": "Re-render v03 with the fixed frame 0, then check gates and the 2 fps sheet",
+      "remaining_action": "Independent review of v03, then Chief records the decision on J4374",
       "kind": "review",
       "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
       "rerouted_from": {
@@ -406356,16 +406361,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-02T06:42Z",
+        "at": "2026-12-02T06:49Z",
         "by": "claudecode",
         "plan": [
           "Lock excerpt",
           "Rebuild v03 and pass gates",
           "Evidence + review handoff"
         ],
-        "note": "Run 3: dark_run cause found: SDO source fades to black from 45.5 s (and hard cut at 43.67). Frame 0 moved to the clean 4"
+        "note": "v03 rebuilt, all gates PASS (dark_run 0, OCR 0 hits, polish 0/9, picture QA 0/9); published as v03 names to NAS 028/10_S"
       },
       "taskKeys": [
         "OWB:028"
