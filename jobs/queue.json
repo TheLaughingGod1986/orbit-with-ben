@@ -411865,9 +411865,14 @@
           "at": "2026-12-02T19:55Z",
           "by": "relay",
           "what": "condition verification queued: J4480"
+        },
+        {
+          "at": "2026-12-02T20:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T22:15:00Z"
         }
       ],
-      "remaining_action": "Publish the completed Hubble script decision once publication is approved",
+      "remaining_action": "Chief merges PR #1638 with the Hubble Short decision, then closes this job",
       "kind": "chief",
       "plain": "Decide whether the corrected Hubble Short is ready to record",
       "progress": {
@@ -411886,10 +411891,12 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J4478 (claudecode) publishes this decision as a PR after privacy review; then the Chief merges it and closes J4433.",
-        "check_at": "2026-12-02T20:55:35+00:00",
-        "recheck_task": "J4480"
+        "type": "input",
+        "condition": "Chief has not yet merged PR #1638 (open, clean, head f87e6f94ac85bc0da7db4133473ff9eec2ae0b89, privacy review done by J4478); then the Chief releases and closes J4433",
+        "check_at": "2026-12-02T22:15:00Z",
+        "last_recheck": "J4480",
+        "checked_at": "2026-12-02T20:14:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
