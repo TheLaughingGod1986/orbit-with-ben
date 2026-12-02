@@ -633,5 +633,127 @@ class BoardPanel(Fixture):
         self.assertEqual(self.rows("2026-11-10T18:00"), [])
 
 
+class MovedFolder(Fixture):
+    """J4454: WW2's numbers moved to channels/ww2/05_Analytics on 29 Nov 2026 and its older first-day records stayed
+    in 05_Analytics/ww2, so the 48 h check of 54sAav3iMQw was judged against nothing. The figures here are the real
+    ones; the folders are found by the real resolver, in a throwaway studio."""
+
+    NOW = t("2026-12-02T17:30")
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = pathlib.Path(self.tmp.name)
+        for name, fake in (("ROOT", self.root), ("DIR", self.root / "channels"), ("home", lambda: "owb"),
+                           ("slugs", lambda: ["ww2"]), ("uploads_file", lambda slug: None)):
+            patch = mock.patch.object(lc.channels, name, fake)
+            patch.start()
+            self.addCleanup(patch.stop)
+        self.old = self.root / "05_Analytics" / "ww2"
+        self.new = self.root / "channels" / "ww2" / "05_Analytics"
+        for vid, live, views, impressions in (("ek9F61FVYqY", "2026-11-22T17:00Z", 32, 1699),
+                                              ("qfc6EBStOfo", "2026-11-24T17:00Z", 30, 1211),
+                                              ("RqYjADxvJy8", "2026-11-28T17:00Z", 0, 13)):
+            self.write(self.old, vid, live, [self.read(48, views=views, impressions=impressions,
+                                                       avgPct=15.4 if views else 0.0, ctr=0.9 if views else 0.0)])
+        self.six = self.read(6, views=0, impressions=1, ctr=0.0)
+        self.two_days = self.read(48, views=0, impressions=5, avgPct=0.0, ctr=0.0)
+        self.write(self.old, "54sAav3iMQw", "2026-11-30T17:00Z", [self.six], seconds=None,
+                   notes=[{"at": "2026-12-01T00:22Z", "by": "gemini", "text": "6 h ruling"}])
+        self.write(self.new, "54sAav3iMQw", "2026-11-30T17:00Z", [self.two_days], seconds=1296,
+                   notes=[{"at": "2026-12-02T17:08Z", "by": "gemini", "text": "48 h read"}])
+
+    @staticmethod
+    def read(hours, **figures):
+        return {"hours": hours, "readAt": f"2026-12-01T00:{hours:02d}Z", "by": "gemini", **figures}
+
+    @staticmethod
+    def write(base, vid, live, readings, seconds=900, notes=(), faults=()):
+        path = base / "launch" / f"{vid}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"id": vid, "channel": "ww2", "format": "long", "title": f"Film {vid}",
+                                    "wentLive": live, "seconds": seconds, "readings": readings,
+                                    "faults": list(faults), "notes": list(notes)}))
+
+    def test_both_readings_and_both_notes_are_one_record(self):
+        rec = lc.load_record("ww2", "54sAav3iMQw")
+        self.assertEqual(rec["readings"], [self.six, self.two_days])
+        self.assertEqual([n["text"] for n in rec["notes"]], ["6 h ruling", "48 h read"])
+        self.assertEqual(rec["seconds"], 1296)
+        self.assertNotIn("earlierReadings", rec)
+        self.assertEqual(sorted(r["id"] for r in lc.records("ww2")),
+                         sorted(["ek9F61FVYqY", "qfc6EBStOfo", "RqYjADxvJy8", "54sAav3iMQw"]))
+
+    def test_it_is_compared_with_the_three_longs_before_it(self):
+        rec = lc.load_record("ww2", "54sAav3iMQw")
+        base = lc.same_age("ww2", "long", 48, rec["wentLive"], rec["id"])
+        self.assertEqual((base["n"], base["views"], base["impressions"]), (3, 30, 1211))
+        v = lc.verdict("ww2", rec)
+        self.assertEqual((v["level"], v["stage"], v["hours"]), ("behind", "not shown", 48))
+        self.assertIn("0 views at 48 h; the last 3 checked at the same age had 30 (median).", v["why"])
+
+    def test_no_views_is_not_a_retention_figure(self):
+        # Two watched films and one nobody saw: two figures, which is no baseline, not a median of 15.4 and 0.
+        rec = lc.load_record("ww2", "54sAav3iMQw")
+        self.assertNotIn("avgPct", lc.same_age("ww2", "long", 48, rec["wentLive"], rec["id"]))
+        unseen = {"views": 0, "impressions": 900, "avgPct": 0.0, "ctr": 2.5}
+        self.assertNotEqual(lc._stage("long", unseen, {"avgPct": 20}, {}), "left early")
+        self.assertIn("not measured", lc.judge_text("ww2", rec))
+        import retention_autopsy as ra
+        self.assertIsNone(ra.video_context("ww2", "54sAav3iMQw", "48h")["metrics"]["avg_pct"])
+
+    def test_the_board_and_judge_give_the_same_verdict(self):
+        row = next(r for r in lc.panel(self.NOW) if r["id"] == "54sAav3iMQw")
+        v = lc.verdict("ww2", lc.load_record("ww2", "54sAav3iMQw"))
+        self.assertEqual((row["level"], row["stage"], row["why"]), (v["level"], v["stage"], v["why"]))
+        self.assertEqual(len(row["done"]), 2)
+        self.assertEqual(len([r for r in lc.panel(self.NOW) if r["id"] == "54sAav3iMQw"]), 1)
+
+    def test_saving_merges_into_the_current_folder_and_reading_again_changes_nothing(self):
+        rec = lc.load_record("ww2", "54sAav3iMQw")
+        path = lc.save_record("ww2", rec)
+        self.assertEqual(path, self.new / "launch" / "54sAav3iMQw.json")
+        self.assertEqual(lc.load_record("ww2", "54sAav3iMQw"), rec)
+
+    def test_a_different_reading_at_the_same_age_is_kept_but_counts_once(self):
+        other = self.read(48, views=3, impressions=40)
+        self.write(self.old, "54sAav3iMQw", "2026-11-30T17:00Z", [self.six, other, dict(self.two_days)])
+        rec = lc.load_record("ww2", "54sAav3iMQw")
+        self.assertEqual(rec["readings"], [self.six, self.two_days])
+        self.assertEqual(rec["earlierReadings"], [other])
+        lc.save_record("ww2", rec)
+        self.assertEqual(lc.load_record("ww2", "54sAav3iMQw"), rec)
+
+    def test_the_old_reading_means_its_check_is_not_asked_for_again(self):
+        snaps = self.new / "snapshots"
+        snaps.mkdir()
+        (snaps / "2026-11-30.json").write_text(json.dumps({"takenAt": "2026-11-30T18:00:00Z", "videos": [
+            video("54sAav3iMQw", "long", live="2026-11-30T17:00:00Z")]}))
+        self.assertEqual(lc.due(t("2026-12-01T00:00")), [])
+
+    def test_an_autopsy_in_the_old_folder_is_not_asked_for_again_and_a_new_one_names_the_current_folder(self):
+        self.assertFalse(lc.autopsy_written("ww2", "54sAav3iMQw", "48h"))
+        (self.old / "autopsy").mkdir()
+        (self.old / "autopsy" / "54sAav3iMQw_48h.md").write_text("report")
+        self.assertTrue(lc.autopsy_written("ww2", "54sAav3iMQw", "48h"))
+        body = lc.autopsy_job_spec({"id": "x", "title": "X", "channel": "ww2", "label": "48h", "hours": 48, "at": self.NOW,
+                                    "format": "long"})["body"]
+        self.assertIn("`channels/ww2/05_Analytics/autopsy/x_48h.md`", body)
+
+    def test_a_channel_that_never_moved_has_no_older_folder(self):
+        for slug in ("owb", "hos"):
+            self.assertEqual(lc.channels.legacy_analytics_dirs(slug), [])
+        with mock.patch.object(lc.channels, "home", lambda: None):
+            self.assertEqual(lc.channels.legacy_analytics_dirs("ww2"), [])
+
+
+class NothingLeftBehind(unittest.TestCase):
+    def test_no_benchmark_sits_in_a_folder_its_channel_moved_from(self):
+        # Read from the current folder only. A stray first-day record is merged on read, so it needs no such test.
+        for slug in lc.channels.slugs():
+            for base in lc.channels.legacy_analytics_dirs(slug):
+                self.assertFalse((base / "niche_benchmarks.json").exists(), slug)
+
+
 if __name__ == "__main__":
     unittest.main()
