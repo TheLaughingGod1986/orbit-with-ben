@@ -403571,13 +403571,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T02:03Z",
-      "eta": "2026-12-02T04:03Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T22:24Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (gemini, non-producer, PR #1586 @84d549ac99, jobs/reviews/J4351/CHIEF_RULING.md): verified 23/23 NAS/staging SHA-256 parity (f68ba87ac477) and all 7 unmodified gates PASS; all 5 J4350 fixes (V1-V5) PASS cleanly on direct native audio_input + moving_video_input + full-res 1080x1920 review, but caught V6 2-frame (67 ms) title+caption blackout flash at 11.467-11.500 s (frames 344-345) caused by -f concat -c copy mid-stream filtergraph re-init between s03 and s04. PR #1570 left unmerged, v01/v02 untouched on NAS, zero UAT/upload/spend; queued surgical £0 v03 rebuild J4367 for claudecode.",
       "history": [
         {
           "at": "2026-12-01T22:24Z",
@@ -403648,6 +403648,11 @@
           "at": "2026-12-02T02:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T02:03Z",
+          "by": "gemini",
+          "what": "done: Acting Chief FIX ruling (gemini, non-producer, PR #1586 @84d549ac99, jobs/reviews/J4351/CHIEF_RULING.md): verified 23/23 NAS/staging SHA-256 parity (f68ba87ac477) and all 7 unmodified gates PASS; all 5 J4350 fixes (V1-V5) PASS cleanly on direct native audio_input + moving_video_input + full-res 1080x1920 review, but caught V6 2-frame (67 ms) title+caption blackout flash at 11.467-11.500 s (frames 344-345) caused by -f concat -c copy mid-stream filtergraph re-init between s03 and s04. PR #1570 left unmerged, v01/v02 untouched on NAS, zero UAT/upload/spend; queued surgical £0 v03 rebuild J4367 for claudecode."
         }
       ],
       "remaining_action": "Chief Short PASS review of PR #1570",
@@ -403672,7 +403677,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "84d549ac99"
     },
     {
       "id": "J4352",
