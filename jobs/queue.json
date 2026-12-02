@@ -416002,9 +416002,14 @@
           "at": "2026-12-02T20:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for Claude Code (J4466) to privacy-review and publish J3776 WW2 report PR and OWB voice ledger PR",
+      "remaining_action": "Inspecting J3776 evidence, mismatch list, and probing session audio_input capability",
       "kind": "review",
       "recheck_of": "J3776",
       "mini_only": true,
@@ -416023,12 +416028,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T20:49Z",
+        "of": 4,
+        "at": "2026-12-02T20:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3776 history and audio capability",
+          "Probe audio_input on NAS master",
+          "Verify 64 timed mismatch runs or record typed wait",
+          "Update J3776 and finish J4482"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
