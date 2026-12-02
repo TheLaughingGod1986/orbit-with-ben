@@ -407433,15 +407433,20 @@
           "at": "2026-12-02T09:48Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T09:50Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS master SHA-256 d59f517f...c2a43810 and all 3 stem hashes against PR #875 (60fb0084) NAS_PARITY.json"
         }
       ],
-      "remaining_action": "Inspecting PR #875 commits, NAS master hash, and studio thread ruling",
+      "remaining_action": "Re-running all 6 unmodified media gates on exact NAS master d59f517f",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T09:48Z",
+        "at": "2026-12-02T09:50Z",
         "by": "gemini",
         "plan": [
           "Verify provenance & SHA-256",
@@ -407449,7 +407454,8 @@
           "Direct audio + moving-video review",
           "Verdict & PR/UAT action",
           "Post desk & thread reports"
-        ]
+        ],
+        "note": "Verified NAS master SHA-256 d59f517f...c2a43810 and all 3 stem hashes against PR #875 (60fb0084) NAS_PARITY.json"
       },
       "taskKeys": [
         "HOS:008"
