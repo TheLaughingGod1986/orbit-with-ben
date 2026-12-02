@@ -226,14 +226,14 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 43 h (early) | 313 | 31.9% | MISS | 61.9% | WATCH |
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 3 d | 525 | 29.7% | MISS | 76.9% | PASS |
-| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 4 d | 281 | 29.4% | MISS | 74.0% | PASS |
-| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 5 d | 1195 | 35.1% | MISS | 77.8% | PASS |
+| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 44 h (early) | 347 | 32.6% | MISS | 60.0% | WATCH |
+| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 3 d | 527 | 29.8% | MISS | 77.2% | PASS |
+| [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 4 d | 278 | 29.1% | MISS | 74.5% | PASS |
+| [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 5 d | 1200 | 35.2% | MISS | 77.6% | PASS |
 | [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 6 d | 1228 | 44.4% | MISS | 86.2% | PASS |
-| [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 8 d | 35 | 40.6% | too few to judge | 59.7% | too few to judge |
-| [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 10 d | 284 | 46.0% | WATCH | 74.0% | PASS |
-| [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | 11 d | 1027 | 42.7% | MISS | 81.5% | PASS |
+| [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 8 d | 38 | 45.7% | too few to judge | 51.3% | too few to judge |
+| [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 10 d | 285 | 46.2% | WATCH | 73.5% | PASS |
+| [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | 11 d | 1029 | 42.7% | MISS | 81.5% | PASS |
 | [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | 12 d | 99 | 40.9% | too few to judge | 71.7% | too few to judge |
 | [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | 13 d | 29 | 92.9% | too few to judge | 81.1% | too few to judge |
 

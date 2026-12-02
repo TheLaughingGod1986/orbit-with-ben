@@ -140,9 +140,10 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 2 d | 92 | 25.3% | too few to judge | 92.3% | too few to judge |
+| [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 20 h (early) | 74 | 7.1% | too few to judge | 56.9% | too few to judge |
+| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 2 d | 97 | 25.9% | too few to judge | 92.7% | too few to judge |
 | [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 4 d | 10 | 33.3% | too few to judge | 107.3% | too few to judge |
-| [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 9 d | 552 | 27.0% | MISS | 64.8% | WATCH |
+| [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 9 d | 552 | 27.0% | MISS | 64.9% | WATCH |
 | [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 10 d | 101 | 56.7% | WATCH | 86.4% | PASS |
 | [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | 11 d | 33 | 38.5% | too few to judge | 61.0% | too few to judge |
 | [How Do Plants Clean the Air?](https://youtu.be/ChbsigHD5_o) | 13 d | 5 | 100.0% | too few to judge | 36.1% | too few to judge |
