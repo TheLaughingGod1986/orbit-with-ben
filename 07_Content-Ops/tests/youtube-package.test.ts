@@ -133,3 +133,26 @@ describe("loadYouTubePackage", () => {
     expect(pkg.scheduledAt?.toISOString()).toBe("2026-10-21T10:30:00.000Z");
   });
 });
+
+
+describe("shared metadata fallback compatibility", () => {
+  it("loads numbered metadata, object thumbnail and array chapters without replacing manifest priority", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "yt-fallback-"));
+    try {
+      const video = path.join(root, "video.mp4");
+      fs.writeFileSync(video, "offline fixture");
+      fs.writeFileSync(path.join(root, "thumb.jpg"), "offline fixture");
+      const data = { title: "Fixture title", description: "Fixture description", tags: ["history"], format: "longform", thumbnail: { file: "thumb.jpg" }, chapters: [{ time: "0:00", title: "Open" }] };
+      fs.writeFileSync(path.join(root, "metadata_v2.json"), JSON.stringify({ ...data, title: "Old title" }));
+      fs.writeFileSync(path.join(root, "metadata_v10.json"), JSON.stringify(data));
+      const pkg = loadYouTubePackage({ packageDir: root, videoPath: video });
+      expect(pkg.title).toBe("Fixture title");
+      expect(pkg.thumbnailPath).toBe(path.join(root, "thumb.jpg"));
+      expect(pkg.description).toContain("0:00 Open");
+      expect(pkg.privacy).toBe("private");
+      expect(pkg.madeForKids).toBe(false);
+      fs.writeFileSync(path.join(root, "PACKAGE_MANIFEST.json"), JSON.stringify({ ...data, title: "Manifest title", thumbnail: "thumb.jpg", chapters: "0:00 Open" }));
+      expect(loadYouTubePackage({ packageDir: root, videoPath: video }).title).toBe("Manifest title");
+    } finally { fs.rmSync(root, { recursive: true, force: true }); }
+  });
+});

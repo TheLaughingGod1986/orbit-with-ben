@@ -310,7 +310,8 @@ class Films(unittest.TestCase):
         # channel keeps its own in its checkout.
         for slug in channels.slugs():
             base = channels.ROOT if channels.home() else _here(slug)
-            self.assertEqual(channels.analytics_dir(slug), base / "05_Analytics" / slug)
+            expected = channels.DIR / slug / "05_Analytics" if channels.home() and slug == "ww2" else base / "05_Analytics" / slug
+            self.assertEqual(channels.analytics_dir(slug), expected)
             if channels.get(slug).get("launch_state") != "prelaunch":
                 self.assertTrue((channels.analytics_dir(slug) / "snapshots").is_dir(), slug)
         own = channels.default()

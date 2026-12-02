@@ -775,6 +775,97 @@ CHIEF_RUNS = {"claude": {"cloud", "any"}}
 DELEGABLE_NEEDS = {"mini", "gemini"}
 
 
+def chief_wait_since(job):
+    """Start of the current Chief wait; escalation notices never reset the clock."""
+    history = job.get("history") or []
+    prefixes = ("blocked",) if workflow.is_review(job) else ("added", "reopened", "released")
+    stamps = [workflow.timestamp(h.get("at")) for h in history
+              if str(h.get("what") or "").startswith(prefixes)]
+    return next((t for t in reversed(stamps) if t), None) or workflow.timestamp(job.get("created_at") or job.get("addedAt"))
+
+
+def chief_handoff_excluded(job):
+    text = " ".join(str(job.get(k) or "") for k in ("title", "body", "result")).lower()
+    if (job.get("needs") == "ben" or job.get("awaits_ben") or job.get("id") == "J3962"
+            or any(w in text for w in ("elected chief only", "engine move", "live operation", "ben's watch",
+                                      "ben’s watch", "ben's login", "ben’s login", "needs ben to", "requires ben", "spend money"))
+            or (job.get("hold") or {}).get("type") == "ben"):
+        return True
+    return False
+
+
+def stale_chief_job(job, at):
+    if chief_handoff_excluded(job):
+        return False
+    since = chief_wait_since(job)
+    return bool((workflow.is_review(job) or (workflow.role_job(job) and job.get("status") == "open"))
+                and since and at - since > dt.timedelta(minutes=float(os.environ.get("CHIEF_HANDOFF_MIN", "60"))))
+
+
+def stale_chief_delegate(at, job, data=None, available=None, capabilities=None):
+    """J4146: independent, capable and free Mini reviewer, for this job only."""
+    # Keep the one-job delegation while its launched reviewer records the decision.
+    if job.get("status") == "claimed":
+        claim = next((h for h in reversed(job.get("history") or []) if h.get("what", "").startswith("claimed")), None)
+        if claim and "delegated_from:" in claim.get("what", "") and claim.get("by") == job.get("by"):
+            return claim["by"]
+    if not stale_chief_job(job, at):
+        return ""
+    data = data if data is not None else read_json(STUDIO / "jobs" / "queue.json") or {}
+    rows = data.get("jobs", [])
+    by_id = {j["id"]: j for j in rows}
+    if workflow.external_hold(job, at) or workflow.dependency_problem(job, by_id):
+        return ""
+    producers = set()
+    current, visited = job, set()
+    while current and current.get("id") not in visited:
+        visited.add(current.get("id"))
+        producers.update(h.get("by") or h.get("agent") for h in current.get("history", [])
+                         if not str(h.get("what") or "").startswith(("added", "escalated")))
+        if current.get("by"):
+            producers.add(current["by"])
+        current = by_id.get(current.get("after"))
+    busy = {j.get("by") for j in rows if j.get("status") == "claimed"}
+    busy.update(e.get("worker") for e in workflow.leases(current_execution(at)) if e.get("job") != job.get("id")
+                if workflow.timestamp(e.get("expiresAt")) and workflow.timestamp(e["expiresAt"]) > at)
+    caps = worker_capabilities() if capabilities is None else capabilities
+    for agent in ("claudecode", "gemini", "codex"):
+        if agent in producers or agent in busy or (available is not None and agent not in available):
+            continue
+        if state_of(agent, at)[0] and not workflow.capability_problem(job, agent, at, caps):
+            return agent
+    return ""
+
+
+def stale_dispatch_delegate(at, job, data, available):
+    # None preserves normal selection; empty means a stale sign-off has no safe delegate.
+    if not stale_chief_job(job, at):
+        return None
+    agent = stale_chief_delegate(at, job, data, available)
+    if agent and workflow.is_review(job) and not due_chief_reviews([job], agent, at):
+        return ""
+    return agent
+
+
+def idle_reason(rows, at, air_gaps=None):
+    chief = [j for j in rows if j.get("status") in ("open", "blocked")
+             and (workflow.role_job(j) or workflow.is_review(j))]
+    parts = []
+    if chief:
+        ages = [(at-t).total_seconds() for j in chief if (t := chief_wait_since(j))]
+        minutes = int(max(ages, default=0) // 60)
+        parts.append(f"{len(chief)} waiting on a Chief review (oldest {minutes//60} h {minutes%60} m)")
+    for kind, label in (("credits", "credits"), ("date", "dates"), ("ben", "Ben")):
+        count = sum(j.get("status") in ("open", "blocked") and (j.get("hold") or {}).get("type") == kind for j in rows)
+        if count:
+            parts.append(f"{count} waiting on {label}")
+    # J4241: films airing within 14 days whose next stage has no live job (written by check_air_gaps each tick)
+    gaps = (read_json(d("air-gaps.json")) or {}).get("gaps", []) if air_gaps is None else air_gaps
+    if gaps:
+        parts.append(f"{len(gaps)} film{'s' if len(gaps) != 1 else ''} with no next job")
+    return "Idle: " + (", ".join(parts) or "no eligible work; see queue holds and worker availability")
+
+
 def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     """(stand-in, elected Chief) for this role job, or ("", "") when nothing is delegated.
 
@@ -782,6 +873,12 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     below it in the same chain that is up on the Mini is the delegated Chief for that job only: the Chief's authority
     for it (claim, PASS, merge, close) and nothing more. Ben's gates and the Never list are unchanged. `acted` is an
     acting() result the caller already has: one queue scan asks for the acting Chief once (test_refill)."""
+    if job and chief_handoff_excluded(job):
+        return "", ""
+    if job and (stale_chief_job(job, at) or (job.get("status") == "claimed" and any("delegated_from:" in h.get("what", "") for h in job.get("history", [])))):
+        elected = (acted if acted is not None else acting(at, job_chain(job)))[1]
+        delegate = stale_chief_delegate(at, job)
+        return (delegate, elected) if delegate and elected else ("", "")
     if not job or not workflow.role_job(job) or job.get("needs") not in DELEGABLE_NEEDS:
         return "", ""
     slug = job_chain(job)
@@ -808,6 +905,8 @@ def elected_for(agent: str, at: dt.datetime, job: dict | None) -> bool:
     """True when `agent` is the Chief for this job's channel, or its delegated Chief for this job (delegated_from).
     A home-channel job calls the two-argument check, so existing stand-ins keep working."""
     slug = job_chain(job)
+    if workflow.is_review(job or {}) and stale_chief_job(job, at):
+        return bool(delegated_from(agent, at, job))
     if (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at)):
         return True
     return bool(delegated_from(agent, at, job))
@@ -879,7 +978,9 @@ def record_chief_attempt(job: dict, agent: str, at: dt.datetime) -> None:
 def review_progress(agent: str, job: str, step: int, note: str, at: dt.datetime) -> None:
     active = read_json(d("active.json")) or {}
     slug = active.get("chain")
-    elected = is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at)
+    queue = read_json(STUDIO / "jobs" / "queue.json") or {}
+    row = next((j for j in queue.get("jobs", []) if j.get("id") == job), None)
+    elected = elected_for(agent, at, row) if row else (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at))
     if not elected or active.get("agent") != agent or active.get("job") != job or not active.get("expiresAt") or parse(active["expiresAt"]) <= at:
         raise ValueError("Only the elected Chief may update its active review")
     if not 0 <= step <= 3:
@@ -1325,8 +1426,10 @@ def heartbeat_doc(at: dt.datetime, state: str, agent: str = "", note: str = "") 
     and who the acting Chief is (Claude's hourly run reads it to know whether the Chief work is its own)."""
     chief = (read_json(d("current.json")) or {}).get("agent") or ""
     chain_rows = (read_json(d("chain.json")) or {}).get("rows") or []
-    return {"at": iso(at), "state": state, "agent": agent, "note": note[:200], "host": "mac-mini", "chief": chief,
-            "chain": chain_rows, "workers": worker_rows(at)}
+    return {"at": iso(at), "state": state, "agent": agent, "note": (idle_reason((read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs", []), at) if state == "idle" else note)[:500], "host": "mac-mini", "chief": chief,
+            "chain": chain_rows, "workers": worker_rows(at),
+            "idleAlarm": (read_json(d("idle-alarm.json")) or {}) if not current_executions(at) else {},
+            "hardPins": (read_json(d("hard-pins.json")) or {}).get("jobs", [])}
 
 
 def worker_rows(at: dt.datetime) -> list:
@@ -1846,7 +1949,7 @@ def stranded_jobs(data: dict, up: set, at=None) -> list:
     agent, e.g. a second opinion from Codex."""
     capabilities = worker_capabilities()
     at = at or now()
-    return [j for j in data.get("jobs", []) if j.get("rerouted_from") and j.get("status") == "open"
+    return [j for j in data.get("jobs", []) if j.get("rerouted_from") and not j.get("pin_hard") and j.get("status") == "open"
             and j.get("for") in routing.MINI_WORKERS
             and (j["for"] not in up or workflow.capability_problem(j,j["for"],at,capabilities)
                  or (j.get("model") and not routing.lane_ok(j["for"], j["model"])))]
@@ -1915,6 +2018,139 @@ def lane_model(lane) -> str:
     return lane[1] if routing.RUNS_ON.get(lane[1]) == lane[0] else ""
 
 
+def ready_open_jobs(data, at):
+    rows = data.get("jobs", [])
+    by_id = {j["id"]: j for j in rows}
+    due = workflow.deadlines(rows)
+    return sorted((j for j in rows if j.get("status") == "open" and not workflow.reason(j, by_id, at)),
+                  key=lambda j: workflow.order(j, due, at=at, rows=rows))
+
+
+def unavailable_pin(job, at):
+    """Only an actual outage qualifies; missing capabilities or a missing CLI do not loosen a pin."""
+    agent = job.get("for")
+    if not agent:
+        return None
+    flags = routing.read_flags(at, str(STUDIO / "scripts" / "credit_flags.json"))
+    keys = [agent]
+    if agent == "claudecode":
+        keys += ["claude", "mini-claude-opus-5-5"]
+    lanes = [(a, m) for a, m in routing.job_chain(job) if a == agent]
+    if lanes and all(m in flags for _, m in lanes):
+        keys += [m for _, m in lanes]
+    mark = read_json(d("down", agent + ".json")) or {}
+    until = workflow.timestamp(mark.get("until"))
+    if mark and (not until or until > at):
+        return {"why": mark.get("reason") or "marked down", "since": mark.get("since"), "until": mark.get("until")}
+    for key in keys:
+        if key in flags:
+            raw = ((read_json(STUDIO / "scripts" / "credit_flags.json") or {}).get("flags") or {}).get(key) or {}
+            return {"why": flags[key], "since": raw.get("since") or raw.get("at"), "until": raw.get("out_until")}
+    if agent == "claude":
+        out, why = claude_out(at)
+        if out:
+            return {"why": why}
+    return None
+
+
+def recover_pinned_jobs(data, at, up, capabilities):
+    """Persist first observation across ticks; reset the clock when a pin's owner recovers."""
+    path = d("pinned-outages.json")
+    previous = read_json(path) or {}
+    observed, moves, hard = {}, [], []
+    due = workflow.deadlines(data.get("jobs", []))
+    for j in ready_open_jobs(data, at):
+        if workflow.role_job(j) or j.get("cloud_only") or j.get("needs") in ("ben", "macbook"):
+            continue
+        outage = unavailable_pin(j, at)
+        if not outage:
+            continue
+        old = previous.get(j["id"]) or {}
+        since = workflow.timestamp(outage.get("since")) or (
+            workflow.timestamp(old.get("since")) if old.get("agent") == j["for"] else None) or at
+        observed[j["id"]] = {"agent": j["for"], "since": iso(since)}
+        if j.get("pin_hard"):
+            hard.append(f"{j['id']} pinned to {j['for']}: {outage['why']} (hard pin retained)")
+            continue
+        if j.get("rerouted_from"):
+            continue
+        deadline = due.get(j["id"])
+        reset = workflow.timestamp(outage.get("until"))
+        if at - since < dt.timedelta(hours=2) and not (deadline and (deadline <= at or (reset and reset > deadline))):
+            continue
+        eligible = {a for a in up if not workflow.capability_problem(j, a, at, capabilities)}
+        lane = (routing.next_lane(j, j["for"], eligible, j.get("model") or "")
+                or routing.next_lane(j, up=eligible)
+                or next(((a, m) for a, m in routing.job_chain(j)
+                         if a in routing.MINI_WORKERS and a != j["for"]), None))
+        moves.append((j, lane, f"pin to {j['for']} reopened: {outage['why']}; out since {iso(since)}"))
+    write_json(path, observed)
+    write_json(d("hard-pins.json"), {"jobs": hard})
+    return moves
+
+
+def check_idle_alarm(at):
+    """One durable alert per idle spell, shared by relay slots and carried in the heartbeat."""
+    path = d("idle-alarm.json")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with d("idle-alarm.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        data = read_json(STUDIO / "jobs" / "queue.json") or {}
+        rows = data.get("jobs", [])
+        running = current_executions(at)
+        if running or not any(j.get("status") == "open" for j in rows):
+            write_json(path, {})
+            return
+        spell = read_json(path) or {"since": iso(at)}
+        if not spell.get("alerted") and at - parse(spell["since"]) >= dt.timedelta(minutes=30):
+            details = []
+            up = workers_up(at)
+            caps = worker_capabilities()
+            ready = ready_open_jobs(data, at)
+            for j in ready[:3]:
+                outage = unavailable_pin(j, at)
+                if j.get("for"):
+                    why = f"pinned to {j['for']}" + (": " + outage["why"] if outage else "")
+                    if j.get("pin_hard"):
+                        why += " (hard pin retained)"
+                else:
+                    eligible = [a for a in up if workflow.claimable(j, rows, at, a,
+                        (read_json(d("current.json")) or {}).get("agent"), capabilities=caps)
+                        and routing.lane_fits(j, a)]
+                    why = "eligible but not dispatched" if eligible else "no eligible Mini lane (availability, capability or reservation)"
+                details.append(f"{j['id']}: {why}")
+            if not details:
+                by_id = {j["id"]: j for j in rows}
+                details = [f"{j['id']}: {workflow.reason(j, by_id, at)}" for j in rows if j.get("status") == "open"][:3]
+            message = "Mini idle for 30 minutes with open work: " + "; ".join(details)
+            spell["message"] = message
+            if notify("Chief relay: " + message):
+                spell["alerted"] = iso(at)
+                log(message)
+        write_json(path, spell)
+
+
+def check_air_gaps(at, post=None) -> list:
+    """J4241 (Ben, 30 Nov 2026): every channel film with an air date in the next 14 days whose next stage has no open,
+    claimed or blocked job (a stage marked doing by a down agent counts as none). One thread line per new gap; the
+    count goes in the heartbeat's idle note. Never queues production."""
+    post = post or notify
+    path = d("air-gaps.json")
+    state = read_json(path) or {}
+    data = read_json(STUDIO / "jobs" / "queue.json") or {}
+    gaps = handoffs.air_gaps(data, handoffs.channel_records(HOME), at, workers_up(at))
+    posted = {k: v for k, v in (state.get("posted") or {}).items() if any(g["signature"] == k for g in gaps)}
+    new = [g for g in gaps if g["signature"] not in posted]
+    if new:
+        msg = ("Chief relay: " + str(len(new)) + " film" + ("s" if len(new) != 1 else "") + " airing within 14 days with no next job: "
+               + "; ".join(handoffs.describe_gap(g) for g in new) + ". Not queued by the relay: the Chief queues the next stage.")
+        if post(msg):
+            posted.update({g["signature"]: iso(at) for g in new})
+            log(msg)
+    write_json(path, {"checked": iso(at), "gaps": gaps, "posted": posted})
+    return gaps
+
+
 def reroute_work(at: dt.datetime) -> list:
     """Walk the fallback chains (routing.CHAINS; Ben, 11 Oct 23:40 and 23:47). If Claude is out of usage, each waiting
     Claude job goes to the next worker up in its chain (Cursor on the Claude model, then Gemini, then Codex). A job
@@ -1930,8 +2166,10 @@ def reroute_work(at: dt.datetime) -> list:
         hand_back_claude(data)
     capabilities = worker_capabilities()
     eligible = lambda j: {a for a in up if not workflow.capability_problem(j,a,at,capabilities)}
-    moves = [(j, routing.next_lane(j, "claude", eligible(j)), f"Claude out of usage ({why})")
-             for j in claude_jobs_to_reroute(data, at, out)]
+    moves = recover_pinned_jobs(data, at, up, capabilities)
+    recovered = {j["id"] for j, _, _ in moves}
+    moves += [(j, routing.next_lane(j, "claude", eligible(j)), f"Claude out of usage ({why})")
+             for j in claude_jobs_to_reroute(data, at, out) if (not j.get("for") or j.get("status") != "open") and not j.get("pin_hard") and j["id"] not in recovered]
     moves += [(j, routing.next_lane(j, j["for"], eligible(j), j.get("model") or ""), f"{NAMES.get(j['for'], j['for'])} is unavailable or lacks required input")
               for j in stranded_jobs(data, up, at)]
     moves += [(j, routing.next_lane(j, j["by"], eligible(j), j.get("model") or ""), f"{NAMES.get(j['by'], j['by'])} stopped answering on it (claim past its ETA)")
@@ -2001,18 +2239,18 @@ def keep_busy() -> list:
 
 
 def escalate_stale() -> None:
-    """A review parked for Chief past CHIEF_STALE_H hours (default 2) is posted once on #99 for the Chief. Parking
+    """Post stale reviews on the current studio thread, including their eligible delegate. Parking
     holds only that job; every other job keeps running."""
     try:
         r = subprocess.run([sys.executable, str(STUDIO / "scripts" / "refill.py"), "escalate", "--git",
-                            "--hours", os.environ.get("CHIEF_STALE_H", "2")], cwd=str(STUDIO),
+                            "--hours", str(float(os.environ.get("CHIEF_HANDOFF_MIN", "60")) / 60)], cwd=str(STUDIO),
                            capture_output=True, text=True, timeout=180)
     except (OSError, subprocess.SubprocessError) as e:
         log(f"escalate failed: {e}")
         return
     lines = [x for x in r.stdout.splitlines() if x.strip()]
     if lines:
-        notify("[relay] @Chief stale reviews (parked over " + os.environ.get("CHIEF_STALE_H", "2") + " h): "
+        notify("[relay] @Chief stale reviews (waiting over " + os.environ.get("CHIEF_HANDOFF_MIN", "60") + " min): "
                + "; ".join(lines))
 
 
@@ -2245,6 +2483,24 @@ def capped_runs_in_a_row(job: dict, runs: list) -> int:
     return count
 
 
+def flag_answered_ben_holds(jobs: list, post: bool = True) -> list:
+    """J4109: jobs blocked on a `ben` hold with nothing left for Ben to answer (workflow.answered_ben_hold). A ben hold
+    is never re-checked, so J3853 sat two days after Ben's OK and the Mini went idle. Logged every pass; posted once
+    per job on the studio thread (remembered in chief/answered_ben.json). Returns the flagged ids."""
+    ids = [j["id"] for j in jobs if workflow.answered_ben_hold(j)]
+    if not ids:
+        return ids
+    log("stuck: blocked on Ben with nothing left for him to answer: " + ", ".join(ids))
+    seen_path = d("answered_ben.json")
+    seen = set((read_json(seen_path) or {}).get("posted") or [])
+    new = [i for i in ids if i not in seen]
+    if post and new and notify("Chief relay: " + ", ".join(new) + (" is" if len(new) == 1 else " are")
+                               + " blocked on Ben, but Ben has nothing left to answer (his OK is in). The Chief closes "
+                               "or reopens " + ("it" if len(new) == 1 else "them") + " (J4109)."):
+        write_json(seen_path, {"posted": sorted((seen & set(ids)) | set(new))})
+    return ids
+
+
 def stuck_runs(job: dict) -> int:
     try:
         lines = d("runs.jsonl").read_text().splitlines()[-400:]
@@ -2306,6 +2562,10 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
     refresh_probes(at)
     if (STUDIO / "scripts" / "refill.py").exists():
         escalate_stale()
+    try:  # J4109: before any early "nothing queued" return, which is exactly when a hidden ben hold idles the Mini
+        flag_answered_ben_holds((read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs") or [])
+    except Exception as e:  # noqa: BLE001 - a flag must never stop the relay
+        log(f"stuck: answered-ben check failed: {e}")
     cap = int(os.environ.get("CHIEF_CAP_S", "1500"))
     # A worker that says it's out of credit is retried after 1 h, not 3 (Ben, 14 Oct 2026: "no worker has credit. I
     # don't believe this"; a 429, or one model's pool read as the whole agent out for 3 h, left the Mini idle). A real
@@ -2363,6 +2623,11 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         if guest:
             log("guest chain: " + " | ".join(f"{a}={'UP' if up else 'down'} ({why})" for a, up, why in guest_rows)
                 + f" chief={guest_who}")
+        check_idle_alarm(at)
+        try:
+            check_air_gaps(at)
+        except Exception as e:  # noqa: BLE001  a film check never stops dispatch
+            log(f"air-date check failed: {e.__class__.__name__}: {e}")
         up = workers_up(at)
         worker_only = False
         if who is None:
@@ -2414,7 +2679,8 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             return 0
         selection = workflow.select_dispatch(data, at, leader, up_slot, lambda j, workers: routing.preferred_worker(j, workers) or next(iter(sorted(workers)), ""),
                                              review_ids={j["id"] for j in chief_reviews}, execution=current_execution(at),
-                                             exclude=attempted, capabilities=worker_capabilities())
+                                             exclude=attempted | reviewed, capabilities=worker_capabilities(),
+                                             delegate=lambda j: stale_dispatch_delegate(at, j, data, up_slot))
         if selection and selection.get("job") and desk_blocked(selection["job"], at, slot):
             log(f"desk-lock: {selection['job']['id']} needs {desk_resource(selection['job'])}, already held; leaving it")
             attempted.add(selection["job"]["id"])
@@ -2455,7 +2721,8 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             not last_wake or (at - last_wake) >= dt.timedelta(minutes=int(os.environ.get("CHIEF_SWEEP_MIN", "120"))))
         if worker_only:
             sweep = False
-        reviews = chief_reviews if who == leader and not worker_only else []
+        reviews = ([selection["job"]] if review_due and selection else
+                   chief_reviews if who == leader and not worker_only else [])
         review_work = bool(reviews and review_due)
         if not queue_has_work(who) and not sweep and not review_work:
             ago = f"{int((at - last_wake).total_seconds() // 60)} min ago" if last_wake else "never"
@@ -2524,8 +2791,19 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                        "In step 3 skip the channel check and the desk inbox: do only the job "
                        "`jobs.py next` gives you. If it exits 10, stop without posting")
         auth_leader = guest_who if guest_job else leader
+        authority_job = reviews[0] if review_work else job
+        delegated = delegated_from(who, at, authority_job)
+        if delegated:
+            why = (f"You are delegated Chief for {authority_job['id']} only, from {delegated}. "
+                   "Review independently, check privacy and green CI before merging, and record the decision. "
+                   "Ben's watch, money, login and irreversible-action gates remain. Never release other jobs' holds.")
+            auth_leader = who
         prompt = PROMPT.format(name=NAMES.get(who, who), agent=who, why=why,
-                               authority=authority_prompt(who, auth_leader, guest_job),
+                               authority=(f"You are delegated Chief from {delegated} for {authority_job['id']} ONLY (J4146). "
+                                          "You may review, PASS, merge with privacy checks and green CI, and record a ruling for this job. "
+                                          "Never release another job’s holds. Ben’s watch, money, logins, failed gates and irreversible actions remain protected. "
+                                          "Use your own agent id and check the current delegation before a protected call."
+                                          if delegated else authority_prompt(who, auth_leader, guest_job)),
                                priority=priority + ("\n" + approval_summary(approval_round(at)) if who == auth_leader else ""),
                                role="the elected acting Chief" if who == auth_leader else "a specialist worker",
                                **brief_channels(who))
@@ -2560,6 +2838,7 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         finally:
             _select_unlock(held)
         write_slot_json(slot, "runner", {"pid":os.getpid(),"version":LOADED_VERSION,"desiredVersion":code_version(),"at":iso(started),"state":"working","job":execution["job"],"slot":slot})
+        check_idle_alarm(started)  # the validated lease resets the idle spell even for a short run
         # Publish our selected worker first, so the child cannot choose it.
         # This safe boundary is also reached when an unavailable worker returns
         # during a long parent chain. Active workers are never interrupted.
