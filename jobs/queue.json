@@ -404931,9 +404931,14 @@
           "at": "2026-12-02T01:30Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4365 as acting Chief; checking evidence files and scripts"
+        },
+        {
+          "at": "2026-12-02T01:32Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected R09 (23.167-23.767s, 0.600s forward pre-roll src 12.40-13.00s into R01 offset 13.0s); verified all 4 contract evidence hashes & 9 NAS sources; measured frame MAE (R01 start 4.42, R01 end 2.46s 10.92 due to caption/transition, R09 start 7.68, R09 end 1.10)"
         }
       ],
-      "remaining_action": "Inspecting OWB 034 short03 R09 terminal loop, contract, cuts, and picture_qa/music_gate code",
+      "remaining_action": "Evaluating terminal-loop rules, J4113/Ben approval history, and music_gate NAS self-match bug",
       "due": "2026-12-18T18:00:00Z",
       "kind": "review",
       "plain": "Resolve OWB 034 Short 3 picture_qa FAIL (R09 loop reuse on uploaded cut fpc_Z3RkN_U) before 23 Dec air date",
@@ -404946,9 +404951,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T01:30Z",
+        "at": "2026-12-02T01:32Z",
         "by": "gemini",
         "plan": [
           "Inspect R09 loop & contracts",
@@ -404956,7 +404961,7 @@
           "Fix music_gate self-match & record Chief ruling",
           "Verify tests, PR/merge & report"
         ],
-        "note": "Claimed J4365 as acting Chief; checking evidence files and scripts"
+        "note": "Inspected R09 (23.167-23.767s, 0.600s forward pre-roll src 12.40-13.00s into R01 offset 13.0s); verified all 4 contract "
       },
       "taskKeys": [
         "OWB:034"
