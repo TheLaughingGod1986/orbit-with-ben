@@ -1,5 +1,5 @@
 {
-  "next_id": 4451,
+  "next_id": 4452,
   "jobs": [
     {
       "id": "J0001",
@@ -412743,6 +412743,34 @@
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the Dambusters script needs a change before Ben's voice is recorded"
+    },
+    {
+      "id": "J4451",
+      "title": "Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben is adding BUFFER_WW2_API_KEY to ~/YouTube/orbit-with-ben/07_Content-Ops/.env himself, with a silent read on the Mac. NEVER print, echo, log, commit or ask for the key.\n1. Check it is present without showing it: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env should print 1. If it prints 0, block with 'waiting for Ben to add BUFFER_WW2_API_KEY on the Mac' and check again in 6 h.\n2. Run: cd 07_Content-Ops && npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2. It writes the org and channel ids (not secret) into 00_Brand/Channel-Setup/social/ww2/BUFFER_CHANNELS.json.\n3. Confirm the file lists exactly two channels, facebook (Field Order History) and instagram (fieldorderhistory), and that firstClipWatch is still null (nothing posts before Ben watches the first clip, J4417).\n4. Run 'check --channel ww2 --dry-run' and record what it would do.\n5. Commit only BUFFER_CHANNELS.json in a PR. Check the diff contains no key-shaped string. £0. Post nothing.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T17:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:03Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env",
+      "for": "claudecode"
     }
   ],
   "focus": [
