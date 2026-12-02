@@ -288783,9 +288783,14 @@
           "at": "2026-12-02T11:03Z",
           "by": "relay",
           "what": "condition verification queued: J4398"
+        },
+        {
+          "at": "2026-12-02T11:13Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
         }
       ],
-      "remaining_action": "Review ten unresolved HOS 013 pass-1 plates (rows 56-62, 64-66) in a session with demonstrated continuous 24-fps moving_video_input playback and return to elected Chief for per-row marks",
+      "remaining_action": "Perform continuous 24-fps moving-video playback review of HOS 013 pass-1 rows 56-62 and 64-66 once continuous moving_video_input is demonstrated",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -288812,15 +288817,14 @@
       ],
       "hold": {
         "type": "capability",
-        "condition": "J4087 verification (2026-11-29T10:58Z, worker gemini, verifier wait-update): condition UNMET. Direct read_file probe on NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) in agy 1.5.20 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static JPEG frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s exit), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 (audio_input demonstrated on hos_013_pickup_shaping_v01.wav and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 10:39:40Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 10:54:27Z self), Claude Code (UP, 10:40:47Z probe), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-11-29T12:50:00Z (cloud-only); Grok Bot UP last in chain with no verified 24-fps moving_video_input. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #180 (capped 2,500) / #694 (thru #7254706991), OWB #954 (capped 2,500) / #1353 (thru #7254716111), or open PRs. Keep J3178 held pending continuous 24-fps moving_video_input review of rows 56-62, 64-66; no playback PASS claimed, no minting or assembly authorised.",
-        "check_at": "2026-12-02T12:03:56+00:00",
+        "condition": "J4398 verification (2026-12-02T11:14Z, worker gemini, verifier wait-update): condition UNMET. Direct read_file probe on NAS row 58 (P05_10_darwin_worried_shelf_t1.mp4, 24 fps, used 0.00-7.66s) in agy 1.5.22 on Gemini 4 Neon (High) still returns only 8 discrete 1-fps integer-second static frames (00:00..00:07; Darwin whole at 00:03 and absent at 00:04, missing 3.833-4.250s face exit), not continuous 24-fps moving-video playback required by HOS Playbook s5 / desk #7019983519 / J3178 (audio_input demonstrated on hos_013_pickup_shaping_v01.wav and image_input demonstrated on clip frames; recorded via chief_relay.py capabilities; relay 10:37:31Z 2-second colour-block probe false-positives moving_video_input from 1-fps stills). Codex (Chief, UP, 10:52:28Z self), Claude Code (UP, 11:05:53Z self), and Cursor (down until 2026-12-04T02:42:04Z, 27 Nov 02:40:54Z probe) all have available=[]; Claude down until 2026-12-02T12:50:00Z (cloud-only); Grok Bot UP last in chain with no verified 24-fps moving_video_input. Freshly verified 11/11 Batch 12-14 archive_v01_pass1 NAS SHA-256 hashes match REVIEW_STATE.json and BATCH_12-14 receipts; REVIEW_STATE.json unchanged (48 KEEP / 8 RETAKE [3,10,24,28,47,49,54,63] / 10 STANDS_KEEP_UNSET [56-62,64-66]); zero new 013 continuous-playback marks on HOS #694 (thru #7343032225), OWB #1353 (thru #7343437234), or open PRs (HOS PR #832 is separate J3760 take-3 rows 49/63). Keep J3178 held pending continuous 24-fps moving_video_input review of rows 56-62, 64-66; no playback PASS claimed, no minting or assembly authorised.",
+        "check_at": "2026-12-02T18:00:00Z",
         "requires": [
           "moving_video_input"
         ],
-        "last_recheck": "J4087",
-        "checked_at": "2026-11-29T10:58:48+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4398"
+        "last_recheck": "J4398",
+        "checked_at": "2026-12-02T11:13:57+00:00",
+        "checked_by": "gemini"
       }
     },
     {
