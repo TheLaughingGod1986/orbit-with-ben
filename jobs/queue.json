@@ -406811,16 +406811,21 @@
           "at": "2026-12-02T07:12Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4382; starting daily Studio read."
+        },
+        {
+          "at": "2026-12-02T07:13Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed CDP 9223 (OWB) and 9460 (HOS) listening, today's 06:45 data.json has 20 OWB longs / 98 Shorts and 8 HOS longs / 39 Shorts."
         }
       ],
-      "remaining_action": "Inspect Studio CDP browsers and existing read script",
+      "remaining_action": "Read OWB lifetime Studio metrics via CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T07:12Z",
+        "at": "2026-12-02T07:13Z",
         "by": "gemini",
         "plan": [
           "Check browsers and Studio tools",
@@ -406829,7 +406834,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and publish"
         ],
-        "note": "Claimed J4382; starting daily Studio read."
+        "note": "Confirmed CDP 9223 (OWB) and 9460 (HOS) listening, today's 06:45 data.json has 20 OWB longs / 98 Shorts and 8 HOS longs "
       }
     },
     {
