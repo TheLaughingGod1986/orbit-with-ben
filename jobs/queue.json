@@ -413217,13 +413217,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T17:37Z",
-      "eta": "2026-12-02T19:37Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T17:34Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1629 once its check is green (GitHub Actions major outage at 17:53Z, no check started; re-trigger when back). Local: 98/100 test files pass, test_chief_handoff fails identically on main, test_video_tracker exceeded the 200 s limit. J4449 should re-run inspect after merge.",
       "history": [
         {
           "at": "2026-12-02T17:34Z",
@@ -413254,6 +413254,11 @@
           "at": "2026-12-02T17:47Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: PR open; regression fails on main and passes here"
+        },
+        {
+          "at": "2026-12-02T17:54Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review and merge PR #1629 once its check is green (GitHub Actions major outage at 17:53Z, no check started; re-trigger when back). Local: 98/100 test files pass, test_chief_handoff fails identically on main, test_video_tracker exceeded the 200 s limit. J4449 should re-run inspect after merge."
         }
       ],
       "remaining_action": "Wait for the pull request checks, then hand to the Chief to merge",
