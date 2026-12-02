@@ -412859,9 +412859,14 @@
           "at": "2026-12-02T17:38Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4449; ran retention_autopsy.py inspect and checking split launch/snapshot paths plus master MP4 location"
+        },
+        {
+          "at": "2026-12-02T17:39Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Step 1 done: ran retention_autopsy.py inspect, verified 48h J4448/J3927 data (5 impr 100% Search, 0 Suggested/Browse, 0 views, 0.0% CTR, 3-arm T&C running untouched), reconciled split launch/niche_benchmarks paths, located exact live master ww2_004_torpedoes_v04.mp4 (1295.54 s, unedited)"
         }
       ],
-      "remaining_action": "Inspecting RSI metrics, Studio/API launch records, and locating master MP4 for WW2:004 (54sAav3iMQw)",
+      "remaining_action": "Cutting three 40 s proxy clips from approved v04 master and watching with Gemini 4 Neon moving video + audio",
       "due": "2026-12-03T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -412872,9 +412877,9 @@
       "autopsy": "54sAav3iMQw@48h",
       "plain": "Analyse why viewers stayed or left on \"Mark 14 Torpedo: Why Perfect Hits Failed\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T17:38Z",
+        "at": "2026-12-02T17:39Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & verify 48h data",
@@ -412882,7 +412887,7 @@
           "Write autopsy report & learnings",
           "Commit branch, open PR & post report"
         ],
-        "note": "Claimed J4449; ran retention_autopsy.py inspect and checking split launch/snapshot paths plus master MP4 location"
+        "note": "Step 1 done: ran retention_autopsy.py inspect, verified 48h J4448/J3927 data (5 impr 100% Search, 0 Suggested/Browse, 0 "
       },
       "taskKeys": [
         "WW2:004"
