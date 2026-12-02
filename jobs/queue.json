@@ -416836,9 +416836,14 @@
           "at": "2026-12-02T22:07Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4490; verified v01 sha256 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e"
+        },
+        {
+          "at": "2026-12-02T22:09Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified master sha256 0d9594b5..., QA logs, J4489 waiver status, and demonstrated moving_video_input + audio_input via read_file"
         }
       ],
-      "remaining_action": "Verify NAS hashes, QA gate outputs, and moving-video/audio input capabilities",
+      "remaining_action": "Watch moving video closely (including slowed clips and loop seam) and inspect all audio stems and key frames",
       "due": "2026-12-07T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -416855,9 +416860,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T22:07Z",
+        "at": "2026-12-02T22:09Z",
         "by": "gemini",
         "plan": [
           "Verify hash, gates and capabilities",
@@ -416865,7 +416870,7 @@
           "Audit six handoff items and package",
           "Commit review and update queue"
         ],
-        "note": "Claimed J4490; verified v01 sha256 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e"
+        "note": "Verified master sha256 0d9594b5..., QA logs, J4489 waiver status, and demonstrated moving_video_input + audio_input via "
       }
     },
     {
