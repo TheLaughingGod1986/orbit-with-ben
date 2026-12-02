@@ -404195,9 +404195,14 @@
           "at": "2026-12-02T00:33Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS master SHA 4d551d77...9502, cover SHA a7c00e9b...d7d9, gate_shorts_open PASS for 2026-12-28, thumb_preview PASS (sat=101.1, near_black=3%), slot 2026-12-28T11:30Z free on live YouTube API (14d after last 029 Short, 22d after parent long vP1BbqZ_dnM)"
+        },
+        {
+          "at": "2026-12-02T00:36Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Merged Step 1 listing package PR #1581 (closed superseded draft PR #1558); youtube:package dry-run and 13/13 unit tests passed"
         }
       ],
-      "remaining_action": "Creating final listing package PR (superseding draft PR #1558) with 2026-12-28T11:30Z schedule and verifying dry-run",
+      "remaining_action": "Uploading Ben-approved v03 master via youtube:package as Private scheduled for 2026-12-28T11:30:00Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404219,9 +404224,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T00:33Z",
+        "at": "2026-12-02T00:36Z",
         "by": "gemini",
         "plan": [
           "Inspect master, cadence & 029 packages",
@@ -404230,7 +404235,7 @@
           "Verify API/Studio readback & captions",
           "Register UPLOADS.json, merge PR & report"
         ],
-        "note": "Verified NAS master SHA 4d551d77...9502, cover SHA a7c00e9b...d7d9, gate_shorts_open PASS for 2026-12-28, thumb_preview "
+        "note": "Merged Step 1 listing package PR #1581 (closed superseded draft PR #1558); youtube:package dry-run and 13/13 unit tests "
       },
       "taskKeys": [
         "OWB:029"
