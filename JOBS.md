@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4409 | mini | claimed | gemini | 2026-12-02T15:01Z | review · Verify condition for J3989 |  |
 | J4410 | mini | open | – | – | review · Verify condition for J4392 |  |
-| J4411 | mini | open | – | – | 008 edit · for claudecode · assembly · J4408: inspect and publish finished Leyden-jar Short evidence branch |  |
+| J4411 | mini | claimed | claudecode | 2026-12-02T15:07Z | 008 edit · for claudecode · assembly · J4408: inspect and publish finished Leyden-jar Short evidence branch |  |
 | J4412 | mini | open (after J4411) | – | – | 008 edit · qa · J4408: independent full playback review of Leyden-jar Short v03 |  |
 
 Recently finished:
