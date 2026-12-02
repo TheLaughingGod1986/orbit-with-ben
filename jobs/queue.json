@@ -411108,9 +411108,14 @@
           "at": "2026-12-02T16:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T16:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4427; starting independent non-producer listen+watch on 064 short04_uranus_sideways v09"
         }
       ],
-      "remaining_action": "listen to and watch v09, report on PR 1608",
+      "remaining_action": "Reading J4424 HANDOVER.md and verifying exact NAS v09 sha256",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -411127,12 +411132,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T16:14Z",
+        "of": 5,
+        "at": "2026-12-02T16:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v09 sha256, handover and PR #1608",
+          "Direct listen and watch on v09 master and stems",
+          "Inspect J4422 fixes, opener, exposure, R09 and loop seam",
+          "Verify gates and J4400 4-8s hold",
+          "Post QA findings to PR #1608 and studio thread"
+        ],
+        "note": "Claimed J4427; starting independent non-producer listen+watch on 064 short04_uranus_sideways v09"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4428",
