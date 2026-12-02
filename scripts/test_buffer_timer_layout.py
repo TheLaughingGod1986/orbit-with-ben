@@ -68,7 +68,7 @@ if name == 'git':
             self.assertEqual(call['cwd'], str(self.engine / '07_Content-Ops'))
         for call in calls[1:]:
             self.assertIn('--env-file=' + str(self.records / '07_Content-Ops/.env'), call['args'])
-        self.assertEqual(calls[-1]['args'][-2:], ['--channel', 'hos'])
+        self.assertEqual([c['args'][-2:] for c in calls[-2:]], [['--channel', 'hos'], ['--channel', 'ww2']])
         writes = [r for r in rows if r['tool'] == 'git' and any(x in r['args'] for x in ['add','commit','push'])]
         self.assertEqual(len(writes), 3)
         for row in writes:
