@@ -410174,9 +410174,14 @@
           "at": "2026-12-02T14:29Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review PR #1614 (Buffer mirror --channel ww2). Nothing posted; Ben still has to add BUFFER_WW2_API_KEY, then link --channel ww2; firstClipWatch gate stays null until Ben passes the first clip. Chief to decide: link in the Instagram caption, AI label from the long"
+        },
+        {
+          "at": "2026-12-02T14:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T14:45:00Z"
         }
       ],
-      "remaining_action": "Chief review of PR #1614",
+      "remaining_action": "Await J4420 code repairs, then review the corrected Buffer pull request",
       "for": "claudecode",
       "progress": {
         "step": 4,
@@ -410190,6 +410195,11 @@
           "PR and park for Chief"
         ],
         "note": "PR #1614 open; 265 vitest and 8 desk-lock tests pass; nothing posted"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J4420 repairs PR 1614, regression tests pass, and elected Chief accepts the updated exact head. No live posting before J4417 watch approval and local FOH account setup.",
+        "check_at": "2026-12-03T14:45:00Z"
       }
     },
     {
