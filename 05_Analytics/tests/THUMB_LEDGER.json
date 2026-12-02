@@ -1222,7 +1222,9 @@
         "started_at_utc": "2026-11-12T00:37:25Z",
         "finished_at_utc": "2026-11-26T01:10:36Z",
         "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
-        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z); Option A kept live; finished report preserved untouched."
+        "note": "J4021 Studio CDP readback 2026-11-28: CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA (2026-11-12T00:37:25Z to 2026-11-26T01:10:36Z); Option A kept live; finished report preserved untouched.",
+        "preserved_report": "jobs/reviews/J4083/55AEQwvs36g_T035_preserved_report.txt",
+        "preserved_api": "jobs/reviews/J4083/55AEQwvs36g_T035_preserved_api.json"
       },
       "note": "Back-filled from Studio CDP 9223 read-back on 14 Nov 2026 (J2834; armed 12 Nov by J0275 after T013 draw): Thumbnail-only Test & Compare running on 55AEQwvs36g (Estimated time remaining: 11 days 8 hours at 16:35Z). Preserved untouched. (Reconciled from J2834 draft T033 to T035 after main added T032/T033.)",
       "readBack": "2026-11-28"
@@ -2102,8 +2104,8 @@
     },
     {
       "id": "T048",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-29",
       "channel": "owb",
       "film": "021",
       "video": "55AEQwvs36g",
@@ -2113,7 +2115,9 @@
       "a": {
         "maker": "house",
         "file": "live thumbnail",
-        "text": "HOW LONG?"
+        "text": "HOW LONG?",
+        "sha256": "a24c0fc2c4aad79ecb6d70292cd918e9a89014387e13303ed9caf2f4d6a933e8",
+        "evidence": "jobs/reviews/J4083/55AEQwvs36g_T048_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2122,7 +2126,7 @@
         "text": "RING RAIN"
       },
       "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4083 armed 2026-11-29T15:00:51Z (experimentId=4, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A HOW LONG? sha256 a24c0fc2...a933e8 vs approved v02 B RING RAIN sha256 95b994c1...f3cd2d; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T035 exp 3 preserved in jobs/reviews/J4083/; 14-day readback queued as J4114 for 2026-12-13).",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2152,7 +2156,15 @@
         "prior_test": "T035",
         "evidence": "jobs/reviews/J4028/REVIEW.md",
         "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
-      }
+      },
+      "started_at_utc": "2026-11-29T15:00:51Z",
+      "experiment_id": 4,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-13",
+      "readback_job": "J4114",
+      "evidence": "jobs/reviews/J4083/REPORT.md"
     },
     {
       "id": "T049",
