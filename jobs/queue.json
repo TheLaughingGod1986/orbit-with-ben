@@ -410610,15 +410610,20 @@
           "at": "2026-12-02T14:53Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Recorded audio_input+moving_video_input via direct read_file; verified all 40 NAS v08 SHA-256 hashes (MP4 13d77f01...b9fa)"
+        },
+        {
+          "at": "2026-12-02T14:56Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Re-ran all 7 unmodified gates on exact NAS v08 MP4 (13d77f01...ba71): all 7 PASS (0 fail); ebur128 -14.1 LUFS / -2.1 dBFS"
         }
       ],
-      "remaining_action": "Re-run all 7 unmodified gates on exact NAS v08 SHA-256 and check ffmpeg ebur128",
+      "remaining_action": "Directly listen to loop wrap and splice joins, and watch 4x slow-motion clips of open, title, tilt graphic, and loop seam",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T14:53Z",
+        "at": "2026-12-02T14:56Z",
         "by": "gemini",
         "plan": [
           "Verify tools and v08 SHA",
@@ -410627,7 +410632,7 @@
           "Inspect frames, cover, and Rule 35",
           "Record verdict and complete handoff"
         ],
-        "note": "Recorded audio_input+moving_video_input via direct read_file; verified all 40 NAS v08 SHA-256 hashes (MP4 13d77f01...b9f"
+        "note": "Re-ran all 7 unmodified gates on exact NAS v08 MP4 (13d77f01...ba71): all 7 PASS (0 fail); ebur128 -14.1 LUFS / -2.1 dBF"
       },
       "taskKeys": [
         "OWB:064"
