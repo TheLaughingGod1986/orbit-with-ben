@@ -406611,13 +406611,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-02T07:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:41Z",
-      "result": "parked for Chief: review and merge PR #1602 (Field Order History channel totals 2026-12-02: subscribers=2, watchHours=11.6)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T06:41Z",
@@ -406653,25 +406653,17 @@
           "at": "2026-12-02T07:08Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1602 (Field Order History channel totals 2026-12-02: subscribers=2, watchHours=11.6)"
+        },
+        {
+          "at": "2026-12-02T08:14Z",
+          "by": "claudecode",
+          "what": "reopened: Delegated Chief (claudecode): PR #1602 already merged 07:49Z after Codex KEEP; reopening only to record the ruling and close"
         }
       ],
       "remaining_action": "Parked for Chief to review and merge PR #1602",
       "due": "2026-12-02T06:40:48Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-02T07:08Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect CDP browser and importer",
-          "Read Lifetime channel totals from Studio",
-          "Import and open PR from clean worktree",
-          "Report numbers and finish J4379"
-        ],
-        "note": "PR #1602 opened from clean worktree (commit 055f589275); 22/22 field-order tests pass"
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J4380",
