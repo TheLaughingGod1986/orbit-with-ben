@@ -407073,20 +407073,32 @@
           "at": "2026-12-02T07:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify the dated Studio columns and correct the evidence before review",
+      "remaining_action": "Inspecting OWB PR #1601, J4377 evidence, and WW2 PR #261",
       "due": "2026-12-02T10:00:00Z",
       "kind": "studio",
       "plain": "Double-check conflicting viewing figures for the Battle of the Atlantic film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T07:51Z",
+        "of": 4,
+        "at": "2026-12-02T07:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #1601, J4377 evidence and WW2 PR #261",
+          "Verify qfc6EBStOfo 24-30 Nov Pacific metrics in Studio (read-only)",
+          "Correct PR #1601 data, evidence and run strict tests in clean worktree",
+          "Update PR #1601 body, flag WW2 PR #261 and submit for review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     }
   ],
   "focus": [
