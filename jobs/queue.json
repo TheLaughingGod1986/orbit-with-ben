@@ -412372,13 +412372,13 @@
       "stage": "",
       "after": "J4420",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T16:50Z",
-      "eta": "2026-12-02T18:50Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T16:47Z",
-      "result": "",
+      "result": "Waiting for: BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created.",
       "history": [
         {
           "at": "2026-12-02T16:47Z",
@@ -412399,9 +412399,19 @@
           "at": "2026-12-02T16:52Z",
           "by": "codex",
           "what": "step 1 of 3 done: Checked the local environment without printing credentials: BUFFER_WW2_API_KEY is absent. FOH account ids remain unset and firstClipWatch is null. J4417 completion describes delivery to watch, not a watch pass."
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created."
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T17:55:00Z"
         }
       ],
-      "remaining_action": "Waiting for the local Field Order History Buffer account setup before linking and preparing the dry run",
+      "remaining_action": "Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
       "kind": "assembly",
       "plain": "Prepare Field Order History social accounts and check the first clip without posting it",
       "progress": {
@@ -412418,7 +412428,12 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created.",
+        "check_at": "2026-12-03T17:55:00Z"
+      }
     }
   ],
   "focus": [
