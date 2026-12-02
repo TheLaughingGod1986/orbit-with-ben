@@ -409984,9 +409984,14 @@
           "at": "2026-12-02T13:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T13:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Watch and listen to the corrected cut after its rebuild",
+      "remaining_action": "Reading J4413/J4415/J4408 records and HOS desk comments",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -410003,12 +410008,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T13:53Z",
+        "of": 5,
+        "at": "2026-12-02T13:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v04 evidence and gates",
+          "Probe media input capabilities",
+          "Watch and listen to v04",
+          "Verify gates, sources, and index",
+          "Post QA verdict on desk and J4408"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4415",
