@@ -404034,9 +404034,14 @@
           "at": "2026-12-02T00:18Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 028 v03 master/cover SHA-256 on NAS, public long F-jImX5h7ws exact title, SOURCES.md citations, and free 2026-12-26T11:30Z cadence slot"
+        },
+        {
+          "at": "2026-12-02T00:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Opened Step 1 listing package PR #1579 (PACKAGE_MANIFEST.json + en-GB SRT); listing_package, gate_shorts_open, 13/13 unit tests, and youtube:package --dry-run all PASS"
         }
       ],
-      "remaining_action": "Building listing package (PACKAGE_MANIFEST.json + en-GB SRT) in clean worktree and running gates + dry-run",
+      "remaining_action": "Waiting for PR #1579 CI checks and merging as Acting Chief",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404058,9 +404063,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T00:18Z",
+        "at": "2026-12-02T00:20Z",
         "by": "gemini",
         "plan": [
           "Inspect 028 Shorts layout, master and cover",
@@ -404069,7 +404074,7 @@
           "Upload Private scheduled 2026-12-26T11:30Z and verify captions/Related/readback",
           "Record UPLOADS, open/merge record PR, report"
         ],
-        "note": "Verified 028 v03 master/cover SHA-256 on NAS, public long F-jImX5h7ws exact title, SOURCES.md citations, and free 2026-1"
+        "note": "Opened Step 1 listing package PR #1579 (PACKAGE_MANIFEST.json + en-GB SRT); listing_package, gate_shorts_open, 13/13 uni"
       },
       "taskKeys": [
         "OWB:028"
