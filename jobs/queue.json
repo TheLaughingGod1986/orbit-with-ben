@@ -408452,9 +408452,14 @@
           "at": "2026-12-02T11:05Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Read: J3706 Pilot 2 7d read done 2 Dec 11:03Z (FAILED packaging CTR 1.12%/1.21%, PR #262 unmerged); no Rule-12 script-impact decision for 014 yet; Chief job J4397 open"
+        },
+        {
+          "at": "2026-12-02T11:06Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Wait recorded on J3586 (recheck J4399), next check 2026-12-02T17:00Z; no credits spent"
         }
       ],
-      "remaining_action": "Record the unmet condition on J3586 and finish this check",
+      "remaining_action": "Finish verification and post report",
       "kind": "review",
       "recheck_of": "J3586",
       "mini_only": true,
@@ -408469,16 +408474,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-02T11:05Z",
+        "at": "2026-12-02T11:06Z",
         "by": "claudecode",
         "plan": [
           "Read J3586, J4207, J3706 and evidence",
           "Record wait on J3586",
           "Finish verification and report"
         ],
-        "note": "Read: J3706 Pilot 2 7d read done 2 Dec 11:03Z (FAILED packaging CTR 1.12%/1.21%, PR #262 unmerged); no Rule-12 script-im"
+        "note": "Wait recorded on J3586 (recheck J4399), next check 2026-12-02T17:00Z; no credits spent"
       },
       "taskKeys": [
         "WW2:014"
