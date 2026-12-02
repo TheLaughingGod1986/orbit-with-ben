@@ -380677,7 +380677,7 @@
     {
       "id": "J4096",
       "title": "Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Chief's test pause (29 Nov), not a Ben instruction: B-29 got 3 impressions in 17 h, all search (J4081), against pilot 2's 896 before any Short. New Field Order History Shorts are paused until film 004's 48-hour read (Thu 3 Dec 17:05Z) shows whether long-film reach recovers without them.\n\n**Do (after J3927's 48-hour read of film 004, Thu 3 Dec 17:05Z):** compare 004's first-48-hour impressions and traffic sources (Suggested, Browse, Search) with pilot 1 (1,561), pilot 2 (1,044) and B-29 (3 at 17 h; 48 h read 30 Nov). Add J3928 (did the live Shorts send anyone to their longs?). If 004's reach is back near the pilots', keep new Shorts off for this channel (or only well after a long has had its first 48 hours) and propose that to Ben. If 004 also gets almost nothing, Shorts weren't the cause: look at the pre-air Studio edit and the channel itself, and resume the held Shorts. Record it in ww2-channel studio/LEARNINGS.md with the numbers and tell Ben plainly.",
       "ref": "",
@@ -380742,12 +380742,24 @@
           "at": "2026-12-02T17:31Z",
           "by": "codex",
           "what": "reopened: Verified J3927 complete and WW2 PR 265 merged, ruling comment 7353345076; moved launch means 48h read is already available. Delegate immediate Rule 12 assessment: record failed 004 reach recovery prediction, reconcile old resume-if-no-recovery wording with later J4101 films 004-006 test, update Rule 1 stale 004-only checkpoint and film status next. No Shorts resumption or causal claim authorised; J4452 owns 72h read on 3 Dec 17:05Z. Existing J4101 wait untouched."
+        },
+        {
+          "at": "2026-12-02T19:57Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-02T17:54:35Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Compare 004's 48 h reach with pilots and B-29; decide on FOH Shorts; tell Ben",
       "due": "2026-12-03T22:00:00Z",
       "kind": "review",
-      "for": "claude"
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4097",
