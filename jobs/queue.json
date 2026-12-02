@@ -1,5 +1,5 @@
 {
-  "next_id": 4375,
+  "next_id": 4376,
   "jobs": [
     {
       "id": "J0001",
@@ -406167,6 +406167,36 @@
       "taskKeys": [
         "OWB:028"
       ]
+    },
+    {
+      "id": "J4375",
+      "title": "J4322 independent v02 review: resolve exact-source Marly acceptance and edit",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent review of J4322 HOS 008 s06 v02 on HOS PR875, head 60fb008489d8a88d0ddf95bf2e45e754af4c6be1. Producer was codex; assigned independent reviewer claudecode. Do not rebuild or upload by default. No spend.\n\nResolve the exact current VO word FAIL before Short acceptance. It is only Marly -> Mali at about 6.18s. Chief located the original OWNER-authored approval https://github.com/TheLaughingGod1986/history-of-science/pull/180#issuecomment-6036029465 (confirmed by 6036046520): Part03 v01 accepted; standing rule (d) permits only a proper-name small.en discrepancy when Scribe and medium.en agree and Scribe whole-part match >=99%. Source VO_TAKES_KEEP.json says Scribe 100% and medium.en Marly on sha256 94ca02f76daa22b3a138ecd0977f9e69cff2a71ca270f62b4962a8398758c086. This is evidence to verify, not permission to relabel the Short gate or silently waive it.\n\n1. Verify actual source hash and underlying existing Scribe/medium.en receipts. Prove that the Marly phrase in delivered vo.wav is unchanged inside the continuous source window 23.62-36.08s; output begins with source 36.08-39.32s, then 23.62-36.08s, original speed, 15ms boundary fades. Check sample/decoded waveform provenance and no cut inside the disputed phrase. Record whether the existing exact-source rule (d) covers this recut, with supporting receipts. Keep raw small.en FAIL visible. No gate code or transcript edits to force PASS; no new paid transcription or VO. If original proof cannot be recovered, state the exact missing evidence and propose the smallest no-spend remedy; do not loop another generic Chief hold.\n2. Independently check full edit and warnings: master sha256 d59f517f37824efc0e5373f4a93cdad9992b022dc63f7ca924e2f7c4c2a43810, 16.60s, source words sparks 0.04s/rod 1.30s, ending As a storm cloud passed -> sparks jumped from the rod. Review every 2.35x upscale warning, 13.5s low-detail frame, terminal loop stills/recipe, captions, WHEN overlay and parent title. Five raw gates passed; retain exact results. No claim of hearing or motion perception from stills/ASR. Ben final watch covers the perceptual check under AGENTS.md; lack of media-input capability alone is not a hold.\n3. Write KEEP or precise FIX in jobs/reviews/<your id>/REVIEW.md and HOS PR875/desk; on a supported acceptance ask elected Chief to record final Short acceptance and prepare Ben watch, otherwise give a bounded repair. Update original J4322 hold with your result and evidence. Do not upload, schedule, merge the draft with an unresolved gate, create an approval card prematurely, or spend. Preserve both v01 and v02.\n\nNAS master and stems: /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4322/v02/. Records/builder: PR875 v02/REPORT.md, BUILD.json, vo.txt, NAS_PARITY.json and _build_short_s06_marly_lightning_v02.py. Chief independent 10-frame sheet: /Volumes/MiniWork/scratch/J4322-review-v02/sheet.jpg. Chief has checked master hash, read full job history and confirmed original approval author, and judged the former delayed spoken-hook problem addressed in source timings, without making an audio claim.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T06:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T06:09Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Verify the approved place name survives the recut and review the finished lightning Short",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check the lightning Short against its approved narration before the final watch"
     }
   ],
   "focus": [
