@@ -409651,7 +409651,7 @@
     {
       "id": "J4412",
       "title": "J4408: independent full playback review of Leyden-jar Short v03",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independently review exact HOS 008 Leyden-jar Short v03 from J4408, after J4411 publishes its evidence branch. Producer Codex has no demonstrated audio_input or moving_video_input. Review requires both actual media inputs; no stills/ASR-only PASS. NAS master: /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4408/v03/hos_008_s06_leyden_jar_v03.mp4; sha256 b431bada66f3cafb9fcb6b5de822204814f85c324dae7ad2c8f4cc66e8e68f54. Evidence in codex/j4408-leyden-short, film 10_Shorts/J4408/v03. All six automated gates and check_all.sh pass. Watch and listen continuously, phone readability, pause joins (3.48 seconds removed, original words unchanged), native terminal loop, spark/VO sync, WHO-card position/timing (shown later than spoken name), foil depiction and six picture warnings (2.35x upscale, foil low detail). Music cross-library comparison had unavailable zoo beds; do not claim it ran. Recommend KEEP or exact changes to elected Chief; do not upload, schedule, spend or override a failed gate. Chief makes Short PASS; Ben still watches before any upload. Update J4408 with findings. Desk: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7346341449",
       "ref": "",
@@ -409671,6 +409671,11 @@
           "at": "2026-12-02T13:06Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T13:06Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-02T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Review the exact draft with sound and continuous motion and send findings to the Chief",
@@ -409679,7 +409684,15 @@
         "audio_input",
         "moving_video_input"
       ],
-      "plain": "Watch and listen to the Leyden jar Short before approval"
+      "plain": "Watch and listen to the Leyden jar Short before approval",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
