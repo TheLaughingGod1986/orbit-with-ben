@@ -415593,14 +415593,27 @@
           "at": "2026-12-02T20:35Z",
           "by": "codex",
           "what": "reopened: Chief reviewed full PR1638 and verified exact hashes; merged a4c24a10f3ae4ed06e3e3c398c0cf6c40ff1fe44. Closing publication handoff, existing script ruling stands."
+        },
+        {
+          "at": "2026-12-02T20:35Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Publication worker finished; elected Chief now records merged PR1638 and closes handoff."
         }
       ],
       "remaining_action": "Chief merges PR #1638 and releases J4433",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "gpt-6-astra"
     },
     {
       "id": "J4479",
