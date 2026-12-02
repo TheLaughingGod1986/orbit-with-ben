@@ -1,5 +1,5 @@
 {
-  "next_id": 4491,
+  "next_id": 4492,
   "jobs": [
     {
       "id": "J0001",
@@ -412237,6 +412237,11 @@
           "at": "2026-12-02T21:42Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: music_gate fails on 'reused' only (existing standalone-Shorts bed needs a Chief waiver); v01 master on NAS, all other gates PASS, PR 1648, independent review queued"
+        },
+        {
+          "at": "2026-12-02T21:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J4491"
         }
       ],
       "remaining_action": "Chief music-reuse waiver",
@@ -412258,6 +412263,12 @@
           "Queue independent review"
         ],
         "note": "v01 built; every gate passes except music reuse; NAS hashes verified; review queued"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-12-02T22:42:53+00:00",
+        "recheck_task": "J4491"
       }
     },
     {
@@ -416617,6 +416628,38 @@
         "moving_video_input"
       ],
       "plain": "Watching and checking the finished Geminids Short"
+    },
+    {
+      "id": "J4491",
+      "title": "Verify condition for J4436",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4436: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4436 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T21:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief music-reuse waiver",
+      "kind": "review",
+      "recheck_of": "J4436",
+      "mini_only": true,
+      "due": "2026-12-02T22:42:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
