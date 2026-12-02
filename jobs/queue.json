@@ -414797,9 +414797,14 @@
           "at": "2026-12-02T19:32Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4470; checking J4352 precedent, NAS v03 master SHA-256, and HOS 008 Short s05/s06 files."
+        },
+        {
+          "at": "2026-12-02T19:33Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Resumed J4470: confirmed Q06JznmpgyE already uploaded (Private, 2026-12-12T11:30Z, processed, custom thumb, en-GB captions serving in API_READBACK_J4470.json). DO NOT UPLOAD AGAIN. Proceeding to Studio CDP 9460 finish."
         }
       ],
-      "remaining_action": "Verify exact Ben-approved v03 SHA-256 and inspect s06 metadata and existing 008 Short packages",
+      "remaining_action": "Set Related video YqCWYlv_LCY and reload-verify Altered=YES, Not Made for Kids, Scheduled 2026-12-12 11:30 UK in Studio CDP 9460",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414821,18 +414826,18 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T19:32Z",
+        "at": "2026-12-02T19:33Z",
         "by": "gemini",
         "plan": [
-          "Verify v03 master and s06 inputs",
-          "Build listing package and pass lint:package",
-          "Upload Private scheduled 2026-12-12T11:30Z via youtube:package",
-          "Verify API and Studio readback (Related, cover, captions, audience, altered)",
-          "Register UPLOADS.json and open PR for Chief merge"
+          "Build listing package & frame-0 cover",
+          "Pre-flight lint, gate & channel slot check",
+          "Upload Private via youtube:package",
+          "API readback, captions & Studio Related/Altered verify",
+          "Register UPLOADS, open HOS+OWB PRs & park for Chief"
         ],
-        "note": "Claimed J4470; checking J4352 precedent, NAS v03 master SHA-256, and HOS 008 Short s05/s06 files."
+        "note": "Resumed J4470: confirmed Q06JznmpgyE already uploaded (Private, 2026-12-12T11:30Z, processed, custom thumb, en-GB captio"
       },
       "taskKeys": [
         "HOS:008"
