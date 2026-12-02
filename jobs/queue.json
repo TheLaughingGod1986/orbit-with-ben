@@ -326957,9 +326957,14 @@
           "at": "2026-12-02T18:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T19:30:00Z"
+        },
+        {
+          "at": "2026-12-02T18:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T19:30:00Z"
         }
       ],
-      "remaining_action": "Chief: rule on the 3 Dec score decision for Liberty Ships and confirm its locked script stays as is; then record the narration",
+      "remaining_action": "Chief rules on Liberty Ships score and script (J4461), then record the narration",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice-over for WW2 film 012 (Liberty Ships) strictly after the 30 Nov ElevenLabs reset and Chief merge of locked v02",
@@ -326982,10 +326987,10 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "(1) Score gate: WW2:012 is 4/6 (searches 24,561/mo, competition 43, busy 8.3/day in scores.json, 30 Nov). Chief's 3 Dec 18:31 score decision must rule on every 4/6 film (J4418 ruling) and keep 012 under its current or a 6/6 searched name; shelved otherwise. (2) Chief ruling that locked 012 v02 narration stays unchanged after Pilot 2's 7-day review (014 needed the same: J4450). Already MET, verified 2 Dec: J3706 done; J4378 PR #261 and J3706 PR #262 merged with J4397 HOLD; rules changed spoken-script requirements nowhere; NARRATION_v02.txt on ww2 main = SHA-256 de2b7565...ddb. At recording re-read live balance for 18,203 chars plus retake margin.",
+        "condition": "Chief job J4461 must (1) apply the 3 Dec 18:31 score decision (012 is 4/6: search 24,561, competition 43, busy 8.3/day; J4418 says it rules on every 4/6 film), (2) get the Rule-7 first-1,200-word read done (none found for 012; story goes back to 1940 at word 114) and (3) rule that v02 stays unchanged after Pilot 2's 7-day review (014 precedent J4450). Already MET, verified 2 Dec: J3706 done; PR #261 and #262 merged, J4397 HOLD; rules diff adds no spoken-script requirement; NARRATION_v02.txt on ww2 main = SHA-256 de2b7565...ddb. At recording re-read live balance for 18,203 chars plus retake margin.",
         "check_at": "2026-12-03T19:30:00Z",
         "last_recheck": "J4458",
-        "checked_at": "2026-12-02T18:05:09+00:00",
+        "checked_at": "2026-12-02T18:06:04+00:00",
         "checked_by": "claudecode"
       }
     },
