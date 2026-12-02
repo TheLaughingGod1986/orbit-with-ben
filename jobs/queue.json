@@ -1,5 +1,5 @@
 {
-  "next_id": 4446,
+  "next_id": 4447,
   "jobs": [
     {
       "id": "J0001",
@@ -412424,6 +412424,11 @@
           "at": "2026-12-02T16:52Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T17:55:00Z"
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "relay",
+          "what": "condition verification queued: J4446"
         }
       ],
       "remaining_action": "Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
@@ -412447,8 +412452,40 @@
       "hold": {
         "type": "dependency",
         "condition": "BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created.",
-        "check_at": "2026-12-03T17:55:00Z"
+        "check_at": "2026-12-02T17:52:38+00:00",
+        "recheck_task": "J4446"
       }
+    },
+    {
+      "id": "J4446",
+      "title": "Verify condition for J4445",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4445: BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Checked this session with node --env-file: absent. Once present, use only link --channel ww2 with exact FOH org/accounts. Remaining work: exact clip disclosure evidence, public FOH-owned parent API verification and dry-run only. Account ids unset; firstClipWatch null; J4417 done is not a Ben watch pass. No hosting, posting or delivery job created.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4445 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T16:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
+      "kind": "review",
+      "recheck_of": "J4445",
+      "due": "2026-12-02T17:52:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
