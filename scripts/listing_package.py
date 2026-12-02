@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Listing package readiness for Passed / Scheduled cards and the upload/social handoff (Ben, 7 Nov 2026).
 
-A package is complete when title, thumbnail, description and tags are set. The Videos Passed lane
+A YouTube package is complete when title, thumbnail, description and tags are set.
+Social-only delivery requires caption and disclosure evidence instead. The Videos Passed lane
 shows what's missing, or "Ready to upload" / "Ready to post". Scheduled cards show a real
 publishAt in London time only — never invent YouTube ids or schedule times.
 """
@@ -98,10 +99,12 @@ def missing_fields(manifest: dict | None, root: Path | None = None) -> list[str]
 def destination_of(video: dict | None = None, manifest: dict | None = None, approved: dict | None = None) -> str:
     """youtube (default) or social (Buffer). Never invents a YouTube id."""
     sources = [video or {}, approved or {}, manifest or {}]
+    seen = set()
     for src in sources:
-        if not isinstance(src, dict):
+        if not isinstance(src, dict) or id(src) in seen:
             continue
-        for key in ("ask", "approved", "approved_from", "awaits_ben", "awaits_was"):
+        seen.add(id(src))
+        for key in ("ask", "approved", "approved_from", "awaits_ben", "awaits_was", "listing"):
             nested = src.get(key)
             sources.extend(nested if isinstance(nested, list) else [nested] if isinstance(nested, dict) else [])
         dest = _text(src.get("destination") or src.get("deliverTo")).lower()

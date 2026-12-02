@@ -459,6 +459,7 @@ def approval_link(video: dict) -> dict:
             "check_at": tick.get("at") or approved.get("okAt") or "", "ask_file": ask.get("file") or "",
             "version": approved.get("version") or video.get("version") or "",
             "destination": (video.get("listing") or {}).get("destination") or lp.destination_of(video),
+            "social": video.get("social") or approved.get("social") or {},
             "channel": video.get("channel") or default_label(), "type": video.get("type") or "long",
             "number": video.get("number") or "", "title": video.get("title") or ""}
 
@@ -610,6 +611,8 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
     over["card"] = a.get("key") or ""
     over["what"] = "Passed cut — deliver listing package"
     over["destination"] = a.get("destination") or "youtube"
+    if a.get("social"):
+        over["social"] = a["social"]
     # jobs.do_approved expects London wall time, not a UTC ISO cadence stamp.
     if over.get("airs"):
         over["airs"] = dt.datetime.fromisoformat(over["airs"].replace("Z", "+00:00")).astimezone(LONDON).strftime("%Y-%m-%d %H:%M")
@@ -636,6 +639,7 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
             "type": a.get("type") or "",
             "channel": a.get("channel") or "",
             "destination": over["destination"],
+            "social": over.get("social") or {},
             "job": job["id"],
             "okAt": J.studio.iso(at),
         }

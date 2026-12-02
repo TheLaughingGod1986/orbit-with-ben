@@ -486,8 +486,6 @@ class AnyChannel(unittest.TestCase):
             self.assertEqual((actions[0]["op"], actions[0]["film"], actions[0]["stage"]), ("create", "J01", "upload"))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 class SocialApprovalRegression(unittest.TestCase):
     def test_watch_approval_queue_roundtrip(self):
@@ -536,3 +534,7 @@ class SocialApprovalRegression(unittest.TestCase):
             self.assertEqual(ready["status"], "Ready to post")
             missing = lp.inspect({"destination": "social", "title": "x", "thumbnail": "/x", "description": "x", "tags": ["x"]}, root=Path(d))
             self.assertFalse(missing["complete"])
+
+
+if __name__ == "__main__":
+    unittest.main()
