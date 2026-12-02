@@ -415123,10 +415123,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-02T20:56Z",
+      "eta": "2026-12-02T22:56Z",
       "created_by": "relay",
       "created_at": "2026-12-02T18:58Z",
       "result": "",
@@ -415185,6 +415185,11 @@
           "at": "2026-12-02T20:55Z",
           "by": "codex",
           "what": "reopened: Chief ruling: ACCEPT delivery; PR1642 merged e0d0bcf5cf. Exact master/cover hashes match J4367 PASS and Ben v03 board approval; all 13 privacy tests and CI passed. Retain existing Private schedule 2027-01-08T11:30Z to avoid occupied slots. Related delegated to J4484, public-condition check 2026-12-16T18:15Z. Reopen solely to record closure, DO NOT UPLOAD AGAIN. Review steps 1 and 2 independently completed; review-progress CLI refused because active.json still names J4096."
+        },
+        {
+          "at": "2026-12-02T20:56Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief merge of PR #1642 and job close (DO NOT UPLOAD AGAIN — NTVD6GWjVrU live Private 2027-01-08T11:30Z)",
@@ -415211,7 +415216,15 @@
       "taskKeys": [
         "OWB:064"
       ],
-      "urgent": 6
+      "urgent": 6,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T20:56Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4472",
