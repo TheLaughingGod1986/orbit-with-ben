@@ -406267,7 +406267,7 @@
     {
       "id": "J4376",
       "title": "J4374 FIX: select a compliant existing-VO Short excerpt",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Acting-Chief FIX of J4374 and PR 1598. Before another render, lock a self-contained existing-VO excerpt satisfying ordinary Shorts rules including question opener; current ending depends on unexplained Gliese 710. No new words, VO, generation or spend. If no compliant extract exists, report bounded findings and recommend shelving/reselection. Update original J4374 after decision. Rebuild must remove SDO black bars confirmed at 9.5 s, replace weak dusk/comet crop, clarify opening subject, correct stale metadata and remove unapproved air date. Verify ESO clearance or use cleared existing assets. Keep new media out of git and preserve NAS versions. Re-run gates and independent review. PR 1598 stays unmerged; no upload or UAT approval.",
       "ref": "",
@@ -406287,11 +406287,24 @@
           "at": "2026-12-02T06:20Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T06:21Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Select a compliant existing-voice excerpt or recommend shelving this cut",
       "kind": "review",
-      "plain": "Choose a self-contained star encounter clip before rebuilding the Short"
+      "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [

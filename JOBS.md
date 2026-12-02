@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4374 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4376 | any | open | – | – | review · J4374 FIX: select a compliant existing-VO Short excerpt |  |
+| J4376 | mini | open | – | – | review · J4374 FIX: select a compliant existing-VO Short excerpt |  |
 
 Recently finished:
 
