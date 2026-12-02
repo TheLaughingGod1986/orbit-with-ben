@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4444 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
-| J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
+| J4454 | any | open | – | – | assembly · Repair split WW2 launch history used by judge and board |  |
 | J4455 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
 | J4460 | mini | blocked | gemini | – | review · Verify condition for J3586 |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
