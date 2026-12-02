@@ -404735,9 +404735,14 @@
           "at": "2026-12-02T01:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T01:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the newest video packs and record any missing checks",
+      "remaining_action": "Scanning OWB and HOS studio-live folders for renders newer than gate outputs",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -404750,11 +404755,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T01:15Z",
+        "of": 4,
+        "at": "2026-12-02T01:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory newest OWB and HOS packs",
+          "Run QA gates on ungated packs",
+          "Review outputs and queue fix jobs",
+          "Post QA sweep report"
+        ]
       }
     }
   ],
