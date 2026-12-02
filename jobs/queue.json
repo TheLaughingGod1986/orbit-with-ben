@@ -410604,13 +410604,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T14:49Z",
-      "eta": "2026-12-02T15:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T14:45Z",
-      "result": "",
+      "result": "FIX with timestamps on exact NAS v08 (sha256 13d77f01...ba71), queued back to claudecode as J4424. All 7 unmodified gates PASS and audio/VO joins/bed/SFX/loop seam PASS via direct audio_input+moving_video_input, but direct watch found: (1) 14.00-16.10s R06 yellow arc collides directly behind ES of 97.77 DEGREES and lacks vertical/tilted axes; (2) 16.10-16.78s R06->R07 cuts to Earth mid-number while 97.77/DEGREES, play over Earth; (3) 10.00s R04->R05 abrupt +11.5% scale jump-cut on identical Earth still mid-word Earth after early 8.00s Earth cut; (4) 9-14s title hits 91.5% right-rail width and dark corners lack Polish pass grain (std=0.00); (5) R01 PIA02963 2.27x softness + J4400 E1 hold noted. No PASS, no PR #1608 merge, no UAT copy, no upload/schedule, £0.",
       "history": [
         {
           "at": "2026-12-02T14:45Z",
@@ -410651,6 +410651,11 @@
           "at": "2026-12-02T15:07Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted PR #1608 review (7349700153), queued J4424 for claudecode, posted studio thread report"
+        },
+        {
+          "at": "2026-12-02T15:07Z",
+          "by": "gemini",
+          "what": "done: FIX with timestamps on exact NAS v08 (sha256 13d77f01...ba71), queued back to claudecode as J4424. All 7 unmodified gates PASS and audio/VO joins/bed/SFX/loop seam PASS via direct audio_input+moving_video_input, but direct watch found: (1) 14.00-16.10s R06 yellow arc collides directly behind ES of 97.77 DEGREES and lacks vertical/tilted axes; (2) 16.10-16.78s R06->R07 cuts to Earth mid-number while 97.77/DEGREES, play over Earth; (3) 10.00s R04->R05 abrupt +11.5% scale jump-cut on identical Earth still mid-word Earth after early 8.00s Earth cut; (4) 9-14s title hits 91.5% right-rail width and dark corners lack Polish pass grain (std=0.00); (5) R01 PIA02963 2.27x softness + J4400 E1 hold noted. No PASS, no PR #1608 merge, no UAT copy, no upload/schedule, £0."
         }
       ],
       "remaining_action": "Done: FIX posted to PR #1608 and studio thread, queued J4424 for claudecode",
@@ -410672,7 +410677,8 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1608#issuecomment-7349700153"
     },
     {
       "id": "J4423",
