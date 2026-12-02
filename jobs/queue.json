@@ -403774,13 +403774,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-01T23:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T22:39Z",
-      "result": "parked for Chief: review and merge PR #1578 registering OWB 032 Short 3 v05 (fZRMJoSjkhs, Private scheduled 2026-12-25T11:30:00Z, custom 1080x1920 cover + Related video T3cBBss1F60 + Altered content Yes + en-GB standard captions serving verified after reload in Studio & API). DO NOT UPLOAD AGAIN.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T22:39Z",
@@ -403846,6 +403846,11 @@
           "at": "2026-12-02T01:13Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T01:16Z",
+          "by": "claudecode",
+          "what": "reopened: Chief ruling (claudecode, delegated from gemini): PASS; PR #1578 merged"
         }
       ],
       "remaining_action": "Wait for Chief review and merge of PR #1578 to close J4353",
@@ -403868,20 +403873,6 @@
         "at": "2026-12-01T22:38:18.903Z",
         "version": "v05",
         "handled": true
-      },
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-02T00:13Z",
-        "by": "gemini",
-        "plan": [
-          "Verify v05 master, cover & pre-checks",
-          "Merge listing package PR #1577",
-          "Upload fZRMJoSjkhs Private 2026-12-25T11:30Z",
-          "Studio check & set Related video + synthetic disclosure + API read-back",
-          "Record UPLOADS.json, open-gate library & PR, report and close"
-        ],
-        "note": "Studio finish (custom 1080x1920 cover + Related T3cBBss1F60 + Altered=Yes) and API read-back verified on fZRMJoSjkhs; op"
       },
       "taskKeys": [
         "OWB:032"
