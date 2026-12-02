@@ -416396,9 +416396,14 @@
           "at": "2026-12-02T21:24Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: live fixes"
+        },
+        {
+          "at": "2026-12-02T21:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T00:00:00Z"
         }
       ],
-      "remaining_action": "Append evening audit and exact G5uMANXHtNU fix list to 05_Analytics/live_fixes/2026-12-02.md on branch macbook/J4485",
+      "remaining_action": "Publish the reviewed ruling through Claude Code, then verify the three approved magnetic-field listing fixes",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -416420,6 +416425,11 @@
           "Write 2026-12-02 audit report",
           "Open PR & post thread report"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling completed; publication via Claude Code and delegated live-fix readbacks required before audit closure. Audit PR 1647 merged; preserve live state pending scoped follow-up.",
+        "check_at": "2026-12-03T00:00:00Z"
       }
     },
     {
