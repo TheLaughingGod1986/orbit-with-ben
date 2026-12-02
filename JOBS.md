@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
-| J4455 | mini | open | – | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
+| J4455 | mini | claimed | claudecode | 2026-12-02T20:28Z | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
 | J4456 | mini | claimed | codex | 2026-12-02T19:57Z | review · Verify condition for J4402 |  |
 | J4457 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
 
