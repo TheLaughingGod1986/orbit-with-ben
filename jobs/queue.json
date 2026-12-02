@@ -409888,19 +409888,31 @@
           "at": "2026-12-02T13:31Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T13:31Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify the date wording and rebuild the Leyden jar Short for review",
+      "remaining_action": "Verify the date card source and prepare the corrected Leyden jar Short",
       "kind": "assembly",
       "plain": "Fix the date label and title readability in the Leyden jar Short",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T13:31Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify date wording",
+          "Rebuild corrected Short",
+          "Run gates and archive",
+          "Publish evidence for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4414",
