@@ -412494,9 +412494,14 @@
           "at": "2026-12-02T16:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T16:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
+      "remaining_action": "Record the key check result on J4445",
       "kind": "review",
       "recheck_of": "J4445",
       "due": "2026-12-02T17:52:38+00:00",
@@ -412511,11 +412516,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-02T16:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Boolean-only key check and evidence review",
+          "Record result on J4445 and finish"
+        ]
       }
     }
   ],
