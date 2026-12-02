@@ -1,5 +1,5 @@
 {
-  "next_id": 4432,
+  "next_id": 4433,
   "jobs": [
     {
       "id": "J0001",
@@ -411334,6 +411334,35 @@
       "due": "2026-12-04T12:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the Geminids meteor Short gets its voice and edit jobs this week, or is dropped."
+    },
+    {
+      "id": "J4432",
+      "title": "OWB 031 Hubble: verify corrected 47-word Short v02",
+      "needs": "gemini",
+      "repo": "owb",
+      "body": "J4429 exact FIX: independently verify the exact 47-word HUBBLE_SHORT_SCRIPT_v02.md in jobs/reviews/J4429, SHA-256 30cd10ad8ec8fc17deea0161e9c2bafeb9f8550592a024e7d67df4be753bb928. Read J4429/REVIEW.md and J4428/CLAIMS_CHECK.md. Gemini via agy is independent of this Codex-authored version. Check every line against primary live STScI Cycle 34 and NASA/BGS evidence, short exact quotes and URLs. Specifically: pausing means observations not orbit/power; normally preserves rare WFC3 exceptions; South Atlantic geographic scope; seven-to-nine consecutive daily orbits despite NASA public-page conflict; currently no visible effects on daily life; particles reaching Hubble orbit and flooding detectors as high background not guaranteed damage. Do not rewrite spoken lines. Deliver per-line OK/FLAG and exact correction requirements. No lock, VO, credit spend, picture or live changes. J4423 remains held. Dependent script reviewer decides lock.\n",
+      "ref": "J4429",
+      "film": "031",
+      "stage": "sources",
+      "after": "J4429",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T15:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T15:48Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify each revised Hubble line against primary sources",
+      "kind": "facts",
+      "plain": "Check the corrected Hubble Short facts before recording"
     }
   ],
   "focus": [
