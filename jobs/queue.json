@@ -404029,9 +404029,14 @@
           "at": "2026-12-02T00:15Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T00:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 028 v03 master/cover SHA-256 on NAS, public long F-jImX5h7ws exact title, SOURCES.md citations, and free 2026-12-26T11:30Z cadence slot"
         }
       ],
-      "remaining_action": "Inspecting OWB 028 Short v03 master, cover, existing 028 Short packages, and upload cadence",
+      "remaining_action": "Building listing package (PACKAGE_MANIFEST.json + en-GB SRT) in clean worktree and running gates + dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404053,9 +404058,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T00:15Z",
+        "at": "2026-12-02T00:18Z",
         "by": "gemini",
         "plan": [
           "Inspect 028 Shorts layout, master and cover",
@@ -404063,7 +404068,8 @@
           "Merge package PR as Acting Chief",
           "Upload Private scheduled 2026-12-26T11:30Z and verify captions/Related/readback",
           "Record UPLOADS, open/merge record PR, report"
-        ]
+        ],
+        "note": "Verified 028 v03 master/cover SHA-256 on NAS, public long F-jImX5h7ws exact title, SOURCES.md citations, and free 2026-1"
       },
       "taskKeys": [
         "OWB:028"
