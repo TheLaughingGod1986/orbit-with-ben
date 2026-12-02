@@ -414281,13 +414281,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-02T18:43Z",
-      "eta": "2026-12-02T20:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:36Z",
-      "result": "",
+      "result": "parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J4465 in orbit-with-ben is 3 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1634. Review and merge it and close the job, or reopen the job with a note.",
       "history": [
         {
           "at": "2026-12-02T18:36Z",
@@ -414298,6 +414298,11 @@
           "at": "2026-12-02T18:43Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:52Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J4465 in orbit-with-ben is 3 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1634. Review and merge it and close the job, or reopen the job with a note."
         }
       ],
       "remaining_action": "Fix destination propagation and add regression coverage",
