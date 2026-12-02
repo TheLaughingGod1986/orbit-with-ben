@@ -1,0 +1,76 @@
+{
+  "model": "gemini-argon via scripts/capability_probe.agy_runner",
+  "wav_sha256": "e38f100a5d9b95bd365857677af5202d0977cb1b905041653c88c5e190cb6bed",
+  "blind_full": {
+    "folder": "full1",
+    "prompt": "Open ONLY the audio file x.wav in this folder with your file viewer (read_file) and listen to it. No shell, code or other file. If you cannot truly hear it, set heard false. Transcribe every word exactly as spoken, numbers spelled out in words exactly as said (include every 'a', 'and', 'or', 'the'). name_syllables: the asteroid's name is spoken once; write it phonetically, syllable by syllable, with how many syllables you hear and which is stressed. number_phrases: each number phrase word for word. defects: clipped start/end, clipped joins, clicks, repeats, stumbles, or 'none'. State whether the last word is complete.",
+    "answer": {
+      "defects": "none. The last word ('fifty') is complete.",
+      "heard": true,
+      "name_syllables": "FAY-uh-thon (/ˈfeɪ.ə.θɒn/) — 3 syllables, stressed on the 1st syllable (FAY).",
+      "number_phrases": "almost sixty; a hundred and twenty; the thirteenth; forty or fifty",
+      "transcript": "How many Geminids can you see? They're grit from asteroid Phaethon, almost sixty football pitches wide. Earth ploughs through its trail every year. Perfect skies give a hundred and twenty an hour. From somewhere dark, the night of the thirteenth, expect forty or fifty."
+    },
+    "tools": [
+      "read_file"
+    ]
+  },
+  "against_words": {
+    "folder": "check",
+    "prompt": "Open ONLY the audio file x.wav in this folder with your file viewer (read_file) and listen to it. No shell, code or other file. If you cannot truly hear it, set heard false. Intended words: 'How many Geminids can you see? They're grit from asteroid Phaethon, almost sixty football pitches wide. Earth ploughs through its trail every year. Perfect skies give a hundred and twenty an hour. From somewhere dark, the night of the thirteenth, expect forty or fifty.' Compare critically with what is actually spoken; report any added, missing, repeated or changed word. Is 'and' audible in 'a hundred and twenty'? How is Phaethon spoken: two syllables or three? Write them. Do not assume the recording is right: earlier recordings of this text had errors.",
+    "answer": {
+      "all_words_match": true,
+      "clipped_joins": "None detected. All word and sentence transitions sound smooth and natural with no abrupt splices or clipped joins.",
+      "differences": "None. Every spoken word matches the intended text with no added, missing, repeated, or changed words.",
+      "final_word_complete": "Yes. The final word 'fifty' is complete, with both syllables ('fif-ty') clearly spoken and ending cleanly without being cut off.",
+      "heard": true,
+      "phaethon_syllables": "Three syllables: FAY-uh-thon (Fay-e-thon).",
+      "says_and_in_hundred_and_twenty": "Yes. 'And' is audible as a natural reduced syllable ('an'' / 'ən') between 'hundred' and 'twenty' ('a hundred and twenty an hour')."
+    },
+    "tools": [
+      "read_file"
+    ]
+  },
+  "excerpt_controls": {
+    "p_v01": {
+      "folder": "p",
+      "prompt": "Open ONLY the audio file x.wav in this folder with your file viewer (read_file) and listen to it. No shell, code or other file. If you cannot truly hear it, set heard false. Transcribe the short clip. A proper name is spoken after the word 'asteroid'. Write the name phonetically as heard, syllable by syllable, and count its syllables carefully. Report what is spoken, not what a dictionary says.",
+      "answer": {
+        "heard": true,
+        "name_phonetic": "FAY-thon",
+        "syllable_count": 2,
+        "transcript": "The grit from asteroid Phaethon almost"
+      },
+      "tools": [
+        "read_file"
+      ]
+    },
+    "q_v03": {
+      "folder": "q",
+      "prompt": "Open ONLY the audio file x.wav in this folder with your file viewer (read_file) and listen to it. No shell, code or other file. If you cannot truly hear it, set heard false. Transcribe the short clip. A proper name is spoken after the word 'asteroid'. Write the name phonetically as heard, syllable by syllable, and count its syllables carefully. Report what is spoken, not what a dictionary says.",
+      "answer": {
+        "heard": true,
+        "name_phonetic": "FAY-uh-thon",
+        "syllable_count": 3,
+        "transcript": "The grit from asteroid Phaethon"
+      },
+      "tools": [
+        "read_file"
+      ]
+    },
+    "r_v02": {
+      "folder": "r",
+      "prompt": "Open ONLY the audio file x.wav in this folder with your file viewer (read_file) and listen to it. No shell, code or other file. If you cannot truly hear it, set heard false. Transcribe the short clip. A proper name is spoken after the word 'asteroid'. Write the name phonetically as heard, syllable by syllable, and count its syllables carefully. Report what is spoken, not what a dictionary says.",
+      "answer": {
+        "heard": true,
+        "name_phonetic": "FAY-thun",
+        "syllable_count": 2,
+        "transcript": "They're grit from asteroid Phaethon, almost"
+      },
+      "tools": [
+        "read_file"
+      ]
+    }
+  },
+  "excerpt_note": "Neutral names. Cut points for p (v01, 2.1 s) and q (v03, 2.3 s) were chosen for the name, and q starts inside They're; that is the excerpt, not the take. The blind full hearing gives They're intact."
+}

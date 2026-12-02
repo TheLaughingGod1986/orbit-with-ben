@@ -1,0 +1,79 @@
+{
+  "canonical": "How many Geminids can you see?\nThey're grit from asteroid Phaethon, almost sixty football pitches wide.\nEarth ploughs through its trail every year.\nPerfect skies give a hundred and twenty an hour.\nFrom somewhere dark, the night of the thirteenth, expect forty or fifty.",
+  "raw_transcript": "How many Geminids can you see? They're grit from asteroid Phaethon, almost 60 football pitches wide. Earth plows through its trail every year. Perfect skies give 120 an hour. From somewhere dark, the night of the 13th, expect 40 or 50",
+  "raw_canonical_diff": {
+    "script_words": 44,
+    "scribe_words": 41,
+    "match_rate_pct": 79.55,
+    "exact_match": false,
+    "mismatches": [
+      {
+        "op": "replace",
+        "script": [
+          "sixty"
+        ],
+        "scribe": [
+          "60"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "ploughs"
+        ],
+        "scribe": [
+          "plows"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "a",
+          "hundred",
+          "and",
+          "twenty"
+        ],
+        "scribe": [
+          "120"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "thirteenth"
+        ],
+        "scribe": [
+          "13th"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "forty"
+        ],
+        "scribe": [
+          "40"
+        ]
+      },
+      {
+        "op": "replace",
+        "script": [
+          "fifty"
+        ],
+        "scribe": [
+          "50"
+        ]
+      }
+    ]
+  },
+  "raw_tool_verdict": "REVIEW (kept, not changed)",
+  "reconciliation": {
+    "sixty": "60",
+    "ploughs": "plows",
+    "a hundred and twenty": "120",
+    "thirteenth": "13th",
+    "forty": "40",
+    "fifty": "50"
+  },
+  "note": "All six raw differences are number forms or US spelling. Scribe cannot settle 'a hundred and twenty' or the Phaethon syllables; the direct Gemini hearing does."
+}
