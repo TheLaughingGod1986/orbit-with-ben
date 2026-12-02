@@ -410691,13 +410691,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T15:04Z",
-      "eta": "2026-12-02T17:04Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T15:02Z",
-      "result": "",
+      "result": "Waiting for: J4425 must deliver a Chief-approved, measured existing-VO opening and usable source sequence. An unlocked new-text draft alone does not release assembly. Local source evidence: /Volumes/MiniWork/scratch/J4423-work, codex/j4423-short, 527264d6fa. No cut or gate PASS.",
       "history": [
         {
           "at": "2026-12-02T15:02Z",
@@ -410723,9 +410723,19 @@
           "at": "2026-12-02T15:10Z",
           "by": "codex",
           "what": "step 1 of 4 done: Completed source inventory and selected 031. Bounded text screen found no established unused E1-compliant opener; no cut or gate PASS. Local evidence commit 527264d6fa, branch codex/j4423-short; automatic review rejected push."
+        },
+        {
+          "at": "2026-12-02T15:10Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4425 must deliver a Chief-approved, measured existing-VO opening and usable source sequence. An unlocked new-text draft alone does not release assembly. Local source evidence: /Volumes/MiniWork/scratch/J4423-work, codex/j4423-short, 527264d6fa. No cut or gate PASS."
+        },
+        {
+          "at": "2026-12-02T15:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
         }
       ],
-      "remaining_action": "Establish a compliant recorded opener for the unused Hubble weak-spot Short",
+      "remaining_action": "Await the exact usable opening from the linked Hubble editorial task",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -410743,7 +410753,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4425 must deliver a Chief-approved, measured existing-VO opening and usable source sequence. An unlocked new-text draft alone does not release assembly. Local source evidence: /Volumes/MiniWork/scratch/J4423-work, codex/j4423-short, 527264d6fa. No cut or gate PASS.",
+        "check_at": "2026-12-02T18:00:00Z"
+      }
     },
     {
       "id": "J4424",
