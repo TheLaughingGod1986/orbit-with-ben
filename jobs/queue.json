@@ -400940,10 +400940,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-02T05:52Z",
+      "eta": "2026-12-02T07:52Z",
       "created_by": "refill",
       "created_at": "2026-12-01T16:53Z",
       "result": "",
@@ -401042,6 +401042,11 @@
           "at": "2026-12-02T05:49Z",
           "by": "codex",
           "what": "reopened: Chief FIX recorded before reopening: HOS desk 7336325604 and PR875 comment 7336324203. v01 fails spoken subject/surprise by about 1.5s (date/place through 4.90s; sparks 12.50s). No PASS or merge despite five green CI checks and independent open-gate/hash PASS. Assembly lane now: preserve v01; recut v02 using existing locked VO and plates only, original speed, sparks/rod clause candidate first, 16-19s, coherent loop, captions/date card/title; rerun six gates and resubmit same PR for independent review. No external wait, spend or upload; Ben final watch retained; no other holds changed."
+        },
+        {
+          "at": "2026-12-02T05:52Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Recut Lightning Short v02: spoken sparks/rod hook within 1.5s, existing VO and plates only; rerun six gates and return PR 875 for review. FIX ruling: HOS desk 7336325604.",
@@ -401049,7 +401054,15 @@
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T05:52Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4323",
