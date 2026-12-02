@@ -406806,19 +406806,30 @@
           "at": "2026-12-02T07:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4382; starting daily Studio read."
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Inspect Studio CDP browsers and existing read script",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T07:11Z",
+        "of": 5,
+        "at": "2026-12-02T07:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check browsers and Studio tools",
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach and rebuild tracker",
+          "Commit and publish"
+        ],
+        "note": "Claimed J4382; starting daily Studio read."
       }
     },
     {
