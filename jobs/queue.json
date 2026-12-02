@@ -409553,9 +409553,14 @@
           "at": "2026-12-02T13:07Z",
           "by": "gemini",
           "what": "step 2 of 3 done: All J3989 prerequisites and gemini audio_input PROVEN MET; recording wait --type input --recheck J4409 for Chief reopen"
+        },
+        {
+          "at": "2026-12-02T13:08Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded J3989 wait --type input --recheck J4409 (required_capabilities=[audio_input] preserved); ready for Chief reopen"
         }
       ],
-      "remaining_action": "Record MET verification on J3989 for Chief Codex reopen, then close J4409",
+      "remaining_action": "Closing J4409 and posting thread report for Chief Codex to reopen J3989",
       "kind": "review",
       "recheck_of": "J3989",
       "mini_only": true,
@@ -409573,16 +409578,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-02T13:07Z",
+        "at": "2026-12-02T13:08Z",
         "by": "gemini",
         "plan": [
           "Check capabilities and J3989 history",
           "Verify WW2:011 script, pilot rules, spend order, and live EL balance",
           "Reopen or extend J3989 wait and finish J4409"
         ],
-        "note": "All J3989 prerequisites and gemini audio_input PROVEN MET; recording wait --type input --recheck J4409 for Chief reopen"
+        "note": "Recorded J3989 wait --type input --recheck J4409 (required_capabilities=[audio_input] preserved); ready for Chief reopen"
       },
       "taskKeys": [
         "WW2:011"
