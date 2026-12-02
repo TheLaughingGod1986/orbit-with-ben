@@ -414427,9 +414427,14 @@
           "at": "2026-12-02T22:33Z",
           "by": "relay",
           "what": "condition verification queued: J4495"
+        },
+        {
+          "at": "2026-12-02T22:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T08:30:00Z"
         }
       ],
-      "remaining_action": "Chief: rule on the Facebook clip label, merge OWB PR #1641 and WW2 PR #271, close J4462",
+      "remaining_action": "Chief: rule on the Facebook clip label before 18:00Z 3 Dec, merge OWB PR #1641 and WW2 PR #271, close J4462",
       "kind": "studio",
       "approved_from": {
         "what": "Ben-approved Facebook/Instagram-only clip: schedule through Buffer",
@@ -414475,12 +414480,11 @@
       "due": "2026-12-03T17:30:00Z",
       "hold": {
         "type": "input",
-        "condition": "Chief review and merge of OWB PR #1641 and WW2 PR #271 (both OPEN, mergeable, no review at 20:24Z 2 Dec). Delivery itself is done: 3 Buffer posts read back scheduled. Do NOT reopen for a worker: main's BUFFER_POSTS.json is empty until #1641 merges, so a rerun could post duplicates. Chief also rules before 3 Dec 18:00Z on the Facebook clip 6b107d4506e10dd98ff77e63: Claude's #1630 merge accepts caption-only disclosure, Codex's J4455 review/J4467 says hold it.",
-        "check_at": "2026-12-02T23:33:35+00:00",
-        "last_recheck": "J4481",
-        "checked_at": "2026-12-02T20:24:13+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4495"
+        "condition": "Chief review and merge of OWB PR #1641 and WW2 PR #271: both still OPEN with 0 reviews at 22:35Z 2 Dec. Live Buffer read 22:35Z: IG 6b107d44b6b3a83225b00ffb and FB 6b107d4506e10dd98ff77e63 scheduled 3 Dec 18:00Z; FB link post 6b107d47b6b3a83225b010b5 SENT 2 Dec 21:00:16Z. Do NOT reopen for a worker: main's social/ww2/BUFFER_POSTS.json is empty until #1641 merges, so a rerun could post duplicates. Chief also rules before 3 Dec 18:00Z on the Facebook clip 6b107d4506e10dd98ff77e63, which goes out by itself at that time: Claude's #1630 merge (later, 19:46Z) accepts caption-only disclosure; Codex's 18:41Z J4455 review/J4467 says hold it.",
+        "check_at": "2026-12-03T08:30:00Z",
+        "last_recheck": "J4495",
+        "checked_at": "2026-12-02T22:35:46+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-02T21:52Z"
     },
