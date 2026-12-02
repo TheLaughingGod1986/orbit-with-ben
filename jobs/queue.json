@@ -408679,19 +408679,31 @@
           "at": "2026-12-02T11:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T11:37Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Test up to three existing-media repairs, then rebuild and return the Uranus Short for review",
+      "remaining_action": "Inspecting existing Uranus pictures for a compliant repair",
       "kind": "assembly",
       "plain": "Repairing the opening and moving pictures in the Uranus sideways Short",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T11:36Z",
+        "of": 4,
+        "at": "2026-12-02T11:37Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect sources and repair options",
+          "Test bounded picture probes",
+          "Build and verify repaired cut",
+          "Record and return for review"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4401",
