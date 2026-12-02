@@ -26,6 +26,14 @@ class Gates(unittest.TestCase):
         self.assertEqual(scorecard.gates({"searchMonthly": None, "belowFloor": True, "competition": 30, "busyPerDay": 1}, R)["search"], 0)
         self.assertIsNone(scorecard.gates({"competition": 30, "busyPerDay": 1}, R)["search"])
 
+    def test_busy_counts_real_competitors_when_the_read_has_them(self):
+        # 2 Dec 2026: 10 uploads a day, but only 1 a day from channels with 1,000+ subscribers.
+        g = scorecard.gates({"searchMonthly": 20000, "competition": 40, "busyPerDay": 10, "busyRealPerDay": 1}, R)
+        self.assertEqual(g["busy"], 2)
+        self.assertEqual(scorecard.gates({"searchMonthly": 20000, "competition": 40, "busyPerDay": 10}, R)["busy"], 0)
+        big = {"searchMonthly": 20000, "competition": 40, "busyPerDay": 10, "busyRealPerDay": 1, "bigChannel": True}
+        self.assertEqual(scorecard.gates(big, R)["busy"], 0)
+
     def test_big_channel_makes_busy_zero(self):
         self.assertEqual(scorecard.gates({"searchMonthly": 20000, "competition": 40, "busyPerDay": 1, "bigChannel": True}, R)["busy"], 0)
 

@@ -410,6 +410,16 @@ def analytics_dir(slug: str) -> pathlib.Path:
     return (ROOT if home() else checkout(own) or repo_path(own)) / "05_Analytics" / own
 
 
+def legacy_analytics_dirs(slug: str) -> list[pathlib.Path]:
+    """Folders a channel's numbers were kept in before they moved, still read (never written) beside `analytics_dir`.
+    WW2 moved from 05_Analytics/ww2 to channels/ww2/05_Analytics on 29 Nov 2026 (cebd5c8125) and its first-day
+    checks and autopsies were left behind, so its verdicts lost their history (J4454). Any channel kept under
+    channels/<slug>/ gets the same protection; one that never moved has none."""
+    if analytics_dir(slug) != DIR / slug / "05_Analytics":
+        return []
+    return [ROOT / "05_Analytics" / slug]
+
+
 def uploads_file(slug: str) -> pathlib.Path | None:
     """The channel's register of uploads (video id, kind, publish time), or None when its checkout is not here."""
     base = checkout(slug)
