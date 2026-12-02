@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4473 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
-| J4474 | mini | claimed | claudecode | 2026-12-02T21:31Z | review · Verify condition for J4468 |  |
 | J4475 | any | open | – | – | chief · Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) |  |
 
 Recently finished:
 
+- J4474 done: Verify condition for J4468 (Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.)
 - J4469 done: Verify condition for J4435 (UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change.)
 - J4464 done: Verify condition for J3776 (Verified J3776 waiting condition UNMET (worker verification; no Chief call, GBP 0 / 0 credits, no push/merge/upload/schedule/Buffer change). Neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger exists on origin, no PR exists in ww2-channel or orbit-with-ben, ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and has vo=todo, and owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode, WW2:015) to run whole-diff privacy review and publish both PRs; kept J3776 blocked via jobs.py wait --type input --recheck J4464 (check-at 2026-12-02T20:00:00Z). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7354944865)
 - J4459 done: Retention autopsy (7d): "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)" (T3cBBss1F60) (done)
@@ -142,4 +142,3 @@ Do now
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J4451 done: Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env (Chief: PR #1626 merged. FOH Buffer linked: facebook 'Field Order History' and instagram 'fieldorderhistory' (ids only, no key in git). Key present once and well-formed in the record-root .env. check --channel ww2 --dry-run exit 0, nothing sent. Posting waits on firstClipWatch (Ben's watch of the J4417 clip).)
-- J4450 done: WW2:014 Chief ruling: does the Pilot 2 seven-day read change the Dambusters script before voicing (Completed: KEEP exact Dambusters v02 unchanged; WW2 PR #264 merged (3c337e7). J3586 reopened in approved score order with live whole-film balance plus retake margin required; no J4105 wait. Report #7352988102. Hash/JSON/diff checks passed; zero spend.)

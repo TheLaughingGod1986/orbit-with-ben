@@ -415055,13 +415055,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T19:31Z",
-      "eta": "2026-12-02T21:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T19:29Z",
-      "result": "",
+      "result": "Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.",
       "history": [
         {
           "at": "2026-12-02T19:29Z",
@@ -415087,6 +415087,11 @@
           "at": "2026-12-02T19:32Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4454 done; PRs still open; figures reproduced; merge queued as J4475"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change."
         }
       ],
       "remaining_action": "None; J4468 waits on J4475",
