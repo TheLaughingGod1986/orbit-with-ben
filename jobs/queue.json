@@ -416007,9 +416007,14 @@
           "at": "2026-12-02T20:50Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T20:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified all 8 NAS manifest files SHA-256 exact match (WAV 62ed0aea..., MP3 a445fe0a...); aligned 64/64 Scribe mismatches; extracted 23 full-master 60s slices + 14 zoomed + 4 0.70x forensic clips"
         }
       ],
-      "remaining_action": "Inspecting J3776 evidence, mismatch list, and probing session audio_input capability",
+      "remaining_action": "Directly listening to full 22:19 master and priority zoomed/forensic clips via audio_input",
       "kind": "review",
       "recheck_of": "J3776",
       "mini_only": true,
@@ -416027,16 +416032,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T20:50Z",
+        "at": "2026-12-02T20:54Z",
         "by": "gemini",
         "plan": [
           "Inspect J3776 history and audio capability",
           "Probe audio_input on NAS master",
           "Verify 64 timed mismatch runs or record typed wait",
           "Update J3776 and finish J4482"
-        ]
+        ],
+        "note": "Verified all 8 NAS manifest files SHA-256 exact match (WAV 62ed0aea..., MP3 a445fe0a...); aligned 64/64 Scribe mismatche"
       },
       "taskKeys": [
         "WW2:015"
