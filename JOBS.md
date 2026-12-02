@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4451.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -94,13 +94,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4448 | mini | claimed | codex | 2026-12-02T17:56Z | studio · First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
-| J4451 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4453 | mini | claimed | macbook | 2026-12-02T17:54Z | studio · First-day check at 6 h: "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) |  |
 | J4454 | any | open | – | – | assembly · Repair split WW2 launch history used by judge and board |  |
 
 Recently finished:
 
+- J4451 done: Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env (Chief: PR #1626 merged. FOH Buffer linked: facebook 'Field Order History' and instagram 'fieldorderhistory' (ids only, no key in git). Key present once and well-formed in the record-root .env. check --channel ww2 --dry-run exit 0, nothing sent. Posting waits on firstClipWatch (Ben's watch of the J4417 clip).)
 - J4450 done: WW2:014 Chief ruling: does the Pilot 2 seven-day read change the Dambusters script before voicing (Completed: KEEP exact Dambusters v02 unchanged; WW2 PR #264 merged (3c337e7). J3586 reopened in approved score order with live whole-film balance plus retake margin required; no J4105 wait. Report #7352988102. Hash/JSON/diff checks passed; zero spend.)
 - J4447 done: Verify condition for J3586 (Condition NOT fully met; J3586 stays blocked, next check 3 Dec 11:00Z (recheck J4447). Met: ww2 PR #262 merged 11:20Z; Chief ruled Pilot 2 packaging HOLD (J4397); narration SHA 4277f270 unchanged. Unmet: no Chief ruling on 014's script; none was queued, so added Chief job J4450 (due 3 Dec 18:00Z) with evidence. Live voice balance not read (needed at recording). No spend, YouTube or schedule changes.)
 - J4446 done: Verify condition for J4445 (Condition NOT met: BUFFER_WW2_API_KEY absent from Mini 07_Content-Ops/.env (boolean-only check, 2 Dec 16:57Z); no ww2 BUFFER_CHANNELS.json. J4445 kept blocked, next check 2026-12-03T17:55Z. Nothing linked, hosted, posted or changed.)
@@ -110,4 +110,3 @@ Recently finished:
 - J4434 done: Geminids: clear exact v05 footage for bounded narration and assembly (J4441 elected-Chief Codex acceptance: footage cleared with all J4434 REVIEW conditions. PR 1623 merged at db78dca9f5241244fe022062e9a668069735b612; 74 proof and four source hashes independently matched. Exact five intervals KEEP; G4 12-13.3 s near-still atmosphere only, G9 0-1.3 s if assembled ending reads frozen. Final motion/audio, every final gate and Ben watch remain; no failed gate waived. J4435 may proceed only within J4431 bounded VO scope. Decision local commit 146e5eccb3; publication handoff on J4441.)
 - J4432 done: OWB 031 Hubble: verify corrected 47-word Short v02 (Independent v02 claims check delivered in https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1622 (jobs/reviews/J4432/CLAIMS_CHECK.md): verified SHA-256 30cd10ad..., 0 factual FLAGs, L3 & L4 OK, L1/L2/L5 OK with explicit guards, no spoken lines rewritten. Thread posted (#7351316230). J4423 remains held; ready for J4433 script review.)
 - J4431 done: Chief: route or close the approved Geminids dated Short (J4005) before the 5 Dec lock deadline (Proceed: locked unchanged v05 via merged PR1621 (2ffc40de91); reviewed and merged proofs #1451/#1471. J4434 footage clearance -> J4435 Mini VO <=1200 total narration characters -> J4436 assembly and Ben watch by 8 Dec. Prior J4276 Rule16 ruling retained. J4005 obsolete draft cancelled as superseded. No spend/publication; 5 Dec clearance deadline and explicit Ben OK before scheduling remain.)
-- J4430 done: Verify condition for J4005 (Condition NOT met; J4005 stays blocked, next check 2026-12-03T08:30Z. Chief decision job J4431 added (due 4 Dec 12:00). Lock deadline Sat 5 Dec 23:59Z.)
