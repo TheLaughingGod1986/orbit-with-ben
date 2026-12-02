@@ -406596,23 +406596,29 @@
           "at": "2026-12-02T07:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T07:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Port 9224 shows channel UC_esArsDKd3GJvOkeO0DUog (untouched); port 9222 has FOH video qfc6EBStOfo open in Studio"
         }
       ],
-      "remaining_action": "Inspecting Field Order History Studio tab and channel identity",
+      "remaining_action": "Reading Lifetime subscribers and watch hours from Studio Analytics Overview on port 9222",
       "due": "2026-12-02T06:40:48Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T07:01Z",
+        "at": "2026-12-02T07:02Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP browser and importer",
           "Read Lifetime channel totals from Studio",
           "Import and open PR from clean worktree",
           "Report numbers and finish J4379"
-        ]
+        ],
+        "note": "Port 9224 shows channel UC_esArsDKd3GJvOkeO0DUog (untouched); port 9222 has FOH video qfc6EBStOfo open in Studio"
       }
     },
     {
