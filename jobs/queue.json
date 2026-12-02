@@ -417298,9 +417298,14 @@
           "at": "2026-12-02T22:37Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T22:44Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: API (22:38Z, 83 vids/55 active, 1 new Short Q06JznmpgyE vs J4442) + channel:audit pre/post (0 errors) + Studio CDP 9460 (20/20 verified, end screens 10/10 unchanged, Altered YES 20/20, Q06JznmpgyE Related=YqCWYlv_LCY); found untracked Related-video follow-up gap on FZTj5Pt8ae4 (J4352 done; J4369 cited by J4372-J4442 is OWB)"
         }
       ],
-      "remaining_action": "Reading HOS YouTube Data API and Studio CDP 9460 metadata for all live and scheduled videos",
+      "remaining_action": "Writing HOS audit report in clean worktree, running check_all.sh, and opening PR",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -417312,16 +417317,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-02T22:37Z",
+        "at": "2026-12-02T22:44Z",
         "by": "gemini",
         "plan": [
           "Read HOS API and Studio live/scheduled listings",
           "Verify chapters, sources, end screens and Related",
           "Draft exact fix report in HOS worktree and open PR",
           "Post desk report and block/complete job"
-        ]
+        ],
+        "note": "API (22:38Z, 83 vids/55 active, 1 new Short Q06JznmpgyE vs J4442) + channel:audit pre/post (0 errors) + Studio CDP 9460 "
       }
     }
   ],
