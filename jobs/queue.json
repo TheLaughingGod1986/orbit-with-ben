@@ -416650,15 +416650,20 @@
           "at": "2026-12-02T22:01Z",
           "by": "gemini",
           "what": "step 5 of 6 done: Fix 3 saved (22:00:35Z, 0 dialogs): live Data API reads 4711 chars sha256 fe33f611bacbc84f788ceb4cdd7c924607c2076a96539ae2a8ed19568259c61e"
+        },
+        {
+          "at": "2026-12-02T22:05Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: Reload-verified all 3 fixes (API 22:01:55Z, Studio 22:02:07Z-22:02:16Z), T021 + all invariants intact; PR #1650 (head 15813ee881) opened with 13/13 guard tests PASS"
         }
       ],
-      "remaining_action": "Run full reload verification of all 3 fixes and publish receipt PR",
+      "remaining_action": "None; all 3 fixes reload-verified and receipt PR #1650 opened",
       "kind": "studio",
       "plain": "Connect the magnetic-field film to its series and Titan",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-02T22:01Z",
+        "at": "2026-12-02T22:05Z",
         "by": "gemini",
         "plan": [
           "Fresh API and Studio preflight",
@@ -416668,7 +416673,7 @@
           "Insert exact series and Titan description lines",
           "Reload-verify all fixes and publish receipt PR"
         ],
-        "note": "Fix 3 saved (22:00:35Z, 0 dialogs): live Data API reads 4711 chars sha256 fe33f611bacbc84f788ceb4cdd7c924607c2076a96539a"
+        "note": "Reload-verified all 3 fixes (API 22:01:55Z, Studio 22:02:07Z-22:02:16Z), T021 + all invariants intact; PR #1650 (head 15"
       },
       "taskKeys": [
         "OWB:031"
