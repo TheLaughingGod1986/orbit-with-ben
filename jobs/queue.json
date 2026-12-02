@@ -1,5 +1,5 @@
 {
-  "next_id": 4469,
+  "next_id": 4470,
   "jobs": [
     {
       "id": "J0001",
@@ -411978,6 +411978,11 @@
           "at": "2026-12-02T16:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T19:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J4469"
         }
       ],
       "remaining_action": "Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing J4436",
@@ -412001,10 +412006,11 @@
       "hold": {
         "type": "input",
         "condition": "J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.",
-        "check_at": "2026-12-02T19:00:00Z",
+        "check_at": "2026-12-02T20:03:13+00:00",
         "last_recheck": "J4443",
         "checked_at": "2026-12-02T16:45:08+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4469"
       }
     },
     {
@@ -414518,6 +414524,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4469",
+      "title": "Verify condition for J4435",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4435: J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4435 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T19:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing",
+      "kind": "review",
+      "recheck_of": "J4435",
+      "mini_only": true,
+      "due": "2026-12-02T20:03:13+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
