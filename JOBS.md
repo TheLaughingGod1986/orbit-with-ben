@@ -63,7 +63,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
-| J4096 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
+| J4096 | cloud | open | – | – | for claude · review · Chief: Field Order History Shorts test: did long-film reach recover without new Shorts? Decide and tell Ben |  |
 | J4101 | cloud | blocked | claude | – | for claude · review · Chief: Field Order History channel verdict for Ben: films 004-006's first 48 hours with no new Shorts |  |
 | J4102 | mini | blocked | gemini | – | studio · Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z |  |
 | J4105 | mini | blocked | codex | – | WW2:002 upload · studio · FOH U-boat Short: seven-day referral and subscriber read |  |
