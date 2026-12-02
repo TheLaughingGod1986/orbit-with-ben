@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4420 | mini | blocked | codex | – | assembly · Repair FOH Buffer parent guards and clip disclosure from J4416 review |  |
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4427 | mini | open | – | – | 064 edit · qa · OWB 064 Short Uranus sideways v09: non-producer listen + watch |  |
+| J4427 | mini | claimed | gemini | 2026-12-02T16:54Z | 064 edit · qa · OWB 064 Short Uranus sideways v09: non-producer listen + watch |  |
 | J4433 | any | blocked | codex | – | 031 script · chief · OWB 031 Hubble: lock exact revised Short or return precise fixes | J4429 |
 | J4434 | mini | claimed | claudecode | 2026-12-02T18:01Z | review · Geminids: clear exact v05 footage for bounded narration and assembly |  |
 | J4435 | mini | open (after J4434) | – | – | vo · Geminids: record locked v05 narration within 1200-character cap |  |
