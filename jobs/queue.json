@@ -406160,9 +406160,14 @@
           "at": "2026-12-02T05:25Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. 028 Scholz's Star / HD 7977 lift v02, 24.67 s, all gates PASS; cut on NAS 028/10_Shorts/lift_scholz_70k + youtube-staging/028/lift_scholz_70k_v02; evidence PR #1598; report on #99. Nothing uploaded or spent."
+        },
+        {
+          "at": "2026-12-02T06:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T06:30:00Z"
         }
       ],
-      "remaining_action": "Chief reviews the cut for Short PASS and merges PR #1598",
+      "remaining_action": "Wait for the excerpt review, then repair the Short or shelve it",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -406181,7 +406186,12 @@
       },
       "taskKeys": [
         "OWB:028"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4376 must record a compliant existing-VO selection/lock or a shelving decision before J4374 can rebuild. Current v02 is FIX, not approved; PR 1598 remains unmerged.",
+        "check_at": "2026-12-03T06:30:00Z"
+      }
     },
     {
       "id": "J4375",
