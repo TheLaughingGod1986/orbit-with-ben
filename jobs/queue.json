@@ -372807,9 +372807,14 @@
           "at": "2026-12-02T15:39Z",
           "by": "relay",
           "what": "condition verification queued: J4430"
+        },
+        {
+          "at": "2026-12-02T15:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T08:30:00Z"
         }
       ],
-      "remaining_action": "Chief: add Mini vo + assembly job for Geminids (or rewrite J4005 brief)",
+      "remaining_action": "Chief: decide J4431 (lock v05 and add VO + assembly jobs, or close no-go)",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -372831,12 +372836,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief must route the approved Geminids Short next stage (VO 1,200 chars or less, GBP0, Mini picture assembly, gates, Ben watch card by Tue 8 Dec, never scheduled before his OK) as a Mini vo + assembly job, or rewrite J4005 brief, which still says no TTS. Checked 1 Dec 23:39Z by claudecode (J4362): no Geminids vo/assembly/chief job in queue (latest Geminids jobs J4006-J4148 and rechecks J4236/J4253/J4270/J4313 all done/cancelled), J4005 body unchanged, NAS _dated_shorts/2026-12-14_geminids unchanged (j4049_build newest 29 Nov 20:31, panel_j4015; no VO or master; nothing newer than 1 Dec 15:30), no UPLOADS.json entry, open Geminids PRs #1432/#1441-#1443/#1451/#1469/#1471 still 0 comments, and no Chief message naming Geminids or J4005 on thread #1353 since the J4313 report (15:35Z). Claude (who gave the 30 Nov approval) is out until 2 Dec 07:50Z; Gemini/Codex acting Chief. Deadline pressure: watch card due Tue 8 Dec.",
-        "check_at": "2026-12-02T16:39:08+00:00",
-        "last_recheck": "J4362",
-        "checked_at": "2026-12-01T23:39:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4430"
+        "condition": "Chief must decide J4431: record the v05 script lock and add Mini VO + assembly jobs (narration 1,200 chars or less, GBP0, gates, Ben watch card by Tue 8 Dec, never scheduled before his OK), or close J4005 as no-go by the script-lock and cleared-footage deadline Sat 5 Dec 23:59Z (J4012). Checked 2 Dec 15:45Z by claudecode (J4430): PRs #1432/#1441/#1442/#1443/#1469 merged 14:46Z, #1451/#1471 still open with no review; no Geminids VO/assembly job; J4005 body still says no TTS; NAS has no VO or master.",
+        "check_at": "2026-12-03T08:30:00Z",
+        "last_recheck": "J4430",
+        "checked_at": "2026-12-02T15:44:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
