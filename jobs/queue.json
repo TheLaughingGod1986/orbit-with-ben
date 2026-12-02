@@ -1,5 +1,5 @@
 {
-  "next_id": 4456,
+  "next_id": 4458,
   "jobs": [
     {
       "id": "J0001",
@@ -409118,6 +409118,11 @@
           "at": "2026-12-02T11:53Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held."
+        },
+        {
+          "at": "2026-12-02T17:55Z",
+          "by": "relay",
+          "what": "condition verification queued: J4456"
         }
       ],
       "remaining_action": "Publish the completed receipt through Claude Code; independent review is queued",
@@ -409141,7 +409146,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held.",
-        "check_at": "2026-12-02T17:53:21+00:00"
+        "check_at": "2026-12-02T18:55:01+00:00",
+        "recheck_task": "J4456"
       }
     },
     {
@@ -412467,6 +412473,11 @@
           "at": "2026-12-02T16:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T17:52:00Z"
+        },
+        {
+          "at": "2026-12-02T17:55Z",
+          "by": "relay",
+          "what": "condition verification queued: J4457"
         }
       ],
       "remaining_action": "Confirm Rules check green, merge PR #1624, record merge SHA",
@@ -412491,7 +412502,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.",
-        "check_at": "2026-12-02T17:52:00Z"
+        "check_at": "2026-12-02T18:55:01+00:00",
+        "recheck_task": "J4457"
       }
     },
     {
@@ -413309,6 +413321,69 @@
       ],
       "remaining_action": "Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook)",
       "for": "claudecode"
+    },
+    {
+      "id": "J4456",
+      "title": "Verify condition for J4402",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4402: publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4402 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T17:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:55Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed receipt through Claude Code; independent review is queued",
+      "kind": "review",
+      "recheck_of": "J4402",
+      "due": "2026-12-02T18:55:01+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4457",
+      "title": "Verify condition for J4444",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4444: Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4444 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T17:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:55Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Confirm Rules check green, merge PR #1624, record merge SHA",
+      "kind": "review",
+      "recheck_of": "J4444",
+      "mini_only": true,
+      "due": "2026-12-02T18:55:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
