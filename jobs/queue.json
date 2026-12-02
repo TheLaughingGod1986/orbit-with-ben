@@ -404818,9 +404818,14 @@
           "at": "2026-12-02T01:22Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inventory complete: 7 newest OWB packs and HOS 008 s05 already gated PASS; gating OWB 064 short03 v02, OWB 028 lift_headlights v03, OWB 034 short03 v01, HOS 009 s04 v02 (NAS), and HOS 009 s03 v06 (NAS mtime refresh)"
+        },
+        {
+          "at": "2026-12-02T01:25Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Ran 15 gate runs across 5 packs (OWB 064 short03 v02, OWB 028 v03, OWB 034 short03 v01, HOS 009 s04 v02, HOS 009 s03 v06): 14/15 PASS, 1 FAIL (OWB 034 short03 v01 picture_qa R09 terminal-loop reuse; its earlier music_gate FAIL was a NAS-vs-checkout self-match and now PASSes)"
         }
       ],
-      "remaining_action": "Running picture_qa, polish_gate, and music_gate on ungated/incomplete newest packs",
+      "remaining_action": "Queueing no-spend fix/disposition job for OWB 034 short03 v01 picture_qa FAIL and preparing QA sweep report",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -404832,9 +404837,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-02T01:22Z",
+        "at": "2026-12-02T01:25Z",
         "by": "gemini",
         "plan": [
           "Inventory newest OWB and HOS packs",
@@ -404842,7 +404847,7 @@
           "Review outputs and queue fix jobs",
           "Post QA sweep report"
         ],
-        "note": "Inventory complete: 7 newest OWB packs and HOS 008 s05 already gated PASS; gating OWB 064 short03 v02, OWB 028 lift_head"
+        "note": "Ran 15 gate runs across 5 packs (OWB 064 short03 v02, OWB 028 v03, OWB 034 short03 v01, HOS 009 s04 v02, HOS 009 s03 v06"
       },
       "taskKeys": [
         "OWB:064",
