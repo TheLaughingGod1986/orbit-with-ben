@@ -401012,18 +401012,23 @@
           "at": "2026-12-02T02:22Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Selected HOS 008 Part 03 Marly stretch (23.62-41.80 s, 0.50 s silence tighten -> 18.58 s, vo_check PASS) + 5 approved Part 03 raw 3D plates; title draft 'Who Proved Lightning Is Electricity?'."
+        },
+        {
+          "at": "2026-12-02T02:26Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: First render passed 5/6 gates (sfx, picture, polish, music, vo); open failed only on -14.8 LUFS loudness. Fixed loudnorm target (-12.8 -> ~-14.0 LUFS), shifted frame 0 to 2.50 s for higher motion, moved WHEN card to clean right sky, and balanced title wrap."
         }
       ],
-      "remaining_action": "Write _build_short_s06_marly_lightning_v01.py and render 9:16 Short master to NAS",
+      "remaining_action": "Re-render v01 with -12.8 loudnorm target, balanced title wrap, right-sky WHEN card, and run all 6 gates",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T02:22Z",
+        "at": "2026-12-02T02:26Z",
         "by": "gemini",
         "plan": [
           "Select locked HOS 008 VO stretch and plates",
@@ -401032,7 +401037,7 @@
           "Verify NAS parity and commit PR branch",
           "Post desk #180 report and park for Chief PASS"
         ],
-        "note": "Selected HOS 008 Part 03 Marly stretch (23.62-41.80 s, 0.50 s silence tighten -> 18.58 s, vo_check PASS) + 5 approved Pa"
+        "note": "First render passed 5/6 gates (sfx, picture, polish, music, vo); open failed only on -14.8 LUFS loudness. Fixed loudnorm"
       }
     },
     {
