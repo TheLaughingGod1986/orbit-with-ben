@@ -410788,20 +410788,32 @@
           "at": "2026-12-02T15:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build v09 beside v08 fixing R06 tilt graphic collision, 16.1s wrong-planet cut, 10.0s jump-cut, 9-14s title width, and film grain; re-run all 7 gates",
+      "remaining_action": "recover the v08 builder and fix the picture",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix visual and cut-timing defects found in Uranus sideways Short v08 and rebuild v09",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T15:09Z",
+        "of": 4,
+        "at": "2026-12-02T15:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Recover v08 builder and plates",
+          "Build and render v09",
+          "Run seven gates and loudness",
+          "Hash-verify to NAS, PR update, hand back for QA"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4425",
