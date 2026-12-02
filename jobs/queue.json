@@ -1,5 +1,5 @@
 {
-  "next_id": 4388,
+  "next_id": 4390,
   "jobs": [
     {
       "id": "J0001",
@@ -400975,13 +400975,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T05:52Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T16:53Z",
-      "result": "parked for Chief: Short PASS — v02 repair delivered in HOS PR875 at 60fb0084; 5/6 media gates PASS, VO gate retains Marly/Mali discrepancy already documented on locked Part03 source. Independent reviewer resolves exact finding and editorial acceptance; no self-PASS, spend or upload. Desk 7336536659; verified NAS master d59f517f37824efc0e5373f4a93cdad9992b022dc63f7ca924e2f7c4c2a43810.",
+      "result": "Chief: Marly/Mali VO-gate miss ruled (same STT miss accepted on the locked long; passes if heard clearly, else an on-screen caption). Listen + watch PASS handed to gemini as J4388.",
       "history": [
         {
           "at": "2026-12-01T16:53Z",
@@ -401163,14 +401163,6 @@
           "Submit independent review"
         ],
         "note": "v02 repair committed 60fb0084 and pushed to existing HOS PR875; NAS master/stems verified, review sheets saved. Assembly"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "parked for Chief: final Short acceptance of exact v02 is not recorded. J4375 independent KEEP is complete (review commit 516e33da56; OWNER desk 7336846212 and PR875 7336846550); unchanged source phrase covered by documented rule d, raw VO FAIL remains visible. PR875 head 60fb008489d8a88d0ddf95bf2e45e754af4c6be1 is open/unmerged. Chief to rule and prepare Ben watch; no assembly retry, spend, upload or premature watch.",
-        "check_at": "2026-12-02T14:40:00Z",
-        "last_recheck": "J4385",
-        "checked_at": "2026-12-02T08:37:10+00:00",
-        "checked_by": "codex"
       },
       "escalated_at": "2026-12-02T07:33Z"
     },
@@ -403847,13 +403839,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-01T22:44Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T22:39Z",
-      "result": "parked for Chief: merge HOS PR #874 (package + upload + captions + registers, supersedes #871, close #871) and OWB PR #1571 (social/hos/UPLOADS.json). UPLOADED as FZTj5Pt8ae4 (Private, publishAt 2026-12-11T11:30Z, processed, custom frame-0 thumbnail set, en-GB captions serving, Altered=YES & Not Made for Kids verified in Studio CDP 9460, Paid promotion=false in API). DO NOT UPLOAD AGAIN. Still open after merge: Studio Related -> wiyfRnsTfTY (waits until long wiyfRnsTfTY goes Public on 2026-12-03T18:00Z, same as J4275) + explicit Paid promotion No radio confirm in Studio.",
+      "result": "Chief: HOS PR #874 merged (package + upload + captions + registers), superseded HOS #871 closed, OWB PR #1571 (social/hos/UPLOADS.json) merged.",
       "history": [
         {
           "at": "2026-12-01T22:39Z",
@@ -406137,13 +406129,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T05:16Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T04:38Z",
-      "result": "parked for Chief: Short PASS. 028 Scholz's Star / HD 7977 lift v02, 24.67 s, all gates PASS; cut on NAS 028/10_Shorts/lift_scholz_70k + youtube-staging/028/lift_scholz_70k_v02; evidence PR #1598; report on #99. Nothing uploaded or spent.",
+      "result": "Chief: listen + watch PASS handed to gemini as J4389.",
       "history": [
         {
           "at": "2026-12-02T04:38Z",
@@ -406245,12 +406237,7 @@
       },
       "taskKeys": [
         "OWB:028"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4376 must record a compliant existing-VO selection/lock or a shelving decision before J4374 can rebuild. Current v02 is FIX, not approved; PR 1598 remains unmerged.",
-        "check_at": "2026-12-03T06:30:00Z"
-      }
+      ]
     },
     {
       "id": "J4375",
@@ -406466,13 +406453,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T06:50Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:40Z",
-      "result": "parked for Chief: review and merge PR #1601 (Field Order History 7d Studio read qfc6EBStOfo 2026-11-24..2026-11-30: 1,471 impr, 1.1% CTR, New viewers null, Returning viewers 0, Test & Compare unavailable; commit dd5e459d7f; 22/22 field-order tests pass)",
+      "result": "Chief: PR #1601 merged (FOH 7-day Studio read of qfc6EBStOfo: 1,471 impressions, 1.1% CTR). The rules it fed landed in ww2-channel PR #261 (J4378), merged.",
       "history": [
         {
           "at": "2026-12-02T06:40Z",
@@ -406545,11 +406532,6 @@
       "taskKeys": [
         "WW2:002"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 2 Dec: PR1601 dd5e459d7f has inconsistent views, hours and average durations. J4384 must verify the same Pacific window and correct PR1601 before independent acceptance. Keep PR1601 and derivative WW2 PR261 unmerged. J3706 date hold remains unchanged.",
-        "check_at": "2026-12-02T10:15:00Z"
-      },
       "escalated_at": "2026-12-02T08:05Z"
     },
     {
@@ -407417,6 +407399,64 @@
         "check_at": "2026-12-03T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4388",
+      "title": "HOS 008 Short s06 spark v02: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Exact cut: HOS 008 s06 spark-opening repair v02 (J4322, built by codex), NAS master d59f517f37824efc0e5373f4a93cdad9992b022dc63f7ca924e2f7c4c2a43810, 16.60 s, HOS PR #875 (60fb0084).\nChief ruling on the one gate fail: the VO check reading 'Marly' as 'Mali' is the same speech-to-text miss already accepted on the locked Part03 long VO (Marly-la-Ville, Dalibard 1752). It passes IF your direct listen hears 'Marly' clearly. If it sounds like 'Mali' to a listener, FIX: put the place name on screen as a caption at that moment (no re-voice).\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to the producer. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "HOS:008",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T09:46Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 008 Short s06 spark v02: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J4389",
+      "title": "OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Exact cut: 028 Scholz's Star / HD 7977 lift v02 (J4374, built by claudecode), 24.67 s, NAS 028/10_Shorts/lift_scholz_70k and youtube-staging/028/lift_scholz_70k_v02; evidence PR #1598. Length is inside the allowance (16-19 s only warns; 40 s fails).\n\nClaude cannot play audio or moving video, so you do the non-producer listen + watch: re-run the unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file (frame 0, captions legible and clear of faces at phone 9:16, joins, loop seam). If clean: KEEP / Short PASS (Claude acting Chief authorises it), merge the PR, copy the exact file to UAT and queue staging for Ben's watch (pattern J4257). If not: FIX with timestamps, back to the producer. £0. Never upload or schedule.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T09:46Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
     }
   ],
   "focus": [
