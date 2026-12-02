@@ -9,7 +9,8 @@
  *   tracker already uses. Records in social/hos/, media under social/hos/ on R2.
  * - ww2: Field Order History (J4416, 2 Dec 2026). Facebook and Instagram only; its own Buffer account and
  *   BUFFER_WW2_API_KEY. Its org and channel ids come from social/ww2/BUFFER_CHANNELS.json, which
- *   `buffer-mirror.ts link --channel ww2` writes from Buffer. `post` sends clips that are not on YouTube. Until that
+ *   `buffer-mirror.ts link --channel ww2` writes from Buffer. `post` sends clips that are not on YouTube and
+ *   `link-post` a long's Facebook link post (J4455). Until that
  *   file's firstClipWatch names Ben's pass of the first clip, it plans only.
  *
  * Ids are not secret. Keys stay in 07_Content-Ops/.env.

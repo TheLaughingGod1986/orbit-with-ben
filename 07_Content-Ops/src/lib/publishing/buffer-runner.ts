@@ -15,6 +15,7 @@ import type { MediaHint } from "@/lib/publishing/media-finder";
 import { videoIdFromMediaPath } from "@/lib/publishing/buffer-profile";
 import {
   type Ledger,
+  type ClipCaption,
   type ClipDisclosure,
   type BufferChannel,
   type ChannelIds,
@@ -28,6 +29,7 @@ import {
   isShort,
   planBufferMirror,
   planClipPost,
+  planLinkPost,
   reconcileEntry,
 } from "@/lib/publishing/buffer-mirror";
 
@@ -259,7 +261,7 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
   return { plan, results, sent: true, hosted };
 }
 
-export type ClipRequest = { disclosure: ClipDisclosure; mediaPath: string; sha256: string; longId: string; caption: string; at: string; dryRun?: boolean };
+export type ClipRequest = { disclosure: ClipDisclosure; mediaPath: string; sha256: string; longId: string; caption: ClipCaption; at: string; dryRun?: boolean };
 
 /** Schedule a social clip that is not on YouTube to the profile's networks (`post`, J4416). */
 export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<MirrorOutcome> {
@@ -294,6 +296,20 @@ export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<Mirr
     await deps.store.setMedia(id, [...entryMedia(current.videos[id]), url]);
   } else await drop();
   return { plan, results, sent: true, hosted: [url] };
+}
+
+export type LinkPostRequest = { longId: string; caption: string; at: string; dryRun?: boolean };
+
+/** Schedule a long's Facebook link post (`link-post`, J4455). It has no media of its own. */
+export async function postLink(req: LinkPostRequest, deps: MirrorDeps): Promise<MirrorOutcome> {
+  if (!(deps.networks ?? []).includes("facebook")) throw new Error("link-post needs a channel that posts to Facebook");
+  const token = await deps.youtubeToken();
+  const long = (await deps.fetchVideos(token, [req.longId])).get(req.longId);
+  if (!long) throw new Error(`long ${req.longId} not found on the channel`);
+  const plan = planLinkPost({ expectedChannelId: deps.youtubeChannelId ?? "", caption: req.caption, at: req.at, long, channelIds: deps.channelIds, ledger: await deps.store.load(), now: deps.now() });
+  const creates = plan.actions.some((a) => a.action === "create_post");
+  if (plan.errors.length || req.dryRun || !deps.client || !creates) return { plan, results: [], sent: false, hosted: [] };
+  return { plan, results: await executeActions(plan, deps.client, deps.store, deps.refuseChannel), sent: true, hosted: [] };
 }
 
 export type CheckOutcome = {

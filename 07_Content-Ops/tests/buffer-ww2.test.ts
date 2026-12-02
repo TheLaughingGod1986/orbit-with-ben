@@ -5,9 +5,9 @@ import os from "os";
 import path from "path";
 import { fetchBufferChannels, type BufferClient } from "../src/lib/publishing/buffer-api";
 import { createFileBufferStore } from "../src/lib/publishing/buffer-store";
-import { postClip, runBufferCheck, type MirrorDeps } from "../src/lib/publishing/buffer-runner";
+import { postClip, postLink, runBufferCheck, type MirrorDeps } from "../src/lib/publishing/buffer-runner";
 import { toYouTubeVideo } from "../src/lib/youtube/data-api";
-import { clipId, clipText, planClipPost, type YouTubeVideo } from "../src/lib/publishing/buffer-mirror";
+import { CLIP_DISCLOSURE_LINE, clipHashtags, clipId, clipText, linkPostId, parseClipCaption, planClipPost, type YouTubeVideo } from "../src/lib/publishing/buffer-mirror";
 import {
   PROFILES,
   checkChannelsFile,
@@ -149,12 +149,6 @@ describe("post: a clip that is not on YouTube", () => {
     expect(videoIdFromMediaPath(`social/ww2/${ID}-ab12.mp4`, WW2.mediaPrefix)).toBe(ID);
   });
 
-  it("adds the long's link once", () => {
-    expect(clipText(CAPTION, LONG.id)).toBe(`${CAPTION}\n\nFull film on YouTube: https://youtu.be/${LONG.id}`);
-    const has = `x https://youtu.be/${LONG.id}`;
-    expect(clipText(has, LONG.id)).toBe(has);
-  });
-
   it("schedules both networks with the caption and link, and records the clip and its media", async () => {
     const { deps, client, ledger } = setup();
     const out = await postClip(REQ, deps);
@@ -162,8 +156,11 @@ describe("post: a clip that is not on YouTube", () => {
     for (const [i] of client.createPost.mock.calls) {
       expect(i).toMatchObject({ mode: "customScheduled", dueAt: DUE, assets: [{ video: { url: `https://pub.r2.dev/social/ww2/${ID}-ab12.mp4` } }] });
       expect(i.text).toContain(CAPTION);
-      expect(i.text).toContain(`https://youtu.be/${LONG.id}`);
     }
+    const [ig, fb] = client.createPost.mock.calls.map(([i]) => i.text as string);
+    expect(fb).toContain(`Full 10-minute film on YouTube: https://youtu.be/${LONG.id}`);
+    expect(ig).toContain("Full 10-minute film: link in bio (Field Order History on YouTube).");
+    expect(ig).not.toContain("http");
     expect(client.createPost.mock.calls[0][0].metadata).toMatchObject({ instagram: { type: "reel", isAiGenerated: true } });
     expect(ledger()[ID]).toMatchObject({ kind: "short", dueAt: DUE, clip: { long: LONG.id }, media: `https://pub.r2.dev/social/ww2/${ID}-ab12.mp4`, channels: { instagram: { postId: "post1" }, facebook: { postId: "post2" } } });
   });
@@ -239,12 +236,15 @@ describe("post: a clip that is not on YouTube", () => {
     expect(client.createPost).not.toHaveBeenCalled();
   });
 
-  it.each([true, false])("uses the clip disclosure %s independently of the opposite parent flag", async (flag) => {
-    const { deps, client, ledger } = setup({ fetchVideos: async () => new Map([[LONG.id, { ...LONG, containsSyntheticMedia: !flag }]]) });
-    const disclosure = { isAiGenerated: flag, decision: "Reviewed this exact cut" };
-    await postClip({ ...REQ, disclosure }, deps);
-    expect(client.createPost.mock.calls[0][0].metadata).toMatchObject({ instagram: { isAiGenerated: flag } });
-    expect(ledger()[ID].clip.disclosure).toEqual(disclosure);
+  it("labels every clip AI whatever the parent's flag, and refuses a false decision", async () => {
+    const { deps, client, ledger } = setup({ fetchVideos: async () => new Map([[LONG.id, { ...LONG, containsSyntheticMedia: false }]]) });
+    const no = await postClip({ ...REQ, disclosure: { isAiGenerated: false, decision: "Reviewed this exact cut" } }, deps);
+    expect(no.plan.errors.join()).toMatch(/isAiGenerated must be true/);
+    expect(client.createPost).not.toHaveBeenCalled();
+    await postClip(REQ, deps);
+    expect(client.createPost.mock.calls[0][0].metadata).toMatchObject({ instagram: { isAiGenerated: true } });
+    for (const [i] of client.createPost.mock.calls) expect(i.text).toContain(CLIP_DISCLOSURE_LINE);
+    expect(ledger()[ID].clip.disclosure).toEqual(DISCLOSURE);
   });
 
   it.each([undefined, { isAiGenerated: true }, { isAiGenerated: "false", decision: "review" }, { isAiGenerated: false, decision: " " }])("requires a recorded clip decision: %j", async (disclosure) => {
@@ -296,5 +296,137 @@ describe("post: a clip that is not on YouTube", () => {
     expect(broken.rehosted[0]).toMatchObject({ videoId: ID, removed: false, error: expect.stringMatching(/not on YouTube/) });
     expect(client.deletePost).not.toHaveBeenCalled();
     expect(ledger()[ID].clip).toEqual({ long: LONG.id, disclosure: DISCLOSURE });
+  });
+});
+
+describe("captions per network (J4455, SOCIAL_PLAYBOOK.md)", () => {
+  const HARBOUR = { ...LONG, durationSeconds: 889, tags: ["World War 2", "WWII", "Mulberry Harbour", "D-Day", "Royal Navy"] };
+  const url = `https://youtu.be/${LONG.id}`;
+  const BIO = "Full 15-minute film: link in bio (Field Order History on YouTube).";
+  const written = `They towed a harbour.\n\nFull 15-minute film on YouTube: ${url}\n\nWould you?\n\n${CLIP_DISCLOSURE_LINE}\n\n#WW2 #DDay #MulberryHarbour`;
+  const texts = (caption: Parameters<typeof clipText>[0], long = HARBOUR) => {
+    const p = plan({ caption, long });
+    expect(p.errors).toEqual([]);
+    return Object.fromEntries(p.actions.map((a) => [a.channel, (a as unknown as { input: { text: string } }).input.text]));
+  };
+
+  it("keeps a finished caption word for word on Facebook, and swaps only its link line on Instagram", () => {
+    const t = texts(written);
+    expect(t.facebook).toBe(written);
+    expect(t.instagram).toBe(written.replace(`Full 15-minute film on YouTube: ${url}`, BIO));
+  });
+
+  it("adds what a bare caption lacks, in the playbook's order, with the film's real length", () => {
+    const t = texts("They towed a harbour. Would you?");
+    expect(t.facebook).toBe(`They towed a harbour. Would you?\n\nFull 15-minute film on YouTube: ${url}\n\n${CLIP_DISCLOSURE_LINE}\n\n#WW2 #MulberryHarbour #DDay`);
+    expect(t.instagram).toBe(`They towed a harbour. Would you?\n\n${BIO}\n\n${CLIP_DISCLOSURE_LINE}\n\n#WW2 #WorldWar2 #MulberryHarbour #DDay #RoyalNavy`);
+  });
+
+  it("puts the link before a caption's own disclosure and hashtags", () => {
+    expect(texts(`Would you?\n\n${CLIP_DISCLOSURE_LINE}\n\n#WW2 #DDay #RoyalNavy`).instagram).toBe(`Would you?\n\n${BIO}\n\n${CLIP_DISCLOSURE_LINE}\n\n#WW2 #DDay #RoyalNavy`);
+  });
+
+  it("takes a caption JSON with each network's own text", () => {
+    const raw = { facebook: "FB hook. Would you?\n\n#WW2 #DDay", instagram: "IG hook. Would you?\n\n#WW2 #WorldWar2 #MilitaryHistory #DDay #RoyalNavy" };
+    const t = texts(parseClipCaption(JSON.stringify(raw)));
+    expect(t.facebook).toMatch(/^FB hook/);
+    expect(t.facebook).toContain(url);
+    expect(t.facebook.match(/#/g)).toHaveLength(2);
+    expect(t.instagram).toMatch(/^IG hook/);
+    expect(t.instagram).toContain(BIO);
+    expect(t.instagram.match(/#/g)).toHaveLength(5);
+    expect(parseClipCaption("plain")).toBe("plain");
+    for (const bad of ['{"facebook":"x"}', '{"facebook":"x","instagram":" "}', '{"facebook":"x","instagram":"y","tiktok":"z"}', "{oops"]) {
+      expect(() => parseClipCaption(bad)).toThrow(/JSON/);
+    }
+  });
+
+  it("adds hashtags only when there are none: #WW2 first, Instagram 3-5, Facebook 1-3, no respelled #WW2", () => {
+    expect(clipHashtags({ ...HARBOUR, tags: [] }, "facebook")).toEqual(["#WW2"]);
+    expect(clipHashtags({ ...HARBOUR, tags: [] }, "instagram")).toEqual(["#WW2", "#WorldWar2", "#MilitaryHistory"]);
+    const many = { ...HARBOUR, tags: Array.from({ length: 20 }, (_, i) => `Tag ${String.fromCharCode(97 + i)}`) };
+    expect(clipHashtags(many, "facebook")).toHaveLength(3);
+    expect(clipHashtags(many, "instagram")).toHaveLength(5);
+    expect(clipHashtags(HARBOUR, "instagram").join()).not.toMatch(/WWII/);
+    expect(texts("The #1 ship? #StNazaire").facebook.match(/#\w+/g)).toEqual(["#1", "#StNazaire"]);
+    expect(texts("The #1 ship?").facebook).toContain("#WW2");
+    // Kept as written, but said.
+    expect(plan({ caption: "Would you? #StNazaire" }).warnings.join()).toMatch(/instagram: 1 hashtags.*start with #WW2/);
+  });
+
+  it.each([
+    ["a link mid-sentence, on Instagram", `Watch ${url} now`, /links don't click/],
+    ["the wrong length", `Full 12-minute film on YouTube: ${url}`, /says 12 minutes; the film is 15/],
+    ["a bio line sent to Facebook", "Full film: link in bio.", /facebook has the clickable link/],
+    ["four hashtags on Facebook", "x #WW2 #a #b #c", /4 hashtags; facebook takes 3/],
+    ["another film's link in one network's text", { facebook: "x https://youtu.be/OtherFilm01", instagram: "y" }, /not --long/],
+    ["a placeholder in one network's text", { facebook: "x", instagram: "REPLACE" }, /placeholder/],
+  ])("refuses %s", (_n, caption, want) => {
+    const p = plan({ caption, long: HARBOUR });
+    expect(p.errors.join("; ")).toMatch(want);
+    expect(p.actions).toEqual([]);
+  });
+});
+
+describe("link-post: a long's Facebook link post on launch day (J4455)", () => {
+  const LINK = { longId: LONG.id, caption: "They towed a harbour.\nWould you have believed it?", at: AT };
+  const KEY = linkPostId(LONG.id);
+
+  it("schedules one Facebook post with the link in the text and as its attachment, and records it", async () => {
+    const { deps, client, ledger } = setup();
+    expect((await postLink(LINK, deps)).results).toMatchObject([{ channel: "facebook", ok: true }]);
+    expect(client.createPost).toHaveBeenCalledTimes(1);
+    const input = client.createPost.mock.calls[0][0];
+    expect(input).toMatchObject({ channelId: "fb-foh", dueAt: DUE, assets: [], metadata: { facebook: { type: "post", linkAttachment: { url: `https://youtu.be/${LONG.id}` } } } });
+    expect(input.text).toBe(`${LINK.caption}\n\nFull 10-minute film on YouTube: https://youtu.be/${LONG.id}\n\n#WW2`);
+    expect(ledger()[KEY]).toMatchObject({ kind: "long", dueAt: DUE, clip: { long: LONG.id }, channels: { facebook: { postId: "post1" } } });
+    expect(deps.host).not.toHaveBeenCalled();
+    // Once per long.
+    expect((await postLink(LINK, deps)).plan.actions).toMatchObject([{ action: "skip" }]);
+    expect((await postLink({ ...LINK, at: "2026-12-06T18:00:00Z" }, deps)).plan.errors.join()).toMatch(/already in Buffer/);
+    expect(client.createPost).toHaveBeenCalledTimes(1);
+  });
+
+  it("posts nothing on a dry run or while held for the first clip's watch", async () => {
+    for (const [req, over] of [[{ ...LINK, dryRun: true }, {}], [LINK, { client: null }]] as const) {
+      const { deps, client, file } = setup(over);
+      expect(await postLink(req, deps)).toMatchObject({ sent: false, plan: { errors: [], actions: [{ action: "create_post" }] } });
+      expect(client.createPost).not.toHaveBeenCalled();
+      expect(fs.existsSync(file)).toBe(false);
+    }
+  });
+
+  it.each([
+    ["a private long", { privacyStatus: "private" }, /must be public/],
+    ["another channel's long", { channelId: HOS.youtubeChannelId }, /ownership/],
+    ["a long with no owner", { channelId: null }, /ownership/],
+    ["a Short", { durationSeconds: 30 }, /not a long film/],
+  ])("refuses %s", async (_n, over, want) => {
+    const { deps, client } = setup({ fetchVideos: async () => new Map([[LONG.id, { ...LONG, ...over }]]) });
+    expect((await postLink(LINK, deps)).plan.errors.join()).toMatch(want);
+    expect(client.createPost).not.toHaveBeenCalled();
+  });
+
+  it("refuses bad times and captions, an unlinked Facebook, and warns when it isn't launch day", async () => {
+    const { deps, client } = setup();
+    const errors = async (over: Partial<typeof LINK>, d = deps) => (await postLink({ ...LINK, ...over }, d)).plan.errors.join();
+    expect(await errors({ at: "2026-12-05T18:00" })).toMatch(/timezone/);
+    expect(await errors({ at: "2026-12-01T18:00:00Z" })).toMatch(/10 minutes/);
+    expect(await errors({ caption: " " })).toMatch(/empty/);
+    expect(await errors({ caption: "a #a #b #c #d" })).toMatch(/4 hashtags/);
+    expect(await errors({}, { ...deps, channelIds: {} })).toMatch(/No Buffer channel id for facebook/);
+    expect(client.createPost).not.toHaveBeenCalled();
+    expect((await postLink({ ...LINK, dryRun: true }, deps)).plan.warnings.join()).toMatch(/launch day/);
+    await expect(postLink(LINK, { ...deps, networks: ["instagram"] })).rejects.toThrow(/Facebook/);
+  });
+
+  it("the daily check keeps it while the long is public and cancels it when it isn't", async () => {
+    const { deps, client, ledger } = setup();
+    await postLink(LINK, deps);
+    expect(await runBufferCheck(deps)).toMatchObject({ checked: 1, changes: [], unmirrored: [], rehosted: [] });
+    const gone = await runBufferCheck({ ...deps, fetchVideos: async () => new Map([[LONG.id, { ...LONG, privacyStatus: "private" }]]) });
+    expect(gone.changes[0].results).toMatchObject([{ channel: "facebook", action: "delete_post", ok: true }]);
+    expect(client.deletePost).toHaveBeenCalledTimes(1);
+    expect(ledger()[KEY]).toBeUndefined();
   });
 });
