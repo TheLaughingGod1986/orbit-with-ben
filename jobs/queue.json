@@ -408443,9 +408443,14 @@
           "at": "2026-12-02T11:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T11:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Read: J3706 Pilot 2 7d read done 2 Dec 11:03Z (FAILED packaging CTR 1.12%/1.21%, PR #262 unmerged); no Rule-12 script-impact decision for 014 yet; Chief job J4397 open"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the pilot seven-day review and script-impact decision before recording Dambusters",
+      "remaining_action": "Record the unmet condition on J3586 and finish this check",
       "kind": "review",
       "recheck_of": "J3586",
       "mini_only": true,
@@ -408460,13 +408465,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-02T11:04Z",
+        "at": "2026-12-02T11:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3586, J4207, J3706 and evidence",
+          "Record wait on J3586",
+          "Finish verification and report"
+        ],
+        "note": "Read: J3706 Pilot 2 7d read done 2 Dec 11:03Z (FAILED packaging CTR 1.12%/1.21%, PR #262 unmerged); no Rule-12 script-im"
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
