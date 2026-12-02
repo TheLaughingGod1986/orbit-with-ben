@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4492 | any | claimed | codex | 2026-12-03T00:26Z | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
+| J4492 | any | blocked | codex | – | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
 | J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
 | J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
 
