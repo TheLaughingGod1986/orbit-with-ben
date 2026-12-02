@@ -406332,9 +406332,14 @@
           "at": "2026-12-02T06:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T06:39Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Run 3: v03 render exited 1 on dark_run (11 dark frames at 1.10-1.37 s, inside the frame-0 SDO shot); fixing"
         }
       ],
-      "remaining_action": "Rebuild v03 on the locked excerpt: fix SDO bars, comet plate, opening, ESO, cover, metadata, air date; re-run gates",
+      "remaining_action": "Fix the dark-run gate failure at 1.1-1.4 s in v03 and re-render",
       "kind": "review",
       "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
       "rerouted_from": {
@@ -406348,14 +406353,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-02T06:30Z",
+        "at": "2026-12-02T06:39Z",
         "by": "claudecode",
         "plan": [
-          "Lock a compliant VO excerpt or rule it out",
-          "Rebuild the Short and re-run gates",
-          "Update J4374 and report"
+          "Lock excerpt",
+          "Rebuild v03 and pass gates",
+          "Evidence + review handoff"
         ],
-        "note": "Run 2: starting v03 assembler from v02 on the locked three-piece excerpt"
+        "note": "Run 3: v03 render exited 1 on dark_run (11 dark frames at 1.10-1.37 s, inside the frame-0 SDO shot); fixing"
       },
       "taskKeys": [
         "OWB:028"
