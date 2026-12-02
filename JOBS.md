@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4358 | mini | blocked | claudecode | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
 | J4366 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4367 | mini | open | – | – | 064 edit · for gemini · assembly · OWB 064 Short 3 Why Did Mars Freeze? v03 (J4351 FIX): uniform bt709 picture concat fixing 11.467s 2-frame title/caption blackout + record LONG_ID 7WOH8YGkPgU | J4351 |
+| J4367 | mini | claimed | gemini | 2026-12-02T04:40Z | 064 edit · for gemini · assembly · OWB 064 Short 3 Why Did Mars Freeze? v03 (J4351 FIX): uniform bt709 picture concat fixing 11.467s 2-frame title/caption blackout + record LONG_ID 7WOH8YGkPgU | J4351 |
 | J4368 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
