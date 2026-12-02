@@ -409494,9 +409494,14 @@
           "at": "2026-12-02T13:06Z",
           "by": "codex",
           "what": "blocked: parked for Chief: Short PASS; publish via Claude Code: /Volumes/MiniWork/scratch/J4408-wt codex/j4408-leyden-short (J4411); independent audio/moving-video review J4412 follows"
+        },
+        {
+          "at": "2026-12-02T13:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T13:30:00Z"
         }
       ],
-      "remaining_action": "Claude Code publishes the inspected branch; independent playback review and Chief Short approval follow",
+      "remaining_action": "Repair the Leyden jar Short in J4413, then review the exact replacement in J4414",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -409513,7 +409518,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 2 Dec: v03 WHO card fails timing, hero clearance and contrast. J4413 must deliver sourced early date card, title readability and unique-index v04; J4414 must complete independent exact-hash QA before elected-Chief ruling. No v03 PASS or upload.",
+        "check_at": "2026-12-03T13:30:00Z"
+      }
     },
     {
       "id": "J4409",
