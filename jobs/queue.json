@@ -407775,9 +407775,14 @@
           "at": "2026-12-02T10:09Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 28/28 v03 NAS files vs PR #875 (f1c84202) NAS_PARITY.json: master ca4e890b...e4a384, vo.wav d752b0b9..., sfx.wav 095d6cd5..., bed.wav 113e8fef...; v01 (2f7a011b) and v02 (d59f517f) untouched"
+        },
+        {
+          "at": "2026-12-02T10:11Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Re-ran all 6 unmodified gates on exact v03 NAS master/stems (sfx/open/picture/polish/music PASS; raw vo Marly->Mali FAIL preserved per J4388 ruling). Direct native audio_input + moving_video_input on exact v03 MP4, stems/vo.wav, and 2x loop-seam clips CONFIRMED J4388 splice bug cleanly resolved: full /s/ onset on sparks at 0.06s, zero stray speech fragment after passed, clean Marly pronunciation + on-screen spelling, clean 9:16 captions/overlays/cuts/loop"
         }
       ],
-      "remaining_action": "Re-run all 6 unmodified gates directly on exact v03 NAS master and stems",
+      "remaining_action": "Score Shorts house rules, Teach on screen, and Polish pass, and verify Chief/authorisation path for Step 5",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -407786,9 +407791,9 @@
       ],
       "plain": "Listen to and watch HOS 008 Short s06 v03 after the audio splice fix, then pass and stage for Ben watch if clean",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T10:09Z",
+        "at": "2026-12-02T10:11Z",
         "by": "gemini",
         "plan": [
           "Verify v03 NAS + PR #875 hashes and v01/v02 integrity",
@@ -407797,7 +407802,7 @@
           "Score Shorts house rules, Teach on screen, and Polish pass",
           "Record verdict, handle authorised merge/UAT/staging or FIX, and post reports"
         ],
-        "note": "Verified 28/28 v03 NAS files vs PR #875 (f1c84202) NAS_PARITY.json: master ca4e890b...e4a384, vo.wav d752b0b9..., sfx.wa"
+        "note": "Re-ran all 6 unmodified gates on exact v03 NAS master/stems (sfx/open/picture/polish/music PASS; raw vo Marly->Mali FAIL"
       },
       "taskKeys": [
         "HOS:008"
