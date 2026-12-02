@@ -365560,10 +365560,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-02T17:11Z",
+      "eta": "2026-12-02T17:31Z",
       "created_by": "claude",
       "created_at": "2026-11-27T16:11Z",
       "result": "",
@@ -365662,6 +365662,11 @@
           "at": "2026-12-02T17:00Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-02T17:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-02T17:11Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Complete 48-hour analytics read in 12_Analytics on Wed 2 Dec 17:00 London (Studio 9222 + Data API/Analytics)",
@@ -365669,7 +365674,15 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "for_agent": "gemini"
+      "for_agent": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T17:11Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3928",
