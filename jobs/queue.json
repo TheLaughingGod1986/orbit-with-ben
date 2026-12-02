@@ -1,5 +1,5 @@
 {
-  "next_id": 4397,
+  "next_id": 4398,
   "jobs": [
     {
       "id": "J0001",
@@ -408310,6 +408310,35 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J4397",
+      "title": "WW2 pilot 2: review J3706 PR #262 and decide title-only fix or hold",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Follow-up from J3706 read-only 7-day after-check of Pilot 2 (qfc6EBStOfo, Battle of the Atlantic: The Month U-Boats Lost). Evidence and worker PR (unmerged): https://github.com/TheLaughingGod1986/ww2-channel/pull/262 (05_Analytics/AUDIT_002_7D_AFTER_CHANGE_2026-12-02.md, status.json, studio/LEARNINGS.md).\n\n1. Review and merge ww2-channel PR #262 if clean.\n2. Decide one title-only change (or hold) per J3706 / J3935:\n   - Live check (2 Dec 10:55-10:56Z): Data API confirms public, PT21M2S, 61 views, exact title Battle of the Atlantic: The Month U-Boats Lost, Design E (U-BOAT HUNTED, MAE 1.624) live. No Test & Compare running (idle setup prompt only).\n   - Clean 6-completed-day post-change window (26 Nov-1 Dec Pacific): 447 impr, 1.12% overall CTR (~5 clicks), Suggested 331 impr / 1.21% CTR (~4 clicks, 10 ext / 9 eng views, 8:48 AVD / 41.86%), Browse 111 / 0.90%, Search 5 / 0% / 0 clicks, Shorts 0. LEARNINGS line 9 (Rule 2 & Rule 8) verdict: FAILED (<2% CTR, 0 Search clicks).\n   - Diagnostic split: 26 Nov alone drew 250 impr (198 Suggested) at 0% CTR; the last 5 completed days (27 Nov-1 Dec, post-J3808 trim and submarine-matched Suggested) rebounded to 2.54% overall (197 impr) and 3.01% Suggested CTR (133 impr, ~4 clicks, 8:48 AVD / 41.86%). Daily impressions decayed to 20/d (1 Dec).\n   - Proposed single title-only change: 'Battle of the Atlantic: How the Air Gap Closed' (46 chars, zero overlap with Design E's 'U-BOAT HUNTED', keeps exact searched name first, accurate to NARRATION_v04.txt without single-weapon overclaim). Thumbnail: keep Design E unchanged. Rollback: 'Battle of the Atlantic: The Month U-Boats Lost'.\n   - Check chief_relay.py status before protected decision. If approved, queue a studio execution job that freshly verifies no Test & Compare is running before saving and records exact UTC readback; or explicitly rule hold on low volume (~20 impr/d) given the 27 Nov-1 Dec 3.01% Suggested rebound. No YouTube edits were made in J3706.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/262",
+      "film": "WW2:002",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T11:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reviewing J3706 PR #262 and deciding Pilot 2 title-only change vs hold",
+      "kind": "chief",
+      "plain": "Review Pilot 2 seven-day after-check PR #262 and decide whether to apply the proposed title-only change or hold"
     }
   ],
   "focus": [
