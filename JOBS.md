@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4465 | any | blocked | claudecode | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
 | J4466 | mini | blocked | claudecode | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
-| J4468 | mini | open (after J4454) | – | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
+| J4468 | mini | claimed | claudecode | 2026-12-02T21:27Z | review · Refresh J4449 calculations after WW2 launch history repair |  |
 | J4470 | mini | claimed | gemini | 2026-12-02T21:05Z | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
 | J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
