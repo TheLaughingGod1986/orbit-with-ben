@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T06:44:31Z",
+  "updatedAt": "2026-12-02T06:45:10Z",
   "watchlistTotal": 88,
-  "farmFilteredCount": 215,
-  "weeklyReport": "05_Analytics/market/weekly/2026-11-25.md",
+  "farmFilteredCount": 267,
+  "weeklyReport": "05_Analytics/market/weekly/2026-11-30.md",
   "quota": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "used": 133,
     "cap": 1500,
     "remaining": 1367,
@@ -28,39 +28,80 @@
       "channel": "History of Science",
       "watchlist": 28,
       "rising": 13,
-      "breakouts": 2
+      "breakouts": 0
     },
     "ww2": {
       "label": "WW2",
       "channel": "Field Order History",
       "watchlist": 30,
       "rising": 15,
-      "breakouts": 8
+      "breakouts": 22
     }
   },
   "patterns": {
-    "count": 11,
+    "count": 23,
     "title_openers": [
       {
         "key": "searched_name",
         "label": "Searched subject first",
-        "count": 9,
-        "pct": 81.8
+        "count": 12,
+        "pct": 52.2
+      },
+      {
+        "key": "other",
+        "label": "Other opener",
+        "count": 10,
+        "pct": 43.5
       },
       {
         "key": "how_why",
         "label": "How / Why opener",
-        "count": 2,
-        "pct": 18.2
+        "count": 1,
+        "pct": 4.3
       }
     ],
     "thumbnail_traits": [],
-    "avg_word_count": 9.0,
-    "pct_searched_name": 81.8,
-    "pct_how_why": 18.2,
-    "pct_has_number": 36.4
+    "avg_word_count": 9.7,
+    "pct_searched_name": 52.2,
+    "pct_how_why": 4.3,
+    "pct_has_number": 34.8
   },
   "breakouts": [
+    {
+      "videoId": "GCkqt-f0ZUg",
+      "niche": "ww2",
+      "format": "long",
+      "title": "The 'Machine Gun' American Cruiser Credited With Sinking A Japanese Heavy Cruiser Off Guadalcanal",
+      "thumbnail": "https://i.ytimg.com/vi/GCkqt-f0ZUg/hqdefault.jpg",
+      "channel": "American Naval History",
+      "channelId": "UCJc8uBU1wusMGf2lUlq338w",
+      "subscribers": 1120,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T23:50:02Z",
+      "ageHours": 102.9,
+      "views": 14111,
+      "viewsPerHour": 137.1,
+      "channelMedian": 753.5,
+      "multiple": 18.73,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order long: archive-photo + code-map engineering/logistics breakdown of 'The 'Machine Gun' American Cruiser Credited With' (searched name first, <=50 chars, distinct wording).",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 14
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
     {
       "videoId": "YuE19s4h5eU",
       "niche": "owb",
@@ -72,11 +113,11 @@
       "subscribers": 1730000,
       "tier": "benchmark",
       "publishedAt": "2026-11-22T22:00:19Z",
-      "ageHours": 104.7,
-      "views": 1518951,
-      "viewsPerHour": 14502.6,
-      "channelMedian": 247266.5,
-      "multiple": 6.14,
+      "ageHours": 152.7,
+      "views": 1641035,
+      "viewsPerHour": 10744.6,
+      "channelMedian": 288970.5,
+      "multiple": 5.68,
       "reasons": [
         "3x_median_24h"
       ],
@@ -97,41 +138,6 @@
       }
     },
     {
-      "videoId": "PjGlt3y-Nco",
-      "niche": "hos",
-      "format": "long",
-      "title": "How did they crack the Riemann Hypothesis? - Numberphile",
-      "thumbnail": "https://i.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "subscribers": 4800000,
-      "tier": "benchmark",
-      "publishedAt": "2026-11-23T17:06:53Z",
-      "ageHours": 37.6,
-      "views": 1377222,
-      "viewsPerHour": 36611.2,
-      "channelMedian": 410675.0,
-      "multiple": 3.35,
-      "reasons": [
-        "3x_median_24h"
-      ],
-      "angle": "HOS long: 3D cartoon discovery story + proof apparatus behind 'How did they crack the Riemann Hypothesis?' (searched name first, adult US/UK framing).",
-      "titleTags": {
-        "opener": "how_why",
-        "searchedName": false,
-        "howWhy": true,
-        "number": false,
-        "words": 9
-      },
-      "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
-        "words": null,
-        "hasFace": null,
-        "subject": null
-      }
-    },
-    {
       "videoId": "TRkQvigtdHo",
       "niche": "ww2",
       "format": "short",
@@ -139,14 +145,14 @@
       "thumbnail": "https://i.ytimg.com/vi/TRkQvigtdHo/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 624,
+      "subscribers": 611,
       "tier": "rising",
       "publishedAt": "2026-11-24T04:00:21Z",
-      "ageHours": 74.7,
-      "views": 1342,
-      "viewsPerHour": 18.0,
+      "ageHours": 146.7,
+      "views": 1374,
+      "viewsPerHour": 9.4,
       "channelMedian": 17.0,
-      "multiple": 78.94,
+      "multiple": 80.82,
       "reasons": [
         "3x_median_24h"
       ],
@@ -177,11 +183,11 @@
       "subscribers": 2690,
       "tier": "rising",
       "publishedAt": "2026-11-21T15:12:23Z",
-      "ageHours": 135.5,
-      "views": 8327,
-      "viewsPerHour": 61.4,
-      "channelMedian": 204.5,
-      "multiple": 40.72,
+      "ageHours": 159.5,
+      "views": 8705,
+      "viewsPerHour": 54.6,
+      "channelMedian": 214.5,
+      "multiple": 40.58,
       "reasons": [
         "3x_median_24h"
       ],
@@ -209,14 +215,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AN_wh-LOdss/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 624,
+      "subscribers": 611,
       "tier": "rising",
       "publishedAt": "2026-11-23T19:00:35Z",
-      "ageHours": 83.7,
-      "views": 421,
-      "viewsPerHour": 5.0,
+      "ageHours": 131.7,
+      "views": 423,
+      "viewsPerHour": 3.2,
       "channelMedian": 17.0,
-      "multiple": 24.76,
+      "multiple": 24.88,
       "reasons": [
         "3x_median_24h"
       ],
@@ -224,6 +230,111 @@
       "titleTags": {
         "opener": "searched_name",
         "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "IBUxb_vYzn0",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Battleship That Made Every Other Battleship Obsolete",
+      "thumbnail": "https://i.ytimg.com/vi/IBUxb_vYzn0/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 611,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T23:00:32Z",
+      "ageHours": 31.7,
+      "views": 399,
+      "viewsPerHour": 12.6,
+      "channelMedian": 17.0,
+      "multiple": 23.47,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Battleship That Made Every Other Battleship', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 8
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "Nw2qeCbGk-0",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the Bf 109, The Most-Built Fighter Ever",
+      "thumbnail": "https://i.ytimg.com/vi/Nw2qeCbGk-0/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T19:00:31Z",
+      "ageHours": 107.7,
+      "views": 397,
+      "viewsPerHour": 3.7,
+      "channelMedian": 17.0,
+      "multiple": 23.35,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 9
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "DWRj5at06Z0",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The First Supersonic Airliner Wasn't the Concorde #Shorts #Aviation #ColdWar",
+      "thumbnail": "https://i.ytimg.com/vi/DWRj5at06Z0/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-30T04:00:34Z",
+      "ageHours": 50.7,
+      "views": 332,
+      "viewsPerHour": 6.5,
+      "channelMedian": 17.0,
+      "multiple": 19.53,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The First Supersonic Airliner Wasn't the Concorde', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
         "howWhy": false,
         "number": false,
         "words": 10
@@ -279,14 +390,14 @@
       "thumbnail": "https://i.ytimg.com/vi/EtaFAFgZt2I/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 624,
+      "subscribers": 611,
       "tier": "rising",
       "publishedAt": "2026-11-23T23:00:26Z",
-      "ageHours": 79.7,
-      "views": 202,
-      "viewsPerHour": 2.5,
+      "ageHours": 127.7,
+      "views": 211,
+      "viewsPerHour": 1.7,
       "channelMedian": 17.0,
-      "multiple": 11.88,
+      "multiple": 12.41,
       "reasons": [
         "3x_median_24h"
       ],
@@ -297,6 +408,216 @@
         "howWhy": false,
         "number": true,
         "words": 10
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "lSe1RxjTA2k",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Biggest Bomb Ever Tested Needed a Parachute #Shorts #ColdWar #History",
+      "thumbnail": "https://i.ytimg.com/vi/lSe1RxjTA2k/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-30T14:00:30Z",
+      "ageHours": 40.7,
+      "views": 180,
+      "viewsPerHour": 4.4,
+      "channelMedian": 17.0,
+      "multiple": 10.59,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Biggest Bomb Ever Tested Needed a', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "M-2XibNTj4c",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Biplane That Helped Sink the Bismarck #Shorts #WW2 #NavalHistory",
+      "thumbnail": "https://i.ytimg.com/vi/M-2XibNTj4c/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 648,
+      "tier": "rising",
+      "publishedAt": "2026-11-29T23:00:18Z",
+      "ageHours": 31.7,
+      "views": 176,
+      "viewsPerHour": 5.5,
+      "channelMedian": 17.0,
+      "multiple": 10.35,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Biplane That Helped Sink the Bismarck', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "4Iy58LBEl3A",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Pov: The Tank That Shoots Down the Missile Before It Hits",
+      "thumbnail": "https://i.ytimg.com/vi/4Iy58LBEl3A/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-27T05:22:13Z",
+      "ageHours": 121.4,
+      "views": 172,
+      "viewsPerHour": 1.4,
+      "channelMedian": 17.0,
+      "multiple": 10.12,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Pov', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "oBrRjMlpA14",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Do You Know the Bomber That Flew 16 Hours to One Runway?",
+      "thumbnail": "https://i.ytimg.com/vi/oBrRjMlpA14/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T19:00:25Z",
+      "ageHours": 83.7,
+      "views": 157,
+      "viewsPerHour": 1.9,
+      "channelMedian": 17.0,
+      "multiple": 9.24,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Do You Know the Bomber That Flew', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": true,
+        "words": 12
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "LbvF3jenVwg",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Jet That Ran Out of Fuel at 41,000 Feet #Shorts #Aviation #History",
+      "thumbnail": "https://i.ytimg.com/vi/LbvF3jenVwg/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 648,
+      "tier": "rising",
+      "publishedAt": "2026-11-30T09:00:34Z",
+      "ageHours": 21.7,
+      "views": 122,
+      "viewsPerHour": 5.6,
+      "channelMedian": 17.0,
+      "multiple": 7.18,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Jet That Ran Out of Fuel', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": true,
+        "words": 13
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "RxEiWyEmDpc",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV: Inside the A-10 Warthog, A Plane Built Around One Gun",
+      "thumbnail": "https://i.ytimg.com/vi/RxEiWyEmDpc/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 648,
+      "tier": "rising",
+      "publishedAt": "2026-11-25T09:00:28Z",
+      "ageHours": 141.7,
+      "views": 121,
+      "viewsPerHour": 0.9,
+      "channelMedian": 17.0,
+      "multiple": 7.12,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": true,
+        "words": 11
       },
       "thumbTags": {
         "grade": "unknown",
@@ -342,41 +663,6 @@
       }
     },
     {
-      "videoId": "RxEiWyEmDpc",
-      "niche": "ww2",
-      "format": "short",
-      "title": "POV: Inside the A-10 Warthog, A Plane Built Around One Gun",
-      "thumbnail": "https://i.ytimg.com/vi/RxEiWyEmDpc/hqdefault.jpg",
-      "channel": "INSIDER INK",
-      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 624,
-      "tier": "rising",
-      "publishedAt": "2026-11-25T09:00:28Z",
-      "ageHours": 45.7,
-      "views": 92,
-      "viewsPerHour": 2.0,
-      "channelMedian": 17.0,
-      "multiple": 5.41,
-      "reasons": [
-        "3x_median_24h"
-      ],
-      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
-      "titleTags": {
-        "opener": "searched_name",
-        "searchedName": true,
-        "howWhy": false,
-        "number": true,
-        "words": 11
-      },
-      "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
-        "words": null,
-        "hasFace": null,
-        "subject": null
-      }
-    },
-    {
       "videoId": "F6AC8PkRjqQ",
       "niche": "ww2",
       "format": "short",
@@ -384,14 +670,14 @@
       "thumbnail": "https://i.ytimg.com/vi/F6AC8PkRjqQ/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 624,
+      "subscribers": 648,
       "tier": "rising",
       "publishedAt": "2026-11-26T04:00:39Z",
-      "ageHours": 26.7,
-      "views": 83,
-      "viewsPerHour": 3.1,
+      "ageHours": 122.7,
+      "views": 105,
+      "viewsPerHour": 0.9,
       "channelMedian": 17.0,
-      "multiple": 4.88,
+      "multiple": 6.18,
       "reasons": [
         "3x_median_24h"
       ],
@@ -412,31 +698,171 @@
       }
     },
     {
-      "videoId": "JCFcfWd5Cgo",
-      "niche": "hos",
+      "videoId": "9wdSww4O3mQ",
+      "niche": "ww2",
       "format": "short",
-      "title": "Voyager 1 Reaches One Light-Day From Earth",
-      "thumbnail": "https://i.ytimg.com/vi/JCFcfWd5Cgo/hqdefault.jpg",
-      "channel": "World Before Today ",
-      "channelId": "UC_Pmj1KfdIDz7SLdm6f1_Sg",
-      "subscribers": 11600,
+      "title": "The Officer Who Stopped a Nuclear Torpedo #Shorts #ColdWar #History",
+      "thumbnail": "https://i.ytimg.com/vi/9wdSww4O3mQ/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
       "tier": "rising",
-      "publishedAt": "2026-11-18T23:21:50Z",
-      "ageHours": 151.4,
-      "views": 1392,
-      "viewsPerHour": 9.2,
-      "channelMedian": 410.0,
-      "multiple": 3.4,
+      "publishedAt": "2026-11-30T23:00:24Z",
+      "ageHours": 31.7,
+      "views": 99,
+      "viewsPerHour": 3.1,
+      "channelMedian": 17.0,
+      "multiple": 5.82,
       "reasons": [
         "3x_median_24h"
       ],
-      "angle": "HOS Short: 16-19s 3D cartoon apparatus hook on 'Voyager 1 Reaches One Light', looping last line into first.",
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Officer Who Stopped a Nuclear Torpedo', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "GDkprFHedNY",
+      "niche": "ww2",
+      "format": "short",
+      "title": "Russian Bombers Just Landed in Vietnam. This One Flew in 1952",
+      "thumbnail": "https://i.ytimg.com/vi/GDkprFHedNY/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-29T04:00:08Z",
+      "ageHours": 74.8,
+      "views": 92,
+      "viewsPerHour": 1.2,
+      "channelMedian": 17.0,
+      "multiple": 5.41,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'Russian Bombers Just Landed in Vietnam. This', linked to a matching long.",
       "titleTags": {
         "opener": "searched_name",
         "searchedName": true,
         "howWhy": false,
         "number": true,
-        "words": 7
+        "words": 11
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "IRs2KsBRVUg",
+      "niche": "ww2",
+      "format": "short",
+      "title": "POV:The fork tailed devil",
+      "thumbnail": "https://i.ytimg.com/vi/IRs2KsBRVUg/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T01:20:29Z",
+      "ageHours": 101.4,
+      "views": 85,
+      "viewsPerHour": 0.8,
+      "channelMedian": 17.0,
+      "multiple": 5.0,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 4
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "LHbMFCJWtts",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The Bomber From 1952 That Will Fly Into the 2050s",
+      "thumbnail": "https://i.ytimg.com/vi/LHbMFCJWtts/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-29T14:00:23Z",
+      "ageHours": 64.7,
+      "views": 73,
+      "viewsPerHour": 1.1,
+      "channelMedian": 17.0,
+      "multiple": 4.29,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The Bomber From 1952 That Will Fly', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": true,
+        "words": 10
+      },
+      "thumbTags": {
+        "grade": "unknown",
+        "fillPct": null,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "cJiFk1P_v2o",
+      "niche": "ww2",
+      "format": "short",
+      "title": "The First Jetliner Kept Breaking Apart. Here's Why",
+      "thumbnail": "https://i.ytimg.com/vi/cJiFk1P_v2o/hqdefault.jpg",
+      "channel": "INSIDER INK",
+      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
+      "subscribers": 713,
+      "tier": "rising",
+      "publishedAt": "2026-11-28T14:00:36Z",
+      "ageHours": 88.7,
+      "views": 59,
+      "viewsPerHour": 0.7,
+      "channelMedian": 17.0,
+      "multiple": 3.47,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Field Order Short: 45s archive-photo engineering fact on 'The First Jetliner Kept Breaking Apart. Here's', linked to a matching long.",
+      "titleTags": {
+        "opener": "other",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 8
       },
       "thumbTags": {
         "grade": "unknown",

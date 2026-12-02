@@ -45,7 +45,7 @@ def held_short(jid="J0940", status="blocked"):
     return j
 
 
-def build(jobs, checks=None, videos_extra=None, hos=None, briefs=None, watch=None):
+def build(jobs, checks=None, videos_extra=None, hos=None, briefs=None, watch=None, files=None):
     for e in (appr := vt.approved_entries(jobs)):
         e["watch"] = {"url": URL, "version": e.get("version")}
     asks = vt.ask_entries(jobs)
@@ -53,7 +53,7 @@ def build(jobs, checks=None, videos_extra=None, hos=None, briefs=None, watch=Non
         e["watch"] = {"url": URL}
     return vt.build_videos(hos=hos or {"films": []}, owb=[], briefs=briefs or {}, jobs=[j for j in jobs if j["status"] in vt.LIVE_STATUSES],
                            checks=checks or {}, uploads={}, overrides={}, now=NOW, public={}, titles={}, asks=asks,
-                           approved=appr, alljobs=jobs, watch=watch or {})
+                           approved=appr, alljobs=jobs, watch=watch or {}, files=files)
 
 
 def lane_of(doc, key):
@@ -159,6 +159,47 @@ class Lane(unittest.TestCase):
         v = lane_of(build([d]), "OWB:OK:J0940")
         self.assertEqual(v["lane"], "done")
         self.assertIn("Private, scheduled", v["line"])
+
+    def test_paused_short_leaves_the_schedule(self):
+        """J4202 (Ben, 30 Nov 2026): WW2 004-S1 was unscheduled to Private on 29 Nov (UPLOADS.json publishAt null,
+        unscheduledAt set), but its OK card kept the 30 Nov 12:30 slot from `airs` and the job's old read-back text,
+        so the Schedule showed it going out today. The register wins."""
+        d = self.ok_short("done", history=[{"at": "2026-10-25T14:20Z", "what": "done: uploaded"}],
+                          result="Uploaded as l7P2DdGCr-A: Private, publishAt 2026-10-26T11:30:00Z; read back after reload")
+        d["approved_from"].update(airs="2026-10-26T11:30Z", card="OWB:027-S1", number="027-S1")
+        scheduled = {"videoId": "l7P2DdGCr-A", "kind": "short", "publishAt": "2026-10-26T11:30:00Z", "privacyStatus": "private"}
+        v = lane_of(build([d], files={"file": {}, "id": {"l7P2DdGCr-A": scheduled}, "short": {}}), "OWB:OK:J0940")
+        self.assertEqual((v["lane"], v["youtube"]["state"]), ("done", "scheduled"))
+        paused = {"videoId": "l7P2DdGCr-A", "kind": "short", "publishAt": "", "privacyStatus": "private", "unscheduled": True}
+        for files in ({"file": {"earth_v05.mp4": paused}, "id": {}, "short": {}},      # by the cut's file name
+                      {"file": {}, "id": {}, "short": {"OWB:027-S1": paused}},         # by the card's short id
+                      {"file": {}, "id": {"l7P2DdGCr-A": paused}, "short": {}}):       # by the id in the result
+            v = lane_of(build([d], files=files), "OWB:OK:J0940")
+            self.assertEqual((v["lane"], v["youtube"]["state"], v["airText"]), ("done", "uploaded", ""))
+            self.assertNotIn("scheduled", v["line"].replace("not scheduled", ""))
+        # the video's own card carries it: the job-keyed OK card goes
+        own = {"key": "OWB:027:S:l7P2DdGCr-A", "lane": "done", "youtube": {"state": "uploaded", "videoId": "l7P2DdGCr-A"}}
+        videos = [own]
+        vt.add_approved(videos, vt.approved_entries([d]), {}, NOW, {"file": {}, "id": {"l7P2DdGCr-A": paused}, "short": {}})
+        self.assertEqual([x["key"] for x in videos], ["OWB:027:S:l7P2DdGCr-A"])
+
+    def test_register_null_publish_at_is_unscheduled(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            social = root / "00_Brand/Channel-Setup/social"
+            social.mkdir(parents=True)
+            (social / "UPLOADS.json").write_text(json.dumps({"videos": {
+                "l7P2DdGCr-A": {"kind": "short", "short_id": "004-S1", "publishAt": None, "unscheduledAt": "2026-11-29T11:18:00Z",
+                                "privacyStatus": "private", "file": "02_Video-Projects/004_X/Shorts/mark14_depth_short_v01.mp4"},
+                "ZCnSldSJzME": {"kind": "short", "short_id": "002-S1", "publishAt": "2026-11-27T12:30:00Z", "privacyStatus": "private",
+                                "file": "02_Video-Projects/002_X/Shorts/uboat_surface_short_v01.mp4"}}}))
+            files = vt.upload_files(root)
+        self.assertTrue(files["id"]["l7P2DdGCr-A"]["unscheduled"])
+        self.assertEqual(files["id"]["l7P2DdGCr-A"]["publishAt"], "")
+        self.assertNotIn("unscheduled", files["id"]["ZCnSldSJzME"])
+        self.assertEqual(len(files["short"]), 2)
+        self.assertIsNone(vt.matched_upload({"file": "x/mark14_depth_short_v01.mp4"}, files))
 
     def test_cancelled_shows_warning_then_drops(self):
         c = self.ok_short("cancelled", history=[{"at": "2026-10-25T14:00Z", "what": "cancelled: no"}])
