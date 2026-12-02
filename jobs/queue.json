@@ -412506,9 +412506,14 @@
           "at": "2026-12-02T16:55Z",
           "by": "claudecode",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-02T16:56Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: Key still absent; J4445 held, next check 3 Dec 17:55Z"
         }
       ],
-      "remaining_action": "Record the key check result on J4445",
+      "remaining_action": "Finish the verification",
       "kind": "review",
       "recheck_of": "J4445",
       "due": "2026-12-02T17:52:38+00:00",
@@ -412522,15 +412527,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-02T16:55Z",
+        "at": "2026-12-02T16:56Z",
         "by": "claudecode",
         "plan": [
-          "Boolean-only key check and evidence review",
-          "Record result on J4445 and finish"
-        ]
-      }
+          "Check key and read evidence",
+          "Record result on J4445"
+        ],
+        "note": "Key still absent; J4445 held, next check 3 Dec 17:55Z"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
