@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4400 | mini | blocked | codex | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 | J4402 | mini | blocked | codex | – | 064 picture · video · Uranus Short: bounded Flow illustration input after rejected crops | 7343873324 |
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4420 | mini | open | – | – | assembly · Repair FOH Buffer parent guards and clip disclosure from J4416 review |  |
+| J4420 | mini | claimed | codex | 2026-12-02T18:48Z | assembly · Repair FOH Buffer parent guards and clip disclosure from J4416 review |  |
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4433 | any | blocked | codex | – | 031 script · chief · OWB 031 Hubble: lock exact revised Short or return precise fixes | J4429 |
 | J4435 | mini | blocked | codex | – | vo · Geminids: record locked v05 narration within 1200-character cap |  |
