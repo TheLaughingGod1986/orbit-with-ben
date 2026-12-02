@@ -406870,9 +406870,14 @@
           "at": "2026-12-02T07:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish finished evidence through the permitted review process, then independent J4381 decides shelving",
+      "remaining_action": "Inspect dc3742043f diff for private material, then push codex/J4380-repair",
       "kind": "review",
       "recheck_of": "J4380",
       "due": "2026-12-02T08:09:21+00:00",
@@ -406890,9 +406895,15 @@
         "of": 3,
         "at": "2026-12-02T07:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Codex commit",
+          "Push branch and open draft PR",
+          "Record recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
