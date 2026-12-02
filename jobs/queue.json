@@ -412033,19 +412033,19 @@
       "title": "Geminids: record locked v05 narration within 1200-character cap",
       "needs": "mini",
       "repo": "owb",
-      "body": "Produce only the Geminids narration approved by Claude on J4005 30 Nov 14:46Z, after the footage-clearance prerequisite is done with KEEP. Read jobs/reviews/J4431/DECISION.md and the unchanged five VO lines in 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v05.md (44 words; script locked by Codex J4431). Do not change a spoken word.\n\nMini only. vo_take.py API only, Ben Orbit Narrator, dry-run then live subscription balance and guard first. Total narration request cap 1,200 characters INCLUDING retries; GBP0 beyond existing subscription credits, no top-up/overage or other generation. Log actual characters and credit spend. Scribe and normal VO checks required, preserve exact take/stems/word timings and hashes on the film NAS folder. Actual cut target 16–19s, tail <=0.6s, answer start >=70%; measure actual timing and request repair if impossible, never falsely pass. No upload/schedule/Buffer. Complete only when narration checks pass and assembly can consume the result. Stop if the 5 Dec script/footage lock deadline was missed. Assembly and Ben playable watch card are due 8 Dec; do not silently consume repeated takes over the cap.\n",
+      "body": "Produce only the Geminids narration approved by Claude on J4005 30 Nov 14:46Z, after the footage-clearance prerequisite is done with KEEP. Read jobs/reviews/J4431/DECISION.md and the unchanged five VO lines in 02_Video-Projects/_dated_shorts/2026-12-14_geminids-rock-not-comet_v05.md (44 words; script locked by Codex J4431). Do not change a spoken word.\n\nMini only. vo_take.py API only, Ben Orbit Narrator, dry-run then live subscription balance and guard first. Total narration request cap 1,200 characters INCLUDING retries; GBP0 beyond existing subscription credits, no top-up/overage or other generation. Log actual characters and credit spend. Scribe and normal VO checks required, preserve exact take/stems/word timings and hashes on the film NAS folder. Actual cut target 16–19s, tail <=0.6s, answer start >=70%; measure actual timing and request repair if impossible, never falsely pass. No upload/schedule/Buffer. Complete only when narration checks pass and assembly can consume the result. Stop if the 5 Dec script/footage lock deadline was missed. Assembly and Ben playable watch card are due 8 Dec; do not silently consume repeated takes over the cap.\n\nChief follow-up J4477 (2 Dec): publication prerequisites are merged. Follow jobs/reviews/J4472/DECISION.md and exact SYNTHESIS_TEXT.txt. ONE new v03 synthesis request, max273 characters; 538 already requested, cumulative max811 of original1200. No automatic retry or second take. All original acceptance checks and deadlines stand.\n",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "J4434",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-02T16:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:57Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4435-work codex/j4435-geminids-vo (4b4448b570). Finished evidence only; narration remains FIX: both takes FAY-thon instead of FAY-uh-thon, v02 also omits and. Preserve 538/1200 character usage, 662 remain. Publish reviewed evidence, then route a concrete bounded pronunciation repair; do not release J4436 until exact words, pronunciation and timing pass. NAS 25/25 verified. Direct push rejected by automatic review; no retry.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T15:57Z",
@@ -412111,31 +412111,18 @@
           "at": "2026-12-02T19:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
+        },
+        {
+          "at": "2026-12-02T21:11Z",
+          "by": "codex",
+          "what": "reopened: J4477 Chief review: PR1637 merged 35b7acdb53c4148a8de2b87d2bab2e910c9cc9a8 and evidence PR1624 merged 3d2fa997bc. Run only jobs/reviews/J4472/SYNTHESIS_TEXT.txt: one v03 request max273 characters; prior538 cumulative max811/1200, no second take. Preserve failed takes; exact wording, direct Gemini hearing and all timing checks required. J4436 remains dependent."
         }
       ],
-      "remaining_action": "Publish the narration evidence and repair ruling, then record the single pronunciation repair",
+      "remaining_action": "Record and verify the single approved pronunciation repair for the Geminids Short",
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
-      "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-02T16:35Z",
-        "by": "codex",
-        "plan": [
-          "Verify clearance and credit guard",
-          "Record locked narration",
-          "Check words and measured timing",
-          "Preserve and hand off take"
-        ],
-        "note": "Two takes FIX; 538/1200 requested characters. NAS 25/25 hashes verified; exact stems/Scribe/timings preserved. Text evid"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J4472 decided option A on 2 Dec: one synthesis-only Phaethon -> FAY-uh-thon full take, max273 requested characters; cumulative max811/1200, no second take. Exact input and decision committed ab7a5d96cb in /Volumes/MiniWork/scratch/j4472-work, branch codex/j4472-geminids-ruling. Repair ruling publication follows the recorded Claude Code handoff; PR1624/J4444 evidence publication also remains unmerged at last read. Once both evidence and ruling are published, elected Chief reopens J4435 for this repair, not after the repair already passes. Preserve all words/settings and failed takes; repeat Scribe, direct Gemini hearing, 16-19s, answer>=70%, tail<=0.6s. J4436 remains dependent on passing J4435.",
-        "check_at": "2026-12-02T23:00:00Z"
-      }
+      "mini_only": true
     },
     {
       "id": "J4436",
@@ -415243,13 +415230,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T19:07Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-02T19:05Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job.",
+      "result": "J4477 acting-Chief KEEP: PR1637 exact head ab7a5d96cb merged as 35b7acdb53c4148a8de2b87d2bab2e910c9cc9a8; privacy clean, 13 tests pass, 273 characters/44 canonical words verified. PR1624 merged. J4435 reopened for the sole bounded v03 repair in jobs/reviews/J4472/DECISION.md; J4436 still depends on passing J4435. No synthesis or live action in this review.",
       "history": [
         {
           "at": "2026-12-02T19:05Z",
@@ -415290,9 +415277,14 @@
           "at": "2026-12-02T19:52Z",
           "by": "claude",
           "what": "publication routed to J4477"
+        },
+        {
+          "at": "2026-12-02T21:11Z",
+          "by": "codex",
+          "what": "Chief review completed: J4477 acting-Chief KEEP: PR1637 exact head ab7a5d96cb merged as 35b7acdb53c4148a8de2b87d2bab2e910c9cc9a8; privacy clean, 13 tests pass, 273 characters/44 canonical words verified. PR1624 merged. J4435 reopened for the sole bounded v03 repair in jobs/reviews/J4472/DECISION.md; J4436 still depends on passing J4435. No synthesis or live action in this review."
         }
       ],
-      "remaining_action": "Publish the finished Geminids repair ruling through the recorded review handoff",
+      "remaining_action": "Completed: ruling published and bounded repair released",
       "due": "2026-12-04T12:00:00Z",
       "kind": "chief",
       "plain": "Decide how to fix the way the narration says the asteroid's name in the Geminids Short",
@@ -415308,11 +415300,7 @@
         ],
         "note": "Ruling complete locally at ab7a5d96cb; 13 privacy tests and inverse-text check PASS. J4435 hold now names the exact repa"
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "J4477 (claudecode) publishes this decision as a PR after privacy review; then the Chief merges it and closes J4472.",
-        "check_at": "2026-12-03T12:00:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1637"
     },
     {
       "id": "J4473",
@@ -415592,13 +415580,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T20:03Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T19:52Z",
-      "result": "parked for Chief: merge PR #1637, head ab7a5d96cbbfea9870f5a0867356386d64e3ae3e, base main (two new files in jobs/reviews/J4472/; privacy read clean, nothing redacted). After merge, Chief reopens J4435 for the one 273-character request; #1624 is merged.",
+      "result": "J4477 acting-Chief KEEP: PR1637 exact head ab7a5d96cb merged as 35b7acdb53c4148a8de2b87d2bab2e910c9cc9a8; privacy clean, 13 tests pass, 273 characters/44 canonical words verified. PR1624 merged. J4435 reopened for the sole bounded v03 repair in jobs/reviews/J4472/DECISION.md; J4436 still depends on passing J4435. No synthesis or live action in this review.",
       "history": [
         {
           "at": "2026-12-02T19:52Z",
@@ -415629,9 +415617,14 @@
           "at": "2026-12-02T20:05Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1637, head ab7a5d96cbbfea9870f5a0867356386d64e3ae3e, base main (two new files in jobs/reviews/J4472/; privacy read clean, nothing redacted). After merge, Chief reopens J4435 for the one 273-character request; #1624 is merged."
+        },
+        {
+          "at": "2026-12-02T21:11Z",
+          "by": "codex",
+          "what": "Chief review completed: J4477 acting-Chief KEEP: PR1637 exact head ab7a5d96cb merged as 35b7acdb53c4148a8de2b87d2bab2e910c9cc9a8; privacy clean, 13 tests pass, 273 characters/44 canonical words verified. PR1624 merged. J4435 reopened for the sole bounded v03 repair in jobs/reviews/J4472/DECISION.md; J4436 still depends on passing J4435. No synthesis or live action in this review."
         }
       ],
-      "remaining_action": "Chief merges PR #1637, then reopens J4435",
+      "remaining_action": "Completed: ruling published and bounded repair released",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -415645,6 +415638,19 @@
           "Park for Chief merge"
         ],
         "note": "PR #1637 open to main; head ab7a5d96cb; parked for Chief merge"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1637",
+      "chief_review": {
+        "by": "codex",
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T21:11:17+00:00",
+        "plan": [
+          "Check approval and inputs",
+          "Review exact evidence",
+          "Record ruling and follow-up"
+        ],
+        "note": "Separate Chief review completed. review-progress CLI rejected elected Chief because stale delegation superseded elected_for; status confirms Codex elected. No authority code changed."
       }
     },
     {
