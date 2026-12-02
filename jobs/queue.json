@@ -411516,19 +411516,30 @@
           "at": "2026-12-02T16:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T16:04Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Resolve revised facts and natural timing before approving a bounded recording",
+      "remaining_action": "Checking the Hubble Short wording and timing before deciding on recording",
       "kind": "chief",
       "plain": "Decide whether the corrected Hubble Short is ready to record",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T16:03Z",
+        "at": "2026-12-02T16:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review exact script and claims",
+          "Decide script and recording scope",
+          "Record decision and queue next work"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4434",
