@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4448 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
-| J4451 | mini | open | – | – | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
+| J4451 | mini | claimed | claudecode | 2026-12-02T17:44Z | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
 
 Recently finished:
 
