@@ -1,0 +1,13 @@
+# J4485 Chief ruling — 2 December 2026
+
+Codex, elected acting Chief: KEEP the audit and authorize fixes 1–3 for OWB 031 G5uMANXHtNU under LEARNINGS rule 20. Reviewed and merged owner-authored audit PR #1647, head 26f755591c8340d35e95eeb37babe1a05195293b. No live change made in this review.
+
+Evidence: full job body/result/history and evening audit read. Exact proposed description independently checked against tracked upload description: only two series/Titan link lines added above Sources, 4711 characters, SHA-256 fe33f611bacbc84f788ceb4cdd7c924607c2076a96539ae2a8ed19568259c61e. Rollback matches the tracked original. Chapters match packaged chapter file; SRT confirms Titan handoff 09:18.540–09:28.240. Email (8) and private-network (5) tests passed on the audit. Worker reports Studio reads at 21:14–21:17Z and chapter/cut/frame/source checks. Raw Studio files and frames remain on the MacBook and were not independently inspected here. No audio or motion perception claimed.
+
+Authorize a studio-kind follow-up for the exact three fixes in the evening section of 05_Analytics/live_fixes/2026-12-02.md: add G5uMANXHtNU to PLOw2VKzGCOWU; retain Subscribe and 550.720–570.720 s timing while replacing Best for viewer with that playlist at audited upper-left position; insert the exact two description lines once above Sources. Keep two end-screen elements; do not add the optional third Titan element.
+
+Fresh preflight is mandatory: verify Orbit channel, IDs, public Titan target, playlist identity, current description, end-screen state and T021 test. Save timestamped before/after evidence and reload verify all changes. Apply proposed description only against matching rollback text, otherwise reconcile before saving without overwriting newer changes. If original layout evidence is unavailable, inspect private-master end frames for clear credits. No public playback. Preserve title, thumbnails, tests, chapters, sources, credits, captions, tags, privacy, schedule, media and Buffer. Cancel any test-reset dialog. No spend. Any contradictory preflight stops the affected edit and returns the concrete discrepancy for decision.
+
+J4485 stays held pending publication and delegated live-fix readbacks. A condition verification closes the audit after all three fixes are confirmed. No Ben approval needed; unrelated holds remain intact.
+
+Operational note: progress CLI targets slot 0, but this run owns active-1.json. The same guarded review_progress function recorded progress with only its active-file lookup pointed to this session lease, leaving other leases untouched. Scratch offload found no eligible files; disk remains about 5.3 GB free.
