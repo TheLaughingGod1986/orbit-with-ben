@@ -66,7 +66,10 @@ def _num(v):
 def gates(score: dict, rules: dict, busy: dict | None = None) -> dict:
     """Points per gate (2 pass, 1 near, 0 fail, None unknown). `busy` overrides the score's busy number."""
     busy = busy or score
-    s, c, b = _num(score.get("searchMonthly")), _num(score.get("competition")), _num(busy.get("busyPerDay"))
+    # Busy counts real competitors (Ben, 2 Dec 2026): English longs from channels with 1,000+ subscribers. A read
+    # that has that count (`busyRealPerDay`) uses it; older reads counted every upload and fall back to `busyPerDay`.
+    real = _num(busy.get("busyRealPerDay"))
+    s, c, b = _num(score.get("searchMonthly")), _num(score.get("competition")), real if real is not None else _num(busy.get("busyPerDay"))
     if s is None:
         search = 0 if score.get("belowFloor") else None
     else:
@@ -155,7 +158,8 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "stage": "history" if item.get("retro") else ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
         "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
         "competition": _num(score.get("competition")),
-        "busyPerDay": _num((last or score).get("busyPerDay")), "bigChannel": bool((last or score).get("bigChannel")),
+        "busyPerDay": _num((last or score).get("busyPerDay")), "busyRealPerDay": _num((last or score).get("busyRealPerDay")),
+        "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
         "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
         "basis": score.get("basis", ""), "note": item.get("note", ""),

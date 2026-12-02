@@ -50,6 +50,8 @@ export const LATE_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 export type YouTubeVideo = {
   id: string;
+  /** Owner from snippet.channelId; missing ownership must never authorize a clip. */
+  channelId?: string | null;
   title: string;
   description: string;
   tags: string[];
@@ -85,6 +87,8 @@ export type LedgerEntry = {
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
    */
   media?: string | string[];
+  /** A social clip kept separate from uploads; reconcile only its parent long. */
+  clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
 export type Ledger = { version: 1; videos: Record<string, LedgerEntry> };
@@ -106,6 +110,8 @@ export type Plan = {
   actions: PlanAction[];
   errors: string[];
   warnings: string[];
+  /** Set for a clip that is not on YouTube. */
+  clip?: { long: string; disclosure?: ClipDisclosure };
 };
 
 export type PlanOptions = {
@@ -496,10 +502,124 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions, errors, warnings };
 }
 
+export type ClipDisclosure = { isAiGenerated: boolean; decision: string };
+
+export type ClipOptions = {
+  /** Explicit decision about this exact clip, independent of its parent. */
+  disclosure: ClipDisclosure;
+  expectedChannelId: string;
+  /** clipId() of the mp4. */
+  id: string;
+  mediaUrl?: string;
+  caption: string;
+  /** The --at value: ISO with a timezone. */
+  at: string;
+  long: YouTubeVideo;
+  channelIds: ChannelIds;
+  channels: readonly BufferChannel[];
+  ledger: Ledger;
+  now: Date;
+};
+
+/** A clip's record id: the same file always gets the same one, so it is never posted twice. 11 characters, like a YouTube id. */
+export function clipId(sha256: string): string {
+  return `c${sha256.slice(0, 10)}`;
+}
+
+/** The caption exactly as written, with the long's link at the end unless it already has it. */
+export function clipText(caption: string, longId: string): string {
+  const link = `https://youtu.be/${longId}`;
+  const text = caption.trim();
+  return text.includes(link) ? text : `${text}\n\nFull film on YouTube: ${link}`;
+}
+
+function entryDisclosureChanged(previous: ClipDisclosure | undefined, next: ClipDisclosure | undefined): boolean {
+  return Boolean(previous && previous.isAiGenerated !== next?.isAiGenerated);
+}
+
+/** Plan a social clip that is not on YouTube (J4416). Scheduled only, and never before its long is public. */
+export function planClipPost(opts: ClipOptions): Plan {
+  const { id, long, ledger, now } = opts;
+  const errors: string[] = [];
+  const actions: PlanAction[] = [];
+  const clip = { long: long.id, disclosure: opts.disclosure };
+  if (typeof opts.disclosure?.isAiGenerated !== "boolean" || typeof opts.disclosure?.decision !== "string" || !opts.disclosure.decision.trim()) {
+    errors.push("a recorded clip disclosure decision with isAiGenerated true/false and a decision reference is required");
+  }
+  if (!opts.expectedChannelId || !long.channelId || long.channelId !== opts.expectedChannelId) {
+    errors.push(`Long ${long.id} has foreign or missing channel ownership`);
+  }
+  if (entryDisclosureChanged(ledger.videos[id]?.clip?.disclosure, opts.disclosure)) {
+    errors.push("this clip already has a different disclosure decision in Buffer");
+  }
+  const entry = ledger.videos[id];
+  const at = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/.test(opts.at) ? Date.parse(opts.at) : NaN;
+  const caption = opts.caption.trim();
+  const text = clipText(caption, long.id);
+  const title = caption.split("\n")[0].slice(0, 100);
+
+  if (Number.isNaN(at)) errors.push("--at must be an ISO time with a timezone, e.g. 2026-12-05T18:00:00Z");
+  else if (at - now.getTime() < MIN_LEAD_MS) errors.push("--at must be at least 10 minutes away");
+  const dueAt = Number.isNaN(at) ? "" : new Date(at).toISOString();
+  if (!caption) errors.push("the caption file is empty");
+  if (/\bREPLACE\b/.test(caption)) errors.push("the caption still holds the template placeholder");
+  const links = [...text.matchAll(/https?:\/\/(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/g)];
+  if (links.some((m) => m[1] !== long.id)) errors.push(`the caption links to a video that is not --long ${long.id}`);
+  const tags = (text.match(/#[\p{L}\p{N}_]+/gu) ?? []).length;
+  for (const c of opts.channels) {
+    // The caption is approved wording: refuse one that doesn't fit, never cut it.
+    if (text.length > TEXT_LIMIT[c]) errors.push(`the caption is ${text.length} characters; ${c} takes ${TEXT_LIMIT[c]}`);
+    if (c === "instagram" && tags > HASHTAG_LIMIT.instagram) errors.push(`the caption has ${tags} hashtags; instagram takes ${HASHTAG_LIMIT.instagram}`);
+  }
+  if (isShort(long)) errors.push(`${long.id} is not a long film`);
+  if (long.privacyStatus !== "public") errors.push(`Long ${long.id} must be public before scheduling a clip`);
+  if (long.publishedAt && at < Date.parse(long.publishedAt)) errors.push(`the clip would go out before its long ${long.id} is public`);
+  const mediaErr = checkPublicUrl(opts.mediaUrl, "--media");
+  if (mediaErr) errors.push(mediaErr);
+  if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
+  if (entry && entry.clip?.long !== long.id && entry.clip) errors.push(`this clip is already recorded for long ${entry.clip.long}`);
+  if (entry && entry.dueAt !== dueAt && opts.channels.some((c) => entry.channels[c])) {
+    errors.push(`this clip is already in Buffer for ${entry.dueAt}; use that --at to add a missing network, or move the posts first`);
+  }
+
+  for (const channel of opts.channels) {
+    if (entry?.channels[channel]) {
+      actions.push({ action: "skip", channel, reason: "already in Buffer for this clip" });
+      continue;
+    }
+    const channelId = opts.channelIds[channel];
+    if (!channelId) {
+      errors.push(`No Buffer channel id for ${channel} in BUFFER_CHANNELS.json`);
+      continue;
+    }
+    const video: Record<string, unknown> = { url: opts.mediaUrl };
+    if (channel === "instagram") video.metadata = { thumbnailOffset: DEFAULT_COVER_MS };
+    if (channel === "facebook") video.metadata = { title };
+    actions.push({
+      action: "create_post",
+      channel,
+      input: {
+        channelId,
+        schedulingType: "automatic",
+        mode: "customScheduled",
+        dueAt,
+        text,
+        assets: [{ video }],
+        metadata:
+          channel === "instagram"
+            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } }
+            : { facebook: { type: "reel" } },
+      },
+    });
+  }
+  const timing: Plan["timing"] = dueAt ? { mode: "customScheduled", dueAt } : { mode: "none", reason: "no valid --at" };
+  return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings: [], clip };
+}
+
 /** Record what Buffer returned, so the same video is never posted twice. */
 export function recordPost(
   ledger: Ledger,
-  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing">,
+  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">,
   channel: BufferChannel,
   postId: string | null,
   now: Date,
@@ -520,6 +640,7 @@ export function recordPost(
       mode: plan.timing.mode === "shareNow" ? "shareNow" : prev?.mode ?? "customScheduled",
       channels,
       ...(prev?.media ? { media: prev.media } : {}),
+      ...(plan.clip ?? prev?.clip ? { clip: plan.clip ?? prev?.clip } : {}),
     };
   }
   return { ...ledger, videos };
@@ -548,6 +669,12 @@ export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTu
   const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
   const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
   if (alreadyOut) return [];
+  if (entry.clip) {
+    if (video && video.id !== entry.clip.long) throw new Error(`reconcile: ${video.id} is not parent ${entry.clip.long}`);
+    // Withdraw pending clips if their parent ceases to be public, even if it has a new schedule.
+    if (video?.privacyStatus === "public") return [];
+    return recorded.map((channel) => ({ action: "delete_post", channel, input: { postId: entry.channels[channel]!.postId } }));
+  }
   if (video && video.id !== videoId) throw new Error(`reconcile: ${video.id} is not ${videoId}`);
   if (video?.privacyStatus === "public") return [];
   if (video?.privacyStatus === "private" && video.publishAt) {

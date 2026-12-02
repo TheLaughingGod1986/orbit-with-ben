@@ -3,7 +3,8 @@
 #   1. Runs the latest main: pulls first, but only on main with no local code changes, so
 #      work in progress in this checkout is never touched.
 #   2. Runs buffer-mirror.ts check (keeps Buffer in step with YouTube, mirrors new uploads) for Orbit, then
-#      for History of Science (--channel hos: HOS Shorts to HOS's Instagram/Facebook/TikTok, J0817).
+#      for History of Science (--channel hos: HOS Shorts to HOS's Instagram/Facebook/TikTok, J0817),
+#      then for Field Order History (--channel ww2: Instagram/Facebook, J4416).
 #   3. Commits and pushes the Buffer record (social/) so GitHub and the Mac agree.
 #   4. If the check failed, shows a notification. The details are in the log.
 # Wrapped in a function so a pull that changes this file can't change it mid-run.
@@ -40,7 +41,7 @@ main() {
   (
     cd "$repo/07_Content-Ops" || exit 1
     unset DATABASE_URL GOOGLE_CLIENT_ID GOOGLE_CLIENT_SECRET YOUTUBE_REFRESH_TOKEN BUFFER_API_KEY BLOB_READ_WRITE_TOKEN \
-      BUFFER_HOS_API_KEY YT_ANALYTICS_REFRESH_TOKEN_HOS
+      BUFFER_HOS_API_KEY YT_ANALYTICS_REFRESH_TOKEN_HOS BUFFER_WW2_API_KEY YT_ANALYTICS_REFRESH_TOKEN_WW2
     # CLI owns the whole-operation lock; an outer npx lock self-deadlocks.
     npx tsx --env-file="$credentials" scripts/buffer-mirror.ts check
     owb=$?
@@ -48,8 +49,14 @@ main() {
     echo "--- History of Science"
     npx tsx --env-file="$credentials" scripts/buffer-mirror.ts check --channel hos
     hos=$?
+    (( hos == 75 )) && exit 75
+    echo "--- Field Order History"
+    npx tsx --env-file="$credentials" scripts/buffer-mirror.ts check --channel ww2
+    ww2=$?
+    (( ww2 == 75 )) && exit 75
     (( owb != 0 )) && exit $owb
-    exit $hos
+    (( hos != 0 )) && exit $hos
+    exit $ww2
   )
   local code=$?
   # Persist contention across LaunchAgent runs; never commit on a collision.

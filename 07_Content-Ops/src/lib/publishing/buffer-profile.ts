@@ -1,5 +1,5 @@
 /**
- * The two YouTube channels the Buffer mirror serves (J0817, Ben 21 Oct 2026: "can we look at why buffer for hos and
+ * The three YouTube channels the Buffer mirror serves (J0817, Ben 21 Oct 2026: "can we look at why buffer for hos and
  * owb is not working"). Each profile has its own Buffer organisation, key, networks, YouTube login and records, so
  * an Orbit post can never reach History of Science or the reverse.
  *
@@ -7,18 +7,22 @@
  * - hos: History of Science (HOS AGENTS.md "Social posting", 5 Oct 2026). Shorts only; Instagram, Facebook and
  *   TikTok (no Threads); its own Buffer org and BUFFER_HOS_API_KEY; the read-only HOS YouTube login the channel
  *   tracker already uses. Records in social/hos/, media under social/hos/ on R2.
+ * - ww2: Field Order History (J4416, 2 Dec 2026). Facebook and Instagram only; its own Buffer account and
+ *   BUFFER_WW2_API_KEY. Its org and channel ids come from social/ww2/BUFFER_CHANNELS.json, which
+ *   `buffer-mirror.ts link --channel ww2` writes from Buffer. `post` sends clips that are not on YouTube. Until that
+ *   file's firstClipWatch names Ben's pass of the first clip, it plans only.
  *
  * Ids are not secret. Keys stay in 07_Content-Ops/.env.
  */
 import path from "path";
 import type { BufferChannel } from "@/lib/publishing/buffer-mirror";
 
-export type ProfileId = "owb" | "hos";
+export type ProfileId = "owb" | "hos" | "ww2";
 
 export type BufferProfile = {
   id: ProfileId;
   name: string;
-  /** The Buffer organisation every channel must belong to. */
+  /** The Buffer organisation every channel must belong to ("" for a `linked` profile until its file is read). */
   organizationId: string;
   /** The Buffer channel ids this profile may post to, by network. The guard refuses any other id. */
   channelIds: Partial<Record<BufferChannel, string>>;
@@ -33,6 +37,12 @@ export type BufferProfile = {
   socialDir: string;
   /** Hosted media path prefix. Each profile only lists, adopts and sweeps its own. */
   mediaPrefix: string;
+  /** Org and channel ids are read from BUFFER_CHANNELS.json (written by `link`), which must use these names. */
+  linked?: { names: Partial<Record<BufferChannel, string>> };
+  /** May post clips that are not on YouTube (`post`). */
+  clips?: boolean;
+  /** Plan only until BUFFER_CHANNELS.json firstClipWatch records Ben's pass of the first clip. */
+  firstClipGate?: boolean;
   /** Look for uploads in 02_Video-Projects records too (Orbit's own films only). */
   scanProjects: boolean;
 };
@@ -68,11 +78,28 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     mediaPrefix: "social/hos/",
     scanProjects: false,
   },
+  ww2: {
+    id: "ww2",
+    name: "Field Order History",
+    organizationId: "",
+    channelIds: {},
+    networks: ["instagram", "facebook"],
+    shortsOnly: true,
+    keyEnv: "BUFFER_WW2_API_KEY",
+    youtubeTokenEnv: "YT_ANALYTICS_REFRESH_TOKEN_WW2",
+    youtubeChannelId: "UCu94mInMFosxu3W0H6jlI6Q",
+    socialDir: `${SOCIAL}/ww2`,
+    mediaPrefix: "social/ww2/",
+    linked: { names: { instagram: "fieldorderhistory", facebook: "Field Order History" } },
+    clips: true,
+    firstClipGate: true,
+    scanProjects: false,
+  },
 };
 
 export function getProfile(id: string | undefined): BufferProfile {
   const key = (id ?? "owb").toLowerCase();
-  if (!(key in PROFILES)) throw new Error(`unknown channel ${id}: use owb or hos`);
+  if (!(key in PROFILES)) throw new Error(`unknown channel ${id}: use owb, hos or ww2`);
   return PROFILES[key as ProfileId];
 }
 
@@ -98,6 +125,72 @@ export function refuseChannel(profile: BufferProfile, channelId: unknown): strin
   return other
     ? `Refusing a ${profile.name} post to ${other.name}'s Buffer channel ${id}`
     : `Refusing a post to Buffer channel ${id || "(none)"}: not one of ${profile.name}'s channels in org ${profile.organizationId}`;
+}
+
+export type ChannelsFile = {
+  organizationId?: string | null;
+  channels?: Record<string, { id?: string; name?: string }>;
+  firstClipWatch?: string | null;
+};
+
+/**
+ * A `linked` profile with the org and channel ids from its BUFFER_CHANNELS.json. Throws if the org or an id belongs
+ * to another profile, or a network's name isn't the profile's own. Other profiles are returned unchanged.
+ */
+export function withLinkedChannels(profile: BufferProfile, cfg: ChannelsFile): BufferProfile {
+  if (!profile.linked) return profile;
+  const where = `${profile.socialDir}/BUFFER_CHANNELS.json`;
+  const others = Object.values(PROFILES).filter((p) => p.id !== profile.id);
+  const organizationId = cfg.organizationId ?? "";
+  const owner = others.find((p) => organizationId && p.organizationId === organizationId);
+  if (owner) throw new Error(`${where} names ${owner.name}'s Buffer org ${organizationId}`);
+  const channelIds: Partial<Record<BufferChannel, string>> = {};
+  for (const c of profile.networks) {
+    const row = cfg.channels?.[c];
+    if (!row?.id) continue;
+    const crossed = others.find((p) => Object.values(p.channelIds).includes(row.id!));
+    if (crossed) throw new Error(`${where} ${c}: ${row.id} is ${crossed.name}'s Buffer channel`);
+    if (!organizationId) throw new Error(`${where} has channel ids but no organizationId`);
+    if (row.name !== profile.linked.names[c]) throw new Error(`${where} ${c}: named ${row.name ?? "(none)"}, not ${profile.linked.names[c]}`);
+    channelIds[c] = row.id;
+  }
+  return { ...profile, organizationId, channelIds };
+}
+
+/** Why this profile may plan but not post yet (Ben hasn't passed its first clip), or null. */
+export function firstClipHold(profile: BufferProfile, cfg: ChannelsFile): string | null {
+  if (!profile.firstClipGate || cfg.firstClipWatch?.trim()) return null;
+  return `${profile.name}: nothing is posted until the first clip has passed Ben's watch (firstClipWatch in ${profile.socialDir}/BUFFER_CHANNELS.json); planning only`;
+}
+
+/** BUFFER_CHANNELS.json from what Buffer returned: the one organisation holding every network under the profile's names. */
+export function linkChannels(
+  profile: BufferProfile,
+  orgs: { id: string; channels: { id: string; service: string; name: string }[] }[],
+  previous: ChannelsFile = {},
+): ChannelsFile {
+  if (!profile.linked) throw new Error(`${profile.name}'s Buffer ids are fixed in buffer-profile.ts; nothing to link`);
+  const found = orgs
+    .map((o) => ({
+      id: o.id,
+      channels: Object.fromEntries(
+        profile.networks.flatMap((n) => {
+          const hits = o.channels.filter((c) => c.service === n && c.name === profile.linked!.names[n]);
+          if (hits.length > 1) throw new Error(`Buffer org ${o.id} has ${hits.length} ${n} channels named ${profile.linked!.names[n]}`);
+          return hits.map((c) => [n, { id: c.id, name: c.name }]);
+        }),
+      ) as Record<string, { id: string; name: string }>,
+    }))
+    .filter((o) => profile.networks.every((n) => o.channels[n]));
+  if (found.length !== 1) {
+    const seen = orgs.flatMap((o) => o.channels.map((c) => `${c.service} ${c.name}`)).join(", ") || "none";
+    throw new Error(
+      `expected one Buffer org with ${profile.networks.map((n) => `${n} "${profile.linked!.names[n]}"`).join(" and ")}; found ${found.length} (channels seen: ${seen})`,
+    );
+  }
+  const cfg: ChannelsFile = { ...previous, organizationId: found[0].id, channels: found[0].channels };
+  withLinkedChannels(profile, cfg);
+  return cfg;
 }
 
 /** The channel ids from a profile's BUFFER_CHANNELS.json, checked against the profile: wrong org or id throws. */
