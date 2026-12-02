@@ -410867,13 +410867,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-02T15:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:10Z",
-      "result": "parked for Chief: SOURCE FIX on existing magnetic_field_flip_vo_v02a lift + unlocked 61-word Hubble/SAA draft in PR #1617 (fd7bd3fc0c, jobs/reviews/J4425/REVIEW.md, thread #7350330061); linked to J4423 (remains held — unlocked draft does not release J4423 or authorise recording/build)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T15:10Z",
@@ -410924,6 +410924,11 @@
           "at": "2026-12-02T15:26Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: SOURCE FIX on existing magnetic_field_flip_vo_v02a lift + unlocked 61-word Hubble/SAA draft in PR #1617 (fd7bd3fc0c, jobs/reviews/J4425/REVIEW.md, thread #7350330061); linked to J4423 (remains held — unlocked draft does not release J4423 or authorise recording/build)"
+        },
+        {
+          "at": "2026-12-02T15:37Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Awaiting elected Chief review/merge of PR #1617 and SOURCE FIX / J4423 routing decision",
@@ -410937,20 +410942,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-02T15:26Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J4423/J4113/031 sources & timestamps",
-          "Audit up to 3 new recorded VO arrangements",
-          "Draft unlocked SAA Short if no recorded pass",
-          "Commit J4425 review & open PR",
-          "Report on thread & park for Chief"
-        ],
-        "note": "Posted report on studio thread (#7350330061); PR #1617 open at fd7bd3fc0c; parking J4425 for Chief"
-      },
       "taskKeys": [
         "OWB:031"
       ]
