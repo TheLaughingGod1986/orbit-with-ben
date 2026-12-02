@@ -1,0 +1,228 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/j4366_029_lightyears/06_Final-Exports/029_short_lift_when_explode_100k_v01.mp4",
+  "edge_floor": 0.0242,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s02_code_graphic_029_r29_span_astrolabe_v01",
+      "cut": 1,
+      "t": 3.03,
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "why": [
+        "low detail: edge density 0.0184 < film p5 0.0242"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_orion_open",
+      "source": "orion_rise_vlt.mp4",
+      "t": 0.99,
+      "std": 40.89,
+      "mean": 61.73,
+      "p95": 120.0,
+      "edge": 0.0555,
+      "hf": 16.35,
+      "lf": 27.62,
+      "std8": 32.31,
+      "edge8": 0.1598,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_code_graphic_029_r29_span_astrolabe_v01",
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "t": 3.03,
+      "std": 28.76,
+      "mean": 84.74,
+      "p95": 118.0,
+      "edge": 0.0184,
+      "hf": 7.28,
+      "lf": 25.52,
+      "std8": 26.19,
+      "edge8": 0.0735,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0184 < film p5 0.0242"
+      ]
+    },
+    {
+      "cut": 2,
+      "row": "s03_lasilla_mw",
+      "source": "lasilla_mw.mp4",
+      "t": 5.53,
+      "std": 27.33,
+      "mean": 50.66,
+      "p95": 86.0,
+      "edge": 0.1084,
+      "hf": 13.98,
+      "lf": 18.65,
+      "std8": 19.87,
+      "edge8": 0.0705,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_code_graphic_029_r29_span_astrolabe_v01",
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "t": 8.48,
+      "std": 38.39,
+      "mean": 90.55,
+      "p95": 157.0,
+      "edge": 0.063,
+      "hf": 13.8,
+      "lf": 28.82,
+      "std8": 30.94,
+      "edge8": 0.1923,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "s05_gemini_dome",
+      "source": "gemini_dome.jpg",
+      "t": 11.62,
+      "std": 41.89,
+      "mean": 72.64,
+      "p95": 151.0,
+      "edge": 0.2559,
+      "hf": 21.66,
+      "lf": 24.85,
+      "std8": 29.03,
+      "edge8": 0.4134,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.001,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.01,
+        "reversals": 0,
+        "frames": 69,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_lasilla_startrails",
+      "source": "lasilla_startrails.mp4",
+      "t": 14.61,
+      "std": 57.73,
+      "mean": 98.02,
+      "p95": 208.0,
+      "edge": 0.0738,
+      "hf": 13.16,
+      "lf": 52.75,
+      "std8": 53.69,
+      "edge8": 0.1979,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_lasilla_mw",
+      "source": "lasilla_mw.mp4",
+      "t": 17.13,
+      "std": 28.04,
+      "mean": 43.3,
+      "p95": 84.0,
+      "edge": 0.1008,
+      "hf": 13.52,
+      "lf": 19.85,
+      "std8": 21.24,
+      "edge8": 0.0714,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 7,
+      "row": "s08_lasilla_startrails",
+      "source": "lasilla_startrails.mp4",
+      "t": 19.94,
+      "std": 53.23,
+      "mean": 107.53,
+      "p95": 209.0,
+      "edge": 0.1452,
+      "hf": 14.76,
+      "lf": 47.15,
+      "std8": 48.04,
+      "edge8": 0.2437,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_orion_open.mp4",
+      "t": 22.2,
+      "std": 24.81,
+      "mean": 56.99,
+      "p95": 80.0,
+      "edge": 0.0328,
+      "hf": 10.31,
+      "lf": 19.2,
+      "std8": 20.46,
+      "edge8": 0.0751,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
