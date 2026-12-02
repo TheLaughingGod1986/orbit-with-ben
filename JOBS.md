@@ -89,6 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4424 | mini | claimed | claudecode | 2026-12-02T17:09Z | 064 edit · for claudecode · assembly · OWB 064 Short Uranus sideways v09 FIX: graphic collision, mid-number Earth cut, 10s jump-cut, title margin & grain |  |
 | J4425 | mini | blocked | gemini | – | 031 script · review · OWB 031 Hubble weak spot: establish an unused compliant Short opener | 527264d6fa |
 | J4426 | mini | open | – | – | review · Verify condition for J4126 |  |
+| J4427 | mini | open | – | – | 064 edit · qa · OWB 064 Short Uranus sideways v09: non-producer listen + watch |  |
 
 Recently finished:
 
