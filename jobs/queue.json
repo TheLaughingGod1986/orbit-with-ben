@@ -406470,6 +406470,11 @@
           "at": "2026-12-02T07:44Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T10:15:00Z"
+        },
+        {
+          "at": "2026-12-02T08:05Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await corrected Studio evidence from J4384, then review the analytics merge",
@@ -406496,7 +406501,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded 2 Dec: PR1601 dd5e459d7f has inconsistent views, hours and average durations. J4384 must verify the same Pacific window and correct PR1601 before independent acceptance. Keep PR1601 and derivative WW2 PR261 unmerged. J3706 date hold remains unchanged.",
         "check_at": "2026-12-02T10:15:00Z"
-      }
+      },
+      "escalated_at": "2026-12-02T08:05Z"
     },
     {
       "id": "J4378",
