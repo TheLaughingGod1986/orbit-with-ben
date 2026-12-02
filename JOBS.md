@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
 | J4441 | any | blocked | codex | – | chief · Chief: rule on Geminids footage clearance (PR 1623, J4434) |  |
 | J4444 | mini | claimed | claudecode | 2026-12-02T18:47Z | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
+| J4445 | mini | open (after J4420) | – | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 
 Recently finished:
 

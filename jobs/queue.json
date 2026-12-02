@@ -1,5 +1,5 @@
 {
-  "next_id": 4445,
+  "next_id": 4446,
   "jobs": [
     {
       "id": "J0001",
@@ -412323,6 +412323,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4445",
+      "title": "FOH Buffer: configure accounts and prepare first-clip dry run",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up to accepted J4420 / PR 1616. Prepare FOH Buffer configuration and a dry-run only. Verify BUFFER_WW2_API_KEY is present locally without printing it or its value; if absent, record the account setup dependency with an observable condition and retry on 2026-12-03T17:55:00Z. Never ask for a key in chat. Use only the approved link --channel ww2 workflow, exact FOH org/account names and Facebook/Instagram networks. No account bypass. Review J4417 exact first clip/caption and prepare its explicit clip disclosure JSON with an evidence reference and recorded true/false decision, independent of the parent. Verify the parent is public and FOH-owned via API. Do not infer Ben approval from J4417 status done: its awaits_ben watch is a separate required gate. Preserve firstClipWatch null unless an actual recorded pass for the exact cut exists. Run only dry-run planning, no hosting or post creation. On completion, record sanitized evidence and queue the separate delivery work only with the actual watch dependency; do not duplicate or waive the existing watch card. No YouTube change, no money, no media in git. This task is configuration and review preparation, not permission to publish.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4420",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T16:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T16:47Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the separate account setup and prepare a dry run while preserving the first-clip watch",
+      "kind": "assembly",
+      "plain": "Prepare Field Order History social accounts and check the first clip without posting it"
     }
   ],
   "focus": [
