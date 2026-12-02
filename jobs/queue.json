@@ -410553,19 +410553,33 @@
           "at": "2026-12-02T14:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T14:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4422; verifying capabilities and NAS v08 manifest"
         }
       ],
-      "remaining_action": "OWB 064 Short Uranus sideways v08: non-producer listen + watch, then Short PASS",
+      "remaining_action": "Verify audio/video input capabilities, check PR #1608 and NAS v08 SHA-256",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T14:49Z",
+        "of": 5,
+        "at": "2026-12-02T14:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify tools and v08 SHA",
+          "Re-run unmodified 7 gates",
+          "Listen and watch v08 directly",
+          "Inspect frames, cover, and Rule 35",
+          "Record verdict and complete handoff"
+        ],
+        "note": "Claimed J4422; verifying capabilities and NAS v08 manifest"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
