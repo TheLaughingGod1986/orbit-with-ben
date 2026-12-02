@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4356 | mini | blocked | claudecode | – | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
 | J4358 | mini | blocked | claudecode | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
-| J4369 | mini | open | – | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
+| J4369 | mini | claimed | claudecode | 2026-12-02T05:00Z | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
 
 Recently finished:
 
