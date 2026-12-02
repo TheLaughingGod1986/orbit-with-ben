@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4387 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4389 | mini | open | – | – | 028 edit · for gemini · qa · OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS |  |
+| J4389 | mini | open | – | – | 028 edit · for codex · qa · OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS |  |
 | J4390 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4392 | mini | blocked | gemini | – | HOS:008 edit · for gemini · qa · HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS | J4388 |
 | J4395 | any | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
