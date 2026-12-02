@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4462 | mini | blocked | gemini | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
-| J4470 | mini | claimed | claudecode | 2026-12-03T00:18Z | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
 | J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
