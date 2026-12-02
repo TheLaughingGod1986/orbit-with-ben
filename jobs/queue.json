@@ -404210,9 +404210,14 @@
           "at": "2026-12-02T00:56Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4357 as elected acting Chief (gemini)"
+        },
+        {
+          "at": "2026-12-02T00:57Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Confirmed prior run merged PR #1581 and uploaded pFLlK5T4ABk (Private, 2026-12-28T11:30:00Z); resuming at step 4 (DO NOT UPLOAD AGAIN)"
         }
       ],
-      "remaining_action": "Inspecting existing 029 E1 Short B files, PRs, master SHA, and Dec/Jan Shorts cadence",
+      "remaining_action": "Resuming after prior run timeout: checking API state, captions, and Studio CDP 9223 for already-uploaded pFLlK5T4ABk",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404234,18 +404239,18 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T00:56Z",
+        "at": "2026-12-02T00:57Z",
         "by": "gemini",
         "plan": [
-          "Inspect package, master & cadence",
-          "Build & merge listing package PR",
-          "Upload Private & verify API/Studio readback",
-          "Register UPLOADS & merge receipt PR",
-          "Post studio thread report & finish"
+          "Inspect master, cadence & 029 packages",
+          "Build & validate listing package PR",
+          "Upload Private scheduled via youtube:package",
+          "Verify API/Studio readback & captions",
+          "Register UPLOADS.json, merge PR & report"
         ],
-        "note": "Claimed J4357 as elected acting Chief (gemini)"
+        "note": "Confirmed prior run merged PR #1581 and uploaded pFLlK5T4ABk (Private, 2026-12-28T11:30:00Z); resuming at step 4 (DO NOT"
       },
       "taskKeys": [
         "OWB:029"
