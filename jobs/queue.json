@@ -412394,22 +412394,31 @@
           "at": "2026-12-02T16:51Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Checked the local environment without printing credentials: BUFFER_WW2_API_KEY is absent. FOH account ids remain unset and firstClipWatch is null. J4417 completion describes delivery to watch, not a watch pass."
         }
       ],
-      "remaining_action": "Checking the Field Order History Buffer account setup",
+      "remaining_action": "Waiting for the local Field Order History Buffer account setup before linking and preparing the dry run",
       "kind": "assembly",
       "plain": "Prepare Field Order History social accounts and check the first clip without posting it",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-02T16:51Z",
+        "at": "2026-12-02T16:52Z",
         "by": "codex",
         "plan": [
           "Check local account setup",
           "Prepare exact clip evidence",
           "Run dry-run and record dependencies"
-        ]
-      }
+        ],
+        "note": "Checked the local environment without printing credentials: BUFFER_WW2_API_KEY is absent. FOH account ids remain unset a"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
