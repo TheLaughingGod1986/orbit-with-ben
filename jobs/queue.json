@@ -1,5 +1,5 @@
 {
-  "next_id": 4384,
+  "next_id": 4385,
   "jobs": [
     {
       "id": "J0001",
@@ -407034,6 +407034,36 @@
         "note": "Ruling recorded on J4380: publication verified, delivery done. Existing dependency J4381 after J4380 is released for ind"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1603"
+    },
+    {
+      "id": "J4384",
+      "title": "Correct J4377 Atlantic seven-day Studio evidence before merge",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J4377 Chief review FIX (Codex, 2 Dec 2026). Keep OWB PR #1601 at dd5e459d7f unmerged until corrected evidence is reviewed. Read-only Studio verification for WW2:002 qfc6EBStOfo, channel UCu94mInMFosxu3W0H6jlI6Q; same 24-30 Nov 2026 inclusive Pacific window. Reuse the verified channel tab; no account switching, public playback, saves, packaging changes, spend or sign-in.\n\nEvidence conflicts in jobs/reviews/J4377/EVIDENCE.md:\n- Browse: 22 views at 11:24 AVD imply about 4.18 hours, not 0.4h.\n- Total: 59 views at 6:27 imply about 6.34 hours, not 3.3h.\n- Suggested: 29 views at 4:35 imply about 2.22h, not 1.8h; Direct: 6 at 12:44 imply about 1.27h, not 1.1h.\nThese discrepancies exceed ordinary displayed rounding. Verify column labels, date bounds, metric scope and whether rows came from different views. Do not repair values by arithmetic or silently substitute API/lifetime figures. Explain legitimate scope differences explicitly if Studio presents them. Capture sanitized cropped evidence with metric headers and date range (exclude account identity), or a precise verifiable scoped read.\n\nRecheck imported impressions, CTR, returning=0, new=null and current thumbnail/test state against the same dated scope; preserve API detail.json and earlier windows. Re-run strict importer and field-order tests, correct PR1601 from its own clean worktree (no force push), and correct its evidence and PR body. Return for independent review; do not merge it yourself.\n\nAlso flag downstream WW2 PR #261 (J4378): it cites these unapproved stranger metrics. It must not merge pending corrected evidence and renewed review. Preserve J3706's 2 Dec 10:50 UTC date hold and 18:00 UTC deadline; its post-change read judges only clean post-change Pacific days. The mixed 24-30 Nov window cannot prove current packaging failed. Do not do J3706 as part of this correction.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T07:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T07:44Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the dated Studio columns and correct the evidence before review",
+      "due": "2026-12-02T10:00:00Z",
+      "kind": "studio",
+      "plain": "Double-check conflicting viewing figures for the Battle of the Atlantic film"
     }
   ],
   "focus": [
