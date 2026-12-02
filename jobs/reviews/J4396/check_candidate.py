@@ -3,7 +3,7 @@ import json,subprocess as sp,sys,concurrent.futures
 from pathlib import Path
 from PIL import Image,ImageDraw
 REPO=Path(__file__).resolve().parents[3]
-OUT=Path('/Volumes/MiniWork/scratch/J4396_064_v07/exports');S='064_short04_uranus_sideways_v07';V=OUT/(S+'.mp4');PY=sys.executable
+OUT=Path('/Volumes/MiniWork/scratch/J4396_064_v08/exports');S='064_short04_uranus_sideways_v08';V=OUT/(S+'.mp4');PY=sys.executable
 FILM=Path('/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes')
 assert V.exists()
 C=OUT/(S+'_cuts.json');P=OUT/(S+'_pool.json')

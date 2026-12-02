@@ -11,9 +11,9 @@ F='064_Every-Planet-Explained-In-10-Minutes'
 ROOT=Path('/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects')
 FILM=ROOT/F
 REF=ROOT/'033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01'
-WORK=Path(os.environ.get('STUDIO_SCRATCH','/Volumes/MiniWork/scratch'))/'J4396_064_v07'
+WORK=Path(os.environ.get('STUDIO_SCRATCH','/Volumes/MiniWork/scratch'))/'J4396_064_v08'
 OUT=WORK/'exports'
-STEM='064_short04_uranus_sideways_v07'
+STEM='064_short04_uranus_sideways_v08'
 W,H,FPS=1080,1920,24
 sys.path.insert(0,str(REPO/'scripts'))
 # Reuse the same film's established PCM mixing and AAC calibration functions.
@@ -88,7 +88,7 @@ def main():
  proc=sp.Popen([str(x) for x in cmd],stdin=sp.PIPE)
  cover=None
  graphic_proc=None
- graphic_path=OUT/'code_graphic_064_short04_r06_tilt_v07.mp4'
+ graphic_path=OUT/'code_graphic_064_short04_r06_tilt_v08.mp4'
  for f in range(N):
   t=f/FPS;k=min(len(PLATES)-1,next((i for i,b in enumerate(BOUNDS[1:]) if t<b),len(PLATES)-1));a,b=BOUNDS[k:k+2];u=(t-a)/(b-a)
   name=PLATES[k];im=imgs[name]
@@ -99,7 +99,6 @@ def main():
   if k==8:z=1.95*(1.18-.18*u) # Return towards frame-zero geometry.
   ch=min(ih,iw*H/W)/z;cw=ch*W/H
   cx=iw*.50;cy=ih*.50
-  if k==0:cx+=70*t/z # clear linear screen-space pan; zoom stays within 2.35x
   x=max(0,min(iw-cw,cx-cw/2));y=max(0,min(ih-ch,cy-ch/2))
   frame=im.transform((W,H),Image.Transform.EXTENT,(x,y,x+cw,y+ch),Image.Resampling.BICUBIC)
   frame=ImageEnhance.Color(frame).enhance(1.12)
