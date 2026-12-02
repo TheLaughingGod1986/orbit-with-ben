@@ -342499,13 +342499,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T10:52Z",
-      "eta": "2026-12-02T11:22Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-25T11:15Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-11-25T11:15Z",
@@ -342561,6 +342561,11 @@
           "at": "2026-12-02T11:03Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted studio thread report and queued Chief decision job J4397; marking J3706 done"
+        },
+        {
+          "at": "2026-12-02T11:03Z",
+          "by": "gemini",
+          "what": "done: done"
         }
       ],
       "remaining_action": "Completed J3706 7-day read, PR #262, J4397 handoff, and thread report",
@@ -342582,7 +342587,8 @@
       },
       "taskKeys": [
         "WW2:002"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/262"
     },
     {
       "id": "J3707",
