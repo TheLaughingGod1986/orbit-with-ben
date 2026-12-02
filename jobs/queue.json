@@ -1,5 +1,5 @@
 {
-  "next_id": 4489,
+  "next_id": 4490,
   "jobs": [
     {
       "id": "J0001",
@@ -416538,6 +416538,36 @@
       "remaining_action": "OWB 031: apply approved series listing fixes",
       "kind": "studio",
       "plain": "Connect the magnetic-field film to its series and Titan"
+    },
+    {
+      "id": "J4489",
+      "title": "Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Geminids dated Short v01 (J4436, PR 1648). Read jobs/reviews/J4436/REVIEW_HANDOFF.md on that PR. Two Chief calls:\n1. music_gate fails on \"reused\" only: the bed is the existing owned owb-standalone-shorts_score_bed_v01.mp3 (same bed J1468 waived for the Supermoon Short). Write 05_Music/music_gate_j4436_chief_waiver.json (waive reused only) in /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/ and rerun music_gate, or name another bed (then v02 remix only; no spend). Listen for pace: measured 120 BPM against a 84-96 brief.\n2. Review and merge PR 1648 (evidence only, no media). Then close J4436.\nNo PASS, upload, schedule, Studio or Buffer action.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-02T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T21:42Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rule on reusing the standalone-Shorts music and merge the evidence",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "chief",
+      "plain": "Deciding whether the Geminids Short may use our existing music"
     }
   ],
   "focus": [
