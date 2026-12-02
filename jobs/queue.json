@@ -414407,18 +414407,26 @@
           "at": "2026-12-02T18:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:52Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Fix the two Chief review findings and return the corrected pull request for review",
+      "remaining_action": "Checking the social posting guards before fixing caption validation and the Facebook clip hold",
       "kind": "assembly",
       "plain": "Fixing the checks on Field Order History social captions and AI labels",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T18:51Z",
+        "at": "2026-12-02T18:52Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect existing implementation",
+          "Fix guards and regression tests",
+          "Validate and return for review"
+        ]
       }
     },
     {
