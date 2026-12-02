@@ -413381,21 +413381,29 @@
           "at": "2026-12-02T17:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T17:56Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Rules check green on 4b4448b570; PR now has append-only ledger conflicts"
         }
       ],
-      "remaining_action": "Verify readiness: Confirm Rules check green, merge PR #1624, record merge SHA",
+      "remaining_action": "Reopen J4444 with the evidence",
       "kind": "review",
       "recheck_of": "J4444",
       "mini_only": true,
       "due": "2026-12-02T18:55:01+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-02T17:55Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-02T17:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR and CI state",
+          "Update J4444 and finish"
+        ],
+        "note": "Rules check green on 4b4448b570; PR now has append-only ledger conflicts"
       }
     }
   ],
