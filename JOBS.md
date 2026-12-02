@@ -88,6 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4376 | mini | claimed | claudecode | 2026-12-02T08:39Z | review · J4374 FIX: select a compliant existing-VO Short excerpt |  |
 | J4377 | mini | open | – | – | studio · Field Order History analytics read qfc6EBStOfo 7d |  |
 | J4378 | any | open | – | – | review · Field Order History rules review qfc6EBStOfo 7d |  |
+| J4379 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-02 |  |
 
 Recently finished:
 
