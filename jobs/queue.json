@@ -414620,9 +414620,14 @@
           "at": "2026-12-02T19:29Z",
           "by": "relay",
           "what": "condition verification queued: J4474"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T01:35:00Z"
         }
       ],
-      "remaining_action": "Chief merges #1628 and WW2 #267",
+      "remaining_action": "Chief merges #1628 and WW2 #267 (J4475)",
       "kind": "review",
       "plain": "Refresh the torpedo film review with its restored comparison history",
       "rerouted_from": {
@@ -414650,10 +414655,12 @@
         "WW2:004"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-02T20:29:59+00:00",
-        "recheck_task": "J4474"
+        "type": "input",
+        "condition": "Chief must merge OWB #1628 (head 4120fde781) and WW2 #267 (head fd03c78); both OPEN, MERGEABLE/CLEAN when checked at about 19:35Z 2 Dec. Predecessor J4454 is done; merge is queued as J4475",
+        "check_at": "2026-12-03T01:35:00Z",
+        "last_recheck": "J4474",
+        "checked_at": "2026-12-02T19:32:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
