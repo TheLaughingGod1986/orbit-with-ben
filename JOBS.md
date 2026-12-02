@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4400 | mini | blocked | codex | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 | J4402 | mini | blocked | codex | – | 064 picture · video · Uranus Short: bounded Flow illustration input after rejected crops | 7343873324 |
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4410 | mini | open | – | – | review · Verify condition for J4392 |  |
+| J4410 | mini | claimed | claudecode | 2026-12-02T15:12Z | review · Verify condition for J4392 |  |
 | J4412 | mini | claimed | gemini | 2026-12-02T15:09Z | 008 edit · qa · J4408: independent full playback review of Leyden-jar Short v03 |  |
 
 Recently finished:
