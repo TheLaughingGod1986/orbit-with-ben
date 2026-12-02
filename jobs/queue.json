@@ -404828,9 +404828,14 @@
           "at": "2026-12-02T01:25Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Ran 15 gate runs across 5 packs (OWB 064 short03 v02, OWB 028 v03, OWB 034 short03 v01, HOS 009 s04 v02, HOS 009 s03 v06): 14/15 PASS, 1 FAIL (OWB 034 short03 v01 picture_qa R09 terminal-loop reuse; its earlier music_gate FAIL was a NAS-vs-checkout self-match and now PASSes)"
+        },
+        {
+          "at": "2026-12-02T01:26Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Queued no-spend fix/review job J4365 for OWB 034 short03_frozen_fossil v01 picture_qa R09 reuse FAIL; preparing thread report"
         }
       ],
-      "remaining_action": "Queueing no-spend fix/disposition job for OWB 034 short03 v01 picture_qa FAIL and preparing QA sweep report",
+      "remaining_action": "Posting J4364 QA sweep report to the studio thread and closing job",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -404842,9 +404847,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-02T01:25Z",
+        "at": "2026-12-02T01:26Z",
         "by": "gemini",
         "plan": [
           "Inventory newest OWB and HOS packs",
@@ -404852,7 +404857,7 @@
           "Review outputs and queue fix jobs",
           "Post QA sweep report"
         ],
-        "note": "Ran 15 gate runs across 5 packs (OWB 064 short03 v02, OWB 028 v03, OWB 034 short03 v01, HOS 009 s04 v02, HOS 009 s03 v06"
+        "note": "Queued no-spend fix/review job J4365 for OWB 034 short03_frozen_fossil v01 picture_qa R09 reuse FAIL; preparing thread r"
       },
       "taskKeys": [
         "OWB:064",
