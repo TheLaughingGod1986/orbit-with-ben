@@ -409438,9 +409438,14 @@
           "at": "2026-12-02T12:48Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T12:48Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Prepare the next HOS Short from approved existing material",
+      "remaining_action": "Choose an eligible locked long and an unused Short passage",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -409448,8 +409453,11 @@
         "of": 3,
         "at": "2026-12-02T12:48Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Choose approved source",
+          "Build vertical cut",
+          "Verify and hand off"
+        ]
       }
     }
   ],
