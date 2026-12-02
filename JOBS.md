@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4477 | mini | open | – | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
 | J4478 | mini | open | – | – | for claudecode · assembly · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
 | J4479 | mini | open | – | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
-| J4480 | any | open | – | – | review · Verify condition for J4433 |  |
+| J4480 | mini | open | – | – | review · Verify condition for J4433 |  |
 
 Recently finished:
 
