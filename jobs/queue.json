@@ -412179,13 +412179,13 @@
       "stage": "vo",
       "after": "J4433",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T20:41Z",
-      "eta": "2026-12-02T22:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T16:09Z",
-      "result": "",
+      "result": "Publication approval required: automatic approval review rejected git push of codex/j4437-hubble-take to owner studio repository as unverified authorization to export review and spend-ledger data; explicitly forbids indirect bypass. Completed local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt. One take and Scribe done; source and loop on NAS, timing failures documented. No retake. J4438/J4439 remain required and J4423 held.",
       "history": [
         {
           "at": "2026-12-02T16:09Z",
@@ -412221,6 +412221,11 @@
           "at": "2026-12-02T20:47Z",
           "by": "codex",
           "what": "step 2 of 3 done: Single 23.76 s take and two-cycle loop safely on NAS. Timing failures and ASR mismatch documented; local evidence and ledgers committed 2f682855c0 on codex/j4437-hubble-take. Auto-review rejected GitHub push as unverified export authorization; no bypass. J4438/J4439 pending."
+        },
+        {
+          "at": "2026-12-02T20:48Z",
+          "by": "codex",
+          "what": "blocked: Publication approval required: automatic approval review rejected git push of codex/j4437-hubble-take to owner studio repository as unverified authorization to export review and spend-ledger data; explicitly forbids indirect bypass. Completed local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt. One take and Scribe done; source and loop on NAS, timing failures documented. No retake. J4438/J4439 remain required and J4423 held."
         }
       ],
       "remaining_action": "Publish the finished recording evidence after publication approval",
@@ -412241,7 +412246,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Publication approval required: automatic approval review rejected git push of codex/j4437-hubble-take to owner studio repository as unverified authorization to export review and spend-ledger data; explicitly forbids indirect bypass. Completed local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt. One take and Scribe done; source and loop on NAS, timing failures documented. No retake. J4438/J4439 remain required and J4423 held.",
+        "check_at": "2026-12-03T02:48:04+00:00"
+      }
     },
     {
       "id": "J4438",
