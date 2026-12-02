@@ -1,5 +1,5 @@
 {
-  "next_id": 4426,
+  "next_id": 4427,
   "jobs": [
     {
       "id": "J0001",
@@ -383412,6 +383412,11 @@
           "at": "2026-12-01T15:25Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-01T21:30:00Z"
+        },
+        {
+          "at": "2026-12-02T15:27Z",
+          "by": "relay",
+          "what": "condition verification queued: J4426"
         }
       ],
       "remaining_action": "Elected Chief: release J4126 hold and mark done (merge or keep draft PR #1468)",
@@ -383435,10 +383440,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4311 (macbook, 1 Dec 15:2xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged (unchanged since 29 Nov 19:51Z), J4129 Chief decision done (downstream J4141/J3871/J3872/J4255-J4257 done); no Chief release on thread #1353, HOS #180, or queue yet (elected Chief: Codex; Claude out until 17:50Z).",
-        "check_at": "2026-12-01T21:30:00Z",
+        "check_at": "2026-12-02T16:27:22+00:00",
         "last_recheck": "J4311",
         "checked_at": "2026-12-01T15:25:57+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J4426"
       }
     },
     {
@@ -410929,6 +410935,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4426",
+      "title": "Verify condition for J4126",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4126: Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4311 (macbook, 1 Dec 15:2xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged (unchanged since 29 Nov 19:51Z), J4129 Chief decision done (downstream J4141/J3871/J3872/J4255-J4257 done); no Chief release on thread #1353, HOS #180, or queue yet (elected Chief: Codex; Claude out until 17:50Z).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4126 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T15:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T15:27Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief: release J4126 hold and mark done (merge or keep draft PR #1468)",
+      "kind": "review",
+      "recheck_of": "J4126",
+      "due": "2026-12-02T16:27:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
