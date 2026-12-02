@@ -414568,9 +414568,14 @@
           "at": "2026-12-02T19:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing",
+      "remaining_action": "Check the J4435 publication and pronunciation repair state",
       "kind": "review",
       "recheck_of": "J4435",
       "mini_only": true,
@@ -414586,11 +414591,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-02T19:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check PR, CI, J4444 and repair route",
+          "Record the verdict on J4435"
+        ]
       }
     },
     {
