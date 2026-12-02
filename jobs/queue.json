@@ -414406,7 +414406,7 @@
     {
       "id": "J4468",
       "title": "Refresh J4449 calculations after WW2 launch history repair",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Follow-up to J4454 Chief KEEP / PR #1629 merged. Refresh J4449 calculations with repaired launch history and WW2 niche benchmarks. Run retention_autopsy.py inspect 54sAav3iMQw --window 48h --channel ww2 on current main. Update J4449's existing autopsy report PR #1628 and linked WW2 PR #267 recommendations if needed; if already merged, use a small correction PR. Preserve original dated Studio readings and Gemini's media findings; no new watch claim. Explain snapshot-derived views median versus same-age launch median; zero-view retention remains unavailable. Check board/judge agreement after merge. No new Studio read (J4452 owns 3 Dec 17:05Z), no duplicate rules checkpoint (J4096 owns it), no live changes, no Shorts unpause, no spend. Record exact corrections or verified no-change evidence and PR links. This is immediate ready text review after J4454, not a data wait.\n",
       "ref": "",
@@ -414426,11 +414426,24 @@
           "at": "2026-12-02T18:47Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:49Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Recheck the torpedo review calculations and correct its existing report",
       "kind": "review",
-      "plain": "Refresh the torpedo film review with its restored comparison history"
+      "plain": "Refresh the torpedo film review with its restored comparison history",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
