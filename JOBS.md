@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4462 | mini | blocked | gemini | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4470 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
-| J4479 | mini | blocked | claudecode | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
+| J4479 | mini | open | – | – | for gemini · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
 | J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
 | J4483 | mini | blocked | claudecode | – | for claudecode · assembly · Score tab: show 28-day views beside 48-hour impressions |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
