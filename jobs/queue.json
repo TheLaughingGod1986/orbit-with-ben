@@ -342499,13 +342499,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claude",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-25T11:15Z",
-      "result": "Waiting for: Seven days after pilot 2's change, 2026-12-02T10:50:00Z.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T11:15Z",
@@ -342526,18 +342526,17 @@
           "at": "2026-11-27T19:55Z",
           "by": "claude",
           "what": "body: J3935 candidate added. Claude, acting Chief, evening sweep 27 Nov 20:30Z."
+        },
+        {
+          "at": "2026-12-02T10:51Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-02T10:50:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Judge pilot 2's change at 7 days",
       "due": "2026-12-02T18:00:00Z",
       "kind": "studio",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Seven days after pilot 2's change, 2026-12-02T10:50:00Z.",
-        "check_at": "2026-12-02T10:50:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J3707",
