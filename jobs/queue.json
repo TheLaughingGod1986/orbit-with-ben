@@ -406018,10 +406018,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-02T04:41Z",
-      "eta": "2026-12-02T06:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T04:38Z",
       "result": "",
@@ -406050,6 +406050,11 @@
           "at": "2026-12-02T04:57Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: v02: polish, picture QA, SFX, music, cover PASS; open gate FAIL (Gaia opening matches 028 headlights tE-rF6vK2zM, 43% blocks). Frame-0 recrop rendering in tmux j4374-render"
+        },
+        {
+          "at": "2026-12-02T04:57Z",
+          "by": "claudecode",
+          "what": "released: Run 1 clean stop (25-min limit). 028 Scholz's Star / HD 7977 lift (VO 387.7-414.7 s, 24.65 s). v02 render running in tmux j4374-render: log ~/_desk/logs/j4374-render.log, done file ~/_desk/logs/j4374-render.done (0 = all gates PASS and published to NAS + youtube-staging/028/lift_scholz_70k_v02). Prior v02 try: only gate_shorts_open failed (opening matches 028 headlights). v01 on the NAS is a FAILED render (polish/picture_qa), not a candidate. Handover ~/_desk/J4374/HANDOVER_run1.md. Nothing uploaded or spent."
         }
       ],
       "remaining_action": "Fix the frame-0 open-gate match, then gates, PR and post",
