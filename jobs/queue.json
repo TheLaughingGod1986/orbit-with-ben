@@ -411998,9 +411998,14 @@
           "at": "2026-12-02T19:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
         }
       ],
-      "remaining_action": "Merge PR #1624 (J4444) and get the Chief's pronunciation repair ruling (J4472), then record the repair take within 662 characters",
+      "remaining_action": "Publish the narration evidence and repair ruling, then record the single pronunciation repair",
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
@@ -412020,11 +412025,8 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4469 verified UNMET 2 Dec 19:06Z: (1) PR #1624 still OPEN, so jobs/reviews/J4435/ is not on origin/main; Rules check run 46938520985 is SUCCESS on exact head 08dc27fde3 and the PR is MERGEABLE/CLEAN, so J4444 (recheck 19:15Z) can merge it; (2) no Chief repair ruling exists; queued J4472 (chief) for it. NAS 25/25 OK. Narration remains FIX (FAY-thon both takes; v02 omits and); 538/1200 characters requested, 662 remain. Reopen J4435 only when #1624 is merged AND J4472 records a concrete bounded repair (the repair take itself is then J4435 work), or close per J4472. J4436 stays held until J4435 passes.",
-        "check_at": "2026-12-02T23:00:00Z",
-        "last_recheck": "J4469",
-        "checked_at": "2026-12-02T19:05:39+00:00",
-        "checked_by": "claudecode"
+        "condition": "J4472 decided option A on 2 Dec: one synthesis-only Phaethon -> FAY-uh-thon full take, max273 requested characters; cumulative max811/1200, no second take. Exact input and decision committed ab7a5d96cb in /Volumes/MiniWork/scratch/j4472-work, branch codex/j4472-geminids-ruling. Repair ruling publication follows the recorded Claude Code handoff; PR1624/J4444 evidence publication also remains unmerged at last read. Once both evidence and ruling are published, elected Chief reopens J4435 for this repair, not after the repair already passes. Preserve all words/settings and failed takes; repeat Scribe, direct Gemini hearing, 16-19s, answer>=70%, tail<=0.6s. J4436 remains dependent on passing J4435.",
+        "check_at": "2026-12-02T23:00:00Z"
       }
     },
     {
