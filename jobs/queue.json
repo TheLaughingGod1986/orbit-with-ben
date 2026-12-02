@@ -1,5 +1,5 @@
 {
-  "next_id": 4450,
+  "next_id": 4451,
   "jobs": [
     {
       "id": "J0001",
@@ -412704,6 +412704,36 @@
       ],
       "autopsy": "54sAav3iMQw@48h",
       "plain": "Analyse why viewers stayed or left on \"Mark 14 Torpedo: Why Perfect Hits Failed\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J4450",
+      "title": "WW2:014 Chief ruling: does the Pilot 2 seven-day read change the Dambusters script before voicing",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "J3586 (014 narration, due 6 Dec 18:00Z, air Sat 19 Dec) has waited on one unrecorded call: does the Pilot 2 seven-day result require an opening/script change to 014 NARRATION_v02? J4447 found no other job asking for it.\n\nEvidence read by J4447 (claudecode, 2 Dec ~17:05Z; a worker's read, not a ruling):\n- ww2 PR #262 merged 11:20Z (996b768). J4397 is a packaging HOLD only; it doesn't mention 014.\n- Rules review J4378 (PR #261, b22ffe1, merged 09:44Z) changed Rules 1 and 2: 12 s hold cap, repeat check by asset ID, title and thumbnail. No spoken-script rule changed; Rule 3 only gained Pilot 2 numbers beside it. The opening cliff is tied to picture holds (J4323).\n- J4207 (30 Nov) read the first 1,390 words of v02: no background turn, no figure run, no rewrite needed. It predates the seven-day read. Codex merged it (#232) without a script ruling and kept the Rule-12 hold.\n- NARRATION_v02.txt SHA-256 rechecked on the ww2 checkout: 4277f27052f8e9fe8d8253e05dcfb67652c0cb0efaaf3c01862b983d30e125e1 (unchanged).\n\nDecide and record in ww2-channel (014 status.json or jobs/reviews): (a) no script change for 014, then release J3586 in score order, subject to a live whole-film balance plus retake margin when recording; or (b) park a named rewrite before voicing. J4397's 4 Dec J4105 read concerns Pilot 2 packaging; say whether 014 waits for it. Worker recommendation: (a). Spend nothing here.\n",
+      "ref": "",
+      "film": "WW2:014",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-02T17:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T17:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief records whether the Dambusters script needs a change",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "chief",
+      "plain": "Decide whether the Dambusters script needs a change before Ben's voice is recorded"
     }
   ],
   "focus": [
