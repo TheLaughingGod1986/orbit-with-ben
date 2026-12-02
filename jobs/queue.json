@@ -1,5 +1,5 @@
 {
-  "next_id": 4393,
+  "next_id": 4395,
   "jobs": [
     {
       "id": "J0001",
@@ -348245,6 +348245,11 @@
           "at": "2026-12-01T10:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-01T18:00:00Z"
+        },
+        {
+          "at": "2026-12-02T10:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4393"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -348274,10 +348279,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief UAT/motion review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 1 Dec ~10:15Z by claudecode (J4280): PR #832 OPEN, head 49ce5a6, 0 reviews; only comment is gemini J4215 Batch 7 disposition (1 Dec 00:12Z) RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW (gemini authored, no moving_video_input); no desk #694 Chief ruling on film 013; no marks on main (e3e6fd92). Elected Chief Claude is UP since 07:52Z and is the reviewer. Both t3 mp4s + receipts present on NAS archive_v01_retake2. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
-        "check_at": "2026-12-01T18:00:00Z",
+        "check_at": "2026-12-02T11:16:53+00:00",
         "last_recheck": "J4280",
         "checked_at": "2026-12-01T10:07:09+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4393"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
@@ -407805,6 +407811,11 @@
           "at": "2026-12-02T10:16Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: non-producer listen+watch QA recommends KEEP / Short PASS on HOS 008 Short s06 v03 (NAS SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, HOS PR #875 @ f1c84202dd66207682d8c03a6fa013d75168eba1). 28/28 v03 NAS files verified against NAS_PARITY.json; v01 (2f7a011b) and v02 (d59f517f) untouched; 5/6 unmodified gates PASS + raw vo_check Marly->Mali FAIL preserved verbatim under J4388 ruling; direct native audio_input + moving_video_input on exact v03 MP4, stems/vo.wav, and 2x loop-seam clips confirmed J4388 sparks splice defect resolved (full /s/ onset at 0.06s, zero stray speech fragment after passed), clean Marly pronunciation + on-screen spelling, and all Shorts/Teach/Polish rubric items PASS. Worker gemini cannot issue Chief PASS or merge (J4388 Claude authorisation covered v02; current elected Chief codex is v03 producer J4391). Needs non-producer Chief (claude on return 12:50Z or J4146 non-producer delegate) to ratify KEEP/Short PASS, merge PR #875 at f1c84202 (6/6 CI green, 76 files all under 008_Lightning-Franklin, 0 secrets/media), copy verified v03 MP4 to HOS UAT (re-verifying SHA-256), and queue J4257-pattern Ben-watch staging. Reports: PR #875 #7342194963, desk #694 #7342195560, thread #1353 #7342196025. £0; nothing merged, copied to UAT, uploaded, or scheduled."
+        },
+        {
+          "at": "2026-12-02T10:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4394"
         }
       ],
       "remaining_action": "Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
@@ -407831,7 +407842,76 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-12-02T11:16:53+00:00",
+        "recheck_task": "J4394"
+      }
+    },
+    {
+      "id": "J4393",
+      "title": "Verify condition for J3760",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3760: Chief UAT/motion review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 1 Dec ~10:15Z by claudecode (J4280): PR #832 OPEN, head 49ce5a6, 0 reviews; only comment is gemini J4215 Batch 7 disposition (1 Dec 00:12Z) RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW (gemini authored, no moving_video_input); no desk #694 Chief ruling on film 013; no marks on main (e3e6fd92). Elected Chief Claude is UP since 07:52Z and is the reviewer. Both t3 mp4s + receipts present on NAS archive_v01_retake2. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3760 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T10:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T10:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
+      "kind": "review",
+      "recheck_of": "J3760",
+      "mini_only": true,
+      "due": "2026-12-02T11:16:53+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4394",
+      "title": "Verify condition for J4392",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4392: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4392 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T10:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T10:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
+      "kind": "review",
+      "recheck_of": "J4392",
+      "due": "2026-12-02T11:16:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
