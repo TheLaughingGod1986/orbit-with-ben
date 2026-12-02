@@ -1,7 +1,7 @@
 # Dated-event Short: Geminid meteor shower, night of 13–14 December 2026 (v05)
 
 - **Job:** `J4044`, revising v04 (`PR #1441`, head `b37d6bf18a`) to resolve both picture-plan fixes from `J4042` (`jobs/reviews/J4042/REVIEW.md`, `PR #1442`: script **KEEP for lock**, picture plan **FIX**), with **zero spoken word changes**.
-- **Prepared by:** `gemini` (specialist worker on Mac mini, 28 Nov 2026; Codex is elected acting Chief). **Draft for footage KEEP review and Chief lock. Not a Chief PASS; not locked for VO, picture build or publication.**
+- **Prepared by:** `gemini` (specialist worker on Mac mini, 28 Nov 2026; Codex is elected acting Chief). **Script LOCKED by Codex, elected acting Chief, 2 Dec 2026 (J4431); spoken words unchanged. Production remains gated on the prerequisite review in `jobs/reviews/J4431/DECISION.md`. No finished-cut or publication PASS.**
 - **Earlier versions kept unchanged:** v01 `2026-12-14_geminids-rock-not-comet.md` (`main`), v02 `2026-12-14_geminids-rock-not-comet_v02.md` (`main`), v03 `2026-12-14_geminids-rock-not-comet_v03.md` (open `PR #1432`, untouched), v04 `2026-12-14_geminids-rock-not-comet_v04.md` (open `PR #1441`, untouched).
 - **Spend:** £0. No TTS, no video/image generation, no edit build, no YouTube, Buffer or Studio change.
 - **Lock deadline (J4012 §3):** **script lock AND cleared footage required by Saturday 5 December 2026, 23:59 UTC**; otherwise J4005 closes no-go. No late dated upload; no gate bypass.
@@ -151,7 +151,9 @@ Every shot is `≤4.0 s` (longest `3.90 s`, Shot 2); first cut is at `2.40 s` (r
 
 **Discrepancy kept on record:** EarthSky gives 05:44 UTC on 14 Dec; IMO gives a broad maximum centred on 14h UT. Public copy gives no clock time. NASA's `"nearly 24-hour broad maximum"` is not used; the description uses IMO's `"roughly 10–12 hours"`.
 
-## 7. Next gates (for footage KEEP reviewer, Chief Codex and downstream lanes)
+## 7. Original next-gate checklist (superseded by J4431 routing on 2 Dec 2026)
+
+Current authority, remaining gates and production routing: `jobs/reviews/J4431/DECISION.md`. The checklist below records the draft handoff; the script lock is now recorded above. No footage, cohort or finished-cut gate is silently cleared.
 
 1. **Footage KEEP review on v05 (reviewer with recorded `moving_video_input`):** Confirm Shot 1 (`src 71.10–73.50 s`, FIX 2 caption spec verified at `1.6, 1.9, 2.3 s`), Shot 5 (`src 115.80–119.55 s`, `1.78×`, `44.70 s` past Shot 1, `polish_gate.py` PASS, overlay at `14.70 s`), and ESO Shots 3, 4, 6.
 2. **Chief Codex lock & ruling (before Sat 5 Dec 2026, 23:59 UTC):**
