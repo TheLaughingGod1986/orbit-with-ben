@@ -407673,14 +407673,19 @@
           "at": "2026-12-02T10:03Z",
           "by": "codex",
           "what": "step 3 of 4 done: 28 v03 files copied to NAS and SHA-256 verified; measured tail deviation and raw VO failure documented for independent QA."
+        },
+        {
+          "at": "2026-12-02T10:03Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Published f1c84202 to existing HOS PR #875; desk #694 comment 7341901300 requests independent QA with raw VO failure and tail-threshold deviation explicit."
         }
       ],
-      "remaining_action": "Publishing v03 evidence to the existing review pull request",
+      "remaining_action": "Independent reviewer checks the repaired narration and loop",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fix the clipped 'sparks' audio splice in HOS 008 Short s06 (v03) so there is no stray 'sp-' sound at the end",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
         "at": "2026-12-02T10:03Z",
         "by": "codex",
@@ -407690,7 +407695,7 @@
           "Run gates and archive",
           "Publish evidence for review"
         ],
-        "note": "28 v03 files copied to NAS and SHA-256 verified; measured tail deviation and raw VO failure documented for independent Q"
+        "note": "Published f1c84202 to existing HOS PR #875; desk #694 comment 7341901300 requests independent QA with raw VO failure and"
       },
       "taskKeys": [
         "HOS:008"
