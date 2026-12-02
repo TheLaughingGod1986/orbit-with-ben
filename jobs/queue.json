@@ -414785,9 +414785,14 @@
           "at": "2026-12-02T19:12Z",
           "by": "gemini",
           "what": "step 3 of 5 done: UPLOADED as Q06JznmpgyE (Private, publishAt 2026-12-12T11:30:00Z, custom frame-0 cover set, registered in OWB worktree social/hos/UPLOADS.json). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4470; checking J4352 precedent, NAS v03 master SHA-256, and HOS 008 Short s05/s06 files."
         }
       ],
-      "remaining_action": "Upload en-GB captions, API readback, and set/verify Related video YqCWYlv_LCY + Altered=YES in Studio CDP 9460",
+      "remaining_action": "Verify exact Ben-approved v03 SHA-256 and inspect s06 metadata and existing 008 Short packages",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414809,18 +414814,18 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 5,
-        "at": "2026-12-02T19:12Z",
+        "at": "2026-12-02T19:32Z",
         "by": "gemini",
         "plan": [
-          "Build listing package & frame-0 cover",
-          "Pre-flight lint, gate & channel slot check",
-          "Upload Private via youtube:package",
-          "API readback, captions & Studio Related/Altered verify",
-          "Register UPLOADS, open HOS+OWB PRs & park for Chief"
+          "Verify v03 master and s06 inputs",
+          "Build listing package and pass lint:package",
+          "Upload Private scheduled 2026-12-12T11:30Z via youtube:package",
+          "Verify API and Studio readback (Related, cover, captions, audience, altered)",
+          "Register UPLOADS.json and open PR for Chief merge"
         ],
-        "note": "UPLOADED as Q06JznmpgyE (Private, publishAt 2026-12-12T11:30:00Z, custom frame-0 cover set, registered in OWB worktree s"
+        "note": "Claimed J4470; checking J4352 precedent, NAS v03 master SHA-256, and HOS 008 Short s05/s06 files."
       },
       "taskKeys": [
         "HOS:008"
