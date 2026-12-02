@@ -401017,18 +401017,23 @@
           "at": "2026-12-02T02:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: First render passed 5/6 gates (sfx, picture, polish, music, vo); open failed only on -14.8 LUFS loudness. Fixed loudnorm target (-12.8 -> ~-14.0 LUFS), shifted frame 0 to 2.50 s for higher motion, moved WHEN card to clean right sky, and balanced title wrap."
+        },
+        {
+          "at": "2026-12-02T02:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 6 unmodified gates PASS (exit 0): sfx, open, picture (terminal-loop v3), polish, music, vo. Master sha256 2f7a011bf009cd7c861eb0249f34614066d7bcacebc953e52a7f278e1a51a555 (18.60 s)."
         }
       ],
-      "remaining_action": "Re-render v01 with -12.8 loudnorm target, balanced title wrap, right-sky WHEN card, and run all 6 gates",
+      "remaining_action": "Write REPORT.md, HASHES.json, NAS_PARITY.json, clean scratch, and open HOS PR",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T02:26Z",
+        "at": "2026-12-02T02:27Z",
         "by": "gemini",
         "plan": [
           "Select locked HOS 008 VO stretch and plates",
@@ -401037,7 +401042,7 @@
           "Verify NAS parity and commit PR branch",
           "Post desk #180 report and park for Chief PASS"
         ],
-        "note": "First render passed 5/6 gates (sfx, picture, polish, music, vo); open failed only on -14.8 LUFS loudness. Fixed loudnorm"
+        "note": "All 6 unmodified gates PASS (exit 0): sfx, open, picture (terminal-loop v3), polish, music, vo. Master sha256 2f7a011bf0"
       }
     },
     {
