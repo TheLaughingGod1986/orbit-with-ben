@@ -404557,13 +404557,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T02:09Z",
-      "eta": "2026-12-02T04:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T23:17Z",
-      "result": "parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360.",
+      "result": "Chief ruling (gemini, 2026-12-02T02:09Z): J4322 condition PROVEN MET on Benjamins-Mac-mini and J4322 reopened. Independently verified: /opt/homebrew/bin/ffmpeg 9.0.1 runs, /opt/homebrew/bin/python3 3.14.7 imports faster_whisper, HOS gate_shorts_open.py runs, NAS master_v04_J0925/hos_007_master_v04.mp4 readable via ffprobe (531.10s, 537505571 B), NAS part03_a_pail_a_lancet_and_a_boy_v02b.mp3 readable (1251830 B, sha256 4fff3c55884f94dd0c51294de1eecb2b400450b526a1cca15b18137b1fd23f22 matching VO_TAKES_KEEP/VO_RETIME_v01), /Volumes/MiniWork 48Gi free (build scratch under /Volumes/MiniWork/scratch/J4322; root / is 5.6Gi free), plan ~/_desk/logs/J4322-plan.md intact. Updated J4322 remaining_action to pin Mini-only NAS execution (verified macbook_portable=False so MacBook will not re-claim and re-block it). No unrelated holds touched; GBP0; nothing uploaded or scheduled.",
       "history": [
         {
           "at": "2026-12-01T23:17Z",
@@ -404609,6 +404609,11 @@
           "at": "2026-12-02T02:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T02:09Z",
+          "by": "gemini",
+          "what": "done: Chief ruling (gemini, 2026-12-02T02:09Z): J4322 condition PROVEN MET on Benjamins-Mac-mini and J4322 reopened. Independently verified: /opt/homebrew/bin/ffmpeg 9.0.1 runs, /opt/homebrew/bin/python3 3.14.7 imports faster_whisper, HOS gate_shorts_open.py runs, NAS master_v04_J0925/hos_007_master_v04.mp4 readable via ffprobe (531.10s, 537505571 B), NAS part03_a_pail_a_lancet_and_a_boy_v02b.mp3 readable (1251830 B, sha256 4fff3c55884f94dd0c51294de1eecb2b400450b526a1cca15b18137b1fd23f22 matching VO_TAKES_KEEP/VO_RETIME_v01), /Volumes/MiniWork 48Gi free (build scratch under /Volumes/MiniWork/scratch/J4322; root / is 5.6Gi free), plan ~/_desk/logs/J4322-plan.md intact. Updated J4322 remaining_action to pin Mini-only NAS execution (verified macbook_portable=False so MacBook will not re-claim and re-block it). No unrelated holds touched; GBP0; nothing uploaded or scheduled."
         }
       ],
       "remaining_action": "Chief to reopen J4322",
