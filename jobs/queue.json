@@ -413204,15 +413204,20 @@
           "at": "2026-12-02T17:38Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Cause: cebd5c8125 (29 Nov) moved WW2's folder to channels/ww2/05_Analytics but left launch, autopsy and benchmark files behind"
+        },
+        {
+          "at": "2026-12-02T17:39Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: History merged: 5 records in one folder, 48h judged against 30 views/1211 impressions"
         }
       ],
-      "remaining_action": "Fix where first-day history is read and move the old records",
+      "remaining_action": "Run the repo checks and open the pull request",
       "kind": "assembly",
       "plain": "Restore the earlier launch checks used to compare Field Order History films",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T17:38Z",
+        "at": "2026-12-02T17:39Z",
         "by": "claudecode",
         "plan": [
           "Trace the split",
@@ -413221,7 +413226,7 @@
           "Regression tests",
           "Checks and PR"
         ],
-        "note": "Cause: cebd5c8125 (29 Nov) moved WW2's folder to channels/ww2/05_Analytics but left launch, autopsy and benchmark files "
+        "note": "History merged: 5 records in one folder, 48h judged against 30 views/1211 impressions"
       },
       "taskKeys": [
         "WW2:001"
