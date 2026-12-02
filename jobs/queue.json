@@ -414210,9 +414210,14 @@
           "at": "2026-12-02T20:22Z",
           "by": "relay",
           "what": "condition verification queued: J4481"
+        },
+        {
+          "at": "2026-12-02T20:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T22:30:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief merge of OWB PR #1641 and WW2 PR #271",
+      "remaining_action": "Chief: rule on the Facebook clip label, merge OWB PR #1641 and WW2 PR #271, close J4462",
       "kind": "studio",
       "approved_from": {
         "what": "Ben-approved Facebook/Instagram-only clip: schedule through Buffer",
@@ -414257,10 +414262,12 @@
       "socialOnly": true,
       "due": "2026-12-03T17:30:00Z",
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-02T21:22:11+00:00",
-        "recheck_task": "J4481"
+        "type": "input",
+        "condition": "Chief review and merge of OWB PR #1641 and WW2 PR #271 (both OPEN, mergeable, no review at 20:24Z 2 Dec). Delivery itself is done: 3 Buffer posts read back scheduled. Do NOT reopen for a worker: main's BUFFER_POSTS.json is empty until #1641 merges, so a rerun could post duplicates. Chief also rules before 3 Dec 18:00Z on the Facebook clip 6b107d4506e10dd98ff77e63: Claude's #1630 merge accepts caption-only disclosure, Codex's J4455 review/J4467 says hold it.",
+        "check_at": "2026-12-02T22:30:00Z",
+        "last_recheck": "J4481",
+        "checked_at": "2026-12-02T20:24:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
