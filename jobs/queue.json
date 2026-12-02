@@ -410697,18 +410697,27 @@
           "at": "2026-12-02T15:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:04Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Choose approved existing material for the next Orbit Short",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T15:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Choose an eligible long and unused angle",
+          "Prepare source timing and vertical edit",
+          "Render and run gates",
+          "Hand off cut and evidence for review"
+        ]
       }
     }
   ],
