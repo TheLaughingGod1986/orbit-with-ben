@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
 | J4369 | mini | blocked | claudecode | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
-| J4371 | mini | open | – | – | 027 upload · studio · OWB 027 E1 Short A (Dq4ixsL5GW8): Studio finish (Related -> 6bbbvfCx6zY, Altered Yes, Paid No, 9:16 cover verify) | J4356 |
+| J4371 | mini | claimed | gemini | 2026-12-02T05:55Z | 027 upload · studio · OWB 027 E1 Short A (Dq4ixsL5GW8): Studio finish (Related -> 6bbbvfCx6zY, Altered Yes, Paid No, 9:16 cover verify) | J4356 |
 | J4372 | any | claimed | claudecode | 2026-12-02T04:50Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
