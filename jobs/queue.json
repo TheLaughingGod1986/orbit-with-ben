@@ -417293,9 +417293,14 @@
           "at": "2026-12-02T22:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T22:37Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Reading HOS YouTube Data API and Studio CDP 9460 metadata for all live and scheduled videos",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -417308,11 +417313,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T22:36Z",
+        "of": 4,
+        "at": "2026-12-02T22:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read HOS API and Studio live/scheduled listings",
+          "Verify chapters, sources, end screens and Related",
+          "Draft exact fix report in HOS worktree and open PR",
+          "Post desk report and block/complete job"
+        ]
       }
     }
   ],
