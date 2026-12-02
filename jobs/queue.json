@@ -409751,13 +409751,13 @@
       "stage": "edit",
       "after": "J4411",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T13:09Z",
-      "eta": "2026-12-02T15:09Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T13:06Z",
-      "result": "",
+      "result": "Independent audio+moving-video review of exact HOS 008 Leyden-jar Short v03 (sha256 b431bada66f3cafb9fcb6b5de822204814f85c324dae7ad2c8f4cc66e8e68f54) complete. PASS on VO, all 8 pause joins (3.48 s removed), music bed/loop wrap (zoo-bed cross-library check did NOT run), native terminal loop motion, spark/VO sync, hook/captions readability, and 6 picture rows (polish low-detail warning is benign bokeh/glow on jar_3 08_jar_spark, not jar_2). FAIL on WHO card (13.90-17.20 s arrives 3.6 s after spoken name, sits 3.0 s over two flashing jars after Franklin leaves, overlaps bright white jar flash, drops middle dot). Recommend FIX -> v04 (Option A: sourced WHEN card in open 2.45-5.60 s or 6.65-8.90 s window; Option B: fix text and move to dark upper-right gap). Full findings for J4408 on HOS desk #7346740126 and PR #878 #7346740738. Chief rules Short PASS; Ben watches before upload. £0 spent.",
       "history": [
         {
           "at": "2026-12-02T13:06Z",
@@ -409803,6 +409803,11 @@
           "at": "2026-12-02T13:21Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted independent playback review to HOS desk #7346740126, PR #878 #7346740738, and OWB studio thread."
+        },
+        {
+          "at": "2026-12-02T13:21Z",
+          "by": "gemini",
+          "what": "done: Independent audio+moving-video review of exact HOS 008 Leyden-jar Short v03 (sha256 b431bada66f3cafb9fcb6b5de822204814f85c324dae7ad2c8f4cc66e8e68f54) complete. PASS on VO, all 8 pause joins (3.48 s removed), music bed/loop wrap (zoo-bed cross-library check did NOT run), native terminal loop motion, spark/VO sync, hook/captions readability, and 6 picture rows (polish low-detail warning is benign bokeh/glow on jar_3 08_jar_spark, not jar_2). FAIL on WHO card (13.90-17.20 s arrives 3.6 s after spoken name, sits 3.0 s over two flashing jars after Franklin leaves, overlaps bright white jar flash, drops middle dot). Recommend FIX -> v04 (Option A: sourced WHEN card in open 2.45-5.60 s or 6.65-8.90 s window; Option B: fix text and move to dark upper-right gap). Full findings for J4408 on HOS desk #7346740126 and PR #878 #7346740738. Chief rules Short PASS; Ben watches before upload. £0 spent."
         }
       ],
       "remaining_action": "Closing J4412 with complete review references",
@@ -409836,7 +409841,8 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "done_ref": "7346740126"
     }
   ],
   "focus": [
