@@ -410182,6 +410182,11 @@
           "at": "2026-12-02T14:20Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Built 52.4 s 1080x1920 cut from v05 (film 5:42-5:58 + 6:09-6:44, one sentence-boundary cut), burned captions, 2 s end card; gates pass: decode OK, -15.6 LUFS, -1.6 dBTP, 7 shots all <=11.4 s, no repeats, ~65% archive, opens on IWM A 952"
+        },
+        {
+          "at": "2026-12-02T14:21Z",
+          "by": "claudecode",
+          "what": "waits on Ben: St Nazaire first Facebook/Instagram clip (52 s vertical from the locked film, burned captions, 2 s end card) and its caption text beside it: OK to post via Buffer (by 2026-12-04 18:00 London)"
         }
       ],
       "remaining_action": "write the caption file, copy to WW2 UAT, add Ben's watch card",
@@ -410203,7 +410208,17 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "St Nazaire first Facebook/Instagram clip (52 s vertical from the locked film, burned captions, 2 s end card) and its caption text beside it: OK to post via Buffer",
+        "file": "WW2 UAT/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/ww2_005_st_nazaire_social_01_v01.mp4",
+        "version": "v01",
+        "due": "2026-12-04T18:00Z",
+        "ifNot": "nothing posts; the clip waits for Ben's watch",
+        "title": "St Nazaire: the destroyer Britain turned into a bomb (FB/IG clip)",
+        "number": "Social 1",
+        "type": "short"
+      }
     }
   ],
   "focus": [
