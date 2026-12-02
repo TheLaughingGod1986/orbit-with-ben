@@ -409123,9 +409123,14 @@
           "at": "2026-12-02T17:55Z",
           "by": "relay",
           "what": "condition verification queued: J4456"
+        },
+        {
+          "at": "2026-12-02T17:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T00:10:00Z"
         }
       ],
-      "remaining_action": "Publish the completed receipt through Claude Code; independent review is queued",
+      "remaining_action": "Chief to close the completed rejected input test; no generation retry",
       "kind": "video",
       "plain": "Making a sharper moving Uranus picture for the sideways Short",
       "progress": {
@@ -409145,9 +409150,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held.",
-        "check_at": "2026-12-02T18:55:01+00:00",
-        "recheck_task": "J4456"
+        "condition": "Publication verified: receipt 9b9ad20605 merged in PR 1612 at 7219ebb22c. J4404 rejects input; Chief must close this completed one-take job without reopening generation. J4400 remains held; no retry authorized.",
+        "check_at": "2026-12-03T00:10:00Z",
+        "last_recheck": "J4456",
+        "checked_at": "2026-12-02T17:59:46+00:00",
+        "checked_by": "codex"
       }
     },
     {
