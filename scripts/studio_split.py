@@ -460,11 +460,12 @@ def report(res: dict) -> str:
 
 
 def record(path: pathlib.Path, res: dict) -> None:
-    """One line a day: a later run on the same day replaces that day's line."""
+    """One line a day: later runs replace that day's line, retaining any failure as a streak reset."""
     day = res["at"][:10]
     rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()] if path.is_file() else []
+    reset = any(r.get("day") == day and (r.get("left") != 0 or r.get("streak_reset")) for r in rows)
     rows = [r for r in rows if r.get("day") != day] + [{"day": day, "at": res["at"], "left": res["left"], "commit": res["commit"],
-                                                       "counts": res["counts"], "tests": res["tests"]}]
+                                                       "counts": res["counts"], "tests": res["tests"], "streak_reset": reset}]
     rows.sort(key=lambda r: r["day"])
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows))
@@ -484,6 +485,8 @@ def streak(path: pathlib.Path, today: dt.date | None = None) -> int:
         if not r or r.get("left") != 0 or r.get("tests") != "run":
             return n
         n += 1
+        if r.get("streak_reset"):
+            return n  # a repaired failure starts a new clean run, even on the same day
         day -= dt.timedelta(days=1)
 
 

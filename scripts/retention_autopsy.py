@@ -251,7 +251,7 @@ def channel_baseline(slug: str, window: str, exclude_vid: str = "", before_iso: 
     impr, impr_b = pick([r.get("impressions") for r in same_age_rows], lt_impr, f"same-age {window} launch", "lifetime Studio longs")
     ctr, ctr_b = pick([r.get("ctr") for r in same_age_rows], lt_ctr, f"same-age {window} launch", "lifetime Studio longs")
     views, views_b = pick(snap_views or [r.get("views") for r in same_age_rows], lt_views, f"same-age {window} snapshots", "lifetime public longs")
-    avg_pct, avg_b = pick([r.get("avgPct") for r in same_age_rows], lt_avg, f"same-age {window} launch", "lifetime Studio/YTA longs")
+    avg_pct, avg_b = pick([lc.avg_viewed(r) for r in same_age_rows], lt_avg, f"same-age {window} launch", "lifetime Studio/YTA longs")
     r30, r30_b = pick([], lt_r30, f"same-age {window}", "lifetime YTA curves")
     sp1k, sp1k_b = pick([], lt_sp1k, f"same-age {window}", "lifetime YTA longs")
 
@@ -358,7 +358,7 @@ def video_context(slug: str, vid: str, window: str) -> dict:
     if avg_pct is None:
         avg_pct = lt.get("avgViewPct")
     if avg_pct is None and launch_at_window:
-        avg_pct = launch_at_window.get("avgPct")
+        avg_pct = lc.avg_viewed(launch_at_window)
     avg_sec = studio_ctr.get("avgViewSeconds") or lt.get("avgViewSeconds")
     if avg_sec is None and launch_at_window:
         avg_sec = launch_at_window.get("avgViewSeconds")

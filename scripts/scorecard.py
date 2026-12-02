@@ -1,0 +1,337 @@
+#!/usr/bin/env python3
+"""Topic score for every video and idea (Ben, 30 Nov 2026): search, competition and busy, out of 6.
+
+Ben: "find a topic with high search, low competition and not too busy" and "keep score of how the current video
+is going against the score so we have an idea of how well the video should perform and can improve over time".
+
+The ledger is 05_Analytics/scorecard/scores.json. The Chief and the weekly search research write the raw numbers;
+this module grades them, uses the latest lane check's busy number when there is one, adds each aired video's
+48-hour result from the channel's Studio read, and says whether the score predicted it. The board's Score tab
+shows the result (board_publish.add_scorecard).
+
+Run `python3 scripts/scorecard.py` for the same table in a terminal.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import pathlib
+import re
+import statistics
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LEDGER = "05_Analytics/scorecard/scores.json"
+TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
+FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
+RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
+         "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
+ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
+EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
+
+
+def studio_reads(root: pathlib.Path = ROOT) -> dict:
+    """{slug: the channel's Studio read, relative to root} for every channel in the registry (scripts/channels.py).
+    A channel's read sits beside its other numbers, 05_Analytics/<slug>/studio_read.json; a channel whose numbers
+    are cached under channels/<slug>/ keeps it there when that file exists (Field Order History)."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import channels
+        slugs = list(channels.slugs())
+    except Exception:  # noqa: BLE001  no registry: no Studio reads
+        return {}
+    out = {}
+    for slug in slugs:
+        cached = f"channels/{slug}/05_Analytics/studio_read.json"
+        out[slug] = cached if (root / cached).exists() else f"05_Analytics/{slug}/studio_read.json"
+    return out
+
+
+STUDIO_READS = studio_reads()
+
+
+def channel_name(slug: str) -> str:
+    """The channel's display name from the registry (scripts/channels.py); the slug if it isn't registered."""
+    try:
+        import channels
+        return channels.name(slug)
+    except Exception:  # noqa: BLE001  an unknown slug or a missing registry shows the slug
+        return slug
+
+
+def _num(v):
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+
+def gates(score: dict, rules: dict, busy: dict | None = None) -> dict:
+    """Points per gate (2 pass, 1 near, 0 fail, None unknown). `busy` overrides the score's busy number."""
+    busy = busy or score
+    # Busy counts real competitors (Ben, 2 Dec 2026): English longs from channels with 1,000+ subscribers. A read
+    # that has that count (`busyRealPerDay`) uses it; older reads counted every upload and fall back to `busyPerDay`.
+    real = _num(busy.get("busyRealPerDay"))
+    s, c, b = _num(score.get("searchMonthly")), _num(score.get("competition")), real if real is not None else _num(busy.get("busyPerDay"))
+    if s is None:
+        search = 0 if score.get("belowFloor") else None
+    else:
+        search = 2 if s >= rules["searchPass"] else 1 if s >= rules["searchNear"] else 0
+    comp = None if c is None else 2 if c <= rules["competitionPass"] else 1 if c <= rules["competitionNear"] else 0
+    if busy.get("bigChannel"):
+        crowd = 0
+    else:
+        crowd = None if b is None else 2 if b <= rules["busyPass"] else 1 if b <= rules["busyNear"] else 0
+    return {"search": search, "competition": comp, "busy": crowd}
+
+
+def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
+    vals = list(points.values())
+    if any(v is None for v in vals):
+        return None, "unscored"
+    total = sum(vals)
+    return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
+
+
+def audience(top_markets) -> tuple[str, list[str]]:
+    """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand; 'other' when
+    it lists markets and none of them is; 'unknown' when it lists none (Ben, 30 Nov 2026: yes to the audience check)."""
+    codes = re.findall(r"\b([A-Z]{2})\b", str(top_markets or ""))
+    if not codes:
+        return "unknown", []
+    return ("english" if any(c in ENGLISH_MARKETS for c in codes) else "other"), codes
+
+
+def outcome(item: dict, reads: dict) -> dict:
+    """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
+    manual = item.get("outcome") or {}
+    out = {"impressions48h": _num(manual.get("impressions48h")), "ctr48h": _num(manual.get("ctr48h")),
+           "note": manual.get("note", "")}
+    w = (((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {})
+    w = (w.get("windows") or {}).get("48h") or {}
+    if _num(w.get("impressions")) is not None:
+        out.update(impressions48h=w["impressions"], ctr48h=_num(w.get("ctr")), source="Studio 48-hour read")
+    elif out["impressions48h"] is not None:
+        out["source"] = "ledger"
+    return out
+
+
+def launch(impr, rules: dict) -> str | None:
+    if impr is None:
+        return None
+    return "strong" if impr >= rules["launchStrong"] else "flat" if impr < rules["launchFlat"] else "middling"
+
+
+def prediction(v: str, result: str | None) -> str | None:
+    """Did the score call it? 'as predicted', 'better than predicted' or 'worse than predicted'."""
+    if result is None or v not in EXPECT:
+        return None
+    rank = {"flat": 0, "middling": 1, "strong": 2}[result]
+    want = {"pass": 2, "amber": 1, "fail": 0}[v]
+    if v == "fail":
+        return "as predicted" if rank == 0 else "better than predicted"
+    return "as predicted" if rank >= want else "worse than predicted"
+
+
+def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | None = None) -> dict:
+    score = item.get("score") or {}
+    if airs is not None and item.get("id") in airs:   # the board's own date for the film wins over the ledger's copy
+        item = {**item, "air": airs[item["id"]] or ""}
+    checks = [c for c in (item.get("laneChecks") or []) if isinstance(c, dict)]
+    last = checks[-1] if checks else None
+    pts = gates(score, rules, last)
+    total, v = verdict(pts, rules)
+    aud, markets = audience(score.get("topMarkets"))
+    if aud == "other" and v in ("pass", "amber"):
+        v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
+    air = item.get("air") or ""
+    try:
+        aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
+    except ValueError:
+        aired = False
+    res = outcome(item, reads)
+    result = launch(res.get("impressions48h"), rules)
+    return {
+        "id": item.get("id", ""), "channel": item.get("channel", ""),
+        "channelName": channel_name(item.get("channel", "")),
+        "film": item.get("film", ""), "title": item.get("title", ""), "phrase": item.get("phrase", ""),
+        "air": air, "aired": aired, "videoId": item.get("videoId", ""),
+        # A film scored after the fact (J4163 backtest, `retro`) is history: it tests the score in the published list and
+        # calibration, never in the schedule.
+        "stage": "history" if item.get("retro") else ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
+        "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
+        "competition": _num(score.get("competition")),
+        "busyPerDay": _num((last or score).get("busyPerDay")), "busyRealPerDay": _num((last or score).get("busyRealPerDay")),
+        "bigChannel": bool((last or score).get("bigChannel")),
+        "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
+        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
+        "basis": score.get("basis", ""), "note": item.get("note", ""),
+        "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
+        "outcome": res, "result": result, "prediction": prediction(v, result),
+        "laneChecks": checks,
+        **freshness(item, score, last, air, aired, today),
+    }
+
+
+RECHECK_DAYS = 7     # Ben, 30 Nov: "the topic score seems very dynamic ... time stamp these and check them regularly"
+PRELAUNCH_DAYS = 2   # "... definitely before launch": a film this close to air needs a check within the last day
+
+
+def _day(value) -> dt.date | None:
+    try:
+        return dt.date.fromisoformat(str(value or "")[:10])
+    except ValueError:
+        return None
+
+
+def freshness(item: dict, score: dict, last: dict | None, air: str, aired: bool, today: dt.date) -> dict:
+    """When the score was taken and last checked, and whether a re-check is due. Aired films are history: they keep
+    their dates and are never due. Unaired films are due a week after their last check, and daily in the last two
+    days before air (the 2-day lane check and the launch-morning check)."""
+    scored = _day(score.get("at"))
+    checked = max([d for d in (scored, _day((last or {}).get("at"))) if d], default=None)
+    due = ""
+    if not aired and score:
+        air_day = _day(air)
+        if checked is None:
+            due = "Never checked"
+        elif air_day and 0 <= (air_day - today).days <= PRELAUNCH_DAYS and (today - checked).days >= 1:
+            due = "Pre-launch check due"
+        elif (today - checked).days > RECHECK_DAYS:
+            due = f"Re-check due: last checked {(today - checked).days} days ago"
+    return {"scoredAt": scored.isoformat() if scored else "", "checkedAt": checked.isoformat() if checked else "",
+            "checkDue": due}
+
+
+MIN_LIKE = 3   # launches needed before the score gives a number instead of a range
+
+
+def estimate(item: dict, launched: list[dict]) -> dict | None:
+    """Expected 48-hour impressions for an item, from launches with the same verdict (Ben, 30 Nov: "worth estimating
+    the impressions we will get"). Same channel first; all channels if that channel has too few. None until MIN_LIKE
+    comparable launches have a 48-hour read, so the score never shows a number it can't back."""
+    like = [i for i in launched if i["verdict"] == item["verdict"] and i["id"] != item["id"]]
+    for pool, scope in (([i for i in like if i["channel"] == item["channel"]], "this channel"), (like, "all channels")):
+        vals = sorted(i["outcome"]["impressions48h"] for i in pool)
+        if len(vals) >= MIN_LIKE:
+            return {"impressions48h": round(statistics.median(vals)), "low": vals[0], "high": vals[-1],
+                    "n": len(vals), "scope": scope}
+    return None
+
+
+def add_estimates(items: list[dict]) -> None:
+    launched = [i for i in items if i["outcome"].get("impressions48h") is not None and i["verdict"] in EXPECT]
+    for it in items:
+        est = estimate(it, launched)
+        it["estimate"] = est
+        if est and it["stage"] != "out":
+            it["expect"] = (f"about {est['impressions48h']:,} impressions in 48 h (range {est['low']:,}–{est['high']:,}, "
+                            f"from {est['n']} {it['verdict']} launches, {est['scope']})")
+        elif est and it["outcome"].get("impressions48h") is not None:
+            got = it["outcome"]["impressions48h"]
+            it["estimateError"] = round((got - est["impressions48h"]) / max(est["impressions48h"], 1) * 100)
+        elif it["stage"] != "out" and it["verdict"] in EXPECT:
+            it["expect"] = EXPECT[it["verdict"]] + " (a number once 3 launches like it have a 48-hour read)"
+
+
+def calibration(items: list[dict]) -> dict:
+    scored = [i for i in items if i["result"] and i["verdict"] in EXPECT]
+    by = {}
+    for v in ("pass", "amber", "fail"):
+        rows = [i["outcome"]["impressions48h"] for i in scored if i["verdict"] == v]
+        by[v] = {"n": len(rows), "medianImpressions48h": statistics.median(rows) if rows else None}
+    right = sum(1 for i in scored if i["prediction"] == "as predicted")
+    errs = [abs(i["estimateError"]) for i in items if i.get("estimateError") is not None]
+    return {"n": len(scored), "asPredicted": right, "byVerdict": by,
+            "estimateErrorPct": round(statistics.median(errs)) if errs else None, "estimated": len(errs),
+            "note": ("Too few launches to trust the numbers yet: re-tune the rules after about 10 scored launches."
+                     if len(scored) < 10 else "")}
+
+
+def _read(path: pathlib.Path):
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def published(root: pathlib.Path) -> list[dict]:
+    """Every published long video the studio has numbers for, newest first (Ben, 30 Nov: "add published video and
+    number here for reference")."""
+    rows: dict[tuple, dict] = {}
+    tracker = _read(root / TRACKER) or {}
+    for ch in tracker.get("channels") or []:
+        slug = ch.get("channel") or ""
+        for v in ch.get("videos") or []:
+            if v.get("format") != "long" or not v.get("id"):
+                continue
+            rows[(slug, v["id"])] = {"channel": slug, "channelName": channel_name(slug), "videoId": v["id"],
+                                     "title": v.get("title", ""), "publishedAt": v.get("publishedAt", ""),
+                                     "views": _num(v.get("views")), "views7d": _num(v.get("d7"))}
+    for slug, rel in FILM_READS.items():
+        for f in (_read(root / rel) or {}).get("films") or []:
+            if not f.get("id"):
+                continue
+            row = rows.setdefault((slug, f["id"]), {"channel": slug, "channelName": channel_name(slug),
+                                                    "videoId": f["id"], "title": f.get("title", ""),
+                                                    "publishedAt": f.get("startDate", "")})
+            if f.get("window") == "48h":
+                row.update(views48h=_num((f.get("metrics") or {}).get("views")),
+                           impressions48h=_num(f.get("impressions")), ctr48h=_num(f.get("ctr")))
+    for slug, rel in studio_reads(root).items():  # a Studio 48-hour read fills what the board reads lack
+        for vid, v in ((_read(root / rel) or {}).get("videos") or {}).items():
+            w = ((v or {}).get("windows") or {}).get("48h") or {}
+            row = rows.get((slug, vid))
+            if row is None or w.get("impressions") is None:
+                continue
+            for key, field in (("impressions48h", "impressions"), ("ctr48h", "ctr"), ("views48h", "views")):
+                if row.get(key) is None and _num(w.get(field)) is not None:
+                    row[key] = _num(w.get(field))
+    return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
+
+
+def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | None = None) -> dict:
+    """`airs`: {film key ("WW2:015"): air date or "" for no date}, from the board's tracker, so the Score tab follows
+    every re-plan without a ledger edit (Ben, 30 Nov: "in some form of order")."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    ledger = _read(root / LEDGER)
+    if not isinstance(ledger, dict):
+        return {"schemaVersion": 1, "updatedAt": "", "rules": RULES, "items": [],
+                "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
+    rules = {**RULES, **(ledger.get("rules") or {})}
+    reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
+    items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
+    add_estimates(items)
+    pub = published(root)
+    have = {r["videoId"] for r in pub}
+    for it in items:   # a scored video that is live but has no numbers yet still belongs in the list (Ben, 30 Nov: B-29)
+        if it["stage"] == "out" and it["videoId"] and it["videoId"] not in have:
+            due = (dt.date.fromisoformat(it["air"][:10]) + dt.timedelta(days=2)).strftime("%a %-d %b")
+            pub.append({"channel": it["channel"], "channelName": it["channelName"], "videoId": it["videoId"],
+                        "title": it["title"], "publishedAt": it["air"], "pending": f"48-hour read due {due}"})
+    pub.sort(key=lambda r: r.get("publishedAt") or "", reverse=True)
+    by_video = {i["videoId"]: i for i in items if i["videoId"]}
+    for row in pub:
+        it = by_video.get(row["videoId"])
+        if it:
+            it["numbers"] = row
+            row.update(scoredId=it["id"], total=it["total"], verdict=it["verdict"])
+    return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
+            "calibration": calibration(items), "expect": EXPECT, "published": pub}
+
+
+def main() -> int:
+    data = build()
+    for i in data["items"]:
+        res = i["outcome"].get("impressions48h")
+        print(f"{i['id']:9} {i['air'] or 'idea':10} {i['total'] if i['total'] is not None else '?'}/6 "
+              f"{i['verdict']:8} search={i['searchMonthly'] if i['searchMonthly'] is not None else ('<750' if i['belowFloor'] else '?')} "
+              f"comp={i['competition']} busy={i['busyPerDay']}{'+big' if i['bigChannel'] else ''} "
+              f"48h={res if res is not None else '-'} {i['prediction'] or ''}  {i['title']}")
+    c = data["calibration"]
+    print(f"\nscored launches: {c['n']}, as predicted: {c['asPredicted']}")
+    pub = data["published"]
+    print(f"published longs with numbers: {len(pub)} ({sum(1 for r in pub if r.get('scoredId'))} scored)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

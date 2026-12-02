@@ -51,7 +51,7 @@ board_publish.py. It writes `~/_desk/state/board/board_check.json` (`ok`, `probl
 
 ## Deploying the page (studio-kanban has no Git link)
 
-The live board is on Cloudflare Pages, on its free plan. There is no Git integration: routine data pushes do not deploy the page. After Chief review, build and upload from `05_Analytics/kanban/board_site`:
+The live board is on Cloudflare Pages, on its free plan. There is no Git integration: routine data pushes do not deploy the page. The old Vercel project `studio-kanban` is retired. Its last deploy was 11 Nov 2026, and Vercel has since blocked the team for fair use. Never deploy there and never ask Ben to unblock it for the board. To see what is live, compare `https://board.oppti.dev/version.json` with `dist/version.json` from a local `python3 build.py`. After Chief review, build and upload from `05_Analytics/kanban/board_site`:
 
 ```sh
 python3 build.py

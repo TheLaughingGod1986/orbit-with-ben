@@ -73,6 +73,81 @@ def findings(data, film_records, at, exclude=(), waiting=None):
     return out
 
 
+AIR_WINDOW_DAYS = 14
+FINISHED = ('done', 'skip')
+
+
+def film_key(value):
+    """'WW2:015', '015' and 15 all name film 015 (jobs carry both forms)."""
+    text = str(value if value is not None else '').split(':')[-1].strip()
+    return text.zfill(3) if text.isdigit() else text
+
+
+def channel_records(home=None):
+    """(channel, film, status.json) for every channel's films, in each channel's own checkout."""
+    for slug in channels.slugs():
+        try:
+            folder = channels.films_dir(slug, channels.repo_path(slug, home))
+        except Exception:  # a channel without a checkout on this machine is skipped, never fatal
+            continue
+        for film, record in records(folder):
+            yield slug, film, record
+
+
+def _stage_order(slug, stages):
+    try:
+        order = [k for k in channels.stage_keys(slug) if k in stages]
+    except Exception:
+        order = []
+    return order + [k for k in stages if k not in order]
+
+
+def air_gaps(data, film_records, at, up=(), days=AIR_WINDOW_DAYS):
+    """Films airing within `days` whose next stage has no live job (J4241; Ben, 30 Nov 2026: 'No jobs running in the
+    studio' while Higgins Boat, air 8 Dec, sat with no picture job). For each film with an air date in the window, the
+    first stage not done or skip must be named (film + stage) by an open, claimed or blocked job, or be marked doing by
+    an agent in `up`, or hold a live stage claim by an agent in `up`. A stage marked doing by an agent that is down is
+    no live job. Read-only: it reports, it never queues production."""
+    today = at.date()
+    rows = [j for j in data.get('jobs', []) if j.get('status') in workflow.LIVE]
+    up = set(up)
+    out = []
+    for slug, film, record in film_records:
+        try:
+            air = dt.date.fromisoformat(str(record.get('air') or '')[:10])
+        except ValueError:
+            continue
+        if not today <= air <= today + dt.timedelta(days=days):
+            continue
+        stages = record.get('stages') or {}
+        if not isinstance(stages, dict):
+            continue
+        stage = next((k for k in _stage_order(slug, stages)
+                      if not (isinstance(stages[k], dict) and stages[k].get('state') in FINISHED)), None)
+        if stage is None:
+            continue
+        value = stages[stage] if isinstance(stages[stage], dict) else {}
+        key = film_key(record.get('film') or film)
+        if any(j.get('stage') == stage and channels.of_job(j) == slug and film_key(j.get('film')) == key for j in rows):
+            continue
+        owner = value.get('owner') or value.get('by') or ''
+        if value.get('state') == 'doing' and owner in up:
+            continue
+        if any(c.get('stage') == stage and c.get('by') in up and workflow.timestamp(c.get('eta'))
+               and workflow.timestamp(c['eta']) > at for c in record.get('claims') or []):
+            continue
+        state = value.get('state') or 'unknown'
+        signature = hashlib.sha256(json.dumps([slug, key, stage, state, owner], sort_keys=True).encode()).hexdigest()[:20]
+        out.append({'channel': slug, 'label': channels.label(slug), 'film': key, 'title': record.get('title') or '',
+                    'air': air.isoformat(), 'stage': stage, 'state': state, 'owner': owner, 'signature': signature})
+    return sorted(out, key=lambda g: (g['air'], g['channel'], g['film']))
+
+
+def describe_gap(gap):
+    who = f" (marked doing by {gap['owner']}, who is down)" if gap['state'] == 'doing' else ''
+    return f"{gap['label']}:{gap['film']} {gap['title']} airs {gap['air']}: {gap['stage']} has no live job{who}"
+
+
 def reconcile(data, film_records, at, add):
     pending = findings(data, film_records, at)
     created = []

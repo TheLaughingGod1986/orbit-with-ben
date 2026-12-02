@@ -1,0 +1,1376 @@
+{
+  "job": "J4003",
+  "followUpTo": "J3997",
+  "chiefReviewAddressed": "jobs/reviews/J4003/REVIEW.md (2026-11-29 FIX ruling)",
+  "worker": "macbook-2",
+  "channel": "owb",
+  "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+  "spendGbp": 0,
+  "studioWrites": 0,
+  "publicPlayback": false,
+  "readTimestampsUtc": {
+    "ytaSnapshot": "2026-11-29T06:40:11.295Z",
+    "studioCtrDaily": "2026-11-29T07:13:34.815Z",
+    "workerReportedEarlierPassCdp9223": {
+      "start": "2026-11-29T09:55:06Z",
+      "GbELka8Yu9U_overview": "2026-11-29T09:55:08Z",
+      "GbELka8Yu9U_engagement": "2026-11-29T09:55:14Z",
+      "GbELka8Yu9U_reach": "2026-11-29T09:55:19Z",
+      "ffYKoNVPoqg_overview": "2026-11-29T09:55:25Z",
+      "ffYKoNVPoqg_engagement": "2026-11-29T09:55:31Z",
+      "iyvWYFP_ETA_overview": "2026-11-29T09:55:42Z",
+      "iyvWYFP_ETA_engagement": "2026-11-29T09:55:48Z",
+      "aAUgIGEuPwQ_engagement": "2026-11-29T09:59:02Z",
+      "MScK2CK2ZFg_engagement": "2026-11-29T09:59:14Z",
+      "channel_overview_28d": "2026-11-29T09:59:24Z"
+    },
+    "freshReproducibleCdp9223": {
+      "browserTimeZone": "Europe/London",
+      "browserUtcOffsetInNovember": "+00:00 (GMT)",
+      "GbELka8Yu9U_engagement": "2026-11-29T10:28:38.389Z",
+      "GbELka8Yu9U_overview": "2026-11-29T10:28:42.574Z",
+      "iyvWYFP_ETA_overview": "2026-11-29T10:28:46.722Z",
+      "iyvWYFP_ETA_engagement": "2026-11-29T10:28:50.872Z",
+      "ffYKoNVPoqg_overview": "2026-11-29T10:28:54.235Z",
+      "ffYKoNVPoqg_engagement": "2026-11-29T10:28:58.146Z"
+    }
+  },
+  "queryBounds": {
+    "ytaSnapshot20261129": {
+      "file": "05_Analytics/owb/snapshots/2026-11-29.json",
+      "apiThrough": "2026-11-27",
+      "lastSettledCalendarDayInChannelDaily": "2026-11-26",
+      "last7ApiBounds": [
+        "2026-11-21",
+        "2026-11-27"
+      ],
+      "last7PopulatedDays": [
+        "2026-11-21",
+        "2026-11-26"
+      ],
+      "last28ApiBounds": [
+        "2026-10-31",
+        "2026-11-27"
+      ],
+      "last28PopulatedDays": [
+        "2026-10-31",
+        "2026-11-26"
+      ]
+    },
+    "studioChannelOverview28d": {
+      "window": [
+        "2026-10-31",
+        "2026-11-27"
+      ],
+      "populatedDays": 28,
+      "viewsTotal": 11408,
+      "day20261127Views": 648
+    }
+  },
+  "channelViewSumReconciliation": {
+    "j3997PriorGapExplained": {
+      "channelDaily20261119To25On28Nov": 2687,
+      "perVideoLast7In20261127Snapshot": 1512,
+      "day20261125ViewsMissingFrom20261127Snapshot": 1175,
+      "reconciledDifference": 0,
+      "note": "2687 - 1175 = 1512 exact; J3997 compared 28 Nov channel_daily (including 25 Nov) against 27 Nov snapshot last7 (missing 25 Nov)."
+    },
+    "settled20261129ViewReconciliation": {
+      "last7_20261121To26_channelDailyViews": 2416,
+      "last7_20261121To26_perVideoViewsSum": 2416,
+      "last7ViewsDiff": 0,
+      "last28_20261031To26_channelDailyViews": 10760,
+      "last28_20261031To26_perVideoViewsSum": 10760,
+      "last28ViewsDiff": 0,
+      "studio28d_20261031To27_views_workerReportedEarlierPass": 11408,
+      "yta27dPlusStudioNov27": 11408
+    },
+    "watchMinuteDifferencesUnresolvedAndQuarantined": {
+      "last7_20261121To26_channelDailyMinutes": 306,
+      "last7_20261121To26_perVideoMinutesSum": 300,
+      "last7MinutesDiff": 6,
+      "last28_20261031To26_channelDailyMinutes": 1643,
+      "last28_20261031To26_perVideoMinutesSum": 1638,
+      "last28MinutesDiff": 5,
+      "status": "UNRESOLVED_AND_QUARANTINED",
+      "note": "View reconciliation does not reconcile watch time. The 6-minute (last7) and 5-minute (last28) differences between channel_daily and per-video sums are not attributed to integer rounding without independent demonstration; both remain unresolved and all affected watch-minute/AVD/APV aggregates stay quarantined."
+    },
+    "priorWeek20261119To25RevisedInChannelDaily": {
+      "before29NovSourceRevision": {
+        "views": 2687,
+        "minutes": 1421
+      },
+      "after29NovSourceRevision": {
+        "views": 2682,
+        "minutes": 376
+      },
+      "deltaOn20261124": {
+        "views": -5,
+        "minutes": -1045
+      },
+      "quarantineStatus": "REMAINS_QUARANTINED_FOR_WATCH_MINUTES_AVD_APV_DUE_TO_23_NOV_iyvWYFP_ETA_SPIKE",
+      "substituteExDayBaselineApproved": false
+    }
+  },
+  "denominatorMethodology": {
+    "views": "Studio 'Views' / YTA 'views': Shorts view counts (distinct from Shorts feed impressions; never equated with impressions).",
+    "engagedViews": "Studio 'Engaged views': distinct Studio engagement metric counting engaged Shorts views; ratio engagedViews/views is distinct from 'Stayed to watch' and is never treated as stayed-to-watch.",
+    "stayedToWatchPct": "Studio 'How viewers engaged' card explicitly labelled 'Shorts feed impressions \u2022 Since published': percentage of Shorts feed impressions that stayed to watch vs swiped away.",
+    "avdNumeratorLimitation": "Neither Studio hub_overview/hub_engagement nor the daily YTA snapshot exposes a separately named engaged watch-time numerator. Accordingly, this evidence does not infer engaged-view AVD from total Shorts watch time. For iyvWYFP_ETA, the captured metric-labelled rows (23 Nov hourly +5 Views / +1 Engaged view alongside Studio 24h-bin AVD 583,116 ms and YTA last7 5 views / 9 integer watch minutes / 583 s AVD) are reported verbatim as consistent with an engaged-view denominator rather than claimed as standalone proof."
+  },
+  "videos": {
+    "GbELka8Yu9U": {
+      "title": "Why Is Jupiter Beside the Moon on November 30?",
+      "publishedAtUtc": "2026-11-26T11:30:39Z",
+      "provenance": {
+        "uploadReceipt": "02_Video-Projects/_dated_shorts/2026-11-30_moon-jupiter/11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-11-16T13-09-39-951Z.json",
+        "uploadsJsonRegisteredAt": "2026-11-16T13:09:39.856Z",
+        "uploadJob": "J2942",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-11-30_moon-jupiter/06_Final-Exports/owb_dated_2026_11_30_moon_jupiter_v01.mp4",
+        "sha256VerifiedTripleMatch": "b0050a0a3e3a83da004dc62f23fd220d2a7fdd316020b2c9b24b66fdedc11344",
+        "ffprobeDurationSeconds": 19.5,
+        "ffprobeFrames": 585,
+        "ffprobeFps": 30,
+        "fileBytes": 49678743,
+        "cutListSource": "02_Video-Projects/_dated_shorts/2026-11-30_moon-jupiter/assemble_j2916.py",
+        "wordsSource": "02_Video-Projects/_dated_shorts/2026-11-30_moon-jupiter/02_Voiceover/moon_jupiter_2026_11_30_vo_v02_words.json"
+      },
+      "preservedProvisionalReadUnder48h": {
+        "readAtUtc": "2026-11-28T07:14:24Z",
+        "ageHours": 43.7,
+        "studioViews": 1162,
+        "stayedToWatchPct": 33.9,
+        "avgViewPct": 69,
+        "avgViewSeconds": 13,
+        "status": "provisional_excluded_from_28Nov_mature_cohort"
+      },
+      "matureRead48hPlus": {
+        "studioCtrDaily": {
+          "readAtUtc": "2026-11-29T07:13:34.815Z",
+          "ageHours": 67.7,
+          "views": 1169,
+          "stayedToWatchPct": 34.1,
+          "avgViewSeconds": 15,
+          "avgViewPct": 79
+        },
+        "workerReportedEarlierPass_0955Z": {
+          "label": "worker_reported_earlier_pass_raw_capture_not_persisted",
+          "readAtUtc": "2026-11-29T09:55:08Z",
+          "ageHours": 70.4,
+          "window": "Since published (2026-11-26T11:30:39Z to 2026-11-29T09:55:08Z)",
+          "views": 1170,
+          "viewsAt48hMark": 1165,
+          "engagedViews": 399,
+          "engagedViewsAt48hMark": 395,
+          "engagedToViewsRatioPct": 34.1,
+          "stayedToWatchPct": 34.2,
+          "swipedAwayPct": 65.8,
+          "watchTimeHoursDisplayed": 2.1,
+          "avgViewSeconds": 15,
+          "avgViewPct": 79,
+          "likes": 6,
+          "subscribers": 0,
+          "shares": 0,
+          "uniqueViewers25To28Nov": 370,
+          "trafficSourcesSincePublishedPct": {
+            "shortsFeed": 96.4,
+            "youtubeSearch": 3.2,
+            "otherYoutubeFeatures": 0.4,
+            "directOrUnknown": 0.0
+          },
+          "grades": {
+            "eligibility": "mature_and_judged (>=48h and >=100 views)",
+            "stayed60Target": "MISS",
+            "avgViewed70Target": "PASS"
+          }
+        },
+        "freshStudioCapture_1028Z": {
+          "captureUtcEngagement": "2026-11-29T10:28:38.389Z",
+          "captureUtcOverview": "2026-11-29T10:28:42.574Z",
+          "browserTimeZone": "Europe/London",
+          "ageHoursAtRead": 70.97,
+          "dateRange": {
+            "studioLabel": "Since published",
+            "startUtc": "2026-11-26T11:30:39Z",
+            "endUtc": "2026-11-29T10:28:45Z"
+          },
+          "views": 1170,
+          "viewsAt48hMarkUtc": "2026-11-28T11:30:39Z",
+          "viewsAt48hMark": 1165,
+          "engagedViews": 399,
+          "engagedViewsAt48hMarkUtc": "2026-11-28T11:30:39Z",
+          "engagedViewsAt48hMark": 395,
+          "howViewersEngagedShortsFeedImpressions": {
+            "cardBasis": "Shorts feed impressions \u2022 Since published",
+            "stayedToWatchPct": 34.2,
+            "swipedAwayPct": 65.8
+          },
+          "watchTimeHoursDisplayed": 2.1,
+          "averageViewDurationDisplayed": "0:15",
+          "averagePercentageViewedDisplayedPct": 78,
+          "noteOnApvDelta": "Average percentage viewed displayed 78% at 10:28:38Z (down 1 pp from 79% at 07:13:35Z daily Studio and 09:55Z worker-reported pass; both >=70% PASS).",
+          "likes": 6,
+          "shares": 0,
+          "subscribers": 0,
+          "dailyAvdBins": [
+            {
+              "index": 0,
+              "epochMs": 1795692639000,
+              "bucketEndUtc": "2026-11-26T11:30:39Z",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 1,
+              "epochMs": 1795779039000,
+              "bucketEndUtc": "2026-11-27T11:30:39Z",
+              "averageViewDurationMs": 15285
+            },
+            {
+              "index": 2,
+              "epochMs": 1795865439000,
+              "bucketEndUtc": "2026-11-28T11:30:39Z",
+              "averageViewDurationMs": 17026
+            },
+            {
+              "index": 3,
+              "epochMs": 1795948120703,
+              "bucketEndUtc": "2026-11-29T10:28:40Z",
+              "averageViewDurationMs": 7878
+            }
+          ],
+          "grades": {
+            "eligibility": "mature_and_judged (>=48h and >=100 views)",
+            "stayed60Target": "MISS",
+            "avgViewed70Target": "PASS"
+          }
+        },
+        "settledYtaPartial": {
+          "snapshot": "2026-11-29.json",
+          "apiThrough": "2026-11-27",
+          "settledCalendarDays": "2026-11-26 (day 1 only; 27-28 Nov pending YTA settlement)",
+          "views": 762,
+          "minutes": 73,
+          "subs": 0,
+          "avgViewSeconds": 13,
+          "avgViewPct": 69.17,
+          "sources": {
+            "SHORTS": 731,
+            "YT_SEARCH": 28,
+            "YT_OTHER_PAGE": 3,
+            "NO_LINK_OTHER": 0
+          }
+        },
+        "studioRetentionCurve100pt": {
+          "videoId": "GbELka8Yu9U",
+          "captureUtc": "2026-11-29T10:28:38.389Z",
+          "studioCardTitle": "Key moments for audience retention",
+          "metricName": "Audience retention",
+          "seriesLabel": "This video",
+          "distinctFromYtaApiMetric": "Not YTA API audienceWatchRatio (daily snapshot does not fetch YTA retention curves for Shorts).",
+          "dateRange": {
+            "studioLabel": "Since published",
+            "startUtc": "2026-11-26T11:30:39Z",
+            "endUtc": "2026-11-29T10:28:38Z"
+          },
+          "populationAtCapture": {
+            "views": 1170,
+            "engagedViews": 399,
+            "retentionBasisNote": "Audience retention curve tracks retained playback among viewers watching the Short; distinct from Shorts feed stayed-to-watch swipe rate."
+          },
+          "xAxis": {
+            "units": "seconds",
+            "domain": [
+              0.0,
+              19.5
+            ],
+            "pointCount": 100,
+            "nativeUniformStepSeconds": 0.196969697,
+            "nativeStepMatchesDurationOver99": true,
+            "studioTicks": [
+              {
+                "value": 0,
+                "label": "0:00"
+              },
+              {
+                "value": 9.75,
+                "label": "0:09"
+              },
+              {
+                "value": 19.5,
+                "label": "0:19"
+              }
+            ]
+          },
+          "yAxis": {
+            "units": "percent",
+            "studioTicks": [
+              {
+                "value": 0,
+                "label": "0%"
+              },
+              {
+                "value": 50,
+                "label": "50%"
+              },
+              {
+                "value": 100,
+                "label": "100%"
+              },
+              {
+                "value": 150,
+                "label": "150%"
+              }
+            ],
+            "note": "Values >100% reflect rewatching/looping relative to initial views."
+          },
+          "pairs": [
+            {
+              "i": 0,
+              "x": 0.0,
+              "y": 140.97
+            },
+            {
+              "i": 1,
+              "x": 0.19697,
+              "y": 140.97
+            },
+            {
+              "i": 2,
+              "x": 0.393939,
+              "y": 140.2
+            },
+            {
+              "i": 3,
+              "x": 0.590909,
+              "y": 139.19
+            },
+            {
+              "i": 4,
+              "x": 0.787879,
+              "y": 138.68
+            },
+            {
+              "i": 5,
+              "x": 0.984848,
+              "y": 137.4
+            },
+            {
+              "i": 6,
+              "x": 1.181818,
+              "y": 136.64
+            },
+            {
+              "i": 7,
+              "x": 1.378788,
+              "y": 136.64
+            },
+            {
+              "i": 8,
+              "x": 1.575758,
+              "y": 136.13
+            },
+            {
+              "i": 9,
+              "x": 1.772727,
+              "y": 135.62
+            },
+            {
+              "i": 10,
+              "x": 1.969697,
+              "y": 134.1
+            },
+            {
+              "i": 11,
+              "x": 2.166667,
+              "y": 133.08
+            },
+            {
+              "i": 12,
+              "x": 2.363636,
+              "y": 132.32
+            },
+            {
+              "i": 13,
+              "x": 2.560606,
+              "y": 132.32
+            },
+            {
+              "i": 14,
+              "x": 2.757576,
+              "y": 132.06
+            },
+            {
+              "i": 15,
+              "x": 2.954545,
+              "y": 131.55
+            },
+            {
+              "i": 16,
+              "x": 3.151515,
+              "y": 130.03
+            },
+            {
+              "i": 17,
+              "x": 3.348485,
+              "y": 128.5
+            },
+            {
+              "i": 18,
+              "x": 3.545455,
+              "y": 128.24
+            },
+            {
+              "i": 19,
+              "x": 3.742424,
+              "y": 128.24
+            },
+            {
+              "i": 20,
+              "x": 3.939394,
+              "y": 126.46
+            },
+            {
+              "i": 21,
+              "x": 4.136364,
+              "y": 122.9
+            },
+            {
+              "i": 22,
+              "x": 4.333333,
+              "y": 119.08
+            },
+            {
+              "i": 23,
+              "x": 4.530303,
+              "y": 116.03
+            },
+            {
+              "i": 24,
+              "x": 4.727273,
+              "y": 113.23
+            },
+            {
+              "i": 25,
+              "x": 4.924242,
+              "y": 111.2
+            },
+            {
+              "i": 26,
+              "x": 5.121212,
+              "y": 107.63
+            },
+            {
+              "i": 27,
+              "x": 5.318182,
+              "y": 103.82
+            },
+            {
+              "i": 28,
+              "x": 5.515152,
+              "y": 101.02
+            },
+            {
+              "i": 29,
+              "x": 5.712121,
+              "y": 96.44
+            },
+            {
+              "i": 30,
+              "x": 5.909091,
+              "y": 93.64
+            },
+            {
+              "i": 31,
+              "x": 6.106061,
+              "y": 91.86
+            },
+            {
+              "i": 32,
+              "x": 6.30303,
+              "y": 90.59
+            },
+            {
+              "i": 33,
+              "x": 6.5,
+              "y": 90.59
+            },
+            {
+              "i": 34,
+              "x": 6.69697,
+              "y": 89.82
+            },
+            {
+              "i": 35,
+              "x": 6.893939,
+              "y": 88.55
+            },
+            {
+              "i": 36,
+              "x": 7.090909,
+              "y": 87.28
+            },
+            {
+              "i": 37,
+              "x": 7.287879,
+              "y": 86.51
+            },
+            {
+              "i": 38,
+              "x": 7.484848,
+              "y": 84.99
+            },
+            {
+              "i": 39,
+              "x": 7.681818,
+              "y": 83.21
+            },
+            {
+              "i": 40,
+              "x": 7.878788,
+              "y": 82.44
+            },
+            {
+              "i": 41,
+              "x": 8.075758,
+              "y": 81.42
+            },
+            {
+              "i": 42,
+              "x": 8.272727,
+              "y": 81.42
+            },
+            {
+              "i": 43,
+              "x": 8.469697,
+              "y": 80.15
+            },
+            {
+              "i": 44,
+              "x": 8.666667,
+              "y": 79.13
+            },
+            {
+              "i": 45,
+              "x": 8.863636,
+              "y": 76.84
+            },
+            {
+              "i": 46,
+              "x": 9.060606,
+              "y": 75.83
+            },
+            {
+              "i": 47,
+              "x": 9.257576,
+              "y": 74.55
+            },
+            {
+              "i": 48,
+              "x": 9.454545,
+              "y": 72.77
+            },
+            {
+              "i": 49,
+              "x": 9.651515,
+              "y": 70.74
+            },
+            {
+              "i": 50,
+              "x": 9.848485,
+              "y": 69.21
+            },
+            {
+              "i": 51,
+              "x": 10.045455,
+              "y": 67.18
+            },
+            {
+              "i": 52,
+              "x": 10.242424,
+              "y": 65.9
+            },
+            {
+              "i": 53,
+              "x": 10.439394,
+              "y": 64.89
+            },
+            {
+              "i": 54,
+              "x": 10.636364,
+              "y": 63.87
+            },
+            {
+              "i": 55,
+              "x": 10.833333,
+              "y": 63.1
+            },
+            {
+              "i": 56,
+              "x": 11.030303,
+              "y": 63.1
+            },
+            {
+              "i": 57,
+              "x": 11.227273,
+              "y": 62.34
+            },
+            {
+              "i": 58,
+              "x": 11.424242,
+              "y": 61.58
+            },
+            {
+              "i": 59,
+              "x": 11.621212,
+              "y": 60.81
+            },
+            {
+              "i": 60,
+              "x": 11.818182,
+              "y": 59.8
+            },
+            {
+              "i": 61,
+              "x": 12.015152,
+              "y": 59.29
+            },
+            {
+              "i": 62,
+              "x": 12.212121,
+              "y": 57.25
+            },
+            {
+              "i": 63,
+              "x": 12.409091,
+              "y": 55.73
+            },
+            {
+              "i": 64,
+              "x": 12.606061,
+              "y": 54.96
+            },
+            {
+              "i": 65,
+              "x": 12.80303,
+              "y": 54.71
+            },
+            {
+              "i": 66,
+              "x": 13.0,
+              "y": 54.2
+            },
+            {
+              "i": 67,
+              "x": 13.19697,
+              "y": 54.2
+            },
+            {
+              "i": 68,
+              "x": 13.393939,
+              "y": 53.69
+            },
+            {
+              "i": 69,
+              "x": 13.590909,
+              "y": 53.18
+            },
+            {
+              "i": 70,
+              "x": 13.787879,
+              "y": 51.91
+            },
+            {
+              "i": 71,
+              "x": 13.984848,
+              "y": 51.15
+            },
+            {
+              "i": 72,
+              "x": 14.181818,
+              "y": 50.64
+            },
+            {
+              "i": 73,
+              "x": 14.378788,
+              "y": 49.62
+            },
+            {
+              "i": 74,
+              "x": 14.575758,
+              "y": 49.62
+            },
+            {
+              "i": 75,
+              "x": 14.772727,
+              "y": 48.6
+            },
+            {
+              "i": 76,
+              "x": 14.969697,
+              "y": 48.6
+            },
+            {
+              "i": 77,
+              "x": 15.166667,
+              "y": 48.09
+            },
+            {
+              "i": 78,
+              "x": 15.363636,
+              "y": 47.84
+            },
+            {
+              "i": 79,
+              "x": 15.560606,
+              "y": 47.58
+            },
+            {
+              "i": 80,
+              "x": 15.757576,
+              "y": 47.07
+            },
+            {
+              "i": 81,
+              "x": 15.954545,
+              "y": 46.82
+            },
+            {
+              "i": 82,
+              "x": 16.151515,
+              "y": 46.56
+            },
+            {
+              "i": 83,
+              "x": 16.348485,
+              "y": 46.56
+            },
+            {
+              "i": 84,
+              "x": 16.545455,
+              "y": 46.31
+            },
+            {
+              "i": 85,
+              "x": 16.742424,
+              "y": 46.06
+            },
+            {
+              "i": 86,
+              "x": 16.939394,
+              "y": 46.06
+            },
+            {
+              "i": 87,
+              "x": 17.136364,
+              "y": 45.55
+            },
+            {
+              "i": 88,
+              "x": 17.333333,
+              "y": 45.55
+            },
+            {
+              "i": 89,
+              "x": 17.530303,
+              "y": 45.55
+            },
+            {
+              "i": 90,
+              "x": 17.727273,
+              "y": 45.55
+            },
+            {
+              "i": 91,
+              "x": 17.924242,
+              "y": 45.29
+            },
+            {
+              "i": 92,
+              "x": 18.121212,
+              "y": 44.53
+            },
+            {
+              "i": 93,
+              "x": 18.318182,
+              "y": 44.02
+            },
+            {
+              "i": 94,
+              "x": 18.515152,
+              "y": 43.77
+            },
+            {
+              "i": 95,
+              "x": 18.712121,
+              "y": 43.51
+            },
+            {
+              "i": 96,
+              "x": 18.909091,
+              "y": 43.51
+            },
+            {
+              "i": 97,
+              "x": 19.106061,
+              "y": 43.51
+            },
+            {
+              "i": 98,
+              "x": 19.30303,
+              "y": 43.51
+            },
+            {
+              "i": 99,
+              "x": 19.5,
+              "y": 43.51
+            }
+          ],
+          "computedFromStoredPairs": {
+            "intervalsEvaluated1Bucket": 99,
+            "steepest1BucketDrop": {
+              "fromIndex": 28,
+              "toIndex": 29,
+              "fromXSeconds": 5.515152,
+              "toXSeconds": 5.712121,
+              "fromPct": 101.02,
+              "toPct": 96.44,
+              "deltaPp": -4.58
+            },
+            "intervalsEvaluated5Bucket": 95,
+            "steepest5BucketDrop": {
+              "fromIndex": 25,
+              "toIndex": 30,
+              "fromXSeconds": 4.924242,
+              "toXSeconds": 5.909091,
+              "fromPct": 111.2,
+              "toPct": 93.64,
+              "deltaPp": -17.56
+            },
+            "startPct": 140.97,
+            "endPct": 43.51
+          },
+          "workerReportedEarlierPassComparison": {
+            "earlierCaptureUtc": "2026-11-29T09:55:14Z",
+            "label": "worker_reported_earlier_pass_raw_capture_not_persisted",
+            "matchedFreshSteepestDrops": true,
+            "earlierReported1Bucket": {
+              "index": "28->29",
+              "seconds": [
+                5.52,
+                5.71
+              ],
+              "fromPct": 101.02,
+              "toPct": 96.44,
+              "deltaPp": -4.58
+            },
+            "earlierReported5Bucket": {
+              "index": "25->30",
+              "seconds": [
+                4.92,
+                5.91
+              ],
+              "fromPct": 111.2,
+              "toPct": 93.64,
+              "deltaPp": -17.56
+            }
+          }
+        }
+      }
+    },
+    "ffYKoNVPoqg": {
+      "title": "What Would Standing on Saturn's Moon Titan Feel Like?",
+      "publishedAtUtc": "2026-11-10T11:30:32Z",
+      "anomalyStatus": "ABSENT_AFTER_SOURCE_REVISION",
+      "sourceRevisionNote": "The previously observed 24 Nov spike (5 views / 1,045 min / 330,002% APV) is absent from refreshed 29 Nov YTA and Studio sources. Described strictly as a source revision, not an established cause or proof of YouTube fraud filtering.",
+      "before29Nov": {
+        "ytaLast7_20261128": {
+          "views": 5,
+          "minutes": 1045,
+          "avgViewSeconds": 62700,
+          "avgViewPct": 330002.21
+        },
+        "ytaLast28_20261128": {
+          "views": 115,
+          "minutes": 1054,
+          "avgViewSeconds": 1289,
+          "avgViewPct": 6785.7
+        },
+        "studio_20261128_0714Z": {
+          "views": 115,
+          "avgViewSeconds": 1289,
+          "avgViewPct": 6785
+        },
+        "channelDaily20261124": {
+          "views": 39,
+          "minutes": 1049
+        }
+      },
+      "after29Nov": {
+        "ytaLast7_20261121To27": null,
+        "ytaLast28AndLifetime": {
+          "views": 110,
+          "minutes": 9,
+          "subs": 0,
+          "avgViewSeconds": 9,
+          "avgViewPct": 52.019999999999996
+        },
+        "channelDaily20261124": {
+          "views": 34,
+          "minutes": 4
+        },
+        "studioCtrDaily_0713Z": {
+          "views": 110,
+          "stayedToWatchPct": 46.9,
+          "avgViewSeconds": 9,
+          "avgViewPct": 52
+        },
+        "workerReportedEarlierPass_0955Z": {
+          "label": "worker_reported_earlier_pass_raw_capture_not_persisted",
+          "window": "Since published (2026-11-10T11:30:32Z to 2026-11-29T09:55:25Z)",
+          "views": 110,
+          "engagedViews": 48,
+          "engagedToViewsRatioPct": 43.64,
+          "stayedToWatchPct": 46.9,
+          "swipedAwayPct": 53.1,
+          "watchTimeHoursDisplayed": 0.2,
+          "avgViewSeconds": 9,
+          "avgViewPct": 52,
+          "likes": 1,
+          "subscribers": 0,
+          "dailyAvdMaxMs": 11279,
+          "nov24DailyAvdMs": 0
+        },
+        "freshStudioCapture_1028Z": {
+          "captureUtcOverview": "2026-11-29T10:28:54.235Z",
+          "captureUtcEngagement": "2026-11-29T10:28:58.146Z",
+          "browserTimeZone": "Europe/London",
+          "dateRange": "Since published (2026-11-10T11:30:32Z to 2026-11-29T10:29:00Z)",
+          "views": 110,
+          "engagedViews": 48,
+          "howViewersEngagedShortsFeedImpressions": {
+            "cardBasis": "Shorts feed impressions \u2022 Since published",
+            "stayedToWatchPct": 46.9,
+            "swipedAwayPct": 53.1
+          },
+          "watchTimeHoursDisplayed": 0.2,
+          "averageViewDurationDisplayed": "0:09",
+          "averagePercentageViewedDisplayedPct": 52,
+          "likes": 1,
+          "subscribers": 0,
+          "lifetimeDailyAvdMaxMs": 11279,
+          "bucketSemantics": "Publish-anchored 24-hour non-cumulative bins (T0+(d-1)*24h, T0+d*24h] in Europe/London (GMT = UTC+0 in November).",
+          "dailyAvdRows21To29Nov": [
+            {
+              "index": 11,
+              "epochMs": 1795260632000,
+              "intervalStartUtc": "2026-11-20T11:30:32Z",
+              "intervalEndUtc": "2026-11-21T11:30:32Z",
+              "studioTitle": "21 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 12,
+              "epochMs": 1795347032000,
+              "intervalStartUtc": "2026-11-21T11:30:32Z",
+              "intervalEndUtc": "2026-11-22T11:30:32Z",
+              "studioTitle": "22 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 13,
+              "epochMs": 1795433432000,
+              "intervalStartUtc": "2026-11-22T11:30:32Z",
+              "intervalEndUtc": "2026-11-23T11:30:32Z",
+              "studioTitle": "23 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 14,
+              "epochMs": 1795519832000,
+              "intervalStartUtc": "2026-11-23T11:30:32Z",
+              "intervalEndUtc": "2026-11-24T11:30:32Z",
+              "studioTitle": "24 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 15,
+              "epochMs": 1795606232000,
+              "intervalStartUtc": "2026-11-24T11:30:32Z",
+              "intervalEndUtc": "2026-11-25T11:30:32Z",
+              "studioTitle": "25 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 16,
+              "epochMs": 1795692632000,
+              "intervalStartUtc": "2026-11-25T11:30:32Z",
+              "intervalEndUtc": "2026-11-26T11:30:32Z",
+              "studioTitle": "26 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 17,
+              "epochMs": 1795779032000,
+              "intervalStartUtc": "2026-11-26T11:30:32Z",
+              "intervalEndUtc": "2026-11-27T11:30:32Z",
+              "studioTitle": "27 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 18,
+              "epochMs": 1795865432000,
+              "intervalStartUtc": "2026-11-27T11:30:32Z",
+              "intervalEndUtc": "2026-11-28T11:30:32Z",
+              "studioTitle": "28 Nov 2026, 11:30",
+              "averageViewDurationMs": 0
+            },
+            {
+              "index": 19,
+              "epochMs": 1795948140200,
+              "intervalStartUtc": "2026-11-28T11:30:32Z",
+              "intervalEndUtc": "2026-11-29T10:29:00Z",
+              "studioTitle": "29 Nov 2026, 10:29",
+              "averageViewDurationMs": 0
+            }
+          ]
+        }
+      }
+    },
+    "iyvWYFP_ETA": {
+      "title": "Could a Robot Survive a Night on Mars?",
+      "publishedAtUtc": "2026-11-09T11:30:10Z",
+      "anomalyStatus": "PERSISTS_ON_23_NOV_KEEP_QUARANTINED",
+      "quarantinePolicy": "Keep all affected watch-minute, AVD and APV aggregates quarantined, including channel aggregates spanning 23 Nov. No substitute ex-day baseline is approved.",
+      "after29Nov": {
+        "ytaLast7_20261121To27": {
+          "queryBounds": [
+            "2026-11-21",
+            "2026-11-27"
+          ],
+          "populatedDaysInChannelDaily": [
+            "2026-11-21",
+            "2026-11-26"
+          ],
+          "views": 5,
+          "minutes": 9,
+          "subs": 0,
+          "avgViewSeconds": 583,
+          "avgViewPct": 2242.75
+        },
+        "ytaLast28AndLifetime": {
+          "views": 1079,
+          "minutes": 147,
+          "subs": 1,
+          "avgViewSeconds": 17,
+          "avgViewPct": 67.6
+        },
+        "studioCtrDaily_0713Z": {
+          "views": 1079,
+          "stayedToWatchPct": 38.9,
+          "avgViewSeconds": 17,
+          "avgViewPct": 67
+        },
+        "workerReportedEarlierPass_0955Z": {
+          "label": "worker_reported_earlier_pass_raw_capture_not_persisted",
+          "window": "Since published (2026-11-09T11:30:10Z to 2026-11-29T09:55:42Z)",
+          "views": 1079,
+          "engagedViews": 441,
+          "engagedToViewsRatioPct": 40.87,
+          "stayedToWatchPct": 38.9,
+          "swipedAwayPct": 61.1,
+          "watchTimeHoursDisplayed": 2.5,
+          "avgViewSeconds": 17,
+          "avgViewPct": 67,
+          "likes": 10,
+          "subscribers": 1,
+          "isolatedHourlySpikeUtc": "2026-11-23T14:30:10Z",
+          "isolatedSpikeViewsDelta": 5,
+          "isolatedSpikeEngagedViewsDelta": 1,
+          "isolatedSpikeDailyAvdBinUtc": "2026-11-24T11:30:10Z",
+          "isolatedSpikeDailyAvdMs": 583116
+        },
+        "freshStudioCapture_1028Z": {
+          "captureUtcOverview": "2026-11-29T10:28:46.722Z",
+          "captureUtcEngagement": "2026-11-29T10:28:50.872Z",
+          "browserTimeZone": "Europe/London",
+          "browserUtcOffsetInNovember": "+00:00 (GMT)",
+          "dateRange": {
+            "studioLabel": "Since published",
+            "startUtc": "2026-11-09T11:30:10Z",
+            "endUtc": "2026-11-29T10:28:52Z"
+          },
+          "totals": {
+            "views": 1079,
+            "engagedViews": 441,
+            "watchTimeHoursDisplayed": 2.5,
+            "averageViewDurationDisplayed": "0:17",
+            "averagePercentageViewedDisplayedPct": 67,
+            "likes": 10,
+            "shares": 0,
+            "subscribers": 1
+          },
+          "howViewersEngagedShortsFeedImpressions": {
+            "cardBasis": "Shorts feed impressions \u2022 Since published",
+            "stayedToWatchPct": 38.9,
+            "swipedAwayPct": 61.1
+          },
+          "engagedWatchTimeNumeratorAvailable": false,
+          "engagedWatchTimeNumeratorNote": "Studio overview displays only total Watch time (hours) = 2.5 and YTA last7 reports integer estimatedMinutesWatched = 9; neither source exposes a separately named engaged watch-time numerator.",
+          "metricLabelledSourceRows": {
+            "viewsHourlySeries": {
+              "studioCard": "hub_overview -> Views",
+              "metricName": "Views",
+              "granularity": "hourly_cumulative_since_published",
+              "bucketSemantics": "Publish-anchored cumulative hourly points at T0 + k*3,600,000 ms (T0 = 2026-11-09T11:30:10Z). Step at index 339 reflects activity during (2026-11-23T13:30:10Z, 2026-11-23T14:30:10Z]. Zero further change from index 339 through 479 (2026-11-29T10:28:49Z).",
+              "rows": [
+                {
+                  "index": 337,
+                  "epochMs": 1795437010000,
+                  "bucketEndUtc": "2026-11-23T12:30:10Z",
+                  "studioTitle": "23 Nov 2026, 12:30",
+                  "studioSubtitle": "First 14 days, 1 hours",
+                  "cumulativeViews": 1074,
+                  "hourlyDeltaViews": 0
+                },
+                {
+                  "index": 338,
+                  "epochMs": 1795440610000,
+                  "bucketEndUtc": "2026-11-23T13:30:10Z",
+                  "studioTitle": "23 Nov 2026, 13:30",
+                  "studioSubtitle": "First 14 days, 2 hours",
+                  "cumulativeViews": 1074,
+                  "hourlyDeltaViews": 0
+                },
+                {
+                  "index": 339,
+                  "epochMs": 1795444210000,
+                  "bucketEndUtc": "2026-11-23T14:30:10Z",
+                  "studioTitle": "23 Nov 2026, 14:30",
+                  "studioSubtitle": "First 14 days, 3 hours",
+                  "cumulativeViews": 1079,
+                  "hourlyDeltaViews": 5
+                },
+                {
+                  "index": 340,
+                  "epochMs": 1795447810000,
+                  "bucketEndUtc": "2026-11-23T15:30:10Z",
+                  "studioTitle": "23 Nov 2026, 15:30",
+                  "studioSubtitle": "First 14 days, 4 hours",
+                  "cumulativeViews": 1079,
+                  "hourlyDeltaViews": 0
+                },
+                {
+                  "index": 341,
+                  "epochMs": 1795451410000,
+                  "bucketEndUtc": "2026-11-23T16:30:10Z",
+                  "studioTitle": "23 Nov 2026, 16:30",
+                  "studioSubtitle": "First 14 days, 5 hours",
+                  "cumulativeViews": 1079,
+                  "hourlyDeltaViews": 0
+                }
+              ]
+            },
+            "engagedViewsHourlySeries": {
+              "studioCard": "hub_engagement -> Engaged views",
+              "metricName": "Engaged views",
+              "granularity": "hourly_cumulative_since_published",
+              "bucketSemantics": "Publish-anchored cumulative hourly points at T0 + k*3,600,000 ms (T0 = 2026-11-09T11:30:10Z). Step at index 339 reflects activity during (2026-11-23T13:30:10Z, 2026-11-23T14:30:10Z]. Zero further change from index 339 through 479 (2026-11-29T10:28:52Z).",
+              "rows": [
+                {
+                  "index": 337,
+                  "epochMs": 1795437010000,
+                  "bucketEndUtc": "2026-11-23T12:30:10Z",
+                  "studioTitle": "23 Nov 2026, 12:30",
+                  "studioSubtitle": "First 14 days, 1 hours",
+                  "cumulativeEngagedViews": 440,
+                  "hourlyDeltaEngagedViews": 0
+                },
+                {
+                  "index": 338,
+                  "epochMs": 1795440610000,
+                  "bucketEndUtc": "2026-11-23T13:30:10Z",
+                  "studioTitle": "23 Nov 2026, 13:30",
+                  "studioSubtitle": "First 14 days, 2 hours",
+                  "cumulativeEngagedViews": 440,
+                  "hourlyDeltaEngagedViews": 0
+                },
+                {
+                  "index": 339,
+                  "epochMs": 1795444210000,
+                  "bucketEndUtc": "2026-11-23T14:30:10Z",
+                  "studioTitle": "23 Nov 2026, 14:30",
+                  "studioSubtitle": "First 14 days, 3 hours",
+                  "cumulativeEngagedViews": 441,
+                  "hourlyDeltaEngagedViews": 1
+                },
+                {
+                  "index": 340,
+                  "epochMs": 1795447810000,
+                  "bucketEndUtc": "2026-11-23T15:30:10Z",
+                  "studioTitle": "23 Nov 2026, 15:30",
+                  "studioSubtitle": "First 14 days, 4 hours",
+                  "cumulativeEngagedViews": 441,
+                  "hourlyDeltaEngagedViews": 0
+                },
+                {
+                  "index": 341,
+                  "epochMs": 1795451410000,
+                  "bucketEndUtc": "2026-11-23T16:30:10Z",
+                  "studioTitle": "23 Nov 2026, 16:30",
+                  "studioSubtitle": "First 14 days, 5 hours",
+                  "cumulativeEngagedViews": 441,
+                  "hourlyDeltaEngagedViews": 0
+                }
+              ]
+            },
+            "averageViewDurationDailySeries": {
+              "studioCard": "hub_engagement -> Average view duration",
+              "metricName": "Average view duration",
+              "units": "milliseconds",
+              "granularity": "24h_non_cumulative_publish_anchored",
+              "bucketSemantics": "Publish-anchored non-cumulative 24-hour bins covering (T0 + (d-1)*24h, T0 + d*24h]. Index 15 (bucket end 2026-11-24T11:30:10Z, 'First 15 days, 0 hours') covers 2026-11-23T11:30:10Z to 2026-11-24T11:30:10Z, which contains the 2026-11-23T13:30:10Z-14:30:10Z hourly step.",
+              "rows": [
+                {
+                  "index": 12,
+                  "epochMs": 1795260610000,
+                  "intervalStartUtc": "2026-11-20T11:30:10Z",
+                  "intervalEndUtc": "2026-11-21T11:30:10Z",
+                  "studioTitle": "21 Nov 2026, 11:30",
+                  "studioSubtitle": "First 12 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                },
+                {
+                  "index": 13,
+                  "epochMs": 1795347010000,
+                  "intervalStartUtc": "2026-11-21T11:30:10Z",
+                  "intervalEndUtc": "2026-11-22T11:30:10Z",
+                  "studioTitle": "22 Nov 2026, 11:30",
+                  "studioSubtitle": "First 13 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                },
+                {
+                  "index": 14,
+                  "epochMs": 1795433410000,
+                  "intervalStartUtc": "2026-11-22T11:30:10Z",
+                  "intervalEndUtc": "2026-11-23T11:30:10Z",
+                  "studioTitle": "23 Nov 2026, 11:30",
+                  "studioSubtitle": "First 14 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                },
+                {
+                  "index": 15,
+                  "epochMs": 1795519810000,
+                  "intervalStartUtc": "2026-11-23T11:30:10Z",
+                  "intervalEndUtc": "2026-11-24T11:30:10Z",
+                  "studioTitle": "24 Nov 2026, 11:30",
+                  "studioSubtitle": "First 15 days, 0 hours",
+                  "averageViewDurationMs": 583116,
+                  "averageViewDurationSeconds": 583.116
+                },
+                {
+                  "index": 16,
+                  "epochMs": 1795606210000,
+                  "intervalStartUtc": "2026-11-24T11:30:10Z",
+                  "intervalEndUtc": "2026-11-25T11:30:10Z",
+                  "studioTitle": "25 Nov 2026, 11:30",
+                  "studioSubtitle": "First 16 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                },
+                {
+                  "index": 17,
+                  "epochMs": 1795692610000,
+                  "intervalStartUtc": "2026-11-25T11:30:10Z",
+                  "intervalEndUtc": "2026-11-26T11:30:10Z",
+                  "studioTitle": "26 Nov 2026, 11:30",
+                  "studioSubtitle": "First 17 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                },
+                {
+                  "index": 18,
+                  "epochMs": 1795779010000,
+                  "intervalStartUtc": "2026-11-26T11:30:10Z",
+                  "intervalEndUtc": "2026-11-27T11:30:10Z",
+                  "studioTitle": "27 Nov 2026, 11:30",
+                  "studioSubtitle": "First 18 days, 0 hours",
+                  "averageViewDurationMs": 0,
+                  "averageViewDurationSeconds": 0.0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "provisionalUnder48hAt20261129_0959Z_workerReportedEarlierPass": {
+      "aAUgIGEuPwQ": {
+        "publishedAtUtc": "2026-11-27T11:30:05Z",
+        "ageHoursAtRead": 46.5,
+        "maturesAtUtc": "2026-11-29T11:30:05Z",
+        "studioViews": 279,
+        "engagedViews": 79,
+        "stayedToWatchPct": 29.2,
+        "avgViewSeconds": 18,
+        "avgViewPct": 77,
+        "status": "provisional_excluded"
+      },
+      "MScK2CK2ZFg": {
+        "publishedAtUtc": "2026-11-28T11:30:00Z",
+        "ageHoursAtRead": 22.5,
+        "maturesAtUtc": "2026-11-30T11:30:00Z",
+        "studioViews": 413,
+        "engagedViews": 133,
+        "stayedToWatchPctOverview": 30.9,
+        "stayedToWatchPctEngagement": 30.8,
+        "avgViewSeconds": 14,
+        "avgViewPct": null,
+        "retentionCurveStatus": "not_ready_yet",
+        "status": "provisional_excluded_learning40_cohort_member"
+      }
+    }
+  },
+  "learning40Coordination": {
+    "testChanged": false,
+    "readoutDate": "2026-12-01",
+    "queuedFollowUpJob": "J4089 (Learning 40 December 1 readout and Mars anomaly recheck; dependent on J4003; first read 2026-12-01T09:00:00Z; retry 2026-12-03T09:00:00Z if still missing/anomalous)",
+    "j4005Unchanged": true,
+    "cohortStatusAt20261129": [
+      {
+        "id": "_dVWVUnbDzA",
+        "published": "2026-11-25T11:30Z",
+        "maturity": "mature",
+        "studioCtrDaily_0713Z": {
+          "views": 1226,
+          "stayedPct": 44.2,
+          "avgViewPct": 86
+        }
+      },
+      {
+        "id": "GbELka8Yu9U",
+        "published": "2026-11-26T11:30:39Z",
+        "maturity": "mature_71.0h_at_1028Z",
+        "views": 1170,
+        "engagedViews": 399,
+        "stayedPctShortsFeed": 34.2,
+        "avgViewPct_1028Z": 78,
+        "avgViewPct_0713Z_daily": 79,
+        "cut1Seconds": 2.567
+      },
+      {
+        "id": "MScK2CK2ZFg",
+        "published": "2026-11-28T11:30Z",
+        "maturity": "provisional_under_48h_matures_30Nov_1130Z",
+        "workerReportedEarlierPass_0959Z": {
+          "views": 413,
+          "engagedViews": 133,
+          "stayedPct": 30.9,
+          "avgViewPct": null
+        }
+      }
+    ]
+  }
+}
