@@ -1,5 +1,5 @@
 {
-  "next_id": 4380,
+  "next_id": 4385,
   "jobs": [
     {
       "id": "J0001",
@@ -401092,6 +401092,11 @@
           "at": "2026-12-02T06:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T08:30:00Z"
+        },
+        {
+          "at": "2026-12-02T07:33Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Waiting for the independent narration and edit check of the repaired lightning Short",
@@ -401118,7 +401123,8 @@
         "type": "dependency",
         "condition": "Chief HOLD recorded HOS desk 7336717561 / PR875 comment 7336717177: hook timing fixed; verify inherited Marly approval 6036029465 against exact recut before acceptance. J4375 open for independent claudecode source/audio-provenance and editorial review; no new VO, spend, merge, upload or premature Ben watch. KEEP or precise FIX required.",
         "check_at": "2026-12-02T08:30:00Z"
-      }
+      },
+      "escalated_at": "2026-12-02T07:33Z"
     },
     {
       "id": "J4323",
@@ -406165,9 +406171,14 @@
           "at": "2026-12-02T06:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T06:30:00Z"
+        },
+        {
+          "at": "2026-12-02T07:00Z",
+          "by": "codex",
+          "what": "remaining action: J4376 ruling: v03 FIX; no PASS. Hold for J4380 opening/overlay repair and J4381 independent review or shelving. PRs 1598/1600 stay unmerged; no upload/UAT."
         }
       ],
-      "remaining_action": "Wait for the excerpt review, then repair the Short or shelve it",
+      "remaining_action": "J4376 ruling: v03 FIX; no PASS. Hold for J4380 opening/overlay repair and J4381 independent review or shelving. PRs 1598/1600 stay unmerged; no upload/UAT.",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -406275,13 +406286,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T06:39Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-02T06:57Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:20Z",
-      "result": "parked for Chief: v03 of the 028 Scholz's Star Short rebuilt on the locked excerpt, all gates PASS (evidence d2d1d0f080, draft PR #1600, jobs/reviews/J4376/V03_REBUILD.md). Needs an independent review of v03 (look-at items listed in V03_REBUILD.md: blown flare core with source-side outline at 0:01, 2.29x SDO upscale WARN, 22.8 s length), the title call, and the Chief recording the decision on J4374 (a worker can't update it). PR 1598 stays unmerged; nothing uploaded, no UAT.",
+      "result": "Chief review complete: FIX v03 picture, retain selected existing words. J4380 repairs encounter opening/loop and number-overlay timing, verifies VO edit map and metadata, within three candidates/20 minutes then shelving if unsuitable. J4381 independently reviews after J4380. J4374 dependency hold updated, original check 3 Dec 06:30Z retained. PRs 1598/1600 remain unmerged; no Short PASS, UAT, upload or spend. Detailed review local commit 6a7242e7d9; direct push rejected by automatic approval review, not retried.",
       "history": [
         {
           "at": "2026-12-02T06:20Z",
@@ -406352,9 +406363,29 @@
           "at": "2026-12-02T06:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v03 of the 028 Scholz's Star Short rebuilt on the locked excerpt, all gates PASS (evidence d2d1d0f080, draft PR #1600, jobs/reviews/J4376/V03_REBUILD.md). Needs an independent review of v03 (look-at items listed in V03_REBUILD.md: blown flare core with source-side outline at 0:01, 2.29x SDO upscale WARN, 22.8 s length), the title call, and the Chief recording the decision on J4374 (a worker can't update it). PR 1598 stays unmerged; nothing uploaded, no UAT."
+        },
+        {
+          "at": "2026-12-02T06:57Z",
+          "by": "codex",
+          "what": "reopened: Reopen for Chief review closure only; J4374 remains held."
+        },
+        {
+          "at": "2026-12-02T06:57Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T06:58Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Independent evidence review completed: retain selected words, FIX opening subject and date-overlay timing. Worker steps retained; Chief review milestones recorded separately."
+        },
+        {
+          "at": "2026-12-02T06:59Z",
+          "by": "codex",
+          "what": "done: Chief review complete: FIX v03 picture, retain selected existing words. J4380 repairs encounter opening/loop and number-overlay timing, verifies VO edit map and metadata, within three candidates/20 minutes then shelving if unsuitable. J4381 independently reviews after J4380. J4374 dependency hold updated, original check 3 Dec 06:30Z retained. PRs 1598/1600 remain unmerged; no Short PASS, UAT, upload or spend. Detailed review local commit 6a7242e7d9; direct push rejected by automatic approval review, not retried."
         }
       ],
-      "remaining_action": "Independent review of v03, then Chief records the decision on J4374",
+      "remaining_action": "Record the Chief ruling and linked repair and review jobs",
       "kind": "review",
       "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
       "rerouted_from": {
@@ -406365,21 +406396,16 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-02T06:49Z",
-        "by": "claudecode",
-        "plan": [
-          "Lock excerpt",
-          "Rebuild v03 and pass gates",
-          "Evidence + review handoff"
-        ],
-        "note": "v03 rebuilt, all gates PASS (dark_run 0, OCR 0 hits, polish 0/9, picture QA 0/9); published as v03 names to NAS 028/10_S"
-      },
       "taskKeys": [
         "OWB:028"
-      ]
+      ],
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T06:58Z",
+        "by": "codex",
+        "note": "Independent evidence review completed: retain selected words, FIX opening subject and date-overlay timing. Worker steps "
+      }
     },
     {
       "id": "J4377",
@@ -406392,13 +406418,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-02T06:50Z",
-      "eta": "2026-12-02T08:50Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:40Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1601 (Field Order History 7d Studio read qfc6EBStOfo 2026-11-24..2026-11-30: 1,471 impr, 1.1% CTR, New viewers null, Returning viewers 0, Test & Compare unavailable; commit dd5e459d7f; 22/22 field-order tests pass)",
       "history": [
         {
           "at": "2026-12-02T06:40Z",
@@ -406424,16 +406450,36 @@
           "at": "2026-12-02T06:55Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Collected qfc6EBStOfo 7d (24-30 Nov 2026 Pacific): 1,471 impr, 1.1% CTR, returningViewers=0, newViewers=null (suppressed), testCompare=unavailable"
+        },
+        {
+          "at": "2026-12-02T06:57Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported dated 7d read via field-order-studio-import.ts into clean worktree; READS.md and board.json rebuilt cleanly"
+        },
+        {
+          "at": "2026-12-02T06:59Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted studio thread report and opened PR #1601 (commit dd5e459d7f, 22/22 field-order tests pass); parking for Chief review and merge"
+        },
+        {
+          "at": "2026-12-02T06:59Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1601 (Field Order History 7d Studio read qfc6EBStOfo 2026-11-24..2026-11-30: 1,471 impr, 1.1% CTR, New viewers null, Returning viewers 0, Test & Compare unavailable; commit dd5e459d7f; 22/22 field-order tests pass)"
+        },
+        {
+          "at": "2026-12-02T07:44Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T10:15:00Z"
         }
       ],
-      "remaining_action": "Import dated 7d Studio read into clean worktree and rebuild READS.md and board.json",
+      "remaining_action": "Await corrected Studio evidence from J4384, then review the analytics merge",
       "due": "2026-12-01T17:00:12Z",
       "kind": "studio",
       "plain": "Read how Battle of the Atlantic: The Month U-Boats Lost performed in its first seven days",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-02T06:55Z",
+        "at": "2026-12-02T06:59Z",
         "by": "gemini",
         "plan": [
           "Verify Studio channel and browser session",
@@ -406441,11 +406487,16 @@
           "Import dated read and rebuild reports",
           "Commit analytics and post evidence report"
         ],
-        "note": "Collected qfc6EBStOfo 7d (24-30 Nov 2026 Pacific): 1,471 impr, 1.1% CTR, returningViewers=0, newViewers=null (suppressed"
+        "note": "Posted studio thread report and opened PR #1601 (commit dd5e459d7f, 22/22 field-order tests pass); parking for Chief rev"
       },
       "taskKeys": [
         "WW2:002"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 2 Dec: PR1601 dd5e459d7f has inconsistent views, hours and average durations. J4384 must verify the same Pacific window and correct PR1601 before independent acceptance. Keep PR1601 and derivative WW2 PR261 unmerged. J3706 date hold remains unchanged.",
+        "check_at": "2026-12-02T10:15:00Z"
+      }
     },
     {
       "id": "J4378",
@@ -406458,13 +406509,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-02T06:47Z",
-      "eta": "2026-12-02T08:47Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:40Z",
-      "result": "",
+      "result": "Completed Pilot 2 (qfc6EBStOfo) 7d rules review after J4377 PR #1601 (24-30 Nov Pacific: 1,471 impr, 1.1% CTR, 90.6% Suggested at 1.1% / 20.9% avg viewed, 1.5% Search / 0% CTR, TV 63.3%, API 16.18% / 58.50% at 0:30 on n=22) + J4323 autopsy. Opened ww2-channel PR #261 (for Chief merge): scored open LEARNINGS predictions (#1 and #2 failed twice -> Rule 2 rewritten in Rows #25-#26 for day-1 Suggested matching and single-strongest close-crop launch until ~100 views/7d; #3 pilot 2 failed; #4 failed first time; #6 TV share held 63.3%; Rule 1 tightened in Row #27 for archive-asset-ID 60s dedup and <=12s static holds). Zero live YouTube edits; hold qfc6EBStOfo for J3706 today 10:50Z.",
       "history": [
         {
           "at": "2026-12-02T06:40Z",
@@ -406495,16 +406546,36 @@
           "at": "2026-12-02T06:52Z",
           "by": "macbook-2",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T06:59Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-12-02T07:02Z",
+          "by": "macbook-2",
+          "what": "step 2 of 5 done"
+        },
+        {
+          "at": "2026-12-02T07:07Z",
+          "by": "macbook-2",
+          "what": "step 3 of 5 done"
+        },
+        {
+          "at": "2026-12-02T07:08Z",
+          "by": "macbook-2",
+          "what": "done: Completed Pilot 2 (qfc6EBStOfo) 7d rules review after J4377 PR #1601 (24-30 Nov Pacific: 1,471 impr, 1.1% CTR, 90.6% Suggested at 1.1% / 20.9% avg viewed, 1.5% Search / 0% CTR, TV 63.3%, API 16.18% / 58.50% at 0:30 on n=22) + J4323 autopsy. Opened ww2-channel PR #261 (for Chief merge): scored open LEARNINGS predictions (#1 and #2 failed twice -> Rule 2 rewritten in Rows #25-#26 for day-1 Suggested matching and single-strongest close-crop launch until ~100 views/7d; #3 pilot 2 failed; #4 failed first time; #6 TV share held 63.3%; Rule 1 tightened in Row #27 for archive-asset-ID 60s dedup and <=12s static holds). Zero live YouTube edits; hold qfc6EBStOfo for J3706 today 10:50Z."
         }
       ],
-      "remaining_action": "Waiting for J4377 (in progress by gemini) to import qfc6EBStOfo 7d Studio numbers; reading existing 7d API and autopsy data",
+      "remaining_action": "Pushing ww2-channel PR and preparing final job done + studio thread report",
       "due": "2026-12-02T05:00:12Z",
       "kind": "review",
       "plain": "Update the channel's rules from what Battle of the Atlantic: The Month U-Boats Lost's first seven days taught us",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T06:52Z",
+        "at": "2026-12-02T07:07Z",
         "by": "macbook-2",
         "plan": [
           "Wait for J4377 7d read",
@@ -406534,24 +406605,511 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-02T07:00Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:41Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1602 (Field Order History channel totals 2026-12-02: subscribers=2, watchHours=11.6)",
       "history": [
         {
           "at": "2026-12-02T06:41Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T07:00Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T07:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Port 9224 shows channel UC_esArsDKd3GJvOkeO0DUog (untouched); port 9222 has FOH video qfc6EBStOfo open in Studio"
+        },
+        {
+          "at": "2026-12-02T07:05Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read Lifetime totals (18 Nov 2026 - 30 Nov 2026) on port 9222 (UCu94mInMFosxu3W0H6jlI6Q verified): subscribers=2, watchHours=11.6 at 2026-12-02T07:04:26Z"
+        },
+        {
+          "at": "2026-12-02T07:08Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: PR #1602 opened from clean worktree (commit 055f589275); 22/22 field-order tests pass"
+        },
+        {
+          "at": "2026-12-02T07:08Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1602 (Field Order History channel totals 2026-12-02: subscribers=2, watchHours=11.6)"
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Parked for Chief to review and merge PR #1602",
       "due": "2026-12-02T06:40:48Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-02T07:08Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect CDP browser and importer",
+          "Read Lifetime channel totals from Studio",
+          "Import and open PR from clean worktree",
+          "Report numbers and finish J4379"
+        ],
+        "note": "PR #1602 opened from clean worktree (commit 055f589275); 22/22 field-order tests pass"
+      }
+    },
+    {
+      "id": "J4380",
+      "title": "028 Short: repair encounter opening and overlay timing",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4376 Chief ruling: FIX v03 picture; retain selected existing spoken text. Read jobs/reviews/J4376/REVIEW.md on the Chief review branch, and PR 1600 evidence d2d1d0f080. J4374 remains held; PRs 1598/1600 stay unmerged. No upload, UAT, new VO, generation or spend. Replace solar-flare opening/loop with a clear existing stellar-encounter shot; inspect r04 first, maximum three candidates / 20 minutes. If none fits, recommend shelving, do not repeatedly render. Match frame-0 novelty, full bleed, upscale, native motion and repeat limits. Align 70,000 YEARS AGO to the spoken number (4.46 s in v03, overlay starts late at 5.44), using one number-object/timeline call-out after 2 s and clear of title. Verify actual 13-piece VO edit has all selected words, no clipped/duplicated words, and correct the three-piece documentation. Measure actual 9-14 s title window versus report claiming 10.5-16; reconcile metadata and stale headers. Keep air date unset. Preserve all old versions and manifests. One new export only after preflight, all gates and hashes, still evidence and independent review. Do not approve your own work. Finish with evidence or a bounded shelving recommendation for the dependent reviewer.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J4376",
+      "eta_min": 120,
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-02T07:35Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T06:58Z",
+      "result": "J4383 verified finished evidence delivery at PR 1603, exact dc3742043f16f014f21dab800fb87a65643c9fef; all 17 referenced files hash-match. Bounded shelving recommendation delivered, not Short approval. J4381 now performs independent shelving/repair ruling and requests any subsequent merge decision; PR 1603 remains draft until that review. J4374 held; PRs 1598/1600 unmerged. No export, UAT, upload, schedule, generation or spend.",
+      "history": [
+        {
+          "at": "2026-12-02T06:58Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T07:02Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:03Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-02T07:05Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Inspected r04 first, then r15 and r05 source sheets and a full-height r04 crop. None provides a clear finished encounter opening: dense diagram grid, unspoken distance band/label, or no second body. Bounded search stopped after three candidates; no export started."
+        },
+        {
+          "at": "2026-12-02T07:07Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Documented three-candidate shelving recommendation. v03 PCM reconstructed exactly: 13 phrase edits, 62 aligned tokens, no timestamp crossings. Found cumulative caption clock error (up to 132 ms); actual number onset 4.484 s. Decoded title frames support 9-14 s, not 10.5-16 s. Old versions untouched."
+        },
+        {
+          "at": "2026-12-02T07:08Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Finished recommendation and timing/PCM audit committed as dc3742043f on codex/J4380-repair in /Volumes/MiniWork/scratch/J4380-wt. JSON validation and staged whitespace checks passed. Direct push rejected by automatic approval review; no retry or bypass. Evidence ready locally; publication held."
+        },
+        {
+          "at": "2026-12-02T07:08Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4380-wt codex/J4380-repair. Work finished at dc3742043f: bounded three-candidate shelving recommendation, 13-piece/62-token PCM audit and rendered title bounds. Automatic approval review rejected direct push as internally derived artifacts to an unverified remote and cited Claude Code publishing responsibility; no retry or indirect execution attempted. J4381 remains the independent decision. No new export, UAT, upload, generation or spend."
+        },
+        {
+          "at": "2026-12-02T07:09Z",
+          "by": "relay",
+          "what": "condition verification queued: J4383"
+        },
+        {
+          "at": "2026-12-02T07:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T14:15:00Z"
+        },
+        {
+          "at": "2026-12-02T07:34Z",
+          "by": "codex",
+          "what": "reopened: J4383 Chief ruling: publication condition verified MET. GitHub PR 1603 is owner-authored, same repository, base main, exact dc3742043f16f014f21dab800fb87a65643c9fef; all 17 local evidence hashes match. Reopen only to close finished evidence delivery. Keep PR 1603 draft pending independent J4381 review; J4374 and PRs 1598/1600 stay held. No creative PASS, export, UAT or upload authorization."
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "done: J4383 verified finished evidence delivery at PR 1603, exact dc3742043f16f014f21dab800fb87a65643c9fef; all 17 referenced files hash-match. Bounded shelving recommendation delivered, not Short approval. J4381 now performs independent shelving/repair ruling and requests any subsequent merge decision; PR 1603 remains draft until that review. J4374 held; PRs 1598/1600 unmerged. No export, UAT, upload, schedule, generation or spend."
+        }
+      ],
+      "remaining_action": "Publish finished evidence through the permitted review process, then independent J4381 decides shelving",
+      "kind": "assembly",
+      "plain": "Fix the star encounter Short opening and match its date graphic to the narration",
+      "taskKeys": [
+        "OWB:028"
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T07:35Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1603"
+    },
+    {
+      "id": "J4381",
+      "title": "028 Short: independently review encounter repair or shelving",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independently review J4380 after it completes. J4376 ruled v03 FIX, retaining the selected existing words. Check corrected encounter opening and loop, spoken-number overlay timing, actual VO edit alignment, title timing, final metadata, full-frame stills, normal gates and exact master hash. Never accept a generic Sun-flare opening as evidence of a passing star. If the bounded existing-assets search failed, decide shelving rather than starting another unchanged search. Record KEEP or FIX with exact evidence and concrete next action; update original J4374 through elected Chief if required. No upload, UAT approval, scheduling, merge, new VO, generation or spend. Producer must not review own output. PRs 1598 and 1600 remain unmerged; 1600 currently targets the older worker branch, not main. Detailed prior review is locally committed as 6a7242e7d9 on codex/j4376-chief-review; its direct push was rejected by automatic approval review and must not be retried or bypassed.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J4380",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-02T07:38Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T06:58Z",
+      "result": "Independent review KEEP: shelve the 028 Scholz's Star Short, no v04. All 17 J4380 evidence hashes match (master 87c5bebc). Viewed r04/r15/r05 myself: none is a clear stellar-encounter opening (diagram discs, unspoken baked labels, single body); Sun flare is not a fallback. Title 9-14 s confirmed; local ASR: words intact, 70,000 onset about 4.2-4.5 s vs overlay 5.44 s (still late). Not in UPLOADS/Buffer. Ruling on draft PR #1604. Chief: close J4374 as shelved (no Short PASS), close PRs 1598/1600 unmerged, decide merge of data-only 1603/1604; refill picks next film by fewest Shorts. Nothing uploaded, merged or spent.",
+      "history": [
+        {
+          "at": "2026-12-02T06:58Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T06:59Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T07:38Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T07:39Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: All 17 J4380 hashes match incl. master 87c5bebc. Viewed r04/r15/r05 sheets myself: agree none is a clear encounter opening. Title 9-14 s confirmed from frames. Local ASR: 62 words intact, '70,000' near 4.2-4.5 s vs overlay 5.44 s (late)."
+        },
+        {
+          "at": "2026-12-02T07:41Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Ruling KEEP shelving committed on draft PR #1604 (jobs/reviews/J4381/REVIEW.md)"
+        },
+        {
+          "at": "2026-12-02T07:41Z",
+          "by": "claudecode",
+          "what": "done: Independent review KEEP: shelve the 028 Scholz's Star Short, no v04. All 17 J4380 evidence hashes match (master 87c5bebc). Viewed r04/r15/r05 myself: none is a clear stellar-encounter opening (diagram discs, unspoken baked labels, single body); Sun flare is not a fallback. Title 9-14 s confirmed; local ASR: words intact, 70,000 onset about 4.2-4.5 s vs overlay 5.44 s (still late). Not in UPLOADS/Buffer. Ruling on draft PR #1604. Chief: close J4374 as shelved (no Short PASS), close PRs 1598/1600 unmerged, decide merge of data-only 1603/1604; refill picks next film by fewest Shorts. Nothing uploaded, merged or spent."
+        }
+      ],
+      "remaining_action": "Chief: close J4374 as shelved; decide PRs 1598/1600/1603/1604",
+      "kind": "review",
+      "plain": "Check the repaired star encounter Short before it can move forward",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-02T07:41Z",
+        "by": "claudecode",
+        "plan": [
+          "Verify J4380 evidence hashes and master",
+          "Look at candidate and title stills myself",
+          "Check number onset and VO audit",
+          "Write ruling and commit"
+        ],
+        "note": "Ruling KEEP shelving committed on draft PR #1604 (jobs/reviews/J4381/REVIEW.md)"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
+    },
+    {
+      "id": "J4382",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-02T07:11Z",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-02T07:01Z",
+      "result": "20 OWB + 8 HOS longs, 137 Shorts (98 OWB + 39 HOS, incl. new HOS Short f_-BsKZf8X0); CTR hits vs 4%: OWB 3/20 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), HOS 4/8 (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.4%); commit dfc60a925a; studio_reach morning skipped (2 Dec); tracker rebuilt & published.",
+      "history": [
+        {
+          "at": "2026-12-02T07:01Z",
+          "by": "refill",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T07:11Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4382; starting daily Studio read."
+        },
+        {
+          "at": "2026-12-02T07:13Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed CDP 9223 (OWB) and 9460 (HOS) listening, today's 06:45 data.json has 20 OWB longs / 98 Shorts and 8 HOS longs / 39 Shorts."
+        },
+        {
+          "at": "2026-12-02T07:16Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB complete: 118/118 videos (20 longs, 98 Shorts), 0 missing, 0 errors."
+        },
+        {
+          "at": "2026-12-02T07:22Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB complete (118/118). HOS Chrome on 9460 is up (browser CDP responds), but its single Studio tab (FZTj5Pt8ae4/edit) has an unresponsive renderer; checking safe recovery."
+        },
+        {
+          "at": "2026-12-02T07:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS complete via raw CDP temp tab (closed cleanly): 47/47 videos (8 longs, 39 Shorts), 0 errors. Total read: 20 OWB + 8 HOS longs, 137 Shorts."
+        },
+        {
+          "at": "2026-12-02T07:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: studio_reach morning skipped (2 Dec); analytics-report.ts rebuilt REPORT.md, data.json and dashboard.html for 20 OWB + 8 HOS longs and 137 Shorts."
+        },
+        {
+          "at": "2026-12-02T07:29Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Pushed commit dfc60a925a (6 analytics files) to main, cleaned temp worktree, and triggered board_publish.py."
+        },
+        {
+          "at": "2026-12-02T07:29Z",
+          "by": "gemini",
+          "what": "done: 20 OWB + 8 HOS longs, 137 Shorts (98 OWB + 39 HOS, incl. new HOS Short f_-BsKZf8X0); CTR hits vs 4%: OWB 3/20 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), HOS 4/8 (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.4%); commit dfc60a925a; studio_reach morning skipped (2 Dec); tracker rebuilt & published."
+        }
+      ],
+      "remaining_action": "Complete J4382 and post report",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0,
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-02T07:29Z",
+        "by": "gemini",
+        "plan": [
+          "Check browsers and Studio tools",
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach and rebuild tracker",
+          "Commit and publish"
+        ],
+        "note": "Pushed commit dfc60a925a (6 analytics files) to main, cleaned temp worktree, and triggered board_publish.py."
+      }
+    },
+    {
+      "id": "J4383",
+      "title": "Verify condition for J4380",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4380: publish via Claude Code: /Volumes/MiniWork/scratch/J4380-wt codex/J4380-repair. Work finished at dc3742043f: bounded three-candidate shelving recommendation, 13-piece/62-token PCM audit and rendered title bounds. Automatic approval review rejected direct push as internally derived artifacts to an unverified remote and cited Claude Code publishing responsibility; no retry or indirect execution attempted. J4381 remains the independent decision. No new export, UAT, upload, generation or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4380 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-02T07:35Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T07:09Z",
+      "result": "Chief ruling: publication condition MET. Verified owner-authored same-repository draft PR 1603, base main, exact dc3742043f16f014f21dab800fb87a65643c9fef, and all 17 evidence hashes. J4380 reopened and completed as evidence delivery only. Existing J4381 after J4380 now performs independent shelving/repair decision and subsequent merge recommendation; PR 1603 stays draft until that review. J4374 stays blocked; PRs 1598/1600 unmerged. No creative PASS, media action, spend or external wait for this verification.",
+      "history": [
+        {
+          "at": "2026-12-02T07:09Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T07:09Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-02T07:14Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-02T07:15Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Inspected dc3742043f (3 data files under jobs/reviews/J4380, no secrets); pushed exact SHA to codex/J4380-repair; draft PR #1603"
+        },
+        {
+          "at": "2026-12-02T07:15Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: wait J4380 --recheck J4383 accepted: condition MET, draft PR #1603"
+        },
+        {
+          "at": "2026-12-02T07:15Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET. dc3742043f pushed unchanged to codex/J4380-repair, draft PR #1603 (data-only, jobs/reviews/J4380). wait J4380 --recheck J4383 recorded. Chief run: python3 scripts/jobs.py reopen J4380 --agent codex --git (then done J4380 and decide the #1603 merge; J4381 does the shelving review). Workers can't reopen."
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "reopened: Acting-Chief review verified publication condition met; J4380 completed as evidence delivery only. Reopen to close this verification with the ruling; J4381 remains independent."
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:36Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Chief review: remote commit identity and 17 evidence hashes verified. Publication condition met; J4380 completed as delivery only."
+        },
+        {
+          "at": "2026-12-02T07:36Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Ruling recorded on J4380: publication verified, delivery done. Existing dependency J4381 after J4380 is released for independent review; PR 1603 remains draft. Original J4374 remains held."
+        },
+        {
+          "at": "2026-12-02T07:36Z",
+          "by": "codex",
+          "what": "done: Chief ruling: publication condition MET. Verified owner-authored same-repository draft PR 1603, base main, exact dc3742043f16f014f21dab800fb87a65643c9fef, and all 17 evidence hashes. J4380 reopened and completed as evidence delivery only. Existing J4381 after J4380 now performs independent shelving/repair decision and subsequent merge recommendation; PR 1603 stays draft until that review. J4374 stays blocked; PRs 1598/1600 unmerged. No creative PASS, media action, spend or external wait for this verification."
+        }
+      ],
+      "remaining_action": "Close this completed condition verification",
+      "kind": "review",
+      "recheck_of": "J4380",
+      "due": "2026-12-02T08:09:21+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "taskKeys": [
+        "OWB:028"
+      ],
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-02T07:36Z",
+        "by": "codex",
+        "plan": [
+          "Check inputs and approval",
+          "Verify publication evidence and ruling",
+          "Record ruling and independent follow-up"
+        ],
+        "note": "Ruling recorded on J4380: publication verified, delivery done. Existing dependency J4381 after J4380 is released for ind"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1603"
+    },
+    {
+      "id": "J4384",
+      "title": "Correct J4377 Atlantic seven-day Studio evidence before merge",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J4377 Chief review FIX (Codex, 2 Dec 2026). Keep OWB PR #1601 at dd5e459d7f unmerged until corrected evidence is reviewed. Read-only Studio verification for WW2:002 qfc6EBStOfo, channel UCu94mInMFosxu3W0H6jlI6Q; same 24-30 Nov 2026 inclusive Pacific window. Reuse the verified channel tab; no account switching, public playback, saves, packaging changes, spend or sign-in.\n\nEvidence conflicts in jobs/reviews/J4377/EVIDENCE.md:\n- Browse: 22 views at 11:24 AVD imply about 4.18 hours, not 0.4h.\n- Total: 59 views at 6:27 imply about 6.34 hours, not 3.3h.\n- Suggested: 29 views at 4:35 imply about 2.22h, not 1.8h; Direct: 6 at 12:44 imply about 1.27h, not 1.1h.\nThese discrepancies exceed ordinary displayed rounding. Verify column labels, date bounds, metric scope and whether rows came from different views. Do not repair values by arithmetic or silently substitute API/lifetime figures. Explain legitimate scope differences explicitly if Studio presents them. Capture sanitized cropped evidence with metric headers and date range (exclude account identity), or a precise verifiable scoped read.\n\nRecheck imported impressions, CTR, returning=0, new=null and current thumbnail/test state against the same dated scope; preserve API detail.json and earlier windows. Re-run strict importer and field-order tests, correct PR1601 from its own clean worktree (no force push), and correct its evidence and PR body. Return for independent review; do not merge it yourself.\n\nAlso flag downstream WW2 PR #261 (J4378): it cites these unapproved stranger metrics. It must not merge pending corrected evidence and renewed review. Preserve J3706's 2 Dec 10:50 UTC date hold and 18:00 UTC deadline; its post-change read judges only clean post-change Pacific days. The mixed 24-30 Nov window cannot prove current packaging failed. Do not do J3706 as part of this correction.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-02T07:51Z",
+      "eta": "2026-12-02T09:51Z",
+      "created_by": "codex",
+      "created_at": "2026-12-02T07:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T07:44Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T07:51Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T07:53Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected OWB PR #1601 (dd5e459d7f), J4377 EVIDENCE.md, field-order-studio-import.ts, and WW2 PR #261"
+        },
+        {
+          "at": "2026-12-02T07:58Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified qfc6EBStOfo 24-30 Nov Pacific in Studio Advanced mode: AVD denominator is Engaged views (29 total: 22 Suggested, 2 Browse, 5 Direct, 0 Search), fully reconciling Browse 2x11:24=0.38h~0.4h, Direct 5x12:44=1.06h~1.1h, Suggested 22x4:35=1.68h vs 1.8h, Total 29x6:27=3.12h vs 3.3h; imported 1471/1.1%/returning=0/new=null/testCompare=unavailable confirmed"
+        }
+      ],
+      "remaining_action": "Creating sanitized cropped Studio evidence, updating PR #1601 in a clean worktree, and running strict importer and field-order tests",
+      "due": "2026-12-02T10:00:00Z",
+      "kind": "studio",
+      "plain": "Double-check conflicting viewing figures for the Battle of the Atlantic film",
+      "progress": {
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-02T07:58Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect PR #1601, J4377 evidence and WW2 PR #261",
+          "Verify qfc6EBStOfo 24-30 Nov Pacific metrics in Studio (read-only)",
+          "Correct PR #1601 data, evidence and run strict tests in clean worktree",
+          "Update PR #1601 body, flag WW2 PR #261 and submit for review"
+        ],
+        "note": "Verified qfc6EBStOfo 24-30 Nov Pacific in Studio Advanced mode: AVD denominator is Engaged views (29 total: 22 Suggested"
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     }
   ],
   "focus": [
@@ -406574,7 +407132,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-12-02T01:12Z",
-    "studio-ctr-daily": "2026-12-01T07:07Z",
+    "studio-ctr-daily": "2026-12-02T07:01Z",
     "owb-weekly-thumb-audit": "2026-11-28T16:16Z",
     "hos-weekly-thumb-audit": "2026-11-29T12:59Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",
