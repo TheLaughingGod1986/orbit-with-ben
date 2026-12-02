@@ -416546,24 +416546,33 @@
           "at": "2026-12-02T21:47Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T21:48Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Full diff read; nothing private. Audit already on main byte-identical; only the two ruling files remain"
         }
       ],
-      "remaining_action": "Check the ruling diff for private material, then publish it",
+      "remaining_action": "Open the PR and merge it when checks are green",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the reviewed magnetic-field listing decision",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T21:47Z",
+        "at": "2026-12-02T21:48Z",
         "by": "claudecode",
         "plan": [
           "Read and privacy check the diff",
           "Push branch and open PR",
           "Merge on green",
           "Record on J4485 and J4487"
-        ]
-      }
+        ],
+        "note": "Full diff read; nothing private. Audit already on main byte-identical; only the two ruling files remain"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4488",
