@@ -41,3 +41,9 @@ The 5 Dec script/footage lock prerequisite was satisfied in J4431/J4441; this do
 Validation: reviewed full one-file PR diff; whitespace check clean; 13 security tests passed on the isolated base worktree (not a media gate). Mini under 20 GB: approved scratch offload found no eligible old folders. WW2 AGENTS.md is absent; its channel rules were read. Thread read through #7360680741.
 
 Successors: **J4493** Mini assembly (after J4492), **J4494** independent review and playable watch (after J4493). Target watch by 8 Dec 12:00 UTC. Existing v01 jobs close as superseded, not approved.
+
+## Completion and publication state
+
+PR #1651 merged at `eca1dabe0d23612500fb47f4e862bf71ce03c551`. J4489, J4436 and J4490 are cancelled explicitly as v01-superseded, preserving their evidence. J4493 and J4494 are queued with dependencies.
+
+Automatic approval review rejected publishing this ruling branch to the public repository, citing internal workflow details and the required Claude Code publication route. No retry or indirect push was attempted. Completed ruling stays on local branch `codex/j4492-geminids-ruling`; J4492 is parked for publication review, so its dependent assembly cannot start prematurely.
