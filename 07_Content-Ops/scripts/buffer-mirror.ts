@@ -35,8 +35,15 @@
  * clip (firstClipWatch in social/ww2/BUFFER_CHANNELS.json).
  *   # Once the key is in .env: read the org and channel ids from Buffer into social/ww2/BUFFER_CHANNELS.json
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2
- *   # Schedule a clip that is NOT on YouTube to both networks, with its caption and the long's link
+ *   # Schedule a clip that is NOT on YouTube to both networks (ww2 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md).
+ *   # Facebook gets the clickable link; Instagram says "Full N-minute film: link in bio …" with the film's real length.
+ *   # The caption file is one text for both, or JSON {"facebook": "…", "instagram": "…"}. Its hashtags are kept; with
+ *   # none, #WW2 and the long's own tags are added (Instagram 3-5, Facebook 1-3). The AI-voice line is added if missing,
+ *   # and the disclosure JSON must say isAiGenerated true (Buffer sets Meta's AI label on Instagram only).
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso> [--dry-run]
+ *   # Launch day, about 1 hour after the long goes public: a Facebook link post with the film's thumbnail card.
+ *   # Same gates as a clip (long public and FOH's own, firstClipWatch); one per long.
+ *   npx tsx --env-file=.env scripts/buffer-mirror.ts link-post --channel ww2 --long <longId> --caption-file <txt> --at <iso> [--dry-run]
  *
  * Needs .env: GOOGLE_CLIENT_ID/SECRET, YOUTUBE_REFRESH_TOKEN (scripts/youtube-auth.ts),
  * BUFFER_API_KEY, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_PUBLIC_URL. Without the Buffer key it
@@ -51,13 +58,13 @@ import { createHash } from "node:crypto";
 import fs from "fs";
 import { execFileSync } from "node:child_process";
 import path from "path";
-import { ALL_BUFFER_CHANNELS, type BufferChannel, type Plan } from "../src/lib/publishing/buffer-mirror";
+import { ALL_BUFFER_CHANNELS, parseClipCaption, type BufferChannel, type Plan } from "../src/lib/publishing/buffer-mirror";
 import { ENGINE_ROOT, REPO_ROOT, createMirrorDeps, postingHold, readChannelsFile } from "../src/lib/publishing/buffer-deps";
 import { fetchBufferChannels } from "../src/lib/publishing/buffer-api";
 import { PROFILES, getProfile, linkChannels, profileFiles } from "../src/lib/publishing/buffer-profile";
 import { loadRegistry, registerUpload } from "../src/lib/publishing/media-finder";
 import type { SocialCopy } from "../src/lib/publishing/buffer-mirror";
-import { mirrorVideo, postClip, runBufferCheck } from "../src/lib/publishing/buffer-runner";
+import { mirrorVideo, postClip, postLink, runBufferCheck } from "../src/lib/publishing/buffer-runner";
 
 function arg(name: string): string | undefined {
   const idx = process.argv.indexOf(`--${name}`);
@@ -163,7 +170,7 @@ async function post() {
       mediaPath: media,
       sha256: createHash("sha256").update(fs.readFileSync(media)).digest("hex"),
       longId,
-      caption: fs.readFileSync(captionFile, "utf8"),
+      caption: parseClipCaption(fs.readFileSync(captionFile, "utf8")),
       at,
       dryRun,
     },
@@ -172,6 +179,24 @@ async function post() {
   const savedPlan = savePlan(outcome.plan);
   console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
   // Asked to post and couldn't: never look like success.
+  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
+}
+
+/** A long's Facebook link post for launch day. */
+async function linkPost() {
+  if (!PROFILE.clips) throw new Error("link-post is for a channel with off-YouTube posts: add --channel ww2");
+  const captionFile = localFile(arg("caption-file"));
+  const longId = arg("long");
+  const at = arg("at");
+  if (!captionFile || !longId || !at) throw new Error("link-post needs --long <longId> --caption-file <txt> --at <iso>");
+  const caption = parseClipCaption(fs.readFileSync(captionFile, "utf8"));
+  if (typeof caption !== "string") throw new Error("link-post goes to Facebook only: its caption file is plain text");
+  const dryRun = flag("dry-run");
+  const held = hold();
+  if (held) console.error(held);
+  const outcome = await postLink({ longId, caption, at, dryRun }, createMirrorDeps({ profile: PROFILE }));
+  const savedPlan = savePlan(outcome.plan);
+  console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
   if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
 }
 
@@ -259,10 +284,11 @@ async function main() {
   else if (cmd === "check") await check();
   else if (cmd === "link") await link();
   else if (cmd === "post") await post();
+  else if (cmd === "link-post") await linkPost();
   else if (cmd === "record") await record();
   else if (cmd === "register") register();
   else {
-    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record|link|post  (see the header of this file)");
+    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record|link|post|link-post  (see the header of this file)");
     process.exit(1);
   }
 }
