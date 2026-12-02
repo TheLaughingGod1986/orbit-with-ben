@@ -1,5 +1,5 @@
 {
-  "next_id": 4465,
+  "next_id": 4466,
   "jobs": [
     {
       "id": "J0001",
@@ -414161,6 +414161,35 @@
       "taskKeys": [
         "WW2:015"
       ]
+    },
+    {
+      "id": "J4465",
+      "title": "Fix social watch approvals becoming YouTube upload jobs",
+      "needs": "any",
+      "repo": "owb",
+      "body": "J4462 Chief ruling, codex, 2 Dec 2026: an approved Facebook/Instagram-only watch card became a YouTube upload job. Fix destination propagation through listing_package.py, video_tracker/ask cards and approved_deliver.py. J4417 body explicitly says social only, NOT a YouTube Short; awaits_was.what says OK to post via Buffer, title ends (FB/IG clip), type is short. J4462 lost that destination and invented a 4 Dec 12:30 YouTube slot.\nPreserve explicit social destination across board approval and queue handoff. For social delivery require social caption/disclosure readiness, not a YouTube thumbnail/tags package; never create a YouTube publishAt for FB/IG-only work. Do not classify ordinary YouTube uploads with Buffer mirroring as social-only. Add end-to-end regression coverage using the J4417/J4462 fields, explicit social/Buffer flags, and normal YouTube cards. Audit other live delivery jobs for the same error and report exact matches without changing unrelated holds. Preserve J4462 approval linkage and its manually corrected Buffer destination/dependency. No posting or uploading. Open a PR for Chief review. Code lane; zero spend.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T18:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:36Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix destination propagation and add regression coverage",
+      "kind": "assembly",
+      "plain": "Keep Facebook and Instagram approvals going to the right accounts"
     }
   ],
   "focus": [
