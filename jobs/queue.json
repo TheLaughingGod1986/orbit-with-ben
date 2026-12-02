@@ -415829,13 +415829,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T21:20Z",
-      "eta": "2026-12-02T21:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T19:52Z",
-      "result": "",
+      "result": "[Chief] PASS and merged PR #1640 (head b231cc144d -> merge f8ed3271b3). Verified full diff (scripts/retention_autopsy.py, scripts/test_retention_autopsy.py; privacy clean, existing reports untouched), green CI (Rules check SUCCESS), 108/108 unit tests pass (21 retention_autopsy + 87 launch_check), and live inspect confirms FOH 48h/7d Avg% now reports 'insufficient history (<3 earlier longs measured, n=2)' with OWB/HOS baselines unchanged. No follow-up required.",
       "history": [
         {
           "at": "2026-12-02T19:52Z",
@@ -415876,6 +415876,11 @@
           "at": "2026-12-02T21:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T21:20Z",
+          "by": "gemini",
+          "what": "done: [Chief] PASS and merged PR #1640 (head b231cc144d -> merge f8ed3271b3). Verified full diff (scripts/retention_autopsy.py, scripts/test_retention_autopsy.py; privacy clean, existing reports untouched), green CI (Rules check SUCCESS), 108/108 unit tests pass (21 retention_autopsy + 87 launch_check), and live inspect confirms FOH 48h/7d Avg% now reports 'insufficient history (<3 earlier longs measured, n=2)' with OWB/HOS baselines unchanged. No follow-up required."
         }
       ],
       "remaining_action": "Chief review and merge of PR 1640",
@@ -415900,7 +415905,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "f8ed3271b3"
     },
     {
       "id": "J4480",
