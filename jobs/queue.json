@@ -405952,15 +405952,27 @@
           "at": "2026-12-02T04:56Z",
           "by": "gemini",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-02T04:56Z",
+          "by": "gemini",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Waiting for Chief Short PASS",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J4374",
