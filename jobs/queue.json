@@ -407770,9 +407770,14 @@
           "at": "2026-12-02T10:08Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4392 as non-producer gemini reviewer; PR #875 head f1c84202 CI green (6 SUCCESS, reopen-desk SKIPPED)"
+        },
+        {
+          "at": "2026-12-02T10:09Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 28/28 v03 NAS files vs PR #875 (f1c84202) NAS_PARITY.json: master ca4e890b...e4a384, vo.wav d752b0b9..., sfx.wav 095d6cd5..., bed.wav 113e8fef...; v01 (2f7a011b) and v02 (d59f517f) untouched"
         }
       ],
-      "remaining_action": "Verify v03 NAS master, stems, and PR #875 commit hashes plus v01/v02 preservation",
+      "remaining_action": "Re-run all 6 unmodified gates directly on exact v03 NAS master and stems",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -407781,9 +407786,9 @@
       ],
       "plain": "Listen to and watch HOS 008 Short s06 v03 after the audio splice fix, then pass and stage for Ben watch if clean",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T10:08Z",
+        "at": "2026-12-02T10:09Z",
         "by": "gemini",
         "plan": [
           "Verify v03 NAS + PR #875 hashes and v01/v02 integrity",
@@ -407792,7 +407797,7 @@
           "Score Shorts house rules, Teach on screen, and Polish pass",
           "Record verdict, handle authorised merge/UAT/staging or FIX, and post reports"
         ],
-        "note": "Claimed J4392 as non-producer gemini reviewer; PR #875 head f1c84202 CI green (6 SUCCESS, reopen-desk SKIPPED)"
+        "note": "Verified 28/28 v03 NAS files vs PR #875 (f1c84202) NAS_PARITY.json: master ca4e890b...e4a384, vo.wav d752b0b9..., sfx.wa"
       },
       "taskKeys": [
         "HOS:008"
