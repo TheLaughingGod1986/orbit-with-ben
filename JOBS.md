@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4437 | mini | open (after J4433) | – | – | 031 vo · vo · OWB 031 Hubble: one bounded new voice take | J4433 |
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
+| J4440 | mini | open | – | – | review · Verify condition for J4434 |  |
 
 Recently finished:
 
