@@ -416541,19 +416541,28 @@
           "at": "2026-12-02T21:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T21:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Publish J4485 Chief ruling after privacy review",
+      "remaining_action": "Check the ruling diff for private material, then publish it",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the reviewed magnetic-field listing decision",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T21:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read and privacy check the diff",
+          "Push branch and open PR",
+          "Merge on green",
+          "Record on J4485 and J4487"
+        ]
       }
     },
     {
