@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
 | J4455 | mini | open | – | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
 | J4456 | mini | open | – | – | review · Verify condition for J4402 |  |
-| J4457 | mini | open | – | – | review · Verify condition for J4444 |  |
+| J4457 | mini | claimed | claudecode | 2026-12-02T19:55Z | review · Verify condition for J4444 |  |
 
 Recently finished:
 

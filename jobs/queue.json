@@ -413364,10 +413364,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-02T17:55Z",
+      "eta": "2026-12-02T19:55Z",
       "created_by": "relay",
       "created_at": "2026-12-02T17:55Z",
       "result": "",
@@ -413376,6 +413376,11 @@
           "at": "2026-12-02T17:55Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T17:55Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Confirm Rules check green, merge PR #1624, record merge SHA",
@@ -413383,7 +413388,15 @@
       "recheck_of": "J4444",
       "mini_only": true,
       "due": "2026-12-02T18:55:01+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T17:55Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
