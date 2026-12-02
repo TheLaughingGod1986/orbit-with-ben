@@ -405962,6 +405962,11 @@
           "at": "2026-12-02T04:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T04:57Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch OWB 029 Short, When Will Betelgeuse Explode? (22.8 s, v03), before upload packaging (by 2027-01-06 18:00 London)"
         }
       ],
       "remaining_action": "Waiting for Chief Short PASS",
@@ -405985,6 +405990,16 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "awaits_ben": {
+        "what": "Watch OWB 029 Short, When Will Betelgeuse Explode? (22.8 s, v03), before upload packaging",
+        "file": "OWB UAT/029_shorts/029_short_lift_when_explode_100k_v03.mp4",
+        "version": "v03",
+        "due": "2027-01-06T18:00Z",
+        "ifNot": "Short is not uploaded or scheduled; waits on Ben's watch OK (parent long vP1BbqZ_dnM airs Sun 6 Dec 2026 18:00 London)",
+        "title": "When Will Betelgeuse Explode?",
+        "number": "029 Short",
+        "type": "short"
       }
     },
     {
