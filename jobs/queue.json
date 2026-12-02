@@ -410464,18 +410464,26 @@
           "at": "2026-12-02T14:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T14:56Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Fix parent availability, channel ownership and clip disclosure; update the Buffer pull request for review",
+      "remaining_action": "Inspecting Field Order History clip scheduling guards and tests",
       "kind": "assembly",
       "plain": "Fix safety checks before Field Order History clips can be scheduled on Facebook and Instagram",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T14:55Z",
+        "at": "2026-12-02T14:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect Buffer guards and tests",
+          "Repair guards and add regressions",
+          "Validate and return branch for review"
+        ]
       }
     },
     {
