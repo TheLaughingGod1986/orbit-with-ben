@@ -404411,6 +404411,11 @@
           "at": "2026-12-01T23:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360."
+        },
+        {
+          "at": "2026-12-02T00:30Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief to reopen J4322",
@@ -404439,7 +404444,8 @@
       },
       "taskKeys": [
         "HOS:007"
-      ]
+      ],
+      "escalated_at": "2026-12-02T00:30Z"
     },
     {
       "id": "J4361",
