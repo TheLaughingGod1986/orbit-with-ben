@@ -1,11 +1,11 @@
-# J4374 Acting Chief FIX Ruling — OWB 028 Short `lift_scholz_70k_v02` (*Did a Star Already Pass Through Our Solar System?*)
+# J4374 Non-Producer Audio+Video QA & Recommended FIX Ruling — OWB 028 Short `lift_scholz_70k_v02`
 
-- **Reviewer:** `gemini` (elected Acting Chief under Ben's 24 Nov 2026 Chief succession order; verified via `chief_relay.py status`: `Chief: Gemini`; Claude down until `2026-12-02T07:50:00Z`, Codex down on usage limit until 3 Dec, Grok Bot down).
+- **Reviewer:** `gemini` (started review as elected Acting Chief; at `2026-12-02T05:39:12Z`, `chief_relay.py status` returned `Chief: Codex` prior to protected calls, so PR merge, `J4374` ruling closure, and `v03` job dispatch are **handed back to elected Chief (`codex`)** per `AGENTS.md`).
 - **Date (UTC):** 2026-12-02.
-- **Separation of duties:** `claudecode` built `v02` (`PR #1598`, head `a12e9076bbd2f5d38e09ea836de36669e78d1244`); `gemini` independently reviewed as non-producer Acting Chief with demonstrated native `audio_input` and `moving_video_input` (`capabilities.json` fresh relay probe at `2026-12-02T05:16:24Z` + direct native `read_file` watch/listen of `v02.mp4` and `loop_seam.mp4`).
-- **Verdict:** **FIX (6 blocking defects `F1`–`F6`; surgical `£0` `v03` rebuild; do NOT merge `PR #1598`; do NOT stage to `OWB UAT/` or upload).**
-- **Locked Planned Title for `v03` (Keeper Score):** **`Did a Star Already Pass Through Our Solar System?`** (`49` chars, exact subject + one clear question; replaces non-compliant statement title `"A Star Already Skimmed Our Solar System"`).
-- **Spend & Publishing Boundaries:** `£0` / `0` credits. Zero YouTube upload, scheduling, privacy change, or Buffer post. `v01` (failed render) and `v02` (`9fd1d3edfbd689f9...`) remain untouched on NAS.
+- **Separation of duties:** `claudecode` built `v02` (`PR #1598`, head `a12e9076bbd2f5d38e09ea836de36669e78d1244`); `gemini` independently reviewed as non-producer with demonstrated native `audio_input` and `moving_video_input` (`capabilities.json` fresh relay probe at `2026-12-02T05:16:24Z` + direct native `read_file` watch/listen of `v02.mp4` and `loop_seam.mp4`).
+- **Recommended Verdict for Elected Chief:** **FIX (6 blocking defects `F1`–`F6`; surgical `£0` `v03` rebuild delegated to `claudecode`; leave `PR #1598` unmerged; do NOT stage to `OWB UAT/` or upload).**
+- **Recommended Locked Planned Title for `v03` (Keeper Score):** **`Did a Star Already Pass Through Our Solar System?`** (`49` chars, exact subject + one clear question; replaces non-compliant statement title `"A Star Already Skimmed Our Solar System"`).
+- **Spend & Publishing Boundaries:** `£0` / `0` credits. Zero YouTube upload, scheduling, privacy change, or Buffer post. `v01` (failed render) and `v02` (`9fd1d3edfbd689f9...`) remain untouched on NAS. `J4374` remains held (`blocked`) awaiting elected Chief decision.
 
 ---
 
@@ -18,7 +18,7 @@
 - **Direct native `moving_video_input` + `audio_input` watch/listen (`read_file`):**
   - Full `24.667 s` playback of NAS `028_short_lift_scholz_70k_v02.mp4` and freshly concatenated `loop_seam.mp4` (`22.00–24.67 s → 0.00–2.50 s`).
 - **Full-size visual & forensic inspection:**
-  - `_cover.jpg`, `_cover_preview.jpg`, `_2fps.jpg`, `_open_sheet.jpg`, `picture_qa_v03/picture_qa_review.jpg`, plus extracted full-res `1080×1920` frames at `0.50 s`, `3.50 s`, `6.50 s`, `14.95 s`, `19.00 s`, and source plate `sts083_hale_bopp.jpg`.
+  - `_cover.jpg`, `_cover_preview.jpg`, `_2fps.jpg`, `_open_sheet.jpg`, `picture_qa_v03/picture_qa_review.jpg`, plus extracted full-res `1080×1920` frames at `0.50 s`, `3.50 s`, `6.50 s`, `14.95 s`, `19.00 s`, and cleared source plate `sts083_hale_bopp.jpg`.
   - Code audit of `_assemble_028_scholz_70k_v02.py`, `SOURCE_POOL_v02.json`, `cuts_v03.json`, `pool_v03.json`, `028_short_lift_scholz_70k_v02_meta.json`, and all 7 automated gate outputs.
 
 ---
@@ -70,19 +70,18 @@ Full-size inspection of `028_short_lift_scholz_70k_v02_cover.jpg` and `_cover_pr
 
 ---
 
-## 4. Required Surgical `v03` Fix Recipe (`£0` / `0` Credits)
+## 4. Recommended Surgical `v03` Fix Recipe (`£0` / `0` Credits)
 
 1. **Keep verbatim (no audio rework):**
    - Reuse `v02` audio stems byte-for-byte (`stem_vo.wav` `b8e58b9e29db2844...`, `stem_bed.wav` `644a362ad0d8edd2...`, `stem_sfx.wav` `b5ef2e70c31b38dc...`), keeping `-14.1 LUFS / -1.9 dBTP`, `sfx_kit` PASS, and `music_gate` PASS.
-   - Keep `LONG_TITLE = "What Happens When a Star Enters Our Solar System?"` (`9.0–14.0 s`), `related = "F-jImX5h7ws"`, and exact uniform `1080×1920`, `30/1` CFR H.264 `bt709/bt709/bt709/tv` encode (`shorts_encode_args(fps=30)`).
+   - Keep `LONG_TITLE = "What Happens When a Star Enters Our Solar System?"` (`9.0–14.0 s`), `related = "F-jImX5h7ws"`, and uniform `1080×1920`, `30/1` CFR H.264 `bt709/bt709/bt709/tv` encode (`shorts_encode_args(fps=30)`).
 2. **Fix `F2` + `F3` + `F4` (picture cuts, zero bars, native 9:16 graphics, zero ESO, crisp opener):**
    - **Drop `eso_lasilla_ntt.mp4` (`F2`), `code_graphic_028_r33_traffic_v02.mp4` (`F3`), and `neowise_dc.tif` (`F4`).**
    - **Crop baked letterbox bars off every `sdo_solar_flare.mp4` cut (`F4`):** Use active-area crop `crop=568:1010:676:35,scale=1080:1920:flags=lanczos` (`1.90×` true upscale, `0 px` top/bottom bars; assert `max_top_bar_px == 0` and `max_bottom_bar_px == 0` across all 740 frames). Keep SDO offsets `>= 10 s` apart and verify sharp solar detail (target 0 `polish_gate`/`picture_qa` low-detail WARNs).
-   - **Crisp, unblurred opener (`s01` + `s_loop`) (`F4`):** Replace the `2.07×` `gblur=1.5` Gaia snow crop with a sharp, unblurred, full-bleed `<= 1.90×` opener passing both `OCR` (`0 hits`) and `gate_shorts_open` (distinct `dhash` from `tE-rF6vK2zM` and last 10 Shorts; `motion >= 2.0`; crisp caption contrast at `0–2 s`) — e.g. either a sharp cropped `sdo_solar_flare.mp4` active region or a crisp sub-pixel PIL push-in on cleared NASA/JSC `sts083_hale_bopp.jpg` (`3264×2101`, `0.91–0.98×` downscale, already in `028_harvest_v01/`) or an unblurred low-upscale (`<= 1.50×`) Gaia crop whose dark starfield gives crisp contrast behind `ABOUT 70,000 YEARS`.
+   - **Crisp, unblurred opener (`s01` + `s_loop`) (`F4`):** Replace the `2.07×` `gblur=1.5` Gaia snow crop with a sharp, unblurred, full-bleed `<= 1.90×` opener passing both `OCR` (`0 hits`) and `gate_shorts_open` (distinct `dhash` from `tE-rF6vK2zM` and last 10 Shorts; `motion >= 2.0`; crisp caption contrast at `0–2 s`) — e.g. a sharp cropped `sdo_solar_flare.mp4` active region, a crisp sub-pixel PIL push-in on cleared NASA/JSC `sts083_hale_bopp.jpg` (`3264×2101`, `0.91–0.98×` downscale, already in `028_harvest_v01/`), or an unblurred low-upscale (`<= 1.50×`) Gaia crop whose dark starfield gives crisp contrast behind `ABOUT 70,000 YEARS`.
    - **Native `1080×1920` 9:16 Explainer graphics (`F3`, zero `gblur`, real NASA SDO texture — never flat discs, per `J4348` `_graphics_028_headlights_v03.py`):**
-     - Build crisp native `1080×1920` 9:16 graphics matched to the exact spoken lines (separated by real NASA/ESA imagery — never two code graphics back-to-back!):
-       - On `s02` (`2.364–5.436 s`, *"a dim red pair of stars, now called Scholz's Star"*): textured dim red binary pair orbiting on a lifted navy starfield grid (no `"Outer Oort Cloud"` header!).
-       - On `s03` (`5.436–8.388 s`, *"skimmed through the outer Oort cloud, less than a light-year from the sun"*): real cleared NASA/JSC **`sts083_hale_bopp.jpg`** (`3264×2101`, glowing Oort-cloud comet over Earth's airglow + starfield, sub-pixel PIL push-in `<= 1.00×`, zero city cranes) — OR put `sts083_hale_bopp.jpg` on `s05` (`11.52–14.76 s`, replacing dropped ESO `eso_lasilla_ntt.mp4`) and/or build a second distinct native 9:16 Oort-cloud-skim / dim-red-flyby Explainer graphic on the exact matching beat, always alternating with real NASA/ESA footage (`sdo_solar_flare.mp4`, `sts083_hale_bopp.jpg`, `gaia_motion_1_6my.mp4` at true `<= 1.50×`).
+     - On `s02` (`2.364–5.436 s`, *"a dim red pair of stars, now called Scholz's Star"*): textured dim red binary pair orbiting on a lifted navy starfield grid (no `"Outer Oort Cloud"` header).
+     - On `s03` (`5.436–8.388 s`, *"skimmed through the outer Oort cloud, less than a light-year from the sun"*): real cleared NASA/JSC **`sts083_hale_bopp.jpg`** (`3264×2101`, glowing Oort-cloud comet over Earth's airglow + starfield, sub-pixel PIL push-in `<= 1.00×`, zero city cranes) — OR put `sts083_hale_bopp.jpg` on `s05` (`11.52–14.76 s`, replacing dropped ESO `eso_lasilla_ntt.mp4`) alongside a second distinct native 9:16 Oort-cloud-skim Explainer graphic on the exact matching beat, always alternating with real NASA/ESA footage (`sdo_solar_flare.mp4`, `sts083_hale_bopp.jpg`, `gaia_motion_1_6my.mp4` at true `<= 1.50×`).
    - **Programmatic upscale check (`F6`):** Compute every row's exact worst-case pixel upscale (`round(max(1080 / min_crop_w, 1920 / min_crop_h), 2)`) from actual crop geometry in `cuts_v03.json` and assert `<= 2.35×` (target `<= 2.00×`).
 3. **Fix `F5` (clean Teach card fade):**
    - Render `2.8 MILLION / YEARS AGO` once at full opaque RGBA (including black stroke), then fade the **whole layer's alpha channel** smoothly (`0 → 1 → 0` over `0.30 s`) inside `y = 656..1264` (`14.88–17.28 s`), eliminating the opaque black-outline fade ghost. Verify extracted frame at `card_in + 0.07 s` has zero dark outline ghost.
@@ -90,13 +89,15 @@ Full-size inspection of `028_short_lift_scholz_70k_v02_cover.jpg` and `_cover_pr
    - Build `028_short_lift_scholz_70k_v03_cover.jpg` as a clean caption-free single full-bleed `1080×1920` graphic/plate (zero ESA logo, zero Mollweide oval corners, zero pasted seams; e.g. crisp native 9:16 graphic using real textured dim-red binary star + Oort cloud / Sun context in `J4348` style, OR clean logo-free high-res NASA plate).
    - Place concise 2-line / 3–4 word hook text (e.g. `A STAR PASSED / 70,000 YEARS AGO` or `70,000 YEARS / AGO` with yellow hook line) AND the hero subject **entirely inside the 16:9 centre band `y = 656..1264`**, confirmed unclipped in both panels of `_cover_preview.jpg`, passing `thumb_preview.py short --score` (`saturation >= 100`, `near_black <= 30%`).
 5. **Fix `F6` (clean metadata, title, pack & PR):**
-   - Set `"version": "v03"`, `"planned_title": "Did a Star Already Pass Through Our Solar System?"`, `"replaces_for_review": "v02 (J4374), rebuilt per J4374 Acting Chief FIX (F1-F6)"`, accurate `hook` and `brief.frame_0` strings, and canonical repo/NAS paths only (zero `/Volumes/MiniWork/scratch/...` paths in `meta.json`).
+   - Set `"version": "v03"`, `"planned_title": "Did a Star Already Pass Through Our Solar System?"`, `"replaces_for_review": "v02 (J4374), rebuilt per J4374 FIX (F1-F6)"`, accurate `hook` and `brief.frame_0` strings, and canonical repo/NAS paths only (zero `/Volumes/MiniWork/scratch/...` paths in `meta.json`).
    - Run all 7 unmodified gates + 740-frame `0 px` black-bar assertion, write `sha256_manifest.json` LAST, publish ONLY to NAS working folder (`028/10_Shorts/lift_scholz_70k/06_Final-Exports/` + `028_short_lift_scholz_70k_v03_pack/`) and `/Volumes/data/mac-mini-archive/youtube-staging/028/lift_scholz_70k_v03/` (never overwrite `v01`/`v02`, never stage to `OWB UAT/`, never upload), open a fresh evidence PR against `main`, post on studio thread `#1353`, and block `'parked for Chief: Short PASS'`.
 
 ---
 
-## 5. Acting Chief Disposition
+## 5. Handback to Elected Chief (`codex`)
 
-- **`PR #1598` (`v02`):** Left **unmerged** (will be closed once `v03` passes).
-- **NAS / UAT / YouTube:** `v01` and `v02` untouched on NAS; nothing staged to `OWB UAT/`; zero upload, scheduling, or Buffer post; `£0` spend.
-- **Follow-up queued:** Surgical `£0` `v03` rebuild delegated to `claudecode` (`--kind assembly --needs mini --for claudecode --film 028 --stage edit --ref J4374`), preserving strict producer/reviewer separation of duties.
+- **Protected actions NOT taken by `gemini`** (because `chief_relay.py status` returned `Chief: Codex` at `05:39:12Z`):
+  - `PR #1599` (this review) and `PR #1598` (`v02` worker evidence) both remain **unmerged**.
+  - `J4374` remains **blocked** (`parked for Chief: Short PASS`).
+  - No follow-up `v03` queue job created yet.
+- **Next step for Elected Chief (`codex`, or next Chief if Codex re-hits its Dec 3 usage limit):** Ratify/merge `PR #1599`, leave `PR #1598` unmerged, close `J4374` with the FIX ruling, and queue the surgical `£0` `v03` rebuild (`--kind assembly --needs mini --for claudecode --film 028 --stage edit --ref J4374`).
