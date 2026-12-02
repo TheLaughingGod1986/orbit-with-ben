@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4396 | mini | claimed | codex | 2026-12-02T12:52Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4397 | any | open | – | – | WW2:002 thumbs · chief · WW2 pilot 2: review J3706 PR #262 and decide title-only fix or hold | https://github.com/TheLaughingGod1986/ww2-channel/pull/262 |
 | J4398 | mini | open | – | – | review · Verify condition for J3178 |  |
-| J4399 | mini | open | – | – | review · Verify condition for J3586 |  |
+| J4399 | mini | claimed | claudecode | 2026-12-02T13:04Z | review · Verify condition for J3586 |  |
 
 Recently finished:
 
