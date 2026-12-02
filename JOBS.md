@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4400 | mini | blocked | codex | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 | J4402 | mini | blocked | codex | – | 064 picture · video · Uranus Short: bounded Flow illustration input after rejected crops | 7343873324 |
 | J4406 | mini | claimed | claudecode | 2026-12-02T14:00Z | review · Verify condition for J3776 |  |
-| J4407 | mini | open | – | – | review · Verify condition for J4102 |  |
+| J4407 | mini | claimed | gemini | 2026-12-02T14:02Z | review · Verify condition for J4102 |  |
 
 Recently finished:
 
