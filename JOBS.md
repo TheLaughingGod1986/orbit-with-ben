@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4488 | mini | open (after J4487) | – | – | 031 upload · studio · OWB 031: apply approved series listing fixes |  |
 | J4489 | mini | open | – | – | chief · Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436) |  |
 | J4490 | mini | open | – | – | review · Review Geminids Short v01 final cut before Ben's 8 Dec watch |  |
-| J4491 | mini | open | – | – | review · Verify condition for J4436 |  |
+| J4491 | mini | claimed | claudecode | 2026-12-02T23:43Z | review · Verify condition for J4436 |  |
 
 Recently finished:
 
