@@ -404781,9 +404781,14 @@
           "at": "2026-12-02T01:16Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T01:22Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inventory complete: 7 newest OWB packs and HOS 008 s05 already gated PASS; gating OWB 064 short03 v02, OWB 028 lift_headlights v03, OWB 034 short03 v01, HOS 009 s04 v02 (NAS), and HOS 009 s03 v06 (NAS mtime refresh)"
         }
       ],
-      "remaining_action": "Scanning OWB and HOS studio-live folders for renders newer than gate outputs",
+      "remaining_action": "Running picture_qa, polish_gate, and music_gate on ungated/incomplete newest packs",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -404795,17 +404800,25 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T01:16Z",
+        "at": "2026-12-02T01:22Z",
         "by": "gemini",
         "plan": [
           "Inventory newest OWB and HOS packs",
           "Run QA gates on ungated packs",
           "Review outputs and queue fix jobs",
           "Post QA sweep report"
-        ]
-      }
+        ],
+        "note": "Inventory complete: 7 newest OWB packs and HOS 008 s05 already gated PASS; gating OWB 064 short03 v02, OWB 028 lift_head"
+      },
+      "taskKeys": [
+        "OWB:064",
+        "OWB:028",
+        "OWB:034",
+        "HOS:009",
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
