@@ -1,5 +1,5 @@
 {
-  "next_id": 4467,
+  "next_id": 4468,
   "jobs": [
     {
       "id": "J0001",
@@ -414295,6 +414295,35 @@
       "taskKeys": [
         "WW2:015"
       ]
+    },
+    {
+      "id": "J4467",
+      "title": "J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Codex covering — J4455 Chief review: FIX, PR #1630 stays unmerged.\n\nReviewed owner-authored PR #1630 at 89c634e1c58af7b7b47c98e87eb3218bbd1ce2ba against the job body/history and Field Order History social playbook. Codex remains elected Chief. The original job stayed held throughout review; no public posts, uploads, schedule changes, spend or credits.\n\nIndependent validation in an isolated SSD checkout: 26 test files / 298 tests passed; TypeScript and ESLint passed. CI Content Ops and Rules checks pass. Ownership/public-parent/time/firstClipWatch guards, per-network links, link attachment shape, ledger idempotence and cancellation tests are present. No OWB/HOS posting behaviour was intentionally changed.\n\nChanges required before merge:\n1. captionProblems treats missing #WW2 and too few Instagram hashtags as warnings, then emits create_post actions. Its test explicitly accepts \"Would you? #StNazaire\". The brief requires #WW2 first and Instagram 3–5 / Facebook 1–3. Keep supplied wording intact, but refuse noncompliant captions with a useful error; do not silently rewrite approved hashtags. The playbook also asks for #WorldWar2 or #MilitaryHistory alongside #WW2: generated defaults should include one and supplied captions should be checked. Add regression tests for single and per-network captions and link posts, proving no post calls on invalid input.\n2. Facebook clip metadata has no AI-info label, while the playbook requires that label plus the disclosure line on every clip. The README silently substitutes caption disclosure for the label. Buffer's current official FacebookPostMetadataInput lists annotations, firstComment, linkAttachment and type, with no isAiGenerated field; Instagram does expose it. Evidence: https://developers.buffer.com/types/FacebookPostMetadataInput.html and https://developers.buffer.com/types/InstagramPostMetadataInput.html (read 2 Dec 2026). Do not invent an unsupported API field or claim the requirement is met. Add an explicit Facebook-clip capability hold with a regression test proving no clip is sent there. Preserve link-post support (no clip media), the required Instagram label and the exact-cut disclosure record. Document the limitation and return the corrected PR for Chief review. No platform-policy exemption is granted by this review.\n\nDecisions on the author's questions: refusing isAiGenerated=false is correct under the newer explicit playbook. Refusing a shared four/five-hashtag caption is acceptable; the existing per-network JSON provides a compliant route. Facebook caption text alone is not accepted as proof of the required label.\n\nNext: one bounded code follow-up updates this PR, runs the checks and returns for review. No new sign-in, spend, API write or Ben decision is needed for these fixes. Existing firstClipWatch and individual cut-watch requirements remain intact.\n\nStartup: all three repositories pulled successfully after the sandbox-required git escalation. WW2 has no AGENTS.md in its checkout; its own RULES and social playbook were read with the studio safety rules. Disk offload ran as instructed but found no eligible scratch; free system disk remains about 3.7 GB. Review scratch is on MiniWork.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T18:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:41Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the two Chief review findings and return the corrected pull request for review",
+      "kind": "assembly",
+      "plain": "Fixing the checks on Field Order History social captions and AI labels"
     }
   ],
   "focus": [
