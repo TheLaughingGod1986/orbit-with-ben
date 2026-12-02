@@ -1,0 +1,179 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4436-build/owb_dated_2026_12_14_geminids_v01.mp4",
+  "edge_floor": 0.0341,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": 1,
+      "cut": 0,
+      "t": 1.2,
+      "source": "288_ISSMeteorGeminids",
+      "why": [
+        "low detail: luma std 14.55 < 18.0",
+        "low detail: edge density 0.0304 < film p5 0.0341"
+      ]
+    },
+    {
+      "row": 5,
+      "cut": 4,
+      "t": 15.07,
+      "source": "288_ISSMeteorGeminids",
+      "why": [
+        "low detail: luma std 15.05 < 18.0"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": 1,
+      "source": "288_ISSMeteorGeminids",
+      "t": 1.2,
+      "std": 14.55,
+      "mean": 32.58,
+      "p95": 60.0,
+      "edge": 0.0304,
+      "hf": 5.38,
+      "lf": 11.44,
+      "std8": 12.21,
+      "edge8": 0.0503,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: luma std 14.55 < 18.0",
+        "low detail: edge density 0.0304 < film p5 0.0341"
+      ]
+    },
+    {
+      "cut": 1,
+      "row": 2,
+      "source": "code_graphic_geminids_s02_v01",
+      "t": 4.65,
+      "std": 18.78,
+      "mean": 79.27,
+      "p95": 123.0,
+      "edge": 0.0637,
+      "hf": 8.13,
+      "lf": 14.85,
+      "std8": 15.6,
+      "edge8": 0.0887,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": 3,
+      "source": "Geminidstimelapse7",
+      "t": 8.3,
+      "std": 32.54,
+      "mean": 71.3,
+      "p95": 123.0,
+      "edge": 0.1537,
+      "hf": 14.47,
+      "lf": 25.81,
+      "std8": 27.08,
+      "edge8": 0.0886,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": 4,
+      "source": "Geminidstimelapse3",
+      "t": 11.45,
+      "std": 28.41,
+      "mean": 61.12,
+      "p95": 93.0,
+      "edge": 0.0837,
+      "hf": 12.34,
+      "lf": 22.04,
+      "std8": 23.17,
+      "edge8": 0.076,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": 5,
+      "source": "288_ISSMeteorGeminids",
+      "t": 15.07,
+      "std": 15.05,
+      "mean": 31.97,
+      "p95": 59.0,
+      "edge": 0.0453,
+      "hf": 6.67,
+      "lf": 9.06,
+      "std8": 10.94,
+      "edge8": 0.0974,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: luma std 15.05 < 18.0"
+      ]
+    },
+    {
+      "cut": 5,
+      "row": 6,
+      "source": "Geminidstimelapse4",
+      "t": 17.47,
+      "std": 38.62,
+      "mean": 48.06,
+      "p95": 81.0,
+      "edge": 0.0838,
+      "hf": 15.61,
+      "lf": 26.37,
+      "std8": 30.77,
+      "edge8": 0.1317,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
