@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
 | J4441 | any | blocked | codex | – | chief · Chief: rule on Geminids footage clearance (PR 1623, J4434) |  |
-| J4444 | mini | open | – | – | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
+| J4444 | mini | claimed | claudecode | 2026-12-02T20:17Z | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4454 | any | blocked | claudecode | – | assembly · Repair split WW2 launch history used by judge and board |  |
