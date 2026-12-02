@@ -370939,13 +370939,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T12:03Z",
-      "eta": "2026-12-02T14:03Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-28T09:12Z",
-      "result": "",
+      "result": "Waiting for: A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.",
       "history": [
         {
           "at": "2026-11-28T09:12Z",
@@ -370991,9 +370991,19 @@
           "at": "2026-12-02T12:06Z",
           "by": "codex",
           "what": "step 1 of 3 done: Verified locked narration SHA-256; reviewed both pilots rule changes through ww2 a711bac: spoken-text requirements unchanged, picture and packaging changes apply downstream. Live plan balance covers full take and retake margin. No generation or spend. Current film air date is 22 Dec, superseding brief. Session lacks demonstrated audio perception for required pronunciation and clipping QA."
+        },
+        {
+          "at": "2026-12-02T12:06Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec."
+        },
+        {
+          "at": "2026-12-02T12:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T13:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for an audio-capable worker to record and check the Mustang narration",
+      "remaining_action": "An audio-capable worker needs to record and check the Mustang narration",
       "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
@@ -371011,6 +371021,17 @@
       },
       "taskKeys": [
         "WW2:011"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.",
+        "check_at": "2026-12-02T13:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
