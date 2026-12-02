@@ -405468,16 +405468,21 @@
           "at": "2026-12-02T03:02Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: v02 assembler written (V1-V5, bt709, v01 stems verbatim); try 2 stopped on sphere_dec 64% black; re-cropped tight on the star disc and re-rendering"
+        },
+        {
+          "at": "2026-12-02T03:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Fixed: loop seam (masked 10.44), V6 cover inside 656-1264 (sat 118.7, PASS), meta NAS paths. Try 5: gate/sfx/music/dark/ocr PASS; polish+picture_qa FAIL on zoompan push jitter, replaced with PIL sub-pixel push"
         }
       ],
-      "remaining_action": "Render v02 (detached tmux j4369-render), then cover, 7 gates, pack, manifest, PR",
+      "remaining_action": "Render v02 try 6 (sub-pixel still pushes), then V7 checks, manifest, archive copy, PR",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v02 fixing V1-V7 visual/pack defects while keeping passing v01 audio verbatim",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-02T03:02Z",
+        "at": "2026-12-02T03:09Z",
         "by": "claudecode",
         "plan": [
           "Copy v01 assembler and plates",
@@ -405487,7 +405492,7 @@
           "Pack, manifest, NAS + PR",
           "Report and park for Chief"
         ],
-        "note": "v02 assembler written (V1-V5, bt709, v01 stems verbatim); try 2 stopped on sphere_dec 64% black; re-cropped tight on the"
+        "note": "Fixed: loop seam (masked 10.44), V6 cover inside 656-1264 (sat 118.7, PASS), meta NAS paths. Try 5: gate/sfx/music/dark/"
       },
       "taskKeys": [
         "OWB:029"
