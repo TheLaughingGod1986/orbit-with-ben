@@ -406786,9 +406786,14 @@
           "at": "2026-12-02T07:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the corrected Short or decide whether to shelve it",
+      "remaining_action": "Verify the J4380 evidence and master hash",
       "kind": "review",
       "plain": "Check the repaired star encounter Short before it can move forward",
       "rerouted_from": {
@@ -406801,12 +406806,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T07:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4380 evidence hashes and master",
+          "Look at candidate and title stills myself",
+          "Check number onset and VO audit",
+          "Write ruling and commit"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4382",
