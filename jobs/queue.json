@@ -412864,9 +412864,14 @@
           "at": "2026-12-02T17:39Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Step 1 done: ran retention_autopsy.py inspect, verified 48h J4448/J3927 data (5 impr 100% Search, 0 Suggested/Browse, 0 views, 0.0% CTR, 3-arm T&C running untouched), reconciled split launch/niche_benchmarks paths, located exact live master ww2_004_torpedoes_v04.mp4 (1295.54 s, unedited)"
+        },
+        {
+          "at": "2026-12-02T17:41Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Step 2 done: cut and watched 5 exact live-mapped 40 s H.264+AAC clips (3 official proxies + 2 chapter transitions) with moving video + audio via read_file; verified 100% archive opening (0:00-0:40), clean J3715 Cut B join at 05:33, 16 s schematic hold at 05:17-05:32, sparse drone bed, and 0 spoken end-screen handoff"
         }
       ],
-      "remaining_action": "Cutting three 40 s proxy clips from approved v04 master and watching with Gemini 4 Neon moving video + audio",
+      "remaining_action": "Writing 05_Analytics/ww2/autopsy/54sAav3iMQw_48h.md and ww2/studio/LEARNINGS.md row from clean worktrees",
       "due": "2026-12-03T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -412877,9 +412882,9 @@
       "autopsy": "54sAav3iMQw@48h",
       "plain": "Analyse why viewers stayed or left on \"Mark 14 Torpedo: Why Perfect Hits Failed\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-02T17:39Z",
+        "at": "2026-12-02T17:41Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & verify 48h data",
@@ -412887,7 +412892,7 @@
           "Write autopsy report & learnings",
           "Commit branch, open PR & post report"
         ],
-        "note": "Step 1 done: ran retention_autopsy.py inspect, verified 48h J4448/J3927 data (5 impr 100% Search, 0 Suggested/Browse, 0 "
+        "note": "Step 2 done: cut and watched 5 exact live-mapped 40 s H.264+AAC clips (3 official proxies + 2 chapter transitions) with "
       },
       "taskKeys": [
         "WW2:004"
