@@ -383417,6 +383417,11 @@
           "at": "2026-12-02T15:27Z",
           "by": "relay",
           "what": "condition verification queued: J4426"
+        },
+        {
+          "at": "2026-12-02T15:33Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-02T21:30:00Z"
         }
       ],
       "remaining_action": "Elected Chief: release J4126 hold and mark done (merge or keep draft PR #1468)",
@@ -383439,12 +383444,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4311 (macbook, 1 Dec 15:2xZ): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 open and unmerged (unchanged since 29 Nov 19:51Z), J4129 Chief decision done (downstream J4141/J3871/J3872/J4255-J4257 done); no Chief release on thread #1353, HOS #180, or queue yet (elected Chief: Codex; Claude out until 17:50Z).",
-        "check_at": "2026-12-02T16:27:22+00:00",
-        "last_recheck": "J4311",
-        "checked_at": "2026-12-01T15:25:57+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4426"
+        "condition": "Elected Chief must release this verified hold and mark J4126 done (merge or keep draft PR #1468). Re-verified by J4426 (gemini, 2 Dec 15:32Z): origin/codex/J4126-frame-diagnosis = a41275ed76, draft PR #1468 OPEN/draft/unmerged (updated 29 Nov 19:51Z, 0 comments/reviews), J4129 Chief decision and downstream J4141/J4142/J3871/J3872/J4255-J4257 remain done; no Chief release on thread #1353, HOS desk #694/#180, or queue yet (elected Chief: Codex; Claude out until 17:50Z).",
+        "check_at": "2026-12-02T21:30:00Z",
+        "last_recheck": "J4426",
+        "checked_at": "2026-12-02T15:33:36+00:00",
+        "checked_by": "gemini"
       }
     },
     {
