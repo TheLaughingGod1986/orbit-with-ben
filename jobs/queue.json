@@ -411123,9 +411123,14 @@
           "at": "2026-12-02T16:17Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded demonstrated audio_input,moving_video_input via direct read_file playback of exact NAS v09 MP4 and all 3 isolated stems"
+        },
+        {
+          "at": "2026-12-02T16:22Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed direct listen+watch on full v09 MP4, 3 isolated stems, real-time loop wrap, 4x slow-mo clips (opener, R05-R06, R06 tilt+cut, R09+loop), full-res frames and phone UI sheet"
         }
       ],
-      "remaining_action": "Inspecting slow-mo opener, exposure near 1s, J4422 fixes, R09 2% move, loop seam and SFX timing",
+      "remaining_action": "Re-running all 7 unmodified gates and ffmpeg ebur128 on exact NAS v09",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -411141,9 +411146,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T16:17Z",
+        "at": "2026-12-02T16:22Z",
         "by": "gemini",
         "plan": [
           "Verify v09 sha256, handover and PR #1608",
@@ -411152,7 +411157,7 @@
           "Verify gates and J4400 4-8s hold",
           "Post QA findings to PR #1608 and studio thread"
         ],
-        "note": "Recorded demonstrated audio_input,moving_video_input via direct read_file playback of exact NAS v09 MP4 and all 3 isolat"
+        "note": "Completed direct listen+watch on full v09 MP4, 3 isolated stems, real-time loop wrap, 4x slow-mo clips (opener, R05-R06,"
       },
       "taskKeys": [
         "OWB:064"
