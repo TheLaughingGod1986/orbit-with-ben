@@ -405731,22 +405731,28 @@
           "at": "2026-12-02T03:51Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T04:00Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: API read 03:51Z: 82 videos, 54 active (47 public, 7 scheduled); 1 diff vs J4349 = new Short FZTj5Pt8ae4 (Halley, sched 11 Dec 11:30Z, links wiyfRnsTfTY, sources + AI line, mfk/paid false, cat 27); chapters 10/10 PASS; 42/42 YT links to active longs; 8/8 external URLs 200; channel:audit 82 videos 0 errors. Studio read FAILED: Playwright connect_over_cdp to 9460 timed out twice (180s), even after /json/activate"
         }
       ],
-      "remaining_action": "Run the API read and the Studio read",
+      "remaining_action": "Studio read (CDP 9460) still to do, then compare and report",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T03:51Z",
+        "at": "2026-12-02T04:00Z",
         "by": "claudecode",
         "plan": [
           "Read last check and rules",
           "Run channel audit + Studio read",
           "Compare with J4349 check, write fix list",
           "Commit report, close or park"
-        ]
+        ],
+        "note": "API read 03:51Z: 82 videos, 54 active (47 public, 7 scheduled); 1 diff vs J4349 = new Short FZTj5Pt8ae4 (Halley, sched 1"
       }
     }
   ],
