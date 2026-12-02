@@ -412478,9 +412478,14 @@
           "at": "2026-12-02T17:55Z",
           "by": "relay",
           "what": "condition verification queued: J4457"
+        },
+        {
+          "at": "2026-12-02T17:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T20:00:00Z"
         }
       ],
-      "remaining_action": "Confirm Rules check green, merge PR #1624, record merge SHA",
+      "remaining_action": "Chief reopens J4444; then resolve the two ledger conflicts, get a green check on the new head, merge PR #1624, record merge SHA",
       "due": "2026-12-03T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -412500,10 +412505,12 @@
         "note": "PR #1624 CLEAN; 04_Audio ledger is in Rules-check scope but no run has appeared yet, so waiting"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.",
-        "check_at": "2026-12-02T18:55:01+00:00",
-        "recheck_task": "J4457"
+        "type": "input",
+        "condition": "Original condition MET: Rules check run 46930127748 succeeded on exact head 4b4448b570 (PR #1624, 16:57Z). Now unmet: PR #1624 is CONFLICTING on two append-only ledgers (04_Audio/elevenlabs_ledger.jsonl, 05_Analytics/ai_spend/ledger.jsonl; main gained 4 WW2:014 rows). Chief must reopen J4444; the worker then merges main into the branch keeping all rows, no force-push, and needs a green Rules check on the new head before merge.",
+        "check_at": "2026-12-02T20:00:00Z",
+        "last_recheck": "J4457",
+        "checked_at": "2026-12-02T17:56:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
