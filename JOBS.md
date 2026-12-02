@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4458 | mini | claimed | claudecode | 2026-12-02T20:04Z | review · Verify condition for J3536 |  |
 | J4459 | mini | claimed | gemini | 2026-12-02T18:27Z | review · `gemini-argon` · Retention autopsy (7d): "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)" (T3cBBss1F60) |  |
 | J4460 | mini | open | – | – | review · Verify condition for J3586 |  |
+| J4461 | any | open | – | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 
 Recently finished:
 

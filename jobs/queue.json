@@ -1,5 +1,5 @@
 {
-  "next_id": 4461,
+  "next_id": 4462,
   "jobs": [
     {
       "id": "J0001",
@@ -413717,6 +413717,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4461",
+      "title": "WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief decision on WW2:012 Liberty Ships before its narration (J3536) can be recorded. Found while verifying J3536 (J4458, 2 Dec 2026). £0; no voice spend, no YouTube or schedule change.\n\nAfter the 3 Dec 18:31 score decision (012 is 4/6: search 24,561 a month, competition 43, busy 8.3 a day on 30 Nov). If that decision shelves 012, close this with that outcome. If it keeps 012:\n\n1. Rule 7 (ww2 studio/RULES.md) needs the first ~1,200 words read for a background turn or a run of figures before voicing. No such read was found for 012: 01_Script/VIEWER_TEST_v01.md does not mention one, and no queue job or commit covers it. Arrange the read first.\n2. Judge this specifically: NARRATION_v02.txt goes back to 1940 at word 114 of 2,848 (\"The story begins in London two years earlier\"). Films 003 and 006 turned to 1939 at 1:34 and 1:45; 012 turns at roughly 0:50 at 135 words a minute (an estimate, not a voice timing). Worker's flag only, not a verdict.\n3. Rule whether v02 stays unchanged after Pilot 2's seven-day review (J4378, ww2 PR #261; J3706, PR #262; J4397 HOLD). Dambusters needed the same ruling (J4450). The diff in RULES.md (a711bac) changes picture holds, titles, thumbnails and packaging reads; it adds no spoken-script requirement.\n\nLocked hash: de2b7565c47a19b4ee315ece77759765f96dee228244ba6720f5ee695b210ddb, 18,203 spoken characters, verified on ww2 main 2 Dec. Record the ruling in ww2-channel, then reopen or cancel J3536. Its recording still needs a live balance read covering the whole film plus a retake margin.\n",
+      "ref": "",
+      "film": "WW2:012",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-02T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:05Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief: rule on the Liberty Ships score, first 1,200 words and locked script before narration",
+      "due": "2026-12-05T18:00:00Z",
+      "kind": "chief",
+      "plain": "Decide whether the Liberty Ships script is ready to voice after tomorrow's score decision"
     }
   ],
   "focus": [
