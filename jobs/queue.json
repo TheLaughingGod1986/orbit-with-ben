@@ -406668,13 +406668,13 @@
       "stage": "edit",
       "after": "J4376",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T07:35Z",
-      "eta": "2026-12-02T09:35Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T06:58Z",
-      "result": "",
+      "result": "J4383 verified finished evidence delivery at PR 1603, exact dc3742043f16f014f21dab800fb87a65643c9fef; all 17 referenced files hash-match. Bounded shelving recommendation delivered, not Short approval. J4381 now performs independent shelving/repair ruling and requests any subsequent merge decision; PR 1603 remains draft until that review. J4374 held; PRs 1598/1600 unmerged. No export, UAT, upload, schedule, generation or spend.",
       "history": [
         {
           "at": "2026-12-02T06:58Z",
@@ -406730,6 +406730,11 @@
           "at": "2026-12-02T07:35Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T07:35Z",
+          "by": "codex",
+          "what": "done: J4383 verified finished evidence delivery at PR 1603, exact dc3742043f16f014f21dab800fb87a65643c9fef; all 17 referenced files hash-match. Bounded shelving recommendation delivered, not Short approval. J4381 now performs independent shelving/repair ruling and requests any subsequent merge decision; PR 1603 remains draft until that review. J4374 held; PRs 1598/1600 unmerged. No export, UAT, upload, schedule, generation or spend."
         }
       ],
       "remaining_action": "Publish finished evidence through the permitted review process, then independent J4381 decides shelving",
@@ -406745,7 +406750,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1603"
     },
     {
       "id": "J4381",
