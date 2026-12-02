@@ -413566,9 +413566,14 @@
           "at": "2026-12-02T18:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:04Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J3706 done and PRs 261/262 merged; narration hash matches; checking score gate"
         }
       ],
-      "remaining_action": "Verify readiness: Verify post-reset ElevenLabs balance and Pilot 2 Rule-12 check, then record WW2:012 narration (18,203 chars)",
+      "remaining_action": "Confirm the score gate and record the result on the Liberty Ships voice-over",
       "kind": "review",
       "recheck_of": "J3536",
       "mini_only": true,
@@ -413583,13 +413588,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-02T18:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read original job and evidence",
+          "Check script, rules and score gate",
+          "Re-arm or reopen and finish"
+        ],
+        "note": "J3706 done and PRs 261/262 merged; narration hash matches; checking score gate"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4459",
