@@ -2168,8 +2168,8 @@
     },
     {
       "id": "T049",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-11-29",
       "channel": "owb",
       "film": "022",
       "video": "h8HGfyShEHI",
@@ -2179,7 +2179,9 @@
       "a": {
         "maker": "house",
         "file": "live thumbnail",
-        "text": "BURNING HARDER"
+        "text": "BURNING HARDER",
+        "sha256": "bfe57f174500b201ca8cc6159807998c1d4490310ee5e2ae22b48eae626c5893",
+        "evidence": "jobs/reviews/J4084/h8HGfyShEHI_T049_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2188,7 +2190,7 @@
         "text": "LESS FUEL, HOTTER"
       },
       "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md.",
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4084 armed 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A BURNING HARDER sha256 bfe57f17...26c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b50...71ca83b; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T019 exp 2 preserved in jobs/reviews/J4084/; 14-day readback queued as J4115 for 2026-12-13).",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2218,7 +2220,15 @@
         "prior_test": "T019",
         "evidence": "jobs/reviews/J4028/REVIEW.md",
         "conditions": "Fresh matching FINISHED predecessor report saved; no STARTED/INITIALIZED/running test; unchanged live A and title; exact approved v02 hash. Thumbnail-only Round 1, two arms. Preserve prior results. No Round-2 title change."
-      }
+      },
+      "started_at_utc": "2026-11-29T15:13:56Z",
+      "experiment_id": 3,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-13",
+      "readback_job": "J4115",
+      "evidence": "jobs/reviews/J4084/REPORT.md"
     },
     {
       "id": "T050",
