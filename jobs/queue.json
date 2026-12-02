@@ -407510,15 +407510,20 @@
           "at": "2026-12-02T10:00Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T10:02Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Capabilities recorded (audio_input,moving_video_input via direct read_file playback); exact v02 master sha256 9fd1d3ed verified across NAS and staging; found v02 already reviewed (PR #1599 FIX), rebuilt as v03 (J4376/PR #1600), and independently recommended for shelving (J4380/PR #1603 + J4381/PR #1604)"
         }
       ],
-      "remaining_action": "Inspecting exact file, capabilities, PR #1598, and recent thread history for 028 Scholz's Star lift",
+      "remaining_action": "Re-running unmodified gates on exact v02 master and verifying loop seam directly",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T10:00Z",
+        "at": "2026-12-02T10:02Z",
         "by": "gemini",
         "plan": [
           "Verify exact sha and capabilities",
@@ -407526,7 +407531,8 @@
           "Direct audio_input + moving_video_input review",
           "Record findings and check authority/PR/UAT",
           "Post report and update job"
-        ]
+        ],
+        "note": "Capabilities recorded (audio_input,moving_video_input via direct read_file playback); exact v02 master sha256 9fd1d3ed v"
       },
       "taskKeys": [
         "OWB:028"
