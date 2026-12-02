@@ -1,5 +1,5 @@
 {
-  "next_id": 4484,
+  "next_id": 4485,
   "jobs": [
     {
       "id": "J0001",
@@ -416076,6 +416076,35 @@
       "remaining_action": "Score tab: show 28-day views beside 48-hour impressions",
       "for": "claudecode",
       "kind": "assembly"
+    },
+    {
+      "id": "J4484",
+      "title": "OWB 064 Short 3: set Related after parent long is public",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4471 acting Chief follow-up, Codex, 2 Dec 2026. Approved delivery records merged in PR #1642. Existing Short NTVD6GWjVrU (Why Did Mars Freeze?, approved v03) remains Private scheduled 2027-01-08T11:30:00Z. DO NOT UPLOAD AGAIN.\n\nAfter 2026-12-16T18:15:00Z, verify parent long 7WOH8YGkPgU is actually Public. If so, use the existing Orbit Studio tab (CDP 9223; cdp_tabs.reuse_page) to set this Short's Related video to 7WOH8YGkPgU, save and reload to verify. Update this Short's relatedStatus in social/UPLOADS.json and save a sanitized readback through a PR. Preserve the approved title, cover, captions, disclosures, privacy and publishAt. No pinned comment, no spend. If the parent is still Private, record its actual state and renew a typed public wait with a concrete check time; do not change either schedule.\n\nBuffer is registered and deferred to its 7-day window through the existing daily mirror. Confirm the registration remains intact; do not mirror early. Report the resulting Related state on the studio thread.\n",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "J4471",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T20:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T20:54Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the parent film is public, then save and verify the Related video link",
+      "kind": "studio",
+      "plain": "Link Why Did Mars Freeze to the full planet film once it is public"
     }
   ],
   "focus": [
