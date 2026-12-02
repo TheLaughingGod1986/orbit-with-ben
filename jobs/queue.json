@@ -1,5 +1,5 @@
 {
-  "next_id": 4364,
+  "next_id": 4365,
   "jobs": [
     {
       "id": "J0001",
@@ -403774,13 +403774,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-01T23:35Z",
-      "eta": "2026-12-02T01:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T22:39Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1578 registering OWB 032 Short 3 v05 (fZRMJoSjkhs, Private scheduled 2026-12-25T11:30:00Z, custom 1080x1920 cover + Related video T3cBBss1F60 + Altered content Yes + en-GB standard captions serving verified after reload in Studio & API). DO NOT UPLOAD AGAIN.",
       "history": [
         {
           "at": "2026-12-01T22:39Z",
@@ -403831,9 +403831,24 @@
           "at": "2026-12-02T00:10Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Studio finish & API read-back verified on fZRMJoSjkhs: Private, publishAt 2026-12-25T11:30:00Z, custom 1080x1920 cover (sardefault.jpg) saved, Related video = T3cBBss1F60 ('What Would Happen If You Landed on Titan? (Seas of Liquid Gas)') verified after reload, Altered content = Yes, madeForKids = false, en-GB standard captions serving"
+        },
+        {
+          "at": "2026-12-02T00:13Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Studio finish (custom 1080x1920 cover + Related T3cBBss1F60 + Altered=Yes) and API read-back verified on fZRMJoSjkhs; opened PR #1578 with UPLOADS.json, library.json, upload results & readbacks (13/13 tests PASS)"
+        },
+        {
+          "at": "2026-12-02T00:13Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1578 registering OWB 032 Short 3 v05 (fZRMJoSjkhs, Private scheduled 2026-12-25T11:30:00Z, custom 1080x1920 cover + Related video T3cBBss1F60 + Altered content Yes + en-GB standard captions serving verified after reload in Studio & API). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-02T01:13Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Recording UPLOADS.json, open-gate library, readbacks, and opening clean PR for Chief merge",
+      "remaining_action": "Wait for Chief review and merge of PR #1578 to close J4353",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403857,7 +403872,7 @@
       "progress": {
         "step": 4,
         "of": 5,
-        "at": "2026-12-02T00:10Z",
+        "at": "2026-12-02T00:13Z",
         "by": "gemini",
         "plan": [
           "Verify v05 master, cover & pre-checks",
@@ -403866,11 +403881,12 @@
           "Studio check & set Related video + synthetic disclosure + API read-back",
           "Record UPLOADS.json, open-gate library & PR, report and close"
         ],
-        "note": "Studio finish & API read-back verified on fZRMJoSjkhs: Private, publishAt 2026-12-25T11:30:00Z, custom 1080x1920 cover ("
+        "note": "Studio finish (custom 1080x1920 cover + Related T3cBBss1F60 + Altered=Yes) and API read-back verified on fZRMJoSjkhs; op"
       },
       "taskKeys": [
         "OWB:032"
-      ]
+      ],
+      "escalated_at": "2026-12-02T01:13Z"
     },
     {
       "id": "J4354",
@@ -403992,13 +404008,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-02T00:14Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T22:39Z",
-      "result": "",
+      "result": "Packaged, uploaded, finished in Studio, verified, and registered OWB 028 Short lift_headlights_14kms v03 (tE-rF6vK2zM, Private scheduled 2026-12-26T11:30:00Z, exact title Why Doesn't This Approaching Star Seem to Move?, custom 1080x1920 cover DEAD AHEAD + shortsAspectRatio, Related video F-jImX5h7ws, Altered=Yes, Paid=No, en-GB standard captions serving). Merged PR #1579 (package) and PR #1580 (register/readbacks) as elected Acting Chief.",
       "history": [
         {
           "at": "2026-12-01T22:39Z",
@@ -404009,9 +404025,49 @@
           "at": "2026-12-01T22:39Z",
           "by": "relay",
           "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4348)"
+        },
+        {
+          "at": "2026-12-02T00:14Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T00:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T00:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 028 v03 master/cover SHA-256 on NAS, public long F-jImX5h7ws exact title, SOURCES.md citations, and free 2026-12-26T11:30Z cadence slot"
+        },
+        {
+          "at": "2026-12-02T00:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Opened Step 1 listing package PR #1579 (PACKAGE_MANIFEST.json + en-GB SRT); listing_package, gate_shorts_open, 13/13 unit tests, and youtube:package --dry-run all PASS"
+        },
+        {
+          "at": "2026-12-02T00:20Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Merged Step 1 listing package PR #1579 as Acting Chief (gemini) after Rules check PASS; pulled main"
+        },
+        {
+          "at": "2026-12-02T00:25Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Uploaded tE-rF6vK2zM Private scheduled 2026-12-26T11:30Z; set en-GB metadata + standard captions serving; verified custom 1080x1920 cover (DEAD AHEAD / shortsAspectRatio), Related F-jImX5h7ws, Altered=Yes, Paid=No after fresh Studio reload and API read-back"
+        },
+        {
+          "at": "2026-12-02T00:27Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Merged register PR #1580 as Acting Chief (gemini) after Rules check PASS; tE-rF6vK2zM Private scheduled 2026-12-26T11:30Z registered in UPLOADS.json and library.json"
+        },
+        {
+          "at": "2026-12-02T00:27Z",
+          "by": "gemini",
+          "what": "done: Packaged, uploaded, finished in Studio, verified, and registered OWB 028 Short lift_headlights_14kms v03 (tE-rF6vK2zM, Private scheduled 2026-12-26T11:30:00Z, exact title Why Doesn't This Approaching Star Seem to Move?, custom 1080x1920 cover DEAD AHEAD + shortsAspectRatio, Related video F-jImX5h7ws, Altered=Yes, Paid=No, en-GB standard captions serving). Merged PR #1579 (package) and PR #1580 (register/readbacks) as elected Acting Chief."
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Closing J4355 and posting studio thread report",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404031,7 +404087,24 @@
         "at": "2026-12-01T22:38:58.357Z",
         "version": "v03",
         "handled": true
-      }
+      },
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-02T00:27Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect 028 Shorts layout, master and cover",
+          "Build listing package PR and run gates",
+          "Merge package PR as Acting Chief",
+          "Upload Private scheduled 2026-12-26T11:30Z and verify captions/Related/readback",
+          "Record UPLOADS, open/merge record PR, report"
+        ],
+        "note": "Merged register PR #1580 as Acting Chief (gemini) after Rules check PASS; tE-rF6vK2zM Private scheduled 2026-12-26T11:30"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4356",
@@ -404096,13 +404169,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-02T00:29Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T22:39Z",
-      "result": "",
+      "result": "parked for Chief: merge green PR #1582 (UPLOADS.json + shorts_open_library + J4357 readbacks), include pFLlK5T4ABk in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4357 (DO NOT UPLOAD AGAIN — pFLlK5T4ABk is live Private scheduled 2026-12-28T11:30Z)",
       "history": [
         {
           "at": "2026-12-01T22:39Z",
@@ -404113,9 +404186,64 @@
           "at": "2026-12-01T22:39Z",
           "by": "relay",
           "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4341)"
+        },
+        {
+          "at": "2026-12-02T00:29Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T00:30Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4357 as acting Chief; checking OWB 029 E1 Short B v03 master and existing Short package layout"
+        },
+        {
+          "at": "2026-12-02T00:33Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS master SHA 4d551d77...9502, cover SHA a7c00e9b...d7d9, gate_shorts_open PASS for 2026-12-28, thumb_preview PASS (sat=101.1, near_black=3%), slot 2026-12-28T11:30Z free on live YouTube API (14d after last 029 Short, 22d after parent long vP1BbqZ_dnM)"
+        },
+        {
+          "at": "2026-12-02T00:36Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Merged Step 1 listing package PR #1581 (closed superseded draft PR #1558); youtube:package dry-run and 13/13 unit tests passed"
+        },
+        {
+          "at": "2026-12-02T00:37Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Uploaded pFLlK5T4ABk (https://youtu.be/pFLlK5T4ABk) Private scheduled 2026-12-28T11:30:00Z via youtube:package; thumbnail set; Buffer deferred beyond 7d window (0 errors). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-02T00:56Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4357 as elected acting Chief (gemini)"
+        },
+        {
+          "at": "2026-12-02T00:57Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Confirmed prior run merged PR #1581 and uploaded pFLlK5T4ABk (Private, 2026-12-28T11:30:00Z); resuming at step 4 (DO NOT UPLOAD AGAIN)"
+        },
+        {
+          "at": "2026-12-02T01:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Recovered hung 9223 Studio browser via launchd cdp-browsers; verified API pFLlK5T4ABk Private 2026-12-28T11:30:00Z + en-GB captions serving"
+        },
+        {
+          "at": "2026-12-02T01:08Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Verified Studio & API readback for pFLlK5T4ABk: Private 2026-12-28T11:30:00Z, 1080x1920 cover live (sardefault + visual confirm), en-GB captions serving, Altered=YES, MadeForKids=NO, Paid=NO; Related -> vP1BbqZ_dnM waits for long go-public 6 Dec 18:00Z (J0923)"
+        },
+        {
+          "at": "2026-12-02T01:11Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened green PR #1582 (UPLOADS.json + shorts_open_library + J4357 readbacks); Chief returned to codex at 01:03Z so parking merge for Chief"
+        },
+        {
+          "at": "2026-12-02T01:11Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: merge green PR #1582 (UPLOADS.json + shorts_open_library + J4357 readbacks), include pFLlK5T4ABk in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4357 (DO NOT UPLOAD AGAIN — pFLlK5T4ABk is live Private scheduled 2026-12-28T11:30Z)"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Waiting on Chief (codex) to merge green PR #1582, include pFLlK5T4ABk in J0923 Related sweep (after 6 Dec 18:00Z), and close J4357",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -404135,7 +404263,24 @@
         "at": "2026-12-01T22:39:11.675Z",
         "version": "v03",
         "handled": true
-      }
+      },
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-12-02T01:11Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect master, cadence & 029 packages",
+          "Build & validate listing package PR",
+          "Upload Private scheduled via youtube:package",
+          "Verify API/Studio readback & captions",
+          "Register UPLOADS.json, merge PR & report"
+        ],
+        "note": "Opened green PR #1582 (UPLOADS.json + shorts_open_library + J4357 readbacks); Chief returned to codex at 01:03Z so parki"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J4358",
@@ -404317,6 +404462,11 @@
           "at": "2026-12-01T23:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360."
+        },
+        {
+          "at": "2026-12-02T00:30Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief to reopen J4322",
@@ -404345,7 +404495,8 @@
       },
       "taskKeys": [
         "HOS:007"
-      ]
+      ],
+      "escalated_at": "2026-12-02T00:30Z"
     },
     {
       "id": "J4361",
@@ -404540,6 +404691,48 @@
       "for": "gemini",
       "kind": "studio",
       "urgent": 6
+    },
+    {
+      "id": "J4364",
+      "title": "Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Run picture_qa / polish_gate / music_gate on the newest OWB and HOS packs that have no gate output newer than their last render. Post the results; for each FAIL add a fix job (jobs.py add, no spend). Read-only otherwise.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-02T01:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T01:12Z",
+          "by": "refill",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T01:13Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-02T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Check the newest video packs and record any missing checks",
+      "kind": "qa",
+      "backlog": "both-qa-sweep",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
@@ -404561,7 +404754,7 @@
     "owb-next-script": "2026-10-21T12:53Z",
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
-    "both-qa-sweep": "2026-11-29T01:06Z",
+    "both-qa-sweep": "2026-12-02T01:12Z",
     "studio-ctr-daily": "2026-12-01T07:07Z",
     "owb-weekly-thumb-audit": "2026-11-28T16:16Z",
     "hos-weekly-thumb-audit": "2026-11-29T12:59Z",
