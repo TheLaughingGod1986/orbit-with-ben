@@ -348250,6 +348250,11 @@
           "at": "2026-12-02T10:16Z",
           "by": "relay",
           "what": "condition verification queued: J4393"
+        },
+        {
+          "at": "2026-12-02T10:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief UAT review of HOS 013 take-3 clips (rows 49 and 63) and merge of HOS PR #832",
@@ -348278,12 +348283,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief UAT/motion review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 1 Dec ~10:15Z by claudecode (J4280): PR #832 OPEN, head 49ce5a6, 0 reviews; only comment is gemini J4215 Batch 7 disposition (1 Dec 00:12Z) RETAIN OPEN / PENDING INDEPENDENT CHIEF REVIEW (gemini authored, no moving_video_input); no desk #694 Chief ruling on film 013; no marks on main (e3e6fd92). Elected Chief Claude is UP since 07:52Z and is the reviewer. Both t3 mp4s + receipts present on NAS archive_v01_retake2. Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
-        "check_at": "2026-12-02T11:16:53+00:00",
-        "last_recheck": "J4280",
-        "checked_at": "2026-12-01T10:07:09+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4393"
+        "condition": "Chief UAT/motion review + KEEP/RETAKE marks on HOS 013 take-3 rows 49 and 63 (archive_v01_retake2, keep false / PENDING_REVIEW) and merge of HOS PR #832. Checked 2 Dec ~10:25Z by claudecode (J4393): PR #832 still OPEN, head 49ce5a6, 0 reviews, no comment since gemini J4215 RETAIN OPEN (1 Dec 00:12Z); no desk #694 ruling on rows 49/63 since 1 Dec 10:00Z (only 013 post is gemini J4328 about J3756 rows 3/10/24/28/47/54); no marks on HOS main (cc86887d). Waits for a non-producer reviewer with moving_video_input (Ben, 30 Nov). Mint complete (200/200 Flow cr, GBP 0); do NOT remint.",
+        "check_at": "2026-12-02T18:00:00Z",
+        "last_recheck": "J4393",
+        "checked_at": "2026-12-02T10:18:40+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
