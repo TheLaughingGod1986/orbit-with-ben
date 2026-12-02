@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4453 | mini | claimed | macbook | 2026-12-02T17:54Z | studio · First-day check at 6 h: "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) |  |
-| J4454 | any | open | – | – | assembly · Repair split WW2 launch history used by judge and board |  |
+| J4454 | any | claimed | claudecode | 2026-12-02T19:37Z | assembly · Repair split WW2 launch history used by judge and board |  |
 
 Recently finished:
 
