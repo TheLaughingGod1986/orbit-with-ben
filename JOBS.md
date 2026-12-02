@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4489 | mini | blocked | codex | – | chief · Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436) |  |
 | J4490 | mini | blocked | gemini | – | review · Review Geminids Short v01 final cut before Ben's 8 Dec watch |  |
 | J4492 | any | claimed | codex | 2026-12-03T00:26Z | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
+| J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
 
 Recently finished:
 

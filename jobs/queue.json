@@ -1,5 +1,5 @@
 {
-  "next_id": 4493,
+  "next_id": 4494,
   "jobs": [
     {
       "id": "J0001",
@@ -417052,6 +417052,37 @@
         ],
         "note": "PR1651 merged; hashes match; FIX accepted and prior listening evidence resolves music pace. No film PASS."
       }
+    },
+    {
+      "id": "J4493",
+      "title": "Geminids: three bounded v02 repairs after J4492",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Implement only the three GBP0 v02 fixes authorized in jobs/reviews/J4492/DECISION.md and J4490/REVIEW.md (PR1651). Existing v01 NAS base: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/. Read J4436 builder/handoff, J4441 G9 scope and J4049 panel DECISION.\n\n1. Shot2 transparent EARTH alpha-hole: guard al>0 and composite all fading labels from separate RGBA text layers, same timing/content.\n2. Shot6 frames508-539: G4 -> already-ratified G9 source0.00-1.07s, hash41801c77d1f0ea7f447fba7dace7be217f570241ee8f732e9e7f7ca4423bb037. Full ESO/Gianluca Lombardi (glphoto.it) credit each ESO frame; check answer readability and loop.\n3. DESCRIPTION from J4049 exact text: how-made closing line, clickable creator URL, clean URL whitespace, G9 URL, retained Earth/Sun/illustration and modification disclosures. Social copy unchanged.\n\nPreserve v01. Reuse v03 VO, unchanged audio mix/stems and bed hash13adc03164e7f86871cc6d8e7d37babfca5c1dea37125c847b66b6baed6138c1; no VO/music/footage downloads or generation, GBP0/0credits. New v02 master and code/cuts/pool/meta/description/cover records, stems and SHA256SUMS to NAS with verification same run. Chief J4492 authorizes a NEW reuse-only waiver for actual v02 hash after verifying identical bed and unchanged stems/mix; retain original waiver, pace warning and unreadable comparison warnings. All other music checks mandatory.\n\nRun picture_qa, polish_gate, music_gate, SFX level, Shorts open, decode/loudness/word-timing checks. Runtime16-19s, tail<=0.6s, answer>=70%, Cut1<=2.8s, existing source/upscale/credit and no-Geminid-label-for-NASA guards. Boundary-frame proofs for label fix, phone overlay/credit proof and moving loop proof for independent review. No PASS from a successful render.\n\nCheck free disk/active renders; STUDIO_SCRATCH; detach long work with tmux/log/done, release without starting duplicates. No numbered film key. The dependent independent review is queued by J4492; hand over exact hash/paths/gates there, no duplicate review. Target finished assembly by 6 Dec18:00Z for review by 7 Dec18:00Z and playable Ben watch by Tue8Dec. No upload/schedule/privacy/Studio/Buffer. Thu10Dec11:30UTC conditional on explicit Ben OK; never bypass failed gates or watch.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4492",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T22:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T22:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and check the corrected Geminids Short",
+      "due": "2026-12-06T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix the Geminids labels, ending and description for Ben to watch",
+      "mini_only": true
     }
   ],
   "focus": [
