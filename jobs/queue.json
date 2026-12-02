@@ -414890,9 +414890,14 @@
           "at": "2026-12-02T19:17Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Rules check run 46938520985 found: success on the named head; checking merge state and history"
+        },
+        {
+          "at": "2026-12-02T19:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Condition MET: run 46938520985 success on exact head, PR CLEAN. Reopen refused: only the elected Chief may release a verified hold"
         }
       ],
-      "remaining_action": "Confirm PR #1624 head, checks and mergeability",
+      "remaining_action": "Chief: reopen J4444, then finish J4473",
       "kind": "review",
       "recheck_of": "J4444",
       "mini_only": true,
@@ -414907,16 +414912,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-02T19:17Z",
+        "at": "2026-12-02T19:18Z",
         "by": "claudecode",
         "plan": [
           "Read job and PR evidence",
           "Prove or disprove the condition",
           "Reopen or re-park J4444 and finish"
         ],
-        "note": "Rules check run 46938520985 found: success on the named head; checking merge state and history"
+        "note": "Condition MET: run 46938520985 success on exact head, PR CLEAN. Reopen refused: only the elected Chief may release a ver"
       }
     }
   ],
