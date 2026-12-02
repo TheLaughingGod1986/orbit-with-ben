@@ -411092,13 +411092,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T16:14Z",
-      "eta": "2026-12-02T16:54Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-02T15:28Z",
-      "result": "",
+      "result": "Non-producer listen+watch QA complete on exact NAS v09 (sha256 2bf6eb5cc66242abe55c0d472758bb03c64bd1874a9680fcab1fc6dad87ffa2d, 41/41 manifest OK, 7/7 unmodified gates rc=0, ebur128 -14.1 LUFS / -2.1 dBFS) with demonstrated audio_input+moving_video_input. All 5 J4422 fixes confirmed; opener smooth, loop seam seamless, VO+bed clean. Open for Chief ruling (NOT passed/merged/UAT): (1) J4400 4-8s static crop-zoom hold NOT cleared and NOT waived; (2) R01 exposure blow-out near 1.0-2.3s (RGB>=250 hits 21.7% at 1.50s); (3) R01/R09 2.34x softness + cover saturation 58.7; (4) minor SFX drift (16.10s tick / 4.21s whoosh from cached v08 stems). Findings posted to PR #1608 and thread #1353. £0 spend.",
       "history": [
         {
           "at": "2026-12-02T15:28Z",
@@ -411144,6 +411144,11 @@
           "at": "2026-12-02T16:31Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted full non-producer listen+watch QA findings to PR #1608 (comment 7352041987) and studio thread #1353 (comment 7352042291)"
+        },
+        {
+          "at": "2026-12-02T16:31Z",
+          "by": "gemini",
+          "what": "done: Non-producer listen+watch QA complete on exact NAS v09 (sha256 2bf6eb5cc66242abe55c0d472758bb03c64bd1874a9680fcab1fc6dad87ffa2d, 41/41 manifest OK, 7/7 unmodified gates rc=0, ebur128 -14.1 LUFS / -2.1 dBFS) with demonstrated audio_input+moving_video_input. All 5 J4422 fixes confirmed; opener smooth, loop seam seamless, VO+bed clean. Open for Chief ruling (NOT passed/merged/UAT): (1) J4400 4-8s static crop-zoom hold NOT cleared and NOT waived; (2) R01 exposure blow-out near 1.0-2.3s (RGB>=250 hits 21.7% at 1.50s); (3) R01/R09 2.34x softness + cover saturation 58.7; (4) minor SFX drift (16.10s tick / 4.21s whoosh from cached v08 stems). Findings posted to PR #1608 and thread #1353. £0 spend."
         }
       ],
       "remaining_action": "Completing J4427 handoff to Chief",
@@ -411177,7 +411182,8 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1608#issuecomment-7352041987"
     },
     {
       "id": "J4428",
