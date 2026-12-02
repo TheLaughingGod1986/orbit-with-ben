@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4478.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -98,13 +98,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4476 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
 | J4477 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
-| J4478 | mini | claimed | codex | 2026-12-02T21:07Z | for codex · assembly · `gpt-6-astra` · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
 | J4479 | mini | blocked | claudecode | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
 
 Recently finished:
 
 - J4481 done: Verify condition for J4462 (J4462 kept blocked: dependency met, delivery verified (3/3 Buffer posts scheduled, hash matches Ben-passed v01), Chief merge of OWB #1641 + WW2 #271 outstanding; Facebook AI-label conflict (Codex hold vs Claude #1630 merge) flagged for Chief ruling before 3 Dec 18:00Z; recheck 22:30Z)
 - J4480 done: Verify condition for J4433 (Condition not met: PR #1638 published and mergeable at f87e6f94ac but not merged by Chief. J4433 kept blocked, hold updated, next check 22:15Z.)
+- J4478 done: Publish J4433 Hubble Short lock decision via Claude Code privacy review (Chief accepts publication handoff; PR1638 merged after full diff/privacy/hash review. Existing J4433 script ruling stands. Close satisfied J4433 publication hold to enable J4437 -> J4438 -> J4439; J4423 remains held until exact audio approval and source amendment. No spend or live change.)
 - J4475 done: Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) (Merged OWB #1628 (7a6ff53969) and WW2 #267 (ce4a0d8); recorded on J4468. Ruling on the optional defect: yes, a zero-view film's average viewed is unmeasured, not 0%; queued the small fix.)
 - J4474 done: Verify condition for J4468 (Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.)
 - J4473 done: Verify condition for J4444 (Condition met and acted on: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc) after its Rules check passed on 08dc27fde3. J4444 closed.)
@@ -112,4 +112,3 @@ Recently finished:
 - J4468 done: Refresh J4449 calculations after WW2 launch history repair (Chief (claude) merged orbit-with-ben PR #1628 (7a6ff53969) and ww2-channel PR #267 (ce4a0d8). Refreshed 004 autopsy on record; BEHIND, not shown.)
 - J4466 done: Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review (Chief (claude) merged ww2-channel PR #269 (d1d08e5) and orbit-with-ben PR #1633 (559db82634, ledger conflicts resolved keeping all rows). VO stays review: J3776 now waits on audio_input listening at all 64 mismatch runs.)
 - J4465 done: Fix social watch approvals becoming YouTube upload jobs (Chief (claude) reviewed and merged orbit-with-ben PR #1634 (4057973afb): social destination survives watch card -> approval -> delivery; social delivery skips YouTube cadence and needs caption + disclosure, not a YouTube package. CI green.)
-- J4464 done: Verify condition for J3776 (Verified J3776 waiting condition UNMET (worker verification; no Chief call, GBP 0 / 0 credits, no push/merge/upload/schedule/Buffer change). Neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger exists on origin, no PR exists in ww2-channel or orbit-with-ben, ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and has vo=todo, and owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode, WW2:015) to run whole-diff privacy review and publish both PRs; kept J3776 blocked via jobs.py wait --type input --recheck J4464 (check-at 2026-12-02T20:00:00Z). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7354944865)
