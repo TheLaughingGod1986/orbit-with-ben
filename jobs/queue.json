@@ -411396,19 +411396,32 @@
           "at": "2026-12-02T15:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T15:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4432; verified SHA-256 30cd10ad... on HUBBLE_SHORT_SCRIPT_v02.md and read J4429/REVIEW.md + J4428/CLAIMS_CHECK.md"
         }
       ],
-      "remaining_action": "Verify each revised Hubble line against primary sources",
+      "remaining_action": "Verify v02 lines against live STScI, NASA, BGS, and ESA primary sources",
       "kind": "facts",
       "plain": "Check the corrected Hubble Short facts before recording",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T15:52Z",
+        "of": 4,
+        "at": "2026-12-02T15:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v02, J4429 review, and J4428 claims check",
+          "Verify every line and claim against live primary sources",
+          "Write J4432 claims check and open PR",
+          "Post report and finish J4432"
+        ],
+        "note": "Claimed J4432; verified SHA-256 30cd10ad... on HUBBLE_SHORT_SCRIPT_v02.md and read J4429/REVIEW.md + J4428/CLAIMS_CHECK."
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4433",
