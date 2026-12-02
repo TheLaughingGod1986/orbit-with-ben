@@ -408813,13 +408813,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T11:44Z",
-      "eta": "2026-12-02T13:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T11:42Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held.",
       "history": [
         {
           "at": "2026-12-02T11:42Z",
@@ -408850,6 +408850,11 @@
           "at": "2026-12-02T11:53Z",
           "by": "codex",
           "what": "step 3 of 3 done: Single take complete and NAS-verified; unsuitable horizontal broad rings and 41.13% near-black frame zero. Independent decision J4404; publication J4405. Local receipt commit 9b9ad20605. No retry, Short assembly or approval."
+        },
+        {
+          "at": "2026-12-02T11:53Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held."
         }
       ],
       "remaining_action": "Publish the completed receipt through Claude Code; independent review is queued",
@@ -408869,7 +408874,12 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4402-wt codex/j4402-flow; completed receipt 9b9ad20605, J4405. Single 100-credit take finished; input unsuitable, independent decision J4404; J4400 remains held.",
+        "check_at": "2026-12-02T17:53:21+00:00"
+      }
     },
     {
       "id": "J4403",
