@@ -1,5 +1,5 @@
 {
-  "next_id": 4444,
+  "next_id": 4445,
   "jobs": [
     {
       "id": "J0001",
@@ -412256,6 +412256,38 @@
         ],
         "note": "Confirmed no Claude Code publish job exists for J4435, diff 4b4448b570 has 0 sensitive patterns and 0 overlapping main e"
       }
+    },
+    {
+      "id": "J4444",
+      "title": "Publish J4435 Geminids VO FIX evidence via Claude Code privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Publish the finished J4435 VO FIX evidence and spend ledger through Ben's 24 Nov 2026 standing Claude Code route (AGENTS.md). Worktree: /Volumes/MiniWork/scratch/j4435-work, branch: codex/j4435-geminids-vo, commit: 4b4448b570cb4afa404e9b668686ab72b40a22c3 (4b4448b570; 8 text files, 0 media; clean worktree; zero overlapping changes on origin/main as of 2 Dec 16:43Z).\n\n1. Read the whole diff for private information first; refuse anything private (email/account address, token, key, password, revenue/payment figure, personal detail, or raw Studio export beyond repo norms).\n2. If clean, push codex/j4435-geminids-vo and open a PR against main.\n3. Merge when CI checks are green: this commit holds FIX evidence and spend ledger records only, with no PASS, final OK, new spend, or irreversible action.\n4. Record the PR number, merge SHA, and privacy check outcome on this job and the studio thread.\n\nDo not retry through Codex (Codex automatic review rejected its direct push). This publishes FIX evidence only (538/1,200 narration characters requested across v01+v02, 662 remain; NAS 25/25 SHA256SUMS verified). It grants NO VO PASS, NO new TTS spend, NO upload/schedule/Buffer change, and does NOT release J4436 assembly. J4435 remains blocked until reviewed evidence is on main and a Chief-routed bounded pronunciation repair produces a passing take preserving all 44 locked words and FAY-uh-thon pronunciation.\n",
+      "ref": "J4435,J4443",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T16:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T16:44Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review, push, open PR and merge J4435 FIX evidence branch codex/j4435-geminids-vo (4b4448b570)",
+      "due": "2026-12-03T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Check the Geminids voiceover evidence branch for private details and publish its FIX record",
+      "mini_only": true
     }
   ],
   "focus": [
