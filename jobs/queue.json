@@ -407177,9 +407177,14 @@
           "at": "2026-12-02T08:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T08:36Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the independent narration and edit check of the repaired lightning Short",
+      "remaining_action": "Checking whether the Marly recut has its required independent review",
       "kind": "review",
       "recheck_of": "J4322",
       "due": "2026-12-02T09:33:54+00:00",
@@ -407187,11 +407192,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-02T08:34Z",
+        "at": "2026-12-02T08:36Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and review evidence",
+          "Verify the waiting condition",
+          "Record outcome and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
