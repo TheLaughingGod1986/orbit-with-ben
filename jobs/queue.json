@@ -407634,20 +407634,32 @@
           "at": "2026-12-02T09:59Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T09:59Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Rebuild HOS 008 Short s06 v03 with VO split at 35.84s, verify NAS parity and all 6 unmodified gates, push to PR #875",
+      "remaining_action": "Repairing the lightning Short’s narration splice",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fix the clipped 'sparks' audio splice in HOS 008 Short s06 (v03) so there is no stray 'sp-' sound at the end",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T09:59Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect existing build",
+          "Repair and render v03",
+          "Run gates and archive",
+          "Publish evidence for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4392",
