@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4322 | mini | blocked | gemini | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
-| J4356 | mini | open | – | – | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
+| J4356 | mini | claimed | gemini | 2026-12-02T05:26Z | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
 | J4369 | mini | blocked | claudecode | – | 029 edit · for claudecode · assembly · OWB 029 Short lift_when_explode_100k v02 surgical FIX rebuild (V1-V7; keep v01 audio) | J4366 |
 | J4371 | mini | open | – | – | 027 upload · studio · OWB 027 E1 Short A (Dq4ixsL5GW8): Studio finish (Related -> 6bbbvfCx6zY, Altered Yes, Paid No, 9:16 cover verify) | J4356 |
