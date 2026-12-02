@@ -405855,16 +405855,21 @@
           "at": "2026-12-02T04:16Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: v03 assembler at ~/_desk/j4373/: opener+loop = eso0927e.tif warm push 0.53x->0.87x with ESO/Digitized Sky Survey 2 credit; s04 = westerlund.jpg (~0.5x); upscale computed per row, assert <=2.35; cover = single full-bleed tif crop 0.36x"
+        },
+        {
+          "at": "2026-12-02T04:19Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: v03 rendered, all 7 gates PASS (gate motion 12.05, f0diff 2.12; sfx; music; polish 0 fail; picture_qa 0 fail; dark/ocr; cover sat 143.3 nb 2%). Upscales computed: max 1.88 (s06_casa), s01/s_loop 0.83, s04 westerlund 0.54, cover 0.43. One relative WARN left: s06_casa low detail 0.0585 < p5 0.0643 (approved plate kept verbatim)."
         }
       ],
-      "remaining_action": "Rendering v03 and running the 7 gates (tmux j4373-render)",
+      "remaining_action": "Publish v03 to NAS + youtube-staging with manifest LAST, then PR, post #1353, park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-02T04:16Z",
+        "at": "2026-12-02T04:19Z",
         "by": "claudecode",
         "plan": [
           "Port v02 assembler to v03",
@@ -405874,7 +405879,7 @@
           "Publish NAS+archive and verify manifest",
           "PR, post, park for Chief"
         ],
-        "note": "v03 assembler at ~/_desk/j4373/: opener+loop = eso0927e.tif warm push 0.53x->0.87x with ESO/Digitized Sky Survey 2 credi"
+        "note": "v03 rendered, all 7 gates PASS (gate motion 12.05, f0diff 2.12; sfx; music; polish 0 fail; picture_qa 0 fail; dark/ocr; "
       },
       "taskKeys": [
         "OWB:029"
