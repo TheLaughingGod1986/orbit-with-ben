@@ -365692,18 +365692,23 @@
           "at": "2026-12-02T17:14Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Data API v3 confirmed 54sAav3iMQw Public (PT21M36S, viewCount=0, likeCount=0, commentCount=0, caption=true) and Short l7P2DdGCr-A Private/paused; Analytics API rows=[] and detail.json through 2026-11-30; FOH Studio tab active on CDP 9222 (9224 is OWB)"
+        },
+        {
+          "at": "2026-12-02T17:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9222 read-only capture done (+48h15m): 5 impressions total (2 on 30 Nov, 3 on 1 Dec, 0 on 2 Dec; 100% YouTube search, 0 Suggested, 0 Browse), 0.0% CTR, 0 views, 0.0 watch h, 0:00 AVD, retention suppressed (Not enough data), 3-way T&C Running (NOT_ENOUGH_DATA, untouched), Short l7P2DdGCr-A still Private/paused"
         }
       ],
-      "remaining_action": "Read 48h Studio metrics, traffic sources, retention curve, and A/B test on CDP 9222 (read-only)",
+      "remaining_action": "Validate 48h Studio import payload, analyse trim candidates, and write 12_Analytics/READ_48H_2026-12-02.md",
       "kind": "studio",
       "taskKeys": [
         "WW2:004"
       ],
       "for_agent": "gemini",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-02T17:14Z",
+        "at": "2026-12-02T17:19Z",
         "by": "gemini",
         "plan": [
           "Verify API & Studio 9222 access",
@@ -365711,7 +365716,7 @@
           "Analyse drop-offs & write 12_Analytics report",
           "Open ww2 PR, post report & hand off to Chief"
         ],
-        "note": "Data API v3 confirmed 54sAav3iMQw Public (PT21M36S, viewCount=0, likeCount=0, commentCount=0, caption=true) and Short l7"
+        "note": "Studio CDP 9222 read-only capture done (+48h15m): 5 impressions total (2 on 30 Nov, 3 on 1 Dec, 0 on 2 Dec; 100% YouTube"
       }
     },
     {
