@@ -406337,9 +406337,14 @@
           "at": "2026-12-02T06:39Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Run 3: v03 render exited 1 on dark_run (11 dark frames at 1.10-1.37 s, inside the frame-0 SDO shot); fixing"
+        },
+        {
+          "at": "2026-12-02T06:42Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Run 3: dark_run cause found: SDO source fades to black from 45.5 s (and hard cut at 43.67). Frame 0 moved to the clean 43.72-45.50 s flare stretch, slowed 1.25x (test cut: no dark frames, sharp limb + flare). Re-render running in tmux j4376-render"
         }
       ],
-      "remaining_action": "Fix the dark-run gate failure at 1.1-1.4 s in v03 and re-render",
+      "remaining_action": "Re-render v03 with the fixed frame 0, then check gates and the 2 fps sheet",
       "kind": "review",
       "plain": "Choose a self-contained star encounter clip before rebuilding the Short",
       "rerouted_from": {
@@ -406353,14 +406358,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-02T06:39Z",
+        "at": "2026-12-02T06:42Z",
         "by": "claudecode",
         "plan": [
           "Lock excerpt",
           "Rebuild v03 and pass gates",
           "Evidence + review handoff"
         ],
-        "note": "Run 3: v03 render exited 1 on dark_run (11 dark frames at 1.10-1.37 s, inside the frame-0 SDO shot); fixing"
+        "note": "Run 3: dark_run cause found: SDO source fades to black from 45.5 s (and hard cut at 43.67). Frame 0 moved to the clean 4"
       },
       "taskKeys": [
         "OWB:028"
