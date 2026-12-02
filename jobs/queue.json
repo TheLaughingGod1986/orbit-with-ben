@@ -411792,9 +411792,14 @@
           "at": "2026-12-02T16:35Z",
           "by": "relay",
           "what": "condition verification queued: J4443"
+        },
+        {
+          "at": "2026-12-02T16:45Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-02T19:00:00Z"
         }
       ],
-      "remaining_action": "Repair the asteroid pronunciation and retain every locked word before assembly",
+      "remaining_action": "Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing J4436",
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
@@ -411813,10 +411818,12 @@
         "note": "Two takes FIX; 538/1200 requested characters. NAS 25/25 hashes verified; exact stems/Scribe/timings preserved. Text evid"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4435-work codex/j4435-geminids-vo (4b4448b570). Finished evidence only; narration remains FIX: both takes FAY-thon instead of FAY-uh-thon, v02 also omits and. Preserve 538/1200 character usage, 662 remain. Publish reviewed evidence, then route a concrete bounded pronunciation repair; do not release J4436 until exact words, pronunciation and timing pass. NAS 25/25 verified. Direct push rejected by automatic review; no retry.",
-        "check_at": "2026-12-02T17:35:58+00:00",
-        "recheck_task": "J4443"
+        "type": "input",
+        "condition": "J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.",
+        "check_at": "2026-12-02T19:00:00Z",
+        "last_recheck": "J4443",
+        "checked_at": "2026-12-02T16:45:08+00:00",
+        "checked_by": "gemini"
       }
     },
     {
