@@ -1,5 +1,5 @@
 {
-  "next_id": 4380,
+  "next_id": 4381,
   "jobs": [
     {
       "id": "J0001",
@@ -406563,6 +406563,35 @@
       "due": "2026-12-02T06:40:48Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+    },
+    {
+      "id": "J4380",
+      "title": "028 Short: repair encounter opening and overlay timing",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4376 Chief ruling: FIX v03 picture; retain selected existing spoken text. Read jobs/reviews/J4376/REVIEW.md on the Chief review branch, and PR 1600 evidence d2d1d0f080. J4374 remains held; PRs 1598/1600 stay unmerged. No upload, UAT, new VO, generation or spend. Replace solar-flare opening/loop with a clear existing stellar-encounter shot; inspect r04 first, maximum three candidates / 20 minutes. If none fits, recommend shelving, do not repeatedly render. Match frame-0 novelty, full bleed, upscale, native motion and repeat limits. Align 70,000 YEARS AGO to the spoken number (4.46 s in v03, overlay starts late at 5.44), using one number-object/timeline call-out after 2 s and clear of title. Verify actual 13-piece VO edit has all selected words, no clipped/duplicated words, and correct the three-piece documentation. Measure actual 9-14 s title window versus report claiming 10.5-16; reconcile metadata and stale headers. Keep air date unset. Preserve all old versions and manifests. One new export only after preflight, all gates and hashes, still evidence and independent review. Do not approve your own work. Finish with evidence or a bounded shelving recommendation for the dependent reviewer.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J4376",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T06:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T06:58Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect existing encounter footage, then repair the opening and date graphic",
+      "kind": "assembly",
+      "plain": "Fix the star encounter Short opening and match its date graphic to the narration"
     }
   ],
   "focus": [
