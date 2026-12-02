@@ -414590,9 +414590,14 @@
           "at": "2026-12-02T19:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Inspect run on current main"
         }
       ],
-      "remaining_action": "Recheck the torpedo review calculations and correct its existing report",
+      "remaining_action": "Reconcile refreshed numbers into both PRs",
       "kind": "review",
       "plain": "Refresh the torpedo film review with its restored comparison history",
       "rerouted_from": {
@@ -414605,12 +414610,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T19:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run refreshed inspect",
+          "Correct the OWB report",
+          "Correct the WW2 learnings row",
+          "Verify board and hand back"
+        ],
+        "note": "Inspect run on current main"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J4469",
