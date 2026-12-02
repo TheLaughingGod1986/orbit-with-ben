@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4356 | mini | open | – | – | studio · Package and upload OWB 027 E1 Short A short v02 (Is Earth slowing down right now?) Private, 2027-01-04T11:30Z |  |
 | J4357 | mini | blocked | gemini | – | studio · Package and upload OWB 029 E1 Short B short v03 (Is Betelgeuse Dying Right Now?) Private, 2026-12-28T11:30Z |  |
-| J4358 | mini | claimed | claudecode | 2026-12-02T03:17Z | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
+| J4358 | mini | blocked | claudecode | – | studio · Package and upload OWB 025 E1 Short C short v02 (Why Does Mars Kill Robots Slowly?) Private, 2026-12-30T11:30Z |  |
 | J4360 | mini | blocked | claudecode | – | review · Verify condition for J4322 |  |
 | J4363 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: link it from every FOH long (end screens, cards, playlist top) |  |
 | J4364 | mini | claimed | gemini | 2026-12-02T02:15Z | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
