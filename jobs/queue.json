@@ -1,5 +1,5 @@
 {
-  "next_id": 4370,
+  "next_id": 4371,
   "jobs": [
     {
       "id": "J0001",
@@ -405482,6 +405482,37 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J4370",
+      "title": "OWB 025 E1 Short C (Png9OaUZjg8): Studio finish (Related -> Js6EQJ8qDi8, Altered Yes, Paid No, 9:16 cover verify)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from Chief review of J4358 (PR #1583 merged). OWB 025 E1 Short C v02 (Why Does Mars Kill Robots Slowly?) is already uploaded and registered as Png9OaUZjg8 (Private, scheduled 2026-12-30T11:30:00Z, en-GB standard captions serving). DO NOT UPLOAD AGAIN.\n\nIn YouTube Studio (CDP port 9223, reusing existing Studio tab via scripts/cdp_tabs.py reuse_page):\n1. Open https://studio.youtube.com/video/Png9OaUZjg8/edit.\n2. Set Related video to public parent long Js6EQJ8qDi8 (Could a Robot Survive on Mars? (One Lasted 14 Years), Public since 2026-11-08T18:00:15Z).\n3. Verify Altered content = Yes (containsSyntheticMedia) and Paid promotion = No; set/save if needed.\n4. Check the Shorts thumbnail / 9:16 cover in Studio (API read-back showed maxres/qhd without shortsAspectRatio). If the custom 1080x1920 cover (/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/e1_fri08_mars_kills_robots/06_Final-Exports/025_e1_mars_kills_robots_v02_cover.jpg, SHA-256 f89c7c8e8fdd8cec39a4196090557723eed822bf8b6a32c8ac1b0e441bc01bd1) is not shown as the Shorts cover, set it in Studio and save.\n5. Leave privacyStatus=private and publishAt=2026-12-30T11:30:00Z untouched. Never touch TtgHNLXfDSs or k9pXeeJvLpc. No new Short pinned comment.\n6. Reload Studio edit page and confirm Related=Js6EQJ8qDi8, Altered=Yes, Paid=No, Private + 2026-12-30T11:30Z, and cover persist. Confirm via read-only API read-back.\n7. Open a clean PR updating 00_Brand/Channel-Setup/social/UPLOADS.json for Png9OaUZjg8 (relatedStatus: set_studio, coverStatus, readbackAt) and saving read-back evidence.",
+      "ref": "J4358",
+      "film": "025",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-02T03:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T03:04Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set Related video -> Js6EQJ8qDi8 and verify Altered=Yes, Paid=No, and 1080x1920 Shorts cover on Png9OaUZjg8 in Studio (CDP 9223)",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "studio",
+      "plain": "Set Related video to the public Mars long Js6EQJ8qDi8 and verify Altered content, Paid promotion, and custom 9:16 Shorts cover on Png9OaUZjg8 in YouTube Studio",
+      "mini_only": true
     }
   ],
   "focus": [
