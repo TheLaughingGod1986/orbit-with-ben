@@ -415513,18 +415513,28 @@
           "at": "2026-12-02T20:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Read history; starting"
         }
       ],
-      "remaining_action": "retention_autopsy: leave zero-view films out of the average-viewed baseline",
+      "remaining_action": "Fix lt_avg, add test, open PR",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T20:08Z",
+        "of": 4,
+        "at": "2026-12-02T20:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read code and data",
+          "Fix baseline",
+          "Add tests and run",
+          "PR and park"
+        ],
+        "note": "Read history; starting"
       }
     },
     {
