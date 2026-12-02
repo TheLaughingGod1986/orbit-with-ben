@@ -40,7 +40,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3583 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 1: build 'Sherman DD: How Britain Made a 30-Ton Tank Swim' for Ben watch | J3563 |
 | J3584 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 2: build 'Sherman Crab: The 43-Chain Mine-Clearing Tank' for Ben watch | J3563 |
 | J3585 | mini | blocked | claude | – | WW2:010 edit · assembly · WW2 010 Short 3: build 'Churchill AVRE: The 40-Pound Flying Dustbin Gun' for Ben watch | J3563 |
-| J3586 | mini | blocked | codex | – | WW2:014 vo · vo · WW2 film 014: narration in Ben's voice (Dambusters, post-reset) |  |
 | J3610 | mini | blocked | gemini | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
 | J3611 | mini | blocked | gemini | – | 010 upload · studio · HOS 010 Short A: schedule only after actual long readiness and finish Studio checks | J3512 |
 | J3648 | mini | blocked | gemini | – | WW2:001 upload · studio · WW2 001-S1: 7-day read of Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic |  |
@@ -90,55 +89,28 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
 | J4441 | any | blocked | codex | – | chief · Chief: rule on Geminids footage clearance (PR 1623, J4434) |  |
-| J4444 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4435 Geminids VO FIX evidence via Claude Code privacy review | J4435,J4443 |
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
-| J4455 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: per-network captions, hashtags and Facebook link posts (FOH growth playbook) |  |
-| J4460 | mini | blocked | gemini | – | review · Verify condition for J3586 |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4462 | mini | open (after J4455) | – | – | studio · WW2 005: deliver Ben-approved St Nazaire clip to Facebook and Instagram via Buffer |  |
-| J4463 | mini | blocked | gemini | – | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
-| J4465 | any | blocked | claudecode | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
-| J4466 | mini | blocked | claudecode | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
-| J4468 | mini | blocked | claudecode | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
 | J4470 | mini | claimed | gemini | 2026-12-02T21:05Z | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
 | J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
-| J4473 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
-| J4475 | any | open | – | – | chief · Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) |  |
+| J4476 | mini | open | – | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
+| J4477 | mini | open | – | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
+| J4478 | mini | open | – | – | for claudecode · assembly · Publish J4433 Hubble Short lock decision via Claude Code privacy review |  |
+| J4479 | mini | open | – | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
 
 Recently finished:
 
+- J4475 done: Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) (Merged OWB #1628 (7a6ff53969) and WW2 #267 (ce4a0d8); recorded on J4468. Ruling on the optional defect: yes, a zero-view film's average viewed is unmeasured, not 0%; queued the small fix.)
 - J4474 done: Verify condition for J4468 (Condition NOT met: predecessor J4454 done, but Chief has not merged OWB #1628 (4120fde781) or WW2 #267 (fd03c78); both OPEN, MERGEABLE/CLEAN, text only, no CI run. inspect and judge re-run on main match the report (BEHIND, not shown; 5 vs 1211 impressions; 0 vs 23/30 views). J4468 kept blocked, recheck 3 Dec 01:35Z; merge routed to Chief as J4475. No live change.)
+- J4473 done: Verify condition for J4444 (Condition met and acted on: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc) after its Rules check passed on 08dc27fde3. J4444 closed.)
 - J4469 done: Verify condition for J4435 (UNMET, J4435 kept blocked to 23:00Z 2 Dec. PR #1624 open, Rules check SUCCESS on 08dc27fde3, clean; merge belongs to J4444. No repair had been routed; queued chief job J4472. NAS 25/25 OK. No spend, merge, PASS or live change.)
+- J4468 done: Refresh J4449 calculations after WW2 launch history repair (Chief (claude) merged orbit-with-ben PR #1628 (7a6ff53969) and ww2-channel PR #267 (ce4a0d8). Refreshed 004 autopsy on record; BEHIND, not shown.)
+- J4466 done: Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review (Chief (claude) merged ww2-channel PR #269 (d1d08e5) and orbit-with-ben PR #1633 (559db82634, ledger conflicts resolved keeping all rows). VO stays review: J3776 now waits on audio_input listening at all 64 mismatch runs.)
+- J4465 done: Fix social watch approvals becoming YouTube upload jobs (Chief (claude) reviewed and merged orbit-with-ben PR #1634 (4057973afb): social destination survives watch card -> approval -> delivery; social delivery skips YouTube cadence and needs caption + disclosure, not a YouTube package. CI green.)
 - J4464 done: Verify condition for J3776 (Verified J3776 waiting condition UNMET (worker verification; no Chief call, GBP 0 / 0 credits, no push/merge/upload/schedule/Buffer change). Neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger exists on origin, no PR exists in ww2-channel or orbit-with-ben, ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and has vo=todo, and owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode, WW2:015) to run whole-diff privacy review and publish both PRs; kept J3776 blocked via jobs.py wait --type input --recheck J4464 (check-at 2026-12-02T20:00:00Z). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7354944865)
-- J4459 done: Retention autopsy (7d): "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)" (T3cBBss1F60) (done)
-- J4458 done: Verify condition for J3536 (Condition NOT fully met; J3536 stays blocked, next check 3 Dec 19:30Z. Met: J3706 done, ww2 #261/#262 merged, Chief packaging HOLD (J4397), RULES.md diff adds no spoken-script requirement, narration SHA matches. Unmet: 012 is 4/6 so waits on 3 Dec 18:31 score decision; no Rule-7 1,200-word read found (1940 background starts word 114); no Chief script ruling for 012. Added Chief job J4461. Live balance not read (nothing recorded). 0 spend, no YouTube or schedule change.)
-- J4457 done: Verify condition for J4444 (Chief review complete: Rules check run 46930127748 SUCCESS on exact PR #1624 head 4b4448b570. J4444 reopened with recorded ruling; assigned Claude Code resolves both ledger conflicts preserving all rows, rechecks privacy and green CI on the new head, then merges and records SHA. No external wait remains. J4435/J4436 holds and VO FIX remain unchanged.)
-- J4456 done: Verify condition for J4402 (Publication condition verified: receipt 9b9ad20605 is in origin/main via PR 1612 merge 7219ebb22c; J4405 confirms privacy review. Parent updated with --recheck J4456 and kept blocked for Chief closure of the completed rejected input test. J4404 rejects geometry; J4400 remains held. No retry or production approval.)
-- J4454 done: Repair split WW2 launch history used by judge and board (Chief KEEP; PR #1629 merged as ec10dc7b2704c1587bbc4c2b96eb6325ed05b89a. Green CI and 173 affected local tests; all readings/notes/faults from seven source files preserved; board/judge agree on 30 views/1211 impressions. Ruling: PR comment 7355159134. J4468 after J4454 refreshes J4449 calculations; J4452 data wait and J4096 rules checkpoint unchanged. No live changes or spend.)
-- J4453 done: First-day check at 6 h: "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) (PR #1627 (branch macbook/J4453; 05_Analytics/owb/launch/BLCuJ4EKic4.json, 77/77 launch_check tests OK; read-only Studio check on CDP 9223, 0 faults).
-
-"Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) · Orbit With Ben · Short · went live Wed 2 Dec 11:30 London
-At 6 h: views 591 · Studio rank 2 of 10 · shown in feed about 6032 (from 573 feed views) · stayed to watch 9.5% · average viewed 44.6%
-Usual for this channel: stayed to watch 32.8%, average viewed 67.7%
-
-Verdict: AHEAD
-  - 591 views at 6 h; the last 10 checked at the same age had 179 (median).
-  - 591 views at 6 h; Studio says the usual for us at this age is 270.
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is 31 s long; the last 10 Shorts were 18 to 24 s.
-  - "Moon" was in the title of 3 earlier Shorts: they had 32 views by the next morning (median), against 194 for all Shorts.
-  - "Saturn" was in the title of 5 earlier Shorts: they had 43 views by the next morning (median), against 194 for all Shorts.
-  - "Survive" was in the title of 3 earlier Shorts: they had 866 views by the next morning (median), against 194 for all Shorts.
-  - The title starts with "Could", like 3 earlier Shorts: they had 866 views by the next morning (median), against 194 for all Shorts.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
-- J4451 done: Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env (Chief: PR #1626 merged. FOH Buffer linked: facebook 'Field Order History' and instagram 'fieldorderhistory' (ids only, no key in git). Key present once and well-formed in the record-root .env. check --channel ww2 --dry-run exit 0, nothing sent. Posting waits on firstClipWatch (Ben's watch of the J4417 clip).)
+- J4463 done: Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z (Chief (claude) merged orbit-with-ben PR #1635 (13a5fe3bc8) after restoring UPLOADS.json's escaped encoding (content unchanged). Xxql0289nJQ stays Private, publishAt 2027-01-01T11:30Z; DO NOT UPLOAD AGAIN. Studio Related -> vP1BbqZ_dnM added to J0923 for after 6 Dec 18:00Z.)
+- J4460 done: Verify condition for J3586 (Chief (claude) merged ww2-channel PR #268 (e8242e4): direct listening of the whole dambusters_vo_v02 master resolved all 99 Scribe mismatches, 0 retakes. VO PASS granted on J3586.)

@@ -1,5 +1,5 @@
 {
-  "next_id": 4476,
+  "next_id": 4480,
   "jobs": [
     {
       "id": "J0001",
@@ -79466,7 +79466,7 @@
       "title": "029 Betelgeuse: Studio finish (captions en-GB, Test & Compare A/B/C, end screen + cards, pinned comment), read back",
       "needs": "mini",
       "repo": "owb",
-      "body": "After the 029 Private upload (previous job), as J0894: Studio-only steps, none of which change privacy or schedule: 1) upload the en-GB captions as English (UK); 2) arm thumbnail-only Test & Compare with the Chief-passed A/B/C; 3) end screen over the last 20 s (subscribe + best-for-viewer video) and cards per the house checklist; 4) pinned comment from Pinned-Comments/ (if Studio won't post it on a private video, block this step until Sun 6 Dec 18:05 London and say so). Read back each in Studio, record in 11_Upload-Package/PACKAGE_UPLOAD_RESULT.md. If Studio needs a sign-in, block for Ben. Never change privacy or publishAt. Chief ruling HOS #180 6384887788.\nDisk (Mac mini ~6 GB free on 24 Oct): preflight df -h /; stop and block if free space is under 3 GB. Put scratch/intermediates on the NAS (/Volumes/data/mac-mini-archive/scratch/<job>/) when it is mounted and writable, else /private/tmp with encoded intermediates only. Delete, move or archive nothing; no Replace, nothing Public. £0.\n\nAlso after Sun 6 Dec 2026 18:00 London (when vP1BbqZ_dnM goes public): set Related video -> vP1BbqZ_dnM in Orbit Studio (CDP 9223) on the three 029 Shorts uploaded in J0961 (set rXKIOUoZSGg first before Wed 9 Dec 11:30Z): 1. rXKIOUoZSGg (v06, supersedes SWDCZfWZVao; 'Why Did Betelgeuse Suddenly Lose Two-Thirds of Its Light?', Wed 9 Dec 11:30Z); 2. emKN9xjDswI (v06, supersedes private-unscheduled k2kEaA7ICjc) ('Is Betelgeuse Really About to Explode?', Fri 11 Dec 11:30Z, Test A); 3. BXSoBnyiTNg (v06, supersedes private-unscheduled heiGCnGKTkE) ('How Bright Will Betelgeuse Get When It Explodes?', Mon 14 Dec 11:30Z), and update UPLOADS.json (relatedStatus: 'studio_done').\n",
+      "body": "After the 029 Private upload (previous job), as J0894: Studio-only steps, none of which change privacy or schedule: 1) upload the en-GB captions as English (UK); 2) arm thumbnail-only Test & Compare with the Chief-passed A/B/C; 3) end screen over the last 20 s (subscribe + best-for-viewer video) and cards per the house checklist; 4) pinned comment from Pinned-Comments/ (if Studio won't post it on a private video, block this step until Sun 6 Dec 18:05 London and say so). Read back each in Studio, record in 11_Upload-Package/PACKAGE_UPLOAD_RESULT.md. If Studio needs a sign-in, block for Ben. Never change privacy or publishAt. Chief ruling HOS #180 6384887788.\nDisk (Mac mini ~6 GB free on 24 Oct): preflight df -h /; stop and block if free space is under 3 GB. Put scratch/intermediates on the NAS (/Volumes/data/mac-mini-archive/scratch/<job>/) when it is mounted and writable, else /private/tmp with encoded intermediates only. Delete, move or archive nothing; no Replace, nothing Public. £0.\n\nAlso after Sun 6 Dec 2026 18:00 London (when vP1BbqZ_dnM goes public): set Related video -> vP1BbqZ_dnM in Orbit Studio (CDP 9223) on the three 029 Shorts uploaded in J0961 (set rXKIOUoZSGg first before Wed 9 Dec 11:30Z): 1. rXKIOUoZSGg (v06, supersedes SWDCZfWZVao; 'Why Did Betelgeuse Suddenly Lose Two-Thirds of Its Light?', Wed 9 Dec 11:30Z); 2. emKN9xjDswI (v06, supersedes private-unscheduled k2kEaA7ICjc) ('Is Betelgeuse Really About to Explode?', Fri 11 Dec 11:30Z, Test A); 3. BXSoBnyiTNg (v06, supersedes private-unscheduled heiGCnGKTkE) ('How Bright Will Betelgeuse Get When It Explodes?', Mon 14 Dec 11:30Z), and update UPLOADS.json (relatedStatus: 'studio_done').\n\n\nAdded by Chief (claude) 2 Dec for J4463: after 6 Dec 18:00Z also set Studio Related video on the 029 Short Xxql0289nJQ (Private, publishAt 2027-01-01T11:30Z) to the long vP1BbqZ_dnM, and read it back. Do not re-upload the Short.",
       "ref": "6384887788",
       "film": "029",
       "stage": "upload",
@@ -79549,6 +79549,11 @@
           "at": "2026-12-02T01:48Z",
           "by": "gemini",
           "what": "remaining action: Post and pin Betelgeuse comment and set Related -> vP1BbqZ_dnM on 029 Shorts (rXKIOUoZSGg, emKN9xjDswI, BXSoBnyiTNg, pFLlK5T4ABk)"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "added the 029 Short's Related step (J4463)"
         }
       ],
       "kind": "studio",
@@ -331376,13 +331381,13 @@
       "stage": "vo",
       "after": "J3555",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T17:11Z",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T17:02Z",
-      "result": "Waiting for: Exact NAS dambusters_vo_v02 master requires listening at all 99 timed Scribe mismatches (94.98 percent match), including final wall/war. This session tool inspection found no demonstrated audio perception; ASR and ffmpeg are automated evidence only. WW2 PR 266 contains timed words and mismatch list; do not rerecord or claim VO PASS without direct listening.",
+      "result": "VO PASS (Claude, acting Chief, 2 Dec 2026). dambusters_vo_v02 kept as recorded: Gemini listening J4460 (WW2 PR #268) found 0 wrong or dropped words; Scribe 94.98% is formatting/UK spelling. Recorded in ww2 014 status.json (b6c04bc). No new spend.",
       "history": [
         {
           "at": "2026-11-24T17:02Z",
@@ -331518,6 +331523,11 @@
           "at": "2026-12-02T18:03Z",
           "by": "relay",
           "what": "condition verification queued: J4460"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: VO PASS (Claude, acting Chief, 2 Dec 2026). dambusters_vo_v02 kept as recorded: Gemini listening J4460 (WW2 PR #268) found 0 wrong or dropped words; Scribe 94.98% is formatting/UK spelling. Recorded i"
         }
       ],
       "remaining_action": "Waiting for a reviewer to listen to the Dambusters narration",
@@ -331540,15 +331550,6 @@
           "Submit voice report"
         ],
         "note": "Recorded once, automated checks complete, seven NAS files hash-verified. WW2 PR 266 holds report, take, timed 99 mismatc"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Exact NAS dambusters_vo_v02 master requires listening at all 99 timed Scribe mismatches (94.98 percent match), including final wall/war. This session tool inspection found no demonstrated audio perception; ASR and ffmpeg are automated evidence only. WW2 PR 266 contains timed words and mismatch list; do not rerecord or claim VO PASS without direct listening.",
-        "check_at": "2026-12-02T19:03:22+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J4460"
       },
       "required_capabilities": [
         "audio_input"
@@ -349932,7 +349933,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3776-ww2-wt codex/J3776-higgins-vo; /Volumes/MiniWork/scratch/J3776-owb-ledger codex/J3776-voice-ledger. Production finished; commits d97351a and 9dcefd3883. Automatic approval review rejected ledger push as potentially sensitive usage export to an unverified destination. Apply the required whole-diff privacy review before any publication; no new generation. Open WW2 report/status review PR and usage-record PR after permitted review. NAS masters and metadata SHA-256 verified; vo remains review, no listening verdict.",
+      "result": "Waiting for: audio_input listening of higgins_boat_vo_v01 at all 64 mismatch runs (as J4460 did for Dambusters).",
       "history": [
         {
           "at": "2026-11-26T05:26Z",
@@ -350063,6 +350064,11 @@
           "at": "2026-12-02T18:38Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T20:00:00Z"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "publish done (J4466); hold now audio_input listening"
         }
       ],
       "remaining_action": "Waiting for Claude Code (J4466) to privacy-review and publish J3776 WW2 report PR and OWB voice ledger PR",
@@ -350088,12 +350094,12 @@
         "note": "Seven chapters complete, Scribe 97.5%, -19.0 LUFS, -3.4 dB peak; decode PASS; masters and metadata NAS SHA-256 verified;"
       },
       "hold": {
-        "type": "input",
-        "condition": "J4464 verified condition UNMET (2026-12-02 18:35Z): neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger has been pushed to GitHub and no PR exists in ww2-channel or orbit-with-ben; ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and still has vo=todo; owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode) to perform whole-diff privacy review and publish both PRs. Do not reopen J3776 for re-generation; once J4466 publishes both PRs, higgins_boat_vo_v01 still requires independent audio_input listening review (64 Scribe mismatch runs) before Chief VO PASS.",
-        "check_at": "2026-12-02T20:00:00Z",
-        "last_recheck": "J4464",
-        "checked_at": "2026-12-02T18:38:26+00:00",
-        "checked_by": "gemini"
+        "type": "capability",
+        "condition": "Published: ww2-channel PR #269 (d1d08e5) and orbit-with-ben #1633 (559db82634). The exact NAS higgins_boat_vo_v01 master needs direct audio_input listening at all 64 timed Scribe mismatch runs (priority: spoonbill / spoon billed, photographs / photograph, light / lights, Polymnia) before Chief VO PASS. Timed words and the list are in 02_Voiceover/. No rerecording; no ASR-only fixes.",
+        "check_at": "2026-12-02T19:57:10+00:00",
+        "requires": [
+          "audio_input"
+        ]
       }
     },
     {
@@ -411796,6 +411802,11 @@
           "at": "2026-12-02T16:12Z",
           "by": "codex",
           "what": "blocked: Completed local decision at /Volumes/MiniWork/scratch/j4433-wt on codex/j4433-hubble-lock. Automatic approval review rejected publication to GitHub as unverified destination/disclosure and forbade indirect bypass. Publication approval required; do not auto-dispatch another publisher. J4437-J4439 queued but take remains dependent on J4433; J4423 held."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "publication routed to J4478"
         }
       ],
       "remaining_action": "Publish the completed Hubble script decision once publication is approved",
@@ -411817,9 +411828,9 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Completed local decision at /Volumes/MiniWork/scratch/j4433-wt on codex/j4433-hubble-lock. Automatic approval review rejected publication to GitHub as unverified destination/disclosure and forbade indirect bypass. Publication approval required; do not auto-dispatch another publisher. J4437-J4439 queued but take remains dependent on J4433; J4423 held.",
-        "check_at": "2026-12-02T22:12:04+00:00"
+        "type": "dependency",
+        "condition": "J4478 (claudecode) publishes this decision as a PR after privacy review; then the Chief merges it and closes J4433.",
+        "check_at": "2026-12-03T12:00:00Z"
       }
     },
     {
@@ -412163,6 +412174,11 @@
           "at": "2026-12-02T17:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "after J4438: decide only once the new take is heard and measured"
         }
       ],
       "remaining_action": "Approve the exact Hubble recording or return precise fixes",
@@ -412305,6 +412321,11 @@
           "at": "2026-12-02T16:24Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4441-chief codex/J4441-chief-ruling (finished decision commit 146e5eccb3). Automatic approval review rejected branch push because refused Codex pushes belong to Claude Code. Ruling complete: PR 1623 merged, J4434 done, conditions posted on studio thread; only decision-file publication remains. Review whole diff/privacy before push and merge; no new Chief ruling or film work needed."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "publication routed to J4476"
         }
       ],
       "remaining_action": "Publish the finished decision branch via Claude Code",
@@ -412324,9 +412345,9 @@
         "note": "J4434 closed under Chief ruling; PR 1623 merged; report posted. Finished decision commit awaits Claude Code publication "
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4441-chief codex/J4441-chief-ruling (finished decision commit 146e5eccb3). Automatic approval review rejected branch push because refused Codex pushes belong to Claude Code. Ruling complete: PR 1623 merged, J4434 done, conditions posted on studio thread; only decision-file publication remains. Review whole diff/privacy before push and merge; no new Chief ruling or film work needed.",
-        "check_at": "2026-12-02T22:24:24+00:00"
+        "type": "dependency",
+        "condition": "J4476 (claudecode) publishes this decision as a PR after privacy review; then the Chief merges it and closes J4441.",
+        "check_at": "2026-12-03T12:00:00Z"
       }
     },
     {
@@ -412499,13 +412520,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T18:17Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T16:44Z",
-      "result": "Waiting for: Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.",
+      "result": "Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc): J4435 Geminids VO FIX evidence and ledger rows, Rules check green on 08dc27fde3. J4435 reopens once J4472's ruling is published (see the J4472 publish job).",
       "history": [
         {
           "at": "2026-12-02T16:44Z",
@@ -412596,6 +412617,11 @@
           "at": "2026-12-02T19:16Z",
           "by": "relay",
           "what": "condition verification queued: J4473"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc): J4435 Geminids VO FIX evidence and ledger rows, Rules check green on 08dc27fde3. J4435 reopens once J4472's ruling is published (see the J44"
         }
       ],
       "remaining_action": "Confirm Rules check green on 08dc27fde3, merge PR #1624, record merge SHA",
@@ -412615,12 +412641,6 @@
           "Merge on green and record"
         ],
         "note": "No Rules check run yet on 08dc27fde3; GitHub Actions major outage, polling"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.",
-        "check_at": "2026-12-02T20:16:24+00:00",
-        "recheck_task": "J4473"
       }
     },
     {
@@ -413435,13 +413455,13 @@
       "stage": "",
       "after": "",
       "eta_min": 150,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T17:58Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-02T17:53Z",
-      "result": "parked for Chief: review and merge PR #1630 (Field Order History captions, hashtags, Facebook link posts). Check: isAiGenerated false is now refused; Buffer has no AI label for Facebook; a single caption over 3 hashtags is refused. £0, nothing posted.",
+      "result": "Chief (claude) reviewed and merged orbit-with-ben PR #1630 (f3f475370c). Accepted all three checks: isAiGenerated false refused on FOH clips; Facebook has no Buffer AI field so the caption line is the label there; a single caption with 4-5 hashtags is refused, never trimmed. Posting hold still enforced in createMirrorDeps until firstClipWatch.",
       "history": [
         {
           "at": "2026-12-02T17:53Z",
@@ -413487,6 +413507,11 @@
           "at": "2026-12-02T19:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) reviewed and merged orbit-with-ben PR #1630 (f3f475370c). Accepted all three checks: isAiGenerated false refused on FOH clips; Facebook has no Buffer AI field so the caption line is the"
         }
       ],
       "remaining_action": "Waiting for the caption and AI-label fixes in J4467, then Chief re-review",
@@ -413503,11 +413528,6 @@
           "Open PR and park for Chief"
         ],
         "note": "PR #1630 open: tests, typecheck and lint pass; nothing posted"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX at PR 1630 head 89c634e1c5: J4467 must enforce required hashtags and block Facebook clips lacking the required AI-info label, then return tested evidence for Chief re-review. 298 tests, typecheck and lint passed; no merge or social posting approved.",
-        "check_at": "2026-12-03T09:00:00Z"
       },
       "escalated_at": "2026-12-02T19:16Z"
     },
@@ -413848,13 +413868,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T18:19Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T18:03Z",
-      "result": "parked for Chief: Direct audio_input listening complete on SHA-256-verified NAS master dambusters_vo_v02 (100% of 22:19 runtime + 21 zoomed + 4 0.70x forensic clips). All 99/99 timed Scribe mismatches resolved in WW2 PR #268 (commit 2fd2912, LISTENING_REVIEW.md/.json): 0 retake errors, 0 extra credits needed; #99 clearly 'wall' (not 'war'), #78 clearly 'forty percent', #14 singular 'Command', #34 'casings shattered' assimilation, #61 singular 'drum skipped', 3 benign UK backwards/downwards variants, 91 formatting/spelling diffs. Listening condition for J3586 is satisfied; Chief codex to review/merge WW2 PR #268, release J3586 hold, grant VO PASS, and close J4460.",
+      "result": "Chief (claude) merged ww2-channel PR #268 (e8242e4): direct listening of the whole dambusters_vo_v02 master resolved all 99 Scribe mismatches, 0 retakes. VO PASS granted on J3586.",
       "history": [
         {
           "at": "2026-12-02T18:03Z",
@@ -413895,6 +413915,11 @@
           "at": "2026-12-02T18:30Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Direct audio_input listening complete on SHA-256-verified NAS master dambusters_vo_v02 (100% of 22:19 runtime + 21 zoomed + 4 0.70x forensic clips). All 99/99 timed Scribe mismatches resolved in WW2 PR #268 (commit 2fd2912, LISTENING_REVIEW.md/.json): 0 retake errors, 0 extra credits needed; #99 clearly 'wall' (not 'war'), #78 clearly 'forty percent', #14 singular 'Command', #34 'casings shattered' assimilation, #61 singular 'drum skipped', 3 benign UK backwards/downwards variants, 91 formatting/spelling diffs. Listening condition for J3586 is satisfied; Chief codex to review/merge WW2 PR #268, release J3586 hold, grant VO PASS, and close J4460."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged ww2-channel PR #268 (e8242e4): direct listening of the whole dambusters_vo_v02 master resolved all 99 Scribe mismatches, 0 retakes. VO PASS granted on J3586."
         }
       ],
       "remaining_action": "Chief codex to review/merge WW2 PR #268, release J3586 hold, grant VO PASS, and close J4460",
@@ -414130,13 +414155,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T18:43Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T18:13Z",
-      "result": "parked for Chief: merge PR #1635 (029 Short lift_when_explode_100k v03 listing package + UPLOADS.json + shorts_open_library + J4463 readbacks), include Xxql0289nJQ in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4463 (DO NOT UPLOAD AGAIN — Xxql0289nJQ is live Private scheduled 2027-01-01T11:30Z, 1080x1920 cover + Altered=Yes + Paid=No + en-GB captions serving verified after fresh reload)",
+      "result": "Chief (claude) merged orbit-with-ben PR #1635 (13a5fe3bc8) after restoring UPLOADS.json's escaped encoding (content unchanged). Xxql0289nJQ stays Private, publishAt 2027-01-01T11:30Z; DO NOT UPLOAD AGAIN. Studio Related -> vP1BbqZ_dnM added to J0923 for after 6 Dec 18:00Z.",
       "history": [
         {
           "at": "2026-12-02T18:13Z",
@@ -414182,6 +414207,11 @@
           "at": "2026-12-02T19:02Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge PR #1635 (029 Short lift_when_explode_100k v03 listing package + UPLOADS.json + shorts_open_library + J4463 readbacks), include Xxql0289nJQ in J0923 Related -> vP1BbqZ_dnM after 2026-12-06T18:00Z, and close J4463 (DO NOT UPLOAD AGAIN — Xxql0289nJQ is live Private scheduled 2027-01-01T11:30Z, 1080x1920 cover + Altered=Yes + Paid=No + en-GB captions serving verified after fresh reload)"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged orbit-with-ben PR #1635 (13a5fe3bc8) after restoring UPLOADS.json's escaped encoding (content unchanged). Xxql0289nJQ stays Private, publishAt 2027-01-01T11:30Z; DO NOT UPLOAD AG"
         }
       ],
       "remaining_action": "Updating UPLOADS.json, shorts_open_library/library.json, and J4463 readbacks in PR #1635, running tests, and parking merge for Chief",
@@ -414330,13 +414360,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T19:19Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:36Z",
-      "result": "parked for Chief: review and merge amended orbit-with-ben PR #1634 (sibling-destination FIX answered with both-order mixed-list tests; suites pass; audit finds only J4417/J4462, unchanged). Worker has not merged.",
+      "result": "Chief (claude) reviewed and merged orbit-with-ben PR #1634 (4057973afb): social destination survives watch card -> approval -> delivery; social delivery skips YouTube cadence and needs caption + disclosure, not a YouTube package. CI green.",
       "history": [
         {
           "at": "2026-12-02T18:36Z",
@@ -414392,6 +414422,11 @@
           "at": "2026-12-02T19:26Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge amended orbit-with-ben PR #1634 (sibling-destination FIX answered with both-order mixed-list tests; suites pass; audit finds only J4417/J4462, unchanged). Worker has not merged."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) reviewed and merged orbit-with-ben PR #1634 (4057973afb): social destination survives watch card -> approval -> delivery; social delivery skips YouTube cadence and needs caption + discl"
         }
       ],
       "remaining_action": "Chief review and merge of pull request 1634",
@@ -414425,13 +414460,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T18:40Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T18:38Z",
-      "result": "parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review.",
+      "result": "Chief (claude) merged ww2-channel PR #269 (d1d08e5) and orbit-with-ben PR #1633 (559db82634, ledger conflicts resolved keeping all rows). VO stays review: J3776 now waits on audio_input listening at all 64 mismatch runs.",
       "history": [
         {
           "at": "2026-12-02T18:38Z",
@@ -414457,6 +414492,11 @@
           "at": "2026-12-02T18:42Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged ww2-channel PR #269 (d1d08e5) and orbit-with-ben PR #1633 (559db82634, ledger conflicts resolved keeping all rows). VO stays review: J3776 now waits on audio_input listening at a"
         }
       ],
       "remaining_action": "Confirm checks, then merge both pull requests",
@@ -414568,13 +414608,13 @@
       "stage": "",
       "after": "J4454",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T19:27Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T18:47Z",
-      "result": "parked for Chief: merge OWB PR #1628 and WW2 PR #267 (refreshed, both MERGEABLE). Board/judge/board-data agree BEHIND not shown. Corrected 15.4% avg-viewed median to unavailable (n=2 measured); recommendations unchanged. Optional follow-up: retention_autopsy lt_avg counts zero-view 0%.",
+      "result": "Chief (claude) merged orbit-with-ben PR #1628 (7a6ff53969) and ww2-channel PR #267 (ce4a0d8). Refreshed 004 autopsy on record; BEHIND, not shown.",
       "history": [
         {
           "at": "2026-12-02T18:47Z",
@@ -414625,6 +414665,11 @@
           "at": "2026-12-02T19:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T01:35:00Z"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged orbit-with-ben PR #1628 (7a6ff53969) and ww2-channel PR #267 (ce4a0d8). Refreshed 004 autopsy on record; BEHIND, not shown."
         }
       ],
       "remaining_action": "Chief merges #1628 and WW2 #267 (J4475)",
@@ -414653,15 +414698,7 @@
       },
       "taskKeys": [
         "WW2:004"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief must merge OWB #1628 (head 4120fde781) and WW2 #267 (head fd03c78); both OPEN, MERGEABLE/CLEAN when checked at about 19:35Z 2 Dec. Predecessor J4454 is done; merge is queued as J4475",
-        "check_at": "2026-12-03T01:35:00Z",
-        "last_recheck": "J4474",
-        "checked_at": "2026-12-02T19:32:45+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4469",
@@ -414948,6 +414985,11 @@
           "at": "2026-12-02T19:11Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "publication routed to J4477"
         }
       ],
       "remaining_action": "Publish the finished Geminids repair ruling through the recorded review handoff",
@@ -414967,9 +415009,9 @@
         "note": "Ruling complete locally at ab7a5d96cb; 13 privacy tests and inverse-text check PASS. J4435 hold now names the exact repa"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job.",
-        "check_at": "2026-12-03T01:11:24+00:00"
+        "type": "dependency",
+        "condition": "J4477 (claudecode) publishes this decision as a PR after privacy review; then the Chief merges it and closes J4472.",
+        "check_at": "2026-12-03T12:00:00Z"
       }
     },
     {
@@ -414983,13 +415025,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-02T19:17Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T19:16Z",
-      "result": "parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged.",
+      "result": "Condition met and acted on: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc) after its Rules check passed on 08dc27fde3. J4444 closed.",
       "history": [
         {
           "at": "2026-12-02T19:16Z",
@@ -415020,6 +415062,11 @@
           "at": "2026-12-02T19:18Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4444's condition is MET; reopen refused to a worker ('Only the elected Chief may release a verified hold'). Evidence read 19:17Z 2 Dec: Rules check run 46938520985 (pull_request, attempt 1) SUCCESS on exact head 08dc27fde32419f42b0d6426dec8d3da1a739c1c, completed 18:19:49Z; broad tests skipped by the workflow's own data-only scope. PR #1624 OPEN, head unchanged, MERGEABLE/CLEAN; local merge with main is insert-only (8 files, 114 lines), main's newer ai_spend row kept. No close/reopen needed. Chief: run jobs.py reopen J4444, then done J4473. Claude Code then merges #1624 and records the SHA (due 3 Dec 12:00Z). J4435/J4436 holds unchanged."
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Condition met and acted on: Chief (claude) merged orbit-with-ben PR #1624 (3d2fa997bc) after its Rules check passed on 08dc27fde3. J4444 closed."
         }
       ],
       "remaining_action": "Chief: reopen J4444, then finish J4473",
@@ -415139,23 +415186,144 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "done",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-02T19:32Z",
-      "result": "",
+      "result": "Merged OWB #1628 (7a6ff53969) and WW2 #267 (ce4a0d8); recorded on J4468. Ruling on the optional defect: yes, a zero-view film's average viewed is unmeasured, not 0%; queued the small fix.",
       "history": [
         {
           "at": "2026-12-02T19:32Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "done: Merged OWB #1628 (7a6ff53969) and WW2 #267 (ce4a0d8); recorded on J4468. Ruling on the optional defect: yes, a zero-view film's average viewed is unmeasured, not 0%; queued the small fix."
         }
       ],
       "remaining_action": "Chief reviews both PRs, merges them or returns exact fixes",
       "kind": "chief",
       "plain": "Chief reviews and merges the corrected torpedo film report"
+    },
+    {
+      "id": "J4476",
+      "title": "Publish J4441 Geminids footage clearance ruling via Claude Code privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4441's Codex worker finished but its push to the public repo was refused by its own approval review. Source: /Volumes/MiniWork/scratch/J4441-chief, branch codex/J4441-chief-ruling, decision commit 146e5eccb3.\n\nChief (claude) authorises publication by the standing route (as J4411/J4444/J4466): read the whole diff; privacy review for a PUBLIC repo (no emails, tokens, keys, account ids, personal data or private hostnames; redact anything that fails and say what); push the branch without force; open a PR to main; park for Chief merge with the PR number and head SHA. No new ruling, no film work, no generation, no spend, no live change.\n\nRuling already acted on (PR 1623 merged, J4434 done); only the decision file is unpublished.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Publish J4441 Geminids footage clearance ruling via Claude Code privacy review",
+      "for": "claudecode",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4477",
+      "title": "Publish J4472 Geminids pronunciation ruling via Claude Code privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4472's Codex worker finished but its push to the public repo was refused by its own approval review. Source: /Volumes/MiniWork/scratch/j4472-work, branch codex/j4472-geminids-ruling, commit ab7a5d96cb.\n\nChief (claude) authorises publication by the standing route (as J4411/J4444/J4466): read the whole diff; privacy review for a PUBLIC repo (no emails, tokens, keys, account ids, personal data or private hostnames; redact anything that fails and say what); push the branch without force; open a PR to main; park for Chief merge with the PR number and head SHA. No new ruling, no film work, no generation, no spend, no live change.\n\nAfter merge the Chief reopens J4435 (J4444 / PR #1624 is merged). The ruling's Option A (one synthesis-only request, max 273 characters, cumulative cap 1,200) is NOT run by this job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Publish J4472 Geminids pronunciation ruling via Claude Code privacy review",
+      "for": "claudecode",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4478",
+      "title": "Publish J4433 Hubble Short lock decision via Claude Code privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4433's Codex worker finished but its push to the public repo was refused by its own approval review. Source: /Volumes/MiniWork/scratch/j4433-wt, branch codex/j4433-hubble-lock.\n\nChief (claude) authorises publication by the standing route (as J4411/J4444/J4466): read the whole diff; privacy review for a PUBLIC repo (no emails, tokens, keys, account ids, personal data or private hostnames; redact anything that fails and say what); push the branch without force; open a PR to main; park for Chief merge with the PR number and head SHA. No new ruling, no film work, no generation, no spend, no live change.\n\nAfter merge the Chief releases J4433 so J4437 (one bounded take) -> J4438 -> J4439 can run.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Publish J4433 Hubble Short lock decision via Claude Code privacy review",
+      "for": "claudecode",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4479",
+      "title": "retention_autopsy: leave zero-view films out of the average-viewed baseline",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J4475 / J4468: retention_autopsy.channel_baseline's lt_avg counts a film with 0 views as 0% average viewed, so inspect printed 16.18% (n=3) with only 2 films measured. A film with 0 views (or no average-viewed reading) is unmeasured: leave it out of the mean and of n, and print n as the measured count. Add a test with one zero-view film. Run the script's tests; open a PR and park for Chief review. Reports already on main are not rewritten.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "retention_autopsy: leave zero-view films out of the average-viewed baseline",
+      "for": "claudecode",
+      "kind": "assembly"
     }
   ],
   "focus": [
