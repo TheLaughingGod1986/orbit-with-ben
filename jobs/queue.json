@@ -416812,9 +416812,14 @@
           "at": "2026-12-02T22:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T22:07Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4490; verified v01 sha256 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e"
         }
       ],
-      "remaining_action": "Watch and judge the finished Geminids Short",
+      "remaining_action": "Verify NAS hashes, QA gate outputs, and moving-video/audio input capabilities",
       "due": "2026-12-07T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -416832,11 +416837,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T22:06Z",
+        "of": 4,
+        "at": "2026-12-02T22:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify hash, gates and capabilities",
+          "Watch video and listen to audio",
+          "Audit six handoff items and package",
+          "Commit review and update queue"
+        ],
+        "note": "Claimed J4490; verified v01 sha256 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e"
       }
     },
     {
