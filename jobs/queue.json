@@ -412302,13 +412302,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T16:47Z",
-      "eta": "2026-12-02T18:47Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T16:44Z",
-      "result": "",
+      "result": "Waiting for: Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.",
       "history": [
         {
           "at": "2026-12-02T16:44Z",
@@ -412339,9 +412339,19 @@
           "at": "2026-12-02T16:49Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: PR #1624 CLEAN; 04_Audio ledger is in Rules-check scope but no run has appeared yet, so waiting"
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean."
+        },
+        {
+          "at": "2026-12-02T16:52Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T17:52:00Z"
         }
       ],
-      "remaining_action": "Wait for the Rules check, then merge PR #1624",
+      "remaining_action": "Confirm Rules check green, merge PR #1624, record merge SHA",
       "due": "2026-12-03T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -412359,6 +412369,11 @@
           "Record results"
         ],
         "note": "PR #1624 CLEAN; 04_Audio ledger is in Rules-check scope but no run has appeared yet, so waiting"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Rules check has run and is green on PR #1624 (head 4b4448b570; 04_Audio ledger path is in its scope). At 16:52Z 2 Dec no run existed and githubstatus.com reported Actions major outage. If no run appears after recovery, close and reopen PR #1624 once to trigger pull_request, then merge when green. Privacy read done: clean.",
+        "check_at": "2026-12-02T17:52:00Z"
       }
     },
     {
