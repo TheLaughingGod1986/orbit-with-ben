@@ -414648,9 +414648,14 @@
           "at": "2026-12-02T19:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T19:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J4470: verified Ben OK'd NAS master v03 SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, checking PR #880 listing draft and live slots"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Build s06_marly_lightning_v03 listing package, frame-0 cover, and en-GB captions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414673,12 +414678,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T19:05Z",
+        "of": 5,
+        "at": "2026-12-02T19:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build listing package & frame-0 cover",
+          "Pre-flight lint, gate & channel slot check",
+          "Upload Private via youtube:package",
+          "API readback, captions & Studio Related/Altered verify",
+          "Register UPLOADS, open HOS+OWB PRs & park for Chief"
+        ],
+        "note": "Starting J4470: verified Ben OK'd NAS master v03 SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a38"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4471",
