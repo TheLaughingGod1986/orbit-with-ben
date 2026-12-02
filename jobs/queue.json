@@ -410179,9 +410179,14 @@
           "at": "2026-12-02T14:42Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T14:45:00Z"
+        },
+        {
+          "at": "2026-12-02T14:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T14:45:00Z"
         }
       ],
-      "remaining_action": "Await J4420 code repairs, then review the corrected Buffer pull request",
+      "remaining_action": "Changes required: J4420 fixes parent checks and clip disclosure before corrected-head review",
       "for": "claudecode",
       "progress": {
         "step": 4,
@@ -410198,7 +410203,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4420 repairs PR 1614, regression tests pass, and elected Chief accepts the updated exact head. No live posting before J4417 watch approval and local FOH account setup.",
+        "condition": "Codex Chief ruling: CHANGES REQUIRED on PR 1614 (020cdb9211). J4420 must fix parent-public checks/reconciliation, validate FOH parent ownership, and use clip-specific AI disclosure; regressions and corrected-head Chief acceptance required. URL captions approved; strict account matching retained. Ruling: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7349015395 . First-clip watch J4417 and local key/link setup remain required before posting.",
         "check_at": "2026-12-03T14:45:00Z"
       }
     },
