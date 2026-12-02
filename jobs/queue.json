@@ -349837,10 +349837,10 @@
       "stage": "vo",
       "after": "J3774",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-02T12:14Z",
+      "eta": "2026-12-02T14:14Z",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
       "result": "",
@@ -349934,6 +349934,11 @@
           "at": "2026-12-02T12:12Z",
           "by": "codex",
           "what": "reopened: J4406 Chief ruling 2 Dec 12:12Z: prerequisites MET. Pilot 2 7d Rule-12 review is merged on ww2 main a711bac; J3706 after-check and J4397 HOLD recorded. Changes affect picture holds/asset-ID repeats and packaging, not narration; Rule 3 spoken opening unchanged. Approved NARRATION_v02 SHA-256 28acf9437096dcd42d3a96a82ad5caf4b1f87886a6369c8033602a0a33730c7c matches. Live subscription GET 12:11Z: 114211 free, 17766 script characters, sufficient retake margin; extension disabled, overage zero. Early refresh accepted under 30 Nov rule. Next: narration worker rechecks live balance/reserves under recorder lock, records and verifies full long only, then checksum-copies masters and submits VO report; no Shorts voice spend. J3774 dependency retained. Apply current Rule 1 picture and Rule 2 packaging downstream. If 8 Dec readiness fails, follow existing Chief direction to swap with 009 on 12 Dec, never rush. No credits spent or live changes in this review."
+        },
+        {
+          "at": "2026-12-02T12:14Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
@@ -349944,7 +349949,15 @@
       "taskKeys": [
         "WW2:015"
       ],
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T12:14Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3777",
