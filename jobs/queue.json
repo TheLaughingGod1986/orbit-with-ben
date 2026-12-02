@@ -415082,9 +415082,14 @@
           "at": "2026-12-02T19:31Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Claimed; reading J4468"
+        },
+        {
+          "at": "2026-12-02T19:32Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J4454 done; PRs still open; figures reproduced; merge queued as J4475"
         }
       ],
-      "remaining_action": "Verify J4468's predecessor, gates and approvals",
+      "remaining_action": "None; J4468 waits on J4475",
       "kind": "review",
       "recheck_of": "J4468",
       "due": "2026-12-02T20:29:59+00:00",
@@ -415098,17 +415103,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-02T19:31Z",
+        "at": "2026-12-02T19:32Z",
         "by": "claudecode",
         "plan": [
           "Read original job and history",
           "Verify predecessor and gates",
           "Record verdict"
         ],
-        "note": "Claimed; reading J4468"
-      }
+        "note": "J4454 done; PRs still open; figures reproduced; merge queued as J4475"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J4475",
