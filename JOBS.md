@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4374 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4377 | mini | blocked | gemini | – | studio · Field Order History analytics read qfc6EBStOfo 7d |  |
-| J4379 | mini | claimed | gemini | 2026-12-02T09:00Z | studio · Field Order History channel totals read 2026-12-02 |  |
+| J4379 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-02 |  |
 | J4380 | mini | blocked | codex | – | 028 edit · assembly · 028 Short: repair encounter opening and overlay timing |  |
 | J4381 | mini | open (after J4380) | – | – | 028 edit · review · 028 Short: independently review encounter repair or shelving |  |
 | J4382 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
