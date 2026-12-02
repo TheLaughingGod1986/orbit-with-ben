@@ -411499,13 +411499,13 @@
       "stage": "script",
       "after": "J4432",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T16:03Z",
-      "eta": "2026-12-02T18:03Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:48Z",
-      "result": "",
+      "result": "Completed local decision at /Volumes/MiniWork/scratch/j4433-wt on codex/j4433-hubble-lock. Automatic approval review rejected publication to GitHub as unverified destination/disclosure and forbade indirect bypass. Publication approval required; do not auto-dispatch another publisher. J4437-J4439 queued but take remains dependent on J4433; J4423 held.",
       "history": [
         {
           "at": "2026-12-02T15:48Z",
@@ -411536,6 +411536,11 @@
           "at": "2026-12-02T16:11Z",
           "by": "codex",
           "what": "step 2 of 3 done: Finished local decision and dry-run; queued J4437 take, J4438 listening and J4439 Chief decision. Auto-review rejected branch push; no indirect publication attempted."
+        },
+        {
+          "at": "2026-12-02T16:12Z",
+          "by": "codex",
+          "what": "blocked: Completed local decision at /Volumes/MiniWork/scratch/j4433-wt on codex/j4433-hubble-lock. Automatic approval review rejected publication to GitHub as unverified destination/disclosure and forbade indirect bypass. Publication approval required; do not auto-dispatch another publisher. J4437-J4439 queued but take remains dependent on J4433; J4423 held."
         }
       ],
       "remaining_action": "Publish the completed Hubble script decision once publication is approved",
@@ -411555,7 +411560,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Completed local decision at /Volumes/MiniWork/scratch/j4433-wt on codex/j4433-hubble-lock. Automatic approval review rejected publication to GitHub as unverified destination/disclosure and forbade indirect bypass. Publication approval required; do not auto-dispatch another publisher. J4437-J4439 queued but take remains dependent on J4433; J4423 held.",
+        "check_at": "2026-12-02T22:12:04+00:00"
+      }
     },
     {
       "id": "J4434",
