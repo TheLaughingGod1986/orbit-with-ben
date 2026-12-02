@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4457 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
 | J4458 | mini | open | – | – | review · Verify condition for J3536 |  |
 | J4459 | mini | claimed | gemini | 2026-12-02T18:27Z | review · `gemini-argon` · Retention autopsy (7d): "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)" (T3cBBss1F60) |  |
+| J4460 | mini | open | – | – | review · Verify condition for J3586 |  |
 
 Recently finished:
 
