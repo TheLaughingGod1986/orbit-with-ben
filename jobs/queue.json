@@ -407121,10 +407121,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-02T09:16Z",
+      "eta": "2026-12-02T11:16Z",
       "created_by": "codex",
       "created_at": "2026-12-02T07:44Z",
       "result": "",
@@ -407178,6 +407178,11 @@
           "at": "2026-12-02T09:16Z",
           "by": "claudecode",
           "what": "reopened: Acting Chief ruling (claudecode, delegated for J4384): PASS. PR1601 head 74096eb7cf reviewed independently: the three cropped Studio screenshots (24-30 Nov 2026 Custom, metric headers visible, no account identity) show an Engaged views column (Total 29: Suggested 22, Browse 2, Search 0, Direct 5) that Studio uses as the AVD denominator. Browse 2x11:24=0.38h~0.4h, Direct 5x12:44=1.06h~1.1h; daily rows sum to 1,471 impr / 59 views / 29 engaged / 3.3h. About 0.18h (Suggested, 24 Nov) is still unexplained, but no imported field depends on it. Imported 1,471 / 1.1% / returning 0 / new null / testCompare unavailable match the screenshots; API detail.json and earlier windows kept. CI green; privacy scan clean. Squash-merged as a20ceb90c7. Next: J4377's own hold can be cleared at its recheck (PR1601 is merged). WW2 PR #261 (J4378) still needs its own renewed review before merging. J3706 date hold untouched."
+        },
+        {
+          "at": "2026-12-02T09:16Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Awaiting independent Chief review and merge decision on OWB PR #1601 (commit 74096eb7cf)",
@@ -407187,7 +407192,15 @@
       "taskKeys": [
         "WW2:002"
       ],
-      "escalated_at": "2026-12-02T09:03Z"
+      "escalated_at": "2026-12-02T09:03Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T09:16Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4385",
