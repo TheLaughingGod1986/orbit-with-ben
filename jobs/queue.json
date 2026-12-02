@@ -405828,10 +405828,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-02T04:13Z",
-      "eta": "2026-12-02T06:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T04:11Z",
       "result": "",
@@ -405860,6 +405860,11 @@
           "at": "2026-12-02T04:19Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: v03 rendered, all 7 gates PASS (gate motion 12.05, f0diff 2.12; sfx; music; polish 0 fail; picture_qa 0 fail; dark/ocr; cover sat 143.3 nb 2%). Upscales computed: max 1.88 (s06_casa), s01/s_loop 0.83, s04 westerlund 0.54, cover 0.43. One relative WARN left: s06_casa low detail 0.0585 < p5 0.0643 (approved plate kept verbatim)."
+        },
+        {
+          "at": "2026-12-02T04:19Z",
+          "by": "claudecode",
+          "what": "released: v03 built+gated at /Volumes/MiniWork/scratch/j4373_029_when_explode_v03/06_Final-Exports (script ~/_desk/j4373/_assemble_029_when_explode_100k_v03.py; render log ~/_desk/logs/j4373-render.log, .done=1 only because the cover step crashed after all gates PASS; cover rebuilt by ~/_desk/j4373/finish_cover.py, PASS sat 143.3). Copy the final script into OUT? publish() not yet run. NEXT: (1) run verify_v02.py-style bar/bt709 check (~/_desk/j4369/verify_v02.py) on the v03 mp4; (2) adapt ~/_desk/j4369/finalize_v02.py to v03 (STEM/OUT/ARCH lift_when_explode_100k_v03/SCRIPT/job J4373) to write manifest LAST + copy to NAS working + youtube-staging and verify; (3) adapt pr_copy.sh, fresh PR, post #1353, block 'parked for Chief: Short PASS'. Flag: s06_casa relative low-detail WARN (approved plate). Do NOT re-render."
         }
       ],
       "remaining_action": "Publish v03 to NAS + youtube-staging with manifest LAST, then PR, post #1353, park for Chief",
