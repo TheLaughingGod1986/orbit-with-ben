@@ -17,3 +17,14 @@ Score at this check: search 73,971 a month (2), competition 56 (0), busy 4.3 (1)
 
 - **J01:** search 53,740 a month (2), competition 43 (2), busy 0 because of the 1.3M channel: **4 of 6, fail**. It was scheduled before the score existed. Thursday's score decision says whether 4/6 films keep their slot.
 - **HOS 009:** search 31,120 a month (2), competition 37 (2), busy 2.5 (2): **6 of 6**. Hook check: no rival title uses "proved gravity using the Moon". Four use "Why doesn't the Moon fall", two use "The Moon is falling" and five use Newton's apple, so the title stands.
+
+## 2 Dec 2026: launch morning
+
+| Film | Air | Searched name | Longs per day | 100k+ channel | Lane | Action |
+|---|---|---|---|---|---|---|
+| 031 What Happens When Earth's Magnetic Field Flips? | Wed 2 Dec 18:00 | earth's magnetic field | about 20 (17 in 19 hours) | none (largest 785) | red | **date kept** (Chief) |
+
+The overnight spike is mostly faceless "What if Earth lost its magnetic field" films from channels under 800 subscribers, with near-zero views. Not one would count under re-tune candidate (a), which counts only competitors with 1k+ subscribers or 100+ views. The rule says move it a week back, but the date stays, for three reasons:
+- Busy-by-count is the part of the score the backtest doubts.
+- This film is the Orbit data point (3/6) for the 3 Dec score decision.
+- A week back lands on 033's Wed 9 Dec slot.

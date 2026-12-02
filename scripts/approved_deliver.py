@@ -426,14 +426,16 @@ def waiting_approvals(videos: list[dict], alljobs: list[dict], *, now: dt.dateti
         when = vt._parse_iso(stamp)
         hours = max(0, int((now - when).total_seconds() // 3600)) if when else None
         out.append({"key": v.get("key"), "title": v.get("title") or v.get("key"),
-                    "ageHours": hours, "job": (v.get("approved") or {}).get("job") or ""})
+                    "ageHours": hours, "job": (v.get("approved") or {}).get("job") or "",
+                    "destination": lp.destination_of(v)})
     return out
 
 
 def approval_alerts(videos: list[dict], alljobs: list[dict], *, now: dt.datetime) -> list[dict]:
     # Each alert opens its own video's page (24 Nov 2026: "#videos" did nothing when Ben was already on Videos).
     return [{"id": "approval:" + str(v["key"]), "kind": "approval", "href": "#v=" + quote(str(v["key"]), safe=""),
-             "message": f"Your OK on {v['title']} is waiting for an upload job, {v['ageHours']} h"}
+             "message": f"Your OK on {v['title']} is waiting for "
+                        f"{'a Buffer' if v.get('destination') == 'social' else 'an upload'} job, {v['ageHours']} h"}
             for v in waiting_approvals(videos, alljobs, now=now)
             if v["ageHours"] is not None and v["ageHours"] >= 12]
 
@@ -458,6 +460,8 @@ def approval_link(video: dict) -> dict:
             "check_id": video.get("checkId") or vt.check_id(video.get("key") or ""),
             "check_at": tick.get("at") or approved.get("okAt") or "", "ask_file": ask.get("file") or "",
             "version": approved.get("version") or video.get("version") or "",
+            "destination": lp.known_destination(video) or (video.get("listing") or {}).get("destination") or "youtube",
+            "social": video.get("social") or approved.get("social") or {},
             "channel": video.get("channel") or default_label(), "type": video.get("type") or "long",
             "number": video.get("number") or "", "title": video.get("title") or ""}
 
@@ -513,10 +517,10 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
             j = live[0]
             if j.get("status") == "blocked" and LISTING_HOLD_RE.search(str(j.get("result") or "") + str((j.get("hold") or {}).get("condition") or "")):
                 actions.append({"op": "unblock", "key": v.get("key"), "job": j["id"],
-                                "destination": dest, "reason": "Listing package complete", **approval_link(v)})
+                                "reason": "Listing package complete", **approval_link(v), "destination": dest})
             elif (v.get("check") or {}).get("verdict") == "ok" and not (v.get("check") or {}).get("handled") and (
                     (j.get("board_ok") or {}).get("at") != (v.get("check") or {}).get("at")):
-                actions.append({"op": "acknowledge", "job": j["id"], **approval_link(v)})
+                actions.append({"op": "acknowledge", "job": j["id"], **approval_link(v), "destination": dest})
             else:
                 actions.append({"op": "skip", "key": v.get("key"), "job": j["id"],
                                 "reason": f"Delivery job already {j.get('status')}"})
@@ -534,7 +538,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
         airs = ((v.get("approved") or {}).get("airs") or "")
         taken = taken_for(channel, vtype)
         floor, long_note = short_floor(v, videos, now)
-        slot = next_cadence_slot(channel, vtype, now=floor, taken_days=taken, airs=airs)
+        slot = "" if dest == "social" else next_cadence_slot(channel, vtype, now=floor, taken_days=taken, airs=airs)
         if dest != "social" and not slot:
             actions.append({"op": "wait", "key": v.get("key"),
                             "reason": "No free cadence slot in the next 60 days"})
@@ -551,7 +555,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
             body = ("Deliver social-only posts through Buffer (Instagram / Facebook / YouTube Community"
                     + (f"; {channel} TikTok stays Buffer-only" if slug_of(channel) and channels.tiktok_by_buffer(slug_of(channel)) else "")
                     + "). Do not use the TikTok browser or API. Only after the parent long is public when that"
-                    " house rule applies. Listing package is complete.")
+                    " house rule applies. Social caption and disclosure are ready. No YouTube upload or publishAt.")
             kind = "studio"
         elif package:
             when = f", {slot}" if slot else ""
@@ -593,7 +597,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
             "stage": "upload" if channel == default_label() and re.fullmatch(r"(?:\d{3}|[A-Z]\d{2})", str(num)) else "",
             "repo": slug_of(channel) or channels.default(),
             "airs": slot, "version": ver, "channel": channel, "type": vtype,
-            **{k: value for k, value in approval_link(v).items() if k not in ("title", "type", "channel", "version")},
+            **{k: value for k, value in approval_link(v).items() if k not in ("title", "type", "channel", "version", "destination")},
         })
     return actions
 
@@ -608,6 +612,14 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
     over["number"] = a.get("number") or a.get("film") or ""
     over["card"] = a.get("key") or ""
     over["what"] = "Passed cut — deliver listing package"
+    # A destination already recorded for this same card (J4462's Chief correction) is kept, not recomputed.
+    prev = job.get("approved_from") if isinstance(job.get("approved_from"), dict) else {}
+    prev = prev if prev.get("card") and prev.get("card") == a.get("key") else {}
+    over["destination"] = lp.record_destination(prev) or a.get("destination") or "youtube"
+    if prev.get("socialOnly") is True:
+        over["socialOnly"] = True
+    if a.get("social"):
+        over["social"] = a["social"]
     # jobs.do_approved expects London wall time, not a UTC ISO cadence stamp.
     if over.get("airs"):
         over["airs"] = dt.datetime.fromisoformat(over["airs"].replace("Z", "+00:00")).astimezone(LONDON).strftime("%Y-%m-%d %H:%M")
@@ -633,6 +645,8 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
             "number": a.get("number") or a.get("film") or "",
             "type": a.get("type") or "",
             "channel": a.get("channel") or "",
+            "destination": over["destination"],
+            "social": over.get("social") or {},
             "job": job["id"],
             "okAt": J.studio.iso(at),
         }
