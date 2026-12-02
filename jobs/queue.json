@@ -406060,15 +406060,20 @@
           "at": "2026-12-02T05:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T05:10Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Run 2: v02 recrop render exited 1. dark_run PASS, loudness -14.1 LUFS/-1.9 dBTP, but OCR FAIL at f_0019 (about 1.9 s, Gaia opening): dense star field misread as '.com'. Nothing published. Freed 5.3 GB of disk first (12 clean, pushed, stale worktrees removed)."
         }
       ],
-      "remaining_action": "Fix the frame-0 open-gate match, then gates, PR and post",
+      "remaining_action": "Re-frame the Gaia opening so the OCR check stops misreading the star field, then re-render v02",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-02T04:57Z",
+        "at": "2026-12-02T05:10Z",
         "by": "claudecode",
         "plan": [
           "Choose the film",
@@ -406077,7 +406082,7 @@
           "Run the checks",
           "Post for the Chief"
         ],
-        "note": "v02: polish, picture QA, SFX, music, cover PASS; open gate FAIL (Gaia opening matches 028 headlights tE-rF6vK2zM, 43% bl"
+        "note": "Run 2: v02 recrop render exited 1. dark_run PASS, loudness -14.1 LUFS/-1.9 dBTP, but OCR FAIL at f_0019 (about 1.9 s, Ga"
       },
       "taskKeys": [
         "OWB:028"
