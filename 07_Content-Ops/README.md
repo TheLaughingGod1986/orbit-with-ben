@@ -2,9 +2,13 @@
 
 Command-line tools for **Orbit With Ben**. There is no web app and no database: the hosted ops app (Vercel project `orbit-content-ops`, Neon Postgres) was retired on 27 Sep 2026 and lives in `_archive/07_Content-Ops/`.
 
-## Vercel / `/go` door (do not auto-deploy)
+## Vercel / `/go` door: offline, retired (29 Nov 2026)
 
-The live affiliate door is still **https://orbit-content-ops.vercel.app/go** (Vercel project `orbit-content-ops`, root `07_Content-Ops`, Amazon tag `orbitgo-21` in Vercel env only). Git must **not** create deployments for this project: every push used to open a CANCELED Ignored Build Step deploy, and those **count** toward the Hobby `api-deployments-free-per-day` (100/day) quota.
+**The door is offline.** Vercel blocked Ben's team ("exceeded our fair use limits"), and nothing has deployed there since 12 Nov 2026. `https://orbit-content-ops.vercel.app/go` and every `/go/{slug}` answer **402**. No live Orbit long's description carries a `/go/` link: all 19 were checked on 29 Nov 2026. Affiliate links stay paused (`00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` §11). When Ben wants them back, use direct Amazon Associates links in the description. Don't rebuild the redirect. The Chief's recommendation, which Ben OK'd on 29 Nov 2026: move to Cloudflare only what is still used. The board and oppti.dev are already there.
+
+The text below is history. Don't redeploy this project or ask Ben to unblock Vercel for it.
+
+The door was **https://orbit-content-ops.vercel.app/go** (Vercel project `orbit-content-ops`, root `07_Content-Ops`, Amazon tag `orbitgo-21` in Vercel env only). Git must **not** create deployments for this project: every push used to open a CANCELED Ignored Build Step deploy, and those **count** toward the Hobby `api-deployments-free-per-day` (100/day) quota.
 
 - Project: Git Hub `createDeployments` is **disabled**, and `vercel.json` has `"git": { "deploymentEnabled": false }`.
 - `ignoreCommand` / `scripts/vercel-ignore-build.sh` stays as a backstop if git deploys are ever re-enabled.
@@ -44,6 +48,9 @@ npm run youtube:auth      # sign in as Orbit With Ben; saves YOUTUBE_REFRESH_TOK
 | `npm run buffer:mirror -- --video <id> --long <longId> --media <mp4>` | Mirror an upload made another way to Buffer |
 | `npm run buffer:check` | Keep Buffer in step with Studio, and mirror scheduled uploads not in Buffer yet (the Mac runs it daily: `launchd/dev.orbit.buffer-check.plist`) |
 | `npx tsx scripts/buffer-mirror.ts register --video <id> --media <mp4> --long <longId>` | Tell the daily check which file a hand-made upload came from |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2` | Field Order History: read its Buffer org and channel ids into `social/ww2/BUFFER_CHANNELS.json` (once `BUFFER_WW2_API_KEY` is in `.env`) |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso> [--dry-run]` | Field Order History: schedule a clip that is not on YouTube to Instagram and Facebook |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts link-post --channel ww2 --long <longId> --caption-file <txt> --at <iso> [--dry-run]` | Field Order History: schedule a long's launch-day Facebook link post (thumbnail card) |
 | `npm run diagnose:youtube -- --file <metrics.json>` / `npm run brief:next` | Growth diagnostics and next-episode brief |
 | `npm test` / `npm run typecheck` / `npm run lint` | Checks |
 
@@ -76,3 +83,12 @@ a post id, and `executeActions` re-checks the ledger under the lock before each
 create.
 
 The Studio board lives at https://studio-kanban.pages.dev. Workers use `BOARD_SITE_URL` or the default in `studio/board_site.json`; page deployments use Cloudflare Pages on the free plan (see `05_Analytics/kanban/README.md`).
+
+FOH clip posts require a currently public parent owned by FOH and a disclosure JSON for the exact clip: `{"isAiGenerated": true, "decision": "review reference for this cut"}` (`false` is refused: every clip is narrated with an AI version of Ben's voice). The decision is stored with the clip in `BUFFER_POSTS.json`; it never borrows the parent film's flag. The line "Narrated with an AI version of my voice." is added to the caption if it is missing. Buffer can set Meta's AI label on Instagram only (its Facebook input has no such field), so on Facebook that line is the disclosure. The daily check fetches each clip's parent long and cancels pending posts if that parent is missing, private, unlisted or delayed. It does not register clips as YouTube uploads. The separate key, strict Buffer account linking and first-clip watch gate still apply.
+
+FOH captions follow the WW2 repo's `00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md`:
+
+- One plain-text caption serves both networks, or a JSON file `{"facebook": "…", "instagram": "…"}` gives each its own.
+- Facebook keeps the clickable YouTube link. On Instagram the link's line becomes "Full N-minute film: link in bio (Field Order History on YouTube).", with the film's real length. A link in the middle of a sentence is refused on Instagram, and so is a wrong "Full N-minute film".
+- Hashtags in the caption are kept as written. With none, `#WW2` and the long's YouTube tags are added (Instagram 3-5, Facebook 1-3). Too many is refused; too few, not starting with `#WW2`, or no question, is a warning.
+- `link-post` puts the link in the text and as Buffer's link attachment, one per long. It has the clip gates (long public, owned by FOH, `firstClipWatch`), and the daily check cancels it if the long stops being public.

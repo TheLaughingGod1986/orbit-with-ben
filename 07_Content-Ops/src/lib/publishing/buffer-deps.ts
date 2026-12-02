@@ -1,6 +1,7 @@
 /**
  * Real dependencies for the Buffer mirror, per channel profile (buffer-profile.ts): YouTube via the profile's
- * refresh token, Buffer via its key (BUFFER_API_KEY for Orbit, BUFFER_HOS_API_KEY for History of Science), media
+ * refresh token, Buffer via its key (BUFFER_API_KEY for Orbit, BUFFER_HOS_API_KEY for History of Science,
+ * BUFFER_WW2_API_KEY for Field Order History), media
  * via the public Cloudflare R2 bucket (R2_* keys; the only media host since the Vercel Blob fallback was removed on
  * 29 Oct 2026), and the profile's BUFFER_POSTS.json record. Missing keys degrade to plan-only rather than failing.
  */
@@ -9,7 +10,7 @@ import path from "path";
 import { parseTagsFile } from "@/lib/publishing/youtube-package";
 import { type ChannelIds } from "@/lib/publishing/buffer-mirror";
 import { createBufferApiClient } from "@/lib/publishing/buffer-api";
-import { checkChannelsFile, getProfile, ownedByOtherProfile, profileFiles, refuseChannel, type BufferProfile } from "@/lib/publishing/buffer-profile";
+import { checkChannelsFile, firstClipHold, getProfile, ownedByOtherProfile, profileFiles, refuseChannel, withLinkedChannels, type BufferProfile, type ChannelsFile } from "@/lib/publishing/buffer-profile";
 import { createFileBufferStore } from "@/lib/publishing/buffer-store";
 import { checkMediaUrl } from "@/lib/publishing/media-host";
 import { createR2Host, r2Config } from "@/lib/publishing/media-host-r2";
@@ -58,6 +59,20 @@ export function loadChannelIds(file = CHANNELS_FILE, profile: BufferProfile = ge
   return checkChannelsFile(profile, JSON.parse(fs.readFileSync(file, "utf8")));
 }
 
+export function readChannelsFile(file: string): ChannelsFile {
+  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as ChannelsFile) : {};
+}
+
+/** Why this profile can't post right now: no key, not linked to its Buffer org yet, or held for Ben's watch. Null: it can. */
+export function postingHold(profile: BufferProfile, cfg: ChannelsFile, env: NodeJS.ProcessEnv = process.env): string | null {
+  if (!env[profile.keyEnv]) return `${profile.keyEnv} not set: planning only.`;
+  if (!profile.linked) return null;
+  const linked = withLinkedChannels(profile, cfg);
+  const missing = profile.networks.filter((n) => !linked.channelIds[n]);
+  if (missing.length) return `${profile.name} is not linked to Buffer yet (no ${missing.join(" or ")} id): run buffer-mirror.ts link --channel ${profile.id}`;
+  return firstClipHold(profile, cfg);
+}
+
 /** Registered uploads may be absent from the uploads playlist entirely. */
 export async function scheduledWithRegistry(token: string, now: Date, ids: string[], list = listScheduledUploads, byId = fetchYouTubeVideos) {
   const merged = new Map((await list(token, now)).map(v => [v.id,v]));
@@ -67,9 +82,12 @@ export async function scheduledWithRegistry(token: string, now: Date, ids: strin
 }
 
 export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: string; profile?: BufferProfile } = {}): MirrorDeps {
-  const profile = opts.profile ?? getProfile("owb");
-  const files = profileFiles(profile, REPO_ROOT);
-  const key = process.env[profile.keyEnv];
+  const base = opts.profile ?? getProfile("owb");
+  const files = profileFiles(base, REPO_ROOT);
+  const cfg = base.linked ? readChannelsFile(files.channels) : {};
+  const profile = withLinkedChannels(base, cfg);
+  // Held (no key, not linked, or the first clip not passed): no client, so nothing can be created, moved or deleted.
+  const key = postingHold(profile, cfg) ? undefined : process.env[profile.keyEnv];
   // Old project records are scanned once per run, only if something needs them.
   let scanned: ReturnType<typeof scanProjectRecords> | null = null;
   // R2 only (Ben, 21 Oct 2026: the Vercel Hobby Blob store was suspended over its limits; the Blob fallback was
@@ -77,6 +95,7 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
   const r2 = r2Config();
   const r2Host = r2 ? createR2Host(r2) : null;
   return {
+    youtubeChannelId: profile.youtubeChannelId,
     youtubeToken: profile.id === "owb" ? getYouTubeAccessToken : () => getChannelAccessToken(profile.youtubeTokenEnv, profile.youtubeChannelId),
     fetchVideos: async (token, ids) => {
       const videos = await fetchYouTubeVideos(token, ids);
