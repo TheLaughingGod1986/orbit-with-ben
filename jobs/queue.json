@@ -412742,9 +412742,14 @@
           "at": "2026-12-02T17:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T17:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Chief records whether the Dambusters script needs a change",
+      "remaining_action": "Check whether the Dambusters narration needs changes before recording",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the Dambusters script needs a change before Ben's voice is recorded",
@@ -412753,9 +412758,15 @@
         "of": 3,
         "at": "2026-12-02T17:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and seven-day evidence",
+          "Record Chief ruling",
+          "Release narration and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J4451",
