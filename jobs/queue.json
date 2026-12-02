@@ -409746,9 +409746,14 @@
           "at": "2026-12-02T13:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4412; verified NAS master sha256 b431bada66f3cafb9fcb6b5de822204814f85c324dae7ad2c8f4cc66e8e68f54 matches brief."
+        },
+        {
+          "at": "2026-12-02T13:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Demonstrated audio_input and moving_video_input via read_file directly on exact NAS master hos_008_s06_leyden_jar_v03.mp4 (sha256 verified); recorded capabilities."
         }
       ],
-      "remaining_action": "Probing actual video and audio input capabilities on exact NAS master",
+      "remaining_action": "Watching and listening closely to Leyden-jar Short v03 (audio joins, spark sync, WHO card, loop, phone readability)",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -409764,9 +409769,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T13:10Z",
+        "at": "2026-12-02T13:11Z",
         "by": "gemini",
         "plan": [
           "Probe media input capabilities",
@@ -409775,7 +409780,7 @@
           "Write independent review report and update J4408",
           "Post desk report and finish J4412"
         ],
-        "note": "Claimed J4412; verified NAS master sha256 b431bada66f3cafb9fcb6b5de822204814f85c324dae7ad2c8f4cc66e8e68f54 matches brief"
+        "note": "Demonstrated audio_input and moving_video_input via read_file directly on exact NAS master hos_008_s06_leyden_jar_v03.mp"
       },
       "taskKeys": [
         "HOS:008"
