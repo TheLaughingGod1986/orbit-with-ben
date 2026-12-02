@@ -401,12 +401,23 @@ def of_path(path) -> str:
 
 
 def analytics_dir(slug: str) -> pathlib.Path:
-    """Where the channel's numbers are kept: the daily snapshots, the Studio reads, the first-day checks. While one
-    channel's content lives in the studio's root, every channel's numbers are a folder each beside the board there.
-    With no home channel each channel keeps its own, in its checkout (where that would be when it is not on this
-    machine)."""
+    """Shared destination for snapshot writers, Studio reads and first-day checks. In the resident layout, OWB
+    and HOS live under 05_Analytics/<slug>; WW2 lives under channels/ww2/05_Analytics. With no home channel, each
+    channel keeps its own 05_Analytics/<slug> in its checkout (or where that checkout would be)."""
     own = get(slug)["slug"]
+    if home() and own == "ww2":
+        return DIR / own / "05_Analytics"
     return (ROOT if home() else checkout(own) or repo_path(own)) / "05_Analytics" / own
+
+
+def legacy_analytics_dirs(slug: str) -> list[pathlib.Path]:
+    """Folders a channel's numbers were kept in before they moved, still read (never written) beside `analytics_dir`.
+    WW2 moved from 05_Analytics/ww2 to channels/ww2/05_Analytics on 29 Nov 2026 (cebd5c8125) and its first-day
+    checks and autopsies were left behind, so its verdicts lost their history (J4454). Any channel kept under
+    channels/<slug>/ gets the same protection; one that never moved has none."""
+    if analytics_dir(slug) != DIR / slug / "05_Analytics":
+        return []
+    return [ROOT / "05_Analytics" / slug]
 
 
 def uploads_file(slug: str) -> pathlib.Path | None:

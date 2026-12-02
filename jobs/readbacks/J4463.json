@@ -1,0 +1,79 @@
+{
+  "job": "J4463",
+  "film": "OWB:029",
+  "agent": "gemini",
+  "recorded_at": "2026-12-02T18:58:41Z",
+  "authorisation": {
+    "ben_uat_ok": "Board card OWB:ASK:J4373 (cut v03, When Will Betelgeuse Explode?)",
+    "approval_watch_job": "J4373"
+  },
+  "listing_package_pr": "PR #1635 (PACKAGE_MANIFEST.json + en-GB SRT + UPLOADS.json + shorts_open_library + readbacks; parked for Chief merge)",
+  "verified_hashes": {
+    "master_v03": "b2c5018ccd379174306d040466426ed092fe6df60264b93b626de0d27692b1b9",
+    "cover_v03": "3651617ccf5f159df45c691888f2daec53ace53f3b727016d4055447386fd37c"
+  },
+  "gates": {
+    "listing_package": "complete=true, missing=[]",
+    "gate_shorts_open": "PASS (2027-01-01, dur=22.83s, audio=-16.6dB, motion=12.05, f0diff=2.12, cut1=1.97s, dhash=350f0f0f0f0f1707, visor=0.0, 0/23 and 0/46 padded; expected duration warn for locked 22.8s lift VO)",
+    "cover_score": "PASS (saturation=143.3, near_black=2%)",
+    "privacy_and_network_tests": "13/13 OK (test_email_ratchet + test_no_private_network)"
+  },
+  "youtube": {
+    "videoId": "Xxql0289nJQ",
+    "url": "https://youtu.be/Xxql0289nJQ",
+    "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+    "title": "When Will Betelgeuse Explode?",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-01T11:30:00Z",
+    "uploadStatus": "processed",
+    "processingStatus": "succeeded",
+    "categoryId": "28",
+    "duration": "PT23S",
+    "defaultLanguage": "en-GB",
+    "defaultAudioLanguage": "en-GB",
+    "tagCount": 8,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "paidProductPlacementApi": false,
+    "alteredContentStudioRadio": "VIDEO_HAS_ALTERED_CONTENT_YES (checked=true, verified after fresh reload)",
+    "paidPromotionStudioAction": "VIDEO_PAID_PRODUCT_PLACEMENT_NO clicked, saved, and verified checked=true after fresh reload; API paidProductPlacementDetails.hasPaidProductPlacement=false",
+    "relatedVideo": {
+      "id": "vP1BbqZ_dnM",
+      "title": "Is Betelgeuse About to Explode? (We'd See It in the Daytime Sky)",
+      "status": "pending_studio",
+      "reason": "Parent long vP1BbqZ_dnM is Private scheduled 2026-12-06T18:00:00Z; Studio Related video picker returned 'No matching results. Please try again.' for Betelgeuse while Private",
+      "followupJob": "J0923 (sets Related -> vP1BbqZ_dnM for all 029 Shorts after 2026-12-06T18:00:00Z)"
+    },
+    "customCover": {
+      "file": "029_short_lift_when_explode_100k_v03_cover.jpg",
+      "sha256": "3651617ccf5f159df45c691888f2daec53ace53f3b727016d4055447386fd37c",
+      "apiThumbnails": [
+        "default",
+        "medium",
+        "high",
+        "standard",
+        "maxres",
+        "shortsAspectRatio"
+      ],
+      "shortsAspectRatio": {
+        "url": "https://i9.ytimg.com/vi/Xxql0289nJQ/sardefault.jpg?sqp=CITTwdgG&rs=AOn4CLCRRARvkZJXmcf6KaV65gdyJCRQ7Q",
+        "width": 1080,
+        "height": 1920
+      },
+      "studioReadback": "WHEN WILL IT / EXPLODE? (yellow EXPLODE?) 1080x1920 vertical cover visually confirmed in Studio after fresh reload"
+    },
+    "captions": {
+      "id": "AUieDaaZb9D2cZOWvZ7K8flXFTrOnDfQIWfmtZzQ5tmDBmzs",
+      "language": "en-GB",
+      "trackKind": "standard",
+      "status": "serving",
+      "isDraft": false
+    }
+  },
+  "buffer": {
+    "sent": false,
+    "deferred": "goes public 2027-01-01T11:30:00.000Z, beyond Buffer's 7-day window: the daily check schedules it nearer the time",
+    "registeredInUploadsJson": true,
+    "errors": []
+  }
+}

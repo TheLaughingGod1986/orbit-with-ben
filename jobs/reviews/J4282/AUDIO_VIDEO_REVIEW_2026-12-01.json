@@ -1,0 +1,45 @@
+{
+  "job": "J4282",
+  "film": "OWB:033",
+  "cut": "033_short03_blue_green_v01",
+  "reviewed_at": "2026-12-01T13:37Z",
+  "reviewer": "gemini",
+  "role": "elected acting Chief (delegated for J4282 under J4146)",
+  "method": "direct native read_file ingestion of NAS MP4 video+audio and full-resolution still proofs",
+  "master_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short03_blue_green/06_Final-Exports/033_short03_blue_green_v01.mp4",
+  "master_sha256": "0e572549e6c82a3245178d42f9597bfae6536cf0af780742f07aeb9b4ce5d6cf",
+  "cover_sha256": "10599c5a04c08b01071ebe6a23d03c6260924fcfa4e8060f47007f04a7394d79",
+  "duration_s": 26.88,
+  "audio_verdict": "PASS",
+  "audio_notes": "All 57 spoken words heard clearly across 033 locked VO sentences 030+031+033 ('What gives Uranus its blue-green color? ... 82.5% hydrogen and 15.2% helium, with 2.3% methane gas that absorbs red sunlight and reflects blue-green light back out. Uranus's atmosphere drops to a minimum temperature of 49 Kelvin, minus 224.2 degrees Celsius.'). Clean 0.06s onset, clean 0.18s joins, no clipped or stumbled syllables, steady mix (-14.1 LUFS / -2.1 dBTP), calm ~71 BPM own-film bed, subtle non-masking house SFX, clean tail taper.",
+  "visual_verdict": "FIX",
+  "visual_defects": [
+    {
+      "id": "F1_frame0_ring_and_haze_pixelation",
+      "window_s": "0.00-2.24, 26.40-26.88, cover.jpg",
+      "severity": "hard_fail",
+      "detail": "make_globe_rgba() draws an artificial circular light-blue outline floating in space outside Uranus (PIA18182.jpg dark-space padding), and render_globe_open() upscales PIA01488.jpg behind the globe with visible jagged staircase pixelation along the background haze rim."
+    },
+    {
+      "id": "F2_shot5_monochrome_pia01977",
+      "window_s": "9.28-12.20",
+      "severity": "hard_fail",
+      "detail": "S031d uses grainy grey-black monochrome ring exposure PIA01977.jpg (mislabelled Hubble NICMOS) with a diagonal white streak right over the '2.3% methane gas' blue-green payoff."
+    },
+    {
+      "id": "F3_teach_pill_hold_and_precision",
+      "window_s": "20.40-24.44",
+      "severity": "rule_fix",
+      "detail": "Teach overlay holds 4.04 s (> 4.00 s max hold rule) and displays '49 K = −224 °C' instead of matching the spoken '-224.2 degrees Celsius' ('49 K = −224.2 °C')."
+    },
+    {
+      "id": "F4_uat_build_report_copy",
+      "window_s": "packaging",
+      "severity": "housekeeping",
+      "detail": "Assembler hit a traceback copying BUILD_REPORT.md to UAT, leaving stale 11:44 report in iCloud UAT."
+    }
+  ],
+  "overall_ruling": "FIX",
+  "followup_job": "J4300",
+  "limitations": "Perceptual video review is not a hardware gapless phone loop player; final loop feel remains Ben's watch once v02 passes Chief review."
+}
