@@ -408169,23 +408169,34 @@
           "at": "2026-12-02T10:31Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-02T10:37Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Inventory and locked transcript audit committed locally at 92dcb16a2a. Three 064 recipes have timing, missing-answer or duplicate-idea conflicts; no new render. Checkpoint push auto-review refused; continue on local branch, publish finished work via Claude Code only."
         }
       ],
-      "remaining_action": "Check existing Shorts and select an eligible film",
+      "remaining_action": "Select an unused recorded question and its answer before building the next Orbit Short",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-02T10:31Z",
+        "at": "2026-12-02T10:37Z",
         "by": "codex",
         "plan": [
           "Check eligible films",
           "Select excerpt",
           "Build Short",
           "Verify and hand off"
-        ]
-      }
+        ],
+        "note": "Inventory and locked transcript audit committed locally at 92dcb16a2a. Three 064 recipes have timing, missing-answer or "
+      },
+      "taskKeys": [
+        "OWB:033",
+        "OWB:034",
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
