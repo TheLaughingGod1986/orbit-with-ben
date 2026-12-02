@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4468 | mini | open (after J4454) | – | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
 | J4469 | mini | claimed | claudecode | 2026-12-02T21:04Z | review · Verify condition for J4435 |  |
-| J4470 | mini | open | – | – | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
+| J4470 | mini | claimed | gemini | 2026-12-02T21:05Z | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
 | J4471 | mini | open | – | – | studio · Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z |  |
 | J4472 | any | open | – | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 
