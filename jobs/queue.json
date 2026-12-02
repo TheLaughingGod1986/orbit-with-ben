@@ -405902,16 +405902,21 @@
           "at": "2026-12-02T04:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T04:25Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Resumed: v03 render+gates already PASS; doing bar/bt709 verify and publish"
         }
       ],
-      "remaining_action": "Publish v03 to NAS + youtube-staging with manifest LAST, then PR, post #1353, park for Chief",
+      "remaining_action": "Publish v03 to NAS working + youtube-staging, verify manifest, then PR and park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-02T04:19Z",
+        "at": "2026-12-02T04:25Z",
         "by": "claudecode",
         "plan": [
           "Port v02 assembler to v03",
@@ -405921,7 +405926,7 @@
           "Publish NAS+archive and verify manifest",
           "PR, post, park for Chief"
         ],
-        "note": "v03 rendered, all 7 gates PASS (gate motion 12.05, f0diff 2.12; sfx; music; polish 0 fail; picture_qa 0 fail; dark/ocr; "
+        "note": "Resumed: v03 render+gates already PASS; doing bar/bt709 verify and publish"
       },
       "taskKeys": [
         "OWB:029"
