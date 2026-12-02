@@ -86,6 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4352 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short D short v02 (When Did Halley's Comet Come Back?) Private, 2026-12-11T11:30Z |  |
 | J4374 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4376 | mini | claimed | claudecode | 2026-12-02T08:39Z | review · J4374 FIX: select a compliant existing-VO Short excerpt |  |
+| J4377 | mini | open | – | – | studio · Field Order History analytics read qfc6EBStOfo 7d |  |
 
 Recently finished:
 
