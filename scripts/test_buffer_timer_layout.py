@@ -63,7 +63,7 @@ if name == 'git':
         result, rows = self.run_timer()
         self.assertEqual(result.returncode, 0, result.stderr)
         calls = [r for r in rows if r['tool'] == 'npx']
-        self.assertEqual(len(calls), 3)
+        self.assertEqual(len(calls), 4)
         for call in calls:
             self.assertEqual(call['cwd'], str(self.engine / '07_Content-Ops'))
         for call in calls[1:]:
