@@ -411113,9 +411113,14 @@
           "at": "2026-12-02T16:15Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4427; starting independent non-producer listen+watch on 064 short04_uranus_sideways v09"
+        },
+        {
+          "at": "2026-12-02T16:16Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 41/41 NAS v09 manifest hashes identical to PR #1608; exact MP4 sha256 2bf6eb5cc66242abe55c0d472758bb03c64bd1874a9680fcab1fc6dad87ffa2d; read J4424 HANDOVER.md, build_v09.py, cuts/meta/words JSON and J4400 ruling"
         }
       ],
-      "remaining_action": "Reading J4424 HANDOVER.md and verifying exact NAS v09 sha256",
+      "remaining_action": "Running direct listen and watch on exact NAS v09 MP4 and three isolated stems",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -411131,9 +411136,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-02T16:15Z",
+        "at": "2026-12-02T16:16Z",
         "by": "gemini",
         "plan": [
           "Verify v09 sha256, handover and PR #1608",
@@ -411142,7 +411147,7 @@
           "Verify gates and J4400 4-8s hold",
           "Post QA findings to PR #1608 and studio thread"
         ],
-        "note": "Claimed J4427; starting independent non-producer listen+watch on 064 short04_uranus_sideways v09"
+        "note": "Verified 41/41 NAS v09 manifest hashes identical to PR #1608; exact MP4 sha256 2bf6eb5cc66242abe55c0d472758bb03c64bd1874"
       },
       "taskKeys": [
         "OWB:064"
