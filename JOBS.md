@@ -83,6 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4387 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4392 | mini | blocked | gemini | – | HOS:008 edit · for gemini · qa · HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS | J4388 |
 | J4396 | mini | blocked | claudecode | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4400 | mini | open | – | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 
 Recently finished:
 
