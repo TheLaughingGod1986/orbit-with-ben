@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4472 | any | blocked | codex | – | chief · Chief: rule on Geminids narration pronunciation repair (J4435) | J4435,J4444 |
 | J4473 | mini | blocked | claudecode | – | review · Verify condition for J4444 |  |
 | J4474 | mini | claimed | claudecode | 2026-12-02T21:31Z | review · Verify condition for J4468 |  |
+| J4475 | any | open | – | – | chief · Chief: review and merge J4468's refreshed torpedo autopsy PRs (OWB #1628, WW2 #267) |  |
 
 Recently finished:
 
