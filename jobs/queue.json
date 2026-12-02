@@ -407758,13 +407758,13 @@
       "stage": "edit",
       "after": "J4391",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-02T10:07Z",
-      "eta": "2026-12-02T12:07Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T09:55Z",
-      "result": "",
+      "result": "parked for Chief: non-producer listen+watch QA recommends KEEP / Short PASS on HOS 008 Short s06 v03 (NAS SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, HOS PR #875 @ f1c84202dd66207682d8c03a6fa013d75168eba1). 28/28 v03 NAS files verified against NAS_PARITY.json; v01 (2f7a011b) and v02 (d59f517f) untouched; 5/6 unmodified gates PASS + raw vo_check Marly->Mali FAIL preserved verbatim under J4388 ruling; direct native audio_input + moving_video_input on exact v03 MP4, stems/vo.wav, and 2x loop-seam clips confirmed J4388 sparks splice defect resolved (full /s/ onset at 0.06s, zero stray speech fragment after passed), clean Marly pronunciation + on-screen spelling, and all Shorts/Teach/Polish rubric items PASS. Worker gemini cannot issue Chief PASS or merge (J4388 Claude authorisation covered v02; current elected Chief codex is v03 producer J4391). Needs non-producer Chief (claude on return 12:50Z or J4146 non-producer delegate) to ratify KEEP/Short PASS, merge PR #875 at f1c84202 (6/6 CI green, 76 files all under 008_Lightning-Franklin, 0 secrets/media), copy verified v03 MP4 to HOS UAT (re-verifying SHA-256), and queue J4257-pattern Ben-watch staging. Reports: PR #875 #7342194963, desk #694 #7342195560, thread #1353 #7342196025. £0; nothing merged, copied to UAT, uploaded, or scheduled.",
       "history": [
         {
           "at": "2026-12-02T09:55Z",
@@ -407800,6 +407800,11 @@
           "at": "2026-12-02T10:15Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted non-producer KEEP QA report on HOS PR #875 (#7342194963), HOS desk #694 (#7342195560), and studio thread #1353 (#7342196025); parking J4392 for non-producer Chief sign-off"
+        },
+        {
+          "at": "2026-12-02T10:16Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: non-producer listen+watch QA recommends KEEP / Short PASS on HOS 008 Short s06 v03 (NAS SHA-256 ca4e890b2838e6df1b6a7ccb665e6e050808d971dc1ca52bfd55b9a08ee4a384, HOS PR #875 @ f1c84202dd66207682d8c03a6fa013d75168eba1). 28/28 v03 NAS files verified against NAS_PARITY.json; v01 (2f7a011b) and v02 (d59f517f) untouched; 5/6 unmodified gates PASS + raw vo_check Marly->Mali FAIL preserved verbatim under J4388 ruling; direct native audio_input + moving_video_input on exact v03 MP4, stems/vo.wav, and 2x loop-seam clips confirmed J4388 sparks splice defect resolved (full /s/ onset at 0.06s, zero stray speech fragment after passed), clean Marly pronunciation + on-screen spelling, and all Shorts/Teach/Polish rubric items PASS. Worker gemini cannot issue Chief PASS or merge (J4388 Claude authorisation covered v02; current elected Chief codex is v03 producer J4391). Needs non-producer Chief (claude on return 12:50Z or J4146 non-producer delegate) to ratify KEEP/Short PASS, merge PR #875 at f1c84202 (6/6 CI green, 76 files all under 008_Lightning-Franklin, 0 secrets/media), copy verified v03 MP4 to HOS UAT (re-verifying SHA-256), and queue J4257-pattern Ben-watch staging. Reports: PR #875 #7342194963, desk #694 #7342195560, thread #1353 #7342196025. £0; nothing merged, copied to UAT, uploaded, or scheduled."
         }
       ],
       "remaining_action": "Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
