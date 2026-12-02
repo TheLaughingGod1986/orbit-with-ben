@@ -415301,9 +415301,14 @@
           "at": "2026-12-02T20:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Publish J4441 Geminids footage clearance ruling via Claude Code privacy review",
+      "remaining_action": "Read the diff and privacy-check it",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -415311,8 +415316,11 @@
         "of": 3,
         "at": "2026-12-02T20:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read diff and privacy review",
+          "Push branch and open PR",
+          "Park for Chief merge"
+        ]
       }
     },
     {
