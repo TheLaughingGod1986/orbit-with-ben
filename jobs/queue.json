@@ -415607,9 +415607,14 @@
           "at": "2026-12-02T20:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: PR 1638 is open with the decision; nothing is on main yet"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed Hubble script decision once publication is approved",
+      "remaining_action": "Record that the Hubble Short decision is published but not merged yet",
       "kind": "review",
       "recheck_of": "J4433",
       "due": "2026-12-02T20:55:35+00:00",
@@ -415623,13 +415628,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-02T20:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check whether the Hubble Short decision is published and merged",
+          "Record the result"
+        ],
+        "note": "PR 1638 is open with the decision; nothing is on main yet"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
