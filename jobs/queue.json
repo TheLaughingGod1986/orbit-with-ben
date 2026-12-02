@@ -400940,13 +400940,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-01T17:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T16:53Z",
-      "result": "needs mini: the MacBook's unattended run cannot run ffmpeg or any Python builder/gate (both refused 1 Dec 18:1xZ), so the HOS 007 part03 James Phipps Short can't be rendered or gated here. Plan stands from claudecode's run (step 1 of 5 done; plan file ~/_desk/logs/J4322-plan.md on the Mini; lift picture from locked master_v04_J0925, VO part03 v02b). Nothing built, nothing committed, £0, never uploaded.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T16:53Z",
@@ -400987,36 +400987,19 @@
           "at": "2026-12-01T23:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T05:30:00Z"
+        },
+        {
+          "at": "2026-12-02T02:08Z",
+          "by": "gemini",
+          "what": "reopened: J4360 Chief ruling (gemini, 2026-12-02T02:08Z): condition PROVEN MET on Benjamins-Mac-mini. Independently verified: /opt/homebrew/bin/ffmpeg 9.0.1 runs, /opt/homebrew/bin/python3 3.14.7 imports faster_whisper, HOS gate_shorts_open.py runs, NAS master_v04_J0925/hos_007_master_v04.mp4 readable via ffprobe (531.10s, 537505571 B), NAS part03_a_pail_a_lancet_and_a_boy_v02b.mp3 readable (1251830 B, sha256 4fff3c55884f94dd0c51294de1eecb2b400450b526a1cca15b18137b1fd23f22 matching VO_TAKES_KEEP/VO_RETIME_v01), /Volumes/MiniWork 48Gi free (use /Volumes/MiniWork/scratch/J4322; root / is 5.6Gi free). Plan ~/_desk/logs/J4322-plan.md stands; apply 19 Nov 2026 Shorts house rules (16-19s, 3D cartoon moving hero frame 0, loop, concrete-fact line 1, full-bleed 9:16). GBP0, never upload; park for Chief Short PASS."
         }
       ],
       "remaining_action": "Write the builder for HOS 007 part03 James Phipps Short",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-01T16:58Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick film and stretch",
-          "Write builder (copy 009 s04 v02)",
-          "Render + 6 gates + NAS copy",
-          "Draft HOS PR + desk #180",
-          "Park for Chief"
-        ],
-        "note": "Picked 007: 007/008/009 tie at 4 built Shorts (007: s04 Jenner test, s05 vaccine name, J2230 variolation + eradication; "
-      },
       "taskKeys": [
         "HOS:007"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4360, 1 Dec ~23:35Z, Benjamins-Mac-mini): ffmpeg 9.0.1 runs, python3 + faster_whisper import, NAS master_v04_J0925/hos_007_master_v04.mp4 readable (531.1 s), part03 v02b VO on NAS, MiniWork 48 GB free. Chief to reopen J4322 for a Mini worker (needs mini; not MacBook). Plan ~/_desk/logs/J4322-plan.md stands, step 1 of 5. GBP0, never uploaded.",
-        "check_at": "2026-12-02T05:30:00Z",
-        "last_recheck": "J4360",
-        "checked_at": "2026-12-01T23:21:02+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4323",
