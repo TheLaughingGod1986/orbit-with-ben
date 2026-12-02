@@ -1,5 +1,5 @@
 {
-  "next_id": 4436,
+  "next_id": 4437,
   "jobs": [
     {
       "id": "J0001",
@@ -411527,6 +411527,37 @@
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
+      "mini_only": true
+    },
+    {
+      "id": "J4436",
+      "title": "Geminids: assemble cleared Short and send to review before 8 Dec watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Build the approved Geminids dated Short after its narration job is done with verified take. Read jobs/reviews/J4431/DECISION.md, locked v05, J4049 package DECISION, merged #1451/#1471 proof builder and the footage-clearance result. Use the existing NAS j4049_build proof pipeline under /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/. Make missing Shot 2 as a per-row code graphic; drop optional Illustration corner label, retain description disclosure. No new paid footage/music/VO; use existing cleared music and house SFX. If a suitable bed is absent, report the concrete missing input; do not spend.\n\nNew version only; preserve proofs. Actual VO drives timing: 16–19s, tail <=0.6s, answer start >=70%, distinct Cut 1 <=2.8s, locked source intervals and upscale limits, full-bleed picture. Recheck caption fades against meteor, cover at 14.10s reference retimed to actual Shot 5, no answer overlay before cover, and full ESO credit every ESO frame. NASA meteors must never be labelled Geminids. Final description exact source URLs and edits match actual clips; use J4049 social copy. No related long invented.\n\nRun required picture_qa, polish_gate, music_gate, SFX level, Shorts open gate, decode/loudness/word-timing checks and save full reports. No silent-proof gate waiver. Keep cut list, stems, hash manifest; checksum final master to NAS same run. Queue independent final review immediately, with playable Ben watch card by Tue 8 Dec after review. Ben MUST explicitly OK before any scheduling. Slot remains conditional Thu 10 Dec 11:30UTC; this job grants NO upload, schedule, privacy, Studio or Buffer action. No numbered film key exists. If script/footage not cleared by 5 Dec 23:59, stop no-go; missed watch/gates are never bypassed. Use STUDIO_SCRATCH, check free disk, and detach any long render with log/done paths rather than starting duplicate runs.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4435",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T15:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T15:58Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Geminids: assemble cleared Short and send to review before 8 Dec watch",
+      "due": "2026-12-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Build and check the Geminids Short for Ben to watch",
       "mini_only": true
     }
   ],
