@@ -79,6 +79,7 @@ CHANNEL_SPARSE = ["/STATUS.md", "/00_Brand/Channel-Setup/kanban/index.html", "/s
 # STUDIO_SPARSE: the studio's own files, read from the repo that carries them.
 STUDIO_SPARSE = ["/scripts/", "/channels/", "/jobs/", "/05_Analytics/kanban/", "/05_Analytics/ai_spend/",
                  "/05_Analytics/dashboard/data.json", "/05_Analytics/market/board.json", "/05_Analytics/scorecard/",
+                 "/05_Analytics/*/studio_read.json", "/05_Analytics/*/snapshots/",  # Score tab: 48-hour reads, 28-day views
                  "/00_Brand/Channel-Setup/social/*/UPLOADS.json"]  # tracker, market intel & social uploads registries
 # A channel that keeps one status file per film also has its upload results beside them (actual schedules,
 # excluding dry runs).

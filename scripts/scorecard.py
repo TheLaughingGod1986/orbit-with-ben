@@ -6,7 +6,8 @@ is going against the score so we have an idea of how well the video should perfo
 
 The ledger is 05_Analytics/scorecard/scores.json. The Chief and the weekly search research write the raw numbers;
 this module grades them, uses the latest lane check's busy number when there is one, adds each aired video's
-48-hour result from the channel's Studio read, and says whether the score predicted it. The board's Score tab
+48-hour result from the channel's Studio read and its views 28 days after air from the tracker's daily snapshots
+(Ben, 2 Dec: "justify that higher score does mean higher views"), and says whether the score predicted it. The board's Score tab
 shows the result (board_publish.add_scorecard).
 
 Run `python3 scripts/scorecard.py` for the same table in a terminal.
@@ -48,6 +49,52 @@ def studio_reads(root: pathlib.Path = ROOT) -> dict:
 
 
 STUDIO_READS = studio_reads()
+VIEWS_DAYS = 28    # lasting views: a film's total views this many days after it went public
+MIN_CORR = 5       # fewer films than this and a correlation is not shown
+
+
+def snapshot_dirs(root: pathlib.Path, slug: str) -> list[pathlib.Path]:
+    """Where a channel's daily snapshots are kept: beside its other numbers, or under channels/<slug>/."""
+    return [root / f"channels/{slug}/05_Analytics/snapshots", root / f"05_Analytics/{slug}/snapshots"]
+
+
+def _when(value) -> dt.datetime | None:
+    """A timestamp in UTC; None for a bare date or anything unreadable (the hour matters here)."""
+    if "T" not in str(value or ""):
+        return None
+    try:
+        t = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def views_28d(root: pathlib.Path, slug: str, video: str, published, cache: dict | None = None) -> dict | None:
+    """{"views", "at"}: a public video's total views in the daily snapshot taken in the 24 hours after it had been out
+    28 days. None when no snapshot covers that moment: never 0 for a missing read, and never a later read in its place
+    (a longer run would look like a better film)."""
+    cache = {} if cache is None else cache
+    day = _day(published)
+    if not (slug and video and day):
+        return None
+    for n in (-1, 0, 1, 2):   # snapshots are named by day; the exact window is tested on takenAt below
+        name = (day + dt.timedelta(days=VIEWS_DAYS + n)).isoformat() + ".json"
+        for folder in snapshot_dirs(root, slug):
+            path = folder / name
+            if path not in cache:
+                snap = _read(path)
+                snap = snap if isinstance(snap, dict) else {}
+                cache[path] = (_when(snap.get("takenAt")),
+                               {v["id"]: v for v in snap.get("videos") or [] if isinstance(v, dict) and v.get("id")})
+            taken, videos = cache[path]
+            row = videos.get(video) or {}
+            out = _when(row.get("publishedAt"))
+            if not (taken and out) or row.get("privacy", "public") != "public" or _num(row.get("views")) is None:
+                continue
+            due = out + dt.timedelta(days=VIEWS_DAYS)
+            if due <= taken < due + dt.timedelta(days=1):
+                return {"views": row["views"], "at": taken.date().isoformat()}
+    return None
 
 
 def channel_name(slug: str) -> str:
@@ -231,6 +278,27 @@ def add_estimates(items: list[dict]) -> None:
             it["expect"] = EXPECT[it["verdict"]] + " (a number once 3 launches like it have a 48-hour read)"
 
 
+def rank_correlation(pairs: list[tuple]) -> float | None:
+    """Spearman rank correlation, ties sharing their average rank. None under MIN_CORR pairs or when either side never
+    changes."""
+    if len(pairs) < MIN_CORR:
+        return None
+    def ranks(vals):
+        order = sorted(vals)
+        return [order.index(v) + (order.count(v) + 1) / 2 for v in vals]
+    try:
+        return round(statistics.correlation(ranks([p[0] for p in pairs]), ranks([p[1] for p in pairs])), 2)
+    except statistics.StatisticsError:   # every score, or every result, is the same
+        return None
+
+
+def score_against(items: list[dict], field: str) -> dict:
+    """{"r", "n"}: how a film's score ranks with one of its results, over the films that have both."""
+    pairs = [(i["total"], i["outcome"][field]) for i in items
+             if i.get("total") is not None and i["outcome"].get(field) is not None]
+    return {"r": rank_correlation(pairs), "n": len(pairs)}
+
+
 def calibration(items: list[dict]) -> dict:
     scored = [i for i in items if i["result"] and i["verdict"] in EXPECT]
     by = {}
@@ -240,6 +308,8 @@ def calibration(items: list[dict]) -> dict:
     right = sum(1 for i in scored if i["prediction"] == "as predicted")
     errs = [abs(i["estimateError"]) for i in items if i.get("estimateError") is not None]
     return {"n": len(scored), "asPredicted": right, "byVerdict": by,
+            "correlation": {"impressions48h": score_against(items, "impressions48h"),
+                            "views28d": score_against(items, "views28d")},
             "estimateErrorPct": round(statistics.median(errs)) if errs else None, "estimated": len(errs),
             "note": ("Too few launches to trust the numbers yet: re-tune the rules after about 10 scored launches."
                      if len(scored) < 10 else "")}
@@ -302,6 +372,14 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
     add_estimates(items)
     pub = published(root)
     have = {r["videoId"] for r in pub}
+    snaps: dict = {}
+    for row in pub:
+        row["views28d"] = (views_28d(root, row["channel"], row["videoId"], row["publishedAt"], snaps) or {}).get("views")
+    out_on = {(r["channel"], r["videoId"]): r["publishedAt"] for r in pub}   # the real date wins over the planned one
+    for it in items:
+        got = views_28d(root, it["channel"], it["videoId"], out_on.get((it["channel"], it["videoId"])) or it["air"],
+                        snaps) if it["aired"] else None
+        it["outcome"].update(views28d=got["views"] if got else None, views28dAt=got["at"] if got else None)
     for it in items:   # a scored video that is live but has no numbers yet still belongs in the list (Ben, 30 Nov: B-29)
         if it["stage"] == "out" and it["videoId"] and it["videoId"] not in have:
             due = (dt.date.fromisoformat(it["air"][:10]) + dt.timedelta(days=2)).strftime("%a %-d %b")
@@ -322,12 +400,17 @@ def main() -> int:
     data = build()
     for i in data["items"]:
         res = i["outcome"].get("impressions48h")
+        late = i["outcome"].get("views28d")
         print(f"{i['id']:9} {i['air'] or 'idea':10} {i['total'] if i['total'] is not None else '?'}/6 "
               f"{i['verdict']:8} search={i['searchMonthly'] if i['searchMonthly'] is not None else ('<750' if i['belowFloor'] else '?')} "
               f"comp={i['competition']} busy={i['busyPerDay']}{'+big' if i['bigChannel'] else ''} "
-              f"48h={res if res is not None else '-'} {i['prediction'] or ''}  {i['title']}")
+              f"48h={res if res is not None else '-'} "
+              f"28d={late if late is not None else '-'} {i['prediction'] or ''}  {i['title']}")
     c = data["calibration"]
     print(f"\nscored launches: {c['n']}, as predicted: {c['asPredicted']}")
+    for field, label in (("impressions48h", "48-hour impressions"), ("views28d", "28-day views")):
+        r = c["correlation"][field]
+        print(f"score against {label}: {'-' if r['r'] is None else format(r['r'], '+.2f')} ({r['n']} films)")
     pub = data["published"]
     print(f"published longs with numbers: {len(pub)} ({sum(1 for r in pub if r.get('scoredId'))} scored)")
     return 0

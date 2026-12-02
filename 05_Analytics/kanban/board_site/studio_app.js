@@ -2585,6 +2585,7 @@
     const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
     const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
     const o = it.outcome || {};
+    const views28 = o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "";
     let result = "";
     if (it.aired) {
       if (o.impressions48h != null) {
@@ -2593,9 +2594,10 @@
           <span><b>${esc(fmtCompact(o.impressions48h))}</b> impressions in 48 h</span>
           ${o.ctr48h != null ? `<span><b>${esc(o.ctr48h)}%</b> click rate</span>` : ""}
           ${it.prediction ? `<span class="tag ${pcls}">${esc(it.prediction[0].toUpperCase() + it.prediction.slice(1))}</span>` : ""}
+          ${views28}
         </div>`;
       } else {
-        result = `<div class="mkt-stats"><span>48-hour result pending${o.note ? `: ${esc(o.note)}` : ""}</span></div>`;
+        result = `<div class="mkt-stats"><span>48-hour result pending${o.note ? `: ${esc(o.note)}` : ""}</span>${views28}</div>`;
       }
     } else if (it.expect) {
       result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
@@ -2632,11 +2634,20 @@
       const [cls, label] = SCORE_VERDICT[v];
       return `<span><b class="${cls}">${esc(label)}</b> ${r.n ? `${esc(r.n)} launch${r.n === 1 ? "" : "es"}, median ${esc(fmtCompact(r.medianImpressions48h))} impressions` : "no launches yet"}</span>`;
     };
+    // Does a higher score go with a better result? +1 always, 0 no link, -1 the opposite (Ben, 2 Dec).
+    const corr = (field, label) => {
+      const r = (cal.correlation || {})[field] || {};
+      const n = r.n || 0;
+      const val = r.r != null ? `<b>${r.r >= 0 ? "+" : ""}${esc(r.r.toFixed(2))}</b>` : "too few films to say";
+      return `<span>${esc(label)}: ${val} (${esc(n)} film${n === 1 ? "" : "s"})</span>`;
+    };
     return `<section aria-label="Is the score working">
       <h2>Is the score working? <span class="n">${esc(cal.n || 0)}</span></h2>
       <div class="mkt-panel">
         <p class="meta">Called right: <b>${esc(cal.asPredicted || 0)} of ${esc(cal.n || 0)}</b> launches with a 48-hour read.</p>
         <div class="mkt-stats">${row("pass")}${row("amber")}${row("fail")}</div>
+        <p class="meta">Does a higher score go with a better result? +1 is always, 0 is no link, below 0 is the opposite.</p>
+        <div class="mkt-stats">${corr("impressions48h", "Impressions in 48 h")}${corr("views28d", "Views in 28 days")}</div>
         ${cal.note ? `<p class="meta">${esc(cal.note)}</p>` : ""}
       </div>
     </section>`;
@@ -2647,6 +2658,7 @@
     const nums = [
       r.views != null ? `<span><b>${esc(fmtCompact(r.views))}</b> views</span>` : "",
       r.views7d != null ? `<span><b>${esc(fmtCompact(r.views7d))}</b> in first 7 days</span>` : "",
+      r.views28d != null ? `<span><b>${esc(fmtCompact(r.views28d))}</b> in first 28 days</span>` : "",
       r.views48h != null ? `<span><b>${esc(fmtCompact(r.views48h))}</b> views in 48 h</span>` : "",
       r.impressions48h != null ? `<span><b>${esc(fmtCompact(r.impressions48h))}</b> impressions in 48 h</span>` : "",
       r.ctr48h != null ? `<span><b>${esc(r.ctr48h)}%</b> click rate</span>` : "",
