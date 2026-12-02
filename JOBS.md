@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4377 | mini | blocked | gemini | – | studio · Field Order History analytics read qfc6EBStOfo 7d |  |
 | J4378 | mini | claimed | macbook-2 | 2026-12-02T08:47Z | review · Field Order History rules review qfc6EBStOfo 7d |  |
 | J4379 | mini | claimed | gemini | 2026-12-02T09:00Z | studio · Field Order History channel totals read 2026-12-02 |  |
-| J4380 | mini | open (after J4376) | – | – | 028 edit · assembly · 028 Short: repair encounter opening and overlay timing |  |
+| J4380 | mini | claimed | codex | 2026-12-02T09:02Z | 028 edit · assembly · 028 Short: repair encounter opening and overlay timing |  |
 | J4381 | mini | open (after J4380) | – | – | 028 edit · review · 028 Short: independently review encounter repair or shelving |  |
 | J4382 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
