@@ -412536,25 +412536,30 @@
           "at": "2026-12-02T18:17Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Whole 8-file diff read: nothing private; branch already on GitHub at the exact commit"
+        },
+        {
+          "at": "2026-12-02T18:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Both ledgers resolved keeping all rows; new head 08dc27fde3 pushed, diff re-read clean"
         }
       ],
-      "remaining_action": "open PR, wait for checks, merge",
+      "remaining_action": "green Rules check on new head, then merge PR #1624",
       "due": "2026-12-03T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Check the Geminids voiceover evidence branch for private details and publish its FIX record",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-02T18:17Z",
+        "at": "2026-12-02T18:18Z",
         "by": "claudecode",
         "plan": [
           "Privacy review of the diff",
           "Push and open the PR",
           "Merge on green and record"
         ],
-        "note": "Whole 8-file diff read: nothing private; branch already on GitHub at the exact commit"
+        "note": "Both ledgers resolved keeping all rows; new head 08dc27fde3 pushed, diff re-read clean"
       }
     },
     {
