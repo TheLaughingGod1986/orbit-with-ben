@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4379 | mini | claimed | gemini | 2026-12-02T09:00Z | studio · Field Order History channel totals read 2026-12-02 |  |
 | J4380 | mini | open (after J4376) | – | – | 028 edit · assembly · 028 Short: repair encounter opening and overlay timing |  |
 | J4381 | mini | open (after J4380) | – | – | 028 edit · review · 028 Short: independently review encounter repair or shelving |  |
+| J4382 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
