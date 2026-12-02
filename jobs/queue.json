@@ -412933,14 +412933,14 @@
       "title": "Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben is adding BUFFER_WW2_API_KEY to ~/YouTube/orbit-with-ben/07_Content-Ops/.env himself, with a silent read on the Mac. NEVER print, echo, log, commit or ask for the key.\n1. Check it is present without showing it: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env should print 1. If it prints 0, block with 'waiting for Ben to add BUFFER_WW2_API_KEY on the Mac' and check again in 6 h.\n2. Run: cd 07_Content-Ops && npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2. It writes the org and channel ids (not secret) into 00_Brand/Channel-Setup/social/ww2/BUFFER_CHANNELS.json.\n3. Confirm the file lists exactly two channels, facebook (Field Order History) and instagram (fieldorderhistory), and that firstClipWatch is still null (nothing posts before Ben watches the first clip, J4417).\n4. Run 'check --channel ww2 --dry-run' and record what it would do.\n5. Commit only BUFFER_CHANNELS.json in a PR. Check the diff contains no key-shaped string. £0. Post nothing.",
+      "body": "Ben says he added BUFFER_WW2_API_KEY at about 17:30Z on 2 Dec. NEVER print, echo, log, commit or ask for the key; report counts and yes/no only.\n1. Find the file the Buffer job really reads, the same way launchd/buffer-check.sh does: records=$(cd ~/YouTube/orbit-with-ben/07_Content-Ops && npx tsx scripts/buffer-mirror.ts record-root); the file is $records/07_Content-Ops/.env (or $BUFFER_ENV_FILE if that is set). Check that file, NOT your own worktree's copy. Also check ~/YouTube/orbit-with-ben/07_Content-Ops/.env if it is a different path.\n2. For each file report, without printing the value: grep -c '^BUFFER_WW2_API_KEY=.' (should be 1); whether a line with spaces around '=' or a leading space exists (grep -c 'BUFFER_WW2_API_KEY *= ' and grep -c '^ *BUFFER_WW2_API_KEY'); and that the previous line still ends cleanly (the key line is not glued onto another key).\n3. If it is present and well-formed: cd into that 07_Content-Ops and run npx tsx --env-file=<that .env> scripts/buffer-mirror.ts link --channel ww2. Confirm social/ww2/BUFFER_CHANNELS.json now lists facebook (Field Order History) and instagram (fieldorderhistory), with firstClipWatch still null. Then run check --channel ww2 --dry-run.\n4. If it is missing or malformed, block saying exactly which file and what is wrong (e.g. 'spaces around =', 'not found in <path>') so Ben can fix it, and check again in 1 h.\n5. Commit only BUFFER_CHANNELS.json in a PR, after checking the diff has no key-shaped string. £0. Post nothing.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "open",
+      "by": "",
       "since": "2026-12-02T17:24Z",
       "eta": "",
       "created_by": "claude",
@@ -412971,6 +412971,11 @@
           "at": "2026-12-02T17:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T23:25:00Z"
+        },
+        {
+          "at": "2026-12-02T17:31Z",
+          "by": "claude",
+          "what": "reopened: Ben added the key about 17:30Z; recheck the record-root .env the Buffer job reads"
         }
       ],
       "remaining_action": "Link, confirm two channels, dry-run check, PR with BUFFER_CHANNELS.json only",
@@ -412988,11 +412993,7 @@
         ],
         "note": "Presence check run: key not in .env yet"
       },
-      "hold": {
-        "type": "input",
-        "condition": "waiting for Ben to add BUFFER_WW2_API_KEY on the Mac: grep -c '^BUFFER_WW2_API_KEY=.' 07_Content-Ops/.env prints 1 (printed 0 at 2026-12-02 17:25Z)",
-        "check_at": "2026-12-02T23:25:00Z"
-      }
+      "urgent": 6
     },
     {
       "id": "J4452",

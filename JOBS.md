@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3776, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3776, J3537, J4451.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
 | J4448 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J4449 | mini | open (after J4448) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
-| J4451 | mini | blocked | claudecode | – | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
+| J4451 | mini | open | – | – | for claudecode · Buffer ww2: link Field Order History's Buffer account once Ben's key is in .env |  |
 | J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4453 | mini | open | – | – | studio · First-day check at 6 h: "Could You Survive Stepping Onto Saturn's Moon Titan?" (BLCuJ4EKic4) |  |
 
