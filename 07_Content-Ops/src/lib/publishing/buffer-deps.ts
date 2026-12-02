@@ -95,6 +95,7 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
   const r2 = r2Config();
   const r2Host = r2 ? createR2Host(r2) : null;
   return {
+    youtubeChannelId: profile.youtubeChannelId,
     youtubeToken: profile.id === "owb" ? getYouTubeAccessToken : () => getChannelAccessToken(profile.youtubeTokenEnv, profile.youtubeChannelId),
     fetchVideos: async (token, ids) => {
       const videos = await fetchYouTubeVideos(token, ids);
