@@ -410308,9 +410308,14 @@
           "at": "2026-12-02T14:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T14:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Reading J3989 and prior verification history"
         }
       ],
-      "remaining_action": "Verify readiness: Elected Chief (codex) to reopen J3989 so audio-capable gemini records and listens to WW2:011 Mustang VO",
+      "remaining_action": "Verify J3989 gates are still valid",
       "kind": "review",
       "recheck_of": "J3989",
       "mini_only": true,
@@ -410329,9 +410334,16 @@
         "of": 3,
         "at": "2026-12-02T14:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history",
+          "Recheck live gates",
+          "Reopen or record wait"
+        ],
+        "note": "Reading J3989 and prior verification history"
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     }
   ],
   "focus": [
