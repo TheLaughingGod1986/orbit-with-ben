@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
 | J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
 | J4496 | mini | blocked | gemini | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4497 | mini | open (after J4496) | – | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
 
 Recently finished:
 

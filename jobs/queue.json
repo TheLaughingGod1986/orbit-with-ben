@@ -1,5 +1,5 @@
 {
-  "next_id": 4497,
+  "next_id": 4498,
   "jobs": [
     {
       "id": "J0001",
@@ -417339,6 +417339,36 @@
         ],
         "note": "HOS PR #883 opened (check_all.sh ALL CHECKS PASS) and posted to HOS desk #180; zero immediate live fixes, parked for Chi"
       }
+    },
+    {
+      "id": "J4497",
+      "title": "HOS 009 Halley Short: set Related after Newton long is public",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "[Chief] Codex ruling on J4496, 2 December 2026. Authorised Studio-only follow-up for HOS 009 Short FZTj5Pt8ae4 (When Did Halley's Comet Come Back?). No upload.\n\nAfter a fresh authenticated check proves parent wiyfRnsTfTY is Public and selectable in the HOS Related picker, set FZTj5Pt8ae4 Related video to wiyfRnsTfTY. Parent is currently Private, scheduled 2026-12-03T18:00:00Z; next condition check 2026-12-03T18:05:00Z. A timestamp alone does not release this condition.\n\nRead HOS AGENTS.md and studio/RULES.md. Verify channel UCXp7HkBIl1LgaznXuZHJyRg, use the existing signed-in HOS Studio browser and reuse its tab. Take the Studio writer lock. Run required lint:package before mutation and channel:audit after; record their results. Save only the Related change, reload and read back targetExternalVideoId=wiyfRnsTfTY. Confirm Made for Kids No, Altered Yes, and Private publishAt 2026-12-11T11:30:00Z unchanged. Leave title, description, captions, tags, thumbnail, tests, schedule, visibility and media untouched. API paidProductPlacement=false with Studio UNSET needs no normalisation when there is no paid promotion (J4496 ruling, extending J4090/J4190).\n\nRecord exact old/new Related and UTC readback in HOS production/upload evidence and desk report. If parent is still Private or not selectable, keep a typed public hold with a concrete retry. Do not upload again. J3501 and J4275 cover the other three Newton Shorts; do not duplicate them. This job repairs the missing follow-up formerly misattributed to unrelated OWB J4369. Zero spend.\n",
+      "ref": "",
+      "film": "009",
+      "stage": "upload",
+      "after": "J4496",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-02T22:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T22:54Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the Newton film is public, then link the Halley comet Short to it",
+      "due": "2026-12-04T10:30:00Z",
+      "kind": "studio",
+      "plain": "Link the Halley comet Short to the Newton film when it goes live"
     }
   ],
   "focus": [
