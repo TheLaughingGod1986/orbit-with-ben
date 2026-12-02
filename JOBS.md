@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4463 | mini | claimed | gemini | 2026-12-02T20:43Z | studio · Package and upload OWB 029 Short short v03 (When Will Betelgeuse Explode?) Private, 2027-01-01T11:30Z |  |
 | J4465 | any | blocked | macbook | – | assembly · Fix social watch approvals becoming YouTube upload jobs |  |
 | J4466 | mini | blocked | claudecode | – | 015 vo · for claudecode · assembly · Publish J3776 Higgins Boat VO report and voice ledger via Claude Code privacy review | J3776,J4464 |
-| J4467 | any | claimed | codex | 2026-12-02T20:51Z | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
+| J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4468 | mini | open (after J4454) | – | – | review · Refresh J4449 calculations after WW2 launch history repair |  |
 
 Recently finished:
