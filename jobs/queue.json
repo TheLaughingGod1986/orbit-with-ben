@@ -1,5 +1,5 @@
 {
-  "next_id": 4483,
+  "next_id": 4484,
   "jobs": [
     {
       "id": "J0001",
@@ -416041,6 +416041,35 @@
       "taskKeys": [
         "WW2:015"
       ]
+    },
+    {
+      "id": "J4483",
+      "title": "Score tab: show 28-day views beside 48-hour impressions",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 2 Dec: 'justify that higher score does mean higher views'. 05_Analytics/scorecard/WEIGHTS_2026-12.md found the score predicts 48-hour impressions (+0.52) but not lifetime views. Add each aired film's views at 28 days after air to scripts/scorecard.py grade output and the board's Score tab, from the channel analytics the dashboard already reads (per-day views from 05_Analytics/dashboard/data.json or the channel's daily read; blank when the film is under 28 days old or the days are not covered, never 0). Add the 28-day correlation with the score to the calibration panel next to the 48-hour one. Tests for the new field. PR, park for Chief review. No live changes.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-02T20:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T20:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Score tab: show 28-day views beside 48-hour impressions",
+      "for": "claudecode",
+      "kind": "assembly"
     }
   ],
   "focus": [
