@@ -416098,23 +416098,38 @@
       "stage": "upload",
       "after": "J4471",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T20:54Z",
-      "result": "",
+      "result": "Waiting for parent long 7WOH8YGkPgU to be Public; first check 2026-12-16T18:15Z",
       "history": [
         {
           "at": "2026-12-02T20:54Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-02T20:57Z",
+          "by": "codex",
+          "what": "Chief follow-up disposition: public-condition hold, no production claimed or performed"
+        },
+        {
+          "at": "2026-12-02T20:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T18:15:00Z"
         }
       ],
-      "remaining_action": "Check the parent film is public, then save and verify the Related video link",
+      "remaining_action": "Once the parent film is public, save and verify the Mars Short Related link",
       "kind": "studio",
-      "plain": "Link Why Did Mars Freeze to the full planet film once it is public"
+      "plain": "Link Why Did Mars Freeze to the full planet film once it is public",
+      "hold": {
+        "type": "public",
+        "condition": "Parent long 7WOH8YGkPgU must read Public before Related is saved on NTVD6GWjVrU; J4471 evidence currently reads Private scheduled 2026-12-16T18:00:00Z.",
+        "check_at": "2026-12-16T18:15:00Z"
+      }
     }
   ],
   "focus": [
