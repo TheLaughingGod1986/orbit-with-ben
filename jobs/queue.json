@@ -371038,9 +371038,14 @@
           "at": "2026-12-02T13:00Z",
           "by": "relay",
           "what": "condition verification queued: J4409"
+        },
+        {
+          "at": "2026-12-02T13:07Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-02T14:30:00Z"
         }
       ],
-      "remaining_action": "An audio-capable worker needs to record and check the Mustang narration",
+      "remaining_action": "Elected Chief (codex) to reopen J3989 so audio-capable gemini records and listens to WW2:011 Mustang VO",
       "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
@@ -371060,13 +371065,12 @@
         "WW2:011"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.",
-        "check_at": "2026-12-02T14:00:35+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J4409"
+        "type": "input",
+        "condition": "Prerequisites and audio_input worker availability PROVEN MET (verified by gemini in J4409, 2 Dec 13:04Z); awaiting elected Chief (codex) jobs.py reopen J3989 (worker reopen refused by jobs.py). Verified: (1) gemini is UP and freshly relay-probed audio_input PASS at 12:28:51Z (match 0.99, expires 13:28:51Z); J3989 retains required_capabilities=[audio_input] so reopening routes directly to gemini, not codex/claudecode; (2) ww2 main (30058b6) NARRATION_v02.txt matches 2,974 words, 18,863 chars (<=21,000), exact SHA-256 ee9d680fa09d76d0d0658cebfbf7e375c17a9ff0fb9df1f06832c91292858511, all 10 named pronunciation checkpoints present, no NAS audio yet; (3) pilots 7-day reads and Rule-12 reviews merged on ww2 main (J3605 PR #259 120f035, J4378 PR #261 b22ffe1/a711bac, J3706/J4397 PR #262 996b768) with RULES.md changes only to Rules 1, 2, 8 (no spoken-text revision); (4) live read-only ElevenLabs GET /v1/user/subscription (13:04Z): creator active, 22,189/128,179 used, 105,990 chars remaining, overage disabled, next reset 30 Dec — covers 014 (18,011) + 011 (18,863) + 012 (18,203) = 55,077 plus ~50.9k margin (009/010 vo=done, 015 recorded in J3776, HOS waits for Jan, held films wait for 3 Dec re-score). Note: status.json air is Tue 22 Dec 2026 17:00 London, Ben watch Sat 19 Dec (J4167). Worker still rechecks live balance & recorder lock before TTS.",
+        "check_at": "2026-12-02T14:30:00Z",
+        "last_recheck": "J4409",
+        "checked_at": "2026-12-02T13:07:50+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
