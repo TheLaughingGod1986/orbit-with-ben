@@ -401082,9 +401082,14 @@
           "at": "2026-12-02T06:01Z",
           "by": "codex",
           "what": "blocked: parked for Chief: Short PASS — v02 repair delivered in HOS PR875 at 60fb0084; 5/6 media gates PASS, VO gate retains Marly/Mali discrepancy already documented on locked Part03 source. Independent reviewer resolves exact finding and editorial acceptance; no self-PASS, spend or upload. Desk 7336536659; verified NAS master d59f517f37824efc0e5373f4a93cdad9992b022dc63f7ca924e2f7c4c2a43810."
+        },
+        {
+          "at": "2026-12-02T06:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T08:30:00Z"
         }
       ],
-      "remaining_action": "Reviewing the repaired lightning Short and resolving the recorded Marly transcription finding",
+      "remaining_action": "Waiting for the independent narration and edit check of the repaired lightning Short",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -401103,6 +401108,11 @@
           "Submit independent review"
         ],
         "note": "v02 repair committed 60fb0084 and pushed to existing HOS PR875; NAS master/stems verified, review sheets saved. Assembly"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J4375 independent review resolves exact-source Marly rule-d acceptance on PR875 v02 and records KEEP or precise FIX. Current VO FAIL remains visible; no Short PASS or Ben-watch submission before resolution.",
+        "check_at": "2026-12-02T08:30:00Z"
       }
     },
     {
