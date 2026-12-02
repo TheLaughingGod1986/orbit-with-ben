@@ -405440,13 +405440,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-02T04:13Z",
-      "eta": "2026-12-02T06:13Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T02:51Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (gemini, non-producer, PR #1595 @008e2d8f8b, jobs/reviews/J4369/CHIEF_RULING.md): direct native audio_input + moving_video_input watch/listen of v02.mp4 + full-res visual & forensic crop audit. Passed & kept verbatim for v03: v01 audio stems byte-identical (-13.8 LUFS/-1.9 dBTP), V1 0 px black bars + casa.jpg (PIA03519, peak 1.88x) APPROVED for s06, V2 captions y=1350..1430 zero ESO overlap, V3/V4 astrolabe removed + 500+ YEARS clean opaque-RGBA fade, V7 uniform 30/1 CFR bt709/tv, sub-pixel PIL pushes, 28/28 SHA-256 parity across NAS+archive+PR #1593. Blocked on 3 concrete defects (F1-F3): F1 hard >2.35x upscale on 3/9 cuts masked by hardcoded upscale=1.0 in cuts_v02.json (mass_ejection.jpg 4-panel infographic 489x870/panel -> s01 3.42x FAIL, s04 2.48x FAIL, s_loop 2.98x FAIL; s06_casa actual 1.88x); F2 blurry smeared s04 Mar 2020 panel (WARN 0:08 low detail edge_density 0.0377) + white glare behind 00:01 caption; F3 visible pasted rectangular cutout seam (top/left/right edge jumps 22.7/25.1/29.1 vs 0.3 ctrl) on 4.57x vertically stretched blurry _cover.jpg. PR #1593 & PR #1587 left unmerged, v01/v02 untouched on NAS, zero UAT/upload/spend; queued surgical £0 v03 rebuild J4373 to claudecode.",
       "history": [
         {
           "at": "2026-12-02T02:51Z",
@@ -405502,6 +405502,11 @@
           "at": "2026-12-02T04:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T04:13Z",
+          "by": "gemini",
+          "what": "done: Acting Chief FIX ruling (gemini, non-producer, PR #1595 @008e2d8f8b, jobs/reviews/J4369/CHIEF_RULING.md): direct native audio_input + moving_video_input watch/listen of v02.mp4 + full-res visual & forensic crop audit. Passed & kept verbatim for v03: v01 audio stems byte-identical (-13.8 LUFS/-1.9 dBTP), V1 0 px black bars + casa.jpg (PIA03519, peak 1.88x) APPROVED for s06, V2 captions y=1350..1430 zero ESO overlap, V3/V4 astrolabe removed + 500+ YEARS clean opaque-RGBA fade, V7 uniform 30/1 CFR bt709/tv, sub-pixel PIL pushes, 28/28 SHA-256 parity across NAS+archive+PR #1593. Blocked on 3 concrete defects (F1-F3): F1 hard >2.35x upscale on 3/9 cuts masked by hardcoded upscale=1.0 in cuts_v02.json (mass_ejection.jpg 4-panel infographic 489x870/panel -> s01 3.42x FAIL, s04 2.48x FAIL, s_loop 2.98x FAIL; s06_casa actual 1.88x); F2 blurry smeared s04 Mar 2020 panel (WARN 0:08 low detail edge_density 0.0377) + white glare behind 00:01 caption; F3 visible pasted rectangular cutout seam (top/left/right edge jumps 22.7/25.1/29.1 vs 0.3 ctrl) on 4.57x vertically stretched blurry _cover.jpg. PR #1593 & PR #1587 left unmerged, v01/v02 untouched on NAS, zero UAT/upload/spend; queued surgical £0 v03 rebuild J4373 to claudecode."
         }
       ],
       "remaining_action": "Render v02 try 6 (sub-pixel still pushes), then V7 checks, manifest, archive copy, PR",
