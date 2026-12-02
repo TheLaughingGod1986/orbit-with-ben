@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4387 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4389 | mini | open | – | – | 028 edit · for gemini · qa · OWB 028 Short Scholz's Star lift v02: non-producer listen + watch, then Short PASS |  |
-| J4390 | mini | claimed | claudecode | 2026-12-02T11:54Z | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4390 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4391 | mini | open | – | – | HOS:008 edit · for codex · assembly · HOS 008 Short s06 v03: move VO split 36.08s -> 35.84s to fix clipped sparks | J4388 |
 | J4392 | mini | open (after J4391) | – | – | HOS:008 edit · for gemini · qa · HOS 008 Short s06 v03: non-producer listen + watch QA, then Short PASS | J4388 |
 
