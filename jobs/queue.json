@@ -407443,15 +407443,20 @@
           "at": "2026-12-02T09:53Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Re-ran all 6 unmodified gates on exact NAS master (5 PASS, 1 FAIL on small.en Marly->Mali). Direct audio_input + moving_video_input caught blocking VO splice bug: source cut at 36.08s split the /s/ of 'sparks' into a chopped 'sp-' fragment at 15.55-15.70s and clipped 'sparks' onset at 0.00s. Marly pronunciation + on-screen spelling PASS; all visual cuts/captions/overlays/loop video clean."
+        },
+        {
+          "at": "2026-12-02T09:57Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Posted FIX review on PR #875 (#7341725292), HOS desk #694 (#7341725867), studio thread #1353 (#7341726746); queued J4391 (codex v03 VO splice fix) and J4392 (dependent gemini listen+watch QA)."
         }
       ],
-      "remaining_action": "Recording FIX ruling with exact timestamps, queueing v03 repair back to codex, and posting reports",
+      "remaining_action": "Closing J4388 with FIX verdict and queued J4391/J4392",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-02T09:53Z",
+        "at": "2026-12-02T09:57Z",
         "by": "gemini",
         "plan": [
           "Verify provenance & SHA-256",
@@ -407460,7 +407465,7 @@
           "Verdict & PR/UAT action",
           "Post desk & thread reports"
         ],
-        "note": "Re-ran all 6 unmodified gates on exact NAS master (5 PASS, 1 FAIL on small.en Marly->Mali). Direct audio_input + moving_"
+        "note": "Posted FIX review on PR #875 (#7341725292), HOS desk #694 (#7341725867), studio thread #1353 (#7341726746); queued J4391"
       },
       "taskKeys": [
         "HOS:008"
