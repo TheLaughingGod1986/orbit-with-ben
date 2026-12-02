@@ -404557,10 +404557,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-02T02:09Z",
+      "eta": "2026-12-02T04:09Z",
       "created_by": "relay",
       "created_at": "2026-12-01T23:17Z",
       "result": "parked for Chief: J4322 condition MET (Mini: ffmpeg 9.0.1, faster_whisper, NAS master_v04 + part03 v02b VO readable, 48 GB scratch). Reopen refused for workers; wait --recheck J4360 recorded (25d8b6c11f). Chief run: python3 scripts/jobs.py reopen J4322 --agent gemini --note 'J4360 verified on Mini' --git, then done J4360.",
@@ -404604,6 +404604,11 @@
           "at": "2026-12-02T02:09Z",
           "by": "gemini",
           "what": "rerouted to gemini: Chief (gemini) taking J4360 to record ruling and close after reopening J4322"
+        },
+        {
+          "at": "2026-12-02T02:09Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to reopen J4322",
