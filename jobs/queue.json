@@ -414260,13 +414260,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-02T18:40Z",
-      "eta": "2026-12-02T20:40Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T18:38Z",
-      "result": "",
+      "result": "parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review.",
       "history": [
         {
           "at": "2026-12-02T18:38Z",
@@ -414287,6 +414287,11 @@
           "at": "2026-12-02T18:42Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Privacy review clean on both branches; ww2 PR 269 and the ledger PR opened; waiting on checks"
+        },
+        {
+          "at": "2026-12-02T18:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: privacy review clean; pushed and opened ww2-channel PR 269 (head d97351a, CLEAN, no CI in that repo) and orbit-with-ben PR 1633 (head 74e9ed3ea2, +3 rows). Merge 269 now; merge 1633 once Rules check is green (no run yet: GitHub Actions major outage; reopen once if none after recovery). Then record both merge SHAs and done J4466. VO stays review."
         }
       ],
       "remaining_action": "Confirm checks, then merge both pull requests",
