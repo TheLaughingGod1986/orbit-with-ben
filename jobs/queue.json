@@ -412981,14 +412981,19 @@
           "at": "2026-12-02T17:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T17:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Rechecking the .env the Buffer job reads"
         }
       ],
-      "remaining_action": "Link, confirm two channels, dry-run check, PR with BUFFER_CHANNELS.json only",
+      "remaining_action": "Check key in record-root .env, then link",
       "for": "claudecode",
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-02T17:25Z",
+        "at": "2026-12-02T17:33Z",
         "by": "claudecode",
         "plan": [
           "Check the key is present",
@@ -412996,7 +413001,7 @@
           "Dry-run check",
           "Commit the ids PR"
         ],
-        "note": "Presence check run: key not in .env yet"
+        "note": "Rechecking the .env the Buffer job reads"
       },
       "urgent": 6
     },
