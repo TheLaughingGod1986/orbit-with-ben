@@ -1,5 +1,5 @@
 {
-  "next_id": 4495,
+  "next_id": 4496,
   "jobs": [
     {
       "id": "J0001",
@@ -414422,6 +414422,11 @@
           "at": "2026-12-02T21:52Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T22:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J4495"
         }
       ],
       "remaining_action": "Chief: rule on the Facebook clip label, merge OWB PR #1641 and WW2 PR #271, close J4462",
@@ -414471,10 +414476,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief review and merge of OWB PR #1641 and WW2 PR #271 (both OPEN, mergeable, no review at 20:24Z 2 Dec). Delivery itself is done: 3 Buffer posts read back scheduled. Do NOT reopen for a worker: main's BUFFER_POSTS.json is empty until #1641 merges, so a rerun could post duplicates. Chief also rules before 3 Dec 18:00Z on the Facebook clip 6b107d4506e10dd98ff77e63: Claude's #1630 merge accepts caption-only disclosure, Codex's J4455 review/J4467 says hold it.",
-        "check_at": "2026-12-02T22:30:00Z",
+        "check_at": "2026-12-02T23:33:35+00:00",
         "last_recheck": "J4481",
         "checked_at": "2026-12-02T20:24:13+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4495"
       },
       "escalated_at": "2026-12-02T21:52Z"
     },
@@ -417152,6 +417158,37 @@
         "moving_video_input"
       ],
       "plain": "Check the corrected Geminids Short and give Ben a playable watch copy"
+    },
+    {
+      "id": "J4495",
+      "title": "Verify condition for J4462",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4462: Chief review and merge of OWB PR #1641 and WW2 PR #271 (both OPEN, mergeable, no review at 20:24Z 2 Dec). Delivery itself is done: 3 Buffer posts read back scheduled. Do NOT reopen for a worker: main's BUFFER_POSTS.json is empty until #1641 merges, so a rerun could post duplicates. Chief also rules before 3 Dec 18:00Z on the Facebook clip 6b107d4506e10dd98ff77e63: Claude's #1630 merge accepts caption-only disclosure, Codex's J4455 review/J4467 says hold it.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4462 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T22:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T22:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: rule on the Facebook clip label, merge OWB PR #1641 and WW2 PR #271, close J4462",
+      "kind": "review",
+      "recheck_of": "J4462",
+      "due": "2026-12-02T23:33:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
