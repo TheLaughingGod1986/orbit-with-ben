@@ -407121,13 +407121,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-02T07:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T07:44Z",
-      "result": "parked for Chief: independent review and merge decision on OWB PR #1601 (commit 74096eb7cf; J4377/J4384 verified 24-30 Nov Pacific Studio evidence with Engaged views scope and 3 sanitized cropped screenshots; 22/22 field-order tests + CI green; WW2 PR #261 flagged; J3706 untouched)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T07:44Z",
@@ -407173,25 +407173,17 @@
           "at": "2026-12-02T09:03Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T09:16Z",
+          "by": "claudecode",
+          "what": "reopened: Acting Chief ruling (claudecode, delegated for J4384): PASS. PR1601 head 74096eb7cf reviewed independently: the three cropped Studio screenshots (24-30 Nov 2026 Custom, metric headers visible, no account identity) show an Engaged views column (Total 29: Suggested 22, Browse 2, Search 0, Direct 5) that Studio uses as the AVD denominator. Browse 2x11:24=0.38h~0.4h, Direct 5x12:44=1.06h~1.1h; daily rows sum to 1,471 impr / 59 views / 29 engaged / 3.3h. About 0.18h (Suggested, 24 Nov) is still unexplained, but no imported field depends on it. Imported 1,471 / 1.1% / returning 0 / new null / testCompare unavailable match the screenshots; API detail.json and earlier windows kept. CI green; privacy scan clean. Squash-merged as a20ceb90c7. Next: J4377's own hold can be cleared at its recheck (PR1601 is merged). WW2 PR #261 (J4378) still needs its own renewed review before merging. J3706 date hold untouched."
         }
       ],
       "remaining_action": "Awaiting independent Chief review and merge decision on OWB PR #1601 (commit 74096eb7cf)",
       "due": "2026-12-02T10:00:00Z",
       "kind": "studio",
       "plain": "Double-check conflicting viewing figures for the Battle of the Atlantic film",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-02T08:03Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect PR #1601, J4377 evidence and WW2 PR #261",
-          "Verify qfc6EBStOfo 24-30 Nov Pacific metrics in Studio (read-only)",
-          "Correct PR #1601 data, evidence and run strict tests in clean worktree",
-          "Update PR #1601 body, flag WW2 PR #261 and submit for review"
-        ],
-        "note": "Updated PR #1601 body (all CI checks green), flagged WW2 PR #261 (#issuecomment-7338948012), posted studio thread report"
-      },
       "taskKeys": [
         "WW2:002"
       ],
