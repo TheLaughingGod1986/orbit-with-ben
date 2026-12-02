@@ -414267,9 +414267,14 @@
           "at": "2026-12-02T18:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:40Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Starting privacy review"
         }
       ],
-      "remaining_action": "Privacy-review and publish codex/J3776-higgins-vo (ww2) and codex/J3776-voice-ledger (owb) via Claude Code",
+      "remaining_action": "Privacy review, then publish the Higgins Boat voice report and spend records",
       "due": "2026-12-02T22:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -414280,9 +414285,16 @@
         "of": 3,
         "at": "2026-12-02T18:40Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Privacy review of both branches",
+          "Publish the voice report",
+          "Publish the spend ledger"
+        ],
+        "note": "Starting privacy review"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
