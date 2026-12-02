@@ -405850,16 +405850,21 @@
           "at": "2026-12-02T04:13Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Fresh run; base = ~/_desk/j4369 v02 assembler"
+        },
+        {
+          "at": "2026-12-02T04:16Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: v03 assembler at ~/_desk/j4373/: opener+loop = eso0927e.tif warm push 0.53x->0.87x with ESO/Digitized Sky Survey 2 credit; s04 = westerlund.jpg (~0.5x); upscale computed per row, assert <=2.35; cover = single full-bleed tif crop 0.36x"
         }
       ],
-      "remaining_action": "Porting the v02 assembler to v03 (F1-F3)",
+      "remaining_action": "Rendering v03 and running the 7 gates (tmux j4373-render)",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-02T04:13Z",
+        "at": "2026-12-02T04:16Z",
         "by": "claudecode",
         "plan": [
           "Port v02 assembler to v03",
@@ -405869,7 +405874,7 @@
           "Publish NAS+archive and verify manifest",
           "PR, post, park for Chief"
         ],
-        "note": "Fresh run; base = ~/_desk/j4369 v02 assembler"
+        "note": "v03 assembler at ~/_desk/j4373/: opener+loop = eso0927e.tif warm push 0.53x->0.87x with ESO/Digitized Sky Survey 2 credi"
       },
       "taskKeys": [
         "OWB:029"
