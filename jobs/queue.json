@@ -405521,21 +405521,35 @@
           "at": "2026-12-02T03:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T03:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4370; starting Studio finish for OWB 025 E1 Short C (Png9OaUZjg8)"
         }
       ],
-      "remaining_action": "Set Related video -> Js6EQJ8qDi8 and verify Altered=Yes, Paid=No, and 1080x1920 Shorts cover on Png9OaUZjg8 in Studio (CDP 9223)",
+      "remaining_action": "Reading OWB rules, inspecting Studio CDP scripts, and checking UPLOADS.json for Png9OaUZjg8",
       "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Set Related video to the public Mars long Js6EQJ8qDi8 and verify Altered content, Paid promotion, and custom 9:16 Shorts cover on Png9OaUZjg8 in YouTube Studio",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T03:07Z",
+        "of": 5,
+        "at": "2026-12-02T03:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and inspect Studio CDP helpers",
+          "Configure Studio fields for Png9OaUZjg8",
+          "Verify persistence in Studio and API read-back",
+          "Update UPLOADS.json and evidence in clean PR",
+          "Merge PR and post report"
+        ],
+        "note": "Claimed J4370; starting Studio finish for OWB 025 E1 Short C (Png9OaUZjg8)"
+      },
+      "taskKeys": [
+        "OWB:025"
+      ]
     }
   ],
   "focus": [
