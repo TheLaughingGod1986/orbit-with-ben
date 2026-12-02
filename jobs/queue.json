@@ -331361,13 +331361,13 @@
       "stage": "vo",
       "after": "J3555",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-02T17:11Z",
-      "eta": "2026-12-02T19:11Z",
+      "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T17:02Z",
-      "result": "",
+      "result": "Waiting for: Exact NAS dambusters_vo_v02 master requires listening at all 99 timed Scribe mismatches (94.98 percent match), including final wall/war. This session tool inspection found no demonstrated audio perception; ASR and ffmpeg are automated evidence only. WW2 PR 266 contains timed words and mismatch list; do not rerecord or claim VO PASS without direct listening.",
       "history": [
         {
           "at": "2026-11-24T17:02Z",
@@ -331488,6 +331488,16 @@
           "at": "2026-12-02T17:23Z",
           "by": "codex",
           "what": "step 4 of 4 done: Recorded once, automated checks complete, seven NAS files hash-verified. WW2 PR 266 holds report, take, timed 99 mismatch list and vo review; Orbit PR 1625 ledger merged. Scribe 94.98 percent needs audio-capable mismatch review; no PASS or retake."
+        },
+        {
+          "at": "2026-12-02T17:23Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Exact NAS dambusters_vo_v02 master requires listening at all 99 timed Scribe mismatches (94.98 percent match), including final wall/war. This session tool inspection found no demonstrated audio perception; ASR and ffmpeg are automated evidence only. WW2 PR 266 contains timed words and mismatch list; do not rerecord or claim VO PASS without direct listening."
+        },
+        {
+          "at": "2026-12-02T17:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
         }
       ],
       "remaining_action": "Waiting for a reviewer to listen to the Dambusters narration",
@@ -331510,7 +331520,18 @@
           "Submit voice report"
         ],
         "note": "Recorded once, automated checks complete, seven NAS files hash-verified. WW2 PR 266 holds report, take, timed 99 mismatc"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "Exact NAS dambusters_vo_v02 master requires listening at all 99 timed Scribe mismatches (94.98 percent match), including final wall/war. This session tool inspection found no demonstrated audio perception; ASR and ffmpeg are automated evidence only. WW2 PR 266 contains timed words and mismatch list; do not rerecord or claim VO PASS without direct listening.",
+        "check_at": "2026-12-02T18:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
+      ]
     },
     {
       "id": "J3587",
