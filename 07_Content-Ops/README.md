@@ -49,7 +49,7 @@ npm run youtube:auth      # sign in as Orbit With Ben; saves YOUTUBE_REFRESH_TOK
 | `npm run buffer:check` | Keep Buffer in step with Studio, and mirror scheduled uploads not in Buffer yet (the Mac runs it daily: `launchd/dev.orbit.buffer-check.plist`) |
 | `npx tsx scripts/buffer-mirror.ts register --video <id> --media <mp4> --long <longId>` | Tell the daily check which file a hand-made upload came from |
 | `npx tsx --env-file=.env scripts/buffer-mirror.ts link --channel ww2` | Field Order History: read its Buffer org and channel ids into `social/ww2/BUFFER_CHANNELS.json` (once `BUFFER_WW2_API_KEY` is in `.env`) |
-| `npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --at <iso> [--dry-run]` | Field Order History: schedule a clip that is not on YouTube to Instagram and Facebook |
+| `npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso> [--dry-run]` | Field Order History: schedule a clip that is not on YouTube to Instagram and Facebook |
 | `npm run diagnose:youtube -- --file <metrics.json>` / `npm run brief:next` | Growth diagnostics and next-episode brief |
 | `npm test` / `npm run typecheck` / `npm run lint` | Checks |
 
@@ -82,3 +82,5 @@ a post id, and `executeActions` re-checks the ledger under the lock before each
 create.
 
 The Studio board lives at https://studio-kanban.pages.dev. Workers use `BOARD_SITE_URL` or the default in `studio/board_site.json`; page deployments use Cloudflare Pages on the free plan (see `05_Analytics/kanban/README.md`).
+
+FOH clip posts require a currently public parent owned by FOH and a disclosure JSON for the exact clip: `{"isAiGenerated": true, "decision": "review reference for this cut"}` (explicit `false` is also valid). The decision is stored with the clip in `BUFFER_POSTS.json`; it never borrows the parent film's flag. Keep the approved AI-voice disclosure in the caption. The daily check fetches each clip's parent long and cancels pending posts if that parent is missing, private, unlisted or delayed. It does not register clips as YouTube uploads. The separate key, strict Buffer account linking and first-clip watch gate still apply.

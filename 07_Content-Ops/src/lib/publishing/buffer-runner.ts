@@ -15,6 +15,7 @@ import type { MediaHint } from "@/lib/publishing/media-finder";
 import { videoIdFromMediaPath } from "@/lib/publishing/buffer-profile";
 import {
   type Ledger,
+  type ClipDisclosure,
   type BufferChannel,
   type ChannelIds,
   type Plan,
@@ -31,6 +32,7 @@ import {
 } from "@/lib/publishing/buffer-mirror";
 
 export type MirrorDeps = {
+  youtubeChannelId?: string | null;
   youtubeToken: () => Promise<string>;
   fetchVideos: (token: string, ids: string[]) => Promise<Map<string, YouTubeVideo>>;
   listScheduled: (token: string, now: Date) => Promise<YouTubeVideo[]>;
@@ -257,7 +259,7 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
   return { plan, results, sent: true, hosted };
 }
 
-export type ClipRequest = { mediaPath: string; sha256: string; longId: string; caption: string; at: string; dryRun?: boolean };
+export type ClipRequest = { disclosure: ClipDisclosure; mediaPath: string; sha256: string; longId: string; caption: string; at: string; dryRun?: boolean };
 
 /** Schedule a social clip that is not on YouTube to the profile's networks (`post`, J4416). */
 export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<MirrorOutcome> {
@@ -269,7 +271,7 @@ export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<Mirr
   const id = clipId(req.sha256);
   const ledger = await deps.store.load();
   const planWith = (mediaUrl: string) =>
-    planClipPost({ id, mediaUrl, caption: req.caption, at: req.at, long, channelIds: deps.channelIds, channels: deps.networks ?? [], ledger, now: deps.now() });
+    planClipPost({ id, disclosure: req.disclosure, expectedChannelId: deps.youtubeChannelId ?? "", mediaUrl, caption: req.caption, at: req.at, long, channelIds: deps.channelIds, channels: deps.networks ?? [], ledger, now: deps.now() });
   let plan = planWith(`${DRY_HOST}/${id}${ext}`);
   const creates = plan.actions.some((a) => a.action === "create_post");
   if (plan.errors.length || req.dryRun || !deps.client || !creates) return { plan, results: [], sent: false, hosted: [] };
@@ -432,19 +434,20 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   const token = await deps.youtubeToken();
   const ledger = await deps.store.load();
   const now = deps.now();
-  // Clips (`post`) are not on YouTube, so there is nothing there to keep them in step with.
-  const ids = Object.keys(ledger.videos).filter((id) => !ledger.videos[id].clip);
-  const videos = ids.length ? await deps.fetchVideos(token, ids) : new Map<string, YouTubeVideo>();
+  // Clip ids are local record keys, never YouTube ids. Fetch their real parent instead.
+  const ids = Object.keys(ledger.videos);
+  const youtubeIds = [...new Set(ids.map((id) => ledger.videos[id].clip?.long ?? id))];
+  const videos = youtubeIds.length ? await deps.fetchVideos(token, youtubeIds) : new Map<string, YouTubeVideo>();
   const send = !opts.dryRun && Boolean(deps.client);
   const changes: CheckOutcome["changes"] = [];
 
   for (const id of ids) {
     const entry = ledger.videos[id];
-    const video = videos.get(id) ?? null;
+    const video = videos.get(entry.clip?.long ?? id) ?? null;
     const actions = reconcileEntry(id, entry, video, now);
     if (!actions.length) continue;
     const timing: Plan["timing"] =
-      video?.privacyStatus === "private" && video.publishAt
+      !entry.clip && video?.privacyStatus === "private" && video.publishAt
         ? { mode: "customScheduled", dueAt: new Date(video.publishAt).toISOString() }
         : { mode: "none", reason: "no longer going public" };
     const plan = { videoId: id, kind: entry.kind, title: entry.title, timing, actions };
