@@ -411134,9 +411134,14 @@
           "at": "2026-12-02T16:22Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Completed direct listen+watch on full v09 MP4, 3 isolated stems, real-time loop wrap, 4x slow-mo clips (opener, R05-R06, R06 tilt+cut, R09+loop), full-res frames and phone UI sheet"
+        },
+        {
+          "at": "2026-12-02T16:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Independently re-ran all 7 unmodified gates on exact NAS v09 (all 7 rc=0; ebur128 -14.1 LUFS / -2.1 dBFS); confirmed J4400 4-8s hold remains unresolved (R02-R04 still 4% push)"
         }
       ],
-      "remaining_action": "Re-running all 7 unmodified gates and ffmpeg ebur128 on exact NAS v09",
+      "remaining_action": "Posting structured QA findings to PR #1608 and OWB studio thread",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -411152,9 +411157,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-02T16:22Z",
+        "at": "2026-12-02T16:27Z",
         "by": "gemini",
         "plan": [
           "Verify v09 sha256, handover and PR #1608",
@@ -411163,7 +411168,7 @@
           "Verify gates and J4400 4-8s hold",
           "Post QA findings to PR #1608 and studio thread"
         ],
-        "note": "Completed direct listen+watch on full v09 MP4, 3 isolated stems, real-time loop wrap, 4x slow-mo clips (opener, R05-R06,"
+        "note": "Independently re-ran all 7 unmodified gates on exact NAS v09 (all 7 rc=0; ebur128 -14.1 LUFS / -2.1 dBFS); confirmed J44"
       },
       "taskKeys": [
         "OWB:064"
