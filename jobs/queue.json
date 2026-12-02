@@ -403821,9 +403821,14 @@
           "at": "2026-12-02T00:02Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-02T00:03Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Recovered previous Gemini run state: PR #1577 merged and fZRMJoSjkhs already uploaded Private scheduled 2026-12-25T11:30:00.000Z; resuming at Step 4 (no re-upload)"
         }
       ],
-      "remaining_action": "Inspecting 032 Short 3 package, PRs, and verified v05 files",
+      "remaining_action": "Verifying fZRMJoSjkhs via YouTube API and Studio CDP 9223, setting Related video T3cBBss1F60 & synthetic disclosure",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -403845,17 +403850,18 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T00:02Z",
+        "at": "2026-12-02T00:03Z",
         "by": "gemini",
         "plan": [
-          "Inspect existing 032 Short 3 package & PRs",
-          "Verify verified v05 master & cover + build/check listing package",
-          "Run youtube:package upload Private 2026-12-25T11:30Z",
-          "Read back Studio state & Related video",
-          "Record in UPLOADS.json, open PR & report"
-        ]
+          "Verify v05 master, cover & pre-checks",
+          "Merge listing package PR #1577",
+          "Upload fZRMJoSjkhs Private 2026-12-25T11:30Z",
+          "Studio check & set Related video + synthetic disclosure + API read-back",
+          "Record UPLOADS.json, open-gate library & PR, report and close"
+        ],
+        "note": "Recovered previous Gemini run state: PR #1577 merged and fZRMJoSjkhs already uploaded Private scheduled 2026-12-25T11:30"
       },
       "taskKeys": [
         "OWB:032"
