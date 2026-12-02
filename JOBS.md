@@ -86,6 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4420 | mini | blocked | codex | – | assembly · Repair FOH Buffer parent guards and clip disclosure from J4416 review |  |
 | J4422 | mini | claimed | gemini | 2026-12-02T15:29Z | 064 edit · for gemini · qa · OWB 064 Short Uranus sideways v08: non-producer listen + watch, then Short PASS |  |
+| J4423 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
