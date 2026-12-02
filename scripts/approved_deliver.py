@@ -458,6 +458,7 @@ def approval_link(video: dict) -> dict:
             "check_id": video.get("checkId") or vt.check_id(video.get("key") or ""),
             "check_at": tick.get("at") or approved.get("okAt") or "", "ask_file": ask.get("file") or "",
             "version": approved.get("version") or video.get("version") or "",
+            "destination": (video.get("listing") or {}).get("destination") or lp.destination_of(video),
             "channel": video.get("channel") or default_label(), "type": video.get("type") or "long",
             "number": video.get("number") or "", "title": video.get("title") or ""}
 
@@ -534,7 +535,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
         airs = ((v.get("approved") or {}).get("airs") or "")
         taken = taken_for(channel, vtype)
         floor, long_note = short_floor(v, videos, now)
-        slot = next_cadence_slot(channel, vtype, now=floor, taken_days=taken, airs=airs)
+        slot = "" if dest == "social" else next_cadence_slot(channel, vtype, now=floor, taken_days=taken, airs=airs)
         if dest != "social" and not slot:
             actions.append({"op": "wait", "key": v.get("key"),
                             "reason": "No free cadence slot in the next 60 days"})
@@ -551,7 +552,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
             body = ("Deliver social-only posts through Buffer (Instagram / Facebook / YouTube Community"
                     + (f"; {channel} TikTok stays Buffer-only" if slug_of(channel) and channels.tiktok_by_buffer(slug_of(channel)) else "")
                     + "). Do not use the TikTok browser or API. Only after the parent long is public when that"
-                    " house rule applies. Listing package is complete.")
+                    " house rule applies. Social caption and disclosure are ready. No YouTube upload or publishAt.")
             kind = "studio"
         elif package:
             when = f", {slot}" if slot else ""
@@ -593,7 +594,7 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
             "stage": "upload" if channel == default_label() and re.fullmatch(r"(?:\d{3}|[A-Z]\d{2})", str(num)) else "",
             "repo": slug_of(channel) or channels.default(),
             "airs": slot, "version": ver, "channel": channel, "type": vtype,
-            **{k: value for k, value in approval_link(v).items() if k not in ("title", "type", "channel", "version")},
+            **{k: value for k, value in approval_link(v).items() if k not in ("title", "type", "channel", "version", "destination")},
         })
     return actions
 
@@ -608,6 +609,7 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
     over["number"] = a.get("number") or a.get("film") or ""
     over["card"] = a.get("key") or ""
     over["what"] = "Passed cut — deliver listing package"
+    over["destination"] = a.get("destination") or "youtube"
     # jobs.do_approved expects London wall time, not a UTC ISO cadence stamp.
     if over.get("airs"):
         over["airs"] = dt.datetime.fromisoformat(over["airs"].replace("Z", "+00:00")).astimezone(LONDON).strftime("%Y-%m-%d %H:%M")
@@ -633,6 +635,7 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
             "number": a.get("number") or a.get("film") or "",
             "type": a.get("type") or "",
             "channel": a.get("channel") or "",
+            "destination": over["destination"],
             "job": job["id"],
             "okAt": J.studio.iso(at),
         }

@@ -97,18 +97,32 @@ def missing_fields(manifest: dict | None, root: Path | None = None) -> list[str]
 
 def destination_of(video: dict | None = None, manifest: dict | None = None, approved: dict | None = None) -> str:
     """youtube (default) or social (Buffer). Never invents a YouTube id."""
-    for src in (video or {}, approved or {}, ((video or {}).get("approved") or {}), manifest or {}):
+    sources = [video or {}, approved or {}, manifest or {}]
+    for src in sources:
         if not isinstance(src, dict):
             continue
+        for key in ("ask", "approved", "approved_from", "awaits_ben", "awaits_was"):
+            nested = src.get(key)
+            sources.extend(nested if isinstance(nested, list) else [nested] if isinstance(nested, dict) else [])
         dest = _text(src.get("destination") or src.get("deliverTo")).lower()
-        if dest in ("social", "buffer"):
+        if dest in ("social", "buffer", "facebook", "instagram", "fb/ig") or src.get("socialOnly") is True:
             return "social"
-        if src.get("socialOnly") is True:
-            return "social"
-        blob = " ".join(_text(src.get(k)) for k in ("what", "title", "format", "kind"))
-        if re.search(r"\bsocial[\s_-]?only\b", blob, re.I):
+        blob = " ".join(_text(src.get(k)) for k in ("what", "title", "format", "kind", "body"))
+        if re.search(r"\bsocial[\s_-]?only\b|\bFB/IG clip\b|\bOK to post via Buffer\b|\b(?:Facebook|Instagram)[ /+&-]*(?:Facebook|Instagram)?[- ]only\b", blob, re.I):
             return "social"
     return "youtube"
+
+
+def social_missing(doc: dict | None, root: Path) -> list[str]:
+    """Social readiness is explicit caption and disclosure evidence, never YouTube packaging."""
+    doc = doc or {}
+    social = doc.get("social") if isinstance(doc.get("social"), dict) else doc
+    caption = social.get("caption") or social.get("captions")
+    caption_file = _text(social.get("captionFile"))
+    missing = [] if caption or (caption_file and _exists(root, caption_file)) else ["social caption"]
+    if not (social.get("disclosure") or isinstance(social.get("isAiGenerated"), bool)):
+        missing.append("social disclosure")
+    return missing
 
 
 def schedule_status(youtube: dict | None) -> str:
@@ -128,7 +142,7 @@ def schedule_status(youtube: dict | None) -> str:
 
 
 def status_line(*, missing: list[str], youtube: dict | None = None, destination: str = "youtube") -> str:
-    sched = schedule_status(youtube)
+    sched = schedule_status(youtube) if destination != "social" else ""
     if sched:
         return sched
     if missing:
@@ -142,8 +156,8 @@ def inspect(manifest: dict | None = None, *, root: Path | None = None, youtube: 
             destination: str = "youtube", path: Path | None = None) -> dict:
     root = root or ROOT
     doc = manifest if manifest is not None else load_manifest(path)
-    missing = missing_fields(doc, root)
     dest = destination if destination != "youtube" else destination_of(manifest=doc)
+    missing = social_missing(doc, root) if dest == "social" else missing_fields(doc, root)
     return {
         "complete": not missing,
         "missing": missing,
@@ -169,9 +183,13 @@ def for_video(video: dict, root: Path | None = None) -> dict:
                          package_dir=pkg)
     if isinstance(video.get("listing"), dict) and video["listing"].get("missing") is not None and not path:
         base = dict(video["listing"])
+        if dest == "social":
+            return inspect(video.get("social") or approved.get("social") or base, root=root, destination=dest)
         base.setdefault("destination", dest)
         base["status"] = status_line(missing=list(base.get("missing") or []), youtube=yt,
                                      destination=base.get("destination") or dest)
         base["complete"] = not list(base.get("missing") or [])
         return base
+    if dest == "social" and not path:
+        return inspect(video.get("social") or approved.get("social") or {}, root=root, destination=dest)
     return inspect(path=path, root=root, youtube=yt, destination=dest)

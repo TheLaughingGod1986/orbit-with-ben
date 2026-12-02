@@ -414261,18 +414261,27 @@
           "at": "2026-12-02T18:43Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:48Z",
+          "by": "macbook",
+          "what": "step 3 of 4 done"
         }
       ],
-      "remaining_action": "Fix destination propagation and add regression coverage",
+      "remaining_action": "Finish validation and open Chief review PR",
       "kind": "assembly",
       "plain": "Keep Facebook and Instagram approvals going to the right accounts",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-02T18:43Z",
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-02T18:48Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Trace handoff",
+          "Fix social routing",
+          "Test and audit",
+          "Open review PR"
+        ]
       }
     },
     {

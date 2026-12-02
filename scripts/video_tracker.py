@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 from video_progress import job_targets
 import channels
 import channel_films
+import listing_package as lp
 
 ROOT = Path(__file__).resolve().parents[1]
 OVERRIDES = channels.studio_records("kanban", "video_overrides.json")
@@ -646,6 +647,8 @@ def ask_entries(alljobs: list[dict]) -> list[dict]:
             for k in ("prev", "fixed"):  # lists: earlier check ids this cut replaces, and what the agents changed
                 if x.get(k):
                     e[k] = x[k]
+            e["destination"] = lp.destination_of(j, approved=x)
+            e["social"] = x.get("social") or {}
             e["id"] = j["id"] + (f".{n}" if len(items) > 1 else "")
             e["job"] = j["id"]
             e["jobStatus"] = j.get("status") or ""
@@ -688,6 +691,8 @@ def ask_live(e: dict, checks: dict) -> bool:
 def apply_ask(card: dict, e: dict, checks: dict, now: datetime) -> dict:
     """Put a card in Ready for OK for this entry. A tick on an older version (HOS 007's v03 change request) doesn't
     count against the new cut."""
+    card["destination"] = e.get("destination") or card.get("destination") or lp.destination_of(e)
+    card["social"] = e.get("social") or card.get("social") or {}
     cid = ask_check_id(e)
     c = checks.get(cid)
     # An entry may name the cards it replaces (`prev`: check ids, e.g. a fix job that re-sends J2395.3 under its own
@@ -977,6 +982,8 @@ def approved_entries(alljobs: list[dict]) -> list[dict]:
         if not isinstance(a, dict) or j.get("status") not in LIVE_STATUSES | {"done", "cancelled"}:
             continue
         e = {k: str(a.get(k) or "") for k in APPROVED_FIELDS}
+        e["destination"] = lp.destination_of(j, approved=a)
+        e["social"] = a.get("social") or {}
         e["askJob"] = e.pop("job") or j["id"]
         e["id"] = e["job"] = j["id"]
         e["jobStatus"] = j.get("status") or ""
@@ -1058,6 +1065,8 @@ def approved_state(e: dict, jobs_by_id: dict, now: datetime) -> tuple[str, str, 
 
 
 def mark_approved(card: dict, e: dict, now: datetime, jobs_by_id: dict | None = None) -> dict:
+    card["destination"] = e.get("destination") or card.get("destination") or lp.destination_of(e)
+    card["social"] = e.get("social") or card.get("social") or {}
     state, status, warn = approved_state(e, jobs_by_id or {}, now)
     prelaunch = any(c["label"] == card.get("channel") and c.get("launch_state") == "prelaunch"
                     for c in channels.all_channels())

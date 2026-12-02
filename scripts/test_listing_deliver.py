@@ -488,3 +488,51 @@ class AnyChannel(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class SocialApprovalRegression(unittest.TestCase):
+    def test_watch_approval_queue_roundtrip(self):
+        import video_tracker as vt
+        import jobs as J
+        import copy
+        source = {"id": "J4417", "status": "done", "repo": "ww2",
+                  "body": "Social only, NOT a YouTube Short (FOH Shorts stay paused)",
+                  "awaits_ben": {"what": "OK to post via Buffer", "type": "short", "number": "Social 1",
+                                 "title": "St Nazaire (FB/IG clip)", "version": "v01", "file": "clip.mp4"}}
+        with tempfile.TemporaryDirectory() as d:
+            for flags in ({}, {"destination": "buffer"}, {"deliverTo": "social"}, {"socialOnly": True}):
+                with self.subTest(flags=flags):
+                    src = copy.deepcopy(source)
+                    src["awaits_ben"].update(flags)
+                    if flags:
+                        src["body"] = "A watch card"
+                        src["awaits_ben"].update(what="Watch this cut", title="Clip")
+                    e = vt.ask_entries([src])[0]
+                    self.assertEqual(e["destination"], "social")
+                    card = vt.apply_ask(vt.ask_card(e), e, {vt.ask_check_id(e): {"verdict": "ok", "version": "v01", "at": NOW.isoformat()}}, NOW)
+                    self.assertEqual(lp.for_video(card, Path(d))["missing"], ["social caption", "social disclosure"])
+                    card["social"] = {"caption": "Watch the full film", "isAiGenerated": True}
+                    with mock.patch.object(ad, "next_cadence_slot", side_effect=AssertionError("social must not allocate YouTube slot")):
+                        actions = ad.plan_actions([card], [], now=NOW, root=Path(d))
+                    action = actions[0]
+                    self.assertEqual(action["op"], "create")
+                    self.assertEqual(action["destination"], "social")
+                    self.assertEqual(action["airs"], "")
+                    follow = {"id": "J4462", "status": "open"}
+                    ad.link_approval(follow, action, {"J4417": src}, agent="macbook", at=NOW)
+                    self.assertEqual(follow["approved_from"]["job"], "J4417")
+                    self.assertEqual(follow["approved_from"]["destination"], "social")
+                    self.assertEqual(vt.approved_entries([follow])[0]["destination"], "social")
+
+    def test_mirrored_youtube_is_not_social_only(self):
+        for doc in ({"body": "Upload to YouTube and mirror through Buffer"},
+                    {"social": {"hook": "hello", "question": "why?", "alt": "space"}},
+                    {"what": "YouTube Short with Facebook/Instagram Buffer mirroring"}):
+            self.assertEqual(lp.destination_of(doc), "youtube")
+
+    def test_social_readiness_ignores_youtube_fields(self):
+        with tempfile.TemporaryDirectory() as d:
+            ready = lp.inspect({"destination": "buffer", "social": {"caption": "hello", "isAiGenerated": False}}, root=Path(d))
+            self.assertTrue(ready["complete"])
+            self.assertEqual(ready["status"], "Ready to post")
+            missing = lp.inspect({"destination": "social", "title": "x", "thumbnail": "/x", "description": "x", "tags": ["x"]}, root=Path(d))
+            self.assertFalse(missing["complete"])

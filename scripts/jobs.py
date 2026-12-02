@@ -1237,6 +1237,10 @@ def do_approved(job: dict, src: dict, agent: str, at: dt.datetime, *, entry: int
     else:
         base = items[0] if items else {}
     rec = {k: str(base.get(k) or "") for k in APPROVED_FIELDS if base.get(k)}
+    import listing_package
+    rec["destination"] = listing_package.destination_of(src, approved=base)
+    if base.get("social"):
+        rec["social"] = base["social"]
     for k, v in (over or {}).items():
         if v:
             rec[k] = parse_not_before(v) if k == "airs" else v
