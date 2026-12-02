@@ -408100,6 +408100,11 @@
           "at": "2026-12-02T13:00Z",
           "by": "relay",
           "what": "condition verification queued: J4410"
+        },
+        {
+          "at": "2026-12-02T13:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T16:00:00Z"
         }
       ],
       "remaining_action": "Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
@@ -408129,12 +408134,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Non-producer Chief has not yet ratified KEEP/Short PASS on HOS 008 s06 v03: PR #875 still OPEN, unmerged at f1c84202; no Chief comment on PR #875 or desk #694 after Gemini's 10:15Z KEEP report; nothing in UAT. Producer codex cannot self-PASS; needs claude (back 12:50Z) or J4146 non-producer delegate.",
-        "check_at": "2026-12-02T14:00:35+00:00",
-        "last_recheck": "J4394",
-        "checked_at": "2026-12-02T10:23:02+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4410"
+        "condition": "Non-producer Chief has not ratified KEEP/Short PASS on HOS 008 s06 v03: checked 13:12Z, HOS PR #875 still OPEN and unmerged at f1c84202 with no reviews; no PR comment and no desk #694 ruling on s06 after Gemini 10:15Z KEEP report (later desk posts 13:05Z/13:09Z are the separate J4408 Leyden-jar Short). Producer codex cannot self-PASS; needs claude or a J4146 non-producer delegate.",
+        "check_at": "2026-12-02T16:00:00Z",
+        "last_recheck": "J4410",
+        "checked_at": "2026-12-02T13:13:02+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-02T11:24Z"
     },
