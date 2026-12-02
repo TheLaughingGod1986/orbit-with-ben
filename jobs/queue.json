@@ -1,5 +1,5 @@
 {
-  "next_id": 4473,
+  "next_id": 4474,
   "jobs": [
     {
       "id": "J0001",
@@ -412591,6 +412591,11 @@
           "at": "2026-12-02T18:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T19:15:00Z"
+        },
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4473"
         }
       ],
       "remaining_action": "Confirm Rules check green on 08dc27fde3, merge PR #1624, record merge SHA",
@@ -412614,7 +412619,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.",
-        "check_at": "2026-12-02T19:15:00Z"
+        "check_at": "2026-12-02T20:16:24+00:00",
+        "recheck_task": "J4473"
       }
     },
     {
@@ -414845,6 +414851,38 @@
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4472-work codex/j4472-geminids-ruling (ab7a5d96cb). Finished ruling and exact synthesis input; 13 privacy tests PASS. Automatic approval review rejected direct push for disclosure of internal workflow details to a public/unverified repository; no retry. Review the full diff and publication authorization under the standing route before publishing; do not bypass approval restrictions. Option A: one max273-character FAY-uh-thon synthesis-only request, cumulative max811/1200; no second take, script unchanged. After authorized publication and J4444 PR1624 evidence merge, elected Chief reopens J4435; J4436 remains gated on verified narration. No generation or live changes in this job.",
         "check_at": "2026-12-03T01:11:24+00:00"
       }
+    },
+    {
+      "id": "J4473",
+      "title": "Verify condition for J4444",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4444: Rules check green on PR #1624 NEW head 08dc27fde32419f42b0d6426dec8d3da1a739c1c. Ledger conflicts are resolved and pushed (all rows kept, no force-push, privacy re-read clean; PR was mergeable/clean at 18:28Z). No run existed at 18:32Z: githubstatus Actions major outage, Webhooks degraded, catching up. If still no run after Actions recovers, close and reopen PR #1624 once. Do not move the head unless main conflicts again.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4444 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T19:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T19:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Confirm Rules check green on 08dc27fde3, merge PR #1624, record merge SHA",
+      "kind": "review",
+      "recheck_of": "J4444",
+      "mini_only": true,
+      "due": "2026-12-02T20:16:24+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
