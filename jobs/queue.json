@@ -1,5 +1,5 @@
 {
-  "next_id": 4383,
+  "next_id": 4384,
   "jobs": [
     {
       "id": "J0001",
@@ -406704,6 +406704,11 @@
           "at": "2026-12-02T07:08Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4380-wt codex/J4380-repair. Work finished at dc3742043f: bounded three-candidate shelving recommendation, 13-piece/62-token PCM audit and rendered title bounds. Automatic approval review rejected direct push as internally derived artifacts to an unverified remote and cited Claude Code publishing responsibility; no retry or indirect execution attempted. J4381 remains the independent decision. No new export, UAT, upload, generation or spend."
+        },
+        {
+          "at": "2026-12-02T07:09Z",
+          "by": "relay",
+          "what": "condition verification queued: J4383"
         }
       ],
       "remaining_action": "Publish finished evidence through the permitted review process, then independent J4381 decides shelving",
@@ -406727,7 +406732,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4380-wt codex/J4380-repair. Work finished at dc3742043f: bounded three-candidate shelving recommendation, 13-piece/62-token PCM audit and rendered title bounds. Automatic approval review rejected direct push as internally derived artifacts to an unverified remote and cited Claude Code publishing responsibility; no retry or indirect execution attempted. J4381 remains the independent decision. No new export, UAT, upload, generation or spend.",
-        "check_at": "2026-12-02T13:08:38+00:00"
+        "check_at": "2026-12-02T08:09:21+00:00",
+        "recheck_task": "J4383"
       }
     },
     {
@@ -406801,6 +406807,37 @@
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0
+    },
+    {
+      "id": "J4383",
+      "title": "Verify condition for J4380",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4380: publish via Claude Code: /Volumes/MiniWork/scratch/J4380-wt codex/J4380-repair. Work finished at dc3742043f: bounded three-candidate shelving recommendation, 13-piece/62-token PCM audit and rendered title bounds. Automatic approval review rejected direct push as internally derived artifacts to an unverified remote and cited Claude Code publishing responsibility; no retry or indirect execution attempted. J4381 remains the independent decision. No new export, UAT, upload, generation or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4380 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T07:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T07:09Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish finished evidence through the permitted review process, then independent J4381 decides shelving",
+      "kind": "review",
+      "recheck_of": "J4380",
+      "due": "2026-12-02T08:09:21+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

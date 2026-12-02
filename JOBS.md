@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4380 | mini | blocked | codex | – | 028 edit · assembly · 028 Short: repair encounter opening and overlay timing |  |
 | J4381 | mini | open (after J4380) | – | – | 028 edit · review · 028 Short: independently review encounter repair or shelving |  |
 | J4382 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J4383 | mini | open | – | – | review · Verify condition for J4380 |  |
 
 Recently finished:
 
