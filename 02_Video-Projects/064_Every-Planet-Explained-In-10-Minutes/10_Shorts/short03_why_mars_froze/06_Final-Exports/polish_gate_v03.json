@@ -1,0 +1,252 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/j4367-wt/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short03_why_mars_froze/06_Final-Exports/064_short03_why_mars_froze_v03.mp4",
+  "edge_floor": 0.0202,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s08_p_sunset",
+      "cut": 7,
+      "t": 19.67,
+      "source": "PIA19400.jpg",
+      "why": [
+        "low detail: edge density 0.0104 < film p5 0.0202"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_g0_mars_open",
+      "source": "g0_mars_open.mp4",
+      "t": 0.96,
+      "std": 41.03,
+      "mean": 99.24,
+      "p95": 157.0,
+      "edge": 0.0819,
+      "hf": 15.23,
+      "lf": 29.72,
+      "std8": 32.77,
+      "edge8": 0.153,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_p_jezero",
+      "source": "PIA24542_full.jpg",
+      "t": 3.26,
+      "std": 50.14,
+      "mean": 123.87,
+      "p95": 207.0,
+      "edge": 0.1296,
+      "hf": 13.89,
+      "lf": 44.6,
+      "std8": 46.09,
+      "edge8": 0.2254,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": -0.003,
+        "max_off_trend_px": 0.009,
+        "reversals": 0,
+        "frames": 54,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "s03_g1_mars_orbit",
+      "source": "g1_mars_orbit.mp4",
+      "t": 6.5,
+      "std": 22.82,
+      "mean": 80.71,
+      "p95": 125.0,
+      "edge": 0.0397,
+      "hf": 11.39,
+      "lf": 16.46,
+      "std8": 17.47,
+      "edge8": 0.0619,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_p_olympus",
+      "source": "PIA00300.jpg",
+      "t": 9.99,
+      "std": 39.6,
+      "mean": 95.28,
+      "p95": 150.0,
+      "edge": 0.1122,
+      "hf": 16.21,
+      "lf": 28.49,
+      "std8": 31.06,
+      "edge8": 0.2727,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.001,
+        "trend_y": 0.001,
+        "max_off_trend_px": 0.008,
+        "reversals": 0,
+        "frames": 69,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "s05_JPL-20200303-MSLf-0001",
+      "source": "JPL-20200303-MSLf-0001.mp4",
+      "t": 12.86,
+      "std": 37.64,
+      "mean": 134.99,
+      "p95": 192.0,
+      "edge": 0.0349,
+      "hf": 16.23,
+      "lf": 29.43,
+      "std8": 30.28,
+      "edge8": 0.088,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_g2_mars_pressure",
+      "source": "g2_mars_pressure.mp4",
+      "t": 15.25,
+      "std": 31.37,
+      "mean": 81.14,
+      "p95": 142.0,
+      "edge": 0.0697,
+      "hf": 16.0,
+      "lf": 18.27,
+      "std8": 21.93,
+      "edge8": 0.1522,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_p_rocks",
+      "source": "PIA19803.jpg",
+      "t": 17.42,
+      "std": 44.27,
+      "mean": 121.66,
+      "p95": 206.0,
+      "edge": 0.2206,
+      "hf": 14.95,
+      "lf": 38.64,
+      "std8": 39.67,
+      "edge8": 0.2212,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.001,
+        "trend_y": -0.015,
+        "max_off_trend_px": 0.02,
+        "reversals": 0,
+        "frames": 35,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 7,
+      "row": "s08_p_sunset",
+      "source": "PIA19400.jpg",
+      "t": 19.67,
+      "std": 74.9,
+      "mean": 129.02,
+      "p95": 199.0,
+      "edge": 0.0104,
+      "hf": 8.03,
+      "lf": 73.58,
+      "std8": 73.43,
+      "edge8": 0.0532,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.0,
+        "trend_y": 0.0,
+        "max_off_trend_px": 0.006,
+        "reversals": 0,
+        "frames": 45,
+        "fail": false
+      },
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0104 < film p5 0.0202"
+      ]
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_g0_mars_open.mp4",
+      "t": 21.47,
+      "std": 28.94,
+      "mean": 92.07,
+      "p95": 149.0,
+      "edge": 0.0499,
+      "hf": 8.56,
+      "lf": 26.62,
+      "std8": 27.09,
+      "edge8": 0.0628,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
