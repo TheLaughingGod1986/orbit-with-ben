@@ -1,5 +1,5 @@
 {
-  "next_id": 4470,
+  "next_id": 4472,
   "jobs": [
     {
       "id": "J0001",
@@ -405873,6 +405873,11 @@
           "at": "2026-12-02T02:40Z",
           "by": "gemini",
           "what": "done: Acting Chief Short PASS (gemini, non-producer, PR #1589 @b3e842a237, jobs/reviews/J4367/CHIEF_RULING.md): verified 24/24 NAS/staging SHA-256 parity (52755475585de53b...), V6 blackout fixed (1 single showinfo instance n:0..661, uniform bt709, 0 dropouts across frames 343-347 and all 662 frames), all 7 unmodified gates PASS, direct native audio_input + moving_video_input watch+listen PASS, LONG_ID=7WOH8YGkPgU. Merged PR #1588 (d00fb80110), closed superseded PRs #1570/#1568, preserved v01/v02 on NAS, copied & SHA-256 verified v03 master+cover in OWB UAT/, and registered Ben phone watch card on J4367 (due 2026-12-15 18:00 London). Zero upload/schedule/spend; must not upload or air before 064 long 7WOH8YGkPgU is Public on Wed 16 Dec 18:00 London."
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4471"
         }
       ],
       "remaining_action": "Waiting on Chief Short PASS for v03",
@@ -405897,7 +405902,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch OWB 064 Short 3, Why Did Mars Freeze? (22 s), before it is uploaded",
         "file": "OWB UAT/064_short03_why_mars_froze_v03.mp4",
         "version": "v03",
@@ -410772,6 +410777,11 @@
           "at": "2026-12-02T14:51Z",
           "by": "claudecode",
           "what": "done: HOS 008 s06 v03 staged for Ben's watch: NAS + UAT SHA-256 ca4e890b verified; listing draft 'Who Proved Lightning Is Electricity?' in HOS PR #880 (check_all ALL PASS); awaits set (008 Short s06, v03, due 7 Dec 18:00 London). No upload, schedule or spend."
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4470"
         }
       ],
       "remaining_action": "Post the report",
@@ -410793,7 +410803,8 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "awaits_ben": {
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/880",
+      "awaits_was": {
         "what": "Watch HOS 008 Short s06 (16.6 s): Who Proved Lightning Is Electricity?, before it is uploaded",
         "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4",
         "version": "v03",
@@ -410802,8 +410813,7 @@
         "title": "Who Proved Lightning Is Electricity?",
         "number": "008 Short s06",
         "type": "short"
-      },
-      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/880"
+      }
     },
     {
       "id": "J4422",
@@ -414569,6 +414579,110 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4470",
+      "title": "Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Who Proved Lightning Is Electricity?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4421; cut: v03.\nApproval/watch job: J4421.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4421)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z",
+        "number": "008 Short s06",
+        "type": "short",
+        "airs": "2026-12-12T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4421",
+        "job": "J4421",
+        "okAt": "2026-12-02T18:57:30.731Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4421",
+        "at": "2026-12-02T18:57:30.731Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4471",
+      "title": "Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Did Mars Freeze?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4367; cut: v03.\nApproval/watch job: J4367.\nWatch file: OWB UAT/064_short03_why_mars_froze_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T18:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-02T18:58Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J4367)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/064_short03_why_mars_froze_v03.mp4",
+        "version": "v03",
+        "title": "Package and upload OWB 064 Short 3 short v03 (Why Did Mars Freeze?) Private, 2027-01-01T11:30Z",
+        "number": "064 Short 3",
+        "type": "short",
+        "airs": "2027-01-01T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4367",
+        "job": "J4367",
+        "okAt": "2026-12-02T18:57:58.970Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4367",
+        "at": "2026-12-02T18:57:58.970Z",
+        "version": "v03",
+        "handled": true
+      }
     }
   ],
   "focus": [
