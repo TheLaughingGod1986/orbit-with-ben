@@ -407608,13 +407608,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-02T10:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T09:46Z",
-      "result": "parked for Chief: Short PASS — FIX required for spoken opening, spoken/picture loop and date placement; six automated checks pass. Local commit a9f840eb; branch push rejected by automatic approval review, no bypass attempted.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T09:46Z",
@@ -407690,23 +407690,16 @@
           "at": "2026-12-02T10:18Z",
           "by": "codex",
           "what": "blocked: parked for Chief: Short PASS — FIX required for spoken opening, spoken/picture loop and date placement; six automated checks pass. Local commit a9f840eb; branch push rejected by automatic approval review, no bypass attempted."
+        },
+        {
+          "at": "2026-12-02T10:44Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling 2 Dec: FIX, no Short PASS. Six automated checks do not waive date-first spoken OPEN, missing spoken/picture LOOP and date over face. Reopen same assembly job for v04, zero spend, preserving previous versions. Before render: at most 20 minutes and three existing locked HOS 007 excerpts to establish exact source-time edit map, subject/surprise within about 1.5 s, grammatical last-to-first sentence and recognisable matching moving picture. Move date off face inside allowed centre-band window; improve phone legibility; trim leading silence without clipping words; validate search question with autocomplete. Rerun six unchanged gates and document warnings, save checksum-verified NAS master then independent exact-version review. If no compliant existing excerpt, return candidates and shelving recommendation; no new VO or generation. No upload, schedule, Buffer or UAT approval. Local full ruling commit 000e0c484a in MiniWork scratch/J4390-chief-review; producer work remains scratch/J4390/hos-wt. Earlier rejected artifact publication is not authorized or retried by this ruling. Ready repair has no external wait; retain HOS:007 link."
         }
       ],
       "remaining_action": "Correct the spoken opening, loop and date placement before Short PASS",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-02T10:18Z",
-        "by": "codex",
-        "plan": [
-          "Choose passage",
-          "Build and check Short",
-          "Send review"
-        ],
-        "note": "Draft build and handoff complete. Six automated media checks and repository check_all pass; explicit FIX remains for ope"
-      },
       "rerouted_from": {
         "needs": "mini",
         "for": "",
