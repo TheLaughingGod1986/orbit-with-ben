@@ -409265,9 +409265,14 @@
           "at": "2026-12-02T12:03Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Inspected J4102, J3023 (now done by claudecode), and J4291"
+        },
+        {
+          "at": "2026-12-02T12:05Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: OWB:064 long now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z via J4354/PR #1574, verified in UPLOADS.json + 2026-12-02 snapshot; PR #1390 merged, J3023 done), but PR #1453 (ae1e1d2302) is still OPEN/unmerged and stale vs 7WOH8YGkPgU + J4285 Sat 2 Jan 11:30Z slot"
         }
       ],
-      "remaining_action": "Verify PR #1390, PR #1453, OWB:064 jobs, UPLOADS.json, and latest snapshot",
+      "remaining_action": "Update J4102 wait with --recheck J4407 and close J4407",
       "kind": "review",
       "recheck_of": "J4102",
       "due": "2026-12-02T13:00:04+00:00",
@@ -409281,16 +409286,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-02T12:03Z",
+        "at": "2026-12-02T12:05Z",
         "by": "gemini",
         "plan": [
           "Inspect J4102 and prior history",
           "Verify PR #1390, PR #1453, and OWB:064 schedule",
           "Update J4102 and finish J4407"
         ],
-        "note": "Inspected J4102, J3023 (now done by claudecode), and J4291"
+        "note": "OWB:064 long now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z via J4354/PR #1574, verified in UPLOADS.json + 2026"
       },
       "taskKeys": [
         "OWB:064"
