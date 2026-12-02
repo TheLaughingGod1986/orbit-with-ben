@@ -414105,9 +414105,14 @@
           "at": "2026-12-02T18:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T18:45Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4463 as worker (Chief: codex); starting verification"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verifying 029 Short v03 master/cover hashes, gates, parent long, and YouTube slot",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -414130,12 +414135,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T18:43Z",
+        "of": 5,
+        "at": "2026-12-02T18:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify 029 v03 files, gates and YouTube slot",
+          "Build listing package and run gates/dry-run",
+          "Upload Private scheduled 2027-01-01T11:30Z",
+          "Verify Studio settings and API read-back",
+          "Open PR with package/UPLOADS/readback and park for Chief"
+        ],
+        "note": "Claimed J4463 as worker (Chief: codex); starting verification"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J4464",
