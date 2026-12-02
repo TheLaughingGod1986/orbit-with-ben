@@ -407790,9 +407790,14 @@
           "at": "2026-12-02T10:11Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Re-ran all 6 unmodified gates on exact v03 NAS master/stems (sfx/open/picture/polish/music PASS; raw vo Marly->Mali FAIL preserved per J4388 ruling). Direct native audio_input + moving_video_input on exact v03 MP4, stems/vo.wav, and 2x loop-seam clips CONFIRMED J4388 splice bug cleanly resolved: full /s/ onset on sparks at 0.06s, zero stray speech fragment after passed, clean Marly pronunciation + on-screen spelling, clean 9:16 captions/overlays/cuts/loop"
+        },
+        {
+          "at": "2026-12-02T10:14Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Scored Shorts house rules (OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK all PASS), Teach on screen (STYLE/MOTION/WHEN all PASS), Polish pass (SFX/GRAIN all PASS); verified PR #875 three-dot diff (76 files, 008 only, 0 secrets/media, 6/6 CI green). Worker cannot self-issue Chief PASS/merge; parking for non-producer Chief (codex is v03 producer)"
         }
       ],
-      "remaining_action": "Score Shorts house rules, Teach on screen, and Polish pass, and verify Chief/authorisation path for Step 5",
+      "remaining_action": "Post non-producer KEEP QA reports on PR #875, HOS desk, and studio thread, then park J4392 for non-producer Chief PASS + merge",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -407801,9 +407806,9 @@
       ],
       "plain": "Listen to and watch HOS 008 Short s06 v03 after the audio splice fix, then pass and stage for Ben watch if clean",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-02T10:11Z",
+        "at": "2026-12-02T10:14Z",
         "by": "gemini",
         "plan": [
           "Verify v03 NAS + PR #875 hashes and v01/v02 integrity",
@@ -407812,7 +407817,7 @@
           "Score Shorts house rules, Teach on screen, and Polish pass",
           "Record verdict, handle authorised merge/UAT/staging or FIX, and post reports"
         ],
-        "note": "Re-ran all 6 unmodified gates on exact v03 NAS master/stems (sfx/open/picture/polish/music PASS; raw vo Marly->Mali FAIL"
+        "note": "Scored Shorts house rules (OPEN/LENGTH/LOOP/CAPTION/TOPIC/FACEBOOK all PASS), Teach on screen (STYLE/MOTION/WHEN all PAS"
       },
       "taskKeys": [
         "HOS:008"
