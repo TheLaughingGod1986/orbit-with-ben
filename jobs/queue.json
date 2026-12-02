@@ -415433,19 +415433,32 @@
           "at": "2026-12-02T20:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T20:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Starting; reading source branch"
         }
       ],
-      "remaining_action": "Publish J4433 Hubble Short lock decision via Claude Code privacy review",
+      "remaining_action": "Read the Hubble lock diff in full",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-02T20:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the whole diff",
+          "Privacy review",
+          "Push branch and open PR",
+          "Report and park for Chief"
+        ],
+        "note": "Starting; reading source branch"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4479",
