@@ -405104,13 +405104,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-02T01:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T01:33Z",
-      "result": "parked for Chief: Short PASS. 029 lift_when_explode_100k v01 (22.83 s), all gates PASS, evidence PR #1587 (draft), cut on NAS 029/10_Shorts/lift_when_explode_100k/06_Final-Exports. Open: credit at y1505 overlaps captions (other y trips polish). Not uploaded.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T01:33Z",
@@ -405196,25 +405196,16 @@
           "at": "2026-12-02T02:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. 029 lift_when_explode_100k v01 (22.83 s), all gates PASS, evidence PR #1587 (draft), cut on NAS 029/10_Shorts/lift_when_explode_100k/06_Final-Exports. Open: credit at y1505 overlaps captions (other y trips polish). Not uploaded."
+        },
+        {
+          "at": "2026-12-02T02:53Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief closing J4366 with FIX ruling PR #1591 and v02 rebuild J4369"
         }
       ],
       "remaining_action": "Waiting on Chief: Short PASS",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-02T02:15Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick the film and stretch",
-          "Build the cut from the film's assembler",
-          "Render and run the gates",
-          "Commit evidence in a PR",
-          "Post on #99 and park for Chief"
-        ],
-        "note": "PR #1587 draft, all gates PASS, posted on #99"
-      },
       "taskKeys": [
         "OWB:029"
       ]
