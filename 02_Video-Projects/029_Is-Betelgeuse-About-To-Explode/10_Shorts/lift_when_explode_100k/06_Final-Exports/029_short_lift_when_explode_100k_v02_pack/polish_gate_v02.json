@@ -1,0 +1,260 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/j4369_029_when_explode_v02/06_Final-Exports/029_short_lift_when_explode_100k_v02.mp4",
+  "edge_floor": 0.046,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s04_mass_ejection",
+      "cut": 3,
+      "t": 8.48,
+      "source": "mass_ejection.jpg",
+      "why": [
+        "low detail: edge density 0.0377 < film p5 0.0460"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_mass_open",
+      "source": "mass_ejection.jpg",
+      "t": 0.99,
+      "std": 49.17,
+      "mean": 150.2,
+      "p95": 232.0,
+      "edge": 0.1111,
+      "hf": 18.11,
+      "lf": 38.38,
+      "std8": 41.27,
+      "edge8": 0.3233,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_gemini_dome",
+      "source": "gemini_dome.jpg",
+      "t": 3.03,
+      "std": 35.59,
+      "mean": 68.87,
+      "p95": 133.0,
+      "edge": 0.2467,
+      "hf": 17.85,
+      "lf": 23.21,
+      "std8": 26.03,
+      "edge8": 0.3639,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.003,
+        "trend_y": -0.021,
+        "max_off_trend_px": 0.013,
+        "reversals": 0,
+        "frames": 37,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "s03_lasilla_mw",
+      "source": "lasilla_mw.mp4",
+      "t": 5.53,
+      "std": 27.67,
+      "mean": 49.48,
+      "p95": 84.0,
+      "edge": 0.11,
+      "hf": 14.23,
+      "lf": 18.99,
+      "std8": 21.17,
+      "edge8": 0.0712,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_mass_ejection",
+      "source": "mass_ejection.jpg",
+      "t": 8.48,
+      "std": 47.56,
+      "mean": 118.46,
+      "p95": 186.0,
+      "edge": 0.0377,
+      "hf": 14.01,
+      "lf": 41.83,
+      "std8": 43.04,
+      "edge8": 0.0823,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.03,
+        "reversals": 0,
+        "frames": 64,
+        "fail": false
+      },
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0377 < film p5 0.0460"
+      ]
+    },
+    {
+      "cut": 4,
+      "row": "s05_crab",
+      "source": "crab.jpg",
+      "t": 11.62,
+      "std": 54.99,
+      "mean": 149.69,
+      "p95": 230.0,
+      "edge": 0.2076,
+      "hf": 20.23,
+      "lf": 44.63,
+      "std8": 46.93,
+      "edge8": 0.543,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.001,
+        "reversals": 0,
+        "frames": 69,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_casa",
+      "source": "casa.jpg",
+      "t": 14.61,
+      "std": 54.46,
+      "mean": 94.34,
+      "p95": 199.0,
+      "edge": 0.0585,
+      "hf": 11.48,
+      "lf": 50.12,
+      "std8": 51.64,
+      "edge8": 0.3737,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.003,
+        "trend_y": -0.003,
+        "max_off_trend_px": 0.021,
+        "reversals": 0,
+        "frames": 55,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_lasilla_mw",
+      "source": "lasilla_mw.mp4",
+      "t": 17.13,
+      "std": 28.3,
+      "mean": 42.02,
+      "p95": 83.0,
+      "edge": 0.1021,
+      "hf": 13.71,
+      "lf": 19.88,
+      "std8": 22.25,
+      "edge8": 0.0735,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 7,
+      "row": "s08_crab",
+      "source": "crab.jpg",
+      "t": 19.94,
+      "std": 55.02,
+      "mean": 145.32,
+      "p95": 224.0,
+      "edge": 0.1928,
+      "hf": 12.84,
+      "lf": 49.55,
+      "std8": 51.08,
+      "edge8": 0.5067,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.002,
+        "trend_y": 0.002,
+        "max_off_trend_px": 0.035,
+        "reversals": 0,
+        "frames": 74,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_mass_open.mp4",
+      "t": 22.2,
+      "std": 43.43,
+      "mean": 142.45,
+      "p95": 212.0,
+      "edge": 0.0774,
+      "hf": 7.76,
+      "lf": 41.53,
+      "std8": 41.95,
+      "edge8": 0.1867,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
