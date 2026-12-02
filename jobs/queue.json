@@ -405845,20 +405845,35 @@
           "at": "2026-12-02T04:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T04:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Fresh run; base = ~/_desk/j4369 v02 assembler"
         }
       ],
-      "remaining_action": "Replace mass_ejection cuts (s01/s04/s_loop) with <=2.0x high-res plates, compute true upscale, rebuild un-pasted cover, run 7 gates",
+      "remaining_action": "Porting the v02 assembler to v03 (F1-F3)",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v03 fixing F1-F3 (mass_ejection >2.35x upscale, blurry s04, pasted box seam on cover)",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-02T04:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Port v02 assembler to v03",
+          "Pick and probe new plates",
+          "Rebuild cover",
+          "Render and run 7 gates",
+          "Publish NAS+archive and verify manifest",
+          "PR, post, park for Chief"
+        ],
+        "note": "Fresh run; base = ~/_desk/j4369 v02 assembler"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
