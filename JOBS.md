@@ -88,6 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4427 | mini | open | – | – | 064 edit · qa · OWB 064 Short Uranus sideways v09: non-producer listen + watch |  |
 | J4429 | any | open (after J4428) | – | – | 031 script · chief · OWB 031 Hubble: decide new Short script and recording scope after facts | J4425 |
+| J4430 | mini | open | – | – | review · Verify condition for J4005 |  |
 
 Recently finished:
 
