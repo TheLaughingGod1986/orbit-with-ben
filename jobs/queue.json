@@ -411620,13 +411620,13 @@
       "stage": "",
       "after": "J4431",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "done",
+      "by": "codex",
       "since": "2026-12-02T16:01Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T15:57Z",
-      "result": "parked for Chief: PR 1623 (jobs/reviews/J4434/REVIEW.md, b50f64b30d). Recommend all five v05 intervals KEEP with conditions; accept as footage cleared to release J4435, or order Shot 6 to ratified G9 0-1.3 s. Gemini blind moving-video check (2 of 2 controls caught) saw no motion in Shot 6; measured slow star drift, not frozen. Motion sampled at about 8 per film second, so final motion stays with the assembled cut and Ben watch.",
+      "result": "J4441 elected-Chief Codex acceptance: footage cleared with all J4434 REVIEW conditions. PR 1623 merged at db78dca9f5241244fe022062e9a668069735b612; 74 proof and four source hashes independently matched. Exact five intervals KEEP; G4 12-13.3 s near-still atmosphere only, G9 0-1.3 s if assembled ending reads frozen. Final motion/audio, every final gate and Ben watch remain; no failed gate waived. J4435 may proceed only within J4431 bounded VO scope. Decision local commit 146e5eccb3; publication handoff on J4441.",
       "history": [
         {
           "at": "2026-12-02T15:57Z",
@@ -411672,9 +411672,14 @@
           "at": "2026-12-02T16:17Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T19:00:00Z"
+        },
+        {
+          "at": "2026-12-02T16:23Z",
+          "by": "codex",
+          "what": "done by elected-Chief ruling within J4441: J4441 elected-Chief Codex acceptance: footage cleared with all J4434 REVIEW conditions. PR 1623 merged at db78dca9f5241244fe022062e9a668069735b612; 74 proof and four source hashes independently matched. Exact five intervals KEEP; G4 12-13.3 s near-still atmosphere only, G9 0-1.3 s if assembled ending reads frozen. Final motion/audio, every final gate and Ben watch remain; no failed gate waived. J4435 may proceed only within J4431 bounded VO scope. Decision local commit 146e5eccb3; publication handoff on J4441."
         }
       ],
-      "remaining_action": "Chief accepts or changes the footage ruling (J4441)",
+      "remaining_action": "Footage prerequisite complete; bounded narration is owned by J4435",
       "due": "2026-12-05T23:59:00Z",
       "kind": "review",
       "plain": "Check the meteor footage before recording and building the Geminids Short",
@@ -411700,14 +411705,7 @@
         ],
         "note": "Review on PR 1623: all five clips recommended KEEP with conditions; Shot 6 reads nearly still"
       },
-      "hold": {
-        "type": "input",
-        "condition": "Chief ruling on PR 1623 footage clearance (J4441) is recorded; none exists yet",
-        "check_at": "2026-12-02T19:00:00Z",
-        "last_recheck": "J4440",
-        "checked_at": "2026-12-02T16:17:39+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1623"
     },
     {
       "id": "J4435",
