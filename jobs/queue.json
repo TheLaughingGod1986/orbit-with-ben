@@ -405492,15 +405492,27 @@
           "at": "2026-12-02T04:12Z",
           "by": "gemini",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-02T04:13Z",
+          "by": "gemini",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Render v02 try 6 (sub-pixel still pushes), then V7 checks, manifest, archive copy, PR",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Rebuild OWB 029 Short lift_when_explode_100k v02 fixing V1-V7 visual/pack defects while keeping passing v01 audio verbatim",
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J4370",
