@@ -407515,15 +407515,20 @@
           "at": "2026-12-02T10:02Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Capabilities recorded (audio_input,moving_video_input via direct read_file playback); exact v02 master sha256 9fd1d3ed verified across NAS and staging; found v02 already reviewed (PR #1599 FIX), rebuilt as v03 (J4376/PR #1600), and independently recommended for shelving (J4380/PR #1603 + J4381/PR #1604)"
+        },
+        {
+          "at": "2026-12-02T10:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Unmodified gates re-run on exact v02 sha 9fd1d3ed (all 6 PASS: open/sfx/music/picture_qa/polish/cover_score); direct native audio_input + moving_video_input on v02.mp4 + loop_seam.mp4 + _cover.jpg + _cover_preview.jpg confirmed v02 is NOT clean (FIX): audio clear/unclipped, but statement opener + unexplained Gliese 710 ending, 58-60px top/bottom black bars on SDO shots (s04/s06/s08), clipped ESA logo & sliced 'A STAR' on cover, uncredited ESO footage (s05), mismatched 'Outer Oort Cloud' diagram timing (s02), DC skyline/cranes (s03), blurry speckled Gaia opener (s01/s_loop), stroke fade ghost on 2.8 MILLION card (14.95s)"
         }
       ],
-      "remaining_action": "Re-running unmodified gates on exact v02 master and verifying loop seam directly",
+      "remaining_action": "Checking Chief status and reconciling J4389 with the existing J4376/J4380/J4381 shelving chain (PRs #1599, #1600, #1603, #1604)",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-02T10:02Z",
+        "at": "2026-12-02T10:04Z",
         "by": "gemini",
         "plan": [
           "Verify exact sha and capabilities",
@@ -407532,7 +407537,7 @@
           "Record findings and check authority/PR/UAT",
           "Post report and update job"
         ],
-        "note": "Capabilities recorded (audio_input,moving_video_input via direct read_file playback); exact v02 master sha256 9fd1d3ed v"
+        "note": "Unmodified gates re-run on exact v02 sha 9fd1d3ed (all 6 PASS: open/sfx/music/picture_qa/polish/cover_score); direct nat"
       },
       "taskKeys": [
         "OWB:028"
