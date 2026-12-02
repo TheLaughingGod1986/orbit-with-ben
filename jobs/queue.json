@@ -365616,10 +365616,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-02T17:30Z",
+      "eta": "2026-12-02T17:50Z",
       "created_by": "claude",
       "created_at": "2026-11-27T16:11Z",
       "result": "",
@@ -365753,6 +365753,11 @@
           "at": "2026-12-02T17:30Z",
           "by": "codex",
           "what": "reopened: Verified owner-authored private WW2 PR 265 merged after full evidence review; Chief ruling recorded in comment 7353345076. Reopening only to record completed review disposition and follow-up J4452, not to repeat production."
+        },
+        {
+          "at": "2026-12-02T17:30Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "All worker steps complete; awaiting Chief merge of ww2-channel PR #265 and Rule 8 / J4096 ruling",
@@ -365760,7 +365765,15 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "for_agent": "gemini"
+      "for_agent": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-02T17:30Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3928",
