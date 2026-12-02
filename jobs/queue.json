@@ -1,5 +1,5 @@
 {
-  "next_id": 4409,
+  "next_id": 4411,
   "jobs": [
     {
       "id": "J0001",
@@ -371033,6 +371033,11 @@
           "at": "2026-12-02T12:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-02T13:00:00Z"
+        },
+        {
+          "at": "2026-12-02T13:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4409"
         }
       ],
       "remaining_action": "An audio-capable worker needs to record and check the Mustang narration",
@@ -371057,10 +371062,11 @@
       "hold": {
         "type": "capability",
         "condition": "A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.",
-        "check_at": "2026-12-02T13:00:00Z",
+        "check_at": "2026-12-02T14:00:35+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J4409"
       },
       "required_capabilities": [
         "audio_input"
@@ -408085,6 +408091,11 @@
           "at": "2026-12-02T11:24Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-02T13:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4410"
         }
       ],
       "remaining_action": "Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
@@ -408115,10 +408126,11 @@
       "hold": {
         "type": "input",
         "condition": "Non-producer Chief has not yet ratified KEEP/Short PASS on HOS 008 s06 v03: PR #875 still OPEN, unmerged at f1c84202; no Chief comment on PR #875 or desk #694 after Gemini's 10:15Z KEEP report; nothing in UAT. Producer codex cannot self-PASS; needs claude (back 12:50Z) or J4146 non-producer delegate.",
-        "check_at": "2026-12-02T13:00:00Z",
+        "check_at": "2026-12-02T14:00:35+00:00",
         "last_recheck": "J4394",
         "checked_at": "2026-12-02T10:23:02+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4410"
       },
       "escalated_at": "2026-12-02T11:24Z"
     },
@@ -409473,6 +409485,72 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J4409",
+      "title": "Verify condition for J3989",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3989: A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3989 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T13:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T13:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: An audio-capable worker needs to record and check the Mustang narration",
+      "kind": "review",
+      "recheck_of": "J3989",
+      "mini_only": true,
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-12-02T14:00:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4410",
+      "title": "Verify condition for J4392",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4392: Non-producer Chief has not yet ratified KEEP/Short PASS on HOS 008 s06 v03: PR #875 still OPEN, unmerged at f1c84202; no Chief comment on PR #875 or desk #694 after Gemini's 10:15Z KEEP report; nothing in UAT. Producer codex cannot self-PASS; needs claude (back 12:50Z) or J4146 non-producer delegate.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4392 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-02T13:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-02T13:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Awaiting non-producer Chief (claude at 12:50Z or J4146 delegate) to PASS v03, merge PR #875, copy to UAT, and queue staging",
+      "kind": "review",
+      "recheck_of": "J4392",
+      "due": "2026-12-02T14:00:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
