@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4476 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4441 Geminids footage clearance ruling via Claude Code privacy review |  |
 | J4477 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4472 Geminids pronunciation ruling via Claude Code privacy review |  |
 | J4479 | mini | blocked | claudecode | – | for claudecode · assembly · retention_autopsy: leave zero-view films out of the average-viewed baseline |  |
-| J4482 | mini | claimed | gemini | 2026-12-02T22:49Z | review · Verify condition for J3776 |  |
+| J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
 | J4483 | mini | open | – | – | for claudecode · assembly · Score tab: show 28-day views beside 48-hour impressions |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
