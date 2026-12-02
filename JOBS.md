@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4470 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v03 (Who Proved Lightning Is Electricity?) Private, 2026-12-12T11:30Z |  |
 | J4482 | mini | blocked | gemini | – | review · Verify condition for J3776 |  |
-| J4483 | mini | open | – | – | for gemini · assembly · Score tab: show 28-day views beside 48-hour impressions |  |
+| J4483 | mini | claimed | gemini | 2026-12-02T22:13Z | for gemini · assembly · Score tab: show 28-day views beside 48-hour impressions |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4485 | mini | blocked | macbook-2 | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4486 | any | open | – | – | chief · Review and merge PR 1646: Geminids narration v03 evidence | J4435 |
