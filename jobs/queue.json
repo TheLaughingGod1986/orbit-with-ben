@@ -417271,13 +417271,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T22:55Z",
-      "eta": "2026-12-02T23:55Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T22:34Z",
-      "result": "",
+      "result": "Chief ACCEPT: HOS PR883 merged at reviewed head 06b1cdc7; CI green and audit receipts show 83 videos, 0 errors. No immediate live fixes. Paid UNSET on G0IcPkqhDCg, 3QEIJ2I8q9s, FZTj5Pt8ae4, Q06JznmpgyE needs no change while API false and no paid promotion (extends J4090/J4190). Follow-up J4497 sets FZTj5Pt8ae4 Related to wiyfRnsTfTY only after Public/selectable; next condition check 2026-12-03T18:05Z. J3501/J4275 and all unrelated holds unchanged. No Studio changes or spend.",
       "history": [
         {
           "at": "2026-12-02T22:34Z",
@@ -417323,6 +417323,11 @@
           "at": "2026-12-02T22:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T22:56Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: HOS PR883 merged at reviewed head 06b1cdc7; CI green and audit receipts show 83 videos, 0 errors. No immediate live fixes. Paid UNSET on G0IcPkqhDCg, 3QEIJ2I8q9s, FZTj5Pt8ae4, Q06JznmpgyE needs no change while API false and no paid promotion (extends J4090/J4190). Follow-up J4497 sets FZTj5Pt8ae4 Related to wiyfRnsTfTY only after Public/selectable; next condition check 2026-12-03T18:05Z. J3501/J4275 and all unrelated holds unchanged. No Studio changes or spend."
         }
       ],
       "remaining_action": "Chief reviews HOS PR #883 and routes Fix 1 (FZTj5Pt8ae4 Related -> wiyfRnsTfTY after 2026-12-03T18:00Z)",
@@ -417343,7 +417348,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/883"
     },
     {
       "id": "J4497",
