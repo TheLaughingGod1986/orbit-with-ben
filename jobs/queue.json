@@ -350058,9 +350058,14 @@
           "at": "2026-12-02T18:31Z",
           "by": "relay",
           "what": "condition verification queued: J4464"
+        },
+        {
+          "at": "2026-12-02T18:38Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-02T20:00:00Z"
         }
       ],
-      "remaining_action": "Handing the finished narration records to Claude Code for publishing",
+      "remaining_action": "Waiting for Claude Code (J4466) to privacy-review and publish J3776 WW2 report PR and OWB voice ledger PR",
       "due": "2026-12-01T12:00:00Z",
       "kind": "vo",
       "plain": "Record locked v02 narration in Ben's voice for WW2 film 015 Higgins boat strictly after 30 Nov reset, Pilot 2 48h/7d Rule-12 check, and Chief merge",
@@ -350084,9 +350089,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3776-ww2-wt codex/J3776-higgins-vo; /Volumes/MiniWork/scratch/J3776-owb-ledger codex/J3776-voice-ledger. Production finished; commits d97351a and 9dcefd3883. Automatic approval review rejected ledger push as potentially sensitive usage export to an unverified destination. Apply the required whole-diff privacy review before any publication; no new generation. Open WW2 report/status review PR and usage-record PR after permitted review. NAS masters and metadata SHA-256 verified; vo remains review, no listening verdict.",
-        "check_at": "2026-12-02T19:31:32+00:00",
-        "recheck_task": "J4464"
+        "condition": "J4464 verified condition UNMET (2026-12-02 18:35Z): neither codex/J3776-higgins-vo nor codex/J3776-voice-ledger has been pushed to GitHub and no PR exists in ww2-channel or orbit-with-ben; ww2 origin/main (04cf1d8) lacks 02_Voiceover/ and still has vo=todo; owb origin/main (b9e1091fb1) lacks the 3 J3776 spend/post-take ledger rows. Local worktrees verified clean and intact: /Volumes/MiniWork/scratch/J3776-ww2-wt (d97351a380, 9 text files, 0 media, 0 conflicts on ww2 main) and /Volumes/MiniWork/scratch/J3776-owb-ledger (9dcefd3883, 2 ledger files +3 rows, needs append-only merge over J3586 PR #1625 rows without force-push). NAS masters verified 8/8 SHA-256 OK. Queued J4466 (for claudecode) to perform whole-diff privacy review and publish both PRs. Do not reopen J3776 for re-generation; once J4466 publishes both PRs, higgins_boat_vo_v01 still requires independent audio_input listening review (64 Scribe mismatch runs) before Chief VO PASS.",
+        "check_at": "2026-12-02T20:00:00Z",
+        "last_recheck": "J4464",
+        "checked_at": "2026-12-02T18:38:26+00:00",
+        "checked_by": "gemini"
       }
     },
     {
