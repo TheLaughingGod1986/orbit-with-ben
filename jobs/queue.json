@@ -380972,9 +380972,14 @@
           "at": "2026-12-02T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J4407"
+        },
+        {
+          "at": "2026-12-02T12:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief slot ruling (J4285): Sat 2 Jan 11:30Z (not 23/30 Dec; Pluto 1 Jan separates it from Uranus 30 Dec). Hold unchanged until 064 long scheduled & PR #1453.",
+      "remaining_action": "Await Chief disposition of open PR #1453 (ae1e1d2302); then update PACKAGE_MANIFEST.json with 7WOH8YGkPgU link + J4285 slot 2027-01-02T11:30Z, merge, and upload v01 Private",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -381013,12 +381018,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "waiting for OWB:064 long to be scheduled (PR #1390 at 04efcac19a still OPEN/unmerged, J3023 still blocked before Ben watch, 0 OWB:064 entries in UPLOADS.json or 2026-12-01 snapshot) and Chief merge of PR #1453 (ae1e1d2302 still OPEN/unmerged, finalized 064 Short 2 v01 listing package). Verified 2026-12-01T12:20Z by claudecode (J4291).",
-        "check_at": "2026-12-02T13:00:04+00:00",
-        "last_recheck": "J4291",
-        "checked_at": "2026-12-01T12:16:32+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4407"
+        "condition": "OWB:064 long is now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z; PR #1390 merged, J3023 & J4354 done, PR #1574 merged, verified in UPLOADS.json and 2026-12-02 snapshot), but Chief disposition/merge of PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs J4285 Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Chief call needed to merge or close/supersede PR #1453 and reopen J4102. Verified 2026-12-02T12:05Z by gemini (J4407).",
+        "check_at": "2026-12-03T12:00:00Z",
+        "last_recheck": "J4407",
+        "checked_at": "2026-12-02T12:05:59+00:00",
+        "checked_by": "gemini"
       }
     },
     {
