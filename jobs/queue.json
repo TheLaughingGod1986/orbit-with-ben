@@ -411993,9 +411993,14 @@
           "at": "2026-12-02T19:03Z",
           "by": "relay",
           "what": "condition verification queued: J4469"
+        },
+        {
+          "at": "2026-12-02T19:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-02T23:00:00Z"
         }
       ],
-      "remaining_action": "Publish J4435 FIX evidence via Claude Code (J4444), then route a bounded pronunciation repair for FAY-uh-thon within the remaining 662/1200 chars before releasing J4436",
+      "remaining_action": "Merge PR #1624 (J4444) and get the Chief's pronunciation repair ruling (J4472), then record the repair take within 662 characters",
       "due": "2026-12-06T12:00:00Z",
       "kind": "vo",
       "plain": "Record the narration for the Geminids meteor shower Short",
@@ -412015,12 +412020,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4443 verified condition UNMET: origin/main lacks jobs/reviews/J4435/ and no remote codex/j4435-geminids-vo branch or PR exists (local /Volumes/MiniWork/scratch/j4435-work cleanly holds 4b4448b570, 8 text files, 0 media; NAS SHA256SUMS 25/25 OK). Queued J4444 (for claudecode) to privacy-review, push and merge FIX evidence only. Narration itself remains FIX (both v01/v02 say FAY-thon instead of locked FAY-uh-thon; v02 omits 'and'; 538/1200 chars requested, 662 remain). Do not reopen J4435 or release J4436 until J4444 publishes the evidence AND a Chief-routed concrete bounded pronunciation repair yields a passing take.",
-        "check_at": "2026-12-02T20:03:13+00:00",
-        "last_recheck": "J4443",
-        "checked_at": "2026-12-02T16:45:08+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4469"
+        "condition": "J4469 verified UNMET 2 Dec 19:06Z: (1) PR #1624 still OPEN, so jobs/reviews/J4435/ is not on origin/main; Rules check run 46938520985 is SUCCESS on exact head 08dc27fde3 and the PR is MERGEABLE/CLEAN, so J4444 (recheck 19:15Z) can merge it; (2) no Chief repair ruling exists; queued J4472 (chief) for it. NAS 25/25 OK. Narration remains FIX (FAY-thon both takes; v02 omits and); 538/1200 characters requested, 662 remain. Reopen J4435 only when #1624 is merged AND J4472 records a concrete bounded repair (the repair take itself is then J4435 work), or close per J4472. J4436 stays held until J4435 passes.",
+        "check_at": "2026-12-02T23:00:00Z",
+        "last_recheck": "J4469",
+        "checked_at": "2026-12-02T19:05:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
