@@ -417271,13 +417271,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-02T22:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-02T22:34Z",
-      "result": "parked for Chief: live fixes — HOS PR #883 (2026-12-02_J4496.md, check_all PASS, desk #180 posted). 0 immediate live fixes (47 public PASS, new Short Q06JznmpgyE Related=YqCWYlv_LCY PASS); Fix 1 routes untracked FZTj5Pt8ae4 Related->wiyfRnsTfTY after 2026-12-03T18:00Z (J4352 done; J4369 cited by J4372-J4442 is OWB) + Paid UNSET advisory on 4 scheduled Shorts",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T22:34Z",
@@ -417313,6 +417313,11 @@
           "at": "2026-12-02T22:47Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: live fixes — HOS PR #883 (2026-12-02_J4496.md, check_all PASS, desk #180 posted). 0 immediate live fixes (47 public PASS, new Short Q06JznmpgyE Related=YqCWYlv_LCY PASS); Fix 1 routes untracked FZTj5Pt8ae4 Related->wiyfRnsTfTY after 2026-12-03T18:00Z (J4352 done; J4369 cited by J4372-J4442 is OWB) + Paid UNSET advisory on 4 scheduled Shorts"
+        },
+        {
+          "at": "2026-12-02T22:55Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT: HOS PR883 merged with green checks; raw API/Studio receipts confirm audit. Extend J4090 no-change on Paid UNSET to four scheduled Shorts with API false and no promotion. J4497 tracks FZTj5Pt8ae4 Related to wiyfRnsTfTY after Public/selectable, check 2026-12-03T18:05Z. Other holds unchanged. Reopening solely to record Chief completion."
         }
       ],
       "remaining_action": "Chief reviews HOS PR #883 and routes Fix 1 (FZTj5Pt8ae4 Related -> wiyfRnsTfTY after 2026-12-03T18:00Z)",
@@ -417325,20 +417330,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-02T22:47Z",
-        "by": "gemini",
-        "plan": [
-          "Read HOS API and Studio live/scheduled listings",
-          "Verify chapters, sources, end screens and Related",
-          "Draft exact fix report in HOS worktree and open PR",
-          "Post desk report and block/complete job"
-        ],
-        "note": "HOS PR #883 opened (check_all.sh ALL CHECKS PASS) and posted to HOS desk #180; zero immediate live fixes, parked for Chi"
-      }
+      "open_claim": true
     },
     {
       "id": "J4497",
