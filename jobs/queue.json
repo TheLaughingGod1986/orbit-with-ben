@@ -349837,13 +349837,13 @@
       "stage": "vo",
       "after": "J3774",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-30T01:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-26T05:26Z",
-      "result": "Waiting for: Hard guard checked at 2026-11-30 01:37Z: before 10:50Z reset. Pilot 2 48h read records failed retention prediction; 7-day read and Rule-12 decision due 2 Dec 10:50Z remain pending. Recheck rules, Chief-merged v02 narration hash and live balance before any recording. No credits spent.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-26T05:26Z",
@@ -349929,6 +349929,11 @@
           "at": "2026-12-02T12:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-02T18:00:00Z"
+        },
+        {
+          "at": "2026-12-02T12:12Z",
+          "by": "codex",
+          "what": "reopened: J4406 Chief ruling 2 Dec 12:12Z: prerequisites MET. Pilot 2 7d Rule-12 review is merged on ww2 main a711bac; J3706 after-check and J4397 HOLD recorded. Changes affect picture holds/asset-ID repeats and packaging, not narration; Rule 3 spoken opening unchanged. Approved NARRATION_v02 SHA-256 28acf9437096dcd42d3a96a82ad5caf4b1f87886a6369c8033602a0a33730c7c matches. Live subscription GET 12:11Z: 114211 free, 17766 script characters, sufficient retake margin; extension disabled, overage zero. Early refresh accepted under 30 Nov rule. Next: narration worker rechecks live balance/reserves under recorder lock, records and verifies full long only, then checksum-copies masters and submits VO report; no Shorts voice spend. J3774 dependency retained. Apply current Rule 1 picture and Rule 2 packaging downstream. If 8 Dec readiness fails, follow existing Chief direction to swap with 009 on 12 Dec, never rush. No credits spent or live changes in this review."
         }
       ],
       "remaining_action": "Recheck voice-credit reset, Pilot 2 rules decision and locked Higgins Boat script before recording",
@@ -349939,28 +349944,7 @@
       "taskKeys": [
         "WW2:015"
       ],
-      "urgent": 4,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-11-30T01:37Z",
-        "by": "codex",
-        "plan": [
-          "Verify reset and script prerequisites",
-          "Record and verify narration",
-          "Copy masters to shared storage",
-          "Commit voice report and handoff"
-        ],
-        "note": "UTC probe: 2026-11-30 01:37Z, before the hard 10:50Z reset. No recording or credit spend."
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET 2026-12-02 12:02Z (J4406), Chief to reopen: (1) Pilot 2 7-day read + Rule-12 decision recorded on ww2 main (J4378 a711bac, J3706 #262, Chief J4397 HOLD): rules changed are Rule 2 packaging and Rule 1 picture holds (<=12 s, no-repeat by asset ID); no narration or opening rewrite, Rule 3 unchanged. (2) Live ElevenLabs read 12:01:55Z: 13,968 of 128,179 used (114,211 free >= 17,766), creator, overage 0 USD. (3) NARRATION_v02.txt on ww2 main SHA-256 28acf943...0c7c matches. Nothing spent.",
-        "check_at": "2026-12-02T18:00:00Z",
-        "last_recheck": "J4406",
-        "checked_at": "2026-12-02T12:02:21+00:00",
-        "checked_by": "claudecode"
-      }
+      "urgent": 4
     },
     {
       "id": "J3777",
