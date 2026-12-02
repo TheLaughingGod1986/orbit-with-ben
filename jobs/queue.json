@@ -417205,9 +417205,14 @@
           "at": "2026-12-02T22:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T22:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: rule on the Facebook clip label, merge OWB PR #1641 and WW2 PR #271, close J4462",
+      "remaining_action": "check whether PRs 1641 and WW2 271 are merged and reviewed",
       "kind": "review",
       "recheck_of": "J4462",
       "due": "2026-12-02T23:33:35+00:00",
@@ -417225,8 +417230,11 @@
         "of": 3,
         "at": "2026-12-02T22:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4462 history and evidence",
+          "Verify PRs and rulings live",
+          "Record result"
+        ]
       }
     }
   ],
