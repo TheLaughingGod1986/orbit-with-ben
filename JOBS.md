@@ -89,6 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4427 | mini | open | – | – | 064 edit · qa · OWB 064 Short Uranus sideways v09: non-producer listen + watch |  |
 | J4429 | any | claimed | codex | 2026-12-02T17:40Z | 031 script · chief · OWB 031 Hubble: decide new Short script and recording scope after facts | J4425 |
 | J4430 | mini | claimed | claudecode | 2026-12-02T17:42Z | review · Verify condition for J4005 |  |
+| J4431 | any | open | – | – | chief · Chief: route or close the approved Geminids dated Short (J4005) before the 5 Dec lock deadline |  |
 
 Recently finished:
 
