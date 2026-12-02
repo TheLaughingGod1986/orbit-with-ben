@@ -406823,16 +406823,21 @@
           "at": "2026-12-02T07:13Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Confirmed CDP 9223 (OWB) and 9460 (HOS) listening, today's 06:45 data.json has 20 OWB longs / 98 Shorts and 8 HOS longs / 39 Shorts."
+        },
+        {
+          "at": "2026-12-02T07:16Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB complete: 118/118 videos (20 longs, 98 Shorts), 0 missing, 0 errors."
         }
       ],
-      "remaining_action": "Read OWB lifetime Studio metrics via CDP 9223",
+      "remaining_action": "Read HOS lifetime Studio metrics via CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-02T07:13Z",
+        "at": "2026-12-02T07:16Z",
         "by": "gemini",
         "plan": [
           "Check browsers and Studio tools",
@@ -406841,7 +406846,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and publish"
         ],
-        "note": "Confirmed CDP 9223 (OWB) and 9460 (HOS) listening, today's 06:45 data.json has 20 OWB longs / 98 Shorts and 8 HOS longs "
+        "note": "OWB complete: 118/118 videos (20 longs, 98 Shorts), 0 missing, 0 errors."
       }
     },
     {
