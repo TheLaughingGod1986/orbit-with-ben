@@ -413881,13 +413881,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-02T18:14Z",
-      "eta": "2026-12-02T20:14Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-02T18:13Z",
-      "result": "",
+      "result": "parked for Chief: J4462 was mis-routed by scripts/approved_deliver.py into a YouTube Short package/upload job, but WW2:ASK:J4417 (ww2_005_st_nazaire_social_01_v01.mp4, v01, SHA-256 c6507acaf8c6c07c65fce26b1a1c8f1810f0e20ecfe34ffbbd343b14dbb7b487, Ben OK 2026-12-02T18:10:11.588Z) is a Facebook/Instagram social-only clip (J4417: Social only, NOT a YouTube Short; awaits_was: OK to post via Buffer) and FOH YouTube Shorts remain paused (ww2/studio/RULES.md Rule 1; J4448 Chief ruling). Nothing uploaded, packaged or posted (£0). Chief decision needed: (1) cancel/retarget J4462 from YouTube upload to FOH Buffer social delivery; (2) review/merge J4455 PR #1630 (per-network FB/IG captions, hashtags, Facebook link post per SOCIAL_PLAYBOOK.md and Claude 17:53Z note on J4417); (3) record Ben J4417 v01 watch pass in social/ww2/BUFFER_CHANNELS.json (firstClipWatch currently null) and run clip disclosure + dry-run before scheduling clip 1 (Thu 3 Dec 2026 18:00 London) and FB link post; (4) queue a fix to scripts/listing_package.py destination_of() so Buffer/FB/IG watch cards never default to youtube.",
       "history": [
         {
           "at": "2026-12-02T18:13Z",
@@ -413918,6 +413918,11 @@
           "at": "2026-12-02T18:18Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted full findings to studio thread (#7354332714); parking J4462 for Chief (codex)"
+        },
+        {
+          "at": "2026-12-02T18:18Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J4462 was mis-routed by scripts/approved_deliver.py into a YouTube Short package/upload job, but WW2:ASK:J4417 (ww2_005_st_nazaire_social_01_v01.mp4, v01, SHA-256 c6507acaf8c6c07c65fce26b1a1c8f1810f0e20ecfe34ffbbd343b14dbb7b487, Ben OK 2026-12-02T18:10:11.588Z) is a Facebook/Instagram social-only clip (J4417: Social only, NOT a YouTube Short; awaits_was: OK to post via Buffer) and FOH YouTube Shorts remain paused (ww2/studio/RULES.md Rule 1; J4448 Chief ruling). Nothing uploaded, packaged or posted (£0). Chief decision needed: (1) cancel/retarget J4462 from YouTube upload to FOH Buffer social delivery; (2) review/merge J4455 PR #1630 (per-network FB/IG captions, hashtags, Facebook link post per SOCIAL_PLAYBOOK.md and Claude 17:53Z note on J4417); (3) record Ben J4417 v01 watch pass in social/ww2/BUFFER_CHANNELS.json (firstClipWatch currently null) and run clip disclosure + dry-run before scheduling clip 1 (Thu 3 Dec 2026 18:00 London) and FB link post; (4) queue a fix to scripts/listing_package.py destination_of() so Buffer/FB/IG watch cards never default to youtube."
         }
       ],
       "remaining_action": "Chief to cancel or retarget mis-routed J4462 from YouTube upload to FOH Buffer social delivery after J4455 PR #1630 and firstClipWatch",
