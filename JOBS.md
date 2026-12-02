@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4402 | mini | blocked | codex | – | 064 picture · video · Uranus Short: bounded Flow illustration input after rejected crops | 7343873324 |
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4416 | mini | open | – | – | for claudecode · Buffer mirror: add Field Order History (--channel ww2) to Facebook and Instagram |  |
-| J4417 | mini | open | – | – | 005 edit · for claudecode · video · WW2 005 St Nazaire: first Facebook/Instagram clip (45-60 s vertical, from the locked film) |  |
+| J4417 | mini | claimed | claudecode | 2026-12-02T16:14Z | 005 edit · for claudecode · video · WW2 005 St Nazaire: first Facebook/Instagram clip (45-60 s vertical, from the locked film) |  |
 
 Recently finished:
 
