@@ -401002,21 +401002,32 @@
           "at": "2026-12-02T02:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-02T02:18Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Selected HOS 008 Lightning-Franklin (YqCWYlv_LCY): tied fewest built Shorts (4) with 007 and 009; 007 lacks raw plates on NAS; 008 precedes 009 and has 101 clean raw plates + locked VO/STT."
         }
       ],
-      "remaining_action": "Mini only: build, render and gate HOS 007 part03 James Phipps Short from NAS master_v04 + VO (plan ~/_desk/logs/J4322-plan.md), open PR and desk #180, park for Chief",
+      "remaining_action": "Select an unused 16-19 s locked VO stretch and approved raw 3D plates from HOS 008",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
-        "HOS:007"
+        "HOS:008"
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-02T02:11Z",
+        "of": 5,
+        "at": "2026-12-02T02:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Select locked HOS 008 VO stretch and plates",
+          "Write builder script and render 9:16 Short",
+          "Run all 6 unmodified gates and inspect frames",
+          "Verify NAS parity and commit PR branch",
+          "Post desk #180 report and park for Chief PASS"
+        ],
+        "note": "Selected HOS 008 Lightning-Franklin (YqCWYlv_LCY): tied fewest built Shorts (4) with 007 and 009; 007 lacks raw plates o"
       }
     },
     {
