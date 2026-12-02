@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4408 | mini | blocked | codex | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4416 | mini | blocked | claudecode | – | for claudecode · Buffer mirror: add Field Order History (--channel ww2) to Facebook and Instagram |  |
 | J4418 | mini | blocked | claudecode | – | review · Verify condition for J3989 |  |
-| J4419 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4419 | any | claimed | claudecode | 2026-12-02T15:43Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4420 | mini | open | – | – | assembly · Repair FOH Buffer parent guards and clip disclosure from J4416 review |  |
 
 Recently finished:
