@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4492 | any | blocked | codex | – | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
 | J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
 | J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
-| J4495 | mini | open | – | – | review · Verify condition for J4462 |  |
+| J4495 | mini | claimed | claudecode | 2026-12-03T00:34Z | review · Verify condition for J4462 |  |
 
 Recently finished:
 
