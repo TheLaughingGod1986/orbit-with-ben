@@ -430160,17 +430160,26 @@
           "at": "2026-12-03T20:02Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:03Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264)",
+      "remaining_action": "Recover the prior scorecard and fit it to the current board",
       "due": "2026-12-28T18:00:00Z",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T20:02Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-03T20:03Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect prior work",
+          "Rebuild current integration",
+          "Run regression checks",
+          "Open PR and report"
+        ]
       }
     },
     {
