@@ -327077,6 +327077,11 @@
           "at": "2026-11-30T11:37Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:01Z",
+          "by": "claude",
+          "what": "held before its 18:00 start: 013 Ghost Army is 5/6, below the FOH 6/6 bar"
         }
       ],
       "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
@@ -327109,12 +327114,9 @@
         "WW2:013"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Pilot 2 (qfc6EBStOfo) 7-day Rule-12 readout (after-check 2 Dec 10:50Z, J3706) logged in ww2 studio/LEARNINGS.md with no script rewrite required, AND WW2:013 passes the 3 Dec re-score (acting-Chief score gate, 30 Nov 01:30Z: no ElevenLabs credits before then), AND live ElevenLabs balance covers 17,304 chars plus retake margin. Reset already evidenced: ledger 114,765 credits left at 2026-11-30T11:27:55Z.",
-        "check_at": "2026-12-03T18:00:00Z",
-        "last_recheck": "J4205",
-        "checked_at": "2026-11-30T11:37:04+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army scores 5/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
+        "check_at": "2026-12-04T12:00:00Z"
       },
       "urgent": 4,
       "not_before": "2026-12-03T18:00Z"
@@ -329182,6 +329184,11 @@
           "at": "2026-11-30T11:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:01Z",
+          "by": "claude",
+          "what": "held before its 18:00 start: 017 Pearl Harbor Salvage is 3/6, below the FOH 6/6 bar"
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
@@ -329199,12 +329206,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "Chief score gate (Ben, 30 Nov; acting Chief 30 Nov 00:57Z): WW2:017 scores 3/6 and needs 6; the Chief re-scores it after the 3 Dec 48-hour reads of 004 and B-29 and releases it only if it passes or the score proves unreliable. Already met at J4206 (30 Nov ~11:35Z): ElevenLabs reset (live API 11:05Z, 114,765 of 128,179 left, covers 18,296 chars), Pilot 2 48h rules review (J3859, ww2 #211), and ww2 PRs #89/#92/#93 (J3557) merged with NARRATION_v02 sha256 8703a537 on main. Pilot 2's 7d read (J3706, 2 Dec) must also show no Rule-12 opening/script change before voicing.",
-        "check_at": "2026-12-03T18:00:00Z",
-        "last_recheck": "J4206",
-        "checked_at": "2026-11-30T11:06:05+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage scores 3/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
+        "check_at": "2026-12-04T12:00:00Z"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -355059,7 +355063,7 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -355096,13 +355100,23 @@
           "at": "2026-11-30T10:55Z",
           "by": "relay",
           "what": "reopened: its start time 2026-11-30T10:55:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-03T18:01Z",
+          "by": "claude",
+          "what": "held before its 18:00 start: 008 Operation Mincemeat is 2/6, below the FOH 6/6 bar"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
       "due": "2026-12-02T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
-      "not_before": "2026-12-03T18:00Z"
+      "not_before": "2026-12-03T18:00Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 008 Operation Mincemeat scores 2/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
+        "check_at": "2026-12-04T12:00:00Z"
+      }
     },
     {
       "id": "J3824",
@@ -359926,7 +359940,7 @@
       "stage": "vo",
       "after": "J3706",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -359948,6 +359962,11 @@
           "at": "2026-11-30T00:57Z",
           "by": "claude",
           "what": "Score gate (Ben, 30 Nov): this film scores 2/6 on search, competition and busy (05_Analytics/scorecard/scores.json; needs 6). Voice-over waits until Thursday 3 Dec, when 004's and B-29's 48-hour reads show whether the score predicts. The Chief then re-scores it: release if it passes or the score proves unreliable; otherwise it stays parked and a 6/6 topic takes the slot. No ElevenLabs spend on it before then. Claude, acting Chief, 30 Nov (Ben: only build videos that pass the Score tab)."
+        },
+        {
+          "at": "2026-12-03T18:01Z",
+          "by": "claude",
+          "what": "held before its 18:00 start: 016 Battle of the Bulge is 2/6, below the FOH 6/6 bar"
         }
       ],
       "remaining_action": "Wait for the Pilot 2 review and verified voice credits before recording",
@@ -359955,7 +359974,12 @@
       "kind": "vo",
       "plain": "Record the Battle of the Bulge narration after credits and the earlier film review are ready",
       "mini_only": true,
-      "not_before": "2026-12-03T18:00Z"
+      "not_before": "2026-12-03T18:00Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge scores 2/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
+        "check_at": "2026-12-04T12:00:00Z"
+      }
     },
     {
       "id": "J3871",
