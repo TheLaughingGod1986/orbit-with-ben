@@ -426999,13 +426999,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T17:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T16:04Z",
-      "result": "parked for Chief: merge PR #284 (head bbfedd5, privacy review clean). Merge #284 before #281/#283: its status.json conflicts with the later v03/v04 branches; keep their newer edit state, or the board drops back to J4558 v02 review.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T16:04Z",
@@ -427031,25 +427031,17 @@
           "at": "2026-12-03T17:34Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #284 (head bbfedd5, privacy review clean). Merge #284 before #281/#283: its status.json conflicts with the later v03/v04 branches; keep their newer edit state, or the board drops back to J4558 v02 review."
+        },
+        {
+          "at": "2026-12-03T18:41Z",
+          "by": "gemini",
+          "what": "reopened: Delegated Chief (J4146) ruling: ww2 PR #284 merged to main as 079a3bb0fbe6 at exact reviewed head bbfedd5cf17f; reopen solely to close J4593 with recorded decision. No other job holds touched."
         }
       ],
       "remaining_action": "park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@bbfedd5",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-03T17:34Z",
-        "by": "claudecode",
-        "plan": [
-          "Check branch state",
-          "Privacy review",
-          "Push and open PR",
-          "Park for Chief"
-        ],
-        "note": "Privacy review clean; pushed, PR 284 open"
-      },
       "taskKeys": [
         "WW2:015"
       ]
