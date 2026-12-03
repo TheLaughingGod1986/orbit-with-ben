@@ -424993,9 +424993,14 @@
           "at": "2026-12-03T15:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Preflight verified exact precondition SHA-256 match on both aAUgIGEuPwQ (b54f0b5a...) and GbELka8Yu9U (09090b6d...) in Data API v3 and Studio (UC_esArsDKd3GJvOkeO0DUog); no running Test & Compare on either Short"
+        },
+        {
+          "at": "2026-12-03T15:03Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Applied both approved source-link additions via redescribe-videos.ts; fresh Data API v3 read-back matches expected SHA-256 byte-for-byte (aAUgIGEuPwQ 24b9d06a..., GbELka8Yu9U 26af71a0...) with zero other field diffs"
         }
       ],
-      "remaining_action": "Apply the two approved source-link additions via redescribe-videos.ts after dry-run",
+      "remaining_action": "Verify fresh Studio reload read-back for both updated descriptions and all protected fields",
       "kind": "listing",
       "rerouted_from": {
         "needs": "mini",
@@ -425006,9 +425011,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-03T15:02Z",
+        "at": "2026-12-03T15:03Z",
         "by": "gemini",
         "plan": [
           "Preflight read and hash check",
@@ -425016,7 +425021,7 @@
           "Fresh reload readback verify",
           "Commit receipt PR and report"
         ],
-        "note": "Preflight verified exact precondition SHA-256 match on both aAUgIGEuPwQ (b54f0b5a...) and GbELka8Yu9U (09090b6d...) in D"
+        "note": "Applied both approved source-link additions via redescribe-videos.ts; fresh Data API v3 read-back matches expected SHA-2"
       },
       "taskKeys": [
         "OWB:026"
