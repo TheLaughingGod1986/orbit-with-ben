@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4647 | mini | open | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
 | J4648 | mini | open | – | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
 | J4649 | mini | open | – | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
-| J4650 | any | open | – | – | review · Verify condition for J4533 |  |
+| J4650 | mini | open | – | – | review · Verify condition for J4533 |  |
 
 Recently finished:
 
