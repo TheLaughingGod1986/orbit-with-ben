@@ -371425,23 +371425,31 @@
           "at": "2026-12-03T20:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:27Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J3989; NARRATION_v02 SHA-256 exact match (ee9d680f...); live balance 97,145 remaining, overage disabled"
         }
       ],
-      "remaining_action": "Elected Chief reopens J3989 (or holds it on the score gate); then gemini records and listens",
+      "remaining_action": "Verifying ElevenLabs live balance, script hash, lock tooling, and audio_input capability",
       "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
       "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-02T12:06Z",
-        "by": "codex",
+        "step": 0,
+        "of": 6,
+        "at": "2026-12-03T20:27Z",
+        "by": "gemini",
         "plan": [
-          "Check script and prerequisites",
-          "Record narration",
-          "Verify take and publish files"
+          "Verify guards and balance",
+          "Record 7-chapter VO and Scribe",
+          "Copy SHA-verified masters to NAS",
+          "Direct audio listening QA",
+          "Write reports and open WW2 PR",
+          "Queue follow-up and post report"
         ],
-        "note": "Verified locked narration SHA-256; reviewed both pilots rule changes through ww2 a711bac: spoken-text requirements uncha"
+        "note": "Claimed J3989; NARRATION_v02 SHA-256 exact match (ee9d680f...); live balance 97,145 remaining, overage disabled"
       },
       "taskKeys": [
         "WW2:011"
