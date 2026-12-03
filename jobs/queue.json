@@ -419859,6 +419859,11 @@
           "at": "2026-12-03T04:18Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Design: approval-bearing prose excluded; data judged as whole files at exact commits against closed schemas"
+        },
+        {
+          "at": "2026-12-03T04:20Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Both bypasses closed; 43 gate tests pass including substituted hash, omitted restriction and nested approval cases"
         }
       ],
       "remaining_action": "Fix artifact-hash substitution, omitted restrictions and nested-approval bypasses; add negative tests and return revised PR 1653 head for Chief review",
@@ -419866,9 +419871,9 @@
       "kind": "assembly",
       "plain": "Fix the safety checks before automatic record merges can go live",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T04:18Z",
+        "at": "2026-12-03T04:20Z",
         "by": "claudecode",
         "plan": [
           "Read PR and rulings",
@@ -419877,7 +419882,7 @@
           "Update AGENTS draft and Cursor guidance",
           "Run suites, push and report"
         ],
-        "note": "Design: approval-bearing prose excluded; data judged as whole files at exact commits against closed schemas"
+        "note": "Both bypasses closed; 43 gate tests pass including substituted hash, omitted restriction and nested approval cases"
       }
     },
     {
