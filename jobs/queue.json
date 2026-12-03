@@ -429150,13 +429150,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-03T21:33Z",
-      "eta": "2026-12-03T23:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "",
+      "result": "Condition met but not releasable by a worker: Claude Code on the Mini is signed in again (real runs since 16:38Z: J4585, J4579 with HOS PR 906, J4646). jobs.py allows only the elected Chief to release a verified hold, so J4551 stays blocked with its hold updated to 'Chief releases', recheck J4615 at 2026-12-04T03:35Z. Before pushing, Claude Code must re-check the Mini worktree and that no PR exists for codex/J4529-short-pass. No PR from this job (queue-only). Report 7393059429.",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -429187,6 +429187,11 @@
           "at": "2026-12-03T21:36Z",
           "by": "macbook",
           "what": "step 2 of 3 done: Sign-in verified; J4551 hold updated for Chief release"
+        },
+        {
+          "at": "2026-12-03T21:37Z",
+          "by": "macbook",
+          "what": "done: Condition met but not releasable by a worker: Claude Code on the Mini is signed in again (real runs since 16:38Z: J4585, J4579 with HOS PR 906, J4646). jobs.py allows only the elected Chief to release a verified hold, so J4551 stays blocked with its hold updated to 'Chief releases', recheck J4615 at 2026-12-04T03:35Z. Before pushing, Claude Code must re-check the Mini worktree and that no PR exists for codex/J4529-short-pass. No PR from this job (queue-only). Report 7393059429."
         }
       ],
       "remaining_action": "Posting report and closing",
@@ -429213,7 +429218,8 @@
           "Reopen or re-hold and report"
         ],
         "note": "Sign-in verified; J4551 hold updated for Chief release"
-      }
+      },
+      "done_ref": "7393059429"
     },
     {
       "id": "J4616",
