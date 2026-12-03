@@ -431511,13 +431511,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T23:24Z",
-      "eta": "2026-12-04T01:24Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "",
+      "result": "Waiting for: Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval.",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -431593,9 +431593,19 @@
           "at": "2026-12-03T23:36Z",
           "by": "gemini",
           "what": "step 5 of 5 done: PR #912 (2cb6b720) merged via d36ce128; PR #904 closed; PR #913 (067e2f96) merged pilot-only runner approval (phases=[pilot]) verified live on main; desk #7395761940 and thread #7395762562 posted. Parking J4639 on dependency hold for J4653 and J4654 so J4640 stays blocked."
+        },
+        {
+          "at": "2026-12-03T23:36Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval."
+        },
+        {
+          "at": "2026-12-03T23:36Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4653 final charge settlement and J4654 four pilot start frames to complete reference approval",
+      "remaining_action": "Review J4654 four pilot start frames and confirm J4653 zero unposted shared charges before releasing J4640",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
@@ -431616,7 +431626,12 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-03T23:09Z"
+      "escalated_at": "2026-12-03T23:09Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval.",
+        "check_at": "2026-12-05T01:00:00Z"
+      }
     },
     {
       "id": "J4640",
