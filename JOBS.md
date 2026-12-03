@@ -118,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4603 | mini | open (after J4583) | – | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
 | J4605 | mini | open | – | – | review · Verify condition for J4445 |  |
+| J4606 | mini | open | – | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 
 Recently finished:
 
