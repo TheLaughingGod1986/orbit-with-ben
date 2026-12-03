@@ -430151,10 +430151,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T19:59Z",
+      "eta": "2026-12-03T20:59Z",
       "created_by": "claude",
       "created_at": "2026-12-03T19:51Z",
       "result": "",
@@ -430163,11 +430163,24 @@
           "at": "2026-12-03T19:51Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T19:59Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 011 Anesthesia (airs Thu 17 Dec): rule on the 66 Flow plates or an archive-first picture, and restart the edit",
       "due": "2026-12-04T12:00:00Z",
-      "kind": "chief"
+      "kind": "chief",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T19:59Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4637",
