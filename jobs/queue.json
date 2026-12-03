@@ -423963,9 +423963,14 @@
           "at": "2026-12-03T14:58Z",
           "by": "codex",
           "what": "reopened: Chief review by codex, 3 Dec 2026: FIX. Inputs and approval checked (review step 1); evidence reviewed (step 2). PR 1674 already merged at c0f9be03fc6a5031a2d1efade195f259dbc30a62, exact worker head 74f9dafa96a089389a7648aa851e1044d44c25ea; Content Ops and Rules CI green. No earlier Chief ruling found on thread through 7382201605. Local pure buildText reproduction using hook=\"Hook. \"+CLIP_DISCLOSURE_LINE and description=\"A fact. \"+CLIP_DISCLOSURE_LINE produces disclosureCount=2 and disclosureAfterLink=false. This violates never twice and after-link placement. Reopen for assembly repair now: normalize standalone AND inline disclosure sentences from all caption fields, preserving surrounding prose, then emit exactly one canonical line after the link and before hashtags (same trailing slot for standalone Shorts). Add regressions for one inline occurrence, multiple occurrences across fields and repeated inline occurrences in one field. Replace the existing test that accepts inline placement. Retain 5000-character refusal, IG/TikTok metadata, link-card behavior, existing-post protection and WW2 behavior; run npm test, typecheck and lint, open a follow-up PR and park for Chief review. No scheduled-post backfill, live changes or spend. Original worker history remains evidence, not approval. Review-progress CLI rejected steps 1 and 2 because chief/active.json is absent although status elects Codex; do not fabricate a relay lease. This queue ruling records the independent review and next step."
+        },
+        {
+          "at": "2026-12-03T14:58Z",
+          "by": "codex",
+          "what": "remaining action: Fix duplicate inline AI-voice disclosures and place one line after the Facebook link; test and submit the repair for review."
         }
       ],
-      "remaining_action": "Parked for Chief review of PR #1674",
+      "remaining_action": "Fix duplicate inline AI-voice disclosures and place one line after the Facebook link; test and submit the repair for review.",
       "kind": "assembly",
       "rerouted_from": {
         "needs": "mini",
