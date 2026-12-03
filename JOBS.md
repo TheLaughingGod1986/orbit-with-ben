@@ -111,6 +111,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4631 | mini | claimed | claudecode | 2026-12-03T21:49Z | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
 | J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
 | J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
+| J4634 | any | open | – | – | Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254) |  |
+| J4635 | any | open | – | – | Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264) |  |
 
 Recently finished:
 

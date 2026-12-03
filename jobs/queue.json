@@ -1,5 +1,5 @@
 {
-  "next_id": 4634,
+  "next_id": 4636,
   "jobs": [
     {
       "id": "J0001",
@@ -430021,6 +430021,62 @@
       "remaining_action": "Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public)",
       "for": "gemini",
       "kind": "review"
+    },
+    {
+      "id": "J4634",
+      "title": "Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "PR #1254 (J3531) was closed 3 Dec for real conflicts in scripts/chief_relay.py and scripts/jobs.py. Redo the same change on current main: when a Codex job blocks with 'publish via Claude Code: <worktree> <branch>', the relay queues the privacy-checked publish job itself (pattern J3926, J4633) instead of waiting for the Chief sweep. Keep the privacy refusal list in AGENTS.md. Tests for relay and queue; PR; £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T19:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254)",
+      "due": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": "J4635",
+      "title": "Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "PR #1264 (J3490) was closed 3 Dec for conflicts with the board code. Redo it on current main before the first review on Mon 4 Jan 2027: scripts/channel_scorecard.py (subscribers, watch hours, Shorts, return per film, per channel and month), its board panel, docs/MONTHLY_PORTFOLIO_REVIEW.md and the first-Monday refill entry, with tests (test_channel_scorecard.py, test_refill.py, test_studio_app.cjs). Fit it to today's board layout. PR; £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T19:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264)",
+      "due": "2026-12-28T18:00:00Z"
     }
   ],
   "focus": [
