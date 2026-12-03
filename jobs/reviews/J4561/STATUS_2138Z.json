@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-03T21:38:00+00:00",
+  "agent": "gemini",
+  "free_bytes": {
+    "/Users/benjaminoats": 19825475584,
+    "/Volumes/MiniWork": 132597473280
+  },
+  "before_this_run_free_bytes": {
+    "/Users/benjaminoats": 21739528192,
+    "/Volumes/MiniWork": 132807528448
+  },
+  "local_recovery_completed": [
+    {
+      "action": "worktree_remove",
+      "path": "/Users/benjaminoats/_desk/J4275/hos-wt",
+      "repo": "History Of Science",
+      "job": "J4275 (done)",
+      "head": "fa5110ffb2c3aec0c8a9473dfa469475f6ad0a21",
+      "ancestor_of_origin_main": true,
+      "dirty_or_ignored": 0,
+      "approx_freed_mb": 418
+    },
+    {
+      "action": "git_repack_lossless",
+      "repo": "orbit-with-ben",
+      "before_loose": "1.09 GiB (1556 objects)",
+      "after_loose": "40.15 MiB (354 objects)",
+      "before_pack": "1.31 GiB",
+      "after_pack": "1.35 GiB",
+      "approx_freed_mb": 1030
+    },
+    {
+      "action": "mini_repair_caches_only",
+      "approx_freed_mb": 1
+    }
+  ],
+  "detached_runners": [
+    {
+      "tmux_session": "J4561-data-offload",
+      "log": "/Users/benjaminoats/_desk/logs/J4561-data-offload.log",
+      "done_file": "/Users/benjaminoats/_desk/logs/J4561-data-offload.done",
+      "results_json": "/Users/benjaminoats/_desk/J4561/data_results.json",
+      "active": true,
+      "exit_receipt_present": false,
+      "note": "Pre-existing runner still processing desk_oppti-j2772 (70219 files); left untouched."
+    },
+    {
+      "tmux_session": "J4561-gemini-offload",
+      "script": "/Users/benjaminoats/_desk/J4561/gemini_data_offload.py",
+      "log": "/Users/benjaminoats/_desk/logs/J4561-gemini-offload.log",
+      "done_file": "/Users/benjaminoats/_desk/logs/J4561-gemini-offload.done",
+      "results_json": "/Users/benjaminoats/_desk/J4561/gemini_data_results.json",
+      "active": true,
+      "exit_receipt_present": false,
+      "targets": [
+        "owb_audits_APOPHIS_REPLICATION_TEST_2026-10 (5892 untracked files, 3.29 GiB; skips AppleDouble ._* during walk)",
+        "hos_008_Lightning-Franklin (280 untracked files, 1.96 GiB; all stages done, 0 active HOS jobs)",
+        "agent_history_gemini_conversations_gt3d (588 files >3d old, 3.80 GiB; Ben 10-11 Nov OK)",
+        "agent_history_codex_sessions_gt3d (2037 files >3d old, 3.47 GiB; Ben 10-11 Nov OK)"
+      ],
+      "expected_total_gib": 12.52
+    }
+  ]
+}

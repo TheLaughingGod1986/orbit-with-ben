@@ -142,3 +142,33 @@ Fresh free space: Data **20.64 GiB** (22,159,360,000 bytes); MiniWork **124.36 G
 Resume the same runner using `/Users/benjaminoats/_desk/logs/J4561-data-offload.log`, exit receipt `/Users/benjaminoats/_desk/logs/J4561-data-offload.done`, and `/Users/benjaminoats/_desk/J4561/data_results.json`. Do not start another copy while it runs. After completion, if Data remains below target, address the retained Apophis verification with the sidecar filtering described above. PR #1672 remains interim and J4561 remains unfinished. £0; no live channel state changed.
 
 Thread read to #7391483889.
+
+
+## Continuation checkpoint — 2026-12-03T21:38:00+00:00
+
+Gemini covering. Both `J4561-data-offload` (pre-existing, still processing `desk_oppti-j2772`) and a new disjoint detached runner `J4561-gemini-offload` are active in tmux.
+
+### Safe non-overlapping local recovery completed in this run
+1. **Removed clean pushed done-job HOS worktree (~418 MB freed):** `/Users/benjaminoats/_desk/J4275/hos-wt` (`J4275` done, `dirty_or_ignored=0`, `HEAD fa5110ffb2c3aec0c8a9473dfa469475f6ad0a21` verified ancestor of HOS `origin/main`; pruned via `git worktree prune`).
+2. **Lossless `git repack -d` in Orbit With Ben (~1.01 GiB reclaimed, zero object deletion):** packed `1.09 GiB` loose objects (`1,556` objects) down to `40.15 MiB` loose (`size-pack` `1.31 GiB` → `1.35 GiB`).
+3. **Ran `mini_repair.py --apply --caches-only`:** `+1 MB`.
+
+### Detached non-overlapping NAS NVMe staging runner launched (`tmux J4561-gemini-offload`)
+Because `J4561-data-offload` remained on the 70,219-file `desk_oppti-j2772` transfer over NFS, launched a completely disjoint detached runner (`/Users/benjaminoats/_desk/J4561/gemini_data_offload.py`) in `tmux J4561-gemini-offload` writing to `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/` with AppleDouble `._*` names filtered during directory walk before `stat()`/`sha256()`, 100% two-sided SHA-256 + source-stability verification, and `SHA256SUMS.txt`:
+- `owb_audits_APOPHIS_REPLICATION_TEST_2026-10` (`5,892` untracked files, `3.29 GiB`, 3 scheduled-Short keep paths excluded; re-verifies existing staging copy).
+- `hos_008_Lightning-Franklin` (`280` untracked files, `1.96 GiB`; all HOS 008 stages `done`, 0 active HOS jobs, Shorts in `UPLOADS.json` already point to NAS `studio-live`).
+- `agent_history_gemini_conversations_gt3d` (`588` files `>3d` old, `3.80 GiB`; Ben's 10–11 Nov OK; excludes active session).
+- `agent_history_codex_sessions_gt3d` (`2,037` files `>3d` old, `3.47 GiB`; Ben's 10–11 Nov OK).
+Total queued in `J4561-gemini-offload`: **~12.52 GiB**.
+
+### Current free space (`STATUS_2138Z.json`)
+- **Internal Data volume (`/Users/benjaminoats`):** **18.46 GiB** (`19,825,475,584` bytes; `19.83 GB`) — macOS `/System/Volumes/VM` swap grew `+2.0 GiB` (`4.0 GiB` → `6.0 GiB`) during concurrent `J4646` renders; **30 GB target pending completion of detached offloads**.
+- **`/Volumes/MiniWork`:** **123.49 GiB** (`132,597,473,280` bytes; `132.60 GB`) — **30 GB target MET**.
+
+### Next step to close J4561
+Do not start a third runner while either tmux session is active. Check:
+- `tmux J4561-gemini-offload`: log `/Users/benjaminoats/_desk/logs/J4561-gemini-offload.log`, exit receipt `/Users/benjaminoats/_desk/logs/J4561-gemini-offload.done`, receipts `/Users/benjaminoats/_desk/J4561/gemini_data_results.json`.
+- `tmux J4561-data-offload`: log `/Users/benjaminoats/_desk/logs/J4561-data-offload.log`, exit receipt `/Users/benjaminoats/_desk/logs/J4561-data-offload.done`, receipts `/Users/benjaminoats/_desk/J4561/data_results.json`.
+Once `/Users/benjaminoats/_desk/logs/J4561-gemini-offload.done` is present (exit `0`) and Data is `>= 30 GB` free (both Data and MiniWork `>= 30 GB`), fold the verified receipts into `jobs/reviews/J4561/RECEIPTS.json` and `REPORT.md` on PR #1672 and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
+
+Thread read to #7392819687.
