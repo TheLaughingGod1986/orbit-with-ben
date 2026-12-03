@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4646 | gemini | blocked | claudecode | – | 019 sources · facts · WW2 019: independent full v02 claims and visual-cue recheck |  |
 | J4647 | mini | open | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
 | J4648 | mini | blocked | gemini | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
-| J4649 | mini | claimed | gemini | 2026-12-04T00:06Z | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
+| J4649 | mini | blocked | gemini | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
 | J4650 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
 | J4652 | mini | open | – | – | review · Verify condition for J4626 |  |
