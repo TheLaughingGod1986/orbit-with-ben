@@ -421355,13 +421355,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-03T06:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T06:40Z",
-      "result": "Waiting for: J4538 (Field Order History analytics read 54sAav3iMQw 48h, claimed by gemini at step 2/5 since 06:51Z) has imported 54sAav3iMQw's strict 2026-11-30..2026-12-01 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json (currently pending: No matching dated Studio read; no J4538 PR open as of 07:09Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T06:40Z",
@@ -421427,6 +421427,11 @@
           "at": "2026-12-03T09:08Z",
           "by": "relay",
           "what": "condition verification queued: J4553"
+        },
+        {
+          "at": "2026-12-03T09:14Z",
+          "by": "codex",
+          "what": "reopened: J4553 verified condition satisfied: owner PR #1665 is MERGED to main at 2026-12-03T08:06:35Z; merge 0830fc24d6fa4752d1bdb335f503c4e4086f47e7 is ancestor of origin/main. READS.md, board.json and studio_read.json contain 54sAav3iMQw 48h Pacific 2026-11-30..2026-12-01: 6 impressions, 0% CTR, 0 views. Chief ACCEPT in jobs/reviews/J4538/REVIEW.md applies: retention unmeasured, returning-viewer zero provisional, new viewers null, test running without shares as of collection. Resume only the original rules-review scope; no live changes authorised. J4452 fresh-data hold and J4101 Shorts pause remain unchanged."
         }
       ],
       "remaining_action": "Once Chief merges J4538 PR #1665 into origin/main, read 54sAav3iMQw's 48h Studio numbers in channels/ww2/05_Analytics/READS.md and board.json, score open ww2-channel studio/LEARNINGS.md predictions, update studio/RULES.md if warranted, and open a ww2-channel PR",
@@ -421440,29 +421445,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-03T06:51Z",
-        "by": "macbook",
-        "plan": [
-          "Wait for J4538 48h Studio import",
-          "Read 48h numbers & test predictions",
-          "Update RULES.md & LEARNINGS.md",
-          "Open ww2-channel PR",
-          "Finish & post thread report"
-        ]
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J4538 PR #1665 (gemini/J4538-foh-48h-54sAav3iMQw, opened 2026-12-03T07:19Z, Rules check SUCCESS, parked for Chief codex review and merge) is merged to origin/main so channels/ww2/05_Analytics/READS.md, board.json and studio_read.json contain 54sAav3iMQw's strict 2026-11-30..2026-12-01 Pacific 48h Studio read (still pending/null/absent on main as of 2026-12-03T08:03Z)",
-        "check_at": "2026-12-03T10:08:51+00:00",
-        "last_recheck": "J4545",
-        "checked_at": "2026-12-03T08:04:03+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4553"
-      }
+      "open_claim": true
     },
     {
       "id": "J4540",
