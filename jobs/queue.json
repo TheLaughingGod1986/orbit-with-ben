@@ -418853,9 +418853,14 @@
           "at": "2026-12-03T02:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T02:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T04:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for runner repairs and independent re-review; generation remains locked",
+      "remaining_action": "Waiting for J4518 runner repairs, then independent re-review; generation remains locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
@@ -418876,8 +418881,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4518 must deliver repaired PR 888 and evidence, then a non-producer independent review must PASS the exact revised runner commit before merge. Publication of finished local findings via Claude Code remains outstanding: /Volumes/MiniWork/scratch/j4516-review codex/j4516-findings c1d9252d. J4517 remains locked.",
-        "check_at": "2026-12-04T12:00:00Z"
+        "condition": "J4518 (claimed by macbook-2) must deliver the repaired PR 888; it is still at 81ea7984, the commit that got FIX. Then a non-producer independent review must PASS the exact new commit before merge. Findings are published as HOS PR 890 (c1d9252d, records only, unmerged: Chief merges when green). J4517 remains locked.",
+        "check_at": "2026-12-03T04:30:00Z",
+        "last_recheck": "J4519",
+        "checked_at": "2026-12-03T02:11:44+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
