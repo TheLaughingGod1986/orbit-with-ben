@@ -424430,16 +424430,21 @@
           "at": "2026-12-03T21:19Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4561; /System/Volumes/Data at 20Gi free (MiniWork at 124Gi free)"
+        },
+        {
+          "at": "2026-12-03T21:25Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Audit done: Data 20.25 GiB free, MiniWork 124.64 GiB free; tmux J4561-data-offload still on desk_oppti-j2772; identified ~13.9 GiB non-overlapping verified candidates (Apophis 3.29 GiB, HOS 008 1.96 GiB, >3d .gemini/.codex history 7.27 GiB, OWB repack ~1.0 GiB, clean J4275 worktree 0.41 GiB)"
         }
       ],
-      "remaining_action": "Auditing Data volume usage, mini_repair output, and active/open jobs",
+      "remaining_action": "Verify existing Apophis NAS staging copy and prepare safe non-overlapping Data offloads",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T21:19Z",
+        "at": "2026-12-03T21:25Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424448,7 +424453,7 @@
           "Verify >=30 GB free on Data volume",
           "Write report PR and close job"
         ],
-        "note": "Claimed J4561; /System/Volumes/Data at 20Gi free (MiniWork at 124Gi free)"
+        "note": "Audit done: Data 20.25 GiB free, MiniWork 124.64 GiB free; tmux J4561-data-offload still on desk_oppti-j2772; identified"
       },
       "rerouted_from": {
         "needs": "mini",
