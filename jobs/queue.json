@@ -424335,10 +424335,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T22:13Z",
+      "eta": "2026-12-03T22:58Z",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -424562,6 +424562,11 @@
           "at": "2026-12-03T21:39Z",
           "by": "gemini",
           "what": "released: Detached tmux J4561-gemini-offload running (~12.52 GiB disjoint targets: Apophis 3.29 GiB + HOS 008 1.96 GiB + >3d Gemini/Codex history 7.27 GiB; log ~/_desk/logs/J4561-gemini-offload.log, done ~/_desk/logs/J4561-gemini-offload.done, receipts ~/_desk/J4561/gemini_data_results.json) alongside pre-existing tmux J4561-data-offload (log ~/_desk/logs/J4561-data-offload.log, done ~/_desk/logs/J4561-data-offload.done, receipts ~/_desk/J4561/data_results.json). PR #1672 updated (bf0ed18bba). Next run checks .done files, folds receipts into PR #1672, and closes J4561 once Data >= 30 GB free (currently 18.46 GiB; MiniWork 123.49 GiB)."
+        },
+        {
+          "at": "2026-12-03T22:13Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached tmux J4561-gemini-offload (~12.52 GiB) and J4561-data-offload running; next run verifies .done receipts and closes once Data >= 30 GB free",
