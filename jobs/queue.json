@@ -430809,13 +430809,13 @@
       "stage": "picture",
       "after": "J4636",
       "eta_min": 120,
-      "status": "done",
-      "by": "codex",
-      "since": "2026-12-03T20:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "Prepared unarmed hybrid runner and scope in HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44. Verified 93 boundaries, 26 free source hashes, 67 prompts; 18 tests and channel checks pass. Independent exact-commit review J4639 required before pilot; no generation/spend.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -430851,25 +430851,17 @@
           "at": "2026-12-03T21:08Z",
           "by": "codex",
           "what": "done: Prepared unarmed hybrid runner and scope in HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44. Verified 93 boundaries, 26 free source hashes, 67 prompts; 18 tests and channel checks pass. Independent exact-commit review J4639 required before pilot; no generation/spend."
+        },
+        {
+          "at": "2026-12-03T21:14Z",
+          "by": "claudecode",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Awaiting independent review of the anesthesia runner",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepare the anesthesia picture runner for the new Flow models",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-03T21:08Z",
-        "by": "codex",
-        "plan": [
-          "Verify and port picture data",
-          "Build guarded hybrid runner",
-          "Test guards and channel checks",
-          "Publish for independent review"
-        ],
-        "note": "HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44 is published; clean worktree. 18 hybrid tests and check_all.sh 01"
-      },
       "taskKeys": [
         "HOS:011"
       ],
