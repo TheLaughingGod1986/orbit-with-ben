@@ -432428,9 +432428,14 @@
           "at": "2026-12-03T22:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J4096 done 2 Dec: 004 reach did not recover; Rule 1 keeps new Shorts paused to J4101; condition not satisfied"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for 008 post-reset VO and archive harvest, then cut [S13]-[S14], assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "Record the real unmet condition on J3579 and finish",
       "kind": "review",
       "recheck_of": "J3579",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432444,13 +432449,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T22:04Z",
+        "at": "2026-12-03T22:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history and rulings",
+          "Record real condition on J3579",
+          "Finish and report"
+        ],
+        "note": "J4096 done 2 Dec: 004 reach did not recover; Rule 1 keeps new Shorts paused to J4101; condition not satisfied"
+      },
+      "taskKeys": [
+        "WW2:008"
+      ]
     },
     {
       "id": "J4664",
