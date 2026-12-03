@@ -419155,13 +419155,13 @@
       "stage": "picture",
       "after": "J4515",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T08:13Z",
-      "eta": "2026-12-03T10:13Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:39Z",
-      "result": "",
+      "result": "Verified existing J4544 runner PASS on 90146c98df1f6161fc41f3813d18d3332eede839 and independent Gemini J4532 review. PR 888 merged via 574cd096; approval PR 894 merged. runner_pass, six dependencies, seven review file hashes, board and prompt pins match; CI green. J4517 may proceed under unchanged still/video gates and cutoff; resolve scratch capacity before media work. No generation or spend.",
       "history": [
         {
           "at": "2026-12-03T01:39Z",
@@ -419277,6 +419277,11 @@
           "at": "2026-12-03T08:15Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completion verified against merged PR 894 approval and independent Gemini PASS; report prepared, production gates retained. Zero generation or spend."
+        },
+        {
+          "at": "2026-12-03T08:15Z",
+          "by": "codex",
+          "what": "done: Verified existing J4544 runner PASS on 90146c98df1f6161fc41f3813d18d3332eede839 and independent Gemini J4532 review. PR 888 merged via 574cd096; approval PR 894 merged. runner_pass, six dependencies, seven review file hashes, board and prompt pins match; CI green. J4517 may proceed under unchanged still/video gates and cutoff; resolve scratch capacity before media work. No generation or spend."
         }
       ],
       "remaining_action": "Review complete; guarded production is the next job",
@@ -419297,7 +419302,8 @@
           "Record decision and handoff"
         ],
         "note": "Completion verified against merged PR 894 approval and independent Gemini PASS; report prepared, production gates retain"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/894"
     },
     {
       "id": "J4517",
