@@ -432944,23 +432944,29 @@
           "at": "2026-12-03T23:58Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T23:59Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Confirmed PR 908 merged at reviewed head 79c64a56; required CI successful and J4658 approval recorded."
         }
       ],
-      "remaining_action": "Checking whether the accounting correction can be applied safely",
+      "remaining_action": "Testing the deployed accounting readers against a locked ledger snapshot",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
       "escalated_at": "2026-12-03T23:09Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T23:58Z",
+        "at": "2026-12-03T23:59Z",
         "by": "codex",
         "plan": [
           "Check approval and merged code",
           "Verify reader compatibility",
           "Record guarded apply decision"
-        ]
+        ],
+        "note": "Confirmed PR 908 merged at reviewed head 79c64a56; required CI successful and J4658 approval recorded."
       },
       "taskKeys": [
         "HOS:008"
