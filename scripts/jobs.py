@@ -1032,16 +1032,17 @@ def do_done(job: dict, agent: str, result: str, at: dt.datetime, ref: str = "") 
     log(job, at, agent, "done: " + result)
 
 
-def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime) -> None:
+def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime, rows: list) -> None:
     """Close a job whose only remaining step was a records-only merge (chief_relay.py records-merge, J4509). Checked
-    again inside the queue transaction; it closes this one parked job and can do nothing else."""
+    again inside the queue transaction, GitHub's merged state included; it closes this one parked job and can do nothing else."""
     import relay_handoffs
     if agent != chief_relay.RECORDS_AGENT or not chief_relay.records_delegate(at, job):
         raise ValueError(f"{agent or 'no agent'} is not the records-merge delegate")
     if chief_relay.chief_handoff_excluded(job) or not relay_handoffs.merge_request(job, chief_relay.repo_slugs()):
         raise ValueError(f"{job['id']} is not parked on a records-only merge")
-    if not re.search(r"#\d+ [0-9a-f]{40}\b", result):
-        raise ValueError("records-merged needs the merge SHA in --result")
+    unproved = chief_relay.records_proof(at, job, result, rows)
+    if unproved:
+        raise ValueError(f"{job['id']} stays parked: {unproved}")
     problem = swap_readback_problem(job, at)
     if problem:
         raise ValueError(f"{job['id']}: {problem}")
@@ -1765,7 +1766,7 @@ def main(argv=None) -> int:
             elif args.cmd == "records-merged":
                 check_board_completion(job, args.ref)
                 handoffs.check_completion(job, data, list(handoffs.records(studio.FILMS)), at)
-                do_records_merged(job, args.agent, args.result, at)
+                do_records_merged(job, args.agent, args.result, at, data["jobs"])
                 board_release(job, args.agent, "review", args.ref)
             elif args.cmd == "cancel":
                 do_cancel(job, args.agent or "claude", args.note, at)

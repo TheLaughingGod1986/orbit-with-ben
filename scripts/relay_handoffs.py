@@ -4,11 +4,13 @@ Two narrow things, both pure here; chief_relay.py does the reading and running:
 1. A finished Codex job parked as `publish via Claude Code: <worktree> <branch>` gets one claudecode publish job.
 2. A job parked as `parked for Chief: merge PR ...` may be merged and closed by claudecode while Codex is the elected
    Chief or Claude is out, when every named PR is records-only, green, clean and private-data free. It grants no other
-   Chief authority: anything the gate cannot prove stays with the elected Chief (fail closed).
+   Chief authority: anything the gate cannot prove stays with the elected Chief (fail closed). A path is not proof: a
+   ruling, review, QA or receipt file must quote a Chief decision already closed in the queue (J4524).
 """
 from __future__ import annotations
 import datetime as dt
 import re
+import unicodedata
 
 import workflow_state as workflow
 
@@ -142,11 +144,156 @@ RECORD_PATHS = [re.compile(p + r"$" if not p.endswith("$") else p, re.I) for p i
 CODE_PATH_RE = re.compile(r"(?:^|/)(?:AGENTS|CLAUDE|RULES|GEMINI|HANDOVER)\.md$|(?:^|/)(?:\.[^/]+|scripts|tools|node_modules)/|(?:^|/)\.[^/]+$", re.I)
 
 
+# Rulebooks and state other things act on. Never records, wherever they sit (Chief, J4524).
+RULEBOOK_RE = re.compile(r"(?:^|[/_.-])(?:LEARNINGS?|RULES?|RULEBOOK|PLAYBOOK|POLICY|POLICIES|GUIDE(?:LINES?)?|STANDARDS?|SOP|CHECKLIST"
+                         r"|README|DECISIONS?|BRIEF|TEMPLATE|CONFIG|SETTINGS|UPLOADS|OPEN_?LIBRARY|QUEUE|STATUS|PIPELINE|WIP)"
+                         r"(?=$|[/_.-])|shorts?[_-]open|AGENTS|CLAUDE|GEMINI|HANDOVER", re.I)
+
+
 def record_path(path):
     path = str(path or "")
-    if not path or ".." in path.split("/") or path.startswith("/") or not path.isprintable() or CODE_PATH_RE.search(path):
+    if (not path or ".." in path.split("/") or path.startswith("/") or not path.isascii() or not path.isprintable()
+            or CODE_PATH_RE.search(path) or RULEBOOK_RE.search(path)):
         return False
     return any(p.search(path) for p in RECORD_PATHS)
+
+
+# Data the studio's tools write. Everything else on the allowlist (any prose, and every review, audit, QA, listening,
+# receipt or Buffer file) can carry a ruling, so it needs the evidence below.
+DATA_PATH_RE = re.compile(r"^(?:jobs/readbacks|05_Analytics)/.+\.(?:json|jsonl|ndjson|csv)$"
+                          r"|^(?:.+/)?[\w.-]*ledger[\w.-]*\.(?:json|jsonl|ndjson|csv)$", re.I)
+RULING_PATH_RE = re.compile(r"(?:^|/)(?:reviews|audits|panels)/|listen|receipt|buffer_|(?<![a-z])qa(?![a-z])|review|verdict", re.I)
+DECISION_RE = re.compile(
+    r"(?<![a-z])(?:pass(?:e[sd]|ing)?|fail(?:e[sd])?|ok(?:ay)?|final|approv\w*|accept\w*|reject\w*|rul(?:e[sd]?|ings?)|verdicts?|decid\w*"
+    r"|decisions?|keep|kept|authori[sz]\w*|sign(?:ed)?[ _-]?off|clear(?:ed|ance)?|green[ _-]?light\w*|spend\w*|spent|cost\w*|budget\w*"
+    r"|credits?|buy|bought|purchas\w*|pay|paid|charg\w*|publish\w*|schedul\w*|upload\w*|privacy|public|unlisted|private|live"
+    r"|retitl\w*|delet\w*|deploy\w*|merg\w*|releas\w*|waiv\w*|ship(?:ped|ping)?|send|sent|ready|must|never|always|should"
+    r"|default|standing|mandatory|required?|winners?|go|chief|ben)(?![a-z])", re.I)
+PROSE_RE = re.compile(r"(?:[A-Za-z']+[ ,;:.]+){7,}[A-Za-z']+")
+CITE_RE = re.compile(r'^(?:records decision:\s*|"records_decision"\s*:\s*")(J\d{4})"?,?$', re.I)
+# A measurement under one of these names is not a decision.
+MEASURE_RE = re.compile(
+    r"""^(?:[-*]\s+)?"?(?:date|commit|head|sha256|size|bytes|frames|fps|duration|lufs|true[ _]peak|width|height|pr|job)"?\s*:\s*"""
+    r"""(?:"?[0-9a-f]{7,64}"?|"?-?[\d.:T+Z/-]+ ?(?:s|ms|dB|dBTP|LUFS|MB|GB|px|fps|Z)?"?|"?J\d{4}"?|#\d+),?$""", re.I)
+# Agents that can hold elected-Chief authority in their own name. claudecode pushes these PRs, so never its own say.
+DECIDERS = {"claude", "codex", "gemini", "chief", "grok"}
+
+
+def diff_files(diff):
+    """{path: [(sign, line)]} of a unified diff, or None when any part of it is not understood. Counted hunks, so a line
+    of content can never pass for a header."""
+    out, path, left = {}, None, [0, 0]
+    for line in diff.split("\n"):
+        if left[0] > 0 or left[1] > 0:
+            sign = line[:1]
+            if sign == "\\":
+                continue
+            if sign not in ("+", "-", " "):
+                return None
+            if sign != "+":
+                left[0] -= 1
+            if sign != "-":
+                left[1] -= 1
+            if min(left) < 0:
+                return None
+            out[path].append((sign, line[1:]))
+            continue
+        if line.startswith("diff --git "):
+            m = re.fullmatch(r"diff --git a/(.+) b/\1", line)
+            if not m or m[1] in out:
+                return None
+            path = m[1]
+            out[path] = []
+        elif line.startswith("@@"):
+            m = re.match(r"@@ -\d+(?:,(\d+))? \+\d+(?:,(\d+))? @@", line)
+            if not m or path is None:
+                return None
+            left = [int(m[1] or 1) if m[1] != "0" else 0, int(m[2] or 1) if m[2] != "0" else 0]
+        elif line.startswith("--- "):
+            if line not in (f"--- a/{path}", "--- /dev/null"):
+                return None
+        elif line.startswith("+++ "):
+            if line != f"+++ b/{path}":
+                return None
+        elif line and not re.match(r"(?:index [0-9a-f]+\.\.[0-9a-f]+(?: 100644)?|new file mode 100644|\\ No newline.*)$", line):
+            return None
+    return None if left != [0, 0] else out
+
+
+def _plain(line):
+    return re.sub(r"\s+", " ", re.sub(r"^[\s>#*+-]+", "", str(line))).strip(" *_")
+
+
+def _hidden(line):
+    """Text that could hide a word from the checks: look-alike letters, invisible characters, escapes."""
+    return (any(unicodedata.category(c) in ("Cf", "Cc", "Co", "Cn") and c != "\t" or (c.isalpha() and not c.isascii()) for c in line)
+            or re.search(r"\\(?:u|x)[0-9a-f]{2}|&#|&\w+;", line, re.I) is not None)
+
+
+def decision_of(rows, jid, parked_id):
+    """The closed elected-Chief job `jid` (kind chief, ended by an agent of the Chief chain), or None."""
+    job = next((j for j in rows or [] if j.get("id") == jid), None)
+    if not job or jid == parked_id or job.get("status") != "done" or not workflow.role_job(job):
+        return None
+    by, ended = _ended(job)
+    return job if by in DECIDERS and ended else None
+
+
+def evidence_problem(path, lines, rows, parked_id, at):
+    """Why this file's change is not proved to be a plain record, or "". Ambiguity stays with the elected Chief."""
+    changed = [(sign, text) for sign, text in lines if sign != " " and text.strip()]
+    if not any(sign == "+" for sign, _ in changed):
+        return f"{path}: nothing is added"
+    if any(_hidden(text) for _, text in changed):
+        return f"{path}: text the checks cannot read plainly"
+    added = {t.strip().rstrip(",") for sign, t in changed if sign == "+"}
+    if any(sign == "-" and t.strip().rstrip(",") not in added for sign, t in changed):
+        return f"{path}: it changes or removes an existing record"
+    if DATA_PATH_RE.search(path) and not RULING_PATH_RE.search(path):
+        for _, text in lines:  # context too: the key above a changed value says what the value means
+            spaced = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", text)
+            if DECISION_RE.search(spaced.replace("_", " ")) or PROSE_RE.search(spaced):
+                return f"{path}: it may record a decision, so the elected Chief reads it"
+        return ""
+    plain = [(_plain(t), t) for sign, t in changed if sign == "+"]
+    cites = {m[1].upper() for text, _ in plain if (m := CITE_RE.match(text))}
+    if len(cites) != 1:
+        return f"{path}: it does not cite one existing Chief decision (Records decision: Jnnnn)"
+    jid = cites.pop()
+    job = decision_of(rows, jid, parked_id)
+    if not job:
+        return f"{path}: {jid} is not a closed elected-Chief decision"
+    result = str(job.get("result") or "")
+    ended = _ended(job)[1]
+    if ended > at:
+        return f"{path}: {jid} is dated after this check"
+    # The decision must be about this file: its own review folder, or the ruling names the path.
+    if f"/{jid.lower()}/" not in "/" + path.lower() and not re.search(re.escape(path) + r"(?![\w./-]*\w)", result):
+        return f"{path}: {jid} does not name this file"
+    said = {_plain(x) for x in result.split("\n")} | {_plain(x) for x in re.split(r"(?<=[.;])\s+|\n", result)}
+    for text, _ in plain:
+        bare = text.strip('",')
+        if not text or text in "{}[]" or text in ("},", "],") or CITE_RE.match(text) or MEASURE_RE.match(text):
+            continue
+        if text not in said and bare not in said:
+            return f"{path}: a line is not in {jid}'s ruling"
+    return ""
+
+
+def trust_problem(pr, slug):
+    """AGENTS.md: never a fork, never an account but the owner's. A missing field is a reason."""
+    owner, _, name = str(slug or "").lower().partition("/")
+    author, home = pr.get("author"), pr.get("headRepository")
+    head_owner = pr.get("headRepositoryOwner")
+    if not (owner and name and all(isinstance(x, dict) for x in (author, home, head_owner))):
+        return "its author and source repository could not be read"
+    if pr.get("isCrossRepository") is not False:
+        return "it comes from a fork, or that could not be read"
+    if str(author.get("login") or "").lower() != owner or author.get("is_bot") is not False:
+        return "its author is not the repository owner"
+    if str(head_owner.get("login") or "").lower() != owner or str(home.get("name") or "").lower() != name:
+        return "its branch is not in this repository"
+    return ""
 
 
 PRIVATE = [("an email address", re.compile(r"[\w.+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")),
@@ -181,10 +328,24 @@ def privacy_problem(diff):
 GREEN = {"SUCCESS", "NEUTRAL", "SKIPPED"}
 
 
-def pr_problem(pr, files, diff, at, head=""):
+SHA40 = re.compile(r"[0-9a-f]{40}")
+
+
+def merged_sha(pr):
+    """The full merge commit of a PR GitHub reports as merged, else ""."""
+    sha = str(((pr or {}).get("mergeCommit") or {}).get("oid") or "") if (pr or {}).get("state") == "MERGED" else ""
+    return sha if SHA40.fullmatch(sha) else ""
+
+
+def pr_problem(pr, files, diff, at, head="", slug="", rows=(), parked_id=""):
     """Why claudecode may not merge this PR, or "". Anything unread or unknown is a reason."""
     if not isinstance(pr, dict) or pr.get("state") not in ("OPEN", "MERGED"):
-        return "the PR is not open"
+        return "the PR is not open, could not be read, or moved while it was read"
+    trust = trust_problem(pr, slug)
+    if trust:
+        return trust
+    if not all(SHA40.fullmatch(str(pr.get(k) or "")) for k in ("headRefOid", "baseRefOid")):
+        return "its exact commits could not be read"
     if pr.get("isDraft") or pr.get("baseRefName") != "main":
         return "a draft, or not aimed at main"
     if head and not str(pr.get("headRefOid") or "").startswith(head):
@@ -199,8 +360,15 @@ def pr_problem(pr, files, diff, at, head=""):
     private = privacy_problem(diff or "")
     if private:
         return "privacy: " + private
+    parsed = diff_files(diff)
+    if parsed is None or set(parsed) != {f.get("filename") for f in files}:
+        return "its diff does not match its file list"
+    for path, lines in parsed.items():
+        why = evidence_problem(path, lines, rows, parked_id, at)
+        if why:
+            return why
     if pr["state"] == "MERGED":
-        return ""
+        return "" if merged_sha(pr) else "its merge commit could not be read"
     checks = pr.get("statusCheckRollup")
     if checks is None:
         return "its checks could not be read"

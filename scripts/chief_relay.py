@@ -897,18 +897,61 @@ def _out(argv, cwd=None, timeout=60):
     return r.stdout if r.returncode == 0 else None
 
 
-def read_pr(slug: str, number: int) -> tuple:
-    """(pr, files, diff) from GitHub; (None, None, None) when any part could not be read."""
-    raw = _out(["gh", "pr", "view", str(number), "--repo", slug, "--json",
-                "state,isDraft,baseRefName,headRefOid,changedFiles,statusCheckRollup,createdAt,mergeable,"
-                "mergeStateStatus,mergeCommit"])
-    files = _out(["gh", "api", "--paginate", f"repos/{slug}/pulls/{number}/files?per_page=100", "--jq",
-                  ".[] | {filename, status} | @json"])
-    diff = _out(["gh", "pr", "diff", str(number), "--repo", slug])
+PR_FIELDS = ("state,isDraft,baseRefName,baseRefOid,headRefOid,headRefName,changedFiles,statusCheckRollup,createdAt,mergeable,"
+             "mergeStateStatus,mergeCommit,author,isCrossRepository,headRepository,headRepositoryOwner")
+# What may not change while a PR is read. Checks and mergeability may settle; the second reading is the one used.
+PR_FIXED = ("state", "isDraft", "baseRefName", "baseRefOid", "headRefOid", "headRefName", "changedFiles", "author",
+            "isCrossRepository", "headRepository", "headRepositoryOwner", "mergeCommit")
+
+
+def _pr_meta(slug: str, number: int):
     try:
-        return json.loads(raw), [json.loads(x) for x in files.splitlines() if x.strip()], diff or ""
+        pr = json.loads(_out(["gh", "pr", "view", str(number), "--repo", slug, "--json", PR_FIELDS]))
     except (TypeError, ValueError):
-        return None, None, None
+        return None
+    return pr if isinstance(pr, dict) else None
+
+
+def read_pr(slug: str, number: int) -> tuple:
+    """(pr, files, diff) from GitHub, or (None, None, None). The file list and diff are read by commit, never by PR
+    number, so they are the checked head's; the PR is read again after them and any movement refuses (J4524)."""
+    none = (None, None, None)
+    first = _pr_meta(slug, number)
+    base, head = ((first or {}).get("baseRefOid") or ""), ((first or {}).get("headRefOid") or "")
+    if not all(relay_handoffs.SHA40.fullmatch(x) for x in (base, head)):
+        return none
+    span = f"repos/{slug}/compare/{base}...{head}"
+    listed = _out(["gh", "api", span, "--jq", ".files[] | {filename, status} | @json"])
+    diff = _out(["gh", "api", span, "-H", "Accept: application/vnd.github.diff"])
+    again = _pr_meta(slug, number)
+    if listed is None or diff is None or not again or any(first.get(k) != again.get(k) for k in PR_FIXED):
+        return none
+    try:
+        return again, [json.loads(x) for x in listed.splitlines() if x.strip()], diff
+    except ValueError:
+        return none
+
+
+def merged_on_main(slug: str, sha: str) -> bool:
+    """True only when GitHub says this commit is on main."""
+    status = _out(["gh", "api", f"repos/{slug}/compare/{sha}...main", "--jq", ".status"])
+    return (status or "").strip() in ("ahead", "identical")
+
+
+def records_proof(at: dt.datetime, job: dict, result: str, rows: list) -> str:
+    """Why this job may not close as merged, or "": every PR it is parked on is re-read from GitHub, passes the gate
+    again, is merged and on main, and the result names exactly those merge commits."""
+    req, prs, problem = records_gate(at, job, rows=rows)
+    if problem:
+        return problem
+    named = {(s.lower(), int(n), sha) for s, n, sha in re.findall(r"([\w.-]+/[\w.-]+)#(\d+) ([0-9a-f]{40})\b", result)}
+    actual = set()
+    for (slug, n), pr in prs.items():
+        sha = relay_handoffs.merged_sha(pr)
+        if not sha or not merged_on_main(slug, sha):
+            return f"{slug}#{n} is not merged on main"
+        actual.add((slug.lower(), n, sha))
+    return "" if actual and named == actual else "the result does not name exactly the merge commits GitHub records"
 
 
 def records_delegate(at: dt.datetime, job: dict) -> str:
@@ -922,17 +965,19 @@ def records_delegate(at: dt.datetime, job: dict) -> str:
     return leader if claude_out(at, read_json(STUDIO / "jobs" / "queue.json") or {})[0] else ""
 
 
-def records_gate(at: dt.datetime, job: dict, read=None) -> tuple:
+def records_gate(at: dt.datetime, job: dict, read=None, rows=None) -> tuple:
     """(request, {pr: (pr, problem)}, problem) for one parked job, read fresh from GitHub."""
     if chief_handoff_excluded(job):
         return None, {}, "kept for the elected Chief or Ben"
     req = relay_handoffs.merge_request(job, repo_slugs())
     if not req:
         return None, {}, "the park asks for more than a records merge"
+    if rows is None:
+        rows = (read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs", [])
     seen_prs, problem = {}, ""
     for slug, n in req["prs"]:
         pr, files, diff = (read or read_pr)(slug, n)
-        why = relay_handoffs.pr_problem(pr, files, diff, at, req["head"])
+        why = relay_handoffs.pr_problem(pr, files, diff, at, req["head"], slug, rows, job["id"])
         seen_prs[(slug, n)] = pr
         if why and not problem:
             problem = f"{slug}#{n}: {why}"
@@ -1002,8 +1047,10 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
                     timeout=120) is None:
                 print(f"records-merge: {slug}#{n} did not merge; {jid} left parked", file=sys.stderr)
                 return 1
-            pr = read_pr(slug, n)[0] or {}
-        sha = (pr.get("mergeCommit") or {}).get("oid") if pr.get("state") == "MERGED" else ""
+            checked, pr = pr["headRefOid"], _pr_meta(slug, n) or {}
+            if pr.get("headRefOid") != checked or pr.get("baseRefName") != "main":
+                pr = {}
+        sha = relay_handoffs.merged_sha(pr)
         if not sha:
             print(f"records-merge: {slug}#{n} merge not confirmed; {jid} left parked", file=sys.stderr)
             return 1
