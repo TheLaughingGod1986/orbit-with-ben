@@ -418494,13 +418494,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T01:32Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "parked for Chief: elected Chief only, code review of PR #1653 (head 78077e42c8, CI green, mergeable), then merge and let the Mini update. Rule on the four points in the PR body: self-pushed records merges, UPLOADS.json PRs, closing the parent Codex job, AGENTS.md wording. Claude to review (brief).",
+      "result": "Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418551,9 +418551,19 @@
           "at": "2026-12-03T04:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T08:00:00Z"
+        },
+        {
+          "at": "2026-12-03T04:36Z",
+          "by": "codex",
+          "what": "done: elected-Chief review completion after verified merge; Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment."
+        },
+        {
+          "at": "2026-12-03T04:36Z",
+          "by": "codex",
+          "what": "Review completion recorded directly: ordinary next is plan-paced; no new worker task or production work claimed. Worker progress preserved; separate Chief review progress used."
         }
       ],
-      "remaining_action": "Await J4524 protected-content corrections and elected-Chief ruling; PR 1653 d3549c9c76 rejected for rollout",
+      "remaining_action": "Complete: elected Chief verified and merged PR 1653; normal updater may consume merged code",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -418569,11 +418579,6 @@
           "PR and park"
         ],
         "note": "PR 1653 open, CI green, mergeable"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J4524 must fix substituted artifact hashes, omitted approval restrictions and nested approvals outside diff context, then obtain elected-Chief approval of the exact revised PR 1653 head. No merge or deployment before that ruling.",
-        "check_at": "2026-12-03T08:00:00Z"
       },
       "escalated_at": "2026-12-03T03:13Z"
     },
@@ -419797,13 +419802,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T04:15Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T02:57Z",
-      "result": "parked for Chief: rule on PR #1653 at new head 95843c193956e6952d3fc8924bbfc24acfa459f7 (substituted hash, omitted restriction and nested approval bypasses closed with tests; 15 suites pass at that head). Not merged or deployed; J4509 hold unchanged.",
+      "result": "Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment.",
       "history": [
         {
           "at": "2026-12-03T02:57Z",
@@ -419889,9 +419894,19 @@
           "at": "2026-12-03T04:25Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: rule on PR #1653 at new head 95843c193956e6952d3fc8924bbfc24acfa459f7 (substituted hash, omitted restriction and nested approval bypasses closed with tests; 15 suites pass at that head). Not merged or deployed; J4509 hold unchanged."
+        },
+        {
+          "at": "2026-12-03T04:36Z",
+          "by": "codex",
+          "what": "done: elected-Chief review completion after verified merge; Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment."
+        },
+        {
+          "at": "2026-12-03T04:36Z",
+          "by": "codex",
+          "what": "Review completion recorded directly: ordinary next is plan-paced; no new worker task or production work claimed. Worker progress preserved; separate Chief review progress used."
         }
       ],
-      "remaining_action": "Elected Chief rules on PR 1653 at head 95843c1939",
+      "remaining_action": "Complete: elected Chief verified and merged PR 1653; normal updater may consume merged code",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the safety checks before automatic record merges can go live",
