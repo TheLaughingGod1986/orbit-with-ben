@@ -121,6 +121,17 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4658 | mini | open | – | – | chief · J4656 independent failed-generation code review (HOS PR 908) | J4656 |
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4660 | mini | open | – | – | 011 picture · chief · J4657 Chief evidence ruling for Lyell t3 (HOS PR 909) | J4657 |
+| J4661 | mini | open | – | – | review · Verify condition for J3577 |  |
+| J4662 | mini | open | – | – | review · Verify condition for J3578 |  |
+| J4663 | mini | open | – | – | review · Verify condition for J3579 |  |
+| J4664 | mini | open | – | – | review · Verify condition for J3580 |  |
+| J4665 | mini | open | – | – | review · Verify condition for J3581 |  |
+| J4666 | mini | open | – | – | review · Verify condition for J3582 |  |
+| J4667 | mini | open | – | – | review · Verify condition for J3583 |  |
+| J4668 | mini | open | – | – | review · Verify condition for J3584 |  |
+| J4669 | mini | open | – | – | review · Verify condition for J3585 |  |
+| J4670 | mini | open | – | – | review · Verify condition for J3729 |  |
+| J4671 | mini | open | – | – | review · Verify condition for J4423 |  |
 
 Recently finished:
 
