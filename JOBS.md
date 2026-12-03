@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4518 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
-| J4522 | mini | open | – | – | for claudecode · review · J4400 completed ruling: independent privacy and publication review |  |
+| J4522 | mini | claimed | claudecode | 2026-12-03T05:17Z | for claudecode · review · J4400 completed ruling: independent privacy and publication review |  |
 | J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4524 | mini | open | – | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4527 | mini | claimed | gemini | 2026-12-03T05:17Z | 009 edit · for gemini · review · `gemini-argon` · HOS 009 astronaut Short: independent review of repaired cut |  |
