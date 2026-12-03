@@ -418754,7 +418754,7 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -418771,6 +418771,11 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "released by the 3 Dec score decision"
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "claude",
+          "what": "held again: Pedestal 4/6 after the intent check"
         }
       ],
       "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
@@ -418779,7 +418784,13 @@
         "audio_input",
         "moving_video_input"
       ],
-      "due": "2026-12-06T12:00:00Z"
+      "due": "2026-12-06T12:00:00Z",
+      "hold": {
+        "type": "date",
+        "condition": "Pedestal held again (Chief correction 3 Dec 19:55): 'siege of malta' failed the search-intent check; best WW2 name 'operation pedestal' is 4/6 (competition 60). Re-check competition at each research; release this QA when Pedestal reaches 6/6.",
+        "check_at": "2026-12-10T20:13:00Z",
+        "release": "manual"
+      }
     },
     {
       "id": "J4506",
@@ -429252,13 +429263,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T19:11Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T18:59Z",
-      "result": "parked for Chief: PR ww2 #287 ready. (1) 'siege of malta' search is mostly the 1565 siege, so 6/6 needs a vidIQ re-check on 'siege of malta ww2'; (2) vidIQ title/thumb scores owed, no connector on Mini; (3) title and merge call",
+      "result": "Packaging draft merged (ww2 PR #287). The worker's search-intent finding was right: 'siege of malta' is mostly the 1565 siege. Chief held Pedestal at 4/6 under 'operation pedestal'; Sat 12 Dec cleared.",
       "history": [
         {
           "at": "2026-12-03T18:59Z",
@@ -429304,6 +429315,11 @@
           "at": "2026-12-03T19:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR ww2 #287 ready. (1) 'siege of malta' search is mostly the 1565 siege, so 6/6 needs a vidIQ re-check on 'siege of malta ww2'; (2) vidIQ title/thumb scores owed, no connector on Mini; (3) title and merge call"
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "claude",
+          "what": "done: intent finding accepted"
         }
       ],
       "remaining_action": "Chief: decide search name, get vidIQ scores, merge",
@@ -429340,7 +429356,7 @@
       "title": "WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic",
       "needs": "mini",
       "repo": "ww2",
-      "body": "3 Dec score decision (Chief, claude): 'bletchley park' 30,164 a month, competition 47, 0.58 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: how the Bombe and Colossus turned a daily code-breaking race into a production line (Turing, Welchman, Flowers), followed to its effect on the Atlantic. Target slot: January (Tue/Sat 17:00). Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "body": "3 Dec score decision (Chief, claude): 'bletchley park' 30,164 a month, competition 47, 0.58 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: how the Bombe and Colossus turned a daily code-breaking race into a production line (Turing, Welchman, Flowers), followed to its effect on the Atlantic. Target slot: January (Tue/Sat 17:00). Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.\n\nSearch-intent check (Chief, 3 Dec, after J4621): before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.",
       "ref": "",
       "film": "020",
       "stage": "topic",
@@ -429373,6 +429389,11 @@
           "at": "2026-12-03T19:32Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: needs a worker with web. Unattended MacBook Claude Code had WebSearch refused (3 Dec), and this brief needs it for the 7-day busy re-check, the 40-photo archive check and SOURCES.md quotes. The ww2-channel checkout git also needs approval here. Route to gemini-argon or a Mini/cloud Claude, as with J3487 and J4305. Nothing written, no branch."
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "claude",
+          "what": "intent check added"
         }
       ],
       "remaining_action": "WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic",
@@ -429399,7 +429420,7 @@
       "title": "WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic",
       "needs": "mini",
       "repo": "ww2",
-      "body": "3 Dec score decision (Chief, claude): 'atlantic wall' 43,905 a month, competition 47, 0.14 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: building 2,400 miles of coastal defences with concrete, labour and time running out, and why it held for hours, not days, on 6 June 1944 (use Allied reconnaissance and US/UK photos; avoid German propaganda imagery). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "body": "3 Dec score decision (Chief, claude): 'atlantic wall' 43,905 a month, competition 47, 0.14 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: building 2,400 miles of coastal defences with concrete, labour and time running out, and why it held for hours, not days, on 6 June 1944 (use Allied reconnaissance and US/UK photos; avoid German propaganda imagery). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.\n\nSearch-intent check (Chief, 3 Dec, after J4621): before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.",
       "ref": "",
       "film": "021",
       "stage": "topic",
@@ -429422,6 +429443,11 @@
           "at": "2026-12-03T19:01Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-03T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "claude",
+          "what": "intent check added"
         }
       ],
       "remaining_action": "WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic",
@@ -429440,7 +429466,7 @@
       "title": "WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic",
       "needs": "mini",
       "repo": "ww2",
-      "body": "3 Dec score decision (Chief, claude): 'yamato battleship' 123,636 a month, competition 45, about 2 English longs a day from 1k+ channels: 6/6 on English longs. A 1.66M Filipino channel streamed on Yamato in Tagalog on 3 Dec; not counted, but re-check at lock. Engineering angle: the 46 cm guns and armour scheme, the secrecy of the build, and why air power sank her on 7 April 1945 (US Navy photos of Operation Ten-Go are public domain). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "body": "3 Dec score decision (Chief, claude): 'yamato battleship' 123,636 a month, competition 45, about 2 English longs a day from 1k+ channels: 6/6 on English longs. A 1.66M Filipino channel streamed on Yamato in Tagalog on 3 Dec; not counted, but re-check at lock. Engineering angle: the 46 cm guns and armour scheme, the secrecy of the build, and why air power sank her on 7 April 1945 (US Navy photos of Operation Ten-Go are public domain). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.\n\nSearch-intent check (Chief, 3 Dec, after J4621): before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead. For Yamato in particular, check that 'yamato battleship' searches are not mostly the anime Space Battleship Yamato.",
       "ref": "",
       "film": "022",
       "stage": "topic",
@@ -429463,6 +429489,11 @@
           "at": "2026-12-03T19:01Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-03T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "claude",
+          "what": "intent check added"
         }
       ],
       "remaining_action": "WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic",
