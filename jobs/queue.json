@@ -1,5 +1,5 @@
 {
-  "next_id": 4562,
+  "next_id": 4563,
   "jobs": [
     {
       "id": "J0001",
@@ -423412,6 +423412,36 @@
       "for": "claudecode",
       "kind": "studio",
       "urgent": 5
+    },
+    {
+      "id": "J4562",
+      "title": "Board: deploy the new Score tab (PR #1670) to Cloudflare Pages",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) reviewed and merged orbit-with-ben PR #1670 (merge 91d7cd8585, CI green): Ben's simpler Score tab (Coming up first; Ready, Fixable, Shelved, Already out; score check dates). From clean main: `cd 05_Analytics/kanban/board_site && python3 build.py && npx wrangler pages deploy dist --project-name studio-kanban --branch main` (README 'Deploying the page'). Then check https://board.oppti.dev/version.json equals dist/version.json (built in the cloud as d88fc03c7923605d), that /, /tracker, /ai and /version.json answer 200 with the noindex header on / and /tracker, and that the Topics tab opens on 'Coming up'. Never deploy to Vercel. No billing change. If the disk is too full for npx, wait for the disk cleanup job, then run.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T10:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T10:58Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Board: deploy the new Score tab (PR #1670) to Cloudflare Pages",
+      "for": "claudecode",
+      "kind": "studio",
+      "urgent": 8
     }
   ],
   "focus": [
