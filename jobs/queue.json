@@ -422133,9 +422133,14 @@
           "at": "2026-12-03T08:46Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4548; starting condition verification for J4437"
+        },
+        {
+          "at": "2026-12-03T08:47Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed local commit 2f682855c0 intact on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, absent from origin, no PR, and absent from main jobs/reviews and ledgers"
         }
       ],
-      "remaining_action": "Inspecting J4437 history, local worktree, and related jobs",
+      "remaining_action": "Completing thread, ledger, and NAS checksum verification",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -422150,9 +422155,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T08:46Z",
+        "at": "2026-12-03T08:47Z",
         "by": "gemini",
         "plan": [
           "Inspect J4437 history and local worktree",
@@ -422160,7 +422165,7 @@
           "Verify NAS media and main repo state",
           "Update J4437 wait or reopen and finish J4548"
         ],
-        "note": "Claimed J4548; starting condition verification for J4437"
+        "note": "Confirmed local commit 2f682855c0 intact on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, absent from o"
       },
       "taskKeys": [
         "OWB:031"
