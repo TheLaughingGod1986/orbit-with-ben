@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4508 | mini | blocked | claudecode | – | 013 picture · for claudecode · qa · HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) |  |
 | J4509 | mini | open | – | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
 | J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
+| J4511 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
