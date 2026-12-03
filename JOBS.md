@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4596 | mini | blocked | macbook | – | review · Verify condition for J4452 |  |
 | J4599 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
-| J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
+| J4601 | mini | claimed | claudecode | 2026-12-03T21:02Z | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
 | J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
 | J4605 | mini | blocked | macbook | – | review · Verify condition for J4445 |  |
