@@ -1,0 +1,81 @@
+{
+  "job": "J4590",
+  "film": "OWB:064",
+  "agent": "gemini",
+  "recorded_at": "2026-12-03T23:52:28.978Z",
+  "authorisation": {
+    "ben_uat_ok": "Board card OWB:ASK:J4559 / OWB-J4559 (cut v11, Why Does Uranus Roll Sideways?, okAt 2026-12-03T15:37:46.654Z)",
+    "approval_watch_job": "J4559",
+    "chief_short_pass": "J4400 Short PASS on J4525 independent review (PRs #1658 and #1659 merged)"
+  },
+  "cadence_slot_note": "Scheduled onto 2027-01-11T11:30:00Z (Mon 11 Jan 2027 11:30 London, GMT = UTC+0, locked Mon/Wed/Fri/Sat 11:30 cadence), exact slot targeted by J4590. Verified collision-free against live YouTube schedule (Xxql0289nJQ 1 Jan, EGSkSBCdQX8 2 Jan, Dq4ixsL5GW8 4 Jan, 69v9sLTwkMI 6 Jan, NTVD6GWjVrU 8 Jan, Sat 9 Jan open buffer, Wed 13 Jan open buffer, LE2AFNPMdGQ 15 Jan), strictly after parent long 7WOH8YGkPgU (2026-12-16T18:00:00Z), and Rule-35 clean on both parent OWB:064 and subject Uranus.",
+  "parent_title_note": "Under AGENTS.md Lesson 8, PACKAGE_MANIFEST.json parentLongTitle and description line 1 were synced to parent 7WOH8YGkPgU's live YouTube title ('Solar System Explained: Every Planet in 12 Minutes', retitled in J4620 after worker PR #1669 was opened).",
+  "verified_hashes": {
+    "master_v11": "b24a11ed2be4487955d7d42733f9d60543e4080397a73f0f0c65e38a2283d1fb",
+    "cover_v11": "8ea4df8f5153c7ac5d1fe1dec883994eac8d73760fde5bbda2e29be7fc00a9f0"
+  },
+  "gates": {
+    "listing_package": "complete=true, missing=[]",
+    "gate_shorts_open": "PASS (2027-01-11, dur=23.58s, audio=-16.6dB, motion=32.49, f0diff=2.7, cut1=2.21s, vo_onset=0.05s, tail_gap=0.69s, dhash=7f8f2fcecc7df871, visor=0.0, 0/24 and 0/48 padded; advisory duration warn outside 16.0-19.0s band carried from Chief-passed v11)",
+    "cover_score": "PASS (saturation=59.0, near_black=0%)"
+  },
+  "youtube": {
+    "videoId": "hf4CslHYX_M",
+    "url": "https://youtu.be/hf4CslHYX_M",
+    "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+    "title": "Why Does Uranus Roll Sideways?",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-11T11:30:00Z",
+    "uploadStatus": "processed",
+    "processingStatus": "succeeded",
+    "categoryId": "28",
+    "duration": "PT24S",
+    "defaultLanguage": "en-GB",
+    "defaultAudioLanguage": "en-GB",
+    "tagCount": 8,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "paidProductPlacementApi": false,
+    "madeForKidsStudioRadio": "VIDEO_MADE_FOR_KIDS_NOT_MFK (checked=true, verified after fresh reload)",
+    "alteredContentStudioRadio": "VIDEO_HAS_ALTERED_CONTENT_YES (checked=true, verified after fresh reload)",
+    "paidPromotionStudioAction": "VIDEO_PAID_PRODUCT_PLACEMENT_NO clicked, saved, and verified checked=true after fresh reload; API paidProductPlacementDetails.hasPaidProductPlacement=false",
+    "relatedVideo": {
+      "id": "7WOH8YGkPgU",
+      "title": "Solar System Explained: Every Planet in 12 Minutes",
+      "status": "pending_studio",
+      "reason": "Parent long 7WOH8YGkPgU is Private scheduled 2026-12-16T18:00:00Z; Studio Related video wiring waits until after 7WOH8YGkPgU goes public on 2026-12-16T18:00:00Z",
+      "recommendedFollowup": "Wire Related video -> 7WOH8YGkPgU on hf4CslHYX_M after 2026-12-16T18:15:00Z (alongside J4484 / J3964 / J4102)"
+    },
+    "customCover": {
+      "file": "064_short04_uranus_sideways_v11_cover.jpg",
+      "sha256": "8ea4df8f5153c7ac5d1fe1dec883994eac8d73760fde5bbda2e29be7fc00a9f0",
+      "apiThumbnails": [
+        "default",
+        "medium",
+        "high",
+        "standard",
+        "maxres",
+        "shortsAspectRatio"
+      ],
+      "shortsAspectRatio": {
+        "url": "https://i9.ytimg.com/vi/hf4CslHYX_M/sardefault.jpg?sqp=CKiAyNgG&rs=AOn4CLAjK9FaZkVuEvv8l5VdEe3R6Al-Zg",
+        "width": 1080,
+        "height": 1920
+      },
+      "studioReadback": "URANUS ROLLS SIDEWAYS? (yellow SIDEWAYS?) 1080x1920 vertical cover over JWST NIRCam Uranus visually confirmed from live sardefault.jpg and inside YouTube Studio after fresh reload"
+    },
+    "captions": {
+      "id": "AUieDabVq-CT5G2ExReSMEWHHKRgdOchZXIXPFA2aBCSk27W",
+      "language": "en-GB",
+      "trackKind": "standard",
+      "status": "serving",
+      "isDraft": false
+    }
+  },
+  "buffer": {
+    "sent": false,
+    "deferred": "goes public 2027-01-11T11:30:00.000Z, beyond Buffer's 7-day window: the daily check schedules it nearer the time",
+    "registeredInUploadsJson": true,
+    "errors": []
+  }
+}
