@@ -1,0 +1,35 @@
+# J4561 disk recovery — detached offload in progress
+
+Codex covering, 3 December 2026. This is an interim recovery record, not completion of the 30 GB free-space target.
+
+## Evidence
+
+- Initial free space: internal volume 3.5 GiB; MiniWork 711 MiB. MiniWork scratch used 190.72 GiB, and its desk folder used 32.07 GiB.
+- `mini_repair.py --json` completed. It proposed cache cleanup and retained worktrees outside `/tmp`; no repair deletion was applied. All three required checkouts pulled successfully using the sandbox exception for git metadata writes.
+- `du` inspected MiniWork, render scratch, the internal desk, both film checkouts and the internal Library. The latter includes personal application data and was left alone.
+- Completed-job scratch candidates total 44.54 GiB. `CANDIDATES.json` is an inventory, not a deletion receipt. Git repositories (including bare backups), symlinks and any folder named by unfinished jobs are rejected by the offload runner.
+- The existing J4557 offloader was already running, copying J3370-ledger to NAS staging. It was left untouched; no second copy of that process was started.
+
+## Running recovery
+
+Session: `J4561-offload` (tmux).
+
+- Runner: `/Users/benjaminoats/_desk/J4561/offload.py`
+- Log: `/Users/benjaminoats/_desk/logs/J4561-offload.log`
+- Exit-code receipt: `/Users/benjaminoats/_desk/logs/J4561-offload.done`
+- Per-folder results and before/after byte counts: `/Users/benjaminoats/_desk/J4561/results.json`
+- Destination: `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561/<original-folder-name>/`
+
+The mounted NAS was checked before writes. The Mini's emergency daytime exception applies because both local volumes were below 20 GB. Copy uses `nice -n 15 rsync -a --partial --update`, without a delete option. Each source is hashed before copying; destination file names, sizes and SHA-256 hashes must match; the source is hashed again to establish stability. Job ownership is checked again immediately before local removal. Only then is `SHA256SUMS.txt` written at the destination and the verified local contents replaced by `MOVED_TO_NAS.txt`. Nothing on the NAS is deleted. The process stops at 32 GiB free on MiniWork, or after exhausting eligible folders. It preserves any failed copy locally.
+
+At this checkpoint the first folder, completed job J3787's `J3787-006`, is copying. No recovered bytes are claimed until its verification finishes. The report worktree was recreated on the internal disk after its clean MiniWork copy was removed; this restored the SSD space used by that checkout.
+
+## Resume
+
+1. Read the `.done` file and log before starting anything. Missing `.done` means the process remains running: do not launch a second copy. Inspect results.json for each verified move.
+2. Once it exits, record actual free space and per-folder receipts here. Do not call the job done until both volumes meet the target and the report PR is complete.
+3. Internal storage still needs recovery. The internal desk contains completed-job media, including J4324 and J4316, for a further ownership/repository/hash check. Do not touch personal application data or remove worktrees with unpushed commits. Internal space is around 2–3 GiB during this run after creating the report checkout; the 30 GB target is not met.
+
+The detached copy is expected to exceed this unattended turn's remaining time. J4561 is released for continuation with the process and receipts named above. Cost: £0. No YouTube, Buffer or film approval state changed.
+
+Thread read to #1353.
