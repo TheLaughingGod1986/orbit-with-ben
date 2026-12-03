@@ -431196,20 +431196,33 @@
           "at": "2026-12-03T21:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Finish Higgins Boat Studio end screen and scheduled readback",
+      "remaining_action": "Inspecting J4629 delivery branch and Chrome CDP tabs",
       "due": "2026-12-04T17:00:00Z",
       "kind": "studio",
       "plain": "Finish the Higgins Boat end screen and check its scheduled listing",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T21:03Z",
+        "of": 5,
+        "at": "2026-12-03T21:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect delivery records & CDP",
+          "Verify live API & Studio listing",
+          "Add end screen & check AI/schedule",
+          "Reload & verify live state",
+          "Push readback & hand off merge"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4649",
