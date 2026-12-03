@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4524 | mini | open | – | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4525 | mini | claimed | gemini | 2026-12-03T05:04Z | 064 edit · for gemini · qa · J4521 independent picture review: 064 Uranus sideways Short v11 (PR #1658) |  |
-| J4526 | mini | open | – | – | 009 edit · assembly · HOS 009 astronaut Short: repair apple insert and title placement |  |
+| J4526 | mini | claimed | claudecode | 2026-12-03T05:07Z | 009 edit · assembly · HOS 009 astronaut Short: repair apple insert and title placement |  |
 | J4527 | mini | open (after J4526) | – | – | 009 edit · review · HOS 009 astronaut Short: independent review of repaired cut |  |
 
 Recently finished:
