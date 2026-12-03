@@ -424942,9 +424942,14 @@
           "at": "2026-12-03T14:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:57Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Started J4577; read 2026-12-03.md and 2026-12-03_J4556_proposals.json"
         }
       ],
-      "remaining_action": "OWB: add the two approved source links to live descriptions (J4556)",
+      "remaining_action": "Re-read live descriptions and Studio state for aAUgIGEuPwQ and GbELka8Yu9U and check precondition hashes",
       "kind": "listing",
       "rerouted_from": {
         "needs": "mini",
@@ -424956,12 +424961,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T14:56Z",
+        "of": 4,
+        "at": "2026-12-03T14:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Preflight read and hash check",
+          "Apply approved source links",
+          "Fresh reload readback verify",
+          "Commit receipt PR and report"
+        ],
+        "note": "Started J4577; read 2026-12-03.md and 2026-12-03_J4556_proposals.json"
+      },
+      "taskKeys": [
+        "OWB:026"
+      ]
     },
     {
       "id": "J4578",
