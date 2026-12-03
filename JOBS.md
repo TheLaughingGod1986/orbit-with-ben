@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4518 | mini | claimed | macbook-2 | 2026-12-03T04:09Z | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
-| J4519 | any | open | – | – | review · Verify condition for J4516 |  |
+| J4519 | mini | open | – | – | review · Verify condition for J4516 |  |
 
 Recently finished:
 
