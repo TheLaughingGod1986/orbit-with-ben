@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4645 | mini | open | – | – | review · Verify condition for J4603 |  |
 | J4646 | gemini | open | – | – | 019 sources · facts · WW2 019: independent full v02 claims and visual-cue recheck |  |
 | J4647 | mini | open | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
+| J4648 | mini | open | – | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
 
 Recently finished:
 
