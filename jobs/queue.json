@@ -425772,18 +425772,29 @@
           "at": "2026-12-03T16:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:27Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01",
+      "remaining_action": "Check the Stuka script against its original sources",
       "kind": "facts",
       "progress": {
         "step": 0,
         "of": 3,
         "at": "2026-12-03T16:27Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and sources",
+          "Gemini checks every claim",
+          "Verify findings and open review PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4584",
