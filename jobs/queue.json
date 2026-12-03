@@ -425473,9 +425473,14 @@
           "at": "2026-12-03T15:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T15:23Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish and merge the committed decision records through J4551, then verify the handoff",
+      "remaining_action": "Check whether the astronaut Short decision records were published and merged",
       "kind": "review",
       "recheck_of": "J4529",
       "due": "2026-12-03T16:11:47+00:00",
@@ -425491,11 +425496,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T15:22Z",
+        "at": "2026-12-03T15:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read parent and approval history",
+          "Verify publication evidence",
+          "Record condition and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
