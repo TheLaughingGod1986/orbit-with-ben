@@ -1,5 +1,5 @@
 {
-  "next_id": 4659,
+  "next_id": 4660,
   "jobs": [
     {
       "id": "J0001",
@@ -432016,6 +432016,36 @@
       "remaining_action": "Independently review HOS PR 908 and merge only if safe",
       "kind": "chief",
       "plain": "Review the correction for a failed video generation charge"
+    },
+    {
+      "id": "J4659",
+      "title": "J4656 guarded failed-generation accounting apply after reviewed merge",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Run only after J4658 independent non-producer Chief review has approved and HOS PR 908 is confirmed merged at its reviewed head. Otherwise remain held; a completed review alone does not authorize apply. This is the separate guarded application of J4653 ruling section 2 for HOS:008:P05:13_rods_spread:J2241:t1 only. Read merged jobs/reviews/J4656/REPORT.md and proposal.py. Inventory active Mini/shared account readers, detached copies and running processes; verify all deployed code can replay the proposed generation_failed event, failing closed on any incompatible or unknown event. Verify the exact J2241 failure/refund promise and 12690-to-12690 audit proof on the real account. Under WriterLock use the merged method; preserve hashes and readback, liability falls by exactly 100 if J2241 released. Re-read actual exported spend under its writer lock; use the reviewed pure proposal for one append-only -100 correction, no duplicate negative or rewrite. Resume safely if shared append already happened. No ad hoc ledger editing. If required guard/apply wrapper is not available, prepare it for independent Chief review before mutation. Keep J4653 held until both its remaining entries are resolved; retain all J4639/J4640 HOS011 pilot holds. No generation, purchase, upload, schedule or other changes. Record all evidence and settlement limits.\n",
+      "ref": "J4656",
+      "film": "",
+      "stage": "",
+      "after": "J4658",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook",
+      "created_at": "2026-12-03T21:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T21:51Z",
+          "by": "macbook",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After reviewed merge and deployed-reader verification, apply only the scoped accounting correction",
+      "kind": "chief",
+      "plain": "Apply the reviewed correction for the failed generation charge",
+      "mini_only": true
     }
   ],
   "focus": [
