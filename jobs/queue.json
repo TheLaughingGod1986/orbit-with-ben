@@ -422654,9 +422654,14 @@
           "at": "2026-12-03T10:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T10:10Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review privacy, publish the completed decision branch, and route its merge to elected Chief",
+      "remaining_action": "Checking the astronaut Short decision records before publication",
       "kind": "assembly",
       "plain": "Publishing the astronaut Short review record",
       "rerouted_from": {
@@ -422670,11 +422675,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T10:09Z",
+        "at": "2026-12-03T10:10Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect decision records",
+          "Publish branch and pull request",
+          "Record handoff"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4552",
