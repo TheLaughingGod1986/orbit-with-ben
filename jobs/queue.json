@@ -423184,14 +423184,19 @@
           "at": "2026-12-03T10:14Z",
           "by": "gemini",
           "what": "step 0 of 4 done: MiniWork still 36 MiB free while J4557-space offloads to nas-staging; using /Volumes/data/studio-live/scratch for J4557 worktree and small render scratch so v02 proceeds immediately."
+        },
+        {
+          "at": "2026-12-03T10:24Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Audited all 143 v01 cuts, all 51 archive plates, and 4 SRT cues; generating 10 clean re-cropped plates on NAS and preparing perceptual-hash deduplicated v02 timeline."
         }
       ],
-      "remaining_action": "Inspecting v01 timeline, archive pool, and rebate crops to design v02 fixes",
+      "remaining_action": "Re-cropping rebate plates, building perceptual-hash deduplicated v02 timeline, and cleaning upload captions",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T10:14Z",
+        "at": "2026-12-03T10:24Z",
         "by": "gemini",
         "plan": [
           "Inspect edit and archive",
@@ -423199,7 +423204,7 @@
           "Render and run gates",
           "Preserve master and submit review"
         ],
-        "note": "MiniWork still 36 MiB free while J4557-space offloads to nas-staging; using /Volumes/data/studio-live/scratch for J4557 "
+        "note": "Audited all 143 v01 cuts, all 51 archive plates, and 4 SRT cues; generating 10 clean re-cropped plates on NAS and prepar"
       },
       "taskKeys": [
         "WW2:015"
