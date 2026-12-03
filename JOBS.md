@@ -99,13 +99,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
-| J4577 | mini | claimed | gemini | 2026-12-03T15:26Z | listing · OWB: add the two approved source links to live descriptions (J4556) |  |
 | J4578 | mini | blocked | macbook | – | review · Verify condition for J4558 |  |
 | J4579 | mini | open (after J4572) | – | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
 
 Recently finished:
 
+- J4577 done: OWB: add the two approved source links to live descriptions (J4556) (done)
 - J4576 cancelled: Verify condition for J4572 ()
 - J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
 - J4572 done: Packaging panel decision: OWB 064 Short 2 Venus and Uranus (PR #1675 open (branch macbook/J4572): wrote 05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md weighing Codex (J4569) vs combined Gemini (J4570+J4571 counted as 1 perspective per Chief reopen). KEEP Ben-approved title, v01.mp4 cut, en-GB captions, tags, social, and J4285 slot (2 Jan 2027 11:30Z). CHANGE (2-of-2): queued Codex thumb job J4579 (--after J4572, £0) for v02 custom cover (paired amber Venus clean of probe boom + icy cyan Uranus with HEAT TRAP; no THUMB_LEDGER row for a Short) and spoiler-free, search-led description keeping parent long title/link on Line 1. Posted 3-line summary (#7382545633). Chief PASS/merge of PR #1675 -> J4579 build/PR -> Chief merge + J4102 reopen. No upload or YouTube changes.)
@@ -115,4 +115,3 @@ Recently finished:
 - J4568 done: Verify condition for J4437 (Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change.)
 - J4567 done: Verify condition for J4533 (Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched.)
 - J4566 done: Verify condition for J4517 (Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend.)
-- J4565 done: Verify condition for J4102 (Verified PR #1453 merged 2 Dec 14:46:30Z and parent scheduled in 3 Dec snapshot. Approved v01 master, cover and captions hashes match. Reopened J4102 with original gates intact and remaining package finalization for J4285 slot 2 Jan 2027 11:30Z; no upload or schedule change.)
