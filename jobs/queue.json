@@ -432699,9 +432699,14 @@
           "at": "2026-12-03T22:07Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:08Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Inspecting J3582, J4096, J4101, and ww2-channel LEARNINGS/rules",
       "kind": "review",
       "recheck_of": "J3582",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432715,12 +432720,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T22:07Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-03T22:08Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J3582 and Shorts pause verdict",
+          "Verify J4096, J4101, and 009 VO gates",
+          "Update J3582 wait or reopen per evidence",
+          "Finish J4666 and report on thread"
+        ]
       }
     },
     {
