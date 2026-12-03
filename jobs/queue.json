@@ -424380,25 +424380,27 @@
           "at": "2026-12-03T20:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:37Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Waiting for detached tmux J4561-data-offload to finish offloading remaining Data media (and APOPHIS retry if needed) to reach >=30 GB free on Data",
+      "remaining_action": "Measure both disks and find completed-job scratch with safe NAS copies",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-03T19:55Z",
-        "by": "gemini",
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T20:37Z",
+        "by": "codex",
         "plan": [
-          "Audit disk and active offloaders",
-          "Remove clean pushed done-job worktrees",
-          "Lossless git repack and local cleanup",
-          "Detached NAS offload of Data media to >=30 GB",
-          "Record final receipts on PR #1672 and close"
-        ],
-        "note": "tmux J4561-data-offload still running (.done absent; owb_028 2.01 GB verified+freed, now copying desk_oppti-j2772). Remo"
+          "Measure disk and identify finished scratch",
+          "Verify NAS copies and free safe local files",
+          "Record space and publish report"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
