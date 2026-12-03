@@ -1,5 +1,5 @@
 {
-  "next_id": 4587,
+  "next_id": 4591,
   "jobs": [
     {
       "id": "J0001",
@@ -368829,13 +368829,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-27T23:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-27T23:54Z",
-      "result": "Waiting for: waiting for OWB:064 to be scheduled (PR #1390 / J3023 not yet merged, Ben-watched, or on YouTube; zero YouTube ID/publishAt) and Chief merge of PR #1419 (88a4c2e9cd, finalized 064 Short 1 v03 listing package)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T23:54Z",
@@ -368916,6 +368916,16 @@
           "at": "2026-12-01T12:20Z",
           "by": "gemini",
           "what": "remaining action: Chief slot ruling (J4285): Sat 26 Dec 11:30Z (not 23 Dec, booked Pluto fpc_Z3RkN_U). Hold unchanged until 064 long scheduled/public & PR #1419; update manifest first."
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "unblocked: listing package complete — ready to upload"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J3903)"
         }
       ],
       "remaining_action": "Chief slot ruling (J4285): Sat 26 Dec 11:30Z (not 23 Dec, booked Pluto fpc_Z3RkN_U). Hold unchanged until 064 long scheduled/public & PR #1419; update manifest first.",
@@ -368927,14 +368937,15 @@
         "title": "Package and upload OWB 064 Short 1 short v03 (Why Does Water Ice Survive 430°C Heat on Mercury?) Private, 2026-12-23T11:30Z",
         "number": "064 Short 1",
         "type": "short",
-        "airs": "2026-12-23T11:30Z",
         "channel": "OWB",
-        "card": "OWB:ASK:J3903",
+        "airs": "2026-12-23T11:30Z",
+        "card": "OWB:OK:J3964",
+        "destination": "youtube",
         "job": "J3903",
         "okAt": "2026-11-27T23:52:50.146Z"
       },
       "board_ok": {
-        "id": "OWB-J3903",
+        "id": "OWB-J3964",
         "at": "2026-11-27T23:52:50.146Z",
         "version": "v03",
         "handled": true
@@ -368954,15 +368965,7 @@
       },
       "taskKeys": [
         "OWB:064"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "OWB:064 long not scheduled: PR #1390 still OPEN at 04efcac19a, J3023 still blocked before Ben watch (watch due Fri 11 Dec 18:00 London), no 064 YouTube id/publishAt in UPLOADS.json; and Chief merge of PR #1419 (88a4c2e9cd) still OPEN. Checked by claudecode 2026-11-30 ~15:35Z. Long cannot be scheduled before Ben watch, so next check after 11 Dec 18:00 London.",
-        "check_at": "2026-12-11T19:00:00Z",
-        "last_recheck": "J4216",
-        "checked_at": "2026-11-30T14:01:45+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3965",
@@ -417588,6 +417591,11 @@
           "at": "2026-12-03T09:50Z",
           "by": "claude",
           "what": "Chief: Short PASS on Geminids v02 (J4494 independent KEEP); PRs #1654 and #1657 merged; Ben's watch card OWB:ASK:J4494 stands (due 8 Dec 12:00Z)"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4588"
         }
       ],
       "remaining_action": "None",
@@ -417621,7 +417629,7 @@
         ],
         "note": "Opened review PR #1657, created and verified playable Ben watch card OWB:ASK:J4494 (HTTP 302)"
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch Geminids dated Short v02 (18.0 s, sha256 4b3a1a83ae2740c1b6a1b58cbda56f294e8315eb3aa00b3c4fd753339fab3e73) before upload/scheduling for Thu 10 Dec 11:30 UTC. Note: NASA ISS meteor footage (Shots 1 & 5) has visible dark-sky camera grain/noise (gates PASS with low-detail warnings; meteor heads and green trails read cleanly at phone size).",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/06_Final-Exports/owb_dated_2026_12_14_geminids_v02.mp4",
         "version": "v02",
@@ -418658,6 +418666,11 @@
           "at": "2026-12-03T01:05Z",
           "by": "claudecode",
           "what": "done: HOS 008 s07 v04 staged for Ben's watch: NAS + UAT SHA-256 e08bd1de...f4ff verified; package 'What Is a Leyden Jar?' in HOS PR #885 (lint:package 0, check_all ALL PASS, dry run OK); proposed slot Tue 15 Dec 11:30 London (Sun 13 Dec skipped: consecutive 008 Shorts); awaits set (008 Short s07, due 10 Dec 18:00 London). Chief: merge #885. No upload, schedule, Buffer or spend."
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4589"
         }
       ],
       "remaining_action": "None: waiting for Ben's watch and the Chief's merge of the package",
@@ -418687,7 +418700,8 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "awaits_ben": {
+      "done_ref": "885",
+      "awaits_was": {
         "what": "Watch the HOS 008 Leyden jar Short (19 s): What Is a Leyden Jar?, before it is uploaded (planned for Tue 15 Dec 11:30)",
         "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s07_leyden_jar_v04.mp4",
         "version": "v04",
@@ -418696,8 +418710,7 @@
         "title": "What Is a Leyden Jar?",
         "number": "008 Short s07",
         "type": "short"
-      },
-      "done_ref": "885"
+      }
     },
     {
       "id": "J4508",
@@ -422756,6 +422769,11 @@
           "at": "2026-12-03T09:36Z",
           "by": "codex",
           "what": "blocked: Staging/package work finished at local HOS branch codex/J4550-astronaut-uat, f53509dd, worktree /private/tmp/J4550-stage. Publication blocked: automatic review rejected both branch push and queueing the standing Claude Code fallback, citing missing destination-specific authorization for repository egress. No further push attempted. Exact private Play hash verified; HOS:ASK:J4550 published; board_check PASS; package/covers NAS parity verified; HOS checks pass. Desk report 7373915259. J4511 Ben watch approval hold retained; no upload or schedule."
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4587"
         }
       ],
       "remaining_action": "Publish the completed package records via Claude Code; Ben watch approval remains required",
@@ -422777,7 +422795,12 @@
       "taskKeys": [
         "HOS:009"
       ],
-      "awaits_ben": {
+      "hold": {
+        "type": "ben",
+        "condition": "Staging/package work finished at local HOS branch codex/J4550-astronaut-uat, f53509dd, worktree /private/tmp/J4550-stage. Publication blocked: automatic review rejected both branch push and queueing the standing Claude Code fallback, citing missing destination-specific authorization for repository egress. No further push attempted. Exact private Play hash verified; HOS:ASK:J4550 published; board_check PASS; package/covers NAS parity verified; HOS checks pass. Desk report 7373915259. J4511 Ben watch approval hold retained; no upload or schedule.",
+        "check_at": "2026-12-03T15:36:26+00:00"
+      },
+      "awaits_was": {
         "what": "Watch the astronaut Short continuously on your phone: check the cool-to-warm station cut at 4.6 seconds, sharpness, captions, sound and continuous loop seam. Exact v02 SHA-256 1943218bd93ad365dc7b6b947de4a2231975d0ce9d7ed4782ad5280f294f7ca3. Internal PASS only; final watch approval required.",
         "file": "/Users/benjaminoats/_desk/watch/J4550/hos_009_s05_astronauts_float_v02.mp4",
         "version": "v02",
@@ -422787,11 +422810,6 @@
         "number": "S05",
         "type": "short",
         "destination": "youtube"
-      },
-      "hold": {
-        "type": "ben",
-        "condition": "Staging/package work finished at local HOS branch codex/J4550-astronaut-uat, f53509dd, worktree /private/tmp/J4550-stage. Publication blocked: automatic review rejected both branch push and queueing the standing Claude Code fallback, citing missing destination-specific authorization for repository egress. No further push attempted. Exact private Play hash verified; HOS:ASK:J4550 published; board_check PASS; package/covers NAS parity verified; HOS checks pass. Desk report 7373915259. J4511 Ben watch approval hold retained; no upload or schedule.",
-        "check_at": "2026-12-03T15:36:26+00:00"
       }
     },
     {
@@ -423661,6 +423679,11 @@
           "at": "2026-12-03T10:06Z",
           "by": "gemini",
           "what": "done: OWB 064 Uranus sideways Short v11 staged for Ben's watch: NAS SHA-256 b24a11ed2be4487955d7d42733f9d60543e4080397a73f0f0c65e38a2283d1fb verified; package 'Why Does Uranus Roll Sideways?' (9-cue 46-word en-GB SRT, parent 7WOH8YGkPgU, slot Mon 11 Jan 2027 11:30 London / 2027-01-11T11:30:00.000Z) in PR #1669 (4f3f1d776c; youtube:package dry-run rc 0, gate_shorts_open PASS); exact MP4 and cover copied to iCloud + NAS OWB UAT (SHA re-checked); awaits set (064 Short 4, due 22 Dec 18:00 London, 46-word note included); reported on studio thread #1353 (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7374735366). No upload, schedule, Buffer or spend."
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4590"
         }
       ],
       "remaining_action": "Done",
@@ -423682,7 +423705,8 @@
       "taskKeys": [
         "OWB:064"
       ],
-      "awaits_ben": {
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1669",
+      "awaits_was": {
         "what": "Watch OWB 064 Short 4 Uranus sideways v11 (Why Does Uranus Roll Sideways?, 23.6 s; note: 46 words, below the 55-65 house range, carried from locked v08 clauses) before upload",
         "file": "OWB UAT/064_short04_uranus_sideways_v11.mp4",
         "version": "v11",
@@ -423692,8 +423716,7 @@
         "title": "Why Does Uranus Roll Sideways?",
         "number": "064 Short 4",
         "type": "short"
-      },
-      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1669"
+      }
     },
     {
       "id": "J4560",
@@ -425812,6 +425835,218 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4587",
+      "title": "Package and upload HOS S05 short v02 (Why Do Astronauts Float in Space?) Private, 2026-12-13T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Do Astronauts Float in Space?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4550; cut: v02.\nApproval/watch job: J4550.\nWatch file: ~/_desk/watch/J4550/hos_009_s05_astronauts_float_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4550)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Users/benjaminoats/_desk/watch/J4550/hos_009_s05_astronauts_float_v02.mp4",
+        "version": "v02",
+        "title": "Package and upload HOS S05 short v02 (Why Do Astronauts Float in Space?) Private, 2026-12-13T11:30Z",
+        "number": "S05",
+        "type": "short",
+        "destination": "youtube",
+        "airs": "2026-12-13T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4550",
+        "job": "J4550",
+        "okAt": "2026-12-03T15:37:22.066Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4550",
+        "at": "2026-12-03T15:37:22.066Z",
+        "version": "v02",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4588",
+      "title": "Package and upload OWB  short v02 (How Many Geminids Can You See on December 13?) Private, 2026-12-10T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"How Many Geminids Can You See on December 13?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J4494; cut: v02.\nApproval/watch job: J4494.\nWatch file: /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/06_Final-Exports/owb_dated_2026_12_14_geminids_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J4494)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-12-14_geminids/06_Final-Exports/owb_dated_2026_12_14_geminids_v02.mp4",
+        "version": "v02",
+        "airs": "2026-12-10T11:30Z",
+        "title": "Package and upload OWB  short v02 (How Many Geminids Can You See on December 13?) Private, 2026-12-10T11:30Z",
+        "type": "short",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4494",
+        "destination": "youtube",
+        "number": "",
+        "job": "J4494",
+        "okAt": "2026-12-03T15:37:38.732Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4494",
+        "at": "2026-12-03T15:37:38.732Z",
+        "version": "v02",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4589",
+      "title": "Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"What Is a Leyden Jar?\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4507; cut: v04.\nApproval/watch job: J4507.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s07_leyden_jar_v04.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v04 (asked in J4507)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s07_leyden_jar_v04.mp4",
+        "version": "v04",
+        "title": "Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z",
+        "number": "008 Short s07",
+        "type": "short",
+        "airs": "2026-12-15T11:30Z",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4507",
+        "destination": "youtube",
+        "job": "J4507",
+        "okAt": "2026-12-03T15:37:42.970Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4507",
+        "at": "2026-12-03T15:37:42.970Z",
+        "version": "v04",
+        "handled": true
+      }
+    },
+    {
+      "id": "J4590",
+      "title": "Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Upload to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations. Listing package is complete (title, thumbnail, description, tags).\nApproved board card: OWB:ASK:J4559; cut: v11.\nApproval/watch job: J4559.\nWatch file: OWB UAT/064_short04_uranus_sideways_v11.mp4.\nListing package: .",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:51Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v11 (asked in J4559)"
+        }
+      ],
+      "remaining_action": "Upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/064_short04_uranus_sideways_v11.mp4",
+        "version": "v11",
+        "airs": "2027-01-11T11:30Z",
+        "title": "Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z",
+        "number": "064 Short 4",
+        "type": "short",
+        "channel": "OWB",
+        "card": "OWB:ASK:J4559",
+        "destination": "youtube",
+        "job": "J4559",
+        "okAt": "2026-12-03T15:37:46.654Z"
+      },
+      "board_ok": {
+        "id": "OWB-J4559",
+        "at": "2026-12-03T15:37:46.654Z",
+        "version": "v11",
+        "handled": true
+      }
     }
   ],
   "focus": [
