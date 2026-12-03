@@ -427012,9 +427012,14 @@
           "at": "2026-12-03T17:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T17:37Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4598; verified non-producer independence (claudecode built v04 in J4597)"
         }
       ],
-      "remaining_action": "Verify the corrected pictures and unchanged sound mix",
+      "remaining_action": "Reading QA_REVIEW_J4592_v03.md and v04 build evidence",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the Higgins Boat picture fixes before Ben watches",
@@ -427028,14 +427033,23 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T17:31Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-03T17:37Z",
+        "by": "gemini",
+        "plan": [
+          "Read v03 review and v04 build record",
+          "Verify audio, SRT, and unchanged-row frame identity",
+          "Inspect changed rows and code-card labels at 1920x1080",
+          "Verify limits, archive share, and unmodified gates",
+          "Write QA report, push branch, and record verdict"
+        ],
+        "note": "Claimed J4598; verified non-producer independence (claudecode built v04 in J4597)"
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4599",
