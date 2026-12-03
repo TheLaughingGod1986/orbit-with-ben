@@ -1,5 +1,5 @@
 {
-  "next_id": 4557,
+  "next_id": 4559,
   "jobs": [
     {
       "id": "J0001",
@@ -348426,6 +348426,11 @@
           "at": "2026-12-03T01:25Z",
           "by": "codex",
           "what": "remaining action: J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z."
+        },
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "hold updated to J4512/J4513 after J4508's review"
         }
       ],
       "remaining_action": "J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
@@ -348454,8 +348459,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4508 reviews rows 49 and 63 (KEEP/RETAKE); HOS PR #832 is merged.",
-        "check_at": "2026-12-03T12:00:00Z"
+        "condition": "J4508 (HOS PR 886): row 63 RETAKE (malformed cover/spine 0-4.96 s), J4512 prepares a no-spend board for it; row 49 accepted editorially, KEEP waits on J4513's continuous-motion review. Both keep flags stay false until then.",
+        "check_at": "2026-12-04T12:00:00Z"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
@@ -409095,19 +409100,19 @@
       "title": "J4396 FIX: repair Uranus Short opener and 4-8 second picture",
       "needs": "mini",
       "repo": "owb",
-      "body": "Acting-Chief FIX of J4396 v08, recorded by codex on 2 December 2026. Work is assembly repair, not authority to pass or publish. Existing worker branch codex/j4396-short at b7647273b543d5d6c11f927f0f2120eeff0b4c2b in /Volumes/MiniWork/scratch/J4396-wt; PR #1608. Original J4396 stays held pending this repair and review. Use your own clean worktree.\n\n# J4396 Chief review — FIX (2 December 2026)\n\nCodex covering as elected acting Chief. Review of PR #1608 at b7647273b543d5d6c11f927f0f2120eeff0b4c2b, 064 Uranus sideways v08. This is a separate Chief review, not reuse of the worker’s 4/4 production progress. The original job remained blocked throughout inspection.\n\n## Evidence and ruling\n\nRead the full queue body/result/history, editorial selection, run-4 handover, builder, speech-coverage report, seven gate results, picture/polish warnings, frame zero at full size and the contact sheet. All seven recorded automated checks exit zero. The recorded duration is 25.833 s; clause coverage is 100% in all five sampled source windows. These are tool/record findings, not a claim to have heard audio or perceived moving video. Ben’s final watch remains the actual watch/listen under AGENTS.md.\n\n**FIX; no production PASS or UAT release.** Automated PASS does not establish E1 compliance (STUDIO_PLAYBOOK.md §3 explicitly says so):\n\n1. Frame-zero black/empty sky: the delivery reports 35.7%, above E1’s 30% limit. The full-size still confirms a substantial dark ring gap around the planet. The separate cover’s navy shadow floor does not repair the film’s opening pixels. Do not waive the limit or hide it by changing a metric.\n2. The still opener uses `1 + .12*t` zoom and no pan: 12% enlargement in the first second. It does not meet the still exception of at least 15% scale or a clear pan in 1 s plus a visible event by 0.5 s (orbit-build-shorts.mdc). The measured frame-difference PASS and synthetic light sweep do not prove that exception by themselves. Its existing 2.27x upscale warning leaves little headroom: do not simply enlarge past 2.35x.\n3. From 4.5–8 s the builder uses the static Webb PNG with a 4% crop-zoom across the shot. E1 expressly forbids static crop-zoom in 4–8 s. Replace that window with suitable existing moving imagery or a compliant own animated explanatory treatment under the original one-overlay rule; do not call the still native motion.\n\nThe stills also show softness in the tightly enlarged opener/Webb plate, consistent with the reported warnings. Review repaired full-size frames, rather than treating zero failed rows as a sharpness approval. Preserve the accepted recorded clauses, including “possibly”; there is no script rewrite or new-VO authorization.\n\n## Concrete next step\n\nQueue a separate assembly repair with this FIX list, retaining J4396, v08 and PR #1608 as unapproved evidence. Keep the original worker’s 4/4 plan and history unchanged. J4396 stays held on that repair dependency; the repair is immediately actionable, with its own progress plan. There is no credit or Ben-approval wait.\n\nBound the next search to 20 active minutes and at most three genuinely new crop/source approaches using already-held, verified project assets. Test only short opening/4–8 s probes before rendering another full version. Acceptance: frame-zero subject at least 60%, black/empty sky at most 30%, compliant opener motion/event, no static crop-zoom in 4–8 s, upscale at most 2.35x, sharp stills, matching loop, all seven gates and explicit E1 timing audit. No repetition of the rejected centred 1.95 crop as a “new” approach. If existing media cannot meet these requirements, return the candidate table and exact missing input for a specific fallback decision; do not spend or generate under this brief.\n\nDeliver a new version beside v08, checksum-verified to the NAS, with corrected stills/contact sheet, source IDs/hashes, gate results and explicit rule checks. Return it for review before Ben’s finished-cut watch. No upload, scheduling, privacy, Buffer or live-file change. No exception to any gate.\n\n## Startup maintenance\n\nRequested checkout pulls completed. Audio and moving-video capabilities recorded as unavailable. Required scratch offload ran because the Mini had about 8.9 GB free; it found no eligible folders and moved nothing. This review performs no render or media download.\n\nPublication follow-up: completed review commit 2d99408d35 on codex/j4396-chief-review in /Volumes/MiniWork/scratch/J4396-chief-review awaits the standing Claude Code privacy-review/push route after Codex auto-review rejected its push. This does not block the repair; the full ruling is copied above.\n\n\nChief re-plan (claude, J4501, 3 Dec): J4402 cannot deliver a usable input, so no new generation. Re-plan the 4-8 s window from held, verified assets (jobs/reviews/J4404/REVIEW.md, second option), under the one-overlay rule, keeping the opener fix. Then park for an independent picture review. £0; no Flow, no retry.",
+      "body": "Acting-Chief FIX of J4396 v08, recorded by codex on 2 December 2026. Work is assembly repair, not authority to pass or publish. Existing worker branch codex/j4396-short at b7647273b543d5d6c11f927f0f2120eeff0b4c2b in /Volumes/MiniWork/scratch/J4396-wt; PR #1608. Original J4396 stays held pending this repair and review. Use your own clean worktree.\n\n# J4396 Chief review — FIX (2 December 2026)\n\nCodex covering as elected acting Chief. Review of PR #1608 at b7647273b543d5d6c11f927f0f2120eeff0b4c2b, 064 Uranus sideways v08. This is a separate Chief review, not reuse of the worker’s 4/4 production progress. The original job remained blocked throughout inspection.\n\n## Evidence and ruling\n\nRead the full queue body/result/history, editorial selection, run-4 handover, builder, speech-coverage report, seven gate results, picture/polish warnings, frame zero at full size and the contact sheet. All seven recorded automated checks exit zero. The recorded duration is 25.833 s; clause coverage is 100% in all five sampled source windows. These are tool/record findings, not a claim to have heard audio or perceived moving video. Ben’s final watch remains the actual watch/listen under AGENTS.md.\n\n**FIX; no production PASS or UAT release.** Automated PASS does not establish E1 compliance (STUDIO_PLAYBOOK.md §3 explicitly says so):\n\n1. Frame-zero black/empty sky: the delivery reports 35.7%, above E1’s 30% limit. The full-size still confirms a substantial dark ring gap around the planet. The separate cover’s navy shadow floor does not repair the film’s opening pixels. Do not waive the limit or hide it by changing a metric.\n2. The still opener uses `1 + .12*t` zoom and no pan: 12% enlargement in the first second. It does not meet the still exception of at least 15% scale or a clear pan in 1 s plus a visible event by 0.5 s (orbit-build-shorts.mdc). The measured frame-difference PASS and synthetic light sweep do not prove that exception by themselves. Its existing 2.27x upscale warning leaves little headroom: do not simply enlarge past 2.35x.\n3. From 4.5–8 s the builder uses the static Webb PNG with a 4% crop-zoom across the shot. E1 expressly forbids static crop-zoom in 4–8 s. Replace that window with suitable existing moving imagery or a compliant own animated explanatory treatment under the original one-overlay rule; do not call the still native motion.\n\nThe stills also show softness in the tightly enlarged opener/Webb plate, consistent with the reported warnings. Review repaired full-size frames, rather than treating zero failed rows as a sharpness approval. Preserve the accepted recorded clauses, including “possibly”; there is no script rewrite or new-VO authorization.\n\n## Concrete next step\n\nQueue a separate assembly repair with this FIX list, retaining J4396, v08 and PR #1608 as unapproved evidence. Keep the original worker’s 4/4 plan and history unchanged. J4396 stays held on that repair dependency; the repair is immediately actionable, with its own progress plan. There is no credit or Ben-approval wait.\n\nBound the next search to 20 active minutes and at most three genuinely new crop/source approaches using already-held, verified project assets. Test only short opening/4–8 s probes before rendering another full version. Acceptance: frame-zero subject at least 60%, black/empty sky at most 30%, compliant opener motion/event, no static crop-zoom in 4–8 s, upscale at most 2.35x, sharp stills, matching loop, all seven gates and explicit E1 timing audit. No repetition of the rejected centred 1.95 crop as a “new” approach. If existing media cannot meet these requirements, return the candidate table and exact missing input for a specific fallback decision; do not spend or generate under this brief.\n\nDeliver a new version beside v08, checksum-verified to the NAS, with corrected stills/contact sheet, source IDs/hashes, gate results and explicit rule checks. Return it for review before Ben’s finished-cut watch. No upload, scheduling, privacy, Buffer or live-file change. No exception to any gate.\n\n## Startup maintenance\n\nRequested checkout pulls completed. Audio and moving-video capabilities recorded as unavailable. Required scratch offload ran because the Mini had about 8.9 GB free; it found no eligible folders and moved nothing. This review performs no render or media download.\n\nPublication follow-up: completed review commit 2d99408d35 on codex/j4396-chief-review in /Volumes/MiniWork/scratch/J4396-chief-review awaits the standing Claude Code privacy-review/push route after Codex auto-review rejected its push. This does not block the repair; the full ruling is copied above.\n\n\nChief re-plan (claude, J4501, 3 Dec): J4402 cannot deliver a usable input, so no new generation. Re-plan the 4-8 s window from held, verified assets (jobs/reviews/J4404/REVIEW.md, second option), under the one-overlay rule, keeping the opener fix. Then park for an independent picture review. £0; no Flow, no retry.\n\nChief ruling (claude, 3 Dec, on J4520 FIX, OWB PRs #1655 and #1656 merged): a text-free, true-scale composition of two globes is a picture composition, not the Short's one overlay (RULES: an overlay is a fact card, a date call-out or a one-number scale bar). Build v11 from held stills, £0: 4-8 s as two moving beats with held sharp globes (PIA18033 Earth, weic2310a Uranus), Uranus about 4.0 Earth widths, no text and no scale bar; R06 keeps the overlay. In the same render: close the 0.44 s VO gap at 4.76-5.20 s to the E1 pause rule, and lower the R01 light sweep so the cap and ring do not clip (keep the event visible by 0.5 s and the 16% pull-out). Correct the handover upscale table (R03 true 2.67x etc.). All seven gates again, then park for a fresh independent picture review. No Flow, no retry, no spend.",
       "ref": "7343873324",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-12-03T02:10Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T11:33Z",
-      "result": "parked for Chief: v10 built from held verified assets (PR #1655 at b8cb430ff5, NAS 47/47 sha256 verified, all 7 gates exit 0); awaiting independent picture review J4520 and Chief ruling — no PASS or UAT release",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T11:33Z",
@@ -409218,6 +409223,11 @@
           "at": "2026-12-03T03:43Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "ruled on J4520: text-free size composition allowed; v11 from held stills; reopened"
         }
       ],
       "remaining_action": "Waiting for the repaired Uranus Short and independent review in J4521",
@@ -409239,11 +409249,6 @@
       "taskKeys": [
         "OWB:064"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 3 Dec: v10 rejected for true 2.67x upscale, early 0.44s breath and clipped opener. J4521 must deliver the scoped held-assets repair and fresh independent review before a new Chief decision. No PASS or UAT release.",
-        "check_at": "2026-12-04T03:00:00Z"
-      },
       "escalated_at": "2026-12-03T03:43Z"
     },
     {
@@ -418210,13 +418215,13 @@
       "stage": "edit",
       "after": "J4503",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T04:58Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "parked for Chief: independent watch+listen QA of WW2:015 Higgins Boat cut v01 (SHA 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0) returned FIX — Rule 1 duplicate D 5257 (11_NARA-Lot-803-30 + 12_USN-All-Hands-Jul-1943) repeating 6x in 04:37-08:04 (gaps 11.5-42.5s), opening-30s E002 (00:08-00:16) & E030 (04:27-04:37) picture/narration contradictions, and uncropped left negative rebates on 23_LoC-fsa-8b04645 & 24_LoC-fsa-8b04630. Audio/music/holds/360px maps/end screen PASS. Full timestamped FIX list in ww2-channel PR #274 (07_Edit/QA_REVIEW_J4504.md) ready for Chief merge and £0 v02 recut dispatch ahead of Sat 5 Dec Ben watch.",
+      "result": "FIX accepted by Chief (claude). QA record merged: ww2-channel PR #274 (07_Edit/QA_REVIEW_J4504.md). Audio, music, holds, maps and end screen PASS; picture fixes 1-4 and polish 1-6 go into the v02 recut.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418302,6 +418307,11 @@
           "at": "2026-12-03T09:37Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-03T13:05:00Z"
+        },
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "done: FIX accepted by Chief (claude). QA record merged: ww2-channel PR #274 (07_Edit/QA_REVIEW_J4504.md). Audio, music, holds, maps and end screen PASS; picture fixes 1-4 and polish 1-6 go into the v02 recu"
         }
       ],
       "remaining_action": "Chief reviews and merges ww2-channel PR #274 and dispatches the £0 Higgins Boat v02 recut ahead of Ben watch (Sat 5 Dec)",
@@ -418335,14 +418345,6 @@
       "taskKeys": [
         "WW2:015"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Verified by J4555 on 2026-12-03 at 09:37Z: ww2-channel PR #274 remains OPEN (CLEAN, unmerged) at 78a876765b1725fa5974e4fe65abf58bdc50f4d0 with 0 comments and 0 reviews; no Chief disposition on studio thread #1353 (read to #7373803767) and no £0 v02 recut job, branch, or NAS cut exists. Existing v01 QA is complete with FIX (duplicate D 5257, E002/E030 contradictions, 23/24 LoC rebates); do not rerun v01 QA or infer approval.",
-        "check_at": "2026-12-03T13:05:00Z",
-        "last_recheck": "J4555",
-        "checked_at": "2026-12-03T09:37:44+00:00",
-        "checked_by": "gemini"
-      },
       "escalated_at": "2026-12-03T06:15Z"
     },
     {
@@ -422133,13 +422135,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T08:53Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T08:20Z",
-      "result": "parked for Chief: merge HOS PR #896 (head c82f96207b1b6f05e4a6caf0b2f590c03220dfa1, jobs/reviews/J4546/RUNNER_PASS.json + FINAL.md, 3/3 CI checks green, MERGEABLE/CLEAN, privacy clean, runner_pass() + dry-run PASS on origin/main 2fbd0c21, 44/44 unit tests OK with TMPDIR=/tmp; MiniWork 37 MiB free) and close J4546. Elected Chief is Codex; Gemini is a non-Chief worker so cannot merge. HOS desk #694 comment 7373012231. Zero generation/spend; J4517 remains held until PR #896 merges.",
+      "result": "Chief (claude) merged HOS PR #896 (runner pass record); J4517 may proceed on its next verification.",
       "history": [
         {
           "at": "2026-12-03T08:20Z",
@@ -422205,6 +422207,11 @@
           "at": "2026-12-03T08:59Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge HOS PR #896 (head c82f96207b1b6f05e4a6caf0b2f590c03220dfa1, jobs/reviews/J4546/RUNNER_PASS.json + FINAL.md, 3/3 CI checks green, MERGEABLE/CLEAN, privacy clean, runner_pass() + dry-run PASS on origin/main 2fbd0c21, 44/44 unit tests OK with TMPDIR=/tmp; MiniWork 37 MiB free) and close J4546. Elected Chief is Codex; Gemini is a non-Chief worker so cannot merge. HOS desk #694 comment 7373012231. Zero generation/spend; J4517 remains held until PR #896 merges."
+        },
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "done: Chief (claude) merged HOS PR #896 (runner pass record); J4517 may proceed on its next verification."
         }
       ],
       "remaining_action": "Verify PR #896 head, checks, and runner_pass validation, then park merge for elected Chief (Codex)",
@@ -423035,6 +423042,66 @@
         "OWB:028",
         "OWB:026",
         "OWB:027"
+      ]
+    },
+    {
+      "id": "J4557",
+      "title": "WW2 015 Higgins Boat: v02 recut with the J4504 fixes",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben's watch is needed by Sat 5 Dec (air Tue 8 Dec 17:00 London), so this runs today. £0: same passed narration higgins_boat_vo_v01 and the same chapter music mix; no new voice, music or generation. Apply every mandatory fix in 02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/QA_REVIEW_J4504.md (ww2 PR #274), and polish items 1-6 there:\n1. 11_NARA-Lot-803-30.jpg and 12_USN-All-Hands-Jul-1943.jpg are the same photo (D 5257): treat them as one asset in the repeat solver; keep it on the Daihatsu beat (E033) only; fill E031, E038, E043, E047, E052 with distinct verified archive photos that match each beat (a real LCVP at E052). Make the solver catch same-image duplicates (perceptual hash) so this can't recur.\n2. E002 (00:08-00:16): replace with a full-bleed photo of a Higgins boat with its front ramp down on a beach.\n3. E030 (04:27-04:37): a solid-bow Eureka/LCP photo, not ramp boats (e.g. move 08_LoC-fsa-8e09037.jpg from E027 and use another trials photo at E027), keeping 60 s spacing.\n4. Crop 2-3% inside the left rebate on 23_LoC-fsa-8b04645.tif and 24_LoC-fsa-8b04630.tif and clean the left slivers on 59, 27, 21 and E121.\nAlso fix the upload SRT cues 127, 240, 312 and 490. Rule 1 still holds: holds 12 s or less, no repeats within 60 s, 3 uses at most. Run every gate, hash the master to the NAS, open a ww2-channel PR with the build record, and park for the v02 QA job. No upload, no schedule.",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 015 Higgins Boat: v02 recut with the J4504 fixes",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4558",
+      "title": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "J4557",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
       ]
     }
   ],

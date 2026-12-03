@@ -74,7 +74,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4294 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4400 | mini | blocked | gemini | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
+| J4400 | mini | open | gemini | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4437 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble: one bounded new voice take | J4433 |
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
@@ -85,7 +85,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4497 | mini | blocked | codex | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
-| J4504 | mini | blocked | gemini | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
@@ -93,11 +92,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4529 | mini | blocked | codex | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
-| J4546 | mini | blocked | gemini | – | 013 picture · assembly · HOS 013 row 63: repair live still evidence probe after guarded refusal | J4517 |
 | J4550 | mini | blocked | codex | – | 009 edit · assembly · HOS 009 astronaut Short: stage exact v02 for Ben and prepare package |  |
 | J4551 | mini | open | – | – | for claudecode · assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4556 | any | claimed | codex | 2026-12-03T10:38Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4557 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: v02 recut with the J4504 fixes |  |
+| J4558 | mini | open (after J4557) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 
 Recently finished:
 
@@ -107,7 +107,7 @@ Recently finished:
 - J4549 done: Verify condition for J4544 (Condition satisfied: J4516 done, PRs 888/890/891/893/894 merged, board and prompt pins unchanged. Reopened J4544 for administrative closure. Later PR 895 needs updated exact approval via J4546; J4517 production hold preserved. Required scratch offload found nothing eligible; no generation or spend.)
 - J4548 done: Verify condition for J4437 (Condition not met (verified 2026-12-03T08:48Z): codex/j4437-hubble-take (local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt) is not on origin, no PR exists, jobs/reviews/J4437 and ledger rows are absent from origin/main, and no Chief/Ben publication approval or Claude Code privacy-review publication job exists (thread #1353 read to #7372701645). NAS WAV/MP3/loop SHA-256 hashes and TAKE/BILLING files verified intact. J4437 kept blocked (--recheck J4548, next check 2026-12-03T13:30:00Z); J4438/J4439 remain waiting and J4423 held. No push, bypass, spend, retake, audio claim, or live change.)
 - J4547 done: Verify condition for J4517 (UNMET: J4546 (live still evidence repair) is currently claimed by codex at step 0/4 (since 2026-12-03T08:22Z, ETA 10:22Z); no J4546 PR, separate independent code review, or updated hash-pinned runner PASS exists on history-of-science main (still at 28322c07 / J4544 PR #894 pinning pre-repair commit 90146c98, _mint_flow_v01_retake3.py sha256 ff7a7b680b3796837fb63b1929b9350069854152792733a286d33c6450f3a055). Original J4514 board ruling and gates remain valid; no retake3 media/receipt exists on NAS; Quality cutoff 2026-12-05T00:00:00Z remains ahead. Kept J4517 blocked and recorded wait --type dependency --recheck J4547 --check-at 2026-12-03T12:00:00Z. Zero spend, zero generation, zero YouTube/NAS changes.)
+- J4546 done: HOS 013 row 63: repair live still evidence probe after guarded refusal (Chief (claude) merged HOS PR #896 (runner pass record); J4517 may proceed on its next verification.)
 - J4545 done: Verify condition for J4539 (Verified J4539 waiting condition UNMET at 2026-12-03T08:03Z: J4538 PR #1665 (gemini/J4538-foh-48h-54sAav3iMQw, opened 07:19Z, Rules check SUCCESS, parked for Chief codex review/merge) is still OPEN and unmerged, so origin/main channels/ww2/05_Analytics/{READS.md,board.json,studio_read.json} still show 54sAav3iMQw 48h Studio read pending/null/absent. Updated J4539 dependency hold via jobs.py wait --recheck J4545 --check-at 2026-12-03T09:05:00Z and posted thread report (#7371792162).)
 - J4544 done: HOS 013 row 63: Chief reopen J4516, runner PASS & merge PR 888 after J4532 Gemini PASS (Administrative closure verified: J4516 done; PRs 888/890/891/893/894 merged and existing exact 90146c98 runner PASS recorded. Board and prompt pins match. Later PR 895 is not covered by old approval: J4546 updated exact approval and J4517 hold preserved. HOS desk report posted. Zero generation or spend.)
 - J4543 done: Verify condition for J4516 (Condition VERIFIED MET (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes verified on origin/main; 2026-12-05T00:00:00Z cutoff open. Worker reopen is Chief-only, so updated J4516 hold (--recheck J4543, check_at 2026-12-03T10:30:00Z) and queued Chief duty J4544 to reopen/complete J4516, decide runner PASS and merge PR #888. No merge, PASS, generation or spend (£0 / 0 cr); J4517 remains locked.)
-- J4542 done: Verify condition for J4504 (Condition verified unmet: PR 274 OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0; no comments, reviews or merge. J4504 remains on typed input hold with last_recheck J4542 and next check 2026-12-03T08:21:12Z. No QA rerun or film approval. Local evidence e40f13c1e4 at /Volumes/MiniWork/scratch/wt-J4542 branch codex/J4542-condition-check; automatic review rejected publishing this note, no retry.)
