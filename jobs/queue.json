@@ -431243,9 +431243,14 @@
           "at": "2026-12-03T22:17Z",
           "by": "codex",
           "what": "step 1 of 3 done: Versioned v02 checkpoint implements review items 1, 2, 7 and 8; 25 original plus new tests pass. Submission hard-disabled while items 3-6 and run_batch integration tests remain. Running channel checks before checkpoint release."
+        },
+        {
+          "at": "2026-12-03T22:20Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Local clean checkpoint f6346273 on codex/j4638-v02 in /Volumes/MiniWork/scratch/J4638-v02. Corrections for items 1-4,7,8; 28 tests and check_all.sh 011 pass. Items 5,6,9 remain. Hard-disabled submit. Automatic review refused unfinished branch push; no retry or publish delegation until finished."
         }
       ],
-      "remaining_action": "Finish duration and resolution detection plus no-click and charged-output recovery",
+      "remaining_action": "Finish no-click accounting and charged-output recovery, add integration tests, then publish for independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepare the anesthesia picture runner for the new Flow models",
@@ -431256,14 +431261,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-03T22:17Z",
+        "at": "2026-12-03T22:20Z",
         "by": "codex",
         "plan": [
           "Read requested fixes",
           "Correct runner and tests",
           "Verify and publish"
         ],
-        "note": "Versioned v02 checkpoint implements review items 1, 2, 7 and 8; 25 original plus new tests pass. Submission hard-disable"
+        "note": "Local clean checkpoint f6346273 on codex/j4638-v02 in /Volumes/MiniWork/scratch/J4638-v02. Corrections for items 1-4,7,8"
       }
     },
     {
