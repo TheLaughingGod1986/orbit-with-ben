@@ -95,13 +95,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
-| J4532 | gemini | claimed | gemini | 2026-12-03T06:36Z | 013 picture · for gemini · review · `gemini-argon` · HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98 | J4516 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4534 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
 | J4535 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4503 via Claude Code after privacy review (1f6d0c2) |  |
 
 Recently finished:
 
+- J4532 done: HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98 (done)
 - J4531 done: Verify condition for J4516 (Condition half met: J4518 delivered PR 888 at 90146c98 (open, CI green). No independent review of it exists, so J4516 stays blocked; queued J4532 (Gemini, pinned commit), next check 2026-12-03T07:30Z. No PASS, merge, generation or spend.)
 - J4530 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (No fixes: last 10 live Orbit listings pass; J4485's 3 fixes on G5uMANXHtNU confirmed live; chapters 7/7 on 031, 028, 032. Report 05_Analytics/live_fixes/2026-12-03.md, PR #1661 awaiting Chief merge.)
 - J4528 done: PR #1660: merge call on the J4400 v10 ruling record (Merged PR #1660 (head c830e9fd58 -> main fd3f633e2e, record only: jobs/reviews/J4400/CHIEF_RULING_v10.md, exact match to J4521 sha256 33d878ab; privacy/email/network/core checks pass; jobs/** excluded from PR workflows, main scheduled runs green). Local branch codex/j4400-chief-ruling preserved at c830e9fd58. No media PASS, no holds released, no ruling on PR #1655 or #1658. PR comment #7367650864; studio thread #7367666830.)
@@ -111,4 +111,3 @@ Recently finished:
 - J4524 done: J4509: harden delegated records merge before rollout (Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment.)
 - J4523 done: Verify condition for J4437 (Condition not met: codex/j4437-hubble-take (local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt) is not pushed to origin, no PR exists, jobs/reviews/J4437 and ledger rows are absent from main, and no Chief/Ben publication approval or Claude Code privacy-review job exists. NAS audio/TAKE/loop files are intact. J4437 kept blocked (--recheck J4523, next check 2026-12-03T08:30:00Z); J4438/J4439 remain waiting and J4423 held. No push, spend, audio claim or live change.)
 - J4522 done: J4400 completed ruling: independent privacy and publication review (Privacy review clear; codex/j4400-chief-ruling pushed unchanged at c830e9fd58; PR #1660 open, unmerged; no PASS. Merge call queued for Chief)
-- J4521 done: J4400 FIX v11: one size comparison, clean opener and VO bridge (v11 candidate on NAS (64/64 sha256), PR #1658, seven gates exit 0; independent review queued; no PASS/merge)
