@@ -426047,9 +426047,14 @@
           "at": "2026-12-03T17:53Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T17:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T17:00:00Z"
         }
       ],
-      "remaining_action": "Chief rules on the fix and merges the review",
+      "remaining_action": "Await J4604 green CI, then merge the review; J4603 owns the claims-dependent rewrite",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -426074,7 +426079,12 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "escalated_at": "2026-12-03T17:53Z"
+      "escalated_at": "2026-12-03T17:53Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Delegated-Chief ruling FIX accepted: unsupported crash-to-recovery causal link and early background detour require rewrite. Privacy review clean for owner-authored same-repo PR 278 at efd2306e860793d79805f8365692e02081184aa7. Merge held: no GitHub checks or CI workflows; explicit green-CI gate unmet. J4604 must supply real green CI on the reviewed head before authorized merge and closeout. J4603 queues script v02 after J4583 claims findings, then a fresh 300/1200-word stranger read. No script lock, production PASS, spend or other holds released.",
+        "check_at": "2026-12-04T17:00:00Z"
+      }
     },
     {
       "id": "J4585",
