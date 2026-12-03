@@ -75,6 +75,10 @@ export type { SocialCopy };
 export const DEFAULT_QUESTION = "What would you want to know next? Tell me below.";
 /** Frame 0 is often a fade from black, so the Reel cover comes from a moment in. */
 export const DEFAULT_COVER_MS = 1000;
+/** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md) and every Orbit / HOS Facebook video post. */
+export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
+const DISCLOSURE_RE = /narrated with an ai version of my voice/i;
+const DISCLOSURE_LINE_RE = /^narrated with an ai version of my voice\.?$/i;
 
 export type LedgerEntry = {
   kind: "short" | "long";
@@ -251,17 +255,45 @@ function longLead(channel: BufferChannel, opts: TextOptions): string {
 
 const same = (a: string, b: string) => words(a).join(" ") === words(b).join(" ");
 
+function stripDisclosureLines(text: string): string {
+  return text
+    .split(/\n\s*\n/)
+    .map((p) =>
+      p
+        .split("\n")
+        .filter((l) => !DISCLOSURE_LINE_RE.test(l.trim()))
+        .join("\n")
+        .trim(),
+    )
+    .filter(Boolean)
+    .join("\n\n");
+}
+
 export function buildText(video: YouTubeVideo, channel: BufferChannel, kind: "short" | "long", opts: TextOptions = {}): string {
+  const facebookVideo = channel === "facebook" && (kind === "short" || Boolean(opts.trailer));
   const hook = opts.social?.hook?.trim();
-  const first = hook || video.title.trim();
-  const question = opts.social?.question?.trim() || DEFAULT_QUESTION;
-  let body = openingParagraph(video.description);
+  const rawBody = openingParagraph(video.description);
+  const cleanedBody = facebookVideo ? stripDisclosureLines(rawBody) : rawBody;
+  let first = hook || video.title.trim();
+  let question = opts.social?.question?.trim() || DEFAULT_QUESTION;
+  let body = cleanedBody;
+  if (facebookVideo) {
+    first = stripDisclosureLines(first);
+    question = stripDisclosureLines(question);
+  }
+  const compareTitle = facebookVideo ? stripDisclosureLines(video.title.trim()) : video.title;
   // A Short's description often opens with its title: never print the same line twice.
-  if (same(body, first) || same(body, question) || (!hook && same(body, video.title))) body = "";
-  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [video.title, hook, openingParagraph(video.description)].join(" ")).join(" ");
+  if (same(body, first) || same(body, question) || (!hook && same(body, compareTitle))) body = "";
+  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [video.title, hook, cleanedBody].join(" ")).join(" ");
   const lead =
     kind === "long" ? longLead(channel, opts) : opts.filmUrl ? longLead(channel, { trailer: true, youtubeUrl: opts.filmUrl }) : "";
-  return fit({ title: first, body, tail: [question, lead, tags] }, TEXT_LIMIT[channel]);
+  if (!facebookVideo) {
+    return fit({ title: first, body, tail: [question, lead, tags] }, TEXT_LIMIT[channel]);
+  }
+  const disclosure = DISCLOSURE_RE.test([first, body, question, lead].join("\n")) ? "" : CLIP_DISCLOSURE_LINE;
+  // Facebook video posts add the AI-voice line after the link and before trailing hashtags.
+  // Never cut: planBufferMirror refuses any Facebook video caption past TEXT_LIMIT.facebook.
+  return [first, body, question, lead, disclosure, tags].filter(Boolean).join("\n\n");
 }
 
 /** Alt text for a long's thumbnail. */
@@ -477,22 +509,28 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       actions.push({ action: "skip", channel, reason: "no public thumbnail or trailer URL" });
       continue;
     }
+    const input = createInput({
+      video,
+      channel,
+      channelId,
+      kind,
+      timing,
+      mediaUrl: opts.mediaUrl,
+      thumbUrl,
+      trailerUrl: kind === "long" ? opts.trailerUrl : undefined,
+      social: opts.social,
+      youtubeUrl,
+      filmUrl: kind === "short" && opts.parentLong && !opts.standalone ? `https://youtu.be/${opts.parentLong.id}` : undefined,
+    });
+    const text = typeof input.text === "string" ? input.text : "";
+    if (channel === "facebook" && (kind === "short" || Boolean(opts.trailerUrl)) && text.length > TEXT_LIMIT.facebook) {
+      errors.push(`facebook: the caption is ${text.length} characters; facebook takes ${TEXT_LIMIT.facebook}`);
+      continue;
+    }
     actions.push({
       action: "create_post",
       channel,
-      input: createInput({
-        video,
-        channel,
-        channelId,
-        kind,
-        timing,
-        mediaUrl: opts.mediaUrl,
-        thumbUrl,
-        trailerUrl: kind === "long" ? opts.trailerUrl : undefined,
-        social: opts.social,
-        youtubeUrl,
-        filmUrl: kind === "short" && opts.parentLong && !opts.standalone ? `https://youtu.be/${opts.parentLong.id}` : undefined,
-      }),
+      input,
     });
   }
 
@@ -545,8 +583,6 @@ export function parseClipCaption(raw: string): ClipCaption {
   return data as ClipCaption;
 }
 
-/** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md). */
-export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
 /** Fewest and most hashtags on a Field Order History post. */
 export const CLIP_HASHTAGS = { instagram: [3, 5], facebook: [1, 3] } as const;
 export type ClipChannel = keyof typeof CLIP_HASHTAGS;
