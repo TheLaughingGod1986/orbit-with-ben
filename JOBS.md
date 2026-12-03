@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4539 | mini | blocked | macbook | – | review · Field Order History rules review 54sAav3iMQw 48h |  |
 | J4540 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-03 |  |
 | J4541 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J4542 | mini | open | – | – | review · Verify condition for J4504 |  |
 
 Recently finished:
 
