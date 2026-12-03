@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4598 | mini | blocked | gemini | – | 015 edit · for gemini · qa · `gemini-argon` · WW2 015 Higgins Boat: independent v04 verification |  |
 | J4599 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
 | J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
-| J4603 | mini | claimed | macbook | 2026-12-03T20:35Z | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
+| J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
 | J4605 | mini | open | – | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |

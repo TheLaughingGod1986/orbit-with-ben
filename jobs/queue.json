@@ -427673,13 +427673,13 @@
       "stage": "script",
       "after": "J4583",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-03T18:35Z",
-      "eta": "2026-12-03T20:35Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T17:57Z",
-      "result": "",
+      "result": "needs mini: git in the ww2-channel checkout needs approval on unattended MacBook runs (git status was refused, 3 Dec), so I can't branch, commit or open the WW2 PR this revision needs. Nothing was edited. Also check before rerouting: J4583 claims check is done but I found no Chief acceptance of it, and the brief needs that first.",
       "history": [
         {
           "at": "2026-12-03T17:57Z",
@@ -427695,6 +427695,11 @@
           "at": "2026-12-03T18:35Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:38Z",
+          "by": "macbook",
+          "what": "blocked: needs mini: git in the ww2-channel checkout needs approval on unattended MacBook runs (git status was refused, 3 Dec), so I can't branch, commit or open the WW2 PR this revision needs. Nothing was edited. Also check before rerouting: J4583 claims check is done but I found no Chief acceptance of it, and the brief needs that first."
         }
       ],
       "remaining_action": "Revise the opening using the claims findings, then request a fresh stranger read",
@@ -427715,6 +427720,11 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "needs mini: git in the ww2-channel checkout needs approval on unattended MacBook runs (git status was refused, 3 Dec), so I can't branch, commit or open the WW2 PR this revision needs. Nothing was edited. Also check before rerouting: J4583 claims check is done but I found no Chief acceptance of it, and the brief needs that first.",
+        "check_at": "2026-12-04T00:38:10+00:00"
       }
     },
     {
