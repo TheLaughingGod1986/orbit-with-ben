@@ -331239,17 +331239,24 @@
           "at": "2026-12-03T22:00Z",
           "by": "relay",
           "what": "condition verification queued: J4665"
+        },
+        {
+          "at": "2026-12-03T22:45Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
         }
       ],
-      "remaining_action": "Wait for 009 post-reset VO and archive harvest, then cut [S26]-[S27], assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "Wait for J4101 Shorts resumption, WW2:009 6/6 clearance & air date (J4505), and Chief title/hook/excerpt alignment to locked NARRATION_v06 [S19]-[S20]; then cut from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and put on Ben watch",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the first Operation Pedestal Short about how SS Ohio's all-welded bulkheads kept her steaming after a 27-foot torpedo hole",
       "hold": {
         "type": "input",
-        "condition": "Chief's test pause (29 Nov), not a Ben instruction: B-29 got 3 impressions in 17 h, all search (J4081), against pilot 2's 896 before any Short. New Field Order History Shorts are paused until film 004's 48-hour read (Thu 3 Dec 17:05Z) shows whether long-film reach recovers without them. Held, not cancelled; J4096 decides on 3 Dec whether builds resume.",
-        "check_at": "2026-12-03T23:00:52+00:00",
-        "recheck_task": "J4665"
+        "condition": "Not lifted: (1) Chief J4096 ruling (codex, 2 Dec 20:29Z, ww2 PR #270; corroborated 3 Dec J4538 OWB PR #1665 / J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused under Rule 1 until J4101's channel verdict (still blocked, check_at 2026-12-07T17:30:00Z; flag for Chief: J4101 waits on J3947, cancelled 3 Dec when film 006 was held at 3/6 in J4573, so J4101 needs re-basing). (2) Parent film WW2:009 Operation Pedestal was held with no air date by Chief claude on 3 Dec 19:55Z (ww2 commit cc039cc, J4621 PR #287: 'siege of malta' failed search-intent check; best honest WW2 name 'operation pedestal' is 4/6 at competition 60; Sat 12 Dec cleared; first-cut QA J4505 held to 2026-12-10T20:13:00Z until 6/6). (3) Although post-reset VO pedestal_vo_v06b passed (J3838, 30 Nov) and first-cut archive harvest completed (J4240), J3581's brief/title/hook ('27ft Torpedo Hole', '16 knots', '[S26]-[S27]', welded-bulkhead diagram) still cites claims removed from locked NARRATION_v06.txt (excerpt aligned in SHORTS_PLAN_2026-12.md to [S19]-[S20], 88 words, parked for Chief), and its Fri 11 Dec (-1d) / Wed 9 Dec watch dates are stale under Rule 1 (+1d after public long) and 009's cleared air slot.",
+        "check_at": "2026-12-07T18:00:00Z",
+        "last_recheck": "J4665",
+        "checked_at": "2026-12-03T22:45:00+00:00",
+        "checked_by": "macbook"
       }
     },
     {
