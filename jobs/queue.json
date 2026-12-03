@@ -434075,7 +434075,7 @@
     {
       "id": "J4677",
       "title": "Verify condition for J4639",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4639: Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -434095,13 +434095,26 @@
           "at": "2026-12-03T23:36Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T23:37Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-04T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Review J4654 four pilot start frames and confirm J4653 zero unposted shared charges before releasing J4640",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-04T00:36:49+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
