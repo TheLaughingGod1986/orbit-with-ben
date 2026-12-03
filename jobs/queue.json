@@ -420661,13 +420661,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T04:56Z",
-      "eta": "2026-12-03T05:26Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T04:40Z",
-      "result": "",
+      "result": "Chief KEEP: PR273 merged to main as d24c674070fd46658c310ba64cf6607d241e43b8 from exact reviewed head 1f6d0c2. Privacy review corroborated; JSON and Python syntax valid; timeline limits independently pass; NAS master and both stems hash/size reverified. Publication complete only, no creative QA PASS. Follow-up: complete J4503 assembly handoff to unlock existing independent non-producer QA J4504; seven low-detail warnings and inherited scope notes remain for QA; clear expired film edit claim in QA records. No spend or live changes.",
       "history": [
         {
           "at": "2026-12-03T04:40Z",
@@ -420713,6 +420713,11 @@
           "at": "2026-12-03T04:56Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T04:56Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: PR273 merged to main as d24c674070fd46658c310ba64cf6607d241e43b8 from exact reviewed head 1f6d0c2. Privacy review corroborated; JSON and Python syntax valid; timeline limits independently pass; NAS master and both stems hash/size reverified. Publication complete only, no creative QA PASS. Follow-up: complete J4503 assembly handoff to unlock existing independent non-producer QA J4504; seven low-detail warnings and inherited scope notes remain for QA; clear expired film edit claim in QA records. No spend or live changes."
         }
       ],
       "remaining_action": "Chief: merge PR 273",
@@ -420736,7 +420741,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/273"
     }
   ],
   "focus": [
