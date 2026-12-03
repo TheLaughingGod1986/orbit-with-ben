@@ -162,6 +162,17 @@ describe("mirrorVideo (after an upload)", () => {
     expect(mem.get().videos.short0000001.dueAt).toBe("2026-10-05T10:30:00.000Z");
   });
 
+  it("never uploads or posts when a Facebook video caption exceeds Facebook's 5000-character limit (J4563)", async () => {
+    const client = fakeClient();
+    const d = deps({ videos: [video({ description: "a".repeat(5000) }), LONG], client });
+    const out = await mirrorVideo({ videoId: "short0000001", longId: "long0000001", mediaPath: "/tmp/short.mp4" }, d);
+    expect(out.plan.errors.join("; ")).toMatch(/facebook takes 5000/);
+    expect(out.plan.actions).toEqual([]);
+    expect(d.host).not.toHaveBeenCalled();
+    expect(client.createPost).not.toHaveBeenCalled();
+    expect(out.sent).toBe(false);
+  });
+
   it("never uploads the file for a Short it refuses", async () => {
     const d = deps({ videos: [video({ publishAt: "2026-10-03T10:30:00Z" }), video({ id: "long0000001", durationSeconds: 600, publishAt: "2026-10-04T17:00:00Z" })] });
     const out = await mirrorVideo({ videoId: "short0000001", longId: "long0000001", mediaPath: "/tmp/short.mp4" }, d);
