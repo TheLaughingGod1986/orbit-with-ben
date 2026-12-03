@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4605 | mini | blocked | macbook | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4607 | mini | blocked | claudecode | – | review · Verify condition for J3501 |  |
-| J4612 | mini | open | – | – | review · Verify condition for J4275 |  |
+| J4612 | mini | claimed | codex | 2026-12-03T21:06Z | review · Verify condition for J4275 |  |
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4616 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
