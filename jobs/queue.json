@@ -418639,14 +418639,19 @@
           "at": "2026-12-03T01:46Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T01:46Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified board and both prompt pins; existing pass-1 wrappers mutate the prompts, so take 4 will call Flow directly with guarded callbacks."
         }
       ],
-      "remaining_action": "Inspect the approved row 63 prompts and existing Flow safeguards",
+      "remaining_action": "Build the exact-prompt runner and tests for refusal conditions",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Building the guarded tool for the replacement Darwin book shot",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-03T01:46Z",
         "by": "codex",
@@ -418654,7 +418659,8 @@
           "Inspect approved board and Flow guards",
           "Build exact-prompt runner and refusal tests",
           "Run checks and submit independent review"
-        ]
+        ],
+        "note": "Verified board and both prompt pins; existing pass-1 wrappers mutate the prompts, so take 4 will call Flow directly with"
       },
       "taskKeys": [
         "HOS:013"
