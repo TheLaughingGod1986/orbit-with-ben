@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4616 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
+| J4617 | mini | open | – | – | review · Verify condition for J4603 |  |
 
 Recently finished:
 
