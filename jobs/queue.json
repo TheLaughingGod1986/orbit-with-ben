@@ -1,5 +1,5 @@
 {
-  "next_id": 4651,
+  "next_id": 4652,
   "jobs": [
     {
       "id": "J0001",
@@ -431079,6 +431079,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4651",
+      "title": "WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "WW2:011 P-51 Mustang: Why It Needed a British Engine is confirmed 6/6 (3 Dec score decision, Chief claude) and scheduled for Tue 22 Dec 2026 17:00 London, with Ben's watch due Sat 19 Dec.\n\nPrerequisite: waits on J3989 (Chief VO PASS on p51_mustang_vo_v01, 1382.76 s / 23:02.76, timed words in 02_Voiceover/stt/p51_mustang_vo_v01/words.srt, masters on NAS /Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/02_Voiceover/).\n\nTask: build the full picture package and first cut v01 timed to p51_mustang_vo_v01:\n1. Harvest/verify the official US Federal PD (NARA, Library of Congress, USAF/NMUSAF) and UK Crown copyright expired (IWM official) archive photographs listed in 03_Picture/ARCHIVE_PROVENANCE.md (adding spares if needed so archive photos carry >=50% and aim for >=66% of screen time).\n2. Build all required code-drawn maps, aerodynamic diagrams (laminar-flow wing, Meredith-effect radiator duct, Hooker two-stage supercharger + intercooler, range map, internal fuel architecture, attrition chart, D-Day sortie comparison) in Python/ffmpeg with zero internal job IDs or boilerplate, checked for clipped/colliding labels and orphaned arrows.\n3. Enforce Field Order History studio/RULES.md Rule 1 & Rule 13 in full: first 60 s open on full-bleed scale-proving archive photos (opening schematics <=8 s), full-bleed 16:9 archive framing (no wide beige borders), unbroken static photo/schematic holds <=12 s, no photo or schematic repeating within 60 s checked by archive asset ID, no blank-box or consecutive text-only stat cards, no swastikas/Nazi insignia in first 30 s or thumbnails, last 20 s clean archive photos under end screen, music bed per FOH rules.\n4. Assemble first cut v01 timed to words.srt, run house picture_qa / polish / gate checks, copy the master to the NAS with SHA-256 verification, update status.json, open one ww2-channel PR, and queue independent non-producer QA so Ben can watch by Sat 19 Dec.\n\n£0 spend. No upload, no scheduling.\n",
+      "ref": "",
+      "film": "WW2:011",
+      "stage": "picture",
+      "after": "J3989",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-03T20:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T20:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Waiting on Chief VO PASS (J3989), then build picture package and first cut v01 for Ben's Sat 19 Dec watch",
+      "due": "2026-12-16T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS"
     }
   ],
   "focus": [
