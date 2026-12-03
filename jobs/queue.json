@@ -425317,9 +425317,14 @@
           "at": "2026-12-03T15:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T15:21Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4580 and started verification of J4423 waiting condition"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the Hubble science check, script decision and an approved measured voice source",
+      "remaining_action": "Inspect J4423, J4425, J4428, J4429, J4437, J4438, J4439, and thread evidence",
       "kind": "review",
       "recheck_of": "J4423",
       "due": "2026-12-03T16:04:17+00:00",
@@ -425335,11 +425340,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T15:20Z",
+        "at": "2026-12-03T15:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4423 and downstream Hubble Short jobs",
+          "Verify script lock, VO approval, and amended scope status",
+          "Update J4423 wait or reopen and finish J4580"
+        ],
+        "note": "Claimed J4580 and started verification of J4423 waiting condition"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4581",
