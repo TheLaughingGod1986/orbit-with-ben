@@ -427721,9 +427721,14 @@
           "at": "2026-12-03T18:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: claimed"
         }
       ],
-      "remaining_action": "Verify readiness: Verify wiyfRnsTfTY is Public, set Related video -> wiyfRnsTfTY on OhdDVA9kWBk and 9ETHUOUH5-A before Fri 4 Dec 11:30 UK, verify T045 Title+Thumbnail T&C is Runnin",
+      "remaining_action": "Verify 009 Public and in Related picker",
       "kind": "review",
       "recheck_of": "J3501",
       "mini_only": true,
@@ -427742,9 +427747,16 @@
         "of": 3,
         "at": "2026-12-03T18:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read job history",
+          "Verify live state and picker",
+          "Record outcome"
+        ],
+        "note": "claimed"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4608",
