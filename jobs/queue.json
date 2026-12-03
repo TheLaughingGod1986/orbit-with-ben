@@ -424005,10 +424005,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-03T17:53Z",
-      "eta": "2026-12-03T18:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -424152,6 +424152,11 @@
           "at": "2026-12-03T18:14Z",
           "by": "gemini",
           "what": "step 3 of 5 done: MiniWork now 128.89 GiB free (target >=30 GB MET: J4561-offload exit 0 freed 29.07 GiB + 251 clean pushed done-job worktrees removed). Data now 16.37 GiB free (lossless git repack -d + clean clones/caches); detached tmux J4561-data-offload running. PR #1672 updated at 75e0fb6277."
+        },
+        {
+          "at": "2026-12-03T18:14Z",
+          "by": "gemini",
+          "what": "released"
         }
       ],
       "remaining_action": "Waiting on detached tmux J4561-data-offload to verify and free Data volume to >=30 GB free, then finalize PR #1672 and close J4561",
