@@ -420542,13 +420542,13 @@
       "stage": "edit",
       "after": "J4527",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T08:56Z",
-      "eta": "2026-12-03T10:56Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-03T03:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained.",
       "history": [
         {
           "at": "2026-12-03T03:25Z",
@@ -420584,6 +420584,11 @@
           "at": "2026-12-03T09:08Z",
           "by": "codex",
           "what": "step 2 of 3 done: J4550 staging and J4551 Claude Code publication queued; J4511 remaining action updated, protected hold retained; decision committed at 461cb1c0, push refused by auto-review"
+        },
+        {
+          "at": "2026-12-03T09:08Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained."
         }
       ],
       "remaining_action": "Publish and merge the committed decision records through J4551, then verify the handoff",
@@ -420604,7 +420609,12 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained.",
+        "check_at": "2026-12-03T15:08:26+00:00"
+      }
     },
     {
       "id": "J4530",
