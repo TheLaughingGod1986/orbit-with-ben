@@ -330907,17 +330907,24 @@
           "at": "2026-12-03T22:00Z",
           "by": "relay",
           "what": "condition verification queued: J4661"
+        },
+        {
+          "at": "2026-12-03T22:21Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-10T20:30:00Z"
         }
       ],
-      "remaining_action": "Wait for 007 post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "Wait for Chief J4101 Shorts-pause lift and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
       "due": "2026-12-26T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the first floating dry docks Short about hinged 55-foot steel walls folded flat to cross the Pacific",
       "hold": {
         "type": "input",
-        "condition": "Chief's test pause (29 Nov), not a Ben instruction: B-29 got 3 impressions in 17 h, all search (J4081), against pilot 2's 896 before any Short. New Field Order History Shorts are paused until film 004's 48-hour read (Thu 3 Dec 17:05Z) shows whether long-film reach recovers without them. Held, not cancelled; J4096 decides on 3 Dec whether builds resume.",
-        "check_at": "2026-12-03T23:00:52+00:00",
-        "recheck_task": "J4661"
+        "condition": "Not lifted: (1) Chief J4096 ruling (codex, 2 Dec 20:29Z, ww2 PR #270; corroborated 3 Dec J4538/J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused until the J4101 channel verdict (FOH Rule 1; J4101 is still blocked with check_at 7 Dec 17:30Z, and its prerequisite J3947 was cancelled 3 Dec after film 006 was held at 3/6 in J4573, so Chief must re-base J4101); (2) parent film WW2:007 was held with no air date by Chief claude on 3 Dec (J3481, 007/status.json: floating dry dock and ulithi under 750/mo -> 4/6 max, FOH needs 6/6; Tue 29 Dec cleared; J3481 blocked to 2026-12-10T20:13:00Z), and 007 has no locked script, no post-reset VO/words.srt, and no archive harvest yet.",
+        "check_at": "2026-12-10T20:30:00Z",
+        "last_recheck": "J4661",
+        "checked_at": "2026-12-03T22:21:01+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
