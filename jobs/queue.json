@@ -423316,14 +423316,19 @@
           "at": "2026-12-03T13:47Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4557; starting v02 recut audit against QA_REVIEW_J4504.md"
+        },
+        {
+          "at": "2026-12-03T13:49Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Recovered completed v02 render and NAS master/stems from prior J4557 run (SHA 77754aba...740c4, 32198 frames, -15.4 LUFS); starting automated gate verification"
         }
       ],
-      "remaining_action": "Auditing v01 build script, timeline, archive pool, rebates, and SRT cues",
+      "remaining_action": "Running all automated gates (picture_qa raw/scoped, polish_gate, ffprobe, full decode) and verifying every J4504 fix on v02",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-03T13:47Z",
+        "at": "2026-12-03T13:49Z",
         "by": "gemini",
         "plan": [
           "Audit v01 timeline, pool, rebates, and SRT",
@@ -423333,7 +423338,7 @@
           "Verify fixed frames and archive v02 master to NAS",
           "Open ww2 PR and park for v02 QA"
         ],
-        "note": "Claimed J4557; starting v02 recut audit against QA_REVIEW_J4504.md"
+        "note": "Recovered completed v02 render and NAS master/stems from prior J4557 run (SHA 77754aba...740c4, 32198 frames, -15.4 LUFS"
       },
       "taskKeys": [
         "WW2:015"
