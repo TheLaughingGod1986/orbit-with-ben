@@ -417977,6 +417977,11 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4613"
+        },
+        {
+          "at": "2026-12-03T18:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T22:00:00Z"
         }
       ],
       "remaining_action": "Once the Newton film is public and selectable, link the Halley comet Short to it and verify the save",
@@ -417992,10 +417997,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "public",
-        "condition": "Parent wiyfRnsTfTY must be Public and selectable in HOS Studio before FZTj5Pt8ae4 Related can be set; J4496 API receipt at 2026-12-02T22:38:25Z shows Private until 3 Dec 18:00Z.",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "recheck_task": "J4613"
+        "type": "input",
+        "condition": "MET, Chief to reopen J4497 (J4613, 3 Dec 18:13Z): API shows wiyfRnsTfTY Public; it is the first row in the Studio 9460 Related picker on FZTj5Pt8ae4. Related still None. No upload.",
+        "check_at": "2026-12-03T22:00:00Z",
+        "last_recheck": "J4613",
+        "checked_at": "2026-12-03T18:14:23+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
