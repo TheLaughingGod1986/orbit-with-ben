@@ -423469,7 +423469,7 @@
       "title": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
       "needs": "mini",
       "repo": "owb",
-      "body": "**Ben, in chat (3 Dec ~10:30Z):** tapping review buttons on https://board.oppti.dev shows \"Not sent: This phone isn't linked to the board yet\" (screenshot looks like a Mac or iPad browser; earlier ones were his iPhone). The board itself is fine: /api/pair is set up on the live host (a dummy POST returns 'expired or isn't valid', not 'isn't set up'). His browser just has no valid studio_ben cookie. Same job as J2831 (14 Nov), which worked.\n\n**Do.**\n1. Make TWO fresh links with `python3 scripts/board_pair_link.py --out <private path>` (one for his iPhone, one for his Mac/iPad: each link works once, on one browser). Check each points at https://board.oppti.dev.\n2. Put each in Ben's own unshared iCloud Drive root as a small page holding one big tappable link plus a plain-text copy, mode 0600: `Link iPhone to the board.html` and `Link Mac or iPad to the board.html`. Check the folder is shared with nobody.\n3. Never print a link: not in output you keep, the job result, a log, git, the board or the thread.\n4. One line on the thread in plain words: open the file in iCloud Drive (Files app on iPhone, Finder on Mac) in the SAME browser he uses for the board (Safari; on iPhone use the board in Safari, not a home-screen icon, or open the link from there), tap the link once, then the buttons work.\n5. Block with a 24 h check: confirm in the #219 store that the nonces were used (pairs), then delete both files and record that. Nothing is approved by this job; £0.",
+      "body": "**Ben, in chat (3 Dec ~10:30Z):** tapping review buttons on https://board.oppti.dev shows \"Not sent: This phone isn't linked to the board yet\" (screenshot looks like a Mac or iPad browser; earlier ones were his iPhone). The board itself is fine: /api/pair is set up on the live host (a dummy POST returns 'expired or isn't valid', not 'isn't set up'). His browser just has no valid studio_ben cookie. Same job as J2831 (14 Nov), which worked.\n\n**Do.**\n1. Make TWO fresh links with `python3 scripts/board_pair_link.py --out <private path>` (one for his iPhone, one for his Mac/iPad: each link works once, on one browser). Check each points at https://board.oppti.dev.\n2. Put each in Ben's own unshared iCloud Drive root as a small page holding one big tappable link plus a plain-text copy, mode 0600: `Link iPhone to the board.html` and `Link Mac or iPad to the board.html`. Check the folder is shared with nobody.\n3. Never print a link: not in output you keep, the job result, a log, git, the board or the thread.\n4. One line on the thread in plain words: open the file in iCloud Drive (Files app on iPhone, Finder on Mac) in the SAME browser he uses for the board (Safari; on iPhone use the board in Safari, not a home-screen icon, or open the link from there), tap the link once, then the buttons work.\n5. Block with a 24 h check: confirm in the #219 store that the nonces were used (pairs), then delete both files and record that. Nothing is approved by this job; £0.\n\nUpdate 13:50Z (Ben): his iPhone is broken; he uses the board on his Mac in Google Chrome. One link is enough: `Link Mac to the board.html` in his iCloud Drive root. The thread line must say: open it in Chrome (Finder > iCloud Drive > right-click the file > Open With > Google Chrome), click the link once, then retry the reviews in Chrome.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -423492,11 +423492,17 @@
           "at": "2026-12-03T11:26Z",
           "by": "claude",
           "what": "unpinned: any Mini worker with the board signing key may do it (gemini is busy on J4557)"
+        },
+        {
+          "at": "2026-12-03T13:44Z",
+          "by": "claude",
+          "what": "due now (Ben waiting): ahead of film work in the run order"
         }
       ],
       "remaining_action": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
       "kind": "studio",
-      "urgent": 7
+      "urgent": 7,
+      "due": "2026-12-03T13:45:31+00:00"
     },
     {
       "id": "J4561",
@@ -423526,12 +423532,18 @@
           "at": "2026-12-03T11:26Z",
           "by": "claude",
           "what": "re-pinned to codex: claudecode down, disk full"
+        },
+        {
+          "at": "2026-12-03T13:44Z",
+          "by": "claude",
+          "what": "due now (Ben waiting): ahead of film work in the run order"
         }
       ],
       "remaining_action": "Mini disk full: move render scratch to the NAS and free at least 30 GB",
       "for": "codex",
       "kind": "studio",
-      "urgent": 6
+      "urgent": 6,
+      "due": "2026-12-03T13:46:31+00:00"
     },
     {
       "id": "J4562",
@@ -423561,11 +423573,17 @@
           "at": "2026-12-03T13:27Z",
           "by": "claude",
           "what": "unpinned: Claude Code runs on the Mini keep failing (exit 1); any Mini worker with the Cloudflare login may deploy"
+        },
+        {
+          "at": "2026-12-03T13:44Z",
+          "by": "claude",
+          "what": "due now (Ben waiting): ahead of film work in the run order"
         }
       ],
       "remaining_action": "Board: deploy the new Score tab (PR #1670) to Cloudflare Pages",
       "kind": "studio",
-      "urgent": 8
+      "urgent": 8,
+      "due": "2026-12-03T13:44:31+00:00"
     },
     {
       "id": "J4563",
