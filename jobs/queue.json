@@ -430809,13 +430809,13 @@
       "stage": "picture",
       "after": "J4636",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T20:54Z",
-      "eta": "2026-12-03T22:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "",
+      "result": "Prepared unarmed hybrid runner and scope in HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44. Verified 93 boundaries, 26 free source hashes, 67 prompts; 18 tests and channel checks pass. Independent exact-commit review J4639 required before pilot; no generation/spend.",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -430846,6 +430846,11 @@
           "at": "2026-12-03T21:08Z",
           "by": "codex",
           "what": "step 4 of 4 done: HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44 is published; clean worktree. 18 hybrid tests and check_all.sh 011 pass. Unarmed, zero generation/spend; J4639 must be a non-producer review."
+        },
+        {
+          "at": "2026-12-03T21:08Z",
+          "by": "codex",
+          "what": "done: Prepared unarmed hybrid runner and scope in HOS PR 904 at 23e4090b7c273860634b621f86688b5edff72c44. Verified 93 boundaries, 26 free source hashes, 67 prompts; 18 tests and channel checks pass. Independent exact-commit review J4639 required before pilot; no generation/spend."
         }
       ],
       "remaining_action": "Awaiting independent review of the anesthesia runner",
@@ -430867,7 +430872,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/904"
     },
     {
       "id": "J4639",
