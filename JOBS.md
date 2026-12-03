@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4506.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4387 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4400 | mini | open | – | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
+| J4400 | mini | blocked | gemini | – | assembly · J4396 FIX: repair Uranus Short opener and 4-8 second picture | 7343873324 |
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4437 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble: one bounded new voice take | J4433 |
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
@@ -85,30 +85,31 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4467 | any | blocked | codex | – | assembly · J4455 fix: enforce FOH caption rules and hold unsupported Facebook AI labels | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1630 |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
-| J4492 | any | blocked | codex | – | chief · Chief: rule on Geminids v01 FIX review (PR 1651, J4490), reconcile J4489 pace listen, and route v02 rebuild |  |
-| J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
-| J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
 | J4497 | mini | blocked | codex | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
-| J4503 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: first cut v01 from picture v03 and the passed narration |  |
+| J4503 | mini | blocked | codex | – | 015 edit · assembly · WW2 015 Higgins Boat: first cut v01 from picture v03 and the passed narration |  |
 | J4504 | mini | open (after J4503) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4506 | mini | claimed | codex | 2026-12-03T02:03Z | for codex · assembly · Publish J4492 Geminids v01 FIX ruling via Claude Code privacy review |  |
-| J4509 | mini | claimed | claudecode | 2026-12-03T04:32Z | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
-| J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
-| J4511 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4509 | mini | blocked | claudecode | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
+| J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
-| J4514 | any | open (after J4512) | – | – | 013 picture · chief · HOS 013 row 63: Chief approves or fixes the take-4 board (generation locked until then) | HOS PR #887 |
+| J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
+| J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
+| J4518 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
+| J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
+| J4524 | mini | claimed | claudecode | 2026-12-03T05:21Z | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
+| J4527 | mini | claimed | gemini | 2026-12-03T05:17Z | 009 edit · for gemini · review · `gemini-argon` · HOS 009 astronaut Short: independent review of repaired cut |  |
+| J4528 | mini | open | – | – | chief · PR #1660: merge call on the J4400 v10 ruling record |  |
 
 Recently finished:
 
+- J4526 done: HOS 009 astronaut Short: repair apple insert and title placement (Worker repair complete, NOT Short PASS: s05 v02 sha 1943218bd93a, six unmodified gates + terminal loop exit 0, NAS parity verified, HOS PR #892 draft on #889; not heard or watched in motion; J4527 independent review next)
+- J4525 done: J4521 independent picture review: 064 Uranus sideways Short v11 (PR #1658) (Independent picture review complete (PR #1659, gemini/j4525-review at b48d3d7989, jobs/reviews/J4525/REVIEW.md). Advisory recommendation: PASS. 64/64 NAS manifest SHA-256 verified, all 7 unmodified gates exit 0, all 5 J4400 FIX items verified on full-size stills (0,3-12,24,48,70,98,108-190,205,260,330,360,420,460,520,565) and RMS/cuts/SOURCES.md records. No merge, UAT release or upload; J4400, J4396 and PR #1658 remain held for Chief ruling.)
+- J4522 done: J4400 completed ruling: independent privacy and publication review (Privacy review clear; codex/j4400-chief-ruling pushed unchanged at c830e9fd58; PR #1660 open, unmerged; no PASS. Merge call queued for Chief)
+- J4521 done: J4400 FIX v11: one size comparison, clean opener and VO bridge (v11 candidate on NAS (64/64 sha256), PR #1658, seven gates exit 0; independent review queued; no PASS/merge)
+- J4520 done: J4400 independent picture review: 064 Uranus sideways Short v10 (PR #1655) (FIX, for Chief ruling on J4400/J4396: R03 4-8 s is soft (true 2.67x, over 2.35x) and does not read as Earth or a size comparison; 0.44 s VO silence at 4.76-5.20 s breaks E1 pause rule; R01 sweep clips to 14.3% white. R06 and loop good. Chief must rule whether a text-free size comparison counts against the one overlay. jobs/reviews/J4520/REVIEW.md, PR #1656. Judged from stills and measurements only.)
+- J4519 done: Verify condition for J4516 (Condition not met: PR 888 unchanged at 81ea7984, J4518 repair in progress. J4516 stays blocked, next check 2026-12-03T04:30Z. Findings published as HOS PR 890 (c1d9252d, records only, privacy read clean), unmerged for the elected Chief.)
+- J4515 done: HOS 013 row 63: build exact-prompt take-4 runner, no generation (Code delivery only: HOS PR 888 commit 81ea7984. 13 new guard tests and 55 existing tests PASS; check_all ALL CHECKS PASS; dry-run zero Create/spend. Independent review J4516 next; J4517 production remains locked pending runner/still PASS. HOS desk 7364843598.)
+- J4514 done: HOS 013 row 63: Chief approves or fixes the take-4 board (generation locked until then) (Board PASS with exact hashes; HOS PR 887 merged (3a499b3f), local checks and CI green. J4515 runner -> J4516 independent code approval -> J4517 conditional still/non-maker PASS/one Quality take. Full 5.16 s acceptance; 100 credit cap, floor 3000, strict 5 Dec cutoff. No media KEEP, no spend, unrelated holds unchanged; HOS desk ruling posted.)
 - J4512 done: HOS 013 row 63: plan open-flat book replacement after take-3 RETAKE (Row-63 take-4 board v03 (sha256 aa6bfc99) in HOS PR #887, CI green, awaiting Chief merge; Flow read without Create (22,500; Quality 100); generation locked; Chief approval queued as J4514; 0 credits)
-- J4508 done: HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) (Chief review recorded in merged HOS PR 886 (worker evidence PR 884). Row63 RETAKE: malformed cover/spine within 0-4.96s. Row49 walk beside steps accepted editorially; KEEP withheld pending independent continuous-motion review J4513, required moving_video_input. J4512 prepares no-spend open-flat/no-hand row63 board, due 4 Dec 12:00Z. J3760 remains held, both keep flags false; next input verification 4 Dec 08:00Z recorded on parent. No generation, credits, or film-stage PASS. check_all.sh 013 ALL CHECKS PASS; all eight media/evidence hashes matched.)
-- J4507 done: HOS 008 Leyden-jar Short v04: package and stage passed Short for Ben watch (HOS 008 s07 v04 staged for Ben's watch: NAS + UAT SHA-256 e08bd1de...f4ff verified; package 'What Is a Leyden Jar?' in HOS PR #885 (lint:package 0, check_all ALL PASS, dry run OK); proposed slot Tue 15 Dec 11:30 London (Sun 13 Dec skipped: consecutive 008 Shorts); awaits set (008 Short s07, due 10 Dec 18:00 London). Chief: merge #885. No upload, schedule, Buffer or spend.)
-- J4501 done: Chief: close completed J4402 (rejected Uranus input) and re-plan J4400's dependency (J4402 closed as completed evidence (input rejected). J4400 re-planned to use held verified assets only, no new generation, and reopened.)
-- J4500 done: Verify condition for J4402 (Not closed yet: receipt 9b9ad20605 (PR 1612) and J4404 REJECT (PR 1611) verified on origin/main, but J4402 closure is the Chief's. J4402 kept blocked, hold updated, next check in 6 h; Chief duty J4501 added so closure reaches the Chief inbox. J4400 held. No generation, spend or approval.)
-- J4499 done: First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) (Chief review resolved: accept the completed six-hour check and retain live packaging and running T021. J4502 owns the canonical 48-hour Studio read, auto-release 2026-12-04T18:00:00Z, deadline 20:00Z. No live edits authorised. Detailed local ruling: codex/j4499-chief-review commit 993dbbd627; automatic approval review rejected its publication, so it remains local. Operational ruling and follow-up are recorded on this queue job.)
-- J4498 done: Verify condition for J4485 (J4485 condition verified met by own API + Studio readback 2026-12-03 00:06Z: all 3 fixes live, T021 and protected fields unchanged. Worker reopen refused (Chief only), so J4485 hold re-recorded: elected Chief to reopen and close it. Receipt PR 1650 open with two wording notes on the thread.)
-- J4496 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Chief ACCEPT: HOS PR883 merged at reviewed head 06b1cdc7; CI green and audit receipts show 83 videos, 0 errors. No immediate live fixes. Paid UNSET on G0IcPkqhDCg, 3QEIJ2I8q9s, FZTj5Pt8ae4, Q06JznmpgyE needs no change while API false and no paid promotion (extends J4090/J4190). Follow-up J4497 sets FZTj5Pt8ae4 Related to wiyfRnsTfTY only after Public/selectable; next condition check 2026-12-03T18:05Z. J3501/J4275 and all unrelated holds unchanged. No Studio changes or spend.)
-- J4495 done: Verify condition for J4462 (Condition not met: OWB PR #1641 and WW2 PR #271 open, unreviewed at 22:35Z. J4462 stays blocked; next check 2026-12-03T08:30Z. Read-only Buffer check: IG+FB clips scheduled 3 Dec 18:00Z, FB link post sent 21:00:16Z. Report: issue 1353 comment 7360900269.)
-- J4491 done: Verify condition for J4436 (UNMET; J4436 kept blocked to 3 Dec 00:00Z. J4489 (Chief music-reuse ruling) claimed by Codex and unfinished; no waiver on NAS; music_gate fails on reused only; PR 1648 open. NAS pack 54/54 hashes OK. No spend, merge, PASS or live change.)
+- J4510 done: Verify condition for J4467 (Condition not met. J4467 stays blocked: a5f0ee514b unpublished, PR 1630 merged without it, Facebook hold conflicts with the merged Chief ruling. Chief ruling needed; next check 2026-12-03T08:30Z.)
