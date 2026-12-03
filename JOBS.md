@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4660 | mini | claimed | codex | 2026-12-04T00:05Z | 011 picture · chief · J4657 Chief evidence ruling for Lyell t3 (HOS PR 909) | J4657 |
 | J4661 | mini | open | – | – | review · Verify condition for J3577 |  |
 | J4662 | mini | open | – | – | review · Verify condition for J3578 |  |
-| J4664 | mini | open | – | – | review · Verify condition for J3580 |  |
+| J4664 | mini | claimed | macbook | 2026-12-04T00:06Z | review · Verify condition for J3580 |  |
 | J4665 | mini | claimed | macbook-2 | 2026-12-04T00:06Z | review · Verify condition for J3581 |  |
 | J4666 | mini | open | – | – | review · Verify condition for J3582 |  |
 | J4667 | mini | open | – | – | review · Verify condition for J3583 |  |
