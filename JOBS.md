@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4550 | mini | claimed | codex | 2026-12-03T11:27Z | 009 edit · assembly · HOS 009 astronaut Short: stage exact v02 for Ben and prepare package |  |
 | J4551 | mini | open | – | – | for claudecode · assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4555 | mini | open | – | – | review · Verify condition for J4504 |  |
+| J4555 | mini | claimed | gemini | 2026-12-03T11:34Z | review · Verify condition for J4504 |  |
 
 Recently finished:
 
