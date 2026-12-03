@@ -421590,23 +421590,28 @@
           "at": "2026-12-03T07:43Z",
           "by": "codex",
           "what": "step 2 of 3 done: Runner PASS accepted from independent J4532; PRs 888, 890 and 893 merged. GitHub auto-marked ancestor draft 891 merged; branch retained."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository checks PASS. J4516 reopened; separate dispatch needed for its queue closure under claim-only-J4544 order."
         }
       ],
-      "remaining_action": "Publish the approval receipt and update the dependent review job",
+      "remaining_action": "Close the reopened parent review in its assigned run so the still job can proceed",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-12-03T07:43Z",
+        "at": "2026-12-03T07:46Z",
         "by": "codex",
         "plan": [
           "Verify independent review and exact changes",
           "Record code approval and merge reviewed changes",
           "Update dependent work and report"
         ],
-        "note": "Runner PASS accepted from independent J4532; PRs 888, 890 and 893 merged. GitHub auto-marked ancestor draft 891 merged; "
+        "note": "Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository c"
       },
       "taskKeys": [
         "HOS:013"
