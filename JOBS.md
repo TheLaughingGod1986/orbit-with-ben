@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4672 | mini | blocked | claudecode | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 | J4673 | mini | open | – | – | assembly · Repair slot-aware Chief review progress reporting |  |
 | J4674 | mini | open | – | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
-| J4675 | mini | open | – | – | 008 upload · studio · Resolve HOS 008 Leyden jar uploaded cover evidence mismatch |  |
+| J4675 | mini | claimed | codex | 2026-12-04T01:30Z | 008 upload · studio · Resolve HOS 008 Leyden jar uploaded cover evidence mismatch |  |
 
 Recently finished:
 
