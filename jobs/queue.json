@@ -420902,23 +420902,28 @@
           "at": "2026-12-03T05:12Z",
           "by": "codex",
           "what": "step 2 of 3 done: Buffer editPost(saveToDraft:true) succeeded; fresh read confirms Facebook clip draft, original dueAt retained as metadata, caption/assets identical. Instagram remains scheduled; Facebook link remains sent."
+        },
+        {
+          "at": "2026-12-03T05:14Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Facebook clip safely drafted and read back; receipt, ledger and playbook correction committed locally (OWB b54daa659c; WW2 495196f). Preservation/privacy assertions and diff checks pass. Automatic approval review rejected public push as sensitive egress; commits remain on codex/J4536-fb-hold in NAS worktrees."
         }
       ],
-      "remaining_action": "Preserve before/after evidence, correct playbook, and submit records for review",
+      "remaining_action": "Publish the completed records after approval and review supported Facebook AI labeling on 10 December",
       "due": "2026-12-03T17:00:00Z",
       "kind": "studio",
       "plain": "Hold the St Nazaire Facebook clip until its required AI label can be set",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-03T05:12Z",
+        "at": "2026-12-03T05:14Z",
         "by": "codex",
         "plan": [
           "Read the scheduled post and disclosure rules",
           "Hold the Facebook clip and preserve its record",
           "Verify and submit the documented limitation"
         ],
-        "note": "Buffer editPost(saveToDraft:true) succeeded; fresh read confirms Facebook clip draft, original dueAt retained as metadat"
+        "note": "Facebook clip safely drafted and read back; receipt, ledger and playbook correction committed locally (OWB b54daa659c; W"
       },
       "taskKeys": [
         "WW2:005"
