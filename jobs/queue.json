@@ -424617,16 +424617,21 @@
           "at": "2026-12-03T22:25Z",
           "by": "gemini",
           "what": "step 3 of 5 done: J4561-gemini-offload exited 0 at 22:23Z (freed 10.57 GiB across Apophis 3.29 GiB + .gemini >3d 3.80 GiB + .codex >3d 3.48 GiB); fast offload also freed desk_state_j2452proxy (0.76 GiB), bringing Data to 31.53 GB (29.36 GiB) free; finishing OWB 030/024 for >30 GiB binary cushion."
+        },
+        {
+          "at": "2026-12-03T22:32Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Target met on both volumes: Data 30.12 GiB (32.34 GB) free, MiniWork 122.65 GiB (131.70 GB) free. PR #1672 updated at d22a353f38 with final RECEIPTS.json, STATUS_2230Z.json, REPORT.md, and OWB 024/030 MOVED_TO_NAS markers."
         }
       ],
-      "remaining_action": "Verifying >=30 GiB free on Data (already 31.53 GB / 29.36 GiB; MiniWork 132.36 GB / 123.27 GiB) and finalizing PR #1672 receipts and REPORT.md",
+      "remaining_action": "PR #1672 updated with final verified receipts; closing J4561",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-03T22:25Z",
+        "at": "2026-12-03T22:32Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424635,7 +424640,7 @@
           "Verify >=30 GB free on Data volume",
           "Write report PR and close job"
         ],
-        "note": "J4561-gemini-offload exited 0 at 22:23Z (freed 10.57 GiB across Apophis 3.29 GiB + .gemini >3d 3.80 GiB + .codex >3d 3.4"
+        "note": "Target met on both volumes: Data 30.12 GiB (32.34 GB) free, MiniWork 122.65 GiB (131.70 GB) free. PR #1672 updated at d2"
       },
       "rerouted_from": {
         "needs": "mini",
