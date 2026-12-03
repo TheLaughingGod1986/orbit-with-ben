@@ -427252,9 +427252,14 @@
           "at": "2026-12-03T22:36Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T22:38Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Master v04 sha256 e08bd1de verified; gate_shorts_open PASS (18.87s, full-bleed); frame-0 cover.jpg sha256 6ed13fca extracted, inspected & archived on NAS; package + en-GB SRT + public_search evidence built; lint:package & youtube:package dry-run PASS; slot 2026-12-15T11:30Z confirmed free"
         }
       ],
-      "remaining_action": "Verify Ben-OK'd master v04, check slot 2026-12-15T11:30Z, extract cover.jpg, build package & run lint/dry-run",
+      "remaining_action": "Upload Ben-OK'd master v04 as Private scheduled 2026-12-15T11:30Z via youtube:package and upload en-GB captions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -427277,9 +427282,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T22:36Z",
+        "at": "2026-12-03T22:38Z",
         "by": "gemini",
         "plan": [
           "Verify master & build listing package",
@@ -427287,7 +427292,8 @@
           "Set Related video & verify Studio settings",
           "Read back API & register in HOS and OWB",
           "Open PRs, report & park merge for Chief"
-        ]
+        ],
+        "note": "Master v04 sha256 e08bd1de verified; gate_shorts_open PASS (18.87s, full-bleed); frame-0 cover.jpg sha256 6ed13fca extra"
       },
       "taskKeys": [
         "HOS:008"
