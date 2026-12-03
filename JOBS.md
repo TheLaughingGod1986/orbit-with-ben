@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4637 | any | open | – | – | WW2: retire the rejected Sherman folder so film 015 means Higgins only |  |
 | J4638 | mini | open (after J4636) | – | – | 011 picture · assembly · HOS 011 / J4636: Prepare the anesthesia picture runner for the new Flow models | J4636 |
 | J4639 | any | open (after J4638) | – | – | 011 picture · chief · HOS 011 / J4636: Review the safeguards for anesthesia picture generation | J4636 |
+| J4640 | mini | open (after J4639) | – | – | 011 picture · video · HOS 011 / J4636: Make four anesthesia test scenes | J4636 |
 
 Recently finished:
 
