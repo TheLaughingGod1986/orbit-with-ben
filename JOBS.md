@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4596 | mini | open | – | – | review · Verify condition for J4452 |  |
 | J4597 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: v04 fixes for two surf-failure pictures and diagrams |  |
+| J4598 | mini | open (after J4597) | – | – | 015 edit · qa · WW2 015 Higgins Boat: independent v04 verification |  |
 
 Recently finished:
 

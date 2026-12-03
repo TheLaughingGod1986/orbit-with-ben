@@ -1,5 +1,5 @@
 {
-  "next_id": 4598,
+  "next_id": 4599,
   "jobs": [
     {
       "id": "J0001",
@@ -426797,6 +426797,36 @@
       "due": "2026-12-04T07:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the last Higgins Boat pictures and a diagram that don't match the words"
+    },
+    {
+      "id": "J4598",
+      "title": "WW2 015 Higgins Boat: independent v04 verification",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently verify Higgins Boat v04 (reviewer must not have built it). Read 07_Edit/QA_REVIEW_J4592_v03.md. Check each changed row at 1920x1080 against its timed words, all code-card labels for collisions, limits (gap >=60 s, uses <=3, hold <=12 s), audio byte-identical to v02/v03, unchanged rows frame-identical to v03, SRT unchanged, unmodified gates under existing scope. Stills and measurements only under the J4558 scope unless audio/video input is demonstrated. PASS or timestamped FIX. On PASS, park for elected Chief PASS and queue the watch staging (phone-playable copy, Play link, watch card). No upload/schedule/spend. Latest readiness Fri 4 Dec morning for the first 17:00 London slot after Ben's OK.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "J4597",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T17:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T17:16Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the corrected pictures and unchanged sound mix",
+      "due": "2026-12-04T09:00:00Z",
+      "kind": "qa",
+      "plain": "Checking the Higgins Boat picture fixes before Ben watches"
     }
   ],
   "focus": [
