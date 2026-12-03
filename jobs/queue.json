@@ -426217,10 +426217,10 @@
       "stage": "upload",
       "after": "J4572",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T22:32Z",
+      "eta": "2026-12-03T23:32Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T15:01Z",
       "result": "",
@@ -426284,6 +426284,11 @@
           "at": "2026-12-03T22:31Z",
           "by": "codex",
           "what": "reopened: Chief KEEP/PASS recorded on PR 1694 comment 7394292832; independently reviewed exact cover and complete diff, hashes, gates and dry-run pass. PR merged 48c089c818063d1c5fd4ffa39d2fbabd9ff01d31. Reopen solely to close completed work."
+        },
+        {
+          "at": "2026-12-03T22:32Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief reviews and merges PR #1694, then reopens J4102",
@@ -426293,7 +426298,15 @@
         "OWB:064"
       ],
       "escalated_at": "2026-12-03T16:23Z",
-      "urgent": 6
+      "urgent": 6,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T22:32Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4580",
