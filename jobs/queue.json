@@ -423650,9 +423650,14 @@
           "at": "2026-12-03T14:03Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T14:06Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Confirmed 3.5 GiB internal and 711 MiB MiniWork at start; existing J4557 offloader is already running, so avoiding its source folder. Ownership and largest-folder scans are still running."
         }
       ],
-      "remaining_action": "Finding finished render scratch that can safely move to the NAS",
+      "remaining_action": "Checking the largest folders against completed jobs and existing offloads",
       "for": "codex",
       "kind": "studio",
       "urgent": 6,
@@ -423660,13 +423665,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T14:03Z",
+        "at": "2026-12-03T14:06Z",
         "by": "codex",
         "plan": [
           "Inspect disk and job ownership",
           "Archive and verify finished scratch",
           "Record results and publish report"
-        ]
+        ],
+        "note": "Confirmed 3.5 GiB internal and 711 MiB MiniWork at start; existing J4557 offloader is already running, so avoiding its s"
       }
     },
     {
