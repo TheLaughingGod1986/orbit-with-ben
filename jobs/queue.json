@@ -1,5 +1,5 @@
 {
-  "next_id": 4597,
+  "next_id": 4598,
   "jobs": [
     {
       "id": "J0001",
@@ -426767,6 +426767,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4597",
+      "title": "WW2 015 Higgins Boat: v04 fixes for two surf-failure pictures and diagrams",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Zero-spend v04 picture repair from 07_Edit/QA_REVIEW_J4592_v03.md (branch claudecode/J4592-higgins-v03-qa, evidence /Volumes/MiniWork/scratch/j4592-evidence). Base: exact v03 master 3377809c2f70.\nRows: E010=photo 43, E012=photo 10, E021=photo 10, E022=photo 22 (limits already computed: max 3 uses, min gap 61.42 s; recheck). Split code card B06 into two at the existing frame times: E013 conventional boat with exposed screw hitting the sandbar; E014 conventional boat stranded, keel dug in. No label collisions, no Higgins hull with a ramp. Small card fixes: E122 route line over CHANNEL, E081 text over hull, E114 label touching frame. Change nothing else.\nCopy the exact audio stream; keep frame times and SRT. Re-run unmodified gates under the existing scope; look at each changed card at 1920x1080. Archive >=50%. No PASS, watch copy, upload, schedule or spend. Chief may narrow this scope.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T17:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T17:16Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Replace the mismatched pictures and redraw the crowded diagram",
+      "due": "2026-12-04T07:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing the last Higgins Boat pictures and a diagram that don't match the words"
     }
   ],
   "focus": [
