@@ -426505,9 +426505,14 @@
           "at": "2026-12-03T18:38Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T18:40Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Approved file and NAS master hashes match; prepared package and release declaration; all HOS mandatory checks pass. Upload gate passes; fixing missing local generated client before final dry-run."
         }
       ],
-      "remaining_action": "Verify the approved astronaut Short and finish its listing package",
+      "remaining_action": "Merge the verified astronaut listing package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -426530,16 +426535,17 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T18:38Z",
+        "at": "2026-12-03T18:40Z",
         "by": "codex",
         "plan": [
           "Verify approved file and package",
           "Merge listing package",
           "Upload and verify schedule",
           "Record upload and report"
-        ]
+        ],
+        "note": "Approved file and NAS master hashes match; prepared package and release declaration; all HOS mandatory checks pass. Uplo"
       },
       "taskKeys": [
         "HOS:009"
