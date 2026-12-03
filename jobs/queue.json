@@ -419399,19 +419399,31 @@
           "at": "2026-12-03T02:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T02:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build and verify the repaired Uranus Short, then request independent picture review",
+      "remaining_action": "Build opener and comparison probes",
       "kind": "assembly",
       "plain": "Repairing the Uranus Short with a clear size comparison and smoother opening",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T02:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read inputs and design repair",
+          "Opener and comparison probes",
+          "Full v11 build and seven gates",
+          "Package, NAS, PR and reviewer handoff"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4522",
