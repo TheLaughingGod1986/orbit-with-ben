@@ -1,0 +1,82 @@
+{
+  "job": "J4102",
+  "film": "OWB:064",
+  "agent": "gemini",
+  "recorded_at": "2026-12-03T23:19:44Z",
+  "authorisation": {
+    "ben_uat_ok": "Board card OWB:ASK:J3904 (okId OWB-J3904, cut v01, Why Is Venus 464°C While Uranus Drops to −224°C?)",
+    "approval_watch_job": "J3904",
+    "packaging_panel_decision": "05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md (J4572)",
+    "cover_and_package_pass": "J4579 Chief KEEP/PASS, PR #1694 merged at 48c089c818063d1c5fd4ffa39d2fbabd9ff01d31"
+  },
+  "cadence_slot_note": "Scheduled onto 2027-01-02T11:30:00Z (Sat 2 Jan 2027 11:30 London, Chief-reserved J4285 slot; locked Mon/Wed/Fri/Sat 11:30 cadence), verified collision-free against live YouTube schedule (2027-01-01 Xxql0289nJQ, 2027-01-04 Dq4ixsL5GW8, 2027-01-06 69v9sLTwkMI, 2027-01-08 NTVD6GWjVrU, 2027-01-15 LE2AFNPMdGQ) and strictly after parent long 7WOH8YGkPgU (Private scheduled 2026-12-16T18:00:00Z).",
+  "verified_hashes": {
+    "master_v01": "4eb7d94377a9e59b9319f7ccfd9ec96091f60dbebb034c2e9ed6d75a2c6c77ff",
+    "cover_v02": "fdca612f10b44a5fdc1a4867ebaaf7e2a13de21cb2a1f0914094adeded002e98",
+    "captions_en_gb": "2197ea8ca1761cb23f5802779ec9ce659f5162815719db54d19300925e91d8d8"
+  },
+  "gates": {
+    "listing_package": "complete=true, missing=[] (merged PR #1694)",
+    "gate_shorts_open": "PASS (2027-01-02, dur=18.38s, audio=-16.6dB, motion=10.18, f0diff=2.04, cut1=1.75s, vo_onset=0.05s, tail_gap=0.91s, dhash=004a00000003078e, visor=0.0004, 0/19 and 0/37 padded)",
+    "cover_score": "PASS (J4579: HEAT TRAP 1080x1920, saturation=219.8, near_black=0.05)"
+  },
+  "youtube": {
+    "videoId": "EGSkSBCdQX8",
+    "url": "https://youtu.be/EGSkSBCdQX8",
+    "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+    "title": "Why Is Venus 464°C While Uranus Drops to −224°C?",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-02T11:30:00Z",
+    "uploadStatus": "processed",
+    "processingStatus": "succeeded",
+    "categoryId": "28",
+    "duration": "PT19S",
+    "defaultLanguage": "en-GB",
+    "defaultAudioLanguage": "en-GB",
+    "tagCount": 9,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "paidProductPlacementApi": false,
+    "alteredContentStudioRadio": "VIDEO_HAS_ALTERED_CONTENT_YES (checked=true, verified after fresh reload)",
+    "paidPromotionStudioAction": "VIDEO_PAID_PRODUCT_PLACEMENT_NO clicked, saved, and verified checked=true after fresh reload; API paidProductPlacementDetails.hasPaidProductPlacement=false",
+    "relatedVideo": {
+      "id": "7WOH8YGkPgU",
+      "liveTitle": "Solar System Explained: Every Planet in 12 Minutes",
+      "manifestParentTitle": "Every Planet Explained in 12 Minutes (Mercury to Neptune)",
+      "status": "pending_studio",
+      "reason": "Parent long 7WOH8YGkPgU is Private scheduled 2026-12-16T18:00:00Z; Studio Related video wiring waits until after 7WOH8YGkPgU goes public on 2026-12-16T18:00:00Z",
+      "recommendedFollowup": "Wire Related video -> 7WOH8YGkPgU on EGSkSBCdQX8 after 2026-12-16T18:15:00Z (same pattern as J4484 / J3964)"
+    },
+    "customCover": {
+      "file": "064_short02_venus_vs_uranus_v02_cover.jpg",
+      "sha256": "fdca612f10b44a5fdc1a4867ebaaf7e2a13de21cb2a1f0914094adeded002e98",
+      "apiThumbnails": [
+        "default",
+        "medium",
+        "high",
+        "standard",
+        "maxres",
+        "shortsAspectRatio"
+      ],
+      "shortsAspectRatio": {
+        "url": "https://i9.ytimg.com/vi/EGSkSBCdQX8/sardefault.jpg?sqp=CPTvx9gG&rs=AOn4CLAD0BgGu0gs1o26HmyjhTGkGAaP8A",
+        "width": 1080,
+        "height": 1920
+      },
+      "studioReadback": "HEAT TRAP (yellow HEAT, white TRAP) 1080x1920 vertical cover over paired amber Venus and icy cyan Uranus visually confirmed both from live sardefault.jpg and in Studio after fresh reload"
+    },
+    "captions": {
+      "id": "AUieDaZqw8uj2o5S-CB3MfBGep17m1p9SlpGnUENKIjczGo0",
+      "language": "en-GB",
+      "trackKind": "standard",
+      "status": "serving",
+      "isDraft": false
+    }
+  },
+  "buffer": {
+    "sent": false,
+    "deferred": "goes public 2027-01-02T11:30:00.000Z, beyond Buffer's 7-day window: the daily check schedules it nearer the time",
+    "registeredInUploadsJson": true,
+    "errors": []
+  }
+}
