@@ -417487,21 +417487,33 @@
           "at": "2026-12-03T00:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T00:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting OWB 031 upload package and checking YouTube Studio status on CDP 9223",
       "due": "2026-12-03T02:00:00Z",
       "kind": "studio",
       "launch": "G5uMANXHtNU@6",
       "plain": "Check how \"What Happens When Earth's Magnetic Field Flips? (183 Times S\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T00:01Z",
+        "of": 4,
+        "at": "2026-12-03T00:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio video status and upload package",
+          "Read 6 h Studio analytics numbers",
+          "Record figures and run launch verdict",
+          "Post report and finish or park job"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
