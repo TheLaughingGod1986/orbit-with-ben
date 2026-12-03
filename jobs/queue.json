@@ -431375,9 +431375,14 @@
           "at": "2026-12-03T21:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Revise the opening using the claims findings, then request a fresh stranger read",
+      "remaining_action": "Test whether the WW2 checkout on the Mini accepts git work for J4603",
       "kind": "review",
       "recheck_of": "J4603",
       "due": "2026-12-03T21:12:15+00:00",
@@ -431395,8 +431400,11 @@
         "of": 3,
         "at": "2026-12-03T21:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4603 history and approvals",
+          "Test the stated condition on the Mini",
+          "Reopen or keep waiting, then finish"
+        ]
       }
     },
     {
