@@ -419155,13 +419155,13 @@
       "stage": "picture",
       "after": "J4515",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T01:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:39Z",
-      "result": "Independent Gemini FIX on PR 888 commit 81ea7984. No runner PASS; production J4517 remains locked behind this job. Repairs and independent re-review required. publish via Claude Code: /Volumes/MiniWork/scratch/j4516-review codex/j4516-findings (final local commit c1d9252d).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T01:39Z",
@@ -419237,35 +419237,20 @@
           "at": "2026-12-03T07:37Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-03T10:30:00Z"
+        },
+        {
+          "at": "2026-12-03T07:45Z",
+          "by": "codex",
+          "what": "reopened: J4544 Chief ruling: formal runner PASS on 90146c98df1f6161fc41f3813d18d3332eede839, independent Gemini J4532 accepted. PR 888 merged as 574cd0969f12f3a7b554c2b98e9622894ef9f557, PRs 890/893 merged; ancestor draft 891 auto-marked merged. Approval receipt PR 894. All code review work finished; queue completion remains. J4544 dispatch permits claiming only J4544, so J4516 reopened without taking a second claim. J4517 remains dependency-locked until J4516 closes; media gates unchanged."
         }
       ],
       "remaining_action": "Elected Chief to reopen and complete J4516 via J4544 (formal runner PASS and PR #888 merge at 90146c98); J4517 stays locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-03T02:06Z",
-        "by": "codex",
-        "plan": [
-          "Inspect runner and approval requirements",
-          "Independently review and test guards",
-          "Record decision and handoff"
-        ],
-        "note": "Independent Gemini review returned FIX on 81ea7984: attachment identity, maker attribution, recovery, settings sequencin"
-      },
       "taskKeys": [
         "HOS:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Condition VERIFIED MET by J4543 (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes match origin/main. Worker reopen is Chief-only; Chief duty J4544 queued for elected Chief to reopen/complete J4516, decide formal runner PASS and merge PR #888 (plus PRs #890/#893 and superseded #891). J4517 remains locked until J4516 closes.",
-        "check_at": "2026-12-03T10:30:00Z",
-        "last_recheck": "J4543",
-        "checked_at": "2026-12-03T07:37:09+00:00",
-        "checked_by": "macbook-2"
-      }
+      ]
     },
     {
       "id": "J4517",
