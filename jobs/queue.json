@@ -429094,15 +429094,20 @@
           "at": "2026-12-03T19:35Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Scored 3 titles with live vidIQ Title Score in Studio (baseline 83): 'Uranus Facts: Why It Has 21-Year Winters' (83), 'Uranus Facts: What Happens in a 21-Year Winter?' (88), 'Uranus Facts: Why This Planet Spins on Its Side' (94, selected; 47 chars, exact phrase first, pairs with Thumb A 21-YEAR WINTER without repeating or contradicting A/B/C)."
+        },
+        {
+          "at": "2026-12-03T19:37Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Updated private video oASsmqZfWU4 via Data API (snippet only) and verified via API + Studio reload: title='Uranus Facts: Why This Planet Spins on Its Side' (vidIQ 94), desc line 1 updated (lines 2-22 identical), 14 tags with 'Uranus facts' first, privacyStatus=private & publishAt=2026-12-09T18:00:00Z unchanged."
         }
       ],
-      "remaining_action": "Updating private video oASsmqZfWU4 title, description line 1, and tags via YouTube Data API",
+      "remaining_action": "Updating status.json, scores.json, UPLOADS.json, and v02 copy files in clean worktree",
       "due": "2026-12-07T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T19:35Z",
+        "at": "2026-12-03T19:37Z",
         "by": "gemini",
         "plan": [
           "Inspect 033 status, package and live YouTube state",
@@ -429111,7 +429116,7 @@
           "Verify post-update privacy/publishAt and update status.json and scores.json",
           "Open PR and post report"
         ],
-        "note": "Scored 3 titles with live vidIQ Title Score in Studio (baseline 83): 'Uranus Facts: Why It Has 21-Year Winters' (83), 'U"
+        "note": "Updated private video oASsmqZfWU4 via Data API (snippet only) and verified via API + Studio reload: title='Uranus Facts:"
       },
       "taskKeys": [
         "OWB:033"
