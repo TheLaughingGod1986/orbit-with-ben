@@ -418546,9 +418546,14 @@
           "at": "2026-12-03T03:13Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T04:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T08:00:00Z"
         }
       ],
-      "remaining_action": "Await J4524 corrections and elected-Chief review of revised PR 1653; current head rejected for rollout",
+      "remaining_action": "Await J4524 protected-content corrections and elected-Chief ruling; PR 1653 d3549c9c76 rejected for rollout",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -418567,7 +418572,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief REQUEST CHANGES on PR 1653 head 78077e42c8. Correction task J4524 must fix trusted-origin, protected-content, coherent-head and verified-completion gates; then elected Chief reviews new head. No merge or deployment before that ruling.",
+        "condition": "J4524 must fix substituted artifact hashes, omitted approval restrictions and nested approvals outside diff context, then obtain elected-Chief approval of the exact revised PR 1653 head. No merge or deployment before that ruling.",
         "check_at": "2026-12-03T08:00:00Z"
       },
       "escalated_at": "2026-12-03T03:13Z"
@@ -419756,13 +419761,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T03:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T02:57Z",
-      "result": "parked for Chief: rule on PR #1653 at new head d3549c9c766a74de1987bfb7fe88041536d19f1a (all four J4509 findings fixed, suites and CI green, AGENTS.md wording in the PR for review). Not merged or deployed; J4509 hold unchanged.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T02:57Z",
@@ -419798,25 +419803,22 @@
           "at": "2026-12-03T03:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: rule on PR #1653 at new head d3549c9c766a74de1987bfb7fe88041536d19f1a (all four J4509 findings fixed, suites and CI green, AGENTS.md wording in the PR for review). Not merged or deployed; J4509 hold unchanged."
+        },
+        {
+          "at": "2026-12-03T04:07Z",
+          "by": "codex",
+          "what": "reopened: Chief REQUEST CHANGES on PR 1653 head d3549c9c76: historical PASS accepts substituted hash and omitted restriction; nested JSON approval bypasses diff-context check. Fix both with adversarial tests, rerun suites, return new head for Chief review. J4509 remains held. See jobs/reviews/J4524/REVIEW.md."
+        },
+        {
+          "at": "2026-12-03T04:07Z",
+          "by": "codex",
+          "what": "remaining action: Fix artifact-hash substitution, omitted restrictions and nested-approval bypasses; add negative tests and return revised PR 1653 head for Chief review"
         }
       ],
-      "remaining_action": "Elected Chief re-reviews PR #1653",
+      "remaining_action": "Fix artifact-hash substitution, omitted restrictions and nested-approval bypasses; add negative tests and return revised PR 1653 head for Chief review",
       "for": "claudecode",
       "kind": "assembly",
-      "plain": "Fix the safety checks before automatic record merges can go live",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-03T03:29Z",
-        "by": "claudecode",
-        "plan": [
-          "Read PR and findings",
-          "Harden code",
-          "Regression tests and rule wording",
-          "Run suites and report head"
-        ],
-        "note": "Head d3549c9c76 pushed, suites and CI green"
-      }
+      "plain": "Fix the safety checks before automatic record merges can go live"
     },
     {
       "id": "J4525",
