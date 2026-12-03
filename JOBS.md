@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4674 | mini | open | – | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
 | J4675 | mini | claimed | codex | 2026-12-04T01:30Z | 008 upload · studio · Resolve HOS 008 Leyden jar uploaded cover evidence mismatch |  |
 | J4676 | mini | open | – | – | review · Verify condition for J3937 |  |
-| J4677 | mini | open | – | – | review · Verify condition for J4639 |  |
+| J4677 | mini | claimed | claudecode | 2026-12-04T01:37Z | review · Verify condition for J4639 |  |
 
 Recently finished:
 
