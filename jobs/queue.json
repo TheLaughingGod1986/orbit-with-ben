@@ -417948,13 +417948,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T01:01Z",
-      "eta": "2026-12-03T02:01Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "",
+      "result": "HOS 008 s07 v04 staged for Ben's watch: NAS + UAT SHA-256 e08bd1de...f4ff verified; package 'What Is a Leyden Jar?' in HOS PR #885 (lint:package 0, check_all ALL PASS, dry run OK); proposed slot Tue 15 Dec 11:30 London (Sun 13 Dec skipped: consecutive 008 Shorts); awaits set (008 Short s07, due 10 Dec 18:00 London). Chief: merge #885. No upload, schedule, Buffer or spend.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418000,6 +418000,11 @@
           "at": "2026-12-03T01:05Z",
           "by": "claudecode",
           "what": "waits on Ben: Watch the HOS 008 Leyden jar Short (19 s): What Is a Leyden Jar?, before it is uploaded (planned for Tue 15 Dec 11:30) (by 2026-12-10 18:00 London)"
+        },
+        {
+          "at": "2026-12-03T01:05Z",
+          "by": "claudecode",
+          "what": "done: HOS 008 s07 v04 staged for Ben's watch: NAS + UAT SHA-256 e08bd1de...f4ff verified; package 'What Is a Leyden Jar?' in HOS PR #885 (lint:package 0, check_all ALL PASS, dry run OK); proposed slot Tue 15 Dec 11:30 London (Sun 13 Dec skipped: consecutive 008 Shorts); awaits set (008 Short s07, due 10 Dec 18:00 London). Chief: merge #885. No upload, schedule, Buffer or spend."
         }
       ],
       "remaining_action": "None: waiting for Ben's watch and the Chief's merge of the package",
@@ -418038,7 +418043,8 @@
         "title": "What Is a Leyden Jar?",
         "number": "008 Short s07",
         "type": "short"
-      }
+      },
+      "done_ref": "885"
     },
     {
       "id": "J4508",
