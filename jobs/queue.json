@@ -420439,10 +420439,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T04:36Z",
+      "eta": "2026-12-03T06:36Z",
       "created_by": "claudecode",
       "created_at": "2026-12-03T04:33Z",
       "result": "",
@@ -420451,6 +420451,11 @@
           "at": "2026-12-03T04:33Z",
           "by": "claudecode",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-03T04:36Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Gemini reviews the exact repaired commit and records PASS or FIX",
@@ -420458,7 +420463,15 @@
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
-      "plain": "Independently checking the repaired safeguards for the replacement Darwin book shot"
+      "plain": "Independently checking the repaired safeguards for the replacement Darwin book shot",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T04:36Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4533",
