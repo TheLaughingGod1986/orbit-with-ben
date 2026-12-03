@@ -423694,10 +423694,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T14:49Z",
+      "eta": "2026-12-03T15:34Z",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -423746,6 +423746,11 @@
           "at": "2026-12-03T14:12Z",
           "by": "codex",
           "what": "released: Detached recovery running: tmux J4561-offload; log /Users/benjaminoats/_desk/logs/J4561-offload.log; exit receipt /Users/benjaminoats/_desk/logs/J4561-offload.done; per-folder results /Users/benjaminoats/_desk/J4561/results.json. Missing .done means still running: do not launch another copy. PR #1672 at a7a558cb44 records inventory and resume steps. First folder still copying, no reclaimed space claimed; 30 GB targets on both volumes remain unmet. Resume same job after copy and continue internal-volume recovery."
+        },
+        {
+          "at": "2026-12-03T14:49Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Let the verified NAS offload finish, then record recovered space and continue internal-disk recovery",
