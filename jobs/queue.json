@@ -424973,9 +424973,14 @@
           "at": "2026-12-03T14:57Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Started J4577; read 2026-12-03.md and 2026-12-03_J4556_proposals.json"
+        },
+        {
+          "at": "2026-12-03T15:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Preflight verified exact precondition SHA-256 match on both aAUgIGEuPwQ (b54f0b5a...) and GbELka8Yu9U (09090b6d...) in Data API v3 and Studio (UC_esArsDKd3GJvOkeO0DUog); no running Test & Compare on either Short"
         }
       ],
-      "remaining_action": "Re-read live descriptions and Studio state for aAUgIGEuPwQ and GbELka8Yu9U and check precondition hashes",
+      "remaining_action": "Apply the two approved source-link additions via redescribe-videos.ts after dry-run",
       "kind": "listing",
       "rerouted_from": {
         "needs": "mini",
@@ -424986,9 +424991,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T14:57Z",
+        "at": "2026-12-03T15:02Z",
         "by": "gemini",
         "plan": [
           "Preflight read and hash check",
@@ -424996,7 +425001,7 @@
           "Fresh reload readback verify",
           "Commit receipt PR and report"
         ],
-        "note": "Started J4577; read 2026-12-03.md and 2026-12-03_J4556_proposals.json"
+        "note": "Preflight verified exact precondition SHA-256 match on both aAUgIGEuPwQ (b54f0b5a...) and GbELka8Yu9U (09090b6d...) in D"
       },
       "taskKeys": [
         "OWB:026"
