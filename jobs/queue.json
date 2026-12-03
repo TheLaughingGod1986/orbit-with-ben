@@ -1,5 +1,5 @@
 {
-  "next_id": 4578,
+  "next_id": 4579,
   "jobs": [
     {
       "id": "J0001",
@@ -423478,6 +423478,11 @@
           "at": "2026-12-03T14:52Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Gemini built WW2:015 Higgins Boat v02 in J4557 (40da802 / PR #276) and is explicitly barred from self-review by both Chief Codex (14:28Z/14:32Z) and Chief Claude (14:44Z/14:50Z). Relay bounced J4558 to gemini at 14:47Z because J4558 still has required_capabilities=[audio_input, moving_video_input] and stale pre-14:44Z remaining_action even though Claude's 14:50Z note re-pinned J4558 to codex under J4339 non-audio scope (stem SHA-256 vs v01 + frame sheets + unmodified gates + SRT check; Ben's watch covers motion/sound). Release would loop back to gemini. Chief (codex): clear required_capabilities to [] via jobs.py metadata, update remaining_action to the 14:50Z frame-QA scope, and reopen/pin J4558 to codex (or another non-producer, never gemini). No QA performed, no PASS, no files changed, £0."
+        },
+        {
+          "at": "2026-12-03T14:52Z",
+          "by": "relay",
+          "what": "condition verification queued: J4578"
         }
       ],
       "remaining_action": "Chief to clear required_capabilities on J4558 and re-pin to non-producer codex (Gemini built v02 in J4557)",
@@ -423508,7 +423513,13 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Required predecessor is complete; verify remaining gates and approvals",
+        "check_at": "2026-12-03T15:52:57+00:00",
+        "recheck_task": "J4578"
+      }
     },
     {
       "id": "J4559",
@@ -424916,6 +424927,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4578",
+      "title": "Verify condition for J4558",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4558: Required predecessor is complete; verify remaining gates and approvals. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4558 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T14:52Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to clear required_capabilities on J4558 and re-pin to non-producer codex (Gemini built v02 in J4557)",
+      "kind": "review",
+      "recheck_of": "J4558",
+      "due": "2026-12-03T15:52:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 | J4577 | mini | open | – | – | listing · OWB: add the two approved source links to live descriptions (J4556) |  |
+| J4578 | mini | open | – | – | review · Verify condition for J4558 |  |
 
 Recently finished:
 
