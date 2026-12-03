@@ -423524,9 +423524,14 @@
           "at": "2026-12-03T15:14Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T15:17Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Manifests show different v01/v02 bed and mix hashes; fresh NAS hashing underway. Narration source hash matches. Stop condition applies if mismatch confirmed; no audiovisual PASS claimed."
         }
       ],
-      "remaining_action": "Verify exact Higgins v02 master and compare its audio stems to v01",
+      "remaining_action": "Verify differing audio hashes and record the required Chief hold",
       "kind": "qa",
       "required_capabilities": [],
       "rerouted_from": {
@@ -423546,14 +423551,15 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-03T15:14Z",
+        "at": "2026-12-03T15:17Z",
         "by": "codex",
         "plan": [
           "Verify master and unchanged audio",
           "Inspect every cut and requested fixes",
           "Run gates and caption checks",
           "Record verdict and hand off"
-        ]
+        ],
+        "note": "Manifests show different v01/v02 bed and mix hashes; fresh NAS hashing underway. Narration source hash matches. Stop con"
       }
     },
     {
