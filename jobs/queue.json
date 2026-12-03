@@ -424612,16 +424612,21 @@
           "at": "2026-12-03T22:20Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Heartbeat 22:20Z: confirmed J4589 is open on HOS 008 so HOS 008 stays untouched locally. J4561-gemini-offload is in final SHA-256 verification of .codex/sessions (>3d). Running fast disjoint verified offload for desk_state_j2452proxy (0.76 GiB), OWB 030 (0.44 GiB), OWB 024 (0.35 GiB), OWB/HOS standalone Shorts test folders (1.78 GiB)."
+        },
+        {
+          "at": "2026-12-03T22:25Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: J4561-gemini-offload exited 0 at 22:23Z (freed 10.57 GiB across Apophis 3.29 GiB + .gemini >3d 3.80 GiB + .codex >3d 3.48 GiB); fast offload also freed desk_state_j2452proxy (0.76 GiB), bringing Data to 31.53 GB (29.36 GiB) free; finishing OWB 030/024 for >30 GiB binary cushion."
         }
       ],
-      "remaining_action": "Offloading 5 disjoint small-file finished targets (3.33 GiB) while J4561-gemini-offload finishes .codex/sessions (>3d, ~3.5 GiB) to push Data past 30 GiB free",
+      "remaining_action": "Verifying >=30 GiB free on Data (already 31.53 GB / 29.36 GiB; MiniWork 132.36 GB / 123.27 GiB) and finalizing PR #1672 receipts and REPORT.md",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T22:20Z",
+        "at": "2026-12-03T22:25Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424630,7 +424635,7 @@
           "Verify >=30 GB free on Data volume",
           "Write report PR and close job"
         ],
-        "note": "Heartbeat 22:20Z: confirmed J4589 is open on HOS 008 so HOS 008 stays untouched locally. J4561-gemini-offload is in fina"
+        "note": "J4561-gemini-offload exited 0 at 22:23Z (freed 10.57 GiB across Apophis 3.29 GiB + .gemini >3d 3.80 GiB + .codex >3d 3.4"
       },
       "rerouted_from": {
         "needs": "mini",
