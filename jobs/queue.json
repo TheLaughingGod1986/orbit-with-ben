@@ -423231,14 +423231,19 @@
           "at": "2026-12-03T13:24Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Solved perceptual-hash deduplicated v02 timeline (143 cuts, 32198 frames, 88.59% archive, max hold 11.83s, min visual-cluster gap 61.42s, D 5257 auto-detected & restricted to E033 only), verified 10 re-cropped rebate plates and 4 cleaned SRT cues."
+        },
+        {
+          "at": "2026-12-03T13:30Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 143/143 picture segments rendered and concatenated (higgins_v02_picture.mp4, 74 MB); mix_music_bed.py running now."
         }
       ],
-      "remaining_action": "Render v02 cut, mix approved audio, hash to NAS, and run automated QA/polish/decode gates",
+      "remaining_action": "Finish chapter music mix, NAS SHA-256 copy, and automated QA/polish/decode gates",
       "kind": "assembly",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-03T13:24Z",
+        "at": "2026-12-03T13:30Z",
         "by": "gemini",
         "plan": [
           "Inspect edit and archive",
@@ -423246,7 +423251,7 @@
           "Render and run gates",
           "Preserve master and submit review"
         ],
-        "note": "Solved perceptual-hash deduplicated v02 timeline (143 cuts, 32198 frames, 88.59% archive, max hold 11.83s, min visual-cl"
+        "note": "143/143 picture segments rendered and concatenated (higgins_v02_picture.mp4, 74 MB); mix_music_bed.py running now."
       },
       "taskKeys": [
         "WW2:015"
