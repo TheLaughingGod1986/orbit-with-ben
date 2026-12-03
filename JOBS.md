@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4509 | mini | open | – | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
 | J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
 | J4511 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4512 | mini | open | – | – | 013 picture · review · HOS 013 row 63: plan open-flat book replacement after take-3 RETAKE | J4508 |
+| J4512 | mini | claimed | claudecode | 2026-12-03T03:23Z | 013 picture · review · HOS 013 row 63: plan open-flat book replacement after take-3 RETAKE | J4508 |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 
 Recently finished:
