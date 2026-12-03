@@ -432407,13 +432407,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T23:23Z",
-      "eta": "2026-12-04T01:23Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "",
+      "result": "Waiting for: The job brief forbids start-frame creation before 5 December 2026 00:00 UTC. No generation attempted; resume then with verified live zero-price guarded Flow still route.",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -432429,6 +432429,16 @@
           "at": "2026-12-03T23:23Z",
           "by": "codex",
           "what": "step 0 of 3 done: Brief checked against current UTC date: 3 December; creation must not start before 5 December 00:00 UTC."
+        },
+        {
+          "at": "2026-12-03T23:24Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The job brief forbids start-frame creation before 5 December 2026 00:00 UTC. No generation attempted; resume then with verified live zero-price guarded Flow still route."
+        },
+        {
+          "at": "2026-12-03T23:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T00:00:00Z"
         }
       ],
       "remaining_action": "Wait until 5 December to create the four anesthesia start frames",
@@ -432449,7 +432459,13 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "The job brief forbids start-frame creation before 5 December 2026 00:00 UTC. No generation attempted; resume then with verified live zero-price guarded Flow still route.",
+        "check_at": "2026-12-05T00:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J4655",
