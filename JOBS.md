@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4524 | mini | claimed | claudecode | 2026-12-03T05:21Z | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4527 | mini | claimed | gemini | 2026-12-03T05:17Z | 009 edit · for gemini · review · `gemini-argon` · HOS 009 astronaut Short: independent review of repaired cut |  |
 | J4528 | mini | open | – | – | chief · PR #1660: merge call on the J4400 v10 ruling record |  |
+| J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 
 Recently finished:
 
