@@ -427735,20 +427735,34 @@
           "at": "2026-12-03T19:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Chief PASS on J4598 confirmed; NAS master hash matches 52b2cd84"
         }
       ],
-      "remaining_action": "Stage phone-playable copy, Play link, and Ben's watch card after Chief PASS on J4598",
+      "remaining_action": "Verify the master and make the phone copy",
       "due": "2026-12-04T09:00:00Z",
       "kind": "assembly",
       "plain": "Stage Chief-passed Higgins Boat v04 for Ben's phone watch (Play link and watch card)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T19:02Z",
+        "of": 5,
+        "at": "2026-12-03T19:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Confirm Chief PASS and master hash",
+          "Make and verify phone copy",
+          "Upload and test Play link",
+          "Post Ben's watch card",
+          "Check board and report"
+        ],
+        "note": "Chief PASS on J4598 confirmed; NAS master hash matches 52b2cd84"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4602",
