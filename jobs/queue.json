@@ -422488,9 +422488,14 @@
           "at": "2026-12-03T09:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T09:10Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck iyvWYFP_ETA 23 Nov anomaly, watch-minute reconciliation, and settled YTA for MScK2CK2ZFg (28-30 Nov) on 2026-12-03 09:00Z; PR #1512 / J4276 holds the 1 De",
+      "remaining_action": "Inspect J4089, J4276, PR #1512 and latest analytics snapshots",
       "kind": "review",
       "recheck_of": "J4089",
       "due": "2026-12-01T09:00:00+00:00",
@@ -422505,11 +422510,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T09:09Z",
+        "of": 4,
+        "at": "2026-12-03T09:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4089 & PR #1512 history",
+          "Query latest settled YTA data",
+          "Check Studio CDP 9223 evidence",
+          "Update J4089 wait/reopen & finish J4552"
+        ]
       }
     },
     {
