@@ -424309,25 +424309,29 @@
           "at": "2026-12-03T19:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:44Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4561; baseline Data volume free 18,624 MB (18.2 GiB), /Volumes/MiniWork free 127 GiB."
         }
       ],
-      "remaining_action": "Waiting on detached tmux J4561-data-offload to verify and free Data volume to >=30 GB free, then finalize PR #1672 and close J4561",
+      "remaining_action": "Auditing Data volume and /Volumes/MiniWork to identify finished-job scratch and already-archived media",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-03T18:14Z",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-03T19:44Z",
         "by": "gemini",
         "plan": [
-          "Audit disk and open jobs",
-          "Inspect large finished folders",
-          "Offload verified folders to NAS",
-          "Delete verified local copies to >=30GB free",
-          "Write report and open PR"
+          "Audit disk and finished-job scratch",
+          "Offload verified folders to NAS with sha256",
+          "Verify >=30 GB free on Data volume",
+          "Write REPORT.md, open PR and close"
         ],
-        "note": "MiniWork now 128.89 GiB free (target >=30 GB MET: J4561-offload exit 0 freed 29.07 GiB + 251 clean pushed done-job workt"
+        "note": "Claimed J4561; baseline Data volume free 18,624 MB (18.2 GiB), /Volumes/MiniWork free 127 GiB."
       },
       "rerouted_from": {
         "needs": "mini",
