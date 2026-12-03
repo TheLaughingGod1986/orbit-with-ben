@@ -419232,9 +419232,14 @@
           "at": "2026-12-03T07:30Z",
           "by": "relay",
           "what": "condition verification queued: J4543"
+        },
+        {
+          "at": "2026-12-03T07:37Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-03T10:30:00Z"
         }
       ],
-      "remaining_action": "Gemini re-review of the repaired runner (J4532), then the Chief decides; generation remains locked",
+      "remaining_action": "Elected Chief to reopen and complete J4516 via J4544 (formal runner PASS and PR #888 merge at 90146c98); J4517 stays locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
@@ -419255,12 +419260,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4518 is done: PR 888 head is 90146c98df1f6161fc41f3813d18d3332eede839, open, CI green. Unmet: no independent review of that commit exists yet; J4532 (Gemini) must record PASS for that exact commit. FIX means repair again. After PASS the elected Chief decides runner PASS and merge; PR 890 (records only, green) is also unmerged. J4517 remains locked.",
-        "check_at": "2026-12-03T08:30:24+00:00",
-        "last_recheck": "J4531",
-        "checked_at": "2026-12-03T04:34:14+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4543"
+        "condition": "Condition VERIFIED MET by J4543 (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes match origin/main. Worker reopen is Chief-only; Chief duty J4544 queued for elected Chief to reopen/complete J4516, decide formal runner PASS and merge PR #888 (plus PRs #890/#893 and superseded #891). J4517 remains locked until J4516 closes.",
+        "check_at": "2026-12-03T10:30:00Z",
+        "last_recheck": "J4543",
+        "checked_at": "2026-12-03T07:37:09+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
