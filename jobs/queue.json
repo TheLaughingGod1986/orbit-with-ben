@@ -323372,9 +323372,14 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4607"
+        },
+        {
+          "at": "2026-12-03T18:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T22:00:00Z"
         }
       ],
-      "remaining_action": "Verify wiyfRnsTfTY is Public, set Related video -> wiyfRnsTfTY on OhdDVA9kWBk and 9ETHUOUH5-A before Fri 4 Dec 11:30 UK, verify T045 Title+Thumbnail T&C is Running, post and pin open question comment on wiyfRnsTfTY, and run final channel:audit",
+      "remaining_action": "Set Related -> wiyfRnsTfTY on OhdDVA9kWBk and 9ETHUOUH5-A before Fri 4 Dec 11:30 UK; check the Title+Thumbnail Test and Compare is running and add its missing thumb ledger row under a new id (T045 now belongs to OWB 064, PR 1350 closed); post and pin the open question on wiyfRnsTfTY; final channel audit",
       "due": "2026-12-03T12:00:00Z",
       "kind": "studio",
       "urgent": 2,
@@ -323416,9 +323421,11 @@
       },
       "hold": {
         "type": "public",
-        "condition": "HOS 009 Gravity long wiyfRnsTfTY is Public (scheduled Thu 3 Dec 2026 18:00 UK/UTC) and selectable in Studio Related video picker",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "recheck_task": "J4607"
+        "condition": "MET, Chief to reopen J3501 (J4607, 3 Dec 18:12Z): wiyfRnsTfTY is Public signed-out and is the first row in the Studio 9460 Related picker on OhdDVA9kWBk. No re-upload or reschedule.",
+        "check_at": "2026-12-03T22:00:00Z",
+        "last_recheck": "J4607",
+        "checked_at": "2026-12-03T18:11:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
