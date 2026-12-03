@@ -99,7 +99,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4563 | mini | claimed | gemini | 2026-12-03T15:30Z | assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4568 | mini | open | – | – | review · Verify condition for J4437 |  |
-| J4569 | mini | claimed | codex | 2026-12-03T16:34Z | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | blocked | gemini | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
@@ -110,6 +109,7 @@ Recently finished:
 - J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
 - J4571 done: Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus (done)
 - J4570 done: Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus (Single change: Replace the Venus-only v01 custom cover (omits Uranus, repeats title verbatim, clips probe boom behind '?') with a split glowing-orange Venus / icy-cyan Uranus plate carrying 2-word non-repeating text ('688°C GAP') inside the 16:9 centre-safe band. Committed 05_Analytics/tests/panels/owb-064-short02-venus-uranus/gemini.md at 5d5d36425d.)
+- J4569 done: Packaging panel (codex): OWB 064 Short 2 Venus and Uranus (Single change: replace repeated temperature cover copy with HEAT TRAP, preserving the approved title and Venus image. Independent critique on main at 17103043a5.)
 - J4567 done: Verify condition for J4533 (Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched.)
 - J4566 done: Verify condition for J4517 (Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend.)
 - J4565 done: Verify condition for J4102 (Verified PR #1453 merged 2 Dec 14:46:30Z and parent scheduled in 3 Dec snapshot. Approved v01 master, cover and captions hashes match. Reopened J4102 with original gates intact and remaining package finalization for J4285 slot 2 Jan 2027 11:30Z; no upload or schedule change.)
@@ -129,4 +129,3 @@ Operations: all three checkouts current; WW2 has no AGENTS.md, so its studio/RUL
 
 Thread read to #7381496195.
 )
-- J4555 done: Verify condition for J4504 (Condition verified unmet at 2026-12-03T09:37Z: ww2-channel PR #274 remains OPEN (CLEAN, unmerged) at 78a876765b1725fa5974e4fe65abf58bdc50f4d0 with 0 comments and 0 reviews; no Chief disposition on studio thread #1353 (read to #7373803767) and no v02 recut job/branch/NAS cut exists. J4504 stays blocked with updated input hold (--recheck J4555, next check 2026-12-03T13:05:00Z, 15m after Claude 12:50Z reset). No v01 QA rerun, no merge, no upload, £0.)
