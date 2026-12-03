@@ -381261,13 +381261,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T13:43Z",
-      "eta": "2026-12-03T15:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T12:20Z",
-      "result": "",
+      "result": "parked for Chief: required packaging panel J4569/J4570/J4571 and decision J4572 before final package OK/upload. PR #1671 merged dff0515ed1, dry-run and gate PASS, parent live API Private 16 Dec 18:00Z, reserved Short slot 2 Jan 2027 11:30Z. J4572 must reopen J4102 with decision reference. No upload or YouTube state changes.",
       "history": [
         {
           "at": "2026-11-29T12:20Z",
@@ -381388,6 +381388,11 @@
           "at": "2026-12-03T13:50Z",
           "by": "codex",
           "what": "step 2 of 4 done: Package PR #1671 merged at dff0515ed1 with green CI. Independent panel queued as J4569/J4570/J4571; panel helper rejected missing film/stage, so identical briefs were queued using supported jobs add metadata. Upload waits for panel decision."
+        },
+        {
+          "at": "2026-12-03T13:50Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: required packaging panel J4569/J4570/J4571 and decision J4572 before final package OK/upload. PR #1671 merged dff0515ed1, dry-run and gate PASS, parent live API Private 16 Dec 18:00Z, reserved Short slot 2 Jan 2027 11:30Z. J4572 must reopen J4102 with decision reference. No upload or YouTube state changes."
         }
       ],
       "remaining_action": "Waiting for independent packaging reviews before uploading the Venus and Uranus Short",
