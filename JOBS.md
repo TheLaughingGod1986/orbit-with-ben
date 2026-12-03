@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
-| J4626 | mini | claimed | macbook | 2026-12-03T22:54Z | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
+| J4626 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4631 | mini | blocked | claudecode | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
 | J4632 | mini | claimed | gemini | 2026-12-03T21:21Z | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |

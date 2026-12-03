@@ -429934,13 +429934,13 @@
       "stage": "script",
       "after": "J4585",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-03T20:54Z",
-      "eta": "2026-12-03T22:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T19:20Z",
-      "result": "",
+      "result": "needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched.",
       "history": [
         {
           "at": "2026-12-03T19:20Z",
@@ -429961,6 +429961,11 @@
           "at": "2026-12-03T20:54Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:57Z",
+          "by": "macbook",
+          "what": "blocked: needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched."
         }
       ],
       "remaining_action": "Finish PR 289 after J4646/J4647: preserve v02, repair only flagged lines/cues, fix the single-thumbnail launch plan and stale status; no duplicate rewrite.",
@@ -429981,6 +429986,11 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched.",
+        "check_at": "2026-12-04T02:57:24+00:00"
       }
     },
     {
