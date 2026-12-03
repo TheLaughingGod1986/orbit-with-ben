@@ -1,5 +1,5 @@
 {
-  "next_id": 4601,
+  "next_id": 4602,
   "jobs": [
     {
       "id": "J0001",
@@ -427196,6 +427196,36 @@
       "remaining_action": "Reviewing the local St Nazaire read and deciding the next dated check",
       "kind": "chief",
       "plain": "Review what the St Nazaire audience data can tell us"
+    },
+    {
+      "id": "J4601",
+      "title": "WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Stage exact elected-Chief-passed WW2:015 Higgins Boat v04 for Ben's phone watch. Runs ONLY after elected Chief confirms the single proposed E081 split-panel waiver (`QA_REVIEWED_OK_v04_PROPOSED.json`, `cd07a1c9...`) and records Chief PASS on J4598. Zero spend; never upload or schedule on YouTube.\n\n- Exact v04 master:\n  - NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/J4597-cut-v04/higgins_boat_cut_v04.mp4`\n  - SHA-256: `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db` (`111,758,423` bytes, 22:21.58 / 32,198 frames)\n  - SRT: `11_Upload-Package/ww2_015_en-GB_v02.srt` (`36401a18b70a2591b2ed47fb8372cb8840af3a295f35b6ab5a5e0294c244b269`)\n  - Evidence: J4597 PR #283 (`07_Edit/REPAIR_J4597_v04.md`) and J4598 PR #285 (`07_Edit/QA_REVIEW_J4598_v04.md`).\n- Steps:\n  1. Confirm elected Chief PASS is recorded on J4598 and verify the NAS master SHA-256 matches `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db`.\n  2. Prepare/verify a phone-playable copy (faststart MP4/H.264+AAC compatible with iOS/Android mobile playback) and copy to the WW2 UAT watch store; never alter picture, captions, or audio content.\n  3. Generate/verify the Play link (via `scripts/watch_upload.mjs` / R2 watch link) and test HTTP reachability.\n  4. Post Ben's watch card (`jobs.py awaits`) linking the Play URL, exact master SHA-256, title (*Higgins Boat: How 23,000 Plywood Hulls Made D-Day*), noting that Ben's watch covers listening and motion under the J4558 scope, and target slot (first 17:00 London slot after his OK: Fri 4 Dec if OK by ~11:00, else Sat 5 Dec).\n  5. Post confirmation on the studio thread. No YouTube upload, no scheduling, no spend.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "J4598",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-03T17:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T17:49Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Stage phone-playable copy, Play link, and Ben's watch card after Chief PASS on J4598",
+      "due": "2026-12-04T09:00:00Z",
+      "kind": "assembly",
+      "plain": "Stage Chief-passed Higgins Boat v04 for Ben's phone watch (Play link and watch card)"
     }
   ],
   "focus": [
