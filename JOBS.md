@@ -113,6 +113,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
 | J4634 | any | open | – | – | Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254) |  |
 | J4635 | any | open | – | – | Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264) |  |
+| J4636 | any | open | – | – | 011 picture · chief · HOS 011 Anesthesia (airs Thu 17 Dec): rule on the 66 Flow plates or an archive-first picture, and restart the edit |  |
+| J4637 | any | open | – | – | WW2: retire the rejected Sherman folder so film 015 means Higgins only |  |
 
 Recently finished:
 
