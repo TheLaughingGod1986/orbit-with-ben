@@ -421076,20 +421076,34 @@
           "at": "2026-12-03T06:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T06:44Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4538 (54sAav3iMQw Mark 14 Torpedo 48h read, 2026-11-30..2026-12-01 Pacific); checking daily snapshot and CDP browser."
         }
       ],
-      "remaining_action": "Read how Mark 14 Torpedo: Why Perfect Hits Failed performed in its first two days",
+      "remaining_action": "Verify 2026-12-03 API snapshot and Field Order History Studio channel on CDP",
       "due": "2026-12-02T17:00:28Z",
       "kind": "studio",
       "plain": "Read how Mark 14 Torpedo: Why Perfect Hits Failed performed in its first two days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T06:42Z",
+        "of": 5,
+        "at": "2026-12-03T06:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify API snapshot & Studio channel",
+          "Collect dated Studio read & evidence",
+          "Import dated read & run checks",
+          "Commit clean worktree & open PR",
+          "Report & finish"
+        ],
+        "note": "Claimed J4538 (54sAav3iMQw Mark 14 Torpedo 48h read, 2026-11-30..2026-12-01 Pacific); checking daily snapshot and CDP br"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J4539",
