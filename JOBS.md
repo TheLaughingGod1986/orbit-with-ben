@@ -124,7 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4662 | mini | open | – | – | review · Verify condition for J3578 |  |
 | J4665 | mini | open | – | – | review · Verify condition for J3581 |  |
 | J4668 | mini | claimed | macbook-2 | 2026-12-04T00:12Z | review · Verify condition for J3584 |  |
-| J4670 | mini | open | – | – | review · Verify condition for J3729 |  |
+| J4670 | mini | claimed | macbook | 2026-12-04T00:17Z | review · Verify condition for J3729 |  |
 | J4671 | mini | open | – | – | review · Verify condition for J4423 |  |
 
 Recently finished:
