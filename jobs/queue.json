@@ -428026,13 +428026,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-03T18:12Z",
-      "eta": "2026-12-03T20:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "",
+      "result": "parked for Chief: condition MET (API Public 18:13Z; first row in Related picker on FZTj5Pt8ae4). Chief run: jobs.py reopen J4497, then close J4613. Receipts ~/_desk/J4613",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -428058,6 +428058,11 @@
           "at": "2026-12-03T18:14Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Condition met: long Public (API 18:13Z), first row in the Short's Related picker; nothing saved"
+        },
+        {
+          "at": "2026-12-03T18:14Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET (API Public 18:13Z; first row in Related picker on FZTj5Pt8ae4). Chief run: jobs.py reopen J4497, then close J4613. Receipts ~/_desk/J4613"
         }
       ],
       "remaining_action": "Chief to reopen J4497 so the Halley Short can be linked to the Newton film",
