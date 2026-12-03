@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4583 | mini | open | – | – | 018 sources · facts · WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01 |  |
 | J4584 | mini | open | – | – | 018 script · review · WW2 018 Ju 87 Stuka: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 | J4585 | mini | open | – | – | 019 sources · facts · WW2 019 P-38 Lightning (6/6): independent claims check of script v01 |  |
-| J4586 | cloud | open | – | – | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
+| J4586 | mini | open | – | – | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 
 Recently finished:
 

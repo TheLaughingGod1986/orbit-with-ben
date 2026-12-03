@@ -425775,7 +425775,7 @@
     {
       "id": "J4586",
       "title": "WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words)",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Read 02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/01_Script/SCRIPT.md (first 300 words and the title/packaging in PACKAGING.md) as a stranger who searched 'p-38 lightning'. Rule 6: would they stay past 0:30? Name the first line that loses them and give an exact rewrite. PASS or FIX in 01_Script/VIEWER_TEST_v01.md, ww2 PR.",
       "ref": "",
@@ -425795,10 +425795,23 @@
           "at": "2026-12-03T15:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:53Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words)",
-      "kind": "review"
+      "kind": "review",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
