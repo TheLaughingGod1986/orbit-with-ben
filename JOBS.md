@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4524 | mini | blocked | claudecode | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
-| J4531 | any | open | – | – | review · Verify condition for J4516 |  |
+| J4531 | mini | open | – | – | review · Verify condition for J4516 |  |
 
 Recently finished:
 
