@@ -434223,24 +434223,39 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T23:45Z",
-      "result": "",
+      "result": "Waiting for parent long to be Public before Related wiring; no production started.",
       "history": [
         {
           "at": "2026-12-03T23:45Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T23:47Z",
+          "by": "codex",
+          "what": "Chief installed initial public hold on newly delegated follow-up; no worker claim or production performed"
+        },
+        {
+          "at": "2026-12-03T23:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T18:15:00Z"
         }
       ],
-      "remaining_action": "Wait for the full film to become public, then set the Related link and verify release spacing.",
+      "remaining_action": "Verify the full film is public, then link the Mercury Short and check its release spacing.",
       "due": "2027-01-14T18:00:00Z",
       "kind": "studio",
-      "plain": "Link the Mercury ice Short to its full film and check its release spacing."
+      "plain": "Link the Mercury ice Short to its full film and check its release spacing.",
+      "hold": {
+        "type": "public",
+        "condition": "Verify 7WOH8YGkPgU is actually Public before setting Related on existing LE2AFNPMdGQ. Parent scheduled 2026-12-16T18:00Z. Then retain pre-air spacing and Buffer checks per brief.",
+        "check_at": "2026-12-16T18:15:00Z"
+      }
     }
   ],
   "focus": [
