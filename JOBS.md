@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4622 | mini | open | – | – | 020 topic · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
 | J4623 | mini | open | – | – | 021 topic · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
 | J4624 | mini | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
+| J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
 
 Recently finished:
 

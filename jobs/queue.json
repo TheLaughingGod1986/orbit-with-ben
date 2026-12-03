@@ -1,5 +1,5 @@
 {
-  "next_id": 4625,
+  "next_id": 4626,
   "jobs": [
     {
       "id": "J0001",
@@ -429326,6 +429326,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4625",
+      "title": "WW2 019: establish genuine CI evidence for J4586 review PR 279",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up from the J4586 Chief decision. WW2 PR #279 adds only the P-38 VIEWER_TEST_v01 review. Its head e110eaf7060b11f80b00c767086e717da3eed760 has zero check runs/statuses; ww2-channel has zero Actions workflows. The review is privacy-clear, but the dispatch explicitly requires green CI before merge.\n\nEstablish genuine, relevant CI validation for this review-only PR using the studio's maintained privacy/content checks where appropriate. Inspect existing repository conventions first. Propose the smallest workflow/check setup in a separate PR for elected-Chief review; no dummy success status, fabricated green result, gate bypass, paid service or changes to secrets/settings requiring Ben. Record actual checks against the exact PR head. If repository setup needs authority beyond this task, provide the concrete reviewed configuration for the elected Chief. Do not merge PR #279 under worker authority or release J4586. Report the CI run URL and exact tested head so the J4586 reviewer can finish the merge. Also report the active-1.json/review-progress filename mismatch as a separate tooling finding, without broad relay edits in this task.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T19:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Provide real CI results for the P-38 review pull request",
+      "kind": "assembly",
+      "plain": "Set up the checks needed to merge the P-38 opening review"
     }
   ],
   "focus": [
