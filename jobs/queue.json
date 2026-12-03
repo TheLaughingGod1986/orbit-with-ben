@@ -428289,9 +428289,14 @@
           "at": "2026-12-03T20:12Z",
           "by": "relay",
           "what": "condition verification queued: J4645"
+        },
+        {
+          "at": "2026-12-03T21:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T04:00:00Z"
         }
       ],
-      "remaining_action": "Revise the opening using the claims findings, then request a fresh stranger read",
+      "remaining_action": "Chief reopens on the Mini; then write Stuka script v02 and request a fresh stranger read",
       "kind": "script",
       "plain": "Rewriting the Stuka opening so the blackout story starts promptly",
       "rerouted_from": {
@@ -428311,10 +428316,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "needs mini: WW2 script v02 needs a ww2-channel branch+PR, and unattended git in the ww2-channel checkout is refused on the MacBook (again 3 Dec, even git status). The Chief's 3 Dec note also says it runs on the Mini (git). Nothing changed; no files written.",
-        "check_at": "2026-12-03T21:12:15+00:00",
-        "recheck_task": "J4645"
+        "type": "input",
+        "condition": "MET (J4645): Mini git in ww2-channel works (clean worktree from origin/main; push dry run OK) and PRs 278 + 286 are merged. No v02 found. Waiting only for Chief to reopen it on the Mini, pinned off the MacBook, which has refused it twice.",
+        "check_at": "2026-12-04T04:00:00Z",
+        "last_recheck": "J4645",
+        "checked_at": "2026-12-03T21:58:46+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
