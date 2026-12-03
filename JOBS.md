@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4538 | mini | blocked | gemini | – | studio · Field Order History analytics read 54sAav3iMQw 48h |  |
 | J4539 | mini | blocked | macbook | – | review · Field Order History rules review 54sAav3iMQw 48h |  |
-| J4540 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-03 |  |
+| J4540 | mini | claimed | codex | 2026-12-03T09:36Z | studio · Field Order History channel totals read 2026-12-03 |  |
 | J4541 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J4543 | mini | claimed | macbook-2 | 2026-12-03T09:31Z | review · Verify condition for J4516 |  |
 
