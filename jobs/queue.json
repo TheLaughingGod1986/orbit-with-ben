@@ -420518,13 +420518,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-03T04:37Z",
-      "eta": "2026-12-03T05:37Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-03T04:35Z",
-      "result": "",
+      "result": "needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did.",
       "history": [
         {
           "at": "2026-12-03T04:35Z",
@@ -420540,6 +420540,11 @@
           "at": "2026-12-03T04:39Z",
           "by": "macbook",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T04:40Z",
+          "by": "macbook",
+          "what": "blocked: needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did."
         }
       ],
       "remaining_action": "Read the last HOS listing audit and today's snapshot",
@@ -420556,6 +420561,11 @@
           "Write fix list in HOS repo",
           "PR, close job, report"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did.",
+        "check_at": "2026-12-03T10:40:09+00:00"
       }
     },
     {
