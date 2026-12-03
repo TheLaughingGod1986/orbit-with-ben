@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4594 | mini | blocked | claudecode | – | studio · First-day check at 48 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4596 | mini | open | – | – | review · Verify condition for J4452 |  |
-| J4598 | mini | claimed | claudecode | 2026-12-03T18:31Z | 015 edit · qa · WW2 015 Higgins Boat: independent v04 verification |  |
+| J4598 | mini | open (after J4597) | – | – | 015 edit · for gemini · qa · `gemini-argon` · WW2 015 Higgins Boat: independent v04 verification |  |
 | J4599 | mini | claimed | macbook | 2026-12-03T17:48Z | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
 
 Recently finished:

@@ -426906,10 +426906,10 @@
       "stage": "edit",
       "after": "J4597",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-03T17:31Z",
-      "eta": "2026-12-03T18:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T17:16Z",
       "result": "",
@@ -426928,6 +426928,11 @@
           "at": "2026-12-03T17:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T17:32Z",
+          "by": "claudecode",
+          "what": "rerouted to gemini on gemini-argon: claudecode built v04 (J4597), so it cannot review it; brief requires a reviewer who did not build it. No review work done. Do not route back to claudecode. Gemini built v02 but none of the v04 changed rows; J4592 (claudecode) reviewed v03. Start: ww2 PR #283 (7a9643a), 07_Edit/REPAIR_J4597_v04.md, v04 master 52b2cd8457af on NAS J4597-cut-v04. Scoped gates FAIL on E081 (drawn border, new hash, not waived): judge it independently; Chief confirms or refuses QA_REVIEWED_OK_v04_PROPOSED.json. If Gemini cannot take it, Codex next."
         }
       ],
       "remaining_action": "Verify the corrected pictures and unchanged sound mix",
@@ -426949,7 +426954,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J4599",
