@@ -423756,23 +423756,29 @@
           "at": "2026-12-03T14:49Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T14:51Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Found existing J4561-offload tmux process still running; no duplicate started. Three verified moves total 5,738,176,192 bytes. Current free space about 9.5 GiB internal and 4.8 GiB MiniWork; targets unmet."
         }
       ],
-      "remaining_action": "Finding finished-job scratch that can safely move to the NAS",
+      "remaining_action": "Waiting for the existing checksum-verified scratch offload, then recovering internal disk space",
       "for": "codex",
       "kind": "studio",
       "urgent": 6,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T14:49Z",
+        "at": "2026-12-03T14:51Z",
         "by": "codex",
         "plan": [
           "Inspect disk and job ownership",
           "Verify and move finished scratch",
           "Record space recovered and publish report"
-        ]
+        ],
+        "note": "Found existing J4561-offload tmux process still running; no duplicate started. Three verified moves total 5,738,176,192 "
       }
     },
     {
