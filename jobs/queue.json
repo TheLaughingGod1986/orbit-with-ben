@@ -431498,6 +431498,11 @@
           "at": "2026-12-03T21:15Z",
           "by": "claudecode",
           "what": "released: FIX ruled (HOS PR 905 merged 5368b041). PR 904 unmerged, J4638 reopened. Re-review v02 at exact commit; before finishing, also review the four start frames manifest (start-frame job) and confirm the nine unposted charges are settled. If either is missing, park; do NOT mark done, as that unblocks pilot J4640."
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Merge the FIX ruling and reopen J4638",
@@ -431519,7 +431524,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4640",
@@ -431745,6 +431751,11 @@
           "at": "2026-12-03T21:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4603's condition is MET (evidence in its hold and the J4645 report). Workers cannot reopen. Run: python3 scripts/jobs.py reopen J4603 --agent codex --note 'J4645: Mini git in ww2-channel verified; PRs 278 and 286 merged; no v02 yet; no VO before v02 lock' --git ; then python3 scripts/jobs.py reroute J4603 --agent codex --to claudecode --model mini-claude-opus-5-5 --note 'MacBook cannot use ww2-channel git' --git ; then close J4645 done."
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Record the result and ask the Chief to reopen the Stuka rewrite on the Mini",
@@ -431774,7 +431785,8 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4646",
@@ -431844,6 +431856,11 @@
           "at": "2026-12-03T22:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T10:00:00Z"
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Obtain current-head CI from J4672, then review and merge the diagnostic claims report; no script lock",
@@ -431870,7 +431887,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded at ww2 PR 300 comment 7394694851: accept diagnostic report, no script or visual PASS. J4672 must deliver genuine current-head CI for PR 300 before exact-head privacy/merge review. J4626 owns versioned amendments after J4647; J4631 stays held.",
         "check_at": "2026-12-04T10:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4647",
@@ -431965,6 +431983,11 @@
           "at": "2026-12-03T21:16Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Studio end screen (Subscribe: Field Order History + Playlist PLPPi-oWEDYtA, 22:01:14-22:21:14), AI-use Yes, no Premiere, single ONE RAMP thumbnail (no T&C) and Private scheduled 2026-12-08T17:00:00Z verified after reload + Data API on FY9D-R2ORPo; ww2 PR #299 ready for Chief merge (PR #293 already merged J4629 delivery)"
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parking ww2 PR #299 for Chief merge and posting report",
@@ -431987,7 +432010,8 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4649",
@@ -432282,6 +432306,11 @@
           "at": "2026-12-03T22:08Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Resolve the failed rods scene charge before anesthesia generation",
@@ -432319,7 +432348,8 @@
         "type": "dependency",
         "condition": "J4660 ruling 7393757466: Lyell t3 reconciled under WriterLock, liability 200 to 100; HOS PR 909 merged. Only rods_spread:J2241:t1 remains. Await J4658 independent review and J4659 guarded apply after reviewed merge and deployed-reader verification. Confirm remaining entry settled before reopening; preserve J4639 independent runner/start-frame review and J4640 predecessor/date/pilot gates.",
         "check_at": "2026-12-04T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4654",
@@ -432574,11 +432604,17 @@
           "at": "2026-12-03T21:51Z",
           "by": "macbook",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Independently review HOS PR 908 and merge only if safe",
       "kind": "chief",
-      "plain": "Review the correction for a failed video generation charge"
+      "plain": "Review the correction for a failed video generation charge",
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4659",
@@ -432603,12 +432639,18 @@
           "at": "2026-12-03T21:51Z",
           "by": "macbook",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T23:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "After reviewed merge and deployed-reader verification, apply only the scoped accounting correction",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
-      "mini_only": true
+      "mini_only": true,
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4660",
