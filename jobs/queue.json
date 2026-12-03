@@ -429043,13 +429043,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-03T21:19Z",
-      "eta": "2026-12-03T23:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "",
+      "result": "Condition NOT met; J4529 stays blocked (typed input wait, recheck J4614, next check 2026-12-04T09:00Z). J4551 is still blocked on Ben restoring Claude Code's own login, with recheck J4615 queued; no push or PR for codex/J4529-short-pass at 461cb1c0 is recorded. MacBook could not query GitHub directly (unattended git ls-remote/gh need approval), so this rests on the queue record. Internal Short PASS stands; Ben's watch still required; nothing uploaded, scheduled or spent. No files changed, so no PR.",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -429070,6 +429070,11 @@
           "at": "2026-12-03T21:23Z",
           "by": "macbook",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-03T21:24Z",
+          "by": "macbook",
+          "what": "done: Condition NOT met; J4529 stays blocked (typed input wait, recheck J4614, next check 2026-12-04T09:00Z). J4551 is still blocked on Ben restoring Claude Code's own login, with recheck J4615 queued; no push or PR for codex/J4529-short-pass at 461cb1c0 is recorded. MacBook could not query GitHub directly (unattended git ls-remote/gh need approval), so this rests on the queue record. Internal Short PASS stands; Ben's watch still required; nothing uploaded, scheduled or spent. No files changed, so no PR."
         }
       ],
       "remaining_action": "Record unmet condition on J4529 and finish",
