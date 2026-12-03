@@ -371430,16 +371430,21 @@
           "at": "2026-12-03T20:27Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J3989; NARRATION_v02 SHA-256 exact match (ee9d680f...); live balance 97,145 remaining, overage disabled"
+        },
+        {
+          "at": "2026-12-03T20:28Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Guards, script hash (ee9d680f...), live balance (97,145 rem, overage off), and audio_input capability verified"
         }
       ],
-      "remaining_action": "Verifying ElevenLabs live balance, script hash, lock tooling, and audio_input capability",
+      "remaining_action": "Recording 7-chapter narration via ElevenLabs API (eleven_v3) and running Scribe v2",
       "due": "2026-12-09T18:00:00Z",
       "kind": "vo",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-03T20:27Z",
+        "at": "2026-12-03T20:28Z",
         "by": "gemini",
         "plan": [
           "Verify guards and balance",
@@ -371449,7 +371454,7 @@
           "Write reports and open WW2 PR",
           "Queue follow-up and post report"
         ],
-        "note": "Claimed J3989; NARRATION_v02 SHA-256 exact match (ee9d680f...); live balance 97,145 remaining, overage disabled"
+        "note": "Guards, script hash (ee9d680f...), live balance (97,145 rem, overage off), and audio_input capability verified"
       },
       "taskKeys": [
         "WW2:011"
