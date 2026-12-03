@@ -424385,22 +424385,30 @@
           "at": "2026-12-03T20:37Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T20:40Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Restoring the prior five-step plan; no step newly completed this run. Existing tmux J4561-data-offload and rsync remain active; no duplicate or manual deletion. Data 22.16 GB free, MiniWork 133.53 GB; PR 1672 updated at 2cf0dcde45."
         }
       ],
-      "remaining_action": "Measure both disks and find completed-job scratch with safe NAS copies",
+      "remaining_action": "Let the existing Data offload finish, then verify 30 GB free and finalize the report",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T20:37Z",
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-03T20:40Z",
         "by": "codex",
         "plan": [
-          "Measure disk and identify finished scratch",
-          "Verify NAS copies and free safe local files",
-          "Record space and publish report"
-        ]
+          "Measure both disks",
+          "Audit safe recovery candidates",
+          "Recover MiniWork and start Data offload",
+          "Finish Data offload and verify targets",
+          "Publish final recovery report"
+        ],
+        "note": "Restoring the prior five-step plan; no step newly completed this run. Existing tmux J4561-data-offload and rsync remain "
       },
       "rerouted_from": {
         "needs": "mini",
