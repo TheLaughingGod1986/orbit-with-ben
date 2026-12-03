@@ -1,5 +1,5 @@
 {
-  "next_id": 4581,
+  "next_id": 4582,
   "jobs": [
     {
       "id": "J0001",
@@ -423700,7 +423700,7 @@
       ],
       "remaining_action": "Checking tomorrow whether the Mac board link was used, then removing the private page",
       "kind": "studio",
-      "urgent": 7,
+      "urgent": 6,
       "due": "2026-12-03T13:45:31+00:00",
       "progress": {
         "step": 3,
@@ -423808,7 +423808,7 @@
       "remaining_action": "Waiting for the existing checksum-verified scratch offload, then recovering internal disk space",
       "for": "codex",
       "kind": "studio",
-      "urgent": 6,
+      "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
         "step": 1,
@@ -424786,7 +424786,7 @@
       "remaining_action": "Publish the completed Mosquito hold record through Claude Code",
       "due": "2026-12-03T14:05:41Z",
       "kind": "studio",
-      "urgent": 8,
+      "urgent": 7,
       "progress": {
         "step": 3,
         "of": 3,
@@ -425234,6 +425234,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4581",
+      "title": "Board: one more link for Ben's Chrome (the first opened in another browser)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 3 Dec ~15:10Z: still 'Not sent' in Chrome. The J4560 link WAS used (the #219 store recorded a pair at 15:04:22Z), so it linked a different browser or Chrome profile (likely Safari, his default). Same steps as J4560 (`python3 scripts/board_pair_link.py`, never print or post the link): put ONE new link in his iCloud Drive root as `Link Chrome to the board.html` (replace nothing else; delete the used J4560 file). Make the page say, in big text: 'Copy the link below and paste it into the address bar of the Chrome window where you use the board, then press Enter.' Show the link as plain selectable text with a Copy button, plus the clickable link. Post one plain line on the thread saying where it is. Then a 24 h check that the nonce was used, and delete the file. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T15:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Board: one more link for Ben's Chrome (the first opened in another browser)",
+      "due": "2026-12-03T15:07:47Z",
+      "kind": "studio",
+      "urgent": 8
     }
   ],
   "focus": [

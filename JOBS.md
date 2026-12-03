@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4573.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4573, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4578 | mini | blocked | macbook | – | review · Verify condition for J4558 |  |
 | J4579 | mini | claimed | gemini | 2026-12-03T16:07Z | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
+| J4581 | mini | open | – | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 
 Recently finished:
 
