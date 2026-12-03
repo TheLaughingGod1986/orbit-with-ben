@@ -422486,9 +422486,14 @@
           "at": "2026-12-03T09:13Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Step 2 done: live YTA API (09:13Z, populated through 2026-11-30) confirms iyvWYFP_ETA 23 Nov anomaly persists unchanged (5v/1 eng/9m/583s/2242.75%), 23 Nov channel-vs-video gap unchanged (16 vs 13 min), while MScK2CK2ZFg 28-30 Nov YTA is now settled (518v/159 eng/46m/13s/76.97%)"
+        },
+        {
+          "at": "2026-12-03T09:17Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Step 3 done: fresh Studio CDP 9223 read (09:16Z, single reused tab, restored) confirms iyvWYFP_ETA 24h AVD bin 1795519810000 = 583,116 ms and hourly +5 views / +1 engaged at 1795444210000 unchanged; MScK2CK2ZFg 521v / 160 eng / 29.8% stayed"
         }
       ],
-      "remaining_action": "Verify fresh Studio CDP 9223 metrics for iyvWYFP_ETA (and MScK2CK2ZFg) read-only",
+      "remaining_action": "Record unmet condition on J4089 via jobs.py wait --recheck J4552, finish J4552, and post report on studio thread",
       "kind": "review",
       "recheck_of": "J4089",
       "due": "2026-12-01T09:00:00+00:00",
@@ -422502,9 +422507,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-03T09:13Z",
+        "at": "2026-12-03T09:17Z",
         "by": "gemini",
         "plan": [
           "Inspect J4089 & PR #1512 history",
@@ -422512,7 +422517,7 @@
           "Check Studio CDP 9223 evidence",
           "Update J4089 wait/reopen & finish J4552"
         ],
-        "note": "Step 2 done: live YTA API (09:13Z, populated through 2026-11-30) confirms iyvWYFP_ETA 23 Nov anomaly persists unchanged "
+        "note": "Step 3 done: fresh Studio CDP 9223 read (09:16Z, single reused tab, restored) confirms iyvWYFP_ETA 24h AVD bin 179551981"
       },
       "taskKeys": [
         "OWB:025",
