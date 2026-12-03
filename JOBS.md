@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4539 | mini | blocked | macbook | – | review · Field Order History rules review 54sAav3iMQw 48h |  |
 | J4546 | mini | blocked | gemini | – | 013 picture · assembly · HOS 013 row 63: repair live still evidence probe after guarded refusal | J4517 |
 | J4550 | mini | open | – | – | 009 edit · assembly · HOS 009 astronaut Short: stage exact v02 for Ben and prepare package |  |
+| J4551 | mini | open | – | – | for claudecode · assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 
 Recently finished:
 
