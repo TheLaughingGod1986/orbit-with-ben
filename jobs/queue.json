@@ -430249,10 +430249,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T19:59Z",
-      "eta": "2026-12-03T20:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T19:51Z",
       "result": "",
@@ -430291,6 +430291,11 @@
           "at": "2026-12-03T20:12Z",
           "by": "codex",
           "what": "step 2 of 3 done: Ruling and linked jobs recorded; HOS desk outcome 7390873169 posted. PR 902 at 0ab113ea has five green CI checks; Tests stuck in ffmpeg setup. Merge remains before completion; clean SSD worktree preserved."
+        },
+        {
+          "at": "2026-12-03T20:12Z",
+          "by": "codex",
+          "what": "released: Clean handoff: HOS PR 902, exact head 0ab113eafe835c6a61704059a4237261b21a2237; local check_all ALL CHECKS PASS, five CI checks green but Tests still installing ffmpeg. No merge. Next run verify Chief authority, owner/head and green CI, merge then close J4636. Worktree /Volumes/MiniWork/scratch/J4636-hos branch codex/J4636-picture-decision. J4638-J4644 already queued; do not duplicate. Ruling and production-status on PR; desk outcome 7390873169. No credits or money spent."
         }
       ],
       "remaining_action": "Merge the ruling after CI passes, then close this job to release picture preparation",
