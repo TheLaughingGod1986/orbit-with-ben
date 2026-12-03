@@ -418152,9 +418152,14 @@
           "at": "2026-12-03T04:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T05:00Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check",
+      "remaining_action": "Verify SHA-256, check J4281 brief and J4503 build reports",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418170,12 +418175,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T04:58Z",
+        "of": 5,
+        "at": "2026-12-03T05:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify SHA and inspect build gates",
+          "Watch and listen 0:00-07:30 + 0:30 stranger check",
+          "Watch and listen 07:30-15:00",
+          "Watch and listen 15:00-22:22 + phone legibility & end screen",
+          "Write QA report, open PR, and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4505",
