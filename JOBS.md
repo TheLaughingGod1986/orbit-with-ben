@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4672 | mini | blocked | claudecode | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 | J4673 | mini | open | – | – | assembly · Repair slot-aware Chief review progress reporting |  |
-| J4674 | mini | blocked | – | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
+| J4674 | mini | open | – | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
 
 Recently finished:
 
