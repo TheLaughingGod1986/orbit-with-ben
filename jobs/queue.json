@@ -425845,9 +425845,14 @@
           "at": "2026-12-03T16:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Started the read"
         }
       ],
-      "remaining_action": "WW2 018 Ju 87 Stuka: Claude Rule-6 stranger read of the opening (first 300 words)",
+      "remaining_action": "Read the Stuka opening as a stranger and write the verdict",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -425862,9 +425867,16 @@
         "of": 3,
         "at": "2026-12-03T16:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the opening as a stranger",
+          "Write the verdict and rewrite",
+          "Open the WW2 pull request"
+        ],
+        "note": "Started the read"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4585",
