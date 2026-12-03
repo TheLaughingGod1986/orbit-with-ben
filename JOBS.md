@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4538 | mini | claimed | gemini | 2026-12-03T08:42Z | studio · Field Order History analytics read 54sAav3iMQw 48h |  |
 | J4539 | mini | claimed | macbook | 2026-12-03T08:48Z | review · Field Order History rules review 54sAav3iMQw 48h |  |
 | J4540 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-03 |  |
+| J4541 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
