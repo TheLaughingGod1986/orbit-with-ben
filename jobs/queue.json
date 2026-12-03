@@ -430397,19 +430397,31 @@
           "at": "2026-12-03T20:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:51Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description)",
+      "remaining_action": "Inspect live FOH Studio for aW1cF9DPcY8 and any uploaded St Nazaire Shorts",
       "due": "2026-12-04T12:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T20:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check live Studio state (long + Shorts)",
+          "Apply needed Related/description fixes",
+          "Reload and read back live Studio state",
+          "Update ww2 film record and launch_check note"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4633",
