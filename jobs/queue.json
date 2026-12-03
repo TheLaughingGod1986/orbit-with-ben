@@ -432424,9 +432424,14 @@
           "at": "2026-12-03T23:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T23:23Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Brief checked against current UTC date: 3 December; creation must not start before 5 December 00:00 UTC."
         }
       ],
-      "remaining_action": "HOS 011 / J4639: Make four free start frames for the anesthesia test scenes",
+      "remaining_action": "Wait until 5 December to create the four anesthesia start frames",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -432435,9 +432440,16 @@
         "of": 3,
         "at": "2026-12-03T23:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check date and scope",
+          "Create four free frames",
+          "Archive and hand off for review"
+        ],
+        "note": "Brief checked against current UTC date: 3 December; creation must not start before 5 December 00:00 UTC."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4655",
