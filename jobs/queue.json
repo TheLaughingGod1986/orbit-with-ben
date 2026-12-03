@@ -423256,7 +423256,7 @@
       "title": "WW2 015 Higgins Boat: v02 recut with the J4504 fixes",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben's watch is needed by Sat 5 Dec (air Tue 8 Dec 17:00 London), so this runs today. £0: same passed narration higgins_boat_vo_v01 and the same chapter music mix; no new voice, music or generation. Apply every mandatory fix in 02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/QA_REVIEW_J4504.md (ww2 PR #274), and polish items 1-6 there:\n1. 11_NARA-Lot-803-30.jpg and 12_USN-All-Hands-Jul-1943.jpg are the same photo (D 5257): treat them as one asset in the repeat solver; keep it on the Daihatsu beat (E033) only; fill E031, E038, E043, E047, E052 with distinct verified archive photos that match each beat (a real LCVP at E052). Make the solver catch same-image duplicates (perceptual hash) so this can't recur.\n2. E002 (00:08-00:16): replace with a full-bleed photo of a Higgins boat with its front ramp down on a beach.\n3. E030 (04:27-04:37): a solid-bow Eureka/LCP photo, not ramp boats (e.g. move 08_LoC-fsa-8e09037.jpg from E027 and use another trials photo at E027), keeping 60 s spacing.\n4. Crop 2-3% inside the left rebate on 23_LoC-fsa-8b04645.tif and 24_LoC-fsa-8b04630.tif and clean the left slivers on 59, 27, 21 and E121.\nAlso fix the upload SRT cues 127, 240, 312 and 490. Rule 1 still holds: holds 12 s or less, no repeats within 60 s, 3 uses at most. Run every gate, hash the master to the NAS, open a ww2-channel PR with the build record, and park for the v02 QA job. No upload, no schedule.",
+      "body": "Ben's watch is needed by Sat 5 Dec (air Tue 8 Dec 17:00 London), so this runs today. £0: same passed narration higgins_boat_vo_v01 and the same chapter music mix; no new voice, music or generation. Apply every mandatory fix in 02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/QA_REVIEW_J4504.md (ww2 PR #274), and polish items 1-6 there:\n1. 11_NARA-Lot-803-30.jpg and 12_USN-All-Hands-Jul-1943.jpg are the same photo (D 5257): treat them as one asset in the repeat solver; keep it on the Daihatsu beat (E033) only; fill E031, E038, E043, E047, E052 with distinct verified archive photos that match each beat (a real LCVP at E052). Make the solver catch same-image duplicates (perceptual hash) so this can't recur.\n2. E002 (00:08-00:16): replace with a full-bleed photo of a Higgins boat with its front ramp down on a beach.\n3. E030 (04:27-04:37): a solid-bow Eureka/LCP photo, not ramp boats (e.g. move 08_LoC-fsa-8e09037.jpg from E027 and use another trials photo at E027), keeping 60 s spacing.\n4. Crop 2-3% inside the left rebate on 23_LoC-fsa-8b04645.tif and 24_LoC-fsa-8b04630.tif and clean the left slivers on 59, 27, 21 and E121.\nAlso fix the upload SRT cues 127, 240, 312 and 490. Rule 1 still holds: holds 12 s or less, no repeats within 60 s, 3 uses at most. Run every gate, hash the master to the NAS, open a ww2-channel PR with the build record, and park for the v02 QA job. No upload, no schedule.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.",
       "ref": "",
       "film": "015",
       "stage": "edit",
@@ -423349,6 +423349,11 @@
           "at": "2026-12-03T14:04Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2:015 Higgins Boat v02 recut build complete (£0; exact NAS master 07_Edit/J4557-cut-v02/higgins_boat_cut_v02.mp4 SHA-256 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4, 32198 frames, 22:21.58, -15.4 LUFS, 88.59% archive, max hold 11.833s, min visual-cluster repeat gap 61.417s, <=3 uses). All J4504 mandatory fixes 1-4 (perceptual-hash D 5257 duplicate catcher + E033-only dedup, E002 dropped-ramp LCVP, E030 solid-bow LCP(L), 10 clean re-cropped rebate-free plates) and polish 1-6 (Polymnia St, Lake Pontchartrain, E044 tone, E007 hook, E085 7.96s hold, cleaned 490-cue SRT ww2_015_en-GB_v02.srt) applied; picture_qa_scoped PASS (0/143 fail, 9 WARNs documented), polish_gate PASS (0/143 fail), full decode clean. Ready for Chief (codex) review/merge of ww2-channel PR #276 (commit 40da802) and handoff to independent non-producer v02 QA (J4558, note gemini built v02). No creative QA PASS, upload, or schedule."
+        },
+        {
+          "at": "2026-12-03T14:12Z",
+          "by": "claude",
+          "what": "due earlier: Higgins can take Sat 5 Dec after Ben's OK"
         }
       ],
       "remaining_action": "Chief review/merge of ww2-channel PR #276 to unlock independent non-producer v02 QA (J4558)",
@@ -423371,14 +423376,15 @@
       "taskKeys": [
         "WW2:015"
       ],
-      "urgent": 5
+      "urgent": 5,
+      "due": "2026-12-03T22:00:00Z"
     },
     {
       "id": "J4558",
       "title": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.",
+      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.",
       "ref": "",
       "film": "015",
       "stage": "edit",
@@ -423401,6 +423407,11 @@
           "at": "2026-12-03T09:55Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-03T14:12Z",
+          "by": "claude",
+          "what": "due earlier: Higgins can take Sat 5 Dec after Ben's OK"
         }
       ],
       "remaining_action": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
@@ -423416,7 +423427,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "due": "2026-12-04T06:00:00Z"
     },
     {
       "id": "J4559",
