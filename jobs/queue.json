@@ -423611,13 +423611,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T13:27Z",
-      "eta": "2026-12-03T15:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T13:18Z",
-      "result": "",
+      "result": "Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend.",
       "history": [
         {
           "at": "2026-12-03T13:18Z",
@@ -423663,6 +423663,11 @@
           "at": "2026-12-03T13:30Z",
           "by": "codex",
           "what": "step 3 of 3 done: Repair condition verified, J4517 reopened with exact approval evidence, HOS desk report 7379903084 posted. No generation or spend."
+        },
+        {
+          "at": "2026-12-03T13:30Z",
+          "by": "codex",
+          "what": "done: Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend."
         }
       ],
       "remaining_action": "Verification complete; production returns to its separate dispatched job",
@@ -423692,7 +423697,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7379903084"
     },
     {
       "id": "J4567",
