@@ -2637,7 +2637,7 @@
     const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
-      ? `<span class="tag red">Below the bar (${esc(scoreBar(it))}/6): renamed or held at the next score decision</span>` : "";
+      ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";
     return `<article class="mkt-card score-card">
       <div class="score-head">
         <span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>
@@ -2734,9 +2734,20 @@
     const list = lists[view];
     const chips = SCORE_CH.map(([v, label]) => `<button type="button" data-sc="${esc(v)}" class="${scoreCh === v ? "on" : ""}">${esc(label)}</button>`).join("");
     const viewChips = SCORE_VIEWS.map(([v, label]) =>
-      `<button type="button" data-sw="${v}" class="${view === v ? "on" : ""}" aria-pressed="${view === v ? "true" : "false"}">${esc(label)} ${lists[v].length}</button>`).join("");
-    const nextId = view === "upcoming" ? (list[0] || {}).id : "";
-    const cards = list.map(it => scoreCard(it, it.id === nextId, now)).join("");
+      `<button type="button" data-sw="${v}" class="${view === v ? "on" : ""}" aria-pressed="${view === v ? "true" : "false"}">${esc(label)} ${v === "upcoming" ? lists[v].filter(it => it.total != null && it.total >= scoreBar(it)).length : lists[v].length}</button>`).join("");
+    // Ben, 3 Dec: "I just need to see a clear view, what video goes out when, and what the score is." Coming up lists
+    // only the films that clear their channel's bar; dated films below it sit apart as under review, never as going out.
+    const clears = it => it.total != null && it.total >= scoreBar(it);
+    const going = view === "upcoming" ? list.filter(clears) : list;
+    const review = view === "upcoming" ? list.filter(it => !clears(it)) : [];
+    const nextId = view === "upcoming" ? (going[0] || {}).id : "";
+    const cards = going.map(it => scoreCard(it, it.id === nextId, now)).join("");
+    const reviewBlock = review.length ? `
+      <section aria-label="Under review">
+        <h2>Under review: not going out unless it reaches the bar <span class="n">${review.length}</span></h2>
+        <p class="meta">Scheduled before the 6/6 rule. Each is re-checked with better-searched names at the next score decision: it keeps its date only if it reaches the bar (Field Order History 6/6, Orbit and HOS 4/6); otherwise it is held (kept Private, never deleted) and a 6/6 topic takes the slot.</p>
+        ${review.map(it => scoreCard(it, false, now)).join("")}
+      </section>` : "";
     const none = !all.length ? (sc.note || "No scores recorded yet.") : {
       upcoming: "Nothing scored is dated on this channel. Ready for a slot shows the topics that can take a date.",
       ready: "No 6/6 topic is waiting for a slot. The weekly search research adds new ones on Fridays.",
@@ -2744,9 +2755,8 @@
       shelved: "Nothing shelved.",
       out: "No scored video has aired on this channel yet.",
     }[view];
-    const below = view === "upcoming" ? list.filter(it => it.total != null && it.total < scoreBar(it)).length : 0;
     const intro = {
-      upcoming: "Films with a date, next one first." + (below ? ` <b class="red">${below} below the bar</b>: the score decision renames or holds them.` : ""),
+      upcoming: going.length ? "Films going out, next one first, with the score that cleared the bar." : "No film that clears the bar has a date yet. Ready for a slot shows the 6/6 topics being made next.",
       ready: "6/6 topics with no date yet. New ones come from the weekly search research (Fridays); the score decision gives them free dates.",
       fixable: "One point short. Which point is short says the fix: a better-searched name, a narrower angle, or a quieter week. Re-checked, they become Pass or are shelved.",
       shelved: "Not made: the topic fails on searches, rival videos or audience. A film already made stays on hold, never deleted.",
@@ -2766,7 +2776,7 @@
       <section aria-label="${esc((SCORE_VIEWS.find(([v]) => v === view) || [])[1] || "")}">
         <p class="meta">${intro}</p>
         ${cards || `<p class="empty">${esc(none)}</p>`}
-      </section>${outExtras}`;
+      </section>${reviewBlock}${outExtras}`;
   }
 
   // Topics (Ben, 30 Nov 2026: fewer tabs): the Score and Market views behind one tab.
