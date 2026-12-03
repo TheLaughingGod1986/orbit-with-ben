@@ -434105,9 +434105,14 @@
           "at": "2026-12-03T23:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T23:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Started"
         }
       ],
-      "remaining_action": "Verify readiness: Review J4654 four pilot start frames and confirm J4653 zero unposted shared charges before releasing J4640",
+      "remaining_action": "Check whether both J4639 holds are cleared",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-04T00:36:49+00:00",
@@ -434123,11 +434128,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T23:37Z",
+        "at": "2026-12-03T23:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read job history and evidence",
+          "Check both holds",
+          "Record the recheck"
+        ],
+        "note": "Started"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
