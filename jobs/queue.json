@@ -431277,15 +431277,20 @@
           "at": "2026-12-03T21:29Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T21:31Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Hashes match; all 9 source URLs open; narration equals script; live Commons metadata read for all 40 used photos"
         }
       ],
-      "remaining_action": "Verify inputs, gather source texts, run Gemini claims check",
+      "remaining_action": "Gemini is checking 256 spoken sentences and 39 visual cues; then quote audit and report",
       "kind": "facts",
       "plain": "Checking the facts in the rewritten P-38 film",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T21:29Z",
+        "at": "2026-12-03T21:31Z",
         "by": "claudecode",
         "plan": [
           "Read inputs and verify hashes",
@@ -431293,7 +431298,8 @@
           "Gemini checks every row",
           "Build CLAIMS_CHECK_v02 and audit completeness",
           "PR and report"
-        ]
+        ],
+        "note": "Hashes match; all 9 source URLs open; narration equals script; live Commons metadata read for all 40 used photos"
       },
       "taskKeys": [
         "WW2:019"
