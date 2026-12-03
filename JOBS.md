@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4561 | mini | open | – | – | for codex · studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4563 | mini | open | – | – | for claudecode · assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
-| J4567 | mini | open | – | – | review · Verify condition for J4533 |  |
+| J4567 | mini | claimed | macbook | 2026-12-03T16:24Z | review · Verify condition for J4533 |  |
 | J4568 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4569 | mini | open | – | – | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | blocked | gemini | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
