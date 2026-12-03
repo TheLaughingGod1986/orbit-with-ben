@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4575 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
-| J4583 | mini | claimed | macbook | 2026-12-03T18:27Z | 018 sources · facts · WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01 |  |
+| J4583 | mini | open | – | – | 018 sources · facts · WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01 |  |
 | J4584 | mini | blocked | claudecode | – | 018 script · review · WW2 018 Ju 87 Stuka: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 | J4585 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019 P-38 Lightning (6/6): independent claims check of script v01 |  |
 | J4586 | mini | blocked | claudecode | – | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
