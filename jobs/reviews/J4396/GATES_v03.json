@@ -1,0 +1,28 @@
+{
+  "candidate": "064_short04_uranus_sideways_v03",
+  "results": {
+    "open": 1,
+    "picture": 1,
+    "polish": 1,
+    "sfx": 0,
+    "music": 0,
+    "decode": 0,
+    "cover": 0
+  },
+  "open": {
+    "fails": [
+      "the picture does not fill 9:16 on 13/52 frames sampled twice a second (25.0%; 1 with a straight edge at the picture; limit 15% when no edge is found): 13-17s (blur-pad / blur-pad, no edge), 18-20s (blur-pad, no edge) \u2014 make every shot fill 1080x1920 (crop and scale, or other picture; no blurred, mirrored or flat band)",
+      "pushed still at frame 0 (mean 0\u20131.5 s frame diff 0.22 < 1.50) \u2014 use moving footage",
+      "first cut at 4.50s > 3.0s (scene-change detect)"
+    ],
+    "warns": [
+      "duration 25.83s outside 16.0\u201319.0s band"
+    ],
+    "frame0_diff_0_1_5s": 0.22,
+    "first_cut_s": 4.5,
+    "duration_s": 25.83,
+    "vo_onset_s": 0.049,
+    "tail_gap_s": 0.69
+  },
+  "no_pass": true
+}
