@@ -422542,10 +422542,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T09:12Z",
+      "eta": "2026-12-03T11:12Z",
       "created_by": "relay",
       "created_at": "2026-12-03T09:08Z",
       "result": "",
@@ -422559,6 +422559,11 @@
           "at": "2026-12-03T09:09Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-03T09:12Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Once Chief merges J4538 PR #1665 into origin/main, read 54sAav3iMQw's 48h Studio numbers in channels/ww2/05_Analytics/READS.md and board.json, score open ww2-chan",
@@ -422573,7 +422578,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T09:12Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
