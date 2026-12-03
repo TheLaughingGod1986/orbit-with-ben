@@ -433574,18 +433574,28 @@
           "at": "2026-12-03T22:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Reading the scanner and the flagged text"
         }
       ],
-      "remaining_action": "Repair the privacy check and verify the waiting P-38 reviews",
+      "remaining_action": "Fix the privacy scanner's engine-speed false alarms",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T22:49Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix scanner and tests",
+          "Open scanner PR with green CI",
+          "Update ww2 pin and re-run checks",
+          "Hand results to Chief"
+        ],
+        "note": "Reading the scanner and the flagged text"
       }
     },
     {
