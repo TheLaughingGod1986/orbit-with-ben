@@ -424064,9 +424064,14 @@
           "at": "2026-12-03T15:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T15:30Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J4563 repair per Codex FIX ruling (14:58Z)"
         }
       ],
-      "remaining_action": "Fix duplicate inline AI-voice disclosures and place one line after the Facebook link; test and submit the repair for review.",
+      "remaining_action": "Reviewing Codex FIX ruling, PR #1674 diff, and existing Buffer tests",
       "kind": "assembly",
       "rerouted_from": {
         "needs": "mini",
@@ -424078,11 +424083,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T15:29Z",
+        "of": 4,
+        "at": "2026-12-03T15:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review Codex FIX ruling and current tests",
+          "Normalize inline/standalone disclosures in buffer-mirror.ts",
+          "Update and add regression tests and verify checks",
+          "Push follow-up PR and park for Chief review"
+        ],
+        "note": "Starting J4563 repair per Codex FIX ruling (14:58Z)"
       }
     },
     {
