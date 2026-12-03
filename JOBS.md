@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4587 | mini | open | – | – | studio · Package and upload HOS S05 short v02 (Why Do Astronauts Float in Space?) Private, 2026-12-13T11:30Z |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
-| J4593 | mini | open | – | – | for claudecode · assembly · Publish J4558 via Claude Code after privacy review (bbfedd5) |  |
+| J4593 | mini | claimed | claudecode | 2026-12-03T18:03Z | for claudecode · assembly · Publish J4558 via Claude Code after privacy review (bbfedd5) |  |
 | J4594 | mini | blocked | claudecode | – | studio · First-day check at 48 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4596 | mini | open | – | – | review · Verify condition for J4452 |  |
