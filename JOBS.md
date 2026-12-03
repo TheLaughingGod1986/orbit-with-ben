@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4497 | mini | blocked | codex | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
 | J4499 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
 | J4500 | mini | claimed | claudecode | 2026-12-03T02:13Z | review · Verify condition for J4402 |  |
+| J4501 | any | open | – | – | chief · Chief: close completed J4402 (rejected Uranus input) and re-plan J4400's dependency |  |
 
 Recently finished:
 
