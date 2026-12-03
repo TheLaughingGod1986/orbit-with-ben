@@ -1,5 +1,5 @@
 {
-  "next_id": 4542,
+  "next_id": 4546,
   "jobs": [
     {
       "id": "J0001",
@@ -418219,9 +418219,19 @@
           "at": "2026-12-03T06:15Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T07:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J4542"
+        },
+        {
+          "at": "2026-12-03T07:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T08:21:12Z"
         }
       ],
-      "remaining_action": "Chief: review and merge ww2 PR #274, then dispatch the free v02 recut ahead of Ben's Sat 5 Dec watch",
+      "remaining_action": "Review the Higgins Boat FIX report and dispatch its free picture repairs before Ben watches",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418254,11 +418264,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief ruling on ww2-channel PR #274: J4504 QA of Higgins cut v01 returned FIX (duplicate D 5257 x6 in 04:37-08:04, E002/E030 picture-narration contradictions, rebates on 23/24 LoC stills). PR OPEN and unmerged at 2026-12-03 05:19Z. QA work is finished; do not rerun it.",
-        "check_at": "2026-12-03T07:20:00Z",
-        "last_recheck": "J4537",
-        "checked_at": "2026-12-03T05:19:36+00:00",
-        "checked_by": "macbook"
+        "condition": "Verified by J4542 on 2026-12-03 at 07:27Z: ww2-channel PR 274 remains OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0, with no comments, reviews or merge. Chief disposition and zero-spend v02 repair dispatch remain unrecorded. Existing QA is complete with FIX for duplicate D 5257, picture/narration contradictions and scan borders; do not rerun v01 QA or infer approval.",
+        "check_at": "2026-12-03T08:21:12Z",
+        "last_recheck": "J4542",
+        "checked_at": "2026-12-03T07:27:46+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-03T06:15Z"
     },
@@ -418825,6 +418835,11 @@
           "at": "2026-12-03T03:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T03:30:00Z"
+        },
+        {
+          "at": "2026-12-03T07:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 5 h"
         }
       ],
       "remaining_action": "Fix the astronaut Short in J4526, then review the exact repaired cut in J4527",
@@ -418851,7 +418866,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.",
         "check_at": "2026-12-04T03:30:00Z"
-      }
+      },
+      "escalated_at": "2026-12-03T07:34Z"
     },
     {
       "id": "J4512",
@@ -419139,13 +419155,13 @@
       "stage": "picture",
       "after": "J4515",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T01:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:39Z",
-      "result": "Independent Gemini FIX on PR 888 commit 81ea7984. No runner PASS; production J4517 remains locked behind this job. Repairs and independent re-review required. publish via Claude Code: /Volumes/MiniWork/scratch/j4516-review codex/j4516-findings (final local commit c1d9252d).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T01:39Z",
@@ -419211,34 +419227,47 @@
           "at": "2026-12-03T04:34Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T07:30:00Z"
+        },
+        {
+          "at": "2026-12-03T07:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J4543"
+        },
+        {
+          "at": "2026-12-03T07:37Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-03T10:30:00Z"
+        },
+        {
+          "at": "2026-12-03T07:45Z",
+          "by": "codex",
+          "what": "reopened: J4544 Chief ruling: formal runner PASS on 90146c98df1f6161fc41f3813d18d3332eede839, independent Gemini J4532 accepted. PR 888 merged as 574cd0969f12f3a7b554c2b98e9622894ef9f557, PRs 890/893 merged; ancestor draft 891 auto-marked merged. Approval receipt PR 894. All code review work finished; queue completion remains. J4544 dispatch permits claiming only J4544, so J4516 reopened without taking a second claim. J4517 remains dependency-locked until J4516 closes; media gates unchanged."
+        },
+        {
+          "at": "2026-12-03T07:49Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:51Z",
+          "by": "codex",
+          "what": "released: Verified J4544 approval receipt in merged HOS PR 894; PR 888 merged exact reviewed 90146c98 via 574cd096, independent Gemini J4532 PASS, all six pinned code dependencies and board/prompt hashes unchanged on origin/main. Completion only remains. At 07:51Z relay elected Claude and rejected progress with Chief authority changed; handing back per succession rule. J4517 remains dependent on J4516 completion. NAS offload found no eligible scratch; Mini about 2.8 GB and MiniWork 37 MiB free. No generation or spend."
         }
       ],
-      "remaining_action": "Gemini re-review of the repaired runner (J4532), then the Chief decides; generation remains locked",
+      "remaining_action": "Elected Chief to reopen and complete J4516 via J4544 (formal runner PASS and PR #888 merge at 90146c98); J4517 stays locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-03T02:06Z",
-        "by": "codex",
-        "plan": [
-          "Inspect runner and approval requirements",
-          "Independently review and test guards",
-          "Record decision and handoff"
-        ],
-        "note": "Independent Gemini review returned FIX on 81ea7984: attachment identity, maker attribution, recovery, settings sequencin"
-      },
       "taskKeys": [
         "HOS:013"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J4518 is done: PR 888 head is 90146c98df1f6161fc41f3813d18d3332eede839, open, CI green. Unmet: no independent review of that commit exists yet; J4532 (Gemini) must record PASS for that exact commit. FIX means repair again. After PASS the elected Chief decides runner PASS and merge; PR 890 (records only, green) is also unmerged. J4517 remains locked.",
-        "check_at": "2026-12-03T07:30:00Z",
-        "last_recheck": "J4531",
-        "checked_at": "2026-12-03T04:34:14+00:00",
-        "checked_by": "claudecode"
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T07:49Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     },
     {
@@ -421059,13 +421088,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T06:42Z",
-      "eta": "2026-12-03T08:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T06:40Z",
-      "result": "",
+      "result": "parked for Chief: PR #1665 ready for Chief review and merge (Field Order History 48h Studio read for 54sAav3iMQw, 2026-11-30..2026-12-01 Pacific; impressions=6 [100% YT search], ctr=0%, views=0, returningViewers=0, newViewers=null, 3-arm T&C running; 22/22 field-order, 8/8 desk-lock, 8/8 email-ratchet, and core_sync pass; zero YouTube edits; unblocks J4539 once merged)",
       "history": [
         {
           "at": "2026-12-03T06:40Z",
@@ -421091,16 +421120,31 @@
           "at": "2026-12-03T06:51Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Collected fresh read-only Studio data on verified UCu94mInMFosxu3W0H6jlI6Q (CDP 9222, 2026-12-03T06:49:27Z) for 2026-11-30..2026-12-01 Pacific: 6 impressions (2 on 30 Nov, 4 on 1 Dec; 100% YouTube search, 0 Suggested/Browse), 0% CTR, 0 views, 0 returning viewers (1 Dec processing band), newViewers suppressed, 3-arm T&C Running with no shares."
+        },
+        {
+          "at": "2026-12-03T07:17Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Imported strict 2026-11-30..2026-12-01 Pacific Studio read for 54sAav3iMQw (impressions=6 [2+4, 100% YT search], ctr=0%, views=0, returningViewers=0, newViewers=null, 3-arm T&C running) via field-order-studio-import.ts; rebuilt READS.md and board.json; 22/22 field-order, 8/8 desk-lock, 8/8 email-ratchet, and core_sync checks pass."
+        },
+        {
+          "at": "2026-12-03T07:20Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened PR #1665 (branch gemini/J4538-foh-48h-54sAav3iMQw) with imported 48h Studio read, rebuilt READS.md/board.json, EVIDENCE.md, and 3 sanitized screenshots; local worktree cleaned up."
+        },
+        {
+          "at": "2026-12-03T07:20Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: PR #1665 ready for Chief review and merge (Field Order History 48h Studio read for 54sAav3iMQw, 2026-11-30..2026-12-01 Pacific; impressions=6 [100% YT search], ctr=0%, views=0, returningViewers=0, newViewers=null, 3-arm T&C running; 22/22 field-order, 8/8 desk-lock, 8/8 email-ratchet, and core_sync pass; zero YouTube edits; unblocks J4539 once merged)"
         }
       ],
-      "remaining_action": "Create clean worktree, import dated Studio read, and run analytics tests",
+      "remaining_action": "Awaiting Chief review and merge of PR #1665",
       "due": "2026-12-02T17:00:28Z",
       "kind": "studio",
       "plain": "Read how Mark 14 Torpedo: Why Perfect Hits Failed performed in its first two days",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-03T06:51Z",
+        "at": "2026-12-03T07:20Z",
         "by": "gemini",
         "plan": [
           "Verify API snapshot & Studio channel",
@@ -421109,7 +421153,7 @@
           "Commit clean worktree & open PR",
           "Report & finish"
         ],
-        "note": "Collected fresh read-only Studio data on verified UCu94mInMFosxu3W0H6jlI6Q (CDP 9222, 2026-12-03T06:49:27Z) for 2026-11-"
+        "note": "Opened PR #1665 (branch gemini/J4538-foh-48h-54sAav3iMQw) with imported 48h Studio read, rebuilt READS.md/board.json, EV"
       },
       "taskKeys": [
         "WW2:004"
@@ -421183,6 +421227,11 @@
           "at": "2026-12-03T07:09Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-03T07:45:00Z"
+        },
+        {
+          "at": "2026-12-03T07:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J4545"
         }
       ],
       "remaining_action": "Once J4538 imports 54sAav3iMQw's 48h Studio read into READS.md/board.json, score open ww2-channel studio/LEARNINGS.md predictions, update studio/RULES.md if warranted, and open a ww2-channel PR",
@@ -421213,7 +421262,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4538 (Field Order History analytics read 54sAav3iMQw 48h, claimed by gemini at step 2/5 since 06:51Z) has imported 54sAav3iMQw's strict 2026-11-30..2026-12-01 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json (currently pending: No matching dated Studio read; no J4538 PR open as of 07:09Z)",
-        "check_at": "2026-12-03T07:45:00Z"
+        "check_at": "2026-12-03T08:47:01+00:00",
+        "recheck_task": "J4545"
       }
     },
     {
@@ -421227,24 +421277,79 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-03T07:36Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T06:41Z",
-      "result": "",
+      "result": "Chief APPROVED e74a28570e; PR 1666 merged as 05fc3aa654a2db665f9c6016fa3d28e3ce72a561. GitHub merge verified; 2 subscribers and 12.1 lifetime total watch hours at 2026-12-03T07:25:08Z, eligible-hours date and video records preserved. Full diff reviewed, 22/22 Vitest tests pass. Ruling: PR comment 7371153745. Follow-up: existing daily totals read; no external wait. Review-progress unavailable: absent active review lease. Explicit user Chief priority used to finish receipt despite routine plan-pace hold.",
       "history": [
         {
           "at": "2026-12-03T06:41Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:22Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:22Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T07:24Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Port 9224 is Orbit With Ben (left untouched); verified existing Studio tab on CDP 9222 is Field Order History (UCu94mInMFosxu3W0H6jlI6Q) and opened Overview"
+        },
+        {
+          "at": "2026-12-03T07:25Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read Lifetime Overview at 2026-12-03T07:25:08Z (18 Nov - 1 Dec 2026): Total subscribers = 2, Watch time (hours) = 12.1 (DOM + screenshot verified)"
+        },
+        {
+          "at": "2026-12-03T07:28Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: PR #1666 opened from clean worktree (commit e74a28570e); 22/22 field-order tests pass"
+        },
+        {
+          "at": "2026-12-03T07:28Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1666 (Field Order History channel totals 2026-12-03: subscribers=2, watchHours=12.1)"
+        },
+        {
+          "at": "2026-12-03T07:35Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded in PR 1666 comment 7371153745; exact checked head merged as 05fc3aa654. Reopen only to record completion of approved work."
+        },
+        {
+          "at": "2026-12-03T07:36Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:36Z",
+          "by": "codex",
+          "what": "done: Chief APPROVED e74a28570e; PR 1666 merged as 05fc3aa654a2db665f9c6016fa3d28e3ce72a561. GitHub merge verified; 2 subscribers and 12.1 lifetime total watch hours at 2026-12-03T07:25:08Z, eligible-hours date and video records preserved. Full diff reviewed, 22/22 Vitest tests pass. Ruling: PR comment 7371153745. Follow-up: existing daily totals read; no external wait. Review-progress unavailable: absent active review lease. Explicit user Chief priority used to finish receipt despite routine plan-pace hold."
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Parked for Chief to review and merge PR #1666",
       "due": "2026-12-03T06:40:51Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "urgent": 5,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T07:36Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1666#issuecomment-7371153745"
     },
     {
       "id": "J4541",
@@ -421257,24 +421362,401 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-03T07:39Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-03T07:07Z",
-      "result": "",
+      "result": "21 OWB + 8 HOS longs (138 Shorts); CTR hits vs 4%: OWB 4/21 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%, 6bbbvfCx6zY 4.0%), HOS 4/8 (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.2%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%); commit b76c633d88; board-data ec34390d",
       "history": [
         {
           "at": "2026-12-03T07:07Z",
           "by": "refill",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:39Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:40Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: OWB 9223 verified (UC_esArsDKd3GJvOkeO0DUog); HOS 9460 browser alive with existing /edit tab frozen (will use clean temp target over raw CDP websocket)"
+        },
+        {
+          "at": "2026-12-03T07:50Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB complete: 120/120 videos (21 longs, 99 shorts; includes new G5uMANXHtNU and BLCuJ4EKic4)"
+        },
+        {
+          "at": "2026-12-03T07:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS complete: 47/47 videos (8 longs, 39 shorts) via raw CDP on temp target (closed cleanly); OWB 120/120"
+        },
+        {
+          "at": "2026-12-03T07:54Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: studio_reach morning skipped (3 Dec); analytics-report rebuilt 6 files (21 OWB + 8 HOS longs, 138 Shorts)"
+        },
+        {
+          "at": "2026-12-03T07:57Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Committed b76c633d88 to main; published board-data ec34390d (tracker generated 2026-12-03T07:53:57.173Z)"
+        },
+        {
+          "at": "2026-12-03T07:57Z",
+          "by": "gemini",
+          "what": "done: 21 OWB + 8 HOS longs (138 Shorts); CTR hits vs 4%: OWB 4/21 (h8HGfyShEHI 5.3%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%, 6bbbvfCx6zY 4.0%), HOS 4/8 (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.2%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%); commit b76c633d88; board-data ec34390d"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Mark J4541 done and post report",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
-      "urgent": 0
+      "urgent": 0,
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-03T07:57Z",
+        "by": "gemini",
+        "plan": [
+          "Check Studio sessions",
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach and rebuild tracker",
+          "Commit, publish board, report"
+        ],
+        "note": "Committed b76c633d88 to main; published board-data ec34390d (tracker generated 2026-12-03T07:53:57.173Z)"
+      }
+    },
+    {
+      "id": "J4542",
+      "title": "Verify condition for J4504",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4504: Chief ruling on ww2-channel PR #274: J4504 QA of Higgins cut v01 returned FIX (duplicate D 5257 x6 in 04:37-08:04, E002/E030 picture-narration contradictions, rebates on 23/24 LoC stills). PR OPEN and unmerged at 2026-12-03 05:19Z. QA work is finished; do not rerun it.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4504 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-03T07:26Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T07:21Z",
+      "result": "Condition verified unmet: PR 274 OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0; no comments, reviews or merge. J4504 remains on typed input hold with last_recheck J4542 and next check 2026-12-03T08:21:12Z. No QA rerun or film approval. Local evidence e40f13c1e4 at /Volumes/MiniWork/scratch/wt-J4542 branch codex/J4542-condition-check; automatic review rejected publishing this note, no retry.",
+      "history": [
+        {
+          "at": "2026-12-03T07:21Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:21Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-03T07:26Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:26Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T07:27Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read J4504 and J4503 history. PR 274 remains open at 78a8767, with no comments, reviews or merge; independent QA verdict is FIX."
+        },
+        {
+          "at": "2026-12-03T07:27Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Read the full PR 274 QA diff. The required ruling is absent: PR open, no review or comment, no merged review record. The recorded FIX verdict still blocks approval."
+        },
+        {
+          "at": "2026-12-03T07:29Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J4504 hold updated with last_recheck J4542 and existing 08:21:12Z retry. Local review e40f13c1e4 complete; push rejected by automatic review, no retry. Verification itself is finished."
+        },
+        {
+          "at": "2026-12-03T07:29Z",
+          "by": "codex",
+          "what": "done: Condition verified unmet: PR 274 OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0; no comments, reviews or merge. J4504 remains on typed input hold with last_recheck J4542 and next check 2026-12-03T08:21:12Z. No QA rerun or film approval. Local evidence e40f13c1e4 at /Volumes/MiniWork/scratch/wt-J4542 branch codex/J4542-condition-check; automatic review rejected publishing this note, no retry."
+        }
+      ],
+      "remaining_action": "Condition check complete; Higgins Boat review disposition remains pending",
+      "kind": "review",
+      "recheck_of": "J4504",
+      "due": "2026-12-03T08:21:12+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-03T07:29Z",
+        "by": "codex",
+        "plan": [
+          "Read the review and approval history",
+          "Verify the outstanding condition",
+          "Record the result and close the check"
+        ],
+        "note": "J4504 hold updated with last_recheck J4542 and existing 08:21:12Z retry. Local review e40f13c1e4 complete; push rejected"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/274"
+    },
+    {
+      "id": "J4543",
+      "title": "Verify condition for J4516",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4516: J4518 is done: PR 888 head is 90146c98df1f6161fc41f3813d18d3332eede839, open, CI green. Unmet: no independent review of that commit exists yet; J4532 (Gemini) must record PASS for that exact commit. FIX means repair again. After PASS the elected Chief decides runner PASS and merge; PR 890 (records only, green) is also unmerged. J4517 remains locked.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4516 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "macbook-2",
+      "since": "2026-12-03T07:31Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T07:30Z",
+      "result": "Condition VERIFIED MET (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes verified on origin/main; 2026-12-05T00:00:00Z cutoff open. Worker reopen is Chief-only, so updated J4516 hold (--recheck J4543, check_at 2026-12-03T10:30:00Z) and queued Chief duty J4544 to reopen/complete J4516, decide runner PASS and merge PR #888. No merge, PASS, generation or spend (£0 / 0 cr); J4517 remains locked.",
+      "history": [
+        {
+          "at": "2026-12-03T07:30Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:30Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-03T07:31Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:31Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-03T07:32Z",
+          "by": "macbook-2",
+          "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-03T07:35Z",
+          "by": "macbook-2",
+          "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-03T07:37Z",
+          "by": "macbook-2",
+          "what": "done: Condition VERIFIED MET (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes verified on origin/main; 2026-12-05T00:00:00Z cutoff open. Worker reopen is Chief-only, so updated J4516 hold (--recheck J4543, check_at 2026-12-03T10:30:00Z) and queued Chief duty J4544 to reopen/complete J4516, decide runner PASS and merge PR #888. No merge, PASS, generation or spend (£0 / 0 cr); J4517 remains locked."
+        }
+      ],
+      "remaining_action": "Recording verified-met condition on J4516 and routing Chief reopen/merge handoff",
+      "kind": "review",
+      "recheck_of": "J4516",
+      "due": "2026-12-03T08:30:24+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-03T07:35Z",
+        "by": "macbook-2",
+        "plan": [
+          "Inspect J4516 and related jobs",
+          "Check PR 888, PR 890, and J4532 review evidence",
+          "Update J4516 wait or reopen status",
+          "Finish J4543 and post studio thread report"
+        ]
+      },
+      "done_ref": "c9c3bf18"
+    },
+    {
+      "id": "J4544",
+      "title": "HOS 013 row 63: Chief reopen J4516, runner PASS & merge PR 888 after J4532 Gemini PASS",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Elected Chief handoff raised by condition verification J4543 (macbook-2): J4516's waiting condition is verified SATISFIED, but jobs.py reopen is Chief-only for a held kind=chief job.\n\nVerified on 2026-12-03T07:34Z (read-only, £0 / 0 credits, no merge/PASS/generation):\n1. HOS PR #888 (codex/j4515-row63-t4 -> main, owner-authored TheLaughingGod1986) is OPEN, MERGEABLE/CLEAN, head unchanged at exact commit 90146c98df1f6161fc41f3813d18d3332eede839, 5/5 required CI checks SUCCESS (no-desk-close, no-media, check, tests, atempo; reopen-desk SKIPPED).\n2. Independent Gemini review J4532 (by gemini, model Gemini 4 Neon (High), outside Codex and Claude producing families) is DONE with verdict PASS (independent code review only) for exact commit 90146c98df1f6161fc41f3813d18d3332eede839 (pr_head_moved: false). Evidence is published in records-only HOS PR #893 (gemini/J4532-row63-runner-rereview, commit c9c3bf1801450d8cdb4e09d118fa0fd6ec3cd0cb, OPEN, CLEAN, 3/3 CI checks SUCCESS: jobs/reviews/J4532/GEMINI_REVIEW.md, VALIDATION.json, DRY_RUN.json) and posted on HOS desk PR #180 at 2026-12-03T04:50:37Z.\n3. Original J4514 gates remain valid on origin/main: RETAKE_BOARD_v03_row63.json SHA-256 aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7; still prompt SHA-256 1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700; video prompt SHA-256 ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e. Strict Veo 3.1 - Quality cutoff 2026-12-05T00:00:00Z has not passed (~40.5 h remaining).\n\nChief actions needed:\n- Reopen and complete J4516: decide formal runner PASS and merge HOS PR #888 at exact commit 90146c98df1f6161fc41f3813d18d3332eede839. Note J4532 operational observation O3: _mint_flow_v01_retake3.py:125 checks `git merge-base --is-ancestor <commit> origin/main`, so a standard merge commit preserves 90146c98 as an ancestor whereas a squash merge requires pinning the resulting squash commit SHA in runner_pass().\n- Dispose of records-only HOS PR #890 (c1d9252d, J4516 FIX findings) and HOS PR #893 (c9c3bf18, J4532 PASS review), and superseded draft PR #891 (fb6c8c42, macbook/J4518; close without deleting branch per desk note).\n- Note J4532 operational notes O1 (unobserved filled Start-slot/ingredient-chip DOM fails closed at 0 spend; budget time before 2026-12-05T00:00:00Z), O2 (still_pass() allowlist omits codex), and O4 (/Volumes/MiniWork free space before J4517 runs).\n- J4517 remains locked until J4516 closes with formal runner PASS and PR #888 merged. Unrelated holds (J4513, J3178, J3760, J3756, J2529) remain unchanged.\n",
+      "ref": "J4516",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-03T07:38Z",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-03T07:36Z",
+      "result": "Waiting for: J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
+      "history": [
+        {
+          "at": "2026-12-03T07:36Z",
+          "by": "macbook-2",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:38Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:40Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T07:43Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Runner PASS accepted from independent J4532; PRs 888, 890 and 893 merged. GitHub auto-marked ancestor draft 891 merged; branch retained."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository checks PASS. J4516 reopened; separate dispatch needed for its queue closure under claim-only-J4544 order."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T08:45:00Z"
+        }
+      ],
+      "remaining_action": "Close the reopened parent review so the picture job can proceed",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "chief",
+      "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
+      "progress": {
+        "step": 2,
+        "of": 3,
+        "at": "2026-12-03T07:46Z",
+        "by": "codex",
+        "plan": [
+          "Verify independent review and exact changes",
+          "Record code approval and merge reviewed changes",
+          "Update dependent work and report"
+        ],
+        "note": "Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository c"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
+        "check_at": "2026-12-03T08:45:00Z"
+      }
+    },
+    {
+      "id": "J4545",
+      "title": "Verify condition for J4539",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4539: J4538 (Field Order History analytics read 54sAav3iMQw 48h, claimed by gemini at step 2/5 since 06:51Z) has imported 54sAav3iMQw's strict 2026-11-30..2026-12-01 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json (currently pending: No matching dated Studio read; no J4538 PR open as of 07:09Z). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4539 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T08:01Z",
+      "eta": "2026-12-03T10:01Z",
+      "created_by": "relay",
+      "created_at": "2026-12-03T07:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T07:47Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T07:47Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-03T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-03T07:47Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude Code run failed (exit 1); next in its chain: gemini"
+        },
+        {
+          "at": "2026-12-03T08:01Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T08:02Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4545; starting verification of J4539 waiting condition"
+        }
+      ],
+      "remaining_action": "Inspect J4538 status, open PRs, and WW2 analytics files for 54sAav3iMQw",
+      "kind": "review",
+      "recheck_of": "J4539",
+      "due": "2026-12-03T05:00:28+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T08:02Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J4538 and WW2 analytics state",
+          "Verify condition for J4539 and update J4539",
+          "Post report and close J4545"
+        ],
+        "note": "Claimed J4545; starting verification of J4539 waiting condition"
+      }
     }
   ],
   "focus": [
