@@ -423665,9 +423665,14 @@
           "at": "2026-12-03T13:28Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T13:28Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Original condition and repair history read; J4546 now reports done after PR 896 merge. Checking exact approval files and hashes."
         }
       ],
-      "remaining_action": "Checking whether the History of Science runner repair is approved and merged",
+      "remaining_action": "Verifying the merged runner approval and unchanged Darwin shot limits",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-03T14:18:44+00:00",
@@ -423681,7 +423686,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-03T13:28Z",
         "by": "codex",
@@ -423689,8 +423694,12 @@
           "Read condition and repair history",
           "Verify merged evidence and approvals",
           "Record parent condition and close verification"
-        ]
-      }
+        ],
+        "note": "Original condition and repair history read; J4546 now reports done after PR 896 merge. Checking exact approval files and"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J4567",
