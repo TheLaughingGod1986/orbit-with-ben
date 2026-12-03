@@ -409155,9 +409155,14 @@
           "at": "2026-12-03T02:26Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: v10 built from held verified assets (PR #1655 at b8cb430ff5, NAS 47/47 sha256 verified, all 7 gates exit 0); awaiting independent picture review J4520 and Chief ruling — no PASS or UAT release"
+        },
+        {
+          "at": "2026-12-03T02:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T03:00:00Z"
         }
       ],
-      "remaining_action": "Await independent non-producer picture review (J4520) and Chief ruling on v10 (PR #1655)",
+      "remaining_action": "Waiting for the repaired Uranus Short and independent review in J4521",
       "kind": "assembly",
       "plain": "Repairing the opening and moving pictures in the Uranus sideways Short",
       "progress": {
@@ -409175,7 +409180,12 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 3 Dec: v10 rejected for true 2.67x upscale, early 0.44s breath and clipped opener. J4521 must deliver the scoped held-assets repair and fresh independent review before a new Chief decision. No PASS or UAT release.",
+        "check_at": "2026-12-04T03:00:00Z"
+      }
     },
     {
       "id": "J4401",
