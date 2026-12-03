@@ -428164,9 +428164,14 @@
           "at": "2026-12-03T18:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete the panel decision and any required cover or description fixes before uploading the Venus and Uranus Short",
+      "remaining_action": "Check whether J4572 decision and package changes are reviewed",
       "kind": "review",
       "recheck_of": "J4102",
       "due": "2026-12-03T19:07:49+00:00",
@@ -428184,9 +428189,15 @@
         "of": 3,
         "at": "2026-12-03T18:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read jobs",
+          "Check evidence",
+          "Record outcome"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4612",
