@@ -418005,13 +418005,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 360,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T02:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418077,31 +418077,18 @@
           "at": "2026-12-03T02:42Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry."
+        },
+        {
+          "at": "2026-12-03T04:56Z",
+          "by": "codex",
+          "what": "reopened: J4535 Chief ruling recorded: PR273 merged d24c674 from 1f6d0c2; deliverable checked, timeline assertions pass and master plus both stems freshly SHA-256 verified on NAS. Release publication hold solely to complete assembly handoff and enable dependent independent QA J4504. No creative QA PASS."
         }
       ],
       "remaining_action": "Publishing the verified Higgins Boat build records through Claude Code before independent QA",
       "kind": "assembly",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-03T02:42Z",
-        "by": "codex",
-        "plan": [
-          "Inspect picture and narration",
-          "Build timed edit and score",
-          "Run checks and preserve master",
-          "Publish build record for QA"
-        ],
-        "note": "Build and verification complete; sanitized final records committed locally. Automatic push review rejected original loca"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry.",
-        "check_at": "2026-12-03T08:42:29+00:00"
-      }
+      ]
     },
     {
       "id": "J4504",
