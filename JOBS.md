@@ -118,6 +118,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
 | J4605 | mini | open | – | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
+| J4607 | mini | open | – | – | review · Verify condition for J3501 |  |
+| J4608 | mini | open | – | – | review · Verify condition for J3537 |  |
+| J4609 | mini | open | – | – | review · Verify condition for J3559 |  |
+| J4610 | mini | open | – | – | review · Verify condition for J3870 |  |
+| J4611 | mini | open | – | – | review · Verify condition for J4102 |  |
+| J4612 | mini | open | – | – | review · Verify condition for J4275 |  |
+| J4613 | mini | open | – | – | review · Verify condition for J4497 |  |
+| J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
+| J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 
 Recently finished:
 

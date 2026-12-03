@@ -1,5 +1,5 @@
 {
-  "next_id": 4607,
+  "next_id": 4616,
   "jobs": [
     {
       "id": "J0001",
@@ -323367,6 +323367,11 @@
           "at": "2026-12-03T00:56Z",
           "by": "claude",
           "what": "stage set to scheduled (it is the post-public finish for wiyfRnsTfTY)"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4607"
         }
       ],
       "remaining_action": "Verify wiyfRnsTfTY is Public, set Related video -> wiyfRnsTfTY on OhdDVA9kWBk and 9ETHUOUH5-A before Fri 4 Dec 11:30 UK, verify T045 Title+Thumbnail T&C is Running, post and pin open question comment on wiyfRnsTfTY, and run final channel:audit",
@@ -323412,7 +323417,8 @@
       "hold": {
         "type": "public",
         "condition": "HOS 009 Gravity long wiyfRnsTfTY is Public (scheduled Thu 3 Dec 2026 18:00 UK/UTC) and selectable in Studio Related video picker",
-        "check_at": "2026-12-03T18:05:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4607"
       }
     },
     {
@@ -327082,6 +327088,11 @@
           "at": "2026-12-03T18:01Z",
           "by": "claude",
           "what": "held before its 18:00 start: 013 Ghost Army is 5/6, below the FOH 6/6 bar"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4608"
         }
       ],
       "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
@@ -327116,7 +327127,8 @@
       "hold": {
         "type": "dependency",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army scores 5/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-04T12:00:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4608"
       },
       "urgent": 4,
       "not_before": "2026-12-03T18:00Z"
@@ -329189,6 +329201,11 @@
           "at": "2026-12-03T18:01Z",
           "by": "claude",
           "what": "held before its 18:00 start: 017 Pearl Harbor Salvage is 3/6, below the FOH 6/6 bar"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4609"
         }
       ],
       "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
@@ -329208,7 +329225,8 @@
       "hold": {
         "type": "dependency",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage scores 3/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-04T12:00:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4609"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -359967,6 +359985,11 @@
           "at": "2026-12-03T18:01Z",
           "by": "claude",
           "what": "held before its 18:00 start: 016 Battle of the Bulge is 2/6, below the FOH 6/6 bar"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4610"
         }
       ],
       "remaining_action": "Wait for the Pilot 2 review and verified voice credits before recording",
@@ -359978,7 +360001,8 @@
       "hold": {
         "type": "dependency",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge scores 2/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-04T12:00:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4610"
       }
     },
     {
@@ -381468,6 +381492,11 @@
           "at": "2026-12-03T15:26Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4611"
         }
       ],
       "remaining_action": "Complete the panel decision and any required cover or description fixes before uploading the Venus and Uranus Short",
@@ -381510,7 +381539,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling 3 Dec: final package OK withheld until J4572 records DECISION.md and any required package changes are implemented and reviewed. J4569/J4570/J4571 critiques now exist; J4572 reopened for immediate synthesis. Existing Ben v01 approval, J3957 KEEP, parent 7WOH8YGkPgU and J4285 2 Jan 2027 11:30Z slot retained. No new media PASS or upload authorization beyond original gates.",
-        "check_at": "2026-12-03T18:00:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4611"
       },
       "escalated_at": "2026-12-03T15:26Z"
     },
@@ -397418,6 +397448,11 @@
           "at": "2026-12-01T09:58Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T18:05:00Z"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4612"
         }
       ],
       "remaining_action": "Once wiyfRnsTfTY is Public: set Studio Related on 3QEIJ2I8q9s to wiyfRnsTfTY, verify after reload, record readback (Short airs 2026-12-06T11:30Z)",
@@ -397460,7 +397495,8 @@
       "hold": {
         "type": "public",
         "condition": "HOS:009 long wiyfRnsTfTY is Private until 2026-12-03T18:00Z; Studio Related picker on 3QEIJ2I8q9s does not list it (search by id and title: No matching results; public title search works; CDP 9460, 1 Dec 10:0xZ). Captions DONE (en-GB serving, HOS PR #866). DO NOT UPLOAD AGAIN.",
-        "check_at": "2026-12-03T18:05:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4612"
       }
     },
     {
@@ -417929,6 +417965,11 @@
           "at": "2026-12-02T22:56Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T18:05:00Z"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4613"
         }
       ],
       "remaining_action": "Once the Newton film is public and selectable, link the Halley comet Short to it and verify the save",
@@ -417946,7 +417987,8 @@
       "hold": {
         "type": "public",
         "condition": "Parent wiyfRnsTfTY must be Public and selectable in HOS Studio before FZTj5Pt8ae4 Related can be set; J4496 API receipt at 2026-12-02T22:38:25Z shows Private until 3 Dec 18:00Z.",
-        "check_at": "2026-12-03T18:05:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4613"
       }
     },
     {
@@ -420915,6 +420957,11 @@
           "at": "2026-12-03T15:24Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4614"
         }
       ],
       "remaining_action": "Wait for J4551 to publish the reviewed decision records after Claude Code sign-in, then verify elected-Chief merge",
@@ -420939,10 +420986,11 @@
       "hold": {
         "type": "input",
         "condition": "J4582 verified 3 Dec: decision commit 461cb1c0 remains local; fresh GitHub searches find no codex/J4529-short-pass branch or PR, and decision files are absent from main. J4551 must publish via Claude Code after its recorded Ben sign-in hold is resolved, then elected Chief merges. Prior internal Short PASS stands; Ben watch approval remains required, with no upload or schedule authorized.",
-        "check_at": "2026-12-03T18:00:00Z",
+        "check_at": "2026-12-03T19:07:49+00:00",
         "last_recheck": "J4582",
         "checked_at": "2026-12-03T15:24:46+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4614"
       }
     },
     {
@@ -422946,6 +422994,11 @@
           "at": "2026-12-03T10:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4615"
         }
       ],
       "remaining_action": "Waiting for Ben to sign Claude Code in so the reviewed records can be published",
@@ -422977,7 +423030,8 @@
       "hold": {
         "type": "ben",
         "condition": "Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry.",
-        "check_at": "2026-12-03T18:00:00Z"
+        "check_at": "2026-12-03T19:07:49+00:00",
+        "recheck_task": "J4615"
       }
     },
     {
@@ -427633,6 +427687,289 @@
         "check_at": "2026-12-04T17:35:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4607",
+      "title": "Verify condition for J3501",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3501: HOS 009 Gravity long wiyfRnsTfTY is Public (scheduled Thu 3 Dec 2026 18:00 UK/UTC) and selectable in Studio Related video picker. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3501 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify wiyfRnsTfTY is Public, set Related video -> wiyfRnsTfTY on OhdDVA9kWBk and 9ETHUOUH5-A before Fri 4 Dec 11:30 UK, verify T045 Title+Thumbnail T&C is Runnin",
+      "kind": "review",
+      "recheck_of": "J3501",
+      "mini_only": true,
+      "due": "2026-12-03T12:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4608",
+      "title": "Verify condition for J3537",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3537: FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army scores 5/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
+      "kind": "review",
+      "recheck_of": "J3537",
+      "mini_only": true,
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4609",
+      "title": "Verify condition for J3559",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3559: FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage scores 3/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3559 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
+      "kind": "review",
+      "recheck_of": "J3559",
+      "mini_only": true,
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4610",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge scores 2/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the Pilot 2 review and verified voice credits before recording",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4611",
+      "title": "Verify condition for J4102",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4102: Chief ruling 3 Dec: final package OK withheld until J4572 records DECISION.md and any required package changes are implemented and reviewed. J4569/J4570/J4571 critiques now exist; J4572 reopened for immediate synthesis. Existing Ben v01 approval, J3957 KEEP, parent 7WOH8YGkPgU and J4285 2 Jan 2027 11:30Z slot retained. No new media PASS or upload authorization beyond original gates.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4102 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete the panel decision and any required cover or description fixes before uploading the Venus and Uranus Short",
+      "kind": "review",
+      "recheck_of": "J4102",
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4612",
+      "title": "Verify condition for J4275",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4275: HOS:009 long wiyfRnsTfTY is Private until 2026-12-03T18:00Z; Studio Related picker on 3QEIJ2I8q9s does not list it (search by id and title: No matching results; public title search works; CDP 9460, 1 Dec 10:0xZ). Captions DONE (en-GB serving, HOS PR #866). DO NOT UPLOAD AGAIN.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4275 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Once wiyfRnsTfTY is Public: set Studio Related on 3QEIJ2I8q9s to wiyfRnsTfTY, verify after reload, record readback (Short airs 2026-12-06T11:30Z)",
+      "kind": "review",
+      "recheck_of": "J4275",
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4613",
+      "title": "Verify condition for J4497",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4497: Parent wiyfRnsTfTY must be Public and selectable in HOS Studio before FZTj5Pt8ae4 Related can be set; J4496 API receipt at 2026-12-02T22:38:25Z shows Private until 3 Dec 18:00Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4497 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Once the Newton film is public and selectable, link the Halley comet Short to it and verify the save",
+      "kind": "review",
+      "recheck_of": "J4497",
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4614",
+      "title": "Verify condition for J4529",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4529: J4582 verified 3 Dec: decision commit 461cb1c0 remains local; fresh GitHub searches find no codex/J4529-short-pass branch or PR, and decision files are absent from main. J4551 must publish via Claude Code after its recorded Ben sign-in hold is resolved, then elected Chief merges. Prior internal Short PASS stands; Ben watch approval remains required, with no upload or schedule authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4529 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4551 to publish the reviewed decision records after Claude Code sign-in, then verify elected-Chief merge",
+      "kind": "review",
+      "recheck_of": "J4529",
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4615",
+      "title": "Verify condition for J4551",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4551: Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4551 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for Ben to sign Claude Code in so the reviewed records can be published",
+      "kind": "review",
+      "recheck_of": "J4551",
+      "due": "2026-12-03T19:07:49+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
