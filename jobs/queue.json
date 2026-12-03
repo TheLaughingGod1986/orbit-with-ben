@@ -423468,9 +423468,14 @@
           "at": "2026-12-03T14:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:52Z",
+          "by": "gemini",
+          "what": "step 1 of 2 done: Confirmed Gemini authored WW2:015 v02 in J4557 (40da802 / PR #276); both Chief Codex and Chief Claude forbade Gemini self-review. Relay bounced J4558 from codex to gemini at 14:47Z only because required_capabilities still lists audio_input and moving_video_input after Claude's 14:44Z/14:50Z non-audio J4339 frame-QA re-pin."
         }
       ],
-      "remaining_action": "Independent Higgins v02 watch/listen: Claude Code retry after 15:28Z; demonstrate audio and video input. Gemini built v02; no self-review. All nine warnings need inspection.",
+      "remaining_action": "Chief to clear required_capabilities on J4558 and re-pin to non-producer codex (Gemini built v02 in J4557)",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -423486,13 +423491,19 @@
       "open_claim": true,
       "due": "2026-12-04T06:00:00Z",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T14:48Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-03T14:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check non-producer eligibility and routing",
+          "Complete non-producer v02 QA"
+        ],
+        "note": "Confirmed Gemini authored WW2:015 v02 in J4557 (40da802 / PR #276); both Chief Codex and Chief Claude forbade Gemini sel"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4559",
