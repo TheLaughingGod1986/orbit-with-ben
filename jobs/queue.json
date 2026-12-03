@@ -427969,9 +427969,14 @@
           "at": "2026-12-03T18:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:29Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Read original job, approvals and 3 Dec hold"
         }
       ],
-      "remaining_action": "Verify readiness: WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
+      "remaining_action": "Check whether Pearl Harbor has a 6/6 score decision",
       "kind": "review",
       "recheck_of": "J3559",
       "mini_only": true,
@@ -427986,13 +427991,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T18:28Z",
+        "at": "2026-12-03T18:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the job and rule history",
+          "Check current score and decision",
+          "Record the hold and finish"
+        ],
+        "note": "Read original job, approvals and 3 Dec hold"
+      },
+      "taskKeys": [
+        "WW2:017"
+      ]
     },
     {
       "id": "J4610",
