@@ -429924,9 +429924,14 @@
           "at": "2026-12-03T19:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started"
         }
       ],
-      "remaining_action": "WW2 019 P-38 Lightning: script v02 from the claims check and stranger read",
+      "remaining_action": "Read the flags and rewrite the script",
       "due": "2026-12-07T18:00:00Z",
       "kind": "script",
       "rerouted_from": {
@@ -429939,12 +429944,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T19:49Z",
+        "of": 4,
+        "at": "2026-12-03T19:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read flags and sources",
+          "Write v02 script and narration",
+          "Check and update sources",
+          "Open PR and park"
+        ],
+        "note": "Started"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4632",
