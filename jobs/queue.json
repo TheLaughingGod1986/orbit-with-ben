@@ -430805,23 +430805,29 @@
           "at": "2026-12-03T20:54Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T21:01Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Ported v04 without changing current status; verified 93 boundaries, 67 board prompts and all 26 free source hashes. Hybrid runner written, still unarmed."
         }
       ],
-      "remaining_action": "Verifying the anesthesia picture plan and preparing its new runner",
+      "remaining_action": "Testing the new guarded anesthesia picture runner",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepare the anesthesia picture runner for the new Flow models",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T20:54Z",
+        "at": "2026-12-03T21:01Z",
         "by": "codex",
         "plan": [
           "Verify and port picture data",
           "Build guarded hybrid runner",
           "Test guards and channel checks",
           "Publish for independent review"
-        ]
+        ],
+        "note": "Ported v04 without changing current status; verified 93 boundaries, 67 board prompts and all 26 free source hashes. Hybr"
       },
       "taskKeys": [
         "HOS:011"
