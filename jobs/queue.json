@@ -429037,10 +429037,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T19:18Z",
+      "eta": "2026-12-03T19:48Z",
       "created_by": "claude",
       "created_at": "2026-12-03T18:59Z",
       "result": "",
@@ -429049,11 +429049,24 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T19:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec",
       "due": "2026-12-07T12:00:00Z",
-      "kind": "studio"
+      "kind": "studio",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T19:18Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4620",
