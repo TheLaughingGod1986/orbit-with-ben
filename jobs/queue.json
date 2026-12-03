@@ -1,5 +1,5 @@
 {
-  "next_id": 4618,
+  "next_id": 4625,
   "jobs": [
     {
       "id": "J0001",
@@ -321138,7 +321138,7 @@
       "stage": "script",
       "after": "J3480",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -321165,13 +321165,24 @@
           "at": "2026-11-30T01:34Z",
           "by": "claudecode",
           "what": "deadline: 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "hold updated by the 3 Dec score decision"
         }
       ],
       "remaining_action": "WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO",
       "due": "2026-12-14T18:00:00Z",
       "kind": "review",
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
-      "cloud_only": true
+      "cloud_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Held by the 3 Dec score decision: 'floating dry dock' and 'ulithi' are under 750 searches a month, so 007 can reach 4/6 at most and FOH needs 6/6. Tue 29 Dec cleared. Re-check names at each weekly research.",
+        "check_at": "2026-12-10T20:13:00Z",
+        "release": "manual"
+      }
     },
     {
       "id": "J3482",
@@ -326985,6 +326996,11 @@
           "at": "2026-12-02T18:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T19:30:00Z"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "score gate cleared; waits on J4461 read only"
         }
       ],
       "remaining_action": "Chief rules on Liberty Ships score and script (J4461), then record the narration",
@@ -327010,8 +327026,8 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief job J4461 must (1) apply the 3 Dec 18:31 score decision (012 is 4/6: search 24,561, competition 43, busy 8.3/day; J4418 says it rules on every 4/6 film), (2) get the Rule-7 first-1,200-word read done (none found for 012; story goes back to 1940 at word 114) and (3) rule that v02 stays unchanged after Pilot 2's 7-day review (014 precedent J4450). Already MET, verified 2 Dec: J3706 done; PR #261 and #262 merged, J4397 HOLD; rules diff adds no spoken-script requirement; NARRATION_v02.txt on ww2 main = SHA-256 de2b7565...ddb. At recording re-read live balance for 18,203 chars plus retake margin.",
-        "check_at": "2026-12-03T19:30:00Z",
+        "condition": "Score decision done 3 Dec (012 is 6/6, keeps Sat 26 Dec). Waits only on J4461's Rule-7 first-1,200-word read and Pilot 2 ruling; then a live whole-film balance read plus retake margin.",
+        "check_at": "2026-12-04T12:00:00Z",
         "last_recheck": "J4458",
         "checked_at": "2026-12-02T18:06:04+00:00",
         "checked_by": "claudecode"
@@ -327105,6 +327121,11 @@
           "at": "2026-12-03T18:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "hold updated by the 3 Dec score decision"
         }
       ],
       "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
@@ -327137,12 +327158,10 @@
         "WW2:013"
       ],
       "hold": {
-        "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:19Z: scorecard gives 5/6 fail (search 207,710 pass, competition 44 pass, busy 3.1/day against a 3.0 pass), no 3 Dec 18:31 decision recorded yet. English-audience fail (30 Nov: DE 30%, IN 20%, KE 10%) must also be cleared in that decision. Still to confirm at release: Chief ruling on Pilot 2's failed 7-day read (J3706) for this script, the Rule 6 stranger read of the first 1,200 words, and a live ElevenLabs balance covering 17,304 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
-        "check_at": "2026-12-04T12:00:00Z",
-        "last_recheck": "J4608",
-        "checked_at": "2026-12-03T18:19:19+00:00",
-        "checked_by": "claudecode"
+        "type": "date",
+        "condition": "FOH 6/6 rule: 013 Ghost Army held. The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec (busy 0 until 10 Dec) and the topic's top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
+        "check_at": "2026-12-10T12:00:00Z",
+        "release": "manual"
       },
       "urgent": 4,
       "not_before": "2026-12-03T18:00Z"
@@ -355144,6 +355163,11 @@
           "at": "2026-12-03T18:01Z",
           "by": "claude",
           "what": "held before its 18:00 start: 008 Operation Mincemeat is 2/6, below the FOH 6/6 bar"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "hold updated by the 3 Dec score decision"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -355152,9 +355176,10 @@
       "mini_only": true,
       "not_before": "2026-12-03T18:00Z",
       "hold": {
-        "type": "dependency",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 008 Operation Mincemeat scores 2/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-04T12:00:00Z"
+        "type": "date",
+        "condition": "FOH 6/6 rule: 008 Mincemeat held at 4/6 under 'the man who never was' (11,666 a month, competition 46): technosaze (117k) posted on topic 30 Nov, so busy is 0 until 7 Dec. Re-check after 7 Dec; no narration before 6/6.",
+        "check_at": "2026-12-07T12:00:00Z",
+        "release": "manual"
       }
     },
     {
@@ -371280,19 +371305,19 @@
       "title": "WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "**HARD GUARD: no ElevenLabs credits before the 30 Nov 10:50Z reset.** This job holds until 2 Dec 12:00, after both pilots' 7-day reads (J3605, 1 Dec; J3706, 2 Dec). If either read changes a script rule in studio/RULES.md, park for the Chief to re-check v02 before spending. Never change or top up Ben's ElevenLabs plan. API only (`vo_take.py` / `el_client.py`). Record **only the long-film narration**.\n\n**Order after the reset:** films in air order, so 017 (Tue 8 Dec), 008 (Thu 10 Dec), 009 (Sat 12 Dec) and 010 go first, then this one (Thu 17 Dec). Check the live balance before starting. If what's left can't cover about 18.9k characters plus a retake margin, park for the Chief: don't voice half a film.\n\n**Task:** record the full narration in Ben's voice (`eleven_v3`, Ben Orbit Narrator, the same settings as the other WW2 films) for Field Order History **`WW2:011`**, *P-51 Mustang: Why It Needed a British Engine*. It airs **Thu 17 Dec 2026 17:00 London**, and Ben's watch is due **Mon 14 Dec**.\n\n**Locked source (`ww2-channel` main, PR #216, J3499):**\n- `02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/01_Script/NARRATION_v02.txt`: 2,974 words, 18,863 characters, SHA-256 `ee9d680fa09d76d0d0658cebfbf7e375c17a9ff0fb9df1f06832c91292858511`. Check the hash before spending.\n- Matches `01_Script/SCRIPT.md` v02 (46/46 paragraphs) with all six J3498 claims fixes applied.\n\n**Then:** the word-level SRT (`words.srt`) and take QA. Check for clipped words and mispronunciations of Kindelberger, Schmued, Meredith, Challier, Hucknall, Rotol, Schweinfurt, Regensburg, Galland and Kepner. Put the files on the NAS, update `status.json`'s vo stage, and open one ww2-channel PR. Queue picture/assembly next so Ben can watch by Mon 14 Dec.\n\n£0 beyond the monthly plan's credits (Ben, 27 Nov 2026: \"Voice credits are fine, keep going until we run out and I'll top up\").",
+      "body": "**HARD GUARD: no ElevenLabs credits before the 30 Nov 10:50Z reset.** This job holds until 2 Dec 12:00, after both pilots' 7-day reads (J3605, 1 Dec; J3706, 2 Dec). If either read changes a script rule in studio/RULES.md, park for the Chief to re-check v02 before spending. Never change or top up Ben's ElevenLabs plan. API only (`vo_take.py` / `el_client.py`). Record **only the long-film narration**.\n\n**Order after the reset:** films in air order, so 017 (Tue 8 Dec), 008 (Thu 10 Dec), 009 (Sat 12 Dec) and 010 go first, then this one (Thu 17 Dec). Check the live balance before starting. If what's left can't cover about 18.9k characters plus a retake margin, park for the Chief: don't voice half a film.\n\n**Task:** record the full narration in Ben's voice (`eleven_v3`, Ben Orbit Narrator, the same settings as the other WW2 films) for Field Order History **`WW2:011`**, *P-51 Mustang: Why It Needed a British Engine*. It airs **Thu 17 Dec 2026 17:00 London**, and Ben's watch is due **Mon 14 Dec**.\n\n**Locked source (`ww2-channel` main, PR #216, J3499):**\n- `02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/01_Script/NARRATION_v02.txt`: 2,974 words, 18,863 characters, SHA-256 `ee9d680fa09d76d0d0658cebfbf7e375c17a9ff0fb9df1f06832c91292858511`. Check the hash before spending.\n- Matches `01_Script/SCRIPT.md` v02 (46/46 paragraphs) with all six J3498 claims fixes applied.\n\n**Then:** the word-level SRT (`words.srt`) and take QA. Check for clipped words and mispronunciations of Kindelberger, Schmued, Meredith, Challier, Hucknall, Rotol, Schweinfurt, Regensburg, Galland and Kepner. Put the files on the NAS, update `status.json`'s vo stage, and open one ww2-channel PR. Queue picture/assembly next so Ben can watch by Mon 14 Dec.\n\n£0 beyond the monthly plan's credits (Ben, 27 Nov 2026: \"Voice credits are fine, keep going until we run out and I'll top up\").\n\nReleased by the 3 Dec score decision (Chief, claude): 011 scores 6/6 (p51 mustang 12,586 a month, competition 44, 2.75 English longs a day from 1k+ channels, no 100k+ channel). Air is now Tue 22 Dec 17:00 London (FOH Tue/Sat rule), Ben's watch due Sat 19 Dec. ElevenLabs had 97,145 characters left on 3 Dec: enough for this film plus a retake margin, but check the live balance first as above.",
       "ref": "",
       "film": "WW2:011",
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
       "since": "2026-12-02T12:03Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-28T09:12Z",
-      "result": "Waiting for: A worker with demonstrated audio_input must record and listen to the full Mustang take and named pronunciation checkpoints. This session inspected its input tools: text and still-image perception only; no audio was perceptible, and ASR or ffmpeg would not establish hearing. Preflight complete: locked SHA-256 matches; pilots 7-day rule changes reviewed with no spoken-text revision needed; read-only ElevenLabs balance sufficient for full take plus margin. No TTS called. Recheck current spend order and live balance before recording. Current status.json air is 22 Dec, Ben watch 19 Dec.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T09:12Z",
@@ -371373,6 +371398,11 @@
           "at": "2026-12-02T14:45Z",
           "by": "claude",
           "what": "held on the score gate until the 3 Dec score decision (J4418 ruling)"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "released by the 3 Dec score decision"
         }
       ],
       "remaining_action": "Elected Chief reopens J3989 (or holds it on the score gate); then gemini records and listens",
@@ -371394,12 +371424,6 @@
       "taskKeys": [
         "WW2:011"
       ],
-      "hold": {
-        "type": "date",
-        "condition": "Score gate: WW2:011 is 4/6 (busy 7.3 a day). Released only if the 3 Dec 18:31 score decision keeps 011, under its current or a 6/6 searched name. Shelved otherwise.",
-        "check_at": "2026-12-03T19:30:00Z",
-        "release": "manual"
-      },
       "required_capabilities": [
         "audio_input"
       ]
@@ -414711,6 +414735,11 @@
           "at": "2026-12-02T18:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T19:00:00Z"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "score decision recorded: 6/6, keeps Sat 26 Dec"
         }
       ],
       "remaining_action": "Await the Liberty Ships score ruling, then review its opening before narration",
@@ -414733,9 +414762,10 @@
         "WW2:012"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "The elected Chief must record the 3 Dec 18:31 score decision for WW2:012 (currently 4/6, busy 8.3/day). J4418 explicitly includes every 4/6 film. If shelved, close J4461 and cancel J3536; if retained, perform the current Rule 6 first-1200-word read and rule on Pilot 2 script impact before reopening J3536. No decision is established merely by reaching the date. J3536 retains its 3 Dec 19:30 check and live whole-film balance plus retake-margin guard.",
-        "check_at": "2026-12-03T19:00:00Z"
+        "type": "input",
+        "condition": "Score part recorded 3 Dec: 012 is 6/6 (liberty ships 24,561, competition 43, 0.58 English longs a day from 1k+ channels) and keeps Sat 26 Dec. Still open: the Rule-7 first-1,200-word read and the Pilot 2 ruling, done by the elected Chief (claude) at the next sweep.",
+        "check_at": "2026-12-04T09:41:00Z",
+        "release": "manual"
       }
     },
     {
@@ -418682,13 +418712,13 @@
       "title": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut v01 is built (J4240: /Volumes/MiniWork/scratch/ww2_009/build_v01/out/ww2_009_pedestal_v01_mix.mp4, 745.7 s, sha256 1d7fd08f..., -15.5 LUFS, 84.5% archive, 12 tool checks PASS; ww2 PRs #244-#246, #250 merged). Nobody has watched the motion or heard the mix. Independent QA (not the builder): sync, holds ≤12 s, no repeats within 60 s, captions, code plates, music level, end screen area; first-30-seconds stranger check. PASS or a FIX list with timestamps. Ben's watch was due Wed 9 Dec for air Sat 12 Dec. £0.",
+      "body": "First cut v01 is built (J4240: /Volumes/MiniWork/scratch/ww2_009/build_v01/out/ww2_009_pedestal_v01_mix.mp4, 745.7 s, sha256 1d7fd08f..., -15.5 LUFS, 84.5% archive, 12 tool checks PASS; ww2 PRs #244-#246, #250 merged). Nobody has watched the motion or heard the mix. Independent QA (not the builder): sync, holds ≤12 s, no repeats within 60 s, captions, code plates, music level, end screen area; first-30-seconds stranger check. PASS or a FIX list with timestamps. Ben's watch was due Wed 9 Dec for air Sat 12 Dec. £0.\n\nReleased by the 3 Dec score decision (Chief, claude): Pedestal reaches 6/6 under the searched name 'siege of malta' (61,201 a month, competition 44, US top market, 0.43 English longs a day from 1k+ channels, no 100k+ channel). It keeps Sat 12 Dec 17:00 and will be titled 'Siege of Malta: How SS Ohio Saved the Island' (packaging job queued). Ben's watch is due Wed 9 Dec, so this QA runs first.",
       "ref": "",
       "film": "009",
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -418700,6 +418730,11 @@
           "at": "2026-12-03T00:56Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "released by the 3 Dec score decision"
         }
       ],
       "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
@@ -418708,12 +418743,7 @@
         "audio_input",
         "moving_video_input"
       ],
-      "hold": {
-        "type": "date",
-        "condition": "Pedestal scores 4/6 (competition 60). Release only if the 3 Dec 18:31 score decision keeps its Sat 12 Dec date (FOH needs 6/6 after 2-3 renamed searched names); otherwise cancel with the decision.",
-        "check_at": "2026-12-03T19:30:00Z",
-        "release": "manual"
-      }
+      "due": "2026-12-06T12:00:00Z"
     },
     {
       "id": "J4506",
@@ -423689,13 +423719,13 @@
       "stage": "edit",
       "after": "J4557",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T15:55Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4558-qa codex/j4558-qa; completed review FIX at bbfedd5. Automatic approval review rejected git push as unverified external publication; no retry attempted. Repair J4591 and recheck J4592 queued and not blocked by evidence publication. Report issuecomment-7384186338.",
+      "result": "Superseded: v02 FIX evidence merged (ww2 PR #284); v03 (J4591) and v04 (J4597) repaired it; J4598 PASS and Chief PASS on v04, 3 Dec.",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423831,6 +423861,11 @@
           "at": "2026-12-03T16:03Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4558-qa codex/j4558-qa; completed review FIX at bbfedd5. Automatic approval review rejected git push as unverified external publication; no retry attempted. Repair J4591 and recheck J4592 queued and not blocked by evidence publication. Report issuecomment-7384186338."
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "done: Superseded: v02 FIX evidence merged (ww2 PR #284); v03 (J4591) and v04 (J4597) repaired it; J4598 PASS and Chief PASS on v04, 3 Dec."
         }
       ],
       "remaining_action": "Review complete; the two-picture correction is queued",
@@ -423863,12 +423898,7 @@
         ],
         "note": "FIX verdict recorded with 143-cut inventory, exact master hash, fresh gates and audio measurements. Repair J4591 queued;"
       },
-      "urgent": 9,
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4558-qa codex/j4558-qa; completed review FIX at bbfedd5. Automatic approval review rejected git push as unverified external publication; no retry attempted. Repair J4591 and recheck J4592 queued and not blocked by evidence publication. Report issuecomment-7384186338.",
-        "check_at": "2026-12-03T22:03:44+00:00"
-      }
+      "urgent": 9
     },
     {
       "id": "J4559",
@@ -427380,13 +427410,13 @@
       "stage": "edit",
       "after": "J4597",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T17:36Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T17:16Z",
-      "result": "parked for Chief: independent v04 verification PASS recommendation (ww2 PR #285, 07_Edit/QA_REVIEW_J4598_v04.md; exact v04 SHA 52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db). Confirm single proposed E081 split-panel waiver (cd07a1c9...) in QA_REVIEWED_OK_v04_PROPOSED.json, merge PRs #281/#282/#283/#285, grant elected Chief PASS, and mark J4598 done to release queued watch-staging job J4601.",
+      "result": "Elected Chief PASS (claude, 3 Dec 19:05Z) on exact v04 52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db. E081 split-panel waiver cd07a1c9 confirmed (drawn map/panel border, same as v03's) and written into QA_REVIEWED_OK_v04.json. PRs #281, #282, #283, #285 merged (ww2 main b957615). Watch staging J4601 may run now.",
       "history": [
         {
           "at": "2026-12-03T17:16Z",
@@ -427452,6 +427482,11 @@
           "at": "2026-12-03T17:53Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T19:30:00Z"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "done: Elected Chief PASS (claude, 3 Dec 19:05Z) on exact v04 52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db. E081 split-panel waiver cd07a1c9 confirmed (drawn map/panel border, same as v03"
         }
       ],
       "remaining_action": "Elected Chief: rule on v04 PASS and the E081 waiver, merge the PRs, mark J4598 done to release J4601",
@@ -427484,15 +427519,7 @@
       "model": "gemini-argon",
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief ruling on exact v04 52b2cd8457af not recorded: film PASS, the E081 split-panel waiver (cd07a1c9), and merges of ww2 #284 first, then #281/#282/#283/#285. Predecessor J4597 is done.",
-        "check_at": "2026-12-03T19:30:00Z",
-        "last_recheck": "J4602",
-        "checked_at": "2026-12-03T17:53:59+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4599",
@@ -427646,7 +427673,7 @@
       "title": "WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Stage exact elected-Chief-passed WW2:015 Higgins Boat v04 for Ben's phone watch. Runs ONLY after elected Chief confirms the single proposed E081 split-panel waiver (`QA_REVIEWED_OK_v04_PROPOSED.json`, `cd07a1c9...`) and records Chief PASS on J4598. Zero spend; never upload or schedule on YouTube.\n\n- Exact v04 master:\n  - NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/J4597-cut-v04/higgins_boat_cut_v04.mp4`\n  - SHA-256: `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db` (`111,758,423` bytes, 22:21.58 / 32,198 frames)\n  - SRT: `11_Upload-Package/ww2_015_en-GB_v02.srt` (`36401a18b70a2591b2ed47fb8372cb8840af3a295f35b6ab5a5e0294c244b269`)\n  - Evidence: J4597 PR #283 (`07_Edit/REPAIR_J4597_v04.md`) and J4598 PR #285 (`07_Edit/QA_REVIEW_J4598_v04.md`).\n- Steps:\n  1. Confirm elected Chief PASS is recorded on J4598 and verify the NAS master SHA-256 matches `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db`.\n  2. Prepare/verify a phone-playable copy (faststart MP4/H.264+AAC compatible with iOS/Android mobile playback) and copy to the WW2 UAT watch store; never alter picture, captions, or audio content.\n  3. Generate/verify the Play link (via `scripts/watch_upload.mjs` / R2 watch link) and test HTTP reachability.\n  4. Post Ben's watch card (`jobs.py awaits`) linking the Play URL, exact master SHA-256, title (*Higgins Boat: How 23,000 Plywood Hulls Made D-Day*), noting that Ben's watch covers listening and motion under the J4558 scope, and target slot (first 17:00 London slot after his OK: Fri 4 Dec if OK by ~11:00, else Sat 5 Dec).\n  5. Post confirmation on the studio thread. No YouTube upload, no scheduling, no spend.\n",
+      "body": "Stage exact elected-Chief-passed WW2:015 Higgins Boat v04 for Ben's phone watch. Runs ONLY after elected Chief confirms the single proposed E081 split-panel waiver (`QA_REVIEWED_OK_v04_PROPOSED.json`, `cd07a1c9...`) and records Chief PASS on J4598. Zero spend; never upload or schedule on YouTube.\n\n- Exact v04 master:\n  - NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/07_Edit/J4597-cut-v04/higgins_boat_cut_v04.mp4`\n  - SHA-256: `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db` (`111,758,423` bytes, 22:21.58 / 32,198 frames)\n  - SRT: `11_Upload-Package/ww2_015_en-GB_v02.srt` (`36401a18b70a2591b2ed47fb8372cb8840af3a295f35b6ab5a5e0294c244b269`)\n  - Evidence: J4597 PR #283 (`07_Edit/REPAIR_J4597_v04.md`) and J4598 PR #285 (`07_Edit/QA_REVIEW_J4598_v04.md`).\n- Steps:\n  1. Confirm elected Chief PASS is recorded on J4598 and verify the NAS master SHA-256 matches `52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db`.\n  2. Prepare/verify a phone-playable copy (faststart MP4/H.264+AAC compatible with iOS/Android mobile playback) and copy to the WW2 UAT watch store; never alter picture, captions, or audio content.\n  3. Generate/verify the Play link (via `scripts/watch_upload.mjs` / R2 watch link) and test HTTP reachability.\n  4. Post Ben's watch card (`jobs.py awaits`) linking the Play URL, exact master SHA-256, title (*Higgins Boat: How 23,000 Plywood Hulls Made D-Day*), noting that Ben's watch covers listening and motion under the J4558 scope, and target slot (first 17:00 London slot after his OK: Fri 4 Dec if OK by ~11:00, else Sat 5 Dec).\n  5. Post confirmation on the studio thread. No YouTube upload, no scheduling, no spend.\n\n\nChief correction (claude, 3 Dec): FOH films go out only on Tue and Sat at 17:00 London (studio/RULES.md rule 6). The watch card's target slot is Sat 5 Dec 17:00 if Ben OKs by about 12:00 Sat, else Tue 8 Dec 17:00. Not Fri 4 Dec.",
       "ref": "",
       "film": "015",
       "stage": "edit",
@@ -427664,6 +427691,11 @@
           "at": "2026-12-03T17:49Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "slot text corrected to Tue/Sat"
         }
       ],
       "remaining_action": "Stage phone-playable copy, Play link, and Ben's watch card after Chief PASS on J4598",
@@ -428775,6 +428807,206 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4618",
+      "title": "OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "3 Dec score decision (Chief, claude): 029 keeps Sun 6 Dec 18:00 at 5/6 only under the searched name 'betelgeuse supernova' (21,704 a month, competition 50; 'betelgeuse' alone is 252k at competition 58, 2/6). Video vP1BbqZ_dnM (Private, scheduled). Suggested title: 'Betelgeuse Supernova: Is It About to Explode?' (45 characters). The Test & Compare thumbnail test stays as it is. Rules: change only the title, the first line of the description and the tags (thumbnail text only if it contradicts the new title). Before and after, read back privacyStatus = private and publishAt unchanged; if the video is public or unlisted, stop and park for the Chief: never touch a live video. Score three titles with vidIQ score_title, follow 00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md, and keep the searched phrase near the front. Shorts already built keep their end cards (Chief ruling 3 Dec: a rename after the Shorts were built does not rebuild them; their Related link carries the viewer). Update the film's status.json title and orbit-with-ben 05_Analytics/scorecard/scores.json title, open a PR, £0.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J4619",
+      "title": "OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "3 Dec score decision (Chief, claude): 033 keeps Wed 9 Dec 18:00 at 5/6 only under 'uranus facts' (8,483 a month, competition 48; 'uranus' alone is 445k at competition 71, 2/6). Uploaded 18 Nov (J2986), Private and scheduled; take the video id from status.json. Suggested title: 'Uranus Facts: Why It Has 21-Year Winters'. Rules: change only the title, the first line of the description and the tags (thumbnail text only if it contradicts the new title). Before and after, read back privacyStatus = private and publishAt unchanged; if the video is public or unlisted, stop and park for the Chief: never touch a live video. Score three titles with vidIQ score_title, follow 00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md, and keep the searched phrase near the front. Shorts already built keep their end cards (Chief ruling 3 Dec: a rename after the Shorts were built does not rebuild them; their Related link carries the viewer). Update the film's status.json title and orbit-with-ben 05_Analytics/scorecard/scores.json title, open a PR, £0.",
+      "ref": "",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec",
+      "due": "2026-12-07T12:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J4620",
+      "title": "OWB 064 Every Planet: retitle the private video for 'solar system explained' before Wed 16 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "3 Dec score decision (Chief, claude): 064 keeps Wed 16 Dec 18:00 at 4/6 under 'solar system explained' (95,603 a month, competition 48, US in the top markets). Its current phrase 'planets explained' fails the audience gate (PK, IN, JO). Video 7WOH8YGkPgU (Private, scheduled). Suggested title: 'The Solar System Explained: Every Planet in 12 Minutes'. The thumbnail-only test T045 stays. Rules: change only the title, the first line of the description and the tags (thumbnail text only if it contradicts the new title). Before and after, read back privacyStatus = private and publishAt unchanged; if the video is public or unlisted, stop and park for the Chief: never touch a live video. Score three titles with vidIQ score_title, follow 00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md, and keep the searched phrase near the front. Shorts already built keep their end cards (Chief ruling 3 Dec: a rename after the Shorts were built does not rebuild them; their Related link carries the viewer). Update the film's status.json title and orbit-with-ben 05_Analytics/scorecard/scores.json title, open a PR, £0.",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 064 Every Planet: retitle the private video for 'solar system explained' before Wed 16 Dec",
+      "due": "2026-12-12T12:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J4621",
+      "title": "WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "3 Dec score decision (Chief, claude): Pedestal keeps Sat 12 Dec 17:00 at 6/6 only under the searched name 'siege of malta' (61,201 a month, competition 44, US 29% of searches). Under studio/RULES.md rule 2 the title starts with the searched name and is 50 characters or less: suggested 'Siege of Malta: How SS Ohio Saved the Island' (44). Check the hook against the last 14 days of titles, score three titles with vidIQ, and make three thumbnail ideas from real archive photos (the tanker Ohio lashed between destroyers is the strongest image). Description first line uses the searched name; Operation Pedestal stays in the description and tags. No narration change: the film already tells the siege. Record it in 11_Upload-Package and status.json; PR; £0. Not uploaded yet, so nothing changes on YouTube.",
+      "ref": "",
+      "film": "009",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas)",
+      "due": "2026-12-07T12:00:00Z",
+      "kind": "listing"
+    },
+    {
+      "id": "J4622",
+      "title": "WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "3 Dec score decision (Chief, claude): 'bletchley park' 30,164 a month, competition 47, 0.58 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: how the Bombe and Colossus turned a daily code-breaking race into a production line (Turing, Welchman, Flowers), followed to its effect on the Atlantic. Target slot: January (Tue/Sat 17:00). Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "ref": "",
+      "film": "020",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic",
+      "kind": "script"
+    },
+    {
+      "id": "J4623",
+      "title": "WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "3 Dec score decision (Chief, claude): 'atlantic wall' 43,905 a month, competition 47, 0.14 English longs a day from 1k+ channels, no 100k+ channel: 6/6. Engineering angle: building 2,400 miles of coastal defences with concrete, labour and time running out, and why it held for hours, not days, on 6 June 1944 (use Allied reconnaissance and US/UK photos; avoid German propaganda imagery). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "ref": "",
+      "film": "021",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic",
+      "kind": "script"
+    },
+    {
+      "id": "J4624",
+      "title": "WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "3 Dec score decision (Chief, claude): 'yamato battleship' 123,636 a month, competition 45, about 2 English longs a day from 1k+ channels: 6/6 on English longs. A 1.66M Filipino channel streamed on Yamato in Tagalog on 3 Dec; not counted, but re-check at lock. Engineering angle: the 46 cm guns and armour scheme, the secrecy of the build, and why air power sank her on 7 April 1945 (US Navy photos of Operation Ten-Go are public domain). Target slot: January. Follow ww2-channel 00_Brand/PLAYBOOK.md §7 and studio/RULES.md rules 1-5 and 13, as J4304 (Stuka) did: TOPIC.md with the score (orbit-with-ben 05_Analytics/scorecard/scores.json), the angle (an engineering or operations problem followed to its outcome), a packaging lock BEFORE the script (title of 50 characters or less starting with the searched name, then one hook checked against the last 14 days of titles; three thumbnail ideas, one real archive photo each), an archive check that at least 40 usable US federal public-domain or UK Crown-expired photos exist (no agency, wire or Bundesarchiv photos), then the script to the house length (21,000 characters or less) with SOURCES.md, ready for the claims check. No narration before the 30 Dec ElevenLabs reset unless the Chief releases it. Advertising safety (rule 13): no swastikas or Nazi insignia in thumbnails or the first 30 seconds, no glorifying framing. Re-check busy at topic lock (English longs from 1k+ channels in the last 7 days; any 100k+ on-topic long sets busy to 0). £0.",
+      "ref": "",
+      "film": "022",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T18:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T18:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic",
+      "kind": "script"
     }
   ],
   "focus": [

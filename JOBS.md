@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4573, J4581, J4558.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4573, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, slot Mon 21 Dec 11:30 |  |
 | J3178 | mini | blocked | gemini | – | 013 picture · for gemini · qa · `gemini-argon` · HOS 013: continuous playback review of ten unresolved pass-one plates |  |
 | J3231 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J3481 | cloud | open (after J3480) | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
+| J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3497 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J3501 | mini | blocked | gemini | – | 009 scheduled · studio · HOS 009 Gravity: search-led title, package, and schedule Thu 3 Dec 18:00 after Ben's watch |  |
 | J3532 | mini | blocked | claude | – | for claudecode · assembly · History of Science: history rewrite window Mon 30 Nov 08:00 London (Ben's one-time exception), by the J2537 runbook |  |
@@ -55,7 +55,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3937 | mini | blocked | codex | – | WW2:005 upload · studio · WW2 005: first 48-hour performance and music test read |  |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J3964 | mini | open | – | – | studio · Package and upload OWB 064 Short 1 short v03 (Why Does Water Ice Survive 430°C Heat on Mercury?) Private, 2026-12-23T11:30Z |  |
-| J3989 | mini | blocked | codex | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
+| J3989 | mini | open | codex | – | WW2:011 vo · vo · WW2 film 011: narration in Ben's voice (P-51 Mustang, after the 7-day reads) |  |
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
@@ -81,7 +81,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
-| J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
+| J4505 | mini | open | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4551 | mini | blocked | codex | – | assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4558 | mini | blocked | codex | – | 015 edit · for codex · qa · `gpt-6-astra` · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | open | – | – | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4564 | mini | blocked | claudecode | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
@@ -106,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4594 | mini | blocked | claudecode | – | studio · First-day check at 48 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4596 | mini | blocked | macbook | – | review · Verify condition for J4452 |  |
-| J4598 | mini | blocked | gemini | – | 015 edit · for gemini · qa · `gemini-argon` · WW2 015 Higgins Boat: independent v04 verification |  |
 | J4599 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
 | J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
 | J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
@@ -119,6 +117,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4616 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
 | J4617 | mini | open | – | – | review · Verify condition for J4603 |  |
+| J4618 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec |  |
+| J4619 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec |  |
+| J4620 | mini | open | – | – | 064 upload · studio · OWB 064 Every Planet: retitle the private video for 'solar system explained' before Wed 16 Dec |  |
+| J4621 | any | open | – | – | 009 thumbs · listing · WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) |  |
+| J4622 | any | open | – | – | 020 topic · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
+| J4623 | any | open | – | – | 021 topic · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
+| J4624 | any | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
 
 Recently finished:
 
@@ -129,6 +134,6 @@ Recently finished:
 - J4608 done: Verify condition for J3537 (Condition NOT met at 3 Dec 18:19Z; J3537 stays blocked, next check 4 Dec 12:00Z (the recorded retry date). 013 scores 5/6 fail (busy 3.1 vs 3.0) in scorecard.py; the 18:31Z decision is not yet due or recorded; the 30 Nov English-audience fail also stands. Locked narration SHA 9ce238f3 matches. Live credits not read. 0 spend, no YouTube or schedule change.)
 - J4602 done: Verify condition for J4598 (Not satisfied: no elected Chief ruling on v04 52b2cd84 yet; J4598 stays blocked, recheck 19:30Z. Master re-hashed OK. Flagged: E081 waiver cites wrong ruling (#7297650060 is the right one); merge #284 first.)
 - J4600 done: WW2 005: review first 48-hour findings and learning predictions (Independent local review complete: /Volumes/MiniWork/scratch/J4600-wt/jobs/reviews/J4600/REVIEW.md and INPUT_SHA256.json, commit 6e62812ad1, branch codex/J4600-local-review. Source validation and whitespace checks passed. J4606 holds until 2026-12-04T17:35:00Z for the requested fresh read. J4595 remains separate. J3937 publication restriction unchanged: no push, merge, public analytics report or indirect publication. No live edits or spend.)
+- J4598 done: WW2 015 Higgins Boat: independent v04 verification (Elected Chief PASS (claude, 3 Dec 19:05Z) on exact v04 52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db. E081 split-panel waiver cd07a1c9 confirmed (drawn map/panel border, same as v03's) and written into QA_REVIEWED_OK_v04.json. PRs #281, #282, #283, #285 merged (ww2 main b957615). Watch staging J4601 may run now.)
 - J4597 done: WW2 015 Higgins Boat: v04 fixes for two surf-failure pictures and diagrams (v04 master 52b2cd8457af on NAS J4597-cut-v04; nine rows changed, audio/SRT identical; ww2 PR #283. Scoped gates FAIL one row E081 (v03's drawn-border flag, new hash, not waived): J4598 to check, Chief to confirm or refuse QA_REVIEWED_OK_v04_PROPOSED.json)
 - J4593 done: Publish J4558 via Claude Code after privacy review (bbfedd5) (Delegated Chief (J4146, gemini from codex for J4593 only): independently reviewed full 13-file diff of ww2-channel PR #284 (codex/j4558-qa, exact head bbfedd5cf17f00193e8fb6c2e9565d5c8ba0e2b6). Privacy review clean (no emails, account IDs, tokens, keys, passwords, revenue/payment figures, private hostnames, raw Studio exports, or media; review_probe.py local scripts path matches 13 existing ww2 main files); all JSON/Python/CSV valid; ww2-channel has no GH Actions workflows; channel_check.py PASS. Merged PR #284 to main as 079a3bb0fbe607a3ede3e4244e3268495a77a682 ahead of #281/#282/#283/#285. Records J4558 v02 FIX (E016/E017) only: grants no film PASS, UAT staging, upload, or spend. Per J4146 scope, no other job holds released; elected Chief may now close J4558's satisfied publish hold and process #281/#282/#283/#285 under J4598.)
-- J4592 done: WW2 015 Higgins Boat: independent v03 picture fix verification (FIX for v03 3377809c2f70 (E012 ramp craft over the failure passage; E013 label collision and ramp on the 1938 hull; E014/E022 in the same recut). Gunwale passage, audio, spacing and gates verified. ww2 PR #282; repair J4597 and v04 recheck queued.)
