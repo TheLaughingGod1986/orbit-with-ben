@@ -418528,6 +418528,11 @@
           "at": "2026-12-03T02:57Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T08:00:00Z"
+        },
+        {
+          "at": "2026-12-03T03:13Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J4524 corrections and elected-Chief review of revised PR 1653; current head rejected for rollout",
@@ -418551,7 +418556,8 @@
         "type": "dependency",
         "condition": "Chief REQUEST CHANGES on PR 1653 head 78077e42c8. Correction task J4524 must fix trusted-origin, protected-content, coherent-head and verified-completion gates; then elected Chief reviews new head. No merge or deployment before that ruling.",
         "check_at": "2026-12-03T08:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-03T03:13Z"
     },
     {
       "id": "J4510",
