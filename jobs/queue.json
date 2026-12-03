@@ -429490,19 +429490,32 @@
           "at": "2026-12-03T19:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; read ruling on PR 277"
         }
       ],
-      "remaining_action": "Correct unsupported PASS labels, complete claim coverage and return checked report",
+      "remaining_action": "Audit the script and fetch direct sources",
       "kind": "facts",
       "plain": "Correcting the evidence check for the P-38 film before its script is revised",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T19:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit all script claims and visuals",
+          "Obtain direct sources",
+          "Write corrected report and push PR",
+          "CI evidence and hand back"
+        ],
+        "note": "Claimed; read ruling on PR 277"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     }
   ],
   "focus": [
