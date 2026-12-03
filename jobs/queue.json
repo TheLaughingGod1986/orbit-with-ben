@@ -432932,9 +432932,14 @@
           "at": "2026-12-03T22:12Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:13Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Inspect J3584, J4096, J4101, J3517, ww2-channel rules and LEARNINGS",
       "kind": "review",
       "recheck_of": "J3584",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432948,12 +432953,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T22:12Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-03T22:13Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J3584 and related jobs",
+          "Verify WW2 Shorts pause & 004-006 verdict status",
+          "Update J3584 wait/reopen state",
+          "Finish J4668 and report on studio thread"
+        ]
       }
     },
     {
