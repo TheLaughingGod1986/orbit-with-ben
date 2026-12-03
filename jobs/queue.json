@@ -421189,6 +421189,11 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4614"
+        },
+        {
+          "at": "2026-12-03T21:23Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for J4551 to publish the reviewed decision records after Claude Code sign-in, then verify elected-Chief merge",
@@ -421212,12 +421217,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4582 verified 3 Dec: decision commit 461cb1c0 remains local; fresh GitHub searches find no codex/J4529-short-pass branch or PR, and decision files are absent from main. J4551 must publish via Claude Code after its recorded Ben sign-in hold is resolved, then elected Chief merges. Prior internal Short PASS stands; Ben watch approval remains required, with no upload or schedule authorized.",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "last_recheck": "J4582",
-        "checked_at": "2026-12-03T15:24:46+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4614"
+        "condition": "J4614 verified 3 Dec 21:25Z from the queue record: J4551 is still blocked on Ben restoring Claude Code's own login (claude auth login), with its own recheck J4615 queued; no PR or push for codex/J4529-short-pass at 461cb1c0 is recorded on J4551 or J4529. J4551 must publish via Claude Code after the sign-in, then the elected Chief merges. MacBook could not query GitHub directly (unattended git ls-remote and gh need approval). Prior internal Short PASS stands; Ben watch approval still required; no upload or schedule authorized.",
+        "check_at": "2026-12-04T09:00:00Z",
+        "last_recheck": "J4614",
+        "checked_at": "2026-12-03T21:23:59+00:00",
+        "checked_by": "macbook"
       }
     },
     {
