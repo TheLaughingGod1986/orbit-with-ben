@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4577 | mini | claimed | gemini | 2026-12-03T15:26Z | listing · OWB: add the two approved source links to live descriptions (J4556) |  |
 | J4578 | mini | blocked | macbook | – | review · Verify condition for J4558 |  |
 | J4579 | mini | open (after J4572) | – | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
+| J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 4580,
+  "next_id": 4581,
   "jobs": [
     {
       "id": "J0001",
@@ -411266,6 +411266,11 @@
           "at": "2026-12-02T15:36Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T15:00:00Z"
+        },
+        {
+          "at": "2026-12-03T15:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J4580"
         }
       ],
       "remaining_action": "Wait for the Hubble science check, script decision and an approved measured voice source",
@@ -411290,7 +411295,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4425 SOURCE FIX accepted; J4428 independent facts then J4429 Chief script decision. Keep 1/4 held until script lock, separately authorised and approved measured VO, and explicit amended assembly scope. Closing J4425 alone never releases assembly. Ruling 7fb4734599.",
-        "check_at": "2026-12-03T15:00:00Z"
+        "check_at": "2026-12-03T16:04:17+00:00",
+        "recheck_task": "J4580"
       }
     },
     {
@@ -425150,6 +425156,37 @@
       "remaining_action": "Wait for Chief merge of J4572 DECISION.md, then build v02 cover, update PACKAGE_MANIFEST.json, validate dry-run, and open PR before J4102 reopen",
       "kind": "thumb",
       "plain": "Build the new cover and updated description for the Venus and Uranus Short"
+    },
+    {
+      "id": "J4580",
+      "title": "Verify condition for J4423",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4423: J4425 SOURCE FIX accepted; J4428 independent facts then J4429 Chief script decision. Keep 1/4 held until script lock, separately authorised and approved measured VO, and explicit amended assembly scope. Closing J4425 alone never releases assembly. Ruling 7fb4734599.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4423 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the Hubble science check, script decision and an approved measured voice source",
+      "kind": "review",
+      "recheck_of": "J4423",
+      "due": "2026-12-03T16:04:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
