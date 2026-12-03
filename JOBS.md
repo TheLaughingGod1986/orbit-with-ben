@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4557, J4561, J4560, J4573.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4557, J4561, J4560, J4573, J4574.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4571 | mini | claimed | gemini | 2026-12-03T16:12Z | 064 upload · review · Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | open (after J4571) | – | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | claimed | codex | 2026-12-03T14:33Z | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
+| J4574 | mini | open | – | – | studio · Board: deploy the Score tab 'going out / under review' split (PR #1673) |  |
 
 Recently finished:
 
