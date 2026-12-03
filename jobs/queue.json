@@ -432617,9 +432617,14 @@
           "at": "2026-12-03T22:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Check whether J4096 has ruled",
       "kind": "review",
       "recheck_of": "J3578",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432637,8 +432642,11 @@
         "of": 3,
         "at": "2026-12-03T22:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3578 history",
+          "Check film 004 read and J4096",
+          "Update J3578 and finish"
+        ]
       }
     },
     {
