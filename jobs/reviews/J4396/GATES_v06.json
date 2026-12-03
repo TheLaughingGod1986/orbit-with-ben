@@ -1,0 +1,26 @@
+{
+  "candidate": "064_short04_uranus_sideways_v06",
+  "results": {
+    "open": 0,
+    "picture": 0,
+    "polish": 0,
+    "sfx": 0,
+    "music": 0,
+    "decode": 0,
+    "cover": 0
+  },
+  "open": {
+    "verdict": "PASS",
+    "fails": [],
+    "warns": [
+      "duration 25.83s outside 16.0\u201319.0s band",
+      "the picture may not fill 9:16 on 3/52 sampled frames: 1-2s (blur-pad, no edge), 24-25s (blur-pad, no edge). They are soft above and below a detailed middle, with no straight edge found, so this is not a FAIL: look at those seconds and say which it is"
+    ],
+    "first_cut_s": 2.5,
+    "frame0_diff_0_1_5s": 2.79,
+    "duration_s": 25.83,
+    "vo_onset_s": 0.049,
+    "tail_gap_s": 0.69
+  },
+  "editorial_status": "FIX: opening still has too much empty sky, despite automatic PASS; no final approval"
+}
