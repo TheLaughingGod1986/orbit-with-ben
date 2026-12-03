@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4609 | mini | open | – | – | review · Verify condition for J3559 |  |
 | J4610 | mini | open | – | – | review · Verify condition for J3870 |  |
 | J4611 | mini | open | – | – | review · Verify condition for J4102 |  |
-| J4612 | mini | open | – | – | review · Verify condition for J4275 |  |
+| J4612 | mini | claimed | claudecode | 2026-12-03T20:15Z | review · Verify condition for J4275 |  |
 | J4613 | mini | blocked | claudecode | – | review · Verify condition for J4497 |  |
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
