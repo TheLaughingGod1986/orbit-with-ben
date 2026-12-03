@@ -432420,13 +432420,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T22:04Z",
-      "eta": "2026-12-04T00:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T22:00Z",
-      "result": "",
+      "result": "Condition not satisfied; J3579 stays blocked, recheck 7 Dec 18:00Z. J4096 (2 Dec) kept new FOH Shorts paused to J4101. Flag for Chief: J4101 waits on J3947, cancelled 3 Dec (film 006 held), and film 008 is held at 4/6 (J3823), so J3579's 7 Dec due and 11 Dec air slot are stale.",
       "history": [
         {
           "at": "2026-12-03T22:00Z",
@@ -432452,6 +432452,11 @@
           "at": "2026-12-03T22:05Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: J4096 done 2 Dec: 004 reach did not recover; Rule 1 keeps new Shorts paused to J4101; condition not satisfied"
+        },
+        {
+          "at": "2026-12-03T22:05Z",
+          "by": "claudecode",
+          "what": "done: Condition not satisfied; J3579 stays blocked, recheck 7 Dec 18:00Z. J4096 (2 Dec) kept new FOH Shorts paused to J4101. Flag for Chief: J4101 waits on J3947, cancelled 3 Dec (film 006 held), and film 008 is held at 4/6 (J3823), so J3579's 7 Dec due and 11 Dec air slot are stale."
         }
       ],
       "remaining_action": "Record the real unmet condition on J3579 and finish",
