@@ -418277,18 +418277,29 @@
           "at": "2026-12-03T01:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T01:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Reading the relay and queue code"
         }
       ],
-      "remaining_action": "Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs)",
+      "remaining_action": "Build the hand-off changes and open a PR",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T01:32Z",
+        "of": 5,
+        "at": "2026-12-03T01:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read relay code",
+          "Auto-publish jobs",
+          "Records merge delegation",
+          "Idle note and tests",
+          "PR and park"
+        ],
+        "note": "Reading the relay and queue code"
       }
     },
     {
