@@ -32,4 +32,4 @@ At this checkpoint the first folder, completed job J3787's `J3787-006`, is copyi
 
 The detached copy is expected to exceed this unattended turn's remaining time. J4561 is released for continuation with the process and receipts named above. Cost: £0. No YouTube, Buffer or film approval state changed.
 
-Thread read to #1353.
+Thread read to #7380870945.
