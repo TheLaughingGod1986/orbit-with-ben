@@ -424069,16 +424069,21 @@
           "at": "2026-12-03T17:55Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4561; baseline df: Data 11Gi free (95%), MiniWork 27Gi free (89%)"
+        },
+        {
+          "at": "2026-12-03T18:02Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Audit complete: Data 11Gi free (need >=30Gi), MiniWork 27Gi free (need >=30Gi). Existing detached J4561-offload (50 dirs, 30.58GB moved), J4557-space, and cosr7-move-desk.sh are still running and left untouched."
         }
       ],
-      "remaining_action": "Auditing Data volume, MiniWork, and active jobs",
+      "remaining_action": "Inspecting finished-job worktrees, untracked media, and NAS archive matches on Data and MiniWork",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T17:55Z",
+        "at": "2026-12-03T18:02Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424087,7 +424092,7 @@
           "Delete verified local copies to >=30GB free",
           "Write report and open PR"
         ],
-        "note": "Claimed J4561; baseline df: Data 11Gi free (95%), MiniWork 27Gi free (89%)"
+        "note": "Audit complete: Data 11Gi free (need >=30Gi), MiniWork 27Gi free (need >=30Gi). Existing detached J4561-offload (50 dirs"
       },
       "rerouted_from": {
         "needs": "mini",
