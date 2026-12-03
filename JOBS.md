@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
-| J4622 | mini | open | – | – | 020 topic · for gemini · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
+| J4622 | mini | claimed | macbook | 2026-12-04T00:08Z | 020 topic · for gemini · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
 | J4623 | mini | open | – | – | 021 topic · for gemini · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
 | J4624 | mini | open | – | – | 022 topic · for gemini · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
 | J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
