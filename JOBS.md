@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4569 | mini | open | – | – | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | claimed | gemini | 2026-12-03T16:19Z | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
-| J4574 | mini | open | – | – | studio · Board: deploy the Score tab 'going out / under review' split (PR #1673) |  |
+| J4574 | mini | claimed | codex | 2026-12-03T14:35Z | studio · Board: deploy the Score tab 'going out / under review' split (PR #1673) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 
 Recently finished:
