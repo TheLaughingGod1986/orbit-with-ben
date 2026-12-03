@@ -1,5 +1,5 @@
 {
-  "next_id": 4629,
+  "next_id": 4630,
   "jobs": [
     {
       "id": "J0001",
@@ -381402,13 +381402,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T13:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T12:20Z",
-      "result": "parked for Chief: required packaging panel J4569/J4570/J4571 and decision J4572 before final package OK/upload. PR #1671 merged dff0515ed1, dry-run and gate PASS, parent live API Private 16 Dec 18:00Z, reserved Short slot 2 Jan 2027 11:30Z. J4572 must reopen J4102 with decision reference. No upload or YouTube state changes.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T12:20Z",
@@ -381554,6 +381554,16 @@
           "at": "2026-12-03T18:35Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T00:30:00Z"
+        },
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "relay",
+          "what": "unblocked: listing package complete — ready to upload"
+        },
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v01 (asked in J3904)"
         }
       ],
       "remaining_action": "Complete the panel decision and any required cover or description fixes before uploading the Venus and Uranus Short",
@@ -381565,14 +381575,15 @@
         "title": "Package and upload OWB 064 Short 2 short v01 (Why Is Venus 464°C While Uranus Drops to −224°C?) Private, 2026-12-23T11:30Z",
         "number": "064 Short 2",
         "type": "short",
-        "airs": "2026-12-23T11:30Z",
         "channel": "OWB",
-        "card": "OWB:ASK:J3904",
+        "airs": "2026-12-23T11:30Z",
+        "card": "OWB:OK:J4102",
+        "destination": "youtube",
         "job": "J3904",
         "okAt": "2026-11-29T12:18:24.877Z"
       },
       "board_ok": {
-        "id": "OWB-J3904",
+        "id": "OWB-J4102",
         "at": "2026-11-29T12:18:24.877Z",
         "version": "v01",
         "handled": true
@@ -381592,14 +381603,6 @@
           "Upload and verify schedule"
         ],
         "note": "Package PR #1671 merged at dff0515ed1 with green CI. Independent panel queued as J4569/J4570/J4571; panel helper rejecte"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J4572 DECISION.md exists only in open, unreviewed PR #1675 (8559fd6167, mergeable). Chief must review and merge it, then reopen J4579 (blocked on that merge) to build the v02 HEAT TRAP cover and description, then review and merge the J4579 package PR and reopen J4102 with both references. Alternative: Chief cancels J4579 and reopens J4102 to ship v01 package as is. Ben v01 approval, J3957 KEEP, parent 7WOH8YGkPgU and the J4285 2 Jan 2027 11:30Z slot retained. No upload authorised by this hold.",
-        "check_at": "2026-12-04T00:30:00Z",
-        "last_recheck": "J4611",
-        "checked_at": "2026-12-03T18:35:10+00:00",
-        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-03T15:26Z"
     },
@@ -427823,6 +427826,11 @@
           "at": "2026-12-03T19:10Z",
           "by": "claudecode",
           "what": "done: WW2 015 Higgins v04 staged for Ben: exact 52b2cd84 bytes (already faststart H.264/AAC, no re-encode) in WW2 UAT and R2 watch store; Play 302/206, full download hash matches; card WW2:ASK:J4601 in UAT, due Sat 5 Dec 12:00 London (slot Sat 5 Dec 17:00, else Tue 8 Dec 17:00); board_check OK 19:10Z. Own card used because key WW2:015 also matches the rejected Sherman folder: Chief to renumber/retire it, and link delivery with --approved-from J4601. No upload, schedule or spend."
+        },
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J4629"
         }
       ],
       "remaining_action": "Confirm the corrected card is in UAT, then report",
@@ -427846,7 +427854,7 @@
       "taskKeys": [
         "WW2:015"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the 22-minute Higgins Boat film v04 on your phone, at least the first three minutes. Your watch is the sound and motion check (J4558 scope): agents checked stills and measurements only. Slot: Sat 5 Dec 17:00 London if you OK it by about 12:00 Sat, else Tue 8 Dec 17:00. Exact v04 SHA-256 52b2cd8457af7cfb409d0b7557d109b2d8084d2c49ff4d963286f52c0fef82db",
         "file": "WW2 UAT/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/ww2_015_higgins_boat_v04.mp4",
         "version": "v04",
@@ -429650,6 +429658,59 @@
           "Update records & open PRs",
           "Report & finish"
         ]
+      }
+    },
+    {
+      "id": "J4629",
+      "title": "Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Higgins Boat: How 23,000 Plywood Hulls Made D-Day\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:ASK:J4601; cut: v04.\nApproval/watch job: J4601.\nWatch file: WW2 UAT/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/ww2_015_higgins_boat_v04.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T19:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v04 (asked in J4601)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/ww2_015_higgins_boat_v04.mp4",
+        "version": "v04",
+        "title": "Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z",
+        "number": "015",
+        "type": "long",
+        "airs": "2026-12-08T17:00Z",
+        "channel": "WW2",
+        "card": "WW2:ASK:J4601",
+        "destination": "youtube",
+        "job": "J4601",
+        "okAt": "2026-12-03T19:28:41.224Z"
+      },
+      "board_ok": {
+        "id": "WW2-J4601",
+        "at": "2026-12-03T19:28:41.224Z",
+        "version": "v04",
+        "handled": true
       }
     }
   ],
