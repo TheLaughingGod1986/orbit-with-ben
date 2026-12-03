@@ -418933,19 +418933,27 @@
           "at": "2026-12-03T02:09Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T02:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Repair runner integration and return it for independent review",
+      "remaining_action": "Locate independent findings and runner source",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing safeguards for the replacement Darwin book scene",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T02:09Z",
+        "at": "2026-12-03T02:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read review evidence",
+          "Repair and test runner",
+          "Publish review handoff"
+        ]
       }
     },
     {
