@@ -426510,9 +426510,14 @@
           "at": "2026-12-03T18:40Z",
           "by": "codex",
           "what": "step 1 of 4 done: Approved file and NAS master hashes match; prepared package and release declaration; all HOS mandatory checks pass. Upload gate passes; fixing missing local generated client before final dry-run."
+        },
+        {
+          "at": "2026-12-03T18:44Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: HOS PR 898 merged after all checks green; exact v02 package ready. API identity is History of Science and parent long is Public."
         }
       ],
-      "remaining_action": "Merge the verified astronaut listing package",
+      "remaining_action": "Upload the approved astronaut Short and verify its private schedule",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -426535,9 +426540,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-03T18:40Z",
+        "at": "2026-12-03T18:44Z",
         "by": "codex",
         "plan": [
           "Verify approved file and package",
@@ -426545,7 +426550,7 @@
           "Upload and verify schedule",
           "Record upload and report"
         ],
-        "note": "Approved file and NAS master hashes match; prepared package and release declaration; all HOS mandatory checks pass. Uplo"
+        "note": "HOS PR 898 merged after all checks green; exact v02 package ready. API identity is History of Science and parent long is"
       },
       "taskKeys": [
         "HOS:009"
