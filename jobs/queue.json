@@ -424377,13 +424377,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T14:13Z",
-      "eta": "2026-12-03T14:33Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T14:05Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J4573-ww2 codex/J4573-unschedule",
       "history": [
         {
           "at": "2026-12-03T14:05Z",
@@ -424414,6 +424414,11 @@
           "at": "2026-12-03T14:19Z",
           "by": "codex",
           "what": "step 3 of 3 done: Fresh API and Studio reload verified Private/no schedule. Snippet and other status fields unchanged. Local records committed b07765b; external push rejected, standing Claude Code publish handoff required."
+        },
+        {
+          "at": "2026-12-03T14:19Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J4573-ww2 codex/J4573-unschedule"
         }
       ],
       "remaining_action": "Publish the completed Mosquito hold record through Claude Code",
@@ -424434,7 +424439,12 @@
       },
       "taskKeys": [
         "WW2:006"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J4573-ww2 codex/J4573-unschedule",
+        "check_at": "2026-12-03T20:19:08+00:00"
+      }
     },
     {
       "id": "J4574",
