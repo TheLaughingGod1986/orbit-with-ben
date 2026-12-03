@@ -426175,16 +426175,21 @@
           "at": "2026-12-03T16:18Z",
           "by": "codex",
           "what": "step 2 of 4 done: Six-shot render finished; final NAS remux is writing in detached session J4591-finish. Timeline invariants hold (minimum gap 61.42 seconds, maximum three uses). Log: ~/_desk/logs/J4591-finish.log; completion: ~/_desk/logs/J4591-finish.done. No independent review or film PASS yet."
+        },
+        {
+          "at": "2026-12-03T16:22Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Final six-shot v03 is on NAS: sha256 3377809c2f700069cce363c0ca8f2e2eec435192bbd1e6747f0af5829f39e785. Exact v02 audio packet hash verified. All 143 frame intervals and alignment preserved; minimum identity gap 61.4167 s, maximum three uses. Verification still running in tmux J4591-finish; no film PASS. Work committed locally at 822d55a in /Volumes/MiniWork/scratch/j4591-repair on codex/j4591-repair."
         }
       ],
-      "remaining_action": "Completing final remux and fresh picture, polish and technical checks",
+      "remaining_action": "Read detached gate results, inspect six changed master frames, then publish repair evidence",
       "due": "2026-12-03T23:00:00Z",
       "kind": "assembly",
       "plain": "Fixing two pictures that contradict the Higgins Boat narration",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-03T16:18Z",
+        "at": "2026-12-03T16:22Z",
         "by": "codex",
         "plan": [
           "Check archive and timeline",
@@ -426192,7 +426197,7 @@
           "Render and verify v03",
           "Record delivery for independent review"
         ],
-        "note": "Six-shot render finished; final NAS remux is writing in detached session J4591-finish. Timeline invariants hold (minimum"
+        "note": "Final six-shot v03 is on NAS: sha256 3377809c2f700069cce363c0ca8f2e2eec435192bbd1e6747f0af5829f39e785. Exact v02 audio p"
       },
       "taskKeys": [
         "WW2:015"
