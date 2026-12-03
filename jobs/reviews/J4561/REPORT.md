@@ -172,3 +172,36 @@ Do not start a third runner while either tmux session is active. Check:
 Once `/Users/benjaminoats/_desk/logs/J4561-gemini-offload.done` is present (exit `0`) and Data is `>= 30 GB` free (both Data and MiniWork `>= 30 GB`), fold the verified receipts into `jobs/reviews/J4561/RECEIPTS.json` and `REPORT.md` on PR #1672 and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
 
 Thread read to #7392819687.
+## Final completion checkpoint — 2026-12-03T22:31:53.818839+00:00 (TARGET MET)
+
+Gemini covering. Both volumes now exceed the 30 GB (and 30 GiB binary) free-space target with full two-sided SHA-256 verification for every moved folder and zero deletion of open-job files or NAS files.
+
+### Before / after free space
+
+| Volume | Initial (J4561 start) | Before this continuation (21:38Z) | Final (2026-12-03T22:31Z) | Target (>=30 GB) |
+|---|---|---|---|---|
+| Internal Data (`/System/Volumes/Data`) | 185 MB heartbeat / 3.5 GiB at 14:02Z | 18.46 GiB (19.83 GB) | **30.10 GiB (32.32 GB, `32,321,531,904` B)** | **MET** |
+| Working SSD (`/Volumes/MiniWork`) | 711 MiB at 14:02Z | 123.49 GiB (132.60 GB) | **122.03 GiB (131.02 GB, `131,024,568,320` B)** | **MET** |
+
+### Verified moves completed since 21:38Z
+
+1. **Detached `tmux J4561-gemini-offload` finished cleanly (exit code `0` at 22:23Z; `10.57` GiB across `8,522` verified files):**
+   - `owb_audits_APOPHIS_REPLICATION_TEST_2026-10` — **3.293 GiB** (`5,892` untracked files; 3 scheduled-Short keep paths excluded) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10` (moves to `/Volumes/data/...` after 01:00; `SHA256SUMS.txt` verified).
+   - `agent_history_gemini_conversations_gt3d` — **3.801 GiB** (`590` files >3d old, Ben 10–11 Nov OK) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.gemini/antigravity-cli/conversations` (`SHA256SUMS.txt` verified).
+   - `agent_history_codex_sessions_gt3d` — **3.478 GiB** (`2,040` files >3d old, Ben 10–11 Nov OK) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.codex/sessions` (`SHA256SUMS.txt` verified).
+   - **Retained safely (not deleted locally):** `hos_008_Lightning-Franklin` (`1.96 GiB`) — initial verification retained it due to nested `README.txt` filtering, and fresh live-queue audit confirmed **`J4589` is open on HOS 008**, so `008_Lightning-Franklin` was intentionally left untouched locally per Rule 3.
+2. **Fast disjoint verified Data-volume offload (`gemini_fast_offload.py`; `1.55` GiB across `253` verified files, zero live-job refs, all film stages `done`):**
+   - `desk_state_j2452proxy` (`J2452` done) — **0.757 GiB** (`3` files) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/desk_state_j2452proxy` (`SHA256SUMS.txt` + local `MOVED_TO_NAS.txt`).
+   - `owb_030_Apophis-Closer-Than-Our-Satellites` (all 9 stages `done`, 0 live refs) — **0.440 GiB** (`109` untracked files) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_030_Apophis-Closer-Than-Our-Satellites` (`SHA256SUMS.txt` + `MOVED_TO_NAS_J4561_2026-12-03.txt` tracked in this PR).
+   - `owb_024_What-Happens-If-You-Travel-Near-Light-Speed` (all 9 stages `done`, 0 live refs) — **0.349 GiB** (`141` untracked files) → `/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_024_What-Happens-If-You-Travel-Near-Light-Speed` (`SHA256SUMS.txt` + `MOVED_TO_NAS_J4561_2026-12-03.txt` tracked in this PR).
+   - Stopped cleanly before modifying `owb_audits_STANDALONE_SHORTS_TEST_2026-10` once Data passed **30.12 GiB** (`32.34 GB`) free; zero local files deleted from that folder and nothing deleted on the NAS.
+
+### Remaining background process note
+- Pre-existing `tmux J4561-data-offload` (`offload_data_volume.py`, log `/Users/benjaminoats/_desk/logs/J4561-data-offload.log`) remains active on `desk_oppti-j2772` (`J2772` done); left running without interference. Once it completes `desk_oppti-j2772`, Data headroom will rise further (~+1.8 GiB) and `offload_data_volume.py` will skip any key with `SHA256SUMS.txt` and exit cleanly on `TARGET_MET`.
+
+### Safety & cost
+- Cost: £0.
+- Zero NAS deletions; zero open/claimed/blocked job deletions (`J4589` HOS 008 and `004_Whats-Really-Inside-An-Atom` with `thumbnails=doing` left untouched); all three shared checkouts clean on `main`.
+- Full structured receipts recorded in `jobs/reviews/J4561/RECEIPTS.json` and `jobs/reviews/J4561/STATUS_2230Z.json`. PR #1672 updated for Chief merge; closing `J4561`.
+
+Thread read to #7393889045.

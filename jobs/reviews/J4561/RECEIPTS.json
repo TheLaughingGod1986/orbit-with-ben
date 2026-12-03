@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-03T19:53:52.570940+00:00",
+  "observed_at": "2026-12-03T22:31:53.818839+00:00",
   "current_free_bytes": {
-    "/Users/benjaminoats": 19898007552,
-    "/Volumes/MiniWork": 135445676032
+    "/Users/benjaminoats": 32321531904,
+    "/Volumes/MiniWork": 131024568320
   },
   "miniwork_offload_finished_exit_0": {
     "before": {
@@ -2631,5 +2631,152 @@
       "/Users/benjaminoats/YouTube/orbit-with-ben/OWB UAT (active refs J2895/J2896/J3065/J3066/J4102/J4590)",
       "Existing background offloaders: tmux J4561-data-offload, tmux J4557-space, cosr7-move-desk.sh"
     ]
+  },
+  "target_30gb_met": {
+    "data_gib": 30.1,
+    "data_gb_decimal": 32.32,
+    "miniwork_gib": 122.03,
+    "miniwork_gb_decimal": 131.02,
+    "both_ge_30_gib": true,
+    "both_ge_30_gb": true
+  },
+  "gemini_data_offload_finished_exit_0": {
+    "before": {
+      "/Users/benjaminoats": 19841470464,
+      "/Volumes/MiniWork": 133256396800
+    },
+    "moved": [
+      {
+        "key": "owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/00_Brand/Channel-Setup/audits/APOPHIS_REPLICATION_TEST_2026-10",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "bytes": 3536185852,
+        "files": 5892,
+        "elapsed_s": 456.9,
+        "note": "Oct 2026 Apophis test untracked media (re-verified skipping AppleDouble ._*)",
+        "verified_at": "2026-12-03 21:35Z"
+      },
+      {
+        "key": "agent_history_gemini_conversations_gt3d",
+        "mode": "old_files",
+        "path": "/Users/benjaminoats/.gemini/antigravity-cli/conversations",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.gemini/antigravity-cli/conversations",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.gemini/antigravity-cli/conversations",
+        "bytes": 4081713152,
+        "files": 590,
+        "elapsed_s": 827.2,
+        "note": "Agent history >3d (.gemini/antigravity-cli/conversations, Ben 10-11 Nov OK)",
+        "verified_at": "2026-12-03 21:50Z"
+      },
+      {
+        "key": "agent_history_codex_sessions_gt3d",
+        "mode": "old_files",
+        "path": "/Users/benjaminoats/.codex/sessions",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.codex/sessions",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.codex/sessions",
+        "bytes": 3734004962,
+        "files": 2040,
+        "elapsed_s": 1190.4,
+        "note": "Agent history >3d (.codex/sessions, Ben 10-11 Nov OK)",
+        "verified_at": "2026-12-03 22:04Z"
+      }
+    ],
+    "kept": [
+      {
+        "key": "hos_008_Lightning-Franklin",
+        "mode": "untracked",
+        "why": "RuntimeError: sha256 mismatch (missing=['07_Edit-Project/_desk/008/ben_notes_2026-11-05/README.txt'], extra=[], diff=[])"
+      }
+    ],
+    "skipped": [],
+    "after": {
+      "/Users/benjaminoats": 30713688064,
+      "/Volumes/MiniWork": 132355080192
+    },
+    "updated_at": "2026-12-03T22:23:57.491020+00:00"
+  },
+  "gemini_fast_offload_verified": {
+    "before": {
+      "/Users/benjaminoats": 27086630912,
+      "/Volumes/MiniWork": 132354826240
+    },
+    "moved": [
+      {
+        "key": "desk_state_j2452proxy",
+        "mode": "folder",
+        "path": "/Users/benjaminoats/_desk/state/j2452proxy",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/desk_state_j2452proxy",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/desk_state_j2452proxy",
+        "bytes": 812950345,
+        "files": 3,
+        "elapsed_s": 257.5,
+        "note": "Done job J2452 sleep proxy (0 live job refs)",
+        "verified_at": "2026-12-03 22:20Z"
+      },
+      {
+        "key": "owb_030_Apophis-Closer-Than-Our-Satellites",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/030_Apophis-Closer-Than-Our-Satellites",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_030_Apophis-Closer-Than-Our-Satellites",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_030_Apophis-Closer-Than-Our-Satellites",
+        "bytes": 472654717,
+        "files": 109,
+        "elapsed_s": 147.5,
+        "note": "Shipped OWB 030 untracked media (all stages done, 0 live job refs)",
+        "verified_at": "2026-12-03 22:24Z"
+      },
+      {
+        "key": "owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "bytes": 375024883,
+        "files": 141,
+        "elapsed_s": 121.3,
+        "note": "Shipped OWB 024 untracked media (all stages done, 0 live job refs)",
+        "verified_at": "2026-12-03 22:26Z"
+      }
+    ],
+    "kept": [],
+    "skipped": [],
+    "after": {
+      "/Users/benjaminoats": 32344518656,
+      "/Volumes/MiniWork": 131695325184
+    },
+    "updated_at": "2026-12-03T22:28:59.528441+00:00"
+  },
+  "data_offload_latest_snapshot": {
+    "before": {
+      "/Users/benjaminoats": 10601889792,
+      "/Volumes/MiniWork": 84997169152
+    },
+    "moved": [
+      {
+        "key": "owb_028_A-Star-Is-Coming-Toward-Us",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us",
+        "bytes": 2010112378,
+        "files": 258,
+        "note": "Shipped OWB 028 untracked media"
+      }
+    ],
+    "kept": [
+      {
+        "key": "owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "mode": "untracked",
+        "why": "FileNotFoundError: [Errno 2] No such file or directory: '/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10/07_Edit-Project/graphics_j1307_v02/code_graphic_ar3_dates_v02/._frame_00005.png'"
+      }
+    ],
+    "skipped": [],
+    "after": {
+      "/Users/benjaminoats": 16628346880,
+      "/Volumes/MiniWork": 137487687680
+    },
+    "updated_at": "2026-12-03T18:51:10.484368+00:00"
   }
 }
