@@ -424593,16 +424593,21 @@
           "at": "2026-12-03T22:14Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Claimed continuation at 22:13Z: Data now 25.46 GiB (27.3 GB) free, MiniWork 124 GiB (133 GB) free. J4561-gemini-offload already verified+freed Apophis (3.29 GiB) and .gemini history >3d (3.80 GiB), now syncing .codex/sessions >3d; HOS 008 (1.96 GiB) was retained only due to nested README.txt filter in nas_manifest_safe."
+        },
+        {
+          "at": "2026-12-03T22:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Heartbeat 22:20Z: confirmed J4589 is open on HOS 008 so HOS 008 stays untouched locally. J4561-gemini-offload is in final SHA-256 verification of .codex/sessions (>3d). Running fast disjoint verified offload for desk_state_j2452proxy (0.76 GiB), OWB 030 (0.44 GiB), OWB 024 (0.35 GiB), OWB/HOS standalone Shorts test folders (1.78 GiB)."
         }
       ],
-      "remaining_action": "Monitoring J4561-gemini-offload (codex sessions) and J4561-data-offload, fixing HOS 008 README.txt verification bug, and verifying Data >= 30 GiB free before updating PR #1672",
+      "remaining_action": "Offloading 5 disjoint small-file finished targets (3.33 GiB) while J4561-gemini-offload finishes .codex/sessions (>3d, ~3.5 GiB) to push Data past 30 GiB free",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-03T22:14Z",
+        "at": "2026-12-03T22:20Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424611,7 +424616,7 @@
           "Verify >=30 GB free on Data volume",
           "Write report PR and close job"
         ],
-        "note": "Claimed continuation at 22:13Z: Data now 25.46 GiB (27.3 GB) free, MiniWork 124 GiB (133 GB) free. J4561-gemini-offload "
+        "note": "Heartbeat 22:20Z: confirmed J4589 is open on HOS 008 so HOS 008 stays untouched locally. J4561-gemini-offload is in fina"
       },
       "rerouted_from": {
         "needs": "mini",
