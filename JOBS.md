@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
 | J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
-| J4625 | mini | blocked | claudecode | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
+| J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
 | J4626 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4631 | mini | blocked | claudecode | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |

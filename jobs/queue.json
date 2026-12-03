@@ -430301,13 +430301,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T21:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T19:19Z",
-      "result": "parked for Chief: review ww2 PR #301 (head 09f16169613960486bcbf84c80f69ab2be450c24, CI green run 47211429362). Exact-head evidence run 47211429882: #279 e110eaf7, #278 efd2306e, #300 9fa990e9 pass; #277 f82ae975 and #289 ae22ff63 fail because the studio privacy scanner reads engine rpm as ad RPM: decide that scanner fix. After #301 is in, close and reopen #289/#300 for checks on their own heads. #277-279 were already merged 19:43Z by Chief sweep. active-1 finding is in the PR comment.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T19:19Z",
@@ -430348,24 +430348,16 @@
           "at": "2026-12-03T21:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review ww2 PR #301 (head 09f16169613960486bcbf84c80f69ab2be450c24, CI green run 47211429362). Exact-head evidence run 47211429882: #279 e110eaf7, #278 efd2306e, #300 9fa990e9 pass; #277 f82ae975 and #289 ae22ff63 fail because the studio privacy scanner reads engine rpm as ad RPM: decide that scanner fix. After #301 is in, close and reopen #289/#300 for checks on their own heads. #277-279 were already merged 19:43Z by Chief sweep. active-1 finding is in the PR comment."
+        },
+        {
+          "at": "2026-12-03T22:40Z",
+          "by": "codex",
+          "what": "reopened: Chief review ruling recorded on PR 301 and thread 7394517506; workflow merged. J4672 and J4673 own follow-ups. Reopen for elected-Chief claim and closure only."
         }
       ],
       "remaining_action": "Chief review of ww2 PR 301 and the engine-RPM scanner fix",
       "kind": "assembly",
       "plain": "Set up the checks needed to merge the P-38 opening review",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-03T21:54Z",
-        "by": "claudecode",
-        "plan": [
-          "Inspect repo conventions and PR 279",
-          "Build small WW2 check and tests",
-          "Run real CI on exact PR heads",
-          "Report and hand to Chief"
-        ],
-        "note": "Evidence run 47211429882 reported; ww2 PR 301 ready for Chief"
-      },
       "taskKeys": [
         "WW2:019"
       ]
