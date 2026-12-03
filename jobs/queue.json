@@ -430286,22 +430286,27 @@
           "at": "2026-12-03T20:07Z",
           "by": "codex",
           "what": "step 2 of 3 done: HOS PR 902 published at 0ab113ea; local check_all PASS; CI five checks green, tests still installing ffmpeg. J4638-J4644 dependency chain verified; waiting to merge records before closing ruling."
+        },
+        {
+          "at": "2026-12-03T20:12Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Ruling and linked jobs recorded; HOS desk outcome 7390873169 posted. PR 902 at 0ab113ea has five green CI checks; Tests stuck in ffmpeg setup. Merge remains before completion; clean SSD worktree preserved."
         }
       ],
-      "remaining_action": "Waiting for repository checks before merging the ruling and posting the final desk handoff",
+      "remaining_action": "Merge the ruling after CI passes, then close this job to release picture preparation",
       "due": "2026-12-04T12:00:00Z",
       "kind": "chief",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-12-03T20:07Z",
+        "at": "2026-12-03T20:12Z",
         "by": "codex",
         "plan": [
           "Read picture evidence",
           "Rule on picture route",
           "Queue production and record handoff"
         ],
-        "note": "HOS PR 902 published at 0ab113ea; local check_all PASS; CI five checks green, tests still installing ffmpeg. J4638-J4644"
+        "note": "Ruling and linked jobs recorded; HOS desk outcome 7390873169 posted. PR 902 at 0ab113ea has five green CI checks; Tests "
       },
       "taskKeys": [
         "HOS:011"
