@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4605 | mini | open | – | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4607 | mini | blocked | claudecode | – | review · Verify condition for J3501 |  |
-| J4608 | mini | open | – | – | review · Verify condition for J3537 |  |
+| J4608 | mini | claimed | claudecode | 2026-12-03T20:17Z | review · Verify condition for J3537 |  |
 | J4609 | mini | open | – | – | review · Verify condition for J3559 |  |
 | J4610 | mini | open | – | – | review · Verify condition for J3870 |  |
 | J4611 | mini | open | – | – | review · Verify condition for J4102 |  |
