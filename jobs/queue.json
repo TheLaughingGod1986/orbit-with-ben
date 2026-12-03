@@ -420663,9 +420663,14 @@
           "at": "2026-12-03T04:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T04:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4503's commit, then park the PR for merge",
+      "remaining_action": "Privacy-review the J4503 diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@1f6d0c2",
@@ -420674,8 +420679,11 @@
         "of": 3,
         "at": "2026-12-03T04:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4503 and check branch",
+          "Privacy review",
+          "Push, PR and park"
+        ]
       }
     }
   ],
