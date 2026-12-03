@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4532 | gemini | claimed | gemini | 2026-12-03T06:36Z | 013 picture · for gemini · review · `gemini-argon` · HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98 | J4516 |
 | J4533 | any | claimed | macbook | 2026-12-03T05:37Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4534 | mini | open | – | – | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
+| J4535 | mini | open | – | – | for claudecode · assembly · Publish J4503 via Claude Code after privacy review (1f6d0c2) |  |
 
 Recently finished:
 
