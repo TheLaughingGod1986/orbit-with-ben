@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4618 | mini | claimed | macbook | 2026-12-03T19:27Z | 029 upload · studio · OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec |  |
 | J4619 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec |  |
 | J4620 | mini | open | – | – | 064 upload · studio · OWB 064 Every Planet: retitle the private video for 'solar system explained' before Wed 16 Dec |  |
-| J4621 | mini | open | – | – | 009 thumbs · listing · WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) |  |
+| J4621 | mini | claimed | claudecode | 2026-12-03T20:11Z | 009 thumbs · listing · WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) |  |
 | J4622 | mini | open | – | – | 020 topic · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
 | J4623 | mini | open | – | – | 021 topic · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
 | J4624 | mini | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
