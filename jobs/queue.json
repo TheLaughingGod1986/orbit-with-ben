@@ -426526,9 +426526,14 @@
           "at": "2026-12-03T17:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T17:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started: reading the v02 review and v03 changes"
         }
       ],
-      "remaining_action": "Verify the corrected pictures and unchanged sound mix",
+      "remaining_action": "Verify the corrected pictures, spacing, captions and unchanged sound mix",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the corrected Higgins Boat pictures before Ben watches",
@@ -426542,12 +426547,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T17:10Z",
+        "of": 4,
+        "at": "2026-12-03T17:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v02 review and v03 changes",
+          "Check changed pictures against the words",
+          "Recompute spacing, audio identity and gates",
+          "Record verdict and hand to Chief"
+        ],
+        "note": "Started: reading the v02 review and v03 changes"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4593",
