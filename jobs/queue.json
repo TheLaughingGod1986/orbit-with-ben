@@ -433590,15 +433590,20 @@
           "at": "2026-12-03T22:52Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Scanner fix and tests pass locally; PR opened for Chief review"
+        },
+        {
+          "at": "2026-12-03T22:54Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: PR #1696 checks green; needs Chief review and merge"
         }
       ],
-      "remaining_action": "Wait for scanner PR checks, then hand it to the Chief for merge",
+      "remaining_action": "After the merge: move the ww2 pin and re-run the checks on #289 and #300",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-03T22:52Z",
+        "at": "2026-12-03T22:54Z",
         "by": "claudecode",
         "plan": [
           "Fix scanner and tests",
@@ -433606,7 +433611,7 @@
           "Update ww2 pin and re-run checks",
           "Hand results to Chief"
         ],
-        "note": "Scanner fix and tests pass locally; PR opened for Chief review"
+        "note": "PR #1696 checks green; needs Chief review and merge"
       }
     },
     {
