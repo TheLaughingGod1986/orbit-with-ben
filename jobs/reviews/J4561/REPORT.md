@@ -55,3 +55,17 @@ The runner retained `J3787-006` after a missing NAS AppleDouble sidecar raised a
 Next run must read the existing log, results and `.done` receipt first, then continue internal recovery and record both final free-space readings. This job remains unfinished and PR #1672 remains an interim report. Cost £0.
 
 Thread read to #7382034148.
+
+## Continuation checkpoint — 2026-12-03T15:35:54.117700+00:00
+
+Codex covering. The existing `J4561-offload` tmux session is active and its `.done` receipt is absent. No duplicate offloader, new copy, or manual deletion was started. The runner is processing `J3434-audio-v01`.
+
+Cumulative runner receipts now record 8 verified folders, 13,717,646,495 bytes freed. `RECEIPTS.json` preserves every source, destination, file count and byte count. These are receipts from the previously detached runner, not independent rehashes by this continuation. Local removal follows its source/destination SHA-256 and source-stability checks.
+
+Current free space: /Users/benjaminoats: 10.15 GiB (10895360000 bytes), /Volumes/MiniWork: 11.83 GiB (12697600000 bytes). Both 30 GB targets remain unmet. The two retained folders and reasons remain unchanged: J3787-006 encountered a missing NAS AppleDouble sidecar during verification; j4212-backup-20261130 contains a repository or symlink. Their local contents are retained.
+
+The required mini_repair dry run completed: it retained worktrees, proposed cache cleanup, and reported checkout fetch permission failures inside the sandbox; separate escalated git pulls of all three checkouts succeeded. No repair deletion was applied. Fresh internal inventory: desk 15.31 GiB; OWB project folders 8.28 GiB; HOS project folders 6.47 GiB. Large desk folders include unrelated application builds and repository worktrees, so size alone is not a safe basis for removal. Internal finished-job media still needs a scoped ownership/hash check after this copy finishes. No personal application data, protected jobs or worktrees were removed. WW2 has no AGENTS.md in its checkout; studio/RULES.md was read with the studio safety rules. Required studio thread/board and HOS inbox were read.
+
+Resume: check `~/_desk/logs/J4561-offload.done`, the existing tmux session, log and results before doing anything; do not start another copy while this runner lives. After exit, address retained folders with fresh ownership and hash checks, continue internal-volume recovery, and update this PR. J4561 remains unfinished at step 1 of 3 and must be released while copying continues. Cost £0.
+
+Thread read to #7383291695.
