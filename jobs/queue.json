@@ -419363,9 +419363,14 @@
           "at": "2026-12-03T08:21Z",
           "by": "relay",
           "what": "condition verification queued: J4547"
+        },
+        {
+          "at": "2026-12-03T08:25Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the repaired live checks and independent approval",
+      "remaining_action": "Wait for J4546 repair PR, independent code review, and updated hash-pinned runner PASS merged on HOS main before resuming J4517",
       "due": "2026-12-04T23:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -419387,9 +419392,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4546 live still evidence repair merged with independent review and updated exact runner PASS; no resume or generation until then. Current guard refused before reservation/Create; no intent or media receipt.",
-        "check_at": "2026-12-03T09:21:33+00:00",
-        "recheck_task": "J4547"
+        "condition": "J4546 live still evidence repair merged with independent review and updated exact runner PASS on HOS main (J4546 currently claimed by codex at step 0/4; no J4546 HOS PR, independent review, or updated RUNNER_PASS merged; HOS main still at 28322c07 / J4544 pre-repair runner 90146c98)",
+        "check_at": "2026-12-03T12:00:00Z",
+        "last_recheck": "J4547",
+        "checked_at": "2026-12-03T08:25:48+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
