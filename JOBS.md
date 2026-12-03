@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
 | J4497 | mini | blocked | codex | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
-| J4503 | mini | claimed | codex | 2026-12-03T06:58Z | 015 edit · assembly · WW2 015 Higgins Boat: first cut v01 from picture v03 and the passed narration |  |
+| J4503 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: first cut v01 from picture v03 and the passed narration |  |
 | J4504 | mini | open (after J4503) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4506 | mini | open | – | – | for claudecode · assembly · Publish J4492 Geminids v01 FIX ruling via Claude Code privacy review |  |
