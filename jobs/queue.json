@@ -417095,13 +417095,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T01:33Z",
-      "eta": "2026-12-03T03:33Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-02T22:22Z",
-      "result": "",
+      "result": "Publication hold resolved by J4506: PR1652 merged at 3da754bea3cc4a3fc269b8513359e4096c904561. Original FIX ruling stands unchanged; v01 is not approved. J4493 can perform three bounded repairs, then J4494 independent review for Ben watch by 8 Dec. Builder must address low disk before rendering; scratch offload found no eligible folders. No upload, scheduling, privacy or spend authorized.",
       "history": [
         {
           "at": "2026-12-02T22:22Z",
@@ -417152,6 +417152,11 @@
           "at": "2026-12-03T01:33Z",
           "by": "codex",
           "what": "step 3 of 3 done: Original steps 1-2 already completed. PR1652 now merged after Claude Code privacy review; existing FIX ruling and J4493/J4494 dependency chain verified."
+        },
+        {
+          "at": "2026-12-03T01:33Z",
+          "by": "codex",
+          "what": "done: Publication hold resolved by J4506: PR1652 merged at 3da754bea3cc4a3fc269b8513359e4096c904561. Original FIX ruling stands unchanged; v01 is not approved. J4493 can perform three bounded repairs, then J4494 independent review for Ben watch by 8 Dec. Builder must address low disk before rendering; scratch offload found no eligible folders. No upload, scheduling, privacy or spend authorized."
         }
       ],
       "remaining_action": "Complete the published ruling handoff to the repair job",
@@ -417169,7 +417174,8 @@
           "Reconcile earlier jobs and report"
         ],
         "note": "Original steps 1-2 already completed. PR1652 now merged after Claude Code privacy review; existing FIX ruling and J4493/"
-      }
+      },
+      "done_ref": "3da754bea3cc4a3fc269b8513359e4096c904561"
     },
     {
       "id": "J4493",
