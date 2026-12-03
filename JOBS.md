@@ -107,7 +107,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4587 | mini | open | – | – | studio · Package and upload HOS S05 short v02 (Why Do Astronauts Float in Space?) Private, 2026-12-13T11:30Z |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
-| J4592 | mini | claimed | claudecode | 2026-12-03T19:10Z | 015 edit · qa · WW2 015 Higgins Boat: independent v03 picture fix verification |  |
 | J4593 | mini | open | – | – | for claudecode · assembly · Publish J4558 via Claude Code after privacy review (bbfedd5) |  |
 | J4594 | mini | blocked | claudecode | – | studio · First-day check at 48 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
@@ -117,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J4592 done: WW2 015 Higgins Boat: independent v03 picture fix verification (FIX for v03 3377809c2f70 (E012 ramp craft over the failure passage; E013 label collision and ramp on the 1938 hull; E014/E022 in the same recut). Gunwale passage, audio, spacing and gates verified. ww2 PR #282; repair J4597 and v04 recheck queued.)
 - J4591 done: WW2 015 Higgins Boat: correct pre-ramp gunwale pictures in v03 (v03 master 3377809c2f70 on NAS; scoped picture QA and polish PASS; audio identical to v02; ww2 PR #281. Next J4592 independent check (judge E012/E018/E021 as context pictures). No film PASS.)
 - J4588 done: Package and upload OWB  short v02 (How Many Geminids Can You See on December 13?) Private, 2026-12-10T11:30Z (Delivered 8A81QH9kNAA Private scheduled 2026-12-10T11:30Z; Ben-approved v02 SHA256 verified. Package PR1678 and records PR1679 merged after green checks. Exact title/description/tags, not-MFK, AI Yes, paid No, en-GB languages verified; published en-GB captions serving; approved meteor cover set in Studio and actual YouTube thumbnail visually verified. Buffer Instagram/Facebook/Threads scheduled same time without errors. UPLOADS/library scheduled/cache updated. Standalone dated-event exception: no matching long/Related destination. No blockers; no new spend.)
 - J4582 done: Verify condition for J4529 (Verified unmet: no GitHub decision branch or PR; 461cb1c0 absent from main. J4529 remains blocked using --recheck J4582 until 3 Dec 18:00 UTC, matching J4551 login/publication retry. Ben watch approval preserved. Report posted to studio thread.)
@@ -137,4 +137,3 @@ Thread read to #7382565818.
 - J4576 cancelled: Verify condition for J4572 ()
 - J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
 - J4572 done: Packaging panel decision: OWB 064 Short 2 Venus and Uranus (PR #1675 open (branch macbook/J4572): wrote 05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md weighing Codex (J4569) vs combined Gemini (J4570+J4571 counted as 1 perspective per Chief reopen). KEEP Ben-approved title, v01.mp4 cut, en-GB captions, tags, social, and J4285 slot (2 Jan 2027 11:30Z). CHANGE (2-of-2): queued Codex thumb job J4579 (--after J4572, £0) for v02 custom cover (paired amber Venus clean of probe boom + icy cyan Uranus with HEAT TRAP; no THUMB_LEDGER row for a Short) and spoiler-free, search-led description keeping parent long title/link on Line 1. Posted 3-line summary (#7382545633). Chief PASS/merge of PR #1675 -> J4579 build/PR -> Chief merge + J4102 reopen. No upload or YouTube changes.)
-- J4571 done: Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus (done)
