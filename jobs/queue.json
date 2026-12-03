@@ -431614,9 +431614,14 @@
           "at": "2026-12-03T23:36Z",
           "by": "relay",
           "what": "condition verification queued: J4677"
+        },
+        {
+          "at": "2026-12-03T23:38Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T01:00:00Z"
         }
       ],
-      "remaining_action": "Review J4654 four pilot start frames and confirm J4653 zero unposted shared charges before releasing J4640",
+      "remaining_action": "Review the four free start frames and confirm no old Flow charge is left unsettled before the test scenes are made",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
@@ -431639,10 +431644,12 @@
       ],
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
-        "type": "dependency",
-        "condition": "Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval.",
-        "check_at": "2026-12-04T00:36:49+00:00",
-        "recheck_task": "J4677"
+        "type": "input",
+        "condition": "J4677 check 3 Dec 23:40Z: runner PASS and pilot-only approval confirmed merged (HOS PR 912 d36ce128, PR 913 067e2f96). Two holds unmet: (1) shared ledger has exactly one unposted charge, HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); HOS PR 908 (79c64a56) is OPEN awaiting J4658 independent review, then J4659 guarded apply settles J4653; (2) J4654 is date-held to 2026-12-05T00:00Z at 0/3: four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) must be made, reviewed in J4639 and given a merged kind=references approval. J4640 stays behind J4639.",
+        "check_at": "2026-12-05T01:00:00Z",
+        "last_recheck": "J4677",
+        "checked_at": "2026-12-03T23:38:40+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
