@@ -427247,9 +427247,14 @@
           "at": "2026-12-03T22:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:36Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify Ben-OK'd master v04, check slot 2026-12-15T11:30Z, extract cover.jpg, build package & run lint/dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -427273,12 +427278,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T22:34Z",
+        "of": 5,
+        "at": "2026-12-03T22:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master & build listing package",
+          "Upload Private scheduled & verify captions",
+          "Set Related video & verify Studio settings",
+          "Read back API & register in HOS and OWB",
+          "Open PRs, report & park merge for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4590",
