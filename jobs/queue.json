@@ -424409,23 +424409,28 @@
           "at": "2026-12-03T14:17Z",
           "by": "codex",
           "what": "step 2 of 3 done: Status-only API update succeeded; fresh API read now Private with publishAt absent (initial immediate read was stale)."
+        },
+        {
+          "at": "2026-12-03T14:19Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Fresh API and Studio reload verified Private/no schedule. Snippet and other status fields unchanged. Local records committed b07765b; external push rejected, standing Claude Code publish handoff required."
         }
       ],
-      "remaining_action": "Verify Studio and commit the held film record",
+      "remaining_action": "Publish the completed Mosquito hold record through Claude Code",
       "due": "2026-12-03T14:05:41Z",
       "kind": "studio",
       "urgent": 8,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-03T14:17Z",
+        "at": "2026-12-03T14:19Z",
         "by": "codex",
         "plan": [
           "Check current video state",
           "Clear publish date",
           "Verify and record"
         ],
-        "note": "Status-only API update succeeded; fresh API read now Private with publishAt absent (initial immediate read was stale)."
+        "note": "Fresh API and Studio reload verified Private/no schedule. Snippet and other status fields unchanged. Local records commi"
       },
       "taskKeys": [
         "WW2:006"
