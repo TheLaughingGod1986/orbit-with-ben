@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4657 | mini | claimed | gemini | 2026-12-03T23:47Z | 011 picture · studio · J4653: Read Google credit history for Lyell discrepancy | 7393186293 |
 | J4658 | mini | open | – | – | chief · J4656 independent failed-generation code review (HOS PR 908) | J4656 |
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
+| J4660 | mini | open | – | – | 011 picture · chief · J4657 Chief evidence ruling for Lyell t3 (HOS PR 909) | J4657 |
 
 Recently finished:
 
