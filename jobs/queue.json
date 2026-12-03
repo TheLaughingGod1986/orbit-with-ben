@@ -424264,9 +424264,14 @@
           "at": "2026-12-03T14:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:13Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus",
+      "remaining_action": "Inspecting OWB 064 Short 2 manifest, script, and cover image",
       "kind": "review",
       "plain": "Checking the title and cover for the Venus and Uranus Short",
       "rerouted_from": {
@@ -424279,12 +424284,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T14:12Z",
+        "of": 4,
+        "at": "2026-12-03T14:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect manifest, script, and cover at 168x94",
+          "Score criteria and draft critique",
+          "Commit cursor.md from clean worktree",
+          "Mark J4571 done and post report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4572",
