@@ -421071,9 +421071,14 @@
           "at": "2026-12-03T13:18Z",
           "by": "relay",
           "what": "condition verification queued: J4567"
+        },
+        {
+          "at": "2026-12-03T14:27Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-03T20:30:00Z"
         }
       ],
-      "remaining_action": "Read the last HOS listing audit and today's snapshot",
+      "remaining_action": "Mini to run the read-only HOS listing audit and open the live_fixes PR",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
@@ -421090,9 +421095,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did.",
-        "check_at": "2026-12-03T14:18:44+00:00",
-        "recheck_task": "J4567"
+        "condition": "Needs the Mini: unattended MacBook cannot run git in the history-of-science checkout, so it cannot branch, commit or open the HOS live_fixes PR. Unchanged at 14:27Z 3 Dec (no Mini claim or new history since the 3 Dec block).",
+        "check_at": "2026-12-03T20:30:00Z",
+        "last_recheck": "J4567",
+        "checked_at": "2026-12-03T14:27:17+00:00",
+        "checked_by": "macbook"
       }
     },
     {
