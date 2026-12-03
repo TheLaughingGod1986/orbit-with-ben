@@ -421964,16 +421964,21 @@
           "at": "2026-12-03T08:38Z",
           "by": "codex",
           "what": "step 3 of 4 done: Independent Gemini Argon code review KEEP on 24efd2c0145275db9e7982ba9509ec69f28cde19, no blocking defects; HOS PR 895 published. All 151 relevant tests pass. Production remains held until merge and updated independent runner PASS."
+        },
+        {
+          "at": "2026-12-03T08:41Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Repair PR 895 merged green. Independent Gemini KEEP and code-only runner PASS issued; local runner validator confirms ancestry and all six dependency hashes. Records PR 896 at c82f9620 awaits CI/Chief merge; clean stop, no J4517 retry."
         }
       ],
-      "remaining_action": "Merging the reviewed fix and updating the exact runner approval",
+      "remaining_action": "Check and merge the updated runner approval records",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the live checks before making the Darwin book image",
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-03T08:38Z",
+        "at": "2026-12-03T08:41Z",
         "by": "codex",
         "plan": [
           "Inspect live refusal",
@@ -421981,7 +421986,7 @@
           "Test and review",
           "Publish handover"
         ],
-        "note": "Independent Gemini Argon code review KEEP on 24efd2c0145275db9e7982ba9509ec69f28cde19, no blocking defects; HOS PR 895 p"
+        "note": "Repair PR 895 merged green. Independent Gemini KEEP and code-only runner PASS issued; local runner validator confirms an"
       },
       "taskKeys": [
         "HOS:013"
