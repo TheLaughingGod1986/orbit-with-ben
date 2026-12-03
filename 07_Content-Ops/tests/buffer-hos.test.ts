@@ -147,6 +147,33 @@ describe("History of Science profile (J0817)", () => {
     ]);
   });
 
+  it("J4563: normalizes inline AI-voice disclosures across HOS Short fields into one canonical line after the link", () => {
+    const plan = planBufferMirror({
+      video: video({ description: `For 1,400 years doctors believed the heart warmed the blood. ${CLIP_DISCLOSURE_LINE}` }),
+      channelIds: HOS.channelIds,
+      ledger: { version: 1, videos: {} },
+      now: NOW,
+      mediaUrl: "https://pub.r2.dev/social/hos/5n7xFQRBUvI-ab.mp4",
+      social: { hook: `${SOCIAL.hook} ${CLIP_DISCLOSURE_LINE}`, question: SOCIAL.question },
+      parentLong: { id: LONG.id, goesPublicAt: LONG.publishAt },
+      channels: HOS.networks,
+      shortsOnly: true,
+    });
+    expect(plan.errors).toEqual([]);
+    const facebook = plan.actions.find((a) => a.channel === "facebook")!;
+    if (facebook.action !== "create_post") throw new Error("expected a facebook create");
+    const fbText = facebook.input.text as string;
+    expect(fbText.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+    expect(fbText.split("\n\n")).toEqual([
+      SOCIAL.hook,
+      "For 1,400 years doctors believed the heart warmed the blood.",
+      SOCIAL.question,
+      "Full film: https://youtu.be/wwcjcFfC-5M",
+      CLIP_DISCLOSURE_LINE,
+      "#Galen #HistoryOfScience #WilliamHarvey",
+    ]);
+  });
+
   it("J4563: refuses an HOS Short whose Facebook caption exceeds 5000 characters without cutting", () => {
     const plan = planBufferMirror({
       video: video({ description: "a".repeat(TEXT_LIMIT.facebook) }),
