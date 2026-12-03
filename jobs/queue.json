@@ -423792,10 +423792,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T15:32Z",
-      "eta": "2026-12-03T16:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -423909,6 +423909,11 @@
           "at": "2026-12-03T15:36Z",
           "by": "codex",
           "what": "step 1 of 3 done: Eight cumulative verified offloads total 13,717,646,495 bytes. Existing detached runner remains active; current free space about 10.1 GiB internal and 11.8 GiB MiniWork. PR 1672 updated; neither target met."
+        },
+        {
+          "at": "2026-12-03T15:36Z",
+          "by": "codex",
+          "what": "released: Existing tmux J4561-offload remains active, no duplicate started. Log /Users/benjaminoats/_desk/logs/J4561-offload.log; missing exit receipt /Users/benjaminoats/_desk/logs/J4561-offload.done; results /Users/benjaminoats/_desk/J4561/results.json. Eight verified folders total 13,717,646,495 bytes; PR #1672 updated at ca9aa1b20a with receipts. Both 30 GB targets unmet; continue same job after runner exits and check internal finished-job media safely. Preserve retained J3787-006 and repository backup."
         }
       ],
       "remaining_action": "Letting the existing verified offload finish, then recovering remaining internal disk space",
