@@ -427056,9 +427056,14 @@
           "at": "2026-12-03T17:44Z",
           "by": "gemini",
           "what": "step 1 of 5 done: verify_v04.py still running at 5 min (decoding 32,198 frames for v03/v04 + unmodified gates)"
+        },
+        {
+          "at": "2026-12-03T17:47Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: All checks complete: exact v04 SHA 52b2cd84..., audio byte-identical to v02/v03, 134/143 rows frame-identical to v03, all 9 changed rows + all 17 code-card rows clean at 1920x1080, limits PASS (max 3 uses, min gap 61.42s, max hold 11.83s, 87.86% archive), unmodified gates PASS with proposed E081 split-panel waiver"
         }
       ],
-      "remaining_action": "Running independent v04 hashes, frame-diff, still extraction, and unmodified gates",
+      "remaining_action": "Writing QA_REVIEW_J4598_v04.md, committing on clean worktree branch, parking for elected Chief PASS, and queueing watch staging",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the Higgins Boat picture fixes before Ben watches",
@@ -427071,9 +427076,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-03T17:44Z",
+        "at": "2026-12-03T17:47Z",
         "by": "gemini",
         "plan": [
           "Read v03 review and v04 build record",
@@ -427082,7 +427087,7 @@
           "Verify limits, archive share, and unmodified gates",
           "Write QA report, push branch, and record verdict"
         ],
-        "note": "verify_v04.py still running at 5 min (decoding 32,198 frames for v03/v04 + unmodified gates)"
+        "note": "All checks complete: exact v04 SHA 52b2cd84..., audio byte-identical to v02/v03, 134/143 rows frame-identical to v03, al"
       },
       "for": "gemini",
       "model": "gemini-argon",
