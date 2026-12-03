@@ -424421,25 +424421,30 @@
           "at": "2026-12-03T21:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:19Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4561; /System/Volumes/Data at 20Gi free (MiniWork at 124Gi free)"
         }
       ],
-      "remaining_action": "Let the existing Data offload finish, then verify 30 GB free and finalize the report",
+      "remaining_action": "Auditing Data volume usage, mini_repair output, and active/open jobs",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 5,
-        "at": "2026-12-03T20:40Z",
-        "by": "codex",
+        "at": "2026-12-03T21:19Z",
+        "by": "gemini",
         "plan": [
-          "Measure both disks",
-          "Audit safe recovery candidates",
-          "Recover MiniWork and start Data offload",
-          "Finish Data offload and verify targets",
-          "Publish final recovery report"
+          "Audit disk and open jobs",
+          "Check NAS offload and existing hashes",
+          "Offload verified finished scratch to NAS",
+          "Verify >=30 GB free on Data volume",
+          "Write report PR and close job"
         ],
-        "note": "Restoring the prior five-step plan; no step newly completed this run. Existing tmux J4561-data-offload and rsync remain "
+        "note": "Claimed J4561; /System/Volumes/Data at 20Gi free (MiniWork at 124Gi free)"
       },
       "rerouted_from": {
         "needs": "mini",
