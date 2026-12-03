@@ -421954,16 +421954,21 @@
           "at": "2026-12-03T08:30Z",
           "by": "codex",
           "what": "step 2 of 4 done: Scoped two-view probe verifies live account/ULTRA/zero-price then closed composer and unobstructed target; two live dry probes ready, zero clicks. 44 runner tests pass (one pre-existing environment skip); independent advisory defect fixed with prompt-drift regression."
+        },
+        {
+          "at": "2026-12-03T08:35Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: All 151 relevant tests pass, including offline Chrome fixture. Baseline check_all and email ratchet pass. Repair commit 24efd2c0; Gemini Argon independent review running on supplied complete source. No generation, reservation, intent, media or spend."
         }
       ],
-      "remaining_action": "Finishing regression checks and independent review of the repaired runner",
+      "remaining_action": "Publishing the tested repair and collecting the independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the live checks before making the Darwin book image",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-03T08:30Z",
+        "at": "2026-12-03T08:35Z",
         "by": "codex",
         "plan": [
           "Inspect live refusal",
@@ -421971,7 +421976,7 @@
           "Test and review",
           "Publish handover"
         ],
-        "note": "Scoped two-view probe verifies live account/ULTRA/zero-price then closed composer and unobstructed target; two live dry "
+        "note": "All 151 relevant tests pass, including offline Chrome fixture. Baseline check_all and email ratchet pass. Repair commit "
       },
       "taskKeys": [
         "HOS:013"
