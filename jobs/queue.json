@@ -423653,9 +423653,14 @@
           "at": "2026-12-03T13:39Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T13:40Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: PR #1453 merged 2 Dec 14:46:30Z; 3 Dec snapshot confirms parent Private for 16 Dec 18:00Z. Ben v01 approval retained; master, cover and captions hashes match. Package still needs J4285 slot and status/link finalization."
         }
       ],
-      "remaining_action": "Verify whether the Short listing package is merged and ready",
+      "remaining_action": "Reopen the delivery job with verified evidence and remaining package corrections",
       "kind": "review",
       "recheck_of": "J4102",
       "due": "2026-12-03T14:18:44+00:00",
@@ -423669,15 +423674,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T13:39Z",
+        "at": "2026-12-03T13:40Z",
         "by": "codex",
         "plan": [
           "Read the approval and hold history",
           "Verify the current package and parent records",
           "Record the condition result and close verification"
-        ]
+        ],
+        "note": "PR #1453 merged 2 Dec 14:46:30Z; 3 Dec snapshot confirms parent Private for 16 Dec 18:00Z. Ben v01 approval retained; ma"
       },
       "taskKeys": [
         "OWB:064"
