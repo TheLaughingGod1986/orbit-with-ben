@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4514 | any | claimed | codex | 2026-12-03T03:35Z | 013 picture · chief · HOS 013 row 63: Chief approves or fixes the take-4 board (generation locked until then) | HOS PR #887 |
 | J4515 | mini | open (after J4514) | – | – | 013 picture · assembly · HOS 013 row 63: build exact-prompt take-4 runner, no generation | J4514 |
+| J4516 | any | open (after J4515) | – | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 
 Recently finished:
 
