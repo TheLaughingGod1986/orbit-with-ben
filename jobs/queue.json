@@ -418297,9 +418297,14 @@
           "at": "2026-12-03T09:31Z",
           "by": "relay",
           "what": "condition verification queued: J4555"
+        },
+        {
+          "at": "2026-12-03T09:37Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-03T13:05:00Z"
         }
       ],
-      "remaining_action": "Review the Higgins Boat FIX report and dispatch its free picture repairs before Ben watches",
+      "remaining_action": "Chief reviews and merges ww2-channel PR #274 and dispatches the £0 Higgins Boat v02 recut ahead of Ben watch (Sat 5 Dec)",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418332,12 +418337,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Verified by J4542 on 2026-12-03 at 07:27Z: ww2-channel PR 274 remains OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0, with no comments, reviews or merge. Chief disposition and zero-spend v02 repair dispatch remain unrecorded. Existing QA is complete with FIX for duplicate D 5257, picture/narration contradictions and scan borders; do not rerun v01 QA or infer approval.",
-        "check_at": "2026-12-03T10:31:16+00:00",
-        "last_recheck": "J4542",
-        "checked_at": "2026-12-03T07:27:46+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4555"
+        "condition": "Verified by J4555 on 2026-12-03 at 09:37Z: ww2-channel PR #274 remains OPEN (CLEAN, unmerged) at 78a876765b1725fa5974e4fe65abf58bdc50f4d0 with 0 comments and 0 reviews; no Chief disposition on studio thread #1353 (read to #7373803767) and no £0 v02 recut job, branch, or NAS cut exists. Existing v01 QA is complete with FIX (duplicate D 5257, E002/E030 contradictions, 23/24 LoC rebates); do not rerun v01 QA or infer approval.",
+        "check_at": "2026-12-03T13:05:00Z",
+        "last_recheck": "J4555",
+        "checked_at": "2026-12-03T09:37:44+00:00",
+        "checked_by": "gemini"
       },
       "escalated_at": "2026-12-03T06:15Z"
     },
