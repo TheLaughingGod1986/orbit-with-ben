@@ -1,5 +1,5 @@
 {
-  "next_id": 4582,
+  "next_id": 4583,
   "jobs": [
     {
       "id": "J0001",
@@ -420803,6 +420803,11 @@
           "at": "2026-12-03T09:08Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained."
+        },
+        {
+          "at": "2026-12-03T15:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J4582"
         }
       ],
       "remaining_action": "Publish and merge the committed decision records through J4551, then verify the handoff",
@@ -420827,7 +420832,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained.",
-        "check_at": "2026-12-03T15:08:26+00:00"
+        "check_at": "2026-12-03T16:11:47+00:00",
+        "recheck_task": "J4582"
       }
     },
     {
@@ -425313,6 +425319,37 @@
       "due": "2026-12-03T15:07:47Z",
       "kind": "studio",
       "urgent": 8
+    },
+    {
+      "id": "J4582",
+      "title": "Verify condition for J4529",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4529: publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4529 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T15:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish and merge the committed decision records through J4551, then verify the handoff",
+      "kind": "review",
+      "recheck_of": "J4529",
+      "due": "2026-12-03T16:11:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

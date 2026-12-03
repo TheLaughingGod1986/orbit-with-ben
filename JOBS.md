@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
 | J4581 | mini | open | – | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
+| J4582 | mini | open | – | – | review · Verify condition for J4529 |  |
 
 Recently finished:
 
