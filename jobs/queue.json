@@ -425777,20 +425777,26 @@
           "at": "2026-12-03T16:27Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T16:29Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read v01 script, source ledger and five priority checkpoints. Independent Gemini check running in tmux J4583-gemini; no VO or picture spend. Existing NAS offload holds lock, so no duplicate offload started."
         }
       ],
-      "remaining_action": "Check the Stuka script against its original sources",
+      "remaining_action": "Gemini is checking every Stuka claim against direct sources",
       "kind": "facts",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T16:27Z",
+        "at": "2026-12-03T16:29Z",
         "by": "codex",
         "plan": [
           "Read script and sources",
           "Gemini checks every claim",
           "Verify findings and open review PR"
-        ]
+        ],
+        "note": "Read v01 script, source ledger and five priority checkpoints. Independent Gemini check running in tmux J4583-gemini; no "
       },
       "taskKeys": [
         "WW2:018"
