@@ -428267,9 +428267,14 @@
           "at": "2026-12-03T18:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:17Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on YqCWYlv_LCY, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/YqCWYlv_LCY_7d.md",
+      "remaining_action": "Inspecting RSI metrics, prior 48h autopsy, and locating uploaded master MP4",
       "due": "2026-12-04T06:09:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -428281,12 +428286,20 @@
       "plain": "Analyse why viewers stayed or left on \"Benjamin Franklin's Kite Experiment Explained\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T18:16Z",
+        "of": 5,
+        "at": "2026-12-03T18:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & prior 48h autopsy",
+          "Cut 40s watch clips & verify video/audio",
+          "Watch all 3 clips with audio",
+          "Audit funnel, search & packaging context",
+          "Write 7d autopsy & open PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
