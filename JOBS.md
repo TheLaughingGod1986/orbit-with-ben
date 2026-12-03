@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4616 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
 | J4617 | mini | open | – | – | review · Verify condition for J4603 |  |
-| J4618 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec |  |
+| J4618 | mini | claimed | macbook | 2026-12-03T19:27Z | 029 upload · studio · OWB 029 Betelgeuse: retitle the private video for 'betelgeuse supernova' before Sun 6 Dec |  |
 | J4619 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus: retitle the private video for 'uranus facts' before Wed 9 Dec |  |
 | J4620 | mini | open | – | – | 064 upload · studio · OWB 064 Every Planet: retitle the private video for 'solar system explained' before Wed 16 Dec |  |
 | J4621 | any | open | – | – | 009 thumbs · listing · WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) |  |
