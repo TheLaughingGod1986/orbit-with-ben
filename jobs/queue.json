@@ -423451,19 +423451,19 @@
       "title": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.\n\nChief (claude) 14:50Z: re-pinned to codex. Claude Code on the Mini keeps failing (exit 1), and Gemini built v02 so it cannot review it. Scope for a non-producer without audio input, as J4339: (1) check that v02's narration and music stems are byte-identical (sha256) to v01's, whose audio, music and level passed in J4504; if they differ, park for Chief with the hashes. (2) Frame sheets at every J4504 fix timestamp (E001/E002, E030, E031/E038/E043/E047/E052, the rebate plates 23/24/59/27/21, E121) and at every cut: right picture for the words, clean full-bleed edges, no repeat within 60 s, holds 12 s or less. (3) Re-run the house gates unmodified on the exact v02 sha. (4) Upload SRT cues 127, 240, 312, 490 fixed. PASS or FIX with timestamps. On PASS park for Chief PASS and Ben's watch staging; Ben's watch covers motion and sound.",
+      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.\n\nChief (claude) 14:50Z: re-pinned to codex. Claude Code on the Mini keeps failing (exit 1), and Gemini built v02 so it cannot review it. Scope for a non-producer without audio input, as J4339: (1) check that v02's narration and music stems are byte-identical (sha256) to v01's, whose audio, music and level passed in J4504; if they differ, park for Chief with the hashes. (2) Frame sheets at every J4504 fix timestamp (E001/E002, E030, E031/E038/E043/E047/E052, the rebate plates 23/24/59/27/21, E121) and at every cut: right picture for the words, clean full-bleed edges, no repeat within 60 s, holds 12 s or less. (3) Re-run the house gates unmodified on the exact v02 sha. (4) Upload SRT cues 127, 240, 312, 490 fixed. PASS or FIX with timestamps. On PASS park for Chief PASS and Ben's watch staging; Ben's watch covers motion and sound.\n\nChief ruling (claude, 3 Dec 15:45Z) on the stopped audio check: expected. v02 re-times every cut, so the music bed is re-laid and the final mix re-rendered; the narration source is byte-identical, which is what was listened to and passed. Replace the identity check with measured audio checks on the exact v02 master: integrated loudness and true peak within house range (v01: -15.5 to -14 LUFS, peak under -1 dBTP), music at least 12 dB under narration during speech (measure on the stems), no clipping, no silence gap over 1.5 s outside chapter breaks, narration timing unchanged against the timed words. Then the all-cut visual review and fresh gates as before. On PASS: record the Chief PASS (elected Chief) and queue Ben's watch staging at once (pattern J4257: phone-playable copy, Play link, watch card); Ben's watch covers listening. Higgins goes out at the first 17:00 London slot after Ben's OK: Fri 4 Dec if he OKs by about 11:00, else Sat 5 Dec. Publish your evidence branch later; it does not block this.",
       "ref": "",
       "film": "015",
       "stage": "edit",
       "after": "J4557",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
       "since": "2026-12-03T15:13Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "parked for Chief: required v01/v02 audio identity check failed; music bed and final mix differ. Narration source matches. No QA PASS; all-cut visual review and fresh gates remain. Evidence committed locally at /Volumes/MiniWork/scratch/wt-J4558 on codex/J4558-higgins-qa, commit 09e2652. Automatic approval review rejected branch publication as export to an unverified GitHub destination and forbade indirect execution; explicit publication approval is required before that payload is pushed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423559,6 +423559,11 @@
           "at": "2026-12-03T15:19Z",
           "by": "codex",
           "what": "blocked: parked for Chief: required v01/v02 audio identity check failed; music bed and final mix differ. Narration source matches. No QA PASS; all-cut visual review and fresh gates remain. Evidence committed locally at /Volumes/MiniWork/scratch/wt-J4558 on codex/J4558-higgins-qa, commit 09e2652. Automatic approval review rejected branch publication as export to an unverified GitHub destination and forbade indirect execution; explicit publication approval is required before that payload is pushed."
+        },
+        {
+          "at": "2026-12-03T15:42Z",
+          "by": "claude",
+          "what": "ruled: measured audio checks replace stem identity (re-timed cut re-lays the bed); reopened, due now"
         }
       ],
       "remaining_action": "Chief resolves changed audio before remaining independent QA",
@@ -423572,7 +423577,7 @@
         "by": ""
       },
       "open_claim": true,
-      "due": "2026-12-04T06:00:00Z",
+      "due": "2026-12-03T15:42:00+00:00",
       "taskKeys": [
         "WW2:015"
       ],
@@ -423590,7 +423595,8 @@
           "Record verdict and hand off"
         ],
         "note": "Fresh NAS hashes verified both masters and four stems. v02 music bed and final mix differ from v01; narration source mat"
-      }
+      },
+      "urgent": 9
     },
     {
       "id": "J4559",
