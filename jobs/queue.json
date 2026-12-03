@@ -407880,19 +407880,29 @@
           "at": "2026-12-03T09:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T09:21Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check Orbit With Ben Studio comments (last 14 days), reply to safe viewer comments, draft holds for Ben, log to COMMENT_REPLIES.jsonl, and queue next day",
+      "remaining_action": "Inspecting YouTube Studio Comments on CDP 9223 for unreplied 14-day viewer comments",
       "due": "2026-12-03T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-03T09:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect Studio Comments",
+          "Classify comments and check facts",
+          "Post replies and log JSONL",
+          "Commit log and queue tomorrow",
+          "Post thread report"
+        ]
       }
     },
     {
