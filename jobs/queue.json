@@ -430505,7 +430505,7 @@
     {
       "id": "J4643",
       "title": "HOS 011 / J4636: Review all anesthesia scenes before the final edit",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nIndependent non-producer review of all 67 generated plates plus preserved 26 free rows and overlay/copyright cues. Exact used-window KEEP/FIX and hashes; include dedicated P5:16b, first-minute milestones, one-label rule, no repeated/overlapping callback, native motion and no generated text. Record actual perception; measurable checks never substitute for hearing/watching. Failed rows get explicit repair jobs scoped for Chief, assembly stays held until usable set accepted. This is picture acceptance, not Ben UAT or upload permission.\n",
       "ref": "J4636",
@@ -430525,12 +430525,25 @@
           "at": "2026-12-03T20:03Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T20:12Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-03T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "HOS 011 / J4636: Review all anesthesia scenes before the final edit",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
-      "plain": "Review all anesthesia scenes before the final edit"
+      "plain": "Review all anesthesia scenes before the final edit",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4644",
