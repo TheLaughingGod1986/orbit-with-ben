@@ -1,5 +1,5 @@
 {
-  "next_id": 4673,
+  "next_id": 4674,
   "jobs": [
     {
       "id": "J0001",
@@ -433497,6 +433497,35 @@
       "remaining_action": "Repair the privacy check and verify the waiting P-38 reviews",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income"
+    },
+    {
+      "id": "J4673",
+      "title": "Repair slot-aware Chief review progress reporting",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4625 separate tooling finding, reproduced 3 Dec 2026 by elected Codex. chief_relay.py review_progress reads/writes only active.json (slot 0), but this assigned review is in active-1.json; active.json belongs to claudecode J4648. Commands for steps 1 and 2 rejected with Only the elected Chief may update its active review despite status reporting Codex elected and active-1 identifying codex/J4625. No active file was overwritten to work around the guard.\n\nRepair slot-aware review progress in a clean worktree and PR. Find the canonical active slot matching the caller agent AND dispatched job, preserving election/delegation checks, expiry, identity, monotonic 0-3 progress and slot-0 compatibility. Never overwrite another slot or accept stale/ambiguous duplicate records. Add tests for valid slot 1 with unrelated live slot 0, wrong agent/job, expired lease, lost Chief authority and backwards progress. Do not broaden worker or Chief authority. Run test_review_progress.py and relevant slot tests, then park the code PR for elected-Chief review.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T22:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T22:39Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair review progress without changing authority checks",
+      "kind": "assembly",
+      "plain": "Fix progress updates for reviews running in the second worker slot"
     }
   ],
   "focus": [
