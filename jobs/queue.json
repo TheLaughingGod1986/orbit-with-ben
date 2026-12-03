@@ -431947,9 +431947,14 @@
           "at": "2026-12-03T21:43Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T22:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Resolve the two remaining old charges before anesthesia generation",
+      "remaining_action": "Resolve the failed rods scene charge before anesthesia generation",
       "due": "2026-12-04T18:00:00Z",
       "kind": "qa",
       "plain": "Settle the old Flow charges blocking anesthesia scenes",
@@ -431982,7 +431987,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling 7393186293: seven charges reconciled, unresolved liability 200. Await J4656 reviewed reversal implementation plus independent review/guarded apply, and J4657 provider history evidence plus Chief ruling on Lyell t3. Confirm both entries settled through reviewed methods before reopening; J4639/J4640 remain gated.",
+        "condition": "J4660 ruling 7393757466: Lyell t3 reconciled under WriterLock, liability 200 to 100; HOS PR 909 merged. Only rods_spread:J2241:t1 remains. Await J4658 independent review and J4659 guarded apply after reviewed merge and deployed-reader verification. Confirm remaining entry settled before reopening; preserve J4639 independent runner/start-frame review and J4640 predecessor/date/pilot gates.",
         "check_at": "2026-12-04T12:00:00Z"
       }
     },
