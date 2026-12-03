@@ -419770,10 +419770,10 @@
       "stage": "edit",
       "after": "J4526",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-03T03:14Z",
-      "eta": "2026-12-03T05:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T03:05Z",
       "result": "",
@@ -419792,6 +419792,11 @@
           "at": "2026-12-03T03:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T03:15Z",
+          "by": "claudecode",
+          "what": "rerouted to gemini on gemini-argon: claudecode is the v02 producer (J4526) and v01 producer (J4511), so it cannot give the independent non-producer review the brief requires. No review done, no KEEP/FIX given. Next non-producer in the chain: gemini. Do not hand back to claudecode"
         }
       ],
       "remaining_action": "Review the repaired pictures, text and exact saved film",
@@ -419812,7 +419817,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     }
   ],
   "focus": [
