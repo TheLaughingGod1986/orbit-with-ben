@@ -423874,23 +423874,29 @@
           "at": "2026-12-03T15:27Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T15:28Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Existing tmux J4561-offload is still running; no duplicate started. Seven verified folders total 12,280,597,354 bytes freed; both volumes remain below the 30 GB target."
         }
       ],
-      "remaining_action": "Find finished render scratch that can safely move to the NAS",
+      "remaining_action": "Wait for the existing verified NAS offload, then finish recovery on both volumes",
       "for": "codex",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T15:27Z",
+        "at": "2026-12-03T15:28Z",
         "by": "codex",
         "plan": [
           "Measure disk and identify finished work",
           "Verify NAS copies and free local space",
           "Record results and open review"
-        ]
+        ],
+        "note": "Existing tmux J4561-offload is still running; no duplicate started. Seven verified folders total 12,280,597,354 bytes fr"
       }
     },
     {
