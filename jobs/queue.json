@@ -421363,9 +421363,14 @@
           "at": "2026-12-03T07:26Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T07:26Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: review and merge ww2 PR #274, then dispatch the free v02 recut ahead of Ben's Sat 5 Dec watch",
+      "remaining_action": "Check whether the Higgins Boat review has received its required ruling",
       "kind": "review",
       "recheck_of": "J4504",
       "due": "2026-12-03T08:21:12+00:00",
@@ -421383,9 +421388,15 @@
         "of": 3,
         "at": "2026-12-03T07:26Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the review and approval history",
+          "Verify the outstanding condition",
+          "Record the result and close the check"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
