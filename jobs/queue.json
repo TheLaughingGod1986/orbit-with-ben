@@ -430077,9 +430077,14 @@
           "at": "2026-12-03T19:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review ww2 PR #289 (019 script v02, 16,960 chars). Queue facts-lane recheck of the whole v02 ledger D01-D44 plus visual cues, and a fresh Rule-6 read; no VO before lock. J4626 is the same rewrite (Codex): close it or merge its asks."
+        },
+        {
+          "at": "2026-12-03T20:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge PR 289, queue a claims recheck and fresh stranger read",
+      "remaining_action": "Review independent checks and corrected P-38 draft with genuine CI, then decide merge and script lock",
       "due": "2026-12-07T18:00:00Z",
       "kind": "script",
       "rerouted_from": {
@@ -430105,7 +430110,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 7391036821: J4646 claims and J4647 stranger-read evidence, J4626 residual fixes with changed claims rechecked, and J4625 genuine CI for final PR 289 head must be reviewed before merge/script lock. No VO.",
+        "check_at": "2026-12-04T10:00:00Z"
+      }
     },
     {
       "id": "J4632",
