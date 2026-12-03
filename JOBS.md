@@ -67,7 +67,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4126 | mini | blocked | codex | – | 009 edit · assembly · J4124: diagnose exact apple opening correspondence failure |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4275 | mini | blocked | gemini | – | studio · Package and upload HOS 009 Short C short v06 (Did an Apple Fall on Newton's Head?) Private, 2026-12-06T11:30Z |  |
 | J4284 | mini | blocked | claudecode | – | review · OWB URG-OWB-NOV-1 (J4269/J4274): Mini read-only YTA full-month 2026-11-01..30 reconciliation | J4274 |
 | J4294 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z |  |
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
@@ -91,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | claimed | gemini | 2026-12-03T20:29Z | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
-| J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
+| J4579 | mini | open (after J4572) | – | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
@@ -111,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4629 | mini | open | – | – | studio · Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z |  |
 | J4631 | mini | open | – | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
 | J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
+| J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
 
 Recently finished:
 

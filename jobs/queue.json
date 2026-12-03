@@ -1,5 +1,5 @@
 {
-  "next_id": 4633,
+  "next_id": 4634,
   "jobs": [
     {
       "id": "J0001",
@@ -383918,6 +383918,11 @@
           "at": "2026-12-02T15:33Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-02T21:30:00Z"
+        },
+        {
+          "at": "2026-12-03T19:48Z",
+          "by": "claude",
+          "what": "publish handoff queued: J4633"
         }
       ],
       "remaining_action": "Elected Chief: release J4126 hold and mark done (merge or keep draft PR #1468)",
@@ -397430,13 +397435,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T19:08Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T09:26Z",
-      "result": "parked for Chief: merge HOS PR #900 (commit 9e77fdd9: RELATED_READBACK_J4275.json, production-status.md, SHORTS_RELEASE.json note; check_all.sh ALL CHECKS PASS) and close J4275. Studio Related on 3QEIJ2I8q9s set None -> wiyfRnsTfTY (metadata_update 200, Changes saved) and full-reload verified 2026-12-03T19:14:29Z; Private + publishAt 2026-12-06T11:30:00Z, Not Made for Kids, Altered Yes, en-GB captions serving unchanged (API_DIFF_VIDEOS={}, API_DIFF_CAPTIONS=False); channel:audit 83 videos, 0 errors. DO NOT UPLOAD AGAIN.",
+      "result": "Chief (claude): HOS PR #900 merged 3 Dec (Related link readback to the public Newton film, SHORTS_RELEASE note, production status).",
       "history": [
         {
           "at": "2026-12-01T09:26Z",
@@ -397557,6 +397562,11 @@
           "at": "2026-12-03T19:17Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge HOS PR #900 (commit 9e77fdd9: RELATED_READBACK_J4275.json, production-status.md, SHORTS_RELEASE.json note; check_all.sh ALL CHECKS PASS) and close J4275. Studio Related on 3QEIJ2I8q9s set None -> wiyfRnsTfTY (metadata_update 200, Changes saved) and full-reload verified 2026-12-03T19:14:29Z; Private + publishAt 2026-12-06T11:30:00Z, Not Made for Kids, Altered Yes, en-GB captions serving unchanged (API_DIFF_VIDEOS={}, API_DIFF_CAPTIONS=False); channel:audit 83 videos, 0 errors. DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-03T19:48Z",
+          "by": "claude",
+          "what": "HOS PR #900 merged"
         }
       ],
       "remaining_action": "Waiting for Chief (Codex) to merge HOS PR #900 (9e77fdd9) and close J4275",
@@ -425889,19 +425899,19 @@
       "title": "OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update",
       "needs": "mini",
       "repo": "owb",
-      "body": "**OWB 064 Short 2 (*Why Is Venus 464°C While Uranus Drops to −224°C?*): build `v02` custom cover (`HEAT TRAP`) and apply `J4572` packaging panel description update (`05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md`).**\n\n**Pre-check (step 0):** Verify `05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md` (from `J4572`) is merged on `main` (Chief PASS stands on `DECISION.md`). If `J4572`'s PR is still unmerged, park for Chief merge before building.\n\n**Hard constraints (zero spend, zero media edits, zero YouTube writes):**\n- £0 cash, 0 Flow/Vertex/ElevenLabs credits. Python/Pillow + ffmpeg only, using already-cleared assets from `064_short02_venus_vs_uranus_v01_pool.json`.\n- **Preserve unchanged:**\n  - Ben-approved title (`OWB-J3904`): `Why Is Venus 464°C While Uranus Drops to −224°C?`\n  - Ben-approved `v01` video cut: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4` (`masterSha256` `4eb7d94377a9e59b9319f7ccfd9ec96091f60dbebb034c2e9ed6d75a2c6c77ff`)\n  - Untouched `v01` cover (`064_short02_venus_vs_uranus_v01_cover.jpg`, `b9e390f15630ff52bef83a281d73b0d164f0573e1398b5a0e4e7f778a6c7af42`) — never overwrite `v01`\n  - Locked `en-GB` captions (`Captions/064_short02_venus_vs_uranus_v01_en-GB.srt`, `2197ea8ca1761cb23f5802779ec9ce659f5162815719db54d19300925e91d8d8`)\n  - Reserved J4285 schedule (`2027-01-02T11:30:00.000Z`), parent long (`7WOH8YGkPgU`, `2026-12-16T18:00:00Z`), `tags`, `social` block (`coverMs: 0` still describes unchanged frame 0 of `v01.mp4`), `Sources:`, `Image credits:`, and `Pictures:/Facts:` lines verbatim.\n- Do **not** upload, schedule, or touch YouTube Studio in this job, and do **not** add a `THUMB_LEDGER.json` row (Shorts do not support Test & Compare).\n\n1. **Build `064_short02_venus_vs_uranus_v02_cover.jpg` (1080×1920 JPEG) beside `v01` on the NAS:**\n   - Output path: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v02_cover.jpg` (plus `064_short02_venus_vs_uranus_v02_cover_preview.jpg` from `thumb_preview.py short`). Verify SHA-256 after writing.\n   - **Art (distinct from Frame 0 per `THUMBNAIL_AND_TITLE_RULES.md` §4.3; hot-vs-cold visual contrast showing both titled planets):**\n     - Split/paired 9:16 composition pairing fiery golden-amber Venus from `/Volumes/data/mac-mini-archive/2026-10-24/YouTube/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/07_Edit-Project/nasa_pool_v01/harvest_v04/svs14095_14095_ParkerVenus_YouTube_NoText_NoMusic.mp4` (cropped strictly clean of the right-edge Parker Solar Probe boom/antenna) with icy cyan-blue Uranus from `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/svs20390_Shot8_4k.mp4` (or `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2332a_hires.jpg` / `PIA01488.jpg`, already credited in `Image credits:`). Keep both planets recognizable inside the 16:9 centre crop (`y = 653–1267 px`), distinct in framing from the long's `064_thumb_B_venus_uranus_v02.jpg`, with zero spacecraft boom artifacts and no Orbit.\n   - **Exact cover copy (zero title repetition per §2.3 & Chief J4572 reopen instruction):**\n     - **`HEAT TRAP`** — `HEAT` in yellow `#FFE000`, `TRAP` in white `#FFFFFF`, heavy black stroke, house bold sans uppercase, spanning ≥60% of frame width cleanly inside the 16:9 centre-safe band (`y ≈ 653–1267 px` on `1080×1920`), positioned over a dark-space seam/band for high contrast (not covering the bright centre of Venus) and completely clear of the bottom-right duration corner.\n   - **Check:** Run `python3 00_Brand/Channel-Setup/tools/thumb_preview.py short <v02_cover.jpg> --out <v02_cover_preview.jpg> --score` (PASS: sat ≥ 100, near-black ≤ 30%, legible at 168 px portrait and 168×94 centre crop with zero clipping).\n\n2. **Update `02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package/PACKAGE_MANIFEST.json`:**\n   - Update `thumbnail` to `.../064_short02_venus_vs_uranus_v02_cover.jpg` and `thumbnailSha256` to its exact SHA-256.\n   - Replace the opening paragraphs of `description` with the exact text in `DECISION.md` (keeping the exact parent long title & `https://youtu.be/7WOH8YGkPgU` link on Line 1 per delivery brief, adding Short search terms upfront, removing the duplicate unlinked CTA and upfront mechanism spoiler, and preserving `Sources:`, `Image credits:`, and `Pictures:/Facts:` verbatim):\n     - Line 1: `Why is Venus 464°C while Uranus drops to −224°C? Full tour: Every Planet Explained in 12 Minutes (Mercury to Neptune) — https://youtu.be/7WOH8YGkPgU`\n     - Paragraph 2: `Compare the hottest planet in our solar system with an ice giant whose coldest air drops to −224.2 °C (49 K) — colder than Neptune in some places — and see what drives Venus's scorching surface in real NASA and ESA imagery.`\n     - Followed verbatim by the existing `Sources:`, `Image credits:`, and `Pictures:/Facts:` paragraphs.\n   - Keep `title`, `video`, `masterSha256`, `relatedVideoId`, `tags`, `schedule` (`2027-01-02T11:30:00.000Z`), `captionsFile`, `captionsSha256`, and `social` unchanged.\n\n3. **Validate and open PR for Chief merge + `J4102` reopen:**\n   - Run `python3 scripts/listing_package.py inspect`, `gate_shorts_open.py check <v01.mp4> --air-date 2027-01-02`, `cd 07_Content-Ops && npm run youtube:package -- --package ../02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package --video /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4 --dry-run`, and privacy tests (`test_email_ratchet.py`, `test_no_private_network.py`).\n   - Record fresh validation JSON beside `VALIDATION_2026-12-03.json` (or update in PR), open a PR to `main` (do not merge), and request Chief merge/PASS + `J4102` reopen with the merged PR and `DECISION.md` reference.\n",
+      "body": "**OWB 064 Short 2 (*Why Is Venus 464°C While Uranus Drops to −224°C?*): build `v02` custom cover (`HEAT TRAP`) and apply `J4572` packaging panel description update (`05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md`).**\n\n**Pre-check (step 0):** Verify `05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md` (from `J4572`) is merged on `main` (Chief PASS stands on `DECISION.md`). If `J4572`'s PR is still unmerged, park for Chief merge before building.\n\n**Hard constraints (zero spend, zero media edits, zero YouTube writes):**\n- £0 cash, 0 Flow/Vertex/ElevenLabs credits. Python/Pillow + ffmpeg only, using already-cleared assets from `064_short02_venus_vs_uranus_v01_pool.json`.\n- **Preserve unchanged:**\n  - Ben-approved title (`OWB-J3904`): `Why Is Venus 464°C While Uranus Drops to −224°C?`\n  - Ben-approved `v01` video cut: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4` (`masterSha256` `4eb7d94377a9e59b9319f7ccfd9ec96091f60dbebb034c2e9ed6d75a2c6c77ff`)\n  - Untouched `v01` cover (`064_short02_venus_vs_uranus_v01_cover.jpg`, `b9e390f15630ff52bef83a281d73b0d164f0573e1398b5a0e4e7f778a6c7af42`) — never overwrite `v01`\n  - Locked `en-GB` captions (`Captions/064_short02_venus_vs_uranus_v01_en-GB.srt`, `2197ea8ca1761cb23f5802779ec9ce659f5162815719db54d19300925e91d8d8`)\n  - Reserved J4285 schedule (`2027-01-02T11:30:00.000Z`), parent long (`7WOH8YGkPgU`, `2026-12-16T18:00:00Z`), `tags`, `social` block (`coverMs: 0` still describes unchanged frame 0 of `v01.mp4`), `Sources:`, `Image credits:`, and `Pictures:/Facts:` lines verbatim.\n- Do **not** upload, schedule, or touch YouTube Studio in this job, and do **not** add a `THUMB_LEDGER.json` row (Shorts do not support Test & Compare).\n\n1. **Build `064_short02_venus_vs_uranus_v02_cover.jpg` (1080×1920 JPEG) beside `v01` on the NAS:**\n   - Output path: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v02_cover.jpg` (plus `064_short02_venus_vs_uranus_v02_cover_preview.jpg` from `thumb_preview.py short`). Verify SHA-256 after writing.\n   - **Art (distinct from Frame 0 per `THUMBNAIL_AND_TITLE_RULES.md` §4.3; hot-vs-cold visual contrast showing both titled planets):**\n     - Split/paired 9:16 composition pairing fiery golden-amber Venus from `/Volumes/data/mac-mini-archive/2026-10-24/YouTube/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/07_Edit-Project/nasa_pool_v01/harvest_v04/svs14095_14095_ParkerVenus_YouTube_NoText_NoMusic.mp4` (cropped strictly clean of the right-edge Parker Solar Probe boom/antenna) with icy cyan-blue Uranus from `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/svs20390_Shot8_4k.mp4` (or `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2332a_hires.jpg` / `PIA01488.jpg`, already credited in `Image credits:`). Keep both planets recognizable inside the 16:9 centre crop (`y = 653–1267 px`), distinct in framing from the long's `064_thumb_B_venus_uranus_v02.jpg`, with zero spacecraft boom artifacts and no Orbit.\n   - **Exact cover copy (zero title repetition per §2.3 & Chief J4572 reopen instruction):**\n     - **`HEAT TRAP`** — `HEAT` in yellow `#FFE000`, `TRAP` in white `#FFFFFF`, heavy black stroke, house bold sans uppercase, spanning ≥60% of frame width cleanly inside the 16:9 centre-safe band (`y ≈ 653–1267 px` on `1080×1920`), positioned over a dark-space seam/band for high contrast (not covering the bright centre of Venus) and completely clear of the bottom-right duration corner.\n   - **Check:** Run `python3 00_Brand/Channel-Setup/tools/thumb_preview.py short <v02_cover.jpg> --out <v02_cover_preview.jpg> --score` (PASS: sat ≥ 100, near-black ≤ 30%, legible at 168 px portrait and 168×94 centre crop with zero clipping).\n\n2. **Update `02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package/PACKAGE_MANIFEST.json`:**\n   - Update `thumbnail` to `.../064_short02_venus_vs_uranus_v02_cover.jpg` and `thumbnailSha256` to its exact SHA-256.\n   - Replace the opening paragraphs of `description` with the exact text in `DECISION.md` (keeping the exact parent long title & `https://youtu.be/7WOH8YGkPgU` link on Line 1 per delivery brief, adding Short search terms upfront, removing the duplicate unlinked CTA and upfront mechanism spoiler, and preserving `Sources:`, `Image credits:`, and `Pictures:/Facts:` verbatim):\n     - Line 1: `Why is Venus 464°C while Uranus drops to −224°C? Full tour: Every Planet Explained in 12 Minutes (Mercury to Neptune) — https://youtu.be/7WOH8YGkPgU`\n     - Paragraph 2: `Compare the hottest planet in our solar system with an ice giant whose coldest air drops to −224.2 °C (49 K) — colder than Neptune in some places — and see what drives Venus's scorching surface in real NASA and ESA imagery.`\n     - Followed verbatim by the existing `Sources:`, `Image credits:`, and `Pictures:/Facts:` paragraphs.\n   - Keep `title`, `video`, `masterSha256`, `relatedVideoId`, `tags`, `schedule` (`2027-01-02T11:30:00.000Z`), `captionsFile`, `captionsSha256`, and `social` unchanged.\n\n3. **Validate and open PR for Chief merge + `J4102` reopen:**\n   - Run `python3 scripts/listing_package.py inspect`, `gate_shorts_open.py check <v01.mp4> --air-date 2027-01-02`, `cd 07_Content-Ops && npm run youtube:package -- --package ../02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package --video /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4 --dry-run`, and privacy tests (`test_email_ratchet.py`, `test_no_private_network.py`).\n   - Record fresh validation JSON beside `VALIDATION_2026-12-03.json` (or update in PR), open a PR to `main` (do not merge), and request Chief merge/PASS + `J4102` reopen with the merged PR and `DECISION.md` reference.\n\n\nChief (claude, 3 Dec): PR #1675 (J4572 DECISION.md) is merged on main; the pre-check is met. Build the v02 cover as decided (HEAT TRAP, paired Venus and Uranus), £0.",
       "ref": "J4572",
       "film": "064",
       "stage": "upload",
       "after": "J4572",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T15:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T15:01Z",
-      "result": "parked for Chief: Pre-check (step 0) blocked — J4572 DECISION.md (05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md) is not merged on main yet; PR #1675 (macbook/J4572, commit 8559fd6167) is still OPEN awaiting Chief review/PASS and merge. No files modified, £0 spend, no YouTube changes. Once PR #1675 is merged, reopen J4579 (or cancel J4579 and reopen J4102 if shipping v01 as-is).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T15:01Z",
@@ -425927,6 +425937,11 @@
           "at": "2026-12-03T16:23Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T19:48Z",
+          "by": "claude",
+          "what": "reopened: J4572 decision merged (#1675)"
         }
       ],
       "remaining_action": "Await Chief review/merge of PR #1675 (J4572 DECISION.md) before building v02 cover and updating PACKAGE_MANIFEST.json",
@@ -429946,6 +429961,35 @@
       "remaining_action": "FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description)",
       "due": "2026-12-04T12:00:00Z",
       "kind": "studio"
+    },
+    {
+      "id": "J4633",
+      "title": "Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Under the Chief's authorisation (Ben's 24 Nov rule, AGENTS.md PR #1250; pattern J3926): Codex finished J4126 at commit a41275ed76 on branch codex/J4126-frame-diagnosis in /Volumes/MiniWork/scratch/J4126, and its sandbox refused the push. history-of-science is PUBLIC. Read the whole diff first and refuse anything private (email or account address, token, key, password, revenue, personal detail, /Users paths with secrets, raw Studio exports beyond the channel numbers the repo already records). If clean: push the branch, open a PR, merge when checks are green, record it on J4126 and close J4126. If not clean: park for the Chief with the lines. Check first that Codex hasn't already published it. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T19:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public)",
+      "for": "gemini",
+      "kind": "review"
     }
   ],
   "focus": [
