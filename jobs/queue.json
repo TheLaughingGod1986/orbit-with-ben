@@ -1,5 +1,5 @@
 {
-  "next_id": 4656,
+  "next_id": 4657,
   "jobs": [
     {
       "id": "J0001",
@@ -431801,6 +431801,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4656",
+      "title": "J4653: Implement reviewed failed-generation reversal",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling: /private/tmp/J4653-ruling.md and HOS desk J4653 ruling, 3 Dec 2026. HOS PR 906 audit merged. Implement a narrowly evidenced append-only generation_failed reversal for HOS:008:P05:13_rods_spread:J2241:t1 (J2241 08:11Z failed/refund promised, observed 12690 ->12690). Do not call policy_refused or session_blocked. No live ledger mutation in this code job. Check all active shared-ledger readers can understand the new event before any apply; fail closed on unknown events. Tests: exact evidence required, duplicate idempotent, posted/PENDING/wrong id/amount/missing proof rejected, lock and replay consistency, liability 100->0. Review the already exported spend record and propose an append-only correction without duplicate negative spend or rewriting history. PR with zero-spend tests; queue independent non-producer Chief review, then a separate guarded apply only after merge. Keep J4653 and HOS011 pilot held. No generation, upload, purchase or other holds changed. Due 4 Dec 10:00 UTC.",
+      "ref": "J4653",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T21:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T21:43Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4653: Implement reviewed failed-generation reversal",
+      "due": "2026-12-04T10:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix the accounting for an old failed scene"
     }
   ],
   "focus": [
