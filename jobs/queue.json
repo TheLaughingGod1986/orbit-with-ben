@@ -418162,9 +418162,14 @@
           "at": "2026-12-03T05:01Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified master SHA-256 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0, recorded audio_input+moving_video_input capabilities, reviewed build gates and J4281 brief."
+        },
+        {
+          "at": "2026-12-03T05:03Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Watched & heard 0:00-07:32; caught major issues: duplicate D 5257 photo repeating 5x in 2.5 min (gaps 11.5-38.5s, color+B&W variants), E002 0:08-0:16 solid-bow P9-6 contradicting 'dropped its front wall', E030 4:27-4:37 ramp boats contradicting 'solid pointed bow', left scan edges on E001/E024."
         }
       ],
-      "remaining_action": "Watch and listen to 0:00-07:30 + strict 0:30 stranger check",
+      "remaining_action": "Watch and listen to 07:30-15:00",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418179,9 +418184,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T05:01Z",
+        "at": "2026-12-03T05:03Z",
         "by": "gemini",
         "plan": [
           "Verify SHA and inspect build gates",
@@ -418190,7 +418195,7 @@
           "Watch and listen 15:00-22:22 + phone legibility & end screen",
           "Write QA report, open PR, and park for Chief"
         ],
-        "note": "Verified master SHA-256 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0, recorded audio_input+moving_vi"
+        "note": "Watched & heard 0:00-07:32; caught major issues: duplicate D 5257 photo repeating 5x in 2.5 min (gaps 11.5-38.5s, color+"
       },
       "taskKeys": [
         "WW2:015"
