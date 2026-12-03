@@ -418536,13 +418536,13 @@
       "stage": "picture",
       "after": "J4512",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T01:35Z",
-      "eta": "2026-12-03T03:35Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T01:28Z",
-      "result": "",
+      "result": "Board PASS with exact hashes; HOS PR 887 merged (3a499b3f), local checks and CI green. J4515 runner -> J4516 independent code approval -> J4517 conditional still/non-maker PASS/one Quality take. Full 5.16 s acceptance; 100 credit cap, floor 3000, strict 5 Dec cutoff. No media KEEP, no spend, unrelated holds unchanged; HOS desk ruling posted.",
       "history": [
         {
           "at": "2026-12-03T01:28Z",
@@ -418578,6 +418578,11 @@
           "at": "2026-12-03T01:44Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR 887 merged at 3a499b3f; full local and CI checks passed; desk ruling posted. J4515 -> J4516 -> J4517 carry runner, independent approval and conditional production. Zero spend."
+        },
+        {
+          "at": "2026-12-03T01:44Z",
+          "by": "codex",
+          "what": "done: Board PASS with exact hashes; HOS PR 887 merged (3a499b3f), local checks and CI green. J4515 runner -> J4516 independent code approval -> J4517 conditional still/non-maker PASS/one Quality take. Full 5.16 s acceptance; 100 credit cap, floor 3000, strict 5 Dec cutoff. No media KEEP, no spend, unrelated holds unchanged; HOS desk ruling posted."
         }
       ],
       "remaining_action": "Board review complete; guarded production is queued",
@@ -418598,7 +418603,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/887"
     },
     {
       "id": "J4515",
