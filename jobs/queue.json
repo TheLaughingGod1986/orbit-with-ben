@@ -424741,10 +424741,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-03T14:36Z",
+      "eta": "2026-12-03T16:36Z",
       "created_by": "relay",
       "created_at": "2026-12-03T14:23Z",
       "result": "",
@@ -424758,6 +424758,11 @@
           "at": "2026-12-03T14:24Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-03T14:36Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Wait for J4569 codex.md critique (or 2026-12-04T13:49Z 24h fallback), then synthesize DECISION.md and reopen J4102",
@@ -424772,7 +424777,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T14:36Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
