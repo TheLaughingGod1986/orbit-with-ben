@@ -424746,10 +424746,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-03T14:36Z",
-      "eta": "2026-12-03T16:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T14:23Z",
       "result": "",
@@ -424768,6 +424768,11 @@
           "at": "2026-12-03T14:36Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:41Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 0) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-03T16:41:55Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Verify readiness: Wait for J4569 codex.md critique (or 2026-12-04T13:49Z 24h fallback), then synthesize DECISION.md and reopen J4102",
