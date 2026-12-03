@@ -432939,9 +432939,14 @@
           "at": "2026-12-03T23:57Z",
           "by": "codex",
           "what": "claimed; delegated_from: codex"
+        },
+        {
+          "at": "2026-12-03T23:58Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "After reviewed merge and deployed-reader verification, apply only the scoped accounting correction",
+      "remaining_action": "Checking whether the accounting correction can be applied safely",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
@@ -432949,11 +432954,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T23:57Z",
+        "at": "2026-12-03T23:58Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check approval and merged code",
+          "Verify reader compatibility",
+          "Record guarded apply decision"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4660",
