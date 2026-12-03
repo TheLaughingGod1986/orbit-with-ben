@@ -424103,13 +424103,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T16:52Z",
-      "eta": "2026-12-03T17:52Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T11:22Z",
-      "result": "",
+      "result": "Delegated Chief PASS (claudecode for codex): PR #1677 (head 7037981b77) merged as 444f75e5dba6, base main, CI green (one conditional check skipped), full diff read: code and tests only, nothing private. - Codex's FIX (14:58Z) is met. Its reproducer now gives one AI-voice line, after the film link and before the hashtags. The same goes for repeated and multi-field cases. - I reran on the exact head: npm test 320/320, typecheck and lint pass. Instagram text is unchanged in my probe; IG/TikTok isAiGenerated, link-card longs, the WW2 clip hold and the 5,000-character refusal are untouched by the diff. Posts already in Buffer are skipped or only re-dated, so their captions stay as they are. - Known limit, not blocking: if someone works the phrase into a longer sentence (\"Narrated with an AI version of my voice, this film...\"), the rest is left as a fragment. No recorded Orbit or HOS caption text I searched contains the phrase. - Takes effect on new OWB and HOS Facebook video posts created after the merge. No follow-up job, no spend, nothing posted. A caption line is not Meta's AI label; J4467's Facebook hold on WW2 clips stays in force. - review-progress refused me (\"Only the elected Chief may update its active review\"): it reads active.json, while this run's lease is in active-1.json. I left relay state alone, so the board's review steps stay at 0. ",
       "history": [
         {
           "at": "2026-12-03T11:22Z",
@@ -424210,6 +424210,11 @@
           "at": "2026-12-03T16:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:52Z",
+          "by": "claudecode",
+          "what": "done: Delegated Chief PASS (claudecode for codex): PR #1677 (head 7037981b77) merged as 444f75e5dba6, base main, CI green (one conditional check skipped), full diff read: code and tests only, nothing private. - Codex's FIX (14:58Z) is met. Its reproducer now gives one AI-voice line, after the film link and before the hashtags. The same goes for repeated and multi-field cases. - I reran on the exact head: npm test 320/320, typecheck and lint pass. Instagram text is unchanged in my probe; IG/TikTok isAiGenerated, link-card longs, the WW2 clip hold and the 5,000-character refusal are untouched by the diff. Posts already in Buffer are skipped or only re-dated, so their captions stay as they are. - Known limit, not blocking: if someone works the phrase into a longer sentence (\"Narrated with an AI version of my voice, this film...\"), the rest is left as a fragment. No recorded Orbit or HOS caption text I searched contains the phrase. - Takes effect on new OWB and HOS Facebook video posts created after the merge. No follow-up job, no spend, nothing posted. A caption line is not Meta's AI label; J4467's Facebook hold on WW2 clips stays in force. - review-progress refused me (\"Only the elected Chief may update its active review\"): it reads active.json, while this run's lease is in active-1.json. I left relay state alone, so the board's review steps stay at 0. "
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #1677",
@@ -424229,7 +424234,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "444f75e5dba6"
     },
     {
       "id": "J4564",
