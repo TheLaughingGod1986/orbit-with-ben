@@ -422223,9 +422223,14 @@
           "at": "2026-12-03T08:48Z",
           "by": "codex",
           "what": "step 1 of 3 done: J4516 done at 08:15Z; GitHub confirms PRs 888 and 894 merged. Checking later probe fix before recording the condition."
+        },
+        {
+          "at": "2026-12-03T08:48Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Verified J4516 done and PRs 888, 890, 891, 893, 894 merged; board and prompt hashes match. Later PR 895 requires its own updated runner PASS; J4517 hold stays."
         }
       ],
-      "remaining_action": "Check merged approval receipts and later runner changes",
+      "remaining_action": "Reopen the completed handoff for queue closure and report",
       "kind": "review",
       "recheck_of": "J4544",
       "due": "2026-12-03T09:45:20+00:00",
@@ -422239,7 +422244,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-03T08:48Z",
         "by": "codex",
@@ -422248,7 +422253,7 @@
           "Verify completion evidence",
           "Reopen the parent and report"
         ],
-        "note": "J4516 done at 08:15Z; GitHub confirms PRs 888 and 894 merged. Checking later probe fix before recording the condition."
+        "note": "Verified J4516 done and PRs 888, 890, 891, 893, 894 merged; board and prompt hashes match. Later PR 895 requires its own"
       },
       "taskKeys": [
         "HOS:013"
