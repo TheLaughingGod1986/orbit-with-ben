@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4524 | mini | blocked | claudecode | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4528 | mini | open | – | – | chief · PR #1660: merge call on the J4400 v10 ruling record |  |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
-| J4530 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4530 | any | claimed | claudecode | 2026-12-03T04:35Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
