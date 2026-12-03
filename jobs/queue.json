@@ -423783,6 +423783,11 @@
           "at": "2026-12-03T13:30Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T13:30Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Verify readiness: Await Chief/Ben publication approval and merged PR for local commit 2f682855c0 (codex/j4437-hubble-take) before closing J4437",
@@ -423790,7 +423795,15 @@
       "recheck_of": "J4437",
       "mini_only": true,
       "due": "2026-12-03T14:30:32+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
