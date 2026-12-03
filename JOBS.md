@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4556 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4557 | mini | blocked | gemini | – | 015 edit · assembly · WW2 015 Higgins Boat: v02 recut with the J4504 fixes |  |
-| J4558 | mini | open (after J4557) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
+| J4558 | mini | open (after J4557) | – | – | 015 edit · for claudecode · qa · `mini-claude-opus-5-5` · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | open | – | – | for codex · studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4563 | mini | open | – | – | assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
