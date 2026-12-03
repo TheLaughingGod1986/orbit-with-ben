@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4567 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4568 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4569 | mini | open | – | – | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
-| J4572 | mini | open (after J4571) | – | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
+| J4572 | mini | claimed | gemini | 2026-12-03T16:19Z | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4574 | mini | open | – | – | studio · Board: deploy the Score tab 'going out / under review' split (PR #1673) |  |
 
