@@ -381261,13 +381261,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T12:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-11-29T12:20Z",
-      "result": "Waiting for: waiting for OWB:064 to be scheduled (PR #1390 / J3023 not yet merged, Ben-watched, or on YouTube; zero 064 YouTube ID or publishAt in UPLOADS.json or 2026-11-29 snapshot) and Chief merge of PR #1453 (ae1e1d2302, finalized 064 Short 2 v01 listing package)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T12:20Z",
@@ -381353,6 +381353,11 @@
           "at": "2026-12-03T13:18Z",
           "by": "relay",
           "what": "condition verification queued: J4565"
+        },
+        {
+          "at": "2026-12-03T13:40Z",
+          "by": "codex",
+          "what": "reopened: J4565 verified 2026-12-03: GitHub PR #1453 merged 2026-12-02T14:46:30Z; 2026-12-03 snapshot confirms parent 7WOH8YGkPgU Private scheduled 2026-12-16T18:00Z. Ben OWB-J3904 v01 approval retained and NAS master/cover plus captions hashes match manifest. Resume package finalization: enforce J4285 2027-01-02T11:30Z, final status and parent description link, fresh dry-run and package review before upload. All gates retained; no upload or schedule write in J4565."
         }
       ],
       "remaining_action": "Await Chief disposition of open PR #1453 (ae1e1d2302); then update PACKAGE_MANIFEST.json with 7WOH8YGkPgU link + J4285 slot 2027-01-02T11:30Z, merge, and upload v01 Private",
@@ -381376,31 +381381,9 @@
         "version": "v01",
         "handled": true
       },
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-29T12:28Z",
-        "by": "gemini",
-        "plan": [
-          "Verify approved v01 cut, parent-long status and cadence slot",
-          "Finalize Short 2 listing package and run dry-run and tests",
-          "Push branch and open PR for Chief merge",
-          "Block J4102 waiting for OWB:064 schedule and post report"
-        ],
-        "note": "Opened PR #1453 (branch gemini/J4102-owb064-short2-package, commit ae1e1d2302) for Chief merge with finalized PACKAGE_MA"
-      },
       "taskKeys": [
         "OWB:064"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "OWB:064 long is now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z; PR #1390 merged, J3023 & J4354 done, PR #1574 merged, verified in UPLOADS.json and 2026-12-02 snapshot), but Chief disposition/merge of PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs J4285 Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Chief call needed to merge or close/supersede PR #1453 and reopen J4102. Verified 2026-12-02T12:05Z by gemini (J4407).",
-        "check_at": "2026-12-03T14:18:44+00:00",
-        "last_recheck": "J4407",
-        "checked_at": "2026-12-02T12:05:59+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4565"
-      }
+      ]
     },
     {
       "id": "J4103",
