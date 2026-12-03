@@ -422214,9 +422214,14 @@
           "at": "2026-12-03T08:48Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T08:48Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: J4516 done at 08:15Z; GitHub confirms PRs 888 and 894 merged. Checking later probe fix before recording the condition."
         }
       ],
-      "remaining_action": "Verify that the Darwin runner review and merges are complete",
+      "remaining_action": "Check merged approval receipts and later runner changes",
       "kind": "review",
       "recheck_of": "J4544",
       "due": "2026-12-03T09:45:20+00:00",
@@ -422230,7 +422235,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-03T08:48Z",
         "by": "codex",
@@ -422238,7 +422243,8 @@
           "Read the waiting condition",
           "Verify completion evidence",
           "Reopen the parent and report"
-        ]
+        ],
+        "note": "J4516 done at 08:15Z; GitHub confirms PRs 888 and 894 merged. Checking later probe fix before recording the condition."
       },
       "taskKeys": [
         "HOS:013"
