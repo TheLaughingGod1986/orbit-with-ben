@@ -423899,23 +423899,28 @@
           "at": "2026-12-03T15:33Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T15:34Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Resuming existing three-step plan: J4561-offload is already running; no duplicate started. Both volume targets remain unmet."
         }
       ],
-      "remaining_action": "Finding finished render scratch that can safely move to the NAS",
+      "remaining_action": "Waiting for the existing verified scratch offload, then checking remaining disk recovery",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-03T15:33Z",
+        "step": 1,
+        "of": 3,
+        "at": "2026-12-03T15:34Z",
         "by": "codex",
         "plan": [
-          "Measure disk use",
-          "Select finished scratch",
-          "Copy and verify",
-          "Record recovery and PR"
-        ]
+          "Check disk and safe candidates",
+          "Copy and verify scratch",
+          "Report recovery and PR"
+        ],
+        "note": "Resuming existing three-step plan: J4561-offload is already running; no duplicate started. Both volume targets remain un"
       },
       "rerouted_from": {
         "needs": "mini",
