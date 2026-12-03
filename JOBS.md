@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4583 | mini | open | – | – | 018 sources · facts · WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01 |  |
 | J4584 | mini | blocked | claudecode | – | 018 script · review · WW2 018 Ju 87 Stuka: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 | J4585 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019 P-38 Lightning (6/6): independent claims check of script v01 |  |
-| J4586 | mini | claimed | claudecode | 2026-12-03T17:17Z | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
+| J4586 | mini | blocked | claudecode | – | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 | J4587 | mini | open | – | – | studio · Package and upload HOS S05 short v02 (Why Do Astronauts Float in Space?) Private, 2026-12-13T11:30Z |  |
 | J4588 | mini | claimed | codex | 2026-12-03T18:37Z | studio · Package and upload OWB  short v02 (How Many Geminids Can You See on December 13?) Private, 2026-12-10T11:30Z |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |

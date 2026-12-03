@@ -425968,13 +425968,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-03T16:47Z",
-      "eta": "2026-12-03T17:17Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T15:44Z",
-      "result": "",
+      "result": "parked for Chief: review/merge ww2 PR #279 (VIEWER_TEST_v01 FIX: first losing line 0:44; exact rewrite included). Then queue 019 script v02 applying it with J4585 (PR #277) fixes, claims recheck and a fresh read.",
       "history": [
         {
           "at": "2026-12-03T15:44Z",
@@ -426000,6 +426000,11 @@
           "at": "2026-12-03T16:49Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: FIX: stays past 0:30, first losing line at 0:44 (turn to 1937); exact rewrite in ww2 PR #279"
+        },
+        {
+          "at": "2026-12-03T16:49Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review/merge ww2 PR #279 (VIEWER_TEST_v01 FIX: first losing line 0:44; exact rewrite included). Then queue 019 script v02 applying it with J4585 (PR #277) fixes, claims recheck and a fresh read."
         }
       ],
       "remaining_action": "Chief reviews and merges ww2 PR 279, then v02 applies the rewrite",
