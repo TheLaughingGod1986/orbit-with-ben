@@ -418568,23 +418568,28 @@
           "at": "2026-12-03T01:40Z",
           "by": "codex",
           "what": "step 1 of 3 done: J4515 runner, J4516 independent code review, J4517 guarded production queued in dependency order; no generation can start before this review completes."
+        },
+        {
+          "at": "2026-12-03T01:43Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: HOS PR 887 merged with exact board checksum preserved, Chief ruling and waiting note. Local checks and GitHub CI passed. Production handoff jobs J4515-J4517 already queued."
         }
       ],
-      "remaining_action": "Validating and merging the board with its recorded Chief ruling",
+      "remaining_action": "Posting the decision and closing the board-review job",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Decide on the corrected book scene for the Darwin and Wallace film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T01:40Z",
+        "at": "2026-12-03T01:43Z",
         "by": "codex",
         "plan": [
           "Review board and constraints",
           "Record ruling and merge board",
           "Queue guarded production and report"
         ],
-        "note": "J4515 runner, J4516 independent code review, J4517 guarded production queued in dependency order; no generation can star"
+        "note": "HOS PR 887 merged with exact board checksum preserved, Chief ruling and waiting note. Local checks and GitHub CI passed."
       },
       "taskKeys": [
         "HOS:013"
