@@ -428136,13 +428136,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T18:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "parked for Chief: condition MET (API Public 18:13Z; first row in Related picker on FZTj5Pt8ae4). Chief run: jobs.py reopen J4497, then close J4613. Receipts ~/_desk/J4613",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -428173,6 +428173,11 @@
           "at": "2026-12-03T18:14Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET (API Public 18:13Z; first row in Related picker on FZTj5Pt8ae4). Chief run: jobs.py reopen J4497, then close J4613. Receipts ~/_desk/J4613"
+        },
+        {
+          "at": "2026-12-03T18:24Z",
+          "by": "codex",
+          "what": "reopened: User explicitly assigned elected Codex the J4613 Chief review and instructed recording ruling/follow-up then stopping. Claude Code result explicitly asks Chief to reopen J4497 then close J4613; its work is blocked for Chief, not running. J4497 now reopened with evidence. Reopen this verification only for exact-id claim and completion of that assigned review."
         }
       ],
       "remaining_action": "Chief to reopen J4497 so the Halley Short can be linked to the Newton film",
@@ -428188,18 +428193,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-03T18:14Z",
-        "by": "claudecode",
-        "plan": [
-          "Read parent job history",
-          "Check parent public state",
-          "Record and close"
-        ],
-        "note": "Condition met: long Public (API 18:13Z), first row in the Short's Related picker; nothing saved"
-      },
       "taskKeys": [
         "HOS:009"
       ]
