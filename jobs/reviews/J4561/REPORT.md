@@ -33,3 +33,25 @@ At this checkpoint the first folder, completed job J3787's `J3787-006`, is copyi
 The detached copy is expected to exceed this unattended turn's remaining time. J4561 is released for continuation with the process and receipts named above. Cost: £0. No YouTube, Buffer or film approval state changed.
 
 Thread read to #7380870945.
+
+## Continuation checkpoint — 2026-12-03T14:52:13.119821+00:00
+
+The existing `J4561-offload` tmux session and Python process are still running; its exit-code receipt is absent. No second offloader was started and no local deletion was performed by this continuation. The log currently names `J4298_064_master_v05_work` as its in-progress folder.
+
+Verified moves reported by the detached runner:
+
+- `j4041-meteor-clips` (J4041): 2,234,742,419 bytes, 185 files; destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561/j4041-meteor-clips`.
+- `J4298_064_master_v04_work` (J4298): 1,753,769,498 bytes, 137 files; destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561/J4298_064_master_v04_work`.
+- `J3023_064_master_v01_work` (J3023): 1,750,664,275 bytes, 146 files; destination `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561/J3023_064_master_v01_work`.
+
+Total verified bytes: 5,739,176,192. These are cumulative receipts from the existing process, not newly performed moves in this continuation.
+
+Current free space: /Users/benjaminoats: 9.42 GiB, /Volumes/MiniWork: 4.81 GiB. Neither 30 GB target is met.
+
+The runner retained `J3787-006` after a missing NAS AppleDouble sidecar raised an error during verification. It retained `j4212-backup-20261130` because it contains a Git repository. Neither is claimed as freed.
+
+`mini_repair.py --json` completed as a dry run: checkouts current, unpushed and non-temporary worktrees retained. Internal inventory: YouTube checkouts 30.85 GiB; desk 15.31 GiB; `/private/tmp` 1.42 GiB. Most large desk folders contain worktrees; no removal was attempted. Personal application data was left alone.
+
+Next run must read the existing log, results and `.done` receipt first, then continue internal recovery and record both final free-space readings. This job remains unfinished and PR #1672 remains an interim report. Cost £0.
+
+Thread read to #7382034148.
