@@ -421563,13 +421563,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T07:38Z",
-      "eta": "2026-12-03T08:38Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T07:36Z",
-      "result": "",
+      "result": "Waiting for: J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
       "history": [
         {
           "at": "2026-12-03T07:36Z",
@@ -421595,9 +421595,19 @@
           "at": "2026-12-03T07:46Z",
           "by": "codex",
           "what": "step 2 of 3 done: Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository checks PASS. J4516 reopened; separate dispatch needed for its queue closure under claim-only-J4544 order."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then."
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T08:45:00Z"
         }
       ],
-      "remaining_action": "Close the reopened parent review in its assigned run so the still job can proceed",
+      "remaining_action": "Close the reopened parent review so the picture job can proceed",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
@@ -421615,7 +421625,12 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
+        "check_at": "2026-12-03T08:45:00Z"
+      }
     }
   ],
   "focus": [

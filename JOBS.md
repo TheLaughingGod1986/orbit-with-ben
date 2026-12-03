@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4538 | mini | blocked | gemini | – | studio · Field Order History analytics read 54sAav3iMQw 48h |  |
 | J4539 | mini | blocked | macbook | – | review · Field Order History rules review 54sAav3iMQw 48h |  |
 | J4541 | mini | claimed | gemini | 2026-12-03T08:24Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J4544 | any | claimed | codex | 2026-12-03T08:38Z | 013 picture · chief · HOS 013 row 63: Chief reopen J4516, runner PASS & merge PR 888 after J4532 Gemini PASS | J4516 |
+| J4544 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: Chief reopen J4516, runner PASS & merge PR 888 after J4532 Gemini PASS | J4516 |
 
 Recently finished:
 
