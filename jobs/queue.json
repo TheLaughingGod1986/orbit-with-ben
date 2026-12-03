@@ -423503,6 +423503,11 @@
           "at": "2026-12-03T15:10Z",
           "by": "codex",
           "what": "reopened: J4578 Chief ruling: readiness condition satisfied. J4557 done and PR 276 MERGED at 1d6adb6 verified live; Claude approved non-audio QA in a3dc388813. Stale capabilities removed. Resume only independent frame/hash/gate/SRT review on exact master 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4; compare v01/v02 stems and escalate any mismatch. Existing J4557 dependency retained. Gemini produced v02 and is excluded. No film PASS or release approval; Ben watch still required."
+        },
+        {
+          "at": "2026-12-03T15:10Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: J4578 ruling implements Claude scope: pin independent QA to non-producer Codex, never v02 builder Gemini. Ready now after completed J4557; deadline 4 Dec 06:00Z retained. Verify stems, all cuts and fixes, nine warnings, unmodified gates and four SRT cues; motion/sound to Ben watch."
         }
       ],
       "remaining_action": "Codex: compare v01/v02 narration and music hashes; inspect all cuts, J4504 fixes and nine warnings; run unchanged gates and check SRT. Ben watches motion/sound.",
@@ -423519,7 +423524,9 @@
       "due": "2026-12-04T06:00:00Z",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "for": "codex",
+      "model": "gpt-6-astra"
     },
     {
       "id": "J4559",
