@@ -122,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
 | J4626 | mini | open (after J4585) | – | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | claimed | claudecode | 2026-12-03T21:27Z | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
+| J4628 | mini | open | – | – | studio · Copy Ben's hand edits in YouTube Studio into our records (every scheduled video, all three channels) |  |
 
 Recently finished:
 
