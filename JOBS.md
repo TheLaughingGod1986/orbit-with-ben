@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4673 | mini | open | – | – | assembly · Repair slot-aware Chief review progress reporting |  |
 | J4674 | mini | open | – | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
 | J4676 | mini | open | – | – | review · Verify condition for J3937 |  |
+| J4678 | mini | open | – | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 
 Recently finished:
 
