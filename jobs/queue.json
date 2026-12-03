@@ -419526,9 +419526,14 @@
           "at": "2026-12-03T13:31Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T13:33Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for J4546 repair PR, independent code review, and updated hash-pinned runner PASS merged on HOS main before resuming J4517",
+      "remaining_action": "Verify the repaired runner before making the Darwin book reference image",
       "due": "2026-12-04T23:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -419537,11 +419542,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T13:31Z",
+        "of": 4,
+        "at": "2026-12-03T13:33Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify exact runner and live readiness",
+          "Make one reference still",
+          "Record independent still review handoff",
+          "Make approved video and queue motion review"
+        ]
       }
     },
     {
