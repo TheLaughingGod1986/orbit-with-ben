@@ -1,5 +1,5 @@
 {
-  "next_id": 4514,
+  "next_id": 4515,
   "jobs": [
     {
       "id": "J0001",
@@ -418439,6 +418439,36 @@
         "moving_video_input"
       ],
       "plain": "Check the moving manuscript scene before it enters the Darwin and Wallace film"
+    },
+    {
+      "id": "J4514",
+      "title": "HOS 013 row 63: Chief approves or fixes the take-4 board (generation locked until then)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief decision on J4512's board, HOS PR #887: 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v03_row63.json, sha256 aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7. GENERATION IS LOCKED until you approve here: no still and no video before that.\n\n1. PASS or FIX the board and merge the PR.\n2. If PASS, queue the mint job yourself with the exact authority (worker route: video chain), naming the board sha256, both prompt hashes, one Nano Banana 2 still (0 credits; Flow shows it as Nano Banana 2.1), a separate recorded still PASS by a non-maker that pins the still hash, then one video take. Hard cap 100 Flow credits, £0 cash, floor 3,000 after open reservations, live balance and price read straight before Create. Quality submit strictly before 2026-12-05T00:00Z.\n3. After the cutoff nothing falls through: name Omni 1.2 Flash 720p (24) or Veo 3.1 - Lite (5) with a new cap and first-use style UAT.\n4. Rule: use window 4.96 s (brief, plate board v02) versus 5.16 s (PICTURE_PLAN_v03f). The board reviews to 5.16 s.\n5. Rule: board requires pinned prompts sent as is, so a row-63-only runner must be written and reviewed (the pass-1 wrappers add \"warm cinematic period light\" and \"subject motion\").\n\nLive Flow read 3 Dec 01:24-01:28Z, Create not clicked: balance 22,500 before and after; Quality 8 s 100, Lite 5, Lite [Lower Priority] 0, Omni 1.2 Flash 720p 8 s 24, Nano Banana still 0.\nPreserve row 49 (J4513), J3178, J3760, J3756, J2529, all old boards, receipts and media. This job spends nothing.\n",
+      "ref": "HOS PR #887",
+      "film": "013",
+      "stage": "picture",
+      "after": "J4512",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T01:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T01:28Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief rules on the row-63 take-4 board, merges PR 887 and queues the mint job if approved",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "chief",
+      "plain": "Decide on the corrected book scene for the Darwin and Wallace film"
     }
   ],
   "focus": [
