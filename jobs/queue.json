@@ -432550,9 +432550,14 @@
           "at": "2026-12-03T22:06Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:07Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Re-hold J3580 on the J4101 verdict, then finish",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432566,12 +432571,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T22:06Z",
+        "at": "2026-12-03T22:07Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read original job and ruling",
+          "Re-hold J3580",
+          "Finish and report"
+        ]
       }
     },
     {
