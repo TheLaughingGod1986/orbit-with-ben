@@ -421758,10 +421758,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T08:51Z",
+      "eta": "2026-12-03T09:51Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T07:36Z",
       "result": "",
@@ -421810,6 +421810,11 @@
           "at": "2026-12-03T08:49Z",
           "by": "codex",
           "what": "reopened: J4549 verified condition satisfied: J4516 done at 08:15Z; GitHub confirms PR 888 exact 90146c98 merged via 574cd096, approval PR 894 merged via 28322c07, and PRs 890/891/893 merged. Board and both prompt pins unchanged. Reopen for administrative closure only. Later repair PR 895 changed runner bytes; old RUNNER_PASS does not cover it. J4546 updated exact approval and J4517 independent production hold remain unchanged. No new production PASS, generation or spend."
+        },
+        {
+          "at": "2026-12-03T08:51Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Close the reopened parent review so the picture job can proceed",
@@ -421818,7 +421823,15 @@
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T08:51Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4545",
