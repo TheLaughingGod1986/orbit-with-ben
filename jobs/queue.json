@@ -427455,9 +427455,14 @@
           "at": "2026-12-03T23:41Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4590; starting pre-upload verification for OWB 064 Short 4 v11 (Why Does Uranus Roll Sideways?)"
+        },
+        {
+          "at": "2026-12-03T23:43Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: NAS master SHA-256 b24a11ed...d1fb (80,642,629 B) and cover 8ea4df8f...a9f0 (285,221 B) match J4559/PR #1669 and iCloud UAT sizes; live API confirms no existing upload and Mon 2027-01-11T11:30Z slot is free and Rule-35 clean; parent 7WOH8YGkPgU live title is 'Solar System Explained: Every Planet in 12 Minutes'"
         }
       ],
-      "remaining_action": "Verify NAS/UAT SHA-256 hashes, PR #1669 package, cadence slot, and no existing upload",
+      "remaining_action": "Build clean worktree, sync PR #1669 package with live parent title, run gates & dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -427480,9 +427485,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-03T23:41Z",
+        "at": "2026-12-03T23:43Z",
         "by": "gemini",
         "plan": [
           "Verify inputs, hashes, slot & no duplicate",
@@ -427492,7 +427497,7 @@
           "Verify API & Studio readbacks + register UPLOADS/library",
           "Open PR, report on thread & park for Chief"
         ],
-        "note": "Claimed J4590; starting pre-upload verification for OWB 064 Short 4 v11 (Why Does Uranus Roll Sideways?)"
+        "note": "Step 1 done: NAS master SHA-256 b24a11ed...d1fb (80,642,629 B) and cover 8ea4df8f...a9f0 (285,221 B) match J4559/PR #166"
       },
       "taskKeys": [
         "OWB:064"
