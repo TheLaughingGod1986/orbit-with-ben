@@ -425881,18 +425881,31 @@
           "at": "2026-12-03T16:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started; reading script and sources"
         }
       ],
-      "remaining_action": "WW2 019 P-38 Lightning (6/6): independent claims check of script v01",
+      "remaining_action": "Gathering the direct sources for the P-38 claims",
       "kind": "facts",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T16:38Z",
+        "of": 4,
+        "at": "2026-12-03T16:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gather direct sources",
+          "Check every claim",
+          "Write CLAIMS_CHECK_v01.md",
+          "Open PR and park for Chief"
+        ],
+        "note": "Started; reading script and sources"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4586",
