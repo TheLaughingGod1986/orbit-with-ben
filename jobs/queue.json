@@ -424394,23 +424394,28 @@
           "at": "2026-12-03T14:15Z",
           "by": "codex",
           "what": "step 1 of 3 done: API confirmed correct channel, Private and scheduled 5 Dec 17:00Z. Baseline saved."
+        },
+        {
+          "at": "2026-12-03T14:17Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Status-only API update succeeded; fresh API read now Private with publishAt absent (initial immediate read was stale)."
         }
       ],
-      "remaining_action": "Clear only the Mosquito publish date",
+      "remaining_action": "Verify Studio and commit the held film record",
       "due": "2026-12-03T14:05:41Z",
       "kind": "studio",
       "urgent": 8,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T14:15Z",
+        "at": "2026-12-03T14:17Z",
         "by": "codex",
         "plan": [
           "Check current video state",
           "Clear publish date",
           "Verify and record"
         ],
-        "note": "API confirmed correct channel, Private and scheduled 5 Dec 17:00Z. Baseline saved."
+        "note": "Status-only API update succeeded; fresh API read now Private with publishAt absent (initial immediate read was stale)."
       },
       "taskKeys": [
         "WW2:006"
