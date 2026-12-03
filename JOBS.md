@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4507 | mini | open | – | – | 008 upload · listing · HOS 008 Leyden-jar Short v04: package and stage passed Short for Ben watch |  |
 | J4508 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) |  |
 | J4509 | mini | open | – | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
+| J4510 | any | open | – | – | review · Verify condition for J4467 |  |
 
 Recently finished:
 

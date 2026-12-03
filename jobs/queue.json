@@ -1,5 +1,5 @@
 {
-  "next_id": 4510,
+  "next_id": 4511,
   "jobs": [
     {
       "id": "J0001",
@@ -414920,6 +414920,11 @@
           "at": "2026-12-02T18:56Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review."
+        },
+        {
+          "at": "2026-12-03T00:57Z",
+          "by": "relay",
+          "what": "condition verification queued: J4510"
         }
       ],
       "remaining_action": "Publishing the finished fixes to the existing pull request for Chief review",
@@ -414940,7 +414945,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review.",
-        "check_at": "2026-12-03T00:56:35+00:00"
+        "check_at": "2026-12-03T01:57:27+00:00",
+        "recheck_task": "J4510"
       }
     },
     {
@@ -417972,6 +417978,37 @@
       "remaining_action": "Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs)",
       "for": "claudecode",
       "kind": "assembly"
+    },
+    {
+      "id": "J4510",
+      "title": "Verify condition for J4467",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4467: publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4467 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T00:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T00:57Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publishing the finished fixes to the existing pull request for Chief review",
+      "kind": "review",
+      "recheck_of": "J4467",
+      "due": "2026-12-03T01:57:27+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
