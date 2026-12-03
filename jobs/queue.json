@@ -331000,17 +331000,24 @@
           "at": "2026-12-03T22:00Z",
           "by": "relay",
           "what": "condition verification queued: J4662"
+        },
+        {
+          "at": "2026-12-03T22:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T20:30:00Z"
         }
       ],
-      "remaining_action": "Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Chief: rule on Shorts (J4101) and film 007 (J3481); then, if a Short has sent 10+ viewers to its long, build this Short",
       "due": "2026-12-29T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second floating dry docks Short about how a 10-section dock unbolted one piece and lifted itself out of the sea",
       "hold": {
         "type": "input",
-        "condition": "Chief's test pause (29 Nov), not a Ben instruction: B-29 got 3 impressions in 17 h, all search (J4081), against pilot 2's 896 before any Short. New Field Order History Shorts are paused until film 004's 48-hour read (Thu 3 Dec 17:05Z) shows whether long-film reach recovers without them. Held, not cancelled; J4096 decides on 3 Dec whether builds resume.",
-        "check_at": "2026-12-03T23:00:52+00:00",
-        "recheck_task": "J4662"
+        "condition": "Not lifted: (1) Chief J4096 ruling (codex, 2 Dec 20:29Z, ww2 PR #270) found film 004 reach did not recover and kept new Field Order History Shorts paused until the J4101 channel verdict (ww2 studio/RULES.md Rule 1, LEARNINGS #29, SHORTS_PLAN header); J4101 is still blocked to 7 Dec 17:30Z and its prerequisite J3947 was cancelled 3 Dec, so the Chief must re-base J4101. (2) 007-S2 is a second Short: needs a live Short to send 10+ viewers to its long in 7 days (26 Nov Chief hold, LEARNINGS #15); no such result recorded. (3) Parent WW2:007 held with no air date (J3481, blocked manual to 2026-12-10T20:13Z: 4/6 at most, FOH needs 6/6); script not locked, no post-reset VO, picture todo.",
+        "check_at": "2026-12-10T20:30:00Z",
+        "last_recheck": "J4662",
+        "checked_at": "2026-12-03T22:23:27+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
