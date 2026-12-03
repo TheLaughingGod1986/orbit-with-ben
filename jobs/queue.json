@@ -424151,20 +424151,32 @@
           "at": "2026-12-03T14:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus",
+      "remaining_action": "Inspecting OWB rules, thread, package manifest, script, and cover image",
       "for": "gemini",
       "kind": "review",
       "plain": "Checking the title and cover for the Venus and Uranus Short",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T14:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect rules, package, script and 168px cover",
+          "Write independent Gemini critique",
+          "Commit critique to main from clean worktree",
+          "Finish job and report on thread"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4571",
