@@ -423660,9 +423660,14 @@
           "at": "2026-12-03T14:09Z",
           "by": "codex",
           "what": "step 1 of 3 done: Disk and ownership inventory complete: 44.54 GiB of candidate scratch belongs to done jobs with no open-job folder references. Detached hash-verified offload running in tmux J4561-offload; repositories and symlinks are excluded."
+        },
+        {
+          "at": "2026-12-03T14:11Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Interim report committed and PR opened; first 2.93 GiB J3787-006 folder is copying, so no bytes claimed freed yet. Tmux J4561-offload, log ~/_desk/logs/J4561-offload.log, exit receipt ~/_desk/logs/J4561-offload.done, results ~/_desk/J4561/results.json. Both volume targets remain unmet."
         }
       ],
-      "remaining_action": "Copying finished scratch to the NAS and verifying every file before freeing local space",
+      "remaining_action": "Let the verified NAS offload finish, then record recovered space and continue internal-disk recovery",
       "for": "codex",
       "kind": "studio",
       "urgent": 6,
@@ -423670,14 +423675,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-03T14:09Z",
+        "at": "2026-12-03T14:11Z",
         "by": "codex",
         "plan": [
           "Inspect disk and job ownership",
           "Archive and verify finished scratch",
           "Record results and publish report"
         ],
-        "note": "Disk and ownership inventory complete: 44.54 GiB of candidate scratch belongs to done jobs with no open-job folder refer"
+        "note": "Interim report committed and PR opened; first 2.93 GiB J3787-006 folder is copying, so no bytes claimed freed yet. Tmux "
       }
     },
     {
