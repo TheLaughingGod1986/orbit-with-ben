@@ -1,5 +1,5 @@
 {
-  "next_id": 4591,
+  "next_id": 4592,
   "jobs": [
     {
       "id": "J0001",
@@ -426080,6 +426080,36 @@
         "version": "v11",
         "handled": true
       }
+    },
+    {
+      "id": "J4591",
+      "title": "WW2 015 Higgins Boat: correct pre-ramp gunwale pictures in v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief FIX ruling from J4558 (codex, elected Chief; checked relay status 3 Dec 2026). Zero spend. Produce a new v03 of WW2:015 Higgins Boat with a narrowly scoped picture-only correction; do not overwrite v01/v02.\n\nExact reviewed v02: NAS film 07_Edit/J4557-cut-v02/higgins_boat_cut_v02.mp4, sha256 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4.\n\nBlocking remaining mismatch: E016/E017, 02:06.50–02:24.38. The narration describes men climbing high sides of the pre-ramp boats; specifically at 02:19.06–02:22.92 it says no artillery piece or truck could climb a four-foot gunwale. E017 displays 31_26-G-1788.jpg: two clearly ramp-equipped landing craft with lowered bows, men and a jeep in the surf. E016 also shows open-ramp boats against the preceding high-side problem. Replace these two pictures with verified solid-bow/high-gunwale views supporting the obstacle, not the later ramp solution. Existing approved archive first; reallocate nearby shots as needed to preserve >=60 s end-to-start visual-ID gaps and <=3 appearances. Do not simply reuse photo 08 here: its surrounding uses currently make that fail the repeat limit. No new voice, music, generated picture, or paid assets. Existing claims/voice remain locked. Scope is two contradictory shots plus only the neighbouring substitutions needed for reuse spacing.\n\nPreserve exact v02 audio stream (copy/remux, verify demuxed audio hash unchanged), duration, narration timing, J4504 repairs, cleaned SRT. Re-run unmodified house gates with existing FOH scope; check every changed shot against the exact timed words and all visual-identity repeats. Record new NAS master hash and changed rows. Do not call film PASS, stage UAT, upload or schedule. A separate non-producer check of v03 follows, then elected Chief PASS and Ben's phone watch. Latest Chief instruction: first 17:00 London slot after Ben OK, Fri 4 Dec if OK by about 11:00, otherwise Sat 5 Dec; readiness gates win.\n\nReview evidence: /Volumes/MiniWork/scratch/j4558-evidence (frame_015.jpg, frame_016.jpg, sheet_01.jpg, 143 extracted frames and fresh gates); text report on branch codex/j4558-qa in /Volumes/MiniWork/scratch/j4558-qa under film 07_Edit/QA_REVIEW_J4558_v02.md. Evidence publication does not block repair.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T16:00Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Replace two pre-ramp pictures and preserve the checked sound mix",
+      "due": "2026-12-03T23:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing two pictures that contradict the Higgins Boat narration"
     }
   ],
   "focus": [
