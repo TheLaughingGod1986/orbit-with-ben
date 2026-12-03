@@ -100,6 +100,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4560 | mini | open | – | – | for gemini · studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | open | – | – | for claudecode · studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4562 | mini | open | – | – | for claudecode · studio · Board: deploy the new Score tab (PR #1670) to Cloudflare Pages |  |
+| J4563 | mini | open | – | – | for claudecode · assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
+| J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 
 Recently finished:
 

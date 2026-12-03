@@ -1,5 +1,5 @@
 {
-  "next_id": 4563,
+  "next_id": 4565,
   "jobs": [
     {
       "id": "J0001",
@@ -423442,6 +423442,64 @@
       "for": "claudecode",
       "kind": "studio",
       "urgent": 8
+    },
+    {
+      "id": "J4563",
+      "title": "Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 3 Dec: Orbit and HOS Shorts go to Facebook through Buffer with no AI label and no AI line in the caption, though they use the same cloned voice; Field Order History clips already add 'Narrated with an AI version of my voice.' (CLIP_DISCLOSURE_LINE in 07_Content-Ops/src/lib/publishing/buffer-mirror.ts). Make the owb and hos mirror add that same line to every Facebook post of a video (Shorts and longs with media), kept after the link and before trailing hashtags, never twice, within Facebook's text limit (refuse, never cut). Instagram and TikTok keep isAiGenerated true as now. Leave already-scheduled posts alone. Tests in 07_Content-Ops/tests; npm test, typecheck and lint. PR, park for Chief review. £0, nothing posted.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T11:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T11:22Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History)",
+      "for": "claudecode",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4564",
+      "title": "Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 3 Dec: 'What's the best way we can get it done automatically and dynamically?' Buffer has no Facebook AI-label field. Meta's Reels Publishing API does: POST /{page-id}/video_reels, upload_phase=finish, `is_ai_generated: true` (Graph API v27.0; needs a Page access token with pages_show_list, pages_read_engagement, pages_manage_posts; 30 API posts per 24 h per Page). Build it in 07_Content-Ops (TypeScript, beside buffer-mirror):\n1. A Meta client: start upload, upload from our public R2 media URL (file_url) or bytes, finish with video_state SCHEDULED + scheduled_publish_time (or PUBLISHED), description = the same Facebook caption text the Buffer plan builds (link + AI-voice line + hashtags), is_ai_generated true always.\n2. Per profile (owb, hos, ww2): when META_PAGE_TOKEN_<OWB|HOS|WW2> and the Page id are set, Facebook VIDEO posts (mirrored Shorts, FOH clips) go through Meta instead of Buffer; Buffer keeps Instagram, Threads, TikTok and Facebook link posts. Without a token nothing changes (FOH Facebook clips stay held; owb/hos as today).\n3. Same records and safety as Buffer: one ledger entry per video+network, never post twice, the daily check reconciles and deletes a scheduled Reel whose parent long is no longer public, the first-clip watch gate and Ben's watch gate unchanged, refuse rather than trim captions.\n4. `--dry-run` and a read-only `meta-check` that verifies each token's Page and permissions without posting. Tests with a mocked Graph API (no live calls in tests).\nNever print or commit a token. Tokens go in 07_Content-Ops/.env on the Mini only (Ben adds them with a silent read, as he did BUFFER_WW2_API_KEY). PR, park for Chief review. After merge and Ben's tokens: one live test on the St Nazaire clip (FOH), confirm the AI info label shows on the Page, then switch on.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 360,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T11:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T11:22Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels",
+      "for": "claudecode",
+      "kind": "assembly"
     }
   ],
   "focus": [
