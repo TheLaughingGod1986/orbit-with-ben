@@ -1,5 +1,5 @@
 {
-  "next_id": 4560,
+  "next_id": 4561,
   "jobs": [
     {
       "id": "J0001",
@@ -423351,6 +423351,36 @@
         "type": "short"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1669"
+    },
+    {
+      "id": "J4560",
+      "title": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Ben, in chat (3 Dec ~10:30Z):** tapping review buttons on https://board.oppti.dev shows \"Not sent: This phone isn't linked to the board yet\" (screenshot looks like a Mac or iPad browser; earlier ones were his iPhone). The board itself is fine: /api/pair is set up on the live host (a dummy POST returns 'expired or isn't valid', not 'isn't set up'). His browser just has no valid studio_ben cookie. Same job as J2831 (14 Nov), which worked.\n\n**Do.**\n1. Make TWO fresh links with `python3 scripts/board_pair_link.py --out <private path>` (one for his iPhone, one for his Mac/iPad: each link works once, on one browser). Check each points at https://board.oppti.dev.\n2. Put each in Ben's own unshared iCloud Drive root as a small page holding one big tappable link plus a plain-text copy, mode 0600: `Link iPhone to the board.html` and `Link Mac or iPad to the board.html`. Check the folder is shared with nobody.\n3. Never print a link: not in output you keep, the job result, a log, git, the board or the thread.\n4. One line on the thread in plain words: open the file in iCloud Drive (Files app on iPhone, Finder on Mac) in the SAME browser he uses for the board (Safari; on iPhone use the board in Safari, not a home-screen icon, or open the link from there), tap the link once, then the buttons work.\n5. Block with a 24 h check: confirm in the #219 store that the nonces were used (pairs), then delete both files and record that. Nothing is approved by this job; £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T10:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T10:35Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
+      "for": "gemini",
+      "kind": "studio",
+      "urgent": 5
     }
   ],
   "focus": [

@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4560.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4556 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4557 | mini | claimed | gemini | 2026-12-03T14:12Z | 015 edit · assembly · WW2 015 Higgins Boat: v02 recut with the J4504 fixes |  |
 | J4558 | mini | open (after J4557) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
+| J4560 | mini | open | – | – | for gemini · studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 
 Recently finished:
 
