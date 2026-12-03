@@ -1,5 +1,5 @@
 {
-  "next_id": 4605,
+  "next_id": 4606,
   "jobs": [
     {
       "id": "J0001",
@@ -413294,6 +413294,11 @@
           "at": "2026-12-02T16:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-03T17:55:00Z"
+        },
+        {
+          "at": "2026-12-03T17:59Z",
+          "by": "relay",
+          "what": "condition verification queued: J4605"
         }
       ],
       "remaining_action": "Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
@@ -413317,10 +413322,11 @@
       "hold": {
         "type": "input",
         "condition": "BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Rechecked 2 Dec 2026 16:57Z with node --env-file: absent (the OWB and HOS Buffer keys are present); social/ww2/BUFFER_CHANNELS.json not created. Creating the Buffer access token is an account sign-in step, so only Ben (or a key already placed locally) can clear it. All J4445 gates unchanged: exact link --channel ww2, clip disclosure evidence, public FOH-owned parent via API, dry-run only, firstClipWatch null; the J4417 watch card is separate and still open.",
-        "check_at": "2026-12-03T17:55:00Z",
+        "check_at": "2026-12-03T18:59:24+00:00",
         "last_recheck": "J4446",
         "checked_at": "2026-12-02T16:56:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4605"
       }
     },
     {
@@ -427431,6 +427437,37 @@
       "remaining_action": "Provide real green CI for the Stuka review and return evidence for merge",
       "kind": "assembly",
       "plain": "Adding automated document checks so the Stuka review can be merged"
+    },
+    {
+      "id": "J4605",
+      "title": "Verify condition for J4445",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4445: BUFFER_WW2_API_KEY must be present and non-empty in the Mini local 07_Content-Ops/.env (boolean-only check). Rechecked 2 Dec 2026 16:57Z with node --env-file: absent (the OWB and HOS Buffer keys are present); social/ww2/BUFFER_CHANNELS.json not created. Creating the Buffer access token is an account sign-in step, so only Ben (or a key already placed locally) can clear it. All J4445 gates unchanged: exact link --channel ww2, clip disclosure evidence, public FOH-owned parent via API, dry-run only, firstClipWatch null; the J4417 watch card is separate and still open.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4445 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T17:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T17:59Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the local Field Order History Buffer setup, then preparing its first clip dry run",
+      "kind": "review",
+      "recheck_of": "J4445",
+      "due": "2026-12-03T18:59:24+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
