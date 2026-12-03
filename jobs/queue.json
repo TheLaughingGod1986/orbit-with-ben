@@ -423513,13 +423513,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T13:58Z",
-      "eta": "2026-12-03T14:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:35Z",
-      "result": "",
+      "result": "Waiting for: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.",
       "history": [
         {
           "at": "2026-12-03T10:35Z",
@@ -423560,9 +423560,19 @@
           "at": "2026-12-03T14:01Z",
           "by": "codex",
           "what": "step 3 of 3 done: Private page delivered for Chrome; ubiquitous metadata confirms iCloud item, shared resource value nil and no sharing attributes on file or root. Set a 24-hour nonce-use verification and cleanup follow-up; no review approved and no spend."
+        },
+        {
+          "at": "2026-12-03T14:01Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce."
+        },
+        {
+          "at": "2026-12-03T14:01Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T14:02:00Z"
         }
       ],
-      "remaining_action": "Waiting to check whether the Mac pairing link was used, then remove the private page",
+      "remaining_action": "Checking tomorrow whether the Mac board link was used, then removing the private page",
       "kind": "studio",
       "urgent": 7,
       "due": "2026-12-03T13:45:31+00:00",
@@ -423577,6 +423587,11 @@
           "Record delivery and next-day cleanup check"
         ],
         "note": "Private page delivered for Chrome; ubiquitous metadata confirms iCloud item, shared resource value nil and no sharing at"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.",
+        "check_at": "2026-12-04T14:02:00Z"
       }
     },
     {
