@@ -424496,13 +424496,13 @@
       "stage": "upload",
       "after": "J4571",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T14:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T13:49Z",
-      "result": "Waiting for: J4569 (codex.md independent critique in 05_Analytics/tests/panels/owb-064-short02-venus-uranus/) is committed on main, or 24h fallback deadline 2026-12-04T13:49:00Z has passed (J4569 created 2026-12-03T13:49Z is open for codex; only gemini.md 5d5d36425d and cursor.md a219f56a17 exist, both written by gemini)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T13:49Z",
@@ -424538,6 +424538,11 @@
           "at": "2026-12-03T14:23Z",
           "by": "relay",
           "what": "condition verification queued: J4576"
+        },
+        {
+          "at": "2026-12-03T14:46Z",
+          "by": "codex",
+          "what": "reopened: J4102 Chief review: dependency satisfied now. J4569 done; codex.md committed on main at 17103043a5, alongside gemini.md and cursor.md. Resume panel synthesis immediately; no need to wait for 24h cutoff. Count the two Gemini-authored slots as one model perspective, not two independent votes. Preserve approved title, v01 cut, and J4285 2 Jan slot. Resolve repeated cover copy under Shorts rules and keep parent name/link on description first line per delivery brief. Record DECISION.md and any implementation dependency before requesting J4102 reopen; no upload in J4572."
         }
       ],
       "remaining_action": "Wait for J4569 codex.md critique (or 2026-12-04T13:49Z 24h fallback), then synthesize DECISION.md and reopen J4102",
@@ -424551,27 +424556,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T14:22Z",
-        "by": "gemini",
-        "plan": [
-          "Verify all three panel critiques exist",
-          "Weigh critiques and write DECISION.md",
-          "Reopen J4102 and post summary"
-        ],
-        "note": "Checked 05_Analytics/tests/panels/owb-064-short02-venus-uranus/: gemini.md (5d5d36425d, J4570) and cursor.md (a219f56a17"
-      },
       "taskKeys": [
         "OWB:064"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4569 (codex.md independent critique in 05_Analytics/tests/panels/owb-064-short02-venus-uranus/) is committed on main, or 24h fallback deadline 2026-12-04T13:49:00Z has passed (J4569 created 2026-12-03T13:49Z is open for codex; only gemini.md 5d5d36425d and cursor.md a219f56a17 exist, both written by gemini)",
-        "check_at": "2026-12-03T15:23:47+00:00",
-        "recheck_task": "J4576"
-      }
+      ]
     },
     {
       "id": "J4573",
