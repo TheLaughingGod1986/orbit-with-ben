@@ -427407,9 +427407,14 @@
           "at": "2026-12-03T20:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:15Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4595; initial retention_autopsy inspect run completed (29 impr, 0.0% CTR, 4 views at 37.7h snapshot)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on aW1cF9DPcY8, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/aW1cF9DPcY8_48h.md",
+      "remaining_action": "Inspecting RSI, funnel metrics, live packaging state, and locating WW2:005 master MP4",
       "due": "2026-12-04T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -427421,12 +427426,20 @@
       "plain": "Analyse why viewers stayed or left on \"St Nazaire Raid: Disguised as a German Warship\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T20:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & funnel",
+          "Cut & watch 40s clips",
+          "Write autopsy & LEARNINGS",
+          "Post report & finish"
+        ],
+        "note": "Claimed J4595; initial retention_autopsy inspect run completed (29 impr, 0.0% CTR, 4 views at 37.7h snapshot)"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4596",
