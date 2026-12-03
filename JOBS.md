@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4504 | mini | open (after J4503) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4506 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4492 Geminids v01 FIX ruling via Claude Code privacy review |  |
-| J4508 | mini | blocked | claudecode | – | 013 picture · for claudecode · qa · HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) |  |
+| J4508 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) |  |
 | J4509 | mini | open | – | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
 | J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
 | J4511 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
