@@ -424316,15 +424316,20 @@
           "at": "2026-12-03T17:37Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T17:38Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Mirror code read; design: Meta client behind the existing Buffer client interface, meta: post ids in the same ledger"
         }
       ],
-      "remaining_action": "reading the Buffer mirror code",
+      "remaining_action": "writing the Meta client and per-channel routing",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T17:37Z",
+        "at": "2026-12-03T17:38Z",
         "by": "claudecode",
         "plan": [
           "Read Buffer mirror code",
@@ -424332,8 +424337,12 @@
           "Route Facebook video through Meta",
           "Tests and meta-check",
           "PR and park for Chief"
-        ]
-      }
+        ],
+        "note": "Mirror code read; design: Meta client behind the existing Buffer client interface, meta: post ids in the same ledger"
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     },
     {
       "id": "J4565",
