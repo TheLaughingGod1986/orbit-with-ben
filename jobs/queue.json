@@ -420815,9 +420815,14 @@
           "at": "2026-12-03T15:11Z",
           "by": "relay",
           "what": "condition verification queued: J4582"
+        },
+        {
+          "at": "2026-12-03T15:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
         }
       ],
-      "remaining_action": "Publish and merge the committed decision records through J4551, then verify the handoff",
+      "remaining_action": "Wait for J4551 to publish the reviewed decision records after Claude Code sign-in, then verify elected-Chief merge",
       "kind": "chief",
       "plain": "Chief sign-off on the repaired astronaut weightlessness Short before Ben's watch",
       "escalated_at": "2026-12-03T04:30Z",
@@ -420838,9 +420843,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J4529-chief codex/J4529-short-pass. Finished decision records at 461cb1c0; automatic review refused push. J4551 handles privacy review/publication and elected-Chief merge. Internal Short PASS posted on HOS desk 7373142728; PRs 889/892 merged; J4550 stages UAT package. J4511 action updated, existing protected hold retained.",
-        "check_at": "2026-12-03T16:11:47+00:00",
-        "recheck_task": "J4582"
+        "condition": "J4582 verified 3 Dec: decision commit 461cb1c0 remains local; fresh GitHub searches find no codex/J4529-short-pass branch or PR, and decision files are absent from main. J4551 must publish via Claude Code after its recorded Ben sign-in hold is resolved, then elected Chief merges. Prior internal Short PASS stands; Ben watch approval remains required, with no upload or schedule authorized.",
+        "check_at": "2026-12-03T18:00:00Z",
+        "last_recheck": "J4582",
+        "checked_at": "2026-12-03T15:24:46+00:00",
+        "checked_by": "codex"
       }
     },
     {
