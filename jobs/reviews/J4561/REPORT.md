@@ -69,3 +69,31 @@ The required mini_repair dry run completed: it retained worktrees, proposed cach
 Resume: check `~/_desk/logs/J4561-offload.done`, the existing tmux session, log and results before doing anything; do not start another copy while this runner lives. After exit, address retained folders with fresh ownership and hash checks, continue internal-volume recovery, and update this PR. J4561 remains unfinished at step 1 of 3 and must be released while copying continues. Cost £0.
 
 Thread read to #7383291695.
+
+## Continuation checkpoint — 2026-12-03T18:13:45.261130+00:00
+
+Gemini covering.
+
+### Completed in this run
+1. **Verified `J4561-offload` completion (`exit 0`):** `/Users/benjaminoats/_desk/logs/J4561-offload.done` recorded exit `0`. Cumulative verified NAS moves from `/Volumes/MiniWork/scratch`: **55 folders, 31,217,543,141 bytes (29.07 GiB)** freed (`18` folders retained for safety). No duplicate copy was started.
+2. **Removed 251 clean, pushed, done/cancelled-job git worktrees (`0` errors):** Audited all worktrees across Orbit With Ben (`134`), History of Science (`60`), and Field Order History (`57`) — `246` on `/Volumes/MiniWork` and `5` on the internal Data volume. Every removed worktree was verified to belong to a `done` or `cancelled` job, have no reference in any open/claimed/blocked job, have empty `git status --porcelain`, and have its `HEAD` commit present on `origin` (`git branch -r --contains HEAD`), followed by `git worktree prune`. Full list recorded in `RECEIPTS.json`.
+   - `/Volumes/MiniWork` free space jumped from **27.49 GiB to 129.50 GiB** (**target >= 30 GB met and exceeded by +99.5 GiB**).
+3. **Internal Data volume safe lossless recovery:**
+   - Ran `python3 scripts/mini_repair.py --apply --caches-only --json` (+12 MB).
+   - Removed verified clean pushed standalone clones/caches for finished jobs with zero active references: `/Users/benjaminoats/_desk/j2693-queue` (`J2693` done, `0` commits ahead of `origin/main`, clean), `/Users/benjaminoats/_desk/state/capacity/queue-checkout` (Nov 5 clean clone on `origin/main`), `/private/tmp/J4540-queue` (`J4540` done, clean clone on `origin/main`), and `/private/tmp/j4518-npm-cache` (`J4518` done, npm cache). Left `/private/tmp/chiefq` untouched (active mtime) and left `/Users/benjaminoats/_desk/J2772-oppti` untouched (unpushed commit).
+   - Ran lossless `git repack -d` in `/Users/benjaminoats/YouTube/orbit-with-ben` (no prune): packed `4.15 GiB` of loose objects down to `50.12 MiB` loose / `1.27 GiB` pack, reclaiming ~4.05 GiB on the Data volume with zero object deletion.
+4. **Started detached Data-volume verified NAS offloader (`tmux J4561-data-offload`):**
+   - Command: `/Users/benjaminoats/_desk/J4561/offload_data_volume.py`
+   - Log: `/Users/benjaminoats/_desk/logs/J4561-data-offload.log`
+   - Exit receipt (absent while running): `/Users/benjaminoats/_desk/logs/J4561-data-offload.done`
+   - Incremental receipts: `/Users/benjaminoats/_desk/J4561/data_results.json`
+   - Scope: ~16+ GB of untracked finished October-test media (`APOPHIS_REPLICATION_TEST_2026-10`, `STANDALONE_SHORTS_TEST_2026-10` on OWB and HOS), untracked media of shipped films with zero active-job references (`OWB 028, 032, 027, 030, 024`; `HOS 004, 003, _Buffer-Backlog`), and finished `_desk` folders (`oppti-j2772`, `state/j2452proxy`, `ww2`, `006`, archived done worktrees), staged to the NAS NVMe share (`/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/`, moved to `/Volumes/data/mac-mini-archive/...` after 01:00). Strictly preserves all git-tracked files, all `scheduled_short_keep_paths()`, `OWB UAT`, active jobs, personal application data, and existing background offloaders (`J4557-space`, `cosr7-move-desk.sh`). Stops automatically once the Data volume reaches `33 GiB` free.
+
+### Current free space
+- **Internal Data volume (`/Users/benjaminoats`):** **16.37 GiB** (`17,579,507,712` bytes) — up from `11.16 GiB` at session start (`2.85 GiB` at J4561 start); **30 GB target not yet met on Data** (actively recovering via `tmux J4561-data-offload`).
+- **`/Volumes/MiniWork`:** **128.89 GiB** (`138,390,208,512` bytes) — up from `27.49 GiB` at session start (`0.70 GiB` at J4561 start); **30 GB target MET**.
+
+### Next step to close J4561
+Check `/Users/benjaminoats/_desk/logs/J4561-data-offload.done` and `/Users/benjaminoats/_desk/J4561/data_results.json` (do not start a second copy while `tmux J4561-data-offload` is still running). Once `.done` is present and the Data volume is `>= 30 GB` free, record final before/after space and verified NAS receipts in this PR and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
+
+Thread read to #7387688739.
