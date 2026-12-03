@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
-| J4578 | mini | open | – | – | review · Verify condition for J4558 |  |
+| J4578 | mini | claimed | codex | 2026-12-03T17:09Z | review · Verify condition for J4558 |  |
 | J4579 | mini | claimed | gemini | 2026-12-03T16:07Z | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
 | J4581 | mini | open | – | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
