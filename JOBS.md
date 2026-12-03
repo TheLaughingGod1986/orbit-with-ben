@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4658 | mini | open | – | – | chief · J4656 independent failed-generation code review (HOS PR 908) | J4656 |
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
-| J4662 | mini | open | – | – | review · Verify condition for J3578 |  |
+| J4662 | mini | claimed | claudecode | 2026-12-04T00:22Z | review · Verify condition for J3578 |  |
 | J4665 | mini | open | – | – | review · Verify condition for J3581 |  |
 | J4671 | mini | open | – | – | review · Verify condition for J4423 |  |
 
