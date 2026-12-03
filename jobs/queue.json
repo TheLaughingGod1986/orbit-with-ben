@@ -1,5 +1,5 @@
 {
-  "next_id": 4654,
+  "next_id": 4655,
   "jobs": [
     {
       "id": "J0001",
@@ -431471,6 +431471,36 @@
       "due": "2026-12-04T18:00:00Z",
       "kind": "qa",
       "plain": "Settle the old Flow charges blocking anesthesia scenes"
+    },
+    {
+      "id": "J4654",
+      "title": "HOS 011 / J4639: Make four free start frames for the anesthesia test scenes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4636/J4639 (HOS PR 905, 07_Edit-Project/J4639_REVIEW.md). From 5 Dec 2026 00:00 UTC make exactly four start-frame stills, for P1:01a, P1:01b, P1:02b and P2:03a, with the existing guarded Flow still route, only at a verified live price of zero: otherwise stop for Chief. 16:9, house style refs pinned in HYBRID_SCOPE_v01_J4638.json; P2:03a on-model to the Explorer master. No text, no injury, 1800/1840s accurate. Archive on studio-live with SHA-256, write the reference manifest (row_id -> path, sha256), all PENDING_REVIEW, and hand to J4639 for independent review. No video Create, no retake spend.\nIf claimed before 5 Dec 2026 00:00 UTC, record a date hold: jobs.py wait --type date --release-at-time --check-at 2026-12-05T00:00Z. Do not create early.\n",
+      "ref": "J4639",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4638",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T21:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T21:15Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 / J4639: Make four free start frames for the anesthesia test scenes",
+      "due": "2026-12-05T08:00:00Z",
+      "kind": "image",
+      "plain": "Make free start frames for the anesthesia test scenes"
     }
   ],
   "focus": [
