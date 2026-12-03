@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4661 | mini | open | – | – | review · Verify condition for J3577 |  |
 | J4662 | mini | open | – | – | review · Verify condition for J3578 |  |
 | J4665 | mini | open | – | – | review · Verify condition for J3581 |  |
-| J4668 | mini | open | – | – | review · Verify condition for J3584 |  |
+| J4668 | mini | claimed | macbook-2 | 2026-12-04T00:12Z | review · Verify condition for J3584 |  |
 | J4669 | mini | open | – | – | review · Verify condition for J3585 |  |
 | J4670 | mini | open | – | – | review · Verify condition for J3729 |  |
 | J4671 | mini | open | – | – | review · Verify condition for J4423 |  |
