@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4534 | mini | open | – | – | for codex · assembly · `gpt-6.1-sol` · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
+| J4536 | mini | open | – | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 
 Recently finished:
 
