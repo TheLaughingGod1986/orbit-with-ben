@@ -1,5 +1,5 @@
 {
-  "next_id": 4532,
+  "next_id": 4533,
   "jobs": [
     {
       "id": "J0001",
@@ -420418,6 +420418,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4532",
+      "title": "HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independent code review of HOS PR 888 at EXACT commit 90146c98df1f6161fc41f3813d18d3332eede839 (row-63 take-4 runner, HOS 013). Split out of J4516 step 2 because Codex, macbook, macbook-2 and Claude Code all produced this code. Reviewer must be Gemini (or Grok if rerouted); a Claude- or Codex-family reviewer is not valid. Use a separate clean worktree at that commit. No generation, no browser Create, no spend, no merge, no code edits.\n\nRead: J4514 ruling and J4516 body in the job queue; board 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v03_row63.json (SHA-256 must be aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7); the FIX findings B1-B8 / N1-N4 on HOS PR 890 (c1d9252d); jobs/reviews/J4518/FINAL.md (the producer's claims, to be tested and not trusted).\n\nVerify independently: every B and N finding is really repaired in the code; exact prompt transport; still-review identity/hash prerequisite; maker/reviewer family rule; single submit and recovery; ledger, reservation, 100-credit cap and 3000 floor; strict 2026-12-05T00:00:00Z cutoff with no silent model fallback; rerun the runner, base and shared Flow tests and the dry run (zero submissions). Say plainly what the unobserved filled Start-slot / ingredient-chip DOM means for safety. If the PR head has moved, say so and review the new head, naming both.\n\nRecord PASS or FIX with file:line evidence for the exact commit in a records-only review file, plus reviewer model identity, then finish this job. PASS here is the independent code review only. The elected Chief still decides the runner PASS and the merge in J4516; J4517 stays locked until then.\n",
+      "ref": "J4516",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T04:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T04:33Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Gemini reviews the exact repaired commit and records PASS or FIX",
+      "due": "2026-12-04T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently checking the repaired safeguards for the replacement Darwin book shot"
     }
   ],
   "focus": [
