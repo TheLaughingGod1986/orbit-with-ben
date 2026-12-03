@@ -426654,20 +426654,32 @@
           "at": "2026-12-03T17:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T17:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4558's commit, then park the PR for merge",
+      "remaining_action": "privacy review of the diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@bbfedd5",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T17:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check branch state",
+          "Privacy review",
+          "Push and open PR",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J4594",
