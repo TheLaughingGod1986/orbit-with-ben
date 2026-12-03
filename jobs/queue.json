@@ -422564,9 +422564,14 @@
           "at": "2026-12-03T09:12Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T09:13Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Read J4539 hold and J4538 completion history; checking exact merged evidence."
         }
       ],
-      "remaining_action": "Verify readiness: Once Chief merges J4538 PR #1665 into origin/main, read 54sAav3iMQw's 48h Studio numbers in channels/ww2/05_Analytics/READS.md and board.json, score open ww2-chan",
+      "remaining_action": "Verify the merged Mark 14 Torpedo analytics and reopen its rules review",
       "kind": "review",
       "recheck_of": "J4539",
       "due": "2026-12-03T05:00:28+00:00",
@@ -422582,11 +422587,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T09:12Z",
+        "at": "2026-12-03T09:13Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify merged analytics and approval",
+          "Record readiness and reopen rules review",
+          "Post evidence and finish verification"
+        ],
+        "note": "Read J4539 hold and J4538 completion history; checking exact merged evidence."
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     }
   ],
   "focus": [
