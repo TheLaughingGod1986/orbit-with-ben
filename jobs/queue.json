@@ -426453,9 +426453,14 @@
           "at": "2026-12-03T17:53Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T19:26Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T22:00:00Z"
         }
       ],
-      "remaining_action": "Chief decides on PR 277 and queues script v02",
+      "remaining_action": "Waiting for corrected P-38 claims report and genuine green CI from J4627",
       "kind": "facts",
       "progress": {
         "step": 3,
@@ -426473,7 +426478,12 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "escalated_at": "2026-12-03T17:53Z"
+      "escalated_at": "2026-12-03T17:53Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded at ww2 PR 277 comment 7389676169: correct secondary-only/partial PASS labels and incomplete claim coverage. Await J4627 corrected report and real green CI at exact head before re-review; PR 277 unmerged, script unapproved. Existing J4626 owns later rewrite; all other holds unchanged.",
+        "check_at": "2026-12-03T22:00:00Z"
+      }
     },
     {
       "id": "J4586",
