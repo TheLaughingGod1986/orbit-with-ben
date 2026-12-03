@@ -97,3 +97,35 @@ Gemini covering.
 Check `/Users/benjaminoats/_desk/logs/J4561-data-offload.done` and `/Users/benjaminoats/_desk/J4561/data_results.json` (do not start a second copy while `tmux J4561-data-offload` is still running). Once `.done` is present and the Data volume is `>= 30 GB` free, record final before/after space and verified NAS receipts in this PR and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
 
 Thread read to #7387688739.
+
+## Continuation checkpoint — 2026-12-03T19:53:52.570940+00:00
+
+Gemini covering.
+
+### Detached runner status (no duplicate started)
+- **`tmux J4561-data-offload` is still running** (exit receipt `/Users/benjaminoats/_desk/logs/J4561-data-offload.done` is absent; actively transferring `desk_oppti-j2772`, 70,219 files, via `rsync` PIDs `79537`/`79538`). No second NAS offloader was started, and existing background studio offloaders (`J4557-space`, `cosr7-move-desk.sh`) were left untouched.
+- **New verified NAS offload from `J4561-data-offload`:**
+  - `owb_028_A-Star-Is-Coming-Toward-Us` (untracked media of shipped OWB 028): **258 files, 2,010,112,378 bytes (1.87 GiB)** verified on NAS NVMe staging (`/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us`, final `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us`) and freed locally (`MOVED_TO_NAS_J4561_2026-12-03.txt` written; tracked files and scheduled Short keep paths preserved).
+- **Retained target note for next run after `.done`:**
+  - `owb_audits_APOPHIS_REPLICATION_TEST_2026-10` (~3.45 GiB untracked, 5,892 files) was safely retained because `nas_offload.nas_manifest()` hashed an ephemeral macOS NFS AppleDouble sidecar (`._frame_00005.png`) that vanished mid-walk (`FileNotFoundError`) before filtering `._*` names. If Data is still under 30 GB free once `J4561-data-offload.done` appears, re-run `APOPHIS_REPLICATION_TEST_2026-10` skipping `._*` during directory walk to recover ~3.45 GiB cleanly.
+
+### Safe non-overlapping local Data recovery in this run
+1. **Removed 6 verified clean, pushed/rescued done-job git worktrees on Data (~1.90 GB freed, 0 errors):**
+   - `/Users/benjaminoats/_desk/J4386/wt` (`615 MB`, OWB, `J4386` done, `dirty=0`, `ignored=0`, `HEAD ae85ba3271` ancestor of `origin/main` PR #1606).
+   - `/Users/benjaminoats/_desk/J4419/wt` (`5 MB`, OWB, `J4419` done, `dirty=0`, `ignored=0`, `HEAD 03249898a9` ancestor of `origin/main` PR #1615).
+   - `/Users/benjaminoats/_desk/J4454/wt` (`620 MB`, OWB, `J4454` done, `dirty=0`, `ignored=__pycache__` only, `HEAD 041ee7a0e6` squash-merged in `origin/main` PR #1629 — pushed to `origin rescue/mini-2026-12-03-J4454` before removal per J4561 rule 3).
+   - `/Users/benjaminoats/_desk/J4483` (`624 MB`, OWB, `J4483` done, `dirty=0`, `ignored=.pytest_cache/__pycache__` only, `HEAD e64b0d1c3d` squash-merged in `origin/main` PR #1644 — pushed to `origin rescue/mini-2026-12-03-J4483` before removal per J4561 rule 3).
+   - `/Users/benjaminoats/_desk/J3442/wt` (`18 MB`, WW2, `J3442` done, `dirty=0`, `ignored=0`, `HEAD` on `origin`).
+   - `/Users/benjaminoats/_desk/J3561/wt` (`17 MB`, WW2, `J3561` done, `dirty=0`, `ignored=0`, `HEAD` on `origin`).
+   - Left untouched for safety: `_desk/J4348/wt` (11 gitignored media files inside), `_desk/J4104/wt` (3 modified files), `_desk/wt-J2478` (4 modified files + active ref `J2744`), `/private/tmp/J4550-stage` (active ref `J4551`), and `OWB UAT` (active refs).
+2. **Lossless `git repack -d` in Orbit With Ben (no prune):** packed `1.14 GiB` of loose objects down to `38.13 MiB` loose / `1.31 GiB` pack (~1.1 GiB reclaimed on Data with zero object deletion).
+3. **Ran `mini_repair.py --apply` + `--json`** (initial OWB checkout had divergent pull reconciled cleanly; all three checkouts up to date on `origin/main`).
+
+### Current free space
+- **Internal Data volume (`/Users/benjaminoats`):** **18.53 GiB** (`19,898,007,552` bytes; 19.90 GB) — up from `16.37 GiB` at the 18:14Z checkpoint (`2.85 GiB` at J4561 start); **30 GB target not yet met on Data** (actively recovering via `tmux J4561-data-offload`, with 16 targets remaining after `desk_oppti-j2772` plus the ~3.45 GiB `APOPHIS_REPLICATION_TEST_2026-10` retry).
+- **`/Volumes/MiniWork`:** **126.14 GiB** (`135,445,676,032` bytes; 135.45 GB) — **30 GB target MET**.
+
+### Next step to close J4561
+Check `/Users/benjaminoats/_desk/logs/J4561-data-offload.done` and `/Users/benjaminoats/_desk/J4561/data_results.json` (do not start a second copy while `tmux J4561-data-offload` is still running). Once `.done` is present, if Data is still `< 30 GB` free, retry `owb_audits_APOPHIS_REPLICATION_TEST_2026-10` (~3.45 GiB) with `._*` skipped during directory walk. Once Data is `>= 30 GB` free, record final before/after free space and verified receipts on PR #1672 and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
+
+Thread read to #7390172352.

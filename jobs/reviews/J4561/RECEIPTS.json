@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-03T18:13:45.261130+00:00",
+  "observed_at": "2026-12-03T19:53:52.570940+00:00",
   "current_free_bytes": {
-    "/Users/benjaminoats": 17579507712,
-    "/Volumes/MiniWork": 138390208512
+    "/Users/benjaminoats": 19898007552,
+    "/Volumes/MiniWork": 135445676032
   },
   "miniwork_offload_finished_exit_0": {
     "before": {
@@ -2527,5 +2527,109 @@
       },
       "updated_at": "2026-12-03T18:09:09.164359+00:00"
     }
+  },
+  "data_offload_checkpoint_1953z": {
+    "observed_at": "2026-12-03T19:53:52.570940+00:00",
+    "tmux_session": "J4561-data-offload",
+    "done_receipt_present": false,
+    "log": "/Users/benjaminoats/_desk/logs/J4561-data-offload.log",
+    "done_receipt": "/Users/benjaminoats/_desk/logs/J4561-data-offload.done",
+    "results_file": "/Users/benjaminoats/_desk/J4561/data_results.json",
+    "current_in_progress": "desk_oppti-j2772 (70,219 files, actively copying via rsync PIDs 79537/79538)",
+    "data_results_snapshot": {
+      "before": {
+        "/Users/benjaminoats": 10601889792,
+        "/Volumes/MiniWork": 84997169152
+      },
+      "moved": [
+        {
+          "key": "owb_028_A-Star-Is-Coming-Toward-Us",
+          "mode": "untracked",
+          "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/028_A-Star-Is-Coming-Toward-Us",
+          "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us",
+          "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_028_A-Star-Is-Coming-Toward-Us",
+          "bytes": 2010112378,
+          "files": 258,
+          "note": "Shipped OWB 028 untracked media"
+        }
+      ],
+      "kept": [
+        {
+          "key": "owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+          "mode": "untracked",
+          "why": "FileNotFoundError: [Errno 2] No such file or directory: '/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10/07_Edit-Project/graphics_j1307_v02/code_graphic_ar3_dates_v02/._frame_00005.png'"
+        }
+      ],
+      "skipped": [],
+      "after": {
+        "/Users/benjaminoats": 16628346880,
+        "/Volumes/MiniWork": 137487687680
+      },
+      "updated_at": "2026-12-03T18:51:10.484368+00:00"
+    },
+    "additional_clean_worktrees_removed_on_data": [
+      {
+        "repo": "owb",
+        "path": "/Users/benjaminoats/_desk/J4386/wt",
+        "job": "J4386",
+        "size_mb": 615,
+        "head": "ae85ba3271",
+        "proof": "ancestor of origin/main (PR #1606), dirty=0, ignored=0"
+      },
+      {
+        "repo": "owb",
+        "path": "/Users/benjaminoats/_desk/J4419/wt",
+        "job": "J4419",
+        "size_mb": 5,
+        "head": "03249898a9",
+        "proof": "ancestor of origin/main (PR #1615), dirty=0, ignored=0"
+      },
+      {
+        "repo": "owb",
+        "path": "/Users/benjaminoats/_desk/J4454/wt",
+        "job": "J4454",
+        "size_mb": 620,
+        "head": "041ee7a0e6",
+        "proof": "squash-merged in origin/main ec10dc7b27 (PR #1629) + pushed to origin rescue/mini-2026-12-03-J4454 before removal, dirty=0, ignored=__pycache__ only"
+      },
+      {
+        "repo": "owb",
+        "path": "/Users/benjaminoats/_desk/J4483",
+        "job": "J4483",
+        "size_mb": 624,
+        "head": "e64b0d1c3d",
+        "proof": "squash-merged in origin/main 62b1a27560 (PR #1644) + pushed to origin rescue/mini-2026-12-03-J4483 before removal, dirty=0, ignored=.pytest_cache/__pycache__ only"
+      },
+      {
+        "repo": "ww2",
+        "path": "/Users/benjaminoats/_desk/J3442/wt",
+        "job": "J3442",
+        "size_mb": 18,
+        "head": "342dd0f",
+        "proof": "on origin, dirty=0, ignored=0"
+      },
+      {
+        "repo": "ww2",
+        "path": "/Users/benjaminoats/_desk/J3561/wt",
+        "job": "J3561",
+        "size_mb": 17,
+        "head": "4fbb9e3",
+        "proof": "on origin, dirty=0, ignored=0"
+      }
+    ],
+    "lossless_git_repack_owb": {
+      "before_loose_gib": 1.14,
+      "after_loose_mib": 38.13,
+      "after_pack_gib": 1.31,
+      "command": "git -C /Users/benjaminoats/YouTube/orbit-with-ben repack -d"
+    },
+    "left_untouched_safety": [
+      "/Users/benjaminoats/_desk/J4348/wt (11 gitignored media files inside)",
+      "/Users/benjaminoats/_desk/J4104/wt (3 modified tracked files)",
+      "/Users/benjaminoats/_desk/wt-J2478 (4 modified tracked files + active ref J2744)",
+      "/private/tmp/J4550-stage (active ref J4551)",
+      "/Users/benjaminoats/YouTube/orbit-with-ben/OWB UAT (active refs J2895/J2896/J3065/J3066/J4102/J4590)",
+      "Existing background offloaders: tmux J4561-data-offload, tmux J4557-space, cosr7-move-desk.sh"
+    ]
   }
 }
