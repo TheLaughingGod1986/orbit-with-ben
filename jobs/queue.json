@@ -337150,13 +337150,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T13:20Z",
-      "eta": "2026-12-03T15:20Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T00:06Z",
-      "result": "",
+      "result": "Waiting for: Studio on the job-authorized port 9224 must show Field Order History; current probe shows Orbit With Ben. Need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
       "history": [
         {
           "at": "2026-11-25T00:06Z",
@@ -337197,9 +337197,19 @@
           "at": "2026-12-03T13:24Z",
           "by": "codex",
           "what": "step 0 of 3 done: Partial read committed locally as c175d34 in /Volumes/MiniWork/scratch/J3648-ww2 on codex/J3648-seven-day. Studio 9224 is the wrong channel; required Studio checks incomplete. Automatic approval review rejected publication of the readout branch. No step fully complete."
+        },
+        {
+          "at": "2026-12-03T13:25Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Studio on the job-authorized port 9224 must show Field Order History; current probe shows Orbit With Ben. Need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass."
+        },
+        {
+          "at": "2026-12-03T13:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T13:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for correct Field Order History Studio access to finish the read",
+      "remaining_action": "Waiting for the correct channel in Studio to finish the Mulberry Short read",
       "due": "2026-12-03T12:05:00Z",
       "kind": "studio",
       "plain": "Read 7-day stats for Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic vs baseline, then record verdict in LEARNINGS.md",
@@ -337217,7 +337227,12 @@
       },
       "taskKeys": [
         "WW2:001"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Studio on the job-authorized port 9224 must show Field Order History; current probe shows Orbit With Ben. Need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
+        "check_at": "2026-12-04T13:30:00Z"
+      }
     },
     {
       "id": "J3649",
