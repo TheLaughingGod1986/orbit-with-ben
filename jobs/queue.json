@@ -427853,13 +427853,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-03T18:51Z",
-      "eta": "2026-12-03T20:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T17:59Z",
-      "result": "",
+      "result": "parked for Chief: parked for Chief: J4445's key condition looks met, but its gates were overtaken by J4462. Evidence: J4462 (Gemini, Mini) read the FOH Buffer org and scheduled 3 live posts with buffer-mirror --channel ww2 at 2 Dec 20:19Z; that profile uses keyEnv BUFFER_WW2_API_KEY (buffer-profile.ts:89), so the key was present on the Mini after the 16:57Z recheck. I could not read the Mini .env from the MacBook, so this is indirect. 00_Brand/Channel-Setup/social/ww2/BUFFER_CHANNELS.json exists (added 2 Dec 14:28Z, J4416) and firstClipWatch is now set to Ben OK 18:10:11Z (WW2:ASK:J4417, PR #1641 merged 3 Dec 00:52Z). J4445's own gates (dry-run only, firstClipWatch null) no longer hold, so I did not reopen it (macbook may not reopen anyway) and did not re-hold a met condition. Chief: close J4445 as superseded by J4462, or reopen it with a new scope: python3 scripts/jobs.py reopen J4445 --agent <chief> --git (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
       "history": [
         {
           "at": "2026-12-03T17:59Z",
@@ -427880,6 +427880,11 @@
           "at": "2026-12-03T18:56Z",
           "by": "macbook",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-03T18:56Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: parked for Chief: J4445's key condition looks met, but its gates were overtaken by J4462. Evidence: J4462 (Gemini, Mini) read the FOH Buffer org and scheduled 3 live posts with buffer-mirror --channel ww2 at 2 Dec 20:19Z; that profile uses keyEnv BUFFER_WW2_API_KEY (buffer-profile.ts:89), so the key was present on the Mini after the 16:57Z recheck. I could not read the Mini .env from the MacBook, so this is indirect. 00_Brand/Channel-Setup/social/ww2/BUFFER_CHANNELS.json exists (added 2 Dec 14:28Z, J4416) and firstClipWatch is now set to Ben OK 18:10:11Z (WW2:ASK:J4417, PR #1641 merged 3 Dec 00:52Z). J4445's own gates (dry-run only, firstClipWatch null) no longer hold, so I did not reopen it (macbook may not reopen anyway) and did not re-hold a met condition. Chief: close J4445 as superseded by J4462, or reopen it with a new scope: python3 scripts/jobs.py reopen J4445 --agent <chief> --git (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
         }
       ],
       "remaining_action": "Park for Chief: condition met indirectly, J4445 overtaken by J4462",

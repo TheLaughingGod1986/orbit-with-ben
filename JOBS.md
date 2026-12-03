@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
 | J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
-| J4605 | mini | claimed | macbook | 2026-12-03T20:51Z | review · Verify condition for J4445 |  |
+| J4605 | mini | blocked | macbook | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4607 | mini | blocked | claudecode | – | review · Verify condition for J3501 |  |
 | J4612 | mini | blocked | claudecode | – | review · Verify condition for J4275 |  |
