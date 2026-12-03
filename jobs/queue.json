@@ -419087,9 +419087,14 @@
           "at": "2026-12-03T04:30Z",
           "by": "relay",
           "what": "condition verification queued: J4531"
+        },
+        {
+          "at": "2026-12-03T04:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T07:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for J4518 runner repairs, then independent re-review; generation remains locked",
+      "remaining_action": "Gemini re-review of the repaired runner (J4532), then the Chief decides; generation remains locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
@@ -419109,13 +419114,12 @@
         "HOS:013"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J4518 (claimed by macbook-2) must deliver the repaired PR 888; it is still at 81ea7984, the commit that got FIX. Then a non-producer independent review must PASS the exact new commit before merge. Findings are published as HOS PR 890 (c1d9252d, records only, unmerged: Chief merges when green). J4517 remains locked.",
-        "check_at": "2026-12-03T05:30:20+00:00",
-        "last_recheck": "J4519",
-        "checked_at": "2026-12-03T02:11:44+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4531"
+        "type": "input",
+        "condition": "J4518 is done: PR 888 head is 90146c98df1f6161fc41f3813d18d3332eede839, open, CI green. Unmet: no independent review of that commit exists yet; J4532 (Gemini) must record PASS for that exact commit. FIX means repair again. After PASS the elected Chief decides runner PASS and merge; PR 890 (records only, green) is also unmerged. J4517 remains locked.",
+        "check_at": "2026-12-03T07:30:00Z",
+        "last_recheck": "J4531",
+        "checked_at": "2026-12-03T04:34:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
