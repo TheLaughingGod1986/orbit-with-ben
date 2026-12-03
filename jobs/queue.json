@@ -381525,6 +381525,11 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4611"
+        },
+        {
+          "at": "2026-12-03T18:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T00:30:00Z"
         }
       ],
       "remaining_action": "Complete the panel decision and any required cover or description fixes before uploading the Venus and Uranus Short",
@@ -381565,10 +381570,12 @@
         "note": "Package PR #1671 merged at dff0515ed1 with green CI. Independent panel queued as J4569/J4570/J4571; panel helper rejecte"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 3 Dec: final package OK withheld until J4572 records DECISION.md and any required package changes are implemented and reviewed. J4569/J4570/J4571 critiques now exist; J4572 reopened for immediate synthesis. Existing Ben v01 approval, J3957 KEEP, parent 7WOH8YGkPgU and J4285 2 Jan 2027 11:30Z slot retained. No new media PASS or upload authorization beyond original gates.",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "recheck_task": "J4611"
+        "type": "input",
+        "condition": "J4572 DECISION.md exists only in open, unreviewed PR #1675 (8559fd6167, mergeable). Chief must review and merge it, then reopen J4579 (blocked on that merge) to build the v02 HEAT TRAP cover and description, then review and merge the J4579 package PR and reopen J4102 with both references. Alternative: Chief cancels J4579 and reopens J4102 to ship v01 package as is. Ben v01 approval, J3957 KEEP, parent 7WOH8YGkPgU and the J4285 2 Jan 2027 11:30Z slot retained. No upload authorised by this hold.",
+        "check_at": "2026-12-04T00:30:00Z",
+        "last_recheck": "J4611",
+        "checked_at": "2026-12-03T18:35:10+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-03T15:26Z"
     },
