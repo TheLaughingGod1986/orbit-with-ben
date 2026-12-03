@@ -418835,6 +418835,11 @@
           "at": "2026-12-03T03:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T03:30:00Z"
+        },
+        {
+          "at": "2026-12-03T07:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 5 h"
         }
       ],
       "remaining_action": "Fix the astronaut Short in J4526, then review the exact repaired cut in J4527",
@@ -418861,7 +418866,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.",
         "check_at": "2026-12-04T03:30:00Z"
-      }
+      },
+      "escalated_at": "2026-12-03T07:34Z"
     },
     {
       "id": "J4512",
