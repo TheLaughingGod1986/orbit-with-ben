@@ -424276,13 +424276,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T15:01Z",
-      "eta": "2026-12-03T17:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T13:30Z",
-      "result": "",
+      "result": "Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change.",
       "history": [
         {
           "at": "2026-12-03T13:30Z",
@@ -424318,6 +424318,11 @@
           "at": "2026-12-03T15:03Z",
           "by": "codex",
           "what": "step 3 of 3 done: J4437 input hold updated with recheck J4568 and retry 2026-12-03T21:15Z; independent review dependencies preserved."
+        },
+        {
+          "at": "2026-12-03T15:03Z",
+          "by": "codex",
+          "what": "done: Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change."
         }
       ],
       "remaining_action": "Verification finished; report the continuing hold",
