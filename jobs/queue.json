@@ -423400,7 +423400,7 @@
       "title": "WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.",
+      "body": "Independent QA of the exact v02 master from J4557 (not its builder). Check each J4504 fix at its timestamps (QA_REVIEW_J4504.md), then watch and listen to the whole film again for anything new: sync, holds 12 s or less, no repeats within 60 s, clean full-bleed edges, first-30-seconds stranger check. PASS or a FIX list with timestamps. On PASS park for Chief PASS and Ben's watch staging (due Sat 5 Dec). £0.\n\nBen, 3 Dec 14:20Z: 'Can't we just pop that early ... as soon as it's ready?' Higgins goes out at the first 17:00 London slot after Ben's watch OK, earliest Sat 5 Dec (Mosquito's freed slot), not held back to Tue 8 Dec. So: v02 and its QA today/tonight, Chief PASS and Ben's watch staging by Fri 4 Dec morning.\n\nChief (claude) 14:50Z: re-pinned to codex. Claude Code on the Mini keeps failing (exit 1), and Gemini built v02 so it cannot review it. Scope for a non-producer without audio input, as J4339: (1) check that v02's narration and music stems are byte-identical (sha256) to v01's, whose audio, music and level passed in J4504; if they differ, park for Chief with the hashes. (2) Frame sheets at every J4504 fix timestamp (E001/E002, E030, E031/E038/E043/E047/E052, the rebate plates 23/24/59/27/21, E121) and at every cut: right picture for the words, clean full-bleed edges, no repeat within 60 s, holds 12 s or less. (3) Re-run the house gates unmodified on the exact v02 sha. (4) Upload SRT cues 127, 240, 312, 490 fixed. PASS or FIX with timestamps. On PASS park for Chief PASS and Ben's watch staging; Ben's watch covers motion and sound.",
       "ref": "",
       "film": "015",
       "stage": "edit",
@@ -423438,6 +423438,11 @@
           "at": "2026-12-03T14:31Z",
           "by": "codex",
           "what": "remaining action: Independent Higgins v02 watch/listen: Claude Code retry after 15:28Z; demonstrate audio and video input. Gemini built v02; no self-review. All nine warnings need inspection."
+        },
+        {
+          "at": "2026-12-03T14:44Z",
+          "by": "claude",
+          "what": "re-pinned to codex: claudecode failing; frame QA + stem hash check (audio passed in J4504)"
         }
       ],
       "remaining_action": "Independent Higgins v02 watch/listen: Claude Code retry after 15:28Z; demonstrate audio and video input. Gemini built v02; no self-review. All nine warnings need inspection.",
@@ -423455,7 +423460,7 @@
       },
       "open_claim": true,
       "due": "2026-12-04T06:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "model": "mini-claude-opus-5-5"
     },
     {
