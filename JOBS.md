@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
-| J4518 | mini | claimed | macbook | 2026-12-03T05:43Z | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
+| J4518 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
 | J4524 | mini | blocked | claudecode | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4528 | mini | open | – | – | chief · PR #1660: merge call on the J4400 v10 ruling record |  |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
