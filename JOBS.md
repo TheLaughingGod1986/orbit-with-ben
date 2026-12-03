@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4650 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
 | J4652 | mini | open | – | – | review · Verify condition for J4626 |  |
-| J4653 | mini | claimed | claudecode | 2026-12-03T23:17Z | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
+| J4653 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
 | J4654 | mini | open (after J4638) | – | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
 
