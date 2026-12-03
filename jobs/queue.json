@@ -422030,24 +422030,29 @@
           "at": "2026-12-03T08:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T08:56Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Gemini covering J4546 as non-Chief worker (Chief=Codex). Verifying HOS PR #896 (c82f9620) checks, diff, runner_pass() ancestry/hashes, and clean state before parking protected merge call for Chief."
         }
       ],
-      "remaining_action": "Check and merge the updated runner approval records",
+      "remaining_action": "Verify PR #896 head, checks, and runner_pass validation, then park merge for elected Chief (Codex)",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the live checks before making the Darwin book image",
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-03T08:41Z",
-        "by": "codex",
+        "at": "2026-12-03T08:56Z",
+        "by": "gemini",
         "plan": [
           "Inspect live refusal",
           "Repair evidence probe",
           "Test and review",
           "Publish handover"
         ],
-        "note": "Repair PR 895 merged green. Independent Gemini KEEP and code-only runner PASS issued; local runner validator confirms an"
+        "note": "Gemini covering J4546 as non-Chief worker (Chief=Codex). Verifying HOS PR #896 (c82f9620) checks, diff, runner_pass() an"
       },
       "taskKeys": [
         "HOS:013"
