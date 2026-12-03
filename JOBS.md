@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4532 | gemini | claimed | gemini | 2026-12-03T06:36Z | 013 picture · for gemini · review · `gemini-argon` · HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98 | J4516 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4534 | mini | claimed | claudecode | 2026-12-03T05:11Z | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
+| J4534 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
 | J4535 | mini | open | – | – | for claudecode · assembly · Publish J4503 via Claude Code after privacy review (1f6d0c2) |  |
 
 Recently finished:
