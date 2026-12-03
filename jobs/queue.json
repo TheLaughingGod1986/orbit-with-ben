@@ -327100,9 +327100,14 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4608"
+        },
+        {
+          "at": "2026-12-03T18:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Verify ElevenLabs reset (30 Nov 10:50Z) and Pilot 2 48h/7d Rule-12 check, then record WW2:013 narration",
+      "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
       "due": "2026-12-12T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 013 (Ghost Army) after ElevenLabs resets on 30 Nov and Pilot 2's 48h/7d check",
@@ -327132,10 +327137,12 @@
         "WW2:013"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army scores 5/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "recheck_task": "J4608"
+        "type": "input",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 013 Ghost Army must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:19Z: scorecard gives 5/6 fail (search 207,710 pass, competition 44 pass, busy 3.1/day against a 3.0 pass), no 3 Dec 18:31 decision recorded yet. English-audience fail (30 Nov: DE 30%, IN 20%, KE 10%) must also be cleared in that decision. Still to confirm at release: Chief ruling on Pilot 2's failed 7-day read (J3706) for this script, the Rule 6 stranger read of the first 1,200 words, and a live ElevenLabs balance covering 17,304 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
+        "check_at": "2026-12-04T12:00:00Z",
+        "last_recheck": "J4608",
+        "checked_at": "2026-12-03T18:19:19+00:00",
+        "checked_by": "claudecode"
       },
       "urgent": 4,
       "not_before": "2026-12-03T18:00Z"
