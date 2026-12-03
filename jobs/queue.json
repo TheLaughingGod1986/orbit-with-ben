@@ -1,5 +1,5 @@
 {
-  "next_id": 4577,
+  "next_id": 4578,
   "jobs": [
     {
       "id": "J0001",
@@ -423186,13 +423186,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T09:38Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-03T09:37Z",
-      "result": "parked for Chief: live fixes",
+      "result": "Chief (claude) approved the two source-link additions and merged PR #1668. No chapter, end-screen or Related fixes needed. Apply job queued.",
       "history": [
         {
           "at": "2026-12-03T09:37Z",
@@ -423233,6 +423233,11 @@
           "at": "2026-12-03T09:48Z",
           "by": "codex",
           "what": "blocked: parked for Chief: live fixes"
+        },
+        {
+          "at": "2026-12-03T14:45Z",
+          "by": "claude",
+          "what": "done: approved 2 source-link additions; apply job queued"
         }
       ],
       "remaining_action": "Review two proposed source-link additions before any live edit",
@@ -424811,6 +424816,34 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4577",
+      "title": "OWB: add the two approved source links to live descriptions (J4556)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) approved J4556's two source-link additions (05_Analytics/live_fixes/2026-12-03.md, exact text and precondition hashes in 2026-12-03_J4556_proposals.json, PR #1668 merged). For each: re-read the live description, compare its precondition hash, apply only the addition (no other field, no spoken or title change, keep any running Test & Compare), then read back after a fresh reload. Hash mismatch: stop and park for Chief. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T14:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T14:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB: add the two approved source links to live descriptions (J4556)",
+      "kind": "listing"
     }
   ],
   "focus": [
