@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4551 | mini | blocked | codex | – | assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
-| J4561 | mini | open | – | – | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
+| J4561 | mini | claimed | gemini | 2026-12-03T20:29Z | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4564 | mini | blocked | claudecode | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
