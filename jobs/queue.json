@@ -422632,13 +422632,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T10:09Z",
-      "eta": "2026-12-03T12:09Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T09:07Z",
-      "result": "",
+      "result": "Waiting for: Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry.",
       "history": [
         {
           "at": "2026-12-03T09:07Z",
@@ -422669,9 +422669,19 @@
           "at": "2026-12-03T10:12Z",
           "by": "codex",
           "what": "step 1 of 3 done: Claude Code publication invocation exited 1 before publication: login reached time limit and cannot renew. Exact commit 461cb1c0 remains clean and local; JSON and diff checks pass. No PR created."
+        },
+        {
+          "at": "2026-12-03T10:12Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry."
+        },
+        {
+          "at": "2026-12-03T10:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T18:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for Ben to restore Claude Code sign-in before publishing the decision records",
+      "remaining_action": "Waiting for Ben to sign Claude Code in so the reviewed records can be published",
       "kind": "assembly",
       "plain": "Publishing the astronaut Short review record",
       "rerouted_from": {
@@ -422696,7 +422706,12 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "ben",
+        "condition": "Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry.",
+        "check_at": "2026-12-03T18:00:00Z"
+      }
     },
     {
       "id": "J4552",
