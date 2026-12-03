@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4626 | mini | open (after J4585) | – | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4631 | mini | blocked | claudecode | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
-| J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
+| J4632 | mini | claimed | gemini | 2026-12-03T21:21Z | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
 | J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
 | J4636 | any | claimed | codex | 2026-12-03T21:50Z | 011 picture · chief · HOS 011 Anesthesia (airs Thu 17 Dec): rule on the 66 Flow plates or an archive-first picture, and restart the edit |  |
 | J4637 | any | open | – | – | WW2: retire the rejected Sherman folder so film 015 means Higgins only |  |
