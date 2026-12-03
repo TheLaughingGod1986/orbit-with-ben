@@ -253,6 +253,27 @@ describe("the mirror with Meta Reels", () => {
     expect(s.entries()).toEqual({});
   });
 
+  it("a clip whose Instagram is out can get its Facebook Reel later, at its own time, and only that is withdrawn", async () => {
+    let now = NOW;
+    const s = setup({ now: () => now, networks: ["instagram"], listScheduled: async () => [] });
+    s.deps.store = createFileBufferStore(path.join(fs.mkdtempSync(path.join(os.tmpdir(), "late-")), "B.json"), () => now);
+    await postClip(CLIP, s.deps);
+    s.deps.networks = ["instagram", "facebook"];
+    const at = "2026-12-07T18:00:00.000Z";
+    expect((await postClip({ ...CLIP, at }, s.deps)).plan.errors.join()).toMatch(/already in Buffer for/);
+    now = new Date("2026-12-06T07:00:00Z");
+    expect((await postClip({ ...CLIP, at }, s.deps)).results.map((r) => r.ok)).toEqual([true, true]);
+    const entry = Object.values((await s.deps.store.load()).videos)[0];
+    expect(entry).toMatchObject({ dueAt: DUE, channels: { facebook: { dueAt: at } } });
+    await postClip({ ...CLIP, at: "2026-12-08T18:00:00.000Z" }, s.deps);
+    expect(s.meta.createPost).toHaveBeenCalledTimes(1);
+    s.videos.set(LONG.id, { ...LONG, privacyStatus: "unlisted" });
+    await runBufferCheck(s.deps);
+    expect(s.meta.deletePost).toHaveBeenCalledTimes(1);
+    expect(s.buffer.deletePost).not.toHaveBeenCalled();
+    expect(Object.values((await s.deps.store.load()).videos)[0].channels.instagram).toBeDefined();
+  });
+
   it("a moved Short: the check deletes the Reel and sends it again at the new time", async () => {
     const s = setup();
     await runBufferCheck(s.deps);

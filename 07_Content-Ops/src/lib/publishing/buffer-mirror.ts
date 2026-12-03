@@ -102,7 +102,7 @@ export type LedgerEntry = {
   title: string;
   dueAt: string | null;
   mode: "customScheduled" | "shareNow";
-  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string }>>;
+  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string; dueAt?: string }>>;
   /** Networks whose post was taken down only because its time moved: the next check sends them again. */
   remake?: BufferChannel[];
   /**
@@ -760,7 +760,9 @@ export function planClipPost(opts: ClipOptions): Plan {
   if (mediaErr) errors.push(mediaErr);
   if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
   if (entry && entry.clip?.long !== long.id && entry.clip) errors.push(`this clip is already recorded for long ${entry.clip.long}`);
-  if (entry && entry.dueAt !== dueAt && opts.channels.some((c) => entry.channels[c])) {
+  // Once its first posts are out, a clip's missing network (a Facebook Reel that had been held) may have its own time.
+  const firstOut = Boolean(entry?.dueAt && Date.parse(entry.dueAt) <= now.getTime());
+  if (entry && entry.dueAt !== dueAt && !firstOut && opts.channels.some((c) => entry.channels[c])) {
     errors.push(`this clip is already in Buffer for ${entry.dueAt}; use that --at to add a missing network, or move the posts first`);
   }
 
@@ -860,9 +862,11 @@ export function recordPost(
 ): Ledger {
   const prev = ledger.videos[plan.videoId];
   // A Reel taken down to be sent again keeps the old time here until another post has really moved.
-  const dueAt = plan.timing.mode === "customScheduled" && !(remake && !postId) ? plan.timing.dueAt : prev?.dueAt ?? null;
+  // A clip's later network keeps its own time, so the posts already out keep theirs.
+  const own = Boolean(prev?.clip && plan.clip && prev.dueAt && plan.timing.mode === "customScheduled" && prev.dueAt !== plan.timing.dueAt && Date.parse(prev.dueAt) <= now.getTime());
+  const dueAt = plan.timing.mode === "customScheduled" && !own && !(remake && !postId) ? plan.timing.dueAt : prev?.dueAt ?? null;
   const channels = { ...(prev?.channels ?? {}) };
-  if (postId) channels[channel] = { postId, recordedAt: now.toISOString() };
+  if (postId) channels[channel] = { postId, recordedAt: now.toISOString(), ...(own && plan.timing.mode === "customScheduled" ? { dueAt: plan.timing.dueAt } : {}) };
   else delete channels[channel];
   const waiting = [...new Set([...(prev?.remake ?? []).filter((c) => c !== channel), ...(!postId && remake ? [channel] : [])])];
   const videos = { ...ledger.videos };
@@ -909,9 +913,9 @@ function takeDownsFirst(actions: PlanAction[]): PlanAction[] {
  * Buffer posts, and a video that no longer goes public takes them down.
  */
 export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
-  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
-  const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
-  if (alreadyOut) return [];
+  const isOut = (dueAt: string | null) => entry.mode === "shareNow" || (dueAt !== null && Date.parse(dueAt) <= now.getTime());
+  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c] && !isOut(entry.channels[c]!.dueAt ?? entry.dueAt));
+  if (!recorded.length) return [];
   if (entry.clip) {
     if (video && video.id !== entry.clip.long) throw new Error(`reconcile: ${video.id} is not parent ${entry.clip.long}`);
     // Withdraw pending clips if their parent ceases to be public, even if it has a new schedule.
