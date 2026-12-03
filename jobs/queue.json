@@ -421394,16 +421394,21 @@
           "at": "2026-12-03T07:50Z",
           "by": "gemini",
           "what": "step 2 of 5 done: OWB complete: 120/120 videos (21 longs, 99 shorts; includes new G5uMANXHtNU and BLCuJ4EKic4)"
+        },
+        {
+          "at": "2026-12-03T07:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS complete: 47/47 videos (8 longs, 39 shorts) via raw CDP on temp target (closed cleanly); OWB 120/120"
         }
       ],
-      "remaining_action": "Read all 47 HOS videos from CDP 9460 over raw DevTools websocket on a temporary target",
+      "remaining_action": "Run studio_reach.py morning --channel both and rebuild tracker in clean sparse worktree",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T07:50Z",
+        "at": "2026-12-03T07:53Z",
         "by": "gemini",
         "plan": [
           "Check Studio sessions",
@@ -421412,7 +421417,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit, publish board, report"
         ],
-        "note": "OWB complete: 120/120 videos (21 longs, 99 shorts; includes new G5uMANXHtNU and BLCuJ4EKic4)"
+        "note": "HOS complete: 47/47 videos (8 longs, 39 shorts) via raw CDP on temp target (closed cleanly); OWB 120/120"
       }
     },
     {
