@@ -418677,9 +418677,14 @@
           "at": "2026-12-03T02:08Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. HOS 009 s05 v01 'Why Do Astronauts Float in Space?' 18.60 s, 6/6 unmodified gates exit 0, NAS sha 592aa8e7 parity ok, draft HOS PR #889. Needs an independent listen + watch (producer saw stills only) and Chief rulings on the six points in REPORT.md (28,000 km/h scale card instead of person/date card). Zero spend, never uploaded"
+        },
+        {
+          "at": "2026-12-03T03:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T03:30:00Z"
         }
       ],
-      "remaining_action": "Independent listen and watch, then the Chief's Short PASS ruling",
+      "remaining_action": "Fix the astronaut Short in J4526, then review the exact repaired cut in J4527",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -418698,7 +418703,12 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.",
+        "check_at": "2026-12-04T03:30:00Z"
+      }
     },
     {
       "id": "J4512",
