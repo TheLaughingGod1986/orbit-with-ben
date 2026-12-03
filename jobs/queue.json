@@ -427099,9 +427099,14 @@
           "at": "2026-12-03T17:50Z",
           "by": "relay",
           "what": "condition verification queued: J4602"
+        },
+        {
+          "at": "2026-12-03T17:53Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T19:30:00Z"
         }
       ],
-      "remaining_action": "Parked for elected Chief PASS and E081 waiver confirmation; J4601 watch staging queued",
+      "remaining_action": "Elected Chief: rule on v04 PASS and the E081 waiver, merge the PRs, mark J4598 done to release J4601",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the Higgins Boat picture fixes before Ben watches",
@@ -427133,10 +427138,12 @@
         "WW2:015"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-03T18:50:59+00:00",
-        "recheck_task": "J4602"
+        "type": "input",
+        "condition": "Elected Chief ruling on exact v04 52b2cd8457af not recorded: film PASS, the E081 split-panel waiver (cd07a1c9), and merges of ww2 #284 first, then #281/#282/#283/#285. Predecessor J4597 is done.",
+        "check_at": "2026-12-03T19:30:00Z",
+        "last_recheck": "J4602",
+        "checked_at": "2026-12-03T17:53:59+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
