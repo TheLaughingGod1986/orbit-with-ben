@@ -433563,13 +433563,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-03T22:49Z",
-      "eta": "2026-12-04T00:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:38Z",
-      "result": "",
+      "result": "parked for Chief: merge orbit-with-ben PR #1696 (head 7351cff3db5a0c55e4865f56c39264cb5d75cb5a; Rules check green, run 47221845806). It exempts only plain engine speed; tests included. After the merge, reopen J4672 for steps 3-4: a ww2 PR moving the pin in pr-checks.yml to the merge commit, then, once that is merged, genuine checks on #289 and #300. Not done yet: the pin PR and all re-runs. Local scan only (not CI): the #277, #289 and #300 diffs are clean with this code. #289 ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 and #300 9fa990e9861323fe4f1f2bb23926635f1421d6e9 are open and untouched; neither has been merged or released by me. Note the pin PR needs its own Chief merge because pull_request runs use the workflow from the merge of main.",
       "history": [
         {
           "at": "2026-12-03T22:38Z",
@@ -433595,6 +433595,11 @@
           "at": "2026-12-03T22:54Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: PR #1696 checks green; needs Chief review and merge"
+        },
+        {
+          "at": "2026-12-03T22:54Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge orbit-with-ben PR #1696 (head 7351cff3db5a0c55e4865f56c39264cb5d75cb5a; Rules check green, run 47221845806). It exempts only plain engine speed; tests included. After the merge, reopen J4672 for steps 3-4: a ww2 PR moving the pin in pr-checks.yml to the merge commit, then, once that is merged, genuine checks on #289 and #300. Not done yet: the pin PR and all re-runs. Local scan only (not CI): the #277, #289 and #300 diffs are clean with this code. #289 ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 and #300 9fa990e9861323fe4f1f2bb23926635f1421d6e9 are open and untouched; neither has been merged or released by me. Note the pin PR needs its own Chief merge because pull_request runs use the workflow from the merge of main."
         }
       ],
       "remaining_action": "After the merge: move the ww2 pin and re-run the checks on #289 and #300",
