@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4539 | mini | blocked | macbook | – | review · Field Order History rules review 54sAav3iMQw 48h |  |
-| J4546 | mini | claimed | gemini | 2026-12-03T10:53Z | 013 picture · assembly · HOS 013 row 63: repair live still evidence probe after guarded refusal | J4517 |
+| J4546 | mini | blocked | gemini | – | 013 picture · assembly · HOS 013 row 63: repair live still evidence probe after guarded refusal | J4517 |
 
 Recently finished:
 

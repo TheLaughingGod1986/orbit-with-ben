@@ -421992,13 +421992,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T08:53Z",
-      "eta": "2026-12-03T10:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T08:20Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #896 (head c82f96207b1b6f05e4a6caf0b2f590c03220dfa1, jobs/reviews/J4546/RUNNER_PASS.json + FINAL.md, 3/3 CI checks green, MERGEABLE/CLEAN, privacy clean, runner_pass() + dry-run PASS on origin/main 2fbd0c21, 44/44 unit tests OK with TMPDIR=/tmp; MiniWork 37 MiB free) and close J4546. Elected Chief is Codex; Gemini is a non-Chief worker so cannot merge. HOS desk #694 comment 7373012231. Zero generation/spend; J4517 remains held until PR #896 merges.",
       "history": [
         {
           "at": "2026-12-03T08:20Z",
@@ -422059,6 +422059,11 @@
           "at": "2026-12-03T08:56Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Gemini covering J4546 as non-Chief worker (Chief=Codex). Verifying HOS PR #896 (c82f9620) checks, diff, runner_pass() ancestry/hashes, and clean state before parking protected merge call for Chief."
+        },
+        {
+          "at": "2026-12-03T08:59Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: merge HOS PR #896 (head c82f96207b1b6f05e4a6caf0b2f590c03220dfa1, jobs/reviews/J4546/RUNNER_PASS.json + FINAL.md, 3/3 CI checks green, MERGEABLE/CLEAN, privacy clean, runner_pass() + dry-run PASS on origin/main 2fbd0c21, 44/44 unit tests OK with TMPDIR=/tmp; MiniWork 37 MiB free) and close J4546. Elected Chief is Codex; Gemini is a non-Chief worker so cannot merge. HOS desk #694 comment 7373012231. Zero generation/spend; J4517 remains held until PR #896 merges."
         }
       ],
       "remaining_action": "Verify PR #896 head, checks, and runner_pass validation, then park merge for elected Chief (Codex)",
