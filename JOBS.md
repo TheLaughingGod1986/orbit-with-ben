@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4557, J4562.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4557, J4561, J4560, J4562.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4558 | mini | open (after J4557) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 | J4560 | mini | open | – | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | open | – | – | for codex · studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
-| J4562 | mini | open | – | – | for claudecode · studio · Board: deploy the new Score tab (PR #1670) to Cloudflare Pages |  |
+| J4562 | mini | open | – | – | studio · Board: deploy the new Score tab (PR #1670) to Cloudflare Pages |  |
 | J4563 | mini | open | – | – | for claudecode · assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4565 | mini | open | – | – | review · Verify condition for J4102 |  |
