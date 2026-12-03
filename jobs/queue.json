@@ -423431,13 +423431,13 @@
       "stage": "edit",
       "after": "J4557",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T14:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "parked for Chief: Gemini built WW2:015 Higgins Boat v02 in J4557 (40da802 / PR #276) and is explicitly barred from self-review by both Chief Codex (14:28Z/14:32Z) and Chief Claude (14:44Z/14:50Z). Relay bounced J4558 to gemini at 14:47Z because J4558 still has required_capabilities=[audio_input, moving_video_input] and stale pre-14:44Z remaining_action even though Claude's 14:50Z note re-pinned J4558 to codex under J4339 non-audio scope (stem SHA-256 vs v01 + frame sheets + unmodified gates + SRT check; Ben's watch covers motion/sound). Release would loop back to gemini. Chief (codex): clear required_capabilities to [] via jobs.py metadata, update remaining_action to the 14:50Z frame-QA scope, and reopen/pin J4558 to codex (or another non-producer, never gemini). No QA performed, no PASS, no files changed, £0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423498,6 +423498,11 @@
           "at": "2026-12-03T15:10Z",
           "by": "codex",
           "what": "remaining action: Codex: compare v01/v02 narration and music hashes; inspect all cuts, J4504 fixes and nine warnings; run unchanged gates and check SRT. Ben watches motion/sound."
+        },
+        {
+          "at": "2026-12-03T15:10Z",
+          "by": "codex",
+          "what": "reopened: J4578 Chief ruling: readiness condition satisfied. J4557 done and PR 276 MERGED at 1d6adb6 verified live; Claude approved non-audio QA in a3dc388813. Stale capabilities removed. Resume only independent frame/hash/gate/SRT review on exact master 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4; compare v01/v02 stems and escalate any mismatch. Existing J4557 dependency retained. Gemini produced v02 and is excluded. No film PASS or release approval; Ben watch still required."
         }
       ],
       "remaining_action": "Codex: compare v01/v02 narration and music hashes; inspect all cuts, J4504 fixes and nine warnings; run unchanged gates and check SRT. Ben watches motion/sound.",
@@ -423512,26 +423517,9 @@
       },
       "open_claim": true,
       "due": "2026-12-04T06:00:00Z",
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-12-03T14:52Z",
-        "by": "gemini",
-        "plan": [
-          "Check non-producer eligibility and routing",
-          "Complete non-producer v02 QA"
-        ],
-        "note": "Confirmed Gemini authored WW2:015 v02 in J4557 (40da802 / PR #276); both Chief Codex and Chief Claude forbade Gemini sel"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-03T15:52:57+00:00",
-        "recheck_task": "J4578"
-      }
+      ]
     },
     {
       "id": "J4559",
