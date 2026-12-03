@@ -419600,9 +419600,14 @@
           "at": "2026-12-03T03:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T03:30Z",
+          "by": "gemini",
+          "what": "step 0 of 2 done: Claimed J4523; inspecting J4437 local commit, remote PRs, thread and Chief status"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the finished recording evidence after publication approval",
+      "remaining_action": "Check whether J4437 publication has been approved or merged",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -419618,12 +419623,18 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T03:29Z",
+        "of": 2,
+        "at": "2026-12-03T03:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4437 publication approval, PRs and branch status",
+          "Update J4437 hold or reopen and finish verification"
+        ],
+        "note": "Claimed J4523; inspecting J4437 local commit, remote PRs, thread and Chief status"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4524",
