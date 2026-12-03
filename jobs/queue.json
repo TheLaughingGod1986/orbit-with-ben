@@ -431912,17 +431912,22 @@
           "at": "2026-12-03T21:47Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4657; read J4653 REPORT.md, RESULT.json, CHIEF_RULING.md"
+        },
+        {
+          "at": "2026-12-03T21:48Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J4653 REPORT/RESULT/CHIEF_RULING, ledger lines 1026-1111, account.jsonl entries for lyell/origin/clay"
         }
       ],
-      "remaining_action": "Reading J4653 records, ledger timestamps, and checking existing CDP Flow browser session",
+      "remaining_action": "Opening Flow account menu read-only via CDP :9222 to locate credit activity history",
       "due": "2026-12-04T10:00:00Z",
       "kind": "studio",
       "plain": "Check the unexplained charge for an old scene",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T21:47Z",
+        "at": "2026-12-03T21:48Z",
         "by": "gemini",
         "plan": [
           "Read audit records and ledger context",
@@ -431930,7 +431935,7 @@
           "Save sanitised evidence and report in PR",
           "Post desk report and return for Chief ruling"
         ],
-        "note": "Claimed J4657; read J4653 REPORT.md, RESULT.json, CHIEF_RULING.md"
+        "note": "Read J4653 REPORT/RESULT/CHIEF_RULING, ledger lines 1026-1111, account.jsonl entries for lyell/origin/clay"
       },
       "taskKeys": [
         "HOS:011",
