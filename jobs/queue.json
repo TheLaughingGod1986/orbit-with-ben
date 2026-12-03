@@ -430073,13 +430073,18 @@
           "at": "2026-12-03T21:54Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Check and tests built, PR opened; real CI now running on the exact heads"
+        },
+        {
+          "at": "2026-12-03T21:54Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Exact-head CI read: 279, 278, 300 pass; 277 and 289 fail on engine RPM read as revenue"
         }
       ],
-      "remaining_action": "Read CI results and hand the setup PR to the Chief",
+      "remaining_action": "Chief review of ww2 PR 301 and the RPM scanner fix",
       "kind": "assembly",
       "plain": "Set up the checks needed to merge the P-38 opening review",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-03T21:54Z",
         "by": "claudecode",
@@ -430089,7 +430094,7 @@
           "Run real CI on exact PR heads",
           "Report and hand to Chief"
         ],
-        "note": "Check and tests built, PR opened; real CI now running on the exact heads"
+        "note": "Exact-head CI read: 279, 278, 300 pass; 277 and 289 fail on engine RPM read as revenue"
       },
       "taskKeys": [
         "WW2:019"
