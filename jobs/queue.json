@@ -423792,10 +423792,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T15:26Z",
-      "eta": "2026-12-03T16:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -423884,10 +423884,14 @@
           "at": "2026-12-03T15:30Z",
           "by": "codex",
           "what": "step 1 of 3 done: Existing offloader remains active; cumulative receipts show seven verified folders, 12,280,597,354 bytes. Preparing the report-branch update; neither 30 GB target met."
+        },
+        {
+          "at": "2026-12-03T15:31Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Codex out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Wait for the existing NAS offload and finish both disk targets",
-      "for": "codex",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
@@ -423902,7 +423906,15 @@
           "Record results and open review"
         ],
         "note": "Existing offloader remains active; cumulative receipts show seven verified folders, 12,280,597,354 bytes. Preparing the "
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "codex",
+        "model": "",
+        "status": "claimed",
+        "by": "codex"
+      },
+      "open_claim": true
     },
     {
       "id": "J4562",
