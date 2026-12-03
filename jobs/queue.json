@@ -417448,9 +417448,14 @@
           "at": "2026-12-03T00:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T00:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Ruling and J4488 result read"
         }
       ],
-      "remaining_action": "Verify readiness: Await the delegated magnetic-field listing fixes and verify all three readbacks",
+      "remaining_action": "Confirm the three magnetic-field listing fixes are live, then reopen the audit",
       "kind": "review",
       "recheck_of": "J4485",
       "due": "2026-12-03T01:00:03+00:00",
@@ -417468,9 +417473,16 @@
         "of": 3,
         "at": "2026-12-03T00:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling, receipt and evidence",
+          "Fresh readback of the three fixes",
+          "Record the outcome on the audit"
+        ],
+        "note": "Ruling and J4488 result read"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4499",
