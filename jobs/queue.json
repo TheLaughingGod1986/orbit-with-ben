@@ -432629,9 +432629,14 @@
           "at": "2026-12-03T22:22Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T22:23Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J3578 kept blocked: pause runs to J4101, film 007 held"
         }
       ],
-      "remaining_action": "Check whether J4096 has ruled",
+      "remaining_action": "Close the check",
       "kind": "review",
       "recheck_of": "J3578",
       "due": "2026-12-03T23:00:52+00:00",
@@ -432645,16 +432650,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-03T22:22Z",
+        "at": "2026-12-03T22:23Z",
         "by": "claudecode",
         "plan": [
           "Read J3578 history",
           "Check film 004 read and J4096",
           "Update J3578 and finish"
-        ]
-      }
+        ],
+        "note": "J3578 kept blocked: pause runs to J4101, film 007 held"
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J4663",
