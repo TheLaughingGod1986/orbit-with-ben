@@ -418087,20 +418087,30 @@
           "at": "2026-12-03T04:56Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T04:56Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: J4535 Chief review: PR273 merged d24c674; NAS master and both stems rehashed successfully; assembly handoff complete, J4504 remains independent QA."
         }
       ],
-      "remaining_action": "Publishing the verified Higgins Boat build records through Claude Code before independent QA",
+      "remaining_action": "Independent reviewer checks the Higgins Boat first cut before approval",
       "kind": "assembly",
       "taskKeys": [
         "WW2:015"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 4,
+        "of": 4,
         "at": "2026-12-03T04:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect picture and narration",
+          "Build timed edit and score",
+          "Run checks and preserve master",
+          "Publish build record for QA"
+        ],
+        "note": "J4535 Chief review: PR273 merged d24c674; NAS master and both stems rehashed successfully; assembly handoff complete, J4"
       }
     },
     {
