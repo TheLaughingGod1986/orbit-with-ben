@@ -425970,10 +425970,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-03T15:57Z",
-      "eta": "2026-12-03T17:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T15:51Z",
       "result": "",
@@ -426007,6 +426007,11 @@
           "at": "2026-12-03T16:12Z",
           "by": "gemini",
           "what": "step 2 of 5 done: youtube:package --standalone --dry-run PASS (gate_shorts_open PASS: dur=18.0s, 0/18 & 0/36 padded, tail=0.33s, cut1=2.4s, dhash=ec964c44f6765a10, motion=7.5 warn preserved); committed listing package on branch gemini/j4588-geminids-v02-upload"
+        },
+        {
+          "at": "2026-12-03T16:28Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred codex): Gemini run failed (exit 3); next in its chain: codex"
         }
       ],
       "remaining_action": "Uploading Geminids v02 to YouTube Private scheduled 2026-12-10T11:30Z via youtube:package",
@@ -426044,7 +426049,15 @@
           "Register UPLOADS/library, open PR & park merge for Chief"
         ],
         "note": "youtube:package --standalone --dry-run PASS (gate_shorts_open PASS: dur=18.0s, 0/18 & 0/36 padded, tail=0.33s, cut1=2.4s"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "gemini"
+      },
+      "open_claim": true
     },
     {
       "id": "J4589",
