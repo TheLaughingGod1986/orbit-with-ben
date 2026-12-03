@@ -425962,9 +425962,14 @@
           "at": "2026-12-03T15:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4588; verified v02 NAS master (4b3a1a83) and cover (a6786367); Thu 10 Dec 11:30Z slot open"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Building Geminids v02 listing package (PACKAGE_MANIFEST.json + en-GB SRT) and checking gates",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -425988,11 +425993,17 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T15:57Z",
+        "of": 5,
+        "at": "2026-12-03T16:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify hashes, gates & build listing package",
+          "Dry-run youtube:package & check calendar",
+          "Upload Private scheduled 2026-12-10T11:30Z",
+          "Studio cover, Altered/Paid, en-GB captions & read-back",
+          "Register UPLOADS/library, open PR & park merge for Chief"
+        ],
+        "note": "Claimed J4588; verified v02 NAS master (4b3a1a83) and cover (a6786367); Thu 10 Dec 11:30Z slot open"
       }
     },
     {
