@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4652 | mini | open | – | – | review · Verify condition for J4626 |  |
 | J4653 | mini | open | – | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
 | J4654 | mini | open (after J4638) | – | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
+| J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
 
 Recently finished:
 
