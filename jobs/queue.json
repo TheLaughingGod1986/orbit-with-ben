@@ -426133,10 +426133,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T16:05Z",
-      "eta": "2026-12-03T18:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T16:00Z",
       "result": "",
@@ -426180,6 +426180,11 @@
           "at": "2026-12-03T16:22Z",
           "by": "codex",
           "what": "step 2 of 4 done: Final six-shot v03 is on NAS: sha256 3377809c2f700069cce363c0ca8f2e2eec435192bbd1e6747f0af5829f39e785. Exact v02 audio packet hash verified. All 143 frame intervals and alignment preserved; minimum identity gap 61.4167 s, maximum three uses. Verification still running in tmux J4591-finish; no film PASS. Work committed locally at 822d55a in /Volumes/MiniWork/scratch/j4591-repair on codex/j4591-repair."
+        },
+        {
+          "at": "2026-12-03T16:22Z",
+          "by": "codex",
+          "what": "released: Long-running verification handed back cleanly. Do NOT rebuild or run duplicate gates. tmux J4591-finish; log /Users/benjaminoats/_desk/logs/J4591-finish.log; completion /Users/benjaminoats/_desk/logs/J4591-finish.done (missing means running). Read exit code and reports, inspect /Volumes/MiniWork/scratch/j4591-evidence actual frames, commit generated reports and publish completed branch codex/j4591-repair from /Volumes/MiniWork/scratch/j4591-repair (checkpoint 822d55a). Final six-row master is NAS 07_Edit/J4591-cut-v03/higgins_boat_cut_v03.mp4, SHA 3377809c2f700069cce363c0ca8f2e2eec435192bbd1e6747f0af5829f39e785. Gates still pending; J4592 remains dependent; no film PASS/UAT/upload/schedule."
         }
       ],
       "remaining_action": "Read detached gate results, inspect six changed master frames, then publish repair evidence",

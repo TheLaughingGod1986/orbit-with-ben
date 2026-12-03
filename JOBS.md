@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4588 | mini | claimed | gemini | 2026-12-03T17:57Z | studio · Package and upload OWB  short v02 (How Many Geminids Can You See on December 13?) Private, 2026-12-10T11:30Z |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
-| J4591 | mini | claimed | codex | 2026-12-03T18:05Z | 015 edit · assembly · WW2 015 Higgins Boat: correct pre-ramp gunwale pictures in v03 |  |
+| J4591 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: correct pre-ramp gunwale pictures in v03 |  |
 | J4592 | mini | open (after J4591) | – | – | 015 edit · qa · WW2 015 Higgins Boat: independent v03 picture fix verification |  |
 | J4593 | mini | open | – | – | for claudecode · assembly · Publish J4558 via Claude Code after privacy review (bbfedd5) |  |
 
