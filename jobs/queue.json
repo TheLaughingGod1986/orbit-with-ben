@@ -423529,9 +423529,14 @@
           "at": "2026-12-03T15:17Z",
           "by": "codex",
           "what": "step 0 of 4 done: Manifests show different v01/v02 bed and mix hashes; fresh NAS hashing underway. Narration source hash matches. Stop condition applies if mismatch confirmed; no audiovisual PASS claimed."
+        },
+        {
+          "at": "2026-12-03T15:19Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Fresh NAS hashes verified both masters and four stems. v02 music bed and final mix differ from v01; narration source matches. Explicit mismatch stop triggered. SRT corrections verified; visual review and fresh gates not performed."
         }
       ],
-      "remaining_action": "Verify differing audio hashes and record the required Chief hold",
+      "remaining_action": "Chief resolves changed audio before remaining independent QA",
       "kind": "qa",
       "required_capabilities": [],
       "rerouted_from": {
@@ -423549,9 +423554,9 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T15:17Z",
+        "at": "2026-12-03T15:19Z",
         "by": "codex",
         "plan": [
           "Verify master and unchanged audio",
@@ -423559,7 +423564,7 @@
           "Run gates and caption checks",
           "Record verdict and hand off"
         ],
-        "note": "Manifests show different v01/v02 bed and mix hashes; fresh NAS hashing underway. Narration source hash matches. Stop con"
+        "note": "Fresh NAS hashes verified both masters and four stems. v02 music bed and final mix differ from v01; narration source mat"
       }
     },
     {
