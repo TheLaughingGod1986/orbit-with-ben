@@ -417969,13 +417969,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T01:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "parked for Chief: merge PR #1652 (head d6fe82b43a, one new text file, privacy review clean, nothing redacted), then close J4506 and J4492 so J4493 can start",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418001,10 +418001,15 @@
           "at": "2026-12-03T01:22Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1652 (head d6fe82b43a, one new text file, privacy review clean, nothing redacted), then close J4506 and J4492 so J4493 can start"
+        },
+        {
+          "at": "2026-12-03T01:31Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief review: PR1652 merged at 3da754bea3 after clean privacy review; taking administrative closure only."
         }
       ],
       "remaining_action": "Chief merges PR 1652 and closes J4492",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "progress": {
         "step": 2,
@@ -418017,6 +418022,13 @@
           "Park for Chief merge"
         ],
         "note": "Privacy review clean, nothing redacted; branch pushed without force; PR 1652 opened at d6fe82b43a"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
