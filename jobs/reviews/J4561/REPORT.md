@@ -129,3 +129,16 @@ Gemini covering.
 Check `/Users/benjaminoats/_desk/logs/J4561-data-offload.done` and `/Users/benjaminoats/_desk/J4561/data_results.json` (do not start a second copy while `tmux J4561-data-offload` is still running). Once `.done` is present, if Data is still `< 30 GB` free, retry `owb_audits_APOPHIS_REPLICATION_TEST_2026-10` (~3.45 GiB) with `._*` skipped during directory walk. Once Data is `>= 30 GB` free, record final before/after free space and verified receipts on PR #1672 and close `J4561`. Cost: £0. No YouTube, Buffer, or film approval state changed.
 
 Thread read to #7390172352.
+
+
+## Continuation checkpoint — 2026-12-03T20:39:49.109634+00:00
+
+Codex covering. Existing tmux `J4561-data-offload` and Python PID 82742 remain active; rsync PIDs 79537/79538 are still processing `desk_oppti-j2772`. The exit receipt remains absent. No duplicate runner, new copy or local deletion was started in this continuation.
+
+Fresh free space: Data **20.64 GiB** (22,159,360,000 bytes); MiniWork **124.36 GiB** (133,529,600,000 bytes). MiniWork exceeds the 30 GB target; Data remains below it. These are current readings, not bytes reclaimed by this continuation.
+
+`mini_repair.py --json` and folder-size inventory completed. The required three repository pulls succeeded; studio thread/board and HOS desk were read. The repair dry run's sandbox fetch failures do not reflect those separate successful pulls. The data receipts still record only the previously verified 258-file OWB 028 move (2,010,112,378 bytes); the Apophis sidecar-error retention remains unchanged. `STATUS_2036Z.json` snapshots the measurements and existing receipts.
+
+Resume the same runner using `/Users/benjaminoats/_desk/logs/J4561-data-offload.log`, exit receipt `/Users/benjaminoats/_desk/logs/J4561-data-offload.done`, and `/Users/benjaminoats/_desk/J4561/data_results.json`. Do not start another copy while it runs. After completion, if Data remains below target, address the retained Apophis verification with the sidecar filtering described above. PR #1672 remains interim and J4561 remains unfinished. £0; no live channel state changed.
+
+Thread read to #7391483889.
