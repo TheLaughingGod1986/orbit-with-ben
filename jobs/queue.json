@@ -419633,16 +419633,21 @@
           "at": "2026-12-03T03:06Z",
           "by": "gemini",
           "what": "step 1 of 4 done: PR #1658 checked, 64/64 NAS manifest SHA-256 verified OK, all 7 gate logs exit 0"
+        },
+        {
+          "at": "2026-12-03T03:08Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Audited cuts.json scales, native source hashes, SOURCES.md 51118/12756 ratio, VO silences (<=0.22s at -45dBFS) and 46 words incl. possibly"
         }
       ],
-      "remaining_action": "Audit build_v11.py, native scales, cuts.json, VO breaths, words and claims ratio",
+      "remaining_action": "Inspect full-size frames (0-12, 108-190, 205, 360, 565) and contact sheet against all 5 J4400 FIX items",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the repaired Uranus Short's pictures before the Chief decides",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-03T03:06Z",
+        "at": "2026-12-03T03:08Z",
         "by": "gemini",
         "plan": [
           "Verify PR #1658, NAS manifest and gate logs",
@@ -419650,7 +419655,7 @@
           "Inspect full-size frames and contact sheet",
           "Write REVIEW.md, open PR and report"
         ],
-        "note": "PR #1658 checked, 64/64 NAS manifest SHA-256 verified OK, all 7 gate logs exit 0"
+        "note": "Audited cuts.json scales, native source hashes, SOURCES.md 51118/12756 ratio, VO silences (<=0.22s at -45dBFS) and 46 wo"
       },
       "taskKeys": [
         "OWB:064"
