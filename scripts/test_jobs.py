@@ -874,5 +874,26 @@ class QueueHoldsNoPrivateDetail(unittest.TestCase):
             self.assertFalse(test_email_ratchet.ADDRESS.search(jobs.scrub(line)) or test_no_private_network.ADDRESS.search(jobs.scrub(line)))
 
 
+class PublishQueue(unittest.TestCase):
+    def test_publish_job_is_pinned_and_duplicate_is_refused_in_transaction(self):
+        data = {"next_id": 1, "jobs": []}
+        def transaction(apply, message):
+            job, error, touched = apply(data)
+            return job, error
+        argv = ["add", "--title", "Publish finished work", "--needs", "mini", "--by", "relay",
+                "--for", "claudecode", "--mini-only", "--kind", "assembly",
+                "--publish-key", "owb@a5f0ee514b", "--git"]
+        with mock.patch.object(jobs, "with_git", side_effect=transaction), \
+                mock.patch.object(jobs, "publish_board"), mock.patch("builtins.print"):
+            self.assertEqual(jobs.main(argv), 0)
+            self.assertEqual(jobs.main(argv), 1)
+        self.assertEqual(len(data["jobs"]), 1)
+        job = data["jobs"][0]
+        self.assertEqual(job["for"], "claudecode")
+        self.assertTrue(job["mini_only"])
+        self.assertFalse(jobs.macbook_portable(job))
+        self.assertEqual(job["publish_key"], "owb@a5f0ee514b")
+
+
 if __name__ == "__main__":
     unittest.main()
