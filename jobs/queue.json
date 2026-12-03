@@ -428067,9 +428067,14 @@
           "at": "2026-12-03T18:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Reading job history and scorecard"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the Pilot 2 review and verified voice credits before recording",
+      "remaining_action": "Check whether Battle of the Bulge now scores 6/6",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -428088,9 +428093,16 @@
         "of": 3,
         "at": "2026-12-03T18:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and score evidence",
+          "Check the current score and decision",
+          "Re-hold or release and report"
+        ],
+        "note": "Reading job history and scorecard"
+      },
+      "taskKeys": [
+        "WW2:016"
+      ]
     },
     {
       "id": "J4611",
