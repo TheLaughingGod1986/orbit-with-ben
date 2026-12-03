@@ -418644,23 +418644,28 @@
           "at": "2026-12-03T01:46Z",
           "by": "codex",
           "what": "step 1 of 3 done: Verified board and both prompt pins; existing pass-1 wrappers mutate the prompts, so take 4 will call Flow directly with guarded callbacks."
+        },
+        {
+          "at": "2026-12-03T01:50Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Built separate dry-run/still/video modes with exact editor-byte checks, atomic single-submit records, shared accounting and hash-pinned non-maker still approval. Eleven guard tests pass; dry-run submitted nothing."
         }
       ],
-      "remaining_action": "Build the exact-prompt runner and tests for refusal conditions",
+      "remaining_action": "Finish repository checks and submit the runner for independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Building the guarded tool for the replacement Darwin book shot",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T01:46Z",
+        "at": "2026-12-03T01:50Z",
         "by": "codex",
         "plan": [
           "Inspect approved board and Flow guards",
           "Build exact-prompt runner and refusal tests",
           "Run checks and submit independent review"
         ],
-        "note": "Verified board and both prompt pins; existing pass-1 wrappers mutate the prompts, so take 4 will call Flow directly with"
+        "note": "Built separate dry-run/still/video modes with exact editor-byte checks, atomic single-submit records, shared accounting "
       },
       "taskKeys": [
         "HOS:013"
