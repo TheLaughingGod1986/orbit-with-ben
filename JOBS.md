@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4569 | mini | open | – | – | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4571 | mini | claimed | gemini | 2026-12-03T16:12Z | 064 upload · review · Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | open (after J4571) | – | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
-| J4573 | mini | open | – | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
+| J4573 | mini | claimed | codex | 2026-12-03T14:33Z | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 
 Recently finished:
 
