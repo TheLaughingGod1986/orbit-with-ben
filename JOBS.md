@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4550 | mini | blocked | codex | – | 009 edit · assembly · HOS 009 astronaut Short: stage exact v02 for Ben and prepare package |  |
-| J4551 | mini | open | – | – | for claudecode · assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
+| J4551 | mini | open | – | – | assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4556 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4557 | mini | open | – | – | 015 edit · assembly · WW2 015 Higgins Boat: v02 recut with the J4504 fixes |  |
