@@ -421630,9 +421630,14 @@
           "at": "2026-12-03T20:35Z",
           "by": "relay",
           "what": "condition verification queued: J4650"
+        },
+        {
+          "at": "2026-12-03T22:33Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-04T04:35:00Z"
         }
       ],
-      "remaining_action": "Mini to run the read-only HOS listing audit and open the live_fixes PR",
+      "remaining_action": "Elected Chief to reopen and route J4533 to needs: mini (or replace with a Mini HOS listing audit); then Mini runs read-only HOS listing check and opens live_fixes PR",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
@@ -421649,12 +421654,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Needs the Mini: unattended MacBook cannot run git in the history-of-science checkout, so it cannot branch, commit or open the HOS live_fixes PR. Unchanged at 14:27Z 3 Dec (no Mini claim or new history since the 3 Dec block).",
-        "check_at": "2026-12-03T21:35:30+00:00",
-        "last_recheck": "J4567",
-        "checked_at": "2026-12-03T14:27:17+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4650"
+        "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Verified 3 Dec 22:30Z (J4650): the old MacBook HOS git blocker is cleared for non-Claude lanes (PRs #901, #908 opened today; git status clean), and the Mini is UP (Chief Codex, Gemini, Claude Code UP; HOS PRs #906-#910 merged today), but J4533 still needs the Mini because HOS 07_Content-Ops/.env is absent on the MacBook (cannot run channel:audit or YouTube Data API v3) and MacBook Claude allowlist lacks git commit. Only the elected Chief may release a verified hold (jobs.py); reopening with needs: any risks another MacBook claim.",
+        "check_at": "2026-12-04T04:35:00Z",
+        "last_recheck": "J4650",
+        "checked_at": "2026-12-03T22:33:06+00:00",
+        "checked_by": "macbook"
       }
     },
     {
