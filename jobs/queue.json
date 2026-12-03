@@ -432076,17 +432076,22 @@
           "at": "2026-12-03T21:59Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Opened HOS PR #909 (d8ec94d5) with sanitised CREDIT_ACTIVITY_EVIDENCE.json and REPORT.md; check_all.sh PASS; PII clean"
+        },
+        {
+          "at": "2026-12-03T22:00Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted HOS desk review #7393593426 and queued Chief ruling job J4660; zero mutations"
         }
       ],
-      "remaining_action": "Posting HOS desk report, queueing Chief evidence ruling, and closing J4657",
+      "remaining_action": "Awaiting Chief evidence ruling J4660 on HOS PR #909 before any ledger mutation",
       "due": "2026-12-04T10:00:00Z",
       "kind": "studio",
       "plain": "Check the unexplained charge for an old scene",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-03T21:59Z",
+        "at": "2026-12-03T22:00Z",
         "by": "gemini",
         "plan": [
           "Read audit records and ledger context",
@@ -432094,7 +432099,7 @@
           "Save sanitised evidence and report in PR",
           "Post desk report and return for Chief ruling"
         ],
-        "note": "Opened HOS PR #909 (d8ec94d5) with sanitised CREDIT_ACTIVITY_EVIDENCE.json and REPORT.md; check_all.sh PASS; PII clean"
+        "note": "Posted HOS desk review #7393593426 and queued Chief ruling job J4660; zero mutations"
       },
       "taskKeys": [
         "HOS:011",
