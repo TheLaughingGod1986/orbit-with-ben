@@ -427051,9 +427051,14 @@
           "at": "2026-12-03T17:38Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read QA_REVIEW_J4592_v03.md and REPAIR_J4597_v04.md; identified 9 changed rows (E010, E012, E013, E014, E021, E022, E081, E114, E122) and E081 proposed split-panel waiver"
+        },
+        {
+          "at": "2026-12-03T17:44Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: verify_v04.py still running at 5 min (decoding 32,198 frames for v03/v04 + unmodified gates)"
         }
       ],
-      "remaining_action": "Verifying audio, SRT, and unchanged-row frame identity on exact v04 master",
+      "remaining_action": "Running independent v04 hashes, frame-diff, still extraction, and unmodified gates",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the Higgins Boat picture fixes before Ben watches",
@@ -427068,7 +427073,7 @@
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-03T17:38Z",
+        "at": "2026-12-03T17:44Z",
         "by": "gemini",
         "plan": [
           "Read v03 review and v04 build record",
@@ -427077,7 +427082,7 @@
           "Verify limits, archive share, and unmodified gates",
           "Write QA report, push branch, and record verdict"
         ],
-        "note": "Read QA_REVIEW_J4592_v03.md and REPAIR_J4597_v04.md; identified 9 changed rows (E010, E012, E013, E014, E021, E022, E081"
+        "note": "verify_v04.py still running at 5 min (decoding 32,198 frames for v03/v04 + unmodified gates)"
       },
       "for": "gemini",
       "model": "gemini-argon",
