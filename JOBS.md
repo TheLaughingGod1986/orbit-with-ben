@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4518 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
 | J4521 | mini | open | – | – | 064 edit · assembly · J4400 FIX v11: one size comparison, clean opener and VO bridge |  |
 | J4522 | mini | open | – | – | for claudecode · review · J4400 completed ruling: independent privacy and publication review |  |
+| J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
 
 Recently finished:
 
