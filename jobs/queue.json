@@ -425191,13 +425191,13 @@
       "stage": "upload",
       "after": "J4572",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T15:07Z",
-      "eta": "2026-12-03T16:07Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T15:01Z",
-      "result": "",
+      "result": "parked for Chief: Pre-check (step 0) blocked — J4572 DECISION.md (05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md) is not merged on main yet; PR #1675 (macbook/J4572, commit 8559fd6167) is still OPEN awaiting Chief review/PASS and merge. No files modified, £0 spend, no YouTube changes. Once PR #1675 is merged, reopen J4579 (or cancel J4579 and reopen J4102 if shipping v01 as-is).",
       "history": [
         {
           "at": "2026-12-03T15:01Z",
@@ -425213,6 +425213,11 @@
           "at": "2026-12-03T15:11Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Pre-check (step 0): PR #1675 (macbook/J4572, 8559fd6167) adding 05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md is still OPEN and unmerged on main; parking for Chief per J4579 brief."
+        },
+        {
+          "at": "2026-12-03T15:11Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Pre-check (step 0) blocked — J4572 DECISION.md (05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md) is not merged on main yet; PR #1675 (macbook/J4572, commit 8559fd6167) is still OPEN awaiting Chief review/PASS and merge. No files modified, £0 spend, no YouTube changes. Once PR #1675 is merged, reopen J4579 (or cancel J4579 and reopen J4102 if shipping v01 as-is)."
         }
       ],
       "remaining_action": "Await Chief review/merge of PR #1675 (J4572 DECISION.md) before building v02 cover and updating PACKAGE_MANIFEST.json",
