@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4639 | any | open (after J4638) | – | – | 011 picture · chief · HOS 011 / J4636: Review the safeguards for anesthesia picture generation | J4636 |
 | J4640 | mini | open (after J4639) | – | – | 011 picture · video · HOS 011 / J4636: Make four anesthesia test scenes | J4636 |
 | J4641 | any | open (after J4640) | – | – | 011 picture · qa · HOS 011 / J4636: Check the four anesthesia test scenes | J4636 |
+| J4642 | mini | open (after J4641) | – | – | 011 picture · video · HOS 011 / J4636: Make the remaining anesthesia scenes | J4636 |
 
 Recently finished:
 
