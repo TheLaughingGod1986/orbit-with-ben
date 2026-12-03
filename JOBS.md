@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4596 | mini | open | – | – | review · Verify condition for J4452 |  |
 | J4598 | mini | open (after J4597) | – | – | 015 edit · for gemini · qa · `gemini-argon` · WW2 015 Higgins Boat: independent v04 verification |  |
 | J4599 | mini | claimed | macbook | 2026-12-03T17:48Z | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
+| J4600 | any | open | – | – | 005 upload · chief · WW2 005: review first 48-hour findings and learning predictions |  |
 
 Recently finished:
 
