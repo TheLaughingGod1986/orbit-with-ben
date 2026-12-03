@@ -417319,9 +417319,14 @@
           "at": "2026-12-03T02:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T02:32Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4494; reading J4493 handoff and verifying v02 master and NAS SHA256SUMS"
         }
       ],
-      "remaining_action": "Review the corrected Geminids Short after the rebuild",
+      "remaining_action": "Verify v02 NAS hashes, gate outputs, waiver and J4493 handoff",
       "due": "2026-12-07T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -417339,11 +417344,18 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T02:31Z",
+        "of": 6,
+        "at": "2026-12-03T02:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v02 hashes, gates and waiver",
+          "Inspect FIX 1 Shot 2 fading labels",
+          "Inspect FIX 2 Shot 6 G9 motion, overlay and credit",
+          "Verify FIX 3 description and social copy",
+          "Watch v02 moving video and listen to audio/loop",
+          "Publish review PR and route watch card or FIX"
+        ],
+        "note": "Claimed J4494; reading J4493 handoff and verifying v02 master and NAS SHA256SUMS"
       }
     },
     {
