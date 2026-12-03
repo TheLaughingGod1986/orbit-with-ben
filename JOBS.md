@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4563 | mini | open | – | – | for claudecode · assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4565 | mini | open | – | – | review · Verify condition for J4102 |  |
-| J4566 | mini | open | – | – | review · Verify condition for J4517 |  |
+| J4566 | mini | claimed | codex | 2026-12-03T15:27Z | review · Verify condition for J4517 |  |
 | J4567 | mini | open | – | – | review · Verify condition for J4533 |  |
 
 Recently finished:
