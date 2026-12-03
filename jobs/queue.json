@@ -423879,9 +423879,14 @@
           "at": "2026-12-03T15:28Z",
           "by": "codex",
           "what": "step 1 of 3 done: Existing tmux J4561-offload is still running; no duplicate started. Seven verified folders total 12,280,597,354 bytes freed; both volumes remain below the 30 GB target."
+        },
+        {
+          "at": "2026-12-03T15:30Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Existing offloader remains active; cumulative receipts show seven verified folders, 12,280,597,354 bytes. Preparing the report-branch update; neither 30 GB target met."
         }
       ],
-      "remaining_action": "Wait for the existing verified NAS offload, then finish recovery on both volumes",
+      "remaining_action": "Wait for the existing NAS offload and finish both disk targets",
       "for": "codex",
       "kind": "studio",
       "urgent": 5,
@@ -423889,14 +423894,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-03T15:28Z",
+        "at": "2026-12-03T15:30Z",
         "by": "codex",
         "plan": [
           "Measure disk and identify finished work",
           "Verify NAS copies and free local space",
           "Record results and open review"
         ],
-        "note": "Existing tmux J4561-offload is still running; no duplicate started. Seven verified folders total 12,280,597,354 bytes fr"
+        "note": "Existing offloader remains active; cumulative receipts show seven verified folders, 12,280,597,354 bytes. Preparing the "
       }
     },
     {
