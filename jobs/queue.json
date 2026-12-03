@@ -431188,10 +431188,10 @@
       "stage": "picture",
       "after": "J4636",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T22:13Z",
-      "eta": "2026-12-04T00:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
       "result": "",
@@ -431260,6 +431260,11 @@
           "at": "2026-12-03T22:20Z",
           "by": "codex",
           "what": "step 1 of 3 done: Local clean checkpoint f6346273 on codex/j4638-v02 in /Volumes/MiniWork/scratch/J4638-v02. Corrections for items 1-4,7,8; 28 tests and check_all.sh 011 pass. Items 5,6,9 remain. Hard-disabled submit. Automatic review refused unfinished branch push; no retry or publish delegation until finished."
+        },
+        {
+          "at": "2026-12-03T22:20Z",
+          "by": "codex",
+          "what": "released: Clean resumable checkpoint: /Volumes/MiniWork/scratch/J4638-v02 branch codex/j4638-v02 commit f6346273. Read J4638_V02_CHECKPOINT.md first. Implemented J4639 items 1-4,7,8; 28 tests and check_all.sh 011 PASS. Still unfinished: no-click/re-attempt accounting, Create-free charged-output receipt/recovery, run_batch integration tests (items 5,6,9), final handoff and independent review. Submit hard-disabled; no generation/spend. Automatic approval rejected unfinished branch push; remains local. Resume this worktree; do not lose/reset attempt state or publish via another worker until work finished."
         }
       ],
       "remaining_action": "Finish no-click accounting and charged-output recovery, add integration tests, then publish for independent review",
