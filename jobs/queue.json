@@ -329220,9 +329220,14 @@
           "at": "2026-12-03T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J4609"
+        },
+        {
+          "at": "2026-12-03T18:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
-      "remaining_action": "WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset)",
+      "remaining_action": "Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
       "due": "2026-12-15T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 017 (Pearl Harbor Salvage) after the 30 Nov ElevenLabs reset and Pilot 2 check",
@@ -329237,10 +329242,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage scores 3/6; no narration spend until a score decision gives it 6/6 (rename or re-score). The 3 Dec 18:31 decision and the Monday re-scores decide; release only then.",
-        "check_at": "2026-12-03T19:07:49+00:00",
-        "recheck_task": "J4609"
+        "type": "input",
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:30Z: scorecard gives 3/6 fail (30 Nov read: search 1,139,337 pass, competition 63 fail, busy 4.9/day half), and no 3 Dec 18:31 decision is recorded in the queue, git or PRs. The top-markets fail (PK 15%, BR 13%, VN 12%; no US/UK/CA/AU/IE/NZ) must also be cleared. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 and a live ElevenLabs balance covering 18,296 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
+        "check_at": "2026-12-04T12:00:00Z",
+        "last_recheck": "J4609",
+        "checked_at": "2026-12-03T18:30:13+00:00",
+        "checked_by": "claudecode"
       },
       "not_before": "2026-12-03T18:00Z"
     },
