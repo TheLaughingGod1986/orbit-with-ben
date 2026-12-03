@@ -426823,13 +426823,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T17:17Z",
-      "eta": "2026-12-03T18:47Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T17:16Z",
-      "result": "",
+      "result": "v04 master 52b2cd8457af on NAS J4597-cut-v04; nine rows changed, audio/SRT identical; ww2 PR #283. Scoped gates FAIL one row E081 (v03's drawn-border flag, new hash, not waived): J4598 to check, Chief to confirm or refuse QA_REVIEWED_OK_v04_PROPOSED.json",
       "history": [
         {
           "at": "2026-12-03T17:16Z",
@@ -426860,6 +426860,11 @@
           "at": "2026-12-03T17:29Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: v04 built, frames compared, PR 283 open; E081 border flag needs reviewer and Chief"
+        },
+        {
+          "at": "2026-12-03T17:29Z",
+          "by": "claudecode",
+          "what": "done: v04 master 52b2cd8457af on NAS J4597-cut-v04; nine rows changed, audio/SRT identical; ww2 PR #283. Scoped gates FAIL one row E081 (v03's drawn-border flag, new hash, not waived): J4598 to check, Chief to confirm or refuse QA_REVIEWED_OK_v04_PROPOSED.json"
         }
       ],
       "remaining_action": "Independent check of v04",
@@ -426882,7 +426887,8 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "done_ref": "7a9643a"
     },
     {
       "id": "J4598",
