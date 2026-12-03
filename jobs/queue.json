@@ -428019,9 +428019,14 @@
           "at": "2026-12-03T18:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Once wiyfRnsTfTY is Public: set Studio Related on 3QEIJ2I8q9s to wiyfRnsTfTY, verify after reload, record readback (Short airs 2026-12-06T11:30Z)",
+      "remaining_action": "Verify HOS 009 long is public and Related picker lists it",
       "kind": "review",
       "recheck_of": "J4275",
       "due": "2026-12-03T19:07:49+00:00",
@@ -428039,9 +428044,15 @@
         "of": 3,
         "at": "2026-12-03T18:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history and gates",
+          "Verify public status and Studio Related picker",
+          "Reopen or re-hold J4275 and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4613",
