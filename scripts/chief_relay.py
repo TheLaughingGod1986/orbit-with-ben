@@ -80,6 +80,7 @@ STATE = pathlib.Path(os.environ.get("DESK_STATE", HOME / "_desk" / "state"))
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import workflow_state as workflow
 import workflow_handoffs as handoffs
+import relay_handoffs
 import routing  # noqa: E402  (AGENTS.md "Who does what": job kind -> worker and model)
 import channels  # noqa: E402  (channels/*/channel.json: checkouts, labels)
 
@@ -848,8 +849,17 @@ def stale_dispatch_delegate(at, job, data, available):
 
 
 def idle_reason(rows, at, air_gaps=None):
+    # J4509: only work that needs the elected Chief. A job on a recorded hold, or behind an unfinished job, waits on
+    # that; a records-only merge claudecode may make itself waits on claudecode.
+    by_id = {j["id"]: j for j in rows if j.get("id")}
+    merges = records_merges() if any(relay_handoffs.MERGE_RE.match(str(j.get("result") or "")) for j in rows) else {}
     chief = [j for j in rows if j.get("status") in ("open", "blocked")
-             and (workflow.role_job(j) or workflow.is_review(j))]
+             and (workflow.role_job(j) or workflow.is_review(j))
+             and not workflow.external_hold(j, at)
+             and not (j.get("after") and (by_id.get(j["after"]) or {}).get("status") in workflow.LIVE)
+             and not (merges.get(j.get("id"), {}).get("ok")
+                      and merges[j["id"]].get("fingerprint") == chief_fingerprint(j)
+                      and merges[j["id"]].get("tries", 0) < RECORDS_TRIES)]
     parts = []
     if chief:
         ages = [(at-t).total_seconds() for j in chief if (t := chief_wait_since(j))]
@@ -864,6 +874,207 @@ def idle_reason(rows, at, air_gaps=None):
     if gaps:
         parts.append(f"{len(gaps)} film{'s' if len(gaps) != 1 else ''} with no next job")
     return "Idle: " + (", ".join(parts) or "no eligible work; see queue holds and worker availability")
+
+
+# ---------------------------------------------------------------------------- J4509: hand-offs that must not wait
+RECORDS_AGENT = "claudecode"
+RECORDS_TRIES = 3        # runs that did not merge a PR the gate passed, before it goes back to the elected Chief
+RECORDS_RECHECK_MIN = 10
+RECORDS_CHECKS = 4       # PR gates read from GitHub per pass: a pass never waits minutes on a long list
+
+
+def repo_slugs() -> dict:
+    return {c["slug"]: _github_repo_slug((c.get("repo") or {}).get("url", "")) for c in channels.all_channels()
+            if _github_repo_slug((c.get("repo") or {}).get("url", ""))}
+
+
+def _out(argv, cwd=None, timeout=60):
+    """stdout of a read-only command, or None when it failed."""
+    try:
+        r = subprocess.run(argv, cwd=str(cwd) if cwd else None, capture_output=True, text=True, timeout=timeout)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def read_pr(slug: str, number: int) -> tuple:
+    """(pr, files, diff) from GitHub; (None, None, None) when any part could not be read."""
+    raw = _out(["gh", "pr", "view", str(number), "--repo", slug, "--json",
+                "state,isDraft,baseRefName,headRefOid,changedFiles,statusCheckRollup,createdAt,mergeable,"
+                "mergeStateStatus,mergeCommit"])
+    files = _out(["gh", "api", "--paginate", f"repos/{slug}/pulls/{number}/files?per_page=100", "--jq",
+                  ".[] | {filename, status} | @json"])
+    diff = _out(["gh", "pr", "diff", str(number), "--repo", slug])
+    try:
+        return json.loads(raw), [json.loads(x) for x in files.splitlines() if x.strip()], diff or ""
+    except (TypeError, ValueError):
+        return None, None, None
+
+
+def records_delegate(at: dt.datetime, job: dict) -> str:
+    """The elected Chief claudecode stands in for on a records-only merge, or "": only while that Chief is Codex
+    (whose sandbox cannot merge) or Claude is out."""
+    leader = acting(at, job_chain(job))[1]
+    if not leader or leader == RECORDS_AGENT:
+        return ""
+    if leader == "codex":
+        return leader
+    return leader if claude_out(at, read_json(STUDIO / "jobs" / "queue.json") or {})[0] else ""
+
+
+def records_gate(at: dt.datetime, job: dict, read=None) -> tuple:
+    """(request, {pr: (pr, problem)}, problem) for one parked job, read fresh from GitHub."""
+    if chief_handoff_excluded(job):
+        return None, {}, "kept for the elected Chief or Ben"
+    req = relay_handoffs.merge_request(job, repo_slugs())
+    if not req:
+        return None, {}, "the park asks for more than a records merge"
+    seen_prs, problem = {}, ""
+    for slug, n in req["prs"]:
+        pr, files, diff = (read or read_pr)(slug, n)
+        why = relay_handoffs.pr_problem(pr, files, diff, at, req["head"])
+        seen_prs[(slug, n)] = pr
+        if why and not problem:
+            problem = f"{slug}#{n}: {why}"
+    return req, seen_prs, problem
+
+
+def records_merges() -> dict:
+    return (read_json(d("records-merges.json")) or {}).get("jobs", {})
+
+
+def refresh_records_merges(at: dt.datetime, data: dict) -> dict:
+    """Read the gate for each parked merge, at most every 10 minutes unless the park changed."""
+    old, keep, left, slugs = records_merges(), {}, RECORDS_CHECKS, repo_slugs()
+    for job in data.get("jobs", []):
+        if not relay_handoffs.merge_request(job, slugs) or chief_handoff_excluded(job) or not records_delegate(at, job):
+            continue
+        row, print_ = old.get(job["id"]) or {}, chief_fingerprint(job)
+        same = row.get("fingerprint") == print_
+        checked = workflow.timestamp(row.get("at")) if same else None
+        if checked and at - checked < dt.timedelta(minutes=RECORDS_RECHECK_MIN) or not left:
+            if same:
+                keep[job["id"]] = row
+            continue
+        left -= 1
+        _, _, problem = records_gate(at, job)
+        keep[job["id"]] = {"at": iso(at), "fingerprint": print_, "ok": not problem, "why": problem,
+                           "tries": row.get("tries", 0) if same else 0}
+        log(f"records merge {job['id']}: " + (f"elected Chief ({problem})" if problem else "claudecode may merge it"))
+    if keep or old:
+        write_json(d("records-merges.json"), {"at": iso(at), "jobs": keep})
+    return keep
+
+
+def records_dispatch(at: dt.datetime, job: dict) -> bool:
+    """True when the dispatcher may wake claudecode for this parked merge now."""
+    row = records_merges().get(job.get("id")) or {}
+    if (not row.get("ok") or row.get("fingerprint") != chief_fingerprint(job) or row.get("tries", 0) >= RECORDS_TRIES
+            or chief_handoff_excluded(job)):
+        return False
+    return bool(due_chief_reviews([job], RECORDS_AGENT, at))
+
+
+def dispatch_delegate(at, job, data, available):
+    """select_dispatch's delegate: claudecode for a records-only merge, else the stale-sign-off rule (J4146)."""
+    if RECORDS_AGENT in available and workflow.is_review(job) and records_dispatch(at, job) and records_delegate(at, job):
+        return RECORDS_AGENT
+    return stale_dispatch_delegate(at, job, data, available)
+
+
+def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
+    """Merge the records-only PR(s) a job is parked on and close that job. Everything is re-read at the point of
+    merging, and the head that was checked is the only one that can merge."""
+    queue = read_json(STUDIO / "jobs" / "queue.json") or {}
+    job = next((j for j in queue.get("jobs", []) if j.get("id") == jid), None)
+    leader = records_delegate(at, job) if job and agent == RECORDS_AGENT else ""
+    if not leader:
+        print(f"records-merge refused: {agent} is not the records delegate for {jid}", file=sys.stderr)
+        return 1
+    req, prs, problem = records_gate(at, job)
+    if problem:
+        print(f"records-merge refused, {jid} stays with the elected Chief: {problem}", file=sys.stderr)
+        return 1
+    shas = []
+    for (slug, n), pr in prs.items():
+        if pr["state"] == "OPEN":
+            if _out(["gh", "pr", "merge", str(n), "--repo", slug, "--merge", "--match-head-commit", pr["headRefOid"]],
+                    timeout=120) is None:
+                print(f"records-merge: {slug}#{n} did not merge; {jid} left parked", file=sys.stderr)
+                return 1
+            pr = read_pr(slug, n)[0] or {}
+        sha = (pr.get("mergeCommit") or {}).get("oid") if pr.get("state") == "MERGED" else ""
+        if not sha:
+            print(f"records-merge: {slug}#{n} merge not confirmed; {jid} left parked", file=sys.stderr)
+            return 1
+        shas.append(f"{slug}#{n} {sha}")
+    done = jobs_py("records-merged", jid, "--agent", agent, "--result",
+                   f"records-only merge by {agent}, delegated_from: {leader}: " + ", ".join(shas))
+    if done is None or done.returncode:
+        print(f"records-merge: merged {', '.join(shas)} but {jid} did not close: "
+              + ((done.stderr or done.stdout)[-250:] if done else "jobs.py did not run"), file=sys.stderr)
+        return 1
+    print(f"{jid} closed: merged {', '.join(shas)}")
+    return 0
+
+
+def published_already(req: dict, checkout: pathlib.Path):
+    """True when origin already holds this commit, False when it does not, None when origin could not be read."""
+    heads = _out(["git", "ls-remote", "--heads", "origin"], checkout)
+    if heads is None:
+        return None
+    commits = [x.split()[0] for x in heads.splitlines() if x.strip()]
+    if any(c.startswith(req["commit"]) for c in commits):
+        return True
+    # A head this clone has not fetched cannot be walked; an unpublished commit is in no remote-tracking branch either.
+    if _out(["git", "cat-file", "-e", req["commit"] + "^{commit}"], checkout) is None:
+        return False
+    merged = _out(["git", "branch", "-r", "--contains", req["commit"]], checkout)
+    return None if merged is None else bool(merged.strip())
+
+
+def queue_publish_jobs(at: dt.datetime) -> list:
+    """One claudecode publish job for each finished Codex commit its sandbox could not push."""
+    data = read_json(STUDIO / "jobs" / "queue.json") or {}
+    rows, added = data.get("jobs", []), []
+    for job in rows:
+        req = relay_handoffs.publish_request(job, at)
+        if not req:
+            continue
+        req["repo"] = req["repo"] or channels.default()
+        checkout = STUDIO if req["repo"] == channels.studio_slug() else OTHERS.get(req["repo"])
+        if not checkout:
+            continue
+        if not req["commit"]:
+            head = _out(["git", "rev-parse", "--verify", "--end-of-options", f"refs/heads/{req['branch']}"], req["worktree"]) if pathlib.Path(req["worktree"]).is_dir() else None
+            if not head or not head.strip():
+                log(f"publish hand-off: {job['id']} names no readable commit")
+                continue
+            req["commit"] = head.strip()
+        if relay_handoffs.already_queued(rows, req):
+            continue
+        # A worktree of another repo (a ledger for orbit-with-ben from a ww2 job) is published where it belongs.
+        remote = _github_repo_slug(_out(["git", "remote", "get-url", "origin"], req["worktree"]) or "") if pathlib.Path(req["worktree"]).is_dir() else ""
+        owner = next((slug for slug, name in repo_slugs().items() if name == remote), "")
+        if owner and owner != req["repo"]:
+            req["repo"], checkout = owner, STUDIO if owner == channels.studio_slug() else OTHERS.get(owner)
+            if not checkout or relay_handoffs.already_queued(rows, req):
+                continue
+        there = published_already(req, req["worktree"] if remote else checkout)
+        if there is not False:
+            if there is None:
+                log(f"publish hand-off: {job['id']} not queued, origin could not be read")
+            continue
+        brief = relay_handoffs.publish_job(req)
+        r = jobs_py("add", "--title", brief["title"], "--needs", "mini", "--body", brief["body"], "--by", "relay",
+                    "--for", RECORDS_AGENT, "--kind", "assembly", "--repo", req["repo"], "--eta", "30",
+                    "--action", brief["action"], "--publish-key", relay_handoffs.publish_key(req))
+        if r is not None and r.returncode == 0:
+            added.append(job["id"])
+            log(f"publish hand-off: queued for {job['id']} ({req['commit'][:10]})")
+        else:
+            log(f"publish hand-off for {job['id']} failed: " + (((r.stderr or r.stdout).strip()[-250:]) if r else "not run"))
+    return added
 
 
 def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
@@ -2663,6 +2874,11 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
             continue
         chief_reviews = [j for j in due_chief_reviews(chief_inbox, leader, at)
                          if j["id"] not in reviewed] if leader in routing.MINI_WORKERS else []
+        for step in (queue_publish_jobs, lambda t: refresh_records_merges(t, read_json(STUDIO / "jobs" / "queue.json") or {})):
+            try:  # J4509: a hand-off that could not be read never stops dispatch, and is tried again next pass
+                step(at)
+            except Exception as e:  # noqa: BLE001
+                log(f"Chief hand-off step failed: {e.__class__.__name__}: {e}")
         added = keep_busy()  # refill before selecting, so new ready work is seen in this pass
         if added:
             log(f"refill: added {' '.join(added)} from jobs/backlog.json")
@@ -2680,7 +2896,7 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         selection = workflow.select_dispatch(data, at, leader, up_slot, lambda j, workers: routing.preferred_worker(j, workers) or next(iter(sorted(workers)), ""),
                                              review_ids={j["id"] for j in chief_reviews}, execution=current_execution(at),
                                              exclude=attempted | reviewed, capabilities=worker_capabilities(),
-                                             delegate=lambda j: stale_dispatch_delegate(at, j, data, up_slot))
+                                             delegate=lambda j: dispatch_delegate(at, j, data, up_slot))
         if selection and selection.get("job") and desk_blocked(selection["job"], at, slot):
             log(f"desk-lock: {selection['job']['id']} needs {desk_resource(selection['job'])}, already held; leaving it")
             attempted.add(selection["job"]["id"])
@@ -2792,14 +3008,25 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                        "`jobs.py next` gives you. If it exits 10, stop without posting")
         auth_leader = guest_who if guest_job else leader
         authority_job = reviews[0] if review_work else job
-        delegated = delegated_from(who, at, authority_job)
+        records_only = bool(review_work and who == RECORDS_AGENT and records_dispatch(at, authority_job)
+                            and records_delegate(at, authority_job))
+        delegated = "" if records_only else delegated_from(who, at, authority_job)
+        if records_only:
+            priority = (f"RECORDS MERGE (J4509): {authority_job['id']} is parked only on a records-only PR merge. Read the job and the "
+                        "PR's WHOLE diff as a privacy review (the repository may be public). If it is clean, run exactly "
+                        f"python3 scripts/chief_relay.py records-merge --agent {who} --job {authority_job['id']} ; it re-checks every "
+                        "condition, merges the checked head and closes the job. If it refuses, or you find anything private or anything "
+                        "beyond records, do not merge another way: report why and stop. Do not claim another job.")
         if delegated:
             why = (f"You are delegated Chief for {authority_job['id']} only, from {delegated}. "
                    "Review independently, check privacy and green CI before merging, and record the decision. "
                    "Ben's watch, money, login and irreversible-action gates remain. Never release other jobs' holds.")
             auth_leader = who
         prompt = PROMPT.format(name=NAMES.get(who, who), agent=who, why=why,
-                               authority=(f"You are delegated Chief from {delegated} for {authority_job['id']} ONLY (J4146). "
+                               authority=(f"You are a WORKER with one delegated action from {leader}: the records-merge command above, for "
+                                          f"{authority_job['id']} only. No ruling, PASS, spend, live video change, rule or code merge, no "
+                                          "direct gh pr merge, and no other job. Everything else stays with the elected Chief."
+                                          if records_only else f"You are delegated Chief from {delegated} for {authority_job['id']} ONLY (J4146). "
                                           "You may review, PASS, merge with privacy checks and green CI, and record a ruling for this job. "
                                           "Never release another job’s holds. Ben’s watch, money, logins, failed gates and irreversible actions remain protected. "
                                           "Use your own agent id and check the current delegation before a protected call."
@@ -2854,6 +3081,12 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         log_run(at, reviews[0] if review_work else job, who, model, code, usage)
         if review_work and code in (0, 124) and not usage:
             record_chief_attempt(reviews[0], who, now())
+            if records_only:  # counted whether or not it merged: a merged one has closed and leaves the list
+                state = read_json(d("records-merges.json")) or {}
+                row = (state.get("jobs") or {}).get(reviews[0]["id"])
+                if row:
+                    row["tries"] = row.get("tries", 0) + 1
+                    write_json(d("records-merges.json"), state)
             reviewed.add(reviews[0]["id"])
         if usage:
             until = now() + dt.timedelta(hours=retry_h)
@@ -3028,6 +3261,9 @@ def main(argv=None) -> int:
     rp.add_argument("--job", required=True)
     rp.add_argument("--step", required=True, type=int)
     rp.add_argument("--note", required=True)
+    rm = sub.add_parser("records-merge", help="claudecode: merge the records-only PR a job is parked on, and close it")
+    rm.add_argument("--agent", required=True)
+    rm.add_argument("--job", required=True)
     s = sub.add_parser("seen")
     s.add_argument("agent")
     dn = sub.add_parser("down")
@@ -3044,6 +3280,8 @@ def main(argv=None) -> int:
     if a.cmd == "review-progress":
         review_progress(a.agent, a.job, a.step, a.note, at)
         return 0
+    if a.cmd == "records-merge":
+        return records_merge(a.agent, a.job, at)
     if a.cmd == "status":
         return cmd_status(at)
     if a.cmd == "run":

@@ -69,7 +69,7 @@ class StaleHandoff(unittest.TestCase):
         self.assertIsNone(flow.select_dispatch({"jobs":[j]},AT,"codex",{"codex"},lambda j,w:"codex",delegate=lambda j:""))
 
     def test_idle_summary_uses_queue_holds(self):
-        self.assertEqual(cr.idle_reason([self.job(80),dict(status="blocked",hold={"type":"credits"})],AT),
+        self.assertEqual(cr.idle_reason([self.job(80),dict(status="blocked",hold={"type":"credits"})],AT,air_gaps=[]),
                          "Idle: 1 waiting on a Chief review (oldest 1 h 20 m), 1 waiting on credits")
 
     def test_notify_uses_current_thread_helper(self):
