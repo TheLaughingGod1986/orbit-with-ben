@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4561 | mini | open | – | – | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
-| J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
+| J4575 | mini | claimed | claudecode | 2026-12-03T17:22Z | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 | J4583 | mini | open | – | – | 018 sources · facts · WW2 018 Ju 87 Stuka (6/6): independent claims check of script v01 |  |
