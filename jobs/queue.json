@@ -424440,16 +424440,21 @@
           "at": "2026-12-03T21:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified safe targets and non-overlap with tmux J4561-data-offload; starting Apophis + HOS 008 verified offload"
+        },
+        {
+          "at": "2026-12-03T21:31Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Heartbeat 21:32Z: J4275 worktree removed (-418 MB), OWB git repack done (-1.0 GiB loose); Apophis + HOS 008 and >3d Gemini/Codex history rsyncs actively transferring to /Volumes/nas-staging; Data 19 GiB free (VM swap +2 GiB)"
         }
       ],
-      "remaining_action": "Offloading and SHA-256 verifying Apophis audit media, HOS 008 media, and >3d agent history to NAS NVMe staging",
+      "remaining_action": "Waiting for verified NAS NVMe staging transfers (Apophis, HOS 008, >3d Gemini/Codex history) to complete SHA-256 verification",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-03T21:26Z",
+        "at": "2026-12-03T21:31Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424458,7 +424463,7 @@
           "Verify >=30 GB free on Data volume",
           "Write report PR and close job"
         ],
-        "note": "Verified safe targets and non-overlap with tmux J4561-data-offload; starting Apophis + HOS 008 verified offload"
+        "note": "Heartbeat 21:32Z: J4275 worktree removed (-418 MB), OWB git repack done (-1.0 GiB loose); Apophis + HOS 008 and >3d Gemi"
       },
       "rerouted_from": {
         "needs": "mini",
