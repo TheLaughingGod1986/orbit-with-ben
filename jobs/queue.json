@@ -430903,20 +430903,33 @@
           "at": "2026-12-03T21:09Z",
           "by": "claudecode",
           "what": "claimed; delegated_from: codex"
+        },
+        {
+          "at": "2026-12-03T21:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reading predecessor"
         }
       ],
-      "remaining_action": "HOS 011 / J4636: Review the safeguards for anesthesia picture generation",
+      "remaining_action": "Read the decision, scope and predecessor PR",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T21:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules, scope and PR",
+          "Code and prompt review",
+          "Live dry run with zero Create",
+          "Ruling, merge and release"
+        ],
+        "note": "Claimed; reading predecessor"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4640",
