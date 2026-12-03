@@ -431897,21 +431897,35 @@
           "at": "2026-12-03T21:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4657; read J4653 REPORT.md, RESULT.json, CHIEF_RULING.md"
         }
       ],
-      "remaining_action": "J4653: Read Google credit history for Lyell discrepancy",
+      "remaining_action": "Reading J4653 records, ledger timestamps, and checking existing CDP Flow browser session",
       "due": "2026-12-04T10:00:00Z",
       "kind": "studio",
       "plain": "Check the unexplained charge for an old scene",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-03T21:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read audit records and ledger context",
+          "Inspect Google Flow credit history read-only",
+          "Save sanitised evidence and report in PR",
+          "Post desk report and return for Chief ruling"
+        ],
+        "note": "Claimed J4657; read J4653 REPORT.md, RESULT.json, CHIEF_RULING.md"
+      },
+      "taskKeys": [
+        "HOS:011",
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
