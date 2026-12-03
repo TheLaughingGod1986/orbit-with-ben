@@ -1032,7 +1032,7 @@ def do_done(job: dict, agent: str, result: str, at: dt.datetime, ref: str = "") 
     log(job, at, agent, "done: " + result)
 
 
-def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime, rows: list) -> None:
+def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime) -> None:
     """Close a job whose only remaining step was a records-only merge (chief_relay.py records-merge, J4509). Checked
     again inside the queue transaction, GitHub's merged state included; it closes this one parked job and can do nothing else."""
     import relay_handoffs
@@ -1040,7 +1040,7 @@ def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime, rows:
         raise ValueError(f"{agent or 'no agent'} is not the records-merge delegate")
     if chief_relay.chief_handoff_excluded(job) or not relay_handoffs.merge_request(job, chief_relay.repo_slugs()):
         raise ValueError(f"{job['id']} is not parked on a records-only merge")
-    unproved = chief_relay.records_proof(at, job, result, rows)
+    unproved = chief_relay.records_proof(at, job, result)
     if unproved:
         raise ValueError(f"{job['id']} stays parked: {unproved}")
     problem = swap_readback_problem(job, at)
@@ -1766,7 +1766,7 @@ def main(argv=None) -> int:
             elif args.cmd == "records-merged":
                 check_board_completion(job, args.ref)
                 handoffs.check_completion(job, data, list(handoffs.records(studio.FILMS)), at)
-                do_records_merged(job, args.agent, args.result, at, data["jobs"])
+                do_records_merged(job, args.agent, args.result, at)
                 board_release(job, args.agent, "review", args.ref)
             elif args.cmd == "cancel":
                 do_cancel(job, args.agent or "claude", args.note, at)

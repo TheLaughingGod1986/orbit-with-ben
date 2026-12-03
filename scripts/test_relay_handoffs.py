@@ -1,5 +1,6 @@
 """J4509: Codex publish hand-offs and the narrow records-only merge."""
 import datetime as dt
+import difflib
 import json
 import pathlib
 import sys
@@ -48,19 +49,36 @@ def one(path, status="added"):
     return [{"filename": path, "status": status}]
 
 
-DATA = "jobs/readbacks/J1.json"
+DATA = "05_Analytics/owb/channel_daily.json"
 REVIEW = "jobs/reviews/J0100/REVIEW.md"
-FILES = one(DATA)
-DIFF = patch(DATA, '{"views": 12}')
 SLUG = "me/orbit-with-ben"
 
 
-def ruling(result="PASS on v03; picture and sound verified.", **kw):
-    return {"id": "J0100", "kind": "chief", "status": "done", "result": result,
-            "history": [{"at": cr.iso(AT - dt.timedelta(hours=1)), "by": "codex", "what": "done: x"}], **kw}
+def row(day, **kw):
+    return {"day": day, "views": 3, "minutes": 1, "subsGained": 0, "subsLost": 0, "likes": 0, "comments": 0, "shares": 0, **kw}
 
 
-QUOTE = ("Records decision: J0100", "PASS on v03; picture and sound verified.", "sha256: " + "a" * 64)
+ROWS = [row(f"2026-10-{n:02d}") for n in range(1, 31)]
+
+
+def daily(rows, through="2026-12-01", **kw):
+    """Written one key to a line, so an enclosing key is far outside the three lines of context a diff shows."""
+    return json.dumps({"channel": "owb", "through": through, "rows": rows, **kw}, indent=1) + "\n"
+
+
+NEW = row("2026-11-30", views=12)
+BEFORE, AFTER = daily(ROWS), daily(ROWS + [NEW])
+BLOBS = {DATA: (BEFORE, AFTER, BEFORE)}
+LANDED = {DATA: (BEFORE, AFTER, AFTER)}
+FILES = one(DATA, "modified")
+
+
+def unified(path, before, after):
+    lines = difflib.unified_diff(before.splitlines(), after.splitlines(), "a/" + path, "b/" + path, lineterm="")
+    return f"diff --git a/{path} b/{path}\nindex aaa1..bbb2 100644\n" + "\n".join(lines) + "\n"
+
+
+DIFF = unified(DATA, BEFORE, AFTER)
 
 
 class Publish(unittest.TestCase):
@@ -117,25 +135,32 @@ class Publish(unittest.TestCase):
 
 
 class Gate(unittest.TestCase):
-    def problem(self, p=None, files=FILES, diff=DIFF, head="", rows=()):
-        return rh.pr_problem(p or pr(), files, diff, AT, head, SLUG, rows, "J0002")
+    def problem(self, p=None, files=FILES, diff=DIFF, head="", blobs=BLOBS):
+        return rh.pr_problem(p or pr(), files, diff, AT, head, SLUG, blobs)
 
-    def record(self, path, *added, rows=(), **kw):
-        return self.problem(files=one(path, "modified"), diff=patch(path, *added, **kw), rows=rows)
+    def content(self, after, before=BEFORE, landed=None, p=None):
+        """The whole gate over a PR that turns `before` into `after`, with the diff GitHub would show."""
+        return self.problem(p, diff=unified(DATA, before, after), blobs={DATA: (before, after, before if landed is None else landed)})
+
+    def record(self, path, *added, status="modified", **kw):
+        text = "\n".join(added)
+        return self.problem(files=one(path, status), diff=patch(path, *added, **kw), blobs={path: ("{}", text, "{}")})
 
     def test_clean_records_pr_passes(self):
         self.assertEqual(self.problem(head=SHA), "")
         self.assertEqual(self.problem(pr(statusCheckRollup=[])), "")
 
     def test_paths(self):
-        for p in ("jobs/readbacks/J1.json", "05_Analytics/owb/REPORT.md", "00_Brand/Channel-Setup/audits/x/AUDIT.md",
-                  "04_Audio/vo_ledger.json", "02_Video-Projects/064_X/qa/pass.json", "02_Video-Projects/064_X/listening/v1.md",
-                  "02_Video-Projects/064_X/UPLOAD_RECEIPT.json", "00_Brand/Channel-Setup/social/BUFFER_POSTS.json"):
+        for p in (DATA, "05_Analytics/hos/channel_daily.json"):
             self.assertTrue(rh.record_path(p), p)
-        for p in ("studio/RULES.md", "AGENTS.md", "x/CLAUDE.md", ".github/workflows/ci.yml", "scripts/a_ledger.json",
-                  "05_Analytics/kanban/site.json", "05_Analytics/x.py", "05_Analytics/../scripts/a.md", "audits/RULES.md",
-                  "jobs/queue.json", "00_Brand/Channel-Setup/social/UPLOADS.json", "02_Video-Projects/064_X/SCRIPT.md",
-                  "04_Audio/tools/ledger.py", "02_Video-Projects/064_X/qa/run.sh", ""):
+        for p in ("studio/RULES.md", "AGENTS.md", "x/CLAUDE.md", ".github/workflows/ci.yml", "scripts/a_ledger.json", "",
+                  "jobs/reviews/J1/REVIEW.md", "jobs/readbacks/J1.json", "jobs/readbacks/J1/approvals.json", "jobs/queue.json",
+                  "05_Analytics/owb/REPORT.md", "05_Analytics/owb/snapshots/2026-12-01.json", "05_Analytics/tests/THUMB_LEDGER.json",
+                  "05_Analytics/ai_spend/ledger.jsonl", "00_Brand/Channel-Setup/audits/x/AUDIT.md", "04_Audio/vo_ledger.json",
+                  "02_Video-Projects/064_X/qa/pass.json", "02_Video-Projects/064_X/listening/v1.md",
+                  "02_Video-Projects/064_X/UPLOAD_RECEIPT.json", "00_Brand/Channel-Setup/social/BUFFER_POSTS.json",
+                  "00_Brand/Channel-Setup/social/UPLOADS.json", "x/" + DATA, DATA + "\n", DATA + ".md", DATA.upper(),
+                  "05_Analytics/x/../owb/channel_daily.json", "05_Analytics/\u043ewb/channel_daily.json"):
             self.assertFalse(rh.record_path(p), p)
 
     def test_refusals(self):
@@ -147,7 +172,7 @@ class Gate(unittest.TestCase):
             self.assertTrue(self.problem(pr(**kw)), kw)
         self.assertTrue(self.problem(head="deadbee1"))
         self.assertTrue(self.problem(files=[]))
-        for status in ("removed", "renamed"):
+        for status in ("added", "removed", "renamed", "copied", None):
             self.assertTrue(self.problem(files=[{"filename": FILES[0]["filename"], "status": status}]))
         self.assertTrue(rh.pr_problem(None, None, None, AT))
 
@@ -172,56 +197,86 @@ class Gate(unittest.TestCase):
         self.assertTrue(rh.pr_problem(pr(), FILES, DIFF, AT))  # no repository to compare with
         self.assertTrue(self.problem(pr(state="MERGED", isCrossRepository=True, mergeCommit={"oid": "d" * 40})))
 
-    # ---- finding 2: rulings and rules are not records
+    # ---- finding 2: rulings and rules are not records (first and second Chief review)
     def test_a_new_chief_pass_is_refused(self):
-        for added in (("# J1", "Verdict: PASS"), ("Looks good to me",), ("Records decision: J0100", "PASS on v04"),
-                      ("Records decision: J9999", "PASS on v03; picture and sound verified."),
-                      ("Records decision: J0100", "Records decision: J0101", "PASS on v03; picture and sound verified."),
-                      (*QUOTE, "Spend 400 credits"), (*QUOTE, "PASS: 1"), (*QUOTE, "P\u0410SS"), (*QUOTE, "P\u200bASS")):
-            self.assertTrue(self.record(REVIEW, *added, rows=[ruling()]), added)
-        self.assertTrue(self.record("jobs/reviews/J1/REVIEW.md", *QUOTE, rows=[ruling()]))  # another job's ruling
-        self.assertTrue(self.record("02_Video-Projects/064_X/qa/pass.json", '{"verdict": "PASS"}'))
+        for p in (REVIEW, "jobs/reviews/J1/REVIEW.md", "02_Video-Projects/064_X/qa/pass.json"):
+            for status in ("added", "modified"):
+                self.assertIn("elected Chief", self.record(p, "Verdict: PASS", status=status), p)
         self.assertTrue(self.record("02_Video-Projects/064_X/UPLOAD_RECEIPT.json", '{"privacy": "public"}'))
 
-    def test_a_record_of_an_existing_ruling_passes(self):
-        self.assertEqual(self.record(REVIEW, *QUOTE, rows=[ruling()]), "")
-        path = "02_Video-Projects/064_X/qa/pass.json"
-        self.assertEqual(self.record(path, '"records_decision": "J0100",', '"sha256": "' + "a" * 64 + '"',
-                                     rows=[ruling("PASS recorded in " + path)]), "")
+    def test_a_quoted_pass_with_a_substituted_hash_is_refused(self):
+        for digest in ("a" * 64, "b" * 64):  # the ruling's own hash and a swapped one: neither is delegated
+            self.assertIn("elected Chief", self.record(REVIEW, "Records decision: J0100", "PASS on v03; picture and sound verified.",
+                                                       "sha256: " + digest))
+        for p in ("02_Video-Projects/064_X/qa/pass.json", "02_Video-Projects/064_X/listening/v03.json"):
+            self.assertTrue(self.record(p, '"records_decision": "J0100",', '"sha256": "' + "b" * 64 + '"'), p)
 
-    def test_the_ruling_must_be_a_closed_chief_decision(self):
-        for kw in ({"kind": "review"}, {"status": "open"}, {"status": "blocked"}, {"id": "J0002"}, {"history": []},
-                   {"history": [{"at": cr.iso(AT), "by": "claudecode", "what": "done: x"}]},
-                   {"history": [{"at": cr.iso(AT + dt.timedelta(hours=1)), "by": "codex", "what": "done: x"}]},
-                   {"result": "Do not PASS on v03; picture and sound verified."}):
-            self.assertTrue(self.record(REVIEW, *QUOTE, rows=[ruling(**kw)]), kw)
+    def test_a_quoted_pass_without_its_restriction_is_refused(self):
+        for quote in ("PASS on v03.", "PASS on v03. Do not upload before the hold clears.", "PASS on v03"):
+            self.assertTrue(self.record(REVIEW, "Records decision: J0100", quote), quote)
+
+    def test_a_nested_approval_beyond_the_diff_context_is_refused(self):
+        # In a file with no schema.
+        doc = {"approvals": ["film-%03d" % n for n in range(40)]}
+        after = {"approvals": doc["approvals"] + ["film-064"]}
+        texts = [json.dumps(x, indent=1) + "\n" for x in (doc, after)]
+        for p in ("jobs/readbacks/J1.json", "05_Analytics/owb/state.json", "04_Audio/vo_ledger.json"):
+            diff = unified(p, *texts)
+            self.assertNotIn("approvals", diff)
+            self.assertIn("schema", self.problem(files=one(p, "modified"), diff=diff, blobs={p: (*texts, texts[0])}), p)
+        # And in the one that has one: the key is already on main, the diff shows only harmless rows.
+        before, after = daily(ROWS, approvals=ROWS), daily(ROWS, approvals=ROWS + [NEW])
+        self.assertNotIn("approvals", unified(DATA, before, after))
+        self.assertIn("top level", self.content(after, before))
+        nested = [row("2026-10-01", approvals=ROWS)] + ROWS[1:]
+        before, after = daily(nested), daily([row("2026-10-01", approvals=ROWS + [NEW])] + ROWS[1:])
+        self.assertNotIn("approvals", unified(DATA, before, after))
+        self.assertIn("row", self.content(after, before))
+
+    def test_every_key_and_value_is_named_by_the_schema(self):
+        self.assertEqual(self.content(AFTER), "")
+        self.assertEqual(self.content(daily(ROWS + [{**NEW, "likes": -1}])), "")  # a like taken back
+        for extra in ({"approved": 1}, {"note": "PASS"}, {"views": "PASS"}, {"views": True}, {"views": 1.5}, {"views": -10 ** 9}, {"views": None},
+                      {"views": [1]}, {"views": {"approvals": 1}}, {"views": 10 ** 9}, {"day": "2026-11-31"}, {"day": "20261130"},
+                      {"day": "2026-11-30 PASS"}, {"day": 1}, {"day": "2026-10-30"}, {"day": "2026-12-25"}):
+            self.assertTrue(self.content(daily(ROWS + [{**NEW, **extra}])), extra)
+        short = {k: v for k, v in NEW.items() if k != "likes"}
+        for after in (daily(ROWS + [short]), daily(ROWS + ["PASS"]), daily(ROWS + [[]]), daily(ROWS + [NEW], approvals=[]),
+                      daily(ROWS + [NEW], channel="hos"), daily(ROWS + [NEW], through="2026-12-25"), daily(ROWS + [NEW], through="x"),
+                      daily({"a": NEW}), "[]", "null", "{", AFTER + "PASS", AFTER.replace('"views": 12', '"views": NaN'),
+                      AFTER.replace('"views": 12', '"views": 12, "views": 13'), AFTER.replace('"views": 12', '"vi\\u0065ws": 1, "views": 12'),
+                      AFTER.replace('"rows"', '"approvals": [], "rows": [], "rows"'), "[" * 100000):
+            self.assertTrue(self.content(after), after[:80])
 
     def test_an_existing_record_is_never_rewritten(self):
-        self.assertTrue(self.record(REVIEW, *QUOTE, rows=[ruling()], removed=("FIX: audio",)))
-        self.assertTrue(self.record(DATA, '{"views": 13}', removed=('{"views": 12}',)))
-        self.assertEqual(self.record(DATA, '"a": 1,', '"b": 2', removed=('"a": 1',)), "")
-        self.assertTrue(self.record(DATA, removed=('"a": 1',)))
+        for rows in (ROWS, ROWS[:-1] + [NEW], [row("2026-10-01", views=99)] + ROWS[1:] + [NEW], ROWS[1:] + [NEW], [NEW]):
+            self.assertTrue(self.content(daily(rows)))
+        self.assertTrue(self.content(daily(ROWS + [NEW], through="2026-11-30")))  # its reading goes back
+        self.assertTrue(self.content(AFTER, daily([])))
+
+    def test_the_whole_content_must_be_read_and_must_be_what_lands(self):
+        for blob in (None, (), (BEFORE, AFTER), (None, AFTER, BEFORE), (BEFORE, None, BEFORE), (BEFORE, AFTER, None), ("", AFTER, ""), AFTER,
+                     (BEFORE, AFTER, daily(ROWS[:-1])), (BEFORE, AFTER, AFTER)):
+            self.assertTrue(self.problem(blobs={DATA: blob}), str(blob)[:40])
+        self.assertTrue(self.problem(blobs={}))
+        self.assertTrue(self.problem(blobs=None))
+        done = pr(state="MERGED", mergeCommit={"oid": "d" * 40})
+        self.assertEqual(self.problem(done, blobs=LANDED), "")
+        self.assertIn("lands", self.problem(done, blobs={DATA: (BEFORE, AFTER, daily(ROWS + [NEW, row("2026-12-01")]))}))
 
     def test_rulebooks_are_never_records(self):
         for p in ("05_Analytics/LEARNINGS.md", "05_Analytics/owb/LEARNINGS.json", "05_Analytics/THUMBNAIL_AND_TITLE_RULES.md",
                   "05_Analytics/tests/panels/x/DECISION.md", "05_Analytics/PLAYBOOK.md", "05_Analytics/hos/standards.csv",
                   "jobs/reviews/J1/GUIDELINES.md", "audits/x/README.md", "05_Analytics/UPLOADS.json", "05_Analytics/SHORTS_OPEN.json",
-                  "audits/x/status.json", "05_Analytics/L\u0415ARNINGS.json"):
+                  "audits/x/status.json", "05_Analytics/L\u0415ARNINGS.json", "05_Analytics/owb/NOTES.md"):
             self.assertFalse(rh.record_path(p), p)
-            self.assertTrue(self.record(p, "A standing line", rows=[ruling()]), p)
-        self.assertTrue(self.record("05_Analytics/owb/NOTES.md", "From now on use this"))  # prose needs evidence too
-
-    def test_a_decision_hidden_in_data_is_refused(self):
-        for line in ('"approved": true', '"finalOk": true', '"spend_usd": 4', '"default_maker": "codex"', '"publish_at": 1',
-                     '"note": "\\u0050ASS"', '"note": "we will use this one for the next film now"'):
-            self.assertTrue(self.record(DATA, line), line)
-        self.assertTrue(self.record(DATA, "true", context=('"approved":',)))
+            self.assertTrue(self.record(p, "A standing line"), p)
 
     # ---- finding 3: the diff belongs to the checked head
     def test_the_diff_must_match_the_file_list(self):
         self.assertTrue(self.problem(diff=patch("jobs/readbacks/J2.json", "1")))
         self.assertTrue(self.problem(diff=DIFF + patch("scripts/x.py", "1")))
-        for bad in (DIFF + "+stray\n", DIFF.replace("+1,1 @@", "+1,2 @@"), DIFF.replace("+++ b/" + DATA, "+++ b/x"),
+        for bad in (DIFF + "+stray\n", patch(DATA, "1").replace("+1,1 @@", "+1,2 @@"), DIFF.replace("+++ b/" + DATA, "+++ b/x"),
                     DIFF.replace("index aaa1..bbb2 100644", "old mode 100644"), DIFF + DIFF):
             self.assertIsNone(rh.diff_files(bad), bad)
         # Content that looks like a header is still content.
@@ -246,7 +301,7 @@ class Gate(unittest.TestCase):
 
 class Read(unittest.TestCase):
     """read_pr against GitHub as it answers: metadata, files by commit, diff by commit, metadata again."""
-    def read(self, first, again, files=None, diff=DIFF):
+    def read(self, first, again, files=None, diff=DIFF, fork="f" * 40, tip=BEFORE):
         files = json.dumps(FILES[0]) + "\n" if files is None else files
         metas = [json.dumps(first) if first else None, json.dumps(again) if again else None]
         self.calls = []
@@ -255,13 +310,21 @@ class Read(unittest.TestCase):
             self.calls.append(argv)
             if argv[:3] == ["gh", "pr", "view"]:
                 return metas.pop(0)
+            if "/contents/" in argv[2]:
+                return {"f" * 40: BEFORE, SHA: AFTER, "e" * 40: tip}.get(argv[2].split("?ref=")[1])
+            if argv[2].endswith("/commits/main"):
+                return "e" * 40 + "\n"
+            if argv[-1] == ".merge_base_commit.sha":
+                return (fork or "") + "\n"
             return (diff if "-H" in argv else files) or None
         with mock.patch.object(cr, "_out", side_effect=out):
             return cr.read_pr(SLUG, 12)
 
     def test_content_is_read_by_commit(self):
         got = self.read(pr(), pr())
-        self.assertEqual(got[1:], (FILES, DIFF))
+        self.assertEqual(got[1:], (FILES, DIFF, BLOBS))
+        refs = [a[2].split("?ref=")[1] for a in self.calls if "/contents/" in a[2]]
+        self.assertEqual(refs, ["f" * 40, SHA, "e" * 40])
         for argv in self.calls[1:3]:
             self.assertIn(f"repos/{SLUG}/compare/{'b' * 40}...{SHA}", argv)
         self.assertFalse([a for a in self.calls if "diff" in a])
@@ -271,12 +334,30 @@ class Read(unittest.TestCase):
     def test_a_pr_that_moves_between_reads_is_refused(self):
         for kw in ({"headRefOid": "c" * 40}, {"baseRefOid": "c" * 40}, {"baseRefName": "dev"}, {"isDraft": True}, {"changedFiles": 2},
                    {"state": "MERGED"}, {"author": {"login": "other"}}, {"isCrossRepository": True}):
-            self.assertEqual(self.read(pr(), pr(**kw)), (None, None, None), kw)
+            self.assertEqual(self.read(pr(), pr(**kw)), (None,) * 4, kw)
 
     def test_anything_unread_is_refused(self):
         for first, again, kw in ((None, pr(), {}), (pr(), None, {}), (pr(headRefOid=""), pr(), {}), (pr(), pr(), {"diff": ""}),
                                  (pr(), pr(), {"files": "not json"})):
-            self.assertEqual(self.read(first, again, **kw), (None, None, None))
+            self.assertEqual(self.read(first, again, **kw), (None,) * 4)
+        for fork in ("", "abc"):
+            self.assertEqual(self.read(pr(), pr(), fork=fork), (None,) * 4)
+        got = self.read(pr(), pr(), tip=None)  # one file unread: the gate refuses it
+        self.assertTrue(rh.pr_problem(*got[:3], AT, "", SLUG, got[3]))
+
+    def test_main_moved_under_the_file(self):
+        got = self.read(pr(), pr(), tip=daily(ROWS[:-1]))
+        self.assertIn("lands", rh.pr_problem(*got[:3], AT, "", SLUG, got[3]))
+
+    def test_files_without_a_schema_are_not_fetched(self):
+        got = self.read(pr(), pr(), files=json.dumps(one(REVIEW)[0]) + "\n")
+        self.assertEqual(got[3], {})
+        self.assertFalse([a for a in self.calls if "/contents/" in a[2]])
+
+    def test_content_that_is_not_text_is_refused(self):
+        with mock.patch.object(cr.subprocess, "run", side_effect=UnicodeDecodeError("utf-8", b"x", 0, 1, "bad")):
+            self.assertIsNone(cr._out(["gh"]))
+
 
     def test_settled_checks_come_from_the_second_reading(self):
         self.assertEqual(self.read(pr(mergeable="UNKNOWN"), pr())[0]["mergeable"], "MERGEABLE")
@@ -304,7 +385,7 @@ class Delegate(unittest.TestCase):
         return patch.start()
 
     def refresh(self, p=None, at=AT):
-        with mock.patch.object(cr, "read_pr", return_value=(p or pr(), FILES, DIFF)) as read:
+        with mock.patch.object(cr, "read_pr", return_value=(p or pr(), FILES, DIFF, BLOBS)) as read:
             cr.refresh_records_merges(at, self.data)
         return read
 
@@ -346,7 +427,7 @@ class Delegate(unittest.TestCase):
 
     def merge(self, first, agent="claudecode", after=None, close=0):
         after = after or pr(state="MERGED", mergeCommit={"oid": "d" * 40})
-        with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF)), \
+        with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF, LANDED if first["state"] == "MERGED" else BLOBS)), \
                 mock.patch.object(cr, "_pr_meta", return_value=after), mock.patch.object(cr, "_out", return_value="") as out, \
                 mock.patch.object(cr, "jobs_py") as run:
             run.return_value.returncode = close
@@ -382,12 +463,12 @@ class Delegate(unittest.TestCase):
 
     OK = "records-only merge: " + SLUG + "#12 " + "d" * 40
 
-    def close(self, result=OK, agent="claudecode", job=None, seen=None, files=FILES, diff=DIFF, on_main=True):
+    def close(self, result=OK, agent="claudecode", job=None, seen=None, files=FILES, diff=DIFF, on_main=True, blobs=None):
         job = job or parked()
         seen = seen or pr(state="MERGED", mergeCommit={"oid": "d" * 40})
-        with mock.patch.object(cr, "read_pr", return_value=(seen, files, diff)), \
+        with mock.patch.object(cr, "read_pr", return_value=(seen, files, diff, blobs or (LANDED if seen["state"] == "MERGED" else BLOBS))), \
                 mock.patch.object(cr, "merged_on_main", return_value=on_main):
-            jobs.do_records_merged(job, agent, result, AT, [job])
+            jobs.do_records_merged(job, agent, result, AT)
         return job
 
     def test_close_reads_github_inside_the_queue(self):
@@ -400,6 +481,8 @@ class Delegate(unittest.TestCase):
                    {"result": SLUG + "#12 " + "e" * 40}, {"result": SLUG + "#13 " + "d" * 40},
                    {"result": self.OK + ", " + SLUG + "#13 " + "e" * 40}, {"seen": pr(**{**merged, "mergeCommit": None})},
                    {"seen": pr(**merged, isCrossRepository=True)}, {"seen": pr(**{**merged, "headRefOid": "c" * 40})},
+                   {"blobs": {DATA: (BEFORE, AFTER, daily(ROWS, approvals=[1]))}}, {"blobs": {DATA: (BEFORE, AFTER, BEFORE)}},
+                   {"files": one(REVIEW), "diff": patch(REVIEW, "Verdict: PASS")},
                    {"files": one("AGENTS.md"), "diff": patch("AGENTS.md", "x")},
                    {"agent": "gemini"}, {"job": parked(kind="chief")}):
             job = kw.setdefault("job", parked())
@@ -417,7 +500,7 @@ class Delegate(unittest.TestCase):
     def test_unreadable_github_keeps_the_job_parked(self):
         job = parked()
         with mock.patch.object(cr, "_out", return_value=None), self.assertRaises(ValueError):
-            jobs.do_records_merged(job, "claudecode", self.OK, AT, [job])
+            jobs.do_records_merged(job, "claudecode", self.OK, AT)
         with mock.patch.object(cr, "_out", return_value="diverged\n"):
             self.assertFalse(cr.merged_on_main(SLUG, "d" * 40))
         self.assertEqual(job["status"], "blocked")

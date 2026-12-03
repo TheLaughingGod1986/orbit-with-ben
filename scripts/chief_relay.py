@@ -892,7 +892,7 @@ def _out(argv, cwd=None, timeout=60):
     """stdout of a read-only command, or None when it failed."""
     try:
         r = subprocess.run(argv, cwd=str(cwd) if cwd else None, capture_output=True, text=True, timeout=timeout)
-    except (OSError, subprocess.SubprocessError):
+    except (OSError, ValueError, subprocess.SubprocessError):  # ValueError: not UTF-8 text
         return None
     return r.stdout if r.returncode == 0 else None
 
@@ -912,24 +912,45 @@ def _pr_meta(slug: str, number: int):
     return pr if isinstance(pr, dict) else None
 
 
+def _blob(slug: str, path: str, commit: str):
+    return _out(["gh", "api", f"repos/{slug}/contents/{path}?ref={commit}",
+                 "-H", "Accept: application/vnd.github.raw+json"])
+
+
 def read_pr(slug: str, number: int) -> tuple:
-    """(pr, files, diff) from GitHub, or (None, None, None). The file list and diff are read by commit, never by PR
-    number, so they are the checked head's; the PR is read again after them and any movement refuses (J4524)."""
-    none = (None, None, None)
+    """(pr, files, diff, blobs) from GitHub, or four Nones. The file list, the diff and each whole file are read by
+    commit, never by PR number, so they are the checked head's; the PR is read again after them and any movement
+    refuses (J4524). blobs: {path: (before, after, landed)} for relay_handoffs.content_problem; {} when a file has no
+    approved schema, because that PR is refused anyway."""
+    none = (None, None, None, None)
+    full = relay_handoffs.SHA40.fullmatch
     first = _pr_meta(slug, number)
     base, head = ((first or {}).get("baseRefOid") or ""), ((first or {}).get("headRefOid") or "")
-    if not all(relay_handoffs.SHA40.fullmatch(x) for x in (base, head)):
+    if not all(full(x) for x in (base, head)):
         return none
     span = f"repos/{slug}/compare/{base}...{head}"
     listed = _out(["gh", "api", span, "--jq", ".files[] | {filename, status} | @json"])
     diff = _out(["gh", "api", span, "-H", "Accept: application/vnd.github.diff"])
-    again = _pr_meta(slug, number)
-    if listed is None or diff is None or not again or any(first.get(k) != again.get(k) for k in PR_FIXED):
+    if listed is None or diff is None:
         return none
+    blobs = {}
     try:
-        return again, [json.loads(x) for x in listed.splitlines() if x.strip()], diff
-    except ValueError:
+        files = [json.loads(x) for x in listed.splitlines() if x.strip()]
+        paths = [f["filename"] for f in files]
+    except (ValueError, TypeError, KeyError):
         return none
+    if paths and len(paths) <= relay_handoffs.MAX_FILES and all(map(relay_handoffs.record_path, paths)):
+        # "before" is what the diff starts from, the merge base, which is not always main's tip.
+        fork = (_out(["gh", "api", span, "--jq", ".merge_base_commit.sha"]) or "").strip()
+        where = (relay_handoffs.merged_sha(first) if first.get("state") == "MERGED"
+                 else (_out(["gh", "api", f"repos/{slug}/commits/main", "--jq", ".sha"]) or "").strip())
+        if not (full(fork) and full(where)):
+            return none
+        blobs = {p: tuple(_blob(slug, p, c) for c in (fork, head, where)) for p in paths}
+    again = _pr_meta(slug, number)
+    if not again or any(first.get(k) != again.get(k) for k in PR_FIXED):
+        return none
+    return again, files, diff, blobs
 
 
 def merged_on_main(slug: str, sha: str) -> bool:
@@ -938,10 +959,10 @@ def merged_on_main(slug: str, sha: str) -> bool:
     return (status or "").strip() in ("ahead", "identical")
 
 
-def records_proof(at: dt.datetime, job: dict, result: str, rows: list) -> str:
+def records_proof(at: dt.datetime, job: dict, result: str) -> str:
     """Why this job may not close as merged, or "": every PR it is parked on is re-read from GitHub, passes the gate
     again, is merged and on main, and the result names exactly those merge commits."""
-    req, prs, problem = records_gate(at, job, rows=rows)
+    req, prs, problem = records_gate(at, job)
     if problem:
         return problem
     named = {(s.lower(), int(n), sha) for s, n, sha in re.findall(r"([\w.-]+/[\w.-]+)#(\d+) ([0-9a-f]{40})\b", result)}
@@ -965,19 +986,17 @@ def records_delegate(at: dt.datetime, job: dict) -> str:
     return leader if claude_out(at, read_json(STUDIO / "jobs" / "queue.json") or {})[0] else ""
 
 
-def records_gate(at: dt.datetime, job: dict, read=None, rows=None) -> tuple:
+def records_gate(at: dt.datetime, job: dict, read=None) -> tuple:
     """(request, {pr: (pr, problem)}, problem) for one parked job, read fresh from GitHub."""
     if chief_handoff_excluded(job):
         return None, {}, "kept for the elected Chief or Ben"
     req = relay_handoffs.merge_request(job, repo_slugs())
     if not req:
         return None, {}, "the park asks for more than a records merge"
-    if rows is None:
-        rows = (read_json(STUDIO / "jobs" / "queue.json") or {}).get("jobs", [])
     seen_prs, problem = {}, ""
     for slug, n in req["prs"]:
-        pr, files, diff = (read or read_pr)(slug, n)
-        why = relay_handoffs.pr_problem(pr, files, diff, at, req["head"], slug, rows, job["id"])
+        pr, files, diff, blobs = (read or read_pr)(slug, n)
+        why = relay_handoffs.pr_problem(pr, files, diff, at, req["head"], slug, blobs)
         seen_prs[(slug, n)] = pr
         if why and not problem:
             problem = f"{slug}#{n}: {why}"
