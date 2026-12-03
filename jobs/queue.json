@@ -427017,9 +427017,14 @@
           "at": "2026-12-03T17:37Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4598; verified non-producer independence (claudecode built v04 in J4597)"
+        },
+        {
+          "at": "2026-12-03T17:38Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read QA_REVIEW_J4592_v03.md and REPAIR_J4597_v04.md; identified 9 changed rows (E010, E012, E013, E014, E021, E022, E081, E114, E122) and E081 proposed split-panel waiver"
         }
       ],
-      "remaining_action": "Reading QA_REVIEW_J4592_v03.md and v04 build evidence",
+      "remaining_action": "Verifying audio, SRT, and unchanged-row frame identity on exact v04 master",
       "due": "2026-12-04T09:00:00Z",
       "kind": "qa",
       "plain": "Checking the Higgins Boat picture fixes before Ben watches",
@@ -427032,9 +427037,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T17:37Z",
+        "at": "2026-12-03T17:38Z",
         "by": "gemini",
         "plan": [
           "Read v03 review and v04 build record",
@@ -427043,7 +427048,7 @@
           "Verify limits, archive share, and unmodified gates",
           "Write QA report, push branch, and record verdict"
         ],
-        "note": "Claimed J4598; verified non-producer independence (claudecode built v04 in J4597)"
+        "note": "Read QA_REVIEW_J4592_v03.md and REPAIR_J4597_v04.md; identified 9 changed rows (E010, E012, E013, E014, E021, E022, E081"
       },
       "for": "gemini",
       "model": "gemini-argon",
