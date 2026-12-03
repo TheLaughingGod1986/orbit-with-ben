@@ -430063,19 +430063,32 @@
           "at": "2026-12-03T21:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: PR 279 was already merged by a Chief sweep at 19:43Z and J4586 closed by claude; PR 289 is the remaining P-38 review PR"
         }
       ],
-      "remaining_action": "Establish genuine CI for P-38 review PRs including PR 289; report exact tested heads and the active-1 review-progress mismatch.",
+      "remaining_action": "Build a genuine WW2 pull-request check and run it on the exact head of PR 289 and of the merged PR 279",
       "kind": "assembly",
       "plain": "Set up the checks needed to merge the P-38 opening review",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T21:50Z",
+        "of": 4,
+        "at": "2026-12-03T21:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect repo conventions and PR 279",
+          "Build small WW2 check and tests",
+          "Run real CI on exact PR heads",
+          "Report and hand to Chief"
+        ],
+        "note": "PR 279 was already merged by a Chief sweep at 19:43Z and J4586 closed by claude; PR 289 is the remaining P-38 review PR"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4626",
