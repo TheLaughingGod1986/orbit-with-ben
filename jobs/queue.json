@@ -418672,23 +418672,28 @@
           "at": "2026-12-03T01:50Z",
           "by": "codex",
           "what": "step 2 of 3 done: Built separate dry-run/still/video modes with exact editor-byte checks, atomic single-submit records, shared accounting and hash-pinned non-maker still approval. Eleven guard tests pass; dry-run submitted nothing."
+        },
+        {
+          "at": "2026-12-03T01:53Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOS PR 888 at 81ea7984. 13 new and 55 existing runner tests pass; check_all ALL CHECKS PASS. Zero Create calls/spend. J4516 review and J4517 production gates preserved."
         }
       ],
-      "remaining_action": "Finish repository checks and submit the runner for independent review",
+      "remaining_action": "Code delivered; independent runner review is next",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Building the guarded tool for the replacement Darwin book shot",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-03T01:50Z",
+        "at": "2026-12-03T01:53Z",
         "by": "codex",
         "plan": [
           "Inspect approved board and Flow guards",
           "Build exact-prompt runner and refusal tests",
           "Run checks and submit independent review"
         ],
-        "note": "Built separate dry-run/still/video modes with exact editor-byte checks, atomic single-submit records, shared accounting "
+        "note": "HOS PR 888 at 81ea7984. 13 new and 55 existing runner tests pass; check_all ALL CHECKS PASS. Zero Create calls/spend. J4"
       },
       "taskKeys": [
         "HOS:013"
