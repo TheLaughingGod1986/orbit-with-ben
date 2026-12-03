@@ -414975,9 +414975,14 @@
           "at": "2026-12-03T00:57Z",
           "by": "relay",
           "what": "condition verification queued: J4510"
+        },
+        {
+          "at": "2026-12-03T02:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T08:30:00Z"
         }
       ],
-      "remaining_action": "Publishing the finished fixes to the existing pull request for Chief review",
+      "remaining_action": "Chief decides whether the Facebook hold stays, then the caption checks are published in a new pull request",
       "kind": "assembly",
       "plain": "Fixing the checks on Field Order History social captions and AI labels",
       "progress": {
@@ -414994,9 +414999,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4467 codex/J4467-caption-guards; finished a5f0ee514b, 309 tests/typecheck/lint pass. Automatic approval review rejected code export to GitHub because destination trust/privacy was not established; do not bypass review. Requires authorized publishing resolution before updating PR 1630 and Chief review.",
-        "check_at": "2026-12-03T01:57:27+00:00",
-        "recheck_task": "J4510"
+        "condition": "Elected Chief ruling needed: PR 1630 was merged 2 Dec 19:46Z without a5f0ee514b, accepting caption-only AI disclosure on Facebook, which conflicts with this branch's Facebook hold. Rule keep or drop the hold, then authorise a claudecode job to publish a5f0ee514b (full or caption checks only) as a new PR, or cancel J4467. Commit still local only.",
+        "check_at": "2026-12-03T08:30:00Z",
+        "last_recheck": "J4510",
+        "checked_at": "2026-12-03T02:15:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
