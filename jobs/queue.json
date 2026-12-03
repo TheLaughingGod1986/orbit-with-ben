@@ -418005,13 +418005,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 360,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T04:56Z",
-      "eta": "2026-12-03T10:56Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "",
+      "result": "Assembly handoff complete under J4535 Chief review, not a film QA PASS. PR273 merged main d24c674 at reviewed 1f6d0c2. Exact master 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0 and both stems freshly hash/size verified on NAS; independent timeline invariants pass. J4504 now reviews seven low-detail warnings, picture/narration fit and inherited scope notes, hears/watches with demonstrated tools, and clears stale edit claim in film status. No UAT approval, upload, schedule or spend.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418092,6 +418092,11 @@
           "at": "2026-12-03T04:56Z",
           "by": "codex",
           "what": "step 4 of 4 done: J4535 Chief review: PR273 merged d24c674; NAS master and both stems rehashed successfully; assembly handoff complete, J4504 remains independent QA."
+        },
+        {
+          "at": "2026-12-03T04:57Z",
+          "by": "codex",
+          "what": "done: Assembly handoff complete under J4535 Chief review, not a film QA PASS. PR273 merged main d24c674 at reviewed 1f6d0c2. Exact master 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0 and both stems freshly hash/size verified on NAS; independent timeline invariants pass. J4504 now reviews seven low-detail warnings, picture/narration fit and inherited scope notes, hears/watches with demonstrated tools, and clears stale edit claim in film status. No UAT approval, upload, schedule or spend."
         }
       ],
       "remaining_action": "Independent reviewer checks the Higgins Boat first cut before approval",
@@ -418111,7 +418116,8 @@
           "Publish build record for QA"
         ],
         "note": "J4535 Chief review: PR273 merged d24c674; NAS master and both stems rehashed successfully; assembly handoff complete, J4"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/273"
     },
     {
       "id": "J4504",
