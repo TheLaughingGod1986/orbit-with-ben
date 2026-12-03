@@ -429680,9 +429680,14 @@
           "at": "2026-12-03T20:29Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:32Z",
+          "by": "macbook",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic",
+      "remaining_action": "Running live search-intent, busy lane, and 14-day hook check for Atlantic Wall",
       "kind": "script",
       "rerouted_from": {
         "needs": "any",
@@ -429694,12 +429699,18 @@
       "open_claim": true,
       "for": "gemini",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T20:29Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-03T20:32Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Search-intent and lane check",
+          "Archive provenance (40+ PD photos)",
+          "TOPIC.md and PACKAGING.md",
+          "Script, narration, and SOURCES.md",
+          "Verify parity, char cap, status.json",
+          "Push PR and thread report"
+        ]
       }
     },
     {
