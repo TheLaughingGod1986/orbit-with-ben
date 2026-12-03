@@ -423080,10 +423080,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T09:50Z",
-      "eta": "2026-12-03T13:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
       "result": "",
@@ -423107,6 +423107,11 @@
           "at": "2026-12-03T09:54Z",
           "by": "codex",
           "what": "step 0 of 4 done: Claimed and read J4504 fixes and v01 builder. Worktree checkout failed: MiniWork 36 MiB free, Mini about 384 MiB. mini_repair completed without sufficient space; default tmp offload found no eligible scratch. Detached SSD scratch offload is running in tmux J4557-space; log and done under _desk/logs/J4557-space. No edit or render started."
+        },
+        {
+          "at": "2026-12-03T09:54Z",
+          "by": "codex",
+          "what": "released: Disk recovery detached: tmux J4557-space; /Users/benjaminoats/_desk/logs/J4557-space.log and J4557-space.done. Check done and exit code before retrying; do not launch a second offload while session lives. Worktree creation failed ENOSPC at /Volumes/MiniWork/scratch/wt-J4557; branch codex/J4557-higgins-v02 may remain but no edit work or render started. Repair completed, default tmp offload found nothing. Mini 384 MiB, SSD 36 MiB free. Resume v02 fixes only after space recovery; retain same passed VO and music; no upload/schedule."
         }
       ],
       "remaining_action": "Recovering disk space before the Higgins Boat recut can start",
