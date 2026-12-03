@@ -119,7 +119,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4605 | mini | open | – | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4607 | mini | blocked | claudecode | – | review · Verify condition for J3501 |  |
-| J4608 | mini | claimed | claudecode | 2026-12-03T20:17Z | review · Verify condition for J3537 |  |
 | J4609 | mini | open | – | – | review · Verify condition for J3559 |  |
 | J4610 | mini | open | – | – | review · Verify condition for J3870 |  |
 | J4611 | mini | open | – | – | review · Verify condition for J4102 |  |
@@ -131,6 +130,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J4608 done: Verify condition for J3537 (Condition NOT met at 3 Dec 18:19Z; J3537 stays blocked, next check 4 Dec 12:00Z (the recorded retry date). 013 scores 5/6 fail (busy 3.1 vs 3.0) in scorecard.py; the 18:31Z decision is not yet due or recorded; the 30 Nov English-audience fail also stands. Locked narration SHA 9ce238f3 matches. Live credits not read. 0 spend, no YouTube or schedule change.)
 - J4602 done: Verify condition for J4598 (Not satisfied: no elected Chief ruling on v04 52b2cd84 yet; J4598 stays blocked, recheck 19:30Z. Master re-hashed OK. Flagged: E081 waiver cites wrong ruling (#7297650060 is the right one); merge #284 first.)
 - J4600 done: WW2 005: review first 48-hour findings and learning predictions (Independent local review complete: /Volumes/MiniWork/scratch/J4600-wt/jobs/reviews/J4600/REVIEW.md and INPUT_SHA256.json, commit 6e62812ad1, branch codex/J4600-local-review. Source validation and whitespace checks passed. J4606 holds until 2026-12-04T17:35:00Z for the requested fresh read. J4595 remains separate. J3937 publication restriction unchanged: no push, merge, public analytics report or indirect publication. No live edits or spend.)
 - J4597 done: WW2 015 Higgins Boat: v04 fixes for two surf-failure pictures and diagrams (v04 master 52b2cd8457af on NAS J4597-cut-v04; nine rows changed, audio/SRT identical; ww2 PR #283. Scoped gates FAIL one row E081 (v03's drawn-border flag, new hash, not waived): J4598 to check, Chief to confirm or refuse QA_REVIEWED_OK_v04_PROPOSED.json)
@@ -151,4 +151,3 @@ This review's own three steps are recorded on J4578 with WW2:015 linked. All thr
 
 Thread read to #7382565818.
 )
-- J4577 done: OWB: add the two approved source links to live descriptions (J4556) (done)

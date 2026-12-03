@@ -427832,13 +427832,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T18:17Z",
-      "eta": "2026-12-03T20:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "",
+      "result": "Condition NOT met at 3 Dec 18:19Z; J3537 stays blocked, next check 4 Dec 12:00Z (the recorded retry date). 013 scores 5/6 fail (busy 3.1 vs 3.0) in scorecard.py; the 18:31Z decision is not yet due or recorded; the 30 Nov English-audience fail also stands. Locked narration SHA 9ce238f3 matches. Live credits not read. 0 spend, no YouTube or schedule change.",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -427864,6 +427864,11 @@
           "at": "2026-12-03T18:19Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: 013 live score 5/6 (busy 3.1 vs 3.0), no score decision recorded, scores.json updated 17:40Z"
+        },
+        {
+          "at": "2026-12-03T18:19Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met at 3 Dec 18:19Z; J3537 stays blocked, next check 4 Dec 12:00Z (the recorded retry date). 013 scores 5/6 fail (busy 3.1 vs 3.0) in scorecard.py; the 18:31Z decision is not yet due or recorded; the 30 Nov English-audience fail also stands. Locked narration SHA 9ce238f3 matches. Live credits not read. 0 spend, no YouTube or schedule change."
         }
       ],
       "remaining_action": "Record J3537's unmet condition and next check",
