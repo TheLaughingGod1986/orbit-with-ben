@@ -1,5 +1,5 @@
 {
-  "next_id": 4520,
+  "next_id": 4521,
   "jobs": [
     {
       "id": "J0001",
@@ -419131,6 +419131,35 @@
         "HOS:013"
       ],
       "done_ref": "c1d9252d"
+    },
+    {
+      "id": "J4520",
+      "title": "J4400 independent picture review: 064 Uranus sideways Short v10 (PR #1655)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Independent non-producer picture review of J4400 `064` Short 4 (*Why Does Uranus Roll Sideways?*) `v10` candidate. Gemini produced take 4, so do not route this review to `gemini`; review must be performed by a non-producer (`claude` / `claudecode` / `codex`).\n\n- **PR & handover:** PR #1655 (`gemini/j4400-v10` at `b8cb430ff5`), `jobs/reviews/J4400/HANDOVER_v10.md` and `jobs/reviews/J4400/v10/`\n- **NAS pack (47/47 SHA-256 verified, beside untouched v08/v09):**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short04_uranus_sideways/06_Final-Exports/v10/`\n- **Master MP4:** `064_short04_uranus_sideways_v10.mp4` (SHA-256 `1367b4a81ba79ca37026dc667646814593f37314acd97039dbf265c948e98459`, 25.833 s, -14.1 LUFS / -2.1 dBFS, byte-identical audio stems to v08/v09)\n- **Seven unmodified gates:** `open=0`, `picture=0`, `polish=0`, `sfx=0`, `music=0`, `decode=0`, `cover=0`\n\n## What to inspect full size\n\n1. **4.0–8.0 s repair (`R03`, `full_frame_0108.png`, `full_frame_0144.png`, `full_frame_0180.png`):** uses held moving NASA ISS HDEV orbital Earth video (`plate_031_r26_iss_clouds_v01.mp4`, SHA-256 `221b4b9b…`, full-height 9:16 centre crop, 1.78× plate upscale, native motion, zero crop-zoom, 16:9 NASA corner label cropped out). Upstream HDEV source (`hdev_earth_views_orig.mp4`, SHA-256 `184b9eba…`) is 1280×720 (`2.67×` end-to-end upscale). Judge sharpness and visual match to *\"than Earth, a softball beside a nickel, on an 84-Earth-year\"* by eye.\n2. **Opener & loop return (`R01`/`R09`, `full_frame_0000.png`, `full_frame_0012.png`, `full_frame_0024.png`, `full_frame_0600.png`):** keeps v09's `weic2332a_hires.jpg` opener fix (0.0% near-black at frame 0, 16% pull-out in 1 s + light sweep by 0.5 s, 2.34× upscale WARN, `R09` low-detail WARN `0.0103 < 0.0107`, polar cap highlight lift near 1–2.3 s).\n3. **Single overlay (`R06`, `full_frame_0360.png`):** animated 97.77° tilt graphic over `weic2310a_unannotated.png` (one-overlay rule preserved).\n4. **Return picture review for Chief ruling on J4400 / J4396.** Do not grant PASS or UAT release unless acting as elected Chief; no upload, scheduling, or live-file changes.\n",
+      "ref": "",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-03T02:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T02:26Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect v10 full-size stills, gates, and E1 compliance, then return picture review for Chief",
+      "kind": "qa",
+      "plain": "Independent picture review of the repaired Uranus sideways Short v10"
     }
   ],
   "focus": [
