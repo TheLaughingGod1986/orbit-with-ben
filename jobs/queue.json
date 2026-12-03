@@ -416486,9 +416486,14 @@
           "at": "2026-12-03T00:00Z",
           "by": "relay",
           "what": "condition verification queued: J4498"
+        },
+        {
+          "at": "2026-12-03T00:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T00:40:00Z"
         }
       ],
-      "remaining_action": "Await the delegated magnetic-field listing fixes and verify all three readbacks",
+      "remaining_action": "Chief to close the audit; all three fixes are confirmed live",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -416512,10 +416517,12 @@
         ]
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex KEEP audit; fixes 1-3 approved under rule 20, two-element end screen only. PR 1647 merged. J4487 publishes finished ruling after privacy review; J4488 depends on J4487 and applies the three fixes with fresh Studio preflight and readbacks. Close original audit only after J4488 done and evidence verified.",
-        "check_at": "2026-12-03T01:00:03+00:00",
-        "recheck_task": "J4498"
+        "type": "input",
+        "condition": "All three fixes verified live by J4498 (own API + Studio readback 2026-12-03 00:06Z; J4487, J4488 done; T021 and protected fields unchanged). Only unmet item: elected Chief to reopen J4485 and mark it done under jobs/reviews/J4485/REVIEW.md (worker reopen refused). No audit work remains. Receipt PR 1650 open for Chief; note its layout wording overstates clearance.",
+        "check_at": "2026-12-03T00:40:00Z",
+        "last_recheck": "J4498",
+        "checked_at": "2026-12-03T00:06:43+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-02T22:25Z"
     },
