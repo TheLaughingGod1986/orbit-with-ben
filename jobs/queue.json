@@ -418309,15 +418309,20 @@
           "at": "2026-12-03T01:34Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Read the relay, queue and selector"
+        },
+        {
+          "at": "2026-12-03T01:38Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Publish hand-off and records-merge gate written; dry check on the live queue picks only J4467 for publishing"
         }
       ],
-      "remaining_action": "Write the publish and merge hand-offs, tests and PR",
+      "remaining_action": "Run the relay test suites and open the PR",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T01:34Z",
+        "at": "2026-12-03T01:38Z",
         "by": "claudecode",
         "plan": [
           "Read relay code",
@@ -418326,7 +418331,7 @@
           "Idle note and tests",
           "PR and park"
         ],
-        "note": "Read the relay, queue and selector"
+        "note": "Publish hand-off and records-merge gate written; dry check on the live queue picks only J4467 for publishing"
       }
     },
     {
