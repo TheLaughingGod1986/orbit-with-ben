@@ -369219,9 +369219,14 @@
           "at": "2026-12-03T22:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T22:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J3964; checking live YouTube schedule and 064 Short 1 v03 files/manifest"
         }
       ],
-      "remaining_action": "Chief slot ruling (J4285): Sat 26 Dec 11:30Z (not 23 Dec, booked Pluto fpc_Z3RkN_U). Hold unchanged until 064 long scheduled/public & PR #1419; update manifest first.",
+      "remaining_action": "Verify live YouTube schedule, OWB:064 parent status, and approved v03 files",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -369244,17 +369249,18 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-28T00:01Z",
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-03T22:51Z",
         "by": "gemini",
         "plan": [
-          "Inspect 064 long status and v03 package",
-          "Finalize v03 listing package in worktree",
-          "Run dry-run, gate, and privacy checks",
-          "Open PR and park waiting for 064 long"
+          "Inspect live YT slots, 064 long, and v03 package",
+          "Finalize listing package & dry-run in clean worktree",
+          "Upload v03 Private to uncontested locked cadence slot",
+          "Verify live API + Studio cover/captions/Altered",
+          "Open PR, post report, park merge & post-16-Dec Related for Chief"
         ],
-        "note": "Verified exact NAS hashes (mp4 538464b9, cover 0e5b9937, srt a61a7370), listing_package.inspect complete=true (0 missing"
+        "note": "Claimed J3964; checking live YouTube schedule and 064 Short 1 v03 files/manifest"
       },
       "taskKeys": [
         "OWB:064"
