@@ -419316,13 +419316,13 @@
       "stage": "picture",
       "after": "J4516",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T08:17Z",
-      "eta": "2026-12-03T10:17Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:39Z",
-      "result": "",
+      "result": "Waiting for: J4546 live still evidence repair merged with independent review and updated exact runner PASS; no resume or generation until then. Current guard refused before reservation/Create; no intent or media receipt.",
       "history": [
         {
           "at": "2026-12-03T01:39Z",
@@ -419348,9 +419348,19 @@
           "at": "2026-12-03T08:21Z",
           "by": "codex",
           "what": "step 1 of 4 done: Still attempt refused before reserve/Create: live selected controls, entitlement or zero-price evidence mismatch. No intent, click or receipt; zero generation/spend. J4546 queues read-only diagnosis and independently reviewed repair."
+        },
+        {
+          "at": "2026-12-03T08:21Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4546 live still evidence repair merged with independent review and updated exact runner PASS; no resume or generation until then. Current guard refused before reservation/Create; no intent or media receipt."
+        },
+        {
+          "at": "2026-12-03T08:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the live evidence repair and independent runner approval",
+      "remaining_action": "Wait for the repaired live checks and independent approval",
       "due": "2026-12-04T23:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -419369,7 +419379,12 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4546 live still evidence repair merged with independent review and updated exact runner PASS; no resume or generation until then. Current guard refused before reservation/Create; no intent or media receipt.",
+        "check_at": "2026-12-03T12:00:00Z"
+      }
     },
     {
       "id": "J4518",
