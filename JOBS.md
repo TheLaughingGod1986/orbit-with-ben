@@ -115,10 +115,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4599 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
 | J4600 | any | open | – | – | 005 upload · chief · WW2 005: review first 48-hour findings and learning predictions |  |
 | J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
-| J4602 | mini | claimed | claudecode | 2026-12-03T19:51Z | review · Verify condition for J4598 |  |
 
 Recently finished:
 
+- J4602 done: Verify condition for J4598 (Not satisfied: no elected Chief ruling on v04 52b2cd84 yet; J4598 stays blocked, recheck 19:30Z. Master re-hashed OK. Flagged: E081 waiver cites wrong ruling (#7297650060 is the right one); merge #284 first.)
 - J4597 done: WW2 015 Higgins Boat: v04 fixes for two surf-failure pictures and diagrams (v04 master 52b2cd8457af on NAS J4597-cut-v04; nine rows changed, audio/SRT identical; ww2 PR #283. Scoped gates FAIL one row E081 (v03's drawn-border flag, new hash, not waived): J4598 to check, Chief to confirm or refuse QA_REVIEWED_OK_v04_PROPOSED.json)
 - J4592 done: WW2 015 Higgins Boat: independent v03 picture fix verification (FIX for v03 3377809c2f70 (E012 ramp craft over the failure passage; E013 label collision and ramp on the 1938 hull; E014/E022 in the same recut). Gunwale passage, audio, spacing and gates verified. ww2 PR #282; repair J4597 and v04 recheck queued.)
 - J4591 done: WW2 015 Higgins Boat: correct pre-ramp gunwale pictures in v03 (v03 master 3377809c2f70 on NAS; scoped picture QA and polish PASS; audio identical to v02; ww2 PR #281. Next J4592 independent check (judge E012/E018/E021 as context pictures). No film PASS.)
@@ -139,4 +139,3 @@ Thread read to #7382565818.
 )
 - J4577 done: OWB: add the two approved source links to live descriptions (J4556) (done)
 - J4576 cancelled: Verify condition for J4572 ()
-- J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
