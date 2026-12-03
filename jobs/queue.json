@@ -418843,9 +418843,14 @@
           "at": "2026-12-03T02:09Z",
           "by": "relay",
           "what": "condition verification queued: J4519"
+        },
+        {
+          "at": "2026-12-03T02:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Recording the FIX decision and queuing repair plus independent re-review",
+      "remaining_action": "Waiting for runner repairs and independent re-review; generation remains locked",
       "due": "2026-12-04T20:00:00Z",
       "kind": "chief",
       "plain": "Checking the safeguards before making the replacement Darwin book shot",
@@ -418866,9 +418871,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Independent Gemini FIX on PR 888 commit 81ea7984. No runner PASS; production J4517 remains locked behind this job. Repairs and independent re-review required. publish via Claude Code: /Volumes/MiniWork/scratch/j4516-review codex/j4516-findings (final local commit c1d9252d).",
-        "check_at": "2026-12-03T03:09:30+00:00",
-        "recheck_task": "J4519"
+        "condition": "J4518 must deliver repaired PR 888 and evidence, then a non-producer independent review must PASS the exact revised runner commit before merge. Publication of finished local findings via Claude Code remains outstanding: /Volumes/MiniWork/scratch/j4516-review codex/j4516-findings c1d9252d. J4517 remains locked.",
+        "check_at": "2026-12-04T12:00:00Z"
       }
     },
     {
