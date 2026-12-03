@@ -418209,9 +418209,14 @@
           "at": "2026-12-03T05:16Z",
           "by": "relay",
           "what": "condition verification queued: J4537"
+        },
+        {
+          "at": "2026-12-03T05:19Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-03T07:20:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief codex review of ww2 PR #274 and v02 rebuild dispatch",
+      "remaining_action": "Chief: review and merge ww2 PR #274, then dispatch the free v02 recut ahead of Ben's Sat 5 Dec watch",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418243,10 +418248,12 @@
         "WW2:015"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-03T06:16:04+00:00",
-        "recheck_task": "J4537"
+        "type": "input",
+        "condition": "Chief ruling on ww2-channel PR #274: J4504 QA of Higgins cut v01 returned FIX (duplicate D 5257 x6 in 04:37-08:04, E002/E030 picture-narration contradictions, rebates on 23/24 LoC stills). PR OPEN and unmerged at 2026-12-03 05:19Z. QA work is finished; do not rerun it.",
+        "check_at": "2026-12-03T07:20:00Z",
+        "last_recheck": "J4537",
+        "checked_at": "2026-12-03T05:19:36+00:00",
+        "checked_by": "macbook"
       }
     },
     {
