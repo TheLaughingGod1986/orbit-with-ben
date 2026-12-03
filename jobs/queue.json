@@ -430402,22 +430402,28 @@
           "at": "2026-12-03T20:51Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T20:55Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reloaded FOH Studio on CDP 9222 (9224 holds HOS). Verified 0 St Nazaire Shorts uploaded (4 total Shorts belong to 001-004); live aW1cF9DPcY8 matches DESCRIPTION_v02.txt byte-for-byte (2,134 chars, no hand edits) and needs 'St Nazaire Raid' moved to lead the opening lines."
         }
       ],
-      "remaining_action": "Inspect live FOH Studio for aW1cF9DPcY8 and any uploaded St Nazaire Shorts",
+      "remaining_action": "Confirm uploads tab has no St Nazaire Short, then update only the opening lines of aW1cF9DPcY8 description in Studio 9222",
       "due": "2026-12-04T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-03T20:51Z",
+        "at": "2026-12-03T20:55Z",
         "by": "gemini",
         "plan": [
           "Check live Studio state (long + Shorts)",
           "Apply needed Related/description fixes",
           "Reload and read back live Studio state",
           "Update ww2 film record and launch_check note"
-        ]
+        ],
+        "note": "Reloaded FOH Studio on CDP 9222 (9224 holds HOS). Verified 0 St Nazaire Shorts uploaded (4 total Shorts belong to 001-00"
       },
       "taskKeys": [
         "WW2:005"
