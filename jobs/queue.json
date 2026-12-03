@@ -425160,10 +425160,10 @@
       "stage": "upload",
       "after": "J4572",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T15:07Z",
+      "eta": "2026-12-03T16:07Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T15:01Z",
       "result": "",
@@ -425172,11 +425172,24 @@
           "at": "2026-12-03T15:01Z",
           "by": "macbook-2",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T15:07Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for Chief merge of J4572 DECISION.md, then build v02 cover, update PACKAGE_MANIFEST.json, validate dry-run, and open PR before J4102 reopen",
       "kind": "thumb",
-      "plain": "Build the new cover and updated description for the Venus and Uranus Short"
+      "plain": "Build the new cover and updated description for the Venus and Uranus Short",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T15:07Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4580",
