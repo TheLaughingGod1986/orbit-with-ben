@@ -425782,21 +425782,26 @@
           "at": "2026-12-03T16:29Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read v01 script, source ledger and five priority checkpoints. Independent Gemini check running in tmux J4583-gemini; no VO or picture spend. Existing NAS offload holds lock, so no duplicate offload started."
+        },
+        {
+          "at": "2026-12-03T16:34Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Independent checker remains active in tmux J4583-gemini. No completion marker or findings file yet; source review is not counted complete. Branch codex/J4583-claims pushed with stage claim."
         }
       ],
-      "remaining_action": "Gemini is checking every Stuka claim against direct sources",
+      "remaining_action": "Gemini is checking Stuka source evidence; then verify the report and open its review PR",
       "kind": "facts",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-03T16:29Z",
+        "at": "2026-12-03T16:34Z",
         "by": "codex",
         "plan": [
           "Read script and sources",
           "Gemini checks every claim",
           "Verify findings and open review PR"
         ],
-        "note": "Read v01 script, source ledger and five priority checkpoints. Independent Gemini check running in tmux J4583-gemini; no "
+        "note": "Independent checker remains active in tmux J4583-gemini. No completion marker or findings file yet; source review is not"
       },
       "taskKeys": [
         "WW2:018"
