@@ -423519,9 +423519,14 @@
           "at": "2026-12-03T15:13Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T15:14Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Codex: compare v01/v02 narration and music hashes; inspect all cuts, J4504 fixes and nine warnings; run unchanged gates and check SRT. Ben watches motion/sound.",
+      "remaining_action": "Verify exact Higgins v02 master and compare its audio stems to v01",
       "kind": "qa",
       "required_capabilities": [],
       "rerouted_from": {
@@ -423540,11 +423545,15 @@
       "model": "gpt-6-astra",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T15:13Z",
+        "of": 4,
+        "at": "2026-12-03T15:14Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify master and unchanged audio",
+          "Inspect every cut and requested fixes",
+          "Run gates and caption checks",
+          "Record verdict and hand off"
+        ]
       }
     },
     {
