@@ -423648,9 +423648,14 @@
           "at": "2026-12-03T13:38Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T13:39Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Chief disposition of open PR #1453 (ae1e1d2302); then update PACKAGE_MANIFEST.json with 7WOH8YGkPgU link + J4285 slot 2027-01-02T11:30Z, merge, and upload v",
+      "remaining_action": "Verify whether the Short listing package is merged and ready",
       "kind": "review",
       "recheck_of": "J4102",
       "due": "2026-12-03T14:18:44+00:00",
@@ -423666,11 +423671,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T13:38Z",
+        "at": "2026-12-03T13:39Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the approval and hold history",
+          "Verify the current package and parent records",
+          "Record the condition result and close verification"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4566",
