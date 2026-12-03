@@ -427224,13 +427224,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-03T18:46Z",
-      "eta": "2026-12-03T20:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T17:09Z",
-      "result": "",
+      "result": "parked for Chief: parked for Chief: J4452 hold is met as far as it can be checked here, and only the elected Chief may release a verified hold (jobs.py refused reopen for macbook). Evidence at 2026-12-03 18:49Z: the 72-hour point (17:05Z) has passed. channels/ww2/05_Analytics/detail.json now runs through 2026-12-01, taken 2026-12-03T06:40Z (tracker commit 209693997a), and snapshots/2026-12-03.json lists 54sAav3iMQw, so the exact 30 Nov-1 Dec window exists. The fresh 72h Studio read is J4452's own work and is not on record (launch record ends at the 48h read: 5 impressions, 0 views). Keeping it on hold would loop, because nothing else takes the read. Read-only; no Ben approval or gate involved. Asked: python3 scripts/jobs.py reopen J4452 --agent <chief> --note 'released by J4596 evidence' --git, so a Studio worker (Gemini/Mini) takes the 72h read. Nothing changed on YouTube. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
       "history": [
         {
           "at": "2026-12-03T17:09Z",
@@ -427251,6 +427251,11 @@
           "at": "2026-12-03T18:49Z",
           "by": "macbook",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-03T18:50Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: parked for Chief: J4452 hold is met as far as it can be checked here, and only the elected Chief may release a verified hold (jobs.py refused reopen for macbook). Evidence at 2026-12-03 18:49Z: the 72-hour point (17:05Z) has passed. channels/ww2/05_Analytics/detail.json now runs through 2026-12-01, taken 2026-12-03T06:40Z (tracker commit 209693997a), and snapshots/2026-12-03.json lists 54sAav3iMQw, so the exact 30 Nov-1 Dec window exists. The fresh 72h Studio read is J4452's own work and is not on record (launch record ends at the 48h read: 5 impressions, 0 views). Keeping it on hold would loop, because nothing else takes the read. Read-only; no Ben approval or gate involved. Asked: python3 scripts/jobs.py reopen J4452 --agent <chief> --note 'released by J4596 evidence' --git, so a Studio worker (Gemini/Mini) takes the 72h read. Nothing changed on YouTube. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
         }
       ],
       "remaining_action": "Reopen J4452 for the 72-hour Studio read, then close this check",
