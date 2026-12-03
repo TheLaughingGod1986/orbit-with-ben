@@ -419640,19 +419640,28 @@
           "at": "2026-12-03T03:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T03:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix four review blockers in PR 1653 and return tests plus the new head for Chief review",
+      "remaining_action": "Harden PR #1653 against the four Chief findings",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the safety checks before automatic record merges can go live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T03:21Z",
+        "of": 4,
+        "at": "2026-12-03T03:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR and findings",
+          "Harden code",
+          "Regression tests and rule wording",
+          "Run suites and report head"
+        ]
       }
     },
     {
