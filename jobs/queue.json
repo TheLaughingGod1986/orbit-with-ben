@@ -397430,13 +397430,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T09:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-01T09:26Z",
-      "result": "Waiting for: HOS:009 long wiyfRnsTfTY is Private until 2026-12-03T18:00Z; Studio Related picker on 3QEIJ2I8q9s does not list it (search by id and title: No matching results; public title search works; CDP 9460, 1 Dec 10:0xZ). Captions DONE (en-GB serving, HOS PR #866). DO NOT UPLOAD AGAIN.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T09:26Z",
@@ -397517,6 +397517,11 @@
           "at": "2026-12-03T18:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T00:20:00Z"
+        },
+        {
+          "at": "2026-12-03T19:06Z",
+          "by": "codex",
+          "what": "reopened: J4612 Chief ruling KEEP, 3 Dec 2026: condition satisfied. Reviewed local J4612 api.log, picker.log and screenshot showing wiyfRnsTfTY selectable; fresh Data API 19:05:45Z confirms long public, Short 3QEIJ2I8q9s private with publishAt 2026-12-06T11:30:00Z, not made for kids. Ben J4257 v06 approval unchanged. Gemini Studio lane: set Related to wiyfRnsTfTY, save, reload and record exact Related plus audience/privacy/schedule readback. Captions already done. DO NOT UPLOAD AGAIN. No remaining external dependency or date wait; proceed now within existing approval."
         }
       ],
       "remaining_action": "Once wiyfRnsTfTY is Public: set Studio Related on 3QEIJ2I8q9s to wiyfRnsTfTY, verify after reload, record readback (Short airs 2026-12-06T11:30Z)",
@@ -397543,27 +397548,7 @@
       "taskKeys": [
         "HOS:009"
       ],
-      "for_agent": "gemini",
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-01T09:56Z",
-        "by": "claudecode",
-        "plan": [
-          "Upload en-GB captions",
-          "Set Studio Related to the long",
-          "Read back and record"
-        ],
-        "note": "en-GB captions uploaded: standard track serving (API readback 09:53Z); video still Private, publishAt 2026-12-06T11:30Z"
-      },
-      "hold": {
-        "type": "public",
-        "condition": "MET 3 Dec 18:16Z: HOS:009 long wiyfRnsTfTY is Public (Data API, published 18:00:20Z) and listed first in Studio Related picker on 3QEIJ2I8q9s (HOS Studio 9460); Related still None. Chief to reopen J4275 so Related can be set. DO NOT UPLOAD AGAIN (already 3QEIJ2I8q9s, Private, 2026-12-06T11:30Z; captions done).",
-        "check_at": "2026-12-04T00:20:00Z",
-        "last_recheck": "J4612",
-        "checked_at": "2026-12-03T18:16:54+00:00",
-        "checked_by": "claudecode"
-      }
+      "for_agent": "gemini"
     },
     {
       "id": "J4276",
