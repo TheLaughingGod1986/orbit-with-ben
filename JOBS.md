@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4557, J4561, J4560, J4573, J4574.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4557, J4561, J4560, J4573.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -104,11 +104,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4569 | mini | open | – | – | 064 upload · for codex · review · Packaging panel (codex): OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4572 | mini | blocked | gemini | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
-| J4574 | mini | claimed | codex | 2026-12-03T14:35Z | studio · Board: deploy the Score tab 'going out / under review' split (PR #1673) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 
 Recently finished:
 
+- J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
 - J4571 done: Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus (done)
 - J4570 done: Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus (Single change: Replace the Venus-only v01 custom cover (omits Uranus, repeats title verbatim, clips probe boom behind '?') with a split glowing-orange Venus / icy-cyan Uranus plate carrying 2-word non-repeating text ('688°C GAP') inside the 16:9 centre-safe band. Committed 05_Analytics/tests/panels/owb-064-short02-venus-uranus/gemini.md at 5d5d36425d.)
 - J4566 done: Verify condition for J4517 (Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend.)
@@ -118,4 +118,3 @@ Recently finished:
 - J4555 done: Verify condition for J4504 (Condition verified unmet at 2026-12-03T09:37Z: ww2-channel PR #274 remains OPEN (CLEAN, unmerged) at 78a876765b1725fa5974e4fe65abf58bdc50f4d0 with 0 comments and 0 reviews; no Chief disposition on studio thread #1353 (read to #7373803767) and no v02 recut job/branch/NAS cut exists. J4504 stays blocked with updated input hold (--recheck J4555, next check 2026-12-03T13:05:00Z, 15m after Claude 12:50Z reset). No v01 QA rerun, no merge, no upload, £0.)
 - J4553 done: Verify condition for J4539 (Condition satisfied and J4539 reopened. GitHub PR 1665 merged to main 2026-12-03T08:06:35Z at 0830fc24d6fa4752d1bdb335f503c4e4086f47e7, verified ancestor of origin/main. Actual READS.md, board.json and studio_read.json contain strict Pacific 2026-11-30..2026-12-01 48h window for 54sAav3iMQw: 6 impressions, 0% CTR, zero views. Existing Chief ACCEPT and all caveats preserved: retention unmeasured, audience lag, test status only as recorded at collection. J4452 retry and J4101 pause unchanged. Report 7373407800. No live actions or spend. Required scratch offload exited 0 with no eligible folders; low disk remains.)
 - J4552 done: Verify condition for J4089 (Condition NOT met — J4089 stays blocked on typed input wait (recheck J4552, next check 2026-12-07T09:00:00Z). Verified 2026-12-03 09:13-09:16Z (read-only YTA API through 2026-11-30 + Studio CDP 9223): iyvWYFP_ETA 23 Nov anomaly persists unchanged (5v/1 eng/9m/583s/2242.75% YTA; 583,116 ms 24h AVD bin & +5v/+1 eng hourly step in Studio) and channel vs per-video watch-minute gaps persist (16 vs 13 on 23 Nov; 425 vs 415 last7; 1,529 vs 1,509 last28). Progress noted: PR #1512 / J4276 merged by Claude Chief 1 Dec 14:48Z; MScK2CK2ZFg YTA settled through 28-30 Nov (518v/159 eng/46m/13s/76.97%). Quarantine intact; no rule promotion; GBP0 spend.)
-- J4549 done: Verify condition for J4544 (Condition satisfied: J4516 done, PRs 888/890/891/893/894 merged, board and prompt pins unchanged. Reopened J4544 for administrative closure. Later PR 895 needs updated exact approval via J4546; J4517 production hold preserved. Required scratch offload found nothing eligible; no generation or spend.)
