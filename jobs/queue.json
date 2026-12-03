@@ -431347,15 +431347,20 @@
           "at": "2026-12-03T21:40Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Gemini running in 10 parallel parts; first part returned 20 sub-rows"
+        },
+        {
+          "at": "2026-12-03T21:43Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Gemini finished all 256 spoken sentences; remaining picture cues and v01 cross-check finishing"
         }
       ],
-      "remaining_action": "Gemini row checks finishing; then quote audit and report",
+      "remaining_action": "Assemble CLAIMS_CHECK_v02, open the records PR",
       "kind": "facts",
       "plain": "Checking the facts in the rewritten P-38 film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-03T21:40Z",
+        "at": "2026-12-03T21:43Z",
         "by": "claudecode",
         "plan": [
           "Read inputs and verify hashes",
@@ -431364,7 +431369,7 @@
           "Build CLAIMS_CHECK_v02 and audit completeness",
           "PR and report"
         ],
-        "note": "Gemini running in 10 parallel parts; first part returned 20 sub-rows"
+        "note": "Gemini finished all 256 spoken sentences; remaining picture cues and v01 cross-check finishing"
       },
       "taskKeys": [
         "WW2:019"
