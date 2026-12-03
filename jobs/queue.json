@@ -409253,9 +409253,14 @@
           "at": "2026-12-03T00:10Z",
           "by": "relay",
           "what": "condition verification queued: J4500"
+        },
+        {
+          "at": "2026-12-03T00:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-03T06:14:00Z"
         }
       ],
-      "remaining_action": "Chief to close the completed rejected input test; no generation retry",
+      "remaining_action": "Chief to close the completed rejected input test (J4501); no generation retry",
       "kind": "video",
       "plain": "Making a sharper moving Uranus picture for the sideways Short",
       "progress": {
@@ -409275,12 +409280,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Publication verified: receipt 9b9ad20605 merged in PR 1612 at 7219ebb22c. J4404 rejects input; Chief must close this completed one-take job without reopening generation. J4400 remains held; no retry authorized.",
-        "check_at": "2026-12-03T01:10:58+00:00",
-        "last_recheck": "J4456",
-        "checked_at": "2026-12-02T17:59:46+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4500"
+        "condition": "Chief must close this completed one-take job via J4501 without reopening generation. Receipt 9b9ad20605 (PR 1612, 7219ebb22c) and J4404 reject (PR 1611) are on main. J4400 remains held; no retry authorized.",
+        "check_at": "2026-12-03T06:14:00Z",
+        "last_recheck": "J4500",
+        "checked_at": "2026-12-03T00:14:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
