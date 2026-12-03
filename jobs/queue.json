@@ -380111,9 +380111,14 @@
           "at": "2026-12-03T09:08Z",
           "by": "relay",
           "what": "condition verification queued: J4552"
+        },
+        {
+          "at": "2026-12-03T09:18Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-07T09:00:00Z"
         }
       ],
-      "remaining_action": "Recheck iyvWYFP_ETA 23 Nov anomaly, watch-minute reconciliation, and settled YTA for MScK2CK2ZFg (28-30 Nov) on 2026-12-03 09:00Z; PR #1512 / J4276 holds the 1 Dec Learning 40 / Rules 16 & 31 readout for independent Chief review",
+      "remaining_action": "Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief may decide permanent-quarantine closeout",
       "due": "2026-12-01T09:00:00Z",
       "kind": "review",
       "plain": "Check the three dated space Shorts and recheck unusual Mars viewing figures",
@@ -380146,9 +380151,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Observed 2026-12-01 09:33-09:44Z: iyvWYFP_ETA 23 Nov anomaly persists unchanged in settled YTA through 2026-11-28 (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV) and fresh Studio CDP 9223 capture at 09:40Z (24h AVD bin i=15 = 583,116 ms; hourly +5 Views / +1 Engaged view at 14:30:10Z; zero change through i=527); channel vs per-video watch-minute gaps remain unresolved (385 vs 380 last7; 1,671 vs 1,666 last28; 16 vs 13 on 23 Nov); MScK2CK2ZFg YTA is settled only through Day 1 (2026-11-28, 29-30 Nov pending). Complete 1 Dec Learning 40 / Rules 16 & 31 readout and Moon-Jupiter 26-28 Nov settled YTA evidence retained in PR #1512 (58becb7487), queued for independent non-gemini Chief review as J4276. Quarantine intact; no rule promotion; J4005 unchanged.",
-        "check_at": "2026-12-03T10:08:51+00:00",
-        "recheck_task": "J4552"
+        "condition": "Observed 2026-12-03 09:13-09:16Z (J4552): iyvWYFP_ETA 23 Nov anomaly persists unchanged in settled YTA through 2026-11-30 (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV; lifetime 1,079v / 441 eng / 147m / 17s / 67.60%) and fresh Studio CDP 9223 capture at 09:16Z (24h AVD bin 1795519810000 = 583,116 ms; hourly +5 Views 1074->1079 and +1 Engaged view 440->441 at 1795444210000; 1,079v / 441 eng / 2.5h / 0:17 / 67% / 38.9% stayed). Channel vs per-video watch-minute gaps remain unresolved (2026-11-23 single day: 16 channel vs 13 per-video across 10 videos, 3-min gap; last7 25-30 Nov: 425 channel agg / 421 daily sum vs 415 per-video; last28 4-30 Nov: 1,529 channel agg / 1,515 daily sum vs 1,509 per-video; views and engagedViews match with 0 gap). Progressed since 1 Dec: PR #1512 / J4276 merged by Claude Chief 1 Dec 14:48Z (Rule 16 weekly slot kept; Learning 40 & Rule 31 stay test; Mars quarantine upheld), and MScK2CK2ZFg YTA is now settled through 28-30 Nov (518v / 159 eng / 46m / 13s / 76.97%; Studio 09:15Z 521v / 160 eng / 29.8% stayed). Quarantine intact; no rule promotion; GBP0 spend.",
+        "check_at": "2026-12-07T09:00:00Z",
+        "last_recheck": "J4552",
+        "checked_at": "2026-12-03T09:18:15+00:00",
+        "checked_by": "gemini"
       }
     },
     {
