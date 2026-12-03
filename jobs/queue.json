@@ -429089,15 +429089,20 @@
           "at": "2026-12-03T19:32Z",
           "by": "claude",
           "what": "hand-edit guard added"
+        },
+        {
+          "at": "2026-12-03T19:35Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Scored 3 titles with live vidIQ Title Score in Studio (baseline 83): 'Uranus Facts: Why It Has 21-Year Winters' (83), 'Uranus Facts: What Happens in a 21-Year Winter?' (88), 'Uranus Facts: Why This Planet Spins on Its Side' (94, selected; 47 chars, exact phrase first, pairs with Thumb A 21-YEAR WINTER without repeating or contradicting A/B/C)."
         }
       ],
-      "remaining_action": "Scoring three candidate titles with vidIQ in Studio (without saving yet)",
+      "remaining_action": "Updating private video oASsmqZfWU4 title, description line 1, and tags via YouTube Data API",
       "due": "2026-12-07T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T19:26Z",
+        "at": "2026-12-03T19:35Z",
         "by": "gemini",
         "plan": [
           "Inspect 033 status, package and live YouTube state",
@@ -429106,7 +429111,7 @@
           "Verify post-update privacy/publishAt and update status.json and scores.json",
           "Open PR and post report"
         ],
-        "note": "Verified oASsmqZfWU4 via API & Studio CDP 9223: privacyStatus=private, publishAt=2026-12-09T18:00:00Z, current title 'Wh"
+        "note": "Scored 3 titles with live vidIQ Title Score in Studio (baseline 83): 'Uranus Facts: Why It Has 21-Year Winters' (83), 'U"
       },
       "taskKeys": [
         "OWB:033"
