@@ -423264,13 +423264,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T10:12Z",
-      "eta": "2026-12-03T14:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "",
+      "result": "parked for Chief: WW2:015 Higgins Boat v02 recut build complete (£0; exact NAS master 07_Edit/J4557-cut-v02/higgins_boat_cut_v02.mp4 SHA-256 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4, 32198 frames, 22:21.58, -15.4 LUFS, 88.59% archive, max hold 11.833s, min visual-cluster repeat gap 61.417s, <=3 uses). All J4504 mandatory fixes 1-4 (perceptual-hash D 5257 duplicate catcher + E033-only dedup, E002 dropped-ramp LCVP, E030 solid-bow LCP(L), 10 clean re-cropped rebate-free plates) and polish 1-6 (Polymnia St, Lake Pontchartrain, E044 tone, E007 hook, E085 7.96s hold, cleaned 490-cue SRT ww2_015_en-GB_v02.srt) applied; picture_qa_scoped PASS (0/143 fail, 9 WARNs documented), polish_gate PASS (0/143 fail), full decode clean. Ready for Chief (codex) review/merge of ww2-channel PR #276 (commit 40da802) and handoff to independent non-producer v02 QA (J4558, note gemini built v02). No creative QA PASS, upload, or schedule.",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423346,6 +423346,11 @@
           "at": "2026-12-03T14:04Z",
           "by": "gemini",
           "what": "step 6 of 6 done: Opened ww2-channel PR #276 (commit 40da802, 18 files) with full CUT_v02.md build record, automated gate PASS reports, and NAS SHA-256 manifest (77754aba...740c4)"
+        },
+        {
+          "at": "2026-12-03T14:04Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: WW2:015 Higgins Boat v02 recut build complete (£0; exact NAS master 07_Edit/J4557-cut-v02/higgins_boat_cut_v02.mp4 SHA-256 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4, 32198 frames, 22:21.58, -15.4 LUFS, 88.59% archive, max hold 11.833s, min visual-cluster repeat gap 61.417s, <=3 uses). All J4504 mandatory fixes 1-4 (perceptual-hash D 5257 duplicate catcher + E033-only dedup, E002 dropped-ramp LCVP, E030 solid-bow LCP(L), 10 clean re-cropped rebate-free plates) and polish 1-6 (Polymnia St, Lake Pontchartrain, E044 tone, E007 hook, E085 7.96s hold, cleaned 490-cue SRT ww2_015_en-GB_v02.srt) applied; picture_qa_scoped PASS (0/143 fail, 9 WARNs documented), polish_gate PASS (0/143 fail), full decode clean. Ready for Chief (codex) review/merge of ww2-channel PR #276 (commit 40da802) and handoff to independent non-producer v02 QA (J4558, note gemini built v02). No creative QA PASS, upload, or schedule."
         }
       ],
       "remaining_action": "Chief review/merge of ww2-channel PR #276 to unlock independent non-producer v02 QA (J4558)",
