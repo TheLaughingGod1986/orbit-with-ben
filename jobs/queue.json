@@ -423140,10 +423140,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-03T09:49Z",
+      "eta": "2026-12-03T10:49Z",
       "created_by": "claude",
       "created_at": "2026-12-03T09:50Z",
       "result": "",
@@ -423152,10 +423152,23 @@
           "at": "2026-12-03T09:50Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T09:49Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 064 Uranus sideways Short v11: package and stage passed Short for Ben watch",
-      "kind": "listing"
+      "kind": "listing",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-03T09:49Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
