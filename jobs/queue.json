@@ -417324,9 +417324,14 @@
           "at": "2026-12-03T02:32Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4494; reading J4493 handoff and verifying v02 master and NAS SHA256SUMS"
+        },
+        {
+          "at": "2026-12-03T02:40Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified v02 master hash 4b3a1a83..., 84/84 v02 and 54/54 v01 NAS SHA256SUMS OK, bed/G9/cover/audio-MD5 match, all gates exit 0, J4493 reuse waiver bound to exact v02 hash"
         }
       ],
-      "remaining_action": "Verify v02 NAS hashes, gate outputs, waiver and J4493 handoff",
+      "remaining_action": "Inspect FIX 1 Shot 2 fading labels and FIX 2 Shot 6 G9 motion/credit/loop",
       "due": "2026-12-07T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -417343,9 +417348,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-03T02:32Z",
+        "at": "2026-12-03T02:40Z",
         "by": "gemini",
         "plan": [
           "Verify v02 hashes, gates and waiver",
@@ -417355,7 +417360,7 @@
           "Watch v02 moving video and listen to audio/loop",
           "Publish review PR and route watch card or FIX"
         ],
-        "note": "Claimed J4494; reading J4493 handoff and verifying v02 master and NAS SHA256SUMS"
+        "note": "Verified v02 master hash 4b3a1a83..., 84/84 v02 and 54/54 v01 NAS SHA256SUMS OK, bed/G9/cover/audio-MD5 match, all gates"
       }
     },
     {
