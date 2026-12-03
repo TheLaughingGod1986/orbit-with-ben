@@ -423376,10 +423376,14 @@
           "at": "2026-12-03T10:35Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-03T11:26Z",
+          "by": "claude",
+          "what": "unpinned: any Mini worker with the board signing key may do it (gemini is busy on J4557)"
         }
       ],
       "remaining_action": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
-      "for": "gemini",
       "kind": "studio",
       "urgent": 6
     },
@@ -423388,7 +423392,7 @@
       "title": "Mini disk full: move render scratch to the NAS and free at least 30 GB",
       "needs": "mini",
       "repo": "owb",
-      "body": "The Mini heartbeat at 10:14Z says 'disk-full: 185 MB free after repair; render scratch must move to the NAS'. Nothing can render (Higgins Boat v02 recut J4557 is due today for Ben's Saturday watch), and the phone-link job J4560 is waiting. mini_repair.py has already cleared caches and temporary worktrees; what is left is render scratch. Do, by AGENTS.md 'Render scratch' and 'NAS archive':\n1. `python3 scripts/mini_repair.py --json` and `du` the big folders on the full volume (Data volume and /Volumes/MiniWork: scratch/, ~/_desk, render outputs).\n2. For each folder from a job that is done or cancelled: rsync it to the matching NAS film/job folder, sha256 both sides, delete locally only on a full match. Masters already on the NAS with a recorded hash: verify the hash and delete the local copy.\n3. Never delete anything that is not on the NAS with a matching hash, anything belonging to an open, claimed or blocked job, or a worktree with unpushed commits (push it to a rescue branch first, as mini_repair does).\n4. Target: 30 GB free on each full volume. Record before/after free space and what moved in jobs/reviews/<this job>/REPORT.md, open a PR, then close. £0.",
+      "body": "The Mini heartbeat at 10:14Z says 'disk-full: 185 MB free after repair; render scratch must move to the NAS'. Nothing can render (Higgins Boat v02 recut J4557 is due today for Ben's Saturday watch), and the phone-link job J4560 is waiting. mini_repair.py has already cleared caches and temporary worktrees; what is left is render scratch. Do, by AGENTS.md 'Render scratch' and 'NAS archive':\n1. `python3 scripts/mini_repair.py --json` and `du` the big folders on the full volume (Data volume and /Volumes/MiniWork: scratch/, ~/_desk, render outputs).\n2. For each folder from a job that is done or cancelled: rsync it to the matching NAS film/job folder, sha256 both sides, delete locally only on a full match. Masters already on the NAS with a recorded hash: verify the hash and delete the local copy.\n3. Never delete anything that is not on the NAS with a matching hash, anything belonging to an open, claimed or blocked job, or a worktree with unpushed commits (push it to a rescue branch first, as mini_repair does).\n4. Target: 30 GB free on each full volume. Record before/after free space and what moved in jobs/reviews/<this job>/REPORT.md, open a PR, then close. £0.\n\nRe-pinned to codex by Chief (claude) 11:25Z: claudecode's last run failed (exit 1), most likely the full disk itself (128 MB free at 11:03Z), so it can't clear its own blocker. Gemini is on the Higgins recut (J4557) and is already offloading that job's scratch. Start with the largest finished-job folders; stop and record if anything is not on the NAS with a matching hash.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -423406,10 +423410,15 @@
           "at": "2026-12-03T10:44Z",
           "by": "claude",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-03T11:26Z",
+          "by": "claude",
+          "what": "re-pinned to codex: claudecode down, disk full"
         }
       ],
       "remaining_action": "Mini disk full: move render scratch to the NAS and free at least 30 GB",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "studio",
       "urgent": 5
     },
