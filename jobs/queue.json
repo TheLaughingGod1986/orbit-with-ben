@@ -430878,10 +430878,10 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-03T21:09Z",
-      "eta": "2026-12-03T23:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
       "result": "",
@@ -430915,6 +430915,11 @@
           "at": "2026-12-03T21:12Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Dry run zero Create. FIX: live-settings and recovery defects; nine unposted shared charges; no start frames"
+        },
+        {
+          "at": "2026-12-03T21:15Z",
+          "by": "claudecode",
+          "what": "released: FIX ruled (HOS PR 905 merged 5368b041). PR 904 unmerged, J4638 reopened. Re-review v02 at exact commit; before finishing, also review the four start frames manifest (start-frame job) and confirm the nine unposted charges are settled. If either is missing, park; do NOT mark done, as that unblocks pilot J4640."
         }
       ],
       "remaining_action": "Merge the FIX ruling and reopen J4638",
