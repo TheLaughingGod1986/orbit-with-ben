@@ -424974,9 +424974,14 @@
           "at": "2026-12-03T14:52Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:55Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to clear required_capabilities on J4558 and re-pin to non-producer codex (Gemini built v02 in J4557)",
+      "remaining_action": "Verify WW2:015 v02 evidence and J4558 routing/capability blocker, then record wait or escalate",
       "kind": "review",
       "recheck_of": "J4558",
       "due": "2026-12-03T15:52:57+00:00",
@@ -424990,12 +424995,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T14:52Z",
+        "at": "2026-12-03T14:55Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4558 history, Chief rulings and WW2:015 v02 evidence",
+          "Verify blocking condition and check Chief escalation path",
+          "Update J4558 hold/queue state, complete J4578 and report on thread"
+        ]
       }
     }
   ],
