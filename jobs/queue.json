@@ -1,5 +1,5 @@
 {
-  "next_id": 4674,
+  "next_id": 4675,
   "jobs": [
     {
       "id": "J0001",
@@ -433598,6 +433598,45 @@
       "remaining_action": "Repair review progress without changing authority checks",
       "kind": "assembly",
       "plain": "Fix progress updates for reviews running in the second worker slot"
+    },
+    {
+      "id": "J4674",
+      "title": "Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J4564 switch-on (PR #1681 merged 3 Dec). Ben is saving META_PAGE_ID_/META_PAGE_TOKEN_ for OWB, HOS and WW2 into the Buffer credentials file on the Mini (3 Dec evening). Never print a token or the .env.\n1. From the engine checkout's 07_Content-Ops: `npx tsx --env-file=<credentials file> scripts/buffer-mirror.ts meta-check` for all three channels. Every token must be its own Page with pages_show_list, pages_read_engagement, pages_manage_posts. Any failure: stop and park for the Chief with the exact message.\n2. Clear the old Buffer Facebook draft for clip cc6507acaf8 (Buffer post 6b107d4506e10dd98ff77e63, left by J4536) and that one Facebook record in BUFFER_POSTS.json, so the clip can go to Meta (PR #1681 notes). Change no other record.\n3. Send the St Nazaire clip cc6507acaf8 to the FOH Facebook Page through `post --channel ww2` (its existing caption and disclosure files), scheduled about 30 minutes ahead. The long aW1cF9DPcY8 is public; the first-clip and link gates are unchanged.\n4. Read back through the Graph API: the Reel exists on Field Order History with is_ai_generated true, and the record shows meta:<Reel id>. Never open the public post in a browser. Record it in the ww2 film record and on J4564, and tell the Chief so Ben can look for the AI info label. £0.",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T22:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T22:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-03T22:47Z",
+          "by": "claude",
+          "what": "held until Ben's Meta tokens are on the Mini"
+        }
+      ],
+      "remaining_action": "Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini",
+      "kind": "studio",
+      "hold": {
+        "type": "input",
+        "condition": "Ben confirms his own Meta Page tokens are saved on the Mini (his login/credentials step, running 3 Dec evening). The Chief releases this when he says done.",
+        "check_at": "2026-12-04T07:50:00Z",
+        "release": "manual"
+      }
     }
   ],
   "focus": [
