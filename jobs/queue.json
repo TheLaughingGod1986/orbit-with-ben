@@ -417946,13 +417946,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 360,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T02:30Z",
-      "eta": "2026-12-03T08:30Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418013,6 +418013,11 @@
           "at": "2026-12-03T02:42Z",
           "by": "codex",
           "what": "step 3 of 4 done: Build and verification complete; sanitized final records committed locally. Automatic push review rejected original local-path metadata; no push retry. Final publishing goes to Claude Code under the standing rule."
+        },
+        {
+          "at": "2026-12-03T02:42Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry."
         }
       ],
       "remaining_action": "Publishing the verified Higgins Boat build records through Claude Code before independent QA",
@@ -418032,7 +418037,12 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/wt-J4503 codex/J4503-higgins-first-cut; finished sanitized commit 1f6d0c2; review full diff, publish to existing WW2 PR 273, update body from /Users/benjaminoats/_desk/J4503-final-pr.md, mark ready for independent QA J4504. Original push rejected for generated local-path metadata; removed from final commit, no retry.",
+        "check_at": "2026-12-03T08:42:29+00:00"
+      }
     },
     {
       "id": "J4504",
