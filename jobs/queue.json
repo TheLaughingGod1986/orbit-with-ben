@@ -1,5 +1,5 @@
 {
-  "next_id": 4573,
+  "next_id": 4574,
   "jobs": [
     {
       "id": "J0001",
@@ -367420,13 +367420,13 @@
       "stage": "upload",
       "after": "J3921",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T19:02Z",
-      "result": "",
+      "result": "Cancelled by Chief (claude) 3 Dec: 006 Mosquito held (3/6, no better-searched name); it will not go public on 5 Dec. Re-queue if it ever gets a new date.",
       "history": [
         {
           "at": "2026-11-27T19:02Z",
@@ -367442,18 +367442,17 @@
           "at": "2026-11-27T19:04Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T17:05:00Z"
+        },
+        {
+          "at": "2026-12-03T14:05Z",
+          "by": "claude",
+          "what": "cancelled: Mosquito held under the 6/6 rule"
         }
       ],
       "remaining_action": "Check the Mosquito release and pin its approved comment",
       "due": "2026-12-05T18:00:00Z",
       "kind": "studio",
-      "plain": "Check the Mosquito film after release and pin its discussion question",
-      "hold": {
-        "type": "date",
-        "condition": "Scheduled check time 2026-12-05T17:05:00Z has arrived; verify publication and data availability when executing",
-        "check_at": "2026-12-05T17:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Check the Mosquito film after release and pin its discussion question"
     },
     {
       "id": "J3947",
@@ -367466,13 +367465,13 @@
       "stage": "upload",
       "after": "J3921",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T19:02Z",
-      "result": "",
+      "result": "Cancelled by Chief (claude) 3 Dec: 006 Mosquito held (3/6, no better-searched name); it will not go public on 5 Dec. Re-queue if it ever gets a new date.",
       "history": [
         {
           "at": "2026-11-27T19:02Z",
@@ -367488,18 +367487,17 @@
           "at": "2026-11-27T19:04Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T17:05:00Z"
+        },
+        {
+          "at": "2026-12-03T14:05Z",
+          "by": "claude",
+          "what": "cancelled: Mosquito held under the 6/6 rule"
         }
       ],
       "remaining_action": "Read the Mosquito audience results and queue its rules review",
       "due": "2026-12-07T18:00:00Z",
       "kind": "studio",
-      "plain": "Measure how new viewers respond to the Mosquito film after two days",
-      "hold": {
-        "type": "date",
-        "condition": "Scheduled check time 2026-12-07T17:05:00Z has arrived; verify publication and data availability when executing",
-        "check_at": "2026-12-07T17:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Measure how new viewers respond to the Mosquito film after two days"
     },
     {
       "id": "J3948",
@@ -424232,6 +424230,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4573",
+      "title": "WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude), 3 Dec 14:05Z, on Ben's 6/6 rule (2 Dec): 006 Mosquito scores 3/6 and no better-searched name helps (vidIQ 3 Dec: 'de havilland mosquito', 'mosquito bomber', 'wooden wonder mosquito' all under 750 searches a month), so it is held. Video 9YeKm3e2xto on Field Order History (UCu94mInMFosxu3W0H6jlI6Q) is Private, scheduled 2026-12-05T17:00:00Z. Remove the scheduled publish time so it stays Private with no date (YouTube Data API videos.update status: privacyStatus private, publishAt removed; or Studio Visibility > Private, Save). Change nothing else: title, description, thumbnails and the T&C setup stay as they are. Never delete it, never make it public or unlisted. Read back after a fresh reload (API + Studio): Private, no schedule. Record in the ww2 film record and close. £0.",
+      "ref": "",
+      "film": "006",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T14:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T14:05Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule)",
+      "due": "2026-12-03T14:05:41Z",
+      "kind": "studio",
+      "urgent": 8
     }
   ],
   "focus": [
