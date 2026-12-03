@@ -431785,9 +431785,14 @@
           "at": "2026-12-03T21:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: https://github.com/TheLaughingGod1986/ww2-channel/pull/300 CLAIMS_CHECK_v02 delivered (fixes required: 114 FLAG, 53 UNVERIFIABLE of 567 rows); decide with J4631, amendments J4626, CI J4625"
+        },
+        {
+          "at": "2026-12-03T22:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief ruling on the findings",
+      "remaining_action": "Obtain current-head CI from J4672, then review and merge the diagnostic claims report; no script lock",
       "kind": "facts",
       "plain": "Checking the facts in the rewritten P-38 film",
       "progress": {
@@ -431806,7 +431811,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded at ww2 PR 300 comment 7394694851: accept diagnostic report, no script or visual PASS. J4672 must deliver genuine current-head CI for PR 300 before exact-head privacy/merge review. J4626 owns versioned amendments after J4647; J4631 stays held.",
+        "check_at": "2026-12-04T10:00:00Z"
+      }
     },
     {
       "id": "J4647",
