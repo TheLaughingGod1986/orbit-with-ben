@@ -425003,9 +425003,14 @@
           "at": "2026-12-03T15:03Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Applied both approved source-link additions via redescribe-videos.ts; fresh Data API v3 read-back matches expected SHA-256 byte-for-byte (aAUgIGEuPwQ 24b9d06a..., GbELka8Yu9U 26af71a0...) with zero other field diffs"
+        },
+        {
+          "at": "2026-12-03T15:03Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Fresh Studio reload read-back confirmed both descriptions match proposed SHA-256 byte-for-byte in Studio DOM, Studio Creator API, and Data API v3; Related videos (c5AdqQsnnys, -jmMROGoZCM), titles, privacy, audience, and empty videoCreatorExperiment all unchanged"
         }
       ],
-      "remaining_action": "Verify fresh Studio reload read-back for both updated descriptions and all protected fields",
+      "remaining_action": "Commit sanitized receipt in a clean worktree, open PR, post studio thread report, and close J4577",
       "kind": "listing",
       "rerouted_from": {
         "needs": "mini",
@@ -425016,7 +425021,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-03T15:03Z",
         "by": "gemini",
@@ -425026,7 +425031,7 @@
           "Fresh reload readback verify",
           "Commit receipt PR and report"
         ],
-        "note": "Applied both approved source-link additions via redescribe-videos.ts; fresh Data API v3 read-back matches expected SHA-2"
+        "note": "Fresh Studio reload read-back confirmed both descriptions match proposed SHA-256 byte-for-byte in Studio DOM, Studio Cre"
       },
       "taskKeys": [
         "OWB:026"
