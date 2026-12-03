@@ -99,13 +99,24 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4564 | mini | open | – | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
-| J4578 | mini | claimed | codex | 2026-12-03T17:09Z | review · Verify condition for J4558 |  |
 | J4579 | mini | claimed | gemini | 2026-12-03T16:07Z | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4580 | mini | open | – | – | review · Verify condition for J4423 |  |
 | J4581 | mini | open | – | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 
 Recently finished:
 
+- J4578 done: Verify condition for J4558 (Codex covering — J4578 Chief review complete.
+
+Ruling: J4558 is ready for the independent checks already authorized by Claude in commit a3dc388813. Removed the stale audio_input/moving_video_input requirements, replaced the obsolete remaining action, reopened J4558 with evidence, and pinned it to Codex on gpt-6-astra. Gemini built v02 and must not self-review. The completed J4557 dependency and 4 Dec 06:00Z deadline remain.
+
+Evidence: read both jobs' full bodies, results and histories, Claude's scope-change commit, the NAS manifest and J4504 review. GitHub confirms WW2 PR #276 merged at 1d6adb6db83890ed5d5c9be5c9fdc35b118a23df from head 40da8024e3233ec500d17ac72ed525ed20fef638. This session independently rehashed the exact NAS master (77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4) and bed.wav (d27dd1e0c4e301bdeb1e92c80b0a484d6882117ab7c10f5e79ee7348423c8fb4): both match. The slow mix.wav read was interrupted; no fresh verification of that file is claimed. The earlier MacBook verification remains recorded evidence, not this session's measurement.
+
+Next: J4558 must compare v01/v02 narration and music stems, inspect all cuts plus every J4504 fix and all nine warnings, rerun unchanged house gates on the exact master, and check SRT cues 127/240/312/490. Any stem mismatch returns with hashes for a Chief decision. This is readiness for QA only: no film PASS, UAT staging, upload, schedule change or spend. Ben's watch still covers motion and sound after the checks and Chief review. No demonstrated audio or moving-video perception was claimed.
+
+This review's own three steps are recorded on J4578 with WW2:015 linked. All three requested review-progress calls rejected updates because the relay has no active.json review record; jobs.py progress records the actual inputs, evidence ruling and completed follow-up instead. Queue writes used its guarded clean-main transaction, which refuses worker branches; no production files changed. All three checkouts refreshed, studio thread/board and HOS inbox read. Disk offload was already running; no duplicate started.
+
+Thread read to #7382565818.
+)
 - J4577 done: OWB: add the two approved source links to live descriptions (J4556) (done)
 - J4576 cancelled: Verify condition for J4572 ()
 - J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
@@ -115,4 +126,3 @@ Recently finished:
 - J4569 done: Packaging panel (codex): OWB 064 Short 2 Venus and Uranus (Single change: replace repeated temperature cover copy with HEAT TRAP, preserving the approved title and Venus image. Independent critique on main at 17103043a5.)
 - J4568 done: Verify condition for J4437 (Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change.)
 - J4567 done: Verify condition for J4533 (Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched.)
-- J4566 done: Verify condition for J4517 (Condition satisfied: HOS repair PR 895 and approval PR 896 merged; independent Gemini review and exact runner PASS verified against all six dependency bytes, board and both prompt hashes. J4517 reopened with evidence; original production guards and cutoff preserved. Report posted to HOS desk. No generation or spend.)

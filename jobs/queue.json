@@ -425077,13 +425077,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T15:09Z",
-      "eta": "2026-12-03T17:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T14:52Z",
-      "result": "",
+      "result": "Codex covering — J4578 Chief review complete.\n\nRuling: J4558 is ready for the independent checks already authorized by Claude in commit a3dc388813. Removed the stale audio_input/moving_video_input requirements, replaced the obsolete remaining action, reopened J4558 with evidence, and pinned it to Codex on gpt-6-astra. Gemini built v02 and must not self-review. The completed J4557 dependency and 4 Dec 06:00Z deadline remain.\n\nEvidence: read both jobs' full bodies, results and histories, Claude's scope-change commit, the NAS manifest and J4504 review. GitHub confirms WW2 PR #276 merged at 1d6adb6db83890ed5d5c9be5c9fdc35b118a23df from head 40da8024e3233ec500d17ac72ed525ed20fef638. This session independently rehashed the exact NAS master (77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4) and bed.wav (d27dd1e0c4e301bdeb1e92c80b0a484d6882117ab7c10f5e79ee7348423c8fb4): both match. The slow mix.wav read was interrupted; no fresh verification of that file is claimed. The earlier MacBook verification remains recorded evidence, not this session's measurement.\n\nNext: J4558 must compare v01/v02 narration and music stems, inspect all cuts plus every J4504 fix and all nine warnings, rerun unchanged house gates on the exact master, and check SRT cues 127/240/312/490. Any stem mismatch returns with hashes for a Chief decision. This is readiness for QA only: no film PASS, UAT staging, upload, schedule change or spend. Ben's watch still covers motion and sound after the checks and Chief review. No demonstrated audio or moving-video perception was claimed.\n\nThis review's own three steps are recorded on J4578 with WW2:015 linked. All three requested review-progress calls rejected updates because the relay has no active.json review record; jobs.py progress records the actual inputs, evidence ruling and completed follow-up instead. Queue writes used its guarded clean-main transaction, which refuses worker branches; no production files changed. All three checkouts refreshed, studio thread/board and HOS inbox read. Disk offload was already running; no duplicate started.\n\nThread read to #7382565818.\n",
       "history": [
         {
           "at": "2026-12-03T14:52Z",
@@ -425144,6 +425144,11 @@
           "at": "2026-12-03T15:10Z",
           "by": "codex",
           "what": "step 3 of 3 done: Own Chief review step 3: J4558 metadata corrected, evidence ruling recorded, hold released and QA pinned to Codex/gpt-6-astra. Dependency J4557 and 4 Dec 06:00Z deadline retained. review-progress CLI failed all three calls because no active review record exists; own steps recorded here."
+        },
+        {
+          "at": "2026-12-03T15:11Z",
+          "by": "codex",
+          "what": "done: Codex covering — J4578 Chief review complete.\n\nRuling: J4558 is ready for the independent checks already authorized by Claude in commit a3dc388813. Removed the stale audio_input/moving_video_input requirements, replaced the obsolete remaining action, reopened J4558 with evidence, and pinned it to Codex on gpt-6-astra. Gemini built v02 and must not self-review. The completed J4557 dependency and 4 Dec 06:00Z deadline remain.\n\nEvidence: read both jobs' full bodies, results and histories, Claude's scope-change commit, the NAS manifest and J4504 review. GitHub confirms WW2 PR #276 merged at 1d6adb6db83890ed5d5c9be5c9fdc35b118a23df from head 40da8024e3233ec500d17ac72ed525ed20fef638. This session independently rehashed the exact NAS master (77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4) and bed.wav (d27dd1e0c4e301bdeb1e92c80b0a484d6882117ab7c10f5e79ee7348423c8fb4): both match. The slow mix.wav read was interrupted; no fresh verification of that file is claimed. The earlier MacBook verification remains recorded evidence, not this session's measurement.\n\nNext: J4558 must compare v01/v02 narration and music stems, inspect all cuts plus every J4504 fix and all nine warnings, rerun unchanged house gates on the exact master, and check SRT cues 127/240/312/490. Any stem mismatch returns with hashes for a Chief decision. This is readiness for QA only: no film PASS, UAT staging, upload, schedule change or spend. Ben's watch still covers motion and sound after the checks and Chief review. No demonstrated audio or moving-video perception was claimed.\n\nThis review's own three steps are recorded on J4578 with WW2:015 linked. All three requested review-progress calls rejected updates because the relay has no active.json review record; jobs.py progress records the actual inputs, evidence ruling and completed follow-up instead. Queue writes used its guarded clean-main transaction, which refuses worker branches; no production files changed. All three checkouts refreshed, studio thread/board and HOS inbox read. Disk offload was already running; no duplicate started.\n\nThread read to #7382565818.\n"
         }
       ],
       "remaining_action": "Ready for independent Higgins picture and audio-file checks in J4558",
