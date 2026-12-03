@@ -423437,13 +423437,13 @@
       "stage": "edit",
       "after": "J4557",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T15:13Z",
-      "eta": "2026-12-03T16:13Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "",
+      "result": "parked for Chief: required v01/v02 audio identity check failed; music bed and final mix differ. Narration source matches. No QA PASS; all-cut visual review and fresh gates remain. Evidence committed locally at /Volumes/MiniWork/scratch/wt-J4558 on codex/J4558-higgins-qa, commit 09e2652. Automatic approval review rejected branch publication as export to an unverified GitHub destination and forbade indirect execution; explicit publication approval is required before that payload is pushed.",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423534,6 +423534,11 @@
           "at": "2026-12-03T15:19Z",
           "by": "codex",
           "what": "step 1 of 4 done: Fresh NAS hashes verified both masters and four stems. v02 music bed and final mix differ from v01; narration source matches. Explicit mismatch stop triggered. SRT corrections verified; visual review and fresh gates not performed."
+        },
+        {
+          "at": "2026-12-03T15:19Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: required v01/v02 audio identity check failed; music bed and final mix differ. Narration source matches. No QA PASS; all-cut visual review and fresh gates remain. Evidence committed locally at /Volumes/MiniWork/scratch/wt-J4558 on codex/J4558-higgins-qa, commit 09e2652. Automatic approval review rejected branch publication as export to an unverified GitHub destination and forbade indirect execution; explicit publication approval is required before that payload is pushed."
         }
       ],
       "remaining_action": "Chief resolves changed audio before remaining independent QA",
