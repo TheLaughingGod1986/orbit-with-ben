@@ -418139,13 +418139,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T01:25Z",
-      "eta": "2026-12-03T02:10Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "",
+      "result": "Chief review recorded in merged HOS PR 886 (worker evidence PR 884). Row63 RETAKE: malformed cover/spine within 0-4.96s. Row49 walk beside steps accepted editorially; KEEP withheld pending independent continuous-motion review J4513, required moving_video_input. J4512 prepares no-spend open-flat/no-hand row63 board, due 4 Dec 12:00Z. J3760 remains held, both keep flags false; next input verification 4 Dec 08:00Z recorded on parent. No generation, credits, or film-stage PASS. check_all.sh 013 ALL CHECKS PASS; all eight media/evidence hashes matched.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -418196,6 +418196,11 @@
           "at": "2026-12-03T01:25Z",
           "by": "codex",
           "what": "step 3 of 3 done: Chief review only: evidence and ruling merged in HOS PRs 884/886; row63 RETAKE, row49 editorial accepted but KEEP held. J4512 replacement planning and J4513 independent motion review queued; original J3760 remains blocked."
+        },
+        {
+          "at": "2026-12-03T01:26Z",
+          "by": "codex",
+          "what": "done: Chief review recorded in merged HOS PR 886 (worker evidence PR 884). Row63 RETAKE: malformed cover/spine within 0-4.96s. Row49 walk beside steps accepted editorially; KEEP withheld pending independent continuous-motion review J4513, required moving_video_input. J4512 prepares no-spend open-flat/no-hand row63 board, due 4 Dec 12:00Z. J3760 remains held, both keep flags false; next input verification 4 Dec 08:00Z recorded on parent. No generation, credits, or film-stage PASS. check_all.sh 013 ALL CHECKS PASS; all eight media/evidence hashes matched."
         }
       ],
       "remaining_action": "Close this recorded review; the replacement board and independent motion review are separate follow-up jobs",
@@ -418223,7 +418228,8 @@
           "Record ruling and follow-ups"
         ],
         "note": "Chief review only: evidence and ruling merged in HOS PRs 884/886; row63 RETAKE, row49 editorial accepted but KEEP held. "
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/886"
     },
     {
       "id": "J4509",

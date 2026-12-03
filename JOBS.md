@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4508.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -94,7 +94,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4504 | mini | open (after J4503) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4506 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4492 Geminids v01 FIX ruling via Claude Code privacy review |  |
-| J4508 | mini | claimed | codex | 2026-12-03T02:10Z | 013 picture · for codex · qa · HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) |  |
 | J4509 | mini | open | – | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
 | J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
 | J4511 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
@@ -103,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J4508 done: HOS 013: non-producer review of take-3 Veo clips, rows 49 and 63 (KEEP or RETAKE) (Chief review recorded in merged HOS PR 886 (worker evidence PR 884). Row63 RETAKE: malformed cover/spine within 0-4.96s. Row49 walk beside steps accepted editorially; KEEP withheld pending independent continuous-motion review J4513, required moving_video_input. J4512 prepares no-spend open-flat/no-hand row63 board, due 4 Dec 12:00Z. J3760 remains held, both keep flags false; next input verification 4 Dec 08:00Z recorded on parent. No generation, credits, or film-stage PASS. check_all.sh 013 ALL CHECKS PASS; all eight media/evidence hashes matched.)
 - J4507 done: HOS 008 Leyden-jar Short v04: package and stage passed Short for Ben watch (HOS 008 s07 v04 staged for Ben's watch: NAS + UAT SHA-256 e08bd1de...f4ff verified; package 'What Is a Leyden Jar?' in HOS PR #885 (lint:package 0, check_all ALL PASS, dry run OK); proposed slot Tue 15 Dec 11:30 London (Sun 13 Dec skipped: consecutive 008 Shorts); awaits set (008 Short s07, due 10 Dec 18:00 London). Chief: merge #885. No upload, schedule, Buffer or spend.)
 - J4501 done: Chief: close completed J4402 (rejected Uranus input) and re-plan J4400's dependency (J4402 closed as completed evidence (input rejected). J4400 re-planned to use held verified assets only, no new generation, and reopened.)
 - J4500 done: Verify condition for J4402 (Not closed yet: receipt 9b9ad20605 (PR 1612) and J4404 REJECT (PR 1611) verified on origin/main, but J4402 closure is the Chief's. J4402 kept blocked, hold updated, next check in 6 h; Chief duty J4501 added so closure reaches the Chief inbox. J4400 held. No generation, spend or approval.)
@@ -112,4 +112,3 @@ Recently finished:
 - J4495 done: Verify condition for J4462 (Condition not met: OWB PR #1641 and WW2 PR #271 open, unreviewed at 22:35Z. J4462 stays blocked; next check 2026-12-03T08:30Z. Read-only Buffer check: IG+FB clips scheduled 3 Dec 18:00Z, FB link post sent 21:00:16Z. Report: issue 1353 comment 7360900269.)
 - J4491 done: Verify condition for J4436 (UNMET; J4436 kept blocked to 3 Dec 00:00Z. J4489 (Chief music-reuse ruling) claimed by Codex and unfinished; no waiver on NAS; music_gate fails on reused only; PR 1648 open. NAS pack 54/54 hashes OK. No spend, merge, PASS or live change.)
 - J4490 cancelled: Review Geminids Short v01 final cut before Ben's 8 Dec watch (parked for Chief: final-cut review complete on PR #1651 (ce48a5368a, verdict FIX: Shot 2 EARTH alpha hole 2.40-2.55s & 4.40-4.55s, Shot 6 frozen G4->G9 swap 16.93-18.00s, DESCRIPTION.txt J4049 compliance); direct audio_input pace listen confirms music bed KEEP for J4489; Gemini v05 authorship disclosed; no Ben watch card yet)
-- J4489 cancelled: Chief: music reuse ruling and PR 1648 for Geminids Short v01 (J4436) (Waiting for: Reuse-only waiver is written and music_gate exits 0; PR1648 merged and J4436 assembly closed. Remaining required pace listening: measured 120 BPM versus brief 84-96 on exact v01 master 0d9594b5a0a30dbc115a7fdb69bd60332e3b27e6c752e7f8e64bf05ae033d29e and its music stem. Session tool inspection provides text and still images only, no demonstrated audio perception. A capable reviewer must listen and record suitability; no film PASS or Ben watch card yet. Independent final review J4490 remains queued.)
