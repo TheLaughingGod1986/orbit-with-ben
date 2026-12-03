@@ -1,5 +1,5 @@
 {
-  "next_id": 4565,
+  "next_id": 4568,
   "jobs": [
     {
       "id": "J0001",
@@ -337150,13 +337150,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-25T00:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T00:06Z",
-      "result": "Waiting for: 7 days after Mulberry Short v02 (NoQQqrW2meM) goes public Thu 26 Nov 2026 12:00 London",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T00:06Z",
@@ -337177,26 +337177,17 @@
           "at": "2026-11-25T00:08Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-03T12:05:00Z"
+        },
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-03T12:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read 7-day stats for NoQQqrW2meM and Pilot 1 ek9F61FVYqY Shorts/Related traffic against 2026-11-25T00:01Z baseline and score LEARNINGS.md line 9",
       "due": "2026-12-03T12:05:00Z",
       "kind": "studio",
-      "plain": "Read 7-day stats for Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic vs baseline, then record verdict in LEARNINGS.md",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-25T00:08Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "7 days after Mulberry Short v02 (NoQQqrW2meM) goes public Thu 26 Nov 2026 12:00 London",
-        "check_at": "2026-12-03T12:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Read 7-day stats for Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic vs baseline, then record verdict in LEARNINGS.md"
     },
     {
       "id": "J3649",
@@ -381312,6 +381303,11 @@
           "at": "2026-12-02T12:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J4565"
         }
       ],
       "remaining_action": "Await Chief disposition of open PR #1453 (ae1e1d2302); then update PACKAGE_MANIFEST.json with 7WOH8YGkPgU link + J4285 slot 2027-01-02T11:30Z, merge, and upload v01 Private",
@@ -381354,10 +381350,11 @@
       "hold": {
         "type": "input",
         "condition": "OWB:064 long is now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z; PR #1390 merged, J3023 & J4354 done, PR #1574 merged, verified in UPLOADS.json and 2026-12-02 snapshot), but Chief disposition/merge of PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs J4285 Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Chief call needed to merge or close/supersede PR #1453 and reopen J4102. Verified 2026-12-02T12:05Z by gemini (J4407).",
-        "check_at": "2026-12-03T12:00:00Z",
+        "check_at": "2026-12-03T14:18:44+00:00",
         "last_recheck": "J4407",
         "checked_at": "2026-12-02T12:05:59+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4565"
       }
     },
     {
@@ -419463,6 +419460,11 @@
           "at": "2026-12-03T08:25Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-03T12:00:00Z"
+        },
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J4566"
         }
       ],
       "remaining_action": "Wait for J4546 repair PR, independent code review, and updated hash-pinned runner PASS merged on HOS main before resuming J4517",
@@ -419488,10 +419490,11 @@
       "hold": {
         "type": "dependency",
         "condition": "J4546 live still evidence repair merged with independent review and updated exact runner PASS on HOS main (J4546 currently claimed by codex at step 0/4; no J4546 HOS PR, independent review, or updated RUNNER_PASS merged; HOS main still at 28322c07 / J4544 pre-repair runner 90146c98)",
-        "check_at": "2026-12-03T12:00:00Z",
+        "check_at": "2026-12-03T14:18:44+00:00",
         "last_recheck": "J4547",
         "checked_at": "2026-12-03T08:25:48+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J4566"
       }
     },
     {
@@ -420952,6 +420955,11 @@
           "at": "2026-12-03T04:40Z",
           "by": "macbook",
           "what": "blocked: needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did."
+        },
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J4567"
         }
       ],
       "remaining_action": "Read the last HOS listing audit and today's snapshot",
@@ -420972,7 +420980,8 @@
       "hold": {
         "type": "input",
         "condition": "needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did.",
-        "check_at": "2026-12-03T10:40:09+00:00"
+        "check_at": "2026-12-03T14:18:44+00:00",
+        "recheck_task": "J4567"
       }
     },
     {
@@ -423509,6 +423518,99 @@
       "remaining_action": "Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels",
       "for": "claudecode",
       "kind": "assembly"
+    },
+    {
+      "id": "J4565",
+      "title": "Verify condition for J4102",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4102: OWB:064 long is now scheduled (7WOH8YGkPgU Private 2026-12-16T18:00:00Z; PR #1390 merged, J3023 & J4354 done, PR #1574 merged, verified in UPLOADS.json and 2026-12-02 snapshot), but Chief disposition/merge of PR #1453 (ae1e1d2302, 064 Short 2 v01 listing package) is still OPEN/unmerged (0 reviews/comments) and stale on schedule (2026-12-30 vs J4285 Sat 2 Jan 2027 11:30Z), status, and 7WOH8YGkPgU description link. Chief call needed to merge or close/supersede PR #1453 and reopen J4102. Verified 2026-12-02T12:05Z by gemini (J4407).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4102 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T13:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Chief disposition of open PR #1453 (ae1e1d2302); then update PACKAGE_MANIFEST.json with 7WOH8YGkPgU link + J4285 slot 2027-01-02T11:30Z, merge, and upload v",
+      "kind": "review",
+      "recheck_of": "J4102",
+      "due": "2026-12-03T14:18:44+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4566",
+      "title": "Verify condition for J4517",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4517: J4546 live still evidence repair merged with independent review and updated exact runner PASS on HOS main (J4546 currently claimed by codex at step 0/4; no J4546 HOS PR, independent review, or updated RUNNER_PASS merged; HOS main still at 28322c07 / J4544 pre-repair runner 90146c98). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4517 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T13:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4546 repair PR, independent code review, and updated hash-pinned runner PASS merged on HOS main before resuming J4517",
+      "kind": "review",
+      "recheck_of": "J4517",
+      "due": "2026-12-03T14:18:44+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4567",
+      "title": "Verify condition for J4533",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4533: needs mini: unattended MacBook cannot run git in the history-of-science checkout (every git command there needs approval), so it cannot branch, commit or open the HOS live_fixes PR the brief asks for. Nothing audited or changed; no Studio touched. The Mini can run it as the 15 Nov J2903 audit did.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4533 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T13:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T13:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read the last HOS listing audit and today's snapshot",
+      "kind": "review",
+      "recheck_of": "J4533",
+      "due": "2026-12-03T14:18:44+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
