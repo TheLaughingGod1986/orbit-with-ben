@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4518 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: repair runner after independent FIX review | J4516 |
-| J4520 | mini | open | – | – | 064 edit · qa · J4400 independent picture review: 064 Uranus sideways Short v10 (PR #1655) |  |
+| J4520 | mini | claimed | claudecode | 2026-12-03T04:28Z | 064 edit · qa · J4400 independent picture review: 064 Uranus sideways Short v10 (PR #1655) |  |
 
 Recently finished:
 
