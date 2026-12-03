@@ -422138,9 +422138,14 @@
           "at": "2026-12-03T08:47Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed local commit 2f682855c0 intact on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, absent from origin, no PR, and absent from main jobs/reviews and ledgers"
+        },
+        {
+          "at": "2026-12-03T08:48Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified NAS SHA-256 hashes match REVIEW.md; confirmed zero J4437 PRs/remote branches/thread approvals/publication jobs since J4523 (thread read to #7372701645)"
         }
       ],
-      "remaining_action": "Completing thread, ledger, and NAS checksum verification",
+      "remaining_action": "Updating J4437 input wait with --recheck J4548 and closing J4548",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -422155,9 +422160,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-03T08:47Z",
+        "at": "2026-12-03T08:48Z",
         "by": "gemini",
         "plan": [
           "Inspect J4437 history and local worktree",
@@ -422165,7 +422170,7 @@
           "Verify NAS media and main repo state",
           "Update J4437 wait or reopen and finish J4548"
         ],
-        "note": "Confirmed local commit 2f682855c0 intact on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, absent from o"
+        "note": "Verified NAS SHA-256 hashes match REVIEW.md; confirmed zero J4437 PRs/remote branches/thread approvals/publication jobs "
       },
       "taskKeys": [
         "OWB:031"
