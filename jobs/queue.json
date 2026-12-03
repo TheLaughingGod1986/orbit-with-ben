@@ -1,5 +1,5 @@
 {
-  "next_id": 4559,
+  "next_id": 4560,
   "jobs": [
     {
       "id": "J0001",
@@ -409106,13 +409106,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T02:10Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T11:33Z",
-      "result": "",
+      "result": "Short PASS (Claude, acting Chief, 3 Dec): 064 Uranus sideways Short v11 (built J4521 by claudecode, PR #1658 merged; independent picture review J4525 PASS, PR #1659 merged). Text-free true-scale size comparison ruled a picture composition, not the overlay. Master 064_short04_uranus_sideways_v11.mp4 sha256 b24a11ed2be4..., 23.58 s, -14.1 LUFS. Ben's phone watch covers motion and audio. My earlier v11 re-plan note on this job is superseded: v11 already exists. Staging queued.",
       "history": [
         {
           "at": "2026-12-02T11:33Z",
@@ -409228,6 +409228,11 @@
           "at": "2026-12-03T09:46Z",
           "by": "claude",
           "what": "ruled on J4520: text-free size composition allowed; v11 from held stills; reopened"
+        },
+        {
+          "at": "2026-12-03T09:50Z",
+          "by": "claude",
+          "what": "Short PASS v11; closed (v11 already built by J4521)"
         }
       ],
       "remaining_action": "Waiting for the repaired Uranus Short and independent review in J4521",
@@ -417468,6 +417473,11 @@
           "at": "2026-12-03T02:51Z",
           "by": "gemini",
           "what": "done: KEEP (worker review PR #1657 open for Chief codex; prior v05/v01 involvement disclosed). Verified v02 sha256 4b3a1a83ae2740c1b6a1b58cbda56f294e8315eb3aa00b3c4fd753339fab3e73, 84/84 v02 & 54/54 v01 NAS SHA256SUMS, all gates exit 0, FIX 1-3, direct moving-video/audio/stems. Created & verified playable Ben watch card OWB:ASK:J4494 (due 2026-12-08T12:00Z, play HTTP 302, grain disclosed). No upload/schedule/Studio/Buffer/spend."
+        },
+        {
+          "at": "2026-12-03T09:50Z",
+          "by": "claude",
+          "what": "Chief: Short PASS on Geminids v02 (J4494 independent KEEP); PRs #1654 and #1657 merged; Ben's watch card OWB:ASK:J4494 stands (due 8 Dec 12:00Z)"
         }
       ],
       "remaining_action": "None",
@@ -423118,6 +423128,34 @@
         "audio_input",
         "moving_video_input"
       ]
+    },
+    {
+      "id": "J4559",
+      "title": "OWB 064 Uranus sideways Short v11: package and stage passed Short for Ben watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Stage the Chief-passed 064 Uranus sideways Short v11 for Ben's phone watch (pattern J4257/J4341). £0. Never upload, schedule, change privacy or post to Buffer. Short PASS: J4400 on J4525's independent review (PRs #1658, #1659 merged). Exact master (do NOT re-render): NAS 064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short04_uranus_sideways/06_Final-Exports/v11/064_short04_uranus_sideways_v11.mp4, SHA-256 b24a11ed2be4487955d7d42733f9d60543e4080397a73f0f0c65e38a2283d1fb; verify before and after copying. Note for Ben's card: 46 words, below the 55-65 house range (carried from the locked v08 clauses). Slot: the next free OWB Short slot that does not clash with the other Uranus Shorts (J2895, J2896); record it. Upload package text with a search-led listing title, description linking the parent long, en-GB captions; then set Ben's watch card.",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T09:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T09:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 064 Uranus sideways Short v11: package and stage passed Short for Ben watch",
+      "kind": "listing"
     }
   ],
   "focus": [
