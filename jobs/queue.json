@@ -423786,10 +423786,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-03T15:26Z",
+      "eta": "2026-12-03T16:11Z",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -423858,6 +423858,11 @@
           "at": "2026-12-03T14:52Z",
           "by": "codex",
           "what": "released: Existing detached J4561-offload still running; no duplicate started. Cumulative verified moves 5,738,176,192 bytes. PR #1672 updated at 0185355e78. Resume tmux J4561-offload; log ~/_desk/logs/J4561-offload.log; receipt ~/_desk/logs/J4561-offload.done (absent); results ~/_desk/J4561/results.json. Both 30 GB targets remain unmet; internal recovery remains."
+        },
+        {
+          "at": "2026-12-03T15:26Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for the existing checksum-verified scratch offload, then recovering internal disk space",
