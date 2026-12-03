@@ -423831,9 +423831,14 @@
           "at": "2026-12-03T14:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:31Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History)",
+      "remaining_action": "Inspecting buffer-mirror implementation and tests",
       "kind": "assembly",
       "rerouted_from": {
         "needs": "mini",
@@ -423845,11 +423850,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T14:30Z",
+        "of": 4,
+        "at": "2026-12-03T14:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect buffer-mirror code and tests",
+          "Implement Facebook AI-voice disclosure line for OWB/HOS",
+          "Add and run tests, typecheck, and lint",
+          "Open PR and park J4563 for Chief review"
+        ]
       }
     },
     {
