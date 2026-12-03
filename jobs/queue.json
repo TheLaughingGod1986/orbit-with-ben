@@ -1,5 +1,5 @@
 {
-  "next_id": 4672,
+  "next_id": 4673,
   "jobs": [
     {
       "id": "J0001",
@@ -433468,6 +433468,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4672",
+      "title": "Fix mechanical RPM false positives and refresh WW2 CI evidence",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J4625 acting-Chief ruling, 3 Dec 2026: ww2 PR 301 merged at 4e8250f5fc028bbdf7e1febd6a48b809800da599 after genuine green CI and code/privacy review. No editorial or film-stage PASS.\n\nFix the demonstrated engine-speed false positives in the maintained OWB scripts/relay_handoffs.py privacy scanner, in an isolated worktree and a separate PR. Existing regex treats rpm followed by a number as a revenue figure; WW2 #277 and #289 contain engine speed. Do not simply require a currency symbol for every RPM match: advertising RPM can be written without one. Preserve detection of monetary/ad RPM, revenue, earnings, payout, bank details and all other private data. Use explicit mechanical context to exempt engine/revolutions-per-minute statements; ambiguous RPM should fail closed. Add regression tests for the actual engine phrase, ad RPM both with and without currency, mixed mechanical and financial clauses, and all existing privacy tests. No broad scanner rewrite, fabricated success or gate waiver.\n\nAfter elected-Chief review/merge of the scanner fix, update the pinned OWB commit in ww2 .github/workflows/pr-checks.yml via a separate PR. Re-run genuine checks on the current exact heads of #289 and #300 (close/reopen permitted to trigger the workflow if needed, preserving head and body). Read all logs and record exact tested heads and run URLs. #289 ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 is currently unmerged and has failed supplemental privacy CI; #300 9fa990e9861323fe4f1f2bb23926635f1421d6e9 has only supplemental green CI. Do not merge review PRs or release their parent tasks; hand results to elected Chief, including J4646. #277-279 were already merged by Claude; retrospective CI must never be described as pre-merge validation.\n\nSupplemental evidence: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47211429882 . Workflow CI: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47211429362 . Ready engineering work, no timed external wait.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T22:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T22:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the privacy check and verify the waiting P-38 reviews",
+      "kind": "assembly",
+      "plain": "Fix checks that mistake engine speed for income"
     }
   ],
   "focus": [

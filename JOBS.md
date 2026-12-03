@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4665 | mini | open | – | – | review · Verify condition for J3581 |  |
 | J4671 | mini | open | – | – | review · Verify condition for J4423 |  |
+| J4672 | mini | open | – | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 
 Recently finished:
 
