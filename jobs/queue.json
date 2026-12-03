@@ -421473,13 +421473,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-03T07:31Z",
-      "eta": "2026-12-03T09:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T07:30Z",
-      "result": "",
+      "result": "Condition VERIFIED MET (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes verified on origin/main; 2026-12-05T00:00:00Z cutoff open. Worker reopen is Chief-only, so updated J4516 hold (--recheck J4543, check_at 2026-12-03T10:30:00Z) and queued Chief duty J4544 to reopen/complete J4516, decide runner PASS and merge PR #888. No merge, PASS, generation or spend (£0 / 0 cr); J4517 remains locked.",
       "history": [
         {
           "at": "2026-12-03T07:30Z",
@@ -421510,6 +421510,11 @@
           "at": "2026-12-03T07:35Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-03T07:37Z",
+          "by": "macbook-2",
+          "what": "done: Condition VERIFIED MET (2026-12-03T07:34Z): HOS PR #888 unchanged at 90146c98df1f6161fc41f3813d18d3332eede839 (OPEN, CLEAN, 5/5 CI green); J4532 independent Gemini PASS recorded in HOS PR #893 (c9c3bf18, OPEN, CLEAN, 3/3 CI green) and HOS desk #180; J4514 board/prompt hashes verified on origin/main; 2026-12-05T00:00:00Z cutoff open. Worker reopen is Chief-only, so updated J4516 hold (--recheck J4543, check_at 2026-12-03T10:30:00Z) and queued Chief duty J4544 to reopen/complete J4516, decide runner PASS and merge PR #888. No merge, PASS, generation or spend (£0 / 0 cr); J4517 remains locked."
         }
       ],
       "remaining_action": "Recording verified-met condition on J4516 and routing Chief reopen/merge handoff",
@@ -421536,7 +421541,8 @@
           "Update J4516 wait or reopen status",
           "Finish J4543 and post studio thread report"
         ]
-      }
+      },
+      "done_ref": "c9c3bf18"
     },
     {
       "id": "J4544",
