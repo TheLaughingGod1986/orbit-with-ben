@@ -424487,19 +424487,27 @@
           "at": "2026-12-03T14:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:21Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Board: deploy the Score tab 'going out / under review' split (PR #1673)",
+      "remaining_action": "Build and deploy the approved Score tab update",
       "due": "2026-12-03T14:15:10Z",
       "kind": "studio",
       "urgent": 9,
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T14:20Z",
+        "at": "2026-12-03T14:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build merged board",
+          "Deploy to Cloudflare",
+          "Verify live Score view"
+        ]
       }
     },
     {
