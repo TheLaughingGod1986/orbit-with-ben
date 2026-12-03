@@ -411739,9 +411739,14 @@
           "at": "2026-12-03T22:00Z",
           "by": "relay",
           "what": "condition verification queued: J4671"
+        },
+        {
+          "at": "2026-12-03T23:08Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-04T06:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4437 VO delivery, J4438 listening review, and J4439 Chief approval & scope amendment",
+      "remaining_action": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -411762,12 +411767,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended assembly scope remain unmet: J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) is blocked on publication clearance (recheck J4568, next check 2026-12-03T21:15Z), J4438 (independent audio_input listening review, after J4437) is open/unstarted, and J4439 (elected-Chief exact-recording approval and explicit J4423 scope amendment, after J4438) is open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-03T23:00:52+00:00",
-        "last_recheck": "J4580",
-        "checked_at": "2026-12-03T15:24:06+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4671"
+        "condition": "J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended assembly scope remain unmet (verified 2026-12-03T23:06Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) is still blocked on publication clearance (no remote branch/PR, no jobs/reviews/J4437 on main, no clearance in thread #1353 through #7394850755; recheck J4655 open/unclaimed), J4438 (independent audio_input listening review, after J4437) is open/unstarted, and J4439 (elected-Chief exact-recording approval and explicit J4423 scope amendment, after J4438) is open/unstarted. Keep J4423 held at 1/4.",
+        "check_at": "2026-12-04T06:00:00Z",
+        "last_recheck": "J4671",
+        "checked_at": "2026-12-03T23:08:01+00:00",
+        "checked_by": "macbook"
       }
     },
     {
