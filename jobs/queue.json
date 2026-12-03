@@ -421815,9 +421815,14 @@
           "at": "2026-12-03T08:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T08:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Close the reopened parent review so the picture job can proceed",
+      "remaining_action": "Checking the evolution scene runner and its independent review",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
@@ -421829,8 +421834,11 @@
         "of": 3,
         "at": "2026-12-03T08:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify reviews and exact changes",
+          "Decide runner and merge reviewed work",
+          "Record decision and handoff"
+        ]
       }
     },
     {
