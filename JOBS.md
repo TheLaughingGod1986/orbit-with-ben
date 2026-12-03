@@ -110,13 +110,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4631 | mini | blocked | claudecode | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
 | J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
 | J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
-| J4634 | any | claimed | macbook | 2026-12-03T22:56Z | Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254) |  |
 | J4635 | any | open | – | – | Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264) |  |
 | J4636 | any | claimed | codex | 2026-12-03T20:59Z | 011 picture · chief · HOS 011 Anesthesia (airs Thu 17 Dec): rule on the 66 Flow plates or an archive-first picture, and restart the edit |  |
 | J4637 | any | open | – | – | WW2: retire the rejected Sherman folder so film 015 means Higgins only |  |
 
 Recently finished:
 
+- J4634 done: Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254) (Opened PR #1689: automatic publication route completed on current main with Codex prompt and Mini-only pin. 119 handoff/queue and 29 routing/privacy tests pass. Broad relay suite has failures; main baseline also fails. No deployment or merge. Checkout clean on main; studio report posted.)
 - J4630 cancelled: WW2 009: resolve search-intent failure and correct packaging ()
 - J4628 done: Copy Ben's hand edits in YouTube Studio into our records (every scheduled video, all three channels) (Read-only YouTube Studio sync across all 3 channels (27 OWB scheduled, 8 HOS scheduled, 0 WW2 scheduled; zero Ben hand edits found, zero YouTube edits, £0). Opened 1 PR per repo: orbit-with-ben #1688 (029/033/064 live titles/descs/tags/PACKAGE_MANIFEST/THUMB_LEDGER incl. T010 3rd arm, BXSoBnyiTNg desc credits, 5 Shorts schedules, jobs/readbacks/J4628.md; overlaps open J4618 #1684, J4619 #1687, J4620 #1685), history-of-science #901 (uAomPaOBrM8 099 PACKAGE_MANIFEST + DESCRIPTION_LIVE_v02.txt), ww2-channel #288 (9YeKm3e2xto 006 stale publishAt -> null). All 3 checkouts returned to main.)
 - J4621 done: WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) (Packaging draft merged (ww2 PR #287). The worker's search-intent finding was right: 'siege of malta' is mostly the 1565 siege. Chief held Pedestal at 4/6 under 'operation pedestal'; Sat 12 Dec cleared.)
@@ -126,4 +126,3 @@ Recently finished:
 - J4617 cancelled: Verify condition for J4603 ()
 - J4616 done: Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) (Chief: PR #1682 merged (HOS 008 7-day retention autopsy and the LEARNINGS rule 38 evidence row). No targeted change authorised from one film; the weekly audit weighs it with the others.)
 - J4613 done: Verify condition for J4497 (Chief review KEEP: API independently verified Public at 2026-12-03T18:23:36Z; reviewed exact-parent Related-picker screenshot/log and unchanged Short disclosures. J4497 reopened with evidence and concrete studio-lane follow-up; original dependency, deadline and all mutation gates preserved. No YouTube mutation, upload or spend. Evidence: ~/_desk/J4613.)
-- J4612 done: Verify condition for J4275 (Chief KEEP: API and picker screenshot/DOM prove public long selectable; fresh API 3 Dec 19:05:45Z confirms Short private for 6 Dec 11:30Z, not made for kids. Ben J4257 v06 approval valid. J4275 reopened to Gemini Studio lane for Related selection and reload readback only. No external wait remains; do not upload again. No other holds changed.)
