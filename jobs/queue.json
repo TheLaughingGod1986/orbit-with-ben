@@ -426033,9 +426033,14 @@
           "at": "2026-12-03T16:37Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T16:38Z",
+          "by": "codex",
+          "what": "step 2 of 5 done: Resuming Gemini plan at 2/5; prior package and dry-run found; checking prior upload state before any new upload"
         }
       ],
-      "remaining_action": "Uploading Geminids v02 to YouTube Private scheduled 2026-12-10T11:30Z via youtube:package",
+      "remaining_action": "Recover the existing Geminids package and verify whether the prior upload started",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -426060,8 +426065,8 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-03T16:12Z",
-        "by": "gemini",
+        "at": "2026-12-03T16:38Z",
+        "by": "codex",
         "plan": [
           "Verify hashes, gates & build listing package",
           "Dry-run youtube:package & check calendar",
@@ -426069,7 +426074,7 @@
           "Studio cover, Altered/Paid, en-GB captions & read-back",
           "Register UPLOADS/library, open PR & park merge for Chief"
         ],
-        "note": "youtube:package --standalone --dry-run PASS (gate_shorts_open PASS: dur=18.0s, 0/18 & 0/36 padded, tail=0.33s, cut1=2.4s"
+        "note": "Resuming Gemini plan at 2/5; prior package and dry-run found; checking prior upload state before any new upload"
       },
       "rerouted_from": {
         "needs": "mini",
