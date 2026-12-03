@@ -1,5 +1,5 @@
 {
-  "next_id": 4646,
+  "next_id": 4647,
   "jobs": [
     {
       "id": "J0001",
@@ -430654,6 +430654,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4646",
+      "title": "WW2 019: independent full v02 claims and visual-cue recheck",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Chief follow-up to J4631. Independently check WW2 019 P-38 SCRIPT.md v02, NARRATION_v02.txt and SOURCES.md D01-D44 at ww2 PR #289, head ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5. Narration SHA256 0aaec79f3a1650d32013c5e2d71316130e15abe1e0265e31eedf6f489d085d8b. This is ready to read on the branch; do not wait for merge. Writer was claudecode: it cannot independently check this draft. Use Gemini via agy, preserving its findings verbatim. GBP 0.\n\nCheck ALL factual spoken and visual assertions, not only the 44 compound headings. Split subclaims, exact source quotations with page/section URLs, explicit FLAG/UNVERIFIABLE for inaccessible sources. Do not inherit the writer evidence map as PASS. Start with corrected v01 report (J4627, PR #277 head f82ae975256679a32cee958320f24ed47a3e1b80) and its 149 spoken/23 visual rows; confirm each unresolved retained statement is covered.\n\nPriorities: D01 disputed Virden mechanism stated as fact in the cold open; D04 Gilke/Gilkey identity; D12 combining 450 mph and Mach 0.65 without matching conditions; D18/D38 March versus October 1942 and attribution; D31 absolute never-plagued Pacific claim; D33 route distance and sole reach limited to Guadalcanal; D39 flaps not there to save a pilot already in trouble (does source support the absolute?); D42 triple roll/any speed; D44 P-80 first-designed-as-jet claim and closing causal summary. Include every diagram number, aircraft/year/theatre caption and source-image pairing. Two source URLs could not be opened by the Chief web tool; no source verification is implied by this review.\n\nDeliver CLAIMS_CHECK_v02.md with exact input hashes, complete split-row totals and change requirements. Do not rewrite narration. Open a privacy-reviewed PR from a clean worktree and return findings to Chief; no lock, VO, generation, spend or live change. J4626 owns subsequent amendments; J4631 remains held for the combined decision. Use existing J4625 for genuine CI, no fabricated success status.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T20:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T20:17Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently check every claim and visual cue in the rewritten P-38 script",
+      "kind": "facts",
+      "plain": "Checking the facts in the rewritten P-38 film"
     }
   ],
   "focus": [
