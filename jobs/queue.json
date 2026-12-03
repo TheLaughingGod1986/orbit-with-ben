@@ -423751,24 +423751,28 @@
           "at": "2026-12-03T14:49Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:49Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Let the verified NAS offload finish, then record recovered space and continue internal-disk recovery",
+      "remaining_action": "Finding finished-job scratch that can safely move to the NAS",
       "for": "codex",
       "kind": "studio",
       "urgent": 6,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 3,
-        "at": "2026-12-03T14:11Z",
+        "at": "2026-12-03T14:49Z",
         "by": "codex",
         "plan": [
           "Inspect disk and job ownership",
-          "Archive and verify finished scratch",
-          "Record results and publish report"
-        ],
-        "note": "Interim report committed and PR opened; first 2.93 GiB J3787-006 folder is copying, so no bytes claimed freed yet. Tmux "
+          "Verify and move finished scratch",
+          "Record space recovered and publish report"
+        ]
       }
     },
     {
