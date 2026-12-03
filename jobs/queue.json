@@ -427246,9 +427246,14 @@
           "at": "2026-12-03T18:46Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:49Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Read fresh torpedo-film reach at 72 hours and verify the dated analytics import",
+      "remaining_action": "Reopen J4452 for the 72-hour Studio read, then close this check",
       "kind": "review",
       "recheck_of": "J4452",
       "due": "2026-12-03T18:09:41+00:00",
@@ -427262,12 +427267,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T18:46Z",
+        "at": "2026-12-03T18:49Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold and evidence",
+          "Rule on condition",
+          "Close and report"
+        ]
       }
     },
     {
