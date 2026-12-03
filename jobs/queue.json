@@ -411271,9 +411271,14 @@
           "at": "2026-12-03T15:04Z",
           "by": "relay",
           "what": "condition verification queued: J4580"
+        },
+        {
+          "at": "2026-12-03T15:24Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-03T22:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the Hubble science check, script decision and an approved measured voice source",
+      "remaining_action": "Wait for J4437 VO delivery, J4438 listening review, and J4439 Chief approval & scope amendment",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -411294,9 +411299,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4425 SOURCE FIX accepted; J4428 independent facts then J4429 Chief script decision. Keep 1/4 held until script lock, separately authorised and approved measured VO, and explicit amended assembly scope. Closing J4425 alone never releases assembly. Ruling 7fb4734599.",
-        "check_at": "2026-12-03T16:04:17+00:00",
-        "recheck_task": "J4580"
+        "condition": "J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended assembly scope remain unmet: J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) is blocked on publication clearance (recheck J4568, next check 2026-12-03T21:15Z), J4438 (independent audio_input listening review, after J4437) is open/unstarted, and J4439 (elected-Chief exact-recording approval and explicit J4423 scope amendment, after J4438) is open/unstarted. Keep J4423 held at 1/4.",
+        "check_at": "2026-12-03T22:00:00Z",
+        "last_recheck": "J4580",
+        "checked_at": "2026-12-03T15:24:06+00:00",
+        "checked_by": "gemini"
       }
     },
     {
