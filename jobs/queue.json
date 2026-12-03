@@ -422925,13 +422925,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T09:27Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T09:04Z",
-      "result": "Staging/package work finished at local HOS branch codex/J4550-astronaut-uat, f53509dd, worktree /private/tmp/J4550-stage. Publication blocked: automatic review rejected both branch push and queueing the standing Claude Code fallback, citing missing destination-specific authorization for repository egress. No further push attempted. Exact private Play hash verified; HOS:ASK:J4550 published; board_check PASS; package/covers NAS parity verified; HOS checks pass. Desk report 7373915259. J4511 Ben watch approval hold retained; no upload or schedule.",
+      "result": "Delivered: Ben OK'd Passed cut — deliver listing package v02; J4587 finished",
       "history": [
         {
           "at": "2026-12-03T09:04Z",
@@ -422982,6 +422982,11 @@
           "at": "2026-12-03T15:51Z",
           "by": "relay",
           "what": "no longer waits on Ben: OK'd, delivered by J4587"
+        },
+        {
+          "at": "2026-12-03T18:58Z",
+          "by": "codex",
+          "what": "done: Delivered: Ben OK'd Passed cut — deliver listing package v02; J4587 finished"
         }
       ],
       "remaining_action": "Publish the completed package records via Claude Code; Ben watch approval remains required",
@@ -423003,11 +423008,6 @@
       "taskKeys": [
         "HOS:009"
       ],
-      "hold": {
-        "type": "ben",
-        "condition": "Staging/package work finished at local HOS branch codex/J4550-astronaut-uat, f53509dd, worktree /private/tmp/J4550-stage. Publication blocked: automatic review rejected both branch push and queueing the standing Claude Code fallback, citing missing destination-specific authorization for repository egress. No further push attempted. Exact private Play hash verified; HOS:ASK:J4550 published; board_check PASS; package/covers NAS parity verified; HOS checks pass. Desk report 7373915259. J4511 Ben watch approval hold retained; no upload or schedule.",
-        "check_at": "2026-12-03T15:36:26+00:00"
-      },
       "awaits_was": {
         "what": "Watch the astronaut Short continuously on your phone: check the cool-to-warm station cut at 4.6 seconds, sharpness, captions, sound and continuous loop seam. Exact v02 SHA-256 1943218bd93ad365dc7b6b947de4a2231975d0ce9d7ed4782ad5280f294f7ca3. Internal PASS only; final watch approval required.",
         "file": "/Users/benjaminoats/_desk/watch/J4550/hos_009_s05_astronauts_float_v02.mp4",
@@ -426471,13 +426471,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-03T18:37Z",
-      "eta": "2026-12-03T20:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T15:51Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-03T15:51Z",
@@ -426518,6 +426518,11 @@
           "at": "2026-12-03T18:58Z",
           "by": "codex",
           "what": "step 4 of 4 done: HOS PRs 898 and 899 and Orbit PR 1683 merged with green checks. New id TRkMMfqGez4 read back Private, processed, scheduled 13 December 11:30 UTC; cover/captions/Related complete; channel audit 83 videos, zero errors."
+        },
+        {
+          "at": "2026-12-03T18:58Z",
+          "by": "codex",
+          "what": "done: done"
         }
       ],
       "remaining_action": "Delivery complete; normal scheduled release remains",
