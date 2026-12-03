@@ -425309,13 +425309,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-03T15:20Z",
-      "eta": "2026-12-03T17:20Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T15:04Z",
-      "result": "",
+      "result": "Condition not met (verified 2026-12-03T15:24Z): J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended J4423 assembly scope remain unmet. J4437 (local commit 2f682855c0) is still blocked on publication clearance (last recheck J4568, next check 2026-12-03T21:15Z), and J4438 (independent audio_input listening review) and J4439 (elected-Chief exact-recording approval and J4423 scope amendment) are open/unstarted. Kept J4423 blocked at 1/4 with dependency hold (--recheck J4580, next check 2026-12-03T22:00:00Z). No spend, retake, audio claim, or live change.",
       "history": [
         {
           "at": "2026-12-03T15:04Z",
@@ -425351,6 +425351,11 @@
           "at": "2026-12-03T15:24Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Updated J4423 dependency hold (--recheck J4580, next check 2026-12-03T22:00:00Z) and remaining action; closing J4580."
+        },
+        {
+          "at": "2026-12-03T15:24Z",
+          "by": "gemini",
+          "what": "done: Condition not met (verified 2026-12-03T15:24Z): J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended J4423 assembly scope remain unmet. J4437 (local commit 2f682855c0) is still blocked on publication clearance (last recheck J4568, next check 2026-12-03T21:15Z), and J4438 (independent audio_input listening review) and J4439 (elected-Chief exact-recording approval and J4423 scope amendment) are open/unstarted. Kept J4423 blocked at 1/4 with dependency hold (--recheck J4580, next check 2026-12-03T22:00:00Z). No spend, retake, audio claim, or live change."
         }
       ],
       "remaining_action": "Close J4580 and post thread report",

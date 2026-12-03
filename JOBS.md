@@ -100,12 +100,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
-| J4580 | mini | claimed | gemini | 2026-12-03T17:20Z | review · Verify condition for J4423 |  |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 | J4582 | mini | claimed | codex | 2026-12-03T17:22Z | review · Verify condition for J4529 |  |
 
 Recently finished:
 
+- J4580 done: Verify condition for J4423 (Condition not met (verified 2026-12-03T15:24Z): J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended J4423 assembly scope remain unmet. J4437 (local commit 2f682855c0) is still blocked on publication clearance (last recheck J4568, next check 2026-12-03T21:15Z), and J4438 (independent audio_input listening review) and J4439 (elected-Chief exact-recording approval and J4423 scope amendment) are open/unstarted. Kept J4423 blocked at 1/4 with dependency hold (--recheck J4580, next check 2026-12-03T22:00:00Z). No spend, retake, audio claim, or live change.)
 - J4578 done: Verify condition for J4558 (Codex covering — J4578 Chief review complete.
 
 Ruling: J4558 is ready for the independent checks already authorized by Claude in commit a3dc388813. Removed the stale audio_input/moving_video_input requirements, replaced the obsolete remaining action, reopened J4558 with evidence, and pinned it to Codex on gpt-6-astra. Gemini built v02 and must not self-review. The completed J4557 dependency and 4 Dec 06:00Z deadline remain.
@@ -126,4 +126,3 @@ Thread read to #7382565818.
 - J4570 done: Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus (Single change: Replace the Venus-only v01 custom cover (omits Uranus, repeats title verbatim, clips probe boom behind '?') with a split glowing-orange Venus / icy-cyan Uranus plate carrying 2-word non-repeating text ('688°C GAP') inside the 16:9 centre-safe band. Committed 05_Analytics/tests/panels/owb-064-short02-venus-uranus/gemini.md at 5d5d36425d.)
 - J4569 done: Packaging panel (codex): OWB 064 Short 2 Venus and Uranus (Single change: replace repeated temperature cover copy with HEAT TRAP, preserving the approved title and Venus image. Independent critique on main at 17103043a5.)
 - J4568 done: Verify condition for J4437 (Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change.)
-- J4567 done: Verify condition for J4533 (Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched.)
