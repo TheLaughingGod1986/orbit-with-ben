@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4534, J4467.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4467.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -95,12 +95,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4534 | mini | claimed | codex | 2026-12-03T05:36Z | for codex · assembly · `gpt-6.1-sol` · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
 | J4536 | mini | open | – | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 
 Recently finished:
 
 - J4535 done: Publish J4503 via Claude Code after privacy review (1f6d0c2) (Chief KEEP: PR273 merged to main as d24c674070fd46658c310ba64cf6607d241e43b8 from exact reviewed head 1f6d0c2. Privacy review corroborated; JSON and Python syntax valid; timeline limits independently pass; NAS master and both stems hash/size reverified. Publication complete only, no creative QA PASS. Follow-up: complete J4503 assembly handoff to unlock existing independent non-producer QA J4504; seven low-detail warnings and inherited scope notes remain for QA; clear expired film edit claim in QA records. No spend or live changes.)
+- J4534 done: Publish J4467 via Claude Code after privacy review (a5f0ee514b) (Chief APPROVE: PR1664 a5f0ee514b merged as 25381802b1d5093c87ebd2582dce2b1963ec94f1. Whole diff privacy-clean, owner/nonfork/main verified; 309 application tests, typecheck/lint and GitHub Content Ops/Rules pass. Retain Facebook clip hold under current playbook and Buffer schema, superseding J4455 caption-only acceptance. J4536 due 3 Dec 17:00Z handles scheduled clip; schema retry 10 Dec 09:00Z if held. Local desk-lock pretest failed ENOSPC. review-progress rejected absent active lease; review milestones recorded on queue instead. No live posts or spend.)
 - J4532 done: HOS 013 row 63: independent Gemini re-review of runner PR 888 at 90146c98 (done)
 - J4531 done: Verify condition for J4516 (Condition half met: J4518 delivered PR 888 at 90146c98 (open, CI green). No independent review of it exists, so J4516 stays blocked; queued J4532 (Gemini, pinned commit), next check 2026-12-03T07:30Z. No PASS, merge, generation or spend.)
 - J4530 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (No fixes: last 10 live Orbit listings pass; J4485's 3 fixes on G5uMANXHtNU confirmed live; chapters 7/7 on 031, 028, 032. Report 05_Analytics/live_fixes/2026-12-03.md, PR #1661 awaiting Chief merge.)
@@ -109,4 +109,3 @@ Recently finished:
 - J4526 done: HOS 009 astronaut Short: repair apple insert and title placement (Worker repair complete, NOT Short PASS: s05 v02 sha 1943218bd93a, six unmodified gates + terminal loop exit 0, NAS parity verified, HOS PR #892 draft on #889; not heard or watched in motion; J4527 independent review next)
 - J4525 done: J4521 independent picture review: 064 Uranus sideways Short v11 (PR #1658) (Independent picture review complete (PR #1659, gemini/j4525-review at b48d3d7989, jobs/reviews/J4525/REVIEW.md). Advisory recommendation: PASS. 64/64 NAS manifest SHA-256 verified, all 7 unmodified gates exit 0, all 5 J4400 FIX items verified on full-size stills (0,3-12,24,48,70,98,108-190,205,260,330,360,420,460,520,565) and RMS/cuts/SOURCES.md records. No merge, UAT release or upload; J4400, J4396 and PR #1658 remain held for Chief ruling.)
 - J4524 done: J4509: harden delegated records merge before rollout (Chief APPROVE: PR 1653 exact head 95843c193956e6952d3fc8924bbfc24acfa459f7 merged as 7787acdd1a9a295a36fda661b8b32fc97d3ef294, verified on GitHub. Strict append-only daily analytics delegation only; all approval-bearing and unknown records excluded. See jobs/reviews/J4524/FINAL_REVIEW.md and thread 7367797959. Normal updater next; no manual deployment.)
-- J4523 done: Verify condition for J4437 (Condition not met: codex/j4437-hubble-take (local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt) is not pushed to origin, no PR exists, jobs/reviews/J4437 and ledger rows are absent from main, and no Chief/Ben publication approval or Claude Code privacy-review job exists. NAS audio/TAKE/loop files are intact. J4437 kept blocked (--recheck J4523, next check 2026-12-03T08:30:00Z); J4438/J4439 remain waiting and J4423 held. No push, spend, audio claim or live change.)
