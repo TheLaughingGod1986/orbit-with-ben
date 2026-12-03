@@ -421360,16 +421360,21 @@
           "at": "2026-12-03T07:40Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T07:46Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: OWB 9223 verified (UC_esArsDKd3GJvOkeO0DUog); HOS 9460 browser alive with existing /edit tab frozen (will use clean temp target over raw CDP websocket)"
         }
       ],
-      "remaining_action": "Check OWB (9223) and HOS (9460) Studio CDP sessions and verify today's 06:40 snapshot",
+      "remaining_action": "Test yta_web/join lifetime metrics and read all 120 OWB videos from CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T07:40Z",
+        "at": "2026-12-03T07:46Z",
         "by": "gemini",
         "plan": [
           "Check Studio sessions",
@@ -421377,7 +421382,8 @@
           "Read HOS Studio metrics",
           "Run studio_reach and rebuild tracker",
           "Commit, publish board, report"
-        ]
+        ],
+        "note": "OWB 9223 verified (UC_esArsDKd3GJvOkeO0DUog); HOS 9460 browser alive with existing /edit tab frozen (will use clean temp"
       }
     },
     {
