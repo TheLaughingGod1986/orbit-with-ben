@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4524 | mini | open | – | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 | J4527 | mini | claimed | gemini | 2026-12-03T05:17Z | 009 edit · for gemini · review · `gemini-argon` · HOS 009 astronaut Short: independent review of repaired cut |  |
+| J4528 | mini | open | – | – | chief · PR #1660: merge call on the J4400 v10 ruling record |  |
 
 Recently finished:
 
