@@ -420983,13 +420983,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-03T05:16Z",
-      "eta": "2026-12-03T07:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T05:16Z",
-      "result": "",
+      "result": "Condition not met: J4504's QA is finished (FIX verdict on Higgins cut v01, SHA 0feffee9...7be6c0) and is waiting on a Chief ruling on ww2-channel PR #274, which was still OPEN and unmerged at 05:19Z. Nothing reopened, because reopening would rerun finished QA. The hold is updated with wait --recheck J4537 (checked_by macbook, next check 2026-12-03T07:20Z, action: Chief merges PR #274 and dispatches the free v02 recut before Ben's Sat 5 Dec watch). Queue change only, so no branch or PR.",
       "history": [
         {
           "at": "2026-12-03T05:16Z",
@@ -421010,6 +421010,11 @@
           "at": "2026-12-03T05:19Z",
           "by": "macbook",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-03T05:19Z",
+          "by": "macbook",
+          "what": "done: Condition not met: J4504's QA is finished (FIX verdict on Higgins cut v01, SHA 0feffee9...7be6c0) and is waiting on a Chief ruling on ww2-channel PR #274, which was still OPEN and unmerged at 05:19Z. Nothing reopened, because reopening would rerun finished QA. The hold is updated with wait --recheck J4537 (checked_by macbook, next check 2026-12-03T07:20Z, action: Chief merges PR #274 and dispatches the free v02 recut before Ben's Sat 5 Dec watch). Queue change only, so no branch or PR."
         }
       ],
       "remaining_action": "Record J4504 hold (Chief ruling on ww2 PR #274) and report",
