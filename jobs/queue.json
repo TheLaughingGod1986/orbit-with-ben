@@ -1,5 +1,5 @@
 {
-  "next_id": 4658,
+  "next_id": 4659,
   "jobs": [
     {
       "id": "J0001",
@@ -431974,6 +431974,35 @@
         "HOS:011",
         "HOS:013"
       ]
+    },
+    {
+      "id": "J4658",
+      "title": "J4656 independent failed-generation code review (HOS PR 908)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independently review HOS PR from macbook/J4656, head 79c64a56, implementing J4653 ruling section 2. Producer macbook must not review. Elected Chief or capable delegated non-producer must inspect the full diff, exact source proof, all shared readers and export skip, append-only/idempotence/replay/lock tests and pure spend correction proposal. 181 runner/accounting tests and final 26 focused tests passed. Review jobs/reviews/J4656/REPORT.md. Merge only when review and checks permit; no live ledger apply in this review. Keep J4653, J4639 and J4640/HOS011 pilot held. Separate guarded apply must verify actual deployed Mini reader revisions and replay compatibility, fresh live account and exported spend under locks after merge. No generation, purchase or YouTube changes.\n",
+      "ref": "J4656",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook",
+      "created_at": "2026-12-03T21:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T21:51Z",
+          "by": "macbook",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review HOS PR 908 and merge only if safe",
+      "kind": "chief",
+      "plain": "Review the correction for a failed video generation charge"
     }
   ],
   "focus": [

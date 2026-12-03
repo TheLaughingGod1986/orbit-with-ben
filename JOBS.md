@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4656 | mini | claimed | macbook | 2026-12-03T23:45Z | 011 picture · assembly · J4653: Implement reviewed failed-generation reversal | J4653 |
 | J4657 | mini | claimed | gemini | 2026-12-03T23:47Z | 011 picture · studio · J4653: Read Google credit history for Lyell discrepancy | 7393186293 |
+| J4658 | mini | open | – | – | chief · J4656 independent failed-generation code review (HOS PR 908) | J4656 |
 
 Recently finished:
 
