@@ -432936,10 +432936,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2026-12-03T22:42Z",
+      "eta": "2026-12-04T00:42Z",
       "created_by": "relay",
       "created_at": "2026-12-03T22:00Z",
       "result": "",
@@ -432968,6 +432968,11 @@
           "at": "2026-12-03T22:07Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 0) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-04T00:07:27Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-03T22:42Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Wait for 009 post-reset VO and archive harvest, then cut [S26]-[S27], assemble 1080x1920 vertical Short, and put on Ben watch",
