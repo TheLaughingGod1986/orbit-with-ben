@@ -1,5 +1,5 @@
 {
-  "next_id": 4579,
+  "next_id": 4580,
   "jobs": [
     {
       "id": "J0001",
@@ -425060,6 +425060,35 @@
           "Update J4558 hold/queue state, complete J4578 and report on thread"
         ]
       }
+    },
+    {
+      "id": "J4579",
+      "title": "OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**OWB 064 Short 2 (*Why Is Venus 464°C While Uranus Drops to −224°C?*): build `v02` custom cover (`HEAT TRAP`) and apply `J4572` packaging panel description update (`05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md`).**\n\n**Pre-check (step 0):** Verify `05_Analytics/tests/panels/owb-064-short02-venus-uranus/DECISION.md` (from `J4572`) is merged on `main` (Chief PASS stands on `DECISION.md`). If `J4572`'s PR is still unmerged, park for Chief merge before building.\n\n**Hard constraints (zero spend, zero media edits, zero YouTube writes):**\n- £0 cash, 0 Flow/Vertex/ElevenLabs credits. Python/Pillow + ffmpeg only, using already-cleared assets from `064_short02_venus_vs_uranus_v01_pool.json`.\n- **Preserve unchanged:**\n  - Ben-approved title (`OWB-J3904`): `Why Is Venus 464°C While Uranus Drops to −224°C?`\n  - Ben-approved `v01` video cut: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4` (`masterSha256` `4eb7d94377a9e59b9319f7ccfd9ec96091f60dbebb034c2e9ed6d75a2c6c77ff`)\n  - Untouched `v01` cover (`064_short02_venus_vs_uranus_v01_cover.jpg`, `b9e390f15630ff52bef83a281d73b0d164f0573e1398b5a0e4e7f778a6c7af42`) — never overwrite `v01`\n  - Locked `en-GB` captions (`Captions/064_short02_venus_vs_uranus_v01_en-GB.srt`, `2197ea8ca1761cb23f5802779ec9ce659f5162815719db54d19300925e91d8d8`)\n  - Reserved J4285 schedule (`2027-01-02T11:30:00.000Z`), parent long (`7WOH8YGkPgU`, `2026-12-16T18:00:00Z`), `tags`, `social` block (`coverMs: 0` still describes unchanged frame 0 of `v01.mp4`), `Sources:`, `Image credits:`, and `Pictures:/Facts:` lines verbatim.\n- Do **not** upload, schedule, or touch YouTube Studio in this job, and do **not** add a `THUMB_LEDGER.json` row (Shorts do not support Test & Compare).\n\n1. **Build `064_short02_venus_vs_uranus_v02_cover.jpg` (1080×1920 JPEG) beside `v01` on the NAS:**\n   - Output path: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v02_cover.jpg` (plus `064_short02_venus_vs_uranus_v02_cover_preview.jpg` from `thumb_preview.py short`). Verify SHA-256 after writing.\n   - **Art (distinct from Frame 0 per `THUMBNAIL_AND_TITLE_RULES.md` §4.3; hot-vs-cold visual contrast showing both titled planets):**\n     - Split/paired 9:16 composition pairing fiery golden-amber Venus from `/Volumes/data/mac-mini-archive/2026-10-24/YouTube/orbit-with-ben/02_Video-Projects/023_What-Happened-To-Venus/07_Edit-Project/nasa_pool_v01/harvest_v04/svs14095_14095_ParkerVenus_YouTube_NoText_NoMusic.mp4` (cropped strictly clean of the right-edge Parker Solar Probe boom/antenna) with icy cyan-blue Uranus from `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/svs20390_Shot8_4k.mp4` (or `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2332a_hires.jpg` / `PIA01488.jpg`, already credited in `Image credits:`). Keep both planets recognizable inside the 16:9 centre crop (`y = 653–1267 px`), distinct in framing from the long's `064_thumb_B_venus_uranus_v02.jpg`, with zero spacecraft boom artifacts and no Orbit.\n   - **Exact cover copy (zero title repetition per §2.3 & Chief J4572 reopen instruction):**\n     - **`HEAT TRAP`** — `HEAT` in yellow `#FFE000`, `TRAP` in white `#FFFFFF`, heavy black stroke, house bold sans uppercase, spanning ≥60% of frame width cleanly inside the 16:9 centre-safe band (`y ≈ 653–1267 px` on `1080×1920`), positioned over a dark-space seam/band for high contrast (not covering the bright centre of Venus) and completely clear of the bottom-right duration corner.\n   - **Check:** Run `python3 00_Brand/Channel-Setup/tools/thumb_preview.py short <v02_cover.jpg> --out <v02_cover_preview.jpg> --score` (PASS: sat ≥ 100, near-black ≤ 30%, legible at 168 px portrait and 168×94 centre crop with zero clipping).\n\n2. **Update `02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package/PACKAGE_MANIFEST.json`:**\n   - Update `thumbnail` to `.../064_short02_venus_vs_uranus_v02_cover.jpg` and `thumbnailSha256` to its exact SHA-256.\n   - Replace the opening paragraphs of `description` with the exact text in `DECISION.md` (keeping the exact parent long title & `https://youtu.be/7WOH8YGkPgU` link on Line 1 per delivery brief, adding Short search terms upfront, removing the duplicate unlinked CTA and upfront mechanism spoiler, and preserving `Sources:`, `Image credits:`, and `Pictures:/Facts:` verbatim):\n     - Line 1: `Why is Venus 464°C while Uranus drops to −224°C? Full tour: Every Planet Explained in 12 Minutes (Mercury to Neptune) — https://youtu.be/7WOH8YGkPgU`\n     - Paragraph 2: `Compare the hottest planet in our solar system with an ice giant whose coldest air drops to −224.2 °C (49 K) — colder than Neptune in some places — and see what drives Venus's scorching surface in real NASA and ESA imagery.`\n     - Followed verbatim by the existing `Sources:`, `Image credits:`, and `Pictures:/Facts:` paragraphs.\n   - Keep `title`, `video`, `masterSha256`, `relatedVideoId`, `tags`, `schedule` (`2027-01-02T11:30:00.000Z`), `captionsFile`, `captionsSha256`, and `social` unchanged.\n\n3. **Validate and open PR for Chief merge + `J4102` reopen:**\n   - Run `python3 scripts/listing_package.py inspect`, `gate_shorts_open.py check <v01.mp4> --air-date 2027-01-02`, `cd 07_Content-Ops && npm run youtube:package -- --package ../02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package --video /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/06_Final-Exports/064_short02_venus_vs_uranus_v01.mp4 --dry-run`, and privacy tests (`test_email_ratchet.py`, `test_no_private_network.py`).\n   - Record fresh validation JSON beside `VALIDATION_2026-12-03.json` (or update in PR), open a PR to `main` (do not merge), and request Chief merge/PASS + `J4102` reopen with the merged PR and `DECISION.md` reference.\n",
+      "ref": "J4572",
+      "film": "064",
+      "stage": "upload",
+      "after": "J4572",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-03T15:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T15:01Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Chief merge of J4572 DECISION.md, then build v02 cover, update PACKAGE_MANIFEST.json, validate dry-run, and open PR before J4102 reopen",
+      "kind": "thumb",
+      "plain": "Build the new cover and updated description for the Venus and Uranus Short"
     }
   ],
   "focus": [
