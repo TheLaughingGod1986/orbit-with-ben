@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4635 | any | claimed | macbook | 2026-12-03T23:02Z | Rebuild on current main: monthly channel scorecard and first-Monday portfolio review (was PR #1264) |  |
 | J4636 | any | claimed | codex | 2026-12-03T20:59Z | 011 picture · chief · HOS 011 Anesthesia (airs Thu 17 Dec): rule on the 66 Flow plates or an archive-first picture, and restart the edit |  |
 | J4637 | any | open | – | – | WW2: retire the rejected Sherman folder so film 015 means Higgins only |  |
+| J4638 | mini | open (after J4636) | – | – | 011 picture · assembly · HOS 011 / J4636: Prepare the anesthesia picture runner for the new Flow models | J4636 |
 
 Recently finished:
 

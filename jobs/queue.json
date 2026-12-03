@@ -1,5 +1,5 @@
 {
-  "next_id": 4638,
+  "next_id": 4639,
   "jobs": [
     {
       "id": "J0001",
@@ -430258,6 +430258,36 @@
         }
       ],
       "remaining_action": "WW2: retire the rejected Sherman folder so film 015 means Higgins only"
+    },
+    {
+      "id": "J4638",
+      "title": "HOS 011 / J4636: Prepare the anesthesia picture runner for the new Flow models",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nPort v04 plan and prompt data from PR 788 onto current HOS main without overwriting newer status; verify 93 timeline rows and all v03 boundaries, 26 free-row provenance, 67 clean prompts and dedicated P5:16b. Build and test a versioned hybrid runner, NOT the old Quality runner. Implement every accounting, live model/price, reference, cutoff, per-row one-take, zero-floor and 886 total/58 pilot/828 remaining cap in the J4636 ruling; remain unarmed pending independent exact-commit review. Unit-test wrong model/price, insufficient balance, pending/duplicate submissions, cap exhaustion and post-cutover timing; check_all.sh; PR for independent reviewer. No generation.\n",
+      "ref": "J4636",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4636",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T20:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T20:02Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 / J4636: Prepare the anesthesia picture runner for the new Flow models",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Prepare the anesthesia picture runner for the new Flow models"
     }
   ],
   "focus": [
