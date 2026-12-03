@@ -430306,7 +430306,7 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -430358,6 +430358,11 @@
           "at": "2026-12-03T22:40Z",
           "by": "codex",
           "what": "reopened: Chief review ruling recorded on PR 301 and thread 7394517506; workflow merged. J4672 and J4673 own follow-ups. Reopen for elected-Chief claim and closure only."
+        },
+        {
+          "at": "2026-12-03T22:41Z",
+          "by": "codex",
+          "what": "cancelled: Resolved by elected-Chief review, not abandoned: ww2 PR 301 approved and merged at 4e8250f5fc028bbdf7e1febd6a48b809800da599 after green run 47211429362 and local validation. Remaining scanner/pin/current-head CI work superseded by J4672; slot-1 progress repair is J4673. PRs 289/300 remain unmerged; no gate waived. J4586 already closed by Claude. Ruling: thread 7394517506 and PR 301 comment 7394518555. Ordinary done requires worker claim; exact claim refused by plan pacing, which is preserved. Close this superseded task without bypassing usage pacing or altering other holds."
         }
       ],
       "remaining_action": "Chief review of ww2 PR 301 and the engine-RPM scanner fix",
