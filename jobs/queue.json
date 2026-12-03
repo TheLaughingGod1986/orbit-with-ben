@@ -419864,6 +419864,11 @@
           "at": "2026-12-03T04:20Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Both bypasses closed; 43 gate tests pass including substituted hash, omitted restriction and nested approval cases"
+        },
+        {
+          "at": "2026-12-03T04:22Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Head 95843c1939 pushed; scratch volume full, so rerunning all suites on the system disk at that head"
         }
       ],
       "remaining_action": "Fix artifact-hash substitution, omitted restrictions and nested-approval bypasses; add negative tests and return revised PR 1653 head for Chief review",
@@ -419871,9 +419876,9 @@
       "kind": "assembly",
       "plain": "Fix the safety checks before automatic record merges can go live",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-03T04:20Z",
+        "at": "2026-12-03T04:22Z",
         "by": "claudecode",
         "plan": [
           "Read PR and rulings",
@@ -419882,7 +419887,7 @@
           "Update AGENTS draft and Cursor guidance",
           "Run suites, push and report"
         ],
-        "note": "Both bypasses closed; 43 gate tests pass including substituted hash, omitted restriction and nested approval cases"
+        "note": "Head 95843c1939 pushed; scratch volume full, so rerunning all suites on the system disk at that head"
       }
     },
     {
