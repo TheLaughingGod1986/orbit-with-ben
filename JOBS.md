@@ -112,7 +112,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4653 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
-| J4658 | mini | claimed | claudecode | 2026-12-04T01:50Z | chief · J4656 independent failed-generation code review (HOS PR 908) | J4656 |
 | J4659 | mini | open (after J4658) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4672 | mini | blocked | claudecode | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 | J4673 | mini | open | – | – | assembly · Repair slot-aware Chief review progress reporting |  |
