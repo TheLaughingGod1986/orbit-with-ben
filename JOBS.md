@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4493 | mini | open (after J4492) | – | – | assembly · Geminids: three bounded v02 repairs after J4492 |  |
 | J4494 | mini | open (after J4493) | – | – | review · Geminids: independent v02 review and playable Ben watch |  |
 | J4497 | mini | blocked | codex | – | 009 upload · studio · HOS 009 Halley Short: set Related after Newton long is public |  |
-| J4499 | mini | open | – | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
+| J4499 | mini | claimed | codex | 2026-12-03T00:37Z | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
 | J4501 | any | open | – | – | chief · Chief: close completed J4402 (rejected Uranus input) and re-plan J4400's dependency |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
 
