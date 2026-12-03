@@ -421922,10 +421922,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T08:22Z",
-      "eta": "2026-12-03T10:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T08:20Z",
       "result": "",
@@ -421969,6 +421969,11 @@
           "at": "2026-12-03T08:41Z",
           "by": "codex",
           "what": "step 3 of 4 done: Repair PR 895 merged green. Independent Gemini KEEP and code-only runner PASS issued; local runner validator confirms ancestry and all six dependency hashes. Records PR 896 at c82f9620 awaits CI/Chief merge; clean stop, no J4517 retry."
+        },
+        {
+          "at": "2026-12-03T08:41Z",
+          "by": "codex",
+          "what": "released: Clean stop near session limit. Repair PR 895 merged; independent Gemini approval published in HOS PR 896, head c82f9620. Remaining: check all PR896 checks green and exact head, re-read chief_relay status, merge PR896, then finish J4546. J4517 remains held until records merge; new approval path jobs/reviews/J4546/RUNNER_PASS.json. Sparse worktree /private/tmp/J4546-probe clean; branch codex/J4546-probe pushed. Zero generation/spend."
         }
       ],
       "remaining_action": "Check and merge the updated runner approval records",
