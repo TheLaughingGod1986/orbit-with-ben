@@ -417205,6 +417205,11 @@
           "at": "2026-12-03T01:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T01:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
       "remaining_action": "Build and check the corrected Geminids Short",
@@ -417214,11 +417219,17 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T01:51Z",
+        "of": 6,
+        "at": "2026-12-03T01:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rulings and v01 builder",
+          "Build v02 fixes",
+          "Render and mux v02",
+          "Run every gate",
+          "NAS copy with hashes and proofs",
+          "Handover to reviewer"
+        ]
       }
     },
     {
