@@ -421998,6 +421998,11 @@
           "at": "2026-12-03T08:41Z",
           "by": "codex",
           "what": "released: Clean stop near session limit. Repair PR 895 merged; independent Gemini approval published in HOS PR 896, head c82f9620. Remaining: check all PR896 checks green and exact head, re-read chief_relay status, merge PR896, then finish J4546. J4517 remains held until records merge; new approval path jobs/reviews/J4546/RUNNER_PASS.json. Sparse worktree /private/tmp/J4546-probe clean; branch codex/J4546-probe pushed. Zero generation/spend."
+        },
+        {
+          "at": "2026-12-03T08:52Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude Code run failed (exit 1); next in its chain: gemini"
         }
       ],
       "remaining_action": "Check and merge the updated runner approval records",
@@ -422019,7 +422024,15 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4547",
