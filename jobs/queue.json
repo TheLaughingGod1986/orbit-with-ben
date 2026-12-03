@@ -424034,23 +424034,30 @@
           "at": "2026-12-03T17:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T17:55Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4561; baseline df: Data 11Gi free (95%), MiniWork 27Gi free (89%)"
         }
       ],
-      "remaining_action": "Letting the existing verified offload finish, then recovering remaining internal disk space",
+      "remaining_action": "Auditing Data volume, MiniWork, and active jobs",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-03T15:36Z",
-        "by": "codex",
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-03T17:55Z",
+        "by": "gemini",
         "plan": [
-          "Check disk and safe candidates",
-          "Copy and verify scratch",
-          "Report recovery and PR"
+          "Audit disk and open jobs",
+          "Inspect large finished folders",
+          "Offload verified folders to NAS",
+          "Delete verified local copies to >=30GB free",
+          "Write report and open PR"
         ],
-        "note": "Eight cumulative verified offloads total 13,717,646,495 bytes. Existing detached runner remains active; current free spa"
+        "note": "Claimed J4561; baseline df: Data 11Gi free (95%), MiniWork 27Gi free (89%)"
       },
       "rerouted_from": {
         "needs": "mini",
