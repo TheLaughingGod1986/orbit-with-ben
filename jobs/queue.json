@@ -433561,9 +433561,14 @@
           "at": "2026-12-03T23:02Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T23:05Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4437 VO delivery, J4438 listening review, and J4439 Chief approval & scope amendment",
+      "remaining_action": "Check git PRs, review evidence, and studio thread",
       "kind": "review",
       "recheck_of": "J4423",
       "due": "2026-12-03T23:00:52+00:00",
@@ -433577,12 +433582,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T23:02Z",
+        "at": "2026-12-03T23:05Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4423 and downstream Hubble Short jobs",
+          "Check git PRs, review evidence, and studio thread",
+          "Update J4423 wait state and close J4671"
+        ]
       }
     },
     {
