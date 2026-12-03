@@ -427585,8 +427585,8 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "cancelled",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -427602,11 +427602,27 @@
           "at": "2026-12-03T18:06Z",
           "by": "codex",
           "what": "cancelled"
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "codex",
+          "what": "Administrative correction of newly created follow-up: date hold; not claimed or performed."
+        },
+        {
+          "at": "2026-12-03T18:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T17:35:00Z"
         }
       ],
-      "remaining_action": "Read fresh dated data locally when the observation window is ready",
+      "remaining_action": "Waiting for the next dated St Nazaire read",
       "kind": "studio",
-      "plain": "Check the next available audience report for St Nazaire"
+      "plain": "Check the next available audience report for St Nazaire",
+      "hold": {
+        "type": "date",
+        "condition": "J4600 requested fresh observation window; no collection before 4 December 17:35 UTC. Then verify actual data availability.",
+        "check_at": "2026-12-04T17:35:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
