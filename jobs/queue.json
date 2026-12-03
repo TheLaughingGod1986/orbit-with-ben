@@ -424059,7 +424059,7 @@
     {
       "id": "J4572",
       "title": "Packaging panel decision: OWB 064 Short 2 Venus and Uranus",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "**Packaging panel decision: OWB 064 Short 2 approved v01 package (J4102; merged PR 1671; preserve Ben-approved title and J4285 slot).** Read the three critiques in `05_Analytics/tests/panels/owb-064-short02-venus-uranus/` (codex.md, gemini.md, cursor.md). If one is missing after 24 h, decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- for the thumbnail, either 'keep' or the best alternative to build as Test & Compare B (a `thumb` job for Codex, logged in THUMB_LEDGER.json).\nPost a 3-line summary on #99 and queue any build or Studio job it needs. The Chief's PASS stands on DECISION.md.\nAfter this decision, reopen J4102 with the exact decision reference so the approved v01 can be uploaded Private in its reserved 2 January 11:30 UTC slot. Do not upload in this review job. Preserve Ben-approved title; any proposed change needs Chief disposition.\n",
       "ref": "J4102",
@@ -424079,11 +424079,24 @@
           "at": "2026-12-03T13:49Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-03T13:51Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-03T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Packaging panel decision: OWB 064 Short 2 Venus and Uranus",
       "kind": "review",
-      "plain": "Deciding the title and cover for the Venus and Uranus Short"
+      "plain": "Deciding the title and cover for the Venus and Uranus Short",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
