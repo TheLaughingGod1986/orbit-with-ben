@@ -428149,13 +428149,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T18:34Z",
-      "eta": "2026-12-03T20:34Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T18:07Z",
-      "result": "",
+      "result": "Condition NOT met; J4102 kept blocked, next check 2026-12-04T00:30Z. J4572 is done but its DECISION.md is only in open, unreviewed PR #1675 (8559fd6167, mergeable CLEAN); J4579 (v02 cover + description) is blocked at step 0 on that merge. Chief action: review/merge #1675 and reopen J4579, or cancel J4579 and reopen J4102 for v01 as is. Parent live privacy not re-read. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-12-03T18:07Z",
@@ -428176,6 +428176,11 @@
           "at": "2026-12-03T18:34Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T18:35Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met; J4102 kept blocked, next check 2026-12-04T00:30Z. J4572 is done but its DECISION.md is only in open, unreviewed PR #1675 (8559fd6167, mergeable CLEAN); J4579 (v02 cover + description) is blocked at step 0 on that merge. Chief action: review/merge #1675 and reopen J4579, or cancel J4579 and reopen J4102 for v01 as is. Parent live privacy not re-read. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Check whether J4572 decision and package changes are reviewed",
