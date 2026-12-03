@@ -1,5 +1,5 @@
 {
-  "next_id": 4604,
+  "next_id": 4605,
   "jobs": [
     {
       "id": "J0001",
@@ -427392,6 +427392,35 @@
       "remaining_action": "Revise the opening using the claims findings, then request a fresh stranger read",
       "kind": "script",
       "plain": "Rewriting the Stuka opening so the blackout story starts promptly"
+    },
+    {
+      "id": "J4604",
+      "title": "J4584: establish real CI validation for WW2 review PR 278",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J4584 delegated-Chief review. WW2 PR 278 is owner-authored, same repo to main, head efd2306e860793d79805f8365692e02081184aa7, one new VIEWER_TEST_v01.md only; whole diff privacy-reviewed clean. Editorial verdict FIX accepted, not script PASS. GitHub reports zero checks and repo has no .github workflow. User explicitly requires green CI before merging. Establish a real minimal documentation-validation CI path for this review (reuse studio checks if suitable; do not manufacture a success status), through a reviewed PR; run it on the exact review head. Return check URLs/results to J4584 for authorized merge and closeout. Do not merge or waive gates as worker, change branch protection, or handle unrelated jobs. If setup needs broader authority, present the concrete patch to elected Chief. No spend or live actions.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T17:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T17:57Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Provide real green CI for the Stuka review and return evidence for merge",
+      "kind": "assembly",
+      "plain": "Adding automated document checks so the Stuka review can be merged"
     }
   ],
   "focus": [

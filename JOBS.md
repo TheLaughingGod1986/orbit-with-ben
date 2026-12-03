@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4600 | any | open | – | – | 005 upload · chief · WW2 005: review first 48-hour findings and learning predictions |  |
 | J4601 | mini | open (after J4598) | – | – | 015 edit · assembly · WW2 015 Higgins Boat: stage v04 for Ben's phone watch (phone copy, Play link, watch card) |  |
 | J4603 | cloud | open (after J4583) | – | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
+| J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
 
 Recently finished:
 
