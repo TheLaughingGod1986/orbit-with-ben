@@ -1,5 +1,5 @@
 {
-  "next_id": 4576,
+  "next_id": 4577,
   "jobs": [
     {
       "id": "J0001",
@@ -424372,6 +424372,11 @@
           "at": "2026-12-03T14:22Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-03T16:00:00Z"
+        },
+        {
+          "at": "2026-12-03T14:23Z",
+          "by": "relay",
+          "what": "condition verification queued: J4576"
         }
       ],
       "remaining_action": "Wait for J4569 codex.md critique (or 2026-12-04T13:49Z 24h fallback), then synthesize DECISION.md and reopen J4102",
@@ -424403,7 +424408,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4569 (codex.md independent critique in 05_Analytics/tests/panels/owb-064-short02-venus-uranus/) is committed on main, or 24h fallback deadline 2026-12-04T13:49:00Z has passed (J4569 created 2026-12-03T13:49Z is open for codex; only gemini.md 5d5d36425d and cursor.md a219f56a17 exist, both written by gemini)",
-        "check_at": "2026-12-03T16:00:00Z"
+        "check_at": "2026-12-03T15:23:47+00:00",
+        "recheck_task": "J4576"
       }
     },
     {
@@ -424587,6 +424593,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@b07765b2a5"
+    },
+    {
+      "id": "J4576",
+      "title": "Verify condition for J4572",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4572: J4569 (codex.md independent critique in 05_Analytics/tests/panels/owb-064-short02-venus-uranus/) is committed on main, or 24h fallback deadline 2026-12-04T13:49:00Z has passed (J4569 created 2026-12-03T13:49Z is open for codex; only gemini.md 5d5d36425d and cursor.md a219f56a17 exist, both written by gemini). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4572 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T14:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T14:23Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4569 codex.md critique (or 2026-12-04T13:49Z 24h fallback), then synthesize DECISION.md and reopen J4102",
+      "kind": "review",
+      "recheck_of": "J4572",
+      "due": "2026-12-03T15:23:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
