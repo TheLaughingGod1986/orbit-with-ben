@@ -420596,9 +420596,14 @@
           "at": "2026-12-03T04:41Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T04:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4467's commit, then park the PR for merge",
+      "remaining_action": "privacy review of the whole diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@a5f0ee514b",
@@ -420607,8 +420612,11 @@
         "of": 3,
         "at": "2026-12-03T04:41Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read history and diff",
+          "Push and open PR",
+          "Park for Chief"
+        ]
       }
     },
     {
