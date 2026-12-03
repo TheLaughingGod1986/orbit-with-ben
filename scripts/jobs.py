@@ -1032,6 +1032,24 @@ def do_done(job: dict, agent: str, result: str, at: dt.datetime, ref: str = "") 
     log(job, at, agent, "done: " + result)
 
 
+def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime) -> None:
+    """Close a job whose only remaining step was a records-only merge (chief_relay.py records-merge, J4509). Checked
+    again inside the queue transaction, GitHub's merged state included; it closes this one parked job and can do nothing else."""
+    import relay_handoffs
+    if agent != chief_relay.RECORDS_AGENT or not chief_relay.records_delegate(at, job):
+        raise ValueError(f"{agent or 'no agent'} is not the records-merge delegate")
+    if chief_relay.chief_handoff_excluded(job) or not relay_handoffs.merge_request(job, chief_relay.repo_slugs()):
+        raise ValueError(f"{job['id']} is not parked on a records-only merge")
+    unproved = chief_relay.records_proof(at, job, result)
+    if unproved:
+        raise ValueError(f"{job['id']} stays parked: {unproved}")
+    problem = swap_readback_problem(job, at)
+    if problem:
+        raise ValueError(f"{job['id']}: {problem}")
+    job.update(status="done", result=result, eta="")
+    log(job, at, agent, "done: " + result)
+
+
 def do_block(job: dict, agent: str, reason: str, at: dt.datetime) -> None:
     _mine(job, agent)
     asks_ben = bool(re.search(r"(?:needs?|waiting for|await(?:s|ing)?|park(?:ed)? for) Ben\b|\bBen(?:'s)? (?:OK|yes|approval)", reason, re.I))
@@ -1497,6 +1515,7 @@ def main(argv=None) -> int:
     a.add_argument("--kind", default="", choices=[""] + list(routing.KINDS), help="job type; routes it (AGENTS.md 'Who does what')")
     a.add_argument("--model", default="", choices=[""] + list(routing.MODELS), help="override the kind's model")
     a.add_argument("--action", default="", help="plain-English action still unfinished")
+    a.add_argument("--publish-key", default="", help="relay only: the repo@commit this publish job is for; never queued twice")
     a.add_argument("--plain", default="", help="one plain-English line for the board: what this job does, no shorthand")
     a.add_argument("--due", default="", help="deadline, ISO or YYYY-MM-DD HH:MM London; does not defer start")
     a.add_argument("--mini-only", dest="mini_only", action="store_true",
@@ -1535,7 +1554,7 @@ def main(argv=None) -> int:
     n.add_argument("--eta", type=int, default=None)
     n.add_argument("--id", default="", help="claim only this actionable job; preserve role, hold and existing-claim checks")
     n.add_argument("--peek", action="store_true", help="show what you would get, claim nothing")
-    for name in ("done", "block", "release", "renew", "reopen", "cancel", "show", "progress", "reroute", "handback", "stuck"):
+    for name in ("done", "block", "release", "renew", "reopen", "cancel", "show", "progress", "reroute", "handback", "stuck", "records-merged"):
         p = sub.add_parser(name)
         p.add_argument("id")
         p.add_argument("--agent", default="")
@@ -1640,9 +1659,16 @@ def main(argv=None) -> int:
                 return {"id": "reconcile", "title": "Dependency reconciliation", "needs": "any", "status": "done", "result": ", ".join(changes), "history": []}, None, touched
             if args.cmd == "add":
                 body = args.body_file.read_text() if args.body_file else args.body
+                if args.publish_key:  # checked inside the transaction, so two relay slots cannot both add it
+                    if args.by != "relay":
+                        raise ValueError("--publish-key is the relay's")
+                    if any(j.get("publish_key") == args.publish_key for j in data["jobs"]):
+                        raise ValueError(f"a publish job for {args.publish_key} already exists")
                 job = do_add(data, title=args.title, needs=args.needs, body=body, by=args.by, at=at, ref=args.ref,
                              film=args.film, stage=args.stage, after=args.after, repo=args.repo, eta_min=args.eta,
                              for_agent=args.for_agent, kind=args.kind, model=args.model, not_before=args.not_before, reset=args.reset, due=args.due, action=args.action, requires=args.requires)
+                if args.publish_key:
+                    job["publish_key"] = args.publish_key
                 if args.plain.strip():
                     job["plain"] = args.plain.strip()
                 if getattr(args, "mini_only", False):
@@ -1737,6 +1763,11 @@ def main(argv=None) -> int:
                 do_approved(job, src, args.agent or "chief", at, entry=args.entry, ok_at=args.ok_at, ref=args.ref,
                             over={"what": args.what, "file": args.file, "version": args.version, "airs": args.airs,
                                   "card": args.card, "title": args.title, "number": args.number, "type": args.vtype})
+            elif args.cmd == "records-merged":
+                check_board_completion(job, args.ref)
+                handoffs.check_completion(job, data, list(handoffs.records(studio.FILMS)), at)
+                do_records_merged(job, args.agent, args.result, at)
+                board_release(job, args.agent, "review", args.ref)
             elif args.cmd == "cancel":
                 do_cancel(job, args.agent or "claude", args.note, at)
                 reopen_answered_ask(data, job, args.agent or "claude", at)
