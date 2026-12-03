@@ -421983,13 +421983,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-03T08:22Z",
-      "eta": "2026-12-03T10:22Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T08:21Z",
-      "result": "",
+      "result": "UNMET: J4546 (live still evidence repair) is currently claimed by codex at step 0/4 (since 2026-12-03T08:22Z, ETA 10:22Z); no J4546 PR, separate independent code review, or updated hash-pinned runner PASS exists on history-of-science main (still at 28322c07 / J4544 PR #894 pinning pre-repair commit 90146c98, _mint_flow_v01_retake3.py sha256 ff7a7b680b3796837fb63b1929b9350069854152792733a286d33c6450f3a055). Original J4514 board ruling and gates remain valid; no retake3 media/receipt exists on NAS; Quality cutoff 2026-12-05T00:00:00Z remains ahead. Kept J4517 blocked and recorded wait --type dependency --recheck J4547 --check-at 2026-12-03T12:00:00Z. Zero spend, zero generation, zero YouTube/NAS changes.",
       "history": [
         {
           "at": "2026-12-03T08:21Z",
@@ -422025,6 +422025,11 @@
           "at": "2026-12-03T08:26Z",
           "by": "macbook-2",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-03T08:26Z",
+          "by": "macbook-2",
+          "what": "done: UNMET: J4546 (live still evidence repair) is currently claimed by codex at step 0/4 (since 2026-12-03T08:22Z, ETA 10:22Z); no J4546 PR, separate independent code review, or updated hash-pinned runner PASS exists on history-of-science main (still at 28322c07 / J4544 PR #894 pinning pre-repair commit 90146c98, _mint_flow_v01_retake3.py sha256 ff7a7b680b3796837fb63b1929b9350069854152792733a286d33c6450f3a055). Original J4514 board ruling and gates remain valid; no retake3 media/receipt exists on NAS; Quality cutoff 2026-12-05T00:00:00Z remains ahead. Kept J4517 blocked and recorded wait --type dependency --recheck J4547 --check-at 2026-12-03T12:00:00Z. Zero spend, zero generation, zero YouTube/NAS changes."
         }
       ],
       "remaining_action": "Closing J4547 and posting studio thread report",
