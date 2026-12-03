@@ -431380,9 +431380,14 @@
           "at": "2026-12-03T21:57Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T21:58Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Condition met: PRs 278 and 286 merged; Mini can branch and push to ww2-channel (dry run)"
         }
       ],
-      "remaining_action": "Test whether the WW2 checkout on the Mini accepts git work for J4603",
+      "remaining_action": "Record the result and ask the Chief to reopen the Stuka rewrite on the Mini",
       "kind": "review",
       "recheck_of": "J4603",
       "due": "2026-12-03T21:12:15+00:00",
@@ -431396,16 +431401,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T21:57Z",
+        "at": "2026-12-03T21:58Z",
         "by": "claudecode",
         "plan": [
           "Read J4603 history and approvals",
           "Test the stated condition on the Mini",
           "Reopen or keep waiting, then finish"
-        ]
-      }
+        ],
+        "note": "Condition met: PRs 278 and 286 merged; Mini can branch and push to ww2-channel (dry run)"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4646",
