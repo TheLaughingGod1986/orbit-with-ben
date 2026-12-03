@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4521 | mini | claimed | claudecode | 2026-12-03T04:51Z | 064 edit · assembly · J4400 FIX v11: one size comparison, clean opener and VO bridge |  |
 | J4522 | mini | open | – | – | for claudecode · review · J4400 completed ruling: independent privacy and publication review |  |
 | J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
+| J4524 | mini | open | – | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
 
 Recently finished:
 

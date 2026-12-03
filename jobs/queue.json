@@ -1,5 +1,5 @@
 {
-  "next_id": 4524,
+  "next_id": 4525,
   "jobs": [
     {
       "id": "J0001",
@@ -419519,6 +419519,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4524",
+      "title": "J4509: harden delegated records merge before rollout",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex covering — J4509 Chief review, 3 Dec 2026.\n\nRuling: REQUEST CHANGES on PR #1653, exact head 78077e42c8e0c2e70cd8804c39fe2c26eae1983c. Do not merge or deploy this head. Codex was elected when this ruling was made; Claude remains unavailable until 07:50Z.\n\nBlocking findings:\n1. Trusted origin is not checked. read_pr does not fetch author/isCrossRepository/headRepositoryOwner, and pr_problem accepts an outside author's fork or missing identity metadata. This violates AGENTS.md's owner-only, no-fork merge rule. Fetch and verify identity, failing closed; add negative tests.\n2. Protected rulings and rules can pass as records. pr_problem accepts a new Chief PASS in jobs/reviews/J1/REVIEW.md and a standing-rule edit in 05_Analytics/LEARNINGS.md. The path allowlist is not sufficient. Exclude rulebooks explicitly; require evidence that review/QA/receipt changes are records of an existing authorized decision, not new PASS/final-OK/spend/live-action decisions. Ambiguity stays with the elected Chief. Add regression tests for these exact cases.\n3. PR metadata, file list and diff are fetched separately from mutable PR state. Pin content reads to the checked commit/base, or revalidate the head around all reads and refuse any movement. A final --match-head-commit alone cannot prove that the inspected diff belonged to that head. Test a changing head between reads.\n4. jobs.py records-merged can close a held job using an arbitrary SHA-shaped result without checking GitHub's merged state. Revalidate every named PR and its merge SHA inside the completion path (or consume verifiable evidence from records-merge); a direct call with an unmerged PR must fail. Existing completion tests currently assert this unchecked close succeeds.\n\nThe four requested policy decisions:\n- Claude Code may merge a records-only PR it pushed itself under the narrow brief, after whole-diff privacy review and all enforced gates. This grants no general Chief authority.\n- UPLOADS.json and Shorts open-library changes remain outside this delegation and require elected-Chief review.\n- The original Codex parent remains held until the Chief verifies its actual deliverable and closes it; a publish job closes only itself.\n- Before rollout, update AGENTS.md and the corresponding Cursor guidance with this narrow delegation and exclusions, for elected-Chief review. No change to the Never list is authorized.\n\nFollow-up: assign Claude Code to correct PR #1653 on its existing branch, add adversarial regression tests, run relay/jobs/workflow/succession/handoff suites, and return the exact new head and results for elected-Chief review. No deployment before merge. Keep J4509 held on that correction task. No Ben action, spend or live-video change.\n\nReview probes ran only in an isolated checkout; all four gate probes (foreign fork, missing identity, new PASS, LEARNINGS rule) returned an empty problem string, demonstrating acceptance.\n\nThis is the correction task for J4509, not permission to merge or deploy. Preserve the parent hold; report the revised PR head to the elected Chief.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T02:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T02:57Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix four review blockers in PR 1653 and return tests plus the new head for Chief review",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fix the safety checks before automatic record merges can go live"
     }
   ],
   "focus": [
