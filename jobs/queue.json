@@ -430836,16 +430836,21 @@
           "at": "2026-12-03T21:01Z",
           "by": "codex",
           "what": "step 1 of 4 done: Ported v04 without changing current status; verified 93 boundaries, 67 board prompts and all 26 free source hashes. Hybrid runner written, still unarmed."
+        },
+        {
+          "at": "2026-12-03T21:06Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Hybrid runner complete; 18 code/data/browser-probe tests pass using Homebrew Python; check_all.sh 011 passes. No generation. Preparing exact-commit PR for J4639."
         }
       ],
-      "remaining_action": "Testing the new guarded anesthesia picture runner",
+      "remaining_action": "Publishing the unarmed anesthesia runner for independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepare the anesthesia picture runner for the new Flow models",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-03T21:01Z",
+        "at": "2026-12-03T21:06Z",
         "by": "codex",
         "plan": [
           "Verify and port picture data",
@@ -430853,7 +430858,7 @@
           "Test guards and channel checks",
           "Publish for independent review"
         ],
-        "note": "Ported v04 without changing current status; verified 93 boundaries, 67 board prompts and all 26 free source hashes. Hybr"
+        "note": "Hybrid runner complete; 18 code/data/browser-probe tests pass using Homebrew Python; check_all.sh 011 passes. No generat"
       },
       "taskKeys": [
         "HOS:011"
