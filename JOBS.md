@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
-| J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
+| J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4529 | mini | blocked | codex | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
