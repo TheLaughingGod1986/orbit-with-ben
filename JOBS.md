@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
 | J4626 | mini | open (after J4585) | – | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
-| J4629 | mini | open | – | – | studio · Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z |  |
+| J4629 | mini | claimed | codex | 2026-12-03T22:21Z | studio · Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z |  |
 | J4631 | mini | blocked | claudecode | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
 | J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
 | J4633 | mini | open | – | – | for gemini · review · Publish Codex's J4126 frame-diagnosis branch after a privacy check (History of Science is public) |  |
