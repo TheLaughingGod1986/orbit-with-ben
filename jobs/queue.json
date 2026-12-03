@@ -430091,17 +430091,25 @@
           "at": "2026-12-03T19:56Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:57Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Rebuild on current main: refused Codex pushes handed to Mini Claude Code automatically (was PR #1254)",
+      "remaining_action": "Verify existing automatic publication and close regression gaps",
       "due": "2026-12-12T18:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T19:56Z",
+        "at": "2026-12-03T19:57Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check current handoff",
+          "Test and close gaps",
+          "Open PR and report"
+        ]
       }
     },
     {
