@@ -397527,9 +397527,14 @@
           "at": "2026-12-03T19:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4275 after Codex J4612 reopen; 3QEIJ2I8q9s already uploaded with en-GB captions serving. Only Studio Related -> wiyfRnsTfTY, reload readback, channel:audit, and records PR remain. Do not upload again."
         }
       ],
-      "remaining_action": "Once wiyfRnsTfTY is Public: set Studio Related on 3QEIJ2I8q9s to wiyfRnsTfTY, verify after reload, record readback (Short airs 2026-12-06T11:30Z)",
+      "remaining_action": "Verifying Data API before-state for wiyfRnsTfTY and 3QEIJ2I8q9s and running HOS 009 lint:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -397556,11 +397561,16 @@
       "for_agent": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T19:08Z",
+        "of": 4,
+        "at": "2026-12-03T19:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify API state & lint",
+          "Set Related in Studio & reload-verify",
+          "Post-change API & channel audit",
+          "Commit readback PR & park for Chief"
+        ],
+        "note": "Claimed J4275 after Codex J4612 reopen; 3QEIJ2I8q9s already uploaded with en-GB captions serving. Only Studio Related ->"
       }
     },
     {
