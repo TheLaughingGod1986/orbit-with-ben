@@ -423621,22 +423621,28 @@
           "at": "2026-12-03T13:52Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T13:54Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Clean detached origin/main build succeeded; version d88fc03c7923605d matches the approved cloud build. Existing scratch offload already running."
         }
       ],
-      "remaining_action": "Preparing the approved board update for deployment",
+      "remaining_action": "Deploying the approved Score tab to Cloudflare Pages",
       "kind": "studio",
       "urgent": 8,
       "due": "2026-12-03T13:44:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T13:52Z",
+        "at": "2026-12-03T13:54Z",
         "by": "codex",
         "plan": [
           "Prepare clean build",
           "Deploy board",
           "Verify live page"
-        ]
+        ],
+        "note": "Clean detached origin/main build succeeded; version d88fc03c7923605d matches the approved cloud build. Existing scratch "
       }
     },
     {
