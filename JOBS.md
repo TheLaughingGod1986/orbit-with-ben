@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4649 | mini | open | – | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
 | J4650 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
+| J4652 | mini | open | – | – | review · Verify condition for J4626 |  |
 
 Recently finished:
 

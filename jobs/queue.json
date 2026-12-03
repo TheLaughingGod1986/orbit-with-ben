@@ -1,5 +1,5 @@
 {
-  "next_id": 4652,
+  "next_id": 4653,
   "jobs": [
     {
       "id": "J0001",
@@ -429966,6 +429966,11 @@
           "at": "2026-12-03T20:57Z",
           "by": "macbook",
           "what": "blocked: needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched."
+        },
+        {
+          "at": "2026-12-03T21:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4652"
         }
       ],
       "remaining_action": "Finish PR 289 after J4646/J4647: preserve v02, repair only flagged lines/cues, fix the single-thumbnail launch plan and stale status; no duplicate rewrite.",
@@ -429990,7 +429995,8 @@
       "hold": {
         "type": "dependency",
         "condition": "needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched.",
-        "check_at": "2026-12-04T02:57:24+00:00"
+        "check_at": "2026-12-03T22:02:26+00:00",
+        "recheck_task": "J4652"
       }
     },
     {
@@ -431295,6 +431301,37 @@
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS"
+    },
+    {
+      "id": "J4652",
+      "title": "Verify condition for J4626",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4626: needs mini: WW2 script v02 must land as a ww2-channel PR, and unattended git in /Users/ben/_desk/worker/ww2-channel needs approval on the MacBook (git status refused, 3 Dec, same as J4603). Nothing written; J4585 untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4626 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T21:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T21:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Finish PR 289 after J4646/J4647: preserve v02, repair only flagged lines/cues, fix the single-thumbnail launch plan and stale status; no duplicate rewrite.",
+      "kind": "review",
+      "recheck_of": "J4626",
+      "due": "2026-12-03T22:02:26+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
