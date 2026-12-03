@@ -417604,13 +417604,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T00:13Z",
-      "eta": "2026-12-03T02:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T00:10Z",
-      "result": "",
+      "result": "Not closed yet: receipt 9b9ad20605 (PR 1612) and J4404 REJECT (PR 1611) verified on origin/main, but J4402 closure is the Chief's. J4402 kept blocked, hold updated, next check in 6 h; Chief duty J4501 added so closure reaches the Chief inbox. J4400 held. No generation, spend or approval.",
       "history": [
         {
           "at": "2026-12-03T00:10Z",
@@ -417636,6 +417636,11 @@
           "at": "2026-12-03T00:14Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J4402 hold updated with recheck J4500; closure handed to Chief as J4501"
+        },
+        {
+          "at": "2026-12-03T00:15Z",
+          "by": "claudecode",
+          "what": "done: Not closed yet: receipt 9b9ad20605 (PR 1612) and J4404 REJECT (PR 1611) verified on origin/main, but J4402 closure is the Chief's. J4402 kept blocked, hold updated, next check in 6 h; Chief duty J4501 added so closure reaches the Chief inbox. J4400 held. No generation, spend or approval."
         }
       ],
       "remaining_action": "Verification complete; Chief closure is J4501",
@@ -417664,7 +417669,8 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "done_ref": "7219ebb22c"
     },
     {
       "id": "J4501",
