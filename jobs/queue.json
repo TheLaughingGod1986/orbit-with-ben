@@ -409145,15 +409145,20 @@
           "at": "2026-12-03T02:21Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Confirmed r26 (plate_031_r26_iss_clouds_v01.mp4, NASA HDEV) has smooth motion (median diff 7.77), 0% near-black, 1.78x plate upscale, and no sky-band gutter; rendering v10 take 4"
+        },
+        {
+          "at": "2026-12-03T02:26Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: v10 built on held NASA ISS r26 (4-8 s), all 7 gates exit 0, NAS 47/47 sha256 verified (1367b4a8), PR #1655 (b8cb430ff5), independent QA J4520 queued"
         }
       ],
-      "remaining_action": "Render v10 take 4 with held NASA ISS HDEV orbital Earth clip (r26) on 4-8 s and run all seven gates",
+      "remaining_action": "Await independent non-producer picture review (J4520) and Chief ruling on v10 (PR #1655)",
       "kind": "assembly",
       "plain": "Repairing the opening and moving pictures in the Uranus sideways Short",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-03T02:21Z",
+        "at": "2026-12-03T02:26Z",
         "by": "gemini",
         "plan": [
           "Inspect sources and repair options",
@@ -409161,7 +409166,7 @@
           "Build and verify repaired cut",
           "Record and return for review"
         ],
-        "note": "Confirmed r26 (plate_031_r26_iss_clouds_v01.mp4, NASA HDEV) has smooth motion (median diff 7.77), 0% near-black, 1.78x p"
+        "note": "v10 built on held NASA ISS r26 (4-8 s), all 7 gates exit 0, NAS 47/47 sha256 verified (1367b4a8), PR #1655 (b8cb430ff5),"
       },
       "taskKeys": [
         "OWB:064"
