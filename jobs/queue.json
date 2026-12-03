@@ -418157,9 +418157,14 @@
           "at": "2026-12-03T05:00Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-03T05:01Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified master SHA-256 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0, recorded audio_input+moving_video_input capabilities, reviewed build gates and J4281 brief."
         }
       ],
-      "remaining_action": "Verify SHA-256, check J4281 brief and J4503 build reports",
+      "remaining_action": "Watch and listen to 0:00-07:30 + strict 0:30 stranger check",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -418174,9 +418179,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-03T05:00Z",
+        "at": "2026-12-03T05:01Z",
         "by": "gemini",
         "plan": [
           "Verify SHA and inspect build gates",
@@ -418184,7 +418189,8 @@
           "Watch and listen 07:30-15:00",
           "Watch and listen 15:00-22:22 + phone legibility & end screen",
           "Write QA report, open PR, and park for Chief"
-        ]
+        ],
+        "note": "Verified master SHA-256 0feffee970a37c63d70fd71c66871f9161123070a5a3a6c1ac3d49061f7be6c0, recorded audio_input+moving_vi"
       },
       "taskKeys": [
         "WW2:015"
