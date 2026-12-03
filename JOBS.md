@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4504 | mini | open (after J4503) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of cut v01, incl. first-30-seconds stranger check |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4509 | mini | blocked | claudecode | – | for claudecode · assembly · Relay: stop Chief hand-offs stalling when Codex is Chief (auto-publish via Claude Code; claudecode merges records PRs) |  |
-| J4510 | mini | open | – | – | review · Verify condition for J4467 |  |
+| J4510 | mini | claimed | claudecode | 2026-12-03T04:14Z | review · Verify condition for J4467 |  |
 | J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4516 | any | blocked | codex | – | 013 picture · chief · HOS 013 row 63: independent Chief review of take-4 runner | J4514 |
