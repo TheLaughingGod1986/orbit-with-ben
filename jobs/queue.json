@@ -423655,24 +423655,29 @@
           "at": "2026-12-03T14:06Z",
           "by": "codex",
           "what": "step 0 of 3 done: Confirmed 3.5 GiB internal and 711 MiB MiniWork at start; existing J4557 offloader is already running, so avoiding its source folder. Ownership and largest-folder scans are still running."
+        },
+        {
+          "at": "2026-12-03T14:09Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Disk and ownership inventory complete: 44.54 GiB of candidate scratch belongs to done jobs with no open-job folder references. Detached hash-verified offload running in tmux J4561-offload; repositories and symlinks are excluded."
         }
       ],
-      "remaining_action": "Checking the largest folders against completed jobs and existing offloads",
+      "remaining_action": "Copying finished scratch to the NAS and verifying every file before freeing local space",
       "for": "codex",
       "kind": "studio",
       "urgent": 6,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T14:06Z",
+        "at": "2026-12-03T14:09Z",
         "by": "codex",
         "plan": [
           "Inspect disk and job ownership",
           "Archive and verify finished scratch",
           "Record results and publish report"
         ],
-        "note": "Confirmed 3.5 GiB internal and 711 MiB MiniWork at start; existing J4557 offloader is already running, so avoiding its s"
+        "note": "Disk and ownership inventory complete: 44.54 GiB of candidate scratch belongs to done jobs with no open-job folder refer"
       }
     },
     {
