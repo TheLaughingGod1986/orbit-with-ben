@@ -431845,19 +431845,28 @@
           "at": "2026-12-03T21:45Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:46Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "J4653: Implement reviewed failed-generation reversal",
+      "remaining_action": "Inspect failed-generation evidence and shared ledger readers",
       "due": "2026-12-04T10:00:00Z",
       "kind": "assembly",
       "plain": "Fix the accounting for an old failed scene",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T21:45Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-03T21:46Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect evidence",
+          "Implement reversal",
+          "Run zero-spend tests",
+          "Open review PR and hand off"
+        ]
       }
     },
     {
