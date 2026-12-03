@@ -1,5 +1,5 @@
 {
-  "next_id": 4626,
+  "next_id": 4627,
   "jobs": [
     {
       "id": "J0001",
@@ -429368,6 +429368,35 @@
       "remaining_action": "Provide real CI results for the P-38 review pull request",
       "kind": "assembly",
       "plain": "Set up the checks needed to merge the P-38 opening review"
+    },
+    {
+      "id": "J4626",
+      "title": "WW2 019 P-38: revise opening and script after claims decision",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up from J4586; depends on J4585's separate claims decision. Do not release or decide J4585. Review evidence is ww2 PR #279 at e110eaf7060b11f80b00c767086e717da3eed760 (VIEWER_TEST_v01.md), and PR #277 for the claims findings; respect the final J4585 ruling when available.\n\nWrite P-38 script v02 and matching narration, preserving v01. Apply all accepted claims fixes and update SOURCES.md. Remove unsupported Virden cockpit detail. Uphold J4586 FIX: do not simply paste its proposed rewrite, which still leaves design background from 1:06 to 3:23. Keep the dive/control problem and investigation moving; background only one sentence where needed. Relocate or cut the turbo/layout/guns and prototype-flight passages. Main story by 1:00, concrete moment by 0:30, promise by 0:45, title answer withheld, figures spaced. No padding, 21,000-character maximum. Treat the 49-character working title as unchanged; thumbnail B is concept advice only. Correct PACKAGING.md's three-way launch plan to current Rule 2: compare three crops, launch the strongest single thumbnail.\n\nDeliver a revision/change map and text timing estimates, then queue a facts-lane check of changed claims and an independent fresh Rule-6 read of first 300 and roughly 1,200 words after those fixes. No script lock, VO, generation, launch or other hold release. No historical assertion becomes verified merely because the proposed rewrite included it.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "script",
+      "after": "J4585",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T19:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T19:20Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Revise the P-38 story and send changed claims and opening for fresh checks",
+      "kind": "script",
+      "plain": "Rewrite the P-38 opening so the dive story keeps moving"
     }
   ],
   "focus": [
