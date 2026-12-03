@@ -424044,13 +424044,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-03T14:24Z",
-      "eta": "2026-12-03T16:24Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T13:18Z",
-      "result": "",
+      "result": "Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched.",
       "history": [
         {
           "at": "2026-12-03T13:18Z",
@@ -424071,6 +424071,11 @@
           "at": "2026-12-03T14:24Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T14:27Z",
+          "by": "macbook",
+          "what": "done: Condition for J4533 not met: it still needs the Mini (unattended MacBook can't run git in the HOS checkout). No Mini claim or new history since the 3 Dec block. Re-held J4533 with wait --recheck J4567, next check 2026-12-03T20:30Z. No PR (nothing to change); no Studio touched."
         }
       ],
       "remaining_action": "Verify readiness: Read the last HOS listing audit and today's snapshot",
