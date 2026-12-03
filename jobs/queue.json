@@ -419802,9 +419802,14 @@
           "at": "2026-12-03T03:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T03:17Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the repaired pictures, text and exact saved film",
+      "remaining_action": "Reading HOS rules, Codex FIX ruling on PR #889/desk, and J4511 repair evidence",
       "kind": "review",
       "plain": "Checking the corrected astronaut weightlessness Short before the final watch",
       "rerouted_from": {
@@ -419817,14 +419822,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T03:14Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-03T03:17Z",
+        "by": "gemini",
+        "plan": [
+          "Read rules and J4511/PR #889 evidence",
+          "Verify NAS hash, decode, VO lock, and six gates",
+          "Inspect frame sheets and affected windows",
+          "Post independent review and route outcome"
+        ]
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
