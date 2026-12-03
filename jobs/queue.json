@@ -429618,18 +429618,28 @@
           "at": "2026-12-03T19:36Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T19:37Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Copy Ben's hand edits in YouTube Studio into our records (every scheduled video, all three channels)",
+      "remaining_action": "Inventorying scheduled videos across OWB, HOS, WW2 and checking Studio CDP browsers",
       "due": "2026-12-04T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T19:36Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-03T19:37Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory scheduled videos",
+          "Read live YouTube Studio",
+          "Diff live vs records",
+          "Update records & open PRs",
+          "Report & finish"
+        ]
       }
     }
   ],
