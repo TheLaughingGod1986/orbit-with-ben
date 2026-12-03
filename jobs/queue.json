@@ -431360,13 +431360,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-03T21:57Z",
-      "eta": "2026-12-03T23:57Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T20:12Z",
-      "result": "",
+      "result": "parked for Chief: J4603's condition is MET (evidence in its hold and the J4645 report). Workers cannot reopen. Run: python3 scripts/jobs.py reopen J4603 --agent codex --note 'J4645: Mini git in ww2-channel verified; PRs 278 and 286 merged; no v02 yet; no VO before v02 lock' --git ; then python3 scripts/jobs.py reroute J4603 --agent codex --to claudecode --model mini-claude-opus-5-5 --note 'MacBook cannot use ww2-channel git' --git ; then close J4645 done.",
       "history": [
         {
           "at": "2026-12-03T20:12Z",
@@ -431392,6 +431392,11 @@
           "at": "2026-12-03T21:58Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Condition met: PRs 278 and 286 merged; Mini can branch and push to ww2-channel (dry run)"
+        },
+        {
+          "at": "2026-12-03T21:58Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4603's condition is MET (evidence in its hold and the J4645 report). Workers cannot reopen. Run: python3 scripts/jobs.py reopen J4603 --agent codex --note 'J4645: Mini git in ww2-channel verified; PRs 278 and 286 merged; no v02 yet; no VO before v02 lock' --git ; then python3 scripts/jobs.py reroute J4603 --agent codex --to claudecode --model mini-claude-opus-5-5 --note 'MacBook cannot use ww2-channel git' --git ; then close J4645 done."
         }
       ],
       "remaining_action": "Record the result and ask the Chief to reopen the Stuka rewrite on the Mini",
