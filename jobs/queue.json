@@ -424111,9 +424111,14 @@
           "at": "2026-12-03T15:33Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reviewed Codex FIX ruling, PR #1674 diff, and existing Buffer tests"
+        },
+        {
+          "at": "2026-12-03T15:36Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Implemented standalone and inline disclosure normalization in buffer-mirror.ts and added multi-field and repeated-inline regressions"
         }
       ],
-      "remaining_action": "Normalizing standalone and inline AI-voice disclosure sentences in buffer-mirror.ts",
+      "remaining_action": "Running npm test, typecheck, and lint on the disclosure normalization fix",
       "kind": "assembly",
       "rerouted_from": {
         "needs": "mini",
@@ -424124,9 +424129,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-03T15:33Z",
+        "at": "2026-12-03T15:36Z",
         "by": "gemini",
         "plan": [
           "Review Codex FIX ruling and current tests",
@@ -424134,7 +424139,7 @@
           "Update and add regression tests and verify checks",
           "Push follow-up PR and park for Chief review"
         ],
-        "note": "Reviewed Codex FIX ruling, PR #1674 diff, and existing Buffer tests"
+        "note": "Implemented standalone and inline disclosure normalization in buffer-mirror.ts and added multi-field and repeated-inline"
       }
     },
     {
