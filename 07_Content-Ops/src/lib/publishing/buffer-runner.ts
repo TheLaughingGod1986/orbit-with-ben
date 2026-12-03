@@ -9,6 +9,7 @@
  */
 import path from "path";
 import type { BufferClient } from "@/lib/publishing/buffer-api";
+import { PostMayBeSentError } from "@/lib/publishing/meta-api";
 import type { BufferStore } from "@/lib/publishing/buffer-store";
 import { isOwnMediaUrl, type HostFile, type StoredMedia } from "@/lib/publishing/media-host";
 import type { MediaHint } from "@/lib/publishing/media-finder";
@@ -63,6 +64,8 @@ export type MirrorDeps = {
   mediaPrefix?: string;
   /** A hosted file that belongs to another profile: never adopted or swept here. */
   foreignMedia?: (pathname: string) => boolean;
+  /** `meta:<Page id>` when Facebook video posts go through Meta (its AI label) instead of Buffer. */
+  facebookReels?: string;
   /** Why a create to this Buffer channel id is refused (not the profile's org), or null. */
   refuseChannel?: (channelId: unknown) => string | null;
 };
@@ -148,11 +151,19 @@ export async function executeActions(
           // (with spaces), so match "not found" loosely; the old /NotFound/ missed it and failed every 07:05 run.
           if (!/not ?found/i.test((e as Error).message)) throw e;
         }
-        await store.record(plan, a.channel, null);
+        await store.record(plan, a.channel, null, { remake: a.remake });
         results.push({ channel: a.channel, action: a.action, ok: true, postId: null });
       }
     } catch (e) {
+      if (e instanceof PostMayBeSentError) {
+        // Recorded, so no rerun can send it twice; still a failure, so a person looks.
+        await store.record(plan, a.channel, e.postId);
+        results.push({ channel: a.channel, action: a.action, ok: false, postId: e.postId, error: e.message });
+        continue;
+      }
       results.push({ channel: a.channel, action: a.action, ok: false, error: (e as Error).message });
+      // A moved Reel that won't come down: change nothing else, so the next check sees the old time and tries it all again.
+      if (a.action === "delete_post" && a.remake) break;
     }
   }
   return results;
@@ -197,6 +208,7 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
       standalone: req.standalone,
       allowLate: req.allowLate,
       channels: deps.networks,
+      facebookReels: deps.facebookReels,
       shortsOnly: deps.shortsOnly,
     });
 
@@ -253,7 +265,7 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
   }
   const results = await executeActions(plan, deps.client, deps.store, deps.refuseChannel);
   if (hosted.length) {
-    if (results.some((r) => r.ok && r.action === "create_post")) {
+    if (results.some((r) => (r.ok || r.postId) && r.action === "create_post")) {
       const current = await deps.store.load();
       await deps.store.setMedia(video.id, [...entryMedia(current.videos[video.id]), ...hosted]);
     } else await dropHosted();
@@ -273,7 +285,7 @@ export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<Mirr
   const id = clipId(req.sha256);
   const ledger = await deps.store.load();
   const planWith = (mediaUrl: string) =>
-    planClipPost({ id, disclosure: req.disclosure, expectedChannelId: deps.youtubeChannelId ?? "", mediaUrl, caption: req.caption, at: req.at, long, channelIds: deps.channelIds, channels: deps.networks ?? [], ledger, now: deps.now() });
+    planClipPost({ id, disclosure: req.disclosure, expectedChannelId: deps.youtubeChannelId ?? "", mediaUrl, caption: req.caption, at: req.at, long, channelIds: deps.channelIds, channels: deps.networks ?? [], facebookReels: deps.facebookReels, ledger, now: deps.now() });
   let plan = planWith(`${DRY_HOST}/${id}${ext}`);
   const creates = plan.actions.some((a) => a.action === "create_post");
   if (plan.errors.length || req.dryRun || !deps.client || !creates) return { plan, results: [], sent: false, hosted: [] };
@@ -291,7 +303,7 @@ export async function postClip(req: ClipRequest, deps: MirrorDeps): Promise<Mirr
     return { plan, results: [], sent: false, hosted: [] };
   }
   const results = await executeActions(plan, deps.client, deps.store, deps.refuseChannel);
-  if (results.some((r) => r.ok && r.action === "create_post")) {
+  if (results.some((r) => (r.ok || r.postId) && r.action === "create_post")) {
     const current = await deps.store.load();
     await deps.store.setMedia(id, [...entryMedia(current.videos[id]), url]);
   } else await drop();
@@ -527,13 +539,13 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   const inBuffer = send ? (await deps.store.load()).videos : ledger.videos;
   const removed = new Set(rehosted.filter((r) => !send || r.removed).map((r) => r.videoId));
   const due = (v: YouTubeVideo) => (v.publishAt ? Date.parse(v.publishAt) : Infinity);
-  for (const v of scheduled.filter((x) => !inBuffer[x.id] || removed.has(x.id)).sort((a, b) => due(a) - due(b))) await mirrorFound(v, false);
+  for (const v of scheduled.filter((x) => !inBuffer[x.id] || inBuffer[x.id].remake?.length || removed.has(x.id)).sort((a, b) => due(a) - due(b))) await mirrorFound(v, false);
   // Went public without a schedule, or after yesterday's check: shared now, but only for an
   // upload this pipeline knows (UPLOADS.json), so an old video made public again never reaches social.
   if (deps.listRecentlyPublic) {
     const seen = new Set(scheduled.map((v) => v.id));
     for (const v of (await deps.listRecentlyPublic(token, now)).filter(wanted)) {
-      if (!ledger.videos[v.id] && !seen.has(v.id)) await mirrorFound(v, true);
+      if ((!ledger.videos[v.id] || inBuffer[v.id]?.remake?.length) && !seen.has(v.id)) await mirrorFound(v, true);
     }
   }
 

@@ -93,12 +93,18 @@ const DISCLOSURE_SEP_AFTER_RE = new RegExp(
 );
 const DISCLOSURE_INLINE_RE = new RegExp(`\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?`, "gi");
 
+/** Post and channel ids Meta holds itself (Facebook Reels, J4564); every other id is Buffer's. */
+export const META_PREFIX = "meta:";
+export const isMetaId = (id: unknown): id is string => typeof id === "string" && id.startsWith(META_PREFIX);
+
 export type LedgerEntry = {
   kind: "short" | "long";
   title: string;
   dueAt: string | null;
   mode: "customScheduled" | "shareNow";
-  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string }>>;
+  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string; dueAt?: string }>>;
+  /** Networks whose post was taken down only because its time moved: the next check sends them again. */
+  remake?: BufferChannel[];
   /**
    * Public Blob copies the posts use (the Short, or a long's thumbnail and trailer). Older
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
@@ -115,7 +121,7 @@ export type ChannelIds = Partial<Record<BufferChannel, string>>;
 export type PlanAction =
   | { action: "create_post"; channel: BufferChannel; input: Record<string, unknown> }
   | { action: "edit_post"; channel: BufferChannel; input: { postId: string; mode: "customScheduled"; dueAt: string } }
-  | { action: "delete_post"; channel: BufferChannel; input: { postId: string } }
+  | { action: "delete_post"; channel: BufferChannel; input: { postId: string }; remake?: true }
   | { action: "skip"; channel: BufferChannel; reason: string };
 
 export type Plan = {
@@ -151,6 +157,8 @@ export type PlanOptions = {
   standalone?: boolean;
   /** Mirror a video that has been public for more than a day. */
   allowLate?: boolean;
+  /** `meta:<Page id>`: Facebook video posts go to Meta, with its AI label. Absent: Buffer, as before. */
+  facebookReels?: string;
   /** The networks to post to (the profile's). Default: Orbit's BUFFER_CHANNELS. */
   channels?: readonly BufferChannel[];
   /** Refuse longs (History of Science mirrors Shorts only). */
@@ -420,7 +428,7 @@ function createInput(opts: {
     } else if (channel === "facebook") {
       // No first comment: Buffer's free plan rejects it. The film link is in the text.
       // FacebookPostMetadataInput has no title field; the Reel title goes on assets[0].video.metadata.title.
-      input.metadata = { facebook: { type: "reel" } };
+      input.metadata = { facebook: { type: "reel", ...(isMetaId(opts.channelId) ? { isAiGenerated: true } : {}) } };
     }
     return input;
   }
@@ -470,7 +478,10 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   }
 
   // Media and the long-first rule only matter when something new is being posted.
-  const needsCreate = channels.some((c) => !entry?.channels[c]);
+  // A Reel Meta holds can't be moved in place: a new time takes it down and sends it again.
+  const moves = (c: BufferChannel) =>
+    isMetaId(entry?.channels[c]?.postId) && timing.mode === "customScheduled" && entry?.dueAt !== timing.dueAt;
+  const needsCreate = channels.some((c) => !entry?.channels[c] || moves(c));
   // The manifest template's placeholders must never reach a post.
   for (const [field, value] of Object.entries(opts.social ?? {})) {
     if (needsCreate && typeof value === "string" && /\bREPLACE\b/.test(value)) errors.push(`social.${field} is still the template placeholder`);
@@ -511,7 +522,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
 
   for (const channel of channels) {
     const rec = entry?.channels[channel];
-    if (rec) {
+    if (rec && !moves(channel)) {
       if (timing.mode === "customScheduled" && entry?.dueAt !== timing.dueAt) {
         actions.push({ action: "edit_post", channel, input: { postId: rec.postId, mode: "customScheduled", dueAt: timing.dueAt } });
       } else {
@@ -519,7 +530,8 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       }
       continue;
     }
-    const channelId = channelIds[channel];
+    const reel = channel === "facebook" && (kind === "short" || Boolean(opts.trailerUrl));
+    const channelId = (reel ? opts.facebookReels : undefined) ?? channelIds[channel];
     if (!channelId) {
       errors.push(`No Buffer channel id for ${channel} in social/BUFFER_CHANNELS.json`);
       continue;
@@ -551,6 +563,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       errors.push(`facebook: the caption is ${text.length} characters; facebook takes ${TEXT_LIMIT.facebook}`);
       continue;
     }
+    if (rec) actions.push({ action: "delete_post", channel, input: { postId: rec.postId }, remake: true });
     actions.push({
       action: "create_post",
       channel,
@@ -562,7 +575,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
     // Never hand over a half-valid plan.
     return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: [], errors, warnings };
   }
-  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions, errors, warnings };
+  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: takeDownsFirst(actions), errors, warnings };
 }
 
 export type ClipDisclosure = { isAiGenerated: boolean; decision: string };
@@ -580,6 +593,8 @@ export type ClipOptions = {
   long: YouTubeVideo;
   channelIds: ChannelIds;
   channels: readonly BufferChannel[];
+  /** `meta:<Page id>`: Facebook clips go to Meta, with its AI label. Absent: they are held. */
+  facebookReels?: string;
   ledger: Ledger;
   now: Date;
 };
@@ -745,12 +760,14 @@ export function planClipPost(opts: ClipOptions): Plan {
   if (mediaErr) errors.push(mediaErr);
   if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
   if (entry && entry.clip?.long !== long.id && entry.clip) errors.push(`this clip is already recorded for long ${entry.clip.long}`);
-  if (entry && entry.dueAt !== dueAt && opts.channels.some((c) => entry.channels[c])) {
+  // Once its first posts are out, a clip's missing network (a Facebook Reel that had been held) may have its own time.
+  const firstOut = Boolean(entry?.dueAt && Date.parse(entry.dueAt) <= now.getTime());
+  if (entry && entry.dueAt !== dueAt && !firstOut && opts.channels.some((c) => entry.channels[c])) {
     errors.push(`this clip is already in Buffer for ${entry.dueAt}; use that --at to add a missing network, or move the posts first`);
   }
 
   for (const channel of opts.channels) {
-    if (channel === "facebook") {
+    if (channel === "facebook" && !opts.facebookReels) {
       actions.push({ action: "skip", channel, reason: "Capability hold: Buffer Facebook cannot set the required Meta AI info label; caption disclosure alone is insufficient" });
       continue;
     }
@@ -758,7 +775,7 @@ export function planClipPost(opts: ClipOptions): Plan {
       actions.push({ action: "skip", channel, reason: "already in Buffer for this clip" });
       continue;
     }
-    const channelId = opts.channelIds[channel];
+    const channelId = channel === "facebook" ? opts.facebookReels : opts.channelIds[channel];
     if (!channelId) {
       errors.push(`No Buffer channel id for ${channel} in BUFFER_CHANNELS.json`);
       continue;
@@ -775,7 +792,10 @@ export function planClipPost(opts: ClipOptions): Plan {
         dueAt,
         text: texts.get(channel),
         assets: [{ video }],
-        metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } },
+        metadata:
+          channel === "facebook"
+            ? { facebook: { type: "reel", isAiGenerated: true } }
+            : { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } },
       },
     });
   }
@@ -783,7 +803,7 @@ export function planClipPost(opts: ClipOptions): Plan {
   return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings, clip };
 }
 
-export type LinkPostOptions = Omit<ClipOptions, "disclosure" | "id" | "mediaUrl" | "caption" | "channels"> & { caption: string };
+export type LinkPostOptions = Omit<ClipOptions, "disclosure" | "id" | "mediaUrl" | "caption" | "channels" | "facebookReels"> & { caption: string };
 
 /** A link post's record id: one per long, and longer than any YouTube or clip id, so it can't meet one. */
 export function linkPostId(longId: string): string {
@@ -838,12 +858,17 @@ export function recordPost(
   channel: BufferChannel,
   postId: string | null,
   now: Date,
+  remake = false,
 ): Ledger {
   const prev = ledger.videos[plan.videoId];
-  const dueAt = plan.timing.mode === "customScheduled" ? plan.timing.dueAt : prev?.dueAt ?? null;
+  // A Reel taken down to be sent again keeps the old time here until another post has really moved.
+  // A clip's later network keeps its own time, so the posts already out keep theirs.
+  const own = Boolean(prev?.clip && plan.clip && prev.dueAt && plan.timing.mode === "customScheduled" && prev.dueAt !== plan.timing.dueAt && Date.parse(prev.dueAt) <= now.getTime());
+  const dueAt = plan.timing.mode === "customScheduled" && !own && !(remake && !postId) ? plan.timing.dueAt : prev?.dueAt ?? null;
   const channels = { ...(prev?.channels ?? {}) };
-  if (postId) channels[channel] = { postId, recordedAt: now.toISOString() };
+  if (postId) channels[channel] = { postId, recordedAt: now.toISOString(), ...(own && plan.timing.mode === "customScheduled" ? { dueAt: plan.timing.dueAt } : {}) };
   else delete channels[channel];
+  const waiting = [...new Set([...(prev?.remake ?? []).filter((c) => c !== channel), ...(!postId && remake ? [channel] : [])])];
   const videos = { ...ledger.videos };
   if (Object.keys(channels).length === 0) {
     delete videos[plan.videoId];
@@ -854,6 +879,7 @@ export function recordPost(
       dueAt,
       mode: plan.timing.mode === "shareNow" ? "shareNow" : prev?.mode ?? "customScheduled",
       channels,
+      ...(waiting.length ? { remake: waiting } : {}),
       ...(prev?.media ? { media: prev.media } : {}),
       ...(plan.clip ?? prev?.clip ? { clip: plan.clip ?? prev?.clip } : {}),
     };
@@ -876,14 +902,20 @@ export function setEntryMedia(ledger: Ledger, videoId: string, urls: string[]): 
 /** Keep a Blob copy while any post may still need it; 14 days after go-public it goes regardless. */
 export const MEDIA_MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
 
+/** A moved Reel comes down before anything else, so a failed take-down stops the plan with the old time still recorded. */
+function takeDownsFirst(actions: PlanAction[]): PlanAction[] {
+  const isTakeDown = (a: PlanAction) => a.action === "delete_post" && Boolean(a.remake);
+  return [...actions.filter(isTakeDown), ...actions.filter((a) => !isTakeDown(a))];
+}
+
 /**
  * Keep Buffer in step with YouTube after the fact: a moved publish time moves the
  * Buffer posts, and a video that no longer goes public takes them down.
  */
 export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
-  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
-  const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
-  if (alreadyOut) return [];
+  const isOut = (dueAt: string | null) => entry.mode === "shareNow" || (dueAt !== null && Date.parse(dueAt) <= now.getTime());
+  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c] && !isOut(entry.channels[c]!.dueAt ?? entry.dueAt));
+  if (!recorded.length) return [];
   if (entry.clip) {
     if (video && video.id !== entry.clip.long) throw new Error(`reconcile: ${video.id} is not parent ${entry.clip.long}`);
     // Withdraw pending clips if their parent ceases to be public, even if it has a new schedule.
@@ -895,11 +927,13 @@ export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTu
   if (video?.privacyStatus === "private" && video.publishAt) {
     const dueAt = new Date(video.publishAt).toISOString();
     if (dueAt === entry.dueAt || Date.parse(dueAt) <= now.getTime()) return [];
-    return recorded.map((channel) => ({
-      action: "edit_post",
-      channel,
-      input: { postId: entry.channels[channel]!.postId, mode: "customScheduled", dueAt },
-    }));
+    const actions = recorded.map((channel): PlanAction => {
+      const { postId } = entry.channels[channel]!;
+      return isMetaId(postId)
+        ? { action: "delete_post", channel, input: { postId }, remake: true }
+        : { action: "edit_post", channel, input: { postId, mode: "customScheduled", dueAt } };
+    });
+    return takeDownsFirst(actions);
   }
   // Gone, or no longer scheduled to go public: take the Buffer posts down.
   return recorded.map((channel) => ({ action: "delete_post", channel, input: { postId: entry.channels[channel]!.postId } }));
