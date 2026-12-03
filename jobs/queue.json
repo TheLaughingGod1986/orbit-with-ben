@@ -418006,9 +418006,14 @@
           "at": "2026-12-03T18:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T18:27Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Once the Newton film is public and selectable, link the Halley comet Short to it and verify the save",
+      "remaining_action": "Checking whether the Newton film is public before linking the Halley Short",
       "due": "2026-12-04T10:30:00Z",
       "kind": "studio",
       "plain": "Link the Halley comet Short to the Newton film when it goes live",
@@ -418017,9 +418022,15 @@
         "of": 3,
         "at": "2026-12-03T18:27Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check parent and package",
+          "Set and verify Related",
+          "Record evidence and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4498",
