@@ -419844,19 +419844,29 @@
           "at": "2026-12-03T04:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T04:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Fix artifact-hash substitution, omitted restrictions and nested-approval bypasses; add negative tests and return revised PR 1653 head for Chief review",
+      "remaining_action": "Correct the four blocking findings on PR #1653",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the safety checks before automatic record merges can go live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-03T04:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR and rulings",
+          "Fix gates",
+          "Add adversarial tests",
+          "Update AGENTS draft and Cursor guidance",
+          "Run suites, push and report"
+        ]
       }
     },
     {
