@@ -428350,23 +428350,32 @@
           "at": "2026-12-03T21:55Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-03T21:56Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Check passed on the exact Stuka review head; same workflow as J4625, no duplicate built"
         }
       ],
-      "remaining_action": "establish real CI validation for the WW2 review",
+      "remaining_action": "Chief review of ww2 PR 301, held under J4625",
       "kind": "assembly",
       "plain": "Adding automated document checks so the Stuka review can be merged",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-03T21:55Z",
+        "at": "2026-12-03T21:56Z",
         "by": "claudecode",
         "plan": [
           "Read history and rules",
           "Build real validation and test it",
           "Open PR and run on review head",
           "Record results for J4584"
-        ]
-      }
+        ],
+        "note": "Check passed on the exact Stuka review head; same workflow as J4625, no duplicate built"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4605",
