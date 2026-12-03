@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4550 | mini | blocked | codex | – | 009 edit · assembly · HOS 009 astronaut Short: stage exact v02 for Ben and prepare package |  |
 | J4551 | mini | blocked | codex | – | assembly · Publish J4529 HOS astronaut Short Chief decision records |  |
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4558 | mini | open (after J4557) | – | – | 015 edit · for codex · qa · `mini-claude-opus-5-5` · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
+| J4558 | mini | open (after J4557) | – | – | 015 edit · qa · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | open | – | – | for codex · studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4563 | mini | blocked | gemini | – | assembly · Buffer: add the AI-voice line to Orbit and HOS Facebook posts (same as Field Order History) |  |
