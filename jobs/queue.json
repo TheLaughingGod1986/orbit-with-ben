@@ -424492,14 +424492,19 @@
           "at": "2026-12-03T14:21Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-03T14:21Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Built clean origin/main; generated version 43ca675a549c7869 matches the approved brief."
         }
       ],
-      "remaining_action": "Build and deploy the approved Score tab update",
+      "remaining_action": "Deploy the built board to Cloudflare Pages and check the live view",
       "due": "2026-12-03T14:15:10Z",
       "kind": "studio",
       "urgent": 9,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-03T14:21Z",
         "by": "codex",
@@ -424507,7 +424512,8 @@
           "Build merged board",
           "Deploy to Cloudflare",
           "Verify live Score view"
-        ]
+        ],
+        "note": "Built clean origin/main; generated version 43ca675a549c7869 matches the approved brief."
       }
     },
     {
