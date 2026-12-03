@@ -421758,13 +421758,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T07:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-03T07:36Z",
-      "result": "Waiting for: J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T07:36Z",
@@ -421805,33 +421805,20 @@
           "at": "2026-12-03T08:45Z",
           "by": "relay",
           "what": "condition verification queued: J4549"
+        },
+        {
+          "at": "2026-12-03T08:49Z",
+          "by": "codex",
+          "what": "reopened: J4549 verified condition satisfied: J4516 done at 08:15Z; GitHub confirms PR 888 exact 90146c98 merged via 574cd096, approval PR 894 merged via 28322c07, and PRs 890/891/893 merged. Board and both prompt pins unchanged. Reopen for administrative closure only. Later repair PR 895 changed runner bytes; old RUNNER_PASS does not cover it. J4546 updated exact approval and J4517 independent production hold remain unchanged. No new production PASS, generation or spend."
         }
       ],
       "remaining_action": "Close the reopened parent review so the picture job can proceed",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-03T07:46Z",
-        "by": "codex",
-        "plan": [
-          "Verify independent review and exact changes",
-          "Record code approval and merge reviewed changes",
-          "Update dependent work and report"
-        ],
-        "note": "Approval receipt PR 894 merged as 28322c070a912a07b8a50348c4865fabd7553583; runner_pass validation and full repository c"
-      },
       "taskKeys": [
         "HOS:013"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4516 is done: runner PASS and all PR merges are complete in J4544 / HOS PR 894; J4516 reopened with evidence. This run was explicitly limited to claiming J4544, so the reopened parent requires its own dispatched queue-completion claim. J4517 remains dependency-locked until then.",
-        "check_at": "2026-12-03T09:45:20+00:00",
-        "recheck_task": "J4549"
-      }
+      ]
     },
     {
       "id": "J4545",
