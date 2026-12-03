@@ -424203,10 +424203,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-03T20:36Z",
-      "eta": "2026-12-03T21:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:44Z",
       "result": "",
@@ -424390,6 +424390,11 @@
           "at": "2026-12-03T20:40Z",
           "by": "codex",
           "what": "step 3 of 5 done: Restoring the prior five-step plan; no step newly completed this run. Existing tmux J4561-data-offload and rsync remain active; no duplicate or manual deletion. Data 22.16 GB free, MiniWork 133.53 GB; PR 1672 updated at 2cf0dcde45."
+        },
+        {
+          "at": "2026-12-03T20:40Z",
+          "by": "codex",
+          "what": "released: Existing detached tmux J4561-data-offload remains active; no duplicate started. Log /Users/benjaminoats/_desk/logs/J4561-data-offload.log; exit receipt /Users/benjaminoats/_desk/logs/J4561-data-offload.done absent; receipts /Users/benjaminoats/_desk/J4561/data_results.json. PR 1672 updated at 2cf0dcde45. MiniWork target met, Data 22.16 GB below 30 GB target. After runner exits, verify targets; retry retained Apophis sidecar verification if needed. No local deletion this continuation."
         }
       ],
       "remaining_action": "Let the existing Data offload finish, then verify 30 GB free and finalize the report",
