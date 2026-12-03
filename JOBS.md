@@ -122,7 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4621 | mini | open | – | – | 009 thumbs · listing · WW2 009 Pedestal: package as 'Siege of Malta' (title, description, three thumbnail ideas) |  |
 | J4622 | mini | open | – | – | 020 topic · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
 | J4623 | mini | open | – | – | 021 topic · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
-| J4624 | any | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
+| J4624 | mini | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
 
 Recently finished:
 
