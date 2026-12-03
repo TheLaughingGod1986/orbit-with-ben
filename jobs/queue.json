@@ -427450,9 +427450,14 @@
           "at": "2026-12-03T23:39Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T23:41Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4590; starting pre-upload verification for OWB 064 Short 4 v11 (Why Does Uranus Roll Sideways?)"
         }
       ],
-      "remaining_action": "Upload to YouTube Studio as Private",
+      "remaining_action": "Verify NAS/UAT SHA-256 hashes, PR #1669 package, cadence slot, and no existing upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -427476,12 +427481,22 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T23:39Z",
+        "of": 6,
+        "at": "2026-12-03T23:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify inputs, hashes, slot & no duplicate",
+          "Validate package & dry-run youtube:package",
+          "Upload Private 2027-01-11T11:30Z via youtube:package",
+          "Set captions, 1080x1920 cover & Studio disclosures",
+          "Verify API & Studio readbacks + register UPLOADS/library",
+          "Open PR, report on thread & park for Chief"
+        ],
+        "note": "Claimed J4590; starting pre-upload verification for OWB 064 Short 4 v11 (Why Does Uranus Roll Sideways?)"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4591",
