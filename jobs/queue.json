@@ -421086,16 +421086,21 @@
           "at": "2026-12-03T06:46Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 2026-12-03 API snapshot landed (detail.json through 2026-12-01; 54sAav3iMQw 48h window 2026-11-30..2026-12-01 present with 0 views). Connecting read-only to Studio on CDP 9222 to verify CHANNEL_ID."
+        },
+        {
+          "at": "2026-12-03T06:51Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Collected fresh read-only Studio data on verified UCu94mInMFosxu3W0H6jlI6Q (CDP 9222, 2026-12-03T06:49:27Z) for 2026-11-30..2026-12-01 Pacific: 6 impressions (2 on 30 Nov, 4 on 1 Dec; 100% YouTube search, 0 Suggested/Browse), 0% CTR, 0 views, 0 returning viewers (1 Dec processing band), newViewers suppressed, 3-arm T&C Running with no shares."
         }
       ],
-      "remaining_action": "Collect strict 2026-11-30..2026-12-01 Studio metrics and screenshots for 54sAav3iMQw",
+      "remaining_action": "Create clean worktree, import dated Studio read, and run analytics tests",
       "due": "2026-12-02T17:00:28Z",
       "kind": "studio",
       "plain": "Read how Mark 14 Torpedo: Why Perfect Hits Failed performed in its first two days",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T06:46Z",
+        "at": "2026-12-03T06:51Z",
         "by": "gemini",
         "plan": [
           "Verify API snapshot & Studio channel",
@@ -421104,7 +421109,7 @@
           "Commit clean worktree & open PR",
           "Report & finish"
         ],
-        "note": "Verified 2026-12-03 API snapshot landed (detail.json through 2026-12-01; 54sAav3iMQw 48h window 2026-11-30..2026-12-01 p"
+        "note": "Collected fresh read-only Studio data on verified UCu94mInMFosxu3W0H6jlI6Q (CDP 9222, 2026-12-03T06:49:27Z) for 2026-11-"
       },
       "taskKeys": [
         "WW2:004"
