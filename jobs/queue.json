@@ -1,5 +1,5 @@
 {
-  "next_id": 4650,
+  "next_id": 4651,
   "jobs": [
     {
       "id": "J0001",
@@ -421465,6 +421465,11 @@
           "at": "2026-12-03T14:27Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-03T20:30:00Z"
+        },
+        {
+          "at": "2026-12-03T20:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J4650"
         }
       ],
       "remaining_action": "Mini to run the read-only HOS listing audit and open the live_fixes PR",
@@ -421485,10 +421490,11 @@
       "hold": {
         "type": "input",
         "condition": "Needs the Mini: unattended MacBook cannot run git in the history-of-science checkout, so it cannot branch, commit or open the HOS live_fixes PR. Unchanged at 14:27Z 3 Dec (no Mini claim or new history since the 3 Dec block).",
-        "check_at": "2026-12-03T20:30:00Z",
+        "check_at": "2026-12-03T21:35:30+00:00",
         "last_recheck": "J4567",
         "checked_at": "2026-12-03T14:27:17+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J4650"
       }
     },
     {
@@ -430964,6 +430970,37 @@
       "due": "2026-12-08T17:05:00Z",
       "kind": "studio",
       "plain": "Check the Higgins Boat launch and add its viewer question"
+    },
+    {
+      "id": "J4650",
+      "title": "Verify condition for J4533",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4533: Needs the Mini: unattended MacBook cannot run git in the history-of-science checkout, so it cannot branch, commit or open the HOS live_fixes PR. Unchanged at 14:27Z 3 Dec (no Mini claim or new history since the 3 Dec block).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4533 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T20:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T20:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Mini to run the read-only HOS listing audit and open the live_fixes PR",
+      "kind": "review",
+      "recheck_of": "J4533",
+      "due": "2026-12-03T21:35:30+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
