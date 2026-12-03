@@ -1,5 +1,5 @@
 {
-  "next_id": 4679,
+  "next_id": 4680,
   "jobs": [
     {
       "id": "J0001",
@@ -434304,6 +434304,36 @@
         "condition": "Verify 7WOH8YGkPgU is actually Public before setting Related on existing LE2AFNPMdGQ. Parent scheduled 2026-12-16T18:00Z. Then retain pre-air spacing and Buffer checks per brief.",
         "check_at": "2026-12-16T18:15:00Z"
       }
+    },
+    {
+      "id": "J4679",
+      "title": "HOS 011 / J4639: Re-pin pilot runner approval after PR 908",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS PR #908 (merged under J4658) changes 013 _mint_flow_v01_pass1.py, a byte-pinned dependency of J4639_RUNNER_APPROVAL_v02_PILOT.json (approved commit 2cb6b720, file 5ed943a0). hybrid_runner_v02.approval() therefore refuses every Create. Read HOS jobs/reviews/J4658/REVIEW.md finding 2. After J4659, an independent non-producer (not codex, not macbook) re-reviews the changed 013 runner diff only, reruns the hybrid tests and zero-spend dry-run on main, and merges a new pilot-only runner approval with a new commit pin and unchanged caps/phases. No bulk release, no Create, no spend. J4639, J4653, J4654 and J4640 holds stay; J4639 must not close on the old approval. HOS 011 air 17 Dec, pilot due 5 Dec 18:00 UTC.\n",
+      "ref": "J4639",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4659",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-03T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T23:54Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 / J4639: Re-pin pilot runner approval after PR 908",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "chief",
+      "plain": "Re-check the anesthesia runner after its accounting file changed"
     }
   ],
   "focus": [
