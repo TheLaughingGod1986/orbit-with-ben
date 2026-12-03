@@ -77,8 +77,21 @@ export const DEFAULT_QUESTION = "What would you want to know next? Tell me below
 export const DEFAULT_COVER_MS = 1000;
 /** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md) and every Orbit / HOS Facebook video post. */
 export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
-const DISCLOSURE_RE = /narrated with an ai version of my voice/i;
-const DISCLOSURE_LINE_RE = /^narrated with an ai version of my voice\.?$/i;
+const DISCLOSURE_PHRASE = "narrated\\s+with\\s+an\\s+ai\\s+version\\s+of\\s+my\\s+voice";
+const DISCLOSURE_RE = new RegExp(`\\b${DISCLOSURE_PHRASE}\\b`, "i");
+const DISCLOSURE_WRAPPED_RE = new RegExp(
+  `[ \\t]*(?:\\(\\s*${DISCLOSURE_PHRASE}\\b[.!]*\\s*\\)|\\[\\s*${DISCLOSURE_PHRASE}\\b[.!]*\\s*\\])`,
+  "gi",
+);
+const DISCLOSURE_SEP_BEFORE_RE = new RegExp(
+  `(?:[ \\t]*[—–|][ \\t]*|[ \\t]+-[ \\t]+)\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?(?=[ \\t]*(?:\\n|$|[—–|]|-[ \\t]+))`,
+  "gi",
+);
+const DISCLOSURE_SEP_AFTER_RE = new RegExp(
+  `\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?(?:[ \\t]*[—–|][ \\t]*|[ \\t]+-[ \\t]+)`,
+  "gi",
+);
+const DISCLOSURE_INLINE_RE = new RegExp(`\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?`, "gi");
 
 export type LedgerEntry = {
   kind: "short" | "long";
@@ -255,45 +268,56 @@ function longLead(channel: BufferChannel, opts: TextOptions): string {
 
 const same = (a: string, b: string) => words(a).join(" ") === words(b).join(" ");
 
-function stripDisclosureLines(text: string): string {
+function stripDisclosures(text: string): string {
   return text
     .split(/\n\s*\n/)
-    .map((p) =>
-      p
+    .map((paragraph) => {
+      let cleaned = paragraph;
+      while (DISCLOSURE_RE.test(cleaned)) {
+        const next = cleaned
+          .replace(DISCLOSURE_WRAPPED_RE, "")
+          .replace(DISCLOSURE_SEP_BEFORE_RE, "")
+          .replace(DISCLOSURE_SEP_AFTER_RE, "")
+          .replace(DISCLOSURE_INLINE_RE, "");
+        if (next === cleaned) break;
+        cleaned = next;
+      }
+      return cleaned
         .split("\n")
-        .filter((l) => !DISCLOSURE_LINE_RE.test(l.trim()))
-        .join("\n")
-        .trim(),
-    )
+        .map((line) => line.replace(/[ \t]{2,}/g, " ").trim())
+        .filter(Boolean)
+        .join("\n");
+    })
     .filter(Boolean)
     .join("\n\n");
 }
 
 export function buildText(video: YouTubeVideo, channel: BufferChannel, kind: "short" | "long", opts: TextOptions = {}): string {
   const facebookVideo = channel === "facebook" && (kind === "short" || Boolean(opts.trailer));
-  const hook = opts.social?.hook?.trim();
-  const rawBody = openingParagraph(video.description);
-  const cleanedBody = facebookVideo ? stripDisclosureLines(rawBody) : rawBody;
-  let first = hook || video.title.trim();
-  let question = opts.social?.question?.trim() || DEFAULT_QUESTION;
+  const rawHook = opts.social?.hook?.trim() ?? "";
+  const rawTitle = video.title.trim();
+  const rawQuestion = opts.social?.question?.trim() ?? "";
+  const hook = facebookVideo ? stripDisclosures(rawHook) : rawHook;
+  const title = facebookVideo ? stripDisclosures(rawTitle) : rawTitle;
+  const cleanedBody = facebookVideo
+    ? stripDisclosures(openingParagraph(stripDisclosures(video.description)))
+    : openingParagraph(video.description);
+  const cleanedQuestion = facebookVideo ? stripDisclosures(rawQuestion) : rawQuestion;
+  const first = hook || title;
+  const question = cleanedQuestion || DEFAULT_QUESTION;
   let body = cleanedBody;
-  if (facebookVideo) {
-    first = stripDisclosureLines(first);
-    question = stripDisclosureLines(question);
-  }
-  const compareTitle = facebookVideo ? stripDisclosureLines(video.title.trim()) : video.title;
   // A Short's description often opens with its title: never print the same line twice.
-  if (same(body, first) || same(body, question) || (!hook && same(body, compareTitle))) body = "";
-  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [video.title, hook, cleanedBody].join(" ")).join(" ");
+  if (same(body, first) || same(body, question) || (!hook && same(body, title))) body = "";
+  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [title, hook, cleanedBody].join(" ")).join(" ");
   const lead =
     kind === "long" ? longLead(channel, opts) : opts.filmUrl ? longLead(channel, { trailer: true, youtubeUrl: opts.filmUrl }) : "";
   if (!facebookVideo) {
     return fit({ title: first, body, tail: [question, lead, tags] }, TEXT_LIMIT[channel]);
   }
-  const disclosure = DISCLOSURE_RE.test([first, body, question, lead].join("\n")) ? "" : CLIP_DISCLOSURE_LINE;
-  // Facebook video posts add the AI-voice line after the link and before trailing hashtags.
+  // Facebook video posts always emit one canonical AI-voice line after the link (or after
+  // the question for standalone Shorts) and before trailing hashtags.
   // Never cut: planBufferMirror refuses any Facebook video caption past TEXT_LIMIT.facebook.
-  return [first, body, question, lead, disclosure, tags].filter(Boolean).join("\n\n");
+  return [first, body, question, lead, CLIP_DISCLOSURE_LINE, tags].filter(Boolean).join("\n\n");
 }
 
 /** Alt text for a long's thumbnail. */

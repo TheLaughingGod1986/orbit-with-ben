@@ -452,8 +452,8 @@ describe("Facebook AI-voice disclosure line (J4563)", () => {
     expect(fbCard.input.text as string).not.toContain(CLIP_DISCLOSURE_LINE);
   });
 
-  it("never prints the AI-voice line twice and keeps standalone occurrences after the link and before hashtags", () => {
-    // Already appended to social.question: moved after the link and emitted once.
+  it("normalizes standalone and inline AI-voice disclosures from all fields and emits one canonical line after the link and before hashtags", () => {
+    // Standalone in social.question: moved after the link and emitted once.
     const inQuestion = buildText(video(), "facebook", "short", {
       filmUrl: "https://youtu.be/long0000001",
       social: { hook: "One teaspoon weighs a mountain.", question: `Would you lift it?\n\n${CLIP_DISCLOSURE_LINE}` },
@@ -480,15 +480,160 @@ describe("Facebook AI-voice disclosure line (J4563)", () => {
       "#NeutronStar #Stars #Space",
     ]);
 
-    // Inline inside a sentence: preserved without duplicating.
-    const inline = buildText(
+    // Standalone disclosure paragraph before real body preserves the real opening paragraph.
+    const leadingParagraph = buildText(
+      video({ description: `${CLIP_DISCLOSURE_LINE}\n\nOne teaspoon of it weighs as much as a mountain.` }),
+      "facebook",
+      "short",
+      { filmUrl: "https://youtu.be/long0000001" },
+    );
+    expect(leadingParagraph.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "One teaspoon of it weighs as much as a mountain.",
+      DEFAULT_QUESTION,
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+
+    // Single inline occurrence inside description: stripped from body while preserving surrounding prose,
+    // then emitted once as the canonical line after the link and before hashtags.
+    const singleInline = buildText(
       video({ description: "One teaspoon weighs a mountain. Narrated with an AI version of my voice." }),
       "facebook",
       "short",
       { filmUrl: "https://youtu.be/long0000001" },
     );
-    expect(inline.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
-    expect(inline.split("\n\n").at(-1)).toBe("#NeutronStar #Stars #Space");
+    expect(singleInline.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "One teaspoon weighs a mountain.",
+      DEFAULT_QUESTION,
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(singleInline.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+
+    // Inline occurrence in the middle of a paragraph on a standalone Short (no link):
+    // surrounding prose stays clean and the canonical line sits in the trailing slot before hashtags.
+    const standaloneInline = buildText(
+      video({ description: "First fact. Narrated with an AI version of my voice. Second fact." }),
+      "facebook",
+      "short",
+    );
+    expect(standaloneInline.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "First fact. Second fact.",
+      DEFAULT_QUESTION,
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(standaloneInline.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+  });
+
+  it("deduplicates multiple AI-voice disclosures across hook, title, description, and question fields", () => {
+    // Exact multi-field reproducer: inline disclosure in hook, description, and question.
+    const acrossFields = buildText(
+      video({ description: `A fact. ${CLIP_DISCLOSURE_LINE}` }),
+      "facebook",
+      "short",
+      {
+        filmUrl: "https://youtu.be/long0000001",
+        social: {
+          hook: `Hook. ${CLIP_DISCLOSURE_LINE}`,
+          question: `Would you lift it? ${CLIP_DISCLOSURE_LINE}`,
+        },
+      },
+    );
+    expect(acrossFields.split("\n\n")).toEqual([
+      "Hook.",
+      "A fact.",
+      "Would you lift it?",
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(acrossFields.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+
+    // Inline disclosure in title (no hook) and description on a long with trailer.
+    const longWithTitleDisclosure = buildText(
+      video({
+        id: "long0000001",
+        durationSeconds: 724,
+        title: `Why You Can't Stand on a Neutron Star — ${CLIP_DISCLOSURE_LINE}`,
+        description: `A fact. ${CLIP_DISCLOSURE_LINE}`,
+      }),
+      "facebook",
+      "long",
+      { trailer: true, youtubeUrl: "https://youtu.be/long0000001" },
+    );
+    expect(longWithTitleDisclosure.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "A fact.",
+      DEFAULT_QUESTION,
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(longWithTitleDisclosure.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+
+    // Hook or question containing only the disclosure falls back to title / default question.
+    const disclosureOnlyFields = buildText(video(), "facebook", "short", {
+      filmUrl: "https://youtu.be/long0000001",
+      social: { hook: CLIP_DISCLOSURE_LINE, question: CLIP_DISCLOSURE_LINE },
+    });
+    expect(disclosureOnlyFields.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "One teaspoon of it weighs as much as a mountain.",
+      DEFAULT_QUESTION,
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(disclosureOnlyFields.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+  });
+
+  it("normalizes repeated inline AI-voice disclosures within a single field", () => {
+    const repeatedInDescription = buildText(
+      video({
+        description:
+          "First fact. Narrated with an AI version of my voice. narrated with an ai version of my voice! Second fact (Narrated with an AI version of my voice).",
+      }),
+      "facebook",
+      "short",
+      {
+        filmUrl: "https://youtu.be/long0000001",
+        social: {
+          hook: "Narrated with an AI version of my voice. Hook line. Narrated with an AI version of my voice",
+        },
+      },
+    );
+    expect(repeatedInDescription.split("\n\n")).toEqual([
+      "Hook line.",
+      "First fact. Second fact.",
+      DEFAULT_QUESTION,
+      "Full film: https://youtu.be/long0000001",
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(repeatedInDescription.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+
+    // Standalone Short with repeated inline disclosures keeps the same trailing slot before hashtags.
+    const repeatedStandalone = buildText(
+      video({
+        description: `${CLIP_DISCLOSURE_LINE} One teaspoon weighs a mountain. ${CLIP_DISCLOSURE_LINE}`,
+      }),
+      "facebook",
+      "short",
+    );
+    expect(repeatedStandalone.split("\n\n")).toEqual([
+      "Why You Can't Stand on a Neutron Star",
+      "One teaspoon weighs a mountain.",
+      DEFAULT_QUESTION,
+      CLIP_DISCLOSURE_LINE,
+      "#NeutronStar #Stars #Space",
+    ]);
+    expect(repeatedStandalone.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
   });
 
   it("enforces Facebook's 5000-character text limit by refusing rather than cutting", () => {
