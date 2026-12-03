@@ -430609,22 +430609,26 @@
           "at": "2026-12-03T20:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T20:50Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Merge the ruling after CI passes, then close this job to release picture preparation",
+      "remaining_action": "Review the anesthesia picture plan and choose its production route",
       "due": "2026-12-04T12:00:00Z",
       "kind": "chief",
       "progress": {
-        "step": 2,
+        "step": 0,
         "of": 3,
-        "at": "2026-12-03T20:12Z",
+        "at": "2026-12-03T20:50Z",
         "by": "codex",
         "plan": [
-          "Read picture evidence",
-          "Rule on picture route",
-          "Queue production and record handoff"
-        ],
-        "note": "Ruling and linked jobs recorded; HOS desk outcome 7390873169 posted. PR 902 at 0ab113ea has five green CI checks; Tests "
+          "Check picture plan and approval evidence",
+          "Record the Chief decision and production status",
+          "Queue production and assembly and verify handoff"
+        ]
       },
       "taskKeys": [
         "HOS:011"
