@@ -431272,19 +431272,32 @@
           "at": "2026-12-03T21:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T21:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently check every claim and visual cue in the rewritten P-38 script",
+      "remaining_action": "Verify inputs, gather source texts, run Gemini claims check",
       "kind": "facts",
       "plain": "Checking the facts in the rewritten P-38 film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-03T21:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read inputs and verify hashes",
+          "Fetch direct sources",
+          "Gemini checks every row",
+          "Build CLAIMS_CHECK_v02 and audit completeness",
+          "PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4647",
