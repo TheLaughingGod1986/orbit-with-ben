@@ -1,5 +1,5 @@
 {
-  "next_id": 4561,
+  "next_id": 4562,
   "jobs": [
     {
       "id": "J0001",
@@ -423208,7 +423208,8 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "urgent": 7
     },
     {
       "id": "J4558",
@@ -423379,6 +423380,36 @@
       ],
       "remaining_action": "Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac)",
       "for": "gemini",
+      "kind": "studio",
+      "urgent": 6
+    },
+    {
+      "id": "J4561",
+      "title": "Mini disk full: move render scratch to the NAS and free at least 30 GB",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "The Mini heartbeat at 10:14Z says 'disk-full: 185 MB free after repair; render scratch must move to the NAS'. Nothing can render (Higgins Boat v02 recut J4557 is due today for Ben's Saturday watch), and the phone-link job J4560 is waiting. mini_repair.py has already cleared caches and temporary worktrees; what is left is render scratch. Do, by AGENTS.md 'Render scratch' and 'NAS archive':\n1. `python3 scripts/mini_repair.py --json` and `du` the big folders on the full volume (Data volume and /Volumes/MiniWork: scratch/, ~/_desk, render outputs).\n2. For each folder from a job that is done or cancelled: rsync it to the matching NAS film/job folder, sha256 both sides, delete locally only on a full match. Masters already on the NAS with a recorded hash: verify the hash and delete the local copy.\n3. Never delete anything that is not on the NAS with a matching hash, anything belonging to an open, claimed or blocked job, or a worktree with unpushed commits (push it to a rescue branch first, as mini_repair does).\n4. Target: 30 GB free on each full volume. Record before/after free space and what moved in jobs/reviews/<this job>/REPORT.md, open a PR, then close. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-03T10:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T10:44Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Mini disk full: move render scratch to the NAS and free at least 30 GB",
+      "for": "claudecode",
       "kind": "studio",
       "urgent": 5
     }
