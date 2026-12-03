@@ -419613,20 +419613,32 @@
           "at": "2026-12-03T03:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T03:05Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review v11 stills and records",
+      "remaining_action": "Verify PR #1658, NAS manifest, checksums, handover, E1 audit and gate logs",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the repaired Uranus Short's pictures before the Chief decides",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T03:04Z",
+        "of": 4,
+        "at": "2026-12-03T03:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PR #1658, NAS manifest and gate logs",
+          "Audit scales, cuts.json, VO breaths and claims ratio",
+          "Inspect full-size frames and contact sheet",
+          "Write REVIEW.md, open PR and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4526",
