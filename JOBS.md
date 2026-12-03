@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4517 | mini | open (after J4516) | – | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4529 | mini | open (after J4527) | – | – | 009 edit · chief · HOS 009 astronaut Short v02: Chief Short PASS and J4511 disposition | https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7366543357 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
-| J4534 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
+| J4534 | mini | open | – | – | for claudecode · assembly · Publish J4467 via Claude Code after privacy review (a5f0ee514b) |  |
 
 Recently finished:
 
