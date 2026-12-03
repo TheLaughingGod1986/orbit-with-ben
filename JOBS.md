@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4558 | mini | blocked | codex | – | 015 edit · for codex · qa · `gpt-6-astra` · WW2 015 Higgins Boat: non-producer watch and listen of v02 (confirm the J4504 fixes) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
-| J4561 | mini | open | – | – | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
+| J4561 | mini | claimed | gemini | 2026-12-03T18:38Z | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4564 | mini | blocked | claudecode | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
