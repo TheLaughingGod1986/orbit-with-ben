@@ -1,5 +1,5 @@
 {
-  "next_id": 4544,
+  "next_id": 4545,
   "jobs": [
     {
       "id": "J0001",
@@ -421533,6 +421533,36 @@
           "Finish J4543 and post studio thread report"
         ]
       }
+    },
+    {
+      "id": "J4544",
+      "title": "HOS 013 row 63: Chief reopen J4516, runner PASS & merge PR 888 after J4532 Gemini PASS",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Elected Chief handoff raised by condition verification J4543 (macbook-2): J4516's waiting condition is verified SATISFIED, but jobs.py reopen is Chief-only for a held kind=chief job.\n\nVerified on 2026-12-03T07:34Z (read-only, £0 / 0 credits, no merge/PASS/generation):\n1. HOS PR #888 (codex/j4515-row63-t4 -> main, owner-authored TheLaughingGod1986) is OPEN, MERGEABLE/CLEAN, head unchanged at exact commit 90146c98df1f6161fc41f3813d18d3332eede839, 5/5 required CI checks SUCCESS (no-desk-close, no-media, check, tests, atempo; reopen-desk SKIPPED).\n2. Independent Gemini review J4532 (by gemini, model Gemini 4 Neon (High), outside Codex and Claude producing families) is DONE with verdict PASS (independent code review only) for exact commit 90146c98df1f6161fc41f3813d18d3332eede839 (pr_head_moved: false). Evidence is published in records-only HOS PR #893 (gemini/J4532-row63-runner-rereview, commit c9c3bf1801450d8cdb4e09d118fa0fd6ec3cd0cb, OPEN, CLEAN, 3/3 CI checks SUCCESS: jobs/reviews/J4532/GEMINI_REVIEW.md, VALIDATION.json, DRY_RUN.json) and posted on HOS desk PR #180 at 2026-12-03T04:50:37Z.\n3. Original J4514 gates remain valid on origin/main: RETAKE_BOARD_v03_row63.json SHA-256 aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7; still prompt SHA-256 1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700; video prompt SHA-256 ebf263eb5fa952125dc196cfd22eec49e075abb4f65135f6e82b583ce8fc2a1e. Strict Veo 3.1 - Quality cutoff 2026-12-05T00:00:00Z has not passed (~40.5 h remaining).\n\nChief actions needed:\n- Reopen and complete J4516: decide formal runner PASS and merge HOS PR #888 at exact commit 90146c98df1f6161fc41f3813d18d3332eede839. Note J4532 operational observation O3: _mint_flow_v01_retake3.py:125 checks `git merge-base --is-ancestor <commit> origin/main`, so a standard merge commit preserves 90146c98 as an ancestor whereas a squash merge requires pinning the resulting squash commit SHA in runner_pass().\n- Dispose of records-only HOS PR #890 (c1d9252d, J4516 FIX findings) and HOS PR #893 (c9c3bf18, J4532 PASS review), and superseded draft PR #891 (fb6c8c42, macbook/J4518; close without deleting branch per desk note).\n- Note J4532 operational notes O1 (unobserved filled Start-slot/ingredient-chip DOM fails closed at 0 spend; budget time before 2026-12-05T00:00:00Z), O2 (still_pass() allowlist omits codex), and O4 (/Volumes/MiniWork free space before J4517 runs).\n- J4517 remains locked until J4516 closes with formal runner PASS and PR #888 merged. Unrelated holds (J4513, J3178, J3760, J3756, J2529) remain unchanged.\n",
+      "ref": "J4516",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-03T07:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T07:36Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reopen and complete J4516: decide formal runner PASS and merge HOS PR 888 at 90146c98 (plus records PRs 890/893 and superseded PR 891)",
+      "due": "2026-12-03T18:00:00Z",
+      "kind": "chief",
+      "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed"
     }
   ],
   "focus": [
