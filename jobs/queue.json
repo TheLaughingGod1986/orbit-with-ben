@@ -426528,9 +426528,14 @@
           "at": "2026-12-03T17:53Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-03T19:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T21:00:00Z"
         }
       ],
-      "remaining_action": "Chief reviews and merges ww2 PR 279, then v02 applies the rewrite",
+      "remaining_action": "Wait for J4625 CI evidence, then verify and merge the opening-review report",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -426555,7 +426560,12 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "escalated_at": "2026-12-03T17:53Z"
+      "escalated_at": "2026-12-03T17:53Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX upheld; review accepted as evidence, replacement not locked. PR 279 privacy clear at e110eaf7060b11f80b00c767086e717da3eed760 but zero check runs/statuses/workflows: no green CI, no merge. Wait for J4625 genuine CI evidence, then exact-head privacy/green-check review and merge. Ruling: https://github.com/TheLaughingGod1986/ww2-channel/pull/279#issuecomment-7389526137 . Script revision queued separately after J4585; no other holds released.",
+        "check_at": "2026-12-03T21:00:00Z"
+      }
     },
     {
       "id": "J4587",
