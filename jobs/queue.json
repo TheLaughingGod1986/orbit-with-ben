@@ -425972,9 +425972,14 @@
           "at": "2026-12-03T16:10Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Built 02_Video-Projects/_dated_shorts/2026-12-14_geminids/11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in worktree; listing_package missing=[]; hashes verified (master 4b3a1a83, cover a6786367)"
+        },
+        {
+          "at": "2026-12-03T16:12Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: youtube:package --standalone --dry-run PASS (gate_shorts_open PASS: dur=18.0s, 0/18 & 0/36 padded, tail=0.33s, cut1=2.4s, dhash=ec964c44f6765a10, motion=7.5 warn preserved); committed listing package on branch gemini/j4588-geminids-v02-upload"
         }
       ],
-      "remaining_action": "Running youtube:package dry-run and verifying gate_shorts_open and calendar",
+      "remaining_action": "Uploading Geminids v02 to YouTube Private scheduled 2026-12-10T11:30Z via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -425997,9 +426002,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T16:10Z",
+        "at": "2026-12-03T16:12Z",
         "by": "gemini",
         "plan": [
           "Verify hashes, gates & build listing package",
@@ -426008,7 +426013,7 @@
           "Studio cover, Altered/Paid, en-GB captions & read-back",
           "Register UPLOADS/library, open PR & park merge for Chief"
         ],
-        "note": "Built 02_Video-Projects/_dated_shorts/2026-12-14_geminids/11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in worktre"
+        "note": "youtube:package --standalone --dry-run PASS (gate_shorts_open PASS: dur=18.0s, 0/18 & 0/36 padded, tail=0.33s, cut1=2.4s"
       }
     },
     {
