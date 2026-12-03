@@ -101,11 +101,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4572 | mini | open (after J4571) | – | – | 064 upload · review · Packaging panel decision: OWB 064 Short 2 Venus and Uranus | J4102 |
 | J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
-| J4576 | mini | open | – | – | review · Verify condition for J4572 |  |
 | J4577 | mini | open | – | – | listing · OWB: add the two approved source links to live descriptions (J4556) |  |
 
 Recently finished:
 
+- J4576 cancelled: Verify condition for J4572 ()
 - J4574 done: Board: deploy the Score tab 'going out / under review' split (PR #1673) (Deployed approved PR #1673 to Cloudflare Pages. Production version 43ca675a549c7869 verified; live Coming up shows 3 going-out cards above Under review (10). Deployment https://6de93fd3.studio-kanban.pages.dev)
 - J4571 done: Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus (done)
 - J4570 done: Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus (Single change: Replace the Venus-only v01 custom cover (omits Uranus, repeats title verbatim, clips probe boom behind '?') with a split glowing-orange Venus / icy-cyan Uranus plate carrying 2-word non-repeating text ('688°C GAP') inside the 16:9 centre-safe band. Committed 05_Analytics/tests/panels/owb-064-short02-venus-uranus/gemini.md at 5d5d36425d.)
@@ -115,17 +115,3 @@ Recently finished:
 - J4565 done: Verify condition for J4102 (Verified PR #1453 merged 2 Dec 14:46:30Z and parent scheduled in 3 Dec snapshot. Approved v01 master, cover and captions hashes match. Reopened J4102 with original gates intact and remaining package finalization for J4285 slot 2 Jan 2027 11:30Z; no upload or schedule change.)
 - J4562 done: Board: deploy the new Score tab (PR #1670) to Cloudflare Pages (done)
 - J4559 done: OWB 064 Uranus sideways Short v11: package and stage passed Short for Ben watch (OWB 064 Uranus sideways Short v11 staged for Ben's watch: NAS SHA-256 b24a11ed2be4487955d7d42733f9d60543e4080397a73f0f0c65e38a2283d1fb verified; package 'Why Does Uranus Roll Sideways?' (9-cue 46-word en-GB SRT, parent 7WOH8YGkPgU, slot Mon 11 Jan 2027 11:30 London / 2027-01-11T11:30:00.000Z) in PR #1669 (4f3f1d776c; youtube:package dry-run rc 0, gate_shorts_open PASS); exact MP4 and cover copied to iCloud + NAS OWB UAT (SHA re-checked); awaits set (064 Short 4, due 22 Dec 18:00 London, 46-word note included); reported on studio thread #1353 (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353#issuecomment-7374735366). No upload, schedule, Buffer or spend.)
-- J4557 done: WW2 015 Higgins Boat: v02 recut with the J4504 fixes (Codex covering — J4557 Higgins Boat v02 Chief review complete.
-
-Ruling: accept the assembly handoff only. Merged ww2-channel PR #276 at reviewed head 40da8024e3233ec500d17ac72ed525ed20fef638 into main (merge 1d6adb6db83890ed5d5c9be5c9fdc35b118a23df). Owner branch, base main, mergeable clean; GitHub reported no CI checks. Reviewed the build scripts, timeline, J4504 fixes, gate evidence and caption changes; diff whitespace check and changed JSON parsing passed. No new image-quality waiver: inherited non-reuse exceptions keep their original hashes.
-
-Independent checks: 143 contiguous cuts, 32,198 frames, maximum hold 11.833 s, minimum visual-cluster repeat gap 61.417 s, maximum three uses, D 5257 only at E033; all four requested SRT corrections present. Independently rehashed the NAS master and both stems, all matching NAS_MANIFEST_v02.json. Exact master SHA-256: 77754aba16fa61e12c3983754850d4733b414990a9da5339987f6438b50740c4. Recorded scoped picture/polish checks pass; nine warning rows still need independent visual inspection.
-
-Next: existing J4558 remains dependent on J4557 and requires demonstrated audio_input and moving_video_input. Routed to non-producer Claude Code; its current outage retries after 2026-12-03T15:28:06Z, recorded in the queue action. Gemini built v02 and must not self-review. The reviewer must verify all J4504 fixes and nine warnings and watch/hear the full exact master, then return PASS recommendation or timestamped FIX. Chief film PASS and Ben watch staging follow only after that review. Target remains Fri 4 Dec morning staging, earliest Sat 5 Dec 17:00 release after Ben OK and existing gates. No film-stage PASS, UAT staging, upload, schedule, or spend in this run.
-
-Review progress: 1 inputs/authority checked; 2 evidence reviewed and assembly ruling chosen; 3 ruling merged and follow-up recorded. The review-progress CLI refused because the relay active-review record names Gemini/J4556, not Codex/J4557. That other live record was preserved. The queue CLI also rejects a typed wait on open, unclaimed J4558, so its real retry is recorded through specialist routing/availability and remaining action, with both capability gates preserved; no fabricated hold.
-
-Operations: all three checkouts current; WW2 has no AGENTS.md, so its studio/RULES.md and studio safety rules governed. Required HOS inbox and studio thread read. Disk offload already running; no duplicate started.
-
-Thread read to #7381496195.
-)
