@@ -417964,9 +417964,14 @@
           "at": "2026-12-03T01:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T01:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Starting; brief and history read"
         }
       ],
-      "remaining_action": "HOS 008 Leyden-jar Short v04: package and stage passed Short for Ben watch",
+      "remaining_action": "Package and stage the Leyden-jar Short for Ben's watch",
       "kind": "listing",
       "rerouted_from": {
         "needs": "mini",
@@ -417978,12 +417983,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-03T01:01Z",
+        "of": 5,
+        "at": "2026-12-03T01:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify the approved file",
+          "Pick the slot and title",
+          "Write the upload package and captions",
+          "Run checks and open the PR",
+          "Copy for Ben's watch and set the card"
+        ],
+        "note": "Starting; brief and history read"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4508",
