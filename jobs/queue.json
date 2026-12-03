@@ -424074,16 +424074,21 @@
           "at": "2026-12-03T18:02Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Audit complete: Data 11Gi free (need >=30Gi), MiniWork 27Gi free (need >=30Gi). Existing detached J4561-offload (50 dirs, 30.58GB moved), J4557-space, and cosr7-move-desk.sh are still running and left untouched."
+        },
+        {
+          "at": "2026-12-03T18:06Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Found 246 clean pushed done-job worktrees on MiniWork + 5 on Data, 4.15 GiB loose objects in OWB .git, and ~15 GB finished-job untracked media on Data. Starting clean worktree removal + cache cleanup."
         }
       ],
-      "remaining_action": "Inspecting finished-job worktrees, untracked media, and NAS archive matches on Data and MiniWork",
+      "remaining_action": "Removing verified clean pushed done-job worktrees on MiniWork/Data, repacking OWB .git loose objects, and offloading verified untracked finished-job media to NAS",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-03T18:02Z",
+        "at": "2026-12-03T18:06Z",
         "by": "gemini",
         "plan": [
           "Audit disk and open jobs",
@@ -424092,7 +424097,7 @@
           "Delete verified local copies to >=30GB free",
           "Write report and open PR"
         ],
-        "note": "Audit complete: Data 11Gi free (need >=30Gi), MiniWork 27Gi free (need >=30Gi). Existing detached J4561-offload (50 dirs"
+        "note": "Found 246 clean pushed done-job worktrees on MiniWork + 5 on Data, 4.15 GiB loose objects in OWB .git, and ~15 GB finish"
       },
       "rerouted_from": {
         "needs": "mini",
