@@ -1,5 +1,5 @@
 {
-  "next_id": 4555,
+  "next_id": 4556,
   "jobs": [
     {
       "id": "J0001",
@@ -418292,6 +418292,11 @@
           "at": "2026-12-03T07:27Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-03T08:21:12Z"
+        },
+        {
+          "at": "2026-12-03T09:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4555"
         }
       ],
       "remaining_action": "Review the Higgins Boat FIX report and dispatch its free picture repairs before Ben watches",
@@ -418328,10 +418333,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified by J4542 on 2026-12-03 at 07:27Z: ww2-channel PR 274 remains OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0, with no comments, reviews or merge. Chief disposition and zero-spend v02 repair dispatch remain unrecorded. Existing QA is complete with FIX for duplicate D 5257, picture/narration contradictions and scan borders; do not rerun v01 QA or infer approval.",
-        "check_at": "2026-12-03T08:21:12Z",
+        "check_at": "2026-12-03T10:31:16+00:00",
         "last_recheck": "J4542",
         "checked_at": "2026-12-03T07:27:46+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J4555"
       },
       "escalated_at": "2026-12-03T06:15Z"
     },
@@ -422843,6 +422849,37 @@
         "check_at": "2026-12-04T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4555",
+      "title": "Verify condition for J4504",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4504: Verified by J4542 on 2026-12-03 at 07:27Z: ww2-channel PR 274 remains OPEN at 78a876765b1725fa5974e4fe65abf58bdc50f4d0, with no comments, reviews or merge. Chief disposition and zero-spend v02 repair dispatch remain unrecorded. Existing QA is complete with FIX for duplicate D 5257, picture/narration contradictions and scan borders; do not rerun v01 QA or infer approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4504 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-03T09:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T09:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Review the Higgins Boat FIX report and dispatch its free picture repairs before Ben watches",
+      "kind": "review",
+      "recheck_of": "J4504",
+      "due": "2026-12-03T10:31:16+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
