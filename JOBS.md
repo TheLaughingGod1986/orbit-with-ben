@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4575 | mini | open | – | – | for claudecode · assembly · Publish J4573 via Claude Code after privacy review (b07765b2a5) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
-| J4582 | mini | claimed | codex | 2026-12-03T17:22Z | review · Verify condition for J4529 |  |
 
 Recently finished:
 
+- J4582 done: Verify condition for J4529 (Verified unmet: no GitHub decision branch or PR; 461cb1c0 absent from main. J4529 remains blocked using --recheck J4582 until 3 Dec 18:00 UTC, matching J4551 login/publication retry. Ben watch approval preserved. Report posted to studio thread.)
 - J4580 done: Verify condition for J4423 (Condition not met (verified 2026-12-03T15:24Z): J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended J4423 assembly scope remain unmet. J4437 (local commit 2f682855c0) is still blocked on publication clearance (last recheck J4568, next check 2026-12-03T21:15Z), and J4438 (independent audio_input listening review) and J4439 (elected-Chief exact-recording approval and J4423 scope amendment) are open/unstarted. Kept J4423 blocked at 1/4 with dependency hold (--recheck J4580, next check 2026-12-03T22:00:00Z). No spend, retake, audio claim, or live change.)
 - J4578 done: Verify condition for J4558 (Codex covering — J4578 Chief review complete.
 
@@ -125,4 +125,3 @@ Thread read to #7382565818.
 - J4571 done: Packaging panel (cursor): OWB 064 Short 2 Venus and Uranus (done)
 - J4570 done: Packaging panel (gemini): OWB 064 Short 2 Venus and Uranus (Single change: Replace the Venus-only v01 custom cover (omits Uranus, repeats title verbatim, clips probe boom behind '?') with a split glowing-orange Venus / icy-cyan Uranus plate carrying 2-word non-repeating text ('688°C GAP') inside the 16:9 centre-safe band. Committed 05_Analytics/tests/panels/owb-064-short02-venus-uranus/gemini.md at 5d5d36425d.)
 - J4569 done: Packaging panel (codex): OWB 064 Short 2 Venus and Uranus (Single change: replace repeated temperature cover copy with HEAT TRAP, preserving the approved title and Venus image. Independent critique on main at 17103043a5.)
-- J4568 done: Verify condition for J4437 (Condition remains unmet. Clean local commit 2f682855c0 and all eight NAS hashes verified; remote branch/PR absent and evidence/ledger rows absent from main; no new publication clearance in owner thread or queue. Updated J4437 input hold with recheck J4568, next check 2026-12-03T21:15Z. J4438/J4439 dependent and J4423 held. No publication bypass, retake, spend, listening claim or live change.)
