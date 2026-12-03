@@ -421825,9 +421825,14 @@
           "at": "2026-12-03T08:52Z",
           "by": "codex",
           "what": "step 1 of 3 done: GitHub confirms PRs 888, 890, 891, 893 and approval 894 merged; J4516 done at 08:15Z. Existing exact runner PASS is recorded in PR 894; no repeat ruling needed."
+        },
+        {
+          "at": "2026-12-03T08:53Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Existing ruling stands: 90146c98 is an ancestor of main; board and both prompt hashes match. PR 895 changed runner bytes, so J4546 updated exact approval and J4517 production hold remain. Scratch offload found no eligible files; 2598 MB free."
         }
       ],
-      "remaining_action": "Confirming the existing decision and preserving the later repair hold",
+      "remaining_action": "Recording the completed review handoff",
       "due": "2026-12-03T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding final runner approval and merge for the Darwin book shot after independent review passed",
@@ -421835,16 +421840,16 @@
         "HOS:013"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T08:52Z",
+        "at": "2026-12-03T08:53Z",
         "by": "codex",
         "plan": [
           "Verify reviews and exact changes",
           "Decide runner and merge reviewed work",
           "Record decision and handoff"
         ],
-        "note": "GitHub confirms PRs 888, 890, 891, 893 and approval 894 merged; J4516 done at 08:15Z. Existing exact runner PASS is reco"
+        "note": "Existing ruling stands: 90146c98 is an ancestor of main; board and both prompt hashes match. PR 895 changed runner bytes"
       }
     },
     {
