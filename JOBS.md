@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4522 | mini | open | – | – | for claudecode · review · J4400 completed ruling: independent privacy and publication review |  |
 | J4523 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4524 | mini | open | – | – | for claudecode · assembly · J4509: harden delegated records merge before rollout |  |
-| J4527 | mini | open (after J4526) | – | – | 009 edit · review · HOS 009 astronaut Short: independent review of repaired cut |  |
+| J4527 | mini | claimed | claudecode | 2026-12-03T05:14Z | 009 edit · review · HOS 009 astronaut Short: independent review of repaired cut |  |
 
 Recently finished:
 
