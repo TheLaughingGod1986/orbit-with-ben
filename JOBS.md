@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4573, J4581.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3501, J3559, J3537, J4561, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3231 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3497 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J3501 | mini | blocked | gemini | – | 009 scheduled · studio · HOS 009 Gravity: search-led title, package, and schedule Thu 3 Dec 18:00 after Ben's watch |  |
+| J3501 | mini | open | – | – | 009 scheduled · studio · HOS 009 Gravity: search-led title, package, and schedule Thu 3 Dec 18:00 after Ben's watch |  |
 | J3532 | mini | blocked | claude | – | for claudecode · assembly · History of Science: history rewrite window Mon 30 Nov 08:00 London (Ben's one-time exception), by the J2537 runbook |  |
 | J3536 | mini | blocked | gemini | – | WW2:012 vo · vo · WW2 film 012: narration in Ben's voice (Liberty Ships, post-reset) |  |
 | J3537 | mini | blocked | gemini | – | WW2:013 vo · vo · WW2 film 013: narration in Ben's voice (Ghost Army, post-reset) |  |
@@ -76,8 +76,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4437 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble: one bounded new voice take | J4433 |
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
-| J4445 | mini | blocked | codex | – | assembly · FOH Buffer: configure accounts and prepare first-clip dry run |  |
-| J4452 | mini | blocked | codex | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
+| J4452 | mini | open (after J3927) | – | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
@@ -93,36 +92,30 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4561 | mini | claimed | gemini | 2026-12-03T20:29Z | studio · Mini disk full: move render scratch to the NAS and free at least 30 GB |  |
 | J4564 | mini | blocked | claudecode | – | for claudecode · assembly · Facebook Reels with Meta's AI label: direct Graph API publisher for all three channels |  |
-| J4573 | mini | blocked | codex | – | 006 upload · studio · WW2 006 Mosquito: take it off Sat 5 Dec (keep Private, clear the schedule) |  |
 | J4579 | mini | blocked | gemini | – | 064 upload · thumb · OWB 064 Short 2: Build v02 cover (HEAT TRAP) and apply J4572 description update | J4572 |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
-| J4584 | mini | blocked | claudecode | – | 018 script · review · WW2 018 Ju 87 Stuka: Claude Rule-6 stranger read of the opening (first 300 words) |  |
-| J4585 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019 P-38 Lightning (6/6): independent claims check of script v01 |  |
-| J4586 | mini | blocked | claudecode | – | 019 script · review · WW2 019 P-38 Lightning: Claude Rule-6 stranger read of the opening (first 300 words) |  |
 | J4589 | mini | open | – | – | studio · Package and upload HOS 008 Short s07 short v04 (What Is a Leyden Jar?) Private, 2026-12-15T11:30Z |  |
 | J4590 | mini | open | – | – | studio · Upload OWB 064 Short 4 short v11 (Why Does Uranus Roll Sideways?) Private, 2027-01-11T11:30Z |  |
-| J4594 | mini | blocked | claudecode | – | studio · First-day check at 48 h: "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
 | J4595 | mini | open (after J4594) | – | – | review · `gemini-argon` · Retention autopsy (48h): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) |  |
-| J4596 | mini | blocked | macbook | – | review · Verify condition for J4452 |  |
 | J4599 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Will NASA's Roman Telescope Reveal on Dec 7?" (71tXqugE-AI) |  |
-| J4603 | mini | blocked | macbook | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
+| J4603 | mini | open (after J4583) | – | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4604 | mini | open | – | – | assembly · J4584: establish real CI validation for WW2 review PR 278 |  |
-| J4605 | mini | blocked | macbook | – | review · Verify condition for J4445 |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
-| J4607 | mini | blocked | claudecode | – | review · Verify condition for J3501 |  |
 | J4614 | mini | open | – | – | review · Verify condition for J4529 |  |
 | J4615 | mini | open | – | – | review · Verify condition for J4551 |  |
 | J4616 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Benjamin Franklin's Kite Experiment Explained" (YqCWYlv_LCY) |  |
 | J4617 | mini | open | – | – | review · Verify condition for J4603 |  |
-| J4622 | mini | blocked | macbook | – | 020 topic · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
-| J4623 | mini | open | – | – | 021 topic · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
-| J4624 | mini | open | – | – | 022 topic · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
+| J4622 | mini | open | – | – | 020 topic · for gemini · script · WW2 film 020 Bletchley Park: topic, packaging lock and script for a new 6/6 topic |  |
+| J4623 | mini | open | – | – | 021 topic · for gemini · script · WW2 film 021 Atlantic Wall: topic, packaging lock and script for a new 6/6 topic |  |
+| J4624 | mini | open | – | – | 022 topic · for gemini · script · WW2 film 022 Yamato: topic, packaging lock and script for a new 6/6 topic |  |
 | J4625 | mini | open | – | – | 019 script · assembly · WW2 019: establish genuine CI evidence for J4586 review PR 279 |  |
 | J4626 | mini | open (after J4585) | – | – | 019 script · script · WW2 019 P-38: revise opening and script after claims decision |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4628 | mini | claimed | macbook | 2026-12-03T20:36Z | studio · Copy Ben's hand edits in YouTube Studio into our records (every scheduled video, all three channels) |  |
 | J4629 | mini | open | – | – | studio · Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z |  |
 | J4630 | any | open | – | – | 009 thumbs · review · WW2 009: resolve search-intent failure and correct packaging |  |
+| J4631 | mini | open | – | – | 019 script · script · WW2 019 P-38 Lightning: script v02 from the claims check and stranger read |  |
+| J4632 | mini | open | – | – | 005 upload · studio · FOH St Nazaire: listing fixes from the 48 h check (Shorts point to the long; the search phrase leads the description) |  |
 
 Recently finished:
 
