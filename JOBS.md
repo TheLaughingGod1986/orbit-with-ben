@@ -122,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4628 | mini | claimed | macbook | 2026-12-03T20:36Z | studio · Copy Ben's hand edits in YouTube Studio into our records (every scheduled video, all three channels) |  |
 | J4629 | mini | open | – | – | studio · Package and upload WW2 015 long v04 (Higgins Boat: How 23,000 Plywood Hulls Made D-Day) Private, 2026-12-08T17:00Z |  |
+| J4630 | any | open | – | – | 009 thumbs · review · WW2 009: resolve search-intent failure and correct packaging |  |
 
 Recently finished:
 
