@@ -1,5 +1,5 @@
 {
-  "next_id": 4592,
+  "next_id": 4593,
   "jobs": [
     {
       "id": "J0001",
@@ -426115,6 +426115,36 @@
       "due": "2026-12-03T23:00:00Z",
       "kind": "assembly",
       "plain": "Fixing two pictures that contradict the Higgins Boat narration"
+    },
+    {
+      "id": "J4592",
+      "title": "WW2 015 Higgins Boat: independent v03 picture fix verification",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After J4591, independently verify Higgins Boat v03 (reviewer must not have built J4591). Read 07_Edit/QA_REVIEW_J4558_v02.md. Check E016/E017 (02:06.50–02:24.38), especially words 02:19.06–02:22.92, and every neighbouring replacement against timed words. Pre-ramp problem must show solid-bow/high-gunwale craft, not the ramp solution. Recompute visual-ID gaps >=60 s, uses <=3, holds <=12 s; verify J4504 fixes and SRT retained. Verify demuxed audio is byte-identical to exact v02, whose measured checks are in J4558. Run unmodified house gates under existing scope. No direct audio/motion claim without demonstrated input; the explicit J4558 measured-audio/still-review scope carries forward only if exact v02 audio is preserved. PASS or timestamped FIX. On PASS obtain elected Chief PASS and immediately queue phone-playable watch copy, Play link and Ben watch card. No upload/schedule/spend; latest readiness target Fri 4 Dec morning for first 17:00 slot after Ben OK.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "edit",
+      "after": "J4591",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-03T16:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-03T16:02Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the corrected pictures and unchanged sound mix",
+      "due": "2026-12-04T09:00:00Z",
+      "kind": "qa",
+      "plain": "Checking the corrected Higgins Boat pictures before Ben watches"
     }
   ],
   "focus": [
