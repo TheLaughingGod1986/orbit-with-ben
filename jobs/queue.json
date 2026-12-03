@@ -423904,23 +423904,28 @@
           "at": "2026-12-03T15:34Z",
           "by": "codex",
           "what": "step 1 of 3 done: Resuming existing three-step plan: J4561-offload is already running; no duplicate started. Both volume targets remain unmet."
+        },
+        {
+          "at": "2026-12-03T15:36Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Eight cumulative verified offloads total 13,717,646,495 bytes. Existing detached runner remains active; current free space about 10.1 GiB internal and 11.8 GiB MiniWork. PR 1672 updated; neither target met."
         }
       ],
-      "remaining_action": "Waiting for the existing verified scratch offload, then checking remaining disk recovery",
+      "remaining_action": "Letting the existing verified offload finish, then recovering remaining internal disk space",
       "kind": "studio",
       "urgent": 5,
       "due": "2026-12-03T13:46:31+00:00",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-03T15:34Z",
+        "at": "2026-12-03T15:36Z",
         "by": "codex",
         "plan": [
           "Check disk and safe candidates",
           "Copy and verify scratch",
           "Report recovery and PR"
         ],
-        "note": "Resuming existing three-step plan: J4561-offload is already running; no duplicate started. Both volume targets remain un"
+        "note": "Eight cumulative verified offloads total 13,717,646,495 bytes. Existing detached runner remains active; current free spa"
       },
       "rerouted_from": {
         "needs": "mini",
