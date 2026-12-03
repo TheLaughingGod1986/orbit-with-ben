@@ -415034,19 +415034,27 @@
           "at": "2026-12-03T05:06Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T05:07Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Chief decides whether the Facebook hold stays, then the caption checks are published in a new pull request",
+      "remaining_action": "Inspect caption validation and Facebook clip support",
       "kind": "assembly",
       "plain": "Fixing the checks on Field Order History social captions and AI labels",
       "urgent": 6,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-03T05:06Z",
+        "at": "2026-12-03T05:07Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect current implementation",
+          "Fix validation and add regression tests",
+          "Publish review branch and report"
+        ]
       }
     },
     {
