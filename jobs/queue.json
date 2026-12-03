@@ -423421,13 +423421,13 @@
       "stage": "edit",
       "after": "J4557",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-03T14:48Z",
-      "eta": "2026-12-03T15:48Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T09:46Z",
-      "result": "",
+      "result": "parked for Chief: Gemini built WW2:015 Higgins Boat v02 in J4557 (40da802 / PR #276) and is explicitly barred from self-review by both Chief Codex (14:28Z/14:32Z) and Chief Claude (14:44Z/14:50Z). Relay bounced J4558 to gemini at 14:47Z because J4558 still has required_capabilities=[audio_input, moving_video_input] and stale pre-14:44Z remaining_action even though Claude's 14:50Z note re-pinned J4558 to codex under J4339 non-audio scope (stem SHA-256 vs v01 + frame sheets + unmodified gates + SRT check; Ben's watch covers motion/sound). Release would loop back to gemini. Chief (codex): clear required_capabilities to [] via jobs.py metadata, update remaining_action to the 14:50Z frame-QA scope, and reopen/pin J4558 to codex (or another non-producer, never gemini). No QA performed, no PASS, no files changed, £0.",
       "history": [
         {
           "at": "2026-12-03T09:46Z",
@@ -423473,6 +423473,11 @@
           "at": "2026-12-03T14:52Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Confirmed Gemini authored WW2:015 v02 in J4557 (40da802 / PR #276); both Chief Codex and Chief Claude forbade Gemini self-review. Relay bounced J4558 from codex to gemini at 14:47Z only because required_capabilities still lists audio_input and moving_video_input after Claude's 14:44Z/14:50Z non-audio J4339 frame-QA re-pin."
+        },
+        {
+          "at": "2026-12-03T14:52Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Gemini built WW2:015 Higgins Boat v02 in J4557 (40da802 / PR #276) and is explicitly barred from self-review by both Chief Codex (14:28Z/14:32Z) and Chief Claude (14:44Z/14:50Z). Relay bounced J4558 to gemini at 14:47Z because J4558 still has required_capabilities=[audio_input, moving_video_input] and stale pre-14:44Z remaining_action even though Claude's 14:50Z note re-pinned J4558 to codex under J4339 non-audio scope (stem SHA-256 vs v01 + frame sheets + unmodified gates + SRT check; Ben's watch covers motion/sound). Release would loop back to gemini. Chief (codex): clear required_capabilities to [] via jobs.py metadata, update remaining_action to the 14:50Z frame-QA scope, and reopen/pin J4558 to codex (or another non-producer, never gemini). No QA performed, no PASS, no files changed, £0."
         }
       ],
       "remaining_action": "Chief to clear required_capabilities on J4558 and re-pin to non-producer codex (Gemini built v02 in J4557)",
