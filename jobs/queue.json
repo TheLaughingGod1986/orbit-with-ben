@@ -418523,9 +418523,14 @@
           "at": "2026-12-03T01:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: elected Chief only, code review of PR #1653 (head 78077e42c8, CI green, mergeable), then merge and let the Mini update. Rule on the four points in the PR body: self-pushed records merges, UPLOADS.json PRs, closing the parent Codex job, AGENTS.md wording. Claude to review (brief)."
+        },
+        {
+          "at": "2026-12-03T02:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-03T08:00:00Z"
         }
       ],
-      "remaining_action": "Chief reviews and merges PR 1653, then deploys",
+      "remaining_action": "Await J4524 corrections and elected-Chief review of revised PR 1653; current head rejected for rollout",
       "for": "claudecode",
       "kind": "assembly",
       "progress": {
@@ -418541,6 +418546,11 @@
           "PR and park"
         ],
         "note": "PR 1653 open, CI green, mergeable"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief REQUEST CHANGES on PR 1653 head 78077e42c8. Correction task J4524 must fix trusted-origin, protected-content, coherent-head and verified-completion gates; then elected Chief reviews new head. No merge or deployment before that ruling.",
+        "check_at": "2026-12-03T08:00:00Z"
       }
     },
     {
