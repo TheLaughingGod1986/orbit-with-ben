@@ -422204,9 +422204,14 @@
           "at": "2026-12-03T08:47Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-03T08:48Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Close the reopened parent review so the picture job can proceed",
+      "remaining_action": "Verify that the Darwin runner review and merges are complete",
       "kind": "review",
       "recheck_of": "J4544",
       "due": "2026-12-03T09:45:20+00:00",
@@ -422222,11 +422227,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-03T08:47Z",
+        "at": "2026-12-03T08:48Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the waiting condition",
+          "Verify completion evidence",
+          "Reopen the parent and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
