@@ -431698,9 +431698,14 @@
           "at": "2026-12-03T21:20Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR 906 (audit, nothing posted). Rule (1) whether reserve/release events still bar the seven exact-100 entries under 6806439304 test 2; ready apply command in REPORT.md; (2) reviewed reversal method for rods t1 (failed, no debit); (3) Lyell t3 fell 50 not 100: authorise read-only Google credit activity 26-28 Nov or rule"
+        },
+        {
+          "at": "2026-12-03T21:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief rules on test 2 for seven entries, a rods t1 reversal method, and Lyell t3",
+      "remaining_action": "Resolve the two remaining old charges before anesthesia generation",
       "due": "2026-12-04T18:00:00Z",
       "kind": "qa",
       "plain": "Settle the old Flow charges blocking anesthesia scenes",
@@ -431730,7 +431735,12 @@
         "HOS:009",
         "HOS:013",
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 7393186293: seven charges reconciled, unresolved liability 200. Await J4656 reviewed reversal implementation plus independent review/guarded apply, and J4657 provider history evidence plus Chief ruling on Lyell t3. Confirm both entries settled through reviewed methods before reopening; J4639/J4640 remain gated.",
+        "check_at": "2026-12-04T12:00:00Z"
+      }
     },
     {
       "id": "J4654",
