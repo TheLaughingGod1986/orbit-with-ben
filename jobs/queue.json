@@ -1,5 +1,5 @@
 {
-  "next_id": 4683,
+  "next_id": 4684,
   "jobs": [
     {
       "id": "J0001",
@@ -434781,6 +434781,38 @@
         "HOS:009",
         "HOS:010"
       ]
+    },
+    {
+      "id": "J4683",
+      "title": "J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Review HOS PR #916 at head 26835432 (https://github.com/TheLaughingGod1986/history-of-science/pull/916).\n\nIndependently review the HOS J4682 pull request and its full diff. Producer is codex; a different reviewer is required. Check exact 009/010 session_blocked semantics against pinned 013 b1ad0a55 without changing 013, actual-account-copy and candidate replay, unknown-event refusal, bounded inventory coverage and every incompatible/unresolved copy, process evidence, and guarded wrapper locks/hash pins/proof/idempotence/account-only crash recovery. Verify all tests and privacy. Do not apply anything, deploy readers, delete copies, generate, spend, change any existing hold or merge from this advisory review. Write independent findings as a HOS PR, then hand to elected Chief for the protected merge decision; producer must not approve its own work. Existing J4659/J4653/J4639/J4640/J4679 holds stay. This review is prerequisite preparation for HOS 011 pilot, due 5 Dec 18:00 UTC. Report real limitations; scan completeness is a measured filesystem boundary, not proof all dynamic imports are resolved. A separate deployment/guarded-apply job and independent decision remain necessary after review.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/916",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T00:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T00:35Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently review the Flow reader fixes, inventory and guarded correction without applying anything",
+      "due": "2026-12-05T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently checking the repaired shared credit readers and correction tool"
     }
   ],
   "focus": [
