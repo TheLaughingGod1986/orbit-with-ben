@@ -443888,20 +443888,25 @@
           "at": "2026-12-04T22:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:30Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: v03 selection repair done in the 7-min budget: Part 03 only, 3 windows (3.70-9.50, 47.80-56.40, 0.00-3.40), 44 words, 17.80 s; surprise 'Moon isn't held up at all' ~1.3-1.6 s; loop 'Newton's answer was so simple it is easy to miss: the Moon isn't held up at all'. HOS PR 926 @ aefc03a0 v03/SELECTION.md. Lock job J4788 queued."
         }
       ],
-      "remaining_action": "Repair the Newton narration within the seven remaining selection minutes, then obtain a fresh independent lock before rendering",
+      "remaining_action": "Wait for the independent v03 selection lock (J4788), then Gemini display check, build v03 and run six gates",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-04T22:26Z",
-        "by": "codex",
-        "note": "J4782 FIX: selection lock is not complete; restore honest 1/6 progress. Ruling and exact bounded follow-up at HOS PR 926"
+        "at": "2026-12-04T22:30Z",
+        "by": "claudecode",
+        "note": "v03 selection repair done in the 7-min budget: Part 03 only, 3 windows (3.70-9.50, 47.80-56.40, 0.00-3.40), 44 words, 17"
       }
     },
     {
