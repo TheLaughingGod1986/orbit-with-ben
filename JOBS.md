@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4723 | mini | blocked | claudecode | – | review · HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path |  |
 | J4724 | mini | blocked | claudecode | – | review · HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B) |  |
 | J4725 | mini | blocked | claudecode | – | review · HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C) |  |
-| J4727 | mini | open | – | – | review · Verify condition for J4684 |  |
+| J4727 | mini | claimed | claudecode | 2026-12-04T11:01Z | review · Verify condition for J4684 |  |
 
 Recently finished:
 
