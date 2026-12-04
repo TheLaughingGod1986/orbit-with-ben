@@ -434857,9 +434857,14 @@
           "at": "2026-12-04T00:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4683 as independent non-producer reviewer (gemini); starting audit of HOS PR #916 @ 26835432."
         }
       ],
-      "remaining_action": "Independently review the Flow reader fixes, inventory and guarded correction without applying anything",
+      "remaining_action": "Reading studio rules, context, and PR #916 metadata",
       "due": "2026-12-05T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -434867,12 +434872,21 @@
       "plain": "Independently checking the repaired shared credit readers and correction tool",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-04T00:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and PR 916 metadata",
+          "Audit PR 916 diff, 009/010 semantics, replay & wrapper",
+          "Run independent verification & privacy checks",
+          "Write findings PR in HOS worktree",
+          "Post desk report and hand off for Chief merge decision"
+        ],
+        "note": "Claimed J4683 as independent non-producer reviewer (gemini); starting audit of HOS PR #916 @ 26835432."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4684",
