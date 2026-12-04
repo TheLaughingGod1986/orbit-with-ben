@@ -438797,13 +438797,13 @@
       "stage": "",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-04T09:13Z",
-      "eta": "2026-12-04T09:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T08:14Z",
-      "result": "",
+      "result": "Chief ruling: satisfied by prior execution. Reviewed apply code: distinct proven keys validated before first write; only reconcile_posted under WriterLock. Merged owner HOS PR 907 at 355924c94e5508c30a3624953757d4651207f5c2 already supplies ruling and APPLIED.json. Fresh locked read: seven postings exactly once at 2026-12-03T21:43:04Z, receipt evidence matches; historical ledger-prefix SHA 70f03171308989129e0b1f6dbcccda2c44e0260356d952c3b83b4e8cdaacbc6e -> 7a3c5c82e7df714402229bf889426f4dda1cfb0468e6c21e80872e36d0ce5a60 proves 900 -> 200 unposted. Current SHA e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1, unposted 100, pending false. No replay, ledger change, Create or spend. Follow-up J4724 retains failed rods t1; J4725 done. Production gates unchanged. No external wait. Explicit user Chief priority recorded to permit completion through plan-pace guard.",
       "history": [
         {
           "at": "2026-12-04T08:14Z",
@@ -438839,6 +438839,11 @@
           "at": "2026-12-04T09:13Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:13Z",
+          "by": "codex",
+          "what": "done: Chief ruling: satisfied by prior execution. Reviewed apply code: distinct proven keys validated before first write; only reconcile_posted under WriterLock. Merged owner HOS PR 907 at 355924c94e5508c30a3624953757d4651207f5c2 already supplies ruling and APPLIED.json. Fresh locked read: seven postings exactly once at 2026-12-03T21:43:04Z, receipt evidence matches; historical ledger-prefix SHA 70f03171308989129e0b1f6dbcccda2c44e0260356d952c3b83b4e8cdaacbc6e -> 7a3c5c82e7df714402229bf889426f4dda1cfb0468e6c21e80872e36d0ce5a60 proves 900 -> 200 unposted. Current SHA e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1, unposted 100, pending false. No replay, ledger change, Create or spend. Follow-up J4724 retains failed rods t1; J4725 done. Production gates unchanged. No external wait. Explicit user Chief priority recorded to permit completion through plan-pace guard."
         }
       ],
       "remaining_action": "Record verified completion of the seven historical Flow charges",
@@ -438869,7 +438874,8 @@
         ],
         "note": "Review steps independently complete; original seven postings and both ledger-prefix hashes verified, no live mutation. R"
       },
-      "urgent": 6
+      "urgent": 6,
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/907"
     },
     {
       "id": "J4724",
