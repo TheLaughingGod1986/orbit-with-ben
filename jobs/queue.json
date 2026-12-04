@@ -442857,13 +442857,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T18:04Z",
-      "eta": "2026-12-04T20:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T18:01Z",
-      "result": "",
+      "result": "Condition for J4755 not met. J4757 publication is done: PR 1713 head 37128b80dd on origin, Rules CI pass, core skipped. PR 1713 is still OPEN and not merged. Elected-Chief final-head check and merge still needed. J4755 wait re-set with --recheck J4767, check-at 2026-12-04T22:00Z. J4749/J4753 stay held. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-12-04T18:01Z",
@@ -442884,6 +442884,11 @@
           "at": "2026-12-04T18:05Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: PR 1713 OPEN, not merged; head 37128b80dd (J4757 publication done), Rules CI pass"
+        },
+        {
+          "at": "2026-12-04T18:05Z",
+          "by": "claudecode",
+          "what": "done: Condition for J4755 not met. J4757 publication is done: PR 1713 head 37128b80dd on origin, Rules CI pass, core skipped. PR 1713 is still OPEN and not merged. Elected-Chief final-head check and merge still needed. J4755 wait re-set with --recheck J4767, check-at 2026-12-04T22:00Z. J4749/J4753 stay held. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Re-set J4755 wait and finish verification",
