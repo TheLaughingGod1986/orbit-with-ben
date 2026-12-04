@@ -442737,9 +442737,14 @@
           "at": "2026-12-04T18:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T18:06Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief completes J4461 (Rule-6 first-1,200-word read and Pilot 2 script ruling for WW2:012), then check live ElevenLabs balance plus retake margin and record narra",
+      "remaining_action": "Inspect J3536/J4461 history, ww2 main, open PRs, queue jobs and #1353",
       "kind": "review",
       "recheck_of": "J3536",
       "mini_only": true,
@@ -442756,11 +442761,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T18:05Z",
+        "at": "2026-12-04T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3536/J4461, ww2 main, PRs and #1353",
+          "Verify ElevenLabs balance and all preconditions",
+          "Update J3536 wait or reopen and close J4765"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4766",
