@@ -434458,6 +434458,11 @@
           "at": "2026-12-04T00:42Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge code PR #1703 (head 1fe103b334, Rules check green). review-progress now finds the caller's own slot by agent, job and live lease. Not changed: board_publish.chief_work still reads only active.json; run_locked leaves an active file behind when a slot loses the selection race."
+        },
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief reviews and merges PR 1703",
@@ -434474,7 +434479,8 @@
           "Open the code PR"
         ],
         "note": "PR 1703 open, checks green"
-      }
+      },
+      "escalated_at": "2026-12-04T02:09Z"
     },
     {
       "id": "J4674",
@@ -435164,6 +435170,11 @@
           "at": "2026-12-04T01:30Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T20:00:00Z"
+        },
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Repair the review findings, then independently verify the revised credit tool",
@@ -435191,7 +435202,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded: J4688 must repair PR 916 and J4689 must independently accept the exact revised head before a protected code decision. Current head 26835432 is rejected. Separate deployment ruling and J4659 application gates still apply.",
         "check_at": "2026-12-04T20:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-04T02:09Z"
     },
     {
       "id": "J4683",
@@ -435505,12 +435517,18 @@
           "at": "2026-12-04T01:01Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Release J4603 hold (Option A: cancel + --mini-only replacement, or Option B: reopen + reroute to codex) so MacBook cannot loop a 3rd time",
       "kind": "chief",
       "plain": "Elected Chief releases J4603 hold and pins WW2 018 Stuka v02 to the Mini",
-      "mini_only": true
+      "mini_only": true,
+      "escalated_at": "2026-12-04T02:09Z"
     },
     {
       "id": "J4687",
