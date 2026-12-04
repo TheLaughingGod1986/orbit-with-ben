@@ -1,5 +1,5 @@
 {
-  "next_id": 4755,
+  "next_id": 4756,
   "jobs": [
     {
       "id": "J0001",
@@ -441716,6 +441716,36 @@
         "condition": "034 Pluto long jaAIgi5WuSM authenticated YouTube state must confirm Public and Orbit With Ben identity after J4749 schedule swap to 2026-12-06T18:00:00Z (fresh read-only CDP 9223 Studio check 2026-12-04T15:39Z confirmed Orbit With Ben session active, no sign-in challenge, and jaAIgi5WuSM is Scheduled / Your video is not public; time alone is not approval)",
         "check_at": "2026-12-06T18:05:00Z"
       }
+    },
+    {
+      "id": "J4755",
+      "title": "J4753 follow-up: reconcile unuploaded reservations and finish PR 1713",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling codex on J4753, 4 Dec 2026: FIX before merging PR 1713. Reviewed head 48fb6c079dcee4b87ffa1e61ee89b6aa933f3866. The eight-ID authenticated readback, live-title companion, restored 031 Buffer media and preserved J4746 UPLOADS record are accepted as records evidence. All eight changed JSON files parse. Rules CI succeeded; core check skipped. This is not whole-calendar acceptance or a film-stage PASS. Keep original J4749 and J4753 held until this repair and elected-Chief acceptance.\n\nComplete this records-only correction on PR 1713 (or a clearly linked replacement), from a clean worktree:\n1. Preserve every existing live YouTube schedule, title, description and test, and every newer main record. No YouTube/Buffer writes, upload, spend or public playback. Keep immutable manifests and masters.\n2. Read the complete authenticated scheduled Shorts calendar and all unuploaded reservations in queue/status/packages. Give existing live schedules priority over these conflicting unuploaded reservations. Withdraw Uranus J2896 18 Dec (occupied by Titan McBNig_XScA), J2895 old 19 Dec and later 23 Dec reservation (occupied by v6euXX2omz4 and emKN9xjDswI), and Pluto J3065 stale 23 Dec / J3066 stale 21 Dec instructions.\n3. Chief authorizes the worker to assign replacement PLANNED reservations using this deterministic rule: retain proposed J3066 11 Dec and J3065 13 Jan only if the combined calendar verifies them free and spacing-safe; otherwise choose their next qualifying slot. Then assign J2896 followed by J2895 to the earliest unoccupied locked OWB slot after their existing proposed dates and after the parent is due public. Slots Mon/Wed/Fri/Sat 11:30 London only. One Short per day, no displacement of live schedules or other valid reservations. Apply LEARNINGS rule 35 against the full ordered calendar (same object as well as parent); use two intervening other-topic Shorts conservatively where the earlier Short has no mature stayed-to-watch evidence. Never count an unapproved/unready placeholder as guaranteed spacing: explicitly flag that dependency and recheck before actual upload.\n4. Update the four jobs' operative title/body/remaining-action slot instructions and 033/034 status together so old contradictory dates cannot be executed. Preserve status blocked, public-parent conditions, Ben watch gates, approval evidence and check dates. Reservation is not upload approval. Remove obsolete statements in 029/034 status that Chief still needs to move already-moved holds. Leave studio/plan.json unchanged: main already records Pluto 6 Dec and Betelgeuse 13 Dec and preserves the format-test pause.\n5. Store a sanitized ordered calendar with live-versus-planned, job/ID, subject, slot, parent gate and intervening-subject checks. Validate JSON, regenerate STATUS.md using the normal studio tooling, run required checks, review semantic diff against current main and privacy-check it. Update PR description to final scope and exact checked head. No generic collision-free claim based only on the eight changed videos.\n\nThen return the complete records repair for elected-Chief review and merge; do not close original J4749/J4753 yourself. This work is ready now, not waiting for Ben or a date. Any actual external blocker needs its own evidence and concrete retry date.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T15:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T15:45Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reconcile reserved Short dates and finish the schedule records repair",
+      "due": "2026-12-05T10:00:00Z",
+      "kind": "assembly",
+      "plain": "Correct conflicting planned Short dates for Uranus and Pluto"
     }
   ],
   "focus": [
