@@ -438820,9 +438820,14 @@
           "at": "2026-12-04T08:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; J4723 (entries 1-7) blocked and J4724 (entry 8) open, so unposted will not reach 0 from this job alone"
         }
       ],
-      "remaining_action": "HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C)",
+      "remaining_action": "Open the Flow credits activity page read-only and find 26-28 Nov rows",
       "kind": "review",
       "mini_only": true,
       "rerouted_from": {
@@ -438835,12 +438840,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T08:34Z",
+        "of": 4,
+        "at": "2026-12-04T08:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Flow credit activity (read-only)",
+          "Decide entry 9 per ruling C",
+          "Post entry 9 and read back",
+          "PR and report"
+        ],
+        "note": "Claimed; J4723 (entries 1-7) blocked and J4724 (entry 8) open, so unposted will not reach 0 from this job alone"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J4726",
