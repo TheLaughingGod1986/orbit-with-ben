@@ -431040,9 +431040,14 @@
           "at": "2026-12-04T10:00Z",
           "by": "relay",
           "what": "condition verification queued: J4732"
+        },
+        {
+          "at": "2026-12-04T10:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
         }
       ],
-      "remaining_action": "When J4625's reviewed workflow exists, read the checks on the exact PR 277 head and hand them to J4585",
+      "remaining_action": "Chief to close J4627 as superseded (PR 277 merged, J4585 done)",
       "kind": "facts",
       "plain": "Correcting the evidence check for the P-38 film before its script is revised",
       "progress": {
@@ -431063,9 +431068,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Genuine green CI on ww2 PR #277 head f82ae975 depends on J4625 (open): 0 check runs, 0 statuses, 0 workflows on 3 Dec. Corrected report is pushed and ready for J4585 review",
-        "check_at": "2026-12-04T11:00:13+00:00",
-        "recheck_task": "J4732"
+        "condition": "Unmet and now moot: ww2 PR 277 head f82ae975 still has 0 check runs, 0 statuses, 0 workflow runs (gh API, 4 Dec 10:06Z); the only evidence run touching it (J4625 run 47211429882, head 11a67d29) failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR 277 was already merged by Chief sweep 3 Dec 19:43Z (merge c93f65a3) and J4585 closed done by claude 19:46Z, so nobody needs this hand-off. Parked for Chief: close J4627 as superseded.",
+        "check_at": "2026-12-05T10:00:00Z",
+        "last_recheck": "J4732",
+        "checked_at": "2026-12-04T10:03:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
