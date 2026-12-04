@@ -435629,8 +435629,8 @@
       "stage": "",
       "after": "J4590",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -435641,12 +435641,28 @@
           "at": "2026-12-04T01:39Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T01:39Z",
+          "by": "codex",
+          "what": "J4590 pre-air read queued with a dated verification, not a schedule approval"
+        },
+        {
+          "at": "2026-12-04T01:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-09T12:00:00Z"
         }
       ],
-      "remaining_action": "J4590 pre-air check: actual Uranus Short spacing and Buffer state",
+      "remaining_action": "Check actual intervening Shorts and Buffer before the Uranus Short airs",
       "due": "2027-01-10T18:00:00Z",
       "kind": "studio",
-      "plain": "Check that other subjects separate the Uranus Short from the earlier planet Shorts"
+      "plain": "Check that other subjects separate the Uranus Short from the earlier planet Shorts",
+      "hold": {
+        "type": "date",
+        "condition": "Pre-air actual Shorts sequence read at 2027-01-09T12:00Z; verify Rule 35 and Buffer, escalate failure before air",
+        "check_at": "2027-01-09T12:00:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
