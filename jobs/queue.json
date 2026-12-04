@@ -434939,13 +434939,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-04T00:51Z",
-      "eta": "2026-12-04T02:51Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T00:43Z",
-      "result": "",
+      "result": "Waiting for: Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.",
       "history": [
         {
           "at": "2026-12-04T00:43Z",
@@ -434996,9 +434996,19 @@
           "at": "2026-12-04T00:55Z",
           "by": "codex",
           "what": "step 2 of 3 done: Evidence committed in PR 1704; 13 privacy tests pass. Publication confirmed; admin label check cannot finish without Meta sign-in."
+        },
+        {
+          "at": "2026-12-04T00:55Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds."
+        },
+        {
+          "at": "2026-12-04T00:55Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Sign in to Meta Business Suite on the Mini, then verify the existing Reel’s AI label",
+      "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
       "due": "2026-12-04T01:30:00Z",
       "kind": "studio",
       "plain": "Checking the AI label on the St Nazaire Facebook clip",
@@ -435017,7 +435027,12 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "ben",
+        "condition": "Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.",
+        "check_at": "2026-12-04T09:00:00Z"
+      }
     },
     {
       "id": "J4685",
