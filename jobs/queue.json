@@ -443636,8 +443636,8 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-04T22:28Z",
       "eta": "",
       "created_by": "refill",
@@ -443923,6 +443923,11 @@
           "at": "2026-12-04T22:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T02:30:00Z"
+        },
+        {
+          "at": "2026-12-04T22:50Z",
+          "by": "codex",
+          "what": "cancelled: J4788 FIX recorded on HOS PR 926 commit 7be0f206, v03/SELECTION_LOCK.md: final and opening lines are two complete sentences, not the required sentence loop. All 15 selection minutes exhausted. Stop HOS 009 s06; no further search, render, display-claims job, spend or film switch. Preserve all drafts and evidence. No external wait or retry; no Short PASS. Any future attempt needs a separately scoped editorial job."
         }
       ],
       "remaining_action": "Build v03 after J4788 LOCK; stop s06 if FIX on the loop",
