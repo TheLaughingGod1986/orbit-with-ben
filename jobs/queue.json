@@ -434170,9 +434170,14 @@
           "at": "2026-12-04T00:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Repair review progress without changing authority checks",
+      "remaining_action": "Repair slot-aware review progress",
       "kind": "assembly",
       "plain": "Fix progress updates for reviews running in the second worker slot",
       "progress": {
@@ -434180,8 +434185,11 @@
         "of": 3,
         "at": "2026-12-04T00:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find the cause",
+          "Fix and test",
+          "Open the code PR"
+        ]
       }
     },
     {
