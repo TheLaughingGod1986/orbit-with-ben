@@ -122,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4681 | mini | blocked | macbook | – | studio · First-day check at 6 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4683 | mini | open | – | – | 011 picture · for gemini · review · `gemini-argon` · J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool | https://github.com/TheLaughingGod1986/history-of-science/pull/916 |
+| J4684 | mini | open | – | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
 
 Recently finished:
 
