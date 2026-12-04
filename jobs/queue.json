@@ -441168,13 +441168,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T14:53Z",
-      "eta": "2026-12-04T15:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T14:47Z",
-      "result": "",
+      "result": "parked for Chief: live YouTube swaps (jaAIgi5WuSM -> 6 Dec 18:00Z, vP1BbqZ_dnM -> 13 Dec 18:00Z, 6 Shorts rotated in order/rule-35 clean), live Buffer sync, gemini holds (J4294/J3066/J3065 -> 6 Dec 18:05Z) and studio thread rule-6 report (#7415373668) all done. Chief actions needed: (1) merge PR #1713 (status.json, UPLOADS.json, BUFFER_POSTS.json, library.json) and update studio/plan.json; (2) shift 3 non-gemini holds blocked by jobs.py holder/Chief guard: J0923 & J4155 -> 2026-12-13T18:05:00Z, J4297 -> 2026-12-06T18:05:00Z; (3) optionally queue post-public pinned-comment job for jaAIgi5WuSM on 6 Dec 18:05Z.",
       "history": [
         {
           "at": "2026-12-04T14:47Z",
@@ -441215,6 +441215,11 @@
           "at": "2026-12-04T15:07Z",
           "by": "gemini",
           "what": "step 5 of 5 done: All 8 YouTube schedules swapped & reload-verified (API + Studio CDP 9223), Buffer synced live, J4294/J3066/J3065 moved to 6 Dec 18:05Z, PR #1713 opened, rule-6 report posted (#7415373668)."
+        },
+        {
+          "at": "2026-12-04T15:07Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: live YouTube swaps (jaAIgi5WuSM -> 6 Dec 18:00Z, vP1BbqZ_dnM -> 13 Dec 18:00Z, 6 Shorts rotated in order/rule-35 clean), live Buffer sync, gemini holds (J4294/J3066/J3065 -> 6 Dec 18:05Z) and studio thread rule-6 report (#7415373668) all done. Chief actions needed: (1) merge PR #1713 (status.json, UPLOADS.json, BUFFER_POSTS.json, library.json) and update studio/plan.json; (2) shift 3 non-gemini holds blocked by jobs.py holder/Chief guard: J0923 & J4155 -> 2026-12-13T18:05:00Z, J4297 -> 2026-12-06T18:05:00Z; (3) optionally queue post-public pinned-comment job for jaAIgi5WuSM on 6 Dec 18:05Z."
         }
       ],
       "remaining_action": "Chief: merge PR #1713, shift non-gemini holds J0923/J4155 (13 Dec) & J4297 (6 Dec), update plan.json",
