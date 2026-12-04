@@ -432538,9 +432538,14 @@
           "at": "2026-12-04T01:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T01:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Finish PR 289 after J4646/J4647: preserve v02, repair only flagged lines/cues, fix the single-thumbnail launch plan and stale status; no duplicate rewrite.",
+      "remaining_action": "Inspect J4626, J4631, J4646, J4585, and WW2 PRs for film 019",
       "kind": "review",
       "recheck_of": "J4626",
       "due": "2026-12-03T22:02:26+00:00",
@@ -432555,12 +432560,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T01:05Z",
+        "of": 4,
+        "at": "2026-12-04T01:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4626 and related WW2 019 jobs/PRs",
+          "Check PR #289/#300/#277/#279 and queue state",
+          "Apply queue update for J4626 (wait/reopen/supersede check)",
+          "Post report and finish J4652"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4653",
