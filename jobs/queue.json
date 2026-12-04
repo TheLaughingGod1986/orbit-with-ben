@@ -428824,9 +428824,14 @@
           "at": "2026-12-04T04:02Z",
           "by": "relay",
           "what": "condition verification queued: J4704"
+        },
+        {
+          "at": "2026-12-04T04:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T10:10:00Z"
         }
       ],
-      "remaining_action": "Chief reopens on the Mini; then write Stuka script v02 and request a fresh stranger read",
+      "remaining_action": "Elected Chief executes open job J4686 to release J4603 hold and pin WW2 018 Stuka script v02 off MacBook",
       "kind": "script",
       "plain": "Rewriting the Stuka opening so the blackout story starts promptly",
       "rerouted_from": {
@@ -428846,13 +428851,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "MET (J4645): Mini git in ww2-channel works (clean worktree from origin/main; push dry run OK) and PRs 278 + 286 are merged. No v02 found. Waiting only for Chief to reopen it on the Mini, pinned off the MacBook, which has refused it twice.",
-        "check_at": "2026-12-04T05:02:44+00:00",
-        "last_recheck": "J4645",
-        "checked_at": "2026-12-03T21:58:46+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4704"
+        "type": "dependency",
+        "condition": "Technical prerequisites remain MET (re-verified live in J4704 at 2026-12-04T04:08Z: Mini ww2-channel detached worktree from origin/main cd81a86 + git push --dry-run OK; PRs #278 and #286 merged; 018/01_Script has v01 only with no v02 files, remote branches, or open PRs; all original gates intact). Unmet: elected Chief has not yet executed open mini_only Chief job J4686 to release J4603 hold and pin WW2 018 script v02 off MacBook (MACBOOK_CLIS includes claudecode; use J4686 Option A cancel + --mini-only replacement or Option B reopen + reroute to codex). Workers cannot release a verified hold (do_reopen).",
+        "check_at": "2026-12-04T10:10:00Z",
+        "last_recheck": "J4704",
+        "checked_at": "2026-12-04T04:09:32+00:00",
+        "checked_by": "gemini"
       }
     },
     {
