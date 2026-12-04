@@ -436007,6 +436007,11 @@
           "at": "2026-12-04T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J4766"
+        },
+        {
+          "at": "2026-12-04T18:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T22:30:00Z"
         }
       ],
       "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
@@ -436031,10 +436036,12 @@
         "HOS:010"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief review of J4689: PR 916 faf8f708 remains unaccepted. Independent Mini-only Gemini completion J4696 must supply the missing real-copy tests, remaining registry audit and process-guard boundary adjudication; J4689 must then record the protected decision. Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
-        "check_at": "2026-12-04T19:01:17+00:00",
-        "recheck_task": "J4766"
+        "type": "input",
+        "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, 0 reviews/comments, no ruling file or commit as of 2026-12-04 18:10Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
+        "check_at": "2026-12-04T22:30:00Z",
+        "last_recheck": "J4766",
+        "checked_at": "2026-12-04T18:03:20+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
