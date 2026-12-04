@@ -442635,6 +442635,11 @@
           "at": "2026-12-04T18:03Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T11:35:00Z"
+        },
+        {
+          "at": "2026-12-04T18:41Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Read the Moon Short’s 24-hour Studio figures on 5 December and check whether it reached the Shorts feed.",
@@ -442663,7 +442668,8 @@
         "condition": "Chief ruling (codex, 4 Dec): accept six-hour BEHIND evidence, zero reported faults; leave live video unchanged. Wait until 24 hours after publication for a new read. When released, perform the original read-only Studio checklist at 24h (record --hours 24, not 6), verify signed-in HOS channel, retain 6h reading, capture available feed/shown/stayed/APV and exact unavailable labels, rerun judge. If a fault or BEHIND remains, return evidence to Chief; otherwise close. Missing reach is unknown, not proof of zero feed distribution. No title/cover/visibility edits, no reupload or spend.",
         "check_at": "2026-12-05T11:35:00Z",
         "release": "auto"
-      }
+      },
+      "escalated_at": "2026-12-04T18:41Z"
     },
     {
       "id": "J4764",
@@ -442718,6 +442724,11 @@
           "at": "2026-12-04T17:41Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: first-day check, Verdict: FAULT\nPR #1717 (branch macbook/J4764; 05_Analytics/owb/launch/5qw8oW5Pwpc.json, commit f63cdc899f; 100/100 unittest OK across test_launch_check.py, test_email_ratchet.py, test_no_private_network.py; read-only Studio read 17:34-17:37Z 4 Dec on CDP 9223, verified Orbit With Ben UC_esArsDKd3GJvOkeO0DUog, £0 spend, nothing changed in Studio).\nStep 1 (1 fault): Visibility Public; listed under Shorts tab; Notices/Restrictions empty (\"—\", no copyright claim, Not Made for Kids, no age restriction); SD and HD processing complete; Title and Description (1,876 chars, SHA-256 d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43) match LIVE_LISTING_2026-12-04_J4746.json. Fault: Related video is None in Studio instead of G5uMANXHtNU (\"What Happens When Earth's Magnetic Field Flips? (183 Times So Far)\") as required by the upload package (still pending_studio after J4746 Google Studio reauth prompt).\nStep 2 (6 h Since published): views 167 (within Studio's typical range 110 – 270; no single \"more/less than usual\" offset shown, so --typical omitted), rank 7 of 10 (Dashboard latest-Short card), Shorts feed views 159 (95.2% of 167; YouTube search 3.0% = 5, Other YouTube features 1.8% = 3; no \"Shown in feed\" card present; Engaged views 60), stayed to watch 37.3% (62.7% swiped away), average percentage viewed 64.6% (avg view duration 0:21), likes 4.\n--- judge output:\n\"What Happens When Earth's Magnetic Field Flips?\" (5qw8oW5Pwpc) · Orbit With Ben · Short · went live Fri 4 Dec 11:30 London\nAt 6 h: views 167 · Studio rank 7 of 10 · shown in feed about 426 (from 159 feed views) · stayed to watch 37.3% · average viewed 64.6%\nUsual for this channel: stayed to watch 32.8%, average viewed 67.7%\n\nVerdict: FAULT\n  - Fault: Related video is None in Studio instead of G5uMANXHtNU (\"What Happens When Earth's Magnetic Field Flips? (183 Times So Far)\") as required by the upload package (still pending_studio after J4746 Google Studio reauth prompt).\n  - 167 views at 6 h; the last 10 checked at the same age had 208 (median).\n  - Studio ranks it 7 of 10 against our latest videos at the same age.\n\nWhat is different about this one\n  - It is 34 s long; the last 10 Shorts were 18 to 31 s.\n  - \"Earth\" was in the title of 6 earlier Shorts: they had 300 views by the next morning (median), against 194 for all Shorts.\n  - The title starts with \"What\", like 4 earlier Shorts: they had 496 views by the next morning (median), against 194 for all Shorts.\n  - It is a second upload of the same video (it replaced C8lPx5N2DwM).\n\nDo now\n  - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's."
+        },
+        {
+          "at": "2026-12-04T18:41Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "PR #1717 opened; parking for Chief (Verdict: FAULT)",
@@ -442736,7 +442747,8 @@
           "Record & judge on PR branch",
           "Report result & studio thread"
         ]
-      }
+      },
+      "escalated_at": "2026-12-04T18:41Z"
     },
     {
       "id": "J4765",
