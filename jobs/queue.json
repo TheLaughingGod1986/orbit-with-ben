@@ -1,5 +1,5 @@
 {
-  "next_id": 4787,
+  "next_id": 4788,
   "jobs": [
     {
       "id": "J0001",
@@ -444882,6 +444882,35 @@
       "remaining_action": "WW2:012 v03 Gemini claims check",
       "kind": "facts",
       "plain": "Check the facts in the rewritten Liberty Ships script"
+    },
+    {
+      "id": "J4787",
+      "title": "WW2:012 v03 first-300/~1200-word read, parity and lock",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Review-lane read and lock of WW2:012 NARRATION_v03 (J4785 draft, ww2-channel PR #315), after the J4786 Gemini claims check and its fixes are merged. Reviewer must not be claudecode (J4785 author).\n\n1. Rule 6: read the first 300 words as a stranger, then through the first ~1,200 words ending on a full paragraph. Test Rule 3 (concrete moment by 0:30, promise by 0:45, main story by 1:00, one background sentence, title not answered in the opening) and Rule 4 (one figure at a time, rounded, across the whole film, including the fracture, build-time and late-film sections). Draft estimates in CHANGES_v03.md: promise ~0:33, Kaiser ~0:50, bottleneck ~1:27 at 135 wpm.\n2. Parity: regenerate the narration from SCRIPT_v03.md (drop the header above ---, # headings, [VISUAL:] lines, and *) and compare with NARRATION_v03.txt. Recompute words, stripped characters (<=21,000) and SHA-256 after any J4786 fixes.\n3. Confirm the five J3523 fixes (C08/C13/C18/C23/C28) and the J4786 findings are in the text.\n4. PASS: lock v03 (update SCRIPT_v03 header, status.json script stage with the hash). Only after the merged facts fixes and the new lock, queue the replacement long VO job against the new hash, with the 17 Dec 18:00 UTC deadline, a fresh live balance covering the whole text plus an explicit retake margin, approved voice/API, no overage and no top-up. Do not reopen J3536 (v02-only). FAIL: give exact rewrite notes back to the script lane.\nNo voice, picture, Shorts, schedule or live changes in this job.\n",
+      "ref": "ww2-channel PR #315",
+      "film": "012",
+      "stage": "script",
+      "after": "J4786",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T22:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:23Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2:012 v03 first-300/~1200-word read, parity and lock",
+      "kind": "review",
+      "plain": "Read the rewritten Liberty Ships opening and lock the script if it passes"
     }
   ],
   "focus": [
