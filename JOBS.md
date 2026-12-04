@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4698.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -120,11 +120,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
 | J4693 | any | open | – | – | chief · Chief: rescope J4101 now film 006's 48-hour read (J3947) is cancelled |  |
-| J4698 | mini | claimed | codex | 2026-12-04T03:50Z | assembly · Make board Chief visibility slot-aware and stop orphaned active files on race loss |  |
 | J4699 | mini | claimed | gemini | 2026-12-04T04:45Z | studio · OWB Roman Short: apply J4694 approved source URLs |  |
 
 Recently finished:
 
+- J4698 done: Make board Chief visibility slot-aware and stop orphaned active files on race loss (Chief PASS on head 4e80612f706705b552248bc7f0956722b69a8205: 199 independent tests pass (9 visibility, 17 review-progress, 130 relay, 43 board); live slot-1 probe correct; CI green. Ruling PR1706 comment 7399357501. PR1706 merged to main at 86ee794b01e249065649de99314d234ff8989afc. Follow-up: normal publisher and relay safe-boundary reload; no external wait or further work. Explicit review priority applied to permit administrative closure after pacing blocked claim.)
 - J4697 done: Verify condition for J4689 (UNMET: J4696 is running on Gemini at step 0 of 6, no KEEP/FIX yet; PR 916 faf8f708 and PR 918 b1910bba unchanged and open. J4689 kept blocked, next check 2026-12-04 04:15Z (J4696 ETA 04:10Z). Nothing reopened, merged or applied. Early trigger explained: dependency hold whose after (J4688) is done re-fires until a recheck is recorded; now recorded as an input hold.)
 - J4696 done: J4689: complete independent Mini verification of HOS PR 916 (done)
 - J4695 done: Verify condition for J4681 (Condition met: J4685 (Mini-only, claudecode, 01:04Z) recorded the full checklist, collection time 01:02-01:04Z, metrics (views 0, impressions 0, likes 0, rank 3 of 9) and judge verdict USUAL with 0 faults; evidence 05_Analytics/hos/launch/wiyfRnsTfTY.json, HOS desk issue 694 comment 7397452015. jobs.py reopen J4681 was refused for macbook (Only the elected Chief may release a verified hold), so J4681 is re-held (wait --recheck J4695, check 04:00Z) on: elected Chief releases and closes J4681 with this evidence, no rerun of the read. No branch or PR: queue-only change. Read-only; no YouTube change, no spend.)
@@ -147,4 +147,3 @@ HOS desk report: issue 694 comment 7397452015. Parent: J4681.)
 - J4683 done: J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool (done)
 - J4680 done: Verify condition for J4659 (J4659 condition not met, kept blocked; recheck 2026-12-04T06:30Z. Both readers unchanged on main, account hash unchanged, no repair PR. Queued the missing repair work as J4682. Detached-copy inventory not attempted (part of J4682).)
 - J4677 done: Verify condition for J4639 (J4639 condition not met, kept blocked; recheck 2026-12-05T01:00Z. Unmet: one unposted charge rods_spread t1 (100; J4658/J4659 and PR 908 open) and J4654 date-held to 5 Dec 00:00Z at 0/3. PRs 912/913 confirmed merged.)
-- J4676 done: Verify condition for J3937 (Condition UNMET (verified 2026-12-04T01:20Z): no explicit publication approval from Ben or elected Chief in studio thread #1353 (146 comments since 3 Dec 17:00Z through #7397632665), jobs/queue.json, or OWB/WW2 PRs/remotes; no remote branch/PR/main files for J3937 or J4600. Local commits intact and SHA-256 verified: /Volumes/MiniWork/scratch/J3937-wt codex/J3937-48h at 34a6a219adabbac08ab8b40f231653449ddf5f48 (API.json 37403a19, READ.md 6ad75507, STUDIO_TEXT.json a779fc91) and /Volumes/MiniWork/scratch/J4600-wt codex/J4600-local-review at 6e62812ad151fc9a31805aa532a768a431843cd8 (INPUT_SHA256.json 12afc91d matches all 3 inputs; REVIEW.md 548b3472). Kept J3937 blocked via jobs.py wait --type input --recheck J4676 --check-at 2026-12-04T08:00:00Z; preserved J4606/J4595/J4594/J4632 untouched. No analytics published, no push/bypass/merge, no live edits, £0 spend.)
