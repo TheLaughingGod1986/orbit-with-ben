@@ -443912,15 +443912,20 @@
           "at": "2026-12-04T20:29Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-04T20:30Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read latest 10 public OWB videos via Data API v3 (3 longs: G5uMANXHtNU, F-jImX5h7ws, T3cBBss1F60; 7 Shorts: 5qw8oW5Pwpc, 71tXqugE-AI, BLCuJ4EKic4, xvarZP2aYyE, MScK2CK2ZFg, aAUgIGEuPwQ, GbELka8Yu9U)"
         }
       ],
-      "remaining_action": "Identify the last 10 live OWB videos and read live YouTube metadata",
+      "remaining_action": "Inspect Studio CDP 9223 read-only for end screens and Shorts Related pills, and verify source URLs and chapters",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T20:29Z",
+        "at": "2026-12-04T20:30Z",
         "by": "gemini",
         "plan": [
           "Check latest 10 live OWB videos via YouTube API",
@@ -443928,8 +443933,15 @@
           "Cross-check chapters, sources, and cuts",
           "Write live_fixes report and commit in clean worktree",
           "Block or complete J4777 and post thread report"
-        ]
-      }
+        ],
+        "note": "Read latest 10 public OWB videos via Data API v3 (3 longs: G5uMANXHtNU, F-jImX5h7ws, T3cBBss1F60; 7 Shorts: 5qw8oW5Pwpc,"
+      },
+      "taskKeys": [
+        "OWB:031",
+        "OWB:032",
+        "OWB:028",
+        "OWB:026"
+      ]
     },
     {
       "id": "J4778",
