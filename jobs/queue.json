@@ -443573,13 +443573,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T21:45Z",
-      "eta": "2026-12-04T23:45Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T19:47Z",
-      "result": "",
+      "result": "Waiting for: Spoken selection for HOS 009 s06 v02 needs the review-lane lock in J4782 (Chief ruling 21:40) before any render; selection + Gemini facts on HOS PR #926 at 230ad9d8, 10_Shorts/J4773/v02/",
       "history": [
         {
           "at": "2026-12-04T19:47Z",
@@ -443820,9 +443820,19 @@
           "at": "2026-12-04T21:57Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Step 2 done: Gemini facts complete with URLs+quotes (A,B,C,E,F2,G OK; FLAG card years 1642-1727 vs 1643-1727 and 'physicist'; FLAG title draft 1). Committed HOS branch 230ad9d8 (PR #926) 10_Shorts/J4773/v02/. Lock job J4782 queued."
+        },
+        {
+          "at": "2026-12-04T21:57Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Spoken selection for HOS 009 s06 v02 needs the review-lane lock in J4782 (Chief ruling 21:40) before any render; selection + Gemini facts on HOS PR #926 at 230ad9d8, 10_Shorts/J4773/v02/"
+        },
+        {
+          "at": "2026-12-04T21:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T02:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the selection lock (J4782), then rebuild v02 with the person card moved inside the centre band",
+      "remaining_action": "After J4782 locks the selection: rebuild v02 with the person card inside y578-1113, run six checks, NAS parity, PR + desk post",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -443842,6 +443852,11 @@
           "PR + desk post"
         ],
         "note": "Step 2 done: Gemini facts complete with URLs+quotes (A,B,C,E,F2,G OK; FLAG card years 1642-1727 vs 1643-1727 and 'physic"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Spoken selection for HOS 009 s06 v02 needs the review-lane lock in J4782 (Chief ruling 21:40) before any render; selection + Gemini facts on HOS PR #926 at 230ad9d8, 10_Shorts/J4773/v02/",
+        "check_at": "2026-12-05T02:00:00Z"
       }
     },
     {
