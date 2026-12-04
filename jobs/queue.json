@@ -435183,9 +435183,14 @@
           "at": "2026-12-04T04:02Z",
           "by": "relay",
           "what": "condition verification queued: J4705"
+        },
+        {
+          "at": "2026-12-04T04:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T10:05:00Z"
         }
       ],
-      "remaining_action": "Elected Chief closes J4681 with J4685 evidence (0 faults, verdict USUAL)",
+      "remaining_action": "Elected Chief closes J4681 through J4706",
       "due": "2026-12-04T02:19:00Z",
       "kind": "studio",
       "launch": "wiyfRnsTfTY@6",
@@ -435204,12 +435209,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Elected Chief releases this hold and closes J4681: condition already met, verified by J4695 at 02:02Z. Mini-only follow-up J4685 done by claudecode 01:04Z on HOS Studio CDP 9460 (channel UCXp7HkBIl1LgaznXuZHJyRg), read 01:02-01:04Z; faults 0; views 0, impressions 0, likes 0, rank 3 of 9; launch_check judge verdict USUAL, Nothing to fix. Evidence 05_Analytics/hos/launch/wiyfRnsTfTY.json and HOS desk issue 694 comment 7397452015. Do not rerun the read; reopen was refused for macbook (Only the elected Chief may release a verified hold).",
-        "check_at": "2026-12-04T05:02:44+00:00",
-        "last_recheck": "J4695",
-        "checked_at": "2026-12-04T02:02:43+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4705"
+        "condition": "J4706 done: elected Chief has released this hold and closed J4681. The read itself is complete and verified (J4685: 0 faults, views 0, impressions 0, rank 3 of 9, judge USUAL, re-run 04:03Z by J4705; 05_Analytics/hos/launch/wiyfRnsTfTY.json on main db18ac87ba; HOS desk comment 7397452015). Do not rerun the read.",
+        "check_at": "2026-12-04T10:05:00Z",
+        "last_recheck": "J4705",
+        "checked_at": "2026-12-04T04:04:48+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-04T01:27Z"
     },
