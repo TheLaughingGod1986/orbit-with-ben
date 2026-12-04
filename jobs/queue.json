@@ -443616,13 +443616,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T22:28Z",
-      "eta": "2026-12-05T00:28Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T19:47Z",
-      "result": "",
+      "result": "Waiting for: v03 spoken selection needs independent lock J4788 (not claudecode) before any render; HOS PR 926 @ aefc03a0 10_Shorts/J4773/v03/SELECTION.md",
       "history": [
         {
           "at": "2026-12-04T19:47Z",
@@ -443893,9 +443893,19 @@
           "at": "2026-12-04T22:30Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: v03 selection repair done in the 7-min budget: Part 03 only, 3 windows (3.70-9.50, 47.80-56.40, 0.00-3.40), 44 words, 17.80 s; surprise 'Moon isn't held up at all' ~1.3-1.6 s; loop 'Newton's answer was so simple it is easy to miss: the Moon isn't held up at all'. HOS PR 926 @ aefc03a0 v03/SELECTION.md. Lock job J4788 queued."
+        },
+        {
+          "at": "2026-12-04T22:30Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: v03 spoken selection needs independent lock J4788 (not claudecode) before any render; HOS PR 926 @ aefc03a0 10_Shorts/J4773/v03/SELECTION.md"
+        },
+        {
+          "at": "2026-12-04T22:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T02:30:00Z"
         }
       ],
-      "remaining_action": "Wait for the independent v03 selection lock (J4788), then Gemini display check, build v03 and run six gates",
+      "remaining_action": "Build v03 after J4788 LOCK; stop s06 if FIX on the loop",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -443907,6 +443917,11 @@
         "at": "2026-12-04T22:30Z",
         "by": "claudecode",
         "note": "v03 selection repair done in the 7-min budget: Part 03 only, 3 windows (3.70-9.50, 47.80-56.40, 0.00-3.40), 44 words, 17"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "v03 spoken selection needs independent lock J4788 (not claudecode) before any render; HOS PR 926 @ aefc03a0 10_Shorts/J4773/v03/SELECTION.md",
+        "check_at": "2026-12-05T02:30:00Z"
       }
     },
     {
