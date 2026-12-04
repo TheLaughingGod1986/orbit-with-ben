@@ -412104,9 +412104,14 @@
           "at": "2026-12-04T20:12Z",
           "by": "relay",
           "what": "condition verification queued: J4775"
+        },
+        {
+          "at": "2026-12-04T20:18Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T02:15:00Z"
         }
       ],
-      "remaining_action": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
+      "remaining_action": "Wait for J4437 publication clearance & VO delivery (hold recheck overdue since 2026-12-04T15:00Z), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -412127,12 +412132,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T12:10Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch or PR on origin, J4437 hold recheck due 2026-12-04T15:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-04T21:12:13+00:00",
-        "last_recheck": "J4739",
-        "checked_at": "2026-12-04T12:10:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4775"
+        "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T20:17Z): J4437 (hubble_saa_short_vo_v02_t01, clean local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt, NAS WAV/MP3 SHA-256 intact) still blocked on publication clearance (no remote branch or PR on origin, jobs/reviews/J4437-J4439 and ledger rows absent from origin/main, PR #1689 still open/unmerged, J4437 recheck overdue since 2026-12-04T15:00Z, no new thread #1353 rulings through #7423077261); J4438 (audio_input listening review, after J4437) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment, after J4438) open/unstarted. Keep J4423 held at 1/4.",
+        "check_at": "2026-12-05T02:15:00Z",
+        "last_recheck": "J4775",
+        "checked_at": "2026-12-04T20:18:43+00:00",
+        "checked_by": "gemini"
       }
     },
     {
