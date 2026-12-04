@@ -438829,9 +438829,14 @@
           "at": "2026-12-04T08:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read Stuka script v02 opening as a stranger and check its changed claims",
+      "remaining_action": "Reading WW2 018 script v02 and the channel rules",
       "kind": "review",
       "plain": "A fresh stranger read of the new Stuka script opening, and a check of the facts that changed",
       "rerouted_from": {
@@ -438844,12 +438849,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T08:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v02 script and rules",
+          "Viewer test (Rule 6)",
+          "Check changed claims C07 C17 C01",
+          "Open ww2 PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
