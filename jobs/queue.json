@@ -432954,24 +432954,29 @@
           "at": "2026-12-04T00:02Z",
           "by": "codex",
           "what": "step 2 of 3 done: Failed guard: 009 and 010 reject session_blocked. Live ledgers unchanged; report HOS PR 915 and desk 7396297720."
+        },
+        {
+          "at": "2026-12-04T00:03Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOLD ruling and evidence merged as HOS PR 915 after privacy review and green CI; desk 7396297720. Guard review complete, application not performed."
         }
       ],
-      "remaining_action": "Repair reader compatibility and complete deployment inventory before guarded application",
+      "remaining_action": "Repair incompatible readers and review guarded wrapper before applying correction",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
       "escalated_at": "2026-12-03T23:09Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-04T00:02Z",
+        "at": "2026-12-04T00:03Z",
         "by": "codex",
         "plan": [
           "Check approval and merged code",
           "Verify reader compatibility",
           "Record guarded apply decision"
         ],
-        "note": "Failed guard: 009 and 010 reject session_blocked. Live ledgers unchanged; report HOS PR 915 and desk 7396297720."
+        "note": "HOLD ruling and evidence merged as HOS PR 915 after privacy review and green CI; desk 7396297720. Guard review complete,"
       },
       "taskKeys": [
         "HOS:008"
