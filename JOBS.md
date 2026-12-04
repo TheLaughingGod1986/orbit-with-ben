@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4773 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4782 | mini | blocked | claudecode | – | review · J4773 selection lock: Newton gravity Short s06 spoken lines (HOS) |  |
-| J4785 | mini | open (after J4461) | – | – | 012 script · script · WW2:012 rewrite the opening and reduce figure runs before a new script lock |  |
+| J4785 | mini | claimed | claudecode | 2026-12-05T00:19Z | 012 script · script · WW2:012 rewrite the opening and reduce figure runs before a new script lock |  |
 
 Recently finished:
 
