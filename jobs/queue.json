@@ -435949,9 +435949,14 @@
           "at": "2026-12-04T01:59Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:02Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the Mini-only Newton launch read in J4685, then review its evidence and close or act on faults",
+      "remaining_action": "Reopen J4681 with J4685 evidence (0 faults, USUAL), then close and report",
       "kind": "review",
       "recheck_of": "J4681",
       "due": "2026-12-04T02:19:00+00:00",
@@ -435965,12 +435970,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-04T01:59Z",
+        "at": "2026-12-04T02:02Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold and J4685 evidence",
+          "Reopen or re-hold J4681",
+          "Close and report"
+        ]
       }
     }
   ],
