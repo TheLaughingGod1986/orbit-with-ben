@@ -1,5 +1,5 @@
 {
-  "next_id": 4698,
+  "next_id": 4699,
   "jobs": [
     {
       "id": "J0001",
@@ -436284,6 +436284,34 @@
         ],
         "note": "J4696 still running on Gemini; no verdict yet, PR 916 and 918 heads unchanged"
       }
+    },
+    {
+      "id": "J4698",
+      "title": "Make board Chief visibility slot-aware and stop orphaned active files on race loss",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from J4673 (PR #1703 merged at dfb00be933fded1111a70a2819e9bf3ecfe3755b), covering the two narrow slot-awareness items intentionally left out of J4673:\n\n1. `scripts/board_publish.py` (`chief_work` and any runtime-state snapshot list): read live slot `active-*.json` paired with live `execution-*.json` leases (matching agent, job, slot, `kind == \"chief-review\"`, unexpired, live PID — consistent with `chief_relay.active_review`), with pre-slot `active.json` fallback, so the board displays slot-1 (and higher-slot) Chief reviews and their progress steps instead of reading only `active.json`.\n2. `scripts/chief_relay.py` (`run_locked`): write `write_slot_json(slot, \"active\", ...)` only after winning `_select_lock()` and passing the `other_slot_workers`/`chief_review_elsewhere`/`desk_blocked` checks, so a slot that loses the selection race never leaves an orphaned `active-*.json` file behind.\n\nWork in a clean detached/branch worktree and open a PR for elected-Chief review. Preserve existing slot-0 compatibility and authority/lease guards. Add unit tests in `scripts/test_chief_visibility.py` (slot-1 live review visible on board while slot-0 holds unrelated or stale state; stale/unleased active files ignored) and `scripts/test_chief_relay.py` (losing `_select_lock()` race leaves no `active-*.json`). Run `test_chief_visibility.py`, `test_review_progress.py`, and `test_chief_relay.py`, then park the code PR for Chief review.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-04T02:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T02:33Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make board_publish.chief_work slot-aware and move run_locked active write inside _select_lock",
+      "kind": "assembly"
     }
   ],
   "focus": [
