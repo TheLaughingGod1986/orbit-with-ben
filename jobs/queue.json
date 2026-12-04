@@ -441045,15 +441045,20 @@
           "at": "2026-12-04T14:54Z",
           "by": "codex",
           "what": "step 1 of 4 done: Exact v02b hash pinned; S044 uses NARA 342-FH-3A20162-73470AC engine-maintenance context, S053 uses USAF 080306-F-3927A-059 P-51B airframe context. Both crops inspected. Detached tmux J4747-v02c runs full frame comparison and gates."
+        },
+        {
+          "at": "2026-12-04T14:56Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Replacement segments rendered; original AAC packet hash matches and full decode succeeded. Full decoded-frame comparison and both pixel gates continue detached in tmux J4747-v02c. Checkpoint 83bf73e at /private/tmp/J4747-ww2; privacy checks clean. Log ~/_desk/logs/J4747-v02c.log; completion ~/_desk/logs/J4747-v02c.done. Do not duplicate."
         }
       ],
-      "remaining_action": "Rendering the two replacement shots and verifying every unchanged frame and audio packet",
+      "remaining_action": "Finish full frame verification and picture checks, then publish the P-51 correction for review",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-04T14:54Z",
+        "at": "2026-12-04T14:56Z",
         "by": "codex",
         "plan": [
           "Inspect exact cut and replacement sources",
@@ -441061,7 +441066,7 @@
           "Run gates and verify NAS copy",
           "Commit and open review"
         ],
-        "note": "Exact v02b hash pinned; S044 uses NARA 342-FH-3A20162-73470AC engine-maintenance context, S053 uses USAF 080306-F-3927A-"
+        "note": "Replacement segments rendered; original AAC packet hash matches and full decode succeeded. Full decoded-frame comparison"
       },
       "taskKeys": [
         "WW2:011"
