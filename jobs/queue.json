@@ -435662,13 +435662,13 @@
       "stage": "picture",
       "after": "J4688",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-04T01:49Z",
-      "eta": "2026-12-04T03:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T01:29Z",
-      "result": "",
+      "result": "parked for Chief: MacBook code/diff/security/privacy audit of HOS PR #916 (faf8f708) found 0 blocking code defects (recorded in HOS PR #918, b1910bba), but real-copy tests (review_check.py, 2/27 skipped) and 2/33 REGISTRY.json hashes (/Volumes/MiniWork/scratch/j4518-repair) require live account.jsonl and Mini roots absent on MacBook. No silent skip; reopen with mini_only=true or queue --mini-only Mini gemini verification for final KEEP/FIX.",
       "history": [
         {
           "at": "2026-12-04T01:29Z",
@@ -435699,6 +435699,11 @@
           "at": "2026-12-04T01:59Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-04T02:02Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: MacBook code/diff/security/privacy audit of HOS PR #916 (faf8f708) found 0 blocking code defects (recorded in HOS PR #918, b1910bba), but real-copy tests (review_check.py, 2/27 skipped) and 2/33 REGISTRY.json hashes (/Volumes/MiniWork/scratch/j4518-repair) require live account.jsonl and Mini roots absent on MacBook. No silent skip; reopen with mini_only=true or queue --mini-only Mini gemini verification for final KEEP/FIX."
         }
       ],
       "remaining_action": "Creating HOS review PR on branch macbook/J4689 and parking Mini-only real-copy verification for Chief",
