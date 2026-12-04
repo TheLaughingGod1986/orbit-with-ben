@@ -434516,9 +434516,14 @@
           "at": "2026-12-04T00:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Repair incompatible readers and review guarded wrapper before applying correction",
+      "remaining_action": "Check whether the account readers were repaired since the hold",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -434535,11 +434540,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T00:20Z",
+        "at": "2026-12-04T00:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read original job and ruling",
+          "Re-test reader compatibility read-only",
+          "Record result"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4681",
