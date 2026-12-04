@@ -442103,13 +442103,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-04T16:42Z",
-      "eta": "2026-12-04T18:42Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "",
+      "result": "Closed as follow-up to J4762 Chief review: decision at PR 1716 merged e55ea94fa541ebeaec620c4105b21a0c160e18c3; original audit PR 1715 already merged. Decision and queue actions verified. J4761 date hold 6 Jan 12:00Z, due 18:00Z; J3065/J4678/J4691 existing holds preserved. No spacing PASS, live changes or spend.",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -442155,6 +442155,11 @@
           "at": "2026-12-04T16:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T16:42Z",
+          "by": "codex",
+          "what": "done: Closed as follow-up to J4762 Chief review: decision at PR 1716 merged e55ea94fa541ebeaec620c4105b21a0c160e18c3; original audit PR 1715 already merged. Decision and queue actions verified. J4761 date hold 6 Jan 12:00Z, due 18:00Z; J3065/J4678/J4691 existing holds preserved. No spacing PASS, live changes or spend."
         }
       ],
       "remaining_action": "Publish the finished decision through Claude Code, then verify and merge it",
@@ -442173,7 +442178,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1716"
     },
     {
       "id": "J4760",
