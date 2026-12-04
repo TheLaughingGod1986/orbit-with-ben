@@ -1,5 +1,5 @@
 {
-  "next_id": 4727,
+  "next_id": 4728,
   "jobs": [
     {
       "id": "J0001",
@@ -398586,13 +398586,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-01T11:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T11:47Z",
-      "result": "Waiting for: Wait for YTA 2-day settlement of 2026-11-29 and 2026-11-30",
+      "result": "",
       "history": [
         {
           "at": "2026-12-01T11:47Z",
@@ -398618,6 +398618,11 @@
           "at": "2026-12-01T11:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
+        },
+        {
+          "at": "2026-12-04T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-04T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "If before 4 Dec 09:00Z set typed date wait; after 4 Dec 09:00Z append private Nov 1-30 YTA addendum on NAS",
@@ -398632,21 +398637,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-01T11:52Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Wait for YTA 2-day settlement of 2026-11-29 and 2026-11-30",
-        "check_at": "2026-12-04T09:00:00Z",
-        "release": "auto"
-      }
+      "open_claim": true
     },
     {
       "id": "J4285",
@@ -423906,13 +423897,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T09:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-03T09:29Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 4 Dec 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T09:29Z",
@@ -423933,26 +423924,17 @@
           "at": "2026-12-03T09:30Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
+        },
+        {
+          "at": "2026-12-04T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-04T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "due": "2026-12-04T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T09:30Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 4 Dec 2026",
-        "check_at": "2026-12-04T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J4555",
@@ -435700,6 +435682,11 @@
           "at": "2026-12-04T00:55Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
+        },
+        {
+          "at": "2026-12-04T09:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4727"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -435725,7 +435712,8 @@
       "hold": {
         "type": "ben",
         "condition": "Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.",
-        "check_at": "2026-12-04T09:00:00Z"
+        "check_at": "2026-12-04T10:00:29+00:00",
+        "recheck_task": "J4727"
       }
     },
     {
@@ -439030,6 +439018,38 @@
         "WW2:018"
       ],
       "done_ref": "ww2-channel#308"
+    },
+    {
+      "id": "J4727",
+      "title": "Verify condition for J4684",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4684: Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4684 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T09:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T09:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
+      "kind": "review",
+      "recheck_of": "J4684",
+      "mini_only": true,
+      "due": "2026-12-04T01:30:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
