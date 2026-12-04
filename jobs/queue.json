@@ -442744,13 +442744,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T18:02Z",
-      "eta": "2026-12-04T20:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T18:01Z",
-      "result": "",
+      "result": "UNMET (partly): J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) are done, but no elected non-producer Chief has recorded the protected decision on HOS PR 916 faf8f708 (open, 0 reviews/comments, no ruling). J4682 kept blocked, next check 2026-12-04T22:30Z. Nothing merged, applied, spent or uploaded.",
       "history": [
         {
           "at": "2026-12-04T18:01Z",
@@ -442781,6 +442781,11 @@
           "at": "2026-12-04T18:03Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4682 kept blocked; condition re-recorded, next check 2026-12-04T22:30Z (after Claude returns 21:50Z as non-producer Chief)"
+        },
+        {
+          "at": "2026-12-04T18:03Z",
+          "by": "claudecode",
+          "what": "done: UNMET (partly): J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) are done, but no elected non-producer Chief has recorded the protected decision on HOS PR 916 faf8f708 (open, 0 reviews/comments, no ruling). J4682 kept blocked, next check 2026-12-04T22:30Z. Nothing merged, applied, spent or uploaded."
         }
       ],
       "remaining_action": "Keep J4682 blocked with the unmet condition and finish this check",
