@@ -437985,16 +437985,21 @@
           "at": "2026-12-04T07:00Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Playwright connect_over_cdp on 9222 timed out attaching to all tabs; switching to direct page-level CDP WebSocket on the existing Studio tab."
+        },
+        {
+          "at": "2026-12-04T07:02Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on reused CDP 9222 Studio tab; Analytics Overview -> Lifetime (18 Nov 2026 - 2 Dec 2026) at 2026-12-04T07:02:20Z: Total subscribers = 2 (+2), Watch time (hours) = 12.2 (Views = 984, 48-hour views = 12)."
         }
       ],
-      "remaining_action": "Connecting directly to existing Studio tab on CDP 9222 to verify channel and read Lifetime totals",
+      "remaining_action": "Importing dated Studio read in a clean worktree and verifying generated analytics",
       "due": "2026-12-04T06:40:46Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T07:00Z",
+        "at": "2026-12-04T07:02Z",
         "by": "gemini",
         "plan": [
           "Inspect importer and CDP Studio tab",
@@ -438002,7 +438007,7 @@
           "Import dated analytics and verify",
           "Commit from clean worktree and report"
         ],
-        "note": "Playwright connect_over_cdp on 9222 timed out attaching to all tabs; switching to direct page-level CDP WebSocket on the"
+        "note": "Verified Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on reused CDP 9222 Studio tab; Analytics Overview -> Lifetime (1"
       }
     }
   ],
