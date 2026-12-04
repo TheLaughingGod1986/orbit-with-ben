@@ -438888,13 +438888,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-04T09:04Z",
-      "eta": "2026-12-04T09:34Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T08:14Z",
-      "result": "",
+      "result": "Chief ruling HOS desk 7406753846: J4653 C satisfied. PR922 already merged green; Google row 26 Nov 02:04:16 confirms 100-credit Lyell debit. Entry9 already posted once by J4660; fresh WriterLock read confirms unchanged e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1 ledger, pending false, unposted/liability 100 solely entry8 rods t1. No duplicate write. Follow-up remains J4659 after reviewed reader repair and verified deployment; recorded retry 2026-12-04T18:30:00Z preserved. J4724 duplicate does not bypass guards. No zero-liability claim; J4639/J4640 production holds and unrelated holds unchanged. Daily-bucket timing inferred, not directly captured. No spend, generation, ledger mutation or live action.",
       "history": [
         {
           "at": "2026-12-04T08:14Z",
@@ -438945,6 +438945,11 @@
           "at": "2026-12-04T09:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:04Z",
+          "by": "codex",
+          "what": "done: Chief ruling HOS desk 7406753846: J4653 C satisfied. PR922 already merged green; Google row 26 Nov 02:04:16 confirms 100-credit Lyell debit. Entry9 already posted once by J4660; fresh WriterLock read confirms unchanged e29594f787f41d090cdc56348c7cf40981fdca760a7dfddc123d039b3bb595d1 ledger, pending false, unposted/liability 100 solely entry8 rods t1. No duplicate write. Follow-up remains J4659 after reviewed reader repair and verified deployment; recorded retry 2026-12-04T18:30:00Z preserved. J4724 duplicate does not bypass guards. No zero-liability claim; J4639/J4640 production holds and unrelated holds unchanged. Daily-bucket timing inferred, not directly captured. No spend, generation, ledger mutation or live action."
         }
       ],
       "remaining_action": "Chief: merge HOS PR 922",
@@ -438969,7 +438974,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7406753846"
     },
     {
       "id": "J4726",
