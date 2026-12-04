@@ -440468,10 +440468,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-04T13:04Z",
+      "eta": "2026-12-04T15:04Z",
       "created_by": "relay",
       "created_at": "2026-12-04T13:02Z",
       "result": "",
@@ -440480,13 +440480,26 @@
           "at": "2026-12-04T13:02Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T13:04Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Wait for the elected Chief to approve publishing the St Nazaire 48-hour report, or close it as covered by the merged J4714 read",
       "kind": "review",
       "recheck_of": "J3937",
       "due": "2026-12-04T14:02:58+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T13:04Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
