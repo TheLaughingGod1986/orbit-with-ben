@@ -436311,13 +436311,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T02:35Z",
-      "eta": "2026-12-04T03:35Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-04T02:33Z",
-      "result": "",
+      "result": "parked for Chief: review and merge code PR #1706 (head 4e80612f706705b552248bc7f0956722b69a8205, CI green). Board reads every slot's leased Chief review; relay writes active only with its won lease. Required tests pass; race tests fail on old code.",
       "history": [
         {
           "at": "2026-12-04T02:33Z",
@@ -436353,6 +436353,11 @@
           "at": "2026-12-04T02:41Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: CI green on 4e80612f70; parked for Chief"
+        },
+        {
+          "at": "2026-12-04T02:41Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review and merge code PR #1706 (head 4e80612f706705b552248bc7f0956722b69a8205, CI green). Board reads every slot's leased Chief review; relay writes active only with its won lease. Required tests pass; race tests fail on old code."
         }
       ],
       "remaining_action": "Elected Chief reviews PR 1706",
