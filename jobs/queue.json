@@ -441864,13 +441864,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-04T16:07Z",
-      "eta": "2026-12-04T18:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T16:04Z",
-      "result": "",
+      "result": "Completed read-only Rule 35 spacing audit of all 8 flagged OWB scheduled Shorts (PR #1715, head 06a2ef0075; studio/evidence/J4756_spacing_audit.json and jobs/reviews/J4756/SPACING_AUDIT.md). Fresh owner-authenticated Studio read (CDP 9223, Orbit With Ben, 2026-12-04T16:12Z) confirmed all 23 scheduled Shorts and 6 scheduled longs match PR #1713 J4755_authenticated_calendar.json (15:50Z); none have aired yet. Result: 1 DEMONSTRATED live-calendar violation (Mercury 15 Jan LE2AFNPMdGQ has 0 live-scheduled non-064 buffers after hf4CslHYX_M 11 Jan; unuploaded J3065 does not count as guaranteed spacing) and 7 UNOBSERVED future-evidence entries (Gliese 9/19 Dec, Titan 21/25 Dec, Betelgeuse 1 Jan, Uranus 6/11 Jan — each has 1 live other-topic/other-parent buffer and an unaired preceding Short). Coordinated with J4691 and J4678 without duplicating work or altering holds (noted 3 J4691 updates: 9 Jan occupied by Xxql0289nJQ, 69v9sLTwkMI is parent oASsmqZfWU4 033 not 064, NTVD6GWjVrU matures 10 Jan 12:00Z). Queued elected-Chief decision J4759 (PR #1715 review/merge, Mercury 15 Jan ruling, J4691 notes) and pre-air check J4760 for the 6 uncovered dates starting 2026-12-07T12:00Z (needs date wait 2026-12-07T12:00Z applied). Zero YouTube/Buffer writes, no public playback, no upload/spend/hold changes.",
       "history": [
         {
           "at": "2026-12-04T16:04Z",
@@ -441906,6 +441906,11 @@
           "at": "2026-12-04T16:19Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-04T16:22Z",
+          "by": "macbook-2",
+          "what": "done: Completed read-only Rule 35 spacing audit of all 8 flagged OWB scheduled Shorts (PR #1715, head 06a2ef0075; studio/evidence/J4756_spacing_audit.json and jobs/reviews/J4756/SPACING_AUDIT.md). Fresh owner-authenticated Studio read (CDP 9223, Orbit With Ben, 2026-12-04T16:12Z) confirmed all 23 scheduled Shorts and 6 scheduled longs match PR #1713 J4755_authenticated_calendar.json (15:50Z); none have aired yet. Result: 1 DEMONSTRATED live-calendar violation (Mercury 15 Jan LE2AFNPMdGQ has 0 live-scheduled non-064 buffers after hf4CslHYX_M 11 Jan; unuploaded J3065 does not count as guaranteed spacing) and 7 UNOBSERVED future-evidence entries (Gliese 9/19 Dec, Titan 21/25 Dec, Betelgeuse 1 Jan, Uranus 6/11 Jan — each has 1 live other-topic/other-parent buffer and an unaired preceding Short). Coordinated with J4691 and J4678 without duplicating work or altering holds (noted 3 J4691 updates: 9 Jan occupied by Xxql0289nJQ, 69v9sLTwkMI is parent oASsmqZfWU4 033 not 064, NTVD6GWjVrU matures 10 Jan 12:00Z). Queued elected-Chief decision J4759 (PR #1715 review/merge, Mercury 15 Jan ruling, J4691 notes) and pre-air check J4760 for the 6 uncovered dates starting 2026-12-07T12:00Z (needs date wait 2026-12-07T12:00Z applied). Zero YouTube/Buffer writes, no public playback, no upload/spend/hold changes."
         }
       ],
       "remaining_action": "Queueing Chief decision and typed-wait pre-air check, closing J4756, and posting thread report",
@@ -441924,7 +441929,8 @@
           "Write report and queue follow-ups",
           "Open PR and report"
         ]
-      }
+      },
+      "done_ref": "PR #1715"
     },
     {
       "id": "J4757",
