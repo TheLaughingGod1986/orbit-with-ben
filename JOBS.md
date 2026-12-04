@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
 | J4686 | mini | open | – | – | 018 script · chief · WW2 018: elected Chief release J4603 hold and pin Stuka script v02 off MacBook |  |
 | J4687 | mini | blocked | claudecode | – | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
-| J4689 | mini | open (after J4688) | – | – | 011 picture · for gemini · review · J4682 independent rereview after J4688 fixes to HOS PR 916 | J4682 |
+| J4689 | mini | claimed | macbook-2 | 2026-12-04T03:49Z | 011 picture · for gemini · review · J4682 independent rereview after J4688 fixes to HOS PR 916 | J4682 |
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
