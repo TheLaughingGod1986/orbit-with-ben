@@ -436018,28 +436018,36 @@
           "at": "2026-12-04T08:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:20Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Await Mini-only independent verification J4696, then record the protected code decision",
+      "remaining_action": "Fetch HOS PR 916 head faf8f708, PR 917 c62358f9, and verify pinned 013",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repaired credit correction tool before approval",
       "progress": {
-        "step": 4,
+        "step": 0,
         "of": 5,
-        "at": "2026-12-04T01:59Z",
-        "by": "macbook-2",
+        "at": "2026-12-04T08:20Z",
+        "by": "gemini",
         "plan": [
-          "Read PR 917, Chief ruling and PR 916 diff",
-          "Audit 009/010 exporter parity and pinned 013",
-          "Audit process guard, locks, approval and inventory",
-          "Run tests, real-copy checks, CI and privacy audit",
-          "Write review PR and report to Chief"
+          "Inspect PR 916 head and J4683/J4688 findings",
+          "Audit full PR 916 diff and privacy",
+          "Run regression and live Mini real-copy tests",
+          "Verify Mini inventory, process guard, and channel checks",
+          "Publish advisory rereview PR and submit to Chief"
         ]
       },
       "escalated_at": "2026-12-04T03:07Z",
-      "mini_only": true
+      "mini_only": true,
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4690",
