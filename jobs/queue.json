@@ -439340,9 +439340,14 @@
           "at": "2026-12-04T09:20Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T09:21Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: J4437 history, queue, and 97 thread #1353 comments since 01:00Z (through #7407106197) checked; no publication clearance or privacy-review handoff job found."
         }
       ],
-      "remaining_action": "Checking J4437 history, recent queue jobs and thread #1353 for any publication clearance",
+      "remaining_action": "Verifying local commit 2f682855c0, all 8 NAS SHA-256 hashes, locked text hash, and remote/PR/origin/main state",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -439357,15 +439362,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-04T09:20Z",
+        "at": "2026-12-04T09:21Z",
         "by": "gemini",
         "plan": [
           "Check J4437 history, thread and queue",
           "Verify local commit, NAS hashes and remote/PR state",
           "Update J4437 wait state and finish J4729"
-        ]
+        ],
+        "note": "J4437 history, queue, and 97 thread #1353 comments since 01:00Z (through #7407106197) checked; no publication clearance "
       },
       "taskKeys": [
         "OWB:031"
