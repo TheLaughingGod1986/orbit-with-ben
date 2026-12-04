@@ -439897,9 +439897,14 @@
           "at": "2026-12-04T10:39Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T10:42Z",
+          "by": "gemini",
+          "what": "step 0 of 2 done: Claimed J4734; verifying non-producer eligibility and capability matrix"
         }
       ],
-      "remaining_action": "WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b",
+      "remaining_action": "Verify J4651 producer history and Mini capabilities.json before opening v02b",
       "due": "2026-12-17T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -439917,12 +439922,18 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T10:39Z",
+        "of": 2,
+        "at": "2026-12-04T10:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check producer independence and worker media capabilities",
+          "Park J4734 for elected Chief ruling"
+        ],
+        "note": "Claimed J4734; verifying non-producer eligibility and capability matrix"
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     }
   ],
   "focus": [
