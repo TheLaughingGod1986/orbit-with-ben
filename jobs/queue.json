@@ -438523,13 +438523,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-04T08:14Z",
-      "eta": "2026-12-04T11:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T08:12Z",
-      "result": "",
+      "result": "needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made.",
       "history": [
         {
           "at": "2026-12-04T08:12Z",
@@ -438540,6 +438540,11 @@
           "at": "2026-12-04T08:14Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:14Z",
+          "by": "macbook",
+          "what": "blocked: needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made."
         }
       ],
       "remaining_action": "WW2 019 P-38 Lightning: script v03 fixing the v02 claims check",
@@ -438552,6 +438557,11 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made.",
+        "check_at": "2026-12-04T14:14:49+00:00"
       }
     },
     {
