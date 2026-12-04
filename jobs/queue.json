@@ -445138,13 +445138,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-04T22:49Z",
-      "eta": "2026-12-05T00:49Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-04T22:30Z",
-      "result": "",
+      "result": "FIX: v03 joins two complete sentences, not the required sentence loop. Ruling HOS PR 926 commit 7be0f206, v03/SELECTION_LOCK.md; desk 7426411164. J4773 kept held until ruling published, then cancelled: all 15 selection minutes exhausted. No retry or display-check job for stopped candidate; future attempt requires separate scope. 44 words/17.80s confirmed, context improved; timing/crops unverified. Repository checks passed after local dependency link. No Short PASS, render, spend, upload or merge.",
       "history": [
         {
           "at": "2026-12-04T22:30Z",
@@ -445200,6 +445200,11 @@
           "at": "2026-12-04T22:51Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX published on HOS PR 926 commit 7be0f206 and desk 7426411164. J4773 cancelled after ruling recorded; no render or further selection budget. Repository checks passed with existing dependencies."
+        },
+        {
+          "at": "2026-12-04T22:51Z",
+          "by": "codex",
+          "what": "done: FIX: v03 joins two complete sentences, not the required sentence loop. Ruling HOS PR 926 commit 7be0f206, v03/SELECTION_LOCK.md; desk 7426411164. J4773 kept held until ruling published, then cancelled: all 15 selection minutes exhausted. No retry or display-check job for stopped candidate; future attempt requires separate scope. 44 words/17.80s confirmed, context improved; timing/crops unverified. Repository checks passed after local dependency link. No Short PASS, render, spend, upload or merge."
         }
       ],
       "remaining_action": "Review complete: candidate stopped and evidence preserved",
@@ -445230,7 +445235,8 @@
       },
       "for": "codex",
       "model": "gpt-6-astra",
-      "urgent": 6
+      "urgent": 6,
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7426411164"
     },
     {
       "id": "J4789",
