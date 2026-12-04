@@ -1,5 +1,5 @@
 {
-  "next_id": 4736,
+  "next_id": 4740,
   "jobs": [
     {
       "id": "J0001",
@@ -327028,6 +327028,11 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "score gate cleared; waits on J4461 read only"
+        },
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4736"
         }
       ],
       "remaining_action": "Chief rules on Liberty Ships score and script (J4461), then record the narration",
@@ -327054,10 +327059,11 @@
       "hold": {
         "type": "input",
         "condition": "Score decision done 3 Dec (012 is 6/6, keeps Sat 26 Dec). Waits only on J4461's Rule-7 first-1,200-word read and Pilot 2 ruling; then a live whole-film balance read plus retake margin.",
-        "check_at": "2026-12-04T12:00:00Z",
+        "check_at": "2026-12-04T13:01:52+00:00",
         "last_recheck": "J4458",
         "checked_at": "2026-12-02T18:06:04+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4736"
       }
     },
     {
@@ -329271,6 +329277,11 @@
           "at": "2026-12-03T18:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4737"
         }
       ],
       "remaining_action": "Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
@@ -329290,10 +329301,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:30Z: scorecard gives 3/6 fail (30 Nov read: search 1,139,337 pass, competition 63 fail, busy 4.9/day half), and no 3 Dec 18:31 decision is recorded in the queue, git or PRs. The top-markets fail (PK 15%, BR 13%, VN 12%; no US/UK/CA/AU/IE/NZ) must also be cleared. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 and a live ElevenLabs balance covering 18,296 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
-        "check_at": "2026-12-04T12:00:00Z",
+        "check_at": "2026-12-04T13:01:52+00:00",
         "last_recheck": "J4609",
         "checked_at": "2026-12-03T18:30:13+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4737"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -360211,6 +360223,11 @@
           "at": "2026-12-03T18:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4738"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -360222,10 +360239,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:33Z: scorecard gives 2/6 fail (30 Nov read: search 210,083 pass, competition 59 and busy 15.6/day plus a 260k channel's long), and no 3 Dec 18:31 decision is recorded in the queue, git or WW2 PRs. The 30 Nov top-markets concern (VN 38%, US 13%, IN 9%) must be addressed in that decision. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
-        "check_at": "2026-12-04T12:00:00Z",
+        "check_at": "2026-12-04T13:01:52+00:00",
         "last_recheck": "J4610",
         "checked_at": "2026-12-03T18:33:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4738"
       }
     },
     {
@@ -411877,6 +411895,11 @@
           "at": "2026-12-04T06:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
+        },
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4739"
         }
       ],
       "remaining_action": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
@@ -411901,10 +411924,11 @@
       "hold": {
         "type": "input",
         "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T06:05Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch/PR, no jobs/reviews/J4437 on origin/main, no new thread messages; its recheck due 2026-12-04T08:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-04T12:00:00Z",
+        "check_at": "2026-12-04T13:01:52+00:00",
         "last_recheck": "J4712",
         "checked_at": "2026-12-04T06:04:33+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4739"
       }
     },
     {
@@ -440030,6 +440054,133 @@
         ],
         "note": "Checked 4 Dec ~10:50Z: J4533 still blocked by macbook, needs any; no Chief reroute in history since 04:39Z wait; no thre"
       }
+    },
+    {
+      "id": "J4736",
+      "title": "Verify condition for J3536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3536: Score decision done 3 Dec (012 is 6/6, keeps Sat 26 Dec). Waits only on J4461's Rule-7 first-1,200-word read and Pilot 2 ruling; then a live whole-film balance read plus retake margin.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief rules on Liberty Ships score and script (J4461), then record the narration",
+      "kind": "review",
+      "recheck_of": "J3536",
+      "mini_only": true,
+      "due": "2026-12-04T13:01:52+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4737",
+      "title": "Verify condition for J3559",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3559: FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:30Z: scorecard gives 3/6 fail (30 Nov read: search 1,139,337 pass, competition 63 fail, busy 4.9/day half), and no 3 Dec 18:31 decision is recorded in the queue, git or PRs. The top-markets fail (PK 15%, BR 13%, VN 12%; no US/UK/CA/AU/IE/NZ) must also be cleared. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 and a live ElevenLabs balance covering 18,296 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3559 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3559",
+      "mini_only": true,
+      "due": "2026-12-04T13:01:52+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4738",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:33Z: scorecard gives 2/6 fail (30 Nov read: search 210,083 pass, competition 59 and busy 15.6/day plus a 260k channel's long), and no 3 Dec 18:31 decision is recorded in the queue, git or WW2 PRs. The 30 Nov top-markets concern (VN 38%, US 13%, IN 9%) must be addressed in that decision. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-04T13:01:52+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4739",
+      "title": "Verify condition for J4423",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4423: Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T06:05Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch/PR, no jobs/reviews/J4437 on origin/main, no new thread messages; its recheck due 2026-12-04T08:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4423 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
+      "kind": "review",
+      "recheck_of": "J4423",
+      "due": "2026-12-04T13:01:52+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
