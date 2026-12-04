@@ -434758,23 +434758,28 @@
           "at": "2026-12-04T00:34Z",
           "by": "codex",
           "what": "step 2 of 3 done: Bounded scan finished: 991 candidates, 96 incompatible local implementations, 890 unresolved consumers, no matching writer process. Missing registered path is explicitly a coverage error; actual deployment gate refuses. Known hos-j4638-prep is absent. Nothing deleted or deployed."
+        },
+        {
+          "at": "2026-12-04T00:36Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOS PR 916 opened at 26835432. Nine focused tests, 263 reader tests, 57 Flow tests and required check_all passed. Live ledgers unchanged. Deployment gate refuses on recorded incompatible/unresolved consumers and missing registration. No merge or application."
         }
       ],
-      "remaining_action": "Opening the repair and guarded correction tool for independent review",
+      "remaining_action": "Awaiting independent review of the repaired readers and guarded correction tool",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-04T00:34Z",
+        "at": "2026-12-04T00:36Z",
         "by": "codex",
         "plan": [
           "Repair reader compatibility",
           "Inventory deployed readers",
           "Build and test guarded wrapper"
         ],
-        "note": "Bounded scan finished: 991 candidates, 96 incompatible local implementations, 890 unresolved consumers, no matching writ"
+        "note": "HOS PR 916 opened at 26835432. Nine focused tests, 263 reader tests, 57 Flow tests and required check_all passed. Live l"
       },
       "taskKeys": [
         "HOS:008",
