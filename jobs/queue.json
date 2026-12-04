@@ -442748,9 +442748,14 @@
           "at": "2026-12-04T18:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T18:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J4696 independent evidence and J4689 decision before any code acceptance",
+      "remaining_action": "Check whether a Chief has recorded the protected decision on HOS PR 916",
       "kind": "review",
       "recheck_of": "J4682",
       "due": "2026-12-04T18:00:00+00:00",
@@ -442768,9 +442773,15 @@
         "of": 3,
         "at": "2026-12-04T18:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4682 hold and history",
+          "Check J4696, J4689 and PR 916 decision",
+          "Reopen or re-wait J4682 and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4767",
