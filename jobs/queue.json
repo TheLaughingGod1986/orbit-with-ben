@@ -435508,16 +435508,21 @@
           "at": "2026-12-04T01:31Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Reviewed all findings; mapped exporter differences and the 62 unique unresolved files"
+        },
+        {
+          "at": "2026-12-04T01:33Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Exporters match 013; wrapper now locks the real spend file and needs a pinned approval; inventory rewritten"
         }
       ],
-      "remaining_action": "Repair readers, guard and inventory, then hand to independent review",
+      "remaining_action": "Test the repairs, then hand to independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Repair the remaining faults in the shared credit correction tool",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-04T01:31Z",
+        "at": "2026-12-04T01:33Z",
         "by": "claudecode",
         "plan": [
           "Read findings and code",
@@ -435526,7 +435531,7 @@
           "Rework inventory and tests",
           "Checks, report and handoff"
         ],
-        "note": "Reviewed all findings; mapped exporter differences and the 62 unique unresolved files"
+        "note": "Exporters match 013; wrapper now locks the real spend file and needs a pinned approval; inventory rewritten"
       },
       "taskKeys": [
         "HOS:011"
