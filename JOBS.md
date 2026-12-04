@@ -112,6 +112,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4757 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
+| J4763 | mini | open | – | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
+| J4764 | mini | open | – | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
 
 Recently finished:
 
