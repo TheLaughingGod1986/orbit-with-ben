@@ -1,5 +1,5 @@
 {
-  "next_id": 4749,
+  "next_id": 4750,
   "jobs": [
     {
       "id": "J0001",
@@ -441058,6 +441058,35 @@
       ],
       "remaining_action": "OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line",
       "due": "2026-12-04T20:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J4749",
+      "title": "OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief sweep 4 Dec 14:41 (claude), lane check at 2 days: 029 Betelgeuse is red (6.85 real English longs a day, BRIGHT SIDE Series 393k posted a 3-hour Betelgeuse film on 30 Nov, 16 titles in 14 days use its hook). Rule: red at 2 days moves the Private schedule back a week. 034 Pluto, the next Sunday film, is green (0.57/day) and already uploaded, so the two swap.\nBoth videos are Private and scheduled; never touch a public video. In Studio or the Data API, reload first (AGENTS.md lesson 8):\n1. Pluto jaAIgi5WuSM: publishAt 2026-12-13T18:00:00Z -> 2026-12-06T18:00:00Z. 2. Betelgeuse vP1BbqZ_dnM: publishAt 2026-12-06T18:00:00Z -> 2026-12-13T18:00:00Z. Read both back after a fresh reload (Private, new publishAt); change nothing else (titles, thumbnails, the running Test & Compare tests stay).\n3. Shorts: Betelgeuse's Shorts (rXKIOUoZSGg 7 Dec, emKN9xjDswI 11 Dec, BXSoBnyiTNg 14 Dec, 11:30Z) should air after their long where possible; swap slots with Pluto's later Shorts so each channel's Shorts still air in order, never two in one slot, and keep the same-subject spacing rule (LEARNINGS rule 35). Record any you leave as they are and why.\n4. Move the post-public holds: J0923 (Betelgeuse pinned comment and Related) to 13 Dec 18:05Z; Pluto's post-public Studio jobs (e.g. J4294) to 6 Dec 18:05Z.\n5. AGENTS.md rule 6: one line on the studio thread per video with id, old and new publishAt, and who decided (Chief lane-check rule). Update both films' status.json air, UPLOADS.json and the Buffer mirror (it follows YouTube on its next check). £0.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T14:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec",
+      "due": "2026-12-05T12:00:00Z",
       "kind": "studio"
     }
   ],
