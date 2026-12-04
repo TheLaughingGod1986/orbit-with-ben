@@ -441017,9 +441017,14 @@
           "at": "2026-12-04T14:46Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
+        },
+        {
+          "at": "2026-12-04T15:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
         }
       ],
-      "remaining_action": "After Ben Studio reauth on CDP 9223 (and Chief merge of PR #1712), save Related video G5uMANXHtNU on 5qw8oW5Pwpc, reload verify, update relatedStatus=set, and recheck SVS 5587",
+      "remaining_action": "After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
@@ -441041,7 +441046,7 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Orbit Studio CDP 9223 raised Google 'Verify that it's you' reauth modal blocking #save when setting Related video G5uMANXHtNU on 5qw8oW5Pwpc (14:43:19Z); needs Ben Studio reauth (description link already applied/verified and SVS 5587 rechecked in PR #1712 head 3920aac925, ready for Chief merge)",
+        "condition": "Google Studio own-login reauthentication remains required: recorded Verify-that-it-is-you modal blocked Related save on 5qw8oW5Pwpc at 14:43:19Z; reload showed Related absent. Chief review J4748 accepted description-only receipt and merged PR 1712 at e2e926a2a701b587ff89343302eddc98b6e79841; duplicate J4748 cancelled. Verify authentication is restored before resuming; time alone does not release this hold.",
         "check_at": "2026-12-04T20:30:00Z"
       }
     },
