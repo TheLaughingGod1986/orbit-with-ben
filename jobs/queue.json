@@ -435729,9 +435729,14 @@
           "at": "2026-12-04T02:02Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: MacBook code/diff/security/privacy audit of HOS PR #916 (faf8f708) found 0 blocking code defects (recorded in HOS PR #918, b1910bba), but real-copy tests (review_check.py, 2/27 skipped) and 2/33 REGISTRY.json hashes (/Volumes/MiniWork/scratch/j4518-repair) require live account.jsonl and Mini roots absent on MacBook. No silent skip; reopen with mini_only=true or queue --mini-only Mini gemini verification for final KEEP/FIX."
+        },
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
         }
       ],
-      "remaining_action": "Creating HOS review PR on branch macbook/J4689 and parking Mini-only real-copy verification for Chief",
+      "remaining_action": "Await Mini-only independent verification J4696, then record the protected code decision",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -435748,6 +435753,11 @@
           "Run tests, real-copy checks, CI and privacy audit",
           "Write review PR and report to Chief"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 4 Dec: independent evidence INCOMPLETE; no KEEP for PR 916 faf8f708. PR 918 b1910bba leaves two real-copy tests and two registry classifications unverified; process-guard boundary findings also require explicit adjudication. Mini-only Gemini J4696 is ready now and must provide exact-head KEEP/FIX, then a protected code decision. No merge, deployment or application authorized.",
+        "check_at": "2026-12-04T18:00:00Z"
       }
     },
     {
