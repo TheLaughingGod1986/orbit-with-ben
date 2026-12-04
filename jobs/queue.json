@@ -443612,9 +443612,14 @@
           "at": "2026-12-04T20:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T20:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Rechecked: no 'Link Mac to the board.html' in iCloud Drive root; no J4560 private metadata in ~/_desk/state; J4743 recorded nonce used 3 Dec 15:04Z"
         }
       ],
-      "remaining_action": "Verify readiness: Checking tomorrow whether the Mac board link was used, then removing the private page",
+      "remaining_action": "Hand J4560 to the Chief to close; cleanup already verified",
       "kind": "review",
       "recheck_of": "J4560",
       "due": "2026-12-03T13:45:31+00:00",
@@ -443628,12 +443633,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-04T20:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Recheck evidence",
+          "Update J4560 hold",
+          "Report and finish"
+        ],
+        "note": "Rechecked: no 'Link Mac to the board.html' in iCloud Drive root; no J4560 private metadata in ~/_desk/state; J4743 recor"
       }
     }
   ],
