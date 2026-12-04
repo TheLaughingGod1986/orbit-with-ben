@@ -432928,16 +432928,21 @@
           "at": "2026-12-04T09:39Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Diagrams v03 pass polish gate 11/11 (vignette + diag_01 panel + diag_06 text fixes). Spares: +7 usable PD photos. Timeline v02 builds clean (129 shots, 91.5% archive, max hold 11.4 s, gap 77.9 s, cap 2). New blocker: 10 IWM 800 px sources upscale 2.47-2.61x > 2.35 fail; harvesting >=1700 px replacements"
+        },
+        {
+          "at": "2026-12-04T09:43Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: v02 render started detached (tmux J4651-v02-render): 129 static-hold shots, diagrams v03 pass polish gate, 10 low-res IWM previews replaced, timeline passes all Rule 1/13 asserts"
         }
       ],
-      "remaining_action": "Finish 2nd spare harvest (replace 10 low-res IWM previews), rebuild v02 timeline, render v02 static holds detached",
+      "remaining_action": "Read v02 render result, check QA gates, then NAS SHA check, PR and independent QA",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-04T09:39Z",
+        "at": "2026-12-04T09:43Z",
         "by": "claudecode",
         "plan": [
           "Inspect narration, provenance, and WW2 pipeline",
@@ -432947,7 +432952,7 @@
           "Run QA gates and copy master to NAS",
           "Open WW2 PR and queue independent QA"
         ],
-        "note": "Diagrams v03 pass polish gate 11/11 (vignette + diag_01 panel + diag_06 text fixes). Spares: +7 usable PD photos. Timeli"
+        "note": "v02 render started detached (tmux J4651-v02-render): 129 static-hold shots, diagrams v03 pass polish gate, 10 low-res IW"
       },
       "taskKeys": [
         "WW2:011"
