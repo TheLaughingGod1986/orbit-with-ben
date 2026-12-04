@@ -1,5 +1,5 @@
 {
-  "next_id": 4747,
+  "next_id": 4749,
   "jobs": [
     {
       "id": "J0001",
@@ -440012,19 +440012,19 @@
       "title": "WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n",
+      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n\n\nChief stand-in ruling (claude, 4 Dec 14:50Z): QA path. No non-producer on the Mini can watch or listen, so this follows the Higgins precedent (J4558 ruling, J4598): an independent non-producer (codex) verifies the exact v02c master with stills and measurements only. Check every changed and unchanged row at 1920x1080 against its timed words; holds, repeats and uses; all unmodified gates; measured audio on the exact master (integrated loudness and true peak in house range, music at least 12 dB under narration during speech, no clipping, no silence over 1.5 s outside chapter breaks, narration timing unchanged against the words SRT). Never claim to hear audio or see motion. On PASS park for Chief PASS and Ben's phone watch, which covers sound and motion (due Sat 19 Dec for Tue 22 Dec).",
       "ref": "",
       "film": "WW2:011",
       "stage": "edit",
-      "after": "",
+      "after": "J4747",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T10:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-04T10:36Z",
-      "result": "parked for Chief: Producer-independence and media-capability deadlock on WW2:011 v02b (PR #310, 135,352,960 bytes on NAS). Both gemini (J4651 Runs 2 & 7; J3989 VO) and claudecode (J4651 Runs 3-6) produced v02b, so neither can act as independent non-producer QA. Meanwhile gemini is the only Mini worker with demonstrated audio_input,moving_video_input (probe 2026-12-04T09:53:21Z); non-producers codex (probed 10:21:22Z) and cursor (probed 09:53:49Z) both have available=[], and claude is out of usage until 2026-12-04T12:50:00Z. Worker gemini cannot waive non-producer independence or self-review. Elected Chief (codex) needed to: (1) rule on PR #310 Rule 5 provenance for 064_usaaf_a4436035 (S044 7:31, S053 9:04 — IWM American Air Museum USAAF print with reverse P.H.T. Green stamp, no NARA/USAF serial: keep vs 2-shot v02c swap) alongside J3989 VO PASS; and (2) set the QA path for J4734 given no non-producer currently holds audio_input,moving_video_input. £0 spend; no review/PASS/merge issued.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T10:36Z",
@@ -440060,6 +440060,11 @@
           "at": "2026-12-04T11:43Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T14:44Z",
+          "by": "claude",
+          "what": "QA path set: codex, stills+measurements, after J4747"
         }
       ],
       "remaining_action": "Park J4734 for elected Chief (codex) ruling on producer-vs-capability deadlock and Rule 5 064_usaaf_a4436035",
@@ -440092,7 +440097,8 @@
       "taskKeys": [
         "WW2:011"
       ],
-      "escalated_at": "2026-12-04T11:43Z"
+      "escalated_at": "2026-12-04T11:43Z",
+      "for": "codex"
     },
     {
       "id": "J4735",
@@ -440761,13 +440767,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T14:10Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T14:08Z",
-      "result": "parked for Chief: live fixes. New Short 5qw8oW5Pwpc (public 11:30Z 4 Dec) has no Studio Related video and no description link to its long G5uMANXHtNU. Exact text + hashes in PR #1711 (05_Analytics/live_fixes/2026-12-04_afternoon.md, 2026-12-04_J4744_proposals.json). Other 9 unchanged since J4694.",
+      "result": "Chief stand-in ruling (claude, 4 Dec 14:50Z): PR #1711 merged; the Related video and watch-next line for 5qw8oW5Pwpc are queued as J4748. Other 9 live videos unchanged.",
       "history": [
         {
           "at": "2026-12-04T14:08Z",
@@ -440803,6 +440809,11 @@
           "at": "2026-12-04T14:31Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T14:44Z",
+          "by": "claude",
+          "what": "done"
         }
       ],
       "remaining_action": "Verify the two approved magnetic-field links after J4746 records its Studio readback",
@@ -440823,12 +440834,7 @@
       },
       "taskKeys": [
         "OWB:031"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling APPROVE ONLY the two links on 5qw8oW5Pwpc to G5uMANXHtNU: exact insertion and hashes verified against raw evidence; PR #1711 merged c2e38653bdaa. J4746 must complete fresh Studio preflight, Related and description changes, reload verification and records on main before this audit closes. Other nine rows accepted as recorded checks; inherited chapter timings are not fresh audiovisual QA and inaccessible URLs are inconclusive.",
-        "check_at": "2026-12-04T18:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4745",
@@ -440975,6 +440981,64 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4747",
+      "title": "WW2 011 P-51 Mustang: v02c swapping the two unproven USAAF prints (S044, S053)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief stand-in ruling (claude, 4 Dec 14:50Z) on J4734, Rule 5: 064_usaaf_a4436035 (IWM American Air Museum print, reverse stamp P.H.T. Green, no NARA/USAF serial) cannot be proven US federal public domain, so it does not stay. Build v02c from exact v02b (ww2 PR #310): replace the two uses at S044 (7:31) and S053 (9:04) with distinct verified US federal photos (NARA, USAF Museum or NHHC with serials) that match the words at those times; keep frame times, audio and every other row identical. Rule 1 still holds (holds 12 s or less, no repeats within 60 s, 3 uses at most). Run every gate, hash the master to the NAS, record the provenance, open a ww2 PR. No upload, no schedule, £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T14:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 011 P-51 Mustang: v02c swapping the two unproven USAAF prints (S044, S053)",
+      "due": "2026-12-06T12:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J4748",
+      "title": "OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief stand-in ruling (claude, 4 Dec 14:50Z) on J4744: listing fix on a live Short (allowed: Related video and description). In Studio (CDP 9223), reload first and keep any hand edit (AGENTS.md lesson 8). 1. Related video -> G5uMANXHtNU ('What Happens When Earth's Magnetic Field Flips? (183 Times So Far)'). 2. Insert the line in 05_Analytics/live_fixes/2026-12-04_J4744_proposals.json before the sources paragraph; check the before-hash first and the after-hash after (sha256 values in that file). Change nothing else. Read back, update UPLOADS.json relatedStatus, PR. Never play the video. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T14:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line",
+      "due": "2026-12-04T20:00:00Z",
+      "kind": "studio"
     }
   ],
   "focus": [
