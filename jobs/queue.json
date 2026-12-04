@@ -422174,6 +422174,11 @@
           "at": "2026-12-04T18:47Z",
           "by": "relay",
           "what": "condition verification queued: J4771"
+        },
+        {
+          "at": "2026-12-04T18:56Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-05T01:00:00Z"
         }
       ],
       "remaining_action": "Elected Chief to reopen and route J4533 to needs: mini (or replace with a Mini HOS listing audit); then Mini runs read-only HOS listing check and opens live_fixes PR",
@@ -422193,12 +422198,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Rechecked 4 Dec 10:50Z (J4735, claudecode on the Mini): still unmet. J4533 still blocked by macbook with needs: any; no Chief reroute in its history; no thread ruling; no newer HOS listing-check job in the queue (last done J4496, 2 Dec). The Mini can run it. Only the elected Chief may release a verified hold; reopening with needs: any risks another MacBook claim.",
-        "check_at": "2026-12-04T19:47:24+00:00",
-        "last_recheck": "J4735",
-        "checked_at": "2026-12-04T10:46:41+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4771"
+        "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Rechecked 4 Dec 18:56Z (J4771, macbook-2): still unmet. J4533 still blocked by macbook with needs: any; no Chief reroute in its history; no thread (#1353 through #7420928084) or HOS desk (#180) ruling; no newer HOS listing-check job or live_fixes audit since J4496 (2 Dec); HOS 07_Content-Ops/.env still absent on MacBook. Mini is UP (Chief: Codex) and can run it. Only the elected Chief may release a verified hold; reopening with needs: any risks another MacBook claim.",
+        "check_at": "2026-12-05T01:00:00Z",
+        "last_recheck": "J4771",
+        "checked_at": "2026-12-04T18:56:04+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
