@@ -434173,15 +434173,20 @@
           "at": "2026-12-04T00:16Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Step 2 PASS: Deleted Buffer Facebook draft 6b107d4506e10dd98ff77e63 (verified null; IG 6b107d44b6b3a83225b00ffb and FB link 6b107d47b6b3a83225b010b5 untouched/sent) and removed only cc6507acaf8.channels.facebook from BUFFER_POSTS.json in clean worktree."
+        },
+        {
+          "at": "2026-12-04T00:17Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step 3 PASS: Posted clip cc6507acaf8 to Field Order History Facebook Page via Meta Reels API -> meta:2961724417539439, scheduled 2026-12-04T00:47:00Z (IG skipped as already sent)."
         }
       ],
-      "remaining_action": "Dry-run and send St Nazaire clip cc6507acaf8 to FOH Facebook Page via Meta Reels API scheduled ~30 min ahead",
+      "remaining_action": "Read back Reel 2961724417539439 via Graph API and verify is_ai_generated and ledger record",
       "kind": "studio",
       "due": "2026-12-04T00:25:25Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T00:16Z",
+        "at": "2026-12-04T00:17Z",
         "by": "gemini",
         "plan": [
           "Run Meta token check for all three channels",
@@ -434190,7 +434195,7 @@
           "Verify Reel via Graph API read-back",
           "Update ww2 film record and report to Chief"
         ],
-        "note": "Step 2 PASS: Deleted Buffer Facebook draft 6b107d4506e10dd98ff77e63 (verified null; IG 6b107d44b6b3a83225b00ffb and FB l"
+        "note": "Step 3 PASS: Posted clip cc6507acaf8 to Field Order History Facebook Page via Meta Reels API -> meta:2961724417539439, s"
       },
       "taskKeys": [
         "WW2:005"
