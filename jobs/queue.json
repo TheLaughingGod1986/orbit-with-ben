@@ -438241,9 +438241,14 @@
           "at": "2026-12-04T07:48Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-04T07:49Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Corrections 1-4 pushed to PR 306 as 974e7db; local pr_checks clean; PR body rewritten"
         }
       ],
-      "remaining_action": "Applying Chief's four corrections to ww2 PR 306",
+      "remaining_action": "Waiting for PR 306 CI on head 974e7db, then report",
       "kind": "review",
       "plain": "Correct what the St Nazaire viewing data says about titles",
       "rerouted_from": {
@@ -438255,16 +438260,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-04T07:48Z",
+        "at": "2026-12-04T07:49Z",
         "by": "claudecode",
         "plan": [
           "Rewrite Rule 2 and row 31",
           "Fix results table and section",
           "Push, update PR text",
           "Check diff and CI, report"
-        ]
+        ],
+        "note": "Corrections 1-4 pushed to PR 306 as 974e7db; local pr_checks clean; PR body rewritten"
       },
       "taskKeys": [
         "WW2:005",
