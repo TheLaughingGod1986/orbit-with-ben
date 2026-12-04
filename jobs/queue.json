@@ -436210,6 +436210,11 @@
           "at": "2026-12-04T22:31Z",
           "by": "relay",
           "what": "condition verification queued: J4789"
+        },
+        {
+          "at": "2026-12-04T22:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T08:30:00Z"
         }
       ],
       "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
@@ -436235,12 +436240,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, 0 reviews/comments, no ruling file or commit as of 2026-12-04 18:10Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
-        "check_at": "2026-12-04T23:31:13+00:00",
-        "last_recheck": "J4766",
-        "checked_at": "2026-12-04T18:03:20+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4789"
+        "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, head unchanged, 0 reviews/comments, no ruling file or commit on HOS main or OWB as of 2026-12-04 22:40Z; Claude Chief out of usage until 07:50Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
+        "check_at": "2026-12-05T08:30:00Z",
+        "last_recheck": "J4789",
+        "checked_at": "2026-12-04T22:32:36+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
