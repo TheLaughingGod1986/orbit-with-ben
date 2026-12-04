@@ -435175,9 +435175,14 @@
           "at": "2026-12-04T02:09Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
         }
       ],
-      "remaining_action": "Repair the review findings, then independently verify the revised credit tool",
+      "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
@@ -435200,8 +435205,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX recorded: J4688 must repair PR 916 and J4689 must independently accept the exact revised head before a protected code decision. Current head 26835432 is rejected. Separate deployment ruling and J4659 application gates still apply.",
-        "check_at": "2026-12-04T20:00:00Z"
+        "condition": "Chief review of J4689: PR 916 faf8f708 remains unaccepted. Independent Mini-only Gemini completion J4696 must supply the missing real-copy tests, remaining registry audit and process-guard boundary adjudication; J4689 must then record the protected decision. Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
+        "check_at": "2026-12-04T18:00:00Z"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
