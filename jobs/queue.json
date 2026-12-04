@@ -434707,23 +434707,28 @@
           "at": "2026-12-04T00:26Z",
           "by": "codex",
           "what": "step 1 of 3 done: 009 and 010 session_blocked replay branches repaired in isolated worktree; 013 runner unchanged. Real-account copies prepared."
+        },
+        {
+          "at": "2026-12-04T00:29Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Seven focused tests passed, including real-account replay, dry-run preservation, account-only crash recovery and fail-closed deployment checks; 263 existing runner tests and 57 Flow tests passed. Full required check_all.sh now passes using existing dependencies and a temporary npm cache. Inventory still running."
         }
       ],
-      "remaining_action": "Inventorying local Flow readers and testing the guarded correction on temporary copies",
+      "remaining_action": "Completing the deployed reader inventory and preparing the review pull request",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-04T00:26Z",
+        "at": "2026-12-04T00:29Z",
         "by": "codex",
         "plan": [
           "Repair reader compatibility",
           "Inventory deployed readers",
           "Build and test guarded wrapper"
         ],
-        "note": "009 and 010 session_blocked replay branches repaired in isolated worktree; 013 runner unchanged. Real-account copies pre"
+        "note": "Seven focused tests passed, including real-account replay, dry-run preservation, account-only crash recovery and fail-cl"
       },
       "taskKeys": [
         "HOS:008",
