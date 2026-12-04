@@ -440690,9 +440690,14 @@
           "at": "2026-12-04T14:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T14:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Checking tomorrow whether the Mac board link was used, then removing the private page",
+      "remaining_action": "Checking whether Ben's Mac board link was used",
       "kind": "review",
       "recheck_of": "J4560",
       "due": "2026-12-03T13:45:31+00:00",
@@ -440702,8 +440707,11 @@
         "of": 3,
         "at": "2026-12-04T14:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check nonce in #219 pairs",
+          "Clean up or set next check",
+          "Record and finish"
+        ]
       }
     }
   ],
