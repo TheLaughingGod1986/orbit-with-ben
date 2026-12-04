@@ -440092,9 +440092,14 @@
           "at": "2026-12-04T12:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T12:04Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4736 to verify waiting condition for J3536 (WW2:012 VO)"
         }
       ],
-      "remaining_action": "Verify readiness: Chief rules on Liberty Ships score and script (J4461), then record the narration",
+      "remaining_action": "Inspect J3536, J4461, WW2 rules and WW2:012 repo/queue history",
       "kind": "review",
       "recheck_of": "J3536",
       "mini_only": true,
@@ -440113,9 +440118,16 @@
         "of": 3,
         "at": "2026-12-04T12:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3536, J4461 and WW2:012 history",
+          "Verify condition, rulings and live balance",
+          "Update J3536, finish J4736 and report"
+        ],
+        "note": "Claimed J4736 to verify waiting condition for J3536 (WW2:012 VO)"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4737",
