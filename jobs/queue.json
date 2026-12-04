@@ -421521,9 +421521,14 @@
           "at": "2026-12-04T04:53Z",
           "by": "relay",
           "what": "condition verification queued: J4709"
+        },
+        {
+          "at": "2026-12-04T05:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Verify the astronaut decision records are merged after Claude Code publishes them",
+      "remaining_action": "Elected Chief merges HOS PR #920 once Tests CI passes (J4710), records merge commit, and releases/closes J4529",
       "kind": "chief",
       "plain": "Chief sign-off on the repaired astronaut weightlessness Short before Ben's watch",
       "escalated_at": "2026-12-03T04:30Z",
@@ -421544,9 +421549,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4703 implements delegated ruling A at owner thread 7401587353. J4551 released and assigned to claudecode: publish reviewed 461cb1c0, preserve both status histories while merging main, run HOS checks, open PR against main, then elected Chief merges and records the link. J4529 stays held until that merge is verified. Sign-in is satisfied. Ben watch and delivery completed through J4550/J4587; this hold concerns only decision records.",
-        "check_at": "2026-12-04T05:53:03+00:00",
-        "recheck_task": "J4709"
+        "condition": "Unmet at 2026-12-04T05:05Z (J4709): HOS PR #920 (https://github.com/TheLaughingGod1986/history-of-science/pull/920, claude/J4551-publish at 81b20b6b812a1c28984e693e58bb594b5504962a) is OPEN and NOT yet merged to main. Publication is done: J4551 finished (claudecode, HOS desk 7401926289), preserving exact 461cb1c0 ancestry and both production-status histories with old Next lines marked superseded by J4550/J4587; CI no-desk-close/no-media/check/atempo SUCCESS, tests still IN_PROGRESS. origin/main (5d5d8934) still has no J4529 files or status entry. Remaining: Tests CI green on HOS PR #920, then elected Chief merges PR #920 (not records-merge, ruling inside) and releases/closes J4529 via J4710. Sign-in, Ben watch (J4550) and delivery (J4587, TRkMMfqGez4 Private 2026-12-13T11:30Z) remain intact.",
+        "check_at": "2026-12-04T09:00:00Z",
+        "last_recheck": "J4709",
+        "checked_at": "2026-12-04T05:05:24+00:00",
+        "checked_by": "gemini"
       }
     },
     {
