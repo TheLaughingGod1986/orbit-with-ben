@@ -66,7 +66,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
 | J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
 | J4452 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
-| J4461 | any | claimed | codex | 2026-12-05T00:12Z | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
