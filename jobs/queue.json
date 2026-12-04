@@ -432917,13 +432917,13 @@
       "stage": "",
       "after": "J4658",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-03T23:57Z",
-      "eta": "2026-12-04T01:57Z",
+      "eta": "",
       "created_by": "macbook",
       "created_at": "2026-12-03T21:51Z",
-      "result": "",
+      "result": "Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released.",
       "history": [
         {
           "at": "2026-12-03T21:51Z",
@@ -432959,6 +432959,11 @@
           "at": "2026-12-04T00:03Z",
           "by": "codex",
           "what": "step 3 of 3 done: HOLD ruling and evidence merged as HOS PR 915 after privacy review and green CI; desk 7396297720. Guard review complete, application not performed."
+        },
+        {
+          "at": "2026-12-04T00:03Z",
+          "by": "codex",
+          "what": "blocked: Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released."
         }
       ],
       "remaining_action": "Repair incompatible readers and review guarded wrapper before applying correction",
@@ -432980,7 +432985,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released.",
+        "check_at": "2026-12-04T06:03:43+00:00"
+      }
     },
     {
       "id": "J4660",
