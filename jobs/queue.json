@@ -442859,9 +442859,14 @@
           "at": "2026-12-04T18:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T18:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: PR 1713 OPEN, not merged; head 37128b80dd (J4757 publication done), Rules CI pass"
         }
       ],
-      "remaining_action": "Verify readiness: J4757 publishes the completed ruling, then elected Chief verifies the final PR head and merges; J4756 checks existing spacing warnings",
+      "remaining_action": "Re-set J4755 wait and finish verification",
       "kind": "review",
       "recheck_of": "J4755",
       "due": "2026-12-04T19:01:17+00:00",
@@ -442875,12 +442880,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T18:04Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-04T18:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify PR 1713 state",
+          "Record wait and finish"
+        ],
+        "note": "PR 1713 OPEN, not merged; head 37128b80dd (J4757 publication done), Rules CI pass"
       }
     },
     {
