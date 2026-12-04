@@ -435058,9 +435058,14 @@
           "at": "2026-12-04T00:36Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent non-producer review J4683 of HOS PR 916 required; producer must not approve. Preparation complete at 26835432. No merge/deployment/apply authorized by this run; actual deployment inventory still refuses."
+        },
+        {
+          "at": "2026-12-04T01:30Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T20:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting independent review of the repaired readers and guarded correction tool",
+      "remaining_action": "Repair the review findings, then independently verify the revised credit tool",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
@@ -435080,7 +435085,12 @@
         "HOS:008",
         "HOS:009",
         "HOS:010"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded: J4688 must repair PR 916 and J4689 must independently accept the exact revised head before a protected code decision. Current head 26835432 is rejected. Separate deployment ruling and J4659 application gates still apply.",
+        "check_at": "2026-12-04T20:00:00Z"
+      }
     },
     {
       "id": "J4683",
