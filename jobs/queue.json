@@ -1,5 +1,5 @@
 {
-  "next_id": 4760,
+  "next_id": 4761,
   "jobs": [
     {
       "id": "J0001",
@@ -442094,6 +442094,36 @@
       "due": "2026-12-08T18:00:00Z",
       "kind": "chief",
       "plain": "Rule on Mercury 15 Jan 0-buffer live spacing violation, J4691/J4678 notes, and merge PR #1715"
+    },
+    {
+      "id": "J4760",
+      "title": "J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only pre-air Rule 35 factual checks from J4756 (PR #1715; studio/evidence/J4756_spacing_audit.json and jobs/reviews/J4756/SPACING_AUDIT.md). Coordinates with J4691 (11 Jan Uranus) and J4678 (15 Jan Mercury) — do NOT duplicate those two or alter their holds. No YouTube/Buffer writes, no public playback, no uploads or spend in this job.\n\nStep through each uncovered slot at its explicit 48h maturity check date (all times UTC/GMT). At each check, verify the actual live schedule, confirm the intervening Short actually went Public, and read the 48h mature stayed-to-watch on the preceding same-subject/same-parent Short (Rule 35: >= 32.5% lets 1 real buffer pass; < 32.5% or absent mature data requires 2 buffers -> escalate concrete collision-free move to elected Chief immediately before air). After clearing a date, advance this job's typed date wait to the next check date below:\n\n1. 2026-12-07T12:00Z — Gliese 9 Dec lsOCcIYCud0 (47.5h lead): verify fpc_Z3RkN_U (7 Dec) Public and BTuL_QBbEgY (5 Dec) 48h stayed-to-watch >= 32.5%. Note lsOCcIYCud0 is already mirrored in Buffer; if fail, escalate move to Fri 11 Dec 11:30Z + synchronized Buffer update (shifting unuploaded J3066).\n2. 2026-12-18T12:00Z — Gliese 19 Dec v6euXX2omz4 (23.5h lead): verify McBNig_XScA (18 Dec) Public and f17XCtUmN-g (16 Dec) 48h stayed-to-watch >= 32.5%. COUPLING WARNING: v6euXX2omz4 is the sole non-Titan buffer between 18 Dec and 21 Dec Titan; any move off 19 Dec must swap with a non-Gliese/non-Titan cut.\n3. 2026-12-20T12:00Z — Titan 21 Dec yDwDH-MV2wc (23.5h lead): verify 19 Dec non-Titan buffer aired and McBNig_XScA (18 Dec) 48h stayed-to-watch >= 32.5%.\n4. 2026-12-23T12:00Z — Titan 25 Dec fZRMJoSjkhs (47.5h lead): verify emKN9xjDswI (23 Dec) Public and yDwDH-MV2wc (21 Dec) 48h stayed-to-watch >= 32.5%.\n5. 2026-12-30T12:00Z — Betelgeuse 1 Jan pFLlK5T4ABk (47.5h lead): verify Png9OaUZjg8 (30 Dec) Public and BXSoBnyiTNg (28 Dec) 48h stayed-to-watch >= 32.5%.\n6. 2027-01-04T12:00Z — Uranus 6 Jan 69v9sLTwkMI (47.5h lead, parent oASsmqZfWU4 / 033): verify Dq4ixsL5GW8 (4 Jan) Public and EGSkSBCdQX8 (2 Jan) 48h stayed-to-watch >= 32.5%.\n",
+      "ref": "PR #1715",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-04T16:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T16:20Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "At 2026-12-07T12:00Z verify BTuL_QBbEgY 48h stayed-to-watch and fpc_Z3RkN_U Public before lsOCcIYCud0 airs 9 Dec",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "studio",
+      "plain": "Check 48h stayed-to-watch and intervening Shorts before air for six uncovered OWB Shorts (starting Gliese 9 Dec)"
     }
   ],
   "focus": [

@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4756 | mini | claimed | macbook-2 | 2026-12-04T18:07Z | studio · J4755 follow-up: verify existing scheduled Short spacing warnings |  |
 | J4757 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
 | J4759 | any | open | – | – | chief · J4756 Chief decision: Mercury 15 Jan 0-buffer violation, J4691/J4678 coordination and PR #1715 | PR #1715 |
+| J4760 | mini | open | – | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 
 Recently finished:
 
