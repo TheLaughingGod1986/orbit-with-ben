@@ -337528,9 +337528,14 @@
           "at": "2026-12-04T20:50Z",
           "by": "relay",
           "what": "condition verification queued: J4779"
+        },
+        {
+          "at": "2026-12-04T20:54Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T03:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the correct channel in Studio to finish the Mulberry Short read",
+      "remaining_action": "Waiting for Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
       "due": "2026-12-03T12:05:00Z",
       "kind": "studio",
       "plain": "Read 7-day stats for Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic vs baseline, then record verdict in LEARNINGS.md",
@@ -337551,12 +337556,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Studio on the job-authorized port 9224 must show Field Order History; J4742 probe at 2026-12-04T14:4xZ shows channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json) on the only Studio tab. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-04T21:50:30+00:00",
-        "last_recheck": "J4742",
-        "checked_at": "2026-12-04T13:31:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4779"
+        "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4779 read-only probe at 2026-12-04T20:53:50Z confirmed the only Studio tab on 9224 (video/OhdDVA9kWBk/analytics/hub_engagement) still has CHANNEL_ID UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json), while Field Order History (UCu94mInMFosxu3W0H6jlI6Q) is currently open on port 9222. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
+        "check_at": "2026-12-05T03:00:00Z",
+        "last_recheck": "J4779",
+        "checked_at": "2026-12-04T20:54:42+00:00",
+        "checked_by": "gemini"
       }
     },
     {
