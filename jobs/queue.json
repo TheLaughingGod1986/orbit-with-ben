@@ -438410,9 +438410,14 @@
           "at": "2026-12-04T08:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:08Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Reading last 10 live OWB videos from YouTube Data API v3 and Studio CDP 9223",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -438425,11 +438430,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T08:06Z",
+        "of": 4,
+        "at": "2026-12-04T08:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live listings via Data API & Studio CDP",
+          "Verify chapters, sources, end screens & Related",
+          "Write audit report & open PR",
+          "Post summary & close or park job"
+        ]
       }
     }
   ],
