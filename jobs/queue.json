@@ -440473,19 +440473,31 @@
           "at": "2026-12-04T13:58Z",
           "by": "claudecode",
           "what": "claimed; delegated_from: claude"
+        },
+        {
+          "at": "2026-12-04T13:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision",
+      "remaining_action": "Reviewing ww2 PR 311 diff, privacy and CI",
       "kind": "chief",
       "plain": "Review J4105 U-boat Short 7-day referral report PR #311 and decide final experiment outcome and Pilot 2 packaging hold or edit",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T13:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review PR 311",
+          "Merge PR 311",
+          "Record Short and packaging rulings",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     },
     {
       "id": "J4741",
