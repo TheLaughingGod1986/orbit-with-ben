@@ -440485,9 +440485,14 @@
           "at": "2026-12-04T13:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T13:07Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the elected Chief to approve publishing the St Nazaire 48-hour report, or close it as covered by the merged J4714 read",
+      "remaining_action": "Check whether the analytics report publication hold can be cleared",
       "kind": "review",
       "recheck_of": "J3937",
       "due": "2026-12-04T14:02:58+00:00",
@@ -440495,10 +440500,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T13:04Z",
+        "at": "2026-12-04T13:07Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the held job",
+          "Check later authorization",
+          "Record the verification"
+        ]
       }
     }
   ],
