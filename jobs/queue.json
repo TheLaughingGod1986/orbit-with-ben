@@ -443108,9 +443108,14 @@
           "at": "2026-12-04T18:32Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Probed P01_03a_unlabelled_birds_t2.mp4 (1-fps stills only in agy 1.5.24) + hos_013_pickup_shaping_v01.mp3; verified 6/6 NAS SHA-256 hashes and REVIEW_STATE.json unchanged; confirmed zero 013 playback resolution on HOS #694 (thru #7419864660) or OWB #1353 (thru #7420465596)"
+        },
+        {
+          "at": "2026-12-04T18:33Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Recorded J3756 typed capability hold (--recheck J4769, next check 2026-12-05T18:00:00Z); posted OWB #1353 #7420587096 and HOS #694 #7420587884"
         }
       ],
-      "remaining_action": "Updating J3756 typed capability hold, closing J4769, and posting OWB/HOS reports",
+      "remaining_action": "Closing J4769 after recording J3756 typed capability hold and posting OWB/HOS reports",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -443127,9 +443132,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-04T18:32Z",
+        "at": "2026-12-04T18:33Z",
         "by": "gemini",
         "plan": [
           "Probe moving-video capability",
@@ -443137,7 +443142,7 @@
           "Check threads and PRs for playback resolution",
           "Update J3756 status and report"
         ],
-        "note": "Probed P01_03a_unlabelled_birds_t2.mp4 (1-fps stills only in agy 1.5.24) + hos_013_pickup_shaping_v01.mp3; verified 6/6 "
+        "note": "Recorded J3756 typed capability hold (--recheck J4769, next check 2026-12-05T18:00:00Z); posted OWB #1353 #7420587096 an"
       },
       "taskKeys": [
         "HOS:013"
