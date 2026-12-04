@@ -437627,13 +437627,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T06:03Z",
-      "eta": "2026-12-04T08:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T06:01Z",
-      "result": "",
+      "result": "Condition UNMET (verified 2026-12-04T06:05Z): J4437 still blocked, commit 2f682855c0 local only (no remote branch, no PR, no jobs/reviews/J4437-J4439 on origin/main, no new thread messages); J4438 and J4439 open/unstarted. J4423 kept held (--recheck J4712, next check 2026-12-04T12:00Z). No push, spend, retake, listen claim or live change.",
       "history": [
         {
           "at": "2026-12-04T06:01Z",
@@ -437659,6 +437659,11 @@
           "at": "2026-12-04T06:04Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J4437 still blocked (local 2f682855c0 only; no remote branch/PR, no jobs/reviews/J4437|J4438|J4439 on origin/main; thread has no new messages); J4438/J4439 open/unstarted"
+        },
+        {
+          "at": "2026-12-04T06:04Z",
+          "by": "claudecode",
+          "what": "done: Condition UNMET (verified 2026-12-04T06:05Z): J4437 still blocked, commit 2f682855c0 local only (no remote branch, no PR, no jobs/reviews/J4437-J4439 on origin/main, no new thread messages); J4438 and J4439 open/unstarted. J4423 kept held (--recheck J4712, next check 2026-12-04T12:00Z). No push, spend, retake, listen claim or live change."
         }
       ],
       "remaining_action": "Recording J4423 wait and closing",
