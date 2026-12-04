@@ -435687,6 +435687,11 @@
           "at": "2026-12-04T09:00Z",
           "by": "relay",
           "what": "condition verification queued: J4727"
+        },
+        {
+          "at": "2026-12-04T09:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T15:05:00Z"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -435710,10 +435715,12 @@
         "WW2:005"
       ],
       "hold": {
-        "type": "ben",
-        "condition": "Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.",
-        "check_at": "2026-12-04T10:00:29+00:00",
-        "recheck_task": "J4727"
+        "type": "input",
+        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-04T09:01:52Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Publication confirmed 00:47:01Z (codex). No new approval gate; J4674 and broad switch-on holds preserved.",
+        "check_at": "2026-12-04T15:05:00Z",
+        "last_recheck": "J4727",
+        "checked_at": "2026-12-04T09:02:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
