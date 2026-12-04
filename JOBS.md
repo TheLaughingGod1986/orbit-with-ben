@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
 | J4686 | mini | open | – | – | 018 script · chief · WW2 018: elected Chief release J4603 hold and pin Stuka script v02 off MacBook |  |
-| J4687 | mini | open | – | – | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
+| J4687 | mini | claimed | claudecode | 2026-12-04T03:24Z | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
 
 Recently finished:
 
