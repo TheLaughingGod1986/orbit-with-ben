@@ -443270,13 +443270,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-04T18:51Z",
-      "eta": "2026-12-04T20:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T18:47Z",
-      "result": "",
+      "result": "J4533 condition still unmet at 18:56Z 4 Dec: J4533 remains blocked by macbook with needs: any; no Chief reroute/release in its history; no ruling on studio thread #1353 (through #7420928084) or HOS desk #180; no newer HOS listing-check job or live_fixes audit since J4496 (2 Dec); HOS 07_Content-Ops/.env still absent on MacBook. Mini is UP (Chief: Codex) and can run it once Chief routes J4533 to needs: mini or replaces it. Recorded wait --recheck J4771 (commit add505154d, next check 2026-12-05T01:00:00Z). No PR (queue-only update), no Studio changes, £0.",
       "history": [
         {
           "at": "2026-12-04T18:47Z",
@@ -443312,6 +443312,11 @@
           "at": "2026-12-04T18:55Z",
           "by": "macbook-2",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-04T18:56Z",
+          "by": "macbook-2",
+          "what": "done: J4533 condition still unmet at 18:56Z 4 Dec: J4533 remains blocked by macbook with needs: any; no Chief reroute/release in its history; no ruling on studio thread #1353 (through #7420928084) or HOS desk #180; no newer HOS listing-check job or live_fixes audit since J4496 (2 Dec); HOS 07_Content-Ops/.env still absent on MacBook. Mini is UP (Chief: Codex) and can run it once Chief routes J4533 to needs: mini or replaces it. Recorded wait --recheck J4771 (commit add505154d, next check 2026-12-05T01:00:00Z). No PR (queue-only update), no Studio changes, £0."
         }
       ],
       "remaining_action": "Verified J4533 condition still unmet at 18:56Z 4 Dec; recording wait --recheck J4771 and posting report",
@@ -443337,7 +443342,8 @@
           "Check thread, desk, and HOS repo for Chief ruling",
           "Update J4533 wait/reopen and report"
         ]
-      }
+      },
+      "done_ref": "add505154d"
     }
   ],
   "focus": [
