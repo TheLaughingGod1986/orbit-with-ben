@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4773 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4782 | mini | blocked | claudecode | – | review · J4773 selection lock: Newton gravity Short s06 spoken lines (HOS) |  |
-| J4784 | any | open | – | – | WW2:012 script · chief · Elected Chief: reopen J4461 and run WW2:012 Rule-6 read and Pilot 2 script ruling |  |
+| J4784 | any | claimed | codex | 2026-12-05T00:09Z | WW2:012 script · chief · Elected Chief: reopen J4461 and run WW2:012 Rule-6 read and Pilot 2 script ruling |  |
 
 Recently finished:
 
