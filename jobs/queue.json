@@ -435878,6 +435878,11 @@
           "at": "2026-12-04T04:16Z",
           "by": "relay",
           "what": "condition verification queued: J4707"
+        },
+        {
+          "at": "2026-12-04T04:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T08:30:00Z"
         }
       ],
       "remaining_action": "Await Mini-only independent verification J4696, then record the protected code decision",
@@ -435900,12 +435905,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Not met as of 2026-12-04 02:12Z: Gemini J4696 (Mini-only) is claimed and running but has returned no exact-head KEEP/FIX for HOS PR 916 faf8f708 (head unchanged, open; PR 918 b1910bba open, unchanged). Still needed: J4696 result (27/27 real-copy tests with zero skips, 33/33 registry audit, explicit process-guard adjudication, 013 pin and deployment refusal) and then the protected code decision by the elected Chief. No merge, deployment or application authorized.",
-        "check_at": "2026-12-04T05:16:11+00:00",
-        "last_recheck": "J4697",
-        "checked_at": "2026-12-04T02:12:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4707"
+        "condition": "Partly met as of 2026-12-04 04:25Z: Gemini J4696 is done with HOS evidence PR 919 (2cd42cb4) giving advisory KEEP for HOS PR 916 at exact head faf8f708 (review_check 27/27 pass, 0 skips, ok, live sources unchanged; 33/33 registry audit incl. both j4518-repair files; both PR 918 section 5 guard misses adjudicated as accepted documented boundary; 013 pinned b1ad0a55; deployment still refused). Still needed: the protected code decision on PR 916 by the elected non-producer Chief (no Chief ruling on desk #694 or PRs 916/918/919 since the 02:20Z KEEP; all three PRs open, unmerged). No merge, deployment or application authorized.",
+        "check_at": "2026-12-04T08:30:00Z",
+        "last_recheck": "J4707",
+        "checked_at": "2026-12-04T04:18:19+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-04T03:07Z"
     },
