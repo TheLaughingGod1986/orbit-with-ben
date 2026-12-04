@@ -445655,13 +445655,13 @@
       "stage": "vo",
       "after": "J4792",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T23:08Z",
-      "eta": "2026-12-05T01:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T22:56Z",
-      "result": "",
+      "result": "Recorded once from locked v03 (codex detached run exit 0; 14,194 submitted chars, settled balance 81,842/128,179, delta 6,586). Verified 17/17 NAS hashes (WAV 775ad525e5a8a8c2b1934f762e96fe51c4cb314444c4e5fe8b34dbe109e63466, MP3 928e1bc9398412ad184cfde8ac30839be1dae1872582f0434a12907984d2a8f3), decode/loudness (-19.4 LUFS/-3.5 dBFS WAV), opening timings (P01 0:20.82, P03 0:35.20-0:45.72, P04 starts 0:46.56), and 53/53 timed Scribe mismatches (97.52%, automated only; zero listening in J4794). Opened ww2-channel PR #316 (status vo:review, pr_checks clean) and queued independent audio_input listening review J4795. No VO PASS.",
       "history": [
         {
           "at": "2026-12-04T22:56Z",
@@ -445712,6 +445712,11 @@
           "at": "2026-12-04T23:18Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Opened ww2-channel PR #316 (7243b9ed, pr_checks clean), logged 14,194 chars & settled balance 81,842/128,179 to ai_spend, and queued independent audio_input listening review J4795"
+        },
+        {
+          "at": "2026-12-04T23:18Z",
+          "by": "gemini",
+          "what": "done: Recorded once from locked v03 (codex detached run exit 0; 14,194 submitted chars, settled balance 81,842/128,179, delta 6,586). Verified 17/17 NAS hashes (WAV 775ad525e5a8a8c2b1934f762e96fe51c4cb314444c4e5fe8b34dbe109e63466, MP3 928e1bc9398412ad184cfde8ac30839be1dae1872582f0434a12907984d2a8f3), decode/loudness (-19.4 LUFS/-3.5 dBFS WAV), opening timings (P01 0:20.82, P03 0:35.20-0:45.72, P04 starts 0:46.56), and 53/53 timed Scribe mismatches (97.52%, automated only; zero listening in J4794). Opened ww2-channel PR #316 (status vo:review, pr_checks clean) and queued independent audio_input listening review J4795. No VO PASS."
         }
       ],
       "remaining_action": "Complete: PR #316 open (vo:review) and independent audio_input review J4795 queued",
