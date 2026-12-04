@@ -444115,13 +444115,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T20:51Z",
-      "eta": "2026-12-04T22:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T20:50Z",
-      "result": "",
+      "result": "Condition unmet at 2026-12-04T20:53:50Z: read-only CDP 9224 probe (/json/list + ytcfg.get('CHANNEL_ID')) shows one Studio page (video/OhdDVA9kWBk/analytics/hub_engagement) on channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json), not Field Order History (UCu94mInMFosxu3W0H6jlI6Q; currently open on port 9222). Kept J3648 blocked; recorded input wait with --recheck J4779 and next check 2026-12-05T03:00:00Z. Did not switch Studio channel, substitute port 9222, or bypass approval review on local commit c175d34. Posted studio thread report.",
       "history": [
         {
           "at": "2026-12-04T20:50Z",
@@ -444162,6 +444162,11 @@
           "at": "2026-12-04T20:55Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted studio thread report; closing J4779"
+        },
+        {
+          "at": "2026-12-04T20:55Z",
+          "by": "gemini",
+          "what": "done: Condition unmet at 2026-12-04T20:53:50Z: read-only CDP 9224 probe (/json/list + ytcfg.get('CHANNEL_ID')) shows one Studio page (video/OhdDVA9kWBk/analytics/hub_engagement) on channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json), not Field Order History (UCu94mInMFosxu3W0H6jlI6Q; currently open on port 9222). Kept J3648 blocked; recorded input wait with --recheck J4779 and next check 2026-12-05T03:00:00Z. Did not switch Studio channel, substitute port 9222, or bypass approval review on local commit c175d34. Posted studio thread report."
         }
       ],
       "remaining_action": "Finishing J4779",
