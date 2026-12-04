@@ -439076,9 +439076,14 @@
           "at": "2026-12-04T14:16Z",
           "by": "relay",
           "what": "condition verification queued: J4745"
+        },
+        {
+          "at": "2026-12-04T14:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
         }
       ],
-      "remaining_action": "WW2 019 P-38 Lightning: script v03 fixing the v02 claims check",
+      "remaining_action": "Chief to release the verified Mini-access hold, then revise the P-38 script",
       "due": "2026-12-09T18:00:00Z",
       "kind": "script",
       "progress": {
@@ -439091,9 +439096,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made.",
-        "check_at": "2026-12-04T15:16:25+00:00",
-        "recheck_task": "J4745"
+        "condition": "J4745 proved Mini access available: WW2 pull succeeded; clean detached origin/main c9141a5 worktree created and clean status verified; cited NASA SP4305 PDF direct download HTTP 200 with PDF header. Remaining condition is elected Chief release: jobs.py reopen refused worker codex with Only the elected Chief may release a verified hold. Original script/facts/stranger/VO-lock gates remain.",
+        "check_at": "2026-12-04T20:30:00Z",
+        "last_recheck": "J4745",
+        "checked_at": "2026-12-04T14:18:20+00:00",
+        "checked_by": "codex"
       }
     },
     {
