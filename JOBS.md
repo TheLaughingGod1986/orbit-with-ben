@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4786 | gemini | claimed | gemini | 2026-12-05T00:25Z | 012 sources · facts · WW2:012 v03 Gemini claims check | ww2-channel PR #315 |
 | J4787 | mini | open (after J4786) | – | – | 012 script · review · WW2:012 v03 first-300/~1200-word read, parity and lock | ww2-channel PR #315 |
 | J4788 | mini | open | – | – | review · J4773 selection lock v03: Moon-is-falling Short s06 spoken lines (HOS) |  |
+| J4790 | mini | open | – | – | review · Verify condition for J4722 |  |
 
 Recently finished:
 
