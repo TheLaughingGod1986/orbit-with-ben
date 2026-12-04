@@ -441662,13 +441662,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-04T15:35Z",
-      "eta": "2026-12-04T17:35Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T15:35Z",
-      "result": "",
+      "result": "Waiting for: 034 Pluto long jaAIgi5WuSM authenticated YouTube state must confirm Public and Orbit With Ben identity after J4749 schedule swap to 2026-12-06T18:00:00Z (fresh read-only CDP 9223 Studio check 2026-12-04T15:39Z confirmed Orbit With Ben session active, no sign-in challenge, and jaAIgi5WuSM is Scheduled / Your video is not public; time alone is not approval)",
       "history": [
         {
           "at": "2026-12-04T15:35Z",
@@ -441684,9 +441684,19 @@
           "at": "2026-12-04T15:38Z",
           "by": "macbook-2",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-04T15:40Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: 034 Pluto long jaAIgi5WuSM authenticated YouTube state must confirm Public and Orbit With Ben identity after J4749 schedule swap to 2026-12-06T18:00:00Z (fresh read-only CDP 9223 Studio check 2026-12-04T15:39Z confirmed Orbit With Ben session active, no sign-in challenge, and jaAIgi5WuSM is Scheduled / Your video is not public; time alone is not approval)"
+        },
+        {
+          "at": "2026-12-04T15:40Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-06T18:05:00Z"
         }
       ],
-      "remaining_action": "Check 034 Pluto package and authenticated Studio state",
+      "remaining_action": "After authenticated Public confirmation on 6 Dec 18:05Z, post and pin approved Pluto long comment on jaAIgi5WuSM and register commentId",
       "due": "2026-12-06T20:00:00Z",
       "kind": "studio",
       "plain": "Add the approved pinned comment when the Pluto film goes live",
@@ -441700,6 +441710,11 @@
           "Post and pin approved comment after Public confirmation",
           "Record typed public wait or readback and report"
         ]
+      },
+      "hold": {
+        "type": "public",
+        "condition": "034 Pluto long jaAIgi5WuSM authenticated YouTube state must confirm Public and Orbit With Ben identity after J4749 schedule swap to 2026-12-06T18:00:00Z (fresh read-only CDP 9223 Studio check 2026-12-04T15:39Z confirmed Orbit With Ben session active, no sign-in challenge, and jaAIgi5WuSM is Scheduled / Your video is not public; time alone is not approval)",
+        "check_at": "2026-12-06T18:05:00Z"
       }
     }
   ],
