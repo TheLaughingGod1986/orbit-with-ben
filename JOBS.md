@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4765 | mini | open | – | – | review · Verify condition for J3536 |  |
 | J4766 | mini | open | – | – | review · Verify condition for J4682 |  |
 | J4767 | mini | open | – | – | review · Verify condition for J4755 |  |
+| J4768 | mini | open (after J4502) | – | – | review · `gemini-argon` · Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) |  |
 
 Recently finished:
 
