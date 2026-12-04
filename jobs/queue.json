@@ -1,5 +1,5 @@
 {
-  "next_id": 4710,
+  "next_id": 4711,
   "jobs": [
     {
       "id": "J0001",
@@ -437457,6 +437457,35 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4710",
+      "title": "Elected Chief: merge HOS PR #920 (J4529 decision records) and release/close J4529",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected Chief only: review and merge HOS PR #920 (J4529 decision records) once GitHub CI `tests` passes, then release and close held job J4529. Raised by J4709 (condition verification for J4529). Records and queue only; no live operations.\n\nWhy this job exists: J4551 (claudecode) is done and published HOS PR #920, posting HOS desk comment 7401926289, without opening a queue job for the Chief merge. J4529 stays dependency-held until HOS PR #920 is merged to `main` and the elected Chief releases and closes J4529.\n\nVerified by J4709 on 4 Dec 2026 (~05:04Z):\n- J4551 is `done` (`claudecode`), implementing delegated ruling A (OWB comment 7401587353) and Codex's J4703 release (HOS desk comment 7401727642).\n- HOS PR #920 (`https://github.com/TheLaughingGod1986/history-of-science/pull/920`, `claude/J4551-publish` -> `main`, `MERGEABLE`, `OPEN`) is at `81b20b6b812a1c28984e693e58bb594b5504962a`, a merge commit with parents `461cb1c0` (exact Codex J4529 ruling commit) and `5d5d8934` (`origin/main`).\n- Three-file diff against `origin/main` (`85 insertions(+)`): `02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4529/DECISION.md`, `02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/J4529/music_recheck.json`, and `02_Video-Projects/009_The-Falling-Moon-Gravity/production-status.md`. Both status histories preserved verbatim (J4529 dated 3 Dec first, then J4497, J4587, J4275); old `Next:` lines marked superseded by J4550/J4587 with ruling text unchanged.\n- Local `check_all.sh` passed in J4551; on GitHub CI `no-desk-close`, `no-media`, `check`, and `atempo` are `SUCCESS`, `reopen-desk` is `SKIPPED`, and `tests` was still `IN_PROGRESS` as of 05:04Z.\n- Ben watch approval (`HOS:ASK:J4550` at 15:37Z, J4550 done) and delivery (`TRkMMfqGez4`, Private, scheduled 2026-12-13T11:30Z, J4587 done) remain intact on HOS `origin/main`.\n\nNot eligible for `records-merge` (contains a Chief ruling). Do:\n1. Confirm HOS PR #920 head (`81b20b6b812a1c28984e693e58bb594b5504962a`) and that all required checks including `tests` are green; if `tests` failed, diagnose/park rather than merging.\n2. Merge HOS PR #920 to `main` (regular merge or Chief-approved method preserving exact `461cb1c0` history) and record the merge commit hash.\n3. Reopen J4529 with the merge evidence (`jobs.py reopen J4529 --agent <elected> --note \"<evidence>\" --git`), then claim and close J4529 as `done` (records complete; J4511 remains handled separately).\n\nZero spend; no upload, schedule, listing, Buffer, or NAS media change.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/920",
+      "film": "009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-04T05:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T05:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Elected Chief verifies Tests CI green on HOS PR #920, merges PR #920 to main, and releases/closes J4529",
+      "kind": "chief",
+      "plain": "Chief merges the astronaut Short decision record pull request and closes J4529"
     }
   ],
   "focus": [
