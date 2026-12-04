@@ -434329,13 +434329,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T01:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:38Z",
-      "result": "parked for Chief: independent review and merge of ww2-channel PR #304 (https://github.com/TheLaughingGod1986/ww2-channel/pull/304, head 9e0b35a937f389c637afde8e1ee098be3b158bac, base main, branch gemini/j4672-pin-rpm-scanner). One-line change in .github/workflows/pr-checks.yml moves the orbit-with-ben pin from 95843c193956e6952d3fc8924bbfc24acfa459f7 to 2aae8075d56f4d09fa7a94c161988aea2ebf0971 (PR #1696 merge commit). Genuine CI green on exact head: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47247922305 (full logs read: .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971, test_pr_checks.py 2/2 OK, channel_check.py clean, pr_checks.py clean on 1 file). Not done yet: #289 and #300 genuine CI re-runs require PR #304 merged into main first so pull_request runs use the updated workflow pin. After merge, reopen J4672 (retaining 4-step plan, currently 2 of 4) to re-run genuine checks on untouched exact heads of #289 (ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5) and #300 (9fa990e9861323fe4f1f2bb23926635f1421d6e9), read all logs, and hand results to elected Chief for J4646/J4631. Neither #289 nor #300 was touched, merged, or released; J4646 and J4631 keep their holds; no editorial/film-stage PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T22:38Z",
@@ -434391,24 +434391,16 @@
           "at": "2026-12-04T02:00Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent review and merge of ww2-channel PR #304 (https://github.com/TheLaughingGod1986/ww2-channel/pull/304, head 9e0b35a937f389c637afde8e1ee098be3b158bac, base main, branch gemini/j4672-pin-rpm-scanner). One-line change in .github/workflows/pr-checks.yml moves the orbit-with-ben pin from 95843c193956e6952d3fc8924bbfc24acfa459f7 to 2aae8075d56f4d09fa7a94c161988aea2ebf0971 (PR #1696 merge commit). Genuine CI green on exact head: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47247922305 (full logs read: .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971, test_pr_checks.py 2/2 OK, channel_check.py clean, pr_checks.py clean on 1 file). Not done yet: #289 and #300 genuine CI re-runs require PR #304 merged into main first so pull_request runs use the updated workflow pin. After merge, reopen J4672 (retaining 4-step plan, currently 2 of 4) to re-run genuine checks on untouched exact heads of #289 (ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5) and #300 (9fa990e9861323fe4f1f2bb23926635f1421d6e9), read all logs, and hand results to elected Chief for J4646/J4631. Neither #289 nor #300 was touched, merged, or released; J4646 and J4631 keep their holds; no editorial/film-stage PASS."
+        },
+        {
+          "at": "2026-12-04T02:17Z",
+          "by": "codex",
+          "what": "reopened: Codex covering — J4672 Chief review, 4 Dec 2026.\n\nRuling: APPROVE the WW2 workflow pin update. PR #304 is merged at 2026-12-04T02:16:38Z, commit 28eff985899bc758a84220ef8f960309df9e0d35. Reviewed owner-authored same-repository head 9e0b35a937f389c637afde8e1ee098be3b158bac against main; rechecked elected-Chief authority and the green exact head immediately before the guarded merge.\n\nRead the entire one-line diff and workflow, the relevant maintained-scanner delta, and CI logs. The workflow now pins OWB 2aae8075d56f4d09fa7a94c161988aea2ebf0971, the scanner fix independently approved and merged under the previous J4672 ruling. Permissions and check commands are unchanged; no private data added. Genuine pull_request run https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47247922305 succeeded: 2/2 pr_checks tests, channel_check clean, privacy/record scan clean on the single changed file. The log explicitly records tested head 9e0b35a937f389c637afde8e1ee098be3b158bac and the new studio checkout. GitHub's test merge was 243de5583f6f22df76375f39b821994693249898. Deprecation warnings are not failed checks.\n\nConcrete follow-up: reopen J4672 for its existing engineering worker chain, preserving the four-step plan at 2/4. The merge prerequisite is now satisfied. Run genuine CI using the new pin on the current exact heads of WW2 #289 and #300; the expected heads remain ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 and 9fa990e9861323fe4f1f2bb23926635f1421d6e9. Verify head and body before/after any permitted close/reopen trigger. Read all logs and record run URLs, tested heads and actual scanner pin. Hand results to the elected Chief for J4646/J4631. This work is ready now, not an external wait; no retry date is needed.\n\nThis review does not merge #289 or #300, release J4646/J4631, or grant an editorial/film-stage PASS. Those holds remain. Prior #277–279 checks remain retrospective only. No spend or YouTube changes. Stopping after this one Chief review.\n\nReview progress was recorded separately from worker milestones. The requested CLI again selected slot 0 (existing J4673 bug); used the same review_progress function with only active-file lookup directed to this live slot-1 lease, retaining identity, authority, expiry and monotonicity checks. Other slots were not changed.\n\nThread read to #7398692060.\n"
         }
       ],
       "remaining_action": "Chief review and merge WW2 PR #304 (head 9e0b35a937f389c637afde8e1ee098be3b158bac), then reopen J4672 to run genuine CI on #289 and #300 and hand results to Chief",
       "kind": "assembly",
-      "plain": "Fix checks that mistake engine speed for income",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-04T02:00Z",
-        "by": "gemini",
-        "plan": [
-          "Fix scanner and tests",
-          "Open PR and pass checks",
-          "Update ww2 pin and re-run checks",
-          "Hand results to Chief"
-        ],
-        "note": "WW2 PR #304 opened and green (run 47247922305 on exact head 9e0b35a937f389c637afde8e1ee098be3b158bac, .studio checked ou"
-      }
+      "plain": "Fix checks that mistake engine speed for income"
     },
     {
       "id": "J4673",
