@@ -445778,9 +445778,14 @@
           "at": "2026-12-04T23:21Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-04T23:22Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Master WAV/MP3 SHA-256 matched manifest; sliced 19 full-track + 4 join + 8 priority zoom/slow clips from NAS WAV"
         }
       ],
-      "remaining_action": "Verify NAS master and part SHA-256 hashes against manifest and inspect PR #316 MISMATCH_REVIEW.json",
+      "remaining_action": "Full-track direct audio_input listen (slices 01-05 of 19, 0:00-5:02)",
       "due": "2026-12-17T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -445797,9 +445802,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-04T23:21Z",
+        "at": "2026-12-04T23:22Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and PR #316 manifest",
@@ -445808,7 +445813,8 @@
           "Zoom-in listen on 4 chapter joins and priority Scribe mismatches",
           "Write LISTENING_REVIEW.md and LISTENING_REVIEW.json in clean PR",
           "Report on studio thread and park for Chief PASS/merge"
-        ]
+        ],
+        "note": "Master WAV/MP3 SHA-256 matched manifest; sliced 19 full-track + 4 join + 8 priority zoom/slow clips from NAS WAV"
       },
       "taskKeys": [
         "WW2:012"
