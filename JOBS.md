@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | blocked | gemini | – | WW2:011 edit · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4740 | any | open | – | – | WW2:002 upload · chief · Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision | https://github.com/TheLaughingGod1986/ww2-channel/pull/311 |
-| J4742 | mini | claimed | claudecode | 2026-12-04T15:30Z | review · Verify condition for J3648 |  |
 
 Recently finished:
 
+- J4742 done: Verify condition for J3648 (Condition unmet: CDP 9224 /json/list shows one Studio page, channel UCXp7HkBIl1LgaznXuZHJyRg = History of Science (HOS studio/channel.json), not Field Order History. J3648 kept blocked; wait recorded with --recheck J4742, next check 2026-12-04T20:45Z. Did not switch the Studio channel (verification only).)
 - J4741 done: Verify condition for J3937 (Condition remains unmet: no later publication approval or Chief closure through thread 7412292342. J4714 ruling 7404696034 explicitly preserves restrictions. Both local commits intact, all three source hashes match, no matching remote branches. J3937 kept blocked using recheck J4741, next check 4 Dec 2026 19:10Z. Chief may approve publication or close as superseded by PR 1708; no analytics publication, live changes or spend.)
 - J4739 done: Verify condition for J4423 (J4423 condition still unmet: J4437 blocked on publication clearance (no remote branch/PR), J4438 and J4439 open/unstarted. J4423 kept held, next check 2026-12-04T18:00Z.)
 - J4738 done: Verify condition for J3870 (Condition unmet: the 3 Dec 19:00Z Chief score decision (OWB 50d4d741da, scores.json WW2:016 note) held 016 at 2/6 (competition 59, 100k+ channel in lane); no rename or re-score since. J3870 kept blocked, next check 7 Dec 12:00Z (Monday re-score).)
@@ -117,4 +117,3 @@ Recently finished:
 - J4733 done: Verify condition for J3760 (Verified J3760 condition: UNMET. J4513 (row 49 independent motion review) still open/unclaimed, no eligible non-producer reviewer with moving_video_input (gemini made the clips; codex/cursor/claudecode available=[]). Row 63 replaced by J4514->J4517 take-4 (blocked on Ben Flow sign-in). Both keep flags false. Recorded wait on J3760, next check 2026-12-04T18:00Z. No spend, no media touched.)
 - J4732 done: Verify condition for J4627 (J4627 condition not met, and now moot: f82ae975 has 0 checks, and PR 277 was merged 3 Dec 19:43Z with J4585 done. Wait recorded with recheck J4732 (next 5 Dec 10:00Z), parked for Chief to close J4627 as superseded.)
 - J4731 done: WW2 film 023 Seabees: topic, packaging lock and script for a new 6/6 topic (done)
-- J4730 done: Verify condition for J4461 (Condition not met: score part done (3 Dec, 6/6, Sat 26 Dec), but no first-1,200-word read of 012 NARRATION_v02 and no Chief ruling on the 1940 turn or Pilot 2 script impact exist in ww2 main, PRs, queue or #99. J4461 stays blocked; next check 2026-12-04T16:00Z for the elected Chief (claude).)
