@@ -435584,8 +435584,8 @@
       "stage": "upload",
       "after": "J4590",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -435596,12 +435596,27 @@
           "at": "2026-12-04T01:37Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T01:39Z",
+          "by": "codex",
+          "what": "Chief follow-up held until actual parent-public verification; no production claimed"
+        },
+        {
+          "at": "2026-12-04T01:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T18:15:00Z"
         }
       ],
-      "remaining_action": "J4590 follow-up: set Uranus Short Related after parent is Public",
+      "remaining_action": "Verify parent Public, then set and reload-check the Uranus Short Related link",
       "due": "2026-12-17T18:00:00Z",
       "kind": "studio",
-      "plain": "Link the Uranus sideways Short to the full planet film once it is public"
+      "plain": "Link the Uranus sideways Short to the full planet film once it is public",
+      "hold": {
+        "type": "public",
+        "condition": "Parent 7WOH8YGkPgU actually Public before setting Related on hf4CslHYX_M",
+        "check_at": "2026-12-16T18:15:00Z"
+      }
     }
   ],
   "focus": [
