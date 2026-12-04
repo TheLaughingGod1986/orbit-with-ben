@@ -444507,13 +444507,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T22:02Z",
-      "eta": "2026-12-05T00:02Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-04T21:57Z",
-      "result": "",
+      "result": "parked for Chief: brief says the reviewer must not be claudecode (claudecode made the J4773 s06 selection), but the relay opened it to claudecode because Claude is out of usage until 2026-12-05T07:50Z. No review done, nothing changed on PR #926. Please reroute to codex or gemini (or hold for claude after 07:50Z).",
       "history": [
         {
           "at": "2026-12-04T21:57Z",
@@ -444529,6 +444529,11 @@
           "at": "2026-12-04T22:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:02Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: brief says the reviewer must not be claudecode (claudecode made the J4773 s06 selection), but the relay opened it to claudecode because Claude is out of usage until 2026-12-05T07:50Z. No review done, nothing changed on PR #926. Please reroute to codex or gemini (or hold for claude after 07:50Z)."
         }
       ],
       "remaining_action": "Read the proposed narration lines and Gemini's fact check for the Newton gravity Short, then lock them or send them back",
