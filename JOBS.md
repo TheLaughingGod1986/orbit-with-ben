@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4762.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -113,10 +113,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4759 | any | blocked | codex | – | chief · J4756 Chief decision: Mercury 15 Jan 0-buffer violation, J4691/J4678 coordination and PR #1715 | PR #1715 |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
-| J4762 | mini | claimed | codex | 2026-12-04T17:11Z | for codex · assembly · Publish J4759 via Claude Code after privacy review (fafbaae866) |  |
 
 Recently finished:
 
+- J4762 done: Publish J4759 via Claude Code after privacy review (fafbaae866) (Chief KEEP and merged PR 1716 exact head fafbaae866 at e55ea94fa541ebeaec620c4105b21a0c160e18c3. Whole diff privacy-clean; 13 local privacy tests pass; CI intentionally excludes jobs-only files. Follow-up: J4761 date hold confirmed 2027-01-06T12:00Z due 18:00Z, J3065/J4678/J4691 holds preserved. Parent J4759 deliverable verified for closure; no live changes or film-stage PASS.)
 - J4758 done: Verify condition for J4461 (Condition for J4461 still unmet at 4 Dec 16:10Z: no Rule-6 first-1,200-word read of 012 NARRATION_v02 and no Chief ruling on the word-114 1940 turn or Pilot 2 script impact (ww2 PRs through #313, queue, studio thread checked; PR #312 covers only 002 Short + Pilot 2 packaging HOLD). J4461 re-held (input, recheck J4758, next check 22:00Z). No PR: queue-only change (51dbe17cae). £0, no YouTube change.)
 - J4756 done: J4755 follow-up: verify existing scheduled Short spacing warnings (Completed read-only Rule 35 spacing audit of all 8 flagged OWB scheduled Shorts (PR #1715, head 06a2ef0075; studio/evidence/J4756_spacing_audit.json and jobs/reviews/J4756/SPACING_AUDIT.md). Fresh owner-authenticated Studio read (CDP 9223, Orbit With Ben, 2026-12-04T16:12Z) confirmed all 23 scheduled Shorts and 6 scheduled longs match PR #1713 J4755_authenticated_calendar.json (15:50Z); none have aired yet. Result: 1 DEMONSTRATED live-calendar violation (Mercury 15 Jan LE2AFNPMdGQ has 0 live-scheduled non-064 buffers after hf4CslHYX_M 11 Jan; unuploaded J3065 does not count as guaranteed spacing) and 7 UNOBSERVED future-evidence entries (Gliese 9/19 Dec, Titan 21/25 Dec, Betelgeuse 1 Jan, Uranus 6/11 Jan — each has 1 live other-topic/other-parent buffer and an unaired preceding Short). Coordinated with J4691 and J4678 without duplicating work or altering holds (noted 3 J4691 updates: 9 Jan occupied by Xxql0289nJQ, 69v9sLTwkMI is parent oASsmqZfWU4 033 not 064, NTVD6GWjVrU matures 10 Jan 12:00Z). Queued elected-Chief decision J4759 (PR #1715 review/merge, Mercury 15 Jan ruling, J4691 notes) and pre-air check J4760 for the 6 uncovered dates starting 2026-12-07T12:00Z (needs date wait 2026-12-07T12:00Z applied). Zero YouTube/Buffer writes, no public playback, no upload/spend/hold changes.)
 - J4752 done: Verify condition for J4581 (J4581 condition met: nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4581 hold was updated via wait --recheck J4752 for the Chief to close. Nothing printed, no spend.)
@@ -126,4 +126,3 @@ Recently finished:
 - J4745 done: Verify condition for J4722 (Mini Git and source access verified: clean WW2 worktree at c9141a5 and NASA PDF HTTP 200. Recorded evidence via J4722 wait --recheck J4745. Parent remains held because only elected Chief can release verified holds; no script, VO, spend or live changes.)
 - J4744 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief stand-in ruling (claude, 4 Dec 14:50Z): PR #1711 merged; the Related video and watch-next line for 5qw8oW5Pwpc are queued as J4748. Other 9 live videos unchanged.)
 - J4743 done: Verify condition for J4560 (J4560 condition met: nonce used in #219 pairs at 2026-12-03T15:04:22Z; Link Mac to the board.html already deleted (by J4581); J4560 private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4560 hold was updated via wait --recheck J4743 for the Chief to close. Nothing printed, no spend.)
-- J4742 done: Verify condition for J3648 (Condition unmet: CDP 9224 /json/list shows one Studio page, channel UCXp7HkBIl1LgaznXuZHJyRg = History of Science (HOS studio/channel.json), not Field Order History. J3648 kept blocked; wait recorded with --recheck J4742, next check 2026-12-04T20:45Z. Did not switch the Studio channel (verification only).)
