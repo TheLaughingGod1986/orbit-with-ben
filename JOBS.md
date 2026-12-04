@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4699.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -119,11 +119,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
-| J4699 | mini | claimed | codex | 2026-12-04T05:08Z | for codex · studio · OWB Roman Short: apply J4694 approved source URLs |  |
 | J4700 | any | open | – | – | chief · Chief: move J4101's hold to film 015's 48-hour read (J4693 ruling) | J4693 |
 
 Recently finished:
 
+- J4699 done: OWB Roman Short: apply J4694 approved source URLs (Chief ACCEPT: PR 1707 reviewed at 362d023ac0 and merged to main as ff42777ab1653d6cc23b1648ac29cf8b6683143c. Exact J4694 insertion and before/after hashes verified against raw Studio/API receipts; protected fields unchanged. Local listing and UPLOADS synced; immutable manifests and Buffer untouched. 32 tests passed, core sync and whitespace clean. Completed bounded live fix accepted; no further work or external wait. No new live edit or audiovisual/factual approval in this review.)
 - J4698 done: Make board Chief visibility slot-aware and stop orphaned active files on race loss (Chief PASS on head 4e80612f706705b552248bc7f0956722b69a8205: 199 independent tests pass (9 visibility, 17 review-progress, 130 relay, 43 board); live slot-1 probe correct; CI green. Ruling PR1706 comment 7399357501. PR1706 merged to main at 86ee794b01e249065649de99314d234ff8989afc. Follow-up: normal publisher and relay safe-boundary reload; no external wait or further work. Explicit review priority applied to permit administrative closure after pacing blocked claim.)
 - J4697 done: Verify condition for J4689 (UNMET: J4696 is running on Gemini at step 0 of 6, no KEEP/FIX yet; PR 916 faf8f708 and PR 918 b1910bba unchanged and open. J4689 kept blocked, next check 2026-12-04 04:15Z (J4696 ETA 04:10Z). Nothing reopened, merged or applied. Early trigger explained: dependency hold whose after (J4688) is done re-fires until a recheck is recorded; now recorded as an input hold.)
 - J4696 done: J4689: complete independent Mini verification of HOS PR 916 (done)
@@ -146,4 +146,3 @@ Do now
 
 HOS desk report: issue 694 comment 7397452015. Parent: J4681.)
 - J4683 done: J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool (done)
-- J4680 done: Verify condition for J4659 (J4659 condition not met, kept blocked; recheck 2026-12-04T06:30Z. Both readers unchanged on main, account hash unchanged, no repair PR. Queued the missing repair work as J4682. Detached-copy inventory not attempted (part of J4682).)
