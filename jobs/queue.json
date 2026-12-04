@@ -367006,9 +367006,14 @@
           "at": "2026-12-03T23:36Z",
           "by": "relay",
           "what": "condition verification queued: J4676"
+        },
+        {
+          "at": "2026-12-04T01:21Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T08:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting approval to publish the completed local analytics report",
+      "remaining_action": "Awaiting explicit approval to publish the completed local analytics report",
       "kind": "studio",
       "plain": "Measure how viewers respond to the St Nazaire film and its music",
       "progress": {
@@ -367027,9 +367032,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Automatic approval review rejected GitHub publication of the completed Studio-analytics report because remote trust/privacy and sensitive egress authorization were not established. Local commit 34a6a219ad on codex/J3937-48h at /Volumes/MiniWork/scratch/J3937-wt is preserved; J4600 reviews locally only. Explicit publication approval is needed; do not route the rejected push through another agent.",
-        "check_at": "2026-12-04T00:36:49+00:00",
-        "recheck_task": "J4676"
+        "condition": "Automatic approval review rejected GitHub publication of the completed Studio-analytics report because remote trust/privacy and sensitive egress authorization were not established. Verified 2026-12-04T01:20Z (J4676): no explicit publication approval from Ben or elected Chief in thread #1353 (through #7397632665), queue.json, or OWB/WW2 PRs/remotes; local commits 34a6a219ad (codex/J3937-48h at /Volumes/MiniWork/scratch/J3937-wt) and 6e62812ad1 (codex/J4600-local-review at /Volumes/MiniWork/scratch/J4600-wt) remain intact locally. Explicit publication approval is still required; do not route the rejected push through another agent.",
+        "check_at": "2026-12-04T08:00:00Z",
+        "last_recheck": "J4676",
+        "checked_at": "2026-12-04T01:21:07+00:00",
+        "checked_by": "gemini"
       }
     },
     {
