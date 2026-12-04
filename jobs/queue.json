@@ -423567,9 +423567,14 @@
           "at": "2026-12-04T03:35Z",
           "by": "relay",
           "what": "condition verification queued: J4702"
+        },
+        {
+          "at": "2026-12-04T03:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T15:38:57Z"
         }
       ],
-      "remaining_action": "Waiting for the Chief to release it now Claude Code is signed in again",
+      "remaining_action": "Waiting for the Chief to release or close the hold; branch needs main merged in",
       "kind": "assembly",
       "plain": "Publishing the astronaut Short review record",
       "rerouted_from": {
@@ -423597,12 +423602,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Elected Chief releases this hold. The sign-in part is met: J4615 (MacBook, 3 Dec ~21:35Z) saw Claude Code on the Mini running real jobs again since 16:38Z (J4585; J4579 parked with HOS PR 906; J4646 in progress), but only the Chief may release a verified hold. On release: Claude Code publishes exact 461cb1c0 from codex/J4529-short-pass after re-reading the diff for privacy and checking no PR for that branch exists yet; PR goes to the Chief for merge (not records-merge).",
-        "check_at": "2026-12-04T04:35:09+00:00",
-        "last_recheck": "J4615",
-        "checked_at": "2026-12-03T21:36:31+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4702"
+        "condition": "Elected Chief releases or closes this hold (Chief job queued by J4702). Sign-in is met. 461cb1c0 is clean but local only, no remote branch or PR; diff re-read, file contents privacy clean. New: it conflicts with HOS main in 009 production-status.md, and its commit author is a personal address. On release: push 461cb1c0, merge main keeping both sides, check_all.sh, PR to the Chief for merge (not records-merge).",
+        "check_at": "2026-12-04T15:38:57Z",
+        "last_recheck": "J4702",
+        "checked_at": "2026-12-04T03:39:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
