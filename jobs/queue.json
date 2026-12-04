@@ -441299,9 +441299,14 @@
           "at": "2026-12-04T15:34Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
+        },
+        {
+          "at": "2026-12-04T15:36Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
         }
       ],
-      "remaining_action": "Correct and review the schedule records before closing the Pluto and Betelgeuse swap",
+      "remaining_action": "Finish the J4753 records correction and Chief review before closing the schedule swap",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "progress": {
@@ -441324,7 +441329,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J4753 records correction complete, PR 1713 or linked replacement conflict-free with required checks passing and elected-Chief acceptance; preserve live swap and all original release gates.",
+        "condition": "Chief codex ruling FIX (PR 1714): retain authorized live swap but do not merge conflicting PR 1713. J4753 must repair conflict, preserve unrelated 031 media reference, reconcile package title and 033 Dec 23 reservation, then obtain elected-Chief acceptance. J0923/J4155 checks moved to 13 Dec 18:05Z, J4297 to 6 Dec 18:05Z; J4754 owns public-gated Pluto pin.",
         "check_at": "2026-12-05T10:00:00Z"
       }
     },
@@ -441611,16 +441616,21 @@
           "at": "2026-12-04T15:36Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-04T15:37Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: merged main into PR branch: 029 status conflict resolved (stale gemini claim dropped), UPLOADS unicode churn removed, 031 5qw8oW5Pwpc media restored"
         }
       ],
-      "remaining_action": "merging current main into PR 1713 branch",
+      "remaining_action": "restoring package title; then fresh YouTube readback",
       "due": "2026-12-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Correct the records for the Pluto and Betelgeuse schedule swap",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T15:36Z",
+        "at": "2026-12-04T15:37Z",
         "by": "claudecode",
         "plan": [
           "Merge main into PR branch, fix conflicts",
@@ -441628,7 +441638,8 @@
           "Fresh YouTube readback of 8 IDs",
           "Collision + Rule 35 check",
           "Push, checks, park for Chief"
-        ]
+        ],
+        "note": "merged main into PR branch: 029 status conflict resolved (stale gemini claim dropped), UPLOADS unicode churn removed, 03"
       },
       "taskKeys": [
         "OWB:029",
@@ -441663,19 +441674,27 @@
           "at": "2026-12-04T15:35Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:38Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "034 Pluto: post and pin approved long comment after public",
+      "remaining_action": "Check 034 Pluto package and authenticated Studio state",
       "due": "2026-12-06T20:00:00Z",
       "kind": "studio",
       "plain": "Add the approved pinned comment when the Pluto film goes live",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-04T15:35Z",
+        "at": "2026-12-04T15:38Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify package and authenticated Pluto video state",
+          "Post and pin approved comment after Public confirmation",
+          "Record typed public wait or readback and report"
+        ]
       }
     }
   ],
