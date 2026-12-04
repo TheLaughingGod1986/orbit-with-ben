@@ -443099,9 +443099,14 @@
           "at": "2026-12-04T18:29Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-04T18:32Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Probed P01_03a_unlabelled_birds_t2.mp4 (1-fps stills only in agy 1.5.24) + hos_013_pickup_shaping_v01.mp3; verified 6/6 NAS SHA-256 hashes and REVIEW_STATE.json unchanged; confirmed zero 013 playback resolution on HOS #694 (thru #7419864660) or OWB #1353 (thru #7420465596)"
         }
       ],
-      "remaining_action": "Inspecting agent capabilities and probing direct moving-video playback on a take-2 clip",
+      "remaining_action": "Updating J3756 typed capability hold, closing J4769, and posting OWB/HOS reports",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -443118,16 +443123,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-04T18:29Z",
+        "at": "2026-12-04T18:32Z",
         "by": "gemini",
         "plan": [
           "Probe moving-video capability",
           "Verify NAS hashes and 013 review state",
           "Check threads and PRs for playback resolution",
           "Update J3756 status and report"
-        ]
+        ],
+        "note": "Probed P01_03a_unlabelled_birds_t2.mp4 (1-fps stills only in agy 1.5.24) + hos_013_pickup_shaping_v01.mp3; verified 6/6 "
       },
       "taskKeys": [
         "HOS:013"
