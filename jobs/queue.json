@@ -437397,13 +437397,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T04:57Z",
-      "eta": "2026-12-04T06:57Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T04:53Z",
-      "result": "",
+      "result": "Condition verified UNMET at 2026-12-04T05:05Z (£0 spend, records/queue only): J4551 finished (claudecode, HOS desk 7401926289) and opened HOS PR #920 (claude/J4551-publish at 81b20b6b812a1c28984e693e58bb594b5504962a, parents 461cb1c0 + 5d5d8934, 3 files +85 lines, both production-status histories preserved, old Next lines marked superseded by J4550/J4587), but PR #920 is still OPEN and NOT merged to main (CI: no-desk-close/no-media/check/atempo SUCCESS, reopen-desk SKIPPED, tests IN_PROGRESS; origin/main 5d5d8934 has no J4529 files or status entry). Ben watch (J4550) and delivery (J4587, TRkMMfqGez4 Private 2026-12-13T11:30Z) remain valid. Kept J4529 blocked with wait --type dependency --recheck J4709 (next check 2026-12-04T09:00:00Z) and queued Chief merge job J4710 for elected Chief to merge HOS PR #920 once tests pass and release/close J4529. Nothing merged, uploaded, scheduled or changed live.",
       "history": [
         {
           "at": "2026-12-04T04:53Z",
@@ -437439,6 +437439,11 @@
           "at": "2026-12-04T05:05Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded updated dependency hold on J4529 (--recheck J4709, next check 2026-12-04T09:00:00Z) and queued Chief merge job J4710 for HOS PR #920"
+        },
+        {
+          "at": "2026-12-04T05:05Z",
+          "by": "gemini",
+          "what": "done: Condition verified UNMET at 2026-12-04T05:05Z (£0 spend, records/queue only): J4551 finished (claudecode, HOS desk 7401926289) and opened HOS PR #920 (claude/J4551-publish at 81b20b6b812a1c28984e693e58bb594b5504962a, parents 461cb1c0 + 5d5d8934, 3 files +85 lines, both production-status histories preserved, old Next lines marked superseded by J4550/J4587), but PR #920 is still OPEN and NOT merged to main (CI: no-desk-close/no-media/check/atempo SUCCESS, reopen-desk SKIPPED, tests IN_PROGRESS; origin/main 5d5d8934 has no J4529 files or status entry). Ben watch (J4550) and delivery (J4587, TRkMMfqGez4 Private 2026-12-13T11:30Z) remain valid. Kept J4529 blocked with wait --type dependency --recheck J4709 (next check 2026-12-04T09:00:00Z) and queued Chief merge job J4710 for elected Chief to merge HOS PR #920 once tests pass and release/close J4529. Nothing merged, uploaded, scheduled or changed live."
         }
       ],
       "remaining_action": "Post OWB thread report and finish",
