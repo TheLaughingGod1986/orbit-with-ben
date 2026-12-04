@@ -437970,9 +437970,14 @@
           "at": "2026-12-04T07:32Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: ww2-channel PR #306 ready for review and merge (Rule 2 rewritten under Rule 12 after #25 failed on 004 and 005: 0 Suggested of 6 and 28; full prediction results in LEARNINGS; no YouTube changes, £0). Thread: issuecomment-7404778815"
+        },
+        {
+          "at": "2026-12-04T07:45Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief reviews and merges ww2-channel PR 306",
+      "remaining_action": "Correct the St Nazaire rules review in J4718, then review and merge its updated change",
       "due": "2026-12-04T05:00:01Z",
       "kind": "review",
       "plain": "Update the channel's rules from what St Nazaire Raid: Disguised as a German Warship's first two days taught us",
@@ -437999,7 +438004,12 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "CHANGES REQUIRED: PR 306 head c526cea8 overstates title causation, has contradictory thresholds, and changes an unrelated cohort. J4718 must correct that same PR; elected Chief then reviews its exact new head and merges before J4715 completes. Ruling https://github.com/TheLaughingGod1986/ww2-channel/pull/306#issuecomment-7405010444. Existing J4606/J3937/J4101 holds unchanged.",
+        "check_at": "2026-12-04T09:00:00Z"
+      }
     },
     {
       "id": "J4716",
