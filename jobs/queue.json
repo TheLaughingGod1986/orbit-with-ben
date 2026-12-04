@@ -436484,13 +436484,13 @@
       "stage": "",
       "after": "J4694",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T02:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T02:40Z",
-      "result": "parked for Chief: review and merge PR #1707 (head 362d023ac0) so verified J4699 receipts, live listing record, and UPLOADS.json are on main before closing J4699",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T02:40Z",
@@ -436531,25 +436531,16 @@
           "at": "2026-12-04T02:58Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1707 (head 362d023ac0) so verified J4699 receipts, live listing record, and UPLOADS.json are on main before closing J4699"
+        },
+        {
+          "at": "2026-12-04T03:07Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT: reviewed exact PR 1707 head 362d023ac0; hashes and insertion-only delta match J4694; raw Studio/API and protected fields verified, 32 tests pass and core sync clean. Merge approved; reopen solely to record verified completion, no new live edits."
         }
       ],
       "remaining_action": "Post studio thread report and park PR #1707 for Chief review and merge to main",
       "kind": "studio",
-      "plain": "Add the five source links to the Roman telescope Short and check they saved",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-04T02:58Z",
-        "by": "gemini",
-        "plan": [
-          "Verify live Studio & API pre-edit state",
-          "Apply 5 source URLs to description",
-          "Fresh reload & readback verification",
-          "Write receipts, update records & open PR",
-          "Report on thread & park PR for Chief merge"
-        ],
-        "note": "Opened PR #1707 (gemini/J4699-roman-short-source-urls, head 362d023ac0) with sanitized before/after/result receipts, LIV"
-      }
+      "plain": "Add the five source links to the Roman telescope Short and check they saved"
     },
     {
       "id": "J4700",
