@@ -434919,13 +434919,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-04T00:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T00:43Z",
-      "result": "Waiting for: Reel 2961724417539439 is scheduled for 2026-12-04T00:47:00Z; start read-only publication and admin-label verification at 00:50Z.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T00:43Z",
@@ -434946,27 +434946,18 @@
           "at": "2026-12-04T00:44Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T00:50:00Z"
+        },
+        {
+          "at": "2026-12-04T00:50Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-04T00:50:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Check the published St Nazaire clip and its AI label after its scheduled release",
       "due": "2026-12-04T01:30:00Z",
       "kind": "studio",
       "plain": "Checking the AI label on the St Nazaire Facebook clip",
-      "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T00:44Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Reel 2961724417539439 is scheduled for 2026-12-04T00:47:00Z; start read-only publication and admin-label verification at 00:50Z.",
-        "check_at": "2026-12-04T00:50:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J4685",
