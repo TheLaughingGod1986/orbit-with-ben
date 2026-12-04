@@ -1,5 +1,5 @@
 {
-  "next_id": 4708,
+  "next_id": 4709,
   "jobs": [
     {
       "id": "J0001",
@@ -421817,6 +421817,11 @@
           "at": "2026-12-03T22:33Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-04T04:35:00Z"
+        },
+        {
+          "at": "2026-12-04T04:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J4708"
         }
       ],
       "remaining_action": "Elected Chief to reopen and route J4533 to needs: mini (or replace with a Mini HOS listing audit); then Mini runs read-only HOS listing check and opens live_fixes PR",
@@ -421837,10 +421842,11 @@
       "hold": {
         "type": "input",
         "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Verified 3 Dec 22:30Z (J4650): the old MacBook HOS git blocker is cleared for non-Claude lanes (PRs #901, #908 opened today; git status clean), and the Mini is UP (Chief Codex, Gemini, Claude Code UP; HOS PRs #906-#910 merged today), but J4533 still needs the Mini because HOS 07_Content-Ops/.env is absent on the MacBook (cannot run channel:audit or YouTube Data API v3) and MacBook Claude allowlist lacks git commit. Only the elected Chief may release a verified hold (jobs.py); reopening with needs: any risks another MacBook claim.",
-        "check_at": "2026-12-04T04:35:00Z",
+        "check_at": "2026-12-04T05:36:18+00:00",
         "last_recheck": "J4650",
         "checked_at": "2026-12-03T22:33:06+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J4708"
       }
     },
     {
@@ -437176,6 +437182,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4708",
+      "title": "Verify condition for J4533",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4533: Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Verified 3 Dec 22:30Z (J4650): the old MacBook HOS git blocker is cleared for non-Claude lanes (PRs #901, #908 opened today; git status clean), and the Mini is UP (Chief Codex, Gemini, Claude Code UP; HOS PRs #906-#910 merged today), but J4533 still needs the Mini because HOS 07_Content-Ops/.env is absent on the MacBook (cannot run channel:audit or YouTube Data API v3) and MacBook Claude allowlist lacks git commit. Only the elected Chief may release a verified hold (jobs.py); reopening with needs: any risks another MacBook claim.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4533 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T04:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T04:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief to reopen and route J4533 to needs: mini (or replace with a Mini HOS listing audit); then Mini runs read-only HOS listing check and opens live_fixes",
+      "kind": "review",
+      "recheck_of": "J4533",
+      "due": "2026-12-04T05:36:18+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
