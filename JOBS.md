@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4763 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
 | J4764 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
 | J4765 | mini | open | – | – | review · Verify condition for J3536 |  |
-| J4767 | mini | open | – | – | review · Verify condition for J4755 |  |
+| J4767 | mini | claimed | claudecode | 2026-12-04T20:04Z | review · Verify condition for J4755 |  |
 | J4768 | mini | open (after J4502) | – | – | review · `gemini-argon` · Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) |  |
 
 Recently finished:
