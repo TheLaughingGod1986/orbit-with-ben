@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4714 | mini | blocked | gemini | – | studio · Field Order History analytics read aW1cF9DPcY8 48h |  |
 | J4715 | mini | blocked | claudecode | – | review · Field Order History rules review aW1cF9DPcY8 48h |  |
 | J4716 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-04 |  |
-| J4717 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J4717 | mini | claimed | gemini | 2026-12-04T07:53Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
