@@ -441094,15 +441094,20 @@
           "at": "2026-12-04T14:48Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4748 for OWB:031 Short 5qw8oW5Pwpc; read proposal file and UPLOADS.json."
+        },
+        {
+          "at": "2026-12-04T14:52Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reloaded 5qw8oW5Pwpc in Studio CDP 9223 at 14:50:37Z: description already live at exact approved after-hash d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43 (1,876 chars, applied & receipted in J4746 / PR #1712 head 3920aac925); Related video still None (J4746 blocked on Google Verify reauth at 14:43:19Z, hold until 20:30Z). Parking duplicate J4748 for Chief."
         }
       ],
-      "remaining_action": "Reloading OWB Short 5qw8oW5Pwpc in Studio (CDP 9223) and checking live state and description before-hash",
+      "remaining_action": "Awaiting Chief to close duplicate J4748 (superseded by J4746 / PR #1712) and track Related video on J4746 after Ben Studio reauth",
       "due": "2026-12-04T20:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-04T14:48Z",
+        "at": "2026-12-04T14:52Z",
         "by": "gemini",
         "plan": [
           "Reload Studio & check live state",
@@ -441110,7 +441115,7 @@
           "Save, reload & verify hashes",
           "Update UPLOADS.json, open PR & report"
         ],
-        "note": "Claimed J4748 for OWB:031 Short 5qw8oW5Pwpc; read proposal file and UPLOADS.json."
+        "note": "Reloaded 5qw8oW5Pwpc in Studio CDP 9223 at 14:50:37Z: description already live at exact approved after-hash d927001fa1a3"
       },
       "taskKeys": [
         "OWB:031"
