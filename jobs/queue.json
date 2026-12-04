@@ -445039,13 +445039,13 @@
       "stage": "script",
       "after": "J4786",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T22:34Z",
-      "eta": "2026-12-05T00:34Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-04T22:23Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-04T22:23Z",
@@ -445086,6 +445086,11 @@
           "at": "2026-12-04T22:42Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted thread report; closing J4787 with FAIL-for-lock exact rewrite checklist (VIEWER_TEST_v03.md commit 5b33020 on PR #315) and J4791 -> J4792 handoff"
+        },
+        {
+          "at": "2026-12-04T22:42Z",
+          "by": "gemini",
+          "what": "done: done"
         }
       ],
       "remaining_action": "Posted studio thread report and queued J4791 (script fixes) + J4792 (Chief lock/merge/VO handoff)",
@@ -445114,7 +445119,8 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "done_ref": "ww2-channel PR #315 (5b33020)"
     },
     {
       "id": "J4788",
