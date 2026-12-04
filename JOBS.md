@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4787 | mini | claimed | gemini | 2026-12-05T00:34Z | 012 script · review · WW2:012 v03 first-300/~1200-word read, parity and lock | ww2-channel PR #315 |
 | J4788 | mini | blocked | claudecode | – | review · J4773 selection lock v03: Moon-is-falling Short s06 spoken lines (HOS) |  |
+| J4791 | mini | open | – | – | 012 script · script · WW2:012 apply J4786/J4787 fixes to v03 script and recompute parity | ww2-channel PR #315 |
 
 Recently finished:
 

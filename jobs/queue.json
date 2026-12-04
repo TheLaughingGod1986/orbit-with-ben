@@ -1,5 +1,5 @@
 {
-  "next_id": 4791,
+  "next_id": 4792,
   "jobs": [
     {
       "id": "J0001",
@@ -445327,6 +445327,36 @@
       "taskKeys": [
         "WW2:019"
       ]
+    },
+    {
+      "id": "J4791",
+      "title": "WW2:012 apply J4786/J4787 fixes to v03 script and recompute parity",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Apply the exact surgical rewrite checklist in 02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/01_Script/VIEWER_TEST_v03.md (commit 5b33020) and CLAIMS_CHECK_v03.md (commit 7dc0d60) on ww2-channel PR #315 (branch claudecode/j4785-liberty-v03).\n\nDo not rewrite any other spoken paragraph (the rest of v03 passed the J4787 Rule 6 first-300 / first-~1,200-word and whole-film Rule 3/4 read).\n\n1. Apply the 4 required spoken-line fixes identically in SCRIPT_v03.md and NARRATION_v03.txt:\n   - FLAG #1 (Material, L037 / SCRIPT L084, C17/C18): replace \"in a single hoist\" deckhouse lift with the 4-section modular hoist wording from VIEWER_TEST_v03.md §6 #1.\n   - FLAG #2 (Minor chronology, L003 / SCRIPT L022, C03/C10): use VIEWER_TEST_v03.md §6 #2 tightened wording (\"and early that year a new freighter took about eight months to build.\") so P03 promise finishes at word 100 (~0:44.4 <= 0:45 at 135 wpm).\n   - FLAG #3 (Minor sequence/attribution, L009 / SCRIPT L036, C04/C05/C11): apply VIEWER_TEST_v03.md §6 #3 wording (fixes Britain Dec 1940 order vs USMC/Gibbs & Cox Jan 1941 adaptation AND collapses P05 to one background sentence).\n   - FLAG #4 (Minor yard-leader precision, L097 / SCRIPT L172, C30): apply VIEWER_TEST_v03.md §6 #4 wording (Bethlehem-Fairfield single-yard leader vs Kaiser Richmond port leader, zero added numbers).\n   - Optional C09 clarity polish on L019 / SCRIPT L052 recommended (\"invoking the patriot's cry of liberty or death\").\n2. Apply the 4 non-spoken metadata/caption/source cleanups in VIEWER_TEST_v03.md §6:\n   - SCRIPT_v03.md L001 & L007: sync title to locked Rule-2 title \"Liberty Ships: How America Built One in 4 Days\" (46 chars).\n   - SCRIPT_v03.md L058 [VISUAL:]: fix NARA 535800 caption (\"Flossie Burtos\", not \"Ethel Lorraine Kidd\").\n   - SCRIPT_v03.md L130 [VISUAL:]: \"continuous welded deck and hull\".\n   - SOURCES.md C17: add brief note documenting Peary day-by-day assembly and 4-section (~60-70 t) deckhouse hoist (R1, R5, R6).\n3. Regenerate NARRATION_v03.txt from SCRIPT_v03.md (drop header above ---, # headings, [VISUAL:] lines, and *), verify exact byte-for-byte parity, recompute words, stripped characters (<=21,000), and SHA-256, and update CHANGES_v03.md with the updated counts/hash.\n4. Push to claudecode/j4785-liberty-v03 (PR #315). Leave v02 untouched. Do not merge PR #315, lock status.json, or queue VO (Chief handles that in the dependent Chief job). £0 spend; no voice, picture, Shorts, schedule or live changes.\n",
+      "ref": "ww2-channel PR #315",
+      "film": "012",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-04T22:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:41Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply the 4 required J4786/J4787 spoken-line fixes and metadata cleanups on ww2 PR #315 and regenerate NARRATION_v03.txt parity/hash",
+      "due": "2026-12-10T18:00:00Z",
+      "kind": "script",
+      "plain": "Apply four factual fixes and metadata cleanups to Liberty Ships v03 script on PR #315 and verify parity"
     }
   ],
   "focus": [
