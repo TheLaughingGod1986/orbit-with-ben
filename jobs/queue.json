@@ -1,5 +1,5 @@
 {
-  "next_id": 4794,
+  "next_id": 4795,
   "jobs": [
     {
       "id": "J0001",
@@ -445602,6 +445602,36 @@
         ],
         "note": "Starting: J4773 stopped 009 s06 (selection budget spent) and 003 beam/lettering issues; checking 002, 004, 006, 007"
       }
+    },
+    {
+      "id": "J4794",
+      "title": "WW2:012 replacement long narration from locked v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Record replacement long narration for WW2:012, Liberty Ships: How America Built One in 4 Days, using the J4792 v03 lock merged in ww2-channel PR #315 (merge 0ea42d45a2314b6cb7558769784ba5c80bf4cb45). Deadline: 2026-12-17 18:00 UTC. Air remains 26 Dec 17:00 London; Ben watch 23 Dec. Do not reopen J3536; it is cancelled and v02-only.\n\nApproved input on main: 02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/01_Script/NARRATION_v03.txt\nSHA-256: c93edd4e181a31d5b5b6fc999a1594f1097e612fc93a6ba9a37e3057511a1907\n52 paragraphs, 2294 words, 14202 stripped characters, 14203 raw characters, 14259 UTF-8 bytes. SCRIPT_v03.md has exact spoken parity. Read CHIEF_LOCK_v03.md, current studio/RULES.md and studio/LEARNINGS.md before voicing; any later applicable script change needs a new Chief lock, never silently edit spoken words.\n\n1. Verify merged main lock and exact narration hash, then dry-run approved API tool. Read a fresh live ElevenLabs balance immediately before generation: it must cover the ENTIRE actual submitted text plus a 3000-character retake reserve (at least 17203 available if the trailing newline is submitted). Use the tool's actual billable count if greater; retain 3000 after the planned full narration. Reserve is headroom, not automatic permission for retakes. Never start half a film. If insufficient, record no takes and use a typed credits wait with the live evidence and a concrete recheck. An early live refresh can satisfy the credit condition. No overage, top-up, plan change, or website generation.\n2. Approved Ben Orbit Narrator, eleven_v3 API through the studio vo_take.py/el_client.py route only; chapter-split as supported, single recorder lock, spend ledger before/after, no copied generator. Check the whole-film budget before the first chapter and remaining budget before subsequent calls. Preserve locked text and all words, do not pad runtime. Do not overwrite earlier media or records.\n3. Run Scribe scribe_v2 / approved word verification and loudness/peak checks. Measure actual opening: concrete moment by 0:30, promise by 0:45, Kaiser/main story by 1:00. Text estimates at 135 wpm were 0:20, 0:44.4, 0:59.6, so actual delivery matters. Provide checks, timestamps, hashes, take metadata, settled credit use and transcript. Do not claim hearing based on ASR or metrics. Queue an independent reviewer with demonstrated audio_input for pronunciation, joins and natural delivery before any VO PASS; if unavailable, use the typed capability handoff, never invent a listen.\n4. Copy masters with checksum verification to the shared NAS WW2:012 02_Voiceover working store; no media in git. Open a reviewed records PR with VO_REPORT.md, metadata and status vo: review. Queue the independent audio review immediately with exact take hashes. If work would exceed the run, use one detached process with log and completion marker, then release with those paths; never duplicate an active generation run.\n\nScope: replacement long voice only under this budget guard. No picture generation, Shorts, upload, schedule, listing or privacy changes. J4792's script lock is not a media approval. Picture assembly must later re-time to v03 and recheck Rule 1 holds/repeats.\n",
+      "ref": "ww2-channel PR #315; J4792 CHIEF_LOCK_v03.md; merge 0ea42d4",
+      "film": "012",
+      "stage": "vo",
+      "after": "J4792",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T22:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:56Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the locked script and live credit balance, then record and check the complete narration",
+      "due": "2026-12-17T18:00:00Z",
+      "kind": "vo",
+      "plain": "Recording the corrected Liberty ships narration in Ben’s voice"
     }
   ],
   "focus": [
