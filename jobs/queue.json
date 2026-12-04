@@ -443720,13 +443720,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T20:15Z",
-      "eta": "2026-12-04T22:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T20:12Z",
-      "result": "",
+      "result": "Condition UNMET (verified 2026-12-04T20:17Z): J4437 still blocked on publication clearance (clean local commit 2f682855c0 and NAS WAV/MP3 hashes intact, no remote branch/PR, jobs/reviews/J4437-J4439 absent from origin/main, PR #1689 still open, no new thread #1353 rulings through #7423077261); J4438 and J4439 remain open/unstarted. J4423 kept held at 1/4 (--recheck J4775, next check 2026-12-05T02:15:00Z). No push, spend, retake, listen claim or live change.",
       "history": [
         {
           "at": "2026-12-04T20:12Z",
@@ -443762,6 +443762,11 @@
           "at": "2026-12-04T20:19Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Updated J4423 input hold (--recheck J4775, next check 2026-12-05T02:15:00Z); closing J4775."
+        },
+        {
+          "at": "2026-12-04T20:19Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET (verified 2026-12-04T20:17Z): J4437 still blocked on publication clearance (clean local commit 2f682855c0 and NAS WAV/MP3 hashes intact, no remote branch/PR, jobs/reviews/J4437-J4439 absent from origin/main, PR #1689 still open, no new thread #1353 rulings through #7423077261); J4438 and J4439 remain open/unstarted. J4423 kept held at 1/4 (--recheck J4775, next check 2026-12-05T02:15:00Z). No push, spend, retake, listen claim or live change."
         }
       ],
       "remaining_action": "Finish J4775 and post report to thread #1353",
