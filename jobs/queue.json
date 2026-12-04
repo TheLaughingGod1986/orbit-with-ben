@@ -445061,9 +445061,14 @@
           "at": "2026-12-04T22:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:35Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4787; checking PR #315 and J4786 claims check status"
         }
       ],
-      "remaining_action": "WW2:012 v03 first-300/~1200-word read, parity and lock",
+      "remaining_action": "Inspecting ww2 PR #315 commits, J4786 CLAIMS_CHECK_v03.md, and J4461 review baseline",
       "kind": "review",
       "plain": "Read the rewritten Liberty Ships opening and lock the script if it passes",
       "rerouted_from": {
@@ -445076,12 +445081,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T22:34Z",
+        "of": 4,
+        "at": "2026-12-04T22:35Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 315 & J4786 findings",
+          "Run Rule 6/3/4 read & parity check",
+          "Confirm J3523 & J4786 fixes & write review",
+          "Park protected lock/merge for Chief or submit notes"
+        ],
+        "note": "Claimed J4787; checking PR #315 and J4786 claims check status"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4788",
