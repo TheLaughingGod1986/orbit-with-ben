@@ -443914,13 +443914,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T20:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T20:27Z",
-      "result": "parked for Chief: parked for Chief: live fixes — PR #1720 (05_Analytics/live_fixes/2026-12-04_evening.md): 0 new fixes; 1 already-approved live gap remains on 5qw8oW5Pwpc (Studio Related video still null, target G5uMANXHtNU, tracked on J4746 awaiting Ben Google Studio reauth). J4746 description link verified live; SVS 5587 observed HTTP 200 between 503s (valid URL, intermittent origin). (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T20:27Z",
@@ -443956,25 +443956,16 @@
           "at": "2026-12-04T20:39Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: parked for Chief: live fixes — PR #1720 (05_Analytics/live_fixes/2026-12-04_evening.md): 0 new fixes; 1 already-approved live gap remains on 5qw8oW5Pwpc (Studio Related video still null, target G5uMANXHtNU, tracked on J4746 awaiting Ben Google Studio reauth). J4746 description link verified live; SVS 5587 observed HTTP 200 between 503s (valid URL, intermittent origin). (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-12-04T20:47Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded in merged PR #1720 and jobs/reviews/J4777/REVIEW.md: accept read-only audit with source-access caveats; no new live fix. Existing J4746 retains Related repair and sign-in check 2026-12-05T08:00Z. Reopen only to record audit completion."
         }
       ],
       "remaining_action": "Block J4777 parked for Chief and post studio thread report",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-04T20:38Z",
-        "by": "gemini",
-        "plan": [
-          "Check latest 10 live OWB videos via YouTube API",
-          "Inspect Studio end screens and Related pills read-only",
-          "Cross-check chapters, sources, and cuts",
-          "Write live_fixes report and commit in clean worktree",
-          "Block or complete J4777 and post thread report"
-        ],
-        "note": "Opened PR #1720 (05_Analytics/live_fixes/2026-12-04_evening.md and 2026-12-04_J4777_evidence.json) from clean worktree a"
-      },
       "taskKeys": [
         "OWB:031",
         "OWB:032",
