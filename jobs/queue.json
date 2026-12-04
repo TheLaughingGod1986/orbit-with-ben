@@ -437801,13 +437801,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T06:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T06:40Z",
-      "result": "parked for Chief: PR #1708 ready for Chief review and merge (Field Order History 48h Studio read for aW1cF9DPcY8 WW2:005, 2026-12-01..2026-12-02 Pacific; impressions=28 [27 YT search, 1 Browse, 0 Suggested], ctr=0%, API views=1 / Studio 2 non-impression views, returningViewers=0 provisional [2 Dec lag], newViewers=null, 3-arm T&C running with 4 views and no shares; 22/22 field-order, 8/8 email-ratchet, and core_sync pass; zero YouTube edits; unblocks J4715 once merged)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T06:40Z",
@@ -437848,25 +437848,17 @@
           "at": "2026-12-04T06:53Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: PR #1708 ready for Chief review and merge (Field Order History 48h Studio read for aW1cF9DPcY8 WW2:005, 2026-12-01..2026-12-02 Pacific; impressions=28 [27 YT search, 1 Browse, 0 Suggested], ctr=0%, API views=1 / Studio 2 non-impression views, returningViewers=0 provisional [2 Dec lag], newViewers=null, 3-arm T&C running with 4 views and no shares; 22/22 field-order, 8/8 email-ratchet, and core_sync pass; zero YouTube edits; unblocks J4715 once merged)"
+        },
+        {
+          "at": "2026-12-04T07:25Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded at PR 1708 comment 7404646194 before releasing hold. ACCEPT baseline import; merged to main as 061c0a4cbb8b93c99f60d05ccd10e1f369dd824f. Insufficient exposure; test intact. J4715 follows completion; J4606 next read no earlier than 2026-12-04T17:35Z with all existing publication holds retained."
         }
       ],
       "remaining_action": "PR #1708 opened and parked for Chief review and merge",
       "due": "2026-12-03T17:00:01Z",
       "kind": "studio",
       "plain": "Read how St Nazaire Raid: Disguised as a German Warship performed in its first two days",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-04T06:53Z",
-        "by": "gemini",
-        "plan": [
-          "Verify API detail window and Studio browser",
-          "Collect 2026-12-01..2026-12-02 Studio metrics and Test & Compare",
-          "Import dated read and rebuild reports in clean worktree",
-          "Open PR and post report to studio thread"
-        ],
-        "note": "Opened PR #1708 (head 655fa3bfae) with strict 2026-12-01..2026-12-02 Studio read, rebuilt READS.md/board.json, EVIDENCE."
-      },
       "taskKeys": [
         "WW2:005"
       ]
