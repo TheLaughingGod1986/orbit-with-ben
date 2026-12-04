@@ -439335,9 +439335,14 @@
           "at": "2026-12-04T09:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:20Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve publication clearance for the saved Hubble take evidence (commit 2f682855c0), then deliver for independent J4438 review",
+      "remaining_action": "Checking J4437 history, recent queue jobs and thread #1353 for any publication clearance",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -439354,11 +439359,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T09:19Z",
+        "at": "2026-12-04T09:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4437 history, thread and queue",
+          "Verify local commit, NAS hashes and remote/PR state",
+          "Update J4437 wait state and finish J4729"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
