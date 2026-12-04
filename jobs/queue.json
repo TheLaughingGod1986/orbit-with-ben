@@ -432812,10 +432812,10 @@
       "stage": "picture",
       "after": "J3989",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-04T09:15Z",
-      "eta": "2026-12-04T11:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-03T20:47Z",
       "result": "",
@@ -432884,6 +432884,11 @@
           "at": "2026-12-04T09:15Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Detached render J4651-render finished exit 0 (09:12Z); master on NAS 07_Edit/J4651-first-cut-v01, SHA f4d3fc5f..."
+        },
+        {
+          "at": "2026-12-04T09:16Z",
+          "by": "claudecode",
+          "what": "released: v01 render done (exit 0; master on NAS 011/07_Edit/J4651-first-cut-v01, SHA f4d3fc5f...) but FAILS house gates: picture_qa 132/136, polish_gate 131/136. Causes: (1) zoompan push jitter 0.5-1.0 px vs 0.35 limit, fix: static holds as in 015 v04; (2) 20 assets used 3-4x vs reuse limit 2, pool too small (116 slots for 136 shots), harvest 10+ spares and rebuild the timeline; (3) full-width title hairline in all 11 diagrams trips the split-panel seam at 0.119. No PR or QA queued on a failing cut. Fix plan in ~/_desk/J4651/HANDOFF.md."
         }
       ],
       "remaining_action": "Read the render's QA results, then open the WW2 PR and queue independent QA",
