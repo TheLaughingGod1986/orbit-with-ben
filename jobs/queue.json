@@ -436038,17 +436038,22 @@
           "at": "2026-12-04T08:20Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-04T08:21Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Fetched PR 916 head faf8f708 and PR 917 c62358f9; verified pinned 013 sha b1ad0a55 unchanged"
         }
       ],
-      "remaining_action": "Fetch HOS PR 916 head faf8f708, PR 917 c62358f9, and verify pinned 013",
+      "remaining_action": "Audit full PR 916 diff across all 11 files and check privacy",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repaired credit correction tool before approval",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T08:20Z",
+        "at": "2026-12-04T08:21Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 916 head and J4683/J4688 findings",
@@ -436056,7 +436061,8 @@
           "Run regression and live Mini real-copy tests",
           "Verify Mini inventory, process guard, and channel checks",
           "Publish advisory rereview PR and submit to Chief"
-        ]
+        ],
+        "note": "Fetched PR 916 head faf8f708 and PR 917 c62358f9; verified pinned 013 sha b1ad0a55 unchanged"
       },
       "escalated_at": "2026-12-04T03:07Z",
       "mini_only": true,
