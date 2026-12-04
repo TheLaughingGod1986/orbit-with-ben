@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4653 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
-| J4673 | mini | open | – | – | for gemini · assembly · Repair slot-aware Chief review progress reporting |  |
+| J4673 | mini | claimed | gemini | 2026-12-04T04:34Z | for gemini · assembly · Repair slot-aware Chief review progress reporting |  |
 | J4674 | mini | blocked | gemini | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
