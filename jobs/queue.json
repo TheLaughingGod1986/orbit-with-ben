@@ -436461,15 +436461,20 @@
           "at": "2026-12-04T02:54Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Fresh Studio reload (CDP 9223) and Data API v3 readback confirmed exact SHA-256 56ea115be5d5... (2510 chars, +386 delta), all 5 URLs present, Save disabled, and all protected fields unchanged (title, 13 tags, cover v=6b02eaf5, no test, Related ziKBPJ6FY0U, public, 2026-12-03T11:30:17Z, altered content Yes, en-GB captions serving, Buffer untouched)"
+        },
+        {
+          "at": "2026-12-04T02:58Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened PR #1707 (gemini/J4699-roman-short-source-urls, head 362d023ac0) with sanitized before/after/result receipts, LIVE_LISTING_2026-12-04_J4699.json, and synced UPLOADS.json; all local CI & privacy tests passed; worktree removed"
         }
       ],
-      "remaining_action": "Save sanitized before/after receipts, update local listing and UPLOADS records, and open PR",
+      "remaining_action": "Post studio thread report and park PR #1707 for Chief review and merge to main",
       "kind": "studio",
       "plain": "Add the five source links to the Roman telescope Short and check they saved",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-04T02:54Z",
+        "at": "2026-12-04T02:58Z",
         "by": "gemini",
         "plan": [
           "Verify live Studio & API pre-edit state",
@@ -436478,7 +436483,7 @@
           "Write receipts, update records & open PR",
           "Report on thread & park PR for Chief merge"
         ],
-        "note": "Fresh Studio reload (CDP 9223) and Data API v3 readback confirmed exact SHA-256 56ea115be5d5... (2510 chars, +386 delta)"
+        "note": "Opened PR #1707 (gemini/J4699-roman-short-source-urls, head 362d023ac0) with sanitized before/after/result receipts, LIV"
       }
     }
   ],
