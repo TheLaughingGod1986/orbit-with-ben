@@ -441294,9 +441294,14 @@
           "at": "2026-12-04T15:07Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: live YouTube swaps (jaAIgi5WuSM -> 6 Dec 18:00Z, vP1BbqZ_dnM -> 13 Dec 18:00Z, 6 Shorts rotated in order/rule-35 clean), live Buffer sync, gemini holds (J4294/J3066/J3065 -> 6 Dec 18:05Z) and studio thread rule-6 report (#7415373668) all done. Chief actions needed: (1) merge PR #1713 (status.json, UPLOADS.json, BUFFER_POSTS.json, library.json) and update studio/plan.json; (2) shift 3 non-gemini holds blocked by jobs.py holder/Chief guard: J0923 & J4155 -> 2026-12-13T18:05:00Z, J4297 -> 2026-12-06T18:05:00Z; (3) optionally queue post-public pinned-comment job for jaAIgi5WuSM on 6 Dec 18:05Z."
+        },
+        {
+          "at": "2026-12-04T15:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge PR #1713, shift non-gemini holds J0923/J4155 (13 Dec) & J4297 (6 Dec), update plan.json",
+      "remaining_action": "Correct and review the schedule records before closing the Pluto and Betelgeuse swap",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "progress": {
@@ -441316,7 +441321,12 @@
       "taskKeys": [
         "OWB:029",
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4753 records correction complete, PR 1713 or linked replacement conflict-free with required checks passing and elected-Chief acceptance; preserve live swap and all original release gates.",
+        "check_at": "2026-12-05T10:00:00Z"
+      }
     },
     {
       "id": "J4750",
