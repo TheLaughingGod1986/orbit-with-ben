@@ -436347,14 +436347,19 @@
           "at": "2026-12-04T02:36Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Read both code paths and the existing slot tests"
+        },
+        {
+          "at": "2026-12-04T02:38Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Board reads every slot's leased review; relay writes active only with its lease"
         }
       ],
-      "remaining_action": "Change the board and relay code, test it and open the PR",
+      "remaining_action": "Finish the tests, open the PR and park it for the Chief",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T02:36Z",
+        "at": "2026-12-04T02:38Z",
         "by": "claudecode",
         "plan": [
           "Read current code",
@@ -436362,7 +436367,7 @@
           "Tests",
           "PR and park"
         ],
-        "note": "Read both code paths and the existing slot tests"
+        "note": "Board reads every slot's leased review; relay writes active only with its lease"
       }
     }
   ],
