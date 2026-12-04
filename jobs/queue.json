@@ -434411,24 +434411,32 @@
           "at": "2026-12-04T02:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:23Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Pin PR #304 merged; triggering genuine checks on #289 and #300"
         }
       ],
-      "remaining_action": "Run genuine CI with merged scanner pin on WW2 #289 and #300 exact heads; read logs and hand evidence to Chief for J4646/J4631",
+      "remaining_action": "Run real checks on both P-38 pull requests and read the logs",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-04T02:00Z",
-        "by": "gemini",
+        "at": "2026-12-04T02:23Z",
+        "by": "claudecode",
         "plan": [
           "Fix scanner and tests",
           "Open PR and pass checks",
           "Update ww2 pin and re-run checks",
           "Hand results to Chief"
         ],
-        "note": "Prior worker milestone restored after reopen cleared progress; pin merged, genuine CI reruns still outstanding."
-      }
+        "note": "Pin PR #304 merged; triggering genuine checks on #289 and #300"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4673",
