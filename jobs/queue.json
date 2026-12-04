@@ -411813,6 +411813,11 @@
           "at": "2026-12-04T06:01Z",
           "by": "relay",
           "what": "condition verification queued: J4712"
+        },
+        {
+          "at": "2026-12-04T06:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T12:00:00Z"
         }
       ],
       "remaining_action": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
@@ -411835,13 +411840,12 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J4425/J4428/J4429/J4432/J4433 are done (v02 script locked for one bounded take, PR #1638 merged), but approved measured VO and explicit amended assembly scope remain unmet (verified 2026-12-03T23:06Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) is still blocked on publication clearance (no remote branch/PR, no jobs/reviews/J4437 on main, no clearance in thread #1353 through #7394850755; recheck J4655 open/unclaimed), J4438 (independent audio_input listening review, after J4437) is open/unstarted, and J4439 (elected-Chief exact-recording approval and explicit J4423 scope amendment, after J4438) is open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-04T07:01:02+00:00",
-        "last_recheck": "J4671",
-        "checked_at": "2026-12-03T23:08:01+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4712"
+        "type": "input",
+        "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T06:05Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch/PR, no jobs/reviews/J4437 on origin/main, no new thread messages; its recheck due 2026-12-04T08:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.",
+        "check_at": "2026-12-04T12:00:00Z",
+        "last_recheck": "J4712",
+        "checked_at": "2026-12-04T06:04:33+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
