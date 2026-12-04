@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
 | J4703 | mini | open | – | – | 009 edit · chief · HOS 009 astronaut Short: elected Chief release or close J4551 records hold |  |
-| J4704 | mini | open | – | – | review · Verify condition for J4603 |  |
+| J4704 | mini | claimed | gemini | 2026-12-04T06:06Z | review · Verify condition for J4603 |  |
 | J4706 | mini | open | – | – | chief · Elected Chief: release and close J4681 first-day check hold |  |
 
 Recently finished:
