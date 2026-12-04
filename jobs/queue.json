@@ -438797,13 +438797,13 @@
       "stage": "",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T08:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T08:14Z",
-      "result": "parked for Chief: brief says the reviewer must not be claudecode (claudecode wrote J4653 audit.py); dispatch sent it to claudecode because Claude is out of usage until 12:50Z. Nothing read, run or written. Needs a different reviewer: Codex/Gemini/Cursor, or Claude after 12:50Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T08:14Z",
@@ -438824,6 +438824,11 @@
           "at": "2026-12-04T08:32Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says the reviewer must not be claudecode (claudecode wrote J4653 audit.py); dispatch sent it to claudecode because Claude is out of usage until 12:50Z. Nothing read, run or written. Needs a different reviewer: Codex/Gemini/Cursor, or Claude after 12:50Z"
+        },
+        {
+          "at": "2026-12-04T09:11Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded: apply code accepted; existing merged HOS PR 907 and locked live-ledger read prove all seven postings exactly once and original 900-to-200 transition with matching SHA256 prefixes. No replay authorized or needed. Reopen solely for Codex to record verified completion; remaining failed rods entry stays J4724, all production gates unchanged."
         }
       ],
       "remaining_action": "HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path",
@@ -438836,15 +438841,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T08:32Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J4724",
