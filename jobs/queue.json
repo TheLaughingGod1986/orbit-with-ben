@@ -1,5 +1,5 @@
 {
-  "next_id": 4775,
+  "next_id": 4776,
   "jobs": [
     {
       "id": "J0001",
@@ -412089,6 +412089,11 @@
           "at": "2026-12-04T12:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T20:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J4775"
         }
       ],
       "remaining_action": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
@@ -412113,10 +412118,11 @@
       "hold": {
         "type": "input",
         "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T12:10Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch or PR on origin, J4437 hold recheck due 2026-12-04T15:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-04T18:00:00Z",
+        "check_at": "2026-12-04T21:12:13+00:00",
         "last_recheck": "J4739",
         "checked_at": "2026-12-04T12:10:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4775"
       }
     },
     {
@@ -443683,6 +443689,37 @@
         ],
         "note": "J4560 reopen refused (Chief-only); hold updated via wait --recheck J4774, next check 5 Dec 20:00Z"
       }
+    },
+    {
+      "id": "J4775",
+      "title": "Verify condition for J4423",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4423: Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T12:10Z): J4437 (hubble_saa_short_vo_v02_t01, local commit 2f682855c0) still blocked on publication clearance (no remote branch or PR on origin, J4437 hold recheck due 2026-12-04T15:00Z); J4438 (audio_input listening review) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment) open/unstarted. Keep J4423 held at 1/4.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4423 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T20:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T20:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
+      "kind": "review",
+      "recheck_of": "J4423",
+      "due": "2026-12-04T21:12:13+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
