@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4794 | mini | claimed | gemini | 2026-12-05T01:08Z | 012 vo · vo · WW2:012 replacement long narration from locked v03 | ww2-channel PR #315; J4792 CHIEF_LOCK_v03.md; merge 0ea42d4 |
+| J4795 | mini | open (after J4794) | – | – | 012 vo · qa · WW2:012 Liberty Ships v03 VO: independent direct audio_input listening review | J4794; ww2-channel PR #316; liberty_vo_v03.wav 775ad525 |
 
 Recently finished:
 
