@@ -1,5 +1,5 @@
 {
-  "next_id": 4745,
+  "next_id": 4746,
   "jobs": [
     {
       "id": "J0001",
@@ -439071,6 +439071,11 @@
           "at": "2026-12-04T08:14Z",
           "by": "macbook",
           "what": "blocked: needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made."
+        },
+        {
+          "at": "2026-12-04T14:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4745"
         }
       ],
       "remaining_action": "WW2 019 P-38 Lightning: script v03 fixing the v02 claims check",
@@ -439087,7 +439092,8 @@
       "hold": {
         "type": "input",
         "condition": "needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made.",
-        "check_at": "2026-12-04T14:14:49+00:00"
+        "check_at": "2026-12-04T15:16:25+00:00",
+        "recheck_task": "J4745"
       }
     },
     {
@@ -440806,6 +440812,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4745",
+      "title": "Verify condition for J4722",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4722: needs mini: unattended MacBook runs can't run git in the ww2-channel checkout (git status refused again 4 Dec), so no macbook/J4722 branch or ww2 PR is possible here. The job is also tagged [mini] and the v03 fix-from-sources work needs web. No changes made.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4722 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T14:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: WW2 019 P-38 Lightning: script v03 fixing the v02 claims check",
+      "kind": "review",
+      "recheck_of": "J4722",
+      "due": "2026-12-04T15:16:25+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
