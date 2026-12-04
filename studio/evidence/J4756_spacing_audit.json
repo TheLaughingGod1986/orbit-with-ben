@@ -1,0 +1,342 @@
+{
+  "jobId": "J4756",
+  "auditDateUtc": "2026-12-04T16:12:00Z",
+  "channel": {
+    "id": "UC_esArsDKd3GJvOkeO0DUog",
+    "name": "Orbit With Ben"
+  },
+  "sources": {
+    "liveStudioRead": "Owner-authenticated YouTube Studio Content -> Shorts & Videos tabs on CDP 9223 (read-only, 2026-12-04T16:12Z): 23 scheduled Shorts and 6 scheduled longs verified identical to PR #1713 studio/evidence/J4755_authenticated_calendar.json (2026-12-04T15:50Z)",
+    "stayedToWatchRecords": "05_Analytics/owb/studio_ctr.json (read 2026-12-04T07:15:35Z) plus live Studio Analytics engagement read (2026-12-04T16:13Z) for recent public Shorts",
+    "baselineCalendar": "PR #1713 head 37128b80dd6809d15e2fb790042c9ee8dcc2ac8e (studio/evidence/J4755_reservation_calendar.json)",
+    "bufferRecords": "PR #1713 00_Brand/Channel-Setup/social/BUFFER_POSTS.json and main UPLOADS.json"
+  },
+  "rule35": {
+    "medianStayedToWatchPct": 32.5,
+    "maturityBar": "48h post-publish and >=100 Studio views (LEARNINGS.md)",
+    "interveningRequiredAtOrAboveMedian": 1,
+    "interveningRequiredBelowMedianOrAbsent": 2,
+    "placeholderPolicy": "No unuploaded/unapproved reservation or empty slot counts as guaranteed spacing."
+  },
+  "liveReadVerification": {
+    "scheduledShortsCount": 23,
+    "scheduledLongsCount": 6,
+    "matchesJ4755AuthenticatedCalendar": true,
+    "earliestScheduledShort": {
+      "id": "BTuL_QBbEgY",
+      "slotUtc": "2026-12-05T11:30:00Z",
+      "title": "How Close Will Gliese 710 Come to the Sun?"
+    },
+    "recentPublishedShortsContext": [
+      {
+        "id": "xvarZP2aYyE",
+        "publishedUtc": "2026-11-30T11:30:00Z",
+        "subject": "gliese",
+        "parent": "F-jImX5h7ws",
+        "views": 353,
+        "stayedToWatchPct": 32.4,
+        "mature": true,
+        "belowMedian": true,
+        "note": "Preceded BTuL_QBbEgY (5 Dec) with 3 published non-Gliese Shorts between them (BLCuJ4EKic4, 71tXqugE-AI, 5qw8oW5Pwpc); BTuL_QBbEgY passes Rule 35."
+      },
+      {
+        "id": "BLCuJ4EKic4",
+        "publishedUtc": "2026-12-02T11:30:00Z",
+        "subject": "titan",
+        "parent": "T3cBBss1F60",
+        "views": 631,
+        "stayedToWatchPct": 11.4,
+        "mature": true,
+        "belowMedian": true,
+        "note": "Preceded McBNig_XScA (18 Dec) with 9 published/scheduled non-Titan Shorts between them; McBNig_XScA passes Rule 35."
+      },
+      {
+        "id": "71tXqugE-AI",
+        "publishedUtc": "2026-12-03T11:30:00Z",
+        "subject": "roman",
+        "parent": null,
+        "views": 199,
+        "stayedToWatchPct": 34.7,
+        "mature": false,
+        "belowMedian": false,
+        "note": "Under 48h old at audit time."
+      },
+      {
+        "id": "5qw8oW5Pwpc",
+        "publishedUtc": "2026-12-04T11:30:00Z",
+        "subject": "earth",
+        "parent": "G5uMANXHtNU",
+        "views": 141,
+        "stayedToWatchPct": null,
+        "mature": false,
+        "belowMedian": null,
+        "note": "Published ~4.7h before audit; 4 live scheduled non-Earth Shorts intervene before QEoYKIVvKBA (12 Dec)."
+      }
+    ]
+  },
+  "summary": {
+    "scopedFlaggedEntries": 8,
+    "demonstratedLiveViolations": 1,
+    "unobservedFutureEvidence": 7,
+    "otherLiveScheduledShortsClean": 15,
+    "writesPerformed": {
+      "youtube": false,
+      "buffer": false,
+      "publicPlayback": false,
+      "uploads": false,
+      "spend": false,
+      "unrelatedHoldsChanged": false
+    }
+  },
+  "entries": [
+    {
+      "slotUtc": "2026-12-09T11:30:00Z",
+      "id": "lsOCcIYCud0",
+      "title": "What Will the Night Sky Look Like When Gliese 710 Arrives?",
+      "subjects": ["gliese"],
+      "parent": "F-jImX5h7ws",
+      "parentStatus": "public (2026-11-29)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": true,
+      "bufferDueAt": "2026-12-09T11:30:00.000Z",
+      "dimensions": [
+        {
+          "dimension": "subject_and_parent",
+          "key": "gliese / F-jImX5h7ws",
+          "precedingId": "BTuL_QBbEgY",
+          "precedingSlotUtc": "2026-12-05T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["fpc_Z3RkN_U"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if BTuL_QBbEgY >= 32.5% stayed-to-watch at 48h and fpc_Z3RkN_U airs 7 Dec; violates if < 32.5% or absent."
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2026-12-07T12:00:00Z",
+      "checkLeadTimeHours": 47.5,
+      "riskNotes": "Prior Gliese Short xvarZP2aYyE (30 Nov) scored 32.4% stayed-to-watch (0.1 pp below median). Already mirrored in Buffer, so any reschedule requires synchronized Buffer update.",
+      "contingencyIfFail": "Move lsOCcIYCud0 from Wed 9 Dec to Fri 11 Dec 2026 11:30Z (currently open on live YouTube; unuploaded planned J3066 shifts later). Yields 2 live non-Gliese buffers before lsOCcIYCud0 (fpc_Z3RkN_U 7 Dec + 8A81QH9kNAA 10 Dec) while preserving 2 live non-Gliese buffers before f17XCtUmN-g 16 Dec (QEoYKIVvKBA 12 Dec + rXKIOUoZSGg 14 Dec)."
+    },
+    {
+      "slotUtc": "2026-12-19T11:30:00Z",
+      "id": "v6euXX2omz4",
+      "title": "Is a Star Really Coming Towards Us?",
+      "subjects": ["gliese"],
+      "parent": "F-jImX5h7ws",
+      "parentStatus": "public (2026-11-29)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject_and_parent",
+          "key": "gliese / F-jImX5h7ws",
+          "precedingId": "f17XCtUmN-g",
+          "precedingSlotUtc": "2026-12-16T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["McBNig_XScA"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if f17XCtUmN-g >= 32.5% stayed-to-watch at 48h and McBNig_XScA airs 18 Dec; violates if < 32.5% or absent."
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2026-12-18T12:00:00Z",
+      "checkLeadTimeHours": 23.5,
+      "riskNotes": "CRITICAL COUPLING: v6euXX2omz4 (19 Dec) is the sole live non-Titan buffer between Titan McBNig_XScA (18 Dec) and Titan yDwDH-MV2wc (21 Dec). Moving v6euXX2omz4 off 19 Dec without swapping in another non-Titan Short would create an immediate 0-buffer violation for Titan 21 Dec."
+    },
+    {
+      "slotUtc": "2026-12-21T11:30:00Z",
+      "id": "yDwDH-MV2wc",
+      "title": "Is Titan Just a Dry Desert?",
+      "subjects": ["titan"],
+      "parent": "T3cBBss1F60",
+      "parentStatus": "public (2026-11-25)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject_and_parent",
+          "key": "titan / T3cBBss1F60",
+          "precedingId": "McBNig_XScA",
+          "precedingSlotUtc": "2026-12-18T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["v6euXX2omz4"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if McBNig_XScA >= 32.5% stayed-to-watch at 48h and a non-Titan Short actually airs 19 Dec; violates if < 32.5% or absent, or if 19 Dec is left empty."
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2026-12-20T12:00:00Z",
+      "checkLeadTimeHours": 23.5,
+      "riskNotes": "Prior Titan Short BLCuJ4EKic4 (2 Dec) scored 11.4% stayed-to-watch across 630 views (older Titan Short ffYKoNVPoqg on 10 Nov scored 46.9%). Depends on 19 Dec buffer airing."
+    },
+    {
+      "slotUtc": "2026-12-25T11:30:00Z",
+      "id": "fZRMJoSjkhs",
+      "title": "Why Is Flying on Titan 28 Times Easier Than on Earth?",
+      "subjects": ["titan", "earth"],
+      "parent": "T3cBBss1F60",
+      "parentStatus": "public (2026-11-25)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject_and_parent",
+          "key": "titan / T3cBBss1F60",
+          "precedingId": "yDwDH-MV2wc",
+          "precedingSlotUtc": "2026-12-21T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["emKN9xjDswI"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if yDwDH-MV2wc >= 32.5% stayed-to-watch at 48h and emKN9xjDswI airs 23 Dec; violates if < 32.5% or absent. (Earth subject dimension passes with 6 live buffers since 12 Dec.)"
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2026-12-23T12:00:00Z",
+      "checkLeadTimeHours": 47.5,
+      "riskNotes": "Check emKN9xjDswI actually aired 23 Dec and yDwDH-MV2wc 48h stayed-to-watch >= 32.5%."
+    },
+    {
+      "slotUtc": "2027-01-01T11:30:00Z",
+      "id": "pFLlK5T4ABk",
+      "title": "Is Betelgeuse Dying Right Now?",
+      "subjects": ["betelgeuse"],
+      "parent": "vP1BbqZ_dnM",
+      "parentStatus": "scheduled (2026-12-13T18:00:00Z)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject_and_parent",
+          "key": "betelgeuse / vP1BbqZ_dnM",
+          "precedingId": "BXSoBnyiTNg",
+          "precedingSlotUtc": "2026-12-28T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["Png9OaUZjg8"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if BXSoBnyiTNg >= 32.5% stayed-to-watch at 48h and Png9OaUZjg8 airs 30 Dec; violates if < 32.5% or absent."
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2026-12-30T12:00:00Z",
+      "checkLeadTimeHours": 47.5,
+      "riskNotes": "Verify Png9OaUZjg8 aired 30 Dec and BXSoBnyiTNg 48h stayed-to-watch >= 32.5%."
+    },
+    {
+      "slotUtc": "2027-01-06T11:30:00Z",
+      "id": "69v9sLTwkMI",
+      "title": "What Gives Uranus Its Blue-Green Color?",
+      "subjects": ["uranus"],
+      "parent": "oASsmqZfWU4",
+      "parentStatus": "scheduled (2026-12-09T18:00:00Z)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject",
+          "key": "uranus",
+          "precedingId": "EGSkSBCdQX8",
+          "precedingSlotUtc": "2027-01-02T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["Dq4ixsL5GW8"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live buffer present; passes if EGSkSBCdQX8 >= 32.5% stayed-to-watch at 48h and Dq4ixsL5GW8 airs 4 Jan; violates if < 32.5% or absent. Parent dimension has no preceding oASsmqZfWU4 Short."
+        }
+      ],
+      "ownerJob": "follow-up pre-air check (queued by J4756)",
+      "preAirCheckUtc": "2027-01-04T12:00:00Z",
+      "checkLeadTimeHours": 47.5,
+      "riskNotes": "Verified in live Studio and UPLOADS.json that parent is oASsmqZfWU4 (OWB 033), NOT 7WOH8YGkPgU (OWB 064). Prior standalone Uranus Short ZpEA8stoSPA (3 Nov) scored 26.9% stayed-to-watch (481 views)."
+    },
+    {
+      "slotUtc": "2027-01-11T11:30:00Z",
+      "id": "hf4CslHYX_M",
+      "title": "Why Does Uranus Roll Sideways?",
+      "subjects": ["uranus"],
+      "parent": "7WOH8YGkPgU",
+      "parentStatus": "scheduled (2026-12-16T18:00:00Z)",
+      "classification": "unobserved_future_evidence",
+      "demonstratedViolation": false,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "subject",
+          "key": "uranus",
+          "precedingId": "69v9sLTwkMI",
+          "precedingSlotUtc": "2027-01-06T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["NTVD6GWjVrU", "Xxql0289nJQ"],
+          "liveScheduledInterveningStrictOtherSubjectAndParent": ["Xxql0289nJQ"],
+          "liveScheduledInterveningCount": 2,
+          "liveScheduledStrictCount": 1,
+          "placeholderDependencies": [],
+          "status": "2 live non-Uranus Shorts intervene (NTVD6GWjVrU Mars 8 Jan + Xxql0289nJQ Betelgeuse 9 Jan); 1 strictly non-Uranus AND non-064 Short (Xxql0289nJQ 9 Jan). 69v9sLTwkMI matures 8 Jan 11:30Z."
+        },
+        {
+          "dimension": "parent",
+          "key": "7WOH8YGkPgU (OWB 064)",
+          "precedingId": "NTVD6GWjVrU",
+          "precedingSlotUtc": "2027-01-08T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": ["Xxql0289nJQ"],
+          "liveScheduledInterveningCount": 1,
+          "placeholderDependencies": [],
+          "status": "1 live non-064 buffer present (Xxql0289nJQ 9 Jan, moved in J4749). Passes if NTVD6GWjVrU >= 32.5% at 48h (10 Jan 11:30Z) and Xxql0289nJQ airs 9 Jan; violates if < 32.5% or absent."
+        }
+      ],
+      "ownerJob": "J4691 (existing hold untouched; do not duplicate)",
+      "preAirCheckUtc": "2027-01-09T12:00:00Z",
+      "matureCheckUtcForPrecedingParentShort": "2027-01-10T12:00:00Z",
+      "checkLeadTimeHours": 23.5,
+      "coordinationNotes": "Existing J4691 hold preserved unchanged. Three factual updates for J4691 / Chief: (1) Sat 9 Jan is now live-occupied by Xxql0289nJQ (Betelgeuse, moved by J4749), so 1 real non-064 buffer exists; (2) 69v9sLTwkMI (6 Jan) is parent oASsmqZfWU4 (033), not 064; (3) at J4691's 2027-01-09T12:00Z check, NTVD6GWjVrU (8 Jan 11:30Z) will only be 24.5h old (immature) — its 48h mature window lands 2027-01-10T12:00Z, still 23.5h before hf4CslHYX_M airs."
+    },
+    {
+      "slotUtc": "2027-01-15T11:30:00Z",
+      "id": "LE2AFNPMdGQ",
+      "title": "Why Does Water Ice Survive 430°C Heat on Mercury?",
+      "subjects": ["mercury"],
+      "parent": "7WOH8YGkPgU",
+      "parentStatus": "scheduled (2026-12-16T18:00:00Z)",
+      "classification": "demonstrated_live_calendar_violation",
+      "demonstratedViolation": true,
+      "bufferMirrored": false,
+      "dimensions": [
+        {
+          "dimension": "parent",
+          "key": "7WOH8YGkPgU (OWB 064)",
+          "precedingId": "hf4CslHYX_M",
+          "precedingSlotUtc": "2027-01-11T11:30:00Z",
+          "precedingState": "live-scheduled (future)",
+          "precedingMatureStayedToWatchPct": null,
+          "liveScheduledIntervening": [],
+          "liveScheduledInterveningCount": 0,
+          "placeholderDependencies": ["J3065 (Pluto, unuploaded/unapproved planned reservation for 2027-01-13T11:30Z)"],
+          "status": "DEMONSTRATED LIVE-CALENDAR VIOLATION: 0 live-scheduled non-064 Shorts intervene between hf4CslHYX_M (11 Jan) and LE2AFNPMdGQ (15 Jan). Unuploaded J3065 does NOT count as guaranteed spacing. Even if hf4CslHYX_M later scores >= 32.5%, Rule 35 still requires >= 1 actual non-064 Short. (Mercury subject dimension passes with dozens of buffers since vlkj8RQKmH8 on 24 Oct.)"
+        }
+      ],
+      "ownerJob": "J4678 (existing hold untouched; do not duplicate) + elected-Chief decision queued by J4756",
+      "preAirCheckUtc": "2027-01-13T12:00:00Z",
+      "checkLeadTimeHours": 47.5,
+      "coordinationNotes": "Existing J4678 holds preserved unchanged (parent public/Related check 2026-12-16T18:15Z, then pre-air spacing check 2027-01-13T12:00Z — which aligns with hf4CslHYX_M 48h maturity at 13 Jan 11:30Z). Elected Chief decision queued: (A) retain 15 Jan while ensuring actual upload/scheduling of Ben-approved J3065 (Pluto) onto Wed 13 Jan after 6 Dec 18:00Z (with escalation deadline e.g. 6 Jan if unuploaded, plus J4678's 13 Jan 12:00Z maturity check of hf4CslHYX_M); or (B) proactively schedule/swap a real non-064 cut before 15 Jan. Note: simply moving LE2AFNPMdGQ to an empty later date (e.g. 18 Jan) does NOT resolve 0 intervening live Shorts and would break conditional J2896's 16 Jan non-Uranus buffer dependency."
+    }
+  ]
+}
