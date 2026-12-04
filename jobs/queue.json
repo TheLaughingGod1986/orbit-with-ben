@@ -432873,17 +432873,22 @@
           "at": "2026-12-04T09:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:15Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Detached render J4651-render finished exit 0 (09:12Z); master on NAS 07_Edit/J4651-first-cut-v01, SHA f4d3fc5f..."
         }
       ],
-      "remaining_action": "Waiting on detached tmux J4651-render (1080p24 render, music mix, QA, NAS SHA-256 copy), then open WW2 PR and queue independent QA",
+      "remaining_action": "Read the render's QA results, then open the WW2 PR and queue independent QA",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-04T08:54Z",
-        "by": "gemini",
+        "at": "2026-12-04T09:15Z",
+        "by": "claudecode",
         "plan": [
           "Inspect narration, provenance, and WW2 pipeline",
           "Harvest and verify PD archive photographs",
@@ -432892,7 +432897,7 @@
           "Run QA gates and copy master to NAS",
           "Open WW2 PR and queue independent QA"
         ],
-        "note": "55 audited full-bleed PD plates + 11 visually verified diagrams + 136-shot Rule 1/13 timeline (91.52% archive, max hold "
+        "note": "Detached render J4651-render finished exit 0 (09:12Z); master on NAS 07_Edit/J4651-first-cut-v01, SHA f4d3fc5f..."
       },
       "taskKeys": [
         "WW2:011"
