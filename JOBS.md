@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
 | J4755 | mini | blocked | codex | – | assembly · J4753 follow-up: reconcile unuploaded reservations and finish PR 1713 |  |
 | J4756 | mini | open | – | – | studio · J4755 follow-up: verify existing scheduled Short spacing warnings |  |
-| J4757 | mini | open | – | – | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
+| J4757 | mini | claimed | claudecode | 2026-12-04T18:06Z | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
 | J4758 | mini | open | – | – | review · Verify condition for J4461 |  |
 
 Recently finished:
