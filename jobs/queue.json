@@ -360232,6 +360232,11 @@
           "at": "2026-12-04T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J4738"
+        },
+        {
+          "at": "2026-12-04T12:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T12:00:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -360242,12 +360247,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:33Z: scorecard gives 2/6 fail (30 Nov read: search 210,083 pass, competition 59 and busy 15.6/day plus a 260k channel's long), and no 3 Dec 18:31 decision is recorded in the queue, git or WW2 PRs. The 30 Nov top-markets concern (VN 38%, US 13%, IN 9%) must be addressed in that decision. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
-        "check_at": "2026-12-04T13:01:52+00:00",
-        "last_recheck": "J4610",
-        "checked_at": "2026-12-03T18:33:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4738"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision IS now recorded (OWB commit 50d4d741da, 3 Dec 19:00Z; scores.json WW2:016 note) and it HELD 016: 2/6, competition 59 and a 100k+ channel in the lane; no rename or re-score since (scores.json, OWB/WW2 git, WW2 PRs). The top-markets concern (VN 38%, US 13%, IN 9%) is still unaddressed. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. Next: the Monday 7 Dec re-score.",
+        "check_at": "2026-12-07T12:00:00Z",
+        "last_recheck": "J4738",
+        "checked_at": "2026-12-04T12:06:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
