@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4655 | mini | open | – | – | review · Verify condition for J4437 |  |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
-| J4672 | mini | blocked | claudecode | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
+| J4672 | mini | open | – | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 | J4673 | mini | open | – | – | assembly · Repair slot-aware Chief review progress reporting |  |
 | J4674 | mini | claimed | gemini | 2026-12-04T00:58Z | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
 | J4676 | mini | open | – | – | review · Verify condition for J3937 |  |

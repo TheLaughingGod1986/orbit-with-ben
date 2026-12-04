@@ -434035,13 +434035,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T22:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:38Z",
-      "result": "parked for Chief: merge orbit-with-ben PR #1696 (head 7351cff3db5a0c55e4865f56c39264cb5d75cb5a; Rules check green, run 47221845806). It exempts only plain engine speed; tests included. After the merge, reopen J4672 for steps 3-4: a ww2 PR moving the pin in pr-checks.yml to the merge commit, then, once that is merged, genuine checks on #289 and #300. Not done yet: the pin PR and all re-runs. Local scan only (not CI): the #277, #289 and #300 diffs are clean with this code. #289 ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 and #300 9fa990e9861323fe4f1f2bb23926635f1421d6e9 are open and untouched; neither has been merged or released by me. Note the pin PR needs its own Chief merge because pull_request runs use the workflow from the merge of main.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T22:38Z",
@@ -434072,24 +434072,16 @@
           "at": "2026-12-03T22:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge orbit-with-ben PR #1696 (head 7351cff3db5a0c55e4865f56c39264cb5d75cb5a; Rules check green, run 47221845806). It exempts only plain engine speed; tests included. After the merge, reopen J4672 for steps 3-4: a ww2 PR moving the pin in pr-checks.yml to the merge commit, then, once that is merged, genuine checks on #289 and #300. Not done yet: the pin PR and all re-runs. Local scan only (not CI): the #277, #289 and #300 diffs are clean with this code. #289 ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5 and #300 9fa990e9861323fe4f1f2bb23926635f1421d6e9 are open and untouched; neither has been merged or released by me. Note the pin PR needs its own Chief merge because pull_request runs use the workflow from the merge of main."
+        },
+        {
+          "at": "2026-12-04T00:18Z",
+          "by": "codex",
+          "what": "reopened: Codex covering — J4672 Chief review, 4 Dec 2026.\n\nRuling: APPROVE the scanner fix only. Orbit PR #1696 merged into main at 00:17:45Z, merge commit 2aae8075d56f4d09fa7a94c161988aea2ebf0971. Reviewed head 7351cff3db5a0c55e4865f56c39264cb5d75cb5a, owner-authored, same repository, base main. Checked current Chief authority immediately before merge and used an exact-head merge guard.\n\nRead the complete two-file diff for code and privacy. Only RPM tokens with explicit mechanical context and bounded speed values are masked; numbers remain available to the unchanged other privacy patterns. Financial context, ambiguous RPM and mixed clauses remain blocked. Test literals are synthetic fixtures, not account or income data; no real private data found. All 45 relay_handoffs tests passed locally, plus 12 independent mechanical/financial boundary probes. Rules check succeeded on that exact head: https://github.com/TheLaughingGod1986/orbit-with-ben/actions/runs/47221845806 . Checked workflow and logs: the core check and partitioned test suite ran successfully; the separate Studio core workflow was intentionally skipped, not claimed as a second successful run.\n\nConcrete follow-up: reopen J4672 for its remaining engineering work. In a separate WW2 PR, pin .github/workflows/pr-checks.yml to 2aae8075d56f4d09fa7a94c161988aea2ebf0971. Obtain independent Chief review and green CI before that pin PR merges. Then run genuine checks on the current exact heads of WW2 #289 and #300; preserve their bodies and heads if close/reopen is used to trigger checks. Read all logs and record run URLs and tested SHAs. Return results for the existing Chief reviews, including J4646. This is ready work, not an external wait. Previous worker milestones were 2 of 4 (scanner fixed; scanner PR green); retain that four-step plan when work resumes.\n\nNeither WW2 review PR is approved or merged here. J4646, J4631 and all other jobs retain their holds. No film-stage, script, rights or editorial PASS; no spend or live changes. The prior #277-279 checks remain retrospective only.\n\nReview progress: inputs/authority checked; evidence reviewed and ruling selected; ruling, merge and follow-up recorded. The CLI reads slot 0 even for this slot-1 review (existing repair J4673). Recorded progress through the same review_progress function, routing only its active-file lookup to the existing active-1.json and retaining identity, authority, expiry and monotonicity checks. No other slot or worker progress was changed.\n\nThread read to #7396466187.\n"
         }
       ],
       "remaining_action": "After the merge: move the ww2 pin and re-run the checks on #289 and #300",
       "kind": "assembly",
-      "plain": "Fix checks that mistake engine speed for income",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-03T22:54Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix scanner and tests",
-          "Open scanner PR with green CI",
-          "Update ww2 pin and re-run checks",
-          "Hand results to Chief"
-        ],
-        "note": "PR #1696 checks green; needs Chief review and merge"
-      }
+      "plain": "Fix checks that mistake engine speed for income"
     },
     {
       "id": "J4673",
