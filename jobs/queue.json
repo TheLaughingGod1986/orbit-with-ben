@@ -434129,13 +434129,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T00:13Z",
-      "eta": "2026-12-04T00:58Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T22:47Z",
-      "result": "",
+      "result": "parked for Chief: J4674 live test executed (meta-check PASS for owb/hos/ww2; old Buffer FB draft 6b107d4506e10dd98ff77e63 deleted; clip cc6507acaf8 scheduled via Meta Reels API as meta:2961724417539439 on Field Order History 1402202226319594 for 2026-12-04T00:47:00Z with is_ai_generated=true sent on finish; Graph API v27.0 read-back verified ready/scheduled, is_ai_generated is write-only on GET #100). Review and merge OWB PR #1702 and WW2 PR #303, and flag Ben to confirm Meta's public AI info label on https://www.facebook.com/reel/2961724417539439/ at/after 00:47Z.",
       "history": [
         {
           "at": "2026-12-03T22:47Z",
@@ -434186,6 +434186,11 @@
           "at": "2026-12-04T00:21Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Step 5 PASS: Opened OWB PR #1702 (updated BUFFER_POSTS.json meta:2961724417539439, buffer-plan, J4674/J4564 records) and WW2 PR #303 (005 delivery receipt + status.json, pr_checks/channel_check PASS); posted report to studio thread."
+        },
+        {
+          "at": "2026-12-04T00:21Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J4674 live test executed (meta-check PASS for owb/hos/ww2; old Buffer FB draft 6b107d4506e10dd98ff77e63 deleted; clip cc6507acaf8 scheduled via Meta Reels API as meta:2961724417539439 on Field Order History 1402202226319594 for 2026-12-04T00:47:00Z with is_ai_generated=true sent on finish; Graph API v27.0 read-back verified ready/scheduled, is_ai_generated is write-only on GET #100). Review and merge OWB PR #1702 and WW2 PR #303, and flag Ben to confirm Meta's public AI info label on https://www.facebook.com/reel/2961724417539439/ at/after 00:47Z."
         }
       ],
       "remaining_action": "Chief review and merge of OWB PR #1702 and WW2 PR #303; Ben visual check of AI info label at/after 2026-12-04T00:47:00Z",
