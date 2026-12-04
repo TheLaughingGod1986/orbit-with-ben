@@ -436087,17 +436087,22 @@
           "at": "2026-12-04T08:25Z",
           "by": "gemini",
           "what": "step 3 of 5 done: review_check.py 27/27 OK (0 skipped) on live snapshots; all HOS 009/010/011/013/Flow and full 453-test discovery OK"
+        },
+        {
+          "at": "2026-12-04T08:30Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: check_all.sh PASS; live Mini export parity 4/4 scenarios PASS; live inventory 1011 rows REFUSED as required; live ledgers unchanged; verdict KEEP"
         }
       ],
-      "remaining_action": "Run check_all.sh, live Mini inventory refusal check, and adversarial edge-case verification",
+      "remaining_action": "Publish advisory rereview PR (jobs/reviews/J4689) and submit findings to Chief",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repaired credit correction tool before approval",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-04T08:25Z",
+        "at": "2026-12-04T08:30Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 916 head and J4683/J4688 findings",
@@ -436106,7 +436111,7 @@
           "Verify Mini inventory, process guard, and channel checks",
           "Publish advisory rereview PR and submit to Chief"
         ],
-        "note": "review_check.py 27/27 OK (0 skipped) on live snapshots; all HOS 009/010/011/013/Flow and full 453-test discovery OK"
+        "note": "check_all.sh PASS; live Mini export parity 4/4 scenarios PASS; live inventory 1011 rows REFUSED as required; live ledger"
       },
       "escalated_at": "2026-12-04T03:07Z",
       "mini_only": true,
