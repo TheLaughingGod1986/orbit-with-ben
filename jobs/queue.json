@@ -1,5 +1,5 @@
 {
-  "next_id": 4792,
+  "next_id": 4793,
   "jobs": [
     {
       "id": "J0001",
@@ -445357,6 +445357,36 @@
       "due": "2026-12-10T18:00:00Z",
       "kind": "script",
       "plain": "Apply four factual fixes and metadata cleanups to Liberty Ships v03 script on PR #315 and verify parity"
+    },
+    {
+      "id": "J4792",
+      "title": "Chief: verify WW2:012 v03 fixes, merge PR #315, lock script and queue replacement VO",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Elected Chief ruling, PR #315 merge, WW2:012 v03 script lock, and replacement long VO handoff (after the script lane applies the J4786/J4787 fixes on ww2-channel PR #315).\n\nContext: J4787 (VIEWER_TEST_v03.md, commit 5b33020) passed v03's editorial structure under Rules 3, 4, and 6 (concrete open 0:00-0:20, promise <=0:45, Kaiser <=1:00, one background sentence after Fix #3, whole-film figure runs cut, all 5 J3523 fixes intact), and returned exact rewrite notes for the 4 J4786 factual FLAGs (1 Material, 3 Minor) plus metadata/source cleanups. As a worker, gemini did not merge, lock, or queue VO.\n\n1. Inspect the script-lane fix commit on ww2-channel PR #315 (claudecode/j4785-liberty-v03) against CLAIMS_CHECK_v03.md (7dc0d60) and VIEWER_TEST_v03.md (5b33020), confirming all 4 spoken-line fixes, metadata/caption cleanups, exact SCRIPT_v03.md <-> NARRATION_v03.txt parity, stripped chars <=21,000, and the new SHA-256.\n2. If PASS: update SCRIPT_v03.md header to LOCKED and 02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/status.json (script and sources stages) with the new locked SHA-256, and merge PR #315 to main.\n3. Only after the merged facts fixes and the new lock, queue the replacement long VO job against the new SHA-256 with the 2026-12-17 18:00 UTC deadline, requiring a fresh live ElevenLabs balance covering the whole new text plus an explicit retake margin, approved voice/API, no overage and no top-up. Do not reopen J3536 (v02-only).\nNo voice/picture spend, Shorts, schedule or live changes in this Chief lock job.\n",
+      "ref": "ww2-channel PR #315",
+      "film": "012",
+      "stage": "script",
+      "after": "J4791",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-04T22:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:42Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify J4791 fixes & parity on ww2 PR #315, merge, lock WW2:012 v03 in status.json, and queue replacement long VO job",
+      "due": "2026-12-11T18:00:00Z",
+      "kind": "chief",
+      "plain": "Elected Chief merges Liberty Ships v03 fixes, locks script hash, and queues replacement narration job"
     }
   ],
   "focus": [
