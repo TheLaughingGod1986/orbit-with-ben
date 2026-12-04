@@ -444683,20 +444683,31 @@
           "at": "2026-12-04T22:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:10Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Reopen J4461, run/arrange 012 Rule-6 first-1,200-word read, rule on 1940 turn and Pilot 2 impact, and reopen or cancel J3536",
+      "remaining_action": "Check the Liberty Ships score decision and remaining script review",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Chief reopens J4461 so Liberty Ships gets its opening read and script ruling before narration",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T22:09Z",
+        "at": "2026-12-04T22:10Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify the resolved scoring condition",
+          "Reopen the script ruling with its safeguards",
+          "Record the handoff and close this helper"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
