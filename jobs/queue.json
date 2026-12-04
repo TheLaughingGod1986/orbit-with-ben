@@ -427192,6 +427192,11 @@
           "at": "2026-12-04T21:31Z",
           "by": "relay",
           "what": "condition verification queued: J4781"
+        },
+        {
+          "at": "2026-12-04T21:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T04:00:00Z"
         }
       ],
       "remaining_action": "Checking tomorrow whether the Chrome board link was used, then removing the private page",
@@ -427212,12 +427217,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET (J4752): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted 2026-12-04. Cleanup complete; Chief only needs to close J4581 (reopen is Chief-only).",
-        "check_at": "2026-12-04T22:31:09+00:00",
-        "last_recheck": "J4752",
-        "checked_at": "2026-12-04T15:19:36+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4781"
+        "condition": "MET (J4752, re-verified J4781 2026-12-04): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Elected Chief: please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).",
+        "check_at": "2026-12-05T04:00:00Z",
+        "last_recheck": "J4781",
+        "checked_at": "2026-12-04T21:32:37+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
