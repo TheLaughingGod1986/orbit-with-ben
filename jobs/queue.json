@@ -443594,13 +443594,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T20:01Z",
-      "eta": "2026-12-04T22:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T20:00Z",
-      "result": "",
+      "result": "J4560 cleanup verified complete (nonce used 3 Dec 15:04Z; iCloud page and private metadata gone). Reopen refused (Chief-only), so the J4560 hold was updated via wait --recheck J4774 (next check 5 Dec 20:00Z) and a thread note asks the Chief to close J4560. No spend, nothing printed.",
       "history": [
         {
           "at": "2026-12-04T20:00Z",
@@ -443626,6 +443626,11 @@
           "at": "2026-12-04T20:02Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J4560 reopen refused (Chief-only); hold updated via wait --recheck J4774, next check 5 Dec 20:00Z"
+        },
+        {
+          "at": "2026-12-04T20:02Z",
+          "by": "claudecode",
+          "what": "done: J4560 cleanup verified complete (nonce used 3 Dec 15:04Z; iCloud page and private metadata gone). Reopen refused (Chief-only), so the J4560 hold was updated via wait --recheck J4774 (next check 5 Dec 20:00Z) and a thread note asks the Chief to close J4560. No spend, nothing printed."
         }
       ],
       "remaining_action": "Post report and finish",
