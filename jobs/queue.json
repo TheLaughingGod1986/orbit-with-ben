@@ -1,5 +1,5 @@
 {
-  "next_id": 4696,
+  "next_id": 4697,
   "jobs": [
     {
       "id": "J0001",
@@ -436015,6 +436015,39 @@
           "Close and report"
         ]
       }
+    },
+    {
+      "id": "J4696",
+      "title": "J4689: complete independent Mini verification of HOS PR 916",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Complete the independent J4689 review on the Mac Mini only, using Gemini Argon via agy. This is a continuation of the MacBook audit, not a new producer review. Codex and claudecode produced PR 916 and must not supply its independent acceptance.\n\nExact reviewed HOS PR 916 head: faf8f708caf377abc9986b407f7ca1541672b0de. MacBook evidence: HOS PR 918 b1910bba4762d5628da54b4cb487b0bec3e10f3d, jobs/reviews/J4689/REVIEW.md and EVIDENCE.json. Prior FIX: J4683 / PR 917 c62358f9 and J4688 brief. Re-read the full evidence and current head; if changed, review the delta. Work from a clean isolated worktree.\n\n1. Run jobs/reviews/J4682/review_check.py at that exact head with explicitly supplied current Mini account and spend sources: --account ~/_desk/state/flow/shared/account.jsonl --spend ~/YouTube/orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl. Require 27 passing tests, zero skips, ok true and live_sources_unchanged true. Record fresh source hashes and observation time, not raw ledger contents. Run only on temporary copies through this helper; never apply a live correction.\n2. Independently inspect the two j4518-repair scratch files named in PR 918, verify their full hashes and registry classifications/dependencies. Chief read-only check found both files present and hashes matching 9eead9cb415df856c1911c1daa9f74f7aede9d9274b12e68d3ca4c4bbf2ca53b and 18a949a0e232ef188c1a9ae87d9946068a64cfe27c53093f7c0a4e62f5bb7157; that is availability evidence, not independent semantic acceptance. Complete the 33/33 audit.\n3. Explicitly adjudicate the two reproduced process guard misses in PR 918 section 5: extensionless no-shebang script referencing account.jsonl without SharedFlowAccounting before handle open; and attached -c argument with a readers.py decoy. Assess against J4688 requirement that real concurrent/renamed writers refuse, and whether WriterLock plus deployment coverage prevents live races. Reproduce on temporary paths only. Do not silently inherit the non-blocking label: return FIX with exact regression and repair scope if these violate the required guard; otherwise give concrete evidence for accepting the documented boundary.\n4. Confirm pinned 013 remains b1ad0a55, PR ownership/privacy and CI, and that actual deployment remains refused for incompatible/unresolved readers and incomplete coverage. No invented deployment approval.\n5. Commit independent findings and test receipts as a HOS evidence PR, report KEEP or FIX for the exact reviewed head, and hand back to the elected non-producer Chief for the protected decision. On FIX provide concrete rework; on any environmental failure record the exact missing input and a runnable next step. Update J4689 with evidence through the Chief; it stays held until this result and a protected decision.\n\nNo merge, deployment, deletion, live account/spend write, generation, purchase, upload, scheduling or hold release. Preserve J4682, J4659, J4653, J4639, J4640 and J4679. This verification is ready now, not date-held.\n",
+      "ref": "J4689",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4688",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T02:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T02:09Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Verify real record copies, remaining file classifications and process guard boundaries",
+      "due": "2026-12-04T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Finish the independent checks of the repaired shared credit tool on the Mini",
+      "mini_only": true
     }
   ],
   "focus": [
