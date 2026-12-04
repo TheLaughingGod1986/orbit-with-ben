@@ -1,5 +1,5 @@
 {
-  "next_id": 4753,
+  "next_id": 4754,
   "jobs": [
     {
       "id": "J0001",
@@ -441567,6 +441567,36 @@
         ],
         "note": "J4581 hold updated with evidence (reopen is Chief-only); report posted"
       }
+    },
+    {
+      "id": "J4753",
+      "title": "J4749 correction: reconcile schedule records and repair PR 1713",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling codex, J4749, 4 Dec 2026: FIX records before merge; keep authorized live schedule swap. Original J4749 stays held pending this correction and elected-Chief acceptance.\nRepair PR #1713 on its existing branch or a clearly linked replacement, preserving current main. It is CONFLICTING at head 66146d741308a4ec33a19915138aa9abd15e4c0a. Review the semantic diff, restore the unrelated 031 5qw8oW5Pwpc media reference removed from BUFFER_POSTS.json unless current main has a later independently authorized change, and preserve all newer main records (especially J4746). Normalize only touched records where practical. Reconcile Betelgeuse live title in 11_Upload-Package as Lesson 8 requires; retain immutable uploaded manifests and masters. The worker changed status and UPLOADS title but no package file is in PR 1713.\nRead fresh authenticated YouTube state for all eight changed IDs and compare against the worker report #7415373668. Preserve live title, description and tests; no additional schedule changes are authorized by this correction. Store sanitized readback evidence, validate JSON, check schedule collisions including not-yet-uploaded reserved slots, and verify Rule 35. Dec 23 is also mentioned in 033 status for its unuploaded Short: explicitly reconcile that planned reservation before calling the whole calendar collision-free. Preserve Ben approval holds. Pluto J3066 proposed Fri 11 Dec and J3065 proposed Wed 13 Jan are reservations to verify, not permission to bypass gates.\nChief already moved J0923/J4155 checks to 13 Dec 18:05Z and J4297 to 6 Dec 18:05Z; keep public verification conditions and all dependencies. Worker moved J4294/J3066/J3065 to 6 Dec 18:05Z. Do not repeat live swaps or Buffer posting. Buffer historical execution plan title is evidence, not a request to overwrite live copy. Retain deferred daily mirroring for future Shorts.\nUpdate PR, run required checks, report exact checked head and evidence. Elected Chief merges only once conflicts and records defects are resolved; then recheck and close original J4749. No spend, upload or public playback.\n",
+      "ref": "7415373668",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T15:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T15:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4749 correction: reconcile schedule records and repair PR 1713",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Correct the records for the Pluto and Betelgeuse schedule swap"
     }
   ],
   "focus": [
