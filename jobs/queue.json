@@ -436065,17 +436065,22 @@
           "at": "2026-12-04T08:21Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Fetched PR 916 head faf8f708 and PR 917 c62358f9; verified pinned 013 sha b1ad0a55 unchanged"
+        },
+        {
+          "at": "2026-12-04T08:23Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Audited full 2641-line PR 916 diff, all 33 REGISTRY.json hashes, 009/010 vs 013 method parity, and privacy (0 leaks)"
         }
       ],
-      "remaining_action": "Audit full PR 916 diff across all 11 files and check privacy",
+      "remaining_action": "Run review_check.py with Mini live ledger snapshots and full regression suites",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repaired credit correction tool before approval",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-04T08:21Z",
+        "at": "2026-12-04T08:23Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 916 head and J4683/J4688 findings",
@@ -436084,7 +436089,7 @@
           "Verify Mini inventory, process guard, and channel checks",
           "Publish advisory rereview PR and submit to Chief"
         ],
-        "note": "Fetched PR 916 head faf8f708 and PR 917 c62358f9; verified pinned 013 sha b1ad0a55 unchanged"
+        "note": "Audited full 2641-line PR 916 diff, all 33 REGISTRY.json hashes, 009/010 vs 013 method parity, and privacy (0 leaks)"
       },
       "escalated_at": "2026-12-04T03:07Z",
       "mini_only": true,
