@@ -445692,24 +445692,29 @@
           "at": "2026-12-04T23:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T23:09Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4794; checking WW2:012 v03 lock, narration hash, and live ElevenLabs balance"
         }
       ],
-      "remaining_action": "Recording the locked Liberty Ships narration and checking its words",
+      "remaining_action": "Verifying merged v03 lock, narration hash, and live ElevenLabs balance",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Recording the corrected Liberty ships narration in Ben’s voice",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-04T23:01Z",
-        "by": "codex",
+        "at": "2026-12-04T23:09Z",
+        "by": "gemini",
         "plan": [
-          "Verify script and full voice budget",
-          "Record locked narration",
-          "Verify words and technical audio",
-          "Preserve masters and queue listening review"
+          "Verify lock, hash and live ElevenLabs budget",
+          "Record v03 narration via approved API tool",
+          "Run Scribe word verification, loudness and opening timing",
+          "Copy verified masters to NAS, open records PR and queue audio review"
         ],
-        "note": "Merged lock and SHA-256 verified. Dry run: 14202 submitted characters, 2294 words; fresh API balance 88428 at 23:00:40Z "
+        "note": "Claimed J4794; checking WW2:012 v03 lock, narration hash, and live ElevenLabs balance"
       },
       "taskKeys": [
         "WW2:012"
