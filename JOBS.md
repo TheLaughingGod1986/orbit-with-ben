@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4722 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | blocked | gemini | – | WW2:011 edit · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
-| J4739 | mini | claimed | claudecode | 2026-12-04T14:09Z | review · Verify condition for J4423 |  |
 
 Recently finished:
 
+- J4739 done: Verify condition for J4423 (J4423 condition still unmet: J4437 blocked on publication clearance (no remote branch/PR), J4438 and J4439 open/unstarted. J4423 kept held, next check 2026-12-04T18:00Z.)
 - J4738 done: Verify condition for J3870 (Condition unmet: the 3 Dec 19:00Z Chief score decision (OWB 50d4d741da, scores.json WW2:016 note) held 016 at 2/6 (competition 59, 100k+ channel in lane); no rename or re-score since. J3870 kept blocked, next check 7 Dec 12:00Z (Monday re-score).)
 - J4737 done: Verify condition for J3559 (Condition NOT met at 4 Dec 12:10Z; J3559 stays blocked, next check 2026-12-07T18:00Z (Mon re-score). 3 Dec Chief score decision (claude, 50d4d741da) held 017 at 3/6 (comp 63, busy 4.9, PK/BR/VN markets); scores.json unchanged, ww2 status air=null, no later rename/re-score. NARRATION_v02 SHA 8703a537 matches ww2 main. Live credits not read. 0 spend, no YouTube or schedule change.)
 - J4736 done: Verify condition for J3536 (Condition NOT met (4 Dec 12:06Z); J3536 stays blocked (type input, --recheck J4736, next check 2026-12-04T18:00:00Z). Met: 3 Dec score decision (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt on ww2 main matches SHA-256 de2b7565...ddb. Unmet: J4461 remains blocked (next check 16:00Z) with no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on the word-114 1940 turn / Pilot 2 script impact in ww2 main, PRs, queue or #1353. Live ElevenLabs balance not re-read (nothing recorded); 0 spend, no YouTube or schedule changes.)
@@ -117,4 +117,3 @@ Recently finished:
 - J4731 done: WW2 film 023 Seabees: topic, packaging lock and script for a new 6/6 topic (done)
 - J4730 done: Verify condition for J4461 (Condition not met: score part done (3 Dec, 6/6, Sat 26 Dec), but no first-1,200-word read of 012 NARRATION_v02 and no Chief ruling on the 1940 turn or Pilot 2 script impact exist in ww2 main, PRs, queue or #99. J4461 stays blocked; next check 2026-12-04T16:00Z for the elected Chief (claude).)
 - J4729 done: Verify condition for J4437 (done)
-- J4727 done: Verify condition for J4684 (Condition unmet: 09:01:52Z read-only CDP cookie read (names only) found no Facebook login (c_user/xs) in 9222/9223/9224. J4684 stays blocked; wait re-recorded with --recheck J4727, next verification 2026-12-04T15:05Z. No tab opened, nothing posted or changed.)
