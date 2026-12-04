@@ -1,5 +1,5 @@
 {
-  "next_id": 4680,
+  "next_id": 4681,
   "jobs": [
     {
       "id": "J0001",
@@ -432979,6 +432979,11 @@
           "at": "2026-12-04T00:03Z",
           "by": "codex",
           "what": "blocked: Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released."
+        },
+        {
+          "at": "2026-12-04T00:19Z",
+          "by": "relay",
+          "what": "condition verification queued: J4680"
         }
       ],
       "remaining_action": "Repair incompatible readers and review guarded wrapper before applying correction",
@@ -433004,7 +433009,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released.",
-        "check_at": "2026-12-04T06:03:43+00:00"
+        "check_at": "2026-12-04T01:19:35+00:00",
+        "recheck_task": "J4680"
       }
     },
     {
@@ -434476,6 +434482,38 @@
       "due": "2026-12-05T12:00:00Z",
       "kind": "chief",
       "plain": "Re-check the anesthesia runner after its accounting file changed"
+    },
+    {
+      "id": "J4680",
+      "title": "Verify condition for J4659",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4659: Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4659 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T00:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T00:19Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Repair incompatible readers and review guarded wrapper before applying correction",
+      "kind": "review",
+      "recheck_of": "J4659",
+      "mini_only": true,
+      "due": "2026-12-04T01:19:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

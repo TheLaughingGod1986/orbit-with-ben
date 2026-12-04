@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4676 | mini | open | – | – | review · Verify condition for J3937 |  |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
+| J4680 | mini | open | – | – | review · Verify condition for J4659 |  |
 
 Recently finished:
 
