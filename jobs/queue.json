@@ -443000,9 +443000,14 @@
           "at": "2026-12-04T18:18Z",
           "by": "gemini",
           "what": "step 1 of 5 done: RSI & live read-only API + J4502 48h Studio readback gathered (29 impr, 3.4% CTR, 3 views, 33.0% AVD; curve suppressed; T021 running; 0 comments; 5qw8oW5Pwpc Short at 115v)"
+        },
+        {
+          "at": "2026-12-04T18:18Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Master MP4 verified (SHA-256 680598ae…, 570.800s); extracted 0:00-0:40, 0:40-1:20, 2:53-3:33 (AVD proxy), and 8:50-9:30 clips"
         }
       ],
-      "remaining_action": "Verifying OWB 031 master MP4 and cutting 40s watch clips",
+      "remaining_action": "Watching 4x 40s source-proxy clips with moving video and audio",
       "due": "2026-12-05T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -443013,7 +443018,7 @@
       "autopsy": "G5uMANXHtNU@48h",
       "plain": "Analyse why viewers stayed or left on \"What Happens When Earth's Magnetic Field Flips? (183 Tim\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-04T18:18Z",
         "by": "gemini",
@@ -443024,7 +443029,7 @@
           "Draft 48h autopsy report and check learnings",
           "Push clean worktree PR and report to Chief"
         ],
-        "note": "RSI & live read-only API + J4502 48h Studio readback gathered (29 impr, 3.4% CTR, 3 views, 33.0% AVD; curve suppressed; "
+        "note": "Master MP4 verified (SHA-256 680598ae…, 570.800s); extracted 0:00-0:40, 0:40-1:20, 2:53-3:33 (AVD proxy), and 8:50-9:30 "
       },
       "taskKeys": [
         "OWB:031"
