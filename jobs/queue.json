@@ -443384,9 +443384,14 @@
           "at": "2026-12-04T19:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T19:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the elected Chief to approve publication or close the report as superseded",
+      "remaining_action": "Check the studio thread for a publication approval or Chief closure of J3937",
       "kind": "review",
       "recheck_of": "J3937",
       "due": "2026-12-04T20:10:11+00:00",
@@ -443402,11 +443407,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T19:12Z",
+        "at": "2026-12-04T19:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3937 history",
+          "Check thread and evidence",
+          "Record hold and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
