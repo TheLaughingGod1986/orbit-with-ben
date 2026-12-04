@@ -434564,13 +434564,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T01:17Z",
-      "eta": "2026-12-04T03:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T23:36Z",
-      "result": "",
+      "result": "Condition UNMET (verified 2026-12-04T01:20Z): no explicit publication approval from Ben or elected Chief in studio thread #1353 (146 comments since 3 Dec 17:00Z through #7397632665), jobs/queue.json, or OWB/WW2 PRs/remotes; no remote branch/PR/main files for J3937 or J4600. Local commits intact and SHA-256 verified: /Volumes/MiniWork/scratch/J3937-wt codex/J3937-48h at 34a6a219adabbac08ab8b40f231653449ddf5f48 (API.json 37403a19, READ.md 6ad75507, STUDIO_TEXT.json a779fc91) and /Volumes/MiniWork/scratch/J4600-wt codex/J4600-local-review at 6e62812ad151fc9a31805aa532a768a431843cd8 (INPUT_SHA256.json 12afc91d matches all 3 inputs; REVIEW.md 548b3472). Kept J3937 blocked via jobs.py wait --type input --recheck J4676 --check-at 2026-12-04T08:00:00Z; preserved J4606/J4595/J4594/J4632 untouched. No analytics published, no push/bypass/merge, no live edits, £0 spend.",
       "history": [
         {
           "at": "2026-12-03T23:36Z",
@@ -434611,6 +434611,11 @@
           "at": "2026-12-04T01:21Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J3937 input wait (--recheck J4676, check-at 2026-12-04T08:00:00Z); closing J4676 as done"
+        },
+        {
+          "at": "2026-12-04T01:21Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET (verified 2026-12-04T01:20Z): no explicit publication approval from Ben or elected Chief in studio thread #1353 (146 comments since 3 Dec 17:00Z through #7397632665), jobs/queue.json, or OWB/WW2 PRs/remotes; no remote branch/PR/main files for J3937 or J4600. Local commits intact and SHA-256 verified: /Volumes/MiniWork/scratch/J3937-wt codex/J3937-48h at 34a6a219adabbac08ab8b40f231653449ddf5f48 (API.json 37403a19, READ.md 6ad75507, STUDIO_TEXT.json a779fc91) and /Volumes/MiniWork/scratch/J4600-wt codex/J4600-local-review at 6e62812ad151fc9a31805aa532a768a431843cd8 (INPUT_SHA256.json 12afc91d matches all 3 inputs; REVIEW.md 548b3472). Kept J3937 blocked via jobs.py wait --type input --recheck J4676 --check-at 2026-12-04T08:00:00Z; preserved J4606/J4595/J4594/J4632 untouched. No analytics published, no push/bypass/merge, no live edits, £0 spend."
         }
       ],
       "remaining_action": "Closing J4676 and posting verification report to studio thread",
