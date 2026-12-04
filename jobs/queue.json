@@ -436430,18 +436430,29 @@
           "at": "2026-12-04T02:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:47Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4699; read J4694 audit, proposal, and Roman Short package/UPLOADS records"
         }
       ],
-      "remaining_action": "Reload the Roman Short, preserve any hand edits, and add the approved source links",
+      "remaining_action": "Reload 71tXqugE-AI on Studio CDP 9223 and Data API, verify Orbit channel and pre-edit hash",
       "kind": "studio",
       "plain": "Add the five source links to the Roman telescope Short and check they saved",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T02:45Z",
+        "of": 5,
+        "at": "2026-12-04T02:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify live Studio & API pre-edit state",
+          "Apply 5 source URLs to description",
+          "Fresh reload & readback verification",
+          "Write receipts, update records & open PR",
+          "Report on thread & park PR for Chief merge"
+        ],
+        "note": "Claimed J4699; read J4694 audit, proposal, and Roman Short package/UPLOADS records"
       }
     }
   ],
