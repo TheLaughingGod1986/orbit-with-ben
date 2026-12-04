@@ -444796,9 +444796,14 @@
           "at": "2026-12-04T22:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; J4461 REVIEW read"
         }
       ],
-      "remaining_action": "Rewrite the opening around the shipyard problem and simplify the spoken figures",
+      "remaining_action": "Drafting NARRATION_v03 opening restructure",
       "due": "2026-12-05T18:00:00Z",
       "kind": "script",
       "plain": "Improve the Liberty Ships opening before recording",
@@ -444812,12 +444817,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-04T22:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v02 + ruling",
+          "Draft NARRATION_v03",
+          "Matching SCRIPT_v03 + change list + source map",
+          "Commit PR",
+          "Queue Gemini check + read/lock"
+        ],
+        "note": "Claimed; J4461 REVIEW read"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
