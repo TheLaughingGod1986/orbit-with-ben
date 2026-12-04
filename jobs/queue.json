@@ -435513,16 +435513,21 @@
           "at": "2026-12-04T01:33Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Exporters match 013; wrapper now locks the real spend file and needs a pinned approval; inventory rewritten"
+        },
+        {
+          "at": "2026-12-04T01:36Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: 27 focused tests pass on copies of the current records; chasing one intermittent process-check failure; full inventory running"
         }
       ],
-      "remaining_action": "Test the repairs, then hand to independent review",
+      "remaining_action": "Run full checks, update the report and hand to independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Repair the remaining faults in the shared credit correction tool",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T01:33Z",
+        "at": "2026-12-04T01:36Z",
         "by": "claudecode",
         "plan": [
           "Read findings and code",
@@ -435531,7 +435536,7 @@
           "Rework inventory and tests",
           "Checks, report and handoff"
         ],
-        "note": "Exporters match 013; wrapper now locks the real spend file and needs a pinned approval; inventory rewritten"
+        "note": "27 focused tests pass on copies of the current records; chasing one intermittent process-check failure; full inventory r"
       },
       "taskKeys": [
         "HOS:011"
