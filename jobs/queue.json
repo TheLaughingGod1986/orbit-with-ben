@@ -437823,16 +437823,21 @@
           "at": "2026-12-04T06:43Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4714 for WW2:005 (aW1cF9DPcY8, St Nazaire Raid); checking daily analytics-snapshot completion and CDP 9222"
+        },
+        {
+          "at": "2026-12-04T06:45Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Pulled daily snapshot d31cf9417e: detail.json through 2026-12-02 has aW1cF9DPcY8 48h window (2026-12-01..2026-12-02, 1 view, 2 min, 126s AVD, 14.31% APV)"
         }
       ],
-      "remaining_action": "Verify daily API snapshot detail.json covers 2026-12-01..2026-12-02 and check Studio browser CDP 9222",
+      "remaining_action": "Collect 2026-12-01..2026-12-02 Studio metrics and Test & Compare on CDP 9222",
       "due": "2026-12-03T17:00:01Z",
       "kind": "studio",
       "plain": "Read how St Nazaire Raid: Disguised as a German Warship performed in its first two days",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-04T06:43Z",
+        "at": "2026-12-04T06:45Z",
         "by": "gemini",
         "plan": [
           "Verify API detail window and Studio browser",
@@ -437840,7 +437845,7 @@
           "Import dated read and rebuild reports in clean worktree",
           "Open PR and post report to studio thread"
         ],
-        "note": "Claimed J4714 for WW2:005 (aW1cF9DPcY8, St Nazaire Raid); checking daily analytics-snapshot completion and CDP 9222"
+        "note": "Pulled daily snapshot d31cf9417e: detail.json through 2026-12-02 has aW1cF9DPcY8 48h window (2026-12-01..2026-12-02, 1 v"
       },
       "taskKeys": [
         "WW2:005"
