@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
 | J4703 | mini | open | – | – | 009 edit · chief · HOS 009 astronaut Short: elected Chief release or close J4551 records hold |  |
 | J4704 | mini | open | – | – | review · Verify condition for J4603 |  |
-| J4705 | mini | open | – | – | review · Verify condition for J4681 |  |
+| J4705 | mini | claimed | claudecode | 2026-12-04T06:03Z | review · Verify condition for J4681 |  |
 
 Recently finished:
 
