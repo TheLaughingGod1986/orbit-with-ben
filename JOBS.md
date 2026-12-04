@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4722 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | blocked | gemini | – | WW2:011 edit · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
-| J4744 | any | claimed | claudecode | 2026-12-04T15:10Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4744 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
