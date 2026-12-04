@@ -18,6 +18,7 @@ over time."*
   start on 6 Oct 2026), never 0 for a missing read. `calibration.correlation` gives the score's rank correlation
   with 48-hour impressions and with 28-day views, each with its film count; under 5 films it stays blank.
 - **Search-intent check (Chief, 3 Dec, after J4621):** before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.
+- **Busy covers every length (Chief, 4 Dec):** a vidIQ search filtered to medium (4-20 min) misses the 20-60 minute documentaries that big channels post (4 Dec: Drachinifel's 42-minute Iowa-class film on 2 Dec would have been missed). Each busy check runs the search twice, medium and long (>20 min), and counts both; the 100k+ rule applies to either.
 - **The board's Score tab** shows it, through `board_publish.add_scorecard`.
 
 **Impression estimate (Ben, 30 Nov: "worth estimating the impressions we will get"):** once 3 launches with the
