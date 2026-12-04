@@ -102,7 +102,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4642 | mini | open (after J4641) | – | – | 011 picture · video · HOS 011 / J4636: Make the remaining anesthesia scenes | J4636 |
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
-| J4645 | mini | claimed | gemini | 2026-12-04T03:02Z | for gemini · review · Verify condition for J4603 |  |
 | J4646 | gemini | blocked | claudecode | – | 019 sources · facts · WW2 019: independent full v02 claims and visual-cue recheck |  |
 | J4647 | mini | open | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
 | J4648 | mini | blocked | gemini | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
