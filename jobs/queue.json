@@ -329282,6 +329282,11 @@
           "at": "2026-12-04T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J4737"
+        },
+        {
+          "at": "2026-12-04T12:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
@@ -329300,12 +329305,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 3 Dec 18:30Z: scorecard gives 3/6 fail (30 Nov read: search 1,139,337 pass, competition 63 fail, busy 4.9/day half), and no 3 Dec 18:31 decision is recorded in the queue, git or PRs. The top-markets fail (PK 15%, BR 13%, VN 12%; no US/UK/CA/AU/IE/NZ) must also be cleared. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 and a live ElevenLabs balance covering 18,296 chars plus retakes. If not decided then, next is the Monday 7 Dec re-score.",
-        "check_at": "2026-12-04T13:01:52+00:00",
-        "last_recheck": "J4609",
-        "checked_at": "2026-12-03T18:30:13+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4737"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision (Chief claude, OWB commit 50d4d741da) HELD it at 3/6 ('pearl harbor salvage' <750/mo comp 47; 'pearl harbor' comp 63, busy 4.9/day, top markets PK/BR/VN); scores.json unchanged, ww2 017 status.json air=null, and no later rename/re-score in OWB/ww2 git or queue. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 (matches ww2 main 4 Dec) and a live ElevenLabs balance covering 18,296 chars plus retakes (not read; no spend). Next: Mon 7 Dec re-score.",
+        "check_at": "2026-12-07T18:00:00Z",
+        "last_recheck": "J4737",
+        "checked_at": "2026-12-04T12:04:00+00:00",
+        "checked_by": "claudecode"
       },
       "not_before": "2026-12-03T18:00Z"
     },
