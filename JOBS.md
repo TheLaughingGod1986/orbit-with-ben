@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
 | J4685 | mini | claimed | claudecode | 2026-12-04T03:01Z | studio · J4681 follow-up: complete Newton first-day read on Mini HOS Studio |  |
+| J4686 | mini | open | – | – | 018 script · chief · WW2 018: elected Chief release J4603 hold and pin Stuka script v02 off MacBook |  |
 
 Recently finished:
 
