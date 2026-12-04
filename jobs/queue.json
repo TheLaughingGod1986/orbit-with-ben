@@ -444766,7 +444766,7 @@
     {
       "id": "J4785",
       "title": "WW2:012 rewrite the opening and reduce figure runs before a new script lock",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "J4461 Chief FIX, 4 December 2026: retain WW2:012 as a 6/6 topic and its planned 26 December slot, but do not record NARRATION_v02. Read jobs/reviews/J4461/REVIEW.md in ww2-channel (codex/j4461-liberty-ruling) for the full first-1260-word assessment. No spend or live changes.\n\nProduce a separately versioned NARRATION_v03 and matching SCRIPT, keeping v02 and its factual corrections intact as history. Move the shipyard bottleneck and Kaiser action directly after the cold open; compress the 1940 mission/design/naming history to one necessary background sentence, distributing only indispensable engineering context where it causes an action. Do not merely change the date or remove the phrase The story begins. Keep the concrete launch moment, put the promise by 0:45 and the main story by 1:00, without answering how the ship was built in the opening.\n\nRemove the specification list at v02 words 283–314 (length, width, deadweight, hold count, cargo tonnage) from narration unless one number is essential to the immediate action; do not add unsourced visual claims instead. Round and separate the opening exact clock/date/dimensions, engine horsepower/speed, Patrick Henry timeline, Teal record and late-film yard-output/cargo lists. Keep the difference between record launch, delivery and typical build times, and tanker versus Liberty fracture data. Preserve all five J3523 fact corrections. No padding; <=21,000 spoken characters.\n\nDeliver the draft with an exact change list and source-claim mapping. Queue the independent Gemini claims check and a review-lane first-300 plus first-~1200-word read/lock immediately with dependencies. The reviewer must test Rules 3/4/6, SCRIPT/narration parity, word/character count and hash. Only after merged facts fixes and a new script lock may the reviewer queue a replacement long VO job; cancelled J3536 is v02-only and must not be reopened against its old hash. The replacement keeps the 17 December 18:00 UTC narration deadline and requires a fresh live balance covering the whole new text plus explicit retake margin, approved voice/API, no overage and no top-up. Film not shelved; no new Shorts, schedule change, picture spend or voice spend here.\n",
       "ref": "",
@@ -444786,12 +444786,25 @@
           "at": "2026-12-04T22:15Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T22:18Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-05T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Rewrite the opening around the shipyard problem and simplify the spoken figures",
       "due": "2026-12-05T18:00:00Z",
       "kind": "script",
-      "plain": "Improve the Liberty Ships opening before recording"
+      "plain": "Improve the Liberty Ships opening before recording",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
