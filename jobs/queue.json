@@ -440922,13 +440922,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T14:33Z",
-      "eta": "2026-12-04T16:33Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T14:30Z",
-      "result": "",
+      "result": "parked for Chief: Waiting for: Orbit Studio CDP 9223 raised Google 'Verify that it's you' reauth modal blocking #save when setting Related video G5uMANXHtNU on 5qw8oW5Pwpc (14:43:19Z); needs Ben Studio reauth (description link already applied/verified and SVS 5587 rechecked in PR #1712 head 3920aac925, ready for Chief merge) (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
       "history": [
         {
           "at": "2026-12-04T14:30Z",
@@ -440964,9 +440964,19 @@
           "at": "2026-12-04T14:46Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Opened PR #1712 (head 3920aac925) with verified description link receipts, SVS 5587 recheck, LIVE_LISTING_2026-12-04_J4746.json, UPLOADS.json, 031/status.json, and STATUS.md; 44/44 unit tests and board_check PASS; worktree removed"
+        },
+        {
+          "at": "2026-12-04T14:46Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Waiting for: Orbit Studio CDP 9223 raised Google 'Verify that it's you' reauth modal blocking #save when setting Related video G5uMANXHtNU on 5qw8oW5Pwpc (14:43:19Z); needs Ben Studio reauth (description link already applied/verified and SVS 5587 rechecked in PR #1712 head 3920aac925, ready for Chief merge) (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-12-04T14:46Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
         }
       ],
-      "remaining_action": "Wait for Google Studio reauth on CDP 9223 to save Related video G5uMANXHtNU (and Chief merge of PR #1712)",
+      "remaining_action": "After Ben Studio reauth on CDP 9223 (and Chief merge of PR #1712), save Related video G5uMANXHtNU on 5qw8oW5Pwpc, reload verify, update relatedStatus=set, and recheck SVS 5587",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
@@ -440985,7 +440995,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Orbit Studio CDP 9223 raised Google 'Verify that it's you' reauth modal blocking #save when setting Related video G5uMANXHtNU on 5qw8oW5Pwpc (14:43:19Z); needs Ben Studio reauth (description link already applied/verified and SVS 5587 rechecked in PR #1712 head 3920aac925, ready for Chief merge)",
+        "check_at": "2026-12-04T20:30:00Z"
+      }
     },
     {
       "id": "J4747",
