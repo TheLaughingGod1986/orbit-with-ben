@@ -438063,16 +438063,21 @@
           "at": "2026-12-04T07:10Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 2026-12-04 snapshots in data.json (21 OWB + 9 HOS longs; 100 OWB + 39 HOS Shorts) and signed-in Studio browsers on CDP 9223 and 9460"
+        },
+        {
+          "at": "2026-12-04T07:15Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read OWB Studio via CDP 9223: 21 longs + 100 Shorts (incl. new Short 71tXqugE-AI)"
         }
       ],
-      "remaining_action": "Read OWB Studio lifetime metrics via CDP 9223",
+      "remaining_action": "Read HOS Studio lifetime metrics via CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-04T07:10Z",
+        "at": "2026-12-04T07:15Z",
         "by": "gemini",
         "plan": [
           "Check browsers and Studio scripts",
@@ -438081,7 +438086,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and finish"
         ],
-        "note": "Verified 2026-12-04 snapshots in data.json (21 OWB + 9 HOS longs; 100 OWB + 39 HOS Shorts) and signed-in Studio browsers"
+        "note": "Read OWB Studio via CDP 9223: 21 longs + 100 Shorts (incl. new Short 71tXqugE-AI)"
       }
     }
   ],
