@@ -1,5 +1,5 @@
 {
-  "next_id": 4786,
+  "next_id": 4787,
   "jobs": [
     {
       "id": "J0001",
@@ -444837,6 +444837,35 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J4786",
+      "title": "WW2:012 v03 Gemini claims check",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Independent Gemini claims check of WW2:012 NARRATION_v03 (J4785 draft, ww2-channel PR #315, branch claudecode/j4785-liberty-v03).\n\nFile: 02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/01_Script/NARRATION_v03.txt, sha256 892240ffa2ef0e199dd6fa540fbd8643a0306cacfb0dbed4be5690c69613c24d (2,288 words, 14,107 chars). Run it through Gemini via agy as the facts lane; do not rewrite spoken lines yourself.\n\nCheck every spoken claim against SOURCES.md C01-C33 and CLAIMS_CHECK_v01.md using the source-claim map in CHANGES_v03.md. Pay attention to the rows marked \"check\": rounding (8 months, close to a million rivets, under two months, six weeks, one in five), the engine \"never waited on the Navy's gear cutters\" restatement, \"the class became the Liberty ships\", Maritime Commission warning attribution, \"Richmond 1+2 together built the most\", continuous welded deck wording, and the day-by-day Peary assembly lines. Confirm all five J3523 fixes (C08, C13, C18, C23, C28) survive and that all-welded vs Liberty-only figures and launch vs delivery vs typical build stay distinct.\n\nCommit Gemini's findings as 01_Script/CLAIMS_CHECK_v03.md on the PR branch (or a follow-up branch) with PASS/FLAG per claim and exact fix text for any FLAG. No voice, picture or live changes; no spend.\n",
+      "ref": "ww2-channel PR #315",
+      "film": "012",
+      "stage": "sources",
+      "after": "J4785",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T22:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:23Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2:012 v03 Gemini claims check",
+      "kind": "facts",
+      "plain": "Check the facts in the rewritten Liberty Ships script"
     }
   ],
   "focus": [
