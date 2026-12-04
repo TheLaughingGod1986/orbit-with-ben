@@ -435062,9 +435062,14 @@
           "at": "2026-12-04T02:01Z",
           "by": "relay",
           "what": "condition verification queued: J4695"
+        },
+        {
+          "at": "2026-12-04T02:02Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-04T04:00:00Z"
         }
       ],
-      "remaining_action": "Await the Mini-only Newton launch read in J4685, then review its evidence and close or act on faults",
+      "remaining_action": "Elected Chief closes J4681 with J4685 evidence (0 faults, verdict USUAL)",
       "due": "2026-12-04T02:19:00Z",
       "kind": "studio",
       "launch": "wiyfRnsTfTY@6",
@@ -435082,10 +435087,12 @@
         ]
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 4 Dec 2026: MacBook wrong-channel access is not evidence of poor performance. Mini HOS Studio CDP 9460 verified at 00:48:38Z on wiyfRnsTfTY/edit with exact Newton title and correct channel links, no login or permission error. Complete Mini-only Studio follow-up J4685 and record its checklist, timestamp, metrics and full judge verdict before closing J4681. If faults or BEHIND return for Chief decision; no packaging change authorized.",
-        "check_at": "2026-12-04T03:01:05+00:00",
-        "recheck_task": "J4695"
+        "type": "input",
+        "condition": "Elected Chief releases this hold and closes J4681: condition already met, verified by J4695 at 02:02Z. Mini-only follow-up J4685 done by claudecode 01:04Z on HOS Studio CDP 9460 (channel UCXp7HkBIl1LgaznXuZHJyRg), read 01:02-01:04Z; faults 0; views 0, impressions 0, likes 0, rank 3 of 9; launch_check judge verdict USUAL, Nothing to fix. Evidence 05_Analytics/hos/launch/wiyfRnsTfTY.json and HOS desk issue 694 comment 7397452015. Do not rerun the read; reopen was refused for macbook (Only the elected Chief may release a verified hold).",
+        "check_at": "2026-12-04T04:00:00Z",
+        "last_recheck": "J4695",
+        "checked_at": "2026-12-04T02:02:43+00:00",
+        "checked_by": "macbook"
       },
       "escalated_at": "2026-12-04T01:27Z"
     },
