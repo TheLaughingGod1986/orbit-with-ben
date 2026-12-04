@@ -1,5 +1,5 @@
 {
-  "next_id": 4740,
+  "next_id": 4741,
   "jobs": [
     {
       "id": "J0001",
@@ -440410,6 +440410,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4740",
+      "title": "Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Follow-up from J4105 read-only seven-day capture of Field Order History U-boat Short 002-S1 (ZCnSldSJzME) and Pilot 2 long (qfc6EBStOfo), plus the J4397 packaging recheck. Worker PR (unmerged, privacy and format checks clean): https://github.com/TheLaughingGod1986/ww2-channel/pull/311 (02_Video-Projects/002_Closing-The-Atlantic-Black-Pit-May-1943/12_Analytics/SHORT_FEED_7D_2026-12-04.md, status.json, studio/LEARNINGS.md). Sanitized evidence outside git in ~/_desk/J4105/ (SHA256SUMS.txt).\n\n1. Review and merge ww2-channel PR #311 if clean.\n2. Record the final U-boat Short seven-day experiment decision (comparing against J3928/J4104 interim audit and historical 10+ referrals in 7 days bar; linking J3648 Mulberry read [still blocked pending 4 Dec 13:30Z Studio check] and J4096/J4101/J4693 Shorts-pause policy through film 015 on 10 Dec):\n   - Short ZCnSldSJzME at 168.2 h (4 Dec 12:41-12:44Z): 793 views (+5 since 49 h; 0 views in 1-4 Dec and 0 in rolling 48 h realtime), 421 engaged views (+1), 3.9 h (13,984.8 s), 421 unique viewers, 55.9% stayed / 44.1% swiped, 0:31 (31.99 s) AVD / 66% (66.64%) APV, 16 likes, 0 shares, 0 comments, +1 subscriber (+0 since 28 Nov). Related video verified live as qfc6EBStOfo (Battle of the Atlantic: The Month U-Boats Lost). Short-side Related clicks and cross-video unique viewers: Unavailable (UNKNOWN).\n   - Long qfc6EBStOfo attribution (separated Pacific-day, realtime, and lagged settled Analytics API coverage): 0 SHORTS-source views (explicit query = 0 rows); ZCnSldSJzME absent from all 110 YT_RELATED detail rows in completed 27 Nov-3 Dec (13/13 EXT and 12/12 ENG views named), 111 rows incl. partial 4 Dec (14/14 named), and 1,171 lifetime rows (34/35 named; 1 unlisted view was pre-Short 24-25 Nov). 48 h realtime = 4 Suggested (per-video detail UNKNOWN). Analytics API lagged through 1 Dec only (0 SHORTS). Direct/unknown = 5 EXT / 4 ENG on 30 Nov (referrer UNKNOWN). Watch time / views / AVD cohorts reconciled explicitly.\n   - Historical 10+ referrals bar FAILED on available attribution (0 attributed referrals; no unique-viewer or causal inference). Shorts pause was NOT reopened.\n3. Issue the explicit J4397 Pilot 2 packaging decision (hold vs single title-only change):\n   - Live title Battle of the Atlantic: The Month U-Boats Lost (46 chars), Design E (U-BOAT HUNTED, MAE 1.624), and no Test & Compare running verified live.\n   - Historical 26 Nov-1 Dec baseline unchanged (447 impr, 1.12% overall / 1.21% Suggested, 0 Search clicks — failed).\n   - Completed 27 Nov-3 Dec: 218 impr, 2.29% overall (~5 clicks), 149 Suggested / 2.68% CTR (~4 clicks) / 7:19 AVD (34.80%), 64 Browse (1.56%), 5 Search (0%).\n   - Separate 2-3 Dec increment: 21 impr (12 + 9), 0.00% CTR (0 clicks), 3 EXT/ENG Suggested views (2:51 AVD / 13.59%, exact 514.615/3 = 171.538 s), 16 Suggested / 4 Browse / 1 Search impr; incomplete 4 Dec (2 impr, 1 view) excluded.\n   - Decide whether to keep holding current title + Design E on sparse ~10 impr/day volume (with or without a next check) or approve a separate single title-only execution job (e.g., Battle of the Atlantic: How the Air Gap Closed). Check chief_relay.py status before protected call. No live edits were made in J4105.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/311",
+      "film": "WW2:002",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-04T12:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T12:50Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision",
+      "kind": "chief",
+      "plain": "Review J4105 U-boat Short 7-day referral report PR #311 and decide final experiment outcome and Pilot 2 packaging hold or edit"
     }
   ],
   "focus": [
