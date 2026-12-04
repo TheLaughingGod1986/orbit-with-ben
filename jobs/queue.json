@@ -442742,9 +442742,14 @@
           "at": "2026-12-04T18:06Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T18:07Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Checked J3536/J4461 queue history, ww2 main (NARRATION_v02 SHA match, status.json 6/6 Sat 26 Dec), ww2 PRs through #313, jobs/reviews and #1353: J4461 still blocked (J4758 re-held to 22:00Z), no Rule-6 1,200-word read or Chief ruling yet"
         }
       ],
-      "remaining_action": "Inspect J3536/J4461 history, ww2 main, open PRs, queue jobs and #1353",
+      "remaining_action": "Check OWB open PRs and live ElevenLabs balance read-only, then re-hold J3536 and finish J4765",
       "kind": "review",
       "recheck_of": "J3536",
       "mini_only": true,
@@ -442759,15 +442764,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-04T18:06Z",
+        "at": "2026-12-04T18:07Z",
         "by": "gemini",
         "plan": [
           "Inspect J3536/J4461, ww2 main, PRs and #1353",
           "Verify ElevenLabs balance and all preconditions",
           "Update J3536 wait or reopen and close J4765"
-        ]
+        ],
+        "note": "Checked J3536/J4461 queue history, ww2 main (NARRATION_v02 SHA match, status.json 6/6 Sat 26 Dec), ww2 PRs through #313,"
       },
       "taskKeys": [
         "WW2:012"
