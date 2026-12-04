@@ -327033,9 +327033,14 @@
           "at": "2026-12-04T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J4736"
+        },
+        {
+          "at": "2026-12-04T12:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
         }
       ],
-      "remaining_action": "Chief rules on Liberty Ships score and script (J4461), then record the narration",
+      "remaining_action": "Chief completes J4461 (Rule-6 first-1,200-word read and Pilot 2 script ruling for WW2:012), then check live ElevenLabs balance plus retake margin and record narration",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice-over for WW2 film 012 (Liberty Ships) strictly after the 30 Nov ElevenLabs reset and Chief merge of locked v02",
@@ -327058,12 +327063,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Score decision done 3 Dec (012 is 6/6, keeps Sat 26 Dec). Waits only on J4461's Rule-7 first-1,200-word read and Pilot 2 ruling; then a live whole-film balance read plus retake margin.",
-        "check_at": "2026-12-04T13:01:52+00:00",
-        "last_recheck": "J4458",
-        "checked_at": "2026-12-02T18:06:04+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4736"
+        "condition": "Score decision done 3 Dec (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt SHA matches on ww2 main. Still unmet on 4 Dec 12:06Z: J4461 remains blocked (next check 2026-12-04T16:00:00Z), and no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on the word-114 1940 turn and Pilot 2 script impact exists in ww2 main, PRs, queue or #1353; live ElevenLabs whole-film balance plus retake-margin read also still required before voicing.",
+        "check_at": "2026-12-04T18:00:00Z",
+        "last_recheck": "J4736",
+        "checked_at": "2026-12-04T12:06:50+00:00",
+        "checked_by": "gemini"
       }
     },
     {
