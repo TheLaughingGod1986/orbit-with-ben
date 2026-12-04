@@ -434722,9 +434722,14 @@
           "at": "2026-12-04T00:27Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: MacBook CDP 9222 (~/.hos-chrome-cdp) is signed into Field Order History (UCu94mInMFosxu3W0H6jlI6Q) only, not History of Science (UCXp7HkBIl1LgaznXuZHJyRg), so HOS Studio returns no permission. Reopen J4681 pinned --mini-only (Mini HOS Studio CDP 9460) for the 6 h check on wiyfRnsTfTY; MacBook CDP 9222 needs HOS signed in separately for future MacBook HOS Studio jobs."
+        },
+        {
+          "at": "2026-12-04T00:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T02:00:00Z"
         }
       ],
-      "remaining_action": "Inspect video wiyfRnsTfTY in HOS Studio (CDP 9222) and compare against upload package",
+      "remaining_action": "Await the Mini-only Newton launch read in J4685, then review its evidence and close or act on faults",
       "due": "2026-12-04T02:19:00Z",
       "kind": "studio",
       "launch": "wiyfRnsTfTY@6",
@@ -434740,6 +434745,11 @@
           "Record & judge launch check",
           "Report and close/park"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 4 Dec 2026: MacBook wrong-channel access is not evidence of poor performance. Mini HOS Studio CDP 9460 verified at 00:48:38Z on wiyfRnsTfTY/edit with exact Newton title and correct channel links, no login or permission error. Complete Mini-only Studio follow-up J4685 and record its checklist, timestamp, metrics and full judge verdict before closing J4681. If faults or BEHIND return for Chief decision; no packaging change authorized.",
+        "check_at": "2026-12-04T02:00:00Z"
       }
     },
     {
