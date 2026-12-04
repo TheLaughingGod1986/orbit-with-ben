@@ -434164,13 +434164,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T00:33Z",
-      "eta": "2026-12-04T02:33Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:39Z",
-      "result": "",
+      "result": "parked for Chief: review and merge code PR #1703 (head 1fe103b334, Rules check green). review-progress now finds the caller's own slot by agent, job and live lease. Not changed: board_publish.chief_work still reads only active.json; run_locked leaves an active file behind when a slot loses the selection race.",
       "history": [
         {
           "at": "2026-12-03T22:39Z",
@@ -434196,6 +434196,11 @@
           "at": "2026-12-04T00:42Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: PR 1703 open, checks green"
+        },
+        {
+          "at": "2026-12-04T00:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review and merge code PR #1703 (head 1fe103b334, Rules check green). review-progress now finds the caller's own slot by agent, job and live lease. Not changed: board_publish.chief_work still reads only active.json; run_locked leaves an active file behind when a slot loses the selection race."
         }
       ],
       "remaining_action": "Chief reviews and merges PR 1703",
