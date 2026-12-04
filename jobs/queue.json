@@ -434376,18 +434376,28 @@
           "at": "2026-12-04T01:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T01:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Resumed after PR #1696 merged at 2aae8075d56f4d09fa7a94c161988aea2ebf0971; preparing isolated WW2 pin PR"
         }
       ],
-      "remaining_action": "After the merge: move the ww2 pin and re-run the checks on #289 and #300",
+      "remaining_action": "Open WW2 pin PR to OWB commit 2aae8075d56f4d09fa7a94c161988aea2ebf0971 and wait for green CI before Chief merge and #289/#300 re-runs",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T01:55Z",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-04T01:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix scanner and tests",
+          "Open PR and pass checks",
+          "Update ww2 pin and re-run checks",
+          "Hand results to Chief"
+        ],
+        "note": "Resumed after PR #1696 merged at 2aae8075d56f4d09fa7a94c161988aea2ebf0971; preparing isolated WW2 pin PR"
       }
     },
     {
