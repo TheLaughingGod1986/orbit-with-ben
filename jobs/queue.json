@@ -1,5 +1,5 @@
 {
-  "next_id": 4688,
+  "next_id": 4689,
   "jobs": [
     {
       "id": "J0001",
@@ -435459,6 +435459,36 @@
         "check_at": "2026-12-06T17:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4688",
+      "title": "J4682 FIX: repair exporter, process guard, canonical locks and inventory resolution in HOS PR 916",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief FIX ruling for J4682, 4 December 2026: adopt independent Gemini J4683 findings in HOS PR 917 at c62358f9. Do not merge PR 916 at 26835432. Repair its branch in an isolated worktree, PR only.\n1. Match pinned 013 session_blocked export semantics in 009 and 010: skip SESSION_BLOCKED and apply the matching reversal-export logic. Test actual-account and actual-spend COPIES plus empty spend, existing correction, repeated export, and unknown events. Keep 013 b1ad0a55 unchanged.\n2. Fix process discovery so the guarded CLI does not flag itself or a read-only invoking shell merely for its state argument, while real concurrent/renamed writers still refuse. Add subprocess CLI coverage with a temporary flow/shared path; do not bypass the deployment gate.\n3. Resolve spend aliases before locking the canonical destination, enforce destination/account non-alias rules, pin the proposal hash, and bind independent approval to the exact reviewed tool/dependencies/transition plan in both callable and CLI paths, recording it in the receipt. Test symlink lock contention, invalid destinations, blank/arbitrary/stale approvals and programmatic apply.\n4. Make inventory classifications useful and fail-closed: distinguish proven read-only tests from writers; resolve known dynamic imports to hashed dependencies; keep unknown consumers, missing roots and incompatible writable copies blocking. Do not execute unchecked class bodies/default expressions from discovered files. Document bounded coverage, symlink/extensionless/launch-agent limits and treatment of renamed processes. No exclusions solely by filename or broad bypass flags. Use explicitly supplied current ledger snapshots with freshness/hash evidence; production review must not silently skip real-copy tests.\n5. Run focused regressions and required channel checks; update report and inventory evidence. Preserve source copies and all live account/spend data. No deployment, deletion, live correction, generation, purchase, upload, scheduling or hold release. Original J4682 and J4659/J4653/J4639/J4640/J4679 remain held. Hand the new exact PR head to a fresh independent non-producer reviewer; do not approve or merge own work. Separate deployment ruling and J4659 guarded application remain necessary afterward.\n",
+      "ref": "J4682",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T01:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T01:29Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the independent review findings and submit a revised pull request",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Repair the remaining faults in the shared credit correction tool"
     }
   ],
   "focus": [
