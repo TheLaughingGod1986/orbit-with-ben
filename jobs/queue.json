@@ -442990,9 +442990,14 @@
           "at": "2026-12-04T18:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T18:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on G5uMANXHtNU, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/G5uMANXHtNU_48h.md",
+      "remaining_action": "Inspecting 48h RSI, J4502 Studio readback, and locating OWB 031 master MP4",
       "due": "2026-12-05T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -443004,12 +443009,20 @@
       "plain": "Analyse why viewers stayed or left on \"What Happens When Earth's Magnetic Field Flips? (183 Tim\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T18:14Z",
+        "of": 5,
+        "at": "2026-12-04T18:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 48h RSI and funnel data",
+          "Locate master MP4 and cut 40s watch clips",
+          "Watch all 3 clips with audio and log findings",
+          "Draft 48h autopsy report and check learnings",
+          "Push clean worktree PR and report to Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
