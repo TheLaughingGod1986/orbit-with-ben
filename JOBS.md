@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4647 | mini | open (after J4722) | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
 | J4649 | mini | blocked | gemini | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
 | J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
-| J4653 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
@@ -109,6 +108,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4720 | mini | claimed | gemini | 2026-12-04T09:06Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
 | J4722 | mini | claimed | macbook | 2026-12-04T11:14Z | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
+| J4723 | mini | open | – | – | review · HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path |  |
+| J4724 | mini | open | – | – | review · HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B) |  |
+| J4725 | mini | open | – | – | review · HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C) |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 4723,
+  "next_id": 4726,
   "jobs": [
     {
       "id": "J0001",
@@ -432849,13 +432849,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-03T21:17Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "parked for Chief: HOS PR 906 (audit, nothing posted). Rule (1) whether reserve/release events still bar the seven exact-100 entries under 6806439304 test 2; ready apply command in REPORT.md; (2) reviewed reversal method for rods t1 (failed, no debit); (3) Lyell t3 fell 50 not 100: authorise read-only Google credit activity 26-28 Nov or rule",
+      "result": "Chief stand-in ruling (claude, 4 Dec 2026, on J4653 / HOS PR 906 REPORT.md): A) reserve/release events do not break a pair; entries 1-7 posted under J4723. B) entry 8 gets a reviewed generation-failed reversal under J4724. C) read-only Google credit activity authorised; else post entry 9 at the quoted 100 with a variance note, under J4725. The HOS 011 runner gate opens when unposted reaches 0.",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -432911,6 +432911,11 @@
           "at": "2026-12-03T23:09Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T08:14Z",
+          "by": "claude",
+          "what": "ruled A/B/C"
         }
       ],
       "remaining_action": "Resolve the failed rods scene charge before anesthesia generation",
@@ -432944,11 +432949,6 @@
         "HOS:013",
         "HOS:011"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4660 ruling 7393757466: Lyell t3 reconciled under WriterLock, liability 200 to 100; HOS PR 909 merged. Only rods_spread:J2241:t1 remains. Await J4658 independent review and J4659 guarded apply after reviewed merge and deployed-reader verification. Confirm remaining entry settled before reopening; preserve J4639 independent runner/start-frame review and J4640 predecessor/date/pilot gates.",
-        "check_at": "2026-12-04T12:00:00Z"
-      },
       "escalated_at": "2026-12-03T23:09Z"
     },
     {
@@ -438553,6 +438553,93 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4723",
+      "title": "HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief stand-in ruling (claude, 4 Dec 2026, on J4653 / HOS PR 906 REPORT.md), A: reserve and release events are our own bookkeeping and do not move Flow's balance, so they do not break a balance pair. Entries 1-7 (700) are proven debits.\nReviewer must not be claudecode (wrote audit.py). 1. Read jobs/reviews/J4653/audit.py's --apply path in history-of-science (HOS PR 906) end to end: it must call only SharedFlowAccounting.reconcile_posted under the WriterLock and refuse before any write if a key is outside the class. 2. If sound, run exactly the command in REPORT.md section A with --chief-ruling 'J4653 ruling A (claude, 4 Dec)'. 3. Read back: unposted 900 -> 200, ledger SHA before/after recorded. 4. PR with the readback. No Create, no spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T08:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T08:14Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path",
+      "kind": "review",
+      "mini_only": true
+    },
+    {
+      "id": "J4724",
+      "title": "HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief stand-in ruling (claude, 4 Dec 2026, on J4653 / HOS PR 906 REPORT.md), B: entry 8 (HOS:008:P05:13_rods_spread:J2241:t1) failed in Flow with no file and no balance fall (12,690 -> 12,690); Chief 6806439304 point 2 already said it is not a charge. Add a small SharedFlowAccounting.reverse_generation_failed (proof required: no output file, no balance fall between reads, the failure recorded in the job report), with tests that replay a COPY of the ledger and refuse when any proof is missing. Independent non-producer review, then apply to entry 8 only, read back unposted 200 -> 100. PR. No Create, no spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T08:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T08:14Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B)",
+      "kind": "review",
+      "mini_only": true
+    },
+    {
+      "id": "J4725",
+      "title": "HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief stand-in ruling (claude, 4 Dec 2026, on J4653 / HOS PR 906 REPORT.md), C: authorised: one read-only look at the credit activity page behind the Flow account menu's credits link, in the Mini's existing signed-in Flow browser, for 26-28 Nov 2026. Change nothing, generate nothing, buy nothing. Record what it shows for HOS:013:P04:12_lyell_hooker_bundle:t3 (quoted 100, balance fell 50) and the two other 50-point gaps (HOS:010:P05:12_clay_callback:t1, HOS:013:P06:06a_origin_fifth_edition:t3). If it proves a charge, post entry 9 with reconcile_posted citing the activity record. If it does not settle it, post entry 9 at the quoted 100 with a variance note (+50 recorded over observed): the ledger may record more spend than seen, never less. Read back unposted -> 0. PR. No screenshots of account details beyond the credit rows.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T08:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T08:14Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C)",
+      "kind": "review",
+      "mini_only": true
     }
   ],
   "focus": [
