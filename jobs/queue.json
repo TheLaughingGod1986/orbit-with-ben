@@ -432825,9 +432825,14 @@
           "at": "2026-12-04T01:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T01:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4655 to verify J4437 publication clearance waiting condition"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve publication clearance for the saved Hubble take evidence, then deliver for independent review",
+      "remaining_action": "Inspecting J4437 history, prior rechecks, and J4433/J4432 orders",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -432843,12 +432848,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T01:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4437 history & orders",
+          "Check git, PRs, thread & queue clearance",
+          "Verify commit & NAS file hashes",
+          "Update J4437, finish J4655 & post report"
+        ],
+        "note": "Claimed J4655 to verify J4437 publication clearance waiting condition"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4656",
