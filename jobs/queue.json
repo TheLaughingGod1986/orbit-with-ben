@@ -436955,9 +436955,14 @@
           "at": "2026-12-04T04:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T04:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Reading hold history and J4685 evidence"
         }
       ],
-      "remaining_action": "Verify readiness: Elected Chief closes J4681 with J4685 evidence (0 faults, verdict USUAL)",
+      "remaining_action": "Elected Chief releases and closes J4681",
       "kind": "review",
       "recheck_of": "J4681",
       "due": "2026-12-04T02:19:00+00:00",
@@ -436975,9 +436980,16 @@
         "of": 3,
         "at": "2026-12-04T04:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and evidence",
+          "Re-hold for Chief",
+          "Close and report"
+        ],
+        "note": "Reading hold history and J4685 evidence"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
