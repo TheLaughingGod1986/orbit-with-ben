@@ -440229,13 +440229,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T12:05Z",
-      "eta": "2026-12-04T14:05Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T12:01Z",
-      "result": "",
+      "result": "Condition unmet: the 3 Dec 19:00Z Chief score decision (OWB 50d4d741da, scores.json WW2:016 note) held 016 at 2/6 (competition 59, 100k+ channel in lane); no rename or re-score since. J3870 kept blocked, next check 7 Dec 12:00Z (Monday re-score).",
       "history": [
         {
           "at": "2026-12-04T12:01Z",
@@ -440256,6 +440256,11 @@
           "at": "2026-12-04T12:05Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T12:06Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet: the 3 Dec 19:00Z Chief score decision (OWB 50d4d741da, scores.json WW2:016 note) held 016 at 2/6 (competition 59, 100k+ channel in lane); no rename or re-score since. J3870 kept blocked, next check 7 Dec 12:00Z (Monday re-score)."
         }
       ],
       "remaining_action": "Check for a Chief 6/6 score decision on WW2 016",
@@ -440285,7 +440290,8 @@
       },
       "taskKeys": [
         "WW2:016"
-      ]
+      ],
+      "done_ref": "50d4d741da"
     },
     {
       "id": "J4739",
