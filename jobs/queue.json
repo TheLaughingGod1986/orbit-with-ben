@@ -445647,20 +445647,32 @@
           "at": "2026-12-04T22:59Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:59Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify the locked script and live credit balance, then record and check the complete narration",
+      "remaining_action": "Checking the locked narration and available voice credits",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Recording the corrected Liberty ships narration in Ben’s voice",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T22:59Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify script and full voice budget",
+          "Record locked narration",
+          "Verify words and technical audio",
+          "Preserve masters and queue listening review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
