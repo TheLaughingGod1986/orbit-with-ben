@@ -441282,9 +441282,14 @@
           "at": "2026-12-04T15:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS",
+      "remaining_action": "Locating exact s05 v01 file, PR #889 REPORT.md, and probing real audio/video input capability",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -441293,12 +441298,19 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T15:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate cut and probe audio/video perception",
+          "Listen to and watch exact s05 v01 cut",
+          "Verify REPORT.md, captions, rules and timestamps",
+          "Post review on HOS desk and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4751",
