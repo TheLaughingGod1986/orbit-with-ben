@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4750 | mini | blocked | gemini | – | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
 | J4753 | mini | blocked | claudecode | – | assembly · J4749 correction: reconcile schedule records and repair PR 1713 | 7415373668 |
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
-| J4755 | mini | claimed | codex | 2026-12-04T17:47Z | assembly · J4753 follow-up: reconcile unuploaded reservations and finish PR 1713 |  |
+| J4755 | mini | blocked | codex | – | assembly · J4753 follow-up: reconcile unuploaded reservations and finish PR 1713 |  |
 
 Recently finished:
 
