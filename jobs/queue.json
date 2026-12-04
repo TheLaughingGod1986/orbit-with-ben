@@ -427004,6 +427004,11 @@
           "at": "2026-12-04T15:17Z",
           "by": "relay",
           "what": "condition verification queued: J4752"
+        },
+        {
+          "at": "2026-12-04T15:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T21:30:00Z"
         }
       ],
       "remaining_action": "Checking tomorrow whether the Chrome board link was used, then removing the private page",
@@ -427024,9 +427029,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4581-pair-private.json. If used (or after 24h expiry window), delete Link Chrome to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused before deletion, retain privately only if still needed or follow Chief instruction; never print or post the link or nonce.",
-        "check_at": "2026-12-04T16:17:40+00:00",
-        "recheck_task": "J4752"
+        "condition": "MET (J4752): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted 2026-12-04. Cleanup complete; Chief only needs to close J4581 (reopen is Chief-only).",
+        "check_at": "2026-12-04T21:30:00Z",
+        "last_recheck": "J4752",
+        "checked_at": "2026-12-04T15:19:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
