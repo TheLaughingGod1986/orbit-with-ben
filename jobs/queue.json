@@ -443770,18 +443770,23 @@
           "at": "2026-12-04T21:31Z",
           "by": "gemini",
           "what": "step 4 of 6 done: All 6 unmodified gates PASS (exit 0) on hos_009_s06_universal_gravity_v01.mp4 (sha256 9af646dd403a..., 18.90 s, motion 12.84, f0diff 4.31, zero open-gate warnings); inspected full and open contact sheets."
+        },
+        {
+          "at": "2026-12-04T21:32Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: NAS parity 28/28 verified (sha256 9af646dd403a...); check_all.sh ALL CHECKS PASS."
         }
       ],
-      "remaining_action": "Copying master and stems to NAS, verifying SHA-256 parity, and writing REPORT.md",
+      "remaining_action": "Committing branch, opening HOS PR, posting desk review, and parking J4773 for Chief Short PASS",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-04T21:31Z",
+        "at": "2026-12-04T21:32Z",
         "by": "gemini",
         "plan": [
           "Select 009 VO stretch & plates",
@@ -443791,7 +443796,7 @@
           "Inspect stills, copy to NAS & verify parity",
           "Commit branch, open PR, post desk & park"
         ],
-        "note": "All 6 unmodified gates PASS (exit 0) on hos_009_s06_universal_gravity_v01.mp4 (sha256 9af646dd403a..., 18.90 s, motion 1"
+        "note": "NAS parity 28/28 verified (sha256 9af646dd403a...); check_all.sh ALL CHECKS PASS."
       }
     },
     {
