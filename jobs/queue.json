@@ -443543,13 +443543,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T20:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T19:47Z",
-      "result": "parked for Chief: Short PASS. HOS 003 s05 v02 (NAS 10_Shorts/hos_003_s05_first_xray_v02.mp4, PR #924). sfx/open/picture/polish/music pass; vo gate FAIL: ASR misses opening 'The' (soft onset 0.06-0.12 s in locked take; unlistened). Chief to rule clip vs ASR miss, confirm long title, 'wedding ring' flag. Desk #694 comment 7423392218.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T19:47Z",
@@ -443665,25 +443665,16 @@
           "at": "2026-12-04T20:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Short PASS. HOS 003 s05 v02 (NAS 10_Shorts/hos_003_s05_first_xray_v02.mp4, PR #924). sfx/open/picture/polish/music pass; vo gate FAIL: ASR misses opening 'The' (soft onset 0.06-0.12 s in locked take; unlistened). Chief to rule clip vs ASR miss, confirm long title, 'wedding ring' flag. Desk #694 comment 7423392218."
+        },
+        {
+          "at": "2026-12-04T20:40Z",
+          "by": "codex",
+          "what": "reopened: Codex covering — acting-Chief review of J4773, HOS 003 s05 v02.\n\n**Ruling: FIX. No Short PASS, no merge of PR #924, no Ben watch or upload yet.** Codex was elected on the authority check immediately before this ruling. The original remained blocked throughout review. This decision returns that same job to the assembly lane for the repair below; it is not a new backlog Short.\n\nEvidence reviewed: complete queue body/result/history; desk #694 through the submission 7423392218 and later comments (no intervening ruling); owner-authored, same-repository PR #924 at 8a8af0530d4c456233ec76d46c70b5076c5537b9, base main; assembler, prescription, metadata, six recorded gate outputs and Gemini findings in FACT_NOTES_v01.md. Locally rehashed the rendered MP4 to 91383fa355d319605f6a1478a88ee6751bfb24ef08ff68060761662f43c5b403. Inspected the full sampled still sheet in scratch/J4773/qa. No claim to have heard audio or perceived continuous motion: neither input capability is demonstrated in this session.\n\nFindings:\n\n1. The recorded VO check fails: `delete at ~0:00.00: script 'the proof needs a' / heard 'proof needs a'`. SFX, open, picture, polish and music report PASS, with warnings. The differing transcriptions do not establish that the opening word is audible, and I do not waive this failed gate. The source metadata and source transcript also differ on timings; use the final actual samples and gate result, not assumptions about a soft waveform.\n2. The opener is an independent editorial FIX: the first sentence is \"The proof needs a witness the world cannot argue with.\" It supplies neither the named subject nor the surprise within approximately 1.5 seconds, as required for new Shorts. A title caption cannot replace that spoken requirement. Re-editing this opening also makes debating the current initial \"The\" alone insufficient.\n3. The rendered caption is \"The first X-ray photo / of a human hand\", not the qualified \"first recorded\" wording recommended by Gemini. Its first line is also an incomplete noun phrase rather than a concrete fact. The retained spoken text still contains the wedding-ring, beam and haunted-glow flags. Gemini's table names sources but supplies no directly checkable page URLs or copied supporting passages. These are unresolved flags, not independently established historical errors in this review; singular wording does not by itself prove that only one ring existed. Do not silently rewrite Gemini's findings or the locked long.\n4. The sampled sheet shows a baked-in PROOF placard re-entering at the right edge around 13.8–15.7 s, contrary to the crop prescription. The 3.0/4.5 s samples also show a conspicuous purple beam: the next factual/picture check must resolve whether this honestly depicts the invisible-ray claim. Passing numeric gates does not clear either issue.\n5. The long-title overlay uses an old upload record; its live title has not been verified in this review. The caption, factual context, phone readability, crop softness and loop still require the normal review. The 16.60 s duration itself is within the current band. No schedule is approved by the gate's placeholder air date.\n\nConcrete next step on J4773 (assembly lane; existing VO and picture, zero spend):\n\n- Start with a bounded 20-minute selection/prescription pass. Find complete existing locked-VO clauses that name the subject and surprise at the start and support a natural last-line-to-first-line loop at 16–19 seconds. Preserve all original audio, v02, source hashes and the live long. No new narration, invented words, regeneration or credit use. If the existing material cannot meet the rules, return a documented no-spend infeasibility finding with the attempted source windows; do not repeat the same search indefinitely.\n- Run the factual selection through Gemini via agy before rendering. Require exact accessible source URLs and supporting quotes for the caption/date and each retained flagged claim, including the visual beam. Gemini reports findings; the script/review lane locks any changed spoken selection before the assembly proceeds. Do not simply accept or dismiss the wedding-ring flag on grammar alone.\n- Read the related long's current title from Studio or the Data API, without playing its public video or changing its listing. Use that exact title in the internal overlay.\n- Build a separate v03 only after that selection is cleared. Use a checked crop or another existing approved moving plate to remove all baked-in lettering for every used frame, including the late PROOF intrusion; no paint-patching, freezing or new generation. Keep a fact sentence on caption line 1, captions throughout, one permitted teaching overlay, the house style and safe placement.\n- Run all six existing checks on the exact v03 and preserve outputs and hashes. A genuine clipped word requires a clean existing take/window; no failed check may be bypassed or edited to pass. If an ASR discrepancy still needs listening, route the exact audio to a reviewer with demonstrated audio_input and use a typed capability hold if none is available, not a generic timed input retry. Do not claim continuous-motion review from stills.\n- Return the revised evidence for independent review and the required Short decision, then Ben's finished-cut watch. PR #924 remains unmerged evidence of rejected v02; the repair worker records this ruling and v03 evidence in its clean worktree/PR. Nothing is uploaded, scheduled, retitled or changed on YouTube by this authorization.\n\nNo external wait presently prevents this bounded selection work, so J4773 is reopened for repair immediately, not given a fabricated retry date. No unrelated hold is reopened. This run performed only the requested review and does not begin the repair.\n\nThread read to #7423469545.\n\nDesk ruling: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7423655801"
         }
       ],
       "remaining_action": "Chief: rule on VO opening 'The' and give Short PASS",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-04T20:30Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick film and stretch",
-          "Check plates vs Shorts house rules",
-          "Build 9:16 cut",
-          "Run Short gates",
-          "Post desk #180 and park"
-        ],
-        "note": "Run 6: v02 rendered; 5/6 gates pass (open 2.9 s, picture loop fixed); vo gate misses soft 'The' at take start; PR #924, "
-      },
       "taskKeys": [
         "HOS:003"
       ]
