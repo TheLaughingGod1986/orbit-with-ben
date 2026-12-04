@@ -436150,9 +436150,14 @@
           "at": "2026-12-04T02:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Mini-only independent verification J4696, then record the protected code decision",
+      "remaining_action": "Read J4689 history and check whether J4696 has delivered the Gemini verdict",
       "kind": "review",
       "recheck_of": "J4689",
       "due": "2026-12-04T03:10:31+00:00",
@@ -436162,8 +436167,11 @@
         "of": 3,
         "at": "2026-12-04T02:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read original job and history",
+          "Verify J4696 Gemini result and PR heads",
+          "Update J4689 and close"
+        ]
       }
     }
   ],
