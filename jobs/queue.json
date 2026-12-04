@@ -440943,15 +440943,20 @@
           "at": "2026-12-04T14:36Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Preflight PASS: UC_esArsDKd3GJvOkeO0DUog verified on Studio CDP 9223 and Data API v3; 5qw8oW5Pwpc desc matches 1721 chars / 69af643f4933... and Related is null; parent G5uMANXHtNU is Public with matching title; SVS 5587 still connection-refused (curl exit 7 IPv4/IPv6 at 14:36:20Z)"
+        },
+        {
+          "at": "2026-12-04T14:43Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Applied approved description link via redescribe-videos.ts (fixed:true); Studio Related video save to G5uMANXHtNU blocked by Google 'Verify that it's you' reauth dialog on CDP 9223 (captured evidence; did not bypass)"
         }
       ],
-      "remaining_action": "Set Related video to G5uMANXHtNU in Studio and insert approved description link on 5qw8oW5Pwpc",
+      "remaining_action": "Hard-reload Studio CDP 9223 and read back Data API v3 + Studio fields",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-04T14:36Z",
+        "at": "2026-12-04T14:43Z",
         "by": "gemini",
         "plan": [
           "Preflight Studio and SVS 5587",
@@ -440960,7 +440965,7 @@
           "Update local records and evidence",
           "Push receipt and report"
         ],
-        "note": "Preflight PASS: UC_esArsDKd3GJvOkeO0DUog verified on Studio CDP 9223 and Data API v3; 5qw8oW5Pwpc desc matches 1721 char"
+        "note": "Applied approved description link via redescribe-videos.ts (fixed:true); Studio Related video save to G5uMANXHtNU blocke"
       },
       "taskKeys": [
         "OWB:031"
