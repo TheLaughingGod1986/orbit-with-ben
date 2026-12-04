@@ -436060,10 +436060,10 @@
       "stage": "picture",
       "after": "J4688",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-04T02:10Z",
+      "eta": "2026-12-04T04:10Z",
       "created_by": "codex",
       "created_at": "2026-12-04T02:09Z",
       "result": "",
@@ -436072,6 +436072,11 @@
           "at": "2026-12-04T02:09Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-04T02:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify real record copies, remaining file classifications and process guard boundaries",
@@ -436080,7 +436085,15 @@
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Finish the independent checks of the repaired shared credit tool on the Mini",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T02:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
