@@ -1,5 +1,5 @@
 {
-  "next_id": 4707,
+  "next_id": 4708,
   "jobs": [
     {
       "id": "J0001",
@@ -435873,6 +435873,11 @@
           "at": "2026-12-04T03:07Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T04:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J4707"
         }
       ],
       "remaining_action": "Await Mini-only independent verification J4696, then record the protected code decision",
@@ -435896,10 +435901,11 @@
       "hold": {
         "type": "input",
         "condition": "Not met as of 2026-12-04 02:12Z: Gemini J4696 (Mini-only) is claimed and running but has returned no exact-head KEEP/FIX for HOS PR 916 faf8f708 (head unchanged, open; PR 918 b1910bba open, unchanged). Still needed: J4696 result (27/27 real-copy tests with zero skips, 33/33 registry audit, explicit process-guard adjudication, 013 pin and deployment refusal) and then the protected code decision by the elected Chief. No merge, deployment or application authorized.",
-        "check_at": "2026-12-04T04:15:00Z",
+        "check_at": "2026-12-04T05:16:11+00:00",
         "last_recheck": "J4697",
         "checked_at": "2026-12-04T02:12:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4707"
       },
       "escalated_at": "2026-12-04T03:07Z"
     },
@@ -437082,6 +437088,37 @@
       "remaining_action": "Elected Chief releases the J4681 hold and closes it with the J4685 evidence",
       "kind": "chief",
       "plain": "Chief closes the finished first-day check on the Newton gravity film"
+    },
+    {
+      "id": "J4707",
+      "title": "Verify condition for J4689",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4689: Not met as of 2026-12-04 02:12Z: Gemini J4696 (Mini-only) is claimed and running but has returned no exact-head KEEP/FIX for HOS PR 916 faf8f708 (head unchanged, open; PR 918 b1910bba open, unchanged). Still needed: J4696 result (27/27 real-copy tests with zero skips, 33/33 registry audit, explicit process-guard adjudication, 013 pin and deployment refusal) and then the protected code decision by the elected Chief. No merge, deployment or application authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4689 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T04:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T04:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Mini-only independent verification J4696, then record the protected code decision",
+      "kind": "review",
+      "recheck_of": "J4689",
+      "due": "2026-12-04T05:16:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
