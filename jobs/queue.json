@@ -1,5 +1,5 @@
 {
-  "next_id": 4743,
+  "next_id": 4744,
   "jobs": [
     {
       "id": "J0001",
@@ -424841,6 +424841,11 @@
           "at": "2026-12-03T14:01Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T14:02:00Z"
+        },
+        {
+          "at": "2026-12-04T14:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J4743"
         }
       ],
       "remaining_action": "Checking tomorrow whether the Mac board link was used, then removing the private page",
@@ -424862,7 +424867,8 @@
       "hold": {
         "type": "input",
         "condition": "Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.",
-        "check_at": "2026-12-04T14:02:00Z"
+        "check_at": "2026-12-04T15:02:42+00:00",
+        "recheck_task": "J4743"
       }
     },
     {
@@ -440655,6 +440661,37 @@
       "taskKeys": [
         "WW2:001"
       ]
+    },
+    {
+      "id": "J4743",
+      "title": "Verify condition for J4560",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4560: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4560 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T14:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Checking tomorrow whether the Mac board link was used, then removing the private page",
+      "kind": "review",
+      "recheck_of": "J4560",
+      "due": "2026-12-03T13:45:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
