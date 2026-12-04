@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | blocked | gemini | – | WW2:011 edit · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4740 | any | open | – | – | WW2:002 upload · chief · Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision | https://github.com/TheLaughingGod1986/ww2-channel/pull/311 |
+| J4741 | mini | open | – | – | review · Verify condition for J3937 |  |
 
 Recently finished:
 
