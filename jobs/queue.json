@@ -442135,23 +442135,28 @@
           "at": "2026-12-04T16:27Z",
           "by": "codex",
           "what": "step 2 of 3 done: Option 1 ruled conditionally; J3065/J4678/J4691 actions updated with holds preserved. J4761 is the 6 January deadline check. PR 1715 merged; ruling committed at 484e487193."
+        },
+        {
+          "at": "2026-12-04T16:28Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Decision complete and posted; audit PR merged, existing holds verified, checkpoint J4761 created (Gemini claimed before date wait; instructed to retain timed hold). Final local commit fafbaae866; publication handoff required."
         }
       ],
-      "remaining_action": "Finish the decision record and hand publication to Claude Code",
+      "remaining_action": "Publish the finished decision through Claude Code, then verify and merge it",
       "due": "2026-12-08T18:00:00Z",
       "kind": "chief",
       "plain": "Rule on Mercury 15 Jan 0-buffer live spacing violation, J4691/J4678 notes, and merge PR #1715",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-04T16:27Z",
+        "at": "2026-12-04T16:28Z",
         "by": "codex",
         "plan": [
           "Review audit and current dependencies",
           "Decide spacing and coordinate checks",
           "Record decision and finish handoff"
         ],
-        "note": "Option 1 ruled conditionally; J3065/J4678/J4691 actions updated with holds preserved. J4761 is the 6 January deadline ch"
+        "note": "Decision complete and posted; audit PR merged, existing holds verified, checkpoint J4761 created (Gemini claimed before "
       },
       "taskKeys": [
         "OWB:064",
