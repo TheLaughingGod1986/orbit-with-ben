@@ -444226,13 +444226,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T21:11Z",
-      "eta": "2026-12-04T23:11Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T21:10Z",
-      "result": "",
+      "result": "Condition still unmet: names-only CDP cookie read at 2026-12-04T21:12:01Z found no c_user/xs in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with recheck J4780, next check 2026-12-05T03:15Z. Evidence ~/_desk/J4780/check.txt. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-12-04T21:10Z",
@@ -444253,6 +444253,11 @@
           "at": "2026-12-04T21:11Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T21:12Z",
+          "by": "claudecode",
+          "what": "done: Condition still unmet: names-only CDP cookie read at 2026-12-04T21:12:01Z found no c_user/xs in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with recheck J4780, next check 2026-12-05T03:15Z. Evidence ~/_desk/J4780/check.txt. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Check whether Ben's Meta sign-in is on the Mini",
