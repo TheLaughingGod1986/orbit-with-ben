@@ -437903,13 +437903,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T06:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T06:40Z",
-      "result": "Waiting for: J4714 (aW1cF9DPcY8 48h analytics read, claimed by gemini 06:42Z) has not imported yet: channels/ww2/05_Analytics/READS.md and board.json have no aW1cF9DPcY8 rows at 06:50Z. Brief says wait, never guess. Resume once J4714 is done and its import is on main.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T06:40Z",
@@ -437935,6 +437935,11 @@
           "at": "2026-12-04T06:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
+        },
+        {
+          "at": "2026-12-04T07:27Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified: J4714 is done; PR 1708 merged to main as 061c0a4cbb8b93c99f60d05ccd10e1f369dd824f and dated import present. Follow Chief ruling comment 7404646194: 28 impressions insufficient for packaging verdict, returning 0 provisional, stranger retention unmeasured. Review predictions using those limits; no live edits. J4606 remains date-held to 4 Dec 17:35Z and local-only; unrelated holds unchanged."
         }
       ],
       "remaining_action": "Wait for the 48h numbers, then update the channel's rules from them",
@@ -437948,20 +437953,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T06:42Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J4714 (aW1cF9DPcY8 48h analytics read, claimed by gemini 06:42Z) has not imported yet: channels/ww2/05_Analytics/READS.md and board.json have no aW1cF9DPcY8 rows at 06:50Z. Brief says wait, never guess. Resume once J4714 is done and its import is on main.",
-        "check_at": "2026-12-04T09:00:00Z"
-      }
+      "open_claim": true
     },
     {
       "id": "J4716",
