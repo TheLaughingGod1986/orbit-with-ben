@@ -438798,9 +438798,14 @@
           "at": "2026-12-04T08:43Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-04T08:44Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Found the work already done elsewhere: reverse_generation_failed is merged (HOS PR 908, J4656) and passed review (J4658). The apply is J4659, held until HOS PR 916 merges. Live unposted is now 100, not 200."
         }
       ],
-      "remaining_action": "Reading the Flow ledger code and the J4653 report",
+      "remaining_action": "Park as a duplicate for the Chief: the apply waits on HOS PR 916 (J4659 chain)",
       "kind": "review",
       "mini_only": true,
       "rerouted_from": {
@@ -438812,9 +438817,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T08:43Z",
+        "at": "2026-12-04T08:44Z",
         "by": "claudecode",
         "plan": [
           "Read ledger code and J4653 report",
@@ -438822,7 +438827,8 @@
           "Open PR",
           "Independent review",
           "Apply to entry 8 and read back"
-        ]
+        ],
+        "note": "Found the work already done elsewhere: reverse_generation_failed is merged (HOS PR 908, J4656) and passed review (J4658)"
       },
       "taskKeys": [
         "HOS:008"
