@@ -434401,11 +434401,29 @@
           "at": "2026-12-04T02:17Z",
           "by": "codex",
           "what": "remaining action: Run genuine CI with merged scanner pin on WW2 #289 and #300 exact heads; read logs and hand evidence to Chief for J4646/J4631"
+        },
+        {
+          "at": "2026-12-04T02:18Z",
+          "by": "codex",
+          "what": "Restored existing worker plan at 2/4 after reopen cleared it; Chief review progress remains separate."
         }
       ],
       "remaining_action": "Run genuine CI with merged scanner pin on WW2 #289 and #300 exact heads; read logs and hand evidence to Chief for J4646/J4631",
       "kind": "assembly",
-      "plain": "Fix checks that mistake engine speed for income"
+      "plain": "Fix checks that mistake engine speed for income",
+      "progress": {
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-04T02:00Z",
+        "by": "gemini",
+        "plan": [
+          "Fix scanner and tests",
+          "Open PR and pass checks",
+          "Update ww2 pin and re-run checks",
+          "Hand results to Chief"
+        ],
+        "note": "Prior worker milestone restored after reopen cleared progress; pin merged, genuine CI reruns still outstanding."
+      }
     },
     {
       "id": "J4673",
