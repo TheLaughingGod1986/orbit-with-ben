@@ -441043,13 +441043,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-04T15:13Z",
-      "eta": "2026-12-04T16:43Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T14:44Z",
-      "result": "",
+      "result": "Completed v02c two-shot patch; WW2 PR #313 at fef3739. Exact 498 frames replaced, other 32688 decoded frames and encoded audio identical. Full decode, picture/polish gates, 16-file NAS checksum verification, 2 focused tests and exact-head privacy checks pass. Independent editorial review J4734 remains; codex is a producer. No upload, scheduling or spend.",
       "history": [
         {
           "at": "2026-12-04T14:44Z",
@@ -441100,6 +441100,11 @@
           "at": "2026-12-04T15:16Z",
           "by": "codex",
           "what": "step 4 of 4 done: WW2 PR #313 opened at fef3739; v02c master 6bf23d74d6d4, all 16 NAS files rehashed, exact frame/audio checks and both gates pass. Focused tests 2/2 and exact-head privacy checks clean. J4734 independent review remains; codex is a producer."
+        },
+        {
+          "at": "2026-12-04T15:17Z",
+          "by": "codex",
+          "what": "done: Completed v02c two-shot patch; WW2 PR #313 at fef3739. Exact 498 frames replaced, other 32688 decoded frames and encoded audio identical. Full decode, picture/polish gates, 16-file NAS checksum verification, 2 focused tests and exact-head privacy checks pass. Independent editorial review J4734 remains; codex is a producer. No upload, scheduling or spend."
         }
       ],
       "remaining_action": "Build delivered for independent review",
@@ -441120,7 +441125,8 @@
       },
       "taskKeys": [
         "WW2:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/313"
     },
     {
       "id": "J4748",
