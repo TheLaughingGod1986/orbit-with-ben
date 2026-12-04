@@ -444608,9 +444608,14 @@
           "at": "2026-12-04T22:06Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified 22:06Z: 012 6/6 (19ce57e) & NARRATION_v02 SHA match, still no Rule-6 1,200-word read or Chief ruling across ww2 #313, OWB #1720, queue, #1353"
+        },
+        {
+          "at": "2026-12-04T22:07Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Queued Chief job J4784 to break self-blocking loop and updated J4461 hold (--recheck J4783, next check 2026-12-05T04:00:00Z)"
         }
       ],
-      "remaining_action": "Queueing Chief reopen/ruling job and updating J4461 hold with --recheck J4783",
+      "remaining_action": "Closing J4783 and posting verification report to studio thread #1353",
       "kind": "review",
       "recheck_of": "J4461",
       "due": "2026-12-04T23:01:52+00:00",
@@ -444624,9 +444629,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-04T22:06Z",
+        "at": "2026-12-04T22:07Z",
         "by": "gemini",
         "plan": [
           "Read rules and J4461 history",
@@ -444634,7 +444639,7 @@
           "Update J4461 wait/reopen state",
           "Close J4783 and post report"
         ],
-        "note": "Verified 22:06Z: 012 6/6 (19ce57e) & NARRATION_v02 SHA match, still no Rule-6 1,200-word read or Chief ruling across ww2"
+        "note": "Queued Chief job J4784 to break self-blocking loop and updated J4461 hold (--recheck J4783, next check 2026-12-05T04:00:"
       },
       "taskKeys": [
         "WW2:012"
