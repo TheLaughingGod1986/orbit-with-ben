@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4759 | any | blocked | codex | – | chief · J4756 Chief decision: Mercury 15 Jan 0-buffer violation, J4691/J4678 coordination and PR #1715 | PR #1715 |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
-| J4762 | mini | open | – | – | for claudecode · assembly · Publish J4759 via Claude Code after privacy review (fafbaae866) |  |
+| J4762 | mini | claimed | claudecode | 2026-12-04T17:00Z | for claudecode · assembly · Publish J4759 via Claude Code after privacy review (fafbaae866) |  |
 
 Recently finished:
 
