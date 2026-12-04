@@ -432846,10 +432846,10 @@
       "stage": "picture",
       "after": "J3989",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-04T10:08Z",
+      "eta": "2026-12-04T12:08Z",
       "created_by": "gemini",
       "created_at": "2026-12-03T20:47Z",
       "result": "",
@@ -432983,6 +432983,11 @@
           "at": "2026-12-04T09:59Z",
           "by": "claudecode",
           "what": "released: v02 render PASSES gates (picture_qa 0/129 fail, polish_gate 0/129 fail, mix -15.5 LUFS, A/V 9 ms; local SHA 909e8bed...) but is BLOCKED on Rule 5 provenance. Asset 104 (S075, S101) comes from the private 361st FG Association via ww2incolor, which is not allowed. 101 (S069, S098) has no official ID. 8 more spares (141-157) are unchecked. The NAS copy step was still running at 10:20Z (tmux J4651-v02-render, sentinel ~/_desk/logs/J4651-v02-render.done; do NOT restart it). Next: finish the provenance check, swap the failing assets, re-render only the changed segments, re-run the gates, then PR and QA. Details in ~/_desk/J4651/HANDOFF.md (Run 5)."
+        },
+        {
+          "at": "2026-12-04T10:08Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read v02 render result, check QA gates, then NAS SHA check, PR and independent QA",
