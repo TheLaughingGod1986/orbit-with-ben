@@ -434464,13 +434464,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T00:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:39Z",
-      "result": "parked for Chief: review and merge code PR #1703 (head 1fe103b334, Rules check green). review-progress now finds the caller's own slot by agent, job and live lease. Not changed: board_publish.chief_work still reads only active.json; run_locked leaves an active file behind when a slot loses the selection race.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T22:39Z",
@@ -434506,6 +434506,11 @@
           "at": "2026-12-04T02:09Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T02:34Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief (J4146, gemini from codex for J4673 only): PR #1703 PASS and squash-merged at dfb00be933fded1111a70a2819e9bf3ecfe3755b; closing J4673."
         }
       ],
       "remaining_action": "Chief reviews and merges PR 1703",
@@ -434523,7 +434528,15 @@
         ],
         "note": "PR 1703 open, checks green"
       },
-      "escalated_at": "2026-12-04T02:09Z"
+      "escalated_at": "2026-12-04T02:09Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      },
+      "for": "gemini"
     },
     {
       "id": "J4674",
