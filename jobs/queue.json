@@ -434051,6 +434051,11 @@
           "at": "2026-12-04T18:34Z",
           "by": "relay",
           "what": "condition verification queued: J4770"
+        },
+        {
+          "at": "2026-12-04T18:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T06:30:00Z"
         }
       ],
       "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
@@ -434075,12 +434080,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Not met 4 Dec 06:35Z: HOS main 5d5d8934 still has 009 reader 07a813b7 and 010 reader 776d34c6 (reject session_blocked). Repair PR 916 (head faf8f708) is OPEN, unmerged; independent review J4683 (PR 917, open) advises REQUEST CHANGES: 009/010 export_ai_spend crash on SESSION_BLOCKED, readers.py ps scan self-matches. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
-        "check_at": "2026-12-04T19:34:06+00:00",
-        "last_recheck": "J4713",
-        "checked_at": "2026-12-04T06:33:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4770"
+        "condition": "Not met 4 Dec 18:40Z: HOS main 18cd8d8f still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 (head faf8f708) is still OPEN and unmerged; review PRs 917 (REQUEST CHANGES), 918, 919, 921 (KEEP advisory) are open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
+        "check_at": "2026-12-05T06:30:00Z",
+        "last_recheck": "J4770",
+        "checked_at": "2026-12-04T18:35:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
