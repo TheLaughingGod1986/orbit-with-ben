@@ -434511,13 +434511,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T00:20Z",
-      "eta": "2026-12-04T02:20Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T00:19Z",
-      "result": "",
+      "result": "J4659 condition not met, kept blocked; recheck 2026-12-04T06:30Z. Both readers unchanged on main, account hash unchanged, no repair PR. Queued the missing repair work as J4682. Detached-copy inventory not attempted (part of J4682).",
       "history": [
         {
           "at": "2026-12-04T00:19Z",
@@ -434543,6 +434543,11 @@
           "at": "2026-12-04T00:21Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Not met: both 009/010 readers unchanged on main; no repair, inventory or wrapper PR exists"
+        },
+        {
+          "at": "2026-12-04T00:22Z",
+          "by": "claudecode",
+          "what": "done: J4659 condition not met, kept blocked; recheck 2026-12-04T06:30Z. Both readers unchanged on main, account hash unchanged, no repair PR. Queued the missing repair work as J4682. Detached-copy inventory not attempted (part of J4682)."
         }
       ],
       "remaining_action": "Record the unmet condition on J4659",
