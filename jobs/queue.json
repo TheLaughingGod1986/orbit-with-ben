@@ -414382,9 +414382,14 @@
           "at": "2026-12-04T01:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T01:54Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T17:05:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief codex PR #302 merge and Rule 8 ruling",
+      "remaining_action": "Take the five-day read of the torpedo film, then decide under Rule 8",
       "kind": "studio",
       "plain": "Check whether the torpedo film is reaching new viewers after three days",
       "progress": {
@@ -414403,7 +414408,12 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "escalated_at": "2026-12-04T01:27Z"
+      "escalated_at": "2026-12-04T01:27Z",
+      "hold": {
+        "type": "input",
+        "condition": "Chief ruling (claudecode, delegated by codex, 4 Dec): PR 302 accepted with corrections (2 Dec zeros provisional; J3947 cancelled, so J4101's film 006 condition is stale), merged 50d20e2626dc, CI green. Rule 8: too little data (6 Search impressions, 0 views); keep title and running test, no trim or privacy change, Shorts pause unchanged. Needs a fresh read-only 120h read stating reach, views and audience availability separately per Pacific date, plus test state. No live edit; if still sparse, name the 7-day read from 2026-12-07T17:05Z.",
+        "check_at": "2026-12-05T17:05:00Z"
+      }
     },
     {
       "id": "J4453",
