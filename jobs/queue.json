@@ -436456,15 +436456,20 @@
           "at": "2026-12-04T02:51Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Applied approved 5-line source URL insertion via redescribe-videos.ts (dry-run then live, fixed=true)"
+        },
+        {
+          "at": "2026-12-04T02:54Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Fresh Studio reload (CDP 9223) and Data API v3 readback confirmed exact SHA-256 56ea115be5d5... (2510 chars, +386 delta), all 5 URLs present, Save disabled, and all protected fields unchanged (title, 13 tags, cover v=6b02eaf5, no test, Related ziKBPJ6FY0U, public, 2026-12-03T11:30:17Z, altered content Yes, en-GB captions serving, Buffer untouched)"
         }
       ],
-      "remaining_action": "Fresh reload and readback of description hash, five URLs, and protected fields",
+      "remaining_action": "Save sanitized before/after receipts, update local listing and UPLOADS records, and open PR",
       "kind": "studio",
       "plain": "Add the five source links to the Roman telescope Short and check they saved",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T02:51Z",
+        "at": "2026-12-04T02:54Z",
         "by": "gemini",
         "plan": [
           "Verify live Studio & API pre-edit state",
@@ -436473,7 +436478,7 @@
           "Write receipts, update records & open PR",
           "Report on thread & park PR for Chief merge"
         ],
-        "note": "Applied approved 5-line source URL insertion via redescribe-videos.ts (dry-run then live, fixed=true)"
+        "note": "Fresh Studio reload (CDP 9223) and Data API v3 readback confirmed exact SHA-256 56ea115be5d5... (2510 chars, +386 delta)"
       }
     }
   ],
