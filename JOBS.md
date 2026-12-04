@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
 | J4706 | mini | open | – | – | chief · Elected Chief: release and close J4681 first-day check hold |  |
 | J4710 | mini | open | – | – | 009 edit · chief · Elected Chief: merge HOS PR #920 (J4529 decision records) and release/close J4529 | https://github.com/TheLaughingGod1986/history-of-science/pull/920 |
-| J4711 | mini | open | – | – | review · Verify condition for J2040 |  |
+| J4711 | mini | claimed | claudecode | 2026-12-04T07:59Z | review · Verify condition for J2040 |  |
 
 Recently finished:
 
