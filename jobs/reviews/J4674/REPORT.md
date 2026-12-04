@@ -61,3 +61,8 @@ Ran `npx tsx --env-file=<credentials file> scripts/buffer-mirror.ts meta-check` 
 
 1. Chief review and merge this PR and the companion `ww2` film-005 receipt PR.
 2. Ben to check the published Reel on the Field Order History Facebook Page at or after `2026-12-04T00:47:00Z` (`https://www.facebook.com/reel/2961724417539439/`) to visually confirm Meta's public "AI info" label displays as expected, completing J4564 switch-on verification.
+
+
+## J4684 follow-up — 4 December 2026
+
+Publication confirmed by fresh Graph GET at 00:52:21Z: published=true, correct Field Order History Page, publishing complete, publish_time 00:47:01Z. Visible AI label remains UNVERIFIED. Meta Business Suite redirected to its login page (“Log in to Business Tools from Meta”); no Facebook login session in any of the three studio browser profiles. Ben’s own Meta sign-in is required for admin inspection; no new approval gate. Keep J4674 and broad switch-on held. Accepted AI finish parameter and unsupported GET-field responses do not establish a visible label or universal write-only semantics. Full sanitized evidence and cropped login screenshot: `jobs/reviews/J4684/`. No public Reel opened/played, no live changes, £0 spend.
