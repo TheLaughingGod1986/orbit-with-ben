@@ -443616,13 +443616,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T21:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T19:47Z",
-      "result": "Waiting for: Spoken selection for HOS 009 s06 v02 needs the review-lane lock in J4782 (Chief ruling 21:40) before any render; selection + Gemini facts on HOS PR #926 at 230ad9d8, 10_Shorts/J4773/v02/",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T19:47Z",
@@ -443873,6 +443873,11 @@
           "at": "2026-12-04T21:57Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T02:00:00Z"
+        },
+        {
+          "at": "2026-12-04T22:26Z",
+          "by": "codex",
+          "what": "reopened: J4782 FIX recorded on HOS PR 926 commit 1792d685, v02/SELECTION_LOCK.md. Reopen for at most seven remaining active selection minutes only (15 total minus reported 8); no render. Fix true sentence loop, immediate spoken surprise and missing antecedent; record 52-word correction and exact duration. WHO 1643-1727 / English mathematician; discard definition title, alternative remains draft. Existing VO/picture only, no spend or film switch. If infeasible, stop s06 and report attempted intervals. Fresh independent lock prerequisite required before render; no external wait remains."
         }
       ],
       "remaining_action": "After J4782 locks the selection: rebuild v02 with the person card inside y578-1113, run six checks, NAS parity, PR + desk post",
@@ -443880,27 +443885,7 @@
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:009"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-04T21:57Z",
-        "by": "claudecode",
-        "plan": [
-          "Selection pass (15 min cap)",
-          "Selection lock + Gemini facts",
-          "Build v02 with card fix",
-          "Six checks",
-          "NAS copy + parity",
-          "PR + desk post"
-        ],
-        "note": "Step 2 done: Gemini facts complete with URLs+quotes (A,B,C,E,F2,G OK; FLAG card years 1642-1727 vs 1643-1727 and 'physic"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Spoken selection for HOS 009 s06 v02 needs the review-lane lock in J4782 (Chief ruling 21:40) before any render; selection + Gemini facts on HOS PR #926 at 230ad9d8, 10_Shorts/J4773/v02/",
-        "check_at": "2026-12-05T02:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4774",
