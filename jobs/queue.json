@@ -424846,6 +424846,11 @@
           "at": "2026-12-04T14:02Z",
           "by": "relay",
           "what": "condition verification queued: J4743"
+        },
+        {
+          "at": "2026-12-04T14:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T20:00:00Z"
         }
       ],
       "remaining_action": "Checking tomorrow whether the Mac board link was used, then removing the private page",
@@ -424866,9 +424871,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.",
-        "check_at": "2026-12-04T15:02:42+00:00",
-        "recheck_task": "J4743"
+        "condition": "Verified by J4743: the J4560 nonce was used (in the #219 store pairs, 2026-12-03T15:04:22Z). The iCloud page is already deleted (by J4581) and the private nonce metadata is now deleted. All cleanup is done; only the elected Chief can release the verified hold, so the remaining step is for the Chief to close J4560.",
+        "check_at": "2026-12-04T20:00:00Z",
+        "last_recheck": "J4743",
+        "checked_at": "2026-12-04T14:07:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
