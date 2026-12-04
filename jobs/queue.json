@@ -445697,24 +445697,29 @@
           "at": "2026-12-04T23:09Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4794; checking WW2:012 v03 lock, narration hash, and live ElevenLabs balance"
+        },
+        {
+          "at": "2026-12-04T23:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified J4794-voice.done exit code 0, TAKE.json text parity with locked NARRATION_v03.txt, and verified NAS copy at J4794_v03"
         }
       ],
-      "remaining_action": "Verifying merged v03 lock, narration hash, and live ElevenLabs balance",
+      "remaining_action": "Running settled ElevenLabs balance, spend ledger, audio technical checks, opening timings, and Scribe mismatch audit",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Recording the corrected Liberty ships narration in Ben’s voice",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T23:09Z",
+        "at": "2026-12-04T23:10Z",
         "by": "gemini",
         "plan": [
-          "Verify lock, hash and live ElevenLabs budget",
-          "Record v03 narration via approved API tool",
-          "Run Scribe word verification, loudness and opening timing",
-          "Copy verified masters to NAS, open records PR and queue audio review"
+          "Verify script and full voice budget",
+          "Record locked narration",
+          "Verify words and technical audio",
+          "Preserve masters and queue listening review"
         ],
-        "note": "Claimed J4794; checking WW2:012 v03 lock, narration hash, and live ElevenLabs balance"
+        "note": "Verified J4794-voice.done exit code 0, TAKE.json text parity with locked NARRATION_v03.txt, and verified NAS copy at J47"
       },
       "taskKeys": [
         "WW2:012"
