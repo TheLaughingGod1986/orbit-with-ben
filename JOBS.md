@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4763 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
 | J4764 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
-| J4768 | mini | open (after J4502) | – | – | review · `gemini-argon` · Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) |  |
+| J4768 | mini | claimed | gemini | 2026-12-04T18:39Z | review · `gemini-argon` · Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) |  |
 
 Recently finished:
 
