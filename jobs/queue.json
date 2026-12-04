@@ -445793,9 +445793,14 @@
           "at": "2026-12-04T23:23Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Completed 100% full-track listen (19/19 slices, 0:00-18:33); inspecting join_1..4 and zoom/slow clips for #10/#16/#40/#43"
+        },
+        {
+          "at": "2026-12-04T23:27Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Forensic zoom/0.70x complete: confirmed #40 audible speech error ('overlaps' for 'overlapped'), #43/#16/#10 CLEAN, Joins 2-4 audibly tight (0.14-0.20s), Join 1 natural, 20/21 proper names exact + Willamette minor British stress note"
         }
       ],
-      "remaining_action": "Forensic zoom-in listen on 4 chapter joins, 4 priority lexical checks (+0.70x), and Willamette pronunciation",
+      "remaining_action": "Write LISTENING_REVIEW.md and LISTENING_REVIEW.json in clean WW2 worktree and open PR",
       "due": "2026-12-17T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -445812,9 +445817,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-04T23:23Z",
+        "at": "2026-12-04T23:27Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and PR #316 manifest",
@@ -445824,7 +445829,7 @@
           "Write LISTENING_REVIEW.md and LISTENING_REVIEW.json in clean PR",
           "Report on studio thread and park for Chief PASS/merge"
         ],
-        "note": "Completed 100% full-track listen (19/19 slices, 0:00-18:33); inspecting join_1..4 and zoom/slow clips for #10/#16/#40/#4"
+        "note": "Forensic zoom/0.70x complete: confirmed #40 audible speech error ('overlaps' for 'overlapped'), #43/#16/#10 CLEAN, Joins"
       },
       "taskKeys": [
         "WW2:012"
