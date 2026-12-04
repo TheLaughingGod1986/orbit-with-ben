@@ -445417,9 +445417,14 @@
           "at": "2026-12-04T22:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed J4791"
         }
       ],
-      "remaining_action": "Apply the 4 required J4786/J4787 spoken-line fixes and metadata cleanups on ww2 PR #315 and regenerate NARRATION_v03.txt parity/hash",
+      "remaining_action": "Reading the fix list on PR 315",
       "due": "2026-12-10T18:00:00Z",
       "kind": "script",
       "plain": "Apply four factual fixes and metadata cleanups to Liberty Ships v03 script on PR #315 and verify parity",
@@ -445433,12 +445438,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T22:43Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 5,
+        "at": "2026-12-04T22:49Z",
+        "by": "claudecode",
+        "plan": [
+          "Read VIEWER_TEST and CLAIMS_CHECK fixes",
+          "Apply spoken-line fixes",
+          "Apply caption, title and source cleanups",
+          "Regenerate narration, parity and counts",
+          "Push to PR 315 and report"
+        ],
+        "note": "Claimed J4791"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4792",
