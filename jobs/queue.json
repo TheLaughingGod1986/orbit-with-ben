@@ -434531,9 +434531,14 @@
           "at": "2026-12-04T00:21Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T00:21Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Not met: both 009/010 readers unchanged on main; no repair, inventory or wrapper PR exists"
         }
       ],
-      "remaining_action": "Check whether the account readers were repaired since the hold",
+      "remaining_action": "Record the unmet condition on J4659",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -434548,7 +434553,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-04T00:21Z",
         "by": "claudecode",
@@ -434556,7 +434561,8 @@
           "Read original job and ruling",
           "Re-test reader compatibility read-only",
           "Record result"
-        ]
+        ],
+        "note": "Not met: both 009/010 readers unchanged on main; no repair, inventory or wrapper PR exists"
       },
       "taskKeys": [
         "HOS:008"
