@@ -1,5 +1,5 @@
 {
-  "next_id": 4706,
+  "next_id": 4707,
   "jobs": [
     {
       "id": "J0001",
@@ -436990,6 +436990,35 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4706",
+      "title": "Elected Chief: release and close J4681 first-day check hold",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected Chief only: release the hold on J4681 (first-day check, Newton long wiyfRnsTfTY) and close it. Raised by J4705. Queue records only.\n\nWhy this job exists: the hold is the only thing left. J4695 (macbook, 02:02Z) and J4705 (claudecode, 04:03Z) both found the work done, and jobs.py do_reopen lets only the elected Chief release a verified hold, so more rechecks cannot end it.\n\nVerified by J4705, 4 Dec 2026 04:03Z:\n- J4685 (Mini-only follow-up ordered by the Chief ruling) is done. Its result has the checklist, collection time 01:02-01:04Z, metrics and the full judge output: 0 faults; views 0, impressions 0, likes 0, rank 3 of 9.\n- 05_Analytics/hos/launch/wiyfRnsTfTY.json is on main (db18ac87ba) with exactly those figures and an empty faults list. HOS desk comment 7397452015 carries the same report.\n- launch_check.py judge wiyfRnsTfTY, rerun 04:03Z, gives the same verdict: USUAL, Nothing to fix. The original brief says close as done when there is no fault and the verdict is not BEHIND.\n\nPlease also weigh: J4685 flagged to the Chief that 0 impressions at 7 h is very low in absolute terms. USUAL rests on Studio's rank only. The 48 h check queues itself; no packaging change is authorised by this job.\n\nDo: jobs.py reopen J4681 --agent <elected> --note \"<evidence>\" --git, then claim it by id and close it with J4685's judge output as the result. Do not rerun the Studio read. No YouTube change, no spend.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T04:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T04:04Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Elected Chief releases the J4681 hold and closes it with the J4685 evidence",
+      "kind": "chief",
+      "plain": "Chief closes the finished first-day check on the Newton gravity film"
     }
   ],
   "focus": [
