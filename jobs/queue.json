@@ -432741,20 +432741,35 @@
           "at": "2026-12-04T08:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed; fresh job, VO PASS on p51_mustang_vo_v01 (J3989)"
         }
       ],
-      "remaining_action": "Waiting on Chief VO PASS (J3989), then build picture package and first cut v01 for Ben's Sat 19 Dec watch",
+      "remaining_action": "Harvest and verify archive photos from ARCHIVE_PROVENANCE.md",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-04T08:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Harvest and verify archive photos",
+          "Build maps and diagrams",
+          "Plan edit to Rule 1 and 13",
+          "Assemble first cut v01",
+          "Run QA and copy master to NAS",
+          "Open WW2 PR and queue QA"
+        ],
+        "note": "Claimed; fresh job, VO PASS on p51_mustang_vo_v01 (J3989)"
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     },
     {
       "id": "J4652",
