@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4647 | mini | open (after J4722) | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
 | J4649 | mini | blocked | gemini | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
-| J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
+| J4651 | mini | claimed | claudecode | 2026-12-04T11:27Z | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
