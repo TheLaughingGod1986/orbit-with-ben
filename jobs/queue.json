@@ -445513,20 +445513,31 @@
           "at": "2026-12-04T22:52Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:53Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify J4791 fixes & parity on ww2 PR #315, merge, lock WW2:012 v03 in status.json, and queue replacement long VO job",
+      "remaining_action": "Checking the Liberty ships script corrections before locking narration",
       "due": "2026-12-11T18:00:00Z",
       "kind": "chief",
       "plain": "Elected Chief merges Liberty Ships v03 fixes, locks script hash, and queues replacement narration job",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T22:52Z",
+        "at": "2026-12-04T22:53Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify corrected script and reviews",
+          "Lock and merge the approved script",
+          "Queue replacement narration and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4793",
