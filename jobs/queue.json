@@ -436089,9 +436089,14 @@
           "at": "2026-12-04T02:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:10Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4696; starting independent Mini verification of HOS PR 916"
         }
       ],
-      "remaining_action": "Verify real record copies, remaining file classifications and process guard boundaries",
+      "remaining_action": "Inspecting HOS PR 916, PR 918, PR 917 and J4688/J4689 context",
       "due": "2026-12-04T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -436100,12 +436105,22 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-04T02:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check PR 916/918 head and evidence",
+          "Run review_check.py on current Mini sources",
+          "Audit 2 j4518-repair scratch files (33/33)",
+          "Reproduce & adjudicate 2 process guard misses",
+          "Verify 013 pin, PR/CI & deployment refusal",
+          "Commit HOS evidence PR and hand back to Chief"
+        ],
+        "note": "Claimed J4696; starting independent Mini verification of HOS PR 916"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4697",
