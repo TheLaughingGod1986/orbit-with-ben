@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4722 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
 | J4724 | mini | blocked | claudecode | – | review · HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B) |  |
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4730 | mini | open | – | – | review · Verify condition for J4461 |  |
+| J4730 | mini | claimed | claudecode | 2026-12-04T11:48Z | review · Verify condition for J4461 |  |
 | J4731 | mini | open | – | – | 023 topic · for gemini · script · WW2 film 023 Seabees: topic, packaging lock and script for a new 6/6 topic |  |
 
 Recently finished:
