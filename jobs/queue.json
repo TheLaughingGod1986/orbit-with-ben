@@ -444911,19 +444911,32 @@
           "at": "2026-12-04T22:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:25Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4786 for WW2:012 v03 claims check"
         }
       ],
-      "remaining_action": "WW2:012 v03 Gemini claims check",
+      "remaining_action": "Reading WW2 rules, PR #315 branch, and source documents",
       "kind": "facts",
       "plain": "Check the facts in the rewritten Liberty Ships script",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T22:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read WW2 rules and PR #315 files",
+          "Check every spoken claim against SOURCES.md and prior checks",
+          "Write and commit CLAIMS_CHECK_v03.md to branch",
+          "Report findings and finish job"
+        ],
+        "note": "Claimed J4786 for WW2:012 v03 claims check"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4787",
