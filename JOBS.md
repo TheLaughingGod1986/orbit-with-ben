@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4686 | mini | open | – | – | 018 script · chief · WW2 018: elected Chief release J4603 hold and pin Stuka script v02 off MacBook |  |
 | J4687 | mini | blocked | claudecode | – | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
 | J4688 | mini | open | – | – | 011 picture · assembly · J4682 FIX: repair exporter, process guard, canonical locks and inventory resolution in HOS PR 916 | J4682 |
+| J4689 | mini | open (after J4688) | – | – | 011 picture · for gemini · review · J4682 independent rereview after J4688 fixes to HOS PR 916 | J4682 |
 
 Recently finished:
 
