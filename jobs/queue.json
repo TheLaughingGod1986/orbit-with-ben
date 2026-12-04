@@ -444796,13 +444796,13 @@
       "stage": "script",
       "after": "J4461",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T22:19Z",
-      "eta": "2026-12-05T00:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T22:15Z",
-      "result": "",
+      "result": "WW2:012 NARRATION_v03 + SCRIPT_v03 + CHANGES_v03 (change list, source map) in ww2-channel PR #315 (unmerged, Chief merge). 2,288 words, 14,107 chars, sha256 892240ff...c24d. Promise ~0:33, Kaiser ~0:50. v02 untouched. Queued J4786 Gemini claims check (after J4785) and J4787 read/parity/lock (after J4786). No spend.",
       "history": [
         {
           "at": "2026-12-04T22:15Z",
@@ -444833,6 +444833,11 @@
           "at": "2026-12-04T22:23Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: v03 draft PR #315; J4786 facts, J4787 read/lock queued"
+        },
+        {
+          "at": "2026-12-04T22:24Z",
+          "by": "claudecode",
+          "what": "done: WW2:012 NARRATION_v03 + SCRIPT_v03 + CHANGES_v03 (change list, source map) in ww2-channel PR #315 (unmerged, Chief merge). 2,288 words, 14,107 chars, sha256 892240ff...c24d. Promise ~0:33, Kaiser ~0:50. v02 untouched. Queued J4786 Gemini claims check (after J4785) and J4787 read/parity/lock (after J4786). No spend."
         }
       ],
       "remaining_action": "Done; PR #315 awaits Chief merge",
@@ -444863,7 +444868,8 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "done_ref": "ww2-channel#315"
     },
     {
       "id": "J4786",
