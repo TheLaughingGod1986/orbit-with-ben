@@ -434416,15 +434416,20 @@
           "at": "2026-12-04T02:23Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Pin PR #304 merged; triggering genuine checks on #289 and #300"
+        },
+        {
+          "at": "2026-12-04T02:30Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Real checks green on exact heads: #289 run 47251906726, #300 run 47251720039; full logs read"
         }
       ],
-      "remaining_action": "Run real checks on both P-38 pull requests and read the logs",
+      "remaining_action": "Hand the check results to the Chief",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-04T02:23Z",
+        "at": "2026-12-04T02:30Z",
         "by": "claudecode",
         "plan": [
           "Fix scanner and tests",
@@ -434432,7 +434437,7 @@
           "Update ww2 pin and re-run checks",
           "Hand results to Chief"
         ],
-        "note": "Pin PR #304 merged; triggering genuine checks on #289 and #300"
+        "note": "Real checks green on exact heads: #289 run 47251906726, #300 run 47251720039; full logs read"
       },
       "taskKeys": [
         "WW2:019"
