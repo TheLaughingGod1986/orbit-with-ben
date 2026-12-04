@@ -432806,10 +432806,10 @@
       "stage": "picture",
       "after": "J3989",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-04T09:15Z",
+      "eta": "2026-12-04T11:15Z",
       "created_by": "gemini",
       "created_at": "2026-12-03T20:47Z",
       "result": "",
@@ -432868,6 +432868,11 @@
           "at": "2026-12-04T08:54Z",
           "by": "gemini",
           "what": "released: Detached render+mix+QA+NAS publish running in tmux session J4651-render (do NOT start a second copy); log /Users/benjaminoats/_desk/logs/J4651-render.log; done sentinel /Users/benjaminoats/_desk/logs/J4651-render.done (missing=still running, present=read exit code); full handoff in /Users/benjaminoats/_desk/J4651/HANDOFF.md. Released cleanly ahead of 25-min limit."
+        },
+        {
+          "at": "2026-12-04T09:15Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting on detached tmux J4651-render (1080p24 render, music mix, QA, NAS SHA-256 copy), then open WW2 PR and queue independent QA",
