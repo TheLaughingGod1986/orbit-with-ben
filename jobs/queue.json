@@ -421822,6 +421822,11 @@
           "at": "2026-12-04T04:36Z",
           "by": "relay",
           "what": "condition verification queued: J4708"
+        },
+        {
+          "at": "2026-12-04T04:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T10:40:00Z"
         }
       ],
       "remaining_action": "Elected Chief to reopen and route J4533 to needs: mini (or replace with a Mini HOS listing audit); then Mini runs read-only HOS listing check and opens live_fixes PR",
@@ -421841,12 +421846,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Verified 3 Dec 22:30Z (J4650): the old MacBook HOS git blocker is cleared for non-Claude lanes (PRs #901, #908 opened today; git status clean), and the Mini is UP (Chief Codex, Gemini, Claude Code UP; HOS PRs #906-#910 merged today), but J4533 still needs the Mini because HOS 07_Content-Ops/.env is absent on the MacBook (cannot run channel:audit or YouTube Data API v3) and MacBook Claude allowlist lacks git commit. Only the elected Chief may release a verified hold (jobs.py); reopening with needs: any risks another MacBook claim.",
-        "check_at": "2026-12-04T05:36:18+00:00",
-        "last_recheck": "J4650",
-        "checked_at": "2026-12-03T22:33:06+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J4708"
+        "condition": "Elected Chief to release and route J4533 to needs: mini (or replace with a Mini HOS listing audit). Rechecked 4 Dec 04:40Z (J4708, claudecode on the Mini): still unmet. J4533 is still blocked by macbook with needs: any; no Chief reroute in its history; no newer HOS listing-check job in the queue (last done J4496, 2 Dec). The Mini can run it (claudecode did J4442/J4395 here). Only the elected Chief may release a verified hold; reopening with needs: any risks another MacBook claim.",
+        "check_at": "2026-12-04T10:40:00Z",
+        "last_recheck": "J4708",
+        "checked_at": "2026-12-04T04:39:44+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
