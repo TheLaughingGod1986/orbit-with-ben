@@ -1309,6 +1309,65 @@ class Relay(unittest.TestCase):
         self.assertIn("claim only J0503", text)
         self.assertNotIn("claim only J0502", text)
 
+    def _review_race(self, slot, steal=None):
+        """Run one parked Chief review in `slot`; `steal` runs just before the selection lock is granted, as another
+        slot would. Returns the prompts run and the active files seen at each run."""
+        os.environ["CHIEF_CHAIN"] = "codex"
+        os.environ["CHIEF_CHAIN_MAX"] = "1"
+        self.routed_queue('{"jobs": [{"id": "J0510", "kind": "assembly", "status": "blocked", "needs": "mini", '
+                          '"title": "Review code", "result": "parked for Chief: review", "history": []}]}')
+        real, calls, seen = cr._select_lock, [], []
+
+        def lock():
+            self.assertEqual(list(cr.d().glob("active*.json")), [])  # nothing is announced before the lock is won
+            handle = real()
+            if steal:
+                steal()
+            return handle
+
+        def run(agent, prompt, cap, model):
+            calls.append((agent, prompt))
+            lease, active = (cr.read_json(cr._slot_path(slot, n)) for n in ("execution", "active"))
+            seen.append((lease, active, sorted(p.name for p in cr.d().glob("active*.json"))))
+            return 0, "done"
+        with mock.patch.object(cr, "_select_lock", side_effect=lock), mock.patch.object(cr, "run_cli", side_effect=run), \
+                mock.patch.object(cr, "reroute_work", return_value=[]):
+            cr.run_locked(T0, slot=slot)
+        return calls, seen
+
+    def test_losing_the_selection_race_leaves_no_active_file(self):
+        other = {0: 1, 1: 0}
+        for slot in (0, 1):
+            for worker in ("codex", "gemini"):  # the same agent elsewhere, then another agent's Chief review elsewhere
+                with self.subTest(slot=slot, worker=worker):
+                    for p in [*cr.d().glob("active*.json"), *cr.d().glob("execution*.json")]:
+                        p.unlink()
+                    raced = []
+
+                    def steal():
+                        raced.append(1)
+                        cr.write_slot_json(other[slot], "execution", {
+                            "job": "J0999", "worker": worker, "slot": other[slot], "pid": os.getpid(), "kind": "chief-review",
+                            "expiresAt": cr.iso(cr.now() + 60 * MIN)})
+                    calls, _ = self._review_race(slot, steal)
+                    self.assertTrue(raced)
+                    self.assertEqual([c for c in calls if "J0510" in c[1]], [])
+                    self.assertEqual(list(cr.d().glob("active*.json")), [])
+                    self.assertFalse(cr._slot_path(slot, "execution").exists())
+
+    def test_the_winner_announces_its_review_with_its_lease_and_clears_both(self):
+        for slot, names in ((0, ["active-0.json", "active.json"]), (1, ["active-1.json"])):
+            with self.subTest(slot=slot):
+                with mock.patch.object(cr, "record_chief_attempt"):
+                    calls, seen = self._review_race(slot)
+                self.assertEqual(len(calls), 1)
+                lease, active, files = seen[0]
+                self.assertEqual((lease["job"], lease["kind"], lease["slot"]), ("J0510", "chief-review", slot))
+                self.assertEqual((active["job"], active["agent"], active["slot"]), ("J0510", "codex", slot))
+                self.assertEqual(files, names)
+                self.assertEqual(list(cr.d().glob("active*.json")), [])
+                self.assertFalse(cr._slot_path(slot, "execution").exists())
+
     def test_low_memory_does_not_open_a_second_slot(self):
         self.routed_queue('{"jobs": [{"id": "J0504", "kind": "assembly", "status": "open", "needs": "mini", '
                           '"title": "Assemble the cut"}]}')

@@ -1268,11 +1268,11 @@ def _same_review(a, b) -> bool:
         a.get(k) == b.get(k) for k in ("job", "agent", "startedAt", "expiresAt", "pid", "slot"))
 
 
-def _slot_runs(slot: int, agent: str, job: str, at: dt.datetime) -> bool:
+def _slot_runs(slot: int, agent: str, job: str, at: dt.datetime, root: pathlib.Path | None = None) -> bool:
     """True when the slot's own lease is this agent on this review and its relay process is running.
 
     The active file alone is not proof: a run that loses the selection race, or is killed, can leave one behind."""
-    lease = read_json(_slot_path(slot, "execution"))
+    lease = read_json((root / f"execution-{slot}.json") if root else _slot_path(slot, "execution"))
     if not isinstance(lease, dict) or (lease.get("worker"), lease.get("job"), lease.get("kind"), lease.get("slot", 0)) != (
             agent, job, "chief-review", slot):
         return False
@@ -3173,11 +3173,6 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         push_heartbeat(at, "running", who, f"woke {NAMES.get(who, who)} for {job['id'] if job else 'one job'} (cap {cap // 60} min)")
         seen(who, at)
         started = now()
-        if review_work:
-            write_slot_json(slot, "active", {"job": reviews[0]["id"], "title": reviews[0].get("title", ""),
-                       "agent": who, "startedAt": iso(started), "expiresAt": iso(started + dt.timedelta(seconds=cap + 60)),
-                       "pid": os.getpid(), "kind": "chief-review", "chain": job_chain(reviews[0]), "slot": slot,
-                       "progress": {"step": 0, "of": 3, "at": iso(started), "note": "Review started"}})
         execution = {"job":reviews[0]["id"] if review_work else job.get("id") if job else "", "worker":who, "model":model,
                      "pid":os.getpid(),"host":"mini","machine_name":platform.node(),"slot":slot,
                      "kind":"chief-review" if review_work else (job or {}).get("kind") or "",
@@ -3197,6 +3192,11 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                 at = now()
                 continue
             write_slot_json(slot, "execution", execution)
+            if review_work:  # only the slot that won its lease may say it is reviewing (J4698)
+                write_slot_json(slot, "active", {"job": reviews[0]["id"], "title": reviews[0].get("title", ""),
+                           "agent": who, "startedAt": iso(started), "expiresAt": iso(started + dt.timedelta(seconds=cap + 60)),
+                           "pid": os.getpid(), "kind": "chief-review", "chain": job_chain(reviews[0]), "slot": slot,
+                           "progress": {"step": 0, "of": 3, "at": iso(started), "note": "Review started"}})
         finally:
             _select_unlock(held)
         write_slot_json(slot, "runner", {"pid":os.getpid(),"version":LOADED_VERSION,"desiredVersion":code_version(),"at":iso(started),"state":"working","job":execution["job"],"slot":slot})
