@@ -441761,20 +441761,35 @@
           "at": "2026-12-04T15:47Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:47Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile reserved Short dates and finish the schedule records repair",
+      "remaining_action": "Read the full scheduled calendar and existing reservations",
       "due": "2026-12-05T10:00:00Z",
       "kind": "assembly",
       "plain": "Correct conflicting planned Short dates for Uranus and Pluto",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T15:47Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read full calendar",
+          "Reconcile reservations",
+          "Validate records",
+          "Return repair for review"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029",
+        "OWB:031",
+        "OWB:033",
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
