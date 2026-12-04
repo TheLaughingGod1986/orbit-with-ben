@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4748 | mini | blocked | gemini | – | studio · OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line |  |
 | J4749 | mini | blocked | gemini | – | 029 upload · studio · OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec |  |
 | J4750 | mini | open | – | – | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
+| J4751 | mini | open | – | – | review · Verify condition for J4684 |  |
 
 Recently finished:
 
