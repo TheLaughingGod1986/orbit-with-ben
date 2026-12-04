@@ -432849,9 +432849,14 @@
           "at": "2026-12-04T01:14Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified clean local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt, 8/8 NAS SHA-256 hashes intact, and locked text hash intact; condition remains UNMET"
+        },
+        {
+          "at": "2026-12-04T01:15Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Updated J4437 input hold (--recheck J4655, next check 2026-12-04T08:00:00Z); preserving J4438/J4439 dependencies and J4423 hold"
         }
       ],
-      "remaining_action": "Updating J4437 wait hold (--recheck J4655), closing J4655, and posting report on studio thread #1353",
+      "remaining_action": "Closing J4655 and posting studio thread report",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -432866,9 +432871,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-04T01:14Z",
+        "at": "2026-12-04T01:15Z",
         "by": "gemini",
         "plan": [
           "Inspect J4437 history & orders",
@@ -432876,7 +432881,7 @@
           "Verify commit & NAS file hashes",
           "Update J4437, finish J4655 & post report"
         ],
-        "note": "Verified clean local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt, 8/8 NAS SHA-256 hashes intact, and locked "
+        "note": "Updated J4437 input hold (--recheck J4655, next check 2026-12-04T08:00:00Z); preserving J4438/J4439 dependencies and J44"
       },
       "taskKeys": [
         "OWB:031"
