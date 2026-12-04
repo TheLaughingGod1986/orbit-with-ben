@@ -442462,21 +442462,33 @@
           "at": "2026-12-04T17:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T17:32Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading expected upload package and inspecting Studio on CDP 9222",
       "due": "2026-12-04T19:31:00Z",
       "kind": "studio",
       "launch": "OhdDVA9kWBk@6",
       "plain": "Check how \"What Would Happen If the Moon Stopped Moving?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T17:31Z",
+        "of": 4,
+        "at": "2026-12-04T17:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read expected upload package",
+          "Check Studio details & faults",
+          "Read 6h Analytics numbers",
+          "Record, judge, and close or park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4764",
