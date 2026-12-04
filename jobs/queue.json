@@ -442150,13 +442150,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T16:23Z",
-      "eta": "2026-12-04T18:23Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "",
+      "result": "Waiting for: Wait until 2026-12-07T12:00Z (48h maturity of BTuL_QBbEgY from 5 Dec 11:30Z and post-air of fpc_Z3RkN_U at 7 Dec 11:30Z) before running pre-air Rule 35 check #1 for Gliese 9 Dec lsOCcIYCud0 (J4756 PR #1715); zero writes performed",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -442172,6 +442172,16 @@
           "at": "2026-12-04T16:26Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Verified J4756 PR #1715 baseline; earliest check is 2026-12-07T12:00Z; installing typed date wait"
+        },
+        {
+          "at": "2026-12-04T16:26Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait until 2026-12-07T12:00Z (48h maturity of BTuL_QBbEgY from 5 Dec 11:30Z and post-air of fpc_Z3RkN_U at 7 Dec 11:30Z) before running pre-air Rule 35 check #1 for Gliese 9 Dec lsOCcIYCud0 (J4756 PR #1715); zero writes performed"
+        },
+        {
+          "at": "2026-12-04T16:26Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-07T12:00:00Z"
         }
       ],
       "remaining_action": "At 2026-12-07T12:00Z verify fpc_Z3RkN_U Public and BTuL_QBbEgY 48h stayed-to-watch >= 32.5% before lsOCcIYCud0 airs 9 Dec",
@@ -442198,7 +442208,13 @@
         "OWB:029",
         "OWB:032",
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Wait until 2026-12-07T12:00Z (48h maturity of BTuL_QBbEgY from 5 Dec 11:30Z and post-air of fpc_Z3RkN_U at 7 Dec 11:30Z) before running pre-air Rule 35 check #1 for Gliese 9 Dec lsOCcIYCud0 (J4756 PR #1715); zero writes performed",
+        "check_at": "2026-12-07T12:00:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
