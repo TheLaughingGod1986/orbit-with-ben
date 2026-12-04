@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4646 | gemini | blocked | claudecode | – | 019 sources · facts · WW2 019: independent full v02 claims and visual-cue recheck |  |
 | J4647 | mini | open | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
-| J4648 | mini | blocked | gemini | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
+| J4648 | mini | open | – | – | 015 upload · studio · Finish Higgins Boat Studio end screen and scheduled readback |  |
 | J4649 | mini | blocked | gemini | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
 | J4651 | mini | open (after J3989) | – | – | WW2:011 picture · assembly · WW2 011 P-51 Mustang: build picture package and first cut v01 from passed narration |  |
 | J4653 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4639: Settle nine unposted Flow charges blocking generation | J4639 |

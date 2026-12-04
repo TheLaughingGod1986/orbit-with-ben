@@ -432261,13 +432261,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T21:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:32Z",
-      "result": "parked for Chief: Studio end screen (Subscribe: Field Order History + Playlist PLPPi-oWEDYtA, 22:01:14-22:21:14), AI-use Yes, no Premiere, single ONE RAMP thumbnail (no T&C) and Private scheduled 2026-12-08T17:00:00Z verified after reload + Data API on FY9D-R2ORPo; ww2 PR #299 ready for Chief merge (PR #293 already merged J4629 delivery)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:32Z",
@@ -432318,26 +432318,17 @@
           "at": "2026-12-03T23:09Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T01:23Z",
+          "by": "claudecode",
+          "what": "reopened: Acting-Chief delegate closing: PASS, PR #299 merged"
         }
       ],
       "remaining_action": "Parking ww2 PR #299 for Chief merge and posting report",
       "due": "2026-12-04T17:00:00Z",
       "kind": "studio",
       "plain": "Finish the Higgins Boat end screen and check its scheduled listing",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-03T21:16Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect delivery records & CDP",
-          "Verify live API & Studio listing",
-          "Add end screen & check AI/schedule",
-          "Reload & verify live state",
-          "Push readback & hand off merge"
-        ],
-        "note": "Opened ww2 PR #299 (gemini/J4648-higgins-studio-finish, 970dc6b) with J4648_STUDIO_READBACK_v04.json, status.json and UP"
-      },
       "taskKeys": [
         "WW2:015"
       ],
