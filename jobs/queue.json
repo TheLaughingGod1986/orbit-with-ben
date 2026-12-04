@@ -429423,8 +429423,8 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -429450,17 +429450,16 @@
           "at": "2026-12-03T18:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T17:35:00Z"
+        },
+        {
+          "at": "2026-12-04T17:40Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-04T17:35:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Waiting for the next dated St Nazaire read",
       "kind": "studio",
-      "plain": "Check the next available audience report for St Nazaire",
-      "hold": {
-        "type": "date",
-        "condition": "J4600 requested fresh observation window; no collection before 4 December 17:35 UTC. Then verify actual data availability.",
-        "check_at": "2026-12-04T17:35:00Z",
-        "release": "auto"
-      }
+      "plain": "Check the next available audience report for St Nazaire"
     },
     {
       "id": "J4607",
