@@ -445702,16 +445702,21 @@
           "at": "2026-12-04T23:10Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified J4794-voice.done exit code 0, TAKE.json text parity with locked NARRATION_v03.txt, and verified NAS copy at J4794_v03"
+        },
+        {
+          "at": "2026-12-04T23:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified all 17 NAS SHA-256 hashes, WAV/MP3 decode & loudness (-19.4 LUFS/-3.5 dBTP WAV; -19.9 LUFS/-3.9 dBTP MP3), opening timings (concrete 0:20.82, promise 0:35.20-0:45.72, Kaiser 0:46.56-1:03.00), 53 Scribe mismatches timed, and settled balance 81842/128179 logged"
         }
       ],
-      "remaining_action": "Running settled ElevenLabs balance, spend ledger, audio technical checks, opening timings, and Scribe mismatch audit",
+      "remaining_action": "Writing VO_REPORT.md, metadata and status vo:review in clean worktree, opening records PR, and queuing independent audio review",
       "due": "2026-12-17T18:00:00Z",
       "kind": "vo",
       "plain": "Recording the corrected Liberty ships narration in Ben’s voice",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-04T23:10Z",
+        "at": "2026-12-04T23:13Z",
         "by": "gemini",
         "plan": [
           "Verify script and full voice budget",
@@ -445719,7 +445724,7 @@
           "Verify words and technical audio",
           "Preserve masters and queue listening review"
         ],
-        "note": "Verified J4794-voice.done exit code 0, TAKE.json text parity with locked NARRATION_v03.txt, and verified NAS copy at J47"
+        "note": "Verified all 17 NAS SHA-256 hashes, WAV/MP3 decode & loudness (-19.4 LUFS/-3.5 dBTP WAV; -19.9 LUFS/-3.9 dBTP MP3), open"
       },
       "taskKeys": [
         "WW2:012"
