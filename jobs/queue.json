@@ -438068,16 +438068,21 @@
           "at": "2026-12-04T07:15Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Read OWB Studio via CDP 9223: 21 longs + 100 Shorts (incl. new Short 71tXqugE-AI)"
+        },
+        {
+          "at": "2026-12-04T07:16Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Read HOS Studio via CDP 9460: 9 longs + 39 Shorts (incl. new long wiyfRnsTfTY)"
         }
       ],
-      "remaining_action": "Read HOS Studio lifetime metrics via CDP 9460",
+      "remaining_action": "Write studio_ctr files in clean worktree, run studio_reach.py morning and analytics-report.ts",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T07:15Z",
+        "at": "2026-12-04T07:16Z",
         "by": "gemini",
         "plan": [
           "Check browsers and Studio scripts",
@@ -438086,7 +438091,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and finish"
         ],
-        "note": "Read OWB Studio via CDP 9223: 21 longs + 100 Shorts (incl. new Short 71tXqugE-AI)"
+        "note": "Read HOS Studio via CDP 9460: 9 longs + 39 Shorts (incl. new long wiyfRnsTfTY)"
       }
     }
   ],
