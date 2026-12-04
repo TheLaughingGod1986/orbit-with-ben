@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4681 | mini | blocked | macbook | – | studio · First-day check at 6 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
-| J4682 | mini | claimed | codex | 2026-12-04T02:23Z | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
+| J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4683 | mini | open | – | – | 011 picture · for gemini · review · `gemini-argon` · J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool | https://github.com/TheLaughingGod1986/history-of-science/pull/916 |
 
 Recently finished:
