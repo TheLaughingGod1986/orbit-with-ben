@@ -444599,9 +444599,14 @@
           "at": "2026-12-04T22:03Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read WW2 studio/RULES.md, chief_relay status (Chief: Codex), and J4461/J3536 queue records"
+        },
+        {
+          "at": "2026-12-04T22:06Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified 22:06Z: 012 6/6 (19ce57e) & NARRATION_v02 SHA match, still no Rule-6 1,200-word read or Chief ruling across ww2 #313, OWB #1720, queue, #1353"
         }
       ],
-      "remaining_action": "Checking ww2-channel PRs, git log, OWB queue, and studio thread for 012 first-1,200-word read and Chief ruling",
+      "remaining_action": "Queueing Chief reopen/ruling job and updating J4461 hold with --recheck J4783",
       "kind": "review",
       "recheck_of": "J4461",
       "due": "2026-12-04T23:01:52+00:00",
@@ -444615,9 +444620,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T22:03Z",
+        "at": "2026-12-04T22:06Z",
         "by": "gemini",
         "plan": [
           "Read rules and J4461 history",
@@ -444625,7 +444630,7 @@
           "Update J4461 wait/reopen state",
           "Close J4783 and post report"
         ],
-        "note": "Read WW2 studio/RULES.md, chief_relay status (Chief: Codex), and J4461/J3536 queue records"
+        "note": "Verified 22:06Z: 012 6/6 (19ce57e) & NARRATION_v02 SHA match, still no Rule-6 1,200-word read or Chief ruling across ww2"
       },
       "taskKeys": [
         "WW2:012"
