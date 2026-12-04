@@ -440948,15 +440948,20 @@
           "at": "2026-12-04T14:43Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Applied approved description link via redescribe-videos.ts (fixed:true); Studio Related video save to G5uMANXHtNU blocked by Google 'Verify that it's you' reauth dialog on CDP 9223 (captured evidence; did not bypass)"
+        },
+        {
+          "at": "2026-12-04T14:44Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Hard-reload readback PASS: description is 1876 chars / d927001fa1a3... across Studio DOM, Creator API, and Data API v3; all protected fields unchanged; Related remains null pending Google Studio 'Verify that it's you' reauth"
         }
       ],
-      "remaining_action": "Hard-reload Studio CDP 9223 and read back Data API v3 + Studio fields",
+      "remaining_action": "Generate sanitized receipts, update local records in clean worktree, and open PR for Chief review",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T14:43Z",
+        "at": "2026-12-04T14:44Z",
         "by": "gemini",
         "plan": [
           "Preflight Studio and SVS 5587",
@@ -440965,7 +440970,7 @@
           "Update local records and evidence",
           "Push receipt and report"
         ],
-        "note": "Applied approved description link via redescribe-videos.ts (fixed:true); Studio Related video save to G5uMANXHtNU blocke"
+        "note": "Hard-reload readback PASS: description is 1876 chars / d927001fa1a3... across Studio DOM, Creator API, and Data API v3; "
       },
       "taskKeys": [
         "OWB:031"
