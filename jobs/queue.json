@@ -442105,9 +442105,14 @@
           "at": "2026-12-04T16:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T16:23Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review PR #1715 and rule on Mercury 15 Jan 0-buffer live violation plus J4691 maturity note",
+      "remaining_action": "Reviewing the January Shorts spacing audit and existing checks",
       "due": "2026-12-08T18:00:00Z",
       "kind": "chief",
       "plain": "Rule on Mercury 15 Jan 0-buffer live spacing violation, J4691/J4678 notes, and merge PR #1715",
@@ -442116,9 +442121,17 @@
         "of": 3,
         "at": "2026-12-04T16:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review audit and current dependencies",
+          "Decide spacing and coordinate checks",
+          "Record decision and finish handoff"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064",
+        "OWB:034",
+        "OWB:033"
+      ]
     },
     {
       "id": "J4760",
