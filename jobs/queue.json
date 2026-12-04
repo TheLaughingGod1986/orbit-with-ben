@@ -431264,14 +431264,27 @@
           "at": "2026-12-04T01:48Z",
           "by": "codex",
           "what": "reopened: J4633-only Chief decision recorded on PR 1468; merged after green CI. Reopen this review solely to claim and record completion; J4126 and other holds unchanged."
+        },
+        {
+          "at": "2026-12-04T01:49Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: User delegated this exact Chief review to codex; clear stale gemini worker pin to record completed ruling."
         }
       ],
       "remaining_action": "Parking J4633 for elected Chief (Codex): branch already published as draft PR #1468, diff privacy-clean, Chief must decide merge/keep and close J4126",
-      "for": "gemini",
+      "for": "codex",
       "kind": "review",
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "gpt-6-astra"
     },
     {
       "id": "J4634",
