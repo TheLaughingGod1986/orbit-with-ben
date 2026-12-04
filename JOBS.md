@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4672 | mini | open | – | – | assembly · Fix mechanical RPM false positives and refresh WW2 CI evidence |  |
 | J4673 | mini | blocked | claudecode | – | assembly · Repair slot-aware Chief review progress reporting |  |
 | J4674 | mini | blocked | gemini | – | 005 upload · studio · Facebook Reels live test with Meta's AI label (FOH St Nazaire clip), once Ben's Meta tokens are on the Mini |  |
-| J4676 | mini | open | – | – | review · Verify condition for J3937 |  |
+| J4676 | mini | claimed | gemini | 2026-12-04T03:17Z | review · Verify condition for J3937 |  |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4681 | mini | blocked | macbook | – | studio · First-day check at 6 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
