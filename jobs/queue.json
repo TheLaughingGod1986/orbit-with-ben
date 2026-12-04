@@ -419712,9 +419712,14 @@
           "at": "2026-12-04T03:30Z",
           "by": "relay",
           "what": "condition verification queued: J4701"
+        },
+        {
+          "at": "2026-12-04T03:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T10:30:00Z"
         }
       ],
-      "remaining_action": "J4550 exact v02 staged: HOS:ASK:J4550 Play/hash verified; package ready. Await explicit Ben phone watch approval; no air date, upload or schedule. Existing hold retained.",
+      "remaining_action": "Chief closes J4511 as done: its Short is approved and scheduled for 13 December",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -419735,10 +419740,12 @@
         "HOS:009"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.",
-        "check_at": "2026-12-04T04:30:52+00:00",
-        "recheck_task": "J4701"
+        "type": "input",
+        "condition": "Elected Chief closes J4511 as done. The recorded repair/review condition is MET (J4701, 4 Dec): v02 repair J4526 and independent review J4527 done; NAS master re-hashed 1943218bd93a, matching J4527; Codex Short PASS on desk 7373142728 (J4529); HOS PRs 889/892/898/899 merged; Ben OK'd the watch card (J4550), recorded 3 Dec 15:51Z; J4587 recorded Private TRkMMfqGez4 scheduled 2026-12-13T11:30Z. Do NOT reopen for a new build: the Short is delivered. Workers cannot release a verified hold.",
+        "check_at": "2026-12-04T10:30:00Z",
+        "last_recheck": "J4701",
+        "checked_at": "2026-12-04T03:34:38+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-03T07:34Z"
     },
