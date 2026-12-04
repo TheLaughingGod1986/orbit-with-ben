@@ -434381,15 +434381,20 @@
           "at": "2026-12-04T01:57Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Resumed after PR #1696 merged at 2aae8075d56f4d09fa7a94c161988aea2ebf0971; preparing isolated WW2 pin PR"
+        },
+        {
+          "at": "2026-12-04T02:00Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: WW2 PR #304 opened and green (run 47247922305 on exact head 9e0b35a937f389c637afde8e1ee098be3b158bac, .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971); parking for Chief merge before #289/#300 re-runs"
         }
       ],
-      "remaining_action": "Open WW2 pin PR to OWB commit 2aae8075d56f4d09fa7a94c161988aea2ebf0971 and wait for green CI before Chief merge and #289/#300 re-runs",
+      "remaining_action": "Chief review and merge WW2 PR #304 (head 9e0b35a937f389c637afde8e1ee098be3b158bac), then reopen J4672 to run genuine CI on #289 and #300 and hand results to Chief",
       "kind": "assembly",
       "plain": "Fix checks that mistake engine speed for income",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-04T01:57Z",
+        "at": "2026-12-04T02:00Z",
         "by": "gemini",
         "plan": [
           "Fix scanner and tests",
@@ -434397,7 +434402,7 @@
           "Update ww2 pin and re-run checks",
           "Hand results to Chief"
         ],
-        "note": "Resumed after PR #1696 merged at 2aae8075d56f4d09fa7a94c161988aea2ebf0971; preparing isolated WW2 pin PR"
+        "note": "WW2 PR #304 opened and green (run 47247922305 on exact head 9e0b35a937f389c637afde8e1ee098be3b158bac, .studio checked ou"
       }
     },
     {
