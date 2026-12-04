@@ -441907,20 +441907,29 @@
           "at": "2026-12-04T16:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T16:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Privacy-review the local ruling, publish it and return the exact PR head for Chief merge",
+      "remaining_action": "Privacy-review commit 37128b80dd and push it to PR 1713",
       "due": "2026-12-05T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the reviewed Short calendar correction for final merge",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T16:06Z",
+        "of": 4,
+        "at": "2026-12-04T16:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J4755 and PR state",
+          "Privacy review of full diff",
+          "Push branch to PR 1713",
+          "Park merge for Chief"
+        ]
       }
     },
     {
