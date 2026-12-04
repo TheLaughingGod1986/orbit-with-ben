@@ -80,7 +80,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
-| J4554 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4554 | mini | claimed | macbook-2 | 2026-12-04T11:03Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
