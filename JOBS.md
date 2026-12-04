@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4748 | mini | blocked | gemini | – | studio · OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line |  |
 | J4749 | mini | blocked | gemini | – | 029 upload · studio · OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec |  |
 | J4750 | mini | claimed | gemini | 2026-12-04T15:41Z | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
-| J4752 | mini | claimed | claudecode | 2026-12-04T17:18Z | review · Verify condition for J4581 |  |
 
 Recently finished:
 
+- J4752 done: Verify condition for J4581 (J4581 condition met: nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4581 hold was updated via wait --recheck J4752 for the Chief to close. Nothing printed, no spend.)
 - J4751 done: Verify condition for J4684 (Condition not met: 15:09:49Z read-only CDP cookie-name read found no Facebook login cookie (c_user/xs) in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4751, next check 2026-12-04T21:10Z. Nothing opened, posted or changed; zero spend. Ben's own Meta sign-in on the Mini is still the external blocker.)
 - J4747 done: WW2 011 P-51 Mustang: v02c swapping the two unproven USAAF prints (S044, S053) (Completed v02c two-shot patch; WW2 PR #313 at fef3739. Exact 498 frames replaced, other 32688 decoded frames and encoded audio identical. Full decode, picture/polish gates, 16-file NAS checksum verification, 2 focused tests and exact-head privacy checks pass. Independent editorial review J4734 remains; codex is a producer. No upload, scheduling or spend.)
 - J4745 done: Verify condition for J4722 (Mini Git and source access verified: clean WW2 worktree at c9141a5 and NASA PDF HTTP 200. Recorded evidence via J4722 wait --recheck J4745. Parent remains held because only elected Chief can release verified holds; no script, VO, spend or live changes.)
@@ -120,4 +120,3 @@ Recently finished:
 - J4741 done: Verify condition for J3937 (Condition remains unmet: no later publication approval or Chief closure through thread 7412292342. J4714 ruling 7404696034 explicitly preserves restrictions. Both local commits intact, all three source hashes match, no matching remote branches. J3937 kept blocked using recheck J4741, next check 4 Dec 2026 19:10Z. Chief may approve publication or close as superseded by PR 1708; no analytics publication, live changes or spend.)
 - J4740 done: Chief: review J4105 U-boat Short 7-day read PR #311 and J4397 Pilot 2 packaging decision (done)
 - J4739 done: Verify condition for J4423 (J4423 condition still unmet: J4437 blocked on publication clearance (no remote branch/PR), J4438 and J4439 open/unstarted. J4423 kept held, next check 2026-12-04T18:00Z.)
-- J4738 done: Verify condition for J3870 (Condition unmet: the 3 Dec 19:00Z Chief score decision (OWB 50d4d741da, scores.json WW2:016 note) held 016 at 2/6 (competition 59, 100k+ channel in lane); no rename or re-score since. J3870 kept blocked, next check 7 Dec 12:00Z (Monday re-score).)
