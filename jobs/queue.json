@@ -1,5 +1,5 @@
 {
-  "next_id": 4682,
+  "next_id": 4683,
   "jobs": [
     {
       "id": "J0001",
@@ -434620,6 +434620,36 @@
           "Report and close/park"
         ]
       }
+    },
+    {
+      "id": "J4682",
+      "title": "J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "From J4659's HOLD (HOS PR 915, jobs/reviews/J4659/REPORT.md and jobs/reviews/J4658/REVIEW.md finding 1). Prepare, for independent review; apply nothing.\n1. Compatibility repair: make the deployed readers 02_Video-Projects/009_The-Falling-Moon-Gravity/07_Edit-Project/_mint_flow_v05_tranche2.py (sha 07a813b7) and 010_Alvarez-Clay-Line-Dinosaurs/07_Edit-Project/_mint_flow_twelve_plates_j2268.py (sha 776d34c6) replay the existing session_blocked event with exactly the semantics of the 013 runner _mint_flow_v01_pass1.py (b1ad0a55). Unknown events must still fail closed. Do not edit the 013 runner: J4679 pins it. Tests must replay a COPY of the real account (and a copy with the proposed event), not only a synthetic ledger.\n2. Complete, bounded reader inventory: every deployed, worktree and detached copy on the Mini that opens the shared Flow account, plus active processes (known old copies: /private/tmp/J4550-stage, /private/tmp/hos-j4638-prep, /private/tmp/old011runner.py). Record sha and replay result for each; remove nothing, and list any copy that could write with an incompatible reader for the Chief to rule on.\n3. Guarded apply wrapper for HOS:008:P05:13_rods_spread:J2241:t1 only, using the PR 908 merged method and pure spend proposal: account WriterLock plus destination spend lock, hash-pinned before/after, deployment guard (step 2) refusing on any incompatible reader, dry-run by default, safe resume if only the account event was appended. Tests on temporary copies.\nOpen a HOS PR and hand it to the Chief for independent non-producer review. No merge, no live ledger or spend write, no generation, purchase, upload or schedule change. J4659, J4653, J4639, J4640, J4679 holds stay. HOS 011 pilot is due 5 Dec 18:00 UTC.\n",
+      "ref": "J4659",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T00:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T00:22Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the two old account readers and prepare the guarded correction tool for review",
+      "due": "2026-12-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead"
     }
   ],
   "focus": [

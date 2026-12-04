@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4680 | mini | claimed | claudecode | 2026-12-04T02:20Z | review · Verify condition for J4659 |  |
 | J4681 | mini | claimed | macbook | 2026-12-04T00:40Z | studio · First-day check at 6 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
+| J4682 | mini | open | – | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 
 Recently finished:
 
