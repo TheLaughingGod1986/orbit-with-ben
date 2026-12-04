@@ -445071,9 +445071,14 @@
           "at": "2026-12-04T22:36Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected PR #315 (open, 2 commits: J4785 draft + J4786 CLAIMS_CHECK_v03.md). J4786 returned 4 FLAGs (1 material, 3 minor) not yet applied to spoken text."
+        },
+        {
+          "at": "2026-12-04T22:39Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Completed Rule 6 first-300 (P1-P7, 306w) & ~1200 (P1-P28, 1251w) read, whole-film Rule 3/4 check, and exact SCRIPT/NARRATION parity check (2288w, 14107 chars, sha 892240ff). Editorial structure PASSES; lock FAILS because J4786's 4 FLAGs are not yet in text."
         }
       ],
-      "remaining_action": "Running parity check, word/timing measurements, and full Rule 6/3/4 read of NARRATION_v03",
+      "remaining_action": "Drafting VIEWER_TEST_v03.md with exact rewrite checklist and post-fix timing math",
       "kind": "review",
       "plain": "Read the rewritten Liberty Ships opening and lock the script if it passes",
       "rerouted_from": {
@@ -445085,9 +445090,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T22:36Z",
+        "at": "2026-12-04T22:39Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 315 & J4786 findings",
@@ -445095,7 +445100,7 @@
           "Confirm J3523 & J4786 fixes & write review",
           "Park protected lock/merge for Chief or submit notes"
         ],
-        "note": "Inspected PR #315 (open, 2 commits: J4785 draft + J4786 CLAIMS_CHECK_v03.md). J4786 returned 4 FLAGs (1 material, 3 mino"
+        "note": "Completed Rule 6 first-300 (P1-P7, 306w) & ~1200 (P1-P28, 1251w) read, whole-film Rule 3/4 check, and exact SCRIPT/NARRA"
       },
       "taskKeys": [
         "WW2:012"
