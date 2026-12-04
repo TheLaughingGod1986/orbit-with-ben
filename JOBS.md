@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4794 | mini | open (after J4792) | – | – | 012 vo · vo · WW2:012 replacement long narration from locked v03 | ww2-channel PR #315; J4792 CHIEF_LOCK_v03.md; merge 0ea42d4 |
+| J4794 | mini | claimed | gemini | 2026-12-05T01:08Z | 012 vo · vo · WW2:012 replacement long narration from locked v03 | ww2-channel PR #315; J4792 CHIEF_LOCK_v03.md; merge 0ea42d4 |
 
 Recently finished:
 
