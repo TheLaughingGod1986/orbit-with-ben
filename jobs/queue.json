@@ -440133,9 +440133,14 @@
           "at": "2026-12-04T12:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T12:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Check for a Chief score decision on WW2:017 since 3 Dec 18:30Z",
       "kind": "review",
       "recheck_of": "J3559",
       "mini_only": true,
@@ -440154,9 +440159,15 @@
         "of": 3,
         "at": "2026-12-04T12:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read 017 score and decisions",
+          "Check other gates",
+          "Record hold and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:017"
+      ]
     },
     {
       "id": "J4738",
