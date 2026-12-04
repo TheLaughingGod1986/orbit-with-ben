@@ -28,3 +28,9 @@ At the early check Mars NTVD6GWjVrU (8 January 11:30Z, parent 064) is only 24.5 
 J4760 owns the six other dates beginning 7 December 12:00Z. Do not duplicate it or alter its active claim. Its proposed 9-to-11 December Gliese move is a contingency, not an unconditional authorization: J3066 may occupy 11 December after Pluto goes public on 6 December. Re-read the real calendar and coordinate that reservation before any move; preserve Buffer synchronization and check the later Gliese/Titan coupling. A slot free on 4 December is not guaranteed free on 7 December.
 
 No YouTube/Buffer changes, public playback, spend or film-stage changes in J4759. Audio and moving-video perception are not required or claimed. Existing parent, Ben and production holds stay intact. Queue actions point to this ruling; a timed independent checkpoint ensures the zero-buffer issue is revisited before the final pre-air check.
+
+## Execution record
+
+- J3065, J4678 and J4691 remaining actions now point to this ruling; read-back confirmed all three are still blocked with their original check dates (6 December 18:05Z, 16 December 18:15Z, 9 January 12:00Z respectively).
+- Created J4761 as the independent 6 January read-only checkpoint, due 18:00Z. The relay claimed it for Gemini immediately after creation, before the typed date wait could be applied. Codex's wait/block attempts correctly refused to change another worker's claim. Gemini must retain the checkpoint with a date wait until 6 January 12:00Z; neither that early claim nor this decision proves future spacing.
+- The automatic approval reviewer rejected direct publication of this branch, stating it must go through Claude Code. Completed local branch codex/J4759 is handed to the established Claude Code privacy-review/publication route. The ruling is also reported on the studio thread so operational workers can read it before the file merges.
