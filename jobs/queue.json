@@ -1,5 +1,5 @@
 {
-  "next_id": 4782,
+  "next_id": 4783,
   "jobs": [
     {
       "id": "J0001",
@@ -444469,6 +444469,35 @@
         ],
         "note": "J4581 hold re-recorded (recheck J4781, check 2026-12-05T04:00Z); Chief asked on thread to close J4581"
       }
+    },
+    {
+      "id": "J4782",
+      "title": "J4773 selection lock: Newton gravity Short s06 spoken lines (HOS)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Selection lock for J4773 (HOS 009 s06, Newton universal-gravitation Short), required by the 21:40 Chief ruling on J4773 before any v02 render.\n\nRead ~/_desk/J4773/run9/SELECTION_v02.md (also committed on HOS branch gemini/j4773-hos009-s06-universal-gravity, PR #926, under 10_Shorts/J4773/v02/) and Gemini findings in GEMINI_FACTS.md beside it (two FLAGs: person-card years 1642-1727 vs 1643-1727 and the word physicist; title draft 1 promises a definition the cut lacks). Decide LOCK or FIX for the four-row spoken selection: Part 05 0.10-8.36 s + Part 04 67.90-70.50, 70.95-74.90, 75.15-78.95 s of the locked takes, original words intact. Check: subject and surprise near 1.5 s, real last-line-to-first-line loop (\"...same rule.\" -> \"Newton's law didn't stop at the Moon.\"), 16-19 s, no factual flag left open by Gemini. Record the decision in 10_Shorts/J4773/v02/SELECTION_LOCK.md on that branch.\n\nReviewer must not be claudecode (it made the selection). Text review only; spend nothing, no render, no upload. Not a Short PASS.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T21:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T21:57Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the proposed narration lines and Gemini's fact check for the Newton gravity Short, then lock them or send them back",
+      "kind": "review",
+      "plain": "Checking and locking which lines of the Newton gravity film's narration the new Short will use"
     }
   ],
   "focus": [
