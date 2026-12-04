@@ -441064,19 +441064,32 @@
           "at": "2026-12-04T14:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T14:48Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4748 for OWB:031 Short 5qw8oW5Pwpc; read proposal file and UPLOADS.json."
         }
       ],
-      "remaining_action": "OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line",
+      "remaining_action": "Reloading OWB Short 5qw8oW5Pwpc in Studio (CDP 9223) and checking live state and description before-hash",
       "due": "2026-12-04T20:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T14:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Reload Studio & check live state",
+          "Set related video & watch-next line",
+          "Save, reload & verify hashes",
+          "Update UPLOADS.json, open PR & report"
+        ],
+        "note": "Claimed J4748 for OWB:031 Short 5qw8oW5Pwpc; read proposal file and UPLOADS.json."
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4749",
