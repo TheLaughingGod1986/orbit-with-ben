@@ -421511,9 +421511,14 @@
           "at": "2026-12-03T21:23Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
+        },
+        {
+          "at": "2026-12-04T04:51Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4551 to publish the reviewed decision records after Claude Code sign-in, then verify elected-Chief merge",
+      "remaining_action": "Verify the astronaut decision records are merged after Claude Code publishes them",
       "kind": "chief",
       "plain": "Chief sign-off on the repaired astronaut weightlessness Short before Ben's watch",
       "escalated_at": "2026-12-03T04:30Z",
@@ -421533,12 +421538,9 @@
         "HOS:009"
       ],
       "hold": {
-        "type": "input",
-        "condition": "J4614 verified 3 Dec 21:25Z from the queue record: J4551 is still blocked on Ben restoring Claude Code's own login (claude auth login), with its own recheck J4615 queued; no PR or push for codex/J4529-short-pass at 461cb1c0 is recorded on J4551 or J4529. J4551 must publish via Claude Code after the sign-in, then the elected Chief merges. MacBook could not query GitHub directly (unattended git ls-remote and gh need approval). Prior internal Short PASS stands; Ben watch approval still required; no upload or schedule authorized.",
-        "check_at": "2026-12-04T09:00:00Z",
-        "last_recheck": "J4614",
-        "checked_at": "2026-12-03T21:23:59+00:00",
-        "checked_by": "macbook"
+        "type": "dependency",
+        "condition": "J4703 implements delegated ruling A at owner thread 7401587353. J4551 released and assigned to claudecode: publish reviewed 461cb1c0, preserve both status histories while merging main, run HOS checks, open PR against main, then elected Chief merges and records the link. J4529 stays held until that merge is verified. Sign-in is satisfied. Ben watch and delivery completed through J4550/J4587; this hold concerns only decision records.",
+        "check_at": "2026-12-04T09:00:00Z"
       }
     },
     {
