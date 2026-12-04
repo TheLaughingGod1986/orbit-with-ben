@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4723 | mini | open | – | – | review · HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path |  |
 | J4724 | mini | open | – | – | review · HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B) |  |
 | J4725 | mini | open | – | – | review · HOS Flow ledger: read Google's credit activity for 26-28 Nov and settle entry 9 (J4653 ruling C) |  |
-| J4726 | mini | open (after J4603) | – | – | 018 script · review · WW2 018 Stuka: fresh Rule-6 read of script v02 + changed-claims check |  |
+| J4726 | mini | claimed | claudecode | 2026-12-04T10:27Z | 018 script · review · WW2 018 Stuka: fresh Rule-6 read of script v02 + changed-claims check |  |
 
 Recently finished:
 
