@@ -445614,9 +445614,14 @@
           "at": "2026-12-04T23:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: no Short to build. Every locked HOS long already meets Test B (007: 2 aired; 008: 6; 009: 5; 006 exempt but has s08 PASS + 2 Willow Shorts; 004/005: 8+). 002 has no plates, 003 X-ray ruled FIX twice. Cancel and pause refill until 010 locks? Report: HOS desk #694 comment 7426627394; ~/_desk/J4793/report_run2.md"
+        },
+        {
+          "at": "2026-12-04T23:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T09:00:00Z"
         }
       ],
-      "remaining_action": "Counting 006's passed/aired search Shorts to decide 006 vs park",
+      "remaining_action": "Check for a real shortage of approved HOS Shorts and suitable locked footage before restarting this build.",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
@@ -445632,6 +445637,11 @@
           "Post desk #180 and park"
         ],
         "note": "Run 2 started: run 1 ruled out 009/003/002/007; checking 006 Test B count"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Codex covering — J4793 acting-Chief review, 4 December 2026.\n\nRuling: HOLD FOR NEW ELIGIBLE INPUT. No Short PASS. No cut was built by J4793 and no production completion is claimed. Keep this original job blocked, replacing the unanswered Chief request with a typed input hold; do not cancel it and let refill create another identical job.\n\nEvidence checked: J4793 body, result, complete history and both worker reports; HOS AGENTS.md Test B; HOS 007, 008 and 009 SHORTS_RELEASE.json; HOS 010 status.json; J0760/J2230 results and J4773 history. Test B starts at 007, with 005/006 retaining their existing plans. 007 has two recorded public search Shorts, 008 six release entries, and 009 five. These records support no current Test B deficit among those eligible completed longs. Counts of files or old versions are not counts of distinct passed Shorts. The worker's 004/005 totals are inventory observations, not fresh release approvals.\n\nCorrection to the suggested trigger: 010 already has both Shorts approved and privately uploaded (mpK3D6S7WLk and sMPlMuxK3YU), while its long picture/edit remain unfinished. Finishing or locking that long alone is NOT grounds to restart this backlog item. Its existing J3610/J3611 public-parent holds stay untouched.\n\nThe worker reports no usable 002 3D plates; I have not repeated that NAS search. J4773 records the rejected 003 picture route and the exhausted 15-minute 009 selection budget. Those stops remain in force. No fresh search of the same rejected material, film switch, generation or credit spend is authorized by this review.\n\nConcrete next step: the elected Chief verifies on 11 December 2026 at 09:00 UTC whether a specific eligible HOS long has a documented shortage of distinct approved search Shorts AND a completed locked VO/picture source suitable for a zero-spend 16–19-second cut. It may be checked earlier if those inputs actually change. Name the film, existing distinct Short ids/versions, missing angle, exact source locations and any prior rejection before reopening this same job for a bounded selection pass. If no eligible input exists, retain the hold and record a new dated verification. No automatic release on the date. An extra Short beyond Test B needs a separate explicit editorial scope; this is not a channel-wide stop on existing production or release jobs.\n\nRefill suppression is already implemented: scripts/refill.py do_refill excludes a backlog key while any matching job is open, claimed or blocked, including its never-empty fallback. Keeping J4793 blocked suppresses hos-short-from-locked without a code change or a second tracker.\n\nThis is a records/editorial review, not an audio or motion review. No demonstrated audio_input or moving_video_input in this session; no listening, motion, media KEEP or PASS claim. No money, upload, schedule, privacy, title or Buffer change. Nothing requires Ben.\n\nThread read to #7426646941.",
+        "check_at": "2026-12-11T09:00:00Z"
       }
     },
     {
