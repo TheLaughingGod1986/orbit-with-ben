@@ -438415,9 +438415,14 @@
           "at": "2026-12-04T08:08Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-04T08:12Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Completed Data API v3 + Studio CDP 9223 readback, chapter/cut checks, end screens, Related links, and 39 source URL checks; 0 fixes needed (J4699 live on 71tXqugE-AI)"
         }
       ],
-      "remaining_action": "Reading last 10 live OWB videos from YouTube Data API v3 and Studio CDP 9223",
+      "remaining_action": "Writing sanitized evidence + audit report in clean worktree and opening PR",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -438429,17 +438434,24 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-04T08:08Z",
+        "at": "2026-12-04T08:12Z",
         "by": "gemini",
         "plan": [
           "Read live listings via Data API & Studio CDP",
           "Verify chapters, sources, end screens & Related",
           "Write audit report & open PR",
           "Post summary & close or park job"
-        ]
-      }
+        ],
+        "note": "Completed Data API v3 + Studio CDP 9223 readback, chapter/cut checks, end screens, Related links, and 39 source URL chec"
+      },
+      "taskKeys": [
+        "OWB:031",
+        "OWB:028",
+        "OWB:032",
+        "OWB:026"
+      ]
     }
   ],
   "focus": [
