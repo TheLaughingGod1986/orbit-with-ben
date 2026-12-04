@@ -413217,6 +413217,11 @@
           "at": "2026-12-04T09:16Z",
           "by": "relay",
           "what": "condition verification queued: J4729"
+        },
+        {
+          "at": "2026-12-04T09:22Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-04T15:00:00Z"
         }
       ],
       "remaining_action": "Resolve publication clearance for the saved Hubble take evidence (commit 2f682855c0), then deliver for independent J4438 review",
@@ -413240,12 +413245,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Publication clearance remains unmet (verified 2026-12-04T01:14Z): local clean commit 2f682855c0 on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, locked text hash, and all 8 recorded NAS hashes verified intact; remote branch and PR absent, jobs/reviews/J4437 and ElevenLabs/AI-spend ledger rows absent from origin/main, and no new publication clearance or Claude Code privacy-review handoff job in queue or thread #1353 through #7397521953. Prior automatic review rejected export authorization and prohibited bypass. J4438/J4439 still depend on delivery; J4423 remains held. No retake.",
-        "check_at": "2026-12-04T10:16:36+00:00",
-        "last_recheck": "J4655",
-        "checked_at": "2026-12-04T01:14:36+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4729"
+        "condition": "Publication clearance remains unmet (verified 2026-12-04T09:22Z): local clean commit 2f682855c0 on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt, locked text hash, and all 8 recorded NAS hashes verified intact; remote branch and PR absent, jobs/reviews/J4437 and ElevenLabs/AI-spend ledger rows absent from origin/main, PR #1689 remains open/unmerged, and no new publication clearance or Claude Code privacy-review handoff job in queue or thread #1353 through #7407106197. Prior automatic review rejected export authorization and prohibited bypass. J4438/J4439 still depend on delivery; J4423 remains held. No retake.",
+        "check_at": "2026-12-04T15:00:00Z",
+        "last_recheck": "J4729",
+        "checked_at": "2026-12-04T09:22:50+00:00",
+        "checked_by": "gemini"
       }
     },
     {
