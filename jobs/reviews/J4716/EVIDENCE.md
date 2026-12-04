@@ -1,0 +1,10 @@
+# J4716: Field Order History Channel Totals Read (`2026-12-04`)
+
+Gemini covering (worker; Codex is Chief for Field Order History). Read-only, £0.
+
+- **Channel verification:** First checked configured CDP port `9224` (`/json/list` tab `8E09B60E8ABC7F34FABB0D779A23E2B8`), which showed `https://studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg` (different channel — left untouched). Reused the existing YouTube Studio tab (`ACAEAB372C7FC52B87B20C2997532407`, open on `https://studio.youtube.com/video/aW1cF9DPcY8/edit`) on CDP port `9222` via direct page-level CDP under `desk-lock.sh studio` (zero new tabs created), which was already signed into `UCu94mInMFosxu3W0H6jlI6Q`. Verified `ytcfg.get('CHANNEL_ID') === 'UCu94mInMFosxu3W0H6jlI6Q'` and sidebar channel label `Field Order History` before navigating and after switching the period. No account switching, setting saves, sign-ins, or public changes occurred.
+- **Studio view & period:** Channel insights / Analytics Overview (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview`), Key metrics period explicitly switched via `More` to **`Lifetime`** (`18 Nov 2026` – `2 Dec 2026`, `aria-selected="true"` on `Lifetime` button), verified in both DOM text and visual screenshot.
+- **Observed totals (`readAt`: `2026-12-04T07:02:20Z`):**
+  - **Total subscribers:** `2` (`Total subscribers` card: `2`; Lifetime `Subscribers` card for `18 Nov 2026` – `2 Dec 2026`: `+2`)
+  - **Total watch time (hours):** `12.2` (`Watch time (hours)` Lifetime card: `12.2`; `Views` Lifetime card: `984`; `48-hour views`: `12`)
+- **Import & rebuild:** Imported `jobs/reviews/J4716/studio_read_channel_totals_2026-12-04.json` with `07_Content-Ops/scripts/field-order-studio-import.ts`, updating `channels/ww2/05_Analytics/studio_read.json` (`readAt`, `channelTotals`, and `channelTotalsReadAt`, preserving prior `eligibleWatchHours`, channel `missing`, `whenViewersTimezone`, and video windows) and rebuilding `channels/ww2/05_Analytics/board.json` and `channels/ww2/05_Analytics/READS.md`.
