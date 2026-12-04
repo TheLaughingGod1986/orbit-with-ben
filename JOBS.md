@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4773 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4788 | mini | blocked | claudecode | – | review · J4773 selection lock v03: Moon-is-falling Short s06 spoken lines (HOS) |  |
-| J4791 | mini | open | – | – | 012 script · script · WW2:012 apply J4786/J4787 fixes to v03 script and recompute parity | ww2-channel PR #315 |
+| J4791 | mini | claimed | macbook-2 | 2026-12-05T00:43Z | 012 script · script · WW2:012 apply J4786/J4787 fixes to v03 script and recompute parity | ww2-channel PR #315 |
 | J4792 | mini | open (after J4791) | – | – | 012 script · chief · Chief: verify WW2:012 v03 fixes, merge PR #315, lock script and queue replacement VO | ww2-channel PR #315 |
 
 Recently finished:
