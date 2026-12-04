@@ -124,7 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4693 | any | open | – | – | chief · Chief: rescope J4101 now film 006's 48-hour read (J3947) is cancelled |  |
 | J4694 | mini | claimed | macbook | 2026-12-04T03:03Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4696 | mini | claimed | gemini | 2026-12-04T04:10Z | 011 picture · for gemini · review · `gemini-argon` · J4689: complete independent Mini verification of HOS PR 916 | J4689 |
-| J4697 | mini | open | – | – | review · Verify condition for J4689 |  |
+| J4697 | mini | claimed | claudecode | 2026-12-04T04:11Z | review · Verify condition for J4689 |  |
 
 Recently finished:
 
