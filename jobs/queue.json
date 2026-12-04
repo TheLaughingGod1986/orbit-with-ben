@@ -431217,13 +431217,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T00:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T19:48Z",
-      "result": "parked for Chief: codex/J4126-frame-diagnosis (a41275ed76) is in orbit-with-ben (PUBLIC, not history-of-science; no J4126 branch in HOS) and was already pushed and opened as draft PR #1468 by claudecode under J4142 (29 Nov). Full line-by-line privacy audit of all 9 files (1,740 insertions, jobs/reviews/J4126/) is CLEAN (0 emails, 0 tokens/keys/IPs/revenue/Studio exports; 1 benign /Users project path in BUILDER.txt line 7; email & private-network ratchets 0 hits). PR #1468 is OPEN/draft/mergeable/clean with 0 CI checks (!jobs/** exclusion). Worker gemini cannot merge PR #1468 (and J4142/J4126 hold specifically require elected Chief to decide merge vs keep draft) or release/close J4126's verified hold (blocked by codex; elected Chief is Codex). Elected Chief: decide merge vs keep draft on OWB PR #1468, release J4126 hold and mark J4126 done, and close J4633. £0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T19:48Z",
@@ -431259,24 +431259,16 @@
           "at": "2026-12-04T00:31Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: codex/J4126-frame-diagnosis (a41275ed76) is in orbit-with-ben (PUBLIC, not history-of-science; no J4126 branch in HOS) and was already pushed and opened as draft PR #1468 by claudecode under J4142 (29 Nov). Full line-by-line privacy audit of all 9 files (1,740 insertions, jobs/reviews/J4126/) is CLEAN (0 emails, 0 tokens/keys/IPs/revenue/Studio exports; 1 benign /Users project path in BUILDER.txt line 7; email & private-network ratchets 0 hits). PR #1468 is OPEN/draft/mergeable/clean with 0 CI checks (!jobs/** exclusion). Worker gemini cannot merge PR #1468 (and J4142/J4126 hold specifically require elected Chief to decide merge vs keep draft) or release/close J4126's verified hold (blocked by codex; elected Chief is Codex). Elected Chief: decide merge vs keep draft on OWB PR #1468, release J4126 hold and mark J4126 done, and close J4633. £0."
+        },
+        {
+          "at": "2026-12-04T01:48Z",
+          "by": "codex",
+          "what": "reopened: J4633-only Chief decision recorded on PR 1468; merged after green CI. Reopen this review solely to claim and record completion; J4126 and other holds unchanged."
         }
       ],
       "remaining_action": "Parking J4633 for elected Chief (Codex): branch already published as draft PR #1468, diff privacy-clean, Chief must decide merge/keep and close J4126",
       "for": "gemini",
       "kind": "review",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-04T00:31Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J4126 and PR #1468 state",
-          "Audit full diff a41275ed76 for privacy",
-          "Check CI and merge/publish eligibility",
-          "Complete or park J4633 and update J4126"
-        ],
-        "note": "Verified OWB PR #1468 OPEN/draft/mergeable/clean with 0 CI checks (!jobs/** exclusion), zero J4126 email/private-network"
-      },
       "taskKeys": [
         "HOS:009"
       ]
