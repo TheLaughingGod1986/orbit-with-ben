@@ -435601,20 +435601,30 @@
           "at": "2026-12-04T01:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T01:50Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Review the revised tool after the repair job finishes",
+      "remaining_action": "Reading PR 917 findings, Chief FIX ruling, and full PR 916 diff",
       "due": "2026-12-04T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repaired credit correction tool before approval",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T01:49Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-04T01:50Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR 917, Chief ruling and PR 916 diff",
+          "Audit 009/010 exporter parity and pinned 013",
+          "Audit process guard, locks, approval and inventory",
+          "Run tests, real-copy checks, CI and privacy audit",
+          "Write review PR and report to Chief"
+        ]
       }
     },
     {
