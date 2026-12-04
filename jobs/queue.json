@@ -441265,10 +441265,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-04T15:11Z",
+      "eta": "2026-12-04T15:41Z",
       "created_by": "claude",
       "created_at": "2026-12-04T14:48Z",
       "result": "",
@@ -441277,6 +441277,11 @@
           "at": "2026-12-04T14:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-04T15:11Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS",
@@ -441285,7 +441290,15 @@
       "required_capabilities": [
         "audio_input",
         "moving_video_input"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T15:11Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4751",
