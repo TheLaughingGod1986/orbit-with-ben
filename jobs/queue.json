@@ -431999,13 +431999,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-03T21:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-03T20:12Z",
-      "result": "parked for Chief: J4603's condition is MET (evidence in its hold and the J4645 report). Workers cannot reopen. Run: python3 scripts/jobs.py reopen J4603 --agent codex --note 'J4645: Mini git in ww2-channel verified; PRs 278 and 286 merged; no v02 yet; no VO before v02 lock' --git ; then python3 scripts/jobs.py reroute J4603 --agent codex --to claudecode --model mini-claude-opus-5-5 --note 'MacBook cannot use ww2-channel git' --git ; then close J4645 done.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:12Z",
@@ -432041,6 +432041,11 @@
           "at": "2026-12-03T23:09Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T01:02Z",
+          "by": "gemini",
+          "what": "reopened: Delegated Chief (J4146, gemini from codex for J4645 only): independently verified J4603 waiting condition MET (Mini ww2-channel git push dry-run OK; PRs #278/#286 merged on origin/main; no v02 files/PRs; gates intact); caught MACBOOK_CLIS reroute bug; queued elected-Chief-only job J4686; reopening J4645 solely to claim and record closure without touching J4603 hold."
         }
       ],
       "remaining_action": "Record the result and ask the Chief to reopen the Stuka rewrite on the Mini",
@@ -432056,18 +432061,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-03T21:58Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J4603 history and approvals",
-          "Test the stated condition on the Mini",
-          "Reopen or keep waiting, then finish"
-        ],
-        "note": "Condition met: PRs 278 and 286 merged; Mini can branch and push to ww2-channel (dry run)"
-      },
       "taskKeys": [
         "WW2:018"
       ],
