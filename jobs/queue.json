@@ -1,5 +1,5 @@
 {
-  "next_id": 4726,
+  "next_id": 4727,
   "jobs": [
     {
       "id": "J0001",
@@ -438778,6 +438778,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4726",
+      "title": "WW2 018 Stuka: fresh Rule-6 read of script v02 + changed-claims check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Fresh independent Rule-6 read of WW2 018 Ju 87 Stuka script v02 (ww2-channel PR #307, branch claudecode/J4603; read it even if not yet merged). Queued by the J4603 writer as the brief requires. The reader must not be the J4603 writer run.\n\nRead NARRATION_v02.txt (02_Video-Projects/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/01_Script/) as a stranger who searched \"ju 87 stuka\" and clicked the title: first 300 words, then to word ~1,200. Look for a background turn before the main story and for runs of figures. Check the 0:30 moment, the 0:45 promise and the 1:00 main story at 135 wpm. Write VIEWER_TEST_v02.md with PASS or FIX and exact rewrites if FIX.\n\nAlso check the claims that changed in v02 against SOURCES.md \"v02 changes\":\n- C07 sequence: dive brakes out sets the trim tab nose-down; the contact altimeter warns; pressing bomb release returns the tab and starts the pull-out; the pilot can overpower the system (R10, luftarchiv sturz.htm).\n- C17: \"leaving pilots barely seconds of fire\" (an inference; keep, soften or cut).\n- New cold-open wording against C01.\n\nOpen a ww2 PR with the findings. No VO or picture spend. Chief locks the script; the reader does not.\n",
+      "ref": "",
+      "film": "018",
+      "stage": "script",
+      "after": "J4603",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T08:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T08:25Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read Stuka script v02 opening as a stranger and check its changed claims",
+      "kind": "review",
+      "plain": "A fresh stranger read of the new Stuka script opening, and a check of the facts that changed"
     }
   ],
   "focus": [
