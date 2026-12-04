@@ -433031,16 +433031,21 @@
           "at": "2026-12-04T10:34Z",
           "by": "gemini",
           "what": "step 5 of 6 done: v02b finished exit 0: picture_qa PASS (0/129 fail, 12 WARN), polish_gate PASS (0/129 fail, 6 WARN), mix OK (-15.5 LUFS, -1.5 dBTP, 8.7 ms A/V diff), NAS 16-file SHA-256 verified (master 7278c6f53f6f)"
+        },
+        {
+          "at": "2026-12-04T10:36Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: Opened ww2-channel PR #310 (pr_checks clean, 17 files, 0 media) and queued independent non-producer QA job J4734 (requires audio_input,moving_video_input)"
         }
       ],
-      "remaining_action": "Commit worktree metadata/QA, run pr_checks.py, open one ww2-channel PR, and queue independent non-producer QA",
+      "remaining_action": "Handed off to independent QA (J4734) and Chief codex (PR #310)",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-04T10:34Z",
+        "at": "2026-12-04T10:36Z",
         "by": "gemini",
         "plan": [
           "Inspect narration, provenance, and WW2 pipeline",
@@ -433050,7 +433055,7 @@
           "Run QA gates and copy master to NAS",
           "Open WW2 PR and queue independent QA"
         ],
-        "note": "v02b finished exit 0: picture_qa PASS (0/129 fail, 12 WARN), polish_gate PASS (0/129 fail, 6 WARN), mix OK (-15.5 LUFS, "
+        "note": "Opened ww2-channel PR #310 (pr_checks clean, 17 files, 0 media) and queued independent non-producer QA job J4734 (requir"
       },
       "taskKeys": [
         "WW2:011"
