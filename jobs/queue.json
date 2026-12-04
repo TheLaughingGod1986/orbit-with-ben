@@ -1,5 +1,5 @@
 {
-  "next_id": 4695,
+  "next_id": 4696,
   "jobs": [
     {
       "id": "J0001",
@@ -435057,6 +435057,11 @@
           "at": "2026-12-04T01:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-04T02:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4695"
         }
       ],
       "remaining_action": "Await the Mini-only Newton launch read in J4685, then review its evidence and close or act on faults",
@@ -435079,7 +435084,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling 4 Dec 2026: MacBook wrong-channel access is not evidence of poor performance. Mini HOS Studio CDP 9460 verified at 00:48:38Z on wiyfRnsTfTY/edit with exact Newton title and correct channel links, no login or permission error. Complete Mini-only Studio follow-up J4685 and record its checklist, timestamp, metrics and full judge verdict before closing J4681. If faults or BEHIND return for Chief decision; no packaging change authorized.",
-        "check_at": "2026-12-04T02:00:00Z"
+        "check_at": "2026-12-04T03:01:05+00:00",
+        "recheck_task": "J4695"
       },
       "escalated_at": "2026-12-04T01:27Z"
     },
@@ -435891,6 +435897,37 @@
       "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes"
+    },
+    {
+      "id": "J4695",
+      "title": "Verify condition for J4681",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4681: Chief ruling 4 Dec 2026: MacBook wrong-channel access is not evidence of poor performance. Mini HOS Studio CDP 9460 verified at 00:48:38Z on wiyfRnsTfTY/edit with exact Newton title and correct channel links, no login or permission error. Complete Mini-only Studio follow-up J4685 and record its checklist, timestamp, metrics and full judge verdict before closing J4681. If faults or BEHIND return for Chief decision; no packaging change authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4681 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T02:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T02:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the Mini-only Newton launch read in J4685, then review its evidence and close or act on faults",
+      "kind": "review",
+      "recheck_of": "J4681",
+      "due": "2026-12-04T02:19:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
