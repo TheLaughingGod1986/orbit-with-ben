@@ -435498,20 +435498,34 @@
           "at": "2026-12-04T01:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T01:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Reading PR 917 findings and PR 916 code"
         }
       ],
-      "remaining_action": "Fix the independent review findings and submit a revised pull request",
+      "remaining_action": "Repair the four review findings in PR 916 and hand to independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Repair the remaining faults in the shared credit correction tool",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T01:29Z",
+        "of": 5,
+        "at": "2026-12-04T01:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read findings and code",
+          "Repair reader exports",
+          "Harden wrapper and process guard",
+          "Rework inventory and tests",
+          "Checks, report and handoff"
+        ],
+        "note": "Reading PR 917 findings and PR 916 code"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4689",
