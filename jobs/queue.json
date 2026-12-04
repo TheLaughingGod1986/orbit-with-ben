@@ -1,5 +1,5 @@
 {
-  "next_id": 4700,
+  "next_id": 4701,
   "jobs": [
     {
       "id": "J0001",
@@ -436538,6 +436538,36 @@
         ],
         "note": "Opened PR #1707 (gemini/J4699-roman-short-source-urls, head 362d023ac0) with sanitized before/after/result receipts, LIV"
       }
+    },
+    {
+      "id": "J4700",
+      "title": "Chief: move J4101's hold to film 015's 48-hour read (J4693 ruling)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Elected Chief only: a delegated Chief's `jobs.py wait` on J4101 was refused (\"Only the holder or elected Chief may update this hold\").\n\nJ4693 ruled (ww2-channel PR 305, merged) that film 015 Higgins Boat (FY9D-R2ORPo, airs Tue 8 Dec 17:00Z) replaces held film 006 in J4101. J4101's deadline is already 10 Dec 22:00Z, but its hold still names J3947 and auto-releases 7 Dec 17:30Z, before 015 is public. Before then, run:\n\npython3 scripts/jobs.py wait J4101 --agent <elected Chief> --type date --condition \"After film 015 Higgins Boat's 48-hour read (FY9D-R2ORPo, airs Tue 8 Dec 17:00Z, read 10 Dec 17:05Z, queued by J4649). J4693: 015 replaces held 006; compare 004, 005 and 015. If 015's date moves, record a new date first; if it isn't public by 8 Dec 18:00Z, the Chief re-decides\" --check-at 2026-12-10T18:00:00Z --action \"Compare 004, 005 and 015 48 h reach with pilots and B-29; give Ben the channel verdict\" --git\n\nNo --release-at-time: the date alone isn't the condition. If J4101 opens first, put the same hold on it and give no verdict. Don't lift the Shorts pause. No YouTube change, £0.\n",
+      "ref": "J4693",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 10,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T03:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T03:05Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Elected Chief moves J4101's hold from 7 to 10 December",
+      "due": "2026-12-07T12:00:00Z",
+      "kind": "chief",
+      "plain": "Move the channel verdict to after the Higgins Boat film's first two days"
     }
   ],
   "focus": [
