@@ -436140,13 +436140,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T02:11Z",
-      "eta": "2026-12-04T04:11Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T02:10Z",
-      "result": "",
+      "result": "UNMET: J4696 is running on Gemini at step 0 of 6, no KEEP/FIX yet; PR 916 faf8f708 and PR 918 b1910bba unchanged and open. J4689 kept blocked, next check 2026-12-04 04:15Z (J4696 ETA 04:10Z). Nothing reopened, merged or applied. Early trigger explained: dependency hold whose after (J4688) is done re-fires until a recheck is recorded; now recorded as an input hold.",
       "history": [
         {
           "at": "2026-12-04T02:10Z",
@@ -436167,6 +436167,11 @@
           "at": "2026-12-04T02:12Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J4696 still running on Gemini; no verdict yet, PR 916 and 918 heads unchanged"
+        },
+        {
+          "at": "2026-12-04T02:12Z",
+          "by": "claudecode",
+          "what": "done: UNMET: J4696 is running on Gemini at step 0 of 6, no KEEP/FIX yet; PR 916 faf8f708 and PR 918 b1910bba unchanged and open. J4689 kept blocked, next check 2026-12-04 04:15Z (J4696 ETA 04:10Z). Nothing reopened, merged or applied. Early trigger explained: dependency hold whose after (J4688) is done re-fires until a recheck is recorded; now recorded as an input hold."
         }
       ],
       "remaining_action": "Record the unmet condition on J4689 and close this check",
