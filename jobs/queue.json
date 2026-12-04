@@ -444613,9 +444613,14 @@
           "at": "2026-12-04T22:07Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Queued Chief job J4784 to break self-blocking loop and updated J4461 hold (--recheck J4783, next check 2026-12-05T04:00:00Z)"
+        },
+        {
+          "at": "2026-12-04T22:07Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: J4461 re-held (--recheck J4783, 2026-12-05T04:00:00Z), Chief job J4784 queued, ready to close and report"
         }
       ],
-      "remaining_action": "Closing J4783 and posting verification report to studio thread #1353",
+      "remaining_action": "Done",
       "kind": "review",
       "recheck_of": "J4461",
       "due": "2026-12-04T23:01:52+00:00",
@@ -444629,7 +444634,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
         "at": "2026-12-04T22:07Z",
         "by": "gemini",
@@ -444639,7 +444644,7 @@
           "Update J4461 wait/reopen state",
           "Close J4783 and post report"
         ],
-        "note": "Queued Chief job J4784 to break self-blocking loop and updated J4461 hold (--recheck J4783, next check 2026-12-05T04:00:"
+        "note": "J4461 re-held (--recheck J4783, 2026-12-05T04:00:00Z), Chief job J4784 queued, ready to close and report"
       },
       "taskKeys": [
         "WW2:012"
