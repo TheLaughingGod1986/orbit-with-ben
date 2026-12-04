@@ -440101,9 +440101,14 @@
           "at": "2026-12-04T12:04Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J4736 to verify waiting condition for J3536 (WW2:012 VO)"
+        },
+        {
+          "at": "2026-12-04T12:06Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified UNMET at 12:06Z: 012 score is 6/6 (Sat 26 Dec) and NARRATION_v02 SHA matches, but J4461 is still blocked (next check 16:00Z) with no Rule-6/7 first-1,200-word read or Chief ruling on word-114 1940 turn / Pilot 2 script impact in ww2 main, PRs, queue or #1353"
         }
       ],
-      "remaining_action": "Inspect J3536, J4461, WW2 rules and WW2:012 repo/queue history",
+      "remaining_action": "Re-arm J3536 input hold with --recheck J4736, finish J4736, and post thread report",
       "kind": "review",
       "recheck_of": "J3536",
       "mini_only": true,
@@ -440118,16 +440123,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-04T12:04Z",
+        "at": "2026-12-04T12:06Z",
         "by": "gemini",
         "plan": [
           "Inspect J3536, J4461 and WW2:012 history",
           "Verify condition, rulings and live balance",
           "Update J3536, finish J4736 and report"
         ],
-        "note": "Claimed J4736 to verify waiting condition for J3536 (WW2:012 VO)"
+        "note": "Verified UNMET at 12:06Z: 012 score is 6/6 (Sat 26 Dec) and NARRATION_v02 SHA matches, but J4461 is still blocked (next "
       },
       "taskKeys": [
         "WW2:012"
