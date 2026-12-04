@@ -1,5 +1,5 @@
 {
-  "next_id": 4701,
+  "next_id": 4702,
   "jobs": [
     {
       "id": "J0001",
@@ -419707,6 +419707,11 @@
           "at": "2026-12-03T09:34Z",
           "by": "codex",
           "what": "remaining action: J4550 exact v02 staged: HOS:ASK:J4550 Play/hash verified; package ready. Await explicit Ben phone watch approval; no air date, upload or schedule. Existing hold retained."
+        },
+        {
+          "at": "2026-12-04T03:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J4701"
         }
       ],
       "remaining_action": "J4550 exact v02 staged: HOS:ASK:J4550 Play/hash verified; package ready. Await explicit Ben phone watch approval; no air date, upload or schedule. Existing hold retained.",
@@ -419732,7 +419737,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.",
-        "check_at": "2026-12-04T03:30:00Z"
+        "check_at": "2026-12-04T04:30:52+00:00",
+        "recheck_task": "J4701"
       },
       "escalated_at": "2026-12-03T07:34Z"
     },
@@ -436655,6 +436661,37 @@
         "WW2:005",
         "WW2:015"
       ]
+    },
+    {
+      "id": "J4701",
+      "title": "Verify condition for J4511",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4511: Chief FIX recorded 3 Dec: v01 is not Short PASS. Replace apple insert, clear title/station collision, retime the single fact overlay. J4526 repairs now; J4527 independently reviews after J4526. PR 889 ruling comment 7366197339. Keep original held until exact repaired hash and gates are reviewed; no upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4511 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T03:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T03:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J4550 exact v02 staged: HOS:ASK:J4550 Play/hash verified; package ready. Await explicit Ben phone watch approval; no air date, upload or schedule. Existing hold r",
+      "kind": "review",
+      "recheck_of": "J4511",
+      "due": "2026-12-04T04:30:52+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
