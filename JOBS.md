@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4683 | mini | claimed | gemini | 2026-12-04T02:43Z | 011 picture · for gemini · review · `gemini-argon` · J4682 independent non-producer review: HOS PR 916 Flow readers and guarded tool | https://github.com/TheLaughingGod1986/history-of-science/pull/916 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
+| J4685 | mini | open | – | – | studio · J4681 follow-up: complete Newton first-day read on Mini HOS Studio |  |
 
 Recently finished:
 
