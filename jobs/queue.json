@@ -443761,18 +443761,23 @@
           "at": "2026-12-04T21:27Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Verified 9:16 crops for all 5 approved 009 plates; wrote _build_short_s06_universal_gravity_v01.py (18.95 s, atempo 1.00, WHO card Isaac Newton 1642-1727 at 5.35-8.50 s)."
+        },
+        {
+          "at": "2026-12-04T21:31Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: All 6 unmodified gates PASS (exit 0) on hos_009_s06_universal_gravity_v01.mp4 (sha256 9af646dd403a..., 18.90 s, motion 12.84, f0diff 4.31, zero open-gate warnings); inspected full and open contact sheets."
         }
       ],
-      "remaining_action": "Rendering HOS 009 s06 v01 9:16 Short and running all 6 automated gates",
+      "remaining_action": "Copying master and stems to NAS, verifying SHA-256 parity, and writing REPORT.md",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
         "HOS:009"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-04T21:27Z",
+        "at": "2026-12-04T21:31Z",
         "by": "gemini",
         "plan": [
           "Select 009 VO stretch & plates",
@@ -443782,7 +443787,7 @@
           "Inspect stills, copy to NAS & verify parity",
           "Commit branch, open PR, post desk & park"
         ],
-        "note": "Verified 9:16 crops for all 5 approved 009 plates; wrote _build_short_s06_universal_gravity_v01.py (18.95 s, atempo 1.00"
+        "note": "All 6 unmodified gates PASS (exit 0) on hos_009_s06_universal_gravity_v01.mp4 (sha256 9af646dd403a..., 18.90 s, motion 1"
       }
     },
     {
