@@ -429460,19 +429460,32 @@
           "at": "2026-12-04T17:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T17:44Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Waiting for the next dated St Nazaire read",
+      "remaining_action": "Inspecting local J4600 review, J3937 artifacts, and launch-post records",
       "kind": "studio",
       "plain": "Check the next available audience report for St Nazaire",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T17:42Z",
+        "of": 5,
+        "at": "2026-12-04T17:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect local J4600 review and launch records",
+          "Collect read-only Data and Analytics APIs",
+          "Read Studio analytics and test state",
+          "Check Pacific dates and external timing",
+          "Save sanitized local report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4607",
