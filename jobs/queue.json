@@ -437645,9 +437645,14 @@
           "at": "2026-12-04T06:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T06:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
+      "remaining_action": "Checking J4423 condition",
       "kind": "review",
       "recheck_of": "J4423",
       "due": "2026-12-04T07:01:02+00:00",
@@ -437665,9 +437670,15 @@
         "of": 3,
         "at": "2026-12-04T06:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4423 history",
+          "Check J4437/J4438/J4439 state",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
