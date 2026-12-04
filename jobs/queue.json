@@ -432790,16 +432790,21 @@
           "at": "2026-12-04T08:38Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4651; inspecting WW2 011 script, VO timing, provenance, and reference WW2 build scripts"
+        },
+        {
+          "at": "2026-12-04T08:40Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: inspected p51_mustang_vo_v01 (1382.76 s, 7 chapters), ARCHIVE_PROVENANCE.md (31 base IDs + expansion list), mix_music_bed.py, and WW2:015 reference pipeline"
         }
       ],
-      "remaining_action": "Inspecting narration, provenance, and existing WW2 picture/assembly pipeline",
+      "remaining_action": "Harvesting and verifying 55-65 official US/UK PD archive photographs to NAS archive_raw",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-04T08:38Z",
+        "at": "2026-12-04T08:40Z",
         "by": "gemini",
         "plan": [
           "Inspect narration, provenance, and WW2 pipeline",
@@ -432809,7 +432814,7 @@
           "Run QA gates and copy master to NAS",
           "Open WW2 PR and queue independent QA"
         ],
-        "note": "Claimed J4651; inspecting WW2 011 script, VO timing, provenance, and reference WW2 build scripts"
+        "note": "Step 1 done: inspected p51_mustang_vo_v01 (1382.76 s, 7 chapters), ARCHIVE_PROVENANCE.md (31 base IDs + expansion list),"
       },
       "taskKeys": [
         "WW2:011"
