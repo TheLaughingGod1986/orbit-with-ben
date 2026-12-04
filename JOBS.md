@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4722 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4731 | mini | claimed | gemini | 2026-12-04T13:50Z | 023 topic · for gemini · script · WW2 film 023 Seabees: topic, packaging lock and script for a new 6/6 topic |  |
-| J4732 | mini | open | – | – | review · Verify condition for J4627 |  |
+| J4732 | mini | claimed | claudecode | 2026-12-04T12:02Z | review · Verify condition for J4627 |  |
 
 Recently finished:
 
