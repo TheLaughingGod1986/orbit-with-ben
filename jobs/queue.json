@@ -445573,18 +445573,29 @@
           "at": "2026-12-04T22:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Starting: J4773 stopped 009 s06 (selection budget spent) and 003 beam/lettering issues; checking 002, 004, 006, 007"
         }
       ],
-      "remaining_action": "Prepare the next HOS Short from approved existing material",
+      "remaining_action": "Pick the locked HOS long with the fewest built Shorts that has usable 3D plates",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T22:54Z",
+        "of": 5,
+        "at": "2026-12-04T22:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick film and stretch",
+          "Gemini source check",
+          "Selection lock (non-claudecode)",
+          "Build v01 and six checks",
+          "Desk post and park for Chief"
+        ],
+        "note": "Starting: J4773 stopped 009 s06 (selection budget spent) and 003 beam/lettering issues; checking 002, 004, 006, 007"
       }
     }
   ],
