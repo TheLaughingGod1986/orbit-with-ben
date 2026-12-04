@@ -438793,9 +438793,14 @@
           "at": "2026-12-04T08:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS Flow ledger: add a reviewed 'generation failed, no charge' reversal and close entry 8 (J4653 ruling B)",
+      "remaining_action": "Reading the Flow ledger code and the J4653 report",
       "kind": "review",
       "mini_only": true,
       "rerouted_from": {
@@ -438808,12 +438813,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-04T08:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ledger code and J4653 report",
+          "Add reversal method and tests",
+          "Open PR",
+          "Independent review",
+          "Apply to entry 8 and read back"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4725",
