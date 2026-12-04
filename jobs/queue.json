@@ -432949,24 +432949,29 @@
           "at": "2026-12-03T23:59Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed PR 908 merged at reviewed head 79c64a56; required CI successful and J4658 approval recorded."
+        },
+        {
+          "at": "2026-12-04T00:02Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Failed guard: 009 and 010 reject session_blocked. Live ledgers unchanged; report HOS PR 915 and desk 7396297720."
         }
       ],
-      "remaining_action": "Testing the deployed accounting readers against a locked ledger snapshot",
+      "remaining_action": "Repair reader compatibility and complete deployment inventory before guarded application",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
       "escalated_at": "2026-12-03T23:09Z",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-03T23:59Z",
+        "at": "2026-12-04T00:02Z",
         "by": "codex",
         "plan": [
           "Check approval and merged code",
           "Verify reader compatibility",
           "Record guarded apply decision"
         ],
-        "note": "Confirmed PR 908 merged at reviewed head 79c64a56; required CI successful and J4658 approval recorded."
+        "note": "Failed guard: 009 and 010 reject session_blocked. Live ledgers unchanged; report HOS PR 915 and desk 7396297720."
       },
       "taskKeys": [
         "HOS:008"
