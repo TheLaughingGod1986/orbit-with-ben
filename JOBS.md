@@ -119,10 +119,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
-| J4701 | mini | claimed | claudecode | 2026-12-04T05:33Z | review · Verify condition for J4511 |  |
 
 Recently finished:
 
+- J4701 done: Verify condition for J4511 (Condition verified MET: v02 NAS hash re-verified, J4527 KEEP, Codex Short PASS, Ben OK (J4550), J4587 recorded Private TRkMMfqGez4 for 13 Dec. Recorded on J4511 via wait --recheck; worker cannot release a verified hold, so elected Chief closes J4511 as done (no new build).)
 - J4700 done: Chief: move J4101's hold to film 015's 48-hour read (J4693 ruling) (done)
 - J4699 done: OWB Roman Short: apply J4694 approved source URLs (Chief ACCEPT: PR 1707 reviewed at 362d023ac0 and merged to main as ff42777ab1653d6cc23b1648ac29cf8b6683143c. Exact J4694 insertion and before/after hashes verified against raw Studio/API receipts; protected fields unchanged. Local listing and UPLOADS synced; immutable manifests and Buffer untouched. 32 tests passed, core sync and whitespace clean. Completed bounded live fix accepted; no further work or external wait. No new live edit or audiovisual/factual approval in this review.)
 - J4698 done: Make board Chief visibility slot-aware and stop orphaned active files on race loss (Chief PASS on head 4e80612f706705b552248bc7f0956722b69a8205: 199 independent tests pass (9 visibility, 17 review-progress, 130 relay, 43 board); live slot-1 probe correct; CI green. Ruling PR1706 comment 7399357501. PR1706 merged to main at 86ee794b01e249065649de99314d234ff8989afc. Follow-up: normal publisher and relay safe-boundary reload; no external wait or further work. Explicit review priority applied to permit administrative closure after pacing blocked claim.)
@@ -132,17 +132,3 @@ Recently finished:
 - J4694 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT: audit reviewed at 5d4a5740e9; PR 1705 merged 27d804756d. Approve only five source URLs on 71tXqugE-AI. Before/after hashes and insertion-only delta verified; 13 privacy tests passed. J4699 owns guarded live application, preservation of hand edits, fresh readback and record sync. No live edit here. Three end screens, seven Related targets and 21 chapter stamps accepted as listing/timing evidence, not audiovisual QA; 403s remain inconclusive. Review complete.)
 - J4693 done: Chief: rescope J4101 now film 006's 48-hour read (J3947) is cancelled (Ruling: film 015 (airs 8 Dec, 48 h read 10 Dec 17:05Z) replaces held 006 in J4101; limits unchanged, Shorts stay paused. ww2 PR 305 merged (check green, diff read): Rule 1, LEARNINGS row 29, Shorts plan, playbook. J4101 deadline moved to 10 Dec 22:00Z; its hold could not be changed by a delegate, so J4700 (elected Chief, due 7 Dec 12:00Z) moves it before the 7 Dec 17:30Z auto-release.)
 - J4688 done: J4682 FIX: repair exporter, process guard, canonical locks and inventory resolution in HOS PR 916 (done)
-- J4685 done: J4681 follow-up: complete Newton first-day read on Mini HOS Studio (Collected 2026-12-04 01:02-01:04 UTC (7 h 02-04 min after 3 Dec 18:00Z; stored under the 6 h checkpoint), existing HOS Studio tab on CDP 9460, channel UCXp7HkBIl1LgaznXuZHJyRg confirmed, plus Data API read. Faults: 0. Public; restrictions none (Notices blank, Claims page "No claims were found", age restriction none, not Made for Kids set by us); HD processing done (SD/HD DONE, API definition hd); title and full description identical to moon_long_description_v01.txt; Related N/A (long). T045 title test Running. Figures since published: views 0, thumbnail impressions 0, likes 0, comments 1; dashboard ranking by views 3 of 9 (first 7 h 3 min). Omitted: usual figure (not shown), CTR and average % viewed (Studio's 0% with no impressions/views is not a rate). Not checked: the cover by eye, end screen, cards, pinned state (outside this checklist). Note for Chief: zero impressions at 7 h is very low in absolute terms, though "3 of 9" for the channel and the Franklin long read 0 views / 1 impression / 3 of 8 at its 6 h check.
-Evidence: 05_Analytics/hos/launch/wiyfRnsTfTY.json (orbit-with-ben main); raw reads on the Mini ~/_desk/J4685/. Read-only; no live changes, no playback, £0.
-
-launch_check.py judge output:
-"How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) · History of Science · long · went live Thu 3 Dec 18:00 London
-At 6 h: views 0 · Studio rank 3 of 9 · impressions 0 · click rate no figure yet · average viewed not measured (no views)
-
-Verdict: USUAL
-  - Studio ranks it 3 of 9 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-HOS desk report: issue 694 comment 7397452015. Parent: J4681.)
