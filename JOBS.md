@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4554 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
-| J4603 | mini | open (after J4583) | – | – | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
+| J4603 | mini | claimed | claudecode | 2026-12-04T10:22Z | 018 script · script · WW2 018: revise Stuka opening after claims findings |  |
 | J4606 | mini | blocked | codex | – | 005 upload · studio · WW2 005: fresh dated read after the local review |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4639 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4636: Review the safeguards for anesthesia picture generation | J4636 |
