@@ -444133,9 +444133,14 @@
           "at": "2026-12-04T20:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T20:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4779; starting verification of J3648 Studio 9224 channel condition"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the correct channel in Studio to finish the Mulberry Short read",
+      "remaining_action": "Reviewing J3648, J4742 and approval/evidence history",
       "kind": "review",
       "recheck_of": "J3648",
       "due": "2026-12-03T12:05:00+00:00",
@@ -444150,12 +444155,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T20:51Z",
+        "of": 4,
+        "at": "2026-12-04T20:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review J3648 & J4742 history",
+          "Probe CDP 9224 Studio channel (read-only)",
+          "Update J3648 wait or reopen",
+          "Finish J4779 and report"
+        ],
+        "note": "Claimed J4779; starting verification of J3648 Studio 9224 channel condition"
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     }
   ],
   "focus": [
