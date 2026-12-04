@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
-| J4701 | mini | open | – | – | review · Verify condition for J4511 |  |
+| J4701 | mini | claimed | claudecode | 2026-12-04T05:33Z | review · Verify condition for J4511 |  |
 
 Recently finished:
 
