@@ -443921,15 +443921,20 @@
           "at": "2026-12-04T20:30Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read latest 10 public OWB videos via Data API v3 (3 longs: G5uMANXHtNU, F-jImX5h7ws, T3cBBss1F60; 7 Shorts: 5qw8oW5Pwpc, 71tXqugE-AI, BLCuJ4EKic4, xvarZP2aYyE, MScK2CK2ZFg, aAUgIGEuPwQ, GbELka8Yu9U)"
+        },
+        {
+          "at": "2026-12-04T20:36Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed read-only Studio CDP 9223 audit (all 10 live videos, UC_esArsDKd3GJvOkeO0DUog), chapter-vs-cut checks (3/3 longs), and 49 source URL checks (42/49 HTTP 200 incl. SVS 5587 recovered to 200; 6 DOIs 403/handle 200; ScienceDirect 403 inconclusive). Found 1 remaining live gap: 5qw8oW5Pwpc Related video still null (already tracked by J4744/J4746 reauth hold)"
         }
       ],
-      "remaining_action": "Inspect Studio CDP 9223 read-only for end screens and Shorts Related pills, and verify source URLs and chapters",
+      "remaining_action": "Write 05_Analytics/live_fixes/2026-12-04_evening.md and sanitized evidence in clean worktree and open PR",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-04T20:30Z",
+        "at": "2026-12-04T20:36Z",
         "by": "gemini",
         "plan": [
           "Check latest 10 live OWB videos via YouTube API",
@@ -443938,7 +443943,7 @@
           "Write live_fixes report and commit in clean worktree",
           "Block or complete J4777 and post thread report"
         ],
-        "note": "Read latest 10 public OWB videos via Data API v3 (3 longs: G5uMANXHtNU, F-jImX5h7ws, T3cBBss1F60; 7 Shorts: 5qw8oW5Pwpc,"
+        "note": "Completed read-only Studio CDP 9223 audit (all 10 live videos, UC_esArsDKd3GJvOkeO0DUog), chapter-vs-cut checks (3/3 lon"
       },
       "taskKeys": [
         "OWB:031",
