@@ -437198,13 +437198,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T04:38Z",
-      "eta": "2026-12-04T06:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-04T04:36Z",
-      "result": "",
+      "result": "J4533 hold still unmet: still blocked/needs any, no Chief reroute, no Mini replacement listing job. wait --recheck J4708 recorded (last_recheck J4708, next check 2026-12-04T10:40Z) in 2d68979. Chief: reopen J4533 with needs mini (Mini can run it).",
       "history": [
         {
           "at": "2026-12-04T04:36Z",
@@ -437225,6 +437225,11 @@
           "at": "2026-12-04T04:39Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T04:39Z",
+          "by": "claudecode",
+          "what": "done: J4533 hold still unmet: still blocked/needs any, no Chief reroute, no Mini replacement listing job. wait --recheck J4708 recorded (last_recheck J4708, next check 2026-12-04T10:40Z) in 2d68979. Chief: reopen J4533 with needs mini (Mini can run it)."
         }
       ],
       "remaining_action": "Check whether the Chief rerouted J4533 to the Mini",
@@ -437250,7 +437255,8 @@
           "Check Chief reroute or Mini replacement",
           "Record recheck and close"
         ]
-      }
+      },
+      "done_ref": "2d68979"
     }
   ],
   "focus": [
