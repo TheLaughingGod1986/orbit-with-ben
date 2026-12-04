@@ -434163,15 +434163,20 @@
           "at": "2026-12-04T00:13Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4674; moved two stray J4561 untracked marker files to ~/_desk/rescue/2026-12-04/orbit-with-ben/ to clear clean-tree gate."
+        },
+        {
+          "at": "2026-12-04T00:14Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 PASS: meta-check ok:true for owb (1285932871266399), hos (1339367735920164), ww2 (1402202226319594); all 3 have pages_show_list, pages_read_engagement, pages_manage_posts, expiresAt:null, problems:[]."
         }
       ],
-      "remaining_action": "Check credentials path and run meta-check for OWB, HOS and WW2",
+      "remaining_action": "Clear old Buffer FB draft 6b107d4506e10dd98ff77e63 and its ledger entry in social/ww2/BUFFER_POSTS.json",
       "kind": "studio",
       "due": "2026-12-04T00:25:25Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T00:13Z",
+        "at": "2026-12-04T00:14Z",
         "by": "gemini",
         "plan": [
           "Run Meta token check for all three channels",
@@ -434180,7 +434185,7 @@
           "Verify Reel via Graph API read-back",
           "Update ww2 film record and report to Chief"
         ],
-        "note": "Claimed J4674; moved two stray J4561 untracked marker files to ~/_desk/rescue/2026-12-04/orbit-with-ben/ to clear clean-"
+        "note": "Step 1 PASS: meta-check ok:true for owb (1285932871266399), hos (1339367735920164), ww2 (1402202226319594); all 3 have p"
       },
       "taskKeys": [
         "WW2:005"
