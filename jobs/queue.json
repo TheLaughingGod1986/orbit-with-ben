@@ -436337,13 +436337,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-04T02:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-04T02:33Z",
-      "result": "parked for Chief: review and merge code PR #1706 (head 4e80612f706705b552248bc7f0956722b69a8205, CI green). Board reads every slot's leased Chief review; relay writes active only with its won lease. Required tests pass; race tests fail on old code.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T02:33Z",
@@ -436384,23 +436384,15 @@
           "at": "2026-12-04T02:41Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge code PR #1706 (head 4e80612f706705b552248bc7f0956722b69a8205, CI green). Board reads every slot's leased Chief review; relay writes active only with its won lease. Required tests pass; race tests fail on old code."
+        },
+        {
+          "at": "2026-12-04T02:48Z",
+          "by": "codex",
+          "what": "reopened: Chief PASS recorded in PR1706 comment 7399357501; reviewed head merged to main at 86ee794b01e249065649de99314d234ff8989afc. Release review hold only to record completion; 199 independent tests pass."
         }
       ],
       "remaining_action": "Elected Chief reviews PR 1706",
-      "kind": "assembly",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-04T02:41Z",
-        "by": "claudecode",
-        "plan": [
-          "Read current code",
-          "Change board and relay",
-          "Tests",
-          "PR and park"
-        ],
-        "note": "CI green on 4e80612f70; parked for Chief"
-      }
+      "kind": "assembly"
     },
     {
       "id": "J4699",
