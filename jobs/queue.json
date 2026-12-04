@@ -434329,13 +434329,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T01:55Z",
-      "eta": "2026-12-04T03:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:38Z",
-      "result": "",
+      "result": "parked for Chief: independent review and merge of ww2-channel PR #304 (https://github.com/TheLaughingGod1986/ww2-channel/pull/304, head 9e0b35a937f389c637afde8e1ee098be3b158bac, base main, branch gemini/j4672-pin-rpm-scanner). One-line change in .github/workflows/pr-checks.yml moves the orbit-with-ben pin from 95843c193956e6952d3fc8924bbfc24acfa459f7 to 2aae8075d56f4d09fa7a94c161988aea2ebf0971 (PR #1696 merge commit). Genuine CI green on exact head: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47247922305 (full logs read: .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971, test_pr_checks.py 2/2 OK, channel_check.py clean, pr_checks.py clean on 1 file). Not done yet: #289 and #300 genuine CI re-runs require PR #304 merged into main first so pull_request runs use the updated workflow pin. After merge, reopen J4672 (retaining 4-step plan, currently 2 of 4) to re-run genuine checks on untouched exact heads of #289 (ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5) and #300 (9fa990e9861323fe4f1f2bb23926635f1421d6e9), read all logs, and hand results to elected Chief for J4646/J4631. Neither #289 nor #300 was touched, merged, or released; J4646 and J4631 keep their holds; no editorial/film-stage PASS.",
       "history": [
         {
           "at": "2026-12-03T22:38Z",
@@ -434386,6 +434386,11 @@
           "at": "2026-12-04T02:00Z",
           "by": "gemini",
           "what": "step 2 of 4 done: WW2 PR #304 opened and green (run 47247922305 on exact head 9e0b35a937f389c637afde8e1ee098be3b158bac, .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971); parking for Chief merge before #289/#300 re-runs"
+        },
+        {
+          "at": "2026-12-04T02:00Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: independent review and merge of ww2-channel PR #304 (https://github.com/TheLaughingGod1986/ww2-channel/pull/304, head 9e0b35a937f389c637afde8e1ee098be3b158bac, base main, branch gemini/j4672-pin-rpm-scanner). One-line change in .github/workflows/pr-checks.yml moves the orbit-with-ben pin from 95843c193956e6952d3fc8924bbfc24acfa459f7 to 2aae8075d56f4d09fa7a94c161988aea2ebf0971 (PR #1696 merge commit). Genuine CI green on exact head: https://github.com/TheLaughingGod1986/ww2-channel/actions/runs/47247922305 (full logs read: .studio checked out 2aae8075d56f4d09fa7a94c161988aea2ebf0971, test_pr_checks.py 2/2 OK, channel_check.py clean, pr_checks.py clean on 1 file). Not done yet: #289 and #300 genuine CI re-runs require PR #304 merged into main first so pull_request runs use the updated workflow pin. After merge, reopen J4672 (retaining 4-step plan, currently 2 of 4) to re-run genuine checks on untouched exact heads of #289 (ae22ff63d4138b86e8ca6cc1a968eeee6880e9a5) and #300 (9fa990e9861323fe4f1f2bb23926635f1421d6e9), read all logs, and hand results to elected Chief for J4646/J4631. Neither #289 nor #300 was touched, merged, or released; J4646 and J4631 keep their holds; no editorial/film-stage PASS."
         }
       ],
       "remaining_action": "Chief review and merge WW2 PR #304 (head 9e0b35a937f389c637afde8e1ee098be3b158bac), then reopen J4672 to run genuine CI on #289 and #300 and hand results to Chief",
