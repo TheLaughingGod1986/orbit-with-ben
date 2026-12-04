@@ -425014,9 +425014,14 @@
           "at": "2026-12-04T20:00Z",
           "by": "relay",
           "what": "condition verification queued: J4774"
+        },
+        {
+          "at": "2026-12-04T20:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T20:00:00Z"
         }
       ],
-      "remaining_action": "Checking tomorrow whether the Mac board link was used, then removing the private page",
+      "remaining_action": "Chief to close: all cleanup done and verified",
       "kind": "studio",
       "urgent": 4,
       "due": "2026-12-03T13:45:31+00:00",
@@ -425034,12 +425039,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Verified by J4743: the J4560 nonce was used (in the #219 store pairs, 2026-12-03T15:04:22Z). The iCloud page is already deleted (by J4581) and the private nonce metadata is now deleted. All cleanup is done; only the elected Chief can release the verified hold, so the remaining step is for the Chief to close J4560.",
-        "check_at": "2026-12-04T21:00:28+00:00",
-        "last_recheck": "J4743",
-        "checked_at": "2026-12-04T14:07:24+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4774"
+        "condition": "Cleanup verified twice (J4743, J4774): nonce used in #219 pairs 2026-12-03T15:04:22Z; iCloud page and private nonce metadata both gone. Nothing left to check. Only the elected Chief can release a verified hold: Chief to close J4560 (reopen then done).",
+        "check_at": "2026-12-05T20:00:00Z",
+        "last_recheck": "J4774",
+        "checked_at": "2026-12-04T20:01:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
