@@ -441626,9 +441626,14 @@
           "at": "2026-12-04T15:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR 1713 repaired at 48fb6c079d (MERGEABLE, readback studio/evidence/J4753_schedule_readback.json matches 8 IDs); 033 Short 2 planned 23 Dec collides with live emKN9xjDswI, J3065 title says 23 Dec, J2896 18 Dec collides with Titan McBNig_XScA: slot rulings + merge are Chief's"
+        },
+        {
+          "at": "2026-12-04T15:45Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
         }
       ],
-      "remaining_action": "restoring package title; then fresh YouTube readback",
+      "remaining_action": "Complete J4755 reservation repair, then review and merge the corrected schedule records",
       "due": "2026-12-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Correct the records for the Pluto and Betelgeuse schedule swap",
@@ -441649,7 +441654,12 @@
       "taskKeys": [
         "OWB:029",
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief codex FIX ruling on head 48fb6c079dcee4b87ffa1e61ee89b6aa933f3866: eight-ID readback, title companion and preserved 031 records accepted; merge withheld because unuploaded reservations and four operative upload briefs conflict. J4755 is open now to reconcile the full calendar, assign spacing-safe planned slots under the recorded ruling, update queue/status and PR, then obtain elected-Chief acceptance. Original J4749 remains held.",
+        "check_at": "2026-12-05T10:00:00Z"
+      }
     },
     {
       "id": "J4754",
