@@ -440695,23 +440695,29 @@
           "at": "2026-12-04T14:03Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T14:04Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J4560 nonce found in #219 pairs (used 2026-12-03T15:04:22Z); its iCloud file already gone (J4581 removed it by its brief)"
         }
       ],
-      "remaining_action": "Checking whether Ben's Mac board link was used",
+      "remaining_action": "Deleting J4560 private nonce metadata and reopening J4560 with evidence",
       "kind": "review",
       "recheck_of": "J4560",
       "due": "2026-12-03T13:45:31+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-04T14:03Z",
+        "at": "2026-12-04T14:04Z",
         "by": "claudecode",
         "plan": [
           "Check nonce in #219 pairs",
           "Clean up or set next check",
           "Record and finish"
-        ]
+        ],
+        "note": "J4560 nonce found in #219 pairs (used 2026-12-03T15:04:22Z); its iCloud file already gone (J4581 removed it by its brief"
       }
     }
   ],
