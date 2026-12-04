@@ -440841,21 +440841,31 @@
           "at": "2026-12-04T14:16Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T14:17Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: WW2 019 P-38 Lightning: script v03 fixing the v02 claims check",
+      "remaining_action": "Checking whether the Mini can resume the P-38 script revision",
       "kind": "review",
       "recheck_of": "J4722",
       "due": "2026-12-04T15:16:25+00:00",
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T14:16Z",
+        "of": 2,
+        "at": "2026-12-04T14:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and approval history",
+          "Verify access and update the original job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     }
   ],
   "focus": [
