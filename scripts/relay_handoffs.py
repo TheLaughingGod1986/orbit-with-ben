@@ -262,6 +262,51 @@ def trust_problem(pr, slug):
     return ""
 
 
+MONEY = re.compile(r"(?i)\b(?:revenue|earnings?|rpm|payout|adsense|iban|sort code)\b[^\n]{0,30}(?:[£$€]\s*\d|\b\d)")
+# Engine speed (J4672): RPM is excused only where its own clause is about machinery, nothing on the line is about money,
+# its value is a plain engine speed, and every figure MONEY could pair with it is an engine speed or has a mechanical unit.
+# Anything else is treated as ad RPM, with or without a currency sign.
+SPEED = r"(?<![\d.,])(?!20[1-3]\d(?!\d))(?:\d{1,2},\d{3}|\d{3,5})(?!\d|[.,]\d|\s?%|[km]\b)"
+MARK = r"[\s`*'\"~≈]*"
+MECH_UNIT = r"(?:gal(?:lons)?\s?(?:/|per )\s?h(?:r|our)?|gph|mph|hp|inhg|psi|rpm)\b"
+MECHANICAL = re.compile(r"(?i)\b(?:engines?|propellers?|crankshaft|throttle|supercharger|manifold pressures?|fuel mixtures?|gal/hr?)\b")
+NOT_MECHANICAL = re.compile(
+    r"(?i)[£$€¥]|\b(?:usd|gbp|eur|dollars?|pounds?|sterling|pence|cents?|e?cpm|ads?|advert\w*|adsense|revenues?|earn\w*|payouts?"
+    r"|income|paid|pay|payments?|moneti[sz]\w*|sponsor\w*|views?|viewers?|impressions?|mille|per thousand|youtube|creators?"
+    r"|analytics|subscribers?|search|recommend\w*|iban|sort code)\b")
+CONTENT = re.compile(r"(?i)\b(?:videos?|films?|shorts|channel|topics?|niche|audience|uploads?)\b")
+SPEED_AFTER = re.compile(rf"(?i)^{MARK}(?:(?:to|of|at|was|is|from|around|about|below|above|[:=]){MARK})?{SPEED}")
+MECH_FIGURE = re.compile(rf"(?i)(?<![\d.,])(?:\d[\d,.]*{MARK}(?:→|-|–|to){MARK})?\d[\d,.]*{MARK}{MECH_UNIT}")
+
+
+def mechanical_rpm(line, m):
+    """Whether this "rpm" on the line is plainly an engine speed."""
+    if NOT_MECHANICAL.search(line):
+        return False
+    breaks = [0] + [b.end() for b in re.finditer(r"[;|]|[.!?]\s", line)] + [len(line)]
+    start = max(b for b in breaks if b <= m.start())
+    clause = line[start:min(b for b in breaks if b >= m.end())]
+    if not MECHANICAL.search(clause) or CONTENT.search(clause):
+        return False
+    after = line[m.end():]
+    value = SPEED_AFTER.match(after)
+    unit = re.search(rf"{SPEED}{MARK}$", line[:m.start()])
+    named = re.search(r"(?i)\b(?:engine|propeller|crankshaft|cruise|cruising)\s+$", line[:m.start()])
+    if not unit and not (named and value):
+        return False
+    known = [f.span() for f in MECH_FIGURE.finditer(after)]
+    if value and (named or re.match(rf"(?i){MARK}(?:to|from)\b", after)):
+        known.append(value.span())
+    return all(any(a <= d.start() < b for a, b in known) for d in re.finditer(r"\d", after[:31]))
+
+
+class MoneyFigure:
+    """MONEY, reading past each RPM that is plainly an engine speed. The figures stay, for every other word to pair with."""
+
+    def search(self, line):
+        return MONEY.search(re.sub(r"(?i)\brpm\b", lambda m: "___" if mechanical_rpm(line, m) else m.group(), line))
+
+
 PRIVATE = [("an email address", re.compile(r"[\w.+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")),
            ("a private network address", re.compile(
                r"(?<![\d.])(?:192\.168|10\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])|100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7]))\.\d{1,3}\.\d{1,3}(?![\d.])")),
@@ -270,8 +315,7 @@ PRIVATE = [("an email address", re.compile(r"[\w.+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0
                                          r"|xox[abprs]-[\w-]+|AKIA[A-Z0-9]{16}|eyJ[\w-]{10,}\.eyJ|-----BEGIN [A-Z ]*PRIVATE KEY"
                                          r"|Bearer\s+[\w.~+/-]{16,}")),
            ("a secret value", re.compile(r"(?i)\b(?:password|passwd|secret|api[_-]?key|(?:refresh|access)[_-]?token)\b[\"']?\s*[:=]\s*[\"']?[^\s\"',}]{6,}")),
-           ("a revenue or payment figure", re.compile(
-               r"(?i)\b(?:revenue|earnings?|rpm|payout|adsense|iban|sort code)\b[^\n]{0,30}(?:[£$€]\s*\d|\b\d)"))]
+           ("a revenue or payment figure", MoneyFigure())]
 
 
 def privacy_problem(diff):
