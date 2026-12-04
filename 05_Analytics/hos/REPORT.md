@@ -145,11 +145,11 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 2 d | 78 | 9.1% | too few to judge | 59.1% | too few to judge |
-| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 4 d | 97 | 25.9% | too few to judge | 92.7% | too few to judge |
+| [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 2 d | 79 | 10.1% | too few to judge | 57.8% | too few to judge |
+| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 4 d | 96 | 26.2% | too few to judge | 92.7% | too few to judge |
 | [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 6 d | 10 | 33.3% | too few to judge | 107.3% | too few to judge |
 | [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 11 d | 553 | 27.2% | MISS | 65.1% | WATCH |
-| [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 12 d | 104 | 57.4% | WATCH | 89.4% | PASS |
+| [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 12 d | 107 | 56.2% | WATCH | 87.7% | PASS |
 | [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | 13 d | 33 | 38.5% | too few to judge | 61.0% | too few to judge |
 
 Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 1 of 2 at 70%+.
