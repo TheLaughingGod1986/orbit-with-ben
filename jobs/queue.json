@@ -443800,9 +443800,14 @@
           "at": "2026-12-04T21:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T21:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed; starting the 15-minute selection pass on HOS 009 locked VO"
         }
       ],
-      "remaining_action": "Repair the Newton Short: spend at most fifteen minutes finding an immediate spoken surprise and sentence loop, then obtain selection lock before rebuilding the person card.",
+      "remaining_action": "Find an existing HOS 009 VO stretch that opens on the surprise and loops sentence-to-sentence in 16-19 s",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -443810,11 +443815,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-04T21:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Selection pass (15 min cap)",
+          "Selection lock + Gemini facts",
+          "Build v02 with card fix",
+          "Six checks",
+          "NAS copy + parity",
+          "PR + desk post"
+        ],
+        "note": "Claimed; starting the 15-minute selection pass on HOS 009 locked VO"
       }
     },
     {
