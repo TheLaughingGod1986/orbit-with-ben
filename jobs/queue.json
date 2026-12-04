@@ -415446,10 +415446,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-04T22:12Z",
+      "eta": "2026-12-05T00:12Z",
       "created_by": "claudecode",
       "created_at": "2026-12-02T18:05Z",
       "result": "",
@@ -415523,6 +415523,11 @@
           "at": "2026-12-04T22:10Z",
           "by": "codex",
           "what": "reopened: J4784 acting-Chief decision: score prerequisite MET, verified against current ww2 main status.json (3 Dec Claude decision: 6/6, retain Sat 26 Dec 17:00) and locked narration SHA-256 de2b7565c47a19b4ee315ece77759765f96dee228244ba6720f5ee695b210ddb. Remove the self-blocking input hold: the Rule-6 first-1200-word read, word-114 1940-turn ruling and Pilot 2 script-impact ruling are this job’s remaining deliverables, not external prerequisites. Return J4461 to elected-Chief dispatch to complete these and record the ruling in ww2-channel, then explicitly reopen or cancel J3536. J3536 stays blocked pending that ruling and retains its live whole-film ElevenLabs balance plus retake-margin and no-overage guards. No script approval, recording, spend or schedule change is granted by this reopen. One-job run closes helper J4784 after this handoff."
+        },
+        {
+          "at": "2026-12-04T22:12Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Elected Chief (via J4784): reopen J4461, complete WW2:012 Rule-6 1,200-word read and Pilot 2 script ruling, then reopen or cancel J3536",
@@ -415531,7 +415536,15 @@
       "plain": "Decide whether the Liberty Ships script is ready to voice after tomorrow's score decision",
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T22:12Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4462",
