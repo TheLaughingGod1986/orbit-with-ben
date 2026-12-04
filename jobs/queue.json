@@ -423515,13 +423515,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T10:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T09:07Z",
-      "result": "Waiting for: Ben restores Claude Code own login with claude auth login; bounded J4551 publish invocation exited 1: login reached its time limit and cannot be renewed. Resume exact 461cb1c0 publication via Claude Code after sign-in; no direct Codex retry.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T09:07Z",
@@ -423582,6 +423582,11 @@
           "at": "2026-12-04T03:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T15:38:57Z"
+        },
+        {
+          "at": "2026-12-04T04:51Z",
+          "by": "codex",
+          "what": "reopened: J4703 elected-Chief release implementing existing ruling A (owner thread 7401587353). Sign-in met by real Claude Code runs J4701/J4702/J4703. Publish exact 461cb1c0 via Claude Code; merge main preserving both status histories and marking old Next lines superseded by J4550/J4587; check_all.sh; PR to main for elected-Chief merge only. Record PR on J4529, which remains held until merged. Records only; no live change."
         }
       ],
       "remaining_action": "Waiting for the Chief to release or close the hold; branch needs main merged in",
@@ -423595,29 +423600,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-03T10:12Z",
-        "by": "codex",
-        "plan": [
-          "Inspect decision records",
-          "Publish branch and pull request",
-          "Record handoff"
-        ],
-        "note": "Claude Code publication invocation exited 1 before publication: login reached time limit and cannot renew. Exact commit "
-      },
       "taskKeys": [
         "HOS:009"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief releases or closes this hold (Chief job queued by J4702). Sign-in is met. 461cb1c0 is clean but local only, no remote branch or PR; diff re-read, file contents privacy clean. New: it conflicts with HOS main in 009 production-status.md, and its commit author is a personal address. On release: push 461cb1c0, merge main keeping both sides, check_all.sh, PR to the Chief for merge (not records-merge).",
-        "check_at": "2026-12-04T15:38:57Z",
-        "last_recheck": "J4702",
-        "checked_at": "2026-12-04T03:39:06+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4552",
