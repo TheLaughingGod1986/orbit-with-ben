@@ -439057,9 +439057,14 @@
           "at": "2026-12-04T09:01Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T09:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 09:01:52Z CDP cookie read (names only): no Facebook login cookie in 9222/9223/9224; condition unmet"
         }
       ],
-      "remaining_action": "Check whether Ben has signed into Meta on the Mini so J4684 can continue",
+      "remaining_action": "Keep J4684 waiting on Ben's Meta sign-in and close this check",
       "kind": "review",
       "recheck_of": "J4684",
       "mini_only": true,
@@ -439074,15 +439079,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-04T09:01Z",
+        "at": "2026-12-04T09:02Z",
         "by": "claudecode",
         "plan": [
           "Read original job and evidence",
           "Check Meta sign-in in browsers",
           "Record result and finish"
-        ]
+        ],
+        "note": "09:01:52Z CDP cookie read (names only): no Facebook login cookie in 9222/9223/9224; condition unmet"
       }
     }
   ],
