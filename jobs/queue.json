@@ -443094,9 +443094,14 @@
           "at": "2026-12-04T18:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T18:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Watch HOS 013 take-2 plates (rows 3, 10, 24, 28, 47, 54) in continuous 24-fps moving_video_input playback alongside J3178 once continuous playback or a Claude/Ben",
+      "remaining_action": "Inspecting agent capabilities and probing direct moving-video playback on a take-2 clip",
       "kind": "review",
       "recheck_of": "J3756",
       "required_capabilities": [
@@ -443114,12 +443119,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-04T18:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Probe moving-video capability",
+          "Verify NAS hashes and 013 review state",
+          "Check threads and PRs for playback resolution",
+          "Update J3756 status and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
