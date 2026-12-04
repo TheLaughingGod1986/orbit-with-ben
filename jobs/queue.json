@@ -444373,9 +444373,14 @@
           "at": "2026-12-04T21:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T21:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Checking tomorrow whether the Chrome board link was used, then removing the private page",
+      "remaining_action": "Rechecking the board link was used and its page is gone",
       "kind": "review",
       "recheck_of": "J4581",
       "due": "2026-12-03T15:07:47+00:00",
@@ -444393,8 +444398,11 @@
         "of": 3,
         "at": "2026-12-04T21:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Recheck pair store and files",
+          "Re-record J4581 hold",
+          "Report to Chief"
+        ]
       }
     }
   ],
