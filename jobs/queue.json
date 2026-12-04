@@ -432988,16 +432988,21 @@
           "at": "2026-12-04T10:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T10:08Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Reclaimed (run 6): v02 passes gates; finishing Rule 5 provenance check on spares"
         }
       ],
-      "remaining_action": "Read v02 render result, check QA gates, then NAS SHA check, PR and independent QA",
+      "remaining_action": "Check provenance of the 10 unverified spare photos, swap failing ones, re-render, re-gate, NAS copy, PR and QA",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Build WW2:011 archive frames, code diagrams, and first cut v01 timed to p51_mustang_vo_v01 after Chief VO PASS",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-04T09:56Z",
+        "at": "2026-12-04T10:08Z",
         "by": "claudecode",
         "plan": [
           "Inspect narration, provenance, and WW2 pipeline",
@@ -433007,7 +433012,7 @@
           "Run QA gates and copy master to NAS",
           "Open WW2 PR and queue independent QA"
         ],
-        "note": "Reclaimed (run 5): v02 render in its NAS copy stage, waiting for the done file"
+        "note": "Reclaimed (run 6): v02 passes gates; finishing Rule 5 provenance check on spares"
       },
       "taskKeys": [
         "WW2:011"
