@@ -442580,9 +442580,14 @@
           "at": "2026-12-04T17:40Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: first-day check, Verdict: BEHIND\n\nStep 1 (zero faults, read-only check on HOS Studio CDP 9224/9460, UCXp7HkBIl1LgaznXuZHJyRg, 2026-12-04 17:34-17:37 UTC; 0 Studio edits, £0):\n- Visibility: Public (published 4 Dec 2026, 11:30 London).\n- Tab: listed under Content > Shorts (https://youtube.com/shorts/OhdDVA9kWBk, 0:26).\n- Restrictions / Notices: empty (—); not Made for Kids (VIDEO_MADE_FOR_KIDS_NOT_MFK checked); no age restriction (VIDEO_AGE_RESTRICTION_NONE checked).\n- HD processing: finished (source is 936x1664; 720x1280 H.264/VP9/AV1 serving live; Studio badge state SD complete / HD badge hidden matches public HOS Shorts f_-BsKZf8X0 and 4sYTV_rQcqs).\n- Related video & description: Related video set to \"How Isaac Newton Proved Gravity Using the Moon\" (wiyfRnsTfTY); title and description match 02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/11_Upload-Package/short_A/PACKAGE_MANIFEST.json verbatim.\n\nRecorded in 05_Analytics/hos/launch/OhdDVA9kWBk.json (hours=6, views=0, typical=7 [\"7 less than the usual 7 - 50\"], rank=8 of 10, likes=0; Reach/Engagement/Shown/Stayed/AvgPct omitted because Studio shows \"Not enough data\" / retention not ready yet).\n\n\"What Would Happen If the Moon Stopped Moving?\" (OhdDVA9kWBk) · History of Science · Short · went live Fri 4 Dec 11:30 London\nAt 6 h: views 0 · Studio rank 8 of 10 · shown in feed no figure yet · stayed to watch no figure yet · average viewed not measured (no views)\nUsual for this channel: stayed to watch 29.6%, average viewed 72.9%\n\nVerdict: BEHIND\n  - 0 views at 6 h; the last 9 checked at the same age had 53 (median).\n  - 0 views at 6 h; Studio says the usual for us at this age is 7.\n  - Studio ranks it 8 of 10 against our latest videos at the same age.\n\nWhat is different about this one\n  - The title starts with \"What\", like 5 earlier Shorts: they had 37 views by the next morning (median), against 74 for all Shorts.\n\nDo now\n  - Studio gave no reach figures at this check, so the step that lost the viewers is not known. Read them again before deciding anything."
+        },
+        {
+          "at": "2026-12-04T18:03Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T11:35:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief (Verdict: BEHIND; 0 faults)",
+      "remaining_action": "Read the Moon Short’s 24-hour Studio figures on 5 December and check whether it reached the Shorts feed.",
       "due": "2026-12-04T19:31:00Z",
       "kind": "studio",
       "launch": "OhdDVA9kWBk@6",
@@ -442602,7 +442607,13 @@
       },
       "taskKeys": [
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Chief ruling (codex, 4 Dec): accept six-hour BEHIND evidence, zero reported faults; leave live video unchanged. Wait until 24 hours after publication for a new read. When released, perform the original read-only Studio checklist at 24h (record --hours 24, not 6), verify signed-in HOS channel, retain 6h reading, capture available feed/shown/stayed/APV and exact unavailable labels, rerun judge. If a fault or BEHIND remains, return evidence to Chief; otherwise close. Missing reach is unknown, not proof of zero feed distribution. No title/cover/visibility edits, no reupload or spend.",
+        "check_at": "2026-12-05T11:35:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J4764",
