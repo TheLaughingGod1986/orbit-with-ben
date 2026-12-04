@@ -444589,9 +444589,14 @@
           "at": "2026-12-04T22:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T22:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the Liberty Ships score ruling, then review its opening before narration",
+      "remaining_action": "Reading WW2 rules, J4461 history, and checking studio records",
       "kind": "review",
       "recheck_of": "J4461",
       "due": "2026-12-04T23:01:52+00:00",
@@ -444606,12 +444611,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T22:02Z",
+        "of": 4,
+        "at": "2026-12-04T22:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and J4461 history",
+          "Check ww2 PRs, queue, and thread for 012 read and Chief ruling",
+          "Update J4461 wait/reopen state",
+          "Close J4783 and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
