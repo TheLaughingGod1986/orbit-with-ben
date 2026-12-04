@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | blocked | gemini | – | WW2:011 edit · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4744 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4746 | mini | open | – | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
 
 Recently finished:
 
