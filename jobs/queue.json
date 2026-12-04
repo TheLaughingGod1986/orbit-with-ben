@@ -434661,20 +434661,33 @@
           "at": "2026-12-04T00:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:24Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Repair the two old account readers and prepare the guarded correction tool for review",
+      "remaining_action": "Repairing Flow account readers and preparing a guarded correction for independent review",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-04T00:23Z",
+        "at": "2026-12-04T00:24Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Repair reader compatibility",
+          "Inventory deployed readers",
+          "Build and test guarded wrapper"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009",
+        "HOS:010"
+      ]
     }
   ],
   "focus": [
