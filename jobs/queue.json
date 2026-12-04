@@ -1,5 +1,5 @@
 {
-  "next_id": 4699,
+  "next_id": 4700,
   "jobs": [
     {
       "id": "J0001",
@@ -436374,6 +436374,35 @@
         ],
         "note": "Tests pass; PR 1706 open"
       }
+    },
+    {
+      "id": "J4699",
+      "title": "OWB Roman Short: apply J4694 approved source URLs",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief decision by elected acting Chief codex, 4 December 2026, J4694: approve only the five-line source URL insertion on Roman Short 71tXqugE-AI from 05_Analytics/live_fixes/2026-12-04_J4694_proposals.json (PR #1705, reviewed head 5d4a5740e9, merged 27d804756dbe6f3b762cc7e3b9ca37efaf79271c). This brief explicitly authorizes that bounded live description edit.\n\n1. Read the audit and proposal on main. Reuse Orbit Studio CDP 9223 via cdp_tabs.reuse_page, reload this video's edit page, verify the Orbit channel, and read the current description and all protected fields. Never open/play the public video.\n2. Expected before description SHA-256: 5a56f2d35e7d1e94239fb63d5f8b5fa9d229e4bfe727ce6225ccac55ad44ba39. If it differs, preserve the live hand edit, sync it into the relevant package/status/UPLOADS records, and return both versions to Chief before applying this proposal; never overwrite it. If the exact approved after hash is already live, record an idempotent no-op and reconcile records.\n3. Insert only insert_after_sources_paragraph immediately after the existing Sources paragraph. Expected after SHA-256: 56ea115be5d54c5258ed1574cf6091b1f7b9cc65a4b277277ba353724f3c2da4. Keep all prose, title, tags, thumbnail/test, Related ziKBPJ6FY0U, privacy, publication time, disclosure, captions and Buffer unchanged. Do not alter any uploaded-file manifest or media hash.\n4. Fresh reload and readback: exact description hash, five URLs, unchanged protected fields. Save sanitized before/after evidence and update the editable local listing/package records and relevant status/UPLOADS record in the same commit. Existing citations only: no science rewrite or new factual approval.\n5. Report on the studio thread and finish this follow-up only after verification and records are on main. If access is unavailable, use a typed input hold naming the actual failure and a concrete retry within six hours; no generic parked-for-Chief loop.\n\nReview accepted the original audit's 3 end screens, 7 Related IDs and 21 chapter stamps as recorded listing/timing checks, not fresh audiovisual QA. HTTP 403 results remain access-inconclusive, not broken links. No other live fix is authorized.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4694",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-04T02:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T02:40Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload the Roman Short, preserve any hand edits, and add the approved source links",
+      "kind": "studio",
+      "plain": "Add the five source links to the Roman telescope Short and check they saved"
     }
   ],
   "focus": [
