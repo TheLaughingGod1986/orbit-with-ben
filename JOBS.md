@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4692 | any | open (after J4633) | – | – | chief · Record merged diagnosis evidence and close J4126 publication-only hold |  |
 | J4693 | any | open | – | – | chief · Chief: rescope J4101 now film 006's 48-hour read (J3947) is cancelled |  |
 | J4698 | mini | blocked | claudecode | – | assembly · Make board Chief visibility slot-aware and stop orphaned active files on race loss |  |
-| J4699 | mini | open (after J4694) | – | – | studio · OWB Roman Short: apply J4694 approved source URLs |  |
+| J4699 | mini | claimed | gemini | 2026-12-04T04:45Z | studio · OWB Roman Short: apply J4694 approved source URLs |  |
 
 Recently finished:
 
