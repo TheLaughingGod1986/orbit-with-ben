@@ -337438,6 +337438,11 @@
           "at": "2026-12-04T13:30Z",
           "by": "relay",
           "what": "condition verification queued: J4742"
+        },
+        {
+          "at": "2026-12-04T13:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T20:45:00Z"
         }
       ],
       "remaining_action": "Waiting for the correct channel in Studio to finish the Mulberry Short read",
@@ -337461,9 +337466,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Studio on the job-authorized port 9224 must show Field Order History; current probe shows Orbit With Ben. Need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-04T14:30:01+00:00",
-        "recheck_task": "J4742"
+        "condition": "Studio on the job-authorized port 9224 must show Field Order History; J4742 probe at 2026-12-04T14:4xZ shows channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json) on the only Studio tab. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
+        "check_at": "2026-12-04T20:45:00Z",
+        "last_recheck": "J4742",
+        "checked_at": "2026-12-04T13:31:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
