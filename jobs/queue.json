@@ -437980,16 +437980,21 @@
           "at": "2026-12-04T06:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected importer and CDP ports: 9224 is on UCXp7HkBIl1LgaznXuZHJyRg; 9222 has aW1cF9DPcY8 (Field Order History)."
+        },
+        {
+          "at": "2026-12-04T07:00Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Playwright connect_over_cdp on 9222 timed out attaching to all tabs; switching to direct page-level CDP WebSocket on the existing Studio tab."
         }
       ],
-      "remaining_action": "Verifying channel identity on CDP 9222 and reading Lifetime subscribers and watch hours in Studio",
+      "remaining_action": "Connecting directly to existing Studio tab on CDP 9222 to verify channel and read Lifetime totals",
       "due": "2026-12-04T06:40:46Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-04T06:56Z",
+        "at": "2026-12-04T07:00Z",
         "by": "gemini",
         "plan": [
           "Inspect importer and CDP Studio tab",
@@ -437997,7 +438002,7 @@
           "Import dated analytics and verify",
           "Commit from clean worktree and report"
         ],
-        "note": "Inspected importer and CDP ports: 9224 is on UCXp7HkBIl1LgaznXuZHJyRg; 9222 has aW1cF9DPcY8 (Field Order History)."
+        "note": "Playwright connect_over_cdp on 9222 timed out attaching to all tabs; switching to direct page-level CDP WebSocket on the"
       }
     }
   ],
