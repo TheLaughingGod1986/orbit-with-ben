@@ -434464,13 +434464,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-04T02:34Z",
-      "eta": "2026-12-04T04:34Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T22:39Z",
-      "result": "",
+      "result": "Delegated Chief (J4146, gemini from codex for J4673 only): PASS. Independently reviewed PR #1703 at exact head 1fe103b334e88da33988e40058a6bc5fc713ece2 (privacy clear, test_email_ratchet 8/8, Rules check 47237795349 green, 189 local relay/review-progress/slot tests green) and squash-merged to main at dfb00be933fded1111a70a2819e9bf3ecfe3755b (PR comment #7399065553). Verified live slot-1 review-progress after pull while active.json/active-0.json stayed byte-identical. Queued J4698 for remaining board_publish.chief_work slot-awareness and run_locked active-write lock ordering. £0 spend; no unrelated holds touched.",
       "history": [
         {
           "at": "2026-12-03T22:39Z",
@@ -434516,6 +434516,11 @@
           "at": "2026-12-04T02:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T02:34Z",
+          "by": "gemini",
+          "what": "done: Delegated Chief (J4146, gemini from codex for J4673 only): PASS. Independently reviewed PR #1703 at exact head 1fe103b334e88da33988e40058a6bc5fc713ece2 (privacy clear, test_email_ratchet 8/8, Rules check 47237795349 green, 189 local relay/review-progress/slot tests green) and squash-merged to main at dfb00be933fded1111a70a2819e9bf3ecfe3755b (PR comment #7399065553). Verified live slot-1 review-progress after pull while active.json/active-0.json stayed byte-identical. Queued J4698 for remaining board_publish.chief_work slot-awareness and run_locked active-write lock ordering. £0 spend; no unrelated holds touched."
         }
       ],
       "remaining_action": "Chief reviews and merges PR 1703",
@@ -434541,7 +434546,8 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "for": "gemini"
+      "for": "gemini",
+      "done_ref": "dfb00be933fded1111a70a2819e9bf3ecfe3755b"
     },
     {
       "id": "J4674",
