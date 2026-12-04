@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
 | J4748 | mini | blocked | gemini | – | studio · OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line |  |
 | J4749 | mini | blocked | gemini | – | 029 upload · studio · OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec |  |
-| J4750 | mini | claimed | gemini | 2026-12-04T15:41Z | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
+| J4750 | mini | blocked | gemini | – | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
 
 Recently finished:
 
