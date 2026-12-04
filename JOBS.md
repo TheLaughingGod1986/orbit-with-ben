@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4777.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -104,12 +104,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4773 | mini | claimed | claudecode | 2026-12-04T22:46Z | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J4777 | any | claimed | macbook-2 | 2026-12-04T21:48Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4779 | mini | open | – | – | review · Verify condition for J3648 |  |
 
 Recently finished:
 
 - J4778 done: Verify condition for J4722 (Mini WW2 access re-verified 20:32Z (pull OK; clean detached worktree at origin/main bcbe8f4, 0 changes; removed). Only unmet condition is the elected Chief (Codex) releasing J4722's verified hold; recorded via jobs.py wait J4722 --recheck J4778, next check 2026-12-04T22:30Z. No script, VO, spend or live changes.)
+- J4777 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Closed accepted read-only latest-10 OWB listing audit per elected acting Chief (codex) ruling in PR #1720 (merged at f419ade1ce627804272967fcba4bffcffd51529c; jobs/reviews/J4777/REVIEW.md; 05_Analytics/live_fixes/2026-12-04_evening.md and 2026-12-04_J4777_evidence.json). Accepted with source-access qualifications (Nature cookie-error HTTP 200 and publisher 403 inconclusive; SVS 5587 observed 200 and 503, no URL replacement). No new live fix, no film-stage PASS, no repeat audit, no Studio/API/Buffer edits, no new job or spend. Continuing dependency: J4746 remains sole owner of the already-approved Related video repair on 5qw8oW5Pwpc -> G5uMANXHtNU (description watch-next link already verified live) under its unchanged Google Studio sign-in hold with check_at 2026-12-05T08:00:00Z.)
 - J4775 done: Verify condition for J4423 (Condition UNMET (verified 2026-12-04T20:17Z): J4437 still blocked on publication clearance (clean local commit 2f682855c0 and NAS WAV/MP3 hashes intact, no remote branch/PR, jobs/reviews/J4437-J4439 absent from origin/main, PR #1689 still open, no new thread #1353 rulings through #7423077261); J4438 and J4439 remain open/unstarted. J4423 kept held at 1/4 (--recheck J4775, next check 2026-12-05T02:15:00Z). No push, spend, retake, listen claim or live change.)
 - J4774 done: Verify condition for J4560 (J4560 cleanup verified complete (nonce used 3 Dec 15:04Z; iCloud page and private metadata gone). Reopen refused (Chief-only), so the J4560 hold was updated via wait --recheck J4774 (next check 5 Dec 20:00Z) and a thread note asks the Chief to close J4560. No spend, nothing printed.)
 - J4772 done: Verify condition for J3937 (Condition remains unmet: no publication approval or Chief closure for J3937 on thread 1353 through 7421488431 or in the queue. Commits 34a6a219ad and 6e62812ad1 intact, three source hashes match J4600 manifest, no remote branches. J3937 kept blocked with recheck J4772, next check 5 Dec 2026 01:10Z. Chief may approve publication or close as superseded by PR 1708 / J4606. No publication, live changes or spend.)
@@ -118,4 +118,3 @@ Recently finished:
 - J4769 done: Verify condition for J3756 (done)
 - J4768 done: Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) (done)
 - J4767 done: Verify condition for J4755 (Condition for J4755 not met. J4757 publication is done: PR 1713 head 37128b80dd on origin, Rules CI pass, core skipped. PR 1713 is still OPEN and not merged. Elected-Chief final-head check and merge still needed. J4755 wait re-set with --recheck J4767, check-at 2026-12-04T22:00Z. J4749/J4753 stay held. No upload, spend or schedule change.)
-- J4766 done: Verify condition for J4682 (UNMET (partly): J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) are done, but no elected non-producer Chief has recorded the protected decision on HOS PR 916 faf8f708 (open, 0 reviews/comments, no ruling). J4682 kept blocked, next check 2026-12-04T22:30Z. Nothing merged, applied, spent or uploaded.)
