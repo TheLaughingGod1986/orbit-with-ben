@@ -1,5 +1,5 @@
 {
-  "next_id": 4730,
+  "next_id": 4731,
   "jobs": [
     {
       "id": "J0001",
@@ -415228,6 +415228,11 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "score decision recorded: 6/6, keeps Sat 26 Dec"
+        },
+        {
+          "at": "2026-12-04T09:44Z",
+          "by": "relay",
+          "what": "condition verification queued: J4730"
         }
       ],
       "remaining_action": "Await the Liberty Ships score ruling, then review its opening before narration",
@@ -415252,8 +415257,9 @@
       "hold": {
         "type": "input",
         "condition": "Score part recorded 3 Dec: 012 is 6/6 (liberty ships 24,561, competition 43, 0.58 English longs a day from 1k+ channels) and keeps Sat 26 Dec. Still open: the Rule-7 first-1,200-word read and the Pilot 2 ruling, done by the elected Chief (claude) at the next sweep.",
-        "check_at": "2026-12-04T09:41:00Z",
-        "release": "manual"
+        "check_at": "2026-12-04T10:44:29+00:00",
+        "release": "manual",
+        "recheck_task": "J4730"
       }
     },
     {
@@ -439440,6 +439446,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4730",
+      "title": "Verify condition for J4461",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4461: Score part recorded 3 Dec: 012 is 6/6 (liberty ships 24,561, competition 43, 0.58 English longs a day from 1k+ channels) and keeps Sat 26 Dec. Still open: the Rule-7 first-1,200-word read and the Pilot 2 ruling, done by the elected Chief (claude) at the next sweep.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4461 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T09:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T09:44Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the Liberty Ships score ruling, then review its opening before narration",
+      "kind": "review",
+      "recheck_of": "J4461",
+      "due": "2026-12-04T10:44:29+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
