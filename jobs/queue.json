@@ -1,5 +1,5 @@
 {
-  "next_id": 4750,
+  "next_id": 4751,
   "jobs": [
     {
       "id": "J0001",
@@ -419936,6 +419936,11 @@
           "at": "2026-12-04T03:34Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T10:30:00Z"
+        },
+        {
+          "at": "2026-12-04T14:48Z",
+          "by": "claude",
+          "what": "independent listen/watch queued: J4750"
         }
       ],
       "remaining_action": "Chief closes J4511 as done: its Short is approved and scheduled for 13 December",
@@ -441101,6 +441106,39 @@
       "remaining_action": "OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio"
+    },
+    {
+      "id": "J4750",
+      "title": "HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief sweep 4 Dec (claude): J4511 built HOS 009 s05 v01 (18.60 s, NAS sha 592aa8e7, draft HOS PR #889); its producer (claudecode) saw stills only. A non-producer with real audio and video input listens and watches the exact file: voice clean and in sync, captions match, the six REPORT.md points (including the 28,000 km/h scale card used instead of a person/date card), the opening rules and the end card. KEEP or FIX with timestamps, on the HOS desk and in a review file; then park for the Chief's Short PASS. Never upload. £0.",
+      "ref": "",
+      "film": "009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-04T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T14:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ]
     }
   ],
   "focus": [
