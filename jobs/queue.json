@@ -440798,9 +440798,14 @@
           "at": "2026-12-04T14:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: live fixes. New Short 5qw8oW5Pwpc (public 11:30Z 4 Dec) has no Studio Related video and no description link to its long G5uMANXHtNU. Exact text + hashes in PR #1711 (05_Analytics/live_fixes/2026-12-04_afternoon.md, 2026-12-04_J4744_proposals.json). Other 9 unchanged since J4694."
+        },
+        {
+          "at": "2026-12-04T14:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
         }
       ],
-      "remaining_action": "Chief to review the 2 proposed fixes on 5qw8oW5Pwpc",
+      "remaining_action": "Verify the two approved magnetic-field links after J4746 records its Studio readback",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
@@ -440818,7 +440823,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling APPROVE ONLY the two links on 5qw8oW5Pwpc to G5uMANXHtNU: exact insertion and hashes verified against raw evidence; PR #1711 merged c2e38653bdaa. J4746 must complete fresh Studio preflight, Related and description changes, reload verification and records on main before this audit closes. Other nine rows accepted as recorded checks; inherited chapter timings are not fresh audiovisual QA and inaccessible URLs are inconclusive.",
+        "check_at": "2026-12-04T18:00:00Z"
+      }
     },
     {
       "id": "J4745",
