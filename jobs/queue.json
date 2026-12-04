@@ -432984,9 +432984,14 @@
           "at": "2026-12-04T00:19Z",
           "by": "relay",
           "what": "condition verification queued: J4680"
+        },
+        {
+          "at": "2026-12-04T00:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T06:30:00Z"
         }
       ],
-      "remaining_action": "Repair incompatible readers and review guarded wrapper before applying correction",
+      "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
@@ -433007,10 +433012,12 @@
         "HOS:008"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Failed application guard: deployed HOS 009/010 readers reject session_blocked on actual and candidate ledger; detached-reader inventory incomplete. HOS PR 915 records HOLD. Require reviewed reader repair, complete deployment verification and reviewed guarded apply wrapper before retry. Live account and spend unchanged; no other holds released.",
-        "check_at": "2026-12-04T01:19:35+00:00",
-        "recheck_task": "J4680"
+        "type": "input",
+        "condition": "Not met 4 Dec 00:25Z: HOS 009 (07a813b7) and 010 (776d34c6) readers on main unchanged, still no session_blocked handling; no repair, complete inventory or guarded apply wrapper PR exists. Queued as J4682; retry once it is independently reviewed and merged. Account hash e29594f7 unchanged.",
+        "check_at": "2026-12-04T06:30:00Z",
+        "last_recheck": "J4680",
+        "checked_at": "2026-12-04T00:22:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
