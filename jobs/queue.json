@@ -441137,10 +441137,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-04T14:53Z",
+      "eta": "2026-12-04T15:38Z",
       "created_by": "claude",
       "created_at": "2026-12-04T14:47Z",
       "result": "",
@@ -441149,11 +441149,24 @@
           "at": "2026-12-04T14:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-04T14:53Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec",
       "due": "2026-12-05T12:00:00Z",
-      "kind": "studio"
+      "kind": "studio",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T14:53Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4750",
