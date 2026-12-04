@@ -434580,20 +434580,29 @@
           "at": "2026-12-04T00:20Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:20Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspect video wiyfRnsTfTY in HOS Studio (CDP 9222) and compare against upload package",
       "due": "2026-12-04T02:19:00Z",
       "kind": "studio",
       "launch": "wiyfRnsTfTY@6",
       "plain": "Check how \"How Isaac Newton Proved Gravity Using the Moon\" is doing 6 hours after it went live",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-04T00:20Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect video in Studio",
+          "Read 6h analytics",
+          "Record & judge launch check",
+          "Report and close/park"
+        ]
       }
     }
   ],
