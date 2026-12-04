@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4706 | mini | open | – | – | chief · Elected Chief: release and close J4681 first-day check hold |  |
 | J4710 | mini | open | – | – | 009 edit · chief · Elected Chief: merge HOS PR #920 (J4529 decision records) and release/close J4529 | https://github.com/TheLaughingGod1986/history-of-science/pull/920 |
 | J4714 | mini | claimed | gemini | 2026-12-04T08:42Z | studio · Field Order History analytics read aW1cF9DPcY8 48h |  |
-| J4715 | mini | claimed | claudecode | 2026-12-04T08:42Z | review · Field Order History rules review aW1cF9DPcY8 48h |  |
+| J4715 | mini | blocked | claudecode | – | review · Field Order History rules review aW1cF9DPcY8 48h |  |
 | J4716 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-04 |  |
 
 Recently finished:
