@@ -16,12 +16,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J2708 | mini | blocked | cursor | – | assembly · HOS app: establish isolated hosted PostgreSQL for Preview validation | J2704 |
 | J2744 | mini | blocked | macbook | – | for gemini · review · `gemini-argon` · Readout: 4-6 s drop, stayed-to-watch and APV on the three J2683 Shorts (Supermoon v04, 032 strike-match, 033 Short 2) | 6829905842 |
 | J2857 | mini | blocked | claudecode | – | J01 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload OWB J01 long v03 (A Calm Journey From Venus to a Dying Star) Private + arm 3-way thumb Test & Compare | 6882810716 |
-| J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, slot Sat 19 Dec 11:30 |  |
-| J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, slot Fri 18 Dec 11:30 |  |
+| J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, PLANNED Fri 22 Jan 2027 11:30 London |  |
+| J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, CONDITIONAL PLANNED Sat 16 Jan 2027 11:30 London |  |
 | J2986 | mini | blocked | claudecode | – | 033 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
 | J3012 | mini | blocked | codex | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
-| J3065 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about ice mountains (v02) Private, slot Wed 23 Dec 11:30 |  |
-| J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, slot Mon 21 Dec 11:30 |  |
+| J3065 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about ice mountains (v02) Private, PLANNED Wed 13 Jan 2027 11:30 London |  |
+| J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, PLANNED Fri 11 Dec 2026 11:30 London |  |
 | J3178 | mini | blocked | gemini | – | 013 picture · for gemini · qa · `gemini-argon` · HOS 013: continuous playback review of ten unresolved pass-one plates |  |
 | J3231 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
@@ -72,7 +72,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
@@ -102,16 +101,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | open (after J4747) | – | – | WW2:011 edit · for codex · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
-| J4749 | mini | blocked | gemini | – | 029 upload · studio · OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec |  |
-| J4750 | mini | blocked | gemini | – | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
-| J4753 | mini | blocked | claudecode | – | assembly · J4749 correction: reconcile schedule records and repair PR 1713 | 7415373668 |
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
-| J4755 | mini | blocked | codex | – | assembly · J4753 follow-up: reconcile unuploaded reservations and finish PR 1713 |  |
-| J4757 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
-| J4763 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
-| J4764 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
 
 Recently finished:
 
@@ -123,5 +115,5 @@ Recently finished:
 - J4767 done: Verify condition for J4755 (Condition for J4755 not met. J4757 publication is done: PR 1713 head 37128b80dd on origin, Rules CI pass, core skipped. PR 1713 is still OPEN and not merged. Elected-Chief final-head check and merge still needed. J4755 wait re-set with --recheck J4767, check-at 2026-12-04T22:00Z. J4749/J4753 stay held. No upload, spend or schedule change.)
 - J4766 done: Verify condition for J4682 (UNMET (partly): J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) are done, but no elected non-producer Chief has recorded the protected decision on HOS PR 916 faf8f708 (open, 0 reviews/comments, no ruling). J4682 kept blocked, next check 2026-12-04T22:30Z. Nothing merged, applied, spent or uploaded.)
 - J4765 done: Verify condition for J3536 (Condition NOT met (4 Dec 18:08Z); J3536 stays blocked (type input, --recheck J4765, next check 2026-12-05T00:00:00Z). Met: 3 Dec score decision (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt on ww2 main matches SHA-256 de2b7565...ddb. Unmet: J4461 remains blocked (J4758 re-held to 2026-12-04T22:00:00Z; flagged self-blocking loop for Chief after 3 Dec score decision met) with no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on word-114 1940 turn / Pilot 2 script impact in ww2 main, ww2 PRs through #313, OWB PRs through #1717, jobs/reviews, queue or #1353. Live ElevenLabs balance + retake-margin read still required before voicing (ai_spend last logged 88,428/128,179 at 08:30Z). £0, 0 credits spent, no YouTube or schedule changes.)
-- J4762 done: Publish J4759 via Claude Code after privacy review (fafbaae866) (Chief KEEP and merged PR 1716 exact head fafbaae866 at e55ea94fa541ebeaec620c4105b21a0c160e18c3. Whole diff privacy-clean; 13 local privacy tests pass; CI intentionally excludes jobs-only files. Follow-up: J4761 date hold confirmed 2027-01-06T12:00Z due 18:00Z, J3065/J4678/J4691 holds preserved. Parent J4759 deliverable verified for closure; no live changes or film-stage PASS.)
-- J4759 done: J4756 Chief decision: Mercury 15 Jan 0-buffer violation, J4691/J4678 coordination and PR #1715 (Closed as follow-up to J4762 Chief review: decision at PR 1716 merged e55ea94fa541ebeaec620c4105b21a0c160e18c3; original audit PR 1715 already merged. Decision and queue actions verified. J4761 date hold 6 Jan 12:00Z, due 18:00Z; J3065/J4678/J4691 existing holds preserved. No spacing PASS, live changes or spend.)
+- J4764 done: First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) (PR #1717 merged. Fault: Related video not set on 5qw8oW5Pwpc; the fix (J4746) waits on Ben re-verifying the Orbit Studio browser on the Mini.)
+- J4763 done: First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) (First-day check: nothing broken; BEHIND on a small pool (0 views at 6 h vs usual 7). For the weekly audit; no fix.)
