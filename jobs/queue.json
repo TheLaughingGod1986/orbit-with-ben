@@ -445066,9 +445066,14 @@
           "at": "2026-12-04T22:35Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4787; checking PR #315 and J4786 claims check status"
+        },
+        {
+          "at": "2026-12-04T22:36Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected PR #315 (open, 2 commits: J4785 draft + J4786 CLAIMS_CHECK_v03.md). J4786 returned 4 FLAGs (1 material, 3 minor) not yet applied to spoken text."
         }
       ],
-      "remaining_action": "Inspecting ww2 PR #315 commits, J4786 CLAIMS_CHECK_v03.md, and J4461 review baseline",
+      "remaining_action": "Running parity check, word/timing measurements, and full Rule 6/3/4 read of NARRATION_v03",
       "kind": "review",
       "plain": "Read the rewritten Liberty Ships opening and lock the script if it passes",
       "rerouted_from": {
@@ -445080,9 +445085,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-04T22:35Z",
+        "at": "2026-12-04T22:36Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 315 & J4786 findings",
@@ -445090,7 +445095,7 @@
           "Confirm J3523 & J4786 fixes & write review",
           "Park protected lock/merge for Chief or submit notes"
         ],
-        "note": "Claimed J4787; checking PR #315 and J4786 claims check status"
+        "note": "Inspected PR #315 (open, 2 commits: J4785 draft + J4786 CLAIMS_CHECK_v03.md). J4786 returned 4 FLAGs (1 material, 3 mino"
       },
       "taskKeys": [
         "WW2:012"
