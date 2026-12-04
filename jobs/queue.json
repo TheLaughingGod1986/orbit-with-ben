@@ -443680,9 +443680,14 @@
           "at": "2026-12-04T20:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T20:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Run 7: starting Chief FIX ruling (20:40Z); bounded 20-min selection pass"
         }
       ],
-      "remaining_action": "Repair the X-ray Short: select a clear factual opening from existing narration, remove baked-in text, then rebuild and pass all checks.",
+      "remaining_action": "Find existing narration that names the X-ray subject in the first 1.5 s and loops at 16-19 s",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
@@ -443690,11 +443695,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T20:46Z",
+        "of": 5,
+        "at": "2026-12-04T20:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick a factual opening from existing VO",
+          "Gemini source check with URLs",
+          "Read long's live title",
+          "Build v03 with clean crop",
+          "Run six checks and park for Chief"
+        ],
+        "note": "Run 7: starting Chief FIX ruling (20:40Z); bounded 20-min selection pass"
       }
     },
     {
