@@ -443891,18 +443891,28 @@
           "at": "2026-12-04T20:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T20:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Identify the last 10 live OWB videos and read live YouTube metadata",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-04T20:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check latest 10 live OWB videos via YouTube API",
+          "Inspect Studio end screens and Related pills read-only",
+          "Cross-check chapters, sources, and cuts",
+          "Write live_fixes report and commit in clean worktree",
+          "Block or complete J4777 and post thread report"
+        ]
       }
     }
   ],
