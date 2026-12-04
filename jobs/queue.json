@@ -434961,9 +434961,14 @@
           "at": "2026-12-04T00:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T00:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check the published St Nazaire clip and its AI label after its scheduled release",
+      "remaining_action": "Confirm publication and inspect the existing Reel’s AI label in Page admin",
       "due": "2026-12-04T01:30:00Z",
       "kind": "studio",
       "plain": "Checking the AI label on the St Nazaire Facebook clip",
@@ -434973,9 +434978,15 @@
         "of": 3,
         "at": "2026-12-04T00:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Confirm publication",
+          "Inspect admin AI label",
+          "Record findings and handover"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J4685",
