@@ -441160,19 +441160,33 @@
           "at": "2026-12-04T14:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T14:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec",
+      "remaining_action": "Reading rules, checking live YouTube schedules for 029/034 longs and Shorts, and finding related queue jobs",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T14:53Z",
+        "of": 5,
+        "at": "2026-12-04T14:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect live YouTube schedules, records and related jobs",
+          "Reschedule 034 Pluto and 029 Betelgeuse longs and verify",
+          "Swap 029 and 034 Shorts schedules and verify",
+          "Move post-public queue holds to new air dates",
+          "Update status, UPLOADS, Buffer mirror, commit and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029",
+        "OWB:034"
+      ]
     },
     {
       "id": "J4750",
