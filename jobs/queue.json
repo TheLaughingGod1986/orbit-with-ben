@@ -1,5 +1,5 @@
 {
-  "next_id": 4788,
+  "next_id": 4789,
   "jobs": [
     {
       "id": "J0001",
@@ -445008,6 +445008,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4788",
+      "title": "J4773 selection lock v03: Moon-is-falling Short s06 spoken lines (HOS)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Fresh independent selection lock for J4773 (HOS 009 s06 v03), required by the J4782 FIX (HOS PR #926 @ 1792d685, v02/SELECTION_LOCK.md) before any render.\n\nRead 10_Shorts/J4773/v03/SELECTION.md on HOS branch gemini/j4773-hos009-s06-universal-gravity (PR #926 @ aefc03a0). Three windows of the locked Part 03 take only: 3.70-9.50 (\"The Moon isn't held up at all. It really is falling. It just never lands.\"), 47.80-56.40 (\"That is an orbit. Not something floating ... never hits.\"), 0.00-3.40 (\"Newton's answer was so simple it is easy to miss.\"). 44 words, 17.80 s source.\nDecide LOCK or FIX on: spoken surprise near 1.5 s; whether \"Newton's answer was so simple it is easy to miss: the Moon isn't held up at all\" counts as the one-sentence loop (the locked script has a full stop there; the note says so); antecedents; 16-19 s; picture candidates. New display claims (title draft \"Why Doesn't the Moon Fall to Earth?\", caption draft) still need Gemini's normal-lane check; route it if you LOCK. Record in 10_Shorts/J4773/v03/SELECTION_LOCK.md on that branch.\n\nReviewer must not be claudecode (it made the selection). Text review only; spend nothing, no render, no upload. Not a Short PASS. If FIX on the loop, the s06 candidate stops (budget spent).\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-04T22:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T22:30Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Decide LOCK or FIX on the v03 three-line selection",
+      "kind": "review",
+      "plain": "Checking and locking which lines of the Newton gravity film's narration the new Moon Short will use"
     }
   ],
   "focus": [
