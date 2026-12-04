@@ -1,5 +1,5 @@
 {
-  "next_id": 4779,
+  "next_id": 4780,
   "jobs": [
     {
       "id": "J0001",
@@ -337523,6 +337523,11 @@
           "at": "2026-12-04T13:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T20:45:00Z"
+        },
+        {
+          "at": "2026-12-04T20:50Z",
+          "by": "relay",
+          "what": "condition verification queued: J4779"
         }
       ],
       "remaining_action": "Waiting for the correct channel in Studio to finish the Mulberry Short read",
@@ -337547,10 +337552,11 @@
       "hold": {
         "type": "input",
         "condition": "Studio on the job-authorized port 9224 must show Field Order History; J4742 probe at 2026-12-04T14:4xZ shows channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json) on the only Studio tab. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-04T20:45:00Z",
+        "check_at": "2026-12-04T21:50:30+00:00",
         "last_recheck": "J4742",
         "checked_at": "2026-12-04T13:31:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4779"
       }
     },
     {
@@ -444080,6 +444086,37 @@
       "taskKeys": [
         "WW2:019"
       ]
+    },
+    {
+      "id": "J4779",
+      "title": "Verify condition for J3648",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3648: Studio on the job-authorized port 9224 must show Field Order History; J4742 probe at 2026-12-04T14:4xZ shows channel UCXp7HkBIl1LgaznXuZHJyRg (History of Science, per HOS studio/channel.json) on the only Studio tab. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read is local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3648 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T20:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T20:50Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the correct channel in Studio to finish the Mulberry Short read",
+      "kind": "review",
+      "recheck_of": "J3648",
+      "due": "2026-12-03T12:05:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
