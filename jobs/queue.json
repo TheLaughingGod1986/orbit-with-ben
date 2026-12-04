@@ -441175,15 +441175,20 @@
           "at": "2026-12-04T14:54Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-04T14:58Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Audited all live OWB scheduled videos via API, UPLOADS.json, BUFFER_POSTS.json, status.json and active holds (J0923, J4155, J4294, J4297, J3065, J3066). Designed ordered rule-35-safe swap for longs and Shorts."
         }
       ],
-      "remaining_action": "Reading rules, checking live YouTube schedules for 029/034 longs and Shorts, and finding related queue jobs",
+      "remaining_action": "Checking live baseline in API + Studio CDP 9223 for Pluto jaAIgi5WuSM and Betelgeuse vP1BbqZ_dnM, then swapping their publishAt dates",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-04T14:54Z",
+        "at": "2026-12-04T14:58Z",
         "by": "gemini",
         "plan": [
           "Inspect live YouTube schedules, records and related jobs",
@@ -441191,7 +441196,8 @@
           "Swap 029 and 034 Shorts schedules and verify",
           "Move post-public queue holds to new air dates",
           "Update status, UPLOADS, Buffer mirror, commit and report"
-        ]
+        ],
+        "note": "Audited all live OWB scheduled videos via API, UPLOADS.json, BUFFER_POSTS.json, status.json and active holds (J0923, J41"
       },
       "taskKeys": [
         "OWB:029",
