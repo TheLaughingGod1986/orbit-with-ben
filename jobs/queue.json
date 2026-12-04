@@ -1,5 +1,5 @@
 {
-  "next_id": 4758,
+  "next_id": 4759,
   "jobs": [
     {
       "id": "J0001",
@@ -415393,6 +415393,11 @@
           "at": "2026-12-04T09:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T16:00:00Z"
+        },
+        {
+          "at": "2026-12-04T16:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J4758"
         }
       ],
       "remaining_action": "Await the Liberty Ships score ruling, then review its opening before narration",
@@ -415417,10 +415422,11 @@
       "hold": {
         "type": "input",
         "condition": "Score part done 3 Dec (012 6/6, keeps Sat 26 Dec). Still unmet on 4 Dec 10:00Z: no first-1,200-word read (ww2 Rule 6, brief calls it Rule 7) of NARRATION_v02.txt exists in ww2 main, PRs, queue or #99, and no Chief ruling on the word-114 1940 turn or on Pilot 2 script impact. Needs the elected Chief (claude) to do the read and rule, then reopen or cancel J3536.",
-        "check_at": "2026-12-04T16:00:00Z",
+        "check_at": "2026-12-04T17:05:53+00:00",
         "last_recheck": "J4730",
         "checked_at": "2026-12-04T09:49:07+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4758"
       }
     },
     {
@@ -441897,6 +441903,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the reviewed Short calendar correction for final merge"
+    },
+    {
+      "id": "J4758",
+      "title": "Verify condition for J4461",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4461: Score part done 3 Dec (012 6/6, keeps Sat 26 Dec). Still unmet on 4 Dec 10:00Z: no first-1,200-word read (ww2 Rule 6, brief calls it Rule 7) of NARRATION_v02.txt exists in ww2 main, PRs, queue or #99, and no Chief ruling on the word-114 1940 turn or on Pilot 2 script impact. Needs the elected Chief (claude) to do the read and rule, then reopen or cancel J3536.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4461 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T16:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T16:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the Liberty Ships score ruling, then review its opening before narration",
+      "kind": "review",
+      "recheck_of": "J4461",
+      "due": "2026-12-04T17:05:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
