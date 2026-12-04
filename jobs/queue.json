@@ -442376,12 +442376,24 @@
           "at": "2026-12-04T16:39Z",
           "by": "codex",
           "what": "reopened: Chief KEEP: full diff reviewed, 13 privacy tests pass, workflows exclude jobs-only records. PR 1716 exact head fafbaae866 merged at e55ea94fa541ebeaec620c4105b21a0c160e18c3. Reopen only to record closure; J4759 stays held until verified."
+        },
+        {
+          "at": "2026-12-04T16:40Z",
+          "by": "codex",
+          "what": "rerouted to codex: Claude Code publication finished; elected Chief has merged exact reviewed PR 1716. Route only closure to codex."
         }
       ],
       "remaining_action": "Chief to merge PR #1716",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
-      "publish_key": "owb@fafbaae866"
+      "publish_key": "owb@fafbaae866",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
