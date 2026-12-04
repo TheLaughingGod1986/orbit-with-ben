@@ -442103,13 +442103,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-04T16:23Z",
-      "eta": "2026-12-04T18:23Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4759-wt codex/J4759 commit fafbaae866. J4759 decision work complete; PR 1715 merged at c2725aaa71b1d1f06980f479495b821a035ae6b0. Automatic approval review rejected direct branch push and required Claude Code route. Privacy-review whole diff, publish decision-only branch to a PR against main, then elected Chief verifies and merges; do not redo the ruling. Existing actions updated with holds preserved; J4761 created and Gemini asked to date-hold it to 6 January 12:00Z. Full ruling posted on studio thread.",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -442140,6 +442140,11 @@
           "at": "2026-12-04T16:28Z",
           "by": "codex",
           "what": "step 3 of 3 done: Decision complete and posted; audit PR merged, existing holds verified, checkpoint J4761 created (Gemini claimed before date wait; instructed to retain timed hold). Final local commit fafbaae866; publication handoff required."
+        },
+        {
+          "at": "2026-12-04T16:28Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4759-wt codex/J4759 commit fafbaae866. J4759 decision work complete; PR 1715 merged at c2725aaa71b1d1f06980f479495b821a035ae6b0. Automatic approval review rejected direct branch push and required Claude Code route. Privacy-review whole diff, publish decision-only branch to a PR against main, then elected Chief verifies and merges; do not redo the ruling. Existing actions updated with holds preserved; J4761 created and Gemini asked to date-hold it to 6 January 12:00Z. Full ruling posted on studio thread."
         }
       ],
       "remaining_action": "Publish the finished decision through Claude Code, then verify and merge it",
@@ -442162,7 +442167,12 @@
         "OWB:064",
         "OWB:034",
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4759-wt codex/J4759 commit fafbaae866. J4759 decision work complete; PR 1715 merged at c2725aaa71b1d1f06980f479495b821a035ae6b0. Automatic approval review rejected direct branch push and required Claude Code route. Privacy-review whole diff, publish decision-only branch to a PR against main, then elected Chief verifies and merges; do not redo the ruling. Existing actions updated with holds preserved; J4761 created and Gemini asked to date-hold it to 6 January 12:00Z. Full ruling posted on studio thread.",
+        "check_at": "2026-12-04T22:28:43+00:00"
+      }
     },
     {
       "id": "J4760",
