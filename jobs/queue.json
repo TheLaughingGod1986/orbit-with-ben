@@ -438686,13 +438686,13 @@
       "stage": "",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-04T08:32Z",
-      "eta": "2026-12-04T09:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T08:14Z",
-      "result": "",
+      "result": "parked for Chief: brief says the reviewer must not be claudecode (claudecode wrote J4653 audit.py); dispatch sent it to claudecode because Claude is out of usage until 12:50Z. Nothing read, run or written. Needs a different reviewer: Codex/Gemini/Cursor, or Claude after 12:50Z",
       "history": [
         {
           "at": "2026-12-04T08:14Z",
@@ -438708,6 +438708,11 @@
           "at": "2026-12-04T08:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T08:32Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: brief says the reviewer must not be claudecode (claudecode wrote J4653 audit.py); dispatch sent it to claudecode because Claude is out of usage until 12:50Z. Nothing read, run or written. Needs a different reviewer: Codex/Gemini/Cursor, or Claude after 12:50Z"
         }
       ],
       "remaining_action": "HOS Flow ledger: post the seven proven charges (J4653 ruling A), after reviewing the apply path",
