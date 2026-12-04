@@ -423934,19 +423934,29 @@
           "at": "2026-12-04T09:03Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:03Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Inspecting Orbit With Ben YouTube Studio comments via CDP 9223",
       "due": "2026-12-04T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-04T09:03Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Studio comments",
+          "Review and reply/draft",
+          "Log to COMMENT_REPLIES.jsonl & PR",
+          "Queue tomorrow's run",
+          "Post thread report & finish"
+        ]
       }
     },
     {
