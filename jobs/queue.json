@@ -442167,20 +442167,38 @@
           "at": "2026-12-04T16:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T16:26Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Verified J4756 PR #1715 baseline; earliest check is 2026-12-07T12:00Z; installing typed date wait"
         }
       ],
-      "remaining_action": "At 2026-12-07T12:00Z verify BTuL_QBbEgY 48h stayed-to-watch and fpc_Z3RkN_U Public before lsOCcIYCud0 airs 9 Dec",
+      "remaining_action": "At 2026-12-07T12:00Z verify fpc_Z3RkN_U Public and BTuL_QBbEgY 48h stayed-to-watch >= 32.5% before lsOCcIYCud0 airs 9 Dec",
       "due": "2026-12-08T18:00:00Z",
       "kind": "studio",
       "plain": "Check 48h stayed-to-watch and intervening Shorts before air for six uncovered OWB Shorts (starting Gliese 9 Dec)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T16:23Z",
+        "of": 6,
+        "at": "2026-12-04T16:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Gliese 9 Dec (7 Dec 12:00Z)",
+          "Check Gliese 19 Dec (18 Dec 12:00Z)",
+          "Check Titan 21 Dec (20 Dec 12:00Z)",
+          "Check Titan 25 Dec (23 Dec 12:00Z)",
+          "Check Betelgeuse 1 Jan (30 Dec 12:00Z)",
+          "Check Uranus 6 Jan (4 Jan 12:00Z)"
+        ],
+        "note": "Verified J4756 PR #1715 baseline; earliest check is 2026-12-07T12:00Z; installing typed date wait"
+      },
+      "taskKeys": [
+        "OWB:028",
+        "OWB:029",
+        "OWB:032",
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
