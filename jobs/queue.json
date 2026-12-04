@@ -439001,6 +439001,11 @@
           "at": "2026-12-04T08:44Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: duplicate of the J4656/J4658/J4659 chain. reverse_generation_failed for entry 8 already exists, merged in HOS PR 908 (79c64a56) with tests in tests/test_flow_generation_failed.py, and passed independent review in J4658. The apply is J4659, blocked because the deployed 009/010 readers reject session_blocked; the reader repair and guarded apply wrapper are in HOS PR 916 (J4682), still OPEN, waiting for the Chief to merge it. Live read-only peek: unposted 100 (Lyell t3 closed in J4660), only HOS:008:P05:13_rods_spread:J2241:t1 left, so the read-back will be 100 -> 0, not 200 -> 100. I did not apply: that would bypass the J4659 guard. Suggest cancelling J4724 and letting J4659 close entry 8 once PR 916 is merged. Nothing written to the account or spend; no Create, no spend."
+        },
+        {
+          "at": "2026-12-04T09:48Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Park as a duplicate for the Chief: the apply waits on HOS PR 916 (J4659 chain)",
@@ -439030,7 +439035,8 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "escalated_at": "2026-12-04T09:48Z"
     },
     {
       "id": "J4725",
