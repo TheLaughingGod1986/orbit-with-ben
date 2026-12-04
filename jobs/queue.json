@@ -367142,6 +367142,11 @@
           "at": "2026-12-04T19:10Z",
           "by": "relay",
           "what": "condition verification queued: J4772"
+        },
+        {
+          "at": "2026-12-04T19:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T01:10:00Z"
         }
       ],
       "remaining_action": "Wait for the elected Chief to approve publication or close the report as superseded",
@@ -367163,12 +367168,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Verified 4 Dec 2026 13:08Z by J4741: explicit publication approval or elected-Chief closure remains absent. Thread 1353 checked through 7412292342; J4714 ruling 7404696034 explicitly preserves J3937/J4600 restrictions. Local commits 34a6a219ad and 6e62812ad1 intact, all three input hashes match, no corresponding remote branches. PR 1708 is merged but does not authorize these artifacts. Chief may approve publication or close as superseded; no indirect publication.",
-        "check_at": "2026-12-04T20:10:11+00:00",
-        "last_recheck": "J4741",
-        "checked_at": "2026-12-04T13:08:35+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J4772"
+        "condition": "Verified 4 Dec 2026 19:20Z by J4772: explicit publication approval or elected-Chief closure still absent. Thread 1353 checked through 7421488431 (only J4741 report and J4606 local-only read mention J3937; neither releases it); no open queue job resolves it. Local commits 34a6a219ad and 6e62812ad1 intact, all three input hashes match the J4600 manifest, no matching remote branches. Chief may approve publication or close as superseded by PR 1708 / J4606; no indirect publication.",
+        "check_at": "2026-12-05T01:10:00Z",
+        "last_recheck": "J4772",
+        "checked_at": "2026-12-04T19:14:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
