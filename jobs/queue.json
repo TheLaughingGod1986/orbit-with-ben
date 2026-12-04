@@ -441955,6 +441955,11 @@
           "at": "2026-12-04T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J4767"
+        },
+        {
+          "at": "2026-12-04T18:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T22:00:00Z"
         }
       ],
       "remaining_action": "J4757 publishes the completed ruling, then elected Chief verifies the final PR head and merges; J4756 checks existing spacing warnings",
@@ -441976,10 +441981,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex KEEP ruling recorded in result and local commit 37128b80dd. Depends on J4757: Claude Code privacy review and publication of /Volumes/MiniWork/scratch/J4755-chief-review branch codex/J4755-chief-review, then elected-Chief final-head/CI verification and merge of PR 1713 or linked replacement. Automatic approval review rejected direct Codex push and explicitly required that publication route. J4749/J4753 remain held until merge. J4756 owns read-only existing-spacing warnings; all four upload holds and approvals remain intact.",
-        "check_at": "2026-12-04T19:01:17+00:00",
-        "recheck_task": "J4767"
+        "type": "input",
+        "condition": "J4757 publication done: PR 1713 head 37128b80dd6809d15e2fb790042c9ee8dcc2ac8e on origin, Rules CI pass (core skipped), privacy review clean. Unmet: elected-Chief final-head/CI verification and merge of PR 1713 (state OPEN, mergedAt null at 2026-12-04 J4767 check). J4749/J4753 stay held until merge.",
+        "check_at": "2026-12-04T22:00:00Z",
+        "last_recheck": "J4767",
+        "checked_at": "2026-12-04T18:05:20+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
