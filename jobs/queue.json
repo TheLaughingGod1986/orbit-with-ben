@@ -439202,13 +439202,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-04T09:10Z",
-      "eta": "2026-12-04T11:10Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T09:09Z",
-      "result": "",
+      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Sat 5 Dec 2026",
       "history": [
         {
           "at": "2026-12-04T09:09Z",
@@ -439219,6 +439219,16 @@
           "at": "2026-12-04T09:10Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T09:10Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Sat 5 Dec 2026"
+        },
+        {
+          "at": "2026-12-04T09:10Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-05T09:00:00Z"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -439232,6 +439242,12 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Sat 5 Dec 2026",
+        "check_at": "2026-12-05T09:00:00Z",
+        "release": "auto"
       }
     }
   ],
