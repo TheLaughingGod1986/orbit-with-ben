@@ -1,5 +1,5 @@
 {
-  "next_id": 4751,
+  "next_id": 4755,
   "jobs": [
     {
       "id": "J0001",
@@ -79554,6 +79554,11 @@
           "at": "2026-12-02T19:52Z",
           "by": "claude",
           "what": "added the 029 Short's Related step (J4463)"
+        },
+        {
+          "at": "2026-12-04T15:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:05:00Z"
         }
       ],
       "kind": "studio",
@@ -79567,11 +79572,11 @@
         "by": "cursor",
         "note": "Captions, thumbnail-only A/B/C, end screen and 1:30 card saved and read back. Record 70066e92d. Pinned comment still blo"
       },
-      "remaining_action": "Post and pin Betelgeuse comment and set Related -> vP1BbqZ_dnM on 029 Shorts (rXKIOUoZSGg, emKN9xjDswI, BXSoBnyiTNg, pFLlK5T4ABk)",
+      "remaining_action": "Finish Betelgeuse comment and Short links once the long is public",
       "hold": {
         "type": "public",
-        "condition": "Betelgeuse long vP1BbqZ_dnM must read back Public before posting its pinned comment; completed steps remain complete",
-        "check_at": "2026-12-06T18:05:00Z"
+        "condition": "J4749 Chief ruling: verify Betelgeuse vP1BbqZ_dnM Public after new 13 Dec 18:00Z schedule before pinned comment and Related work; retain completed steps.",
+        "check_at": "2026-12-13T18:05:00Z"
       }
     },
     {
@@ -386991,15 +386996,20 @@
           "at": "2026-11-29T21:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T18:05:00Z"
+        },
+        {
+          "at": "2026-12-04T15:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:05:00Z"
         }
       ],
-      "remaining_action": "Verify Betelgeuse is public before adding its link to Gliese",
+      "remaining_action": "Add the Gliese handoff once Betelgeuse is public and its prerequisite is complete",
       "kind": "studio",
       "plain": "Linking the Gliese film to Betelgeuse once it is public",
       "hold": {
         "type": "public",
-        "condition": "OWB 029 vP1BbqZ_dnM must be Public/processed with correct target identity and public series membership; J4153 publication dependency also required. No link before authenticated verification.",
-        "check_at": "2026-12-06T18:05:00Z"
+        "condition": "J4749 Chief ruling: verify OWB 029 vP1BbqZ_dnM Public and processed, correct identity and public series membership after new 13 Dec 18:00Z schedule; retain J4153 dependency. No link before authenticated verification.",
+        "check_at": "2026-12-13T18:05:00Z"
       },
       "taskKeys": [
         "OWB:028",
@@ -399923,9 +399933,14 @@
           "at": "2026-12-01T20:31Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-13T18:15:00Z"
+        },
+        {
+          "at": "2026-12-04T15:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T18:05:00Z"
         }
       ],
-      "remaining_action": "Once OWB 064 has a YouTube video ID in UPLOADS.json and jaAIgi5WuSM is Public, set Subscribe + jaAIgi5WuSM end screen on 064's final 20 s via CDP 9223 and verify live",
+      "remaining_action": "Finish the planet tour end screen after Pluto is public and all original prerequisites are verified",
       "due": "2026-12-16T18:30:00Z",
       "kind": "studio",
       "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload",
@@ -399941,8 +399956,8 @@
       },
       "hold": {
         "type": "public",
-        "condition": "All three J4297 prerequisites unmet at 2026-12-01T20:31Z: (a) OWB 064 master_v05 (3dfe517d52fe) is awaiting Ben's UAT watch on J3023 (card OWB:064, due 2026-12-11T18:00Z); (b) OWB 064 is not yet uploaded Private/scheduled for Wed 16 Dec 2026 18:00 London and has no YouTube video ID in UPLOADS.json; (c) OWB 034 (jaAIgi5WuSM) is privacy=private, publishAt=2026-12-13T18:00:00Z in 05_Analytics/owb/snapshots/2026-12-01.json. Reopen once OWB 064 is uploaded/recorded in UPLOADS.json after Ben UAT and jaAIgi5WuSM is confirmed Public on YouTube.",
-        "check_at": "2026-12-13T18:15:00Z"
+        "condition": "J4749 Chief ruling: verify Pluto jaAIgi5WuSM Public after new 6 Dec 18:00Z schedule. Retain original Ben UAT and recorded OWB 064 upload prerequisites; 064 is now recorded as 7WOH8YGkPgU, recheck approval and exact identity before setting its end screen.",
+        "check_at": "2026-12-06T18:05:00Z"
       }
     },
     {
@@ -426999,6 +427014,16 @@
           "at": "2026-12-03T15:17Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-04T15:16:00Z"
+        },
+        {
+          "at": "2026-12-04T15:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J4752"
+        },
+        {
+          "at": "2026-12-04T15:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T21:30:00Z"
         }
       ],
       "remaining_action": "Checking tomorrow whether the Chrome board link was used, then removing the private page",
@@ -427019,8 +427044,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4581-pair-private.json. If used (or after 24h expiry window), delete Link Chrome to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused before deletion, retain privately only if still needed or follow Chief instruction; never print or post the link or nonce.",
-        "check_at": "2026-12-04T15:16:00Z"
+        "condition": "MET (J4752): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted 2026-12-04. Cleanup complete; Chief only needs to close J4581 (reopen is Chief-only).",
+        "check_at": "2026-12-04T21:30:00Z",
+        "last_recheck": "J4752",
+        "checked_at": "2026-12-04T15:19:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
@@ -436087,6 +436115,16 @@
           "at": "2026-12-04T09:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T15:05:00Z"
+        },
+        {
+          "at": "2026-12-04T15:08Z",
+          "by": "relay",
+          "what": "condition verification queued: J4751"
+        },
+        {
+          "at": "2026-12-04T15:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-04T21:10:00Z"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -436111,10 +436149,10 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-04T09:01:52Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Publication confirmed 00:47:01Z (codex). No new approval gate; J4674 and broad switch-on holds preserved.",
-        "check_at": "2026-12-04T15:05:00Z",
-        "last_recheck": "J4727",
-        "checked_at": "2026-12-04T09:02:21+00:00",
+        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-04T15:09:49Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb), so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Publication confirmed 00:47:01Z (codex). No new approval gate; J4674 and broad switch-on holds preserved.",
+        "check_at": "2026-12-04T21:10:00Z",
+        "last_recheck": "J4751",
+        "checked_at": "2026-12-04T15:10:06+00:00",
         "checked_by": "claudecode"
       }
     },
@@ -440994,9 +441032,14 @@
           "at": "2026-12-04T14:46Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
+        },
+        {
+          "at": "2026-12-04T15:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-04T20:30:00Z"
         }
       ],
-      "remaining_action": "After Ben Studio reauth on CDP 9223 (and Chief merge of PR #1712), save Related video G5uMANXHtNU on 5qw8oW5Pwpc, reload verify, update relatedStatus=set, and recheck SVS 5587",
+      "remaining_action": "After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
@@ -441018,7 +441061,7 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Orbit Studio CDP 9223 raised Google 'Verify that it's you' reauth modal blocking #save when setting Related video G5uMANXHtNU on 5qw8oW5Pwpc (14:43:19Z); needs Ben Studio reauth (description link already applied/verified and SVS 5587 rechecked in PR #1712 head 3920aac925, ready for Chief merge)",
+        "condition": "Google Studio own-login reauthentication remains required: recorded Verify-that-it-is-you modal blocked Related save on 5qw8oW5Pwpc at 14:43:19Z; reload showed Related absent. Chief review J4748 accepted description-only receipt and merged PR 1712 at e2e926a2a701b587ff89343302eddc98b6e79841; duplicate J4748 cancelled. Verify authentication is restored before resuming; time alone does not release this hold.",
         "check_at": "2026-12-04T20:30:00Z"
       }
     },
@@ -441033,13 +441076,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-04T15:13Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T14:44Z",
-      "result": "",
+      "result": "Completed v02c two-shot patch; WW2 PR #313 at fef3739. Exact 498 frames replaced, other 32688 decoded frames and encoded audio identical. Full decode, picture/polish gates, 16-file NAS checksum verification, 2 focused tests and exact-head privacy checks pass. Independent editorial review J4734 remains; codex is a producer. No upload, scheduling or spend.",
       "history": [
         {
           "at": "2026-12-04T14:44Z",
@@ -441070,27 +441113,53 @@
           "at": "2026-12-04T14:56Z",
           "by": "codex",
           "what": "released: Detached verification still running: tmux J4747-v02c; log /Users/benjaminoats/_desk/logs/J4747-v02c.log; completion /Users/benjaminoats/_desk/logs/J4747-v02c.done (missing means running: do not duplicate). Continue same job from isolated worktree /private/tmp/J4747-ww2 branch codex/J4747-p51-v02c checkpoint 83bf73e, film 07_Edit/J4747/HANDOFF.md. Two shots rendered; exact original AAC audio confirmed. Full decoded-frame comparison, gates, NAS hash delivery pending; then final records/PR. Codex is now a producer; J4734 non-producer eligibility needs fresh evaluation."
+        },
+        {
+          "at": "2026-12-04T15:13Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:13Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-04T15:14Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Recovered prior detached run: completion exit 0, both picture gates exit 0, v02c master produced. No duplicate render started. Initial step reset corrected after reading job history."
+        },
+        {
+          "at": "2026-12-04T15:16Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: WW2 PR #313 opened at fef3739; v02c master 6bf23d74d6d4, all 16 NAS files rehashed, exact frame/audio checks and both gates pass. Focused tests 2/2 and exact-head privacy checks clean. J4734 independent review remains; codex is a producer."
+        },
+        {
+          "at": "2026-12-04T15:17Z",
+          "by": "codex",
+          "what": "done: Completed v02c two-shot patch; WW2 PR #313 at fef3739. Exact 498 frames replaced, other 32688 decoded frames and encoded audio identical. Full decode, picture/polish gates, 16-file NAS checksum verification, 2 focused tests and exact-head privacy checks pass. Independent editorial review J4734 remains; codex is a producer. No upload, scheduling or spend."
         }
       ],
-      "remaining_action": "Finish full frame verification and picture checks, then publish the P-51 correction for review",
+      "remaining_action": "Build delivered for independent review",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-04T14:56Z",
+        "at": "2026-12-04T15:16Z",
         "by": "codex",
         "plan": [
-          "Inspect exact cut and replacement sources",
-          "Replace two shots and render",
-          "Run gates and verify NAS copy",
-          "Commit and open review"
+          "Inspect exact edit and sources",
+          "Replace two photos",
+          "Render and run gates",
+          "Record provenance and open review"
         ],
-        "note": "Replacement segments rendered; original AAC packet hash matches and full decode succeeded. Full decoded-frame comparison"
+        "note": "WW2 PR #313 opened at fef3739; v02c master 6bf23d74d6d4, all 16 NAS files rehashed, exact frame/audio checks and both ga"
       },
       "taskKeys": [
         "WW2:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/313"
     },
     {
       "id": "J4748",
@@ -441103,8 +441172,8 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "gemini",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-04T14:48Z",
       "eta": "",
       "created_by": "claude",
@@ -441135,6 +441204,11 @@
           "at": "2026-12-04T14:52Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: duplicate of J4746 (same J4744 fixes on OWB:031 Short 5qw8oW5Pwpc). Reloaded Studio CDP 9223 at 2026-12-04T14:50:37Z (channel UC_esArsDKd3GJvOkeO0DUog, never played video): description watch-next link is already live at exact approved after-hash d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43 (1,876 chars, applied & receipted by J4746 in open PR #1712 head 3920aac92596eae1d4c6eab0a3b1df2439942f41); Studio Related video is still None (videoLinkageShortsAttribution absent) because CDP 9223 hit Google 'Verify that it's you' reauth modal blocking #save during J4746 at 14:43:19Z (no bypass attempted; typed input hold already set on J4746 with check-at 2026-12-04T20:30:00Z). No edits made and no conflicting PR opened; Chief should close/supersede J4748, review/merge PR #1712, and keep Related-video retry on J4746 after Ben completes Studio reauth."
+        },
+        {
+          "at": "2026-12-04T15:26Z",
+          "by": "codex",
+          "what": "cancelled: Chief ruling: superseded by J4746, not a completed Related-video fix. Reviewed full PR 1712 at 3920aac925 and merged its partial receipt; independently verified exact approved description insertion, both SHA-256 hashes and unchanged recorded protected fields. J4746 remains blocked on Google Studio own-login reauthentication; retain input hold and 2026-12-04T20:30:00Z verification. After reauth the Studio specialist must reload, preserve hand edits, verify parent public, set Related to G5uMANXHtNU only if still absent, reload verify, update relatedStatus and recheck SVS 5587. No duplicate live edit, film-stage PASS or other hold released."
         }
       ],
       "remaining_action": "Awaiting Chief to close duplicate J4748 (superseded by J4746 / PR #1712) and track Related video on J4746 after Ben Studio reauth",
@@ -441168,13 +441242,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-04T14:53Z",
-      "eta": "2026-12-04T15:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T14:47Z",
-      "result": "",
+      "result": "parked for Chief: live YouTube swaps (jaAIgi5WuSM -> 6 Dec 18:00Z, vP1BbqZ_dnM -> 13 Dec 18:00Z, 6 Shorts rotated in order/rule-35 clean), live Buffer sync, gemini holds (J4294/J3066/J3065 -> 6 Dec 18:05Z) and studio thread rule-6 report (#7415373668) all done. Chief actions needed: (1) merge PR #1713 (status.json, UPLOADS.json, BUFFER_POSTS.json, library.json) and update studio/plan.json; (2) shift 3 non-gemini holds blocked by jobs.py holder/Chief guard: J0923 & J4155 -> 2026-12-13T18:05:00Z, J4297 -> 2026-12-06T18:05:00Z; (3) optionally queue post-public pinned-comment job for jaAIgi5WuSM on 6 Dec 18:05Z.",
       "history": [
         {
           "at": "2026-12-04T14:47Z",
@@ -441210,15 +441284,30 @@
           "at": "2026-12-04T15:03Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Moved Pluto holds held by gemini (J4294, J3066, J3065) to 2026-12-06T18:05:00Z. J0923 (cursor), J4155 (codex) and J4297 (macbook) require holder/elected-Chief permission per jobs.py; parking those 3 hold shifts for Chief."
+        },
+        {
+          "at": "2026-12-04T15:07Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: All 8 YouTube schedules swapped & reload-verified (API + Studio CDP 9223), Buffer synced live, J4294/J3066/J3065 moved to 6 Dec 18:05Z, PR #1713 opened, rule-6 report posted (#7415373668)."
+        },
+        {
+          "at": "2026-12-04T15:07Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: live YouTube swaps (jaAIgi5WuSM -> 6 Dec 18:00Z, vP1BbqZ_dnM -> 13 Dec 18:00Z, 6 Shorts rotated in order/rule-35 clean), live Buffer sync, gemini holds (J4294/J3066/J3065 -> 6 Dec 18:05Z) and studio thread rule-6 report (#7415373668) all done. Chief actions needed: (1) merge PR #1713 (status.json, UPLOADS.json, BUFFER_POSTS.json, library.json) and update studio/plan.json; (2) shift 3 non-gemini holds blocked by jobs.py holder/Chief guard: J0923 & J4155 -> 2026-12-13T18:05:00Z, J4297 -> 2026-12-06T18:05:00Z; (3) optionally queue post-public pinned-comment job for jaAIgi5WuSM on 6 Dec 18:05Z."
+        },
+        {
+          "at": "2026-12-04T15:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
         }
       ],
-      "remaining_action": "Syncing Buffer mirror, updating status.json/UPLOADS.json/open-gate library via clean worktree PR, and posting rule-6 studio thread report",
+      "remaining_action": "Correct and review the schedule records before closing the Pluto and Betelgeuse swap",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-04T15:03Z",
+        "at": "2026-12-04T15:07Z",
         "by": "gemini",
         "plan": [
           "Inspect live YouTube schedules, records and related jobs",
@@ -441227,12 +441316,17 @@
           "Move post-public queue holds to new air dates",
           "Update status, UPLOADS, Buffer mirror, commit and report"
         ],
-        "note": "Moved Pluto holds held by gemini (J4294, J3066, J3065) to 2026-12-06T18:05:00Z. J0923 (cursor), J4155 (codex) and J4297 "
+        "note": "All 8 YouTube schedules swapped & reload-verified (API + Studio CDP 9223), Buffer synced live, J4294/J3066/J3065 moved t"
       },
       "taskKeys": [
         "OWB:029",
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J4753 records correction complete, PR 1713 or linked replacement conflict-free with required checks passing and elected-Chief acceptance; preserve live swap and all original release gates.",
+        "check_at": "2026-12-05T10:00:00Z"
+      }
     },
     {
       "id": "J4750",
@@ -441245,27 +441339,344 @@
       "stage": "edit",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-04T15:11Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-04T14:48Z",
-      "result": "",
+      "result": "parked for Chief: J4750 superseded — independent listen/watch confirms FIX on v01 (592aa8e7), corroborating Codex's 3 Dec rejection (7366197339); repaired v02 (1943218bd93a) is already independently reviewed (J4527), Chief-passed (J4529), Ben-approved (J4550), and uploaded/scheduled as TRkMMfqGez4 for 2026-12-13T11:30Z (J4587), verified in J4701. Review filed in HOS PR #923 (828599ab, check_all.sh PASS) and HOS desk #694 comment 7415691446. Elected Chief to close J4750 (superseded) and J4511 (done); do not pass v01, rebuild, or touch TRkMMfqGez4. £0, no upload.",
       "history": [
         {
           "at": "2026-12-04T14:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-04T15:11Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-04T15:12Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS master sha 592aa8e75438065b7ecbaab02ddcedea695c8073b133adfa83d0fa0ec028c2be and recorded native audio_input + moving_video_input via read_file on master mp4 and vo/sfx/bed stems"
+        },
+        {
+          "at": "2026-12-04T15:16Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Directly listened to and watched v01 mp4 (592aa8e7) + 3 stems and verified v02 (1943218bd93a) is already passed (J4529), Ben-approved (J4550), and scheduled as TRkMMfqGez4 (J4587)"
+        },
+        {
+          "at": "2026-12-04T15:19Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Opened HOS PR #923 (828599ab, check_all.sh ALL CHECKS PASS) with jobs/reviews/J4750/REVIEW.md"
+        },
+        {
+          "at": "2026-12-04T15:20Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted independent review on HOS desk #694 comment 7415691446 and HOS PR #923 (828599ab); parking J4750 for Chief closure"
+        },
+        {
+          "at": "2026-12-04T15:20Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J4750 superseded — independent listen/watch confirms FIX on v01 (592aa8e7), corroborating Codex's 3 Dec rejection (7366197339); repaired v02 (1943218bd93a) is already independently reviewed (J4527), Chief-passed (J4529), Ben-approved (J4550), and uploaded/scheduled as TRkMMfqGez4 for 2026-12-13T11:30Z (J4587), verified in J4701. Review filed in HOS PR #923 (828599ab, check_all.sh PASS) and HOS desk #694 comment 7415691446. Elected Chief to close J4750 (superseded) and J4511 (done); do not pass v01, rebuild, or touch TRkMMfqGez4. £0, no upload."
         }
       ],
-      "remaining_action": "HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS",
+      "remaining_action": "Parked for elected Chief (codex) to close J4750 (superseded) and J4511 (delivered via v02 TRkMMfqGez4)",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
         "moving_video_input"
+      ],
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-04T15:20Z",
+        "by": "gemini",
+        "plan": [
+          "Locate cut and probe audio/video perception",
+          "Listen to and watch exact s05 v01 cut",
+          "Verify REPORT.md, captions, rules and timestamps",
+          "Post review on HOS desk and park for Chief"
+        ],
+        "note": "Posted independent review on HOS desk #694 comment 7415691446 and HOS PR #923 (828599ab); parking J4750 for Chief closur"
+      },
+      "taskKeys": [
+        "HOS:009"
       ]
+    },
+    {
+      "id": "J4751",
+      "title": "Verify condition for J4684",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4684: Ben's own Meta sign-in on the Mini is still missing: at 2026-12-04T09:01:52Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Publication confirmed 00:47:01Z (codex). No new approval gate; J4674 and broad switch-on holds preserved.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4684 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-04T15:08Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T15:08Z",
+      "result": "Condition not met: 15:09:49Z read-only CDP cookie-name read found no Facebook login cookie (c_user/xs) in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4751, next check 2026-12-04T21:10Z. Nothing opened, posted or changed; zero spend. Ben's own Meta sign-in on the Mini is still the external blocker.",
+      "history": [
+        {
+          "at": "2026-12-04T15:08Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-04T15:08Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 131 min (heartbeat 2026-12-04T12:52:12Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-04T15:08Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T15:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 15:09:49Z read-only CDP cookie read (names only): no c_user/xs Facebook login cookie in 9222/9223/9224 (9223 has only datr, sb). Sign-in still missing."
+        },
+        {
+          "at": "2026-12-04T15:10Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J4684 wait recorded (recheck J4751); next check 2026-12-04T21:10Z"
+        },
+        {
+          "at": "2026-12-04T15:10Z",
+          "by": "claudecode",
+          "what": "done: Condition not met: 15:09:49Z read-only CDP cookie-name read found no Facebook login cookie (c_user/xs) in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4751, next check 2026-12-04T21:10Z. Nothing opened, posted or changed; zero spend. Ben's own Meta sign-in on the Mini is still the external blocker."
+        }
+      ],
+      "remaining_action": "Done: J4684 wait recorded",
+      "kind": "review",
+      "recheck_of": "J4684",
+      "mini_only": true,
+      "due": "2026-12-04T01:30:00+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-04T15:10Z",
+        "by": "claudecode",
+        "plan": [
+          "Read history and thread",
+          "Check Meta sign-in cookies",
+          "Record wait and finish"
+        ],
+        "note": "J4684 wait recorded (recheck J4751); next check 2026-12-04T21:10Z"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
+    },
+    {
+      "id": "J4752",
+      "title": "Verify condition for J4581",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4581: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4581-pair-private.json. If used (or after 24h expiry window), delete Link Chrome to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused before deletion, retain privately only if still needed or follow Chief instruction; never print or post the link or nonce.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4581 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-04T15:18Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T15:17Z",
+      "result": "J4581 condition met: nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4581 hold was updated via wait --recheck J4752 for the Chief to close. Nothing printed, no spend.",
+      "history": [
+        {
+          "at": "2026-12-04T15:17Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-04T15:17Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 138 min (heartbeat 2026-12-04T12:52:12Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-04T15:18Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-04T15:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J4581 nonce found in #219 pairs (used 2026-12-03T15:37:12Z); Link Chrome to the board.html and private nonce metadata deleted"
+        },
+        {
+          "at": "2026-12-04T15:19Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J4581 hold updated with evidence (reopen is Chief-only); report posted"
+        },
+        {
+          "at": "2026-12-04T15:20Z",
+          "by": "claudecode",
+          "what": "done: J4581 condition met: nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4581 hold was updated via wait --recheck J4752 for the Chief to close. Nothing printed, no spend."
+        }
+      ],
+      "remaining_action": "Done",
+      "kind": "review",
+      "recheck_of": "J4581",
+      "due": "2026-12-03T15:07:47+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-04T15:19Z",
+        "by": "claudecode",
+        "plan": [
+          "Check pair store for the nonce",
+          "Delete used page and private nonce file",
+          "Reopen or re-wait J4581 and report"
+        ],
+        "note": "J4581 hold updated with evidence (reopen is Chief-only); report posted"
+      }
+    },
+    {
+      "id": "J4753",
+      "title": "J4749 correction: reconcile schedule records and repair PR 1713",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling codex, J4749, 4 Dec 2026: FIX records before merge; keep authorized live schedule swap. Original J4749 stays held pending this correction and elected-Chief acceptance.\nRepair PR #1713 on its existing branch or a clearly linked replacement, preserving current main. It is CONFLICTING at head 66146d741308a4ec33a19915138aa9abd15e4c0a. Review the semantic diff, restore the unrelated 031 5qw8oW5Pwpc media reference removed from BUFFER_POSTS.json unless current main has a later independently authorized change, and preserve all newer main records (especially J4746). Normalize only touched records where practical. Reconcile Betelgeuse live title in 11_Upload-Package as Lesson 8 requires; retain immutable uploaded manifests and masters. The worker changed status and UPLOADS title but no package file is in PR 1713.\nRead fresh authenticated YouTube state for all eight changed IDs and compare against the worker report #7415373668. Preserve live title, description and tests; no additional schedule changes are authorized by this correction. Store sanitized readback evidence, validate JSON, check schedule collisions including not-yet-uploaded reserved slots, and verify Rule 35. Dec 23 is also mentioned in 033 status for its unuploaded Short: explicitly reconcile that planned reservation before calling the whole calendar collision-free. Preserve Ben approval holds. Pluto J3066 proposed Fri 11 Dec and J3065 proposed Wed 13 Jan are reservations to verify, not permission to bypass gates.\nChief already moved J0923/J4155 checks to 13 Dec 18:05Z and J4297 to 6 Dec 18:05Z; keep public verification conditions and all dependencies. Worker moved J4294/J3066/J3065 to 6 Dec 18:05Z. Do not repeat live swaps or Buffer posting. Buffer historical execution plan title is evidence, not a request to overwrite live copy. Retain deferred daily mirroring for future Shorts.\nUpdate PR, run required checks, report exact checked head and evidence. Elected Chief merges only once conflicts and records defects are resolved; then recheck and close original J4749. No spend, upload or public playback.\n",
+      "ref": "7415373668",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-04T15:35Z",
+      "eta": "2026-12-04T17:35Z",
+      "created_by": "codex",
+      "created_at": "2026-12-04T15:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T15:34Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-04T15:35Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T15:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        }
+      ],
+      "remaining_action": "merging current main into PR 1713 branch",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Correct the records for the Pluto and Betelgeuse schedule swap",
+      "progress": {
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-04T15:36Z",
+        "by": "claudecode",
+        "plan": [
+          "Merge main into PR branch, fix conflicts",
+          "Restore 031 Buffer ref + package title",
+          "Fresh YouTube readback of 8 IDs",
+          "Collision + Rule 35 check",
+          "Push, checks, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029",
+        "OWB:034"
+      ]
+    },
+    {
+      "id": "J4754",
+      "title": "034 Pluto: post and pin approved long comment after public",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief codex authorizes Pluto long jaAIgi5WuSM post-public pinned comment, following J4749 schedule swap to 6 Dec 2026 18:00Z. Wait until authenticated YouTube state confirms Public and correct OWB identity, starting check 6 Dec 18:05Z; time alone is not approval. Read PINNED_COMMENTS.json and approved package, inspect existing comments first, and avoid duplicating an existing approved pin. Post and pin the approved long comment using the established Studio workflow, fresh reload/readback and register comment ID. No public playback. Preserve title, description, thumbnails, running tests, schedule and privacy. No Short pinned comment. No spend. If Studio reauthentication remains necessary, record the actual sign-in blocker and retain a typed hold. Do not bypass or retry a login challenge. No other live action.\n",
+      "ref": "J4749",
+      "film": "034",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-04T15:35Z",
+      "eta": "2026-12-04T17:35Z",
+      "created_by": "codex",
+      "created_at": "2026-12-04T15:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T15:35Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-04T15:35Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        }
+      ],
+      "remaining_action": "034 Pluto: post and pin approved long comment after public",
+      "due": "2026-12-06T20:00:00Z",
+      "kind": "studio",
+      "plain": "Add the approved pinned comment when the Pluto film goes live",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-04T15:35Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
