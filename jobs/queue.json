@@ -443735,21 +443735,33 @@
           "at": "2026-12-04T21:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-04T21:19Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4773; audited locked HOS longs 004-009 (004:8, 005:8, 006:5+missing raw plates, 007:4+shelved s06/missing raw plates, 008:6, 009:5 with full raw plates+VO intact; 010/011/013 not edit-locked). Selected HOS 009."
         }
       ],
-      "remaining_action": "Test two existing dark-bone clips for clean crops within ten minutes; build the X-ray Short only if accurate picture coverage is proved.",
+      "remaining_action": "Inspecting HOS 009 locked VO timings and KEEP plates to select the strongest 16-19 s search-titled Short stretch",
       "kind": "assembly",
       "backlog": "hos-short-from-locked",
       "taskKeys": [
-        "HOS:003"
+        "HOS:009"
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-04T21:13Z",
+        "of": 6,
+        "at": "2026-12-04T21:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Select 009 VO stretch & plates",
+          "Run search check & design cuts",
+          "Build 9:16 Short & stems",
+          "Run all 6 automated gates",
+          "Inspect stills, copy to NAS & verify parity",
+          "Commit branch, open PR, post desk & park"
+        ],
+        "note": "Claimed J4773; audited locked HOS longs 004-009 (004:8, 005:8, 006:5+missing raw plates, 007:4+shelved s06/missing raw p"
       }
     },
     {
