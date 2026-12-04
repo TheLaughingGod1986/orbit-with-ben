@@ -71,7 +71,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4452 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
-| J4502 | mini | blocked | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
+| J4502 | mini | open | – | – | studio · First-day check at 48 h: "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)" (G5uMANXHtNU) |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
@@ -113,6 +113,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4763 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
 | J4764 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
+| J4765 | mini | open | – | – | review · Verify condition for J3536 |  |
+| J4766 | mini | open | – | – | review · Verify condition for J4682 |  |
+| J4767 | mini | open | – | – | review · Verify condition for J4755 |  |
 
 Recently finished:
 

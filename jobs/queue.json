@@ -1,5 +1,5 @@
 {
-  "next_id": 4765,
+  "next_id": 4768,
   "jobs": [
     {
       "id": "J0001",
@@ -327058,6 +327058,11 @@
           "at": "2026-12-04T12:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4765"
         }
       ],
       "remaining_action": "Chief completes J4461 (Rule-6 first-1,200-word read and Pilot 2 script ruling for WW2:012), then check live ElevenLabs balance plus retake margin and record narration",
@@ -327084,10 +327089,11 @@
       "hold": {
         "type": "input",
         "condition": "Score decision done 3 Dec (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt SHA matches on ww2 main. Still unmet on 4 Dec 12:06Z: J4461 remains blocked (next check 2026-12-04T16:00:00Z), and no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on the word-114 1940 turn and Pilot 2 script impact exists in ww2 main, PRs, queue or #1353; live ElevenLabs whole-film balance plus retake-margin read also still required before voicing.",
-        "check_at": "2026-12-04T18:00:00Z",
+        "check_at": "2026-12-04T19:01:17+00:00",
         "last_recheck": "J4736",
         "checked_at": "2026-12-04T12:06:50+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4765"
       }
     },
     {
@@ -419075,7 +419081,7 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -419092,6 +419098,11 @@
           "at": "2026-12-03T00:17Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-04T18:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the Magnetic Field film results after forty-eight hours and report whether any action is needed",
@@ -419101,13 +419112,7 @@
       "plain": "Check how the Magnetic Field film is doing after two days",
       "taskKeys": [
         "OWB:031"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "The film reaches 48 hours after publication on 4 December at 18:00 UTC; read-only Studio check.",
-        "check_at": "2026-12-04T18:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4503",
@@ -435984,6 +435989,11 @@
           "at": "2026-12-04T02:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4766"
         }
       ],
       "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
@@ -436010,7 +436020,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief review of J4689: PR 916 faf8f708 remains unaccepted. Independent Mini-only Gemini completion J4696 must supply the missing real-copy tests, remaining registry audit and process-guard boundary adjudication; J4689 must then record the protected decision. Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
-        "check_at": "2026-12-04T18:00:00Z"
+        "check_at": "2026-12-04T19:01:17+00:00",
+        "recheck_task": "J4766"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
@@ -441910,6 +441921,11 @@
           "at": "2026-12-04T16:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J4767"
         }
       ],
       "remaining_action": "J4757 publishes the completed ruling, then elected Chief verifies the final PR head and merges; J4756 checks existing spacing warnings",
@@ -441933,7 +441949,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief codex KEEP ruling recorded in result and local commit 37128b80dd. Depends on J4757: Claude Code privacy review and publication of /Volumes/MiniWork/scratch/J4755-chief-review branch codex/J4755-chief-review, then elected-Chief final-head/CI verification and merge of PR 1713 or linked replacement. Automatic approval review rejected direct Codex push and explicitly required that publication route. J4749/J4753 remain held until merge. J4756 owns read-only existing-spacing warnings; all four upload holds and approvals remain intact.",
-        "check_at": "2026-12-04T18:00:00Z"
+        "check_at": "2026-12-04T19:01:17+00:00",
+        "recheck_task": "J4767"
       }
     },
     {
@@ -442639,6 +442656,100 @@
           "Report result & studio thread"
         ]
       }
+    },
+    {
+      "id": "J4765",
+      "title": "Verify condition for J3536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3536: Score decision done 3 Dec (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt SHA matches on ww2 main. Still unmet on 4 Dec 12:06Z: J4461 remains blocked (next check 2026-12-04T16:00:00Z), and no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on the word-114 1940 turn and Pilot 2 script impact exists in ww2 main, PRs, queue or #1353; live ElevenLabs whole-film balance plus retake-margin read also still required before voicing.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief completes J4461 (Rule-6 first-1,200-word read and Pilot 2 script ruling for WW2:012), then check live ElevenLabs balance plus retake margin and record narra",
+      "kind": "review",
+      "recheck_of": "J3536",
+      "mini_only": true,
+      "due": "2026-12-04T19:01:17+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4766",
+      "title": "Verify condition for J4682",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4682: Chief review of J4689: PR 916 faf8f708 remains unaccepted. Independent Mini-only Gemini completion J4696 must supply the missing real-copy tests, remaining registry audit and process-guard boundary adjudication; J4689 must then record the protected decision. Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4682 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J4696 independent evidence and J4689 decision before any code acceptance",
+      "kind": "review",
+      "recheck_of": "J4682",
+      "due": "2026-12-04T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4767",
+      "title": "Verify condition for J4755",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4755: Chief codex KEEP ruling recorded in result and local commit 37128b80dd. Depends on J4757: Claude Code privacy review and publication of /Volumes/MiniWork/scratch/J4755-chief-review branch codex/J4755-chief-review, then elected-Chief final-head/CI verification and merge of PR 1713 or linked replacement. Automatic approval review rejected direct Codex push and explicitly required that publication route. J4749/J4753 remain held until merge. J4756 owns read-only existing-spacing warnings; all four upload holds and approvals remain intact.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4755 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-04T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-04T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J4757 publishes the completed ruling, then elected Chief verifies the final PR head and merges; J4756 checks existing spacing warnings",
+      "kind": "review",
+      "recheck_of": "J4755",
+      "due": "2026-12-04T19:01:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
