@@ -450800,9 +450800,14 @@
           "at": "2026-12-05T11:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T11:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
+      "remaining_action": "Checking whether Ben's Meta sign-in now exists on the Mini",
       "kind": "review",
       "recheck_of": "J4684",
       "mini_only": true,
@@ -450821,8 +450826,11 @@
         "of": 3,
         "at": "2026-12-05T11:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4684 history",
+          "Read-only cookie check",
+          "Record result"
+        ]
       }
     }
   ],
