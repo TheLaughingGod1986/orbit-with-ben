@@ -456653,13 +456653,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T20:58Z",
-      "eta": "2026-12-05T22:58Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:26Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/owb-j4910-chief-review codex/j4910-chief-review",
       "history": [
         {
           "at": "2026-12-05T20:26Z",
@@ -456715,6 +456715,11 @@
           "at": "2026-12-05T20:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:58Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/owb-j4910-chief-review codex/j4910-chief-review"
         }
       ],
       "remaining_action": "Parked for independent picture KEEP and elected-Chief source-coverage ruling (WW2 PR #335)",
@@ -456731,6 +456736,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/owb-j4910-chief-review codex/j4910-chief-review",
+        "check_at": "2026-12-06T02:58:55+00:00"
       }
     },
     {
