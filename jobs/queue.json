@@ -1,5 +1,5 @@
 {
-  "next_id": 4806,
+  "next_id": 4807,
   "jobs": [
     {
       "id": "J0001",
@@ -446690,6 +446690,36 @@
         ],
         "note": "Report 05_Analytics/live_fixes/2026-12-05.md, PR #1723: 0 new fixes; 5qw8oW5Pwpc Related still unset (J4746)"
       }
+    },
+    {
+      "id": "J4806",
+      "title": "HOS 011: Repair guarded free-still controls before J4654",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4804 elected-Chief ruling, 5 Dec 2026: HOS PR 927 (3fe8dea3) records a failed preflight only. Repair the shared guarded Flow still settings/evidence adapter that blocks J4654. Read its J4654_PREFLIGHT.md/json and local diagnostics; do not publish account screenshots. Fix the landscape-pill fast path so x1 and exact 16:9 are explicitly set and read back, and collect current account/Ultra/zero-price evidence correctly after Settings reopen. Preserve every fail-closed guard: identity/entitlement, live zero price, aspect, x1, references/attachments, shared lock, pending-charge and duplicate protection. No weakening or bypass; unknown controls must refuse. Add meaningful regression tests for current dropdown markup and x2 defaults, missing evidence, paid price and wrong account. Only read-only browser probes and mocked/dry-run checks: zero Create, zero generated stills/video, zero credits. If shared core files change, edit canonical OWB copy and sync per core rules, with matching PRs. Deliver exact commit hashes, privacy-clean PRs and test evidence to independent non-producer review. J4654 stays held until repair review/merge; no production authority granted here. Original four-frame scope and J4639 references review remain unchanged. Due 5 Dec 08:00Z inherited from J4654; begin immediately, no timed wait.",
+      "ref": "J4804",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T02:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T02:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair and test the guarded still controls without generating images",
+      "due": "2026-12-05T08:00:00Z",
+      "kind": "assembly",
+      "plain": "Repair the free image controls for the anesthesia start frames"
     }
   ],
   "focus": [
