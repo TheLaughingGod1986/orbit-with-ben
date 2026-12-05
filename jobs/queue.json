@@ -1,5 +1,5 @@
 {
-  "next_id": 4921,
+  "next_id": 4922,
   "jobs": [
     {
       "id": "J0001",
@@ -457645,6 +457645,34 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J4921",
+      "title": "WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Elected-Chief ruling for WW2 018 opening after the J4920 independent review (OWB PR #1759, head 418881a88f, jobs/reviews/J4920/REVIEW.md).\n\nRe-read chief_relay.py status first. The independent reviewer (claudecode) gave Beat 2 v03 a KEEP on WW2 PR #337 head 975d978e79dd10349f9ab0259156baf3b228993e. That Beat 2 is #57 342-FH-3A28607-C23444AC, a captioned later Ju 87D with tail and swastika outside the crop, PD-USGov-Military-Air Force, NARA 204945156. The review confirmed:\n- the 8 prior KEEP beats are byte-identical;\n- 31 of 31 NAS hashes match;\n- the timeline is contiguous from 0 to 62.00 s, with 9 unique IDs, a longest hold of 11.57 s and 8.00 s of schematic;\n- #02-#05 stay Chapter-6-only, with no relaxation.\nThe producer was gemini.\n\nDecide:\n(1) the explicit source-coverage ruling for the opening;\n(2) whether to merge WW2 PR #337 and OWB PR #1759;\n(3) whether to reopen J4902.\n\nCarry forward:\n- all nine 60 s end-to-next-start reservations, including #57 until 73.10 s, 07_fullbleed in ch05 and 19_fullbleed in ch04, for J4902's full-timeline check;\n- stuka_vo_v02;\n- J4902's original 4-step plan;\n- Ben's watch on 16 December and air on 19 December 17:00 London.\nTwo non-blocking notes from the review:\n- give beats 1 and 2 clearly different motion or framing at assembly;\n- fix the #57 `credit` field in PICTURE_POOL before the description's credits are built.\nNo spend, render or live change. Link the outcome to J4915 and J4920.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1759",
+      "film": "018",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-05T21:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T21:40Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP",
+      "kind": "chief"
     }
   ],
   "focus": [
