@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4867 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4870 | mini | blocked | claudecode | – | review · J4867: independent solstice script lock and readiness review |  |
 | J4871 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4857 acceptance and J4853 historical ruling after privacy review |  |
-| J4873 | mini | open | – | – | review · Verify condition for J4533 |  |
+| J4873 | mini | claimed | claudecode | 2026-12-05T18:14Z | review · Verify condition for J4533 |  |
 
 Recently finished:
 
