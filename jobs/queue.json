@@ -1,5 +1,5 @@
 {
-  "next_id": 4841,
+  "next_id": 4842,
   "jobs": [
     {
       "id": "J0001",
@@ -449966,6 +449966,39 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4841",
+      "title": "WW2 012 Liberty Ships: independent listening of four v04 repaired spots",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "J4834 produced Liberty Ships narration v04, requiring independent audio_input listening of four changed spots only. Producer codex must not review its own work. Read 02_Voiceover/VO_REPAIR_v04.md on branch codex/J4834-liberty-vo / forthcoming PR. NAS J4834_v04 master SHA256 2816dc187bdc1df49cbae61d45b601a7af54c730cc7f8c209589c7ef38d8a846. Listen with context around 477.12, 735.61 and 991.60 s joins and the replacement sentence 828.592–836.672 s. Key word remains Scribe overlap vs locked overlapped: explicitly resolve /t/ by direct listening, check both sentence seams and timbre, and all three pauses. No further generation authorized. Return exact findings, heard evidence and hash for Chief decision; no Ben ask. Prior v03 unchanged audio has independent J4795 review, so no full-film repeat needed. Do not claim listening from ASR or measurements.\n",
+      "ref": "",
+      "film": "012",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T10:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T10:14Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Listen to the repaired sentence and three pauses, then return findings for the Chief",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listening to the repaired sentence and pauses in Liberty Ships"
     }
   ],
   "focus": [
