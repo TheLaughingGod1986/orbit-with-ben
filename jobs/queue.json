@@ -456650,20 +456650,33 @@
           "at": "2026-12-05T20:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Find and inspect distinct opening photographs, then request independent picture review",
+      "remaining_action": "Auditing J4902 blocker, stuka_vo_v02 timed opening, and current 018 picture pool",
       "due": "2026-12-07T18:00:00Z",
       "kind": "image",
       "plain": "Finding enough suitable archive photographs to open the Stuka film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-05T20:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit J4902 blocker and VO opening",
+          "Search official archives for opening Stuka photos",
+          "Download crop and visually inspect candidates",
+          "Build timed 0-60s plan and provenance",
+          "Open WW2 PR and park for KEEP and Chief ruling"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
