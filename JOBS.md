@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4906 | mini | open | – | – | 031 vo · for gemini · qa · OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy | J4903 |
 | J4907 | mini | blocked | claudecode | – | 008 edit · assembly · HOS 008: repair Bells and Marly gap-closed candidates before replacement review |  |
 | J4908 | mini | open (after J4907) | – | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
-| J4910 | mini | claimed | gemini | 2026-12-05T22:29Z | 018 picture · image · WW2 018 Stuka: repair first-minute archive coverage for J4902 |  |
+| J4910 | mini | blocked | gemini | – | 018 picture · image · WW2 018 Stuka: repair first-minute archive coverage for J4902 |  |
 | J4911 | mini | open | – | – | 008 edit · assembly · HOS 008: correct candidate title windows and diagnose Marly word failure |  |
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 
