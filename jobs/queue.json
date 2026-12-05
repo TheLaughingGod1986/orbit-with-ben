@@ -449794,13 +449794,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T10:29Z",
-      "eta": "2026-12-05T13:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:48Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4837-stuka codex/J4837-stuka-picture",
       "history": [
         {
           "at": "2026-12-05T09:48Z",
@@ -449836,6 +449836,11 @@
           "at": "2026-12-05T10:39Z",
           "by": "codex",
           "what": "step 3 of 3 done: Complete at commit 8ce31b859047c464a36266938514e77c716de4c2: 50 originals and 42 ready assets hash/decode verified; privacy and PR record checks clean across 10 files. Automatic approval review refused git push; named local branch retained for the required Claude Code publication handoff."
+        },
+        {
+          "at": "2026-12-05T10:40Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4837-stuka codex/J4837-stuka-picture"
         }
       ],
       "remaining_action": "Publish the finished Stuka picture branch through Claude Code, then independently review the pool",
@@ -449855,7 +449860,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4837-stuka codex/J4837-stuka-picture",
+        "check_at": "2026-12-05T16:40:05+00:00"
+      }
     },
     {
       "id": "J4838",
