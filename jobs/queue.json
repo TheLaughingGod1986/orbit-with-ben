@@ -451224,6 +451224,11 @@
           "at": "2026-12-05T18:36Z",
           "by": "relay",
           "what": "condition verification queued: J4900"
+        },
+        {
+          "at": "2026-12-05T18:40Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T22:05:00Z"
         }
       ],
       "remaining_action": "Obtain a non-producer Chief decision on the failed image-control review",
@@ -451247,12 +451252,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Non-producer Chief decision on HOS PR 928 not yet possible: Claude (the only non-producer Chief in line) is out of usage until 2026-12-05T17:50Z; acting Chief Codex and worker Claude Code both produced PR 928; no authorized non-producer delegation recorded. PR 928 still OPEN at d3649f9f, CI green, J4846/J4863 advisory FIX unresolved (checked 17:35Z).",
-        "check_at": "2026-12-05T19:36:23+00:00",
-        "last_recheck": "J4892",
-        "checked_at": "2026-12-05T17:34:03+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4900"
+        "condition": "Non-producer Chief decision on HOS PR 928 still not possible (verified 2026-12-05T18:40Z): Claude (only non-producer Chief ahead of Codex) is out of usage until 2026-12-05T21:50:00Z (claude_beat.json 17:51:50Z; chief_relay status); acting Chief Codex and worker Claude Code both produced PR 928 in J4806; no authorized non-producer delegation recorded on J4847, OWB #1353 (read to #7443284833), or HOS desk #694. HOS PR 928 remains OPEN/unmerged at d3649f9f (CI green, 0 reviews); J4846 (PR 932) and J4863 (PR 933) remain OPEN with advisory FIX unresolved (live Flow \"image Image\" radio emits unknown_controls). J4654 and J4639 holds unchanged; zero Create/spend.",
+        "check_at": "2026-12-05T22:05:00Z",
+        "last_recheck": "J4900",
+        "checked_at": "2026-12-05T18:40:41+00:00",
+        "checked_by": "gemini"
       }
     },
     {
