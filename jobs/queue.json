@@ -451871,9 +451871,14 @@
           "at": "2026-12-05T15:16Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Rev3: four bounded corrections from Chief reopen (codex session 14:56Z): Gliese near-ties, cutfields.py 4-col, 7-day impressions claim, summary length"
+        },
+        {
+          "at": "2026-12-05T15:18Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Near-ties fixed: lab2.py now splits exact maxima from near-ties (<=0.02 pp); rerun on local MP4s (8/8 SHA ok). Gliese = single exact -5.27 pp + two -5.26 near-ties; also Titan 5-bkt = 4 exact + 1 near (was '5-way'). Appendix + LEARNINGS rows 185/186 relabelled"
         }
       ],
-      "remaining_action": "Apply the Chief's four rev-2 corrections to PR #1730",
+      "remaining_action": "Fix cutfields.py, drop 7-day impressions claim, shorten summary, push PR",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451895,9 +451900,9 @@
         "OWB:032"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T15:16Z",
+        "at": "2026-12-05T15:18Z",
         "by": "claudecode",
         "plan": [
           "Gliese near-tie labels",
@@ -451906,7 +451911,7 @@
           "Summary to one page",
           "Push PR and park for Chief"
         ],
-        "note": "Rev3: four bounded corrections from Chief reopen (codex session 14:56Z): Gliese near-ties, cutfields.py 4-col, 7-day imp"
+        "note": "Near-ties fixed: lab2.py now splits exact maxima from near-ties (<=0.02 pp); rerun on local MP4s (8/8 SHA ok). Gliese = "
       }
     },
     {
