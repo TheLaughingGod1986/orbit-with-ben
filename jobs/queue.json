@@ -454840,20 +454840,29 @@
           "at": "2026-12-05T17:36Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:36Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting upload package and Studio rules",
       "due": "2026-12-05T19:30:00Z",
       "kind": "studio",
       "launch": "9ETHUOUH5-A@6",
       "plain": "Check how \"How Did Newton Discover Gravity?\" is doing 6 hours after it went live",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-05T17:36Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and upload package",
+          "Inspect HOS Studio (CDP 9222)",
+          "Record metrics and run judge",
+          "Finish job and post thread report"
+        ]
       }
     },
     {
