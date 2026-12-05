@@ -455678,9 +455678,14 @@
           "at": "2026-12-05T18:35Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Part 1 MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd (merge b701f505, CI SUCCESS run 47512040707); Chief sweep 914bd988f4 closed J4843 and J4844."
+        },
+        {
+          "at": "2026-12-05T18:35Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Part 2 UNMET: no independent non-producer picture KEEP/FIX review of the 42 merged Stuka candidates has been queued or run (VALIDATION_v01.json independent_KEEP=false; status.json picture=review; no WW2 review PR or queue job; thread #1353 read to #7443200242)."
         }
       ],
-      "remaining_action": "Verify independent 42-candidate picture KEEP/FIX review state and record updated hold on J4837",
+      "remaining_action": "Record updated J4837 input wait (--recheck J4899), close J4899, and post studio thread report",
       "kind": "review",
       "recheck_of": "J4837",
       "due": "2026-12-05T19:31:09+00:00",
@@ -455694,7 +455699,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-05T18:35Z",
         "by": "gemini",
@@ -455703,7 +455708,7 @@
           "Verify picture KEEP/FIX review state & gates",
           "Update J4837 wait/reopen and finish J4899"
         ],
-        "note": "Part 1 MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd (merge b701f505, CI SUCCESS run 47512040707); "
+        "note": "Part 2 UNMET: no independent non-producer picture KEEP/FIX review of the 42 merged Stuka candidates has been queued or r"
       },
       "taskKeys": [
         "WW2:018"
