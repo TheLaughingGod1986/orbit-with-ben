@@ -456383,13 +456383,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-05T20:08Z",
-      "eta": "2026-12-05T22:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:01Z",
-      "result": "",
+      "result": "parked for Chief: HOS PR #937 (stacked on #935, head e63039b). Bells v03 (NAS 10_Shorts/J4907/bells_v03, sha 57997d2f…) passes open/picture/polish/music/sfx/vo, -14.4 LUFS / -2.7 dBTP, no >0.4 s opening gap, title 9.00-13.80. Marly v04 (marly_v04, sha 81ee408d…) passes open/picture/polish/music/sfx, -14.4 LUFS / -2.3 dBTP, no >0.4 s gap, title 9.20-13.80, but vo_check FAILs 'Marly' heard as 'mali' at ~5.98 s; shipped v03 had the identical fail (J4322/v03/vo.txt). Not waived. Chief: rule on Marly and route independent QA. check_opening.py note corrected. No upload/swap/Buffer/UPLOADS change; not heard or watched.",
       "history": [
         {
           "at": "2026-12-05T20:01Z",
@@ -456420,6 +456420,11 @@
           "at": "2026-12-05T20:22Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: HOS PR #937 (e63039b): Bells v03 all gates PASS, -14.4 LUFS/-2.7 dBTP; Marly v04 gates PASS except inherited vo_check 'mali'"
+        },
+        {
+          "at": "2026-12-05T20:22Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: HOS PR #937 (stacked on #935, head e63039b). Bells v03 (NAS 10_Shorts/J4907/bells_v03, sha 57997d2f…) passes open/picture/polish/music/sfx/vo, -14.4 LUFS / -2.7 dBTP, no >0.4 s opening gap, title 9.00-13.80. Marly v04 (marly_v04, sha 81ee408d…) passes open/picture/polish/music/sfx, -14.4 LUFS / -2.3 dBTP, no >0.4 s gap, title 9.20-13.80, but vo_check FAILs 'Marly' heard as 'mali' at ~5.98 s; shipped v03 had the identical fail (J4322/v03/vo.txt). Not waived. Chief: rule on Marly and route independent QA. check_opening.py note corrected. No upload/swap/Buffer/UPLOADS change; not heard or watched."
         }
       ],
       "remaining_action": "Chief: rule on Marly vo_check FAIL (inherited) and route independent QA",
