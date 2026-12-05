@@ -447062,9 +447062,14 @@
           "at": "2026-12-05T04:31Z",
           "by": "relay",
           "what": "condition verification queued: J4818"
+        },
+        {
+          "at": "2026-12-05T04:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T06:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for independent checks of the repaired image controls",
+      "remaining_action": "Elected Chief decides on Gemini FIX findings for the image-control repair",
       "due": "2026-12-05T08:00:00Z",
       "kind": "chief",
       "plain": "Check the repaired free image controls before anesthesia pictures resume",
@@ -447085,12 +447090,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. At 03:23Z J4815 was claimed by gemini (03:22Z) with no result, report or PR yet. Final decision stays with a non-producer elected Chief or valid delegate; no merge or release.",
-        "check_at": "2026-12-05T05:31:32+00:00",
-        "last_recheck": "J4816",
-        "checked_at": "2026-12-05T03:23:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4818"
+        "condition": "MET (J4818, 05 Dec ~05:35Z): J4815 done by gemini, advisory FIX for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (still OPEN, head unchanged). Evidence: review PR 929 head 305e3f4a98e098646a87eb9a9f37e4f8960761e7 jobs/reviews/J4815/REVIEW.md (3 blocking defects: Account overlay backdrop obstructs Create, disabled x1 accepted, quality radios unpinned) and HOS desk #694 comment 7431169675. Non-producer elected Chief to run: jobs.py reopen J4807 then rule (likely reopen J4806 with these defects). J4654/J4639 holds unchanged; no merge, Create or spend.",
+        "check_at": "2026-12-05T06:30:00Z",
+        "last_recheck": "J4818",
+        "checked_at": "2026-12-05T04:33:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
