@@ -431643,9 +431643,14 @@
           "at": "2026-12-05T10:07Z",
           "by": "relay",
           "what": "condition verification queued: J4840"
+        },
+        {
+          "at": "2026-12-05T10:21Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-07T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief to close J4627 as superseded (PR 277 merged, J4585 done)",
+      "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
       "kind": "facts",
       "plain": "Correcting the evidence check for the P-38 film before its script is revised",
       "progress": {
@@ -431665,13 +431670,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Unmet and now moot: ww2 PR 277 head f82ae975 still has 0 check runs, 0 statuses, 0 workflow runs (gh API, 4 Dec 10:06Z); the only evidence run touching it (J4625 run 47211429882, head 11a67d29) failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR 277 was already merged by Chief sweep 3 Dec 19:43Z (merge c93f65a3) and J4585 closed done by claude 19:46Z, so nobody needs this hand-off. Parked for Chief: close J4627 as superseded.",
-        "check_at": "2026-12-05T11:07:03+00:00",
-        "last_recheck": "J4732",
-        "checked_at": "2026-12-04T10:03:45+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4840"
+        "type": "input",
+        "condition": "Verified 5 Dec 2026 10:19Z by J4840: condition still unmet and moot. ww2 PR #277 exact head f82ae975256679a32cee958320f24ed47a3e1b80 has 0 check runs, 0 commit statuses, and 0 workflow runs (gh API); J4625 run 47211429882 (head 11a67d29) remains failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR #277 was merged 3 Dec 19:43Z (c93f65a3, on origin/main), J4585 closed done by claude 3 Dec 19:46Z, and WW2 019 has advanced through v02 (J4631/J4646) to v03 (J4722 PR #320). Thread #1353 read to #7436310868: no Chief closure posted yet. Parked for Chief: close J4627 as superseded.",
+        "check_at": "2026-12-07T10:00:00Z",
+        "last_recheck": "J4840",
+        "checked_at": "2026-12-05T10:21:03+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
