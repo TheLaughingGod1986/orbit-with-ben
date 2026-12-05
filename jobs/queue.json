@@ -446865,16 +446865,21 @@
           "at": "2026-12-05T02:59Z",
           "by": "codex",
           "what": "step 3 of 4 done: 75 focused, existing runner and boundary regressions pass. Offline browser proves x2 correction with zero Create and blocked network. Live probe reads account, Ultra, exact 16:9 and zero price together and correctly refuses x2. No core files changed."
+        },
+        {
+          "at": "2026-12-05T03:00Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Repair published at HOS commit 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Full repository checks pass; 75 regressions and offline browser test pass. Zero generation or credit use; J4654 remains held for J4807."
         }
       ],
-      "remaining_action": "Preparing the exact repair commit and independent review handoff",
+      "remaining_action": "Handing the completed repair to independent review before production resumes",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-05T02:59Z",
+        "at": "2026-12-05T03:00Z",
         "by": "codex",
         "plan": [
           "Inspect preflight and guards",
@@ -446882,7 +446887,7 @@
           "Run regression checks and sync",
           "Publish for independent review"
         ],
-        "note": "75 focused, existing runner and boundary regressions pass. Offline browser proves x2 correction with zero Create and blo"
+        "note": "Repair published at HOS commit 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Full repository checks pass; 75 regressions and"
       },
       "taskKeys": [
         "HOS:011"
