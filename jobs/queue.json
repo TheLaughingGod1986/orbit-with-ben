@@ -449601,10 +449601,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T09:55Z",
+      "eta": "2026-12-05T10:35Z",
       "created_by": "claude",
       "created_at": "2026-12-05T09:54Z",
       "result": "",
@@ -449613,12 +449613,25 @@
           "at": "2026-12-05T09:54Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T09:55Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move",
       "due": "2026-12-06T12:00:00Z",
       "kind": "studio",
-      "plain": "Bring the records of every scheduled video back in line with what YouTube actually has"
+      "plain": "Bring the records of every scheduled video back in line with what YouTube actually has",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T09:55Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
