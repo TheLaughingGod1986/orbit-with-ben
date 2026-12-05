@@ -455886,9 +455886,14 @@
           "at": "2026-12-05T18:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T18:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
+      "remaining_action": "Checking ledger entry 8 / J4659 / PR 916 and J4654 / J4679",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-05T10:00:00+00:00",
@@ -455904,11 +455909,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-05T18:45Z",
+        "at": "2026-12-05T18:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4639 history",
+          "Check both holds live",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
