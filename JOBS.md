@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4843 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4837 via Claude Code after privacy review (8ce31b8590) |  |
 | J4844 | mini | blocked | claudecode | – | 018 picture · for claudecode · assembly · WW2 018 Stuka PR 326: remove historical postal detail and recheck publication |  |
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
+| J4850 | mini | open | – | – | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
 
 Recently finished:
 
