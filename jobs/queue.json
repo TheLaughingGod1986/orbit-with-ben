@@ -450541,6 +450541,11 @@
           "at": "2026-12-05T14:00Z",
           "by": "relay",
           "what": "condition verification queued: J4854"
+        },
+        {
+          "at": "2026-12-05T14:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T18:00:00Z"
         }
       ],
       "remaining_action": "Await the catalogue cleanup, then review and merge the corrected Stuka picture records",
@@ -450564,10 +450569,12 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX: PR 326 head 8ce31b8590 is not approved for merge. Wait for J4844 to remove four historical postal-address fields and prevent reimport, then Chief reviews the new exact head and CI before merging. Independent picture KEEP remains separate; J4837 stays held.",
-        "check_at": "2026-12-05T15:00:17+00:00",
-        "recheck_task": "J4854"
+        "type": "input",
+        "condition": "J4844 part met: ww2 PR 326 new head 84bd6fd8003f (four postal fields removed, reimport guard + test), GitHub check SUCCESS, OPEN, not merged (checked 14:07Z). Unmet: Chief has not reviewed the exact head 84bd6fd and CI (no PR review/comment, no queue ruling). Chief reviews 84bd6fd, merges if clean, then closes J4843. Independent picture KEEP separate; J4837 stays held.",
+        "check_at": "2026-12-05T18:00:00Z",
+        "last_recheck": "J4854",
+        "checked_at": "2026-12-05T14:05:52+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-05T11:45Z"
     },
