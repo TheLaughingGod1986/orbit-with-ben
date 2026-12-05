@@ -433984,6 +433984,11 @@
           "at": "2026-12-05T09:17Z",
           "by": "relay",
           "what": "condition verification queued: J4833"
+        },
+        {
+          "at": "2026-12-05T09:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T13:20:00Z"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -434007,12 +434012,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J4819, 05 Dec 05:16Z). Part 1 done: J4815 (gemini) delivered advisory FIX for HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5, review PR 929 (3 blocking defects). Still unmet: J4807 non-producer Chief decision (J4807 still blocked, hold MET, awaiting Chief reopen and ruling) and merge of HOS PR 928 (still OPEN at 17b277af, unmerged; FIX advice means a revised head is likely needed). Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
-        "check_at": "2026-12-05T10:17:29+00:00",
-        "last_recheck": "J4819",
-        "checked_at": "2026-12-05T05:16:06+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4833"
+        "condition": "NOT MET (J4833, 05 Dec 09:20Z, re-verified on GitHub). J4815 advisory FIX done (review PR 929, 3 blocking defects). Still unmet: J4807 still blocked with no non-producer Chief reopen or ruling; HOS PR 928 still OPEN and unmerged at 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (no revised head since 03:00Z). Four free stills still unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
+        "check_at": "2026-12-05T13:20:00Z",
+        "last_recheck": "J4833",
+        "checked_at": "2026-12-05T09:18:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
