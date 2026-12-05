@@ -447194,10 +447194,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-05T10:52Z",
+      "eta": "2026-12-05T12:52Z",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
       "result": "",
@@ -447296,6 +447296,11 @@
           "at": "2026-12-05T10:27Z",
           "by": "claudecode",
           "what": "released: Clean stop at 2/4 before the 25-min kill. Zero Create/spend, no live probe. WIP (NOT for review) on HOS branch claudecode/j4806-fix-wip @5a53f81c, worktree ~/_desk/J4806/wt. All 3 defects + H1 + H2 now coded: defect 1 = new _read_still_entitlement (Account-only read, close, prove 0 backdrops) then Settings-only read; same account digest, 30 s monotonic freshness, both timestamps in evidence; guarded_still_create always uses two-step and runs STILL_EVIDENCE_JS precheck before the immutable write. 80/80 pass (75 + 5 new: two-step, stale/wrong-account/backdrop refusals, obstruction, disabled x1, quality drift/unknown controls, duplicate aspect). Left: 2 retake3 tests (test_mint_flow_v01_retake3.py) fail with 'unknown schema' because their still fixtures lack qualities=['High'] and unknown_controls=[]; add those, rerun the 105 suite + check_all, update REPAIR.md, cherry-pick onto codex/j4806-free-still-controls (PR 928), park for non-codex review."
+        },
+        {
+          "at": "2026-12-05T10:52Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish defect 1 (Account/Settings two-step read), H1, new regressions",
