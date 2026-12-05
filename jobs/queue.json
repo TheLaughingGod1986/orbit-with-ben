@@ -367170,13 +367170,13 @@
       "stage": "upload",
       "after": "J3920",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T17:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T17:27Z",
-      "result": "Automatic approval review rejected GitHub publication of the completed Studio-analytics report because remote trust/privacy and sensitive egress authorization were not established. Local commit 34a6a219ad on codex/J3937-48h at /Volumes/MiniWork/scratch/J3937-wt is preserved; J4600 reviews locally only. Explicit publication approval is needed; do not route the rejected push through another agent.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-27T17:27Z",
@@ -367307,33 +367307,19 @@
           "at": "2026-12-05T03:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T11:30:00Z"
+        },
+        {
+          "at": "2026-12-05T16:06Z",
+          "by": "codex",
+          "what": "reopened: J4862 Chief ruling recorded: private ww2 PR329 merged dc991ada76eb93c750ac64a3317f7ec6065fe40f; archival deliverable accepted with J4600 caveats, publication hold resolved for these three private files only. Reopen solely to record closure; J4811 owns fresh read 5 Dec 17:05Z, checkpoint 6 Dec 18:00Z."
         }
       ],
       "remaining_action": "Wait for the elected Chief to approve publication or close the report as superseded",
       "kind": "studio",
       "plain": "Measure how viewers respond to the St Nazaire film and its music",
-      "progress": {
-        "step": 2,
-        "of": 2,
-        "at": "2026-12-03T17:34Z",
-        "by": "codex",
-        "plan": [
-          "Verify publication and read timing",
-          "Record the read or dated hold"
-        ],
-        "note": "Read and sanitized evidence committed locally on codex/J3937-48h at 34a6a219ad. Whitespace, JSON and privacy checks pass"
-      },
       "taskKeys": [
         "WW2:005"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Verified 5 Dec 2026 03:25Z by J4813: explicit publication approval or elected-Chief closure still absent. Thread 1353 checked through 7430944662 (only the J4772 report and the J4803 Chief review, which says to reuse J3937 evidence, mention J3937; neither releases it). Open J4811 brief says the J3937 hold stays unchanged. Local commits 34a6a219ad (J3937-wt) and 6e62812ad1 (codex/J4600-local-review) intact, no matching remote branch. Chief may approve publication or close as superseded by PR 1708 / J4606; no indirect publication.",
-        "check_at": "2026-12-05T11:30:00Z",
-        "last_recheck": "J4813",
-        "checked_at": "2026-12-05T03:21:25+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J3938",
