@@ -1,0 +1,73 @@
+{
+  "job": "J4699",
+  "sourceAudit": "J4694",
+  "approvedBy": "Acting Chief (codex), PR #1705 merged 27d804756dbe6f3b762cc7e3b9ca37efaf79271c",
+  "worker": "gemini",
+  "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+  "videoId": "71tXqugE-AI",
+  "title": "What Will NASA's Roman Telescope Reveal on Dec 7?",
+  "appliedAt": "2026-12-04T02:51:16.702Z",
+  "verifiedDataApiAt": "2026-12-04T02:51:52.673Z",
+  "verifiedStudioReloadAt": "2026-12-04T02:52:16Z",
+  "spendGbp": 0,
+  "precondition": {
+    "expectedBeforeSha256": "5a56f2d35e7d1e94239fb63d5f8b5fa9d229e4bfe727ce6225ccac55ad44ba39",
+    "observedBeforeSha256": "5a56f2d35e7d1e94239fb63d5f8b5fa9d229e4bfe727ce6225ccac55ad44ba39",
+    "beforeLength": 2124,
+    "match": true,
+    "handEditDetected": false,
+    "idempotentNoop": false
+  },
+  "update": {
+    "method": "07_Content-Ops/scripts/redescribe-videos.ts (dry-run then live, part=snippet)",
+    "expectedAfterSha256": "56ea115be5d54c5258ed1574cf6091b1f7b9cc65a4b277277ba353724f3c2da4",
+    "observedAfterSha256": "56ea115be5d54c5258ed1574cf6091b1f7b9cc65a4b277277ba353724f3c2da4",
+    "afterLength": 2510,
+    "lengthDelta": 386,
+    "exactApprovedMatch": true,
+    "insertedUrls": [
+      "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+      "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/",
+      "https://science.nasa.gov/mission/roman-space-telescope/",
+      "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/",
+      "https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/"
+    ],
+    "allFiveUrlsPresent": true,
+    "studioDomMatchesCreatorApi": true,
+    "studioMatchesDataApi": true,
+    "saveDisabledAfterReload": true
+  },
+  "protectedFieldsUnchanged": {
+    "title": true,
+    "tagsCount": 13,
+    "allNonDescriptionDataApiFields": true,
+    "captions": true,
+    "thumbnailVersions": true,
+    "coverVersionToken": "6b02eaf5",
+    "videoCreatorExperiment": {},
+    "relatedVideoId": "ziKBPJ6FY0U",
+    "relatedVideoLabelDom": "JWST Found Galaxies That Shouldn't Exist Yet",
+    "privacyStatus": "public",
+    "uploadStatus": "processed",
+    "publishedAt": "2026-12-03T11:30:17Z",
+    "madeForKids": false,
+    "alteredContentDisclosure": "VIDEO_HAS_ALTERED_CONTENT_YES",
+    "bufferUntouched": true,
+    "uploadedFileManifestsAndMediaHashesUntouched": true
+  },
+  "recordsUpdated": [
+    "05_Analytics/live_fixes/2026-12-04_J4699_71tXqugE-AI_BEFORE.json",
+    "05_Analytics/live_fixes/2026-12-04_J4699_71tXqugE-AI_AFTER.json",
+    "05_Analytics/live_fixes/2026-12-04_J4699_71tXqugE-AI_RESULT.json",
+    "05_Analytics/live_fixes/2026-12-04_J4699_71tXqugE-AI_source_links_receipt.md",
+    "02_Video-Projects/_dated_shorts/2026-12-07_roman-telescope-first-images/11_Upload-Package/LIVE_LISTING_2026-12-04_J4699.json",
+    "00_Brand/Channel-Setup/social/UPLOADS.json"
+  ],
+  "preservedImmutableFiles": {
+    "PACKAGE_MANIFEST.json": "4c2d00081626d59ee160ad5c08d3892e39068296d3d302f2d4a5364e201aacc3",
+    "DELIVERY_v01_SHA256.json": "unchanged (57/57 manifest intact)",
+    "DELIVERY_v01_cover_v02_SHA256.json": "unchanged",
+    "PACKAGE_UPLOAD_RESULT_2026-11-22T13-11-40-568Z.json": "unchanged",
+    "videoMediaSha256": "ff52475588e5ecee1caca6840105711bfed2b67c6b83ab3f08239e3761e47bd1"
+  }
+}

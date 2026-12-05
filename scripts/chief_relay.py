@@ -1133,7 +1133,7 @@ def queue_publish_jobs(at: dt.datetime) -> list:
             continue
         brief = relay_handoffs.publish_job(req)
         r = jobs_py("add", "--title", brief["title"], "--needs", "mini", "--body", brief["body"], "--by", "relay",
-                    "--for", RECORDS_AGENT, "--kind", "assembly", "--repo", req["repo"], "--eta", "30",
+                    "--for", RECORDS_AGENT, "--mini-only", "--kind", "assembly", "--repo", req["repo"], "--eta", "30",
                     "--action", brief["action"], "--publish-key", relay_handoffs.publish_key(req))
         if r is not None and r.returncode == 0:
             added.append(job["id"])
@@ -1252,20 +1252,89 @@ def record_chief_attempt(job: dict, agent: str, at: dt.datetime) -> None:
     write_json(d("duties.json"), state)
 
 
+def _review_live(record, agent: str, job: str, at: dt.datetime) -> bool:
+    """An unexpired active review naming this agent and this job."""
+    if not isinstance(record, dict) or record.get("agent") != agent or record.get("job") != job:
+        return False
+    try:
+        return parse(record["expiresAt"]) > at
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return False
+
+
+def _same_review(a, b) -> bool:
+    """Two copies of one dispatch: the slot file and its unsuffixed alias."""
+    return isinstance(a, dict) and isinstance(b, dict) and all(
+        a.get(k) == b.get(k) for k in ("job", "agent", "startedAt", "expiresAt", "pid", "slot"))
+
+
+def _slot_runs(slot: int, agent: str, job: str, at: dt.datetime, root: pathlib.Path | None = None) -> bool:
+    """True when the slot's own lease is this agent on this review and its relay process is running.
+
+    The active file alone is not proof: a run that loses the selection race, or is killed, can leave one behind."""
+    lease = read_json((root / f"execution-{slot}.json") if root else _slot_path(slot, "execution"))
+    if not isinstance(lease, dict) or (lease.get("worker"), lease.get("job"), lease.get("kind"), lease.get("slot", 0)) != (
+            agent, job, "chief-review", slot):
+        return False
+    try:
+        if parse(lease["expiresAt"]) <= at or int(lease["pid"]) <= 0:
+            return False
+        os.kill(int(lease["pid"]), 0)
+    except PermissionError:
+        return True  # a sandboxed reviewer may not signal the relay, but that answer means it exists
+    except (AttributeError, KeyError, OSError, TypeError, ValueError):
+        return False
+    return True
+
+
+def active_review(agent: str, job: str, at: dt.datetime):
+    """(path, record) for each file to update, canonical file first; [] when this agent has no such live review (J4673).
+
+    Reviews run in any parallel slot. Slot files win; active.json is slot 0's alias, or its only record from before
+    slots existed. More than one live match is ambiguous and is refused rather than guessed."""
+    alias_path = d("active.json")
+    alias = read_json(alias_path)
+    found = []
+    for path in sorted(d().glob("active-*.json")):
+        match = re.fullmatch(r"active-(\d+)\.json", path.name)
+        if not match:
+            continue  # kept copies such as active-before-j3905.json are not slots
+        slot, record = int(match[1]), read_json(path)
+        if path != _slot_path(slot, "active"):
+            continue
+        if (_review_live(record, agent, job, at) and record.get("slot") == slot
+                and _slot_runs(slot, agent, job, at)):
+            found.append([(path, record)])
+            if slot == 0 and _same_review(record, alias):
+                found[-1].append((alias_path, alias))
+    aliased = any(path == alias_path for files in found for path, _ in files)
+    if not aliased and _review_live(alias, agent, job, at) and alias.get("slot", 0) == 0:
+        if not _slot_path(0, "active").exists():
+            if _slot_runs(0, agent, job, at) or not any(p.exists() for p in (_slot_path(0, "execution"), d("execution.json"))):
+                found.append([(alias_path, alias)])
+        elif any(path == _slot_path(0, "active") for files in found for path, _ in files):
+            found.append([(alias_path, alias)])  # slot 0's two copies are different dispatches: ambiguous
+    if len(found) > 1:
+        raise ValueError("More than one live review record for this job; refusing to choose a slot")
+    return found[0] if found else []
+
+
 def review_progress(agent: str, job: str, step: int, note: str, at: dt.datetime) -> None:
-    active = read_json(d("active.json")) or {}
-    slug = active.get("chain")
+    files = active_review(agent, job, at)
+    slug = files[0][1].get("chain") if files else None
     queue = read_json(STUDIO / "jobs" / "queue.json") or {}
     row = next((j for j in queue.get("jobs", []) if j.get("id") == job), None)
     elected = elected_for(agent, at, row) if row else (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at))
-    if not elected or active.get("agent") != agent or active.get("job") != job or not active.get("expiresAt") or parse(active["expiresAt"]) <= at:
+    if not files or not elected:
         raise ValueError("Only the elected Chief may update its active review")
     if not 0 <= step <= 3:
         raise ValueError("Review steps are 0-3: inputs checked, evidence reviewed, ruling recorded")
-    if step < (active.get("progress") or {}).get("step", 0):
+    # A relay from before J4673 recorded steps in the alias only, so the further copy is the floor.
+    if step < max((record.get("progress") or {}).get("step", 0) for _, record in files):
         raise ValueError("Review progress cannot move backwards")
-    active["progress"] = {"step": step, "of": 3, "note": note, "at": iso(at)}
-    write_json(d("active.json"), active)
+    for path, record in files:
+        record["progress"] = {"step": step, "of": 3, "note": note, "at": iso(at)}
+        write_json(path, record)
 
 
 def approval_round(at: dt.datetime, *, apply: bool = False) -> list[dict]:
@@ -1379,7 +1448,15 @@ def authority_prompt(agent: str, leader: str | None, repo: str | None = None) ->
     guest = bool(repo and repo != channels.default())
     order = ("24 Nov 2026 (Grok Bot on a £20 plan): Claude -> Codex -> Gemini -> Grok" if guest
              else "26 Oct 2026, reordered 9 Nov and 24 Nov 2026: Claude -> Codex -> Gemini -> Grok")
-    return (CHIEF_AUTHORITY if agent == leader else WORKER_AUTHORITY).format(agent=agent, order=order)
+    text = (CHIEF_AUTHORITY if agent == leader else WORKER_AUTHORITY).format(agent=agent, order=order)
+    if agent == "codex":
+        text += """
+If sandbox review refuses a git push, keep working to completion on your named local branch.
+Once the work is finished and committed, block with this exact reason, using the absolute worktree path:
+  publish via Claude Code: <worktree> <branch>
+The relay queues a separate privacy-reviewed publication for Claude Code on the Mini.
+The original job stays held for the Chief to check its deliverable; publication grants no protected approval."""
+    return text
 
 
 def cloud_chief(who) -> bool:
@@ -3104,11 +3181,6 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
         push_heartbeat(at, "running", who, f"woke {NAMES.get(who, who)} for {job['id'] if job else 'one job'} (cap {cap // 60} min)")
         seen(who, at)
         started = now()
-        if review_work:
-            write_slot_json(slot, "active", {"job": reviews[0]["id"], "title": reviews[0].get("title", ""),
-                       "agent": who, "startedAt": iso(started), "expiresAt": iso(started + dt.timedelta(seconds=cap + 60)),
-                       "pid": os.getpid(), "kind": "chief-review", "chain": job_chain(reviews[0]), "slot": slot,
-                       "progress": {"step": 0, "of": 3, "at": iso(started), "note": "Review started"}})
         execution = {"job":reviews[0]["id"] if review_work else job.get("id") if job else "", "worker":who, "model":model,
                      "pid":os.getpid(),"host":"mini","machine_name":platform.node(),"slot":slot,
                      "kind":"chief-review" if review_work else (job or {}).get("kind") or "",
@@ -3128,6 +3200,11 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                 at = now()
                 continue
             write_slot_json(slot, "execution", execution)
+            if review_work:  # only the slot that won its lease may say it is reviewing (J4698)
+                write_slot_json(slot, "active", {"job": reviews[0]["id"], "title": reviews[0].get("title", ""),
+                           "agent": who, "startedAt": iso(started), "expiresAt": iso(started + dt.timedelta(seconds=cap + 60)),
+                           "pid": os.getpid(), "kind": "chief-review", "chain": job_chain(reviews[0]), "slot": slot,
+                           "progress": {"step": 0, "of": 3, "at": iso(started), "note": "Review started"}})
         finally:
             _select_unlock(held)
         write_slot_json(slot, "runner", {"pid":os.getpid(),"version":LOADED_VERSION,"desiredVersion":code_version(),"at":iso(started),"state":"working","job":execution["job"],"slot":slot})

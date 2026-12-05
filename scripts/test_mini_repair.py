@@ -125,12 +125,112 @@ class CachesOnly(unittest.TestCase):
     """The relay's weekly clean (Ben, 9 Nov 2026): caches only, no checkout touched."""
     def test_caches_only_runs_no_checkout_step(self):
         from unittest import mock
-        with mock.patch.object(mr, "cache_steps", return_value=[("fake cache", ["true"])]), \
+        with tempfile.TemporaryDirectory() as home, mock.patch.object(mr, "HOME", pathlib.Path(home)), \
+                mock.patch.object(mr, "cache_steps", return_value=[("fake cache", ["true"])]), \
                 mock.patch.object(mr, "unblock", side_effect=AssertionError("checkout touched")), \
                 mock.patch.object(mr, "git", side_effect=AssertionError("git run")):
             rep = mr.repair(apply=True, repos=[], scan=False)
         self.assertEqual(rep["checkouts"], [])
         self.assertTrue(rep["caches"][0].startswith("fake cache: ok"))
+
+
+class GeminiSessions(unittest.TestCase):
+    """Ben, 3 Dec 2026: Gemini's session records go after 7 days; what it made, and what a record cites, stays."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.base = pathlib.Path(self.tmp.name) / "antigravity-cli"
+        self.repo = pathlib.Path(self.tmp.name) / "repo"
+        sh(pathlib.Path(self.tmp.name), "init", "-q", "-b", "main", str(self.repo))
+
+    def sid(self, n):
+        return f"{n:08x}-0000-4000-8000-000000000000"
+
+    def make(self, n, days, wal_days=None):
+        db = self.base / "conversations" / f"{self.sid(n)}.db"
+        brain = self.base / "brain" / self.sid(n)
+        (brain / ".system_generated" / "logs" / "media").mkdir(parents=True)
+        (brain / "scratch").mkdir()
+        db.parent.mkdir(exist_ok=True)
+        files = [db, brain / ".system_generated" / "logs" / "media" / "step_2_media_0.mp4", brain / "scratch" / "made.wav",
+                 brain / "plate_123.jpg"]
+        for f in files:
+            f.write_text("x")
+        if wal_days is not None:
+            files.append(db.with_name(db.name + "-wal"))
+            files[-1].write_text("x")
+        for p in [*files, *[q for q in brain.rglob("*") if q.is_dir()], brain]:
+            self.age(p, wal_days if p.name.endswith("-wal") else days)
+        return db, brain
+
+    def age(self, p, days):
+        at = mr.time.time() - days * 86400
+        os.utime(p, (at, at))
+
+    def prune(self, apply=True):
+        return mr.prune_sessions(apply, base=self.base, repos=[self.repo])
+
+    def test_old_records_go_and_what_gemini_made_stays(self):
+        db, brain = self.make(1, 8)
+        new_db, new_brain = self.make(2, 6)
+        self.assertIn("would delete 1 ", self.prune(False)[0])
+        self.assertTrue(db.exists() and (brain / ".system_generated").exists())   # dry run touched nothing
+        self.assertIn("deleted 1 ", self.prune()[0])
+        self.assertFalse(db.exists() or (brain / ".system_generated").exists())
+        self.assertTrue((brain / "scratch" / "made.wav").exists() and (brain / "plate_123.jpg").exists())
+        self.assertTrue(new_db.exists() and (new_brain / ".system_generated").exists())
+        self.assertEqual(self.prune(), [])   # nothing left to do
+
+    def test_a_recent_journal_or_note_keeps_the_whole_session(self):
+        db, _ = self.make(1, 30, wal_days=0)
+        db2, brain2 = self.make(2, 30)
+        self.age(brain2 / "scratch" / "made.wav", 1)
+        self.assertEqual(self.prune(), [])
+        self.assertTrue(db.exists() and db2.exists())
+
+    def test_a_session_a_record_cites_stays(self):
+        db, brain = self.make(1, 30)
+        (self.repo / "REVIEW.md").write_text(f"evidence: /Users/x/brain/{self.sid(1)}/.system_generated/a.wav\n")
+        sh(self.repo, "add", "-A")
+        self.assertIn("deleted 0 ", self.prune()[0])
+        self.assertIn("kept 1 ", self.prune()[0])
+        self.assertTrue(db.exists() and (brain / ".system_generated").exists())
+
+    def test_unreadable_records_delete_nothing(self):
+        from unittest import mock
+        db, _ = self.make(1, 30)
+        with mock.patch.object(mr, "git", return_value=subprocess.CompletedProcess([], 128, "", "broken")):
+            self.assertIn("left alone", self.prune()[0])
+        self.assertTrue(db.exists())
+
+    def test_links_and_other_names_are_never_followed(self):
+        outside = pathlib.Path(self.tmp.name) / "outside"
+        outside.mkdir()
+        (outside / "master.mp4").write_text("x")
+        _, brain = self.make(1, 30)
+        link = brain / ".system_generated" / "link"
+        link.symlink_to(outside)
+        at = mr.time.time() - 30 * 86400
+        os.utime(link, (at, at), follow_symlinks=False)
+        self.age(brain / ".system_generated", 30)
+        (self.base / "brain" / self.sid(9)).symlink_to(outside)
+        other = self.base / "conversations" / "notes.db"
+        other.write_text("x")
+        self.age(other, 30)
+        self.assertIn("deleted 1 ", self.prune()[0])
+        self.assertTrue((outside / "master.mp4").exists() and other.exists())
+
+    def test_the_clean_up_runs_it_and_survives_its_failure(self):
+        from unittest import mock
+        with mock.patch.object(mr, "cache_steps", return_value=[]), \
+                mock.patch.object(mr, "prune_sessions", return_value=["x"]) as p:
+            self.assertEqual(mr.repair(apply=True, repos=[], scan=False)["sessions"], ["x"])
+            p.assert_called_once_with(True)
+            mr.repair(apply=True, repos=[], do_caches=False, scan=False)
+            p.assert_called_once_with(True)   # a pull repair alone doesn't prune
+        with mock.patch.object(mr, "cache_steps", return_value=[]), \
+                mock.patch.object(mr, "prune_sessions", side_effect=OSError("no")):
+            self.assertIn("failed", mr.repair(apply=True, repos=[], scan=False)["sessions"][0])
 
 
 if __name__ == "__main__":
