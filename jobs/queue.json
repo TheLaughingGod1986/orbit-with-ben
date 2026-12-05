@@ -448525,13 +448525,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T08:02Z",
-      "eta": "2026-12-05T10:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T08:00Z",
-      "result": "",
+      "result": "Condition not met. Read-only CDP 9223 probe 08:05Z: Studio signed in on UC_esArsDKd3GJvOkeO0DUog, no dialog open, but no record or message that Ben re-verified Google since the 14:43Z 4 Dec prompt (being signed in does not clear the sensitive-action re-verify). J4746 kept blocked with a typed input hold, next check 2026-12-05T14:10Z. Probe script: ~/_desk/J4825/probe.py",
       "history": [
         {
           "at": "2026-12-05T08:00Z",
@@ -448562,6 +448562,11 @@
           "at": "2026-12-05T08:04Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4746 kept blocked; typed input hold rechecks 14:10Z 5 Dec"
+        },
+        {
+          "at": "2026-12-05T08:04Z",
+          "by": "claudecode",
+          "what": "done: Condition not met. Read-only CDP 9223 probe 08:05Z: Studio signed in on UC_esArsDKd3GJvOkeO0DUog, no dialog open, but no record or message that Ben re-verified Google since the 14:43Z 4 Dec prompt (being signed in does not clear the sensitive-action re-verify). J4746 kept blocked with a typed input hold, next check 2026-12-05T14:10Z. Probe script: ~/_desk/J4825/probe.py"
         }
       ],
       "remaining_action": "Finished",
