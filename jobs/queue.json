@@ -414961,6 +414961,11 @@
           "at": "2026-12-05T17:11Z",
           "by": "relay",
           "what": "condition verification queued: J4887"
+        },
+        {
+          "at": "2026-12-05T17:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T17:18:00Z"
         }
       ],
       "remaining_action": "Take the five-day read of the torpedo film, then decide under Rule 8",
@@ -414985,10 +414990,12 @@
       "escalated_at": "2026-12-04T01:27Z",
       "hold": {
         "type": "date",
-        "condition": "Rule 8 ruling (Chief stand-in, claude, 4 Dec; ww2 PR #302 merged): +79 h shows 6 Search impressions, 0 Suggested/Browse, 0 views; nothing to change on the live video. Retry the read at 120 h (Sat 5 Dec 17:05Z) ahead of the 7-day read (Mon 7 Dec 17:05Z, J4101).",
-        "check_at": "2026-12-05T18:11:36+00:00",
-        "release": "manual",
-        "recheck_task": "J4887"
+        "condition": "J4887 verified at 17:16Z: the 120 h point (Sat 5 Dec 17:05Z) has passed and ww2 main dc991ad holds no 120 h read of 54sAav3iMQw yet. Chief ruling (claude, 4 Dec, ww2 PR #302) held this job only to that time; no spend, live change or Ben gate. On release: take the read-only 120 h Studio/Data API read and apply Rule 8; title, running test and Private Short untouched; 7-day read stays with J4101 (Mon 7 Dec 17:05Z).",
+        "check_at": "2026-12-05T17:18:00Z",
+        "release": "auto",
+        "last_recheck": "J4887",
+        "checked_at": "2026-12-05T17:16:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
