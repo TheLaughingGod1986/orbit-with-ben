@@ -451186,10 +451186,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T13:09Z",
+      "eta": "2026-12-05T15:09Z",
       "created_by": "codex",
       "created_at": "2026-12-05T13:07Z",
       "result": "",
@@ -451198,13 +451198,26 @@
           "at": "2026-12-05T13:07Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T13:09Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read and compare the three videos in HOS Studio on the Mini",
       "due": "2026-12-05T15:00:00Z",
       "kind": "studio",
       "plain": "Check the Moon Short settings and reach using the Mini’s History of Science account",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T13:09Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
