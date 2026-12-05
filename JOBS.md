@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
 | J4850 | mini | claimed | codex | 2026-12-05T15:13Z | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
 | J4853 | mini | blocked | codex | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J4857 | mini | claimed | gemini | 2026-12-05T16:41Z | review · J4853: complete and correct the partial weekly audit |  |
+| J4857 | mini | blocked | gemini | – | review · J4853: complete and correct the partial weekly audit |  |
 | J4859 | mini | blocked | macbook | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4860 | mini | open | – | – | 018 vo · vo · WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin) |  |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
