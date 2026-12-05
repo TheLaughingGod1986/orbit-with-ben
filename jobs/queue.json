@@ -456100,9 +456100,14 @@
           "at": "2026-12-05T19:59Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: opening picture pool permits only one eligible archive ID (12 of 60 seconds); expand reviewed opening imagery before compliant assembly. Evidence and restart handoff in ww2 PR #334; 42/42 asset hashes and narration master verified; no render started; GBP 0. WW2 checkout returned to main."
+        },
+        {
+          "at": "2026-12-05T20:26Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T18:30:00Z"
         }
       ],
-      "remaining_action": "Opening source coverage fails: record evidence and park for Chief picture-lane repair",
+      "remaining_action": "Await J4910 opening picture repair and independent review before assembling Stuka",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "progress": {
@@ -456116,6 +456121,11 @@
           "Render and measure first cut",
           "Open review PR and hand off"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 5 Dec: source blocker upheld; no first cut or film PASS. J4910 must supply compliant opening coverage, receive independent picture KEEP and an elected-Chief source ruling before explicit reopening. PR 334 accepted as readiness evidence only; narration and assembly plan preserved.",
+        "check_at": "2026-12-07T18:30:00Z"
       }
     },
     {
