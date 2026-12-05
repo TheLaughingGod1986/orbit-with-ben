@@ -450509,17 +450509,22 @@
           "at": "2026-12-05T10:56Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Worktree ~/_desk/J4844/wt on codex/J4837-stuka-picture @8ce31b8"
+        },
+        {
+          "at": "2026-12-05T10:57Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Four fields cleaned (row 04 subject+description in both JSONs); catalogue_redact.py wired into harvest_archive.py and prepare_pool.py; 5-test regression check passes; NAS evidence 04_commons.json left unmodified"
         }
       ],
-      "remaining_action": "Remove the address from the archive records and fix the importer",
+      "remaining_action": "Audit all changed files, run the PR checks, push to PR 326 and park for Chief",
       "due": "2026-12-10T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Remove an unnecessary address from the Stuka picture records before merging them",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-05T10:56Z",
+        "at": "2026-12-05T10:57Z",
         "by": "claudecode",
         "plan": [
           "Clean the four address fields",
@@ -450527,7 +450532,7 @@
           "Audit all ten files and run PR checks",
           "Push to PR 326 and park for Chief"
         ],
-        "note": "Worktree ~/_desk/J4844/wt on codex/J4837-stuka-picture @8ce31b8"
+        "note": "Four fields cleaned (row 04 subject+description in both JSONs); catalogue_redact.py wired into harvest_archive.py and pr"
       },
       "taskKeys": [
         "WW2:018"
