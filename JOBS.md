@@ -114,10 +114,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 | J4897 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J4898 | mini | claimed | claudecode | 2026-12-05T20:31Z | review · Verify condition for J4659 |  |
-| J4899 | mini | claimed | gemini | 2026-12-05T20:32Z | review · Verify condition for J4837 |  |
 
 Recently finished:
 
+- J4899 done: Verify condition for J4837 (Condition NOT MET (Part 1 met, Part 2 unmet). Part 1 MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd8003f (merge b701f5053cb5 on origin/main, CI SUCCESS run 47512040707); Chief sweep 914bd988f4 closed J4843 and J4844. Part 2 UNMET: no independent non-producer picture KEEP/FIX review of the 42 merged Stuka candidates (33 crops + 9 graphics; producer codex) has been queued or completed (VALIDATION_v01.json independent_KEEP=false, status.json picture=review, no review PR or queue job, thread #1353 read through #7443200242). J4837 kept blocked and updated via jobs.py wait (--type input, --recheck J4899, --check-at 2026-12-05T22:30:00Z). No merge, PASS, upload, schedule change or spend.)
 - J4896 done: First-day check at 48 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) ("How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) · History of Science · long · went live Thu 3 Dec 18:00 London
 At 48 h: views 0 · impressions 5 · click rate 0.0% · average viewed not measured (no views)
 
@@ -171,4 +171,3 @@ Observation: 2026-12-05T17:46:42Z-17:48:44Z (6 h 16-18 m after 2026-12-05T11:30:
 - J4888 done: Verify condition for J4883 (Condition unmet at 17:20Z 5 Dec: J4880 open/unclaimed, codex.md absent on origin/main (cursor.md, gemini.md only); 24 h fallback not until 2026-12-06T16:45Z. J4883 kept blocked; next check 2026-12-05T23:20Z.)
 - J4887 done: Verify condition for J4452 (Condition met: the 120 h point (17:05Z) passed (date -u 17:16Z) and ww2 main dc991ad has no 120 h read of 004 yet. Worker reopen refused, so recorded a date hold with --release-at-time 17:18Z (--recheck J4887); J4452 auto-reopens for the read-only 120 h read + Rule 8. No live change, spend or Ben gate.)
 - J4886 done: Verify condition for J3648 (Condition unmet: 2026-12-05T17:12Z CDP probe shows 9224 on History of Science Studio (UCXp7HkBIl1LgaznXuZHJyRg); Field Order History Studio tab is on 9222. No Chief ruling found. J3648 kept blocked, recheck 2026-12-05T23:15Z; needs Chief to switch 9224 or authorise 9222.)
-- J4884 done: Retention autopsy (7d): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) (done)
