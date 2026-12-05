@@ -433736,13 +433736,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T00:03Z",
-      "eta": "2026-12-05T02:03Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "",
+      "result": "Waiting for: Existing Flow browser must answer CDP and show verified live zero-credit image price. Discovery responds, but Playwright connection timed out twice at 15 s, including outside sandbox, and direct page evaluation timed out at 10 s. All pinned style hashes match. No Create or spend; four frames remain unmade.",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -433788,9 +433788,19 @@
           "at": "2026-12-05T00:06Z",
           "by": "codex",
           "what": "step 0 of 3 done: All three pinned style-reference hashes match. Browser discovery responds, but Playwright CDP timed out twice at 15 seconds, including outside sandbox; direct existing-page Runtime.evaluate timed out at 10 seconds. Live zero price remains unverified; no Create attempted and no output made."
+        },
+        {
+          "at": "2026-12-05T00:06Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Existing Flow browser must answer CDP and show verified live zero-credit image price. Discovery responds, but Playwright connection timed out twice at 15 s, including outside sandbox, and direct page evaluation timed out at 10 s. All pinned style hashes match. No Create or spend; four frames remain unmade."
+        },
+        {
+          "at": "2026-12-05T00:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T02:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the Flow browser to respond so its free still price can be verified",
+      "remaining_action": "Waiting for Flow to respond before making four free anesthesia start frames",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -433808,6 +433818,11 @@
           "Record manifest and hand off"
         ],
         "note": "All three pinned style-reference hashes match. Browser discovery responds, but Playwright CDP timed out twice at 15 seco"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Existing Flow browser must answer CDP and show verified live zero-credit image price. Discovery responds, but Playwright connection timed out twice at 15 s, including outside sandbox, and direct page evaluation timed out at 10 s. All pinned style hashes match. No Create or spend; four frames remain unmade.",
+        "check_at": "2026-12-05T02:00:00Z"
       }
     },
     {
