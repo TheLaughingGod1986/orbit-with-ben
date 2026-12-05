@@ -449480,13 +449480,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T10:07Z",
-      "eta": "2026-12-05T11:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:46Z",
-      "result": "",
+      "result": "parked for independent listening: J4841 must review the four changed v04 spots in ww2 PR 323; overlapped remains an unresolved Scribe flag, no VO PASS",
       "history": [
         {
           "at": "2026-12-05T09:46Z",
@@ -449522,6 +449522,11 @@
           "at": "2026-12-05T10:14Z",
           "by": "codex",
           "what": "step 4 of 4 done: PR 323 opened; all NAS copies checksum-verified, WAV/MP3 decode clean, 11-file privacy and record checks passed. No VO PASS; key overlapped remains flagged for the independent reviewer."
+        },
+        {
+          "at": "2026-12-05T10:15Z",
+          "by": "codex",
+          "what": "blocked: parked for independent listening: J4841 must review the four changed v04 spots in ww2 PR 323; overlapped remains an unresolved Scribe flag, no VO PASS"
         }
       ],
       "remaining_action": "Awaiting independent listening of the four repaired spots",
@@ -449542,7 +449547,12 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "parked for independent listening: J4841 must review the four changed v04 spots in ww2 PR 323; overlapped remains an unresolved Scribe flag, no VO PASS",
+        "check_at": "2026-12-05T16:15:04+00:00"
+      }
     },
     {
       "id": "J4835",
