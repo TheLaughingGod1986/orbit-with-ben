@@ -448361,9 +448361,14 @@
           "at": "2026-12-05T06:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T06:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
+      "remaining_action": "Check HOS PR 916, J4659, J4654, J4679 live state",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-05T07:51:33+00:00",
@@ -448381,9 +448386,15 @@
         "of": 3,
         "at": "2026-12-05T06:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4639 history",
+          "Check both holds live",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
