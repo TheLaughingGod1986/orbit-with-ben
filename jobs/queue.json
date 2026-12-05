@@ -436412,9 +436412,14 @@
           "at": "2026-12-05T08:33Z",
           "by": "relay",
           "what": "condition verification queued: J4828"
+        },
+        {
+          "at": "2026-12-05T08:36Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T13:30:00Z"
         }
       ],
-      "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
+      "remaining_action": "Await elected non-producer Chief protected decision accepting HOS PR 916 (faf8f708)",
       "due": "2026-12-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix two old tools that cannot read the shared Flow credit record, so the failed-charge correction can go ahead",
@@ -436437,12 +436442,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, head unchanged, 0 reviews/comments, no ruling file or commit on HOS main or OWB as of 2026-12-04 22:40Z; Claude Chief out of usage until 07:50Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
-        "check_at": "2026-12-05T09:33:01+00:00",
-        "last_recheck": "J4789",
-        "checked_at": "2026-12-04T22:32:36+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4828"
+        "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet as of 2026-12-05 08:36Z: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, head unchanged, CI green, 0 reviews/comments; PRs 917/918/919/921 open; no ruling file or commit on HOS main 1918a918, HOS desk #694, OWB main, or OWB thread #1353). Claude Chief briefly heartbeated at 07:54Z without ruling and is out of usage until 2026-12-05 12:50Z; current elected acting Chief Codex is a PR 916 producer and cannot self-accept. Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
+        "check_at": "2026-12-05T13:30:00Z",
+        "last_recheck": "J4828",
+        "checked_at": "2026-12-05T08:36:22+00:00",
+        "checked_by": "gemini"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
