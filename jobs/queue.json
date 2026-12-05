@@ -445907,13 +445907,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T01:03Z",
-      "eta": "2026-12-05T03:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T01:02Z",
-      "result": "",
+      "result": "NOT MET: J4639 stays blocked. (1) entry 8 unsettled: J4659 blocked on open HOS PR 916 (faf8f708); (2) J4654 0/3, Flow CDP timeout, four frames unmade, no references approval. wait --recheck J4796 recorded (0e472e026c), next check 2026-12-05T06:45Z. Nothing spent or changed.",
       "history": [
         {
           "at": "2026-12-05T01:02Z",
@@ -445934,6 +445934,11 @@
           "at": "2026-12-05T01:04Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: Both holds unmet; J4639 hold rechecked to 06:45Z"
+        },
+        {
+          "at": "2026-12-05T01:04Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J4639 stays blocked. (1) entry 8 unsettled: J4659 blocked on open HOS PR 916 (faf8f708); (2) J4654 0/3, Flow CDP timeout, four frames unmade, no references approval. wait --recheck J4796 recorded (0e472e026c), next check 2026-12-05T06:45Z. Nothing spent or changed."
         }
       ],
       "remaining_action": "Verify readiness: Review the four free start frames and confirm no old Flow charge is left unsettled before the test scenes are made",
