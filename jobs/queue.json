@@ -1,5 +1,5 @@
 {
-  "next_id": 4920,
+  "next_id": 4921,
   "jobs": [
     {
       "id": "J0001",
@@ -457532,6 +457532,36 @@
       "remaining_action": "Read current Studio state and correct the two local records",
       "kind": "studio",
       "plain": "Update our records for two videos that are already public"
+    },
+    {
+      "id": "J4920",
+      "title": "WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review J4915's narrow Beat 2 replacement (v03) on WW2 PR #337 (successor to PR #336 head 31a296e and PR #335 head 9aeb165), head 975d978e79dd10349f9ab0259156baf3b228993e; producer of this Beat 2 replacement was gemini, so gemini may not perform this independent review.\n\nRead WW2 studio/RULES.md, OWB PR #1754 (jobs/reviews/J4917/REVIEW.md), OWB PR #1758 (jobs/reviews/J4917/CHIEF_RULING.md), OPENING_COVERAGE_PLAN_v03.json, OPENING_REPAIR_HANDOFF_v03.md, OPENING_VALIDATION_v03.json, and ARCHIVE_PROVENANCE.md.\n\nInspect at full 1920x1080 resolution on NAS:\n- New Beat 2 labelled proof: opening_v03/02_proof.jpg (Later Ju 87D • North Africa, 1942–43)\n- New Beat 2 crop & raw: archive_crops_v01/57_fullbleed.jpg, archive_raw/57_archive.jpg, evidence/57_commons.json\n- Updated 3x3 sheet: opening_v03/contact_sheet_v03.jpg\n\nAssess and verify:\n1. Semantic & visual match of Beat 2 (8.27–13.10 s, #57 342-FH-3A28607-C23444AC, intact Ju 87D, North Africa 1942–43) against stuka_vo_v02 timed words (\"It was January 1936, and this was the first Ju 87\"), caption truth/readability/clearance, tail exclusion (no single-fin contradiction ahead of Beat 3), and Rule 13 first-30-second insignia check (zero swastika/Nazi flag/SS rune; standard Luftwaffe Balkenkreuz on rear fuselage and wing-cross edge at left leading edge explicitly noted).\n2. Explicit provenance reconciliation keeping existing #02–#05 (May 1945 Pilsen Ju 87G cannon variants) strictly Chapter-6-only with zero relaxation, plus the bounded Commons search record and USAAF/NARA RG 342-FH US Federal PD clearance of #57 (Commons SHA-1 9e142973a3ad7c85d8c980f31b9c0dd50025763f).\n3. Preservation of all 8 independently KEEP'd beats (beats 1 and 3–9, exact opening_v02/ proofs and twin_tail_concept_v02.png 8.00 s schematic), all 18 original v01 raw/crop hashes (including removed #51 and #52), locked NARRATION_v03.txt, and stuka_vo_v02 stt_raw.json.\n4. Contiguous 0–62.00 s timing, 9 unique IDs (8 archive photos + 1 schematic), holds <=12 s (max 11.57 s), opening schematics = 8.00 s <= 8 s. No audio or moving-video review is required or implied by this still/plan review.\n\nNo adjacent assembly timeline exists at this PR head; do not invent a full-timeline spacing PASS. Confirm all nine 60-second end-to-next-start reservations (including #57 342-FH-3A28607-C23444AC until 73.10 s, plus 07_fullbleed in ch05 and 19_fullbleed in ch04) are carried forward into J4902 for full cross-boundary verification once its timeline exists. Preserve stuka_vo_v02, J4902's original 4-step plan, Ben watch 16 December, and air 19 December 17:00 London. No generation, film render, spend, or live changes.\n\nDeliver an independent review note issuing Beat 2 KEEP/FIX and confirming the 8 prior KEEP'd beats remain unchanged, then obtain an explicit elected-Chief source-coverage ruling and J4902 reopening decision (re-read chief_relay.py status before any protected call; a non-Chief reviewer queues that ruling immediately). J4902 remains held until independent KEEP and explicit Chief reopening. Producer gemini grants no KEEP/PASS; publication or merge alone grants none. Link outcome to J4915 and report via studio thread.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/337",
+      "film": "018",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-05T21:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T21:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect the Beat 2 Ju 87D proof and v03 plan, issue KEEP or FIX, and obtain the elected Chief's source-coverage ruling",
+      "due": "2026-12-07T18:00:00Z",
+      "kind": "review",
+      "plain": "Checking the replacement Beat 2 photograph for the Stuka film's opening"
     }
   ],
   "focus": [
