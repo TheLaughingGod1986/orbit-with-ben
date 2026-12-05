@@ -456767,18 +456767,23 @@
           "at": "2026-12-05T20:54Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Heard Marly v04 VO, final MP4, v03 VO and original locked Part 03 MP3 via read_file audio_input: standard non-rhotic British /mɑːli/, 100% ASR transcription homophone (Marly->mali), no pronunciation fault"
+        },
+        {
+          "at": "2026-12-05T20:57Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Audited PR 937/935 builders and word/SRT timelines: verified GAP_CUTS, reconciled HOOK_OUT (Bells 2.10, Marly 2.05) and exact 9.00-14.00 s title windows, created clean worktree off origin/main"
         }
       ],
-      "remaining_action": "Inspecting PR 937/935 builders, captions, date cards, and 9.00-14.00 s title window interactions",
+      "remaining_action": "Writing Bells v04 and Marly v05 builders and rendering both fresh candidates on MiniWork",
       "kind": "assembly",
       "required_capabilities": [
         "audio_input"
       ],
       "plain": "Correcting two Franklin Short titles and checking the spoken place name",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-05T20:54Z",
+        "at": "2026-12-05T20:57Z",
         "by": "gemini",
         "plan": [
           "Listen to Marly v04 and locked VO stem",
@@ -456788,7 +456793,7 @@
           "Inspect warnings, sheets and audio; archive to NAS",
           "Open evidence PR to main and post HOS desk report"
         ],
-        "note": "Heard Marly v04 VO, final MP4, v03 VO and original locked Part 03 MP3 via read_file audio_input: standard non-rhotic Bri"
+        "note": "Audited PR 937/935 builders and word/SRT timelines: verified GAP_CUTS, reconciled HOOK_OUT (Bells 2.10, Marly 2.05) and "
       },
       "taskKeys": [
         "HOS:008"
