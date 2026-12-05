@@ -449440,20 +449440,33 @@
           "at": "2026-12-05T09:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T09:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4835; starting inspection of /Volumes/MiniWork/scratch/j4437-wt"
         }
       ],
-      "remaining_action": "OWB 031 Hubble: publish J4437's finished voice take records (Codex's push was refused)",
+      "remaining_action": "Inspecting codex/j4437-hubble-take commit 2f682855c0 and J4437 state",
       "due": "2026-12-05T14:00:00Z",
       "kind": "studio",
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T09:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect commit and J4437",
+          "Audit diff for secrets/PII",
+          "Push branch and open PR",
+          "Update J4437 and post report"
+        ],
+        "note": "Claimed J4835; starting inspection of /Volumes/MiniWork/scratch/j4437-wt"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4836",
