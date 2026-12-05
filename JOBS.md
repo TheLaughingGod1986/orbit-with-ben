@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4803 | mini | open | – | – | 003 upload · studio · WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit |  |
 | J4804 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4654 via Claude Code after privacy review (3fe8dea3) |  |
 | J4805 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4806 | mini | open | – | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
+| J4806 | mini | claimed | claudecode | 2026-12-05T04:34Z | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
 | J4807 | any | open (after J4806) | – | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 
 Recently finished:
