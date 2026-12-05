@@ -446577,9 +446577,14 @@
           "at": "2026-12-05T02:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:39Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed reopened J4803 after Chief FIX review (#7430284031) on ww2-channel PR #319; starting the 5 required corrections"
         }
       ],
-      "remaining_action": "Correct the five-film audit conclusions and test evidence, update the existing report, then return for review before Sunday 6 December at 18:00 UTC.",
+      "remaining_action": "Inspect Chief FIX review on PR #319 and existing raw captures, then run read-only Test & Compare report check for 003/004/005",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
@@ -446592,11 +446597,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T02:38Z",
+        "of": 5,
+        "at": "2026-12-05T02:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect Chief FIX & raw captures",
+          "Read-only Studio T&C check (003/004/005)",
+          "Verify test ages & sanitize T&C evidence",
+          "Amend PR #319 audit report (all 5 fixes)",
+          "Push PR #319, verify checks & park for Chief"
+        ],
+        "note": "Claimed reopened J4803 after Chief FIX review (#7430284031) on ww2-channel PR #319; starting the 5 required corrections"
       }
     },
     {
