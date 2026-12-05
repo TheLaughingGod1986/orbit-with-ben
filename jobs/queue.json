@@ -456389,20 +456389,34 @@
           "at": "2026-12-05T20:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; J4904 report, MEASUREMENTS and the v02/v03 builders read"
         }
       ],
-      "remaining_action": "Build and technically verify two local replacement candidates",
+      "remaining_action": "Write Bells and Marly rebuild scripts that close the measured opening gaps and keep the title at 9.00 s",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Repairing the sound and title timing in two Franklin Shorts",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T20:08Z",
+        "of": 5,
+        "at": "2026-12-05T20:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4904 evidence + builders",
+          "Bells v03 builder from source layers",
+          "Marly v04 builder from source layers",
+          "Render + run all gates",
+          "Report + evidence PR"
+        ],
+        "note": "Claimed; J4904 report, MEASUREMENTS and the v02/v03 builders read"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4908",
