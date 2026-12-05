@@ -1,5 +1,5 @@
 {
-  "next_id": 4908,
+  "next_id": 4909,
   "jobs": [
     {
       "id": "J0001",
@@ -456353,6 +456353,39 @@
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Repairing the sound and title timing in two Franklin Shorts"
+    },
+    {
+      "id": "J4908",
+      "title": "HOS 008: independently review repaired Bells and Marly candidates",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent specialist QA following J4904 local repairs. Do not review a failed technical delivery as release-ready. Verify exact final hashes and all unmodified release gate outputs; review the first six seconds, both repaired joins, captions/title at 9-14 s, full runtime and terminal loop. Confirm locked speech unchanged, intelligible with no clipped consonants, unnatural gaps or audible cut/bed artifacts. Require demonstrated audio_input in this session, not ASR or a player window. Follow HOS frame/motion review rules and clearly state any unavailable moving-video capability; do not claim motion from stills. Record per-file findings and actual evidence, then return to elected Chief on parent J4904 for a swap/no-swap decision and Ben watch if appropriate. No uploads, live state, Buffer, original masters or manifests change; GBP 0 / zero credits. This is advisory QA, no release approval. A capability blocker uses a typed capability hold with next check, never a generic repeated input wait.\n",
+      "ref": "",
+      "film": "008",
+      "stage": "edit",
+      "after": "J4907",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T20:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T20:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review exact repaired files after technical checks pass",
+      "due": "2026-12-06T18:00:00Z",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Checking the repaired Franklin Shorts before a replacement decision"
     }
   ],
   "focus": [
