@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4865 | mini | blocked | gemini | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
 | J4867 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4868 | any | open | – | – | script · J4867 FIX: revise December-solstice Short script and picture plan |  |
+| J4869 | gemini | open (after J4868) | – | – | facts · J4867: Gemini verify corrected solstice Short claims |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 4869,
+  "next_id": 4870,
   "jobs": [
     {
       "id": "J0001",
@@ -452846,6 +452846,36 @@
       "due": "2026-12-06T18:00:00Z",
       "kind": "script",
       "plain": "Fixing the solstice Short before its facts are checked"
+    },
+    {
+      "id": "J4869",
+      "title": "J4867: Gemini verify corrected solstice Short claims",
+      "needs": "gemini",
+      "repo": "owb",
+      "body": "After linked correction job, use Gemini via agy on exact corrected December-solstice draft (J4867, PR #1735). Read jobs/reviews/J4867/REVIEW.md. Check every spoken/caption/title/description and numerical/visual claim: USNO UTC event, perihelion date/year, reproducible JPL distances/time scale, percent/one-metre analogy, tilt reference plane, hemispheres, coldest-day distinction, shadow latitude/polar-night/local-date limits. Save exact quotes and URLs/query outputs, verdict per claim, footage licence/source flags. Never rewrite spoken lines. No spend/generation/live actions. Commit evidence, report paths/head to dependent reviewer. Due 7 December 18:00 UTC.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J4868",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T15:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T15:44Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify every revised claim and record source evidence",
+      "due": "2026-12-07T18:00:00Z",
+      "kind": "facts",
+      "plain": "Checking the solstice Short facts against original sources"
     }
   ],
   "focus": [
