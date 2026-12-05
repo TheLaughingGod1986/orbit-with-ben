@@ -452336,15 +452336,20 @@
           "at": "2026-12-05T15:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4864; verified proposal 2026-12-05_J4859_proposals.json and studio lock free"
+        },
+        {
+          "at": "2026-12-05T15:12Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Pre-edit reads matched exact preconditions: UC_esArsDKd3GJvOkeO0DUog, BTuL_QBbEgY & F-jImX5h7ws both Public, parent title exact, BTuL_QBbEgY desc 1033 chars / 1045 bytes SHA-256 5e6aaeb577ae..."
         }
       ],
-      "remaining_action": "Taking studio lock and performing fresh Studio CDP 9223 and Data API reads on BTuL_QBbEgY and F-jImX5h7ws",
+      "remaining_action": "Applying approved line-1 parent-title edit on BTuL_QBbEgY (Studio first, authorised Data API fallback if reauth prompted)",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese 710 Short description",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T15:10Z",
+        "at": "2026-12-05T15:12Z",
         "by": "gemini",
         "plan": [
           "Read live Studio and Data API",
@@ -452353,7 +452358,7 @@
           "Commit evidence and updated records",
           "Open PR and post thread receipt"
         ],
-        "note": "Claimed J4864; verified proposal 2026-12-05_J4859_proposals.json and studio lock free"
+        "note": "Pre-edit reads matched exact preconditions: UC_esArsDKd3GJvOkeO0DUog, BTuL_QBbEgY & F-jImX5h7ws both Public, parent titl"
       },
       "taskKeys": [
         "OWB:028"
