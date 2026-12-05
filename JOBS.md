@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4822.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -104,11 +104,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4795 | mini | blocked | gemini | – | 012 vo · qa · WW2:012 Liberty Ships v03 VO: independent direct audio_input listening review | J4794; ww2-channel PR #316; liberty_vo_v03.wav 775ad525 |
 | J4807 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
-| J4822 | mini | claimed | codex | 2026-12-05T08:58Z | studio · Field Order History channel totals read 2026-12-05 |  |
 
 Recently finished:
 
 - J4823 done: Verify condition for J4639 (done)
+- J4822 done: Field Order History channel totals read 2026-12-05 (Chief APPROVED: PR 1725 merged as 0781a32f73dd736f26ab5d4c9cc3607cfb017806. Full diff and dated channel/Lifetime evidence checked: 2 subscribers, 12.4 lifetime watch hours; eligible hours unchanged. Importer replay identical, 22 tests passed, Rules CI passed. Follow-up: automatic daily read 2026-12-06. No blockers or YouTube changes.)
 - J4821 done: Verify condition for J4807 (Condition MET, re-verified on GitHub: J4815 (gemini) advisory FIX for HOS PR 928 exact head 17b277af (OPEN, unchanged); PR 929 head 305e3f4a REVIEW.md + desk comment 7431169675 present. reopen J4807 refused to worker (chief kind); recorded MET via wait J4807 --recheck J4821, check_at 08:00Z. Elected non-producer Chief must run: jobs.py reopen J4807, then rule (FIX path: reopen J4806 with the 3 blocking defects). No merge, Create or spend.)
 - J4820 done: Verify condition for J4659 (done)
 - J4819 done: Verify condition for J4654 (Condition for J4654 NOT MET: J4815 done (gemini advisory FIX, review PR 929), but J4807 still blocked awaiting non-producer Chief ruling and HOS PR 928 still OPEN at 17b277af (unmerged). wait J4654 --type input --recheck J4819 recorded, next check 2026-12-05T08:20Z. No Create, no spend.)
@@ -117,4 +117,3 @@ Recently finished:
 - J4816 done: Verify condition for J4807 (Condition NOT met: J4815 claimed by gemini 03:22Z, no findings/report/PR yet; HOS PR 928 still open at head 17b277af. J4807 kept blocked; wait recorded with recheck J4816, next check 2026-12-05T04:30Z. No merge, spend or Create.)
 - J4815 done: HOS 011: Independent Gemini technical review of guarded still repair (Advisory recommendation: FIX (worker technical review only; no Chief PASS, no merge, no generation/spend). Reviewed HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 against base 1918a918dc8bc1f5f9ac12e850f668d50ca02173 in an isolated worktree. Privacy audit clean; studio-core untouched; 75 required tests (6 new + 55 runner + 14 boundary) and 105 related tests passed; references/attachments, lock, accounting, pending-charge, duplicate and page-reuse protections intact. Zero-Create read-only live Flow probe (reused tab, tabs 2->2) and offline headless Chrome validation exposed 3 blocking defects: (1) Account details overlay mounts .cdk-overlay-backdrop over Start generation so STILL_EVIDENCE_JS(raw) in guarded_still_create always returns Create obstructed on live Flow when Account + Settings stay open together (while Settings-only has unobstructed Create but ultra=false); (2) STILL_EVIDENCE_JS accepts disabled x1 radio button; (3) live Low/Medium/High quality radio group is unrecorded/unpinned and High->Low drift goes undetected; plus 4 non-blocking hardening notes (duplicate identical 16:9 triggers collapsed by unique(), _pill_is_image_wide still allows crop_landscape and omits x1, test coverage gaps, _open_settings_trigger_if_needed visibility check). Privacy-clean review PR #929 (head 305e3f4a98e098646a87eb9a9f37e4f8960761e7, jobs/reviews/J4815/REVIEW.md) and HOS desk #694 comment 7431169675 posted; PR 928 and PR 929 left unmerged. J4807 remains final independent non-producer Chief gate; J4654, J4639 and runner/accounting holds unchanged.)
 - J4814 done: Verify condition for J4684 (Condition for J4684 still unmet: read-only CDP cookie read (names only) at 2026-12-05T03:16:36Z found no Facebook c_user/xs in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4814, next check 2026-12-05T09:15:00Z. Needs Ben's own Meta sign-in on the Mini. No upload, post, schedule or spend. Local evidence ~/_desk/J4814/check.txt.)
-- J4813 done: Verify condition for J3937 (J3937 stays blocked: no Chief approval to publish or closure. Thread 1353 checked through 7430944662; J4811 brief keeps the J3937 hold unchanged; local commits 34a6a219ad and 6e62812ad1 intact, no remote branch. Wait recorded with --recheck J4813, next check 2026-12-05T11:30Z.)
