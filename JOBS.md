@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4795 | mini | blocked | gemini | – | 012 vo · qa · WW2:012 Liberty Ships v03 VO: independent direct audio_input listening review | J4794; ww2-channel PR #316; liberty_vo_v03.wav 775ad525 |
 | J4807 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
-| J4827 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4827 | any | claimed | codex | 2026-12-05T09:44Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
