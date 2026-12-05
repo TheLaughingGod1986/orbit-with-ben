@@ -457051,13 +457051,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T21:01Z",
-      "eta": "2026-12-05T23:01Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:59Z",
-      "result": "",
+      "result": "Awaiting independent picture KEEP in J4917 and explicit elected-Chief source-coverage ruling; J4902 remains held",
       "history": [
         {
           "at": "2026-12-05T20:59Z",
@@ -457088,6 +457088,11 @@
           "at": "2026-12-05T21:07Z",
           "by": "codex",
           "what": "step 3 of 3 done: Published successor PR336 at 31a296e; isolated worktree clean. All nine proofs viewed individually and hashes verified. Independent review J4917 queued; J4902 remains held. No spend, narration change or film render."
+        },
+        {
+          "at": "2026-12-05T21:07Z",
+          "by": "codex",
+          "what": "blocked: Awaiting independent picture KEEP in J4917 and explicit elected-Chief source-coverage ruling; J4902 remains held"
         }
       ],
       "remaining_action": "Awaiting independent picture review and the Chief coverage decision",
@@ -457108,7 +457113,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Awaiting independent picture KEEP in J4917 and explicit elected-Chief source-coverage ruling; J4902 remains held",
+        "check_at": "2026-12-06T03:07:21+00:00"
+      }
     },
     {
       "id": "J4916",
