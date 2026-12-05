@@ -453345,13 +453345,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T16:14Z",
-      "eta": "2026-12-05T18:14Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T16:07Z",
-      "result": "",
+      "result": "J4533 hold MET: Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on HOS (tab on f_-BsKZf8X0, oEmbed author History of Science); HOS PR #930 open, CI green; live reads not yet done. wait --type input --recheck J4873 recorded (last_recheck set, check_at 22:20Z). Reopen is Chief-only; jobs.py reopen has no --mini-only flag, so Chief pins with: python3 scripts/jobs.py reroute J4533 --agent codex --to claudecode --reason 'J4873: Mini ready for HOS live reads, then merge HOS PR #930' --git",
       "history": [
         {
           "at": "2026-12-05T16:07Z",
@@ -453372,6 +453372,11 @@
           "at": "2026-12-05T16:15Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Mini ready: HOS 07_Content-Ops/.env present; CDP 9460 up with a Studio tab on HOS video f_-BsKZf8X0 (oEmbed author History of Science); PR #930 open, CI green, live reads not yet done"
+        },
+        {
+          "at": "2026-12-05T16:15Z",
+          "by": "claudecode",
+          "what": "done: J4533 hold MET: Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on HOS (tab on f_-BsKZf8X0, oEmbed author History of Science); HOS PR #930 open, CI green; live reads not yet done. wait --type input --recheck J4873 recorded (last_recheck set, check_at 22:20Z). Reopen is Chief-only; jobs.py reopen has no --mini-only flag, so Chief pins with: python3 scripts/jobs.py reroute J4533 --agent codex --to claudecode --reason 'J4873: Mini ready for HOS live reads, then merge HOS PR #930' --git"
         }
       ],
       "remaining_action": "Record J4533 recheck and post the Chief reopen command",
