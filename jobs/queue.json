@@ -448907,13 +448907,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T08:46Z",
-      "eta": "2026-12-05T10:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T08:45Z",
-      "result": "",
+      "result": "Condition unmet. studio_split --streak reads 3 on 5 Dec 08:47Z (need 7): the 29 Nov restart was broken by left=1 runs on 30 Nov and 2 Dec (one failing new-layout test; 2 Dec test_board_ok_handoff.py); clean 3-5 Dec. J3012 stays blocked at 3/4; wait recorded with --recheck J4829, next verification 2026-12-09T08:45Z (earliest seventh clean day 9 Dec if every daily run passes). Move authorization and token probe unchanged; J3962 owns the move and must re-date the day-before notice. No live change.",
       "history": [
         {
           "at": "2026-12-05T08:45Z",
@@ -448944,6 +448944,11 @@
           "at": "2026-12-05T08:47Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J3012 kept blocked; wait recorded with --recheck J4829, next check 2026-12-09T08:45Z"
+        },
+        {
+          "at": "2026-12-05T08:47Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet. studio_split --streak reads 3 on 5 Dec 08:47Z (need 7): the 29 Nov restart was broken by left=1 runs on 30 Nov and 2 Dec (one failing new-layout test; 2 Dec test_board_ok_handoff.py); clean 3-5 Dec. J3012 stays blocked at 3/4; wait recorded with --recheck J4829, next verification 2026-12-09T08:45Z (earliest seventh clean day 9 Dec if every daily run passes). Move authorization and token probe unchanged; J3962 owns the move and must re-date the day-before notice. No live change."
         }
       ],
       "remaining_action": "Finish the verification task",
