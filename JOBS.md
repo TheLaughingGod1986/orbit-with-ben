@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4853 | mini | blocked | codex | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4857 | mini | open | – | – | review · J4853: complete and correct the partial weekly audit |  |
 | J4859 | mini | blocked | macbook | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4860 | mini | claimed | codex | 2026-12-05T15:47Z | 018 vo · vo · WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin) |  |
+| J4860 | mini | blocked | codex | – | 018 vo · vo · WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin) |  |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
 | J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |

@@ -452078,13 +452078,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T15:02Z",
-      "eta": "2026-12-05T15:47Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T14:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J4860/wt codex/j4860-stuka-pickups",
       "history": [
         {
           "at": "2026-12-05T14:46Z",
@@ -452120,6 +452120,11 @@
           "at": "2026-12-05T15:08Z",
           "by": "codex",
           "what": "step 4 of 4 done: Two pickups and rebuilt master saved and SHA-256 verified on NAS; commit 6a59c63 on codex/j4860-stuka-pickups. Independent two-spot audio review queued as J4865 for Gemini. Automatic approval review refused the GitHub push; publication handed to Claude Code."
+        },
+        {
+          "at": "2026-12-05T15:08Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J4860/wt codex/j4860-stuka-pickups"
         }
       ],
       "remaining_action": "Publish the Stuka repair records and independently listen to the two joins",
@@ -452140,7 +452145,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J4860/wt codex/j4860-stuka-pickups",
+        "check_at": "2026-12-05T21:08:42+00:00"
+      }
     },
     {
       "id": "J4861",
