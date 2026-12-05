@@ -1,5 +1,5 @@
 {
-  "next_id": 4911,
+  "next_id": 4912,
   "jobs": [
     {
       "id": "J0001",
@@ -456677,6 +456677,38 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J4911",
+      "title": "HOS 008: correct candidate title windows and diagnose Marly word failure",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex J4907 review, 5 Dec 2026: technical completion rejected, no replacement approved. Read HOS PR #937 head e63039b35ea50b31a0fd45f2d2cf5d367ea9a2f6 and #935 as evidence only; #937 is stacked on macbook/J4904, not main. Do not merge it as if it delivered to main.\n\nLocal-only GBP 0, zero generation credits. Build fresh versioned Bells and Marly candidates from source layers, preserving locked words, natural speed, initial consonants and the verified silence cuts. Correct BOTH title windows to exactly 9.00-14.00 s (current Bells 9.00-13.80, Marly 9.20-13.80). Retain full-bleed picture and terminal loop. No cover/paint patch of burned letters. Reconcile captions and date/overlay with the corrected timeline.\n\nRequires demonstrated audio_input: independently listen to the exact Marly v04 VO and original locked stem around the Marly word (~5.98 s final). ASR spelling mali is not by itself proof of wrong pronunciation; the inherited failure is not a waiver either. Record what was actually heard and whether this is pronunciation or transcription, plus exact file hashes and tools. Run the unmodified word check and retain full output. Do not edit the check, change the script spelling, silently accept FAIL, regenerate speech, spend, or alter locked words. If pronunciation is actually wrong or the checker remains unresolved, return evidence to elected Chief; do not claim technical completion or hand the file to Ben.\n\nRerun exact-file opening, picture, polish, music, SFX, VO/word, full decode, caption alignment, duration and loop checks; record AAC LUFS/true peak and hashes for originals, source stems, final files and sidecars. Inspect every warning; no metric substitutes for hearing or motion review. Use MiniWork scratch, not _desk render folders. Preserve all old candidates/masters/manifests. Deliver evidence PR against main, clean isolated worktree; no media in git. No upload, public playback, swap, schedule, privacy, metadata, Buffer, UPLOADS or open-library change; Leyden unchanged. Scheduled originals remain releases. Technical completion requires all checks resolved and hands to independent QA, never stage PASS. Detach long renders, release with log/done paths. Any capability wait must be typed with tested evidence and concrete retry.\n",
+      "ref": "",
+      "film": "008",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T20:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T20:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 008: correct candidate title windows and diagnose Marly word failure",
+      "kind": "assembly",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Correcting two Franklin Short titles and checking the spoken place name"
     }
   ],
   "focus": [
