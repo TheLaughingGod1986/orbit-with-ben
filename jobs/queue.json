@@ -447245,13 +447245,13 @@
       "stage": "",
       "after": "J4803",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T03:12Z",
-      "eta": "2026-12-05T05:12Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T03:11Z",
-      "result": "",
+      "result": "Waiting for: B-29 thumbnail test reaches seven completed days at 2026-12-05T17:00:21Z; start its fresh read five minutes later. Time only releases the read, never a test stop.",
       "history": [
         {
           "at": "2026-12-05T03:11Z",
@@ -447262,9 +447262,19 @@
           "at": "2026-12-05T03:12Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T03:12Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: B-29 thumbnail test reaches seven completed days at 2026-12-05T17:00:21Z; start its fresh read five minutes later. Time only releases the read, never a test stop."
+        },
+        {
+          "at": "2026-12-05T03:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T17:05:00Z"
         }
       ],
-      "remaining_action": "Read the B-29 test after seven days and compare each film after its last packaging change",
+      "remaining_action": "Read fresh test and post-change evidence after B-29 reaches seven days",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Check the five war films again and decide which packaging needs attention",
@@ -447275,6 +447285,12 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "B-29 thumbnail test reaches seven completed days at 2026-12-05T17:00:21Z; start its fresh read five minutes later. Time only releases the read, never a test stop.",
+        "check_at": "2026-12-05T17:05:00Z",
+        "release": "auto"
       }
     }
   ],
