@@ -446388,13 +446388,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-05T02:01Z",
-      "eta": "2026-12-05T04:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T02:00Z",
-      "result": "",
+      "result": "parked for Chief: J4654 condition MET (CDP answers after /json/activate; live Flow overlay Image 16:9 Nano Banana 2.1 x2 reads 'Generating will use 0 credits', 02:20Z). Recheck recorded on J4654. Chief run: python3 scripts/jobs.py reopen J4654 --agent <chief> --git, then close J4802. Flag: Nano Banana 2 is no longer offered (Pro / 2 Lite / 2.1); outputs default x2.",
       "history": [
         {
           "at": "2026-12-05T02:00Z",
@@ -446420,6 +446420,11 @@
           "at": "2026-12-05T02:05Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Flow thawed; CDP connects 0.4 s; live overlay reads Nano Banana 2.1 16:9, Generating will use 0 credits; recheck recorded on J4654"
+        },
+        {
+          "at": "2026-12-05T02:05Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4654 condition MET (CDP answers after /json/activate; live Flow overlay Image 16:9 Nano Banana 2.1 x2 reads 'Generating will use 0 credits', 02:20Z). Recheck recorded on J4654. Chief run: python3 scripts/jobs.py reopen J4654 --agent <chief> --git, then close J4802. Flag: Nano Banana 2 is no longer offered (Pro / 2 Lite / 2.1); outputs default x2."
         }
       ],
       "remaining_action": "Chief to reopen J4654",
