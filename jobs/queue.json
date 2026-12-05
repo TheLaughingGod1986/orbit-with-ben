@@ -348289,6 +348289,11 @@
           "at": "2026-12-05T19:58Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: completed specialist 6 fps / 12 fps review of HOS 013 take-2 retake plates (rows 3, 10, 24, 28, 47, 54) per Chief claude 5 Dec 19:55Z capability ruling (HOS PR #936 jobs/reviews/J3756/REVIEW.md; HOS desk #694 comment 7444424301 with j3756_defect_row10.jpg proof; OWB thread #1353 comment 7444424484; NAS archive_v01_retake1/sheets/j3756_6fps/ 29 sheets). Verified 6/6 NAS archive/raw SHA-256, start-still SHA-256, prompt_retake_sha256, and locked v02 part plate boards match. Specialist recommendation: KEEP 5 rows (3, 24, 28, 47, 54) and RETAKE 1 row (10: 2.000-3.250s f048..f078 dip pen swells/morphs into permanent upright wooden post planted left of inkwell, tan egg spawns at 2.250-2.333s, empty right hand releases post at 2.833-2.917s while inkwell spike flickers 2.917-3.167s, brand-new 2nd dip pen spawns mid-air at 3.000-3.167s; warm lamplight/fragile light). RETAKE1_RECEIPT.json, RETAKE_BOARD_v01.json, REVIEW_STATE.json, status.json, rows 49 & 63, pass-1 48 KEEP, J3178, J2529, and raw ledger/receipts untouched; £0 / 0 credits. Return to elected Chief for explicit per-row marks, HOS PR #936 merge, and J3756 closure."
+        },
+        {
+          "at": "2026-12-05T21:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for elected Chief per-row KEEP/RETAKE marks, HOS PR #936 merge, and J3756 closure",
@@ -348322,7 +348327,8 @@
       "for": "gemini",
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "escalated_at": "2026-12-05T21:19Z"
     },
     {
       "id": "J3757",
@@ -447783,6 +447789,11 @@
           "at": "2026-12-05T20:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4863 fix pushed to HOS PR 928 head e800e122d8f0ddc96c0f744544d923bbd1a7b8c6 (on d3649f9f: b8020d37 code+tests, e800e122 REPAIR.md evidence). STILL_EVIDENCE_JS aliases only exact 'image Image' to Image; Video dropped from still whitelist; duplicate x1 refuses; select_image_16x9 needs exactly one ^(image )?Image$ radio; settings trigger visible-only. Test harness now exercises checked radios (old harness returned [] so unknown_controls was never tested): 9/17 still-control tests fail on old head, 17/17 pass; 116+105 suites pass; core and board OK; CI green. Zero-Create live probe: unknown_controls [] on live Image radio, live x2 default still refused. 0 Create, 0 credits. Needs fresh independent re-review (not codex, not claudecode) and merge; J4654 stays held."
+        },
+        {
+          "at": "2026-12-05T21:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Independent re-review (not codex, not claudecode) of PR 928 at e800e122",
@@ -447806,7 +447817,7 @@
         "HOS:011"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/928",
-      "escalated_at": "2026-12-05T11:54Z"
+      "escalated_at": "2026-12-05T21:19Z"
     },
     {
       "id": "J4807",
@@ -456115,6 +456126,11 @@
           "at": "2026-12-05T20:59Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T18:30:00Z"
+        },
+        {
+          "at": "2026-12-05T21:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J4915 corrected opening and independent review before assembling Stuka",
@@ -456136,7 +456152,8 @@
         "type": "dependency",
         "condition": "J4910 Chief FIX recorded 5 Dec; J4915 must correct the single-tail mismatch and contextual aircraft identities, then receive independent picture KEEP and explicit elected-Chief reopening. Publishing the review alone is not clearance. Preserve stuka_vo_v02, original four-step plan and film dates.",
         "check_at": "2026-12-07T18:30:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T21:19Z"
     },
     {
       "id": "J4903",
@@ -456275,6 +456292,11 @@
           "at": "2026-12-05T20:02Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T18:00:00Z"
+        },
+        {
+          "at": "2026-12-05T21:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await local repairs J4907 and independent QA J4908 before deciding any replacement",
@@ -456296,7 +456318,8 @@
         "type": "dependency",
         "condition": "Chief ruling 5 Dec: accept opening measurements only; reject Bells and Marly drafts for release (early titles and Bells true-peak failure); no Leyden recut. J4907 repairs locally; J4908 independently checks exact files after J4907. Both must deliver before Chief considers any swap; no release approval or live change. HOS PR 935 remains open pending the repair of its misleading audio-finish suggestion. Recheck these concrete deliveries on 6 Dec.",
         "check_at": "2026-12-06T18:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T21:19Z"
     },
     {
       "id": "J4905",
