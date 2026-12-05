@@ -449423,10 +449423,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 15,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T09:50Z",
+      "eta": "2026-12-05T10:05Z",
       "created_by": "claude",
       "created_at": "2026-12-05T09:46Z",
       "result": "",
@@ -449435,12 +449435,25 @@
           "at": "2026-12-05T09:46Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T09:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 031 Hubble: publish J4437's finished voice take records (Codex's push was refused)",
       "due": "2026-12-05T14:00:00Z",
       "kind": "studio",
-      "for": "gemini"
+      "for": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T09:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4836",

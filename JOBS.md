@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4831 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4834 | mini | open | – | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
-| J4835 | mini | open | – | – | 031 vo · for gemini · studio · OWB 031 Hubble: publish J4437's finished voice take records (Codex's push was refused) |  |
+| J4835 | mini | claimed | gemini | 2026-12-05T10:05Z | 031 vo · for gemini · studio · OWB 031 Hubble: publish J4437's finished voice take records (Codex's push was refused) |  |
 | J4836 | mini | open | – | – | 018 vo · vo · WW2 film 018: narration in Ben's voice (Ju 87 Stuka, script v03 locked) |  |
 | J4837 | mini | open | – | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
 
