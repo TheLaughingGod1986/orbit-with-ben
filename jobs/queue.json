@@ -456440,9 +456440,19 @@
           "at": "2026-12-05T20:31Z",
           "by": "codex",
           "what": "remaining action: Chief: return for correction via J4911; independent QA J4912 after J4911. Ruling e3e4ea7c03 awaits Claude Code publication; no replacement approval."
+        },
+        {
+          "at": "2026-12-05T20:48Z",
+          "by": "codex",
+          "what": "remaining action: RETURN FOR CORRECTION recorded on main in PR #1753. Await repair J4911, then independent QA J4912; no replacement approval."
+        },
+        {
+          "at": "2026-12-05T20:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief: return for correction via J4911; independent QA J4912 after J4911. Ruling e3e4ea7c03 awaits Claude Code publication; no replacement approval.",
+      "remaining_action": "RETURN FOR CORRECTION recorded on main in PR #1753. Await repair J4911, then independent QA J4912; no replacement approval.",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Repairing the sound and title timing in two Franklin Shorts",
@@ -456462,7 +456472,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling merged in PR #1753: J4911 must correct titles and resolve Marly word failure, then J4912 independently reviews exact candidates. No release approval.",
+        "check_at": "2026-12-06T12:00:00Z"
+      }
     },
     {
       "id": "J4908",
