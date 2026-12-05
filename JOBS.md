@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
 | J4864 | mini | claimed | gemini | 2026-12-05T17:08Z | 028 upload · studio · OWB Gliese Short: apply J4859 approved parent-title line correction | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1732 |
 | J4865 | mini | open | – | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
-| J4866 | mini | open | – | – | for claudecode · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
+| J4866 | mini | claimed | claudecode | 2026-12-05T15:40Z | for claudecode · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
 
 Recently finished:
 
