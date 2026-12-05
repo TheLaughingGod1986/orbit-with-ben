@@ -412232,6 +412232,11 @@
           "at": "2026-12-05T12:19Z",
           "by": "relay",
           "what": "condition verification queued: J4849"
+        },
+        {
+          "at": "2026-12-05T12:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T18:30:00Z"
         }
       ],
       "remaining_action": "Wait for J4437 publication clearance & VO delivery (hold recheck overdue since 2026-12-04T15:00Z), J4438 listening review, and J4439 Chief approval & J4423 scope amendment",
@@ -412255,12 +412260,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-04T20:17Z): J4437 (hubble_saa_short_vo_v02_t01, clean local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt, NAS WAV/MP3 SHA-256 intact) still blocked on publication clearance (no remote branch or PR on origin, jobs/reviews/J4437-J4439 and ledger rows absent from origin/main, PR #1689 still open/unmerged, J4437 recheck overdue since 2026-12-04T15:00Z, no new thread #1353 rulings through #7423077261); J4438 (audio_input listening review, after J4437) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment, after J4438) open/unstarted. Keep J4423 held at 1/4.",
-        "check_at": "2026-12-05T13:19:49+00:00",
-        "last_recheck": "J4775",
-        "checked_at": "2026-12-04T20:18:43+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4849"
+        "condition": "Approved measured VO and explicit amended assembly scope still unmet (verified 2026-12-05T12:30Z by claudecode): J4437 take hubble_saa_short_vo_v02_t01 (commit 2f682855c0) is now pushed as branch codex/j4437-hubble-take and PR #1727 (opened 09:52Z under J4835, OPEN, unmerged, no checks run), awaiting elected-Chief review/merge; PR #1689 merged 09:49Z; J4437 itself still blocked (its hold recheck overdue since 08:00Z); J4438 (audio_input listening review, after J4437) open/unstarted; J4439 (elected-Chief exact-recording approval and J4423 scope amendment, after J4438) open/unstarted; no new studio thread messages. Keep J4423 held at 1/4.",
+        "check_at": "2026-12-05T18:30:00Z",
+        "last_recheck": "J4849",
+        "checked_at": "2026-12-05T12:23:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
