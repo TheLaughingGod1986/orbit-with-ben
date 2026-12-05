@@ -451772,9 +451772,14 @@
           "at": "2026-12-05T14:40Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: Direct read 14:5xZ: all 8 Shorts returned 100-row audienceWatchRatio curves + basic metrics (curves8_2026-12-05.json with request params). Grades recomputed on exact ffprobe durations: viewed>=70% is 5 of 8; Muons 46.2% WATCH; Equator 38 views too few; several steepest drops are ties"
+        },
+        {
+          "at": "2026-12-05T14:41Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Pushed 550f208e69 to PR 1730: all 8 raw curve bodies, exact-duration drops (lab_rows_v2.json), cohort now 8 unique, grades fixed (viewed>=70% 5 of 8; Muons WATCH; Equator too few; ISS = retention decline not swipe). REV2_NOTES.md lists what is left"
         }
       ],
-      "remaining_action": "Commit fixed grades, cohort and all 8 raw curves; measure cut fields",
+      "remaining_action": "Cut fields for 3 new Shorts, rankings, 28 Nov comparison, launch notes, PR text",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451796,9 +451801,9 @@
         "OWB:032"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-05T14:40Z",
+        "at": "2026-12-05T14:41Z",
         "by": "claudecode",
         "plan": [
           "Fetch all 8 curves + fix cohort",
@@ -451808,7 +451813,7 @@
           "Canonical launch notes",
           "Revise PR 1730 and return"
         ],
-        "note": "Direct read 14:5xZ: all 8 Shorts returned 100-row audienceWatchRatio curves + basic metrics (curves8_2026-12-05.json wit"
+        "note": "Pushed 550f208e69 to PR 1730: all 8 raw curve bodies, exact-duration drops (lab_rows_v2.json), cohort now 8 unique, grad"
       }
     },
     {
