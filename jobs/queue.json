@@ -455298,21 +455298,33 @@
           "at": "2026-12-05T18:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T18:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Check HOS 009 upload package and Studio Content/Details for wiyfRnsTfTY",
       "due": "2026-12-05T20:04:00Z",
       "kind": "studio",
       "launch": "wiyfRnsTfTY@48",
       "plain": "Check how \"How Isaac Newton Proved Gravity Using the Moon\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T18:05Z",
+        "of": 4,
+        "at": "2026-12-05T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio Content/Details vs upload package",
+          "Read 48h Analytics numbers",
+          "Record 48h figures and run judge",
+          "Report and close or park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4897",
