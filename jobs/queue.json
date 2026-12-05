@@ -450482,21 +450482,34 @@
           "at": "2026-12-05T10:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Worktree ~/_desk/J4844/wt on codex/J4837-stuka-picture @8ce31b8"
         }
       ],
-      "remaining_action": "Clean the catalogue fields and importer, then submit the revised picture records for review",
+      "remaining_action": "Remove the address from the archive records and fix the importer",
       "due": "2026-12-10T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Remove an unnecessary address from the Stuka picture records before merging them",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T10:55Z",
+        "of": 4,
+        "at": "2026-12-05T10:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Clean the four address fields",
+          "Stop the importer re-adding it, plus a test",
+          "Audit all ten files and run PR checks",
+          "Push to PR 326 and park for Chief"
+        ],
+        "note": "Worktree ~/_desk/J4844/wt on codex/J4837-stuka-picture @8ce31b8"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
