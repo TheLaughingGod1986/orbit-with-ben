@@ -451978,9 +451978,14 @@
           "at": "2026-12-05T15:56Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3"
+        },
+        {
+          "at": "2026-12-05T15:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Record acceptance and merge the corrected weekly audit",
+      "remaining_action": "Wait for the assigned publication of the accepted audit review records",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -452010,9 +452015,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3",
-        "check_at": "2026-12-05T21:56:48+00:00"
+        "type": "dependency",
+        "condition": "Chief ACCEPT rev3 recorded; PR 1730 merged as 21ead39769025a95c13ba170bb434978350afffb. Publication job J4871 owns privacy review and publication of acceptance f28f6a3cd9 and original ruling d0defe3047. After its PRs merge, elected Chief verifies records and closes J4857/J4853. No audit rewrite or live change; J4746 unchanged.",
+        "check_at": "2026-12-06T14:00:00Z"
       }
     },
     {
