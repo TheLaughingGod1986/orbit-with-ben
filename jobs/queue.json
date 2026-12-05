@@ -455422,9 +455422,14 @@
           "at": "2026-12-05T18:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T18:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on wiyfRnsTfTY, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/wiyfRnsTfTY_48h.md",
+      "remaining_action": "Inspecting RSI, snapshots, Studio/search data and locating master MP4 for wiyfRnsTfTY",
       "due": "2026-12-06T06:04:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -455436,12 +455441,20 @@
       "plain": "Analyse why viewers stayed or left on \"How Isaac Newton Proved Gravity Using the Moon\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T18:11Z",
+        "of": 5,
+        "at": "2026-12-05T18:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & funnel",
+          "Locate master & cut watch clips",
+          "Watch clips with video+audio",
+          "Audit listing, search & T&C",
+          "Write autopsy & update learnings"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
