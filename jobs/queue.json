@@ -433828,6 +433828,11 @@
           "at": "2026-12-05T02:00Z",
           "by": "relay",
           "what": "condition verification queued: J4802"
+        },
+        {
+          "at": "2026-12-05T02:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T04:00:00Z"
         }
       ],
       "remaining_action": "Waiting for Flow to respond before making four free anesthesia start frames",
@@ -433851,9 +433856,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Existing Flow browser must answer CDP and show verified live zero-credit image price. Discovery responds, but Playwright connection timed out twice at 15 s, including outside sandbox, and direct page evaluation timed out at 10 s. All pinned style hashes match. No Create or spend; four frames remain unmade.",
-        "check_at": "2026-12-05T03:00:43+00:00",
-        "recheck_task": "J4802"
+        "condition": "MET 02:20Z by claudecode (J4802): frozen Flow tab thawed with /json/activate; Playwright connect_over_cdp now connects in 0.4 s; project 27e6be31 settings overlay reads Image, 16:9, Nano Banana 2.1, x2, \"Generating will use 0 credits\" (evidence ~/_desk/J4802/price_read2.json). No Create, no spend; four frames still unmade. Chief to reopen J4654. Note for the run: Flow no longer offers \"Nano Banana 2\" (now Pro / 2 Lite / 2.1), outputs default x2, and a changelog popup must be paged and dismissed first. Re-read the price immediately before Create.",
+        "check_at": "2026-12-05T04:00:00Z",
+        "last_recheck": "J4802",
+        "checked_at": "2026-12-05T02:05:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
