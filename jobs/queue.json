@@ -449291,9 +449291,14 @@
           "at": "2026-12-05T09:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T09:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for independent repair review and merge before making four free pictures",
+      "remaining_action": "Checking J4807 and HOS PR 928 status",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T08:00:00+00:00",
@@ -449308,12 +449313,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-05T09:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4807 ruling and HOS PR 928",
+          "Record result on J4654"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
