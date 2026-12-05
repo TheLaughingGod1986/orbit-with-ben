@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4850 | mini | blocked | macbook-2 | – | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
 | J4853 | mini | blocked | codex | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4855 | mini | open | – | – | review · Verify condition for J4837 |  |
-| J4857 | mini | open | – | – | review · J4853: complete and correct the partial weekly audit |  |
+| J4857 | mini | claimed | claudecode | 2026-12-05T16:10Z | review · J4853: complete and correct the partial weekly audit |  |
 
 Recently finished:
 
