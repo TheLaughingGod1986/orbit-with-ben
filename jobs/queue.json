@@ -420445,6 +420445,11 @@
           "at": "2026-12-05T10:58Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: producer-independence conflict and stale capability pin — gemini produced row 49 take-3 (J3759 still edb4234e... + J3760 video b0b6c361..., HOS PR #832 branch gemini/J3760-hos013-retake2), so gemini cannot perform an independent motion review per J4508/UAT.md/J4513. Also J4513 still carries required_capabilities: [moving_video_input] (preventing claudecode from claiming since 3 Dec) and a stray row-58 reference copied from J3178. Verified raw/archive t3.mp4 (b0b6c361..., 1280x720 24fps 8.0s) and t3.png (edb4234e...) match RETAKE2_RECEIPT.json; keep remains false; £0 / 0 credits. HOS desk #694 comment 7436837093. Please clear required_capabilities: [moving_video_input] per Claude 5 Dec 09:50Z 6 fps ffmpeg contact-sheet ruling and re-pin/reopen J4513 to a genuine non-producer (claudecode or codex)."
+        },
+        {
+          "at": "2026-12-05T11:58Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Awaiting elected Chief to clear moving_video_input requirement and re-pin J4513 to non-producer (claudecode or codex)",
@@ -420468,7 +420473,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "escalated_at": "2026-12-05T11:58Z"
     },
     {
       "id": "J4514",
@@ -450584,6 +450590,11 @@
           "at": "2026-12-05T10:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4843 FIX done on ww2 PR #326, new exact head 84bd6fd8003f4e514f2e4d5f9d1f844fbd6b9c3d (one commit on 8ce31b8, no history rewrite). Row 04 NARA 204917861 subject+description cleaned in ARCHIVE_HARVEST_v01.json and PICTURE_POOL_v01.json (4 fields; person, action, Pilsen location, catalogue ID, URLs, provenance kept). New tools/catalogue_redact.py applied in harvest_archive.py and prepare_pool.py; tools/test_catalogue_redact.py (synthetic addresses + scan of tracked pool JSON) 5/5 OK and fails on 8ce31b8 data. NAS evidence/04_commons.json left unmodified. Audit of all 12 changed files: no contact details, secrets or private hosts (only /Volumes/data/studio-live mount paths, used repo-wide). Checks: test_pr_checks OK, channel_check OK, pr_checks clean 12 files, GitHub check pass run 47512040707, MERGEABLE. No media regenerated or deleted. Not merged; no picture KEEP/PASS. J4843 and J4837 remain held: Chief reviews and, if clean, merges and closes J4843 only; independent picture KEEP/FIX review before J4837."
+        },
+        {
+          "at": "2026-12-05T11:58Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief to review revised PR 326",
@@ -450606,7 +450617,8 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "escalated_at": "2026-12-05T11:58Z"
     },
     {
       "id": "J4845",
