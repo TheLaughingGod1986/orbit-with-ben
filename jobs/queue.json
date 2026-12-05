@@ -447762,16 +447762,21 @@
           "at": "2026-12-05T20:04Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Pushed b8020d37+e800e122 to PR 928: live 'image Image' recognised, Video/unknown/duplicate x1 refuse; 116+105 tests pass; zero-Create live probe unknown_controls [] (x2 default still refused)"
+        },
+        {
+          "at": "2026-12-05T20:06Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR 928 CI green at e800e122"
         }
       ],
-      "remaining_action": "Wait for PR 928 CI, then park for independent re-review",
+      "remaining_action": "Independent re-review (not codex, not claudecode) of PR 928 at e800e122",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-05T20:04Z",
+        "at": "2026-12-05T20:06Z",
         "by": "claudecode",
         "plan": [
           "Read J4863 review and PR 928",
@@ -447779,7 +447784,7 @@
           "Rerun tests and zero-Create probe",
           "Push and park for re-review"
         ],
-        "note": "Pushed b8020d37+e800e122 to PR 928: live 'image Image' recognised, Video/unknown/duplicate x1 refuse; 116+105 tests pass"
+        "note": "PR 928 CI green at e800e122"
       },
       "taskKeys": [
         "HOS:011"
