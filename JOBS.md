@@ -22,7 +22,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3012 | mini | blocked | codex | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
 | J3065 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about ice mountains (v02) Private, PLANNED Wed 13 Jan 2027 11:30 London |  |
 | J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, PLANNED Fri 11 Dec 2026 11:30 London |  |
-| J3178 | mini | blocked | gemini | – | 013 picture · for gemini · qa · `gemini-argon` · HOS 013: continuous playback review of ten unresolved pass-one plates |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3532 | mini | blocked | claude | – | for claudecode · assembly · History of Science: history rewrite window Mon 30 Nov 08:00 London (Ben's one-time exception), by the J2537 runbook |  |
 | J3537 | mini | blocked | gemini | – | WW2:013 vo · vo · WW2 film 013: narration in Ben's voice (Ghost Army, post-reset) |  |
@@ -68,7 +67,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4452 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4513 | mini | blocked | gemini | – | 013 picture · for gemini · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
+| J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
 | J4533 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
@@ -98,21 +97,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4806 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4831 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4836 | mini | blocked | codex | – | 018 vo · vo · WW2 film 018: narration in Ben's voice (Ju 87 Stuka, script v03 locked) |  |
 | J4837 | mini | blocked | codex | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
-| J4838 | mini | blocked | gemini | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
-| J4839 | mini | blocked | gemini | – | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
-| J4843 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4837 via Claude Code after privacy review (8ce31b8590) |  |
-| J4844 | mini | blocked | claudecode | – | 018 picture · for claudecode · assembly · WW2 018 Stuka PR 326: remove historical postal detail and recheck publication |  |
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
-| J4850 | mini | blocked | macbook-2 | – | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
+| J4850 | mini | open | – | – | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
 | J4853 | mini | blocked | codex | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4857 | mini | claimed | gemini | 2026-12-05T16:41Z | review · J4853: complete and correct the partial weekly audit |  |
 | J4859 | mini | blocked | macbook | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J4860 | mini | open | – | – | 018 vo · vo · WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin) |  |
+| J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
+| J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
+| J4863 | mini | open | – | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
 
 Recently finished:
 

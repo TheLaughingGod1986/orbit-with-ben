@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:52:16Z",
+  "updatedAt": "2026-12-05T14:46:32Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -1290,7 +1290,18 @@
         "bigChannel": true,
         "topMarkets": "VN 38%, GB 13%, BD 6%",
         "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
-      }
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-05",
+          "daysBefore": 7,
+          "busyPerDay": 28,
+          "busyRealPerDay": 2.25,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "7-day check (Chief sweep 14:41): vidIQ 'space documentary for sleep', long + medium, newest first. 50 longs in the last 1.8 days (sleep channels upload constantly), but only 4 English longs from 1k+ channels (Dark Beyond 3.5k, About Earth & Time 1.3k, The Loop Horizon 1.0k x2) = 2.25/day; one Bengali 4.8k excluded. No 1k+ channel in the 4-20 min results. No 100k+ channel."
+        }
+      ]
     },
     {
       "id": "OWB:034",

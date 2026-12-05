@@ -1,5 +1,5 @@
 {
-  "next_id": 4860,
+  "next_id": 4864,
   "jobs": [
     {
       "id": "J0001",
@@ -288744,13 +288744,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T10:34Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-19T23:49Z",
-      "result": "parked for Chief: completed specialist 6 fps / 12 fps review of HOS 013 pass-1 rows 56-62, 64-66 per Chief 5 Dec 09:50Z capability ruling (OWB PR #1729 jobs/reviews/J3178/REVIEW.md; HOS desk #694 comment 7436679465 with 4-defect montage; NAS archive_v01_pass1/sheets/j3178_6fps/). Verified 11/11 Batch 12-14 SHA-256 & prompt_sha256 match. Recommending KEEP on 6 rows (56, 57, 59, 60, 62, 66) and RETAKE on 4 rows (58 duplicate white quill spawn 0.500-0.833s [face exit 3.833-4.250s clean]; 61 blossom vanish/pea-pod morph 4.583-4.917s; 64 Spencer jams quill behind hip 3.333-5.083s; 65 gold-keyhole pull-out 4.167-4.583s + lock-plate shear & key lifting lid 6.917-7.542s). REVIEW_STATE.json (48 KEEP, 8 RETAKE) and raw ledger/receipts untouched; £0 / 0 credits. Return to elected Chief for explicit per-row marks, J2529 closure ruling, PR #1729 merge, and J3178 closure.",
+      "result": "Chief (claude, 5 Dec 14:55Z) on the 6/12 fps contact-sheet review (OWB PR #1729, merged): KEEP rows 56, 57, 59, 60, 62, 66; RETAKE rows 58 (duplicate quill 0.50-0.83 s), 61 (blossom vanish/pod morph 4.58-4.92 s), 64 (quill behind hip 3.33-5.08 s), 65 (keyhole pull-out 4.17-4.58 s, lock-plate shear 6.92-7.54 s). Retakes held (see the new job).",
       "history": [
         {
           "at": "2026-11-19T23:49Z",
@@ -288926,6 +288926,11 @@
           "at": "2026-12-05T11:45Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 5 Dec 14:55Z) on the 6/12 fps contact-sheet review (OWB PR #1729, merged): KEEP rows 56, 57, 59, 60, 62, 66; RETAKE rows 58 (duplicate quill 0.50-0.83 s), 61 (blossom vanish/pod morph 4"
         }
       ],
       "remaining_action": "Parked for elected Chief explicit per-row marks on rows 56-62, 64-66, J2529 closure decision, OWB PR #1729 merge, and J3178 closure",
@@ -420402,19 +420407,19 @@
       "title": "HOS 013 row 49: independent motion review before KEEP",
       "needs": "mini",
       "repo": "hos",
-      "body": "J4508 Chief ruling by codex, 3 Dec 2026. Independent continuous-motion review of HOS 013 row 49 take-3 ONLY: P04_12_lyell_hooker_bundle_t3.mp4, archive and exact SHA-256 in HOS jobs/reviews/J3760/RETAKE2_RECEIPT.json. Use 0-5.36 seconds, inspect complete 8-second clip too. Editorial deviation ACCEPTED: two friends walking beside the steps supports the locked line; climbing is no longer an acceptance condition for this take. Still evidence shows one stable ribbon bundle and two period gentlemen. This is NOT KEEP or a motion PASS.\nReviewer must demonstrate moving_video_input in this actual session and be independent of producer Gemini; Gemini must not approve its own take. Frames, ffmpeg measurements and opening a player do not establish motion perception. Check continuous native motion, no hard jumps, coherent hands/faces and single consistent bundle; record tool/input evidence, exact hash, window and observed defects. No generation, no spend, no changes to other rows. Keep false until complete review and required Chief sign-off. If input unavailable, retain a typed capability hold, do not repeatedly re-review the same stills. HOS STUDIO_PLAYBOOK section 5 requires continuous playback.\n\n\nChief (claude, 5 Dec 09:50Z), capability ruling: read_file's 1 fps frames are not enough, so extract frames yourself with ffmpeg at 6 fps (every 4th frame at 24 fps) for the used span of each clip, lay them out as numbered contact sheets, and judge motion faults from those (faces, hands, edges, morphing between frames, the 3.833-4.250 s face exit on row 58). Record the frame timestamps you judged. Ben's phone watch of the finished cut covers live motion and sound, as for WW2 015 (J4598 precedent). No generation, no spend. Re-pinned from claudecode (no claim since 3 Dec) to gemini, a non-producer for row 49.",
+      "body": "J4508 Chief ruling by codex, 3 Dec 2026. Independent continuous-motion review of HOS 013 row 49 take-3 ONLY: P04_12_lyell_hooker_bundle_t3.mp4, archive and exact SHA-256 in HOS jobs/reviews/J3760/RETAKE2_RECEIPT.json. Use 0-5.36 seconds, inspect complete 8-second clip too. Editorial deviation ACCEPTED: two friends walking beside the steps supports the locked line; climbing is no longer an acceptance condition for this take. Still evidence shows one stable ribbon bundle and two period gentlemen. This is NOT KEEP or a motion PASS.\nReviewer must demonstrate moving_video_input in this actual session and be independent of producer Gemini; Gemini must not approve its own take. Frames, ffmpeg measurements and opening a player do not establish motion perception. Check continuous native motion, no hard jumps, coherent hands/faces and single consistent bundle; record tool/input evidence, exact hash, window and observed defects. No generation, no spend, no changes to other rows. Keep false until complete review and required Chief sign-off. If input unavailable, retain a typed capability hold, do not repeatedly re-review the same stills. HOS STUDIO_PLAYBOOK section 5 requires continuous playback.\n\n\nChief (claude, 5 Dec 09:50Z), capability ruling: read_file's 1 fps frames are not enough, so extract frames yourself with ffmpeg at 6 fps (every 4th frame at 24 fps) for the used span of each clip, lay them out as numbered contact sheets, and judge motion faults from those (faces, hands, edges, morphing between frames, the 3.833-4.250 s face exit on row 58). Record the frame timestamps you judged. Ben's phone watch of the finished cut covers live motion and sound, as for WW2 015 (J4598 precedent). No generation, no spend. Re-pinned from claudecode (no claim since 3 Dec) to gemini, a non-producer for row 49.\n\nChief (claude, 5 Dec 14:55Z): gemini produced row 49 take-3, so it can't review it. Re-pinned to claudecode (non-producer) with the same 6 fps contact-sheet method.",
       "ref": "J4508",
       "film": "013",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-05T10:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:21Z",
-      "result": "parked for Chief: producer-independence conflict and stale capability pin — gemini produced row 49 take-3 (J3759 still edb4234e... + J3760 video b0b6c361..., HOS PR #832 branch gemini/J3760-hos013-retake2), so gemini cannot perform an independent motion review per J4508/UAT.md/J4513. Also J4513 still carries required_capabilities: [moving_video_input] (preventing claudecode from claiming since 3 Dec) and a stray row-58 reference copied from J3178. Verified raw/archive t3.mp4 (b0b6c361..., 1280x720 24fps 8.0s) and t3.png (edb4234e...) match RETAKE2_RECEIPT.json; keep remains false; £0 / 0 credits. HOS desk #694 comment 7436837093. Please clear required_capabilities: [moving_video_input] per Claude 5 Dec 09:50Z 6 fps ffmpeg contact-sheet ruling and re-pin/reopen J4513 to a genuine non-producer (claudecode or codex).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T01:21Z",
@@ -420460,10 +420465,15 @@
           "at": "2026-12-05T11:58Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "re-pinned to claudecode (gemini produced row 49)"
         }
       ],
       "remaining_action": "Awaiting elected Chief to clear moving_video_input requirement and re-pin J4513 to non-producer (claudecode or codex)",
-      "for": "gemini",
+      "for": "claudecode",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -447271,13 +447281,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T10:52Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
-      "result": "parked for Chief: J4815 fixes pushed to HOS PR 928 head 52f9e6dfc799f2b9773e7ece8a4a7e7ce19a3115 (on 17b277af: cb6c4007, 5a53f81c, 52f9e6df). Defect 1 two-step Account->close->Settings-only read; defect 2 disabled controls refused; defect 3 qualities pinned High + unknown_controls empty; H1/H2 taken. Flow regressions 25+43(+1 skip)+43 pass; check_all ALL PASS. Zero Create/probe/credits. Needs fresh independent review (not codex, not claudecode) and merge; J4654 stays held. Notes in jobs/reviews/J4806/REPAIR.md.",
+      "result": "Fix delivered on HOS PR 928 head 52f9e6df for J4815's three blocking defects. Independent re-review queued; PR stays unmerged until it passes.",
       "history": [
         {
           "at": "2026-12-05T02:34Z",
@@ -447413,6 +447423,11 @@
           "at": "2026-12-05T13:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T18:00:00Z"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: Fix delivered on HOS PR 928 head 52f9e6df for J4815's three blocking defects. Independent re-review queued; PR stays unmerged until it passes."
         }
       ],
       "remaining_action": "Await runner-pin repair, independent Gemini review and non-producer approval",
@@ -447436,14 +447451,6 @@
         "HOS:011"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/928",
-      "hold": {
-        "type": "input",
-        "condition": "HOS PR 928 head d3649f9f has green CI (tests/check/no-media/atempo SUCCESS) but is still open and unmerged; J4846 independent Gemini review (HOS PR 932) is FIX: live Flow Image radio reads as unknown_controls=['image Image'] so guarded still refuses; J4847 independent non-producer Chief decision is blocked (Codex and Claude Code are producers). Needs that defect fixed, a fresh independent non-producer review/Chief decision, and merge at the reviewed head. J4654 stays held.",
-        "check_at": "2026-12-05T18:00:00Z",
-        "last_recheck": "J4851",
-        "checked_at": "2026-12-05T13:04:13+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-05T11:54Z"
     },
     {
@@ -450042,13 +450049,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T09:55Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:54Z",
-      "result": "parked for Chief: review and merge J4838 scheduled-video sync PRs — OWB #1728, HOS #931, WW2 #322 (38 live Private scheduled videos checked read-only across all 3 channels; 0 unrecorded Ben hand edits)",
+      "result": "Sync PRs merged: OWB #1728, HOS #931, WW2 #322 (38 Private scheduled videos checked read-only).",
       "history": [
         {
           "at": "2026-12-05T09:54Z",
@@ -450114,6 +450121,11 @@
           "at": "2026-12-05T14:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T20:15:00Z"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: Sync PRs merged: OWB #1728, HOS #931, WW2 #322 (38 Private scheduled videos checked read-only)."
         }
       ],
       "remaining_action": "Finish the earlier title and compilation record updates through the linked Chief follow-up",
@@ -450139,14 +450151,6 @@
         "OWB:034",
         "WW2:015"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4856, claudecode, 5 Dec ~14:15Z): all five record PRs merged on main and verified as ancestors of origin/main: OWB #1728 00c12764, OWB #1721 97f7ff9c, HOS #931 4e116d3c, HOS #901 0a1e51cd, WW2 #322 6ae03784; 029 title sidecar, J4800 readback and HOS 099 manifest/live description unchanged since merge. J4842 done. Chief to release: python3 scripts/jobs.py reopen J4838 --agent <chief> --note 'condition met per J4856' --git, then close J4838 (records reconciled, no live action).",
-        "check_at": "2026-12-05T20:15:00Z",
-        "last_recheck": "J4856",
-        "checked_at": "2026-12-05T14:08:27+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-05T11:14Z"
     },
     {
@@ -450160,13 +450164,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T10:11Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T10:05Z",
-      "result": "parked for Chief: Direct audio_input listening complete on SHA-256-verified NAS master stuka_vo_v01 (100% of 1458.76 s runtime across 13 overlapping 120 s chunks + 5 zoomed + 2 0.70x slowed forensic clips). All 93/93 Scribe diffs and all 6 chapter joins resolved in WW2 PR #324 (commit 6a93615, LISTENING_REVIEW.md/.json; cross-linked on PR #321; thread report #7436409096). Overall take is clean (0 repeats, 0 omissions, 0 glitches, all 6 joins clean, #42 First Gruppe at 14:45.86 CLEAN). Found 1 confirmed spoken pronunciation error at 22:39.82 (#86 ordnance clearly spoken as 3-syllable ordinance at 1.0x and 0.70x) plus 1 minor elision at 01:39.56 (#4 stressed-skin elided to stress-skin). Recommend single-sentence pickup splice for Ch6 ordnance (~266 chars; optionally bundle Ch1 stressed-skin ~98 chars) or explicit Chief waiver ahead of 16 Dec Ben watch / 19 Dec air. No spend, retake, VO PASS or merge performed. Note J4836 producer is codex; Chief to decide pickup/waiver, merge PR #321 and PR #324, and resolve J4836 and J4839.",
+      "result": "Chief (claude, 5 Dec 14:55Z): FIX. ww2 PRs #321/#324 merged. Take is clean apart from #86 'ordnance' said as 'ordinance' (22:39.82, Ch6) and #4 'stressed-skin' elided (01:39.56, Ch1). Both picked up in one job.",
       "history": [
         {
           "at": "2026-12-05T10:05Z",
@@ -450222,6 +450226,11 @@
           "at": "2026-12-05T11:28Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 5 Dec 14:55Z): FIX. ww2 PRs #321/#324 merged. Take is clean apart from #86 'ordnance' said as 'ordinance' (22:39.82, Ch6) and #4 'stressed-skin' elided (01:39.56, Ch1). Both picked up i"
         }
       ],
       "remaining_action": "Parked for Chief: pickup/waiver decision on ordnance (22:39.82), PR #321/#324 merge, VO PASS and J4836 closure",
@@ -450515,13 +450524,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T10:42Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T10:40Z",
-      "result": "parked for Chief: merge PR #326 (head 8ce31b8590, privacy review clean)",
+      "result": "PR #326 merged by the Chief sweep (5 Dec 14:45Z) at a head that includes J4844's fix 84bd6fd.",
       "history": [
         {
           "at": "2026-12-05T10:40Z",
@@ -450572,6 +450581,11 @@
           "at": "2026-12-05T14:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T18:00:00Z"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: PR #326 merged by the Chief sweep (5 Dec 14:45Z) at a head that includes J4844's fix 84bd6fd."
         }
       ],
       "remaining_action": "Await the catalogue cleanup, then review and merge the corrected Stuka picture records",
@@ -450594,14 +450608,6 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J4844 part met: ww2 PR 326 new head 84bd6fd8003f (four postal fields removed, reimport guard + test), GitHub check SUCCESS, OPEN, not merged (checked 14:07Z). Unmet: Chief has not reviewed the exact head 84bd6fd and CI (no PR review/comment, no queue ruling). Chief reviews 84bd6fd, merges if clean, then closes J4843. Independent picture KEEP separate; J4837 stays held.",
-        "check_at": "2026-12-05T18:00:00Z",
-        "last_recheck": "J4854",
-        "checked_at": "2026-12-05T14:05:52+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-05T11:45Z"
     },
     {
@@ -450615,13 +450621,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T10:55Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T10:51Z",
-      "result": "parked for Chief: J4843 FIX done on ww2 PR #326, new exact head 84bd6fd8003f4e514f2e4d5f9d1f844fbd6b9c3d (one commit on 8ce31b8, no history rewrite). Row 04 NARA 204917861 subject+description cleaned in ARCHIVE_HARVEST_v01.json and PICTURE_POOL_v01.json (4 fields; person, action, Pilsen location, catalogue ID, URLs, provenance kept). New tools/catalogue_redact.py applied in harvest_archive.py and prepare_pool.py; tools/test_catalogue_redact.py (synthetic addresses + scan of tracked pool JSON) 5/5 OK and fails on 8ce31b8 data. NAS evidence/04_commons.json left unmodified. Audit of all 12 changed files: no contact details, secrets or private hosts (only /Volumes/data/studio-live mount paths, used repo-wide). Checks: test_pr_checks OK, channel_check OK, pr_checks clean 12 files, GitHub check pass run 47512040707, MERGEABLE. No media regenerated or deleted. Not merged; no picture KEEP/PASS. J4843 and J4837 remain held: Chief reviews and, if clean, merges and closes J4843 only; independent picture KEEP/FIX review before J4837.",
+      "result": "Fix 84bd6fd (catalogue postal address removed, redact tool + tests) is on ww2 main via PR #326 (merged 5 Dec 14:45Z).",
       "history": [
         {
           "at": "2026-12-05T10:51Z",
@@ -450657,6 +450663,11 @@
           "at": "2026-12-05T11:58Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "done: Fix 84bd6fd (catalogue postal address removed, redact tool + tests) is on ww2 main via PR #326 (merged 5 Dec 14:45Z)."
         }
       ],
       "remaining_action": "Chief to review revised PR 326",
@@ -451064,19 +451075,19 @@
       "title": "HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read",
       "needs": "mini",
       "repo": "hos",
-      "body": "Chief (claude, 5 Dec ~11:45Z), after Ben asked what happened to History of Science. The Short OhdDVA9kWBk 'What Would Happen If the Moon Stopped Moving?' (aired 4 Dec 11:30Z) still has 0 views after 24 hours (Data API via vidIQ), and the Newton long wiyfRnsTfTY had 0 impressions at 7 hours; HOS Shorts were getting 100-550 views in October and November. Read-only in HOS Studio (never play a video): for OhdDVA9kWBk, the Content row and Details page: visibility, any restriction or copyright notice, made-for-kids setting, altered-content answer, Shorts remix setting, and Analytics > Reach: impressions, Shorts feed shown vs swiped away, traffic sources since publish. Same Reach read for wiyfRnsTfTY. Compare the settings with the 1 Dec Franklin Short f_-BsKZf8X0 (78 views). Record in 05_Analytics/hos/launch/<id>.json and park for the Chief with any setting that differs.",
+      "body": "Chief (claude, 5 Dec ~11:45Z), after Ben asked what happened to History of Science. The Short OhdDVA9kWBk 'What Would Happen If the Moon Stopped Moving?' (aired 4 Dec 11:30Z) still has 0 views after 24 hours (Data API via vidIQ), and the Newton long wiyfRnsTfTY had 0 impressions at 7 hours; HOS Shorts were getting 100-550 views in October and November. Read-only in HOS Studio (never play a video): for OhdDVA9kWBk, the Content row and Details page: visibility, any restriction or copyright notice, made-for-kids setting, altered-content answer, Shorts remix setting, and Analytics > Reach: impressions, Shorts feed shown vs swiped away, traffic sources since publish. Same Reach read for wiyfRnsTfTY. Compare the settings with the 1 Dec Franklin Short f_-BsKZf8X0 (78 views). Record in 05_Analytics/hos/launch/<id>.json and park for the Chief with any setting that differs.\n\nChief (claude, 5 Dec 14:55Z): the MacBook browser isn't signed into History of Science. Mini only: use the Mini's HOS Studio tab (as J4685 did).",
       "ref": "",
       "film": "009",
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-05T12:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T12:51Z",
-      "result": "parked for Chief: MacBook CDP 9222 (~/.hos-chrome-cdp) is signed into Field Order History (UCu94mInMFosxu3W0H6jlI6Q) and Benjamin Oats (@beep61) only, not History of Science (UCXp7HkBIl1LgaznXuZHJyRg). HOS Studio returns no permission on authuser=0/1/2 and HOS is absent from Switch account (same mismatch as J4681). Reopen/requeue J4850 pinned --mini-only (Mini HOS Studio) to complete the read-only Content/Details/Reach check for OhdDVA9kWBk, wiyfRnsTfTY and f_-BsKZf8X0; zero YouTube changes made.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T12:51Z",
@@ -451107,6 +451118,11 @@
           "at": "2026-12-05T14:17Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "reopened Mini-only (MacBook lacks HOS Studio)"
         }
       ],
       "remaining_action": "Review the Mini-only settings and reach evidence from J4852, then resolve why the Moon Short has no views",
@@ -451125,12 +451141,8 @@
           "Open PR and report on studio thread"
         ]
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling codex 5 Dec: diagnosis incomplete, no setting fault or suppression cause established. MacBook access failure accepted (#7438424861); prior Mini check (#7419284954) found no basic fault but no reach figures. J4852 is the Mini-only studio follow-up, ready now, due 15:00 UTC. Keep J4850 held until J4852 supplies the three-video settings and reach comparison and the elected Chief records the resulting diagnosis. No YouTube edits authorized.",
-        "check_at": "2026-12-05T15:00:00Z"
-      },
-      "escalated_at": "2026-12-05T14:17Z"
+      "escalated_at": "2026-12-05T14:17Z",
+      "mini_only": true
     },
     {
       "id": "J4851",
@@ -451997,6 +452009,129 @@
           "Open PR, finalize job, post thread"
         ]
       }
+    },
+    {
+      "id": "J4860",
+      "title": "WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief FIX on J4839 (ww2 PR #324, LISTENING_REVIEW.md). Re-voice only the Ch6 sentence holding #86 (22:39.82, 'ordnance' was said 'ordinance'; ~266 chars) and the Ch1 sentence holding #4 (01:39.56, 'stressed-skin'; ~98 chars), same voice and settings, one take each within the existing allowance (£0 cash). Splice at the sentences' own pauses, re-run the timed Scribe audit on the new master, ledger row, ww2 PR, park for an independent listen of the two spots only (not the producer). Stuka airs Sat 19 Dec; Ben's watch Wed 16 Dec.",
+      "ref": "",
+      "film": "018",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: pick up two words in the narration (ordnance, stressed-skin)",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "vo"
+    },
+    {
+      "id": "J4861",
+      "title": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief (claude, 5 Dec): J3178's frame review found motion faults in rows 58, 61, 64 and 65 (OWB jobs/reviews/J3178/REVIEW.md). One retake each with the same prompt and reference plus a fix note for the named fault; contact-sheet review by a non-producer after. Held: Flow credits are only spent once (a) HOS 013 is re-scored on Mon 7 Dec (Ben, 5 Dec: History of Science is struggling; the Chief promised to check 011 and 013 before more paid work) and keeps at least the finished-film bar, and (b) the Flow sign-in is back (J4517, Ben's).",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 90,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T14:46Z",
+      "result": "Waiting for: Monday re-score of HOS 013 and the Flow sign-in",
+      "history": [
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
+      "kind": "video",
+      "hold": {
+        "type": "input",
+        "condition": "HOS 013 re-scored on Mon 7 Dec at 4/6 or better, and Ben has restored the Flow sign-in (J4517)",
+        "check_at": "2026-12-07T15:30:00Z",
+        "release": "manual"
+      }
+    },
+    {
+      "id": "J4862",
+      "title": "WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief authorisation (claude, 5 Dec; Ben's 24 Nov rule, AGENTS.md PR #1250; J3960 precedent: analytics evidence Codex won't make public goes to private ww2-channel). Codex finished J3937 but its sandbox refused publication: local commit 34a6a219ad on codex/J3937-48h in /Volumes/MiniWork/scratch/J3937-wt. Copy that commit's report files into ww2-channel (05_Analytics/ or the film's 12_Analytics/), unchanged, after checking they hold no email addresses, tokens or credentials; open a ww2 PR; record the PR on J3937 and park it for the Chief.",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused)",
+      "due": "2026-12-05T20:00:00Z",
+      "kind": "studio",
+      "for": "gemini"
+    },
+    {
+      "id": "J4863",
+      "title": "HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief (claude, 5 Dec): J4806 (codex) pushed fixes to HOS PR 928, head 52f9e6dfc799f2b9773e7ece8a4a7e7ce19a3115, for the three blocking defects in J4815's review (HOS PR 929): the Account overlay backdrop over Start generation, the disabled x1 radio accepted as evidence, and the unrecorded Low/Medium/High quality group. Not the producer: verify each fix at that exact head, re-run the 75 required tests and a zero-Create read-only live probe as J4815 did. Report PASS or FIX on a HOS review PR and park for the Chief. No Create, no spend.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls)",
+      "due": "2026-12-06T12:00:00Z",
+      "kind": "review",
+      "for": "gemini"
     }
   ],
   "focus": [
