@@ -455668,9 +455668,14 @@
           "at": "2026-12-05T18:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T18:33Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4899; pulled repos; beginning verification of J4837 waiting conditions"
         }
       ],
-      "remaining_action": "Verify readiness: Await Chief review and merge of corrected ww2 PR #326 (84bd6fd), then independent picture KEEP/FIX review of all 42 Stuka candidates",
+      "remaining_action": "Inspecting J4837, PR #326 merge state, thread rulings, and WW2 018 picture review evidence",
       "kind": "review",
       "recheck_of": "J4837",
       "due": "2026-12-05T19:31:09+00:00",
@@ -455686,11 +455691,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-05T18:32Z",
+        "at": "2026-12-05T18:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4837 history, PR #326 merge & thread rulings",
+          "Verify picture KEEP/FIX review state & gates",
+          "Update J4837 wait/reopen and finish J4899"
+        ],
+        "note": "Claimed J4899; pulled repos; beginning verification of J4837 waiting conditions"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
