@@ -433918,6 +433918,11 @@
           "at": "2026-12-05T05:14Z",
           "by": "relay",
           "what": "condition verification queued: J4819"
+        },
+        {
+          "at": "2026-12-05T05:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T08:20:00Z"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -433940,10 +433945,12 @@
         "note": "Three reference pins and plan verified. Live zero price seen, but unchanged guard refuses x2 and missing aspect/Ultra ev"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J4815 independent Gemini technical evidence, followed by J4807 independent non-producer Chief decision and merge of HOS PR 928, are required. PR remains OPEN at 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized by this routing decision.",
-        "check_at": "2026-12-05T06:14:58+00:00",
-        "recheck_task": "J4819"
+        "type": "input",
+        "condition": "NOT MET (J4819, 05 Dec 05:16Z). Part 1 done: J4815 (gemini) delivered advisory FIX for HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5, review PR 929 (3 blocking defects). Still unmet: J4807 non-producer Chief decision (J4807 still blocked, hold MET, awaiting Chief reopen and ruling) and merge of HOS PR 928 (still OPEN at 17b277af, unmerged; FIX advice means a revised head is likely needed). Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
+        "check_at": "2026-12-05T08:20:00Z",
+        "last_recheck": "J4819",
+        "checked_at": "2026-12-05T05:16:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
