@@ -451524,13 +451524,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T14:07Z",
-      "eta": "2026-12-05T16:07Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T14:06Z",
-      "result": "",
+      "result": "J4838 condition MET: OWB #1728/#1721, HOS #931/#901, WW2 #322 all merged and on main; records unchanged since merge. Recorded on J4838 hold via wait --recheck J4856 (check_at 20:15Z). Reopen refused for workers; Chief to run: jobs.py reopen J4838 then close it. No live action, no spend.",
       "history": [
         {
           "at": "2026-12-05T14:06Z",
@@ -451561,6 +451561,11 @@
           "at": "2026-12-05T14:08Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: Condition MET recorded on J4838 hold (last_recheck J4856); reopen is Chief-only"
+        },
+        {
+          "at": "2026-12-05T14:08Z",
+          "by": "claudecode",
+          "what": "done: J4838 condition MET: OWB #1728/#1721, HOS #931/#901, WW2 #322 all merged and on main; records unchanged since merge. Recorded on J4838 hold via wait --recheck J4856 (check_at 20:15Z). Reopen refused for workers; Chief to run: jobs.py reopen J4838 then close it. No live action, no spend."
         }
       ],
       "remaining_action": "Chief to release J4838",
