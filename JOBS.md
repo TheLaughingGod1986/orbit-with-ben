@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4807 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4827 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4828 | mini | claimed | gemini | 2026-12-05T10:33Z | review · Verify condition for J4682 |  |
 
 Recently finished:
 
+- J4828 done: Verify condition for J4682 (Condition still unmet at 2026-12-05 08:36Z: HOS PR 916 open at faf8f708 (CI green, 0 reviews/comments; PRs 917/918/919/921 open), no elected non-producer Chief ruling on HOS main (1918a918), HOS desk #694, OWB main, or OWB thread #1353. Claude Chief out until 2026-12-05T12:50:00Z; acting Chief Codex is PR 916 producer. Kept J4682 blocked with wait --recheck J4828 (next check 2026-12-05T13:30:00Z); reported on #1353 (#7435017416).)
 - J4826 done: Verify condition for J4581 (done)
 - J4825 done: Verify condition for J4746 (Condition not met. Read-only CDP 9223 probe 08:05Z: Studio signed in on UC_esArsDKd3GJvOkeO0DUog, no dialog open, but no record or message that Ben re-verified Google since the 14:43Z 4 Dec prompt (being signed in does not clear the sensitive-action re-verify). J4746 kept blocked with a typed input hold, next check 2026-12-05T14:10Z. Probe script: ~/_desk/J4825/probe.py)
 - J4824 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (21 OWB + 9 HOS longs (plus 101 OWB + 39 HOS Shorts; OhdDVA9kWBk 0-view HOS Short omitted); CTR hits vs 4%: OWB 4/21 (6bbbvfCx6zY 6.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), HOS 4/9 (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.2%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%). Commit 243f36f766, studio_reach morning (not 1st), analytics-report rebuilt, board_publish ran.)
@@ -118,4 +118,3 @@ Recently finished:
 - J4820 done: Verify condition for J4659 (done)
 - J4819 done: Verify condition for J4654 (Condition for J4654 NOT MET: J4815 done (gemini advisory FIX, review PR 929), but J4807 still blocked awaiting non-producer Chief ruling and HOS PR 928 still OPEN at 17b277af (unmerged). wait J4654 --type input --recheck J4819 recorded, next check 2026-12-05T08:20Z. No Create, no spend.)
 - J4818 done: Verify condition for J4807 (Condition MET: J4815 (gemini) delivered advisory FIX for HOS PR 928 exact head 17b277af (open, unchanged); evidence PR 929 head 305e3f4a REVIEW.md + desk comment 7431169675 verified on GitHub. reopen J4807 refused to worker (chief kind), so recorded MET via wait J4807 --recheck J4818, check_at 06:30Z. Elected non-producer Chief must run: jobs.py reopen J4807, then rule (FIX path: reopen J4806 with the 3 blocking defects). No merge, Create or spend.)
-- J4817 done: Verify condition for J4581 (J4581 condition still met: link used 2026-12-03T15:37:12Z (J4752); page and private nonce file confirmed gone 2026-12-05T04:0xZ. Reopen refused (Chief-only), so hold re-recorded via wait --recheck J4817 (check 2026-12-05T08:00Z). Elected Chief needs to close J4581. No spend, nothing printed.)
