@@ -455445,9 +455445,14 @@
           "at": "2026-12-05T18:13Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected RSI (Showings 7↓↓/0↓↓, CTR 0↓↓/0↓↓, Views 0↓↓/0↓↓; 5 impr, 0 views at 48h Studio read; YTA curve suppressed) and located master v03 on NAS"
+        },
+        {
+          "at": "2026-12-05T18:14Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified master v03 SHA-256 (744f32b7..., 519.000 s) on NAS and cut three 40 s watch clips (0:00-0:40, 0:40-1:20, 7:59-8:39)"
         }
       ],
-      "remaining_action": "Verifying master SHA-256 and extracting watch clips with retention_autopsy.py clips",
+      "remaining_action": "Watching all three 40 s clips with moving video + audio and recording demonstrated capabilities",
       "due": "2026-12-06T06:04:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -455458,9 +455463,9 @@
       "autopsy": "wiyfRnsTfTY@48h",
       "plain": "Analyse why viewers stayed or left on \"How Isaac Newton Proved Gravity Using the Moon\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T18:13Z",
+        "at": "2026-12-05T18:14Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & funnel",
@@ -455469,7 +455474,7 @@
           "Audit listing, search & T&C",
           "Write autopsy & update learnings"
         ],
-        "note": "Inspected RSI (Showings 7↓↓/0↓↓, CTR 0↓↓/0↓↓, Views 0↓↓/0↓↓; 5 impr, 0 views at 48h Studio read; YTA curve suppressed) a"
+        "note": "Verified master v03 SHA-256 (744f32b7..., 519.000 s) on NAS and cut three 40 s watch clips (0:00-0:40, 0:40-1:20, 7:59-8"
       },
       "taskKeys": [
         "HOS:009"
