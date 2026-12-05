@@ -451381,9 +451381,14 @@
           "at": "2026-12-05T14:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T14:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Await J4857 audit corrections and privacy-reviewed publication of the Chief ruling",
+      "remaining_action": "Await completed audit corrections and Chief acceptance from J4857",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -451407,7 +451412,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX recorded on 5 Dec: audit not accepted; PR 1730 stays unmerged; proposed duration cap rejected. Correction J4857 must return completed evidence for Chief acceptance; ruling d0defe3047 separately awaits Claude Code privacy-reviewed publication. Unrelated holds unchanged.",
+        "condition": "J4857 Chief review on 5 December is FIX; PR 1730 remains unmerged. J4857 must finish the correction scope recorded in its queue history and local ruling fa85f5cbe0 after privacy-reviewed publication, then receive Chief acceptance. Prior ruling d0defe3047 publication remains required. J4746 and all unrelated holds unchanged.",
         "check_at": "2026-12-06T14:00:00Z"
       }
     },
