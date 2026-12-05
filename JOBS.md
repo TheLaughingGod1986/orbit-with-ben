@@ -111,7 +111,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4880 | mini | open | – | – | for codex · review · Packaging panel (codex): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4883 | mini | blocked | claudecode | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
-| J4890 | mini | claimed | gemini | 2026-12-05T18:04Z | studio · First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) |  |
 | J4893 | mini | open | – | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 
@@ -137,6 +136,22 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
+- J4890 done: First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) ("How Did Newton Discover Gravity?" (9ETHUOUH5-A) · History of Science · Short · went live Sat 5 Dec 11:30 London
+At 6 h: views 181 · Studio rank 2 of 10 · shown in feed about 453 (from 162 feed views) · stayed to watch 35.8% · average viewed 53.9%
+Usual for this channel: stayed to watch 29.6%, average viewed 73.5%
+
+Verdict: AHEAD
+  - 181 views at 6 h; the last 10 checked at the same age had 33 (median).
+  - 181 views at 6 h; Studio says the usual for us at this age is 70.
+  - Studio ranks it 2 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.
+
+Observation: 2026-12-05T17:46:42Z-17:48:44Z (6 h 16-18 m after 2026-12-05T11:30:15Z publish; readAt=2026-12-05T17:48Z). Read-only Mini Studio CDP 9224 (Content/Dashboard) & CDP 9460 (Details/Analytics), UCXp7HkBIl1LgaznXuZHJyRg verified, existing tabs reused and restored, 0 edits, no video played, £0. 0 faults (Public, Shorts tab, Notices empty, 0 claims, Not MFK, no age restriction, VIDEO_STATUS_PROCESSED / SD DONE / HD UNKNOWN matching sibling vertical HOS Shorts, Altered Yes, Paid No, Related wiyfRnsTfTY, title/description/tags match PACKAGE_MANIFEST.json). Studio: 181 views at 17:48Z (111 more than usual 9-70 -> typical 70; 180 at 17:47Z), rank 2 of 10, Shorts feed 162 views (55 engaged, 90.0%), YT search 17 (67 impr, 1.5% CTR), Other 2, 62 engaged views, 35.8% stayed / 64.2% swiped, 53.9% avg viewed (0:14 AVD), 6 likes; Shown in feed not displayed. Recorded: 05_Analytics/hos/launch/9ETHUOUH5-A.json (403872515f). Thread #7442560133, HOS desk #7442560439.)
 - J4889 done: Verify condition for J4654 (Condition for J4654 NOT MET: HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, checked on GitHub 17:23Z); J4846 and J4863 independent reviews both advisory FIX (live Flow Image radio -> unknown_controls, guarded still refuses); J4847 non-producer Chief decision blocked. wait J4654 --type input --recheck J4889 recorded, next check 2026-12-05T21:20Z. No Create, no spend.)
 - J4888 done: Verify condition for J4883 (Condition unmet at 17:20Z 5 Dec: J4880 open/unclaimed, codex.md absent on origin/main (cursor.md, gemini.md only); 24 h fallback not until 2026-12-06T16:45Z. J4883 kept blocked; next check 2026-12-05T23:20Z.)
 - J4887 done: Verify condition for J4452 (Condition met: the 120 h point (17:05Z) passed (date -u 17:16Z) and ww2 main dc991ad has no 120 h read of 004 yet. Worker reopen refused, so recorded a date hold with --release-at-time 17:18Z (--recheck J4887); J4452 auto-reopens for the read-only 120 h read + Rule 8. No live change, spend or Ben gate.)
@@ -144,4 +159,3 @@ Carry forward
 - J4884 done: Retention autopsy (7d): "B-29: Why It Cost More Than the Atomic Bomb" (RqYjADxvJy8) (done)
 - J4882 done: Packaging panel (cursor): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs (Single change: give each B one lit hero subject that proves its text (isolated galaxy / dim last star / tiny neutron star vs city), not busy multi-subject plates in the As' bar layout; also T053 title B is factually wrong ('300 million years old').)
 - J4881 done: Packaging panel (gemini): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs (done)
-- J4879 done: Solstice v03: independent lock and packaging decision (Independent DROP decision merged PR1747 bd2466bf9f4d. Third draft still fails opening/scope and cleared-footage readiness; original J4867 cancelled. No script lock, footage KEEP, packaging PASS or follow-on production. 13 privacy tests passed; no spend/live changes.)
