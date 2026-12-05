@@ -453095,9 +453095,14 @@
           "at": "2026-12-05T16:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T16:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish the two completed audit rulings for Chief merge",
+      "remaining_action": "Check the two review branches and existing pull requests",
       "due": "2026-12-06T14:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -453108,8 +453113,11 @@
         "of": 3,
         "at": "2026-12-05T16:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check branches and PR state",
+          "Privacy-review and push both",
+          "Open PRs and hand to Chief"
+        ]
       }
     }
   ],
