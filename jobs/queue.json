@@ -453335,9 +453335,14 @@
           "at": "2026-12-05T16:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T16:15Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Mini ready: HOS 07_Content-Ops/.env present; CDP 9460 up with a Studio tab on HOS video f_-BsKZf8X0 (oEmbed author History of Science); PR #930 open, CI green, live reads not yet done"
         }
       ],
-      "remaining_action": "Verify readiness: Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
+      "remaining_action": "Record J4533 recheck and post the Chief reopen command",
       "kind": "review",
       "recheck_of": "J4533",
       "due": "2026-12-05T17:07:45+00:00",
@@ -453351,12 +453356,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-05T16:14Z",
+        "at": "2026-12-05T16:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Mini can do the live reads",
+          "Record the hold recheck",
+          "Finish and report to Chief"
+        ],
+        "note": "Mini ready: HOS 07_Content-Ops/.env present; CDP 9460 up with a Studio tab on HOS video f_-BsKZf8X0 (oEmbed author Histo"
       }
     }
   ],
