@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4836 | mini | blocked | codex | – | 018 vo · vo · WW2 film 018: narration in Ben's voice (Ju 87 Stuka, script v03 locked) |  |
 | J4837 | mini | open | – | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
 | J4838 | mini | blocked | gemini | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
-| J4839 | mini | open | – | – | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
+| J4839 | mini | claimed | gemini | 2026-12-05T12:11Z | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
 | J4840 | mini | open | – | – | review · Verify condition for J4627 |  |
 
 Recently finished:
