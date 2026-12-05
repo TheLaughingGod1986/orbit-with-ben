@@ -447058,13 +447058,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-05T02:47Z",
-      "eta": "2026-12-05T04:47Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:44Z",
-      "result": "",
+      "result": "PR #1724 (macbook/J4809, commit e3dc3c30d2) open for Chief merge. Fresh Studio reload reads on Orbit CDP 9223 under desk-lock studio via cdp_tabs.reuse_page (channel UC_esArsDKd3GJvOkeO0DUog confirmed, zero new tabs, zero public watch pages) verified BLCuJ4EKic4 -> T3cBBss1F60 (02:58:43Z, desc sha256 fa16300a... matching J4805) and aAUgIGEuPwQ -> c5AdqQsnnys (02:58:52Z, desc sha256 24b9d06a... matching J4805). Updated only relatedVideoId and relatedStatus=set on those two entries in 00_Brand/Channel-Setup/social/UPLOADS.json (preserving all other fields) and added sanitised timestamped receipts 05_Analytics/live_fixes/2026-12-05_J4809_related_reconciliation_receipt.{json,md}. Validated JSON, whitespace, test_email_ratchet.py (8/8 OK), and test_no_private_network.py (5/5 OK). Zero YouTube/Buffer/media edits or spend; J4746 untouched.",
       "history": [
         {
           "at": "2026-12-05T02:44Z",
@@ -447095,6 +447095,11 @@
           "at": "2026-12-05T03:00Z",
           "by": "macbook",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-05T03:04Z",
+          "by": "macbook",
+          "what": "done: PR #1724 (macbook/J4809, commit e3dc3c30d2) open for Chief merge. Fresh Studio reload reads on Orbit CDP 9223 under desk-lock studio via cdp_tabs.reuse_page (channel UC_esArsDKd3GJvOkeO0DUog confirmed, zero new tabs, zero public watch pages) verified BLCuJ4EKic4 -> T3cBBss1F60 (02:58:43Z, desc sha256 fa16300a... matching J4805) and aAUgIGEuPwQ -> c5AdqQsnnys (02:58:52Z, desc sha256 24b9d06a... matching J4805). Updated only relatedVideoId and relatedStatus=set on those two entries in 00_Brand/Channel-Setup/social/UPLOADS.json (preserving all other fields) and added sanitised timestamped receipts 05_Analytics/live_fixes/2026-12-05_J4809_related_reconciliation_receipt.{json,md}. Validated JSON, whitespace, test_email_ratchet.py (8/8 OK), and test_no_private_network.py (5/5 OK). Zero YouTube/Buffer/media edits or spend; J4746 untouched."
         }
       ],
       "remaining_action": "Running JSON, whitespace, and repository privacy checks before opening PR",
