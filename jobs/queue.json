@@ -413503,13 +413503,13 @@
       "stage": "vo",
       "after": "J4433",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-02T20:41Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T16:09Z",
-      "result": "Publication approval required: automatic approval review rejected git push of codex/j4437-hubble-take to owner studio repository as unverified authorization to export review and spend-ledger data; explicitly forbids indirect bypass. Completed local commit 2f682855c0 in /Volumes/MiniWork/scratch/j4437-wt. One take and Scribe done; source and loop on NAS, timing failures documented. No retake. J4438/J4439 remain required and J4423 held.",
+      "result": "Take and measured review recorded on main via PR #1727 (published by J4835, landed by the Chief 5 Dec 15:00Z with both sides of the append-only ledgers kept). J4439 decides the recording and assembly scope from that review.",
       "history": [
         {
           "at": "2026-12-02T16:09Z",
@@ -413610,6 +413610,11 @@
           "at": "2026-12-05T01:27Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T08:00:00Z"
+        },
+        {
+          "at": "2026-12-05T14:47Z",
+          "by": "claude",
+          "what": "done: PR #1727 merged"
         }
       ],
       "remaining_action": "Resolve publication clearance for the saved Hubble take evidence (commit 2f682855c0), then deliver for independent J4438 review",
@@ -413630,15 +413635,7 @@
       },
       "taskKeys": [
         "OWB:031"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Publication clearance remains unmet (verified 2026-12-05T01:35Z by claudecode): local clean commit 2f682855c0 on codex/j4437-hubble-take in /Volumes/MiniWork/scratch/j4437-wt; locked text hash 260547f5... matches; all 9 evidence-recorded NAS hashes (take wav/mp3, TAKE, BILLING, loop2 review, ch00 wav/mp3, stt_raw, words.srt) verified intact. Remote branch and PR absent; jobs/reviews/J4437 and ElevenLabs/AI-spend ledger rows absent from origin/main; PR #1689 still open/unmerged; no publication clearance or Claude Code privacy-review publish job for J4437 in queue; studio thread has no new messages. Prior automatic review rejected export and prohibited bypass. J4438/J4439 depend on delivery; J4423 held. No retake.",
-        "check_at": "2026-12-05T08:00:00Z",
-        "last_recheck": "J4801",
-        "checked_at": "2026-12-05T01:27:58+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4438",
