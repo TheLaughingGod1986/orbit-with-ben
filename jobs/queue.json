@@ -457856,9 +457856,14 @@
           "at": "2026-12-05T22:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T22:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
+      "remaining_action": "Look for a Chief ruling on the Liberty Ships overlap defect",
       "kind": "review",
       "recheck_of": "J4834",
       "due": "2026-12-05T23:00:40+00:00",
@@ -457876,9 +457881,15 @@
         "of": 3,
         "at": "2026-12-05T22:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Look for a Chief ruling on overlap",
+          "Record the hold result",
+          "Report and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
