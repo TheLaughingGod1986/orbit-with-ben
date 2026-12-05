@@ -8,8 +8,8 @@ import { recordPost, setEntryMedia, type BufferChannel, type Ledger, type Plan }
 
 export interface BufferStore {
   load(): Promise<Ledger>;
-  /** postId null removes the channel's entry. */
-  record(plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">, channel: BufferChannel, postId: string | null): Promise<void>;
+  /** postId null removes the channel's entry; `remake` marks it to be sent again by the next check. */
+  record(plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">, channel: BufferChannel, postId: string | null, opts?: { remake?: boolean }): Promise<void>;
   /** Remember the Blob copies behind a video; an empty list forgets them. */
   setMedia(videoId: string, urls: string[]): Promise<void>;
 }
@@ -24,8 +24,8 @@ export function createFileBufferStore(file: string, now: () => Date = () => new 
     async load() {
       return read();
     },
-    async record(plan, channel, postId) {
-      write(recordPost(read(), plan, channel, postId, now()));
+    async record(plan, channel, postId, opts) {
+      write(recordPost(read(), plan, channel, postId, now(), opts?.remake));
     },
     async setMedia(videoId, urls) {
       write(setEntryMedia(read(), videoId, urls));

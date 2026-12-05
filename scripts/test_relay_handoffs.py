@@ -123,9 +123,30 @@ class Publish(unittest.TestCase):
         self.assertEqual(added, ["J0001"])
         argv = run.call_args.args
         self.assertEqual(argv[argv.index("--for") + 1], "claudecode")
+        self.assertIn("--mini-only", argv)
         body = argv[argv.index("--body") + 1]
         for part in ("/scratch/J1", "codex/J1-x", "a5f0ee514b", "PUBLIC", "without force", "parked for Chief: merge PR"):
             self.assertIn(part, body)
+
+    def test_codex_is_told_to_finish_before_requesting_publication(self):
+        for leader in ("codex", "claude"):
+            prompt = cr.authority_prompt("codex", leader)
+            self.assertIn("keep working to completion", prompt)
+            self.assertIn("publish via Claude Code: <worktree> <branch>", prompt)
+            self.assertIn("original job stays held", prompt)
+        self.assertNotIn("publish via Claude Code:", cr.authority_prompt("gemini", "claude"))
+
+    def test_queue_failure_leaves_original_held_for_next_pass(self):
+        original = codex()
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cr, "STUDIO", pathlib.Path(tmp)), \
+                mock.patch.object(cr, "published_already", return_value=False), mock.patch.object(cr, "log"), \
+                mock.patch.object(cr, "jobs_py", return_value=None) as run:
+            path = pathlib.Path(tmp) / "jobs/queue.json"
+            cr.write_json(path, {"jobs": [original]})
+            self.assertEqual(cr.queue_publish_jobs(AT), [])
+            self.assertEqual(cr.queue_publish_jobs(AT), [])
+            self.assertEqual(run.call_count, 2)
+            self.assertEqual(cr.read_json(path)["jobs"], [original])
 
     def test_skips_published_unreadable_and_already_queued(self):
         for there, rows in ((True, None), (None, None), (False, [codex(), {"id": "J9", "publish_key": "owb@a5f0ee514b"}])):
@@ -182,6 +203,28 @@ class Gate(unittest.TestCase):
             self.assertIn("privacy", self.problem(diff=patch(DATA, line)), line)
         for bad in ("", DIFF.replace("index aaa1..bbb2 100644", "new file mode 120000"), DIFF + "Binary files a and b differ\n"):
             self.assertTrue(self.problem(diff=bad))
+
+    def test_engine_speed_is_not_ad_rpm(self):
+        for line in ("reducing P-38 cruise RPM to `~1,600`, leaning fuel mixture out of auto-rich with higher manifold pressure, cutting fuel",
+                     "reducing cruise RPM to **~1,600** with leaned mixture and higher manifold pressure\u2014cutting fuel burn",
+                     "Lindbergh cruise settings (`~1,600` RPM, `~120` \u2192 `~70` gal/hr) with Col. Charles MacDonald's 475th FG",
+                     "\"reduce the standard 2,200 rpm to 1,600, set fuel mixtures to 'auto-lean,' and slightly increase manifold pressures\"",
+                     "engine RPM: 2400", "the engine ran at 1,600 rpm, 70 gal/hr"):
+            self.assertEqual(rh.privacy_problem("+" + line), "", line)
+
+    def test_ad_rpm_and_ambiguous_rpm_are_still_refused(self):
+        for line in ("RPM \u00a34.20", "RPM: $12", "ad RPM was 4.20", "rpm 4", "RPM to 1,600", "cruise RPM to 1,600", "1,600 RPM to 1,800",
+                     "engine RPM 4.20", "engine RPM to \u00a31,600", "engine RPM 1,600 USD", "the engine video RPM 412", "engine film: 1,600 RPM to 412",
+                     "search engine RPM 1,600", "In 2026 RPM 412, engine topic", "engine 2026 RPM to 412", "1,600 views, engine RPM 412",
+                     # mixed clauses
+                     "engine RPM to 1,600; RPM 4.20", "engine RPM to 1,600 and ours was RPM 4.20", "RPM 4.20; engine RPM to 1,600",
+                     "engine RPM to 1,600, then 4.20", "the engine ran at 1,600 rpm, 4.20 each", "engine RPM 1,600, ad RPM 4.20",
+                     "cruise engine RPM to 1,600; revenue 420", "revenue 1,600 rpm engine", "engine RPM 1,600, earnings of 90",
+                     "engine RPM 1,600, payout 90", "engine RPM 1,600, IBAN GB00", "engine RPM 1,600, sort code 00", "engine RPM 1,600 | adsense 9",
+                     "| engine | 1,600 rpm | RPM | 4.20 |", "Engine speed. RPM to 1,600"):
+            self.assertEqual(rh.privacy_problem("+" + line), "a revenue or payment figure", line)
+        self.assertEqual(rh.privacy_problem("+engine RPM to 1,600\n+RPM 4.20"), "a revenue or payment figure")
+        self.assertEqual(rh.privacy_problem("+engine RPM to 1,600, api_key: abcdef123"), "a secret value")
 
     # ---- finding 1: trusted origin
     def test_foreign_or_unknown_origin_is_refused(self):

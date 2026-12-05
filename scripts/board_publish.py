@@ -162,17 +162,41 @@ def _when(s) -> dt.datetime | None:
         return None
 
 
+def slot_files(state: pathlib.Path, name: str) -> list:
+    """(slot, path) for each parallel slot's own file, lowest slot first. Kept copies such as active-before-j3905.json
+    and active-01.json are not slots."""
+    found = ((re.fullmatch(name + r"-(0|[1-9][0-9]*)\.json", p.name, re.A), p) for p in state.glob(f"{name}-*.json"))
+    return sorted((int(m[1]), p) for m, p in found if m)
+
+
+def live_review(at: dt.datetime, state: pathlib.Path, agent: str) -> dict | None:
+    """This Chief's running review in any parallel slot (J4698), by the same checks as chief_relay.active_review:
+    an active file counts only with its own slot's live chief-review lease. active.json is read only when slot 0 has no
+    file of its own, as from before slots existed. The relay runs Chief reviews in one slot at a time."""
+    import chief_relay as relay
+    for slot, path in slot_files(state, "active"):
+        record = _read_json(path)
+        job = record.get("job") if isinstance(record, dict) else None
+        if (job and record.get("slot") == slot and relay._review_live(record, agent, job, at)
+                and relay._slot_runs(slot, agent, job, at, state)):
+            return record
+    record = _read_json(state / "active.json")
+    job = record.get("job") if isinstance(record, dict) else None
+    if (not job or (state / "active-0.json").exists() or record.get("slot", 0) != 0
+            or not relay._review_live(record, agent, job, at)):
+        return None
+    if (any((state / f).exists() for f in ("execution-0.json", "execution.json"))
+            and not relay._slot_runs(0, agent, job, at, state)):
+        return None
+    try:
+        os.kill(int(record.get("pid", 0)), 0)
+        return record if int(record.get("pid", 0)) > 0 else None
+    except (ValueError, TypeError, ProcessLookupError, PermissionError):
+        return None
+
+
 def chief_work(at: dt.datetime, state: pathlib.Path, agent: str, jobs: list) -> dict:
-    active = _read_json(state / "active.json") or {}
-    expires = _when(active.get("expiresAt"))
-    live = bool(active and active.get("agent") == agent and expires and expires > at)
-    if live:
-        try:
-            os.kill(int(active.get("pid", 0)), 0)
-            live = int(active.get("pid", 0)) > 0
-        except (ValueError, TypeError, ProcessLookupError, PermissionError):
-            live = False
-    active = active if live else None
+    active = live_review(at, state, agent)
     inbox = _read_json(state / "inbox.json") or {}
     # A relay started before the visibility upgrade cannot write active.json yet.
     # Observe its actual CLI prompt until that run exits; never infer work from a heartbeat.
@@ -755,6 +779,12 @@ def quick_key(remote=ls_remote) -> str | None:
             parts.append((CHIEF_STATE / name).read_text())
         except OSError:
             parts.append("")
+    for name in ("active", "execution"):  # every parallel slot's own file, not just slot 0's alias
+        for _, path in slot_files(CHIEF_STATE, name):
+            try:
+                parts.append([path.name, path.read_text()])
+            except OSError:
+                parts.append([path.name, ""])
     # Process liveness and lease expiry can change without a queue commit.
     parts.append(chief_work(now(), CHIEF_STATE, (_read_json(CHIEF_STATE / "current.json") or {}).get("agent", ""), [])["active"])
     import chief_relay as relay
