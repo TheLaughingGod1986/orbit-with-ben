@@ -449878,9 +449878,14 @@
           "at": "2026-12-05T10:12Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4839; checking branch codex/j4836-stuka-vo and audio files"
+        },
+        {
+          "at": "2026-12-05T10:13Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified audio_input capability via read_file on ch00.mp3; all SHA-256 hashes (mp3, wav, NARRATION_v03.txt) match MEDIA_MANIFEST_v01.json; reviewed VO_REPORT.md and all 93 Scribe diffs"
         }
       ],
-      "remaining_action": "Probing audio_input capability and verifying VO manifest hashes",
+      "remaining_action": "Listening to full 1458.76 s Stuka narration take (chunks 00-12)",
       "due": "2026-12-06T10:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -449896,9 +449901,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T10:12Z",
+        "at": "2026-12-05T10:13Z",
         "by": "gemini",
         "plan": [
           "Probe audio_input and verify VO hashes",
@@ -449907,7 +449912,7 @@
           "Check flagged lines and chapter joins",
           "Write listening report and hand to Chief"
         ],
-        "note": "Claimed J4839; checking branch codex/j4836-stuka-vo and audio files"
+        "note": "Verified audio_input capability via read_file on ch00.mp3; all SHA-256 hashes (mp3, wav, NARRATION_v03.txt) match MEDIA_"
       },
       "taskKeys": [
         "WW2:018"
