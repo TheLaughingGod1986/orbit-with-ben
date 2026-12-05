@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4804 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4654 via Claude Code after privacy review (3fe8dea3) |  |
 | J4805 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4806 | mini | open | – | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
+| J4807 | any | open (after J4806) | – | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 
 Recently finished:
 

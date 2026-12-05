@@ -1,5 +1,5 @@
 {
-  "next_id": 4807,
+  "next_id": 4808,
   "jobs": [
     {
       "id": "J0001",
@@ -446720,6 +446720,36 @@
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames"
+    },
+    {
+      "id": "J4807",
+      "title": "HOS 011: Independently review guarded still adapter repair",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer review of J4806 guarded Flow still adapter repair at exact commits. Read J4804 ruling and HOS PR 927 preflight evidence. Verify x1, exact 16:9, current model, account/Ultra entitlement and live zero-price readback with fail-closed handling; preserve references, shared lock/accounting, pending-charge and duplicate protections. Inspect full diff/privacy and run regression tests plus zero-Create read-only browser/dry-run validation. No generation or credit spend. Producer cannot approve their own repair. If FIX, reopen J4806 with exact defects and keep J4654 held. If acceptable, current elected Chief merges owner-authored same-repo main PRs only with green checks at checked head and records exact hashes. Then reopen J4654 for original four free stills under its 5 Dec authorization, never before repair merge. No image KEEP, no video release; J4639 independent reference review, accounting and runner approval holds remain. Record ruling and update J4654 dependency hold immediately. Due 5 Dec 08:00Z inherited from original production job.",
+      "ref": "J4804",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4806",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T02:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T02:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review and merge the guarded still repair before resuming images",
+      "due": "2026-12-05T08:00:00Z",
+      "kind": "chief",
+      "plain": "Check the repaired free image controls before anesthesia pictures resume"
     }
   ],
   "focus": [
