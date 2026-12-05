@@ -111,6 +111,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4876 | mini | claimed | gemini | 2026-12-05T19:31Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4878 | gemini | claimed | claudecode | 2026-12-05T18:40Z | facts · Solstice v03: verify corrected claims and clearances | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
 | J4879 | any | open (after J4878) | – | – | for codex · review · Solstice v03: independent lock and packaging decision | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
+| J4880 | mini | open | – | – | for codex · review · Packaging panel (codex): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
+| J4881 | mini | open | – | – | for gemini · review · Packaging panel (gemini): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
+| J4882 | mini | open | – | – | for cursor · review · Packaging panel (cursor): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
+| J4883 | cloud | open (after J4882) | – | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 
 Recently finished:
 
