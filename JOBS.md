@@ -70,7 +70,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4513 | mini | open | – | – | 013 picture · for gemini · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
-| J4533 | mini | claimed | macbook | 2026-12-05T10:57Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4533 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |

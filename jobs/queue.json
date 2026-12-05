@@ -422287,13 +422287,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-05T09:57Z",
-      "eta": "2026-12-05T10:57Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-03T04:35Z",
-      "result": "",
+      "result": "needs mini: records-only audit complete in HOS PR #930 (00_Brand/Channel-Setup/audits/live_fixes/2026-12-05_J4533.md, lint:package PASS, check_all.sh ALL CHECKS PASS, 0 immediate live fixes found across 86 videos / 57 active from 5 Dec 06:40Z snapshot + J3501/J4275/J4497/J4587/J4589/J4675 receipts). Live Mini verification still owed (MacBook has no HOS 07_Content-Ops/.env and MacBook CDP 9222 is signed into Field Order History UCu94mInMFosxu3W0H6jlI6Q, not HOS UCXp7HkBIl1LgaznXuZHJyRg; zero public watch/Shorts pages opened): run Mini Data API + channel:audit + read-only Studio CDP 9460 on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A (airs 5 Dec 11:30Z), 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, then merge PR #930 (as J2903 PR #598). Pin --mini-only if reopening so MacBook does not re-claim via CDP 9222.",
       "history": [
         {
           "at": "2026-12-03T04:35Z",
@@ -422399,6 +422399,11 @@
           "at": "2026-12-05T10:06Z",
           "by": "macbook",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-05T10:06Z",
+          "by": "macbook",
+          "what": "blocked: needs mini: records-only audit complete in HOS PR #930 (00_Brand/Channel-Setup/audits/live_fixes/2026-12-05_J4533.md, lint:package PASS, check_all.sh ALL CHECKS PASS, 0 immediate live fixes found across 86 videos / 57 active from 5 Dec 06:40Z snapshot + J3501/J4275/J4497/J4587/J4589/J4675 receipts). Live Mini verification still owed (MacBook has no HOS 07_Content-Ops/.env and MacBook CDP 9222 is signed into Field Order History UCu94mInMFosxu3W0H6jlI6Q, not HOS UCXp7HkBIl1LgaznXuZHJyRg; zero public watch/Shorts pages opened): run Mini Data API + channel:audit + read-only Studio CDP 9460 on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A (airs 5 Dec 11:30Z), 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, then merge PR #930 (as J2903 PR #598). Pin --mini-only if reopening so MacBook does not re-claim via CDP 9222."
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
@@ -422423,7 +422428,12 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "hold": {
+        "type": "input",
+        "condition": "needs mini: records-only audit complete in HOS PR #930 (00_Brand/Channel-Setup/audits/live_fixes/2026-12-05_J4533.md, lint:package PASS, check_all.sh ALL CHECKS PASS, 0 immediate live fixes found across 86 videos / 57 active from 5 Dec 06:40Z snapshot + J3501/J4275/J4497/J4587/J4589/J4675 receipts). Live Mini verification still owed (MacBook has no HOS 07_Content-Ops/.env and MacBook CDP 9222 is signed into Field Order History UCu94mInMFosxu3W0H6jlI6Q, not HOS UCXp7HkBIl1LgaznXuZHJyRg; zero public watch/Shorts pages opened): run Mini Data API + channel:audit + read-only Studio CDP 9460 on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A (airs 5 Dec 11:30Z), 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, then merge PR #930 (as J2903 PR #598). Pin --mini-only if reopening so MacBook does not re-claim via CDP 9222.",
+        "check_at": "2026-12-05T16:06:30+00:00"
+      }
     },
     {
       "id": "J4534",
