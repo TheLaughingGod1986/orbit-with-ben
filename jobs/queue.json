@@ -446808,13 +446808,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T02:52Z",
-      "eta": "2026-12-05T04:52Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
-      "result": "",
+      "result": "Repair candidate delivered in HOS PR 928 at 17b277af6dbf00fea3d12b96bfa35a71fea386e5; 75 regressions and full check_all pass, offline browser x2 correction and live fail-closed x2 probe verified. No core changes, no Create or credits. J4807 independent non-producer review and merge required; J4654 remains held; producer makes no PASS or merge.",
       "history": [
         {
           "at": "2026-12-05T02:34Z",
@@ -446870,6 +446870,11 @@
           "at": "2026-12-05T03:00Z",
           "by": "codex",
           "what": "step 4 of 4 done: Repair published at HOS commit 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Full repository checks pass; 75 regressions and offline browser test pass. Zero generation or credit use; J4654 remains held for J4807."
+        },
+        {
+          "at": "2026-12-05T03:00Z",
+          "by": "codex",
+          "what": "done: Repair candidate delivered in HOS PR 928 at 17b277af6dbf00fea3d12b96bfa35a71fea386e5; 75 regressions and full check_all pass, offline browser x2 correction and live fail-closed x2 probe verified. No core changes, no Create or credits. J4807 independent non-producer review and merge required; J4654 remains held; producer makes no PASS or merge."
         }
       ],
       "remaining_action": "Handing the completed repair to independent review before production resumes",
@@ -446891,7 +446896,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/928"
     },
     {
       "id": "J4807",
