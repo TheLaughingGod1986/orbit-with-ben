@@ -288921,6 +288921,11 @@
           "at": "2026-12-05T10:45Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: completed specialist 6 fps / 12 fps review of HOS 013 pass-1 rows 56-62, 64-66 per Chief 5 Dec 09:50Z capability ruling (OWB PR #1729 jobs/reviews/J3178/REVIEW.md; HOS desk #694 comment 7436679465 with 4-defect montage; NAS archive_v01_pass1/sheets/j3178_6fps/). Verified 11/11 Batch 12-14 SHA-256 & prompt_sha256 match. Recommending KEEP on 6 rows (56, 57, 59, 60, 62, 66) and RETAKE on 4 rows (58 duplicate white quill spawn 0.500-0.833s [face exit 3.833-4.250s clean]; 61 blossom vanish/pea-pod morph 4.583-4.917s; 64 Spencer jams quill behind hip 3.333-5.083s; 65 gold-keyhole pull-out 4.167-4.583s + lock-plate shear & key lifting lid 6.917-7.542s). REVIEW_STATE.json (48 KEEP, 8 RETAKE) and raw ledger/receipts untouched; £0 / 0 credits. Return to elected Chief for explicit per-row marks, J2529 closure ruling, PR #1729 merge, and J3178 closure."
+        },
+        {
+          "at": "2026-12-05T11:45Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for elected Chief explicit per-row marks on rows 56-62, 64-66, J2529 closure decision, OWB PR #1729 merge, and J3178 closure",
@@ -288954,7 +288959,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "escalated_at": "2026-12-05T11:45Z"
     },
     {
       "id": "J3179",
@@ -450490,6 +450496,11 @@
           "at": "2026-12-05T10:52Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T11:45Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the catalogue cleanup, then review and merge the corrected Stuka picture records",
@@ -450516,7 +450527,8 @@
         "type": "dependency",
         "condition": "Chief ruling FIX: PR 326 head 8ce31b8590 is not approved for merge. Wait for J4844 to remove four historical postal-address fields and prevent reimport, then Chief reviews the new exact head and CI before merging. Independent picture KEEP remains separate; J4837 stays held.",
         "check_at": "2026-12-05T14:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T11:45Z"
     },
     {
       "id": "J4844",
