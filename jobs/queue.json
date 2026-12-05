@@ -456545,6 +456545,11 @@
           "at": "2026-12-05T20:48Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
+        },
+        {
+          "at": "2026-12-05T21:22Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "RETURN FOR CORRECTION recorded on main in PR #1753. Await repair J4911, then independent QA J4912; no replacement approval.",
@@ -456572,7 +456577,8 @@
         "type": "dependency",
         "condition": "Chief ruling merged in PR #1753: J4911 must correct titles and resolve Marly word failure, then J4912 independently reviews exact candidates. No release approval.",
         "check_at": "2026-12-06T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T21:22Z"
     },
     {
       "id": "J4908",
