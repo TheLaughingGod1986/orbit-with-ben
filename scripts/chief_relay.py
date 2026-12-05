@@ -1133,7 +1133,7 @@ def queue_publish_jobs(at: dt.datetime) -> list:
             continue
         brief = relay_handoffs.publish_job(req)
         r = jobs_py("add", "--title", brief["title"], "--needs", "mini", "--body", brief["body"], "--by", "relay",
-                    "--for", RECORDS_AGENT, "--kind", "assembly", "--repo", req["repo"], "--eta", "30",
+                    "--for", RECORDS_AGENT, "--mini-only", "--kind", "assembly", "--repo", req["repo"], "--eta", "30",
                     "--action", brief["action"], "--publish-key", relay_handoffs.publish_key(req))
         if r is not None and r.returncode == 0:
             added.append(job["id"])
@@ -1448,7 +1448,15 @@ def authority_prompt(agent: str, leader: str | None, repo: str | None = None) ->
     guest = bool(repo and repo != channels.default())
     order = ("24 Nov 2026 (Grok Bot on a £20 plan): Claude -> Codex -> Gemini -> Grok" if guest
              else "26 Oct 2026, reordered 9 Nov and 24 Nov 2026: Claude -> Codex -> Gemini -> Grok")
-    return (CHIEF_AUTHORITY if agent == leader else WORKER_AUTHORITY).format(agent=agent, order=order)
+    text = (CHIEF_AUTHORITY if agent == leader else WORKER_AUTHORITY).format(agent=agent, order=order)
+    if agent == "codex":
+        text += """
+If sandbox review refuses a git push, keep working to completion on your named local branch.
+Once the work is finished and committed, block with this exact reason, using the absolute worktree path:
+  publish via Claude Code: <worktree> <branch>
+The relay queues a separate privacy-reviewed publication for Claude Code on the Mini.
+The original job stays held for the Chief to check its deliverable; publication grants no protected approval."""
+    return text
 
 
 def cloud_chief(who) -> bool:

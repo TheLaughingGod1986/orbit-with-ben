@@ -9,6 +9,10 @@ day, the 06:40 analytics snapshot didn't run, and the relay itself (run from the
 
 Safe by design. It only:
   1. clears caches that rebuild themselves (Homebrew, npm, pip, uv) and prunes stale git worktree records;
+     and deletes Gemini's own session records once nothing in them has changed for 7 days (Ben, 3 Dec 2026: "Yes, add
+     it"): the saved conversation, and the transcript and copies of viewed files Gemini keeps in .system_generated.
+     What Gemini made or was given (scratch/, uploads, generated pictures) stays, and so does every session that a
+     tracked file in a channel checkout names (reviews cite them as evidence);
   2. removes temporary worktrees under /tmp or /private/tmp that are clean and hold nothing that isn't pushed;
   3. unblocks each shared checkout's pull: untracked files that main also has move to ~/_desk/rescue/<date>/<repo>/
      (same paths, kept); edits to tracked files go into a named `git stash` (kept, not dropped); local commits that
@@ -16,7 +20,8 @@ Safe by design. It only:
      origin/main only after that push succeeded;
   4. lists the biggest folders, so render scratch can be moved to the NAS by the usual rule (AGENTS.md "Render
      scratch" and "NAS archive": rsync, sha256 on both sides, delete locally only on a full match). It never moves
-     or deletes media itself and never touches the NAS.
+     or deletes film media or render scratch itself (Gemini's .system_generated copies above are the only media it
+     deletes) and never touches the NAS.
 
   python3 scripts/mini_repair.py            # dry run: what it would do
   python3 scripts/mini_repair.py --apply    # do it
@@ -32,9 +37,12 @@ import datetime as dt
 import json
 import os
 import pathlib
+import re
 import shutil
+import stat
 import subprocess
 import sys
+import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import channels  # noqa: E402
@@ -73,6 +81,107 @@ def cache_steps() -> list:
     if shutil.which("uv"):
         steps.append(("uv cache", ["uv", "cache", "clean"]))
     return steps
+
+
+# ---- 1b. Gemini's old session records ----
+
+SESSION_KEEP_DAYS = 7
+SESSION_ID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
+SESSION_DB = re.compile(rf"({SESSION_ID.pattern})\.db(-wal|-shm)?")
+
+
+def _real_dir(p: pathlib.Path) -> bool:
+    return p.is_dir() and not p.is_symlink()
+
+
+def _newest(paths) -> float:
+    """The latest change anywhere in these files and folders, links not followed. An unreadable one counts as now."""
+    newest = 0.0
+    try:
+        for p in paths:
+            st = os.lstat(p)
+            newest = max(newest, st.st_mtime)
+            if stat.S_ISDIR(st.st_mode):
+                newest = max(newest, _newest([e.path for e in os.scandir(p)]))
+    except OSError:
+        return time.time()
+    return newest
+
+
+def _mb(paths) -> float:
+    total = 0
+    for p in paths:
+        files = [p] if not p.is_dir() else [pathlib.Path(d, f) for d, _, fs in os.walk(p) for f in fs]
+        for f in files:
+            try:
+                total += os.lstat(f).st_size
+            except OSError:
+                pass
+    return total / 1024 ** 2
+
+
+def sessions(base: pathlib.Path) -> dict:
+    """{session id: (what may be deleted, everything that counts towards its age)}."""
+    out = {}
+    conv, brain = base / "conversations", base / "brain"
+    if _real_dir(conv):
+        for p in conv.iterdir():
+            m = SESSION_DB.fullmatch(p.name)
+            if m and p.is_file() and not p.is_symlink():
+                drop, seen = out.setdefault(m.group(1), ([], []))
+                drop.append(p)
+                seen.append(p)
+    if _real_dir(brain):
+        for p in brain.iterdir():
+            if SESSION_ID.fullmatch(p.name) and _real_dir(p):
+                drop, seen = out.setdefault(p.name, ([], []))
+                seen.append(p)
+                if _real_dir(p / ".system_generated"):
+                    drop.append(p / ".system_generated")
+    return {k: v for k, v in out.items() if v[0]}
+
+
+def cited_sessions(repos) -> set | None:
+    """Every session-like id in the checkouts' tracked files, or None when one can't be read (then nothing goes)."""
+    found = set()
+    for repo in repos:
+        if not (repo / ".git").exists():
+            continue
+        r = git(repo, "grep", "-ohIE", SESSION_ID.pattern)
+        if r.returncode not in (0, 1):  # 1 = no match
+            return None
+        found.update(r.stdout.split())
+    return found
+
+
+def prune_sessions(apply: bool, base: pathlib.Path | None = None, repos=None) -> list:
+    base = base or HOME / ".gemini" / "antigravity-cli"
+    if base.is_symlink():
+        return ["Gemini sessions: folder is a link: left alone"]
+    cutoff = time.time() - SESSION_KEEP_DAYS * 86400
+    old = {k: v for k, v in sessions(base).items() if _newest(v[1]) < cutoff}
+    if not old:
+        return []
+    cited = cited_sessions(REPOS if repos is None else repos)
+    if cited is None:
+        return ["Gemini sessions: couldn't read which ones the records cite: left alone"]
+    kept = sorted(set(old) & cited)
+    gone, mb, failed = 0, 0.0, 0
+    for sid in sorted(set(old) - cited):
+        drop, seen = old[sid]
+        if _newest(seen) >= cutoff:  # picked up again since the scan
+            continue
+        size = _mb(drop)
+        if apply:
+            try:
+                for p in drop:
+                    shutil.rmtree(p) if p.is_dir() else p.unlink()
+            except OSError:
+                failed += 1
+                continue
+        gone, mb = gone + 1, mb + size
+    return [f"Gemini sessions older than {SESSION_KEEP_DAYS} days: {'deleted' if apply else 'would delete'} {gone} "
+            f"({mb:,.0f} MB), kept {len(kept)} that the records cite" + (f", {failed} failed" if failed else "")]
 
 
 # ---- 2. temporary worktrees ----
@@ -214,7 +323,7 @@ def biggest(roots=("/private/tmp", str(HOME)), n: int = 12) -> list:
 
 def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True) -> dict:
     today = dt.date.today().isoformat()
-    report = {"before_mb": free_mb(), "caches": [], "worktrees": [], "checkouts": [], "biggest": []}
+    report = {"before_mb": free_mb(), "caches": [], "sessions": [], "worktrees": [], "checkouts": [], "biggest": []}
     if do_caches:
         for name, cmd in cache_steps():
             if apply:
@@ -223,6 +332,10 @@ def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True) -
                 report["caches"].append(f"{name}: {'ok' if r.returncode == 0 else 'failed'} (+{free_mb() - before} MB)")
             else:
                 report["caches"].append(f"{name}: would run {' '.join(cmd)}")
+        try:
+            report["sessions"] = prune_sessions(apply)
+        except Exception as e:  # never let it stop the checkout repair below
+            report["sessions"] = [f"Gemini sessions: failed ({e.__class__.__name__}: {e})"]
     repos = REPOS if repos is None else repos  # [] = caches only (the weekly clean, Ben 9 Nov 2026)
     for repo in repos:
         if not (repo / ".git").exists():
@@ -249,14 +362,15 @@ def main(argv=None) -> int:
     ap.add_argument("--apply", action="store_true", help="do it (default: dry run)")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--caches-only", action="store_true",
-                    help="only clear caches that rebuild themselves (the relay's weekly clean); checkouts untouched")
+                    help="only clear caches that rebuild themselves and Gemini's old session records (the relay's "
+                         "weekly clean); checkouts untouched")
     a = ap.parse_args(argv)
     rep = repair(a.apply, repos=[], scan=False) if a.caches_only else repair(a.apply)
     if a.json:
         print(json.dumps(rep, indent=1))
         return 0
     print(f"{'Done' if a.apply else 'Dry run'}: {rep['before_mb']:,} MB free before, {rep['after_mb']:,} MB after.")
-    for k in ("caches", "worktrees"):
+    for k in ("caches", "sessions", "worktrees"):
         for line in rep[k]:
             print(f"  {k[:-1]}: {line}")
     for c in rep["checkouts"]:
