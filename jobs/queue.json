@@ -453686,7 +453686,7 @@
     {
       "id": "J4877",
       "title": "Solstice v03: fix opening and clear literal footage",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Apply jobs/reviews/J4870/REVIEW.md to exact v02 PR1738 and Gemini PR1739. Write v03, preserving prior drafts. Fix the spoken opening, geographic/date scope, timing, description, credits and metadata; clear literal footage before lock. No spend, generation, TTS or live change. Bounded search: 20 minutes total active investigation, at most three candidates per gap; record attempts and never reset on resume. Release at a clean point if the run limit approaches. If sources fail, revise to cleared material and flag all changed claims, or recommend dropping the event. Provide a phone-size packaging mock-up for the later independent panel (code/local imagery only). Deliver exact commit and evidence by 6 December 18:00 UTC. No script lock, KEEP or PASS; dependent Gemini and independent reviewer decide. Readiness cutoff remains 9 December.\n",
       "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742",
@@ -453706,12 +453706,26 @@
           "at": "2026-12-05T16:27Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T16:28Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Original draft author handles corrections; J4879 reserved to non-author Codex to preserve independence."
         }
       ],
       "remaining_action": "Revise the script and resolve the two footage gaps",
       "due": "2026-12-06T18:00:00Z",
       "kind": "script",
-      "plain": "Fixing the solstice Short opening and finding matching footage"
+      "plain": "Fixing the solstice Short opening and finding matching footage",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "claudecode",
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J4878",
