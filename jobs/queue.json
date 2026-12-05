@@ -456387,9 +456387,14 @@
           "at": "2026-12-05T21:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T21:06Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Demonstrated native audio_input on exact NAS WAV and two-cycle loop WAV."
         }
       ],
-      "remaining_action": "OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy",
+      "remaining_action": "Reading J4432/J4433/J4438/J4439/J4903 docs and verifying all NAS artifact hashes",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -456398,12 +456403,21 @@
       "plain": "Listen to the revised Hubble narration and explain what still needs fixing",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T21:04Z",
+        "of": 5,
+        "at": "2026-12-05T21:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Record audio capability & read J4432/J4433/J4438/J4439/J4903",
+          "Verify all artifact hashes & waveform timings",
+          "Independently listen to v03 WAV and 2-cycle loop",
+          "Resolve all rubric items & craft concrete remedy",
+          "Write independent review PR, post report & park for Chief"
+        ],
+        "note": "Demonstrated native audio_input on exact NAS WAV and two-cycle loop WAV."
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4907",
