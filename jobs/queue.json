@@ -288891,9 +288891,14 @@
           "at": "2026-12-05T10:35Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-05T10:36Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 11/11 Batch 12-14 NAS archive SHA-256 hashes and prompt_sha256 against BATCH_12/13/14_RECEIPT.json and part-05/06_plates_v02.json; all 10 unresolved clips are 1280x720 24fps"
         }
       ],
-      "remaining_action": "Verify archive SHA-256 hashes against BATCH_12/13/14 receipts and read locked part-05/06 plate boards and prompts",
+      "remaining_action": "Extract 6 fps (every 4th frame at 24 fps) numbered contact sheets for rows 56-60 and inspect them",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -288909,9 +288914,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T10:35Z",
+        "at": "2026-12-05T10:36Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and locked prompts",
@@ -288919,7 +288924,8 @@
           "Extract and review 6fps sheets rows 61-62 and 64-66",
           "Write J3178 review report and commit",
           "Post HOS desk report and hand to Chief"
-        ]
+        ],
+        "note": "Verified 11/11 Batch 12-14 NAS archive SHA-256 hashes and prompt_sha256 against BATCH_12/13/14_RECEIPT.json and part-05/"
       },
       "taskKeys": [
         "HOS:013"
