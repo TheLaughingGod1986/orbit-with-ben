@@ -89,7 +89,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
-| J4687 | mini | blocked | claudecode | – | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
@@ -103,6 +102,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4795 | mini | blocked | gemini | – | 012 vo · qa · WW2:012 Liberty Ships v03 VO: independent direct audio_input listening review | J4794; ww2-channel PR #316; liberty_vo_v03.wav 775ad525 |
+| J4798 | mini | open | – | – | 015 upload · studio · WW2 015 Higgins Boat: move the Private schedule to Sat 5 Dec 17:00 London (Ben's OK) |  |
+| J4799 | mini | open | – | – | for gemini · studio · Board down (Vercel 402): read which limit stopped studio-kanban and what is using it |  |
 
 Recently finished:
 

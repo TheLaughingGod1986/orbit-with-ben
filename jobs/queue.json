@@ -1,5 +1,5 @@
 {
-  "next_id": 4798,
+  "next_id": 4800,
   "jobs": [
     {
       "id": "J0001",
@@ -436661,13 +436661,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T01:24Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-04T01:24Z",
-      "result": "Waiting for: 48-hour lane check window opens 6 Dec 17:00Z (48 hours before launch)",
+      "result": "Done by the Chief (claude) 5 Dec 01:20Z: launch-day lane check green for the move to Sat 5 Dec (0.29/day real, no 100k+, hook clear); scores.json WW2:015. If the date stays Tue 8 Dec, the Chief sweep's 2-day check covers it.",
       "history": [
         {
           "at": "2026-12-04T01:24Z",
@@ -436688,6 +436688,11 @@
           "at": "2026-12-04T01:24Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
+        },
+        {
+          "at": "2026-12-05T01:19Z",
+          "by": "claude",
+          "what": "done: Done by the Chief (claude) 5 Dec 01:20Z: launch-day lane check green for the move to Sat 5 Dec (0.29/day real, no 100k+, hook clear); scores.json WW2:"
         }
       ],
       "remaining_action": "Higgins Boat lane check: 48 hours before and launch morning",
@@ -436701,12 +436706,6 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "48-hour lane check window opens 6 Dec 17:00Z (48 hours before launch)",
-        "check_at": "2026-12-06T17:00:00Z",
-        "release": "auto"
       }
     },
     {
@@ -446054,6 +446053,67 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4798",
+      "title": "WW2 015 Higgins Boat: move the Private schedule to Sat 5 Dec 17:00 London (Ben's OK)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, chat 5 Dec 2026 ~01:10Z: \"Higgins film I'm ok for it to go live Saturday\". That is his OK for Sat 5 Dec 17:00 London, the slot J4601's watch card offered (\"Sat 5 Dec 17:00 London if you OK it by about 12:00 Sat, else Tue 8 Dec\"). Chief launch-day lane check 5 Dec 01:20Z: green (0.29 real English longs a day, no 100k+ channel), hook check clear (scores.json WW2:015 laneChecks). The board is down (Vercel 402), so this job carries the OK.\nFY9D-R2ORPo is Private, scheduled 2026-12-08T17:00:00Z (J4629, J4648). Never touch a public video. AGENTS.md lesson 8: reload first and read what is live.\n1. Fresh reload (Studio or Data API): still Private, publishAt 2026-12-08T17:00:00Z, title/description/thumbnail as J4648 read them. If anything differs from that read, Ben changed it: keep his version and only move the date.\n2. Set publishAt to 2026-12-05T17:00:00Z (17:00 London). Change nothing else (title, thumbnail, end screen, captions, AI-use Yes, playlist).\n3. Fresh reload and read back: Private, publishAt 2026-12-05T17:00:00Z, the rest unchanged. Record it on the thread.\n4. Records: ww2-channel 02_Video-Projects/015_*/status.json air 2026-12-05, release.publishAt and next; UPLOADS register; move any Buffer/Facebook mirror of the long to match; move J4649's hold check_at to 2026-12-05T17:05:00Z (launch check, sourced pinned comment, 48 h read). Short 015-S1 keeps its own slot (it now airs after the long, which is the order we want); record its slot.\n5. Deadline: if the move is not read back by 16:00Z, leave it on Tue 8 Dec 17:00, say so on the thread and park for the Chief. If Ben asks for a change to the cut before 17:00, move it back to 2026-12-08T17:00:00Z.",
+      "ref": "",
+      "film": "015",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T01:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T01:19Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 015 Higgins Boat: move the Private schedule to Sat 5 Dec 17:00 London (Ben's OK)",
+      "due": "2026-12-05T12:00:00Z",
+      "kind": "studio",
+      "plain": "Move the Higgins Boat film so it goes live today, Saturday, at 5pm, as Ben asked"
+    },
+    {
+      "id": "J4799",
+      "title": "Board down (Vercel 402): read which limit stopped studio-kanban and what is using it",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "The board (studio-kanban.vercel.app) answers every page with 402 'Payment required: DEPLOYMENT_DISABLED' since at least 5 Dec 01:15Z; Vercel project studio-kanban, team ben's projects (Hobby plan). Ben could not find the Higgins watch card because of this. The cloud Vercel connector may not unpause it (403). In the Mini's signed-in browser, read-only: open the Vercel dashboard for the team, say which limit or notice stopped the project (Usage page: edge requests, function invocations, CPU, data transfer) and what is using it (which path: /api/checks polling, board-data, watch files). Never upgrade, add a card, buy anything or change billing: that is Ben's call. Report the numbers on the thread and park for the Chief with a proposal to cut the usage (e.g. slower polling, cache headers).",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T01:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T01:19Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Board down (Vercel 402): read which limit stopped studio-kanban and what is using it",
+      "due": "2026-12-05T12:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Find out why the studio board has been switched off and what is using up its free allowance"
     }
   ],
   "focus": [
