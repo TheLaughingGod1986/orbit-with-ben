@@ -1,5 +1,5 @@
 {
-  "next_id": 4886,
+  "next_id": 4888,
   "jobs": [
     {
       "id": "J0001",
@@ -337623,6 +337623,11 @@
           "at": "2026-12-05T09:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T15:15:00Z"
+        },
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J4886"
         }
       ],
       "remaining_action": "Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
@@ -337647,10 +337652,11 @@
       "hold": {
         "type": "input",
         "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4832 read-only probe at 2026-12-05T09:1xZ (CDP /json/list): the only tab on 9224 is studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg (History of Science); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview) beside Flow. Fifth failed recheck: needs a Chief ruling to switch 9224 to Field Order History or authorise 9222. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-05T15:15:00Z",
+        "check_at": "2026-12-05T18:11:36+00:00",
         "last_recheck": "J4832",
         "checked_at": "2026-12-05T09:09:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4886"
       }
     },
     {
@@ -414946,6 +414952,11 @@
           "at": "2026-12-04T09:48Z",
           "by": "claude",
           "what": "result updated"
+        },
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J4887"
         }
       ],
       "remaining_action": "Take the five-day read of the torpedo film, then decide under Rule 8",
@@ -414971,8 +414982,9 @@
       "hold": {
         "type": "date",
         "condition": "Rule 8 ruling (Chief stand-in, claude, 4 Dec; ww2 PR #302 merged): +79 h shows 6 Search impressions, 0 Suggested/Browse, 0 views; nothing to change on the live video. Retry the read at 120 h (Sat 5 Dec 17:05Z) ahead of the 7-day read (Mon 7 Dec 17:05Z, J4101).",
-        "check_at": "2026-12-05T17:05:00Z",
-        "release": "manual"
+        "check_at": "2026-12-05T18:11:36+00:00",
+        "release": "manual",
+        "recheck_task": "J4887"
       }
     },
     {
@@ -433541,13 +433553,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T22:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:32Z",
-      "result": "Waiting for: Higgins Boat FY9D-R2ORPo is scheduled Private for 2026-12-08T17:00:00Z (verified via fresh Data API at 2026-12-03T22:09:56Z); launch check, sourced pinned comment, 48h read queue and rule-12 handoff start at 2026-12-08T17:05:00Z once Public normally.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:32Z",
@@ -433583,32 +433595,20 @@
           "at": "2026-12-05T01:28Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-05T17:05:00Z"
+        },
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-05T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "At 2026-12-05T17:05:00Z verify FY9D-R2ORPo Public normally, processing/thumbnail/captions, post+pin sourced question comment, update records, queue 48h read for Mon 7 Dec 17:05Z and rule-12 review",
       "due": "2026-12-08T17:05:00Z",
       "kind": "studio",
       "plain": "Check the Higgins Boat launch and add its viewer question",
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-12-03T22:10Z",
-        "by": "gemini",
-        "plan": [
-          "Verify live FY9D-R2ORPo schedule via API",
-          "Record release-at-time hold for 8 Dec 17:05 UTC and post thread note"
-        ],
-        "note": "Fresh YouTube Data API read at 2026-12-03T22:09:56Z confirmed FY9D-R2ORPo (UCu94mInMFosxu3W0H6jlI6Q, Field Order History"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Higgins Boat FY9D-R2ORPo moved from 2026-12-08T17:00:00Z to Sat 5 Dec 2026 17:00 London (2026-12-05T17:00:00Z) in J4798 on Ben's OK (verified Private + scheduled via fresh Data API and Studio 9222 hard reload); launch check, sourced pinned comment, 48h read queue (for Mon 7 Dec 17:05Z) and rule-12 handoff start at 2026-12-05T17:05:00Z once Public normally.",
-        "check_at": "2026-12-05T17:05:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4650",
@@ -447933,13 +447933,13 @@
       "stage": "",
       "after": "J4803",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-05T03:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T03:11Z",
-      "result": "Waiting for: B-29 thumbnail test reaches seven completed days at 2026-12-05T17:00:21Z; start its fresh read five minutes later. Time only releases the read, never a test stop.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T03:11Z",
@@ -447960,26 +447960,17 @@
           "at": "2026-12-05T03:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T17:05:00Z"
+        },
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-05T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read fresh test and post-change evidence after B-29 reaches seven days",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
-      "plain": "Check the five war films again and decide which packaging needs attention",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T03:12Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "B-29 thumbnail test reaches seven completed days at 2026-12-05T17:00:21Z; start its fresh read five minutes later. Time only releases the read, never a test stop.",
-        "check_at": "2026-12-05T17:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Check the five war films again and decide which packaging needs attention"
     },
     {
       "id": "J4812",
@@ -454351,6 +454342,68 @@
       "remaining_action": "Apply the packaging decision, correct the three designs and complete the audit evidence",
       "kind": "thumb",
       "plain": "Improving the Webb, space lifetime and neutron star thumbnails and completing their audit"
+    },
+    {
+      "id": "J4886",
+      "title": "Verify condition for J3648",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3648: Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4832 read-only probe at 2026-12-05T09:1xZ (CDP /json/list): the only tab on 9224 is studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg (History of Science); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview) beside Flow. Fifth failed recheck: needs a Chief ruling to switch 9224 to Field Order History or authorise 9222. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3648 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T17:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
+      "kind": "review",
+      "recheck_of": "J3648",
+      "due": "2026-12-03T12:05:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4887",
+      "title": "Verify condition for J4452",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4452: Rule 8 ruling (Chief stand-in, claude, 4 Dec; ww2 PR #302 merged): +79 h shows 6 Search impressions, 0 Suggested/Browse, 0 views; nothing to change on the live video. Retry the read at 120 h (Sat 5 Dec 17:05Z) ahead of the 7-day read (Mon 7 Dec 17:05Z, J4101).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4452 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T17:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T17:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Take the five-day read of the torpedo film, then decide under Rule 8",
+      "kind": "review",
+      "recheck_of": "J4452",
+      "due": "2026-12-05T18:11:36+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
