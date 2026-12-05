@@ -433894,9 +433894,14 @@
           "at": "2026-12-05T03:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
+        },
+        {
+          "at": "2026-12-05T03:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
         }
       ],
-      "remaining_action": "Waiting for independent review and merge of the repaired free image controls",
+      "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -433917,11 +433922,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Unmet at 2026-12-05T03:20Z: HOS PR 928 still OPEN and unmerged at head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 with zero reviews; J4807 independent non-producer review still blocked for Chief (Gemini under valid delegation or non-producer elected Chief). Four stills unmade; J4639 and all other holds unchanged; no Create or spend.",
-        "check_at": "2026-12-05T08:20:09Z",
-        "last_recheck": "J4812",
-        "checked_at": "2026-12-05T03:14:26+00:00",
-        "checked_by": "claudecode"
+        "condition": "J4815 independent Gemini technical evidence, followed by J4807 independent non-producer Chief decision and merge of HOS PR 928, are required. PR remains OPEN at 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized by this routing decision.",
+        "check_at": "2026-12-05T08:20:09Z"
       }
     },
     {
