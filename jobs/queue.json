@@ -367170,13 +367170,13 @@
       "stage": "upload",
       "after": "J3920",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T16:07Z",
-      "eta": "2026-12-05T18:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T17:27Z",
-      "result": "",
+      "result": "J4862 Chief accepted archival deliverable: private ww2 PR329 merged dc991ada76eb93c750ac64a3317f7ec6065fe40f. Three source hashes match; privacy clean; CI green. J4600 caveats retained; J4715 rules review and J4606 fresh read completed. J4811 owns follow-up at 2026-12-05T17:05Z with 2026-12-06T18:00Z checkpoint. J4595/J4101 unchanged. Private publication only; no live edits or spend.",
       "history": [
         {
           "at": "2026-11-27T17:27Z",
@@ -367322,6 +367322,11 @@
           "at": "2026-12-05T16:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T16:08Z",
+          "by": "codex",
+          "what": "done: J4862 Chief accepted archival deliverable: private ww2 PR329 merged dc991ada76eb93c750ac64a3317f7ec6065fe40f. Three source hashes match; privacy clean; CI green. J4600 caveats retained; J4715 rules review and J4606 fresh read completed. J4811 owns follow-up at 2026-12-05T17:05Z with 2026-12-06T18:00Z checkpoint. J4595/J4101 unchanged. Private publication only; no live edits or spend."
         }
       ],
       "remaining_action": "Wait for the elected Chief to approve publication or close the report as superseded",
@@ -367338,7 +367343,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/329"
     },
     {
       "id": "J3938",
