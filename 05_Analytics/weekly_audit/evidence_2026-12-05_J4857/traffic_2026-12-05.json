@@ -1,0 +1,260 @@
+{
+ "traffic": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "insightTrafficSourceType",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "SHORTS",
+    9592,
+    1292
+   ],
+   [
+    "YT_SEARCH",
+    1059,
+    150
+   ],
+   [
+    "YT_OTHER_PAGE",
+    111,
+    17
+   ],
+   [
+    "NO_LINK_OTHER",
+    71,
+    25
+   ],
+   [
+    "SUBSCRIBER",
+    27,
+    14
+   ],
+   [
+    "EXT_URL",
+    10,
+    10
+   ],
+   [
+    "RELATED_VIDEO",
+    9,
+    14
+   ],
+   [
+    "NOTIFICATION",
+    7,
+    1
+   ],
+   [
+    "YT_CHANNEL",
+    6,
+    8
+   ],
+   [
+    "END_SCREEN",
+    2,
+    16
+   ],
+   [
+    "SHORTS_CONTENT_LINKS",
+    2,
+    11
+   ],
+   [
+    "PLAYLIST",
+    1,
+    0
+   ]
+  ]
+ },
+ "search_terms": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "insightTrafficSourceDetail",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "shooting stars",
+    8
+   ],
+   [
+    "gliese 710 impact",
+    5
+   ],
+   [
+    "pluto projector",
+    5
+   ],
+   [
+    "live moon today from earth",
+    4
+   ],
+   [
+    "muon",
+    4
+   ],
+   [
+    "shooting star",
+    4
+   ],
+   [
+    "star shooting",
+    4
+   ],
+   [
+    "titan moon",
+    4
+   ],
+   [
+    "titan moon of saturn",
+    4
+   ],
+   [
+    "2024 yr4",
+    3
+   ]
+  ]
+ },
+ "subs_by_video": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "video",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "subscribersGained",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "subscribersLost",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "RT-ec4_GcOk",
+    2,
+    0,
+    1270
+   ],
+   [
+    "93JL_IK57EM",
+    1,
+    0,
+    1029
+   ],
+   [
+    "HXacmpYkXcA",
+    1,
+    0,
+    99
+   ],
+   [
+    "_dVWVUnbDzA",
+    1,
+    0,
+    1228
+   ],
+   [
+    "iyvWYFP_ETA",
+    1,
+    0,
+    1079
+   ],
+   [
+    "1NeQFVnzO2Q",
+    0,
+    0,
+    1
+   ],
+   [
+    "1OCNzhkiBuc",
+    0,
+    0,
+    4
+   ],
+   [
+    "2YiV_zDgLJg",
+    0,
+    0,
+    285
+   ],
+   [
+    "3xrxdmaOwJI",
+    0,
+    0,
+    1
+   ],
+   [
+    "4-ZEpKD1yak",
+    0,
+    0,
+    1
+   ]
+  ]
+ },
+ "shorts_vs_longs": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "creatorContentType",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "shorts",
+    10807,
+    1461
+   ],
+   [
+    "videoOnDemand",
+    90,
+    102
+   ]
+  ]
+ }
+}
