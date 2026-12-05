@@ -1,5 +1,5 @@
 {
-  "next_id": 4912,
+  "next_id": 4913,
   "jobs": [
     {
       "id": "J0001",
@@ -456709,6 +456709,39 @@
         "audio_input"
       ],
       "plain": "Correcting two Franklin Short titles and checking the spoken place name"
+    },
+    {
+      "id": "J4912",
+      "title": "HOS 008: independent QA of corrected Bells and Marly candidates",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent review following the J4907 correction job. Do not start until that dependency is done with all technical checks resolved. Read the J4907 Chief ruling and correction evidence; independently hash the exact new files, source stems and sidecars. A producer cannot review their own deliverable. Demonstrate actual audio_input and moving_video_input before listening/motion claims; if unavailable use a typed capability wait and concrete retry. Review all picture/polish/music warnings, full Short motion, captions and sidecars, date overlay, title exactly 9.00-14.00 s, opening, joins, intelligibility including Marly, bed/SFX and terminal audio/picture loop. Technical outputs and contact sheets alone never establish listening or seamless motion. Record exact hashes and per-item findings in an evidence PR against main and report to elected Chief. No production PASS, no Ben watch request with failed/unresolved gates. No spend, generation, upload, swap, public playback, original overwrite, metadata/privacy/schedule, Buffer/UPLOADS/open-library changes. Scheduled originals and Leyden unchanged. Any later replacement needs Chief decision, Ben watch of exact finished file, fresh Studio read and synchronized records in a separate authorized job.\n",
+      "ref": "",
+      "film": "008",
+      "stage": "edit",
+      "after": "J4911",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T20:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T20:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 008: independent QA of corrected Bells and Marly candidates",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Independently checking the repaired Franklin Shorts before approval"
     }
   ],
   "focus": [
