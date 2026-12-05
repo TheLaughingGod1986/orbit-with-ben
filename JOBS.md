@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4890 | mini | claimed | macbook-2 | 2026-12-05T17:56Z | studio · First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) |  |
 | J4891 | mini | claimed | macbook | 2026-12-05T17:56Z | studio · First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) |  |
 | J4893 | mini | open | – | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
+| J4894 | any | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 
 Recently finished:
 
