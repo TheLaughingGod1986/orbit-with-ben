@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4910 | mini | blocked | codex | – | 018 picture · image · WW2 018 Stuka: repair first-minute archive coverage for J4902 |  |
 | J4911 | mini | blocked | gemini | – | 008 edit · assembly · HOS 008: correct candidate title windows and diagnose Marly word failure |  |
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
-| J4915 | mini | open | – | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
+| J4915 | mini | claimed | codex | 2026-12-05T23:43Z | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
 | J4919 | mini | claimed | macbook | 2026-12-05T23:38Z | studio · J4914: reconcile two public video states in local records | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1757 |
 | J4920 | mini | blocked | claudecode | – | 018 picture · review · WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) | https://github.com/TheLaughingGod1986/ww2-channel/pull/337 |
 | J4921 | any | open | – | – | 018 picture · chief · WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1759 |
