@@ -446845,25 +446845,28 @@
           "at": "2026-12-05T02:52Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:53Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair x1/16:9 set+readback, aspect-trigger reader and two-step Ultra evidence; add tests; PRs",
+      "remaining_action": "Inspecting the failed free-still preflight and shared controls",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 2,
-        "of": 5,
-        "at": "2026-12-05T02:36Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-05T02:53Z",
+        "by": "codex",
         "plan": [
-          "Read preflight and adapter",
-          "Read-only probe of live Flow settings markup",
-          "Repair x1/16:9 set+readback and evidence reader",
-          "Regression tests (dropdown, x2, missing evidence, paid, wrong account)",
-          "PRs with hashes to J4807 review"
-        ],
-        "note": "Read-only CDP probe done (zero clicks). Causes: fast path skips x1 and accepts crop_landscape; aspect is an 'Aspect rati"
+          "Inspect preflight and guards",
+          "Repair settings and evidence",
+          "Run regression checks and sync",
+          "Publish for independent review"
+        ]
       },
       "taskKeys": [
         "HOS:011"
