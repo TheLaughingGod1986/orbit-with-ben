@@ -451101,6 +451101,11 @@
           "at": "2026-12-05T17:32Z",
           "by": "relay",
           "what": "condition verification queued: J4892"
+        },
+        {
+          "at": "2026-12-05T17:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T18:05:00Z"
         }
       ],
       "remaining_action": "Obtain a non-producer Chief decision on the failed image-control review",
@@ -451124,9 +451129,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Producer-independence conflict: Codex authored PR 928 in J4806; Claude Code also produced it. J4847 explicitly requires a non-producer Chief, so Codex cannot issue its decision or merge. Current head d3649f9f is unchanged; green CI does not supersede J4846 advisory FIX for live image Image radio refusal. Route to Claude on return or a valid authorized non-producer delegate. J4806 and J4654 stay held; no runner authorization, generation or spend.",
-        "check_at": "2026-12-05T18:32:41+00:00",
-        "recheck_task": "J4892"
+        "condition": "Non-producer Chief decision on HOS PR 928 not yet possible: Claude (the only non-producer Chief in line) is out of usage until 2026-12-05T17:50Z; acting Chief Codex and worker Claude Code both produced PR 928; no authorized non-producer delegation recorded. PR 928 still OPEN at d3649f9f, CI green, J4846/J4863 advisory FIX unresolved (checked 17:35Z).",
+        "check_at": "2026-12-05T18:05:00Z",
+        "last_recheck": "J4892",
+        "checked_at": "2026-12-05T17:34:03+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
