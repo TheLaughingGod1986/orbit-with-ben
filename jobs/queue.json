@@ -446213,13 +446213,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T01:26Z",
-      "eta": "2026-12-05T03:26Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T01:25Z",
-      "result": "",
+      "result": "Condition still unmet: no publication clearance for J4437 evidence (commit 2f682855c0 local only, PR 1689 open, no privacy-review publish job). Evidence intact (text hash + 9 NAS hashes). J4437 kept blocked; next check 2026-12-05T08:00Z.",
       "history": [
         {
           "at": "2026-12-05T01:25Z",
@@ -446245,6 +446245,11 @@
           "at": "2026-12-05T01:27Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Worktree clean at 2f682855c0; text hash and all 9 evidence-hashed NAS files match; no remote branch/PR, no J4437 rows on origin/main, PR 1689 open, no clearance/privacy-review job, thread has no new messages"
+        },
+        {
+          "at": "2026-12-05T01:28Z",
+          "by": "claudecode",
+          "what": "done: Condition still unmet: no publication clearance for J4437 evidence (commit 2f682855c0 local only, PR 1689 open, no privacy-review publish job). Evidence intact (text hash + 9 NAS hashes). J4437 kept blocked; next check 2026-12-05T08:00Z."
         }
       ],
       "remaining_action": "Record unmet condition on J4437 and finish",
