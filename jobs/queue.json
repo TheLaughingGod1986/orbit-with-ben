@@ -453750,9 +453750,14 @@
           "at": "2026-12-05T16:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T16:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed 16:31Z; read J4870 REVIEW and brief; dated Short has no film number"
         }
       ],
-      "remaining_action": "Revise the script and resolve the two footage gaps",
+      "remaining_action": "Reading v02 draft and Gemini facts flags",
       "due": "2026-12-06T18:00:00Z",
       "kind": "script",
       "plain": "Fixing the solstice Short opening and finding matching footage",
@@ -453767,11 +453772,17 @@
       "model": "mini-claude-opus-5-5",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-05T16:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v02, Gemini flags and review",
+          "Rewrite opening, scope, timing, copy",
+          "Bounded footage search (20 min)",
+          "Phone packaging mock-up",
+          "Commit v03 PR and hand to Gemini"
+        ],
+        "note": "Claimed 16:31Z; read J4870 REVIEW and brief; dated Short has no film number"
       }
     },
     {
