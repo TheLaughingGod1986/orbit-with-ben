@@ -1,5 +1,5 @@
 {
-  "next_id": 4847,
+  "next_id": 4848,
   "jobs": [
     {
       "id": "J0001",
@@ -450720,6 +450720,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4847",
+      "title": "HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer Chief decision on J4806 / HOS PR 928 (head d3649f9f74cb9c3ac178b7f1e4c59c3134a38b85, base 0a1e51cd) following J4846 independent Gemini technical re-review (HOS PR 932, jobs/reviews/J4846/REVIEW.md, commit a8349755).\n\nAdvisory recommendation from J4846: **FIX** (not ACCEPTABLE, not Chief PASS).\nProducers Codex and Claude Code cannot approve or merge PR 928. Decision must be taken by Claude on return or a valid authorized non-producer delegate (never waive a failed check or auto-release).\n\nBlocking Defect 1 (live-Flow verified on CDP :9222 and reproduced in offline headless Chrome):\n- In `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py` (`STILL_EVIDENCE_JS`), `knownRadios` omits live Flow's Material-icon-prefixed Image radio text (`\"image Image\"`, from `image\\nImage`).\n- On live Flow, `STILL_EVIDENCE_JS` always emits `unknown_controls: [\"image Image\"]`, so `_validate_still_raw` deterministically refuses every live still run even after `select_image_16x9` configures `16:9`, `x1`, and `High`.\n- Required concrete repair follow-up: accept live `\"image Image\"` (and `\"Image\"`) in `STILL_EVIDENCE_JS` (while refusing disabled/unknown/Video checked radios), add a realistic `\"image\\nImage\"` fixture + negative tests to `tests/test_flow_still_controls.py`, take cheap hardening notes (drop `unique(...)` on `outputs` so duplicate `x1` refuses, check visibility in `_open_settings_trigger_if_needed`, count guard on `Image` radio, top-level statement check in `accounting_surface`), and re-verify with a zero-Create read-only live Flow probe before fresh independent review.\n\nVerified passing in J4846: original J4815 Defect 1 (Account closed before Settings-only read, same account digest, 30 s monotonic freshness, unobstructed Create), Defect 2 (disabled x1 refuses), H1/H2 (`DUPLICATE` aspect and strict `_pill_is_image_wide`), J4682 runner-pin integration (`runner_013_b1ad0a55.py` byte-identical, `accounting_surface` parity, `live_runner_sha256` pin binding, `REGISTRY.json` read-only test hashes, `J4639_RUNNER_APPROVAL_v02_PILOT.json` untouched), 467 CI discovery tests, 44 retake3 tests, 30/30 real-snapshot J4682 review checks (`live_sources_unchanged=true`), and privacy/core checks.\n\nMerge rule: Chief may merge only with green checks at an unchanged reviewed head after repair, and must explicitly record any runner authorization before J4654 can reopen. J4806 and J4654 remain held until independent decision and merge; J4639 and original four-still scope stay unchanged.\n",
+      "ref": "J4846",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-05T11:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T11:26Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Issue independent non-producer Chief ruling on HOS PR 928 based on J4846 advisory FIX (PR 932)",
+      "due": "2026-12-05T18:00:00Z",
+      "kind": "chief",
+      "plain": "Non-producer Chief ruling on HOS PR 928 after J4846 advisory FIX"
     }
   ],
   "focus": [
