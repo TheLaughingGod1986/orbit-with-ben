@@ -452331,19 +452331,33 @@
           "at": "2026-12-05T15:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4864; verified proposal 2026-12-05_J4859_proposals.json and studio lock free"
         }
       ],
-      "remaining_action": "Read the live listing, correct the approved first line, and verify the saved result",
+      "remaining_action": "Taking studio lock and performing fresh Studio CDP 9223 and Data API reads on BTuL_QBbEgY and F-jImX5h7ws",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese 710 Short description",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T15:08Z",
+        "of": 5,
+        "at": "2026-12-05T15:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio and Data API",
+          "Apply approved line-1 description edit",
+          "Reload Studio and API read-back",
+          "Commit evidence and updated records",
+          "Open PR and post thread receipt"
+        ],
+        "note": "Claimed J4864; verified proposal 2026-12-05_J4859_proposals.json and studio lock free"
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J4865",
