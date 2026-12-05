@@ -1,0 +1,229 @@
+{
+  "job_id": "J4438",
+  "reviewer": "gemini",
+  "role": "non-producer specialist worker",
+  "date_utc": "2026-12-05",
+  "recommendation": "REJECT_AND_RETAKE_AFTER_FORMATTING_AND_DURATION_FIX",
+  "audio_input_demonstrated": true,
+  "audio_input_evidence": "Direct audio/wav ingestion via read_file on exact source WAV (sha256 0a697642cc0abaf30455542be5b19bec715971bb831016e7af5f87c02f0c92e2), two-cycle loop WAV (sha256 40a638ae3ae9923db6a0dcc52b24101e28dc0bac3e34b5ec59feb044b9fceebb), and 3 zoomed scratch clips (0.00-1.55s, 16.00-21.50s, loop 21.50-26.00s). Registered via chief_relay.py capabilities.",
+  "verified_artifacts": {
+    "source_wav": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v02_t01.wav",
+      "sha256": "0a697642cc0abaf30455542be5b19bec715971bb831016e7af5f87c02f0c92e2",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bytes": 2,
+      "frames": 1140480,
+      "duration_s": 23.76,
+      "rms_dbfs": -23.29,
+      "peak_dbfs": -3.87,
+      "lufs_integrated": -20.2,
+      "modified": false
+    },
+    "loop2_wav": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v02_t01_loop2_review.wav",
+      "sha256": "40a638ae3ae9923db6a0dcc52b24101e28dc0bac3e34b5ec59feb044b9fceebb",
+      "duration_s": 47.52,
+      "modified": false
+    },
+    "source_mp3": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v02_t01.mp3",
+      "sha256": "667f2e76cc9c4a22bec5480a9a03226f36d5d44ddc820962a18ddc67c1ad259a",
+      "modified": false
+    },
+    "locked_text": {
+      "path": "jobs/reviews/J4433/HUBBLE_SHORT_VO_v02.txt",
+      "sha256": "260547f57db92921e3262e435ea779ace5a2fcfea17838e238ac8a6299c755d1",
+      "words": 47,
+      "syllables": 80,
+      "chars_stripped": 308
+    }
+  },
+  "lexical_check": {
+    "locked_words": 47,
+    "scribe_words": 48,
+    "exact_spoken_match": true,
+    "whys_vs_why_is_ruling": "PASS_ASR_TOKENIZATION_ARTIFACT",
+    "whys_evidence": "Directly heard natural contracted British monosyllable 'Why's' (/waɪz/), not separated 'Why is'. Continuous voiced energy 0.060-0.240 s (-17.8 to -14.6 to -17.4 dBFS; RMS -17.2 dBFS across Scribe 0.180-0.240 s boundary; 0.000 s below -35 dBFS) flowing directly into /z/ sibilant 0.260-0.340 s.",
+    "remaining_46_words": "46/46 exact match across locked text, stt_raw.json, and direct listening."
+  },
+  "timing_measurements": {
+    "denominator_s": 23.76,
+    "denominator_note": "Untrimmed source WAV duration (1140480 / 48000). 23.443 s planning estimate not used.",
+    "first_word_start_scribe_s": 0.06,
+    "first_word_onset_neg40dbfs_s": 0.04,
+    "first_word_pass": true,
+    "pausing_end_scribe_s": 1.38,
+    "pausing_end_neg45dbfs_s": 1.42,
+    "pausing_complete_pass": true,
+    "l1_internal_gaps_s": {
+      "whys_to_hubble_scribe": 0.06,
+      "whys_to_hubble_quiet_neg45dbfs": 0.0,
+      "hubble_to_pausing_scribe": 0.14,
+      "hubble_to_pausing_quiet_neg45dbfs": 0.06,
+      "pass": true
+    },
+    "here_start_scribe_s": 17.84,
+    "here_onset_neg40dbfs_s": 17.82,
+    "here_pct_of_untrimmed": 75.084,
+    "seventy_pct_threshold_s": 16.632,
+    "here_outside_9_14_banner": true,
+    "here_pass_on_untrimmed": true,
+    "last_word_end_scribe_s": 23.66,
+    "tail_scribe_s": 0.1,
+    "last_word_vowel_decay_neg40dbfs_s": 23.75,
+    "tail_acoustic_s": 0.01,
+    "loop_seam_so_to_whys_scribe_s": 0.16,
+    "loop_seam_acoustic_gap_s": 0.05,
+    "last_word_to_loop_numeric_pass": true,
+    "stall_4_to_8s_pass": false,
+    "all_joins_under_025s_pass": false,
+    "failed_gaps_ge_025s": [
+      {
+        "after": "pausing?",
+        "before": "Its",
+        "scribe_start_s": 1.38,
+        "scribe_end_s": 2.18,
+        "scribe_gap_s": 0.8,
+        "acoustic_quiet_neg45dbfs_s": 0.73,
+        "acoustic_quiet_window_s": [1.42, 2.15],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "Atlantic.",
+        "before": "It",
+        "scribe_start_s": 5.38,
+        "scribe_end_s": 6.14,
+        "scribe_gap_s": 0.76,
+        "acoustic_quiet_neg45dbfs_s": 0.79,
+        "acoustic_quiet_window_s": [5.33, 6.12],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": true
+      },
+      {
+        "after": "daily.",
+        "before": "On",
+        "scribe_start_s": 10.1,
+        "scribe_end_s": 11.22,
+        "scribe_gap_s": 1.12,
+        "acoustic_quiet_neg45dbfs_s": 1.05,
+        "acoustic_quiet_window_s": [10.14, 11.19],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "ground,",
+        "before": "this",
+        "scribe_start_s": 11.88,
+        "scribe_end_s": 12.22,
+        "scribe_gap_s": 0.34,
+        "acoustic_quiet_neg45dbfs_s": 0.31,
+        "acoustic_quiet_window_s": [11.9, 12.21],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "lives.",
+        "before": "Here,",
+        "scribe_start_s": 16.82,
+        "scribe_end_s": 17.84,
+        "scribe_gap_s": 1.02,
+        "acoustic_quiet_neg45dbfs_s": 0.99,
+        "acoustic_quiet_window_s": [16.83, 17.82],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "Here,",
+        "before": "trapped",
+        "scribe_start_s": 18.1,
+        "scribe_end_s": 18.6,
+        "scribe_gap_s": 0.5,
+        "acoustic_quiet_neg45dbfs_s": 0.38,
+        "acoustic_quiet_window_s": [18.17, 18.55],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "orbit",
+        "before": "and",
+        "scribe_start_s": 20.98,
+        "scribe_end_s": 21.26,
+        "scribe_gap_s": 0.28,
+        "acoustic_quiet_neg45dbfs_s": 0.29,
+        "acoustic_quiet_window_s": [20.98, 21.27],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "detectors.",
+        "before": "So",
+        "scribe_start_s": 22.92,
+        "scribe_end_s": 23.38,
+        "scribe_gap_s": 0.46,
+        "acoustic_quiet_neg45dbfs_s": 0.32,
+        "acoustic_quiet_window_s": [22.94, 23.26],
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      }
+    ],
+    "sum_of_8_failed_gaps_s": 5.28,
+    "active_speech_excluding_8_gaps_s": 18.32,
+    "measured_rates": {
+      "pure_articulation_words_per_s": 2.57,
+      "pure_articulation_syllables_per_s": 4.37,
+      "body_l2_l5_with_commas_words_per_s": 2.37,
+      "body_l2_l5_pure_words_per_s": 2.59
+    },
+    "pause_trim_simulations": {
+      "trim_all_8_to_024s": {
+        "removed_s": 3.36,
+        "resulting_duration_s": 20.4,
+        "resulting_here_s": 15.0,
+        "resulting_here_pct": 73.53,
+        "passes_22s_floor": false
+      },
+      "trim_all_8_to_020s": {
+        "removed_s": 3.68,
+        "resulting_duration_s": 20.08,
+        "resulting_here_s": 14.8,
+        "resulting_here_pct": 73.71,
+        "passes_22s_floor": false
+      },
+      "trim_5_major_to_024s": {
+        "removed_s": 3.0,
+        "resulting_duration_s": 20.76,
+        "resulting_here_s": 15.1,
+        "resulting_here_pct": 72.74,
+        "passes_22s_floor": false,
+        "leaves_unfixed_pause_fails": 3
+      },
+      "trim_4_intersentence_to_024s": {
+        "removed_s": 2.96,
+        "resulting_duration_s": 20.8,
+        "resulting_here_s": 15.1,
+        "resulting_here_pct": 72.6,
+        "passes_22s_floor": false,
+        "leaves_unfixed_pause_fails": 4
+      }
+    },
+    "single_paragraph_retake_projections": {
+      "unchanged_47_words_80_syls_s": 20.06,
+      "expanded_50_words_85_syls_s": 21.23,
+      "expanded_50_words_92_5_syls_s": 22.92
+    }
+  },
+  "qualitative_judgements": {
+    "voice_quality": "PASS",
+    "short_pacing_naturalness": "FAIL",
+    "pausing_observation_meaning": "CONDITIONAL_PASS_WEAKENED_BY_080S_GAP",
+    "ground_to_orbit_contrast_at_here": "PASS",
+    "flood_high_background_not_damage": "PASS",
+    "forward_moving_so_to_whys_loop": "FAIL"
+  },
+  "spend": {
+    "tts_credits": 0,
+    "money_gbp": 0
+  }
+}

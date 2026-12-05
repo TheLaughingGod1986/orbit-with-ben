@@ -180,15 +180,30 @@ class Build(unittest.TestCase):
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(two + [new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("a number once 3 launches", new["expect"])
+        self.assertIn("2 pass launches on this channel have a 48-hour read (1,000, 1,500 impressions)", new["expect"])
         three = two + [it("c", "pass", 2000, ch="xyz")]
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(three + [new])
-        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "all channels"))
+        self.assertIsNone(new["estimate"], "another channel's launch never counts (5 Dec 2026)")
+        three = two + [it("c", "pass", 2000)]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(three + [new])
+        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "this channel"))
         self.assertIn("about 1,500 impressions", new["expect"])
         four = three + [it("d", "pass", 1200)]
         scorecard.add_estimates(four)
         self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
+
+    def test_estimate_leaves_out_new_channel_trial_launches(self):
+        def it(i, impr=None, stage="out"):
+            return {"id": i, "channel": "ww2", "verdict": "pass", "stage": stage, "outcome": {"impressions48h": impr}}
+        new = it("WW2:019", stage="upcoming")
+        scorecard.add_estimates([it("WW2:001", 1561), it("WW2:005", 28), new])
+        self.assertIsNone(new["estimate"])
+        self.assertIn("1 pass launch on this channel has a 48-hour read (28 impressions)", new["expect"])
+        new = it("WW2:019", stage="upcoming")
+        scorecard.add_estimates([it("WW2:002", 1044), new])
+        self.assertIn("no pass launch on this channel has a 48-hour read", new["expect"])
 
     def test_board_dates_win_and_a_film_with_no_date_is_held(self):
         with tempfile.TemporaryDirectory() as d:

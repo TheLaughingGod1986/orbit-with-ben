@@ -1,0 +1,1781 @@
+{
+  "readAt": "2026-12-04T15:50:20.702890+00:00",
+  "scope": "Complete authenticated scheduled calendar plus all four unuploaded upload jobs; all package schedules and live Short queue instructions inventoried. Uploaded immutable package dates are historical, never reservations. No external writes.",
+  "calendar": [
+    {
+      "state": "live-scheduled",
+      "id": "BTuL_QBbEgY",
+      "slot": "2026-12-05T11:30:00Z",
+      "subjects": [
+        "gliese"
+      ],
+      "parent": "F-jImX5h7ws",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "How Close Will Gliese 710 Come to the Sun?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "fpc_Z3RkN_U",
+      "slot": "2026-12-07T11:30:00Z",
+      "subjects": [
+        "pluto"
+      ],
+      "parent": "jaAIgi5WuSM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-06T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Was Pluto a Frozen Fossil Where Nothing Changes?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "lsOCcIYCud0",
+      "slot": "2026-12-09T11:30:00Z",
+      "subjects": [
+        "gliese"
+      ],
+      "parent": "F-jImX5h7ws",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "What Will the Night Sky Look Like When Gliese 710 Arrives?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "BTuL_QBbEgY",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "fpc_Z3RkN_U"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "BTuL_QBbEgY",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "fpc_Z3RkN_U"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "8A81QH9kNAA",
+      "slot": "2026-12-10T11:30:00Z",
+      "subjects": [
+        "geminids"
+      ],
+      "parent": null,
+      "parentGate": {
+        "privacy": null,
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "How Many Geminids Can You See on December 13?",
+      "spacingChecks": []
+    },
+    {
+      "state": "planned",
+      "job": "J3066",
+      "slot": "2026-12-11T11:30:00Z",
+      "subjects": [
+        "pluto"
+      ],
+      "parent": "jaAIgi5WuSM",
+      "parentGate": {
+        "condition": "J4749 swap: 034 Pluto long jaAIgi5WuSM moved 2026-12-13T18:00:00Z -> 2026-12-06T18:00:00Z; Fri 11 Dec 11:30Z is now open for 034 Short 1 Test A opening (2 intervening Shorts after Mon 7 Dec fpc_Z3RkN_U: Wed 9 Dec Gliese + Thu 10 Dec Geminids)",
+        "checkAt": "2026-12-06T18:05:00Z",
+        "blocked": true,
+        "BenApprovalEvidence": "J2868"
+      },
+      "uploadApproved": false,
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "fpc_Z3RkN_U",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "lsOCcIYCud0",
+            "8A81QH9kNAA"
+          ],
+          "liveScheduledCount": 2,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "fpc_Z3RkN_U",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "lsOCcIYCud0",
+            "8A81QH9kNAA"
+          ],
+          "liveScheduledCount": 2,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "QEoYKIVvKBA",
+      "slot": "2026-12-12T11:30:00Z",
+      "subjects": [
+        "earth"
+      ],
+      "parent": "G5uMANXHtNU",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "What If the Solar Wind Blew Earth's Atmosphere Into Space?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "rXKIOUoZSGg",
+      "slot": "2026-12-14T11:30:00Z",
+      "subjects": [
+        "betelgeuse"
+      ],
+      "parent": "vP1BbqZ_dnM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-13T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Did Betelgeuse Suddenly Lose Two-Thirds of Its Light?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "f17XCtUmN-g",
+      "slot": "2026-12-16T11:30:00Z",
+      "subjects": [
+        "gliese"
+      ],
+      "parent": "F-jImX5h7ws",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "What Happens When Gliese 710 Passes Through the Oort Cloud?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "lsOCcIYCud0",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "8A81QH9kNAA",
+            "J3066",
+            "QEoYKIVvKBA",
+            "rXKIOUoZSGg"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [
+            "J3066"
+          ],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "lsOCcIYCud0",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "8A81QH9kNAA",
+            "J3066",
+            "QEoYKIVvKBA",
+            "rXKIOUoZSGg"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [
+            "J3066"
+          ],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "McBNig_XScA",
+      "slot": "2026-12-18T11:30:00Z",
+      "subjects": [
+        "titan"
+      ],
+      "parent": "T3cBBss1F60",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "How Would You Light a Fire on Titan?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "v6euXX2omz4",
+      "slot": "2026-12-19T11:30:00Z",
+      "subjects": [
+        "gliese"
+      ],
+      "parent": "F-jImX5h7ws",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Is a Star Really Coming Towards Us?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "f17XCtUmN-g",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "McBNig_XScA"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "f17XCtUmN-g",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "McBNig_XScA"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "yDwDH-MV2wc",
+      "slot": "2026-12-21T11:30:00Z",
+      "subjects": [
+        "titan"
+      ],
+      "parent": "T3cBBss1F60",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Is Titan Just a Dry Desert?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "McBNig_XScA",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "v6euXX2omz4"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "McBNig_XScA",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "v6euXX2omz4"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "emKN9xjDswI",
+      "slot": "2026-12-23T11:30:00Z",
+      "subjects": [
+        "betelgeuse"
+      ],
+      "parent": "vP1BbqZ_dnM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-13T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Is Betelgeuse Really About to Explode?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "rXKIOUoZSGg",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "f17XCtUmN-g",
+            "McBNig_XScA",
+            "v6euXX2omz4",
+            "yDwDH-MV2wc"
+          ],
+          "liveScheduledCount": 4,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "rXKIOUoZSGg",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "f17XCtUmN-g",
+            "McBNig_XScA",
+            "v6euXX2omz4",
+            "yDwDH-MV2wc"
+          ],
+          "liveScheduledCount": 4,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "fZRMJoSjkhs",
+      "slot": "2026-12-25T11:30:00Z",
+      "subjects": [
+        "titan",
+        "earth"
+      ],
+      "parent": "T3cBBss1F60",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Is Flying on Titan 28 Times Easier Than on Earth?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "yDwDH-MV2wc",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "emKN9xjDswI"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "yDwDH-MV2wc",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "emKN9xjDswI"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "tE-rF6vK2zM",
+      "slot": "2026-12-26T11:30:00Z",
+      "subjects": [
+        "gliese"
+      ],
+      "parent": "F-jImX5h7ws",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Doesn't This Approaching Star Seem to Move?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "v6euXX2omz4",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "yDwDH-MV2wc",
+            "emKN9xjDswI",
+            "fZRMJoSjkhs"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "v6euXX2omz4",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "yDwDH-MV2wc",
+            "emKN9xjDswI",
+            "fZRMJoSjkhs"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "BXSoBnyiTNg",
+      "slot": "2026-12-28T11:30:00Z",
+      "subjects": [
+        "betelgeuse"
+      ],
+      "parent": "vP1BbqZ_dnM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-13T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "How Bright Will Betelgeuse Get When It Explodes?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "emKN9xjDswI",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "fZRMJoSjkhs",
+            "tE-rF6vK2zM"
+          ],
+          "liveScheduledCount": 2,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "emKN9xjDswI",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "fZRMJoSjkhs",
+            "tE-rF6vK2zM"
+          ],
+          "liveScheduledCount": 2,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "Png9OaUZjg8",
+      "slot": "2026-12-30T11:30:00Z",
+      "subjects": [
+        "mars"
+      ],
+      "parent": "Js6EQJ8qDi8",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Does Mars Kill Robots Slowly?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "pFLlK5T4ABk",
+      "slot": "2027-01-01T11:30:00Z",
+      "subjects": [
+        "betelgeuse"
+      ],
+      "parent": "vP1BbqZ_dnM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-13T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Is Betelgeuse Dying Right Now?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "BXSoBnyiTNg",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Png9OaUZjg8"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "BXSoBnyiTNg",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Png9OaUZjg8"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "EGSkSBCdQX8",
+      "slot": "2027-01-02T11:30:00Z",
+      "subjects": [
+        "uranus",
+        "venus"
+      ],
+      "parent": "7WOH8YGkPgU",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-16T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Is Venus 464°C While Uranus Drops to −224°C?",
+      "spacingChecks": []
+    },
+    {
+      "state": "live-scheduled",
+      "id": "Dq4ixsL5GW8",
+      "slot": "2027-01-04T11:30:00Z",
+      "subjects": [
+        "earth"
+      ],
+      "parent": "6bbbvfCx6zY",
+      "parentGate": {
+        "privacy": "public",
+        "scheduled": null,
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Is Earth slowing down right now?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "fZRMJoSjkhs",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "tE-rF6vK2zM",
+            "BXSoBnyiTNg",
+            "Png9OaUZjg8",
+            "pFLlK5T4ABk",
+            "EGSkSBCdQX8"
+          ],
+          "liveScheduledCount": 5,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "69v9sLTwkMI",
+      "slot": "2027-01-06T11:30:00Z",
+      "subjects": [
+        "uranus"
+      ],
+      "parent": "oASsmqZfWU4",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-09T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "What Gives Uranus Its Blue-Green Color?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "EGSkSBCdQX8",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Dq4ixsL5GW8"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "NTVD6GWjVrU",
+      "slot": "2027-01-08T11:30:00Z",
+      "subjects": [
+        "mars"
+      ],
+      "parent": "7WOH8YGkPgU",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-16T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Did Mars Freeze?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "Png9OaUZjg8",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "pFLlK5T4ABk",
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "EGSkSBCdQX8",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI"
+          ],
+          "liveScheduledCount": 2,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "Xxql0289nJQ",
+      "slot": "2027-01-09T11:30:00Z",
+      "subjects": [
+        "betelgeuse"
+      ],
+      "parent": "vP1BbqZ_dnM",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-13T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "When Will Betelgeuse Explode?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "pFLlK5T4ABk",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "EGSkSBCdQX8",
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI",
+            "NTVD6GWjVrU"
+          ],
+          "liveScheduledCount": 4,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "pFLlK5T4ABk",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "EGSkSBCdQX8",
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI",
+            "NTVD6GWjVrU"
+          ],
+          "liveScheduledCount": 4,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "hf4CslHYX_M",
+      "slot": "2027-01-11T11:30:00Z",
+      "subjects": [
+        "uranus"
+      ],
+      "parent": "7WOH8YGkPgU",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-16T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Does Uranus Roll Sideways?",
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "69v9sLTwkMI",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Xxql0289nJQ"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "NTVD6GWjVrU",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "Xxql0289nJQ"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "planned",
+      "job": "J3065",
+      "slot": "2027-01-13T11:30:00Z",
+      "subjects": [
+        "pluto"
+      ],
+      "parent": "jaAIgi5WuSM",
+      "parentGate": {
+        "condition": "J4749 swap: 034 Pluto long jaAIgi5WuSM moved 2026-12-13T18:00:00Z -> 2026-12-06T18:00:00Z; Mon 28 Dec & Fri 1 Jan are occupied by Betelgeuse Shorts, next open slot is Wed 13 Jan 11:30Z",
+        "checkAt": "2026-12-06T18:05:00Z",
+        "blocked": true,
+        "BenApprovalEvidence": "J2868"
+      },
+      "uploadApproved": false,
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "J3066",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "QEoYKIVvKBA",
+            "rXKIOUoZSGg",
+            "f17XCtUmN-g",
+            "McBNig_XScA",
+            "v6euXX2omz4",
+            "yDwDH-MV2wc",
+            "emKN9xjDswI",
+            "fZRMJoSjkhs",
+            "tE-rF6vK2zM",
+            "BXSoBnyiTNg",
+            "Png9OaUZjg8",
+            "pFLlK5T4ABk",
+            "EGSkSBCdQX8",
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI",
+            "NTVD6GWjVrU",
+            "Xxql0289nJQ",
+            "hf4CslHYX_M"
+          ],
+          "liveScheduledCount": 18,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "J3066",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "QEoYKIVvKBA",
+            "rXKIOUoZSGg",
+            "f17XCtUmN-g",
+            "McBNig_XScA",
+            "v6euXX2omz4",
+            "yDwDH-MV2wc",
+            "emKN9xjDswI",
+            "fZRMJoSjkhs",
+            "tE-rF6vK2zM",
+            "BXSoBnyiTNg",
+            "Png9OaUZjg8",
+            "pFLlK5T4ABk",
+            "EGSkSBCdQX8",
+            "Dq4ixsL5GW8",
+            "69v9sLTwkMI",
+            "NTVD6GWjVrU",
+            "Xxql0289nJQ",
+            "hf4CslHYX_M"
+          ],
+          "liveScheduledCount": 18,
+          "plannedDependencies": [],
+          "result": "provisional-pass"
+        }
+      ]
+    },
+    {
+      "state": "live-scheduled",
+      "id": "LE2AFNPMdGQ",
+      "slot": "2027-01-15T11:30:00Z",
+      "subjects": [
+        "mercury"
+      ],
+      "parent": "7WOH8YGkPgU",
+      "parentGate": {
+        "privacy": "private",
+        "scheduled": "2026-12-16T18:00:00Z",
+        "mustBePublicBeforeUploadOrRelated": true
+      },
+      "title": "Why Does Water Ice Survive 430°C Heat on Mercury?",
+      "spacingChecks": [
+        {
+          "dimension": "parent",
+          "previous": "hf4CslHYX_M",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "J3065"
+          ],
+          "liveScheduledCount": 0,
+          "plannedDependencies": [
+            "J3065"
+          ],
+          "result": "INSUFFICIENT"
+        }
+      ]
+    },
+    {
+      "state": "planned-conditional",
+      "job": "J2896",
+      "slot": "2027-01-16T11:30:00Z",
+      "subjects": [
+        "uranus"
+      ],
+      "parent": "oASsmqZfWU4",
+      "parentGate": {
+        "condition": "033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief)",
+        "checkAt": "2026-12-09T18:05:00Z",
+        "blocked": true,
+        "BenApprovalEvidence": "J2870"
+      },
+      "uploadApproved": false,
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "hf4CslHYX_M",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "J3065",
+            "LE2AFNPMdGQ"
+          ],
+          "liveScheduledCount": 1,
+          "plannedDependencies": [
+            "J3065"
+          ],
+          "result": "provisional-pass"
+        },
+        {
+          "dimension": "parent",
+          "previous": "69v9sLTwkMI",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [
+            "NTVD6GWjVrU",
+            "Xxql0289nJQ",
+            "J3065",
+            "LE2AFNPMdGQ"
+          ],
+          "liveScheduledCount": 3,
+          "plannedDependencies": [
+            "J3065"
+          ],
+          "result": "provisional-pass"
+        }
+      ],
+      "spacingDependency": "J3065 (approved but unuploaded) on 13 Jan and Mercury LE2AFNPMdGQ on 15 Jan must actually air after Uranus hf4CslHYX_M on 11 Jan. No guarantee from a reservation. Recompute before upload if either fails."
+    },
+    {
+      "state": "planned-conditional",
+      "job": "J2895",
+      "slot": "2027-01-22T11:30:00Z",
+      "subjects": [
+        "uranus"
+      ],
+      "parent": "oASsmqZfWU4",
+      "parentGate": {
+        "condition": "033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief)",
+        "checkAt": "2026-12-09T18:05:00Z",
+        "blocked": true,
+        "BenApprovalEvidence": "J2870"
+      },
+      "uploadApproved": false,
+      "spacingChecks": [
+        {
+          "dimension": "subjects",
+          "previous": "J2896",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [],
+          "liveScheduledCount": 0,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        },
+        {
+          "dimension": "parent",
+          "previous": "J2896",
+          "requiredOtherTopic": 2,
+          "reason": "conservative: no mature stayed-to-watch evidence used",
+          "intervening": [],
+          "liveScheduledCount": 0,
+          "plannedDependencies": [],
+          "result": "INSUFFICIENT"
+        }
+      ],
+      "spacingDependency": "No proven qualifying second Uranus slot exists in the current actual calendar. 22 Jan is the earliest conditional target after 16 Jan allowing two possible locked buffer slots, 18/20 Jan; both need approved ready other-topic cuts and actual airing. Neither buffer is reserved/assumed by this record. Recompute before upload if absent."
+    }
+  ],
+  "reservationOrder": [
+    "J3066",
+    "J3065",
+    "J2896",
+    "J2895"
+  ],
+  "withdrawnInstructions": {
+    "J2896": [
+      "18 Dec",
+      "25 Dec (Titan fZRMJoSjkhs occupied)"
+    ],
+    "J2895": [
+      "19 Dec",
+      "23 Dec",
+      "30 Dec (Mars Png9OaUZjg8 occupied)"
+    ],
+    "J3066": [
+      "21 Dec",
+      "28 Dec"
+    ],
+    "J3065": [
+      "23 Dec",
+      "26 Dec",
+      "1 Jan"
+    ]
+  },
+  "packageInventory": [
+    {
+      "path": "02_Video-Projects/005_The-Last-Star-In-The-Universe/10_Shorts/friday_2026-10-16_last_star/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-16T10:30:00.000Z",
+      "registeredIds": [
+        "mZ82-ijANk4",
+        "gZCw94x9mP8",
+        "1NeQFVnzO2Q"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/013_Why-The-Moon-Is-Slowly-Leaving-Us/10_Shorts/monday_moon_cover/upload/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-05T10:30:00.000Z",
+      "registeredIds": [
+        "dQlOgsDGmtA"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-04T17:00:00.000Z",
+      "registeredIds": [
+        "23KZK7OjsEE"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/10_Shorts/late_arrival_4_5b/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-22T10:30:00.000Z",
+      "registeredIds": [
+        "82Ao0v5XiQI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/10_Shorts/lift_ten_metres_thin/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-30T11:30:00.000Z",
+      "registeredIds": [
+        "RxErxlXim1Q"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-11T17:00:00.000Z",
+      "registeredIds": [
+        "Qn56D6TOi0k",
+        "Cka7_TVVOUQ",
+        "lbW2iQ9YvqA",
+        "82Ao0v5XiQI",
+        "RxErxlXim1Q"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/10_Shorts/fri23_dimmer_sun/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-23T10:30:00.000Z",
+      "registeredIds": [
+        "2e-giqFmfy8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/10_Shorts/mon19_brighter_fuel/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-19T10:30:00.000Z",
+      "registeredIds": [
+        "y-SPHQ0-VjQ"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/10_Shorts/wed21_robot_sun/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-21T10:30:00.000Z",
+      "registeredIds": [
+        "n_4XskX0yZk"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/022_Is-the-Sun-Getting-Brighter/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-18T17:00:00.000Z",
+      "registeredIds": [
+        "h8HGfyShEHI",
+        "y-SPHQ0-VjQ",
+        "n_4XskX0yZk",
+        "2e-giqFmfy8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/023_What-Happened-To-Venus/10_Shorts/lift_95pct_wide/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-02T11:30:00.000Z",
+      "registeredIds": [
+        "YC65mdh6Hgg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/023_What-Happened-To-Venus/10_Shorts/lift_two_hours/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-29T11:30:00.000Z",
+      "registeredIds": [
+        "Jcuiy0a9BFI",
+        "_a66uhRDips"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/023_What-Happened-To-Venus/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-25T18:00:00.000Z",
+      "registeredIds": [
+        "Jcuiy0a9BFI",
+        "YC65mdh6Hgg",
+        "_a66uhRDips"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/10_Shorts/fri06_muons_ground/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-21T11:30:00.000Z",
+      "registeredIds": [
+        "rvug71d7Dqk",
+        "gc1hWQQJOq4",
+        "2YiV_zDgLJg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-01T18:00:00.000Z",
+      "registeredIds": [
+        "rvug71d7Dqk",
+        "gc1hWQQJOq4",
+        "2YiV_zDgLJg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/fri13_ingenuity_72/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-13T11:30:00.000Z",
+      "registeredIds": [
+        "bSjWiCbB7pY",
+        "RT-ec4_GcOk"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/mon09_night_cold/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-09T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/thu12_length_test_dust/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-12T11:30:00.000Z",
+      "registeredIds": [
+        "N42gKBbD7tE",
+        "uhZSRcvngvE"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/10_Shorts/wed11_opening_testA/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-11T11:30:00.000Z",
+      "registeredIds": [
+        "TtgHNLXfDSs",
+        "B1z2dv7m7Vk"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-08T18:00:00.000Z",
+      "registeredIds": [
+        "Js6EQJ8qDi8",
+        "TtgHNLXfDSs",
+        "bSjWiCbB7pY",
+        "N42gKBbD7tE",
+        "B1z2dv7m7Vk",
+        "uhZSRcvngvE",
+        "RT-ec4_GcOk",
+        "Png9OaUZjg8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/10_Shorts/fri20_grapefruit_cherry/11_Upload-Package/J1101_v04_swap/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-20T11:30:00Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/10_Shorts/fri20_grapefruit_cherry/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-20T11:30:00.000Z",
+      "registeredIds": [
+        "aAUgIGEuPwQ"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/10_Shorts/mon16_cant_see_nearest_star/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-16T11:30:00.000Z",
+      "registeredIds": [
+        "aEfdxex__Bo"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/10_Shorts/wed18_robot_reach_nearest_star/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-18T11:30:00.000Z",
+      "registeredIds": [
+        "dH_yCRmzkMo"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-15T18:00:00.000Z",
+      "registeredIds": [
+        "aAUgIGEuPwQ",
+        "aEfdxex__Bo",
+        "dH_yCRmzkMo"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/e1_mon04_earth_slowing/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-04T11:30:00Z",
+      "registeredIds": [
+        "Dq4ixsL5GW8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/lift_equator_weight/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-23T11:30:00.000Z",
+      "registeredIds": [
+        "Dm4xsF1Ateg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/lift_equator_weight/11_Upload-Package/v07-J1100/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-23T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/lift_sudden_air/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-26T11:30:00.000Z",
+      "registeredIds": [
+        "dM1OgGPAYvw",
+        "OVLv9dxTcpE"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-22T18:00:00.000Z",
+      "registeredIds": [
+        "dM1OgGPAYvw",
+        "6bbbvfCx6zY",
+        "OVLv9dxTcpE",
+        "Dm4xsF1Ateg",
+        "Dq4ixsL5GW8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/fri04_scale/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-04T11:30:00.000Z",
+      "registeredIds": [
+        "BTuL_QBbEgY"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/fri04_scale/11_Upload-Package/v07-J1100/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-04T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_headlights_14kms/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-26T11:30:00.000Z",
+      "registeredIds": [
+        "tE-rF6vK2zM"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_night_sky_35yr/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-07T11:30:00.000Z",
+      "registeredIds": [
+        "X768qs8sNQs",
+        "lsOCcIYCud0"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_night_sky_35yr/11_Upload-Package/v07-J1100/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-07T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_oort_marbles/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-16T11:30:00.000Z",
+      "registeredIds": [
+        "f17XCtUmN-g"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/mon30_comets/11_Upload-Package/J1102_v04_swap/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-30T11:30:00Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/mon30_comets/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-30T11:30:00.000Z",
+      "registeredIds": [
+        "bizlhspnVvY"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/wed02_opening_testA/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-02T11:30:00.000Z",
+      "registeredIds": [
+        "DETI0HV2jlI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/wed02_opening_testA/11_Upload-Package/v04-J1103/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-02T11:30:00Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-29T18:00:00.000Z",
+      "registeredIds": [
+        "X768qs8sNQs",
+        "bizlhspnVvY",
+        "DETI0HV2jlI",
+        "f17XCtUmN-g",
+        "BTuL_QBbEgY",
+        "lsOCcIYCud0",
+        "tE-rF6vK2zM"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/029_e1_betelgeuse_v03/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-28T11:30:00.000Z",
+      "registeredIds": [
+        "pFLlK5T4ABk"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/fri11_opening_testA/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-11T11:30:00.000Z",
+      "registeredIds": [
+        "k2kEaA7ICjc",
+        "emKN9xjDswI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/lift_when_explode_100k/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-01T11:30:00.000Z",
+      "registeredIds": [
+        "Xxql0289nJQ"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/mon14_half_moon_daylight/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-14T11:30:00.000Z",
+      "registeredIds": [
+        "heiGCnGKTkE",
+        "BXSoBnyiTNg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/10_Shorts/wed09_great_dimming/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-09T11:30:00.000Z",
+      "registeredIds": [
+        "SWDCZfWZVao",
+        "rXKIOUoZSGg"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-06T18:00:00.000Z",
+      "registeredIds": [
+        "SWDCZfWZVao",
+        "k2kEaA7ICjc",
+        "heiGCnGKTkE",
+        "rXKIOUoZSGg",
+        "BXSoBnyiTNg",
+        "emKN9xjDswI",
+        "pFLlK5T4ABk",
+        "Xxql0289nJQ"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/030_Apophis-Closer-Than-Our-Satellites/10_Shorts/standalone_apophis/11_Upload-Package/J0974_v13a_swap/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-28T11:30:00Z",
+      "registeredIds": [],
+      "classification": "unmatched package: inspect queue/status; not guaranteed spacing"
+    },
+    {
+      "path": "02_Video-Projects/030_Apophis-Closer-Than-Our-Satellites/10_Shorts/standalone_apophis/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-10-22T10:30:00.000Z",
+      "registeredIds": [
+        "BbsyFrV8kCY",
+        "gJwNJN_yMKU"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/sat12_solar_wind_air/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-12T11:30:00.000Z",
+      "registeredIds": [
+        "QEoYKIVvKBA"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/testA_opening_flip/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-05T11:30:00.000Z",
+      "registeredIds": [
+        "C8lPx5N2DwM",
+        "5qw8oW5Pwpc"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-02T18:00:00.000Z",
+      "registeredIds": [
+        "G5uMANXHtNU",
+        "C8lPx5N2DwM",
+        "QEoYKIVvKBA",
+        "5qw8oW5Pwpc"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/dry_desert_two_oceans/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-21T11:30:00.000Z",
+      "registeredIds": [
+        "yDwDH-MV2wc"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/flying_28x/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-25T11:30:00.000Z",
+      "registeredIds": [
+        "fZRMJoSjkhs"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/fri27_opening_testA/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-27T11:30:00.000Z",
+      "registeredIds": [
+        "BLCuJ4EKic4"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/fri27_opening_testA/07_Upload-Package_J3508_v01/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-02T11:30:00.000Z",
+      "registeredIds": [
+        "BLCuJ4EKic4"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-18T11:30:00.000Z",
+      "registeredIds": [
+        "McBNig_XScA"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-25T18:00:00.000Z",
+      "registeredIds": [
+        "T3cBBss1F60",
+        "BLCuJ4EKic4",
+        "McBNig_XScA",
+        "yDwDH-MV2wc",
+        "fZRMJoSjkhs"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short01_testA_opening/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-18T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unuploaded historical package; operative reservation in J2896 supersedes date; new versioned package required"
+    },
+    {
+      "path": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short02_ice_giant_surface/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-23T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unuploaded historical package; operative reservation in J2895 supersedes date; new versioned package required"
+    },
+    {
+      "path": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short03_blue_green/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-06T11:30:00.000Z",
+      "registeredIds": [
+        "69v9sLTwkMI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-09T18:00:00.000Z",
+      "registeredIds": [
+        "oASsmqZfWU4",
+        "69v9sLTwkMI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short01_testA_opening/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-21T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unuploaded historical package; operative reservation in J3066 supersedes date; new versioned package required"
+    },
+    {
+      "path": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short02_water_ice_mountains/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-26T11:30:00.000Z",
+      "registeredIds": [],
+      "classification": "unuploaded historical package; operative reservation in J3065 supersedes date; new versioned package required"
+    },
+    {
+      "path": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short03_frozen_fossil/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-23T11:30:00.000Z",
+      "registeredIds": [
+        "fpc_Z3RkN_U"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-13T18:00:00.000Z",
+      "registeredIds": [
+        "jaAIgi5WuSM",
+        "fpc_Z3RkN_U"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short01_testA_opening/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-15T11:30:00.000Z",
+      "registeredIds": [
+        "LE2AFNPMdGQ"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short02_venus_vs_uranus/07_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-02T11:30:00.000Z",
+      "registeredIds": [
+        "EGSkSBCdQX8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short03_why_mars_froze/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-08T11:30:00.000Z",
+      "registeredIds": [
+        "NTVD6GWjVrU"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short04_uranus_sideways/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2027-01-11T11:30:00.000Z",
+      "registeredIds": [
+        "hf4CslHYX_M"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-16T18:00:00.000Z",
+      "registeredIds": [
+        "7WOH8YGkPgU",
+        "NTVD6GWjVrU",
+        "LE2AFNPMdGQ",
+        "hf4CslHYX_M",
+        "EGSkSBCdQX8"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/_dated_shorts/2026-11-24_supermoon/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-19T11:30:00Z",
+      "registeredIds": [
+        "HXacmpYkXcA"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/_dated_shorts/2026-11-30_moon-jupiter/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-11-26T11:30:00Z",
+      "registeredIds": [
+        "GbELka8Yu9U"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/_dated_shorts/2026-12-07_roman-telescope-first-images/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-03T11:30:00Z",
+      "registeredIds": [
+        "71tXqugE-AI"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/_dated_shorts/2026-12-14_geminids/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-10T11:30:00.000Z",
+      "registeredIds": [
+        "8A81QH9kNAA"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    },
+    {
+      "path": "02_Video-Projects/_sleep_video_01/11_Upload-Package/PACKAGE_MANIFEST.json",
+      "historicalPackageSlot": "2026-12-12T21:00:00Z",
+      "registeredIds": [
+        "13q4_EoLEN4"
+      ],
+      "classification": "registered/uploaded history; live API wins"
+    }
+  ],
+  "openShortJobInventory": [
+    {
+      "job": "J2744",
+      "status": "blocked",
+      "title": "Readout: 4-6 s drop, stayed-to-watch and APV on the three J2683 Shorts (Supermoon v04, 032 strike-match, 033 Short 2)",
+      "remainingAction": "Wait for the 3 J2683 Shorts (J2478, J0979, J2869/J2870) to go public + 4d YTA settlement, then run Mini retention readout (PR #941 baseline ready)"
+    },
+    {
+      "job": "J2895",
+      "status": "blocked",
+      "title": "Upload the Uranus Short about landing on an ice giant (v02) Private, PLANNED Fri 22 Jan 2027 11:30 London",
+      "remainingAction": "PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 Jan."
+    },
+    {
+      "job": "J2896",
+      "status": "blocked",
+      "title": "Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, CONDITIONAL PLANNED Sat 16 Jan 2027 11:30 London",
+      "remainingAction": "CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing."
+    },
+    {
+      "job": "J3065",
+      "status": "blocked",
+      "title": "Upload the Pluto Short about ice mountains (v02) Private, PLANNED Wed 13 Jan 2027 11:30 London",
+      "remainingAction": "PLANNED 2027-01-13 11:30Z; parent jaAIgi5WuSM must be Public; new package/dry-run + full spacing recheck."
+    },
+    {
+      "job": "J3066",
+      "status": "blocked",
+      "title": "Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, PLANNED Fri 11 Dec 2026 11:30 London",
+      "remainingAction": "PLANNED 2026-12-11 11:30Z; parent jaAIgi5WuSM must be Public; new package/dry-run + full spacing recheck."
+    },
+    {
+      "job": "J4294",
+      "status": "blocked",
+      "title": "OWB 034 Short 3 (fpc_Z3RkN_U): Studio finish (Related jaAIgi5WuSM, Altered Yes, cover) + en-GB captions/lang/desc line 1 after 13 Dec 18:00Z",
+      "remainingAction": "Wait for jaAIgi5WuSM Public on 6 Dec 18:00Z, then run Studio + API finish on fpc_Z3RkN_U before Mon 7 Dec 11:30Z (keep publishAt 2026-12-07T11:30:00Z)"
+    },
+    {
+      "job": "J4340",
+      "status": "blocked",
+      "title": "OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public",
+      "remainingAction": "OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public"
+    },
+    {
+      "job": "J4423",
+      "status": "blocked",
+      "title": "Backlog OWB: next Short cut from a locked long (existing VO + picture only)",
+      "remainingAction": "Wait for J4437 publication clearance & VO delivery (recheck J4655), J4438 listening review, and J4439 Chief approval & J4423 scope amendment"
+    },
+    {
+      "job": "J4484",
+      "status": "blocked",
+      "title": "OWB 064 Short 3: set Related after parent long is public",
+      "remainingAction": "Once the parent film is public, save and verify the Mars Short Related link"
+    },
+    {
+      "job": "J4678",
+      "status": "blocked",
+      "title": "OWB 064 Mercury Short: Related link and pre-air spacing verification",
+      "remainingAction": "Verify the full film is public, then link the Mercury Short and check its release spacing."
+    },
+    {
+      "job": "J4690",
+      "status": "blocked",
+      "title": "J4590 follow-up: set Uranus Short Related after parent is Public",
+      "remainingAction": "Verify parent Public, then set and reload-check the Uranus Short Related link"
+    },
+    {
+      "job": "J4691",
+      "status": "blocked",
+      "title": "J4590 pre-air check: actual Uranus Short spacing and Buffer state",
+      "remainingAction": "Check actual intervening Shorts and Buffer before the Uranus Short airs"
+    },
+    {
+      "job": "J4721",
+      "status": "blocked",
+      "title": "OWB 064 Short 2: set Related video to the 064 long once it is public",
+      "remainingAction": "OWB 064 Short 2: set Related video to the 064 long once it is public"
+    },
+    {
+      "job": "J4746",
+      "status": "blocked",
+      "title": "OWB magnetic-field Short: apply J4744 approved Related and description links",
+      "remainingAction": "After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page"
+    }
+  ],
+  "limitations": [
+    "No whole-calendar film PASS. Existing live spacing issues are recorded, not fixed or displaced.",
+    "Planned reservations are not guaranteed spacing. Re-read before upload, rerun public-parent/Ben/gate/hash checks.",
+    "J2895 is expressly conditional; no unapproved placeholder counts as actual spacing.",
+    "Geminids 10 Dec is an existing dated exception, not a new Thursday slot."
+  ],
+  "statusInventory": [
+    {
+      "path": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/status.json",
+      "film": "027",
+      "air": "2026-11-22",
+      "next": "Public 6bbbvfCx6zY since Sun 22 Nov 18:00Z (Subscribe + Venus VBaYRPp85Sw end screen, pinned comment Ugzhyw_0SXE88nIZ1fR4AaABAg, playlist PLOw2VKzGCOWU slot 12, T028 running untouched). Live Shorts OVLv9dxTcpE (26 Oct; Related 6bbbvfCx6zY, matching-long description) and Dm4xsF1Ateg (23 Nov; Related 6bbbvfCx6zY, J3444 24h FED PASS). Retired dM1OgGPAYvw and emwQsPxnRGM Private/unscheduled. Next routine analytics: 7-day autopsy due 29 Nov after 18:00Z."
+    },
+    {
+      "path": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/status.json",
+      "film": "029",
+      "air": "2026-12-13",
+      "next": "J4749 (Chief lane-check swap, 4 Dec 2026): long vP1BbqZ_dnM moved Private 6 Dec -> Sun 13 Dec 18:00Z (live title 'Betelgeuse Supernova: What Happens When It Explodes?', A/B test intact). 029 Shorts rescheduled in order after the long (11:30Z): rXKIOUoZSGg Mon 14 Dec, emKN9xjDswI Wed 23 Dec (Test A), BXSoBnyiTNg Mon 28 Dec, pFLlK5T4ABk Fri 1 Jan, Xxql0289nJQ Sat 9 Jan. J0923 (pin + Related) and J4155 (Gliese handoff) wait until vP1BbqZ_dnM reads Public after 13 Dec 18:00Z (holds already updated on main to 13 Dec 18:05Z). Buffer synced."
+    },
+    {
+      "path": "02_Video-Projects/026_How-Far-Is-The-Nearest-Star/status.json",
+      "film": "026",
+      "air": "2026-11-15",
+      "next": "Public c5AdqQsnnys since Sun 15 Nov 18:00Z. J0861 done: Related -> c5AdqQsnnys on aEfdxex__Bo, dH_yCRmzkMo, aAUgIGEuPwQ; pinned comment Ugw3JoOSFEyYbnm1kcZ4AaABAg live. No Test & Compare during Shorts week (J0141/J1944). J3121: aAUgIGEuPwQ stayed private and moved 2026-11-20T11:30:00Z -> 2026-11-27T11:30:00Z. Related unchanged."
+    },
+    {
+      "path": "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/status.json",
+      "film": "031",
+      "air": "2026-12-02",
+      "next": "Long G5uMANXHtNU observed public since 2026-12-02T18:00:08Z; Short 1 v02 (5qw8oW5Pwpc, supersedes C8lPx5N2DwM) observed public since 2026-12-04T11:30:33Z via scheduled publish (no agent privacy change). J4746 (4 Dec) applied and reload-verified the approved description link to G5uMANXHtNU (1,876 chars, SHA-256 d927001fa1a3...); Studio Related video to G5uMANXHtNU remains pending_studio because Orbit Studio CDP 9223 prompted Google 'Verify that it's you' reauth. Short 2 (QEoYKIVvKBA) stays scheduled Sat 12 Dec 11:30Z."
+    },
+    {
+      "path": "02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/status.json",
+      "film": "064",
+      "air": "2026-12-16",
+      "next": "7WOH8YGkPgU is Private scheduled for Wed 16 Dec 2026 18:00 London (J4354 + J4359; en-GB captions, Altered content Yes, Real Worlds PLdoEpeiktw_Y, and 3-way thumbnail-only T045 J3719_v02 A/B/C verified). Remaining post-upload items: J4297 sets end screen (Subscribe + 034 jaAIgi5WuSM) after 034 goes Public on Sun 13 Dec 18:00Z; post and pin comment from PINNED_COMMENTS.json after 7WOH8YGkPgU goes Public on Wed 16 Dec 18:00Z; release Shorts J3964/J4102 public-parent holds (relatedVideoId 7WOH8YGkPgU recorded in both Short manifests)."
+    },
+    {
+      "path": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/status.json",
+      "film": "034",
+      "air": "2026-12-06",
+      "next": "J4749 (Chief lane-check swap, 4 Dec 2026): jaAIgi5WuSM moved Private 13 Dec -> Sun 6 Dec 2026 18:00 London (T044, en-GB captions, Altered content Yes, Real Worlds PLdoEpeiktw_Y, and End Screen intact; Buffer synced). Short 3 fpc_Z3RkN_U moved 23 Dec -> Mon 7 Dec 11:30Z. After jaAIgi5WuSM goes Public on Sun 6 Dec 18:00Z: post and pin comment from PINNED_COMMENTS.json; run J4294 on fpc_Z3RkN_U before Mon 7 Dec 11:30Z; run J4297 (064 end screen -> jaAIgi5WuSM, hold already updated on main to 6 Dec 18:05Z); verify J3066 (PLANNED Fri 11 Dec 11:30Z) and J3065 (PLANNED Wed 13 Jan 11:30Z) public-parent conditions before release (both moved to 6 Dec 18:05Z). J4755: reservations only, not upload approval. Prepare new versioned unuploaded packages; retain immutable originals, Ben watch/approval gates and full calendar/object spacing recheck."
+    },
+    {
+      "path": "02_Video-Projects/025_Could-A-Robot-Survive-On-Mars/status.json",
+      "film": "025",
+      "air": "2026-11-08",
+      "next": "Public Js6EQJ8qDi8 since Sun 8 Nov 18:00Z (3-way Title & Thumbnail Test & Compare running). Shorts Test A 7d readout (18 Nov, J3040): opening Short B1z2dv7m7Vk trailed siblings (110v / 53.3% d1 feed / 72.67% APV vs Mon iyvWYFP_ETA 1,074v / 95.7% / 62.66% and Sat RT-ec4_GcOk 1,257v at 3.8d [7d n/a until 21 Nov] / 97.8% / 100.07%; 0 SHORTS views to long); test continues to 9 Dec readout."
+    },
+    {
+      "path": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/status.json",
+      "film": "033",
+      "air": "2026-12-09",
+      "next": "Ben UAT watch on 033 Uranus long master v05 + thumbs A/B (J2962 awaits_ben answering OWB-033, target Sun 29 Nov; airs Wed 09 Dec 18:00 London; 11_Upload-Package 9c00f1895b dry-run PASS); Shorts 1 & 2 v02 OK'd by Ben (J2896/J2895 held until long is public) J4755 supersedes all old 18/19/23/25/30 Dec slot instructions: J2896 CONDITIONAL PLANNED Sat 16 Jan 2027 11:30Z, dependent on approved-but-unuploaded J3065 Pluto 13 Jan and scheduled Mercury 15 Jan actually airing after Uranus 11 Jan; J2895 CONDITIONAL PLANNED Fri 22 Jan 11:30Z, only if two approved ready non-Uranus Shorts actually intervene after 16 Jan (18/20 Jan are possible buffer slots, neither guaranteed nor reserved). Both remain blocked on public parent oASsmqZfWU4, Ben watch gates and original check dates. Reservation is not upload approval. Prepare new versioned packages/dry-run and recheck complete live/planned object+parent spacing before upload; never rewrite immutable manifests/masters."
+    }
+  ]
+}
