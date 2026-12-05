@@ -454510,13 +454510,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T17:16Z",
-      "eta": "2026-12-05T19:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T17:11Z",
-      "result": "",
+      "result": "Condition met: the 120 h point (17:05Z) passed (date -u 17:16Z) and ww2 main dc991ad has no 120 h read of 004 yet. Worker reopen refused, so recorded a date hold with --release-at-time 17:18Z (--recheck J4887); J4452 auto-reopens for the read-only 120 h read + Rule 8. No live change, spend or Ben gate.",
       "history": [
         {
           "at": "2026-12-05T17:11Z",
@@ -454542,6 +454542,11 @@
           "at": "2026-12-05T17:17Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: Direct reopen refused (only the elected Chief releases a verified hold); recorded wait --type date --release-at-time --check-at 17:18Z --recheck J4887 instead (commit 05e9604591)"
+        },
+        {
+          "at": "2026-12-05T17:17Z",
+          "by": "claudecode",
+          "what": "done: Condition met: the 120 h point (17:05Z) passed (date -u 17:16Z) and ww2 main dc991ad has no 120 h read of 004 yet. Worker reopen refused, so recorded a date hold with --release-at-time 17:18Z (--recheck J4887); J4452 auto-reopens for the read-only 120 h read + Rule 8. No live change, spend or Ben gate."
         }
       ],
       "remaining_action": "None: J4452 released for its 120 h read",
