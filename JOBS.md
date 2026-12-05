@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4902 | mini | blocked | macbook | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
 | J4904 | mini | blocked | macbook | – | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
-| J4905 | mini | claimed | macbook-2 | 2026-12-05T20:01Z | 028 upload · studio · OWB Gliese Short: fix description line 1 to name the long's live title |  |
 | J4906 | mini | open | – | – | 031 vo · for gemini · qa · OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy | J4903 |
 
 Recently finished:
 
+- J4905 done: OWB Gliese Short: fix description line 1 to name the long's live title (Idempotent no-op (PR #1752): fresh Studio reload on CDP 9223 (19:49:52Z-19:49:54Z, Orbit With Ben UC_esArsDKd3GJvOkeO0DUog, reused tab 394F24A4) verified parent long F-jImX5h7ws live title is 'What Happens When a Star Enters Our Solar System?' and public Short BTuL_QBbEgY description line 1 already matches it verbatim (1025 chars / 1037 bytes, SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c; unchanged tail SHA-256 bbf646c1768e98bccf5f4ccfe83015aade6ed0a6db23b8bf235d9f28c1440a7f; API and DOM identical; Related F-jImX5h7ws and protected fields intact). Fix was already applied by J4864 at 2026-12-05T15:13:54Z (open PR #1734 awaiting Chief merge). No Studio write attempted, no reauth prompt encountered, £0 spend; left UPLOADS.json/status.json untouched to avoid conflicting with PR #1734.)
 - J4901 done: Verify condition for J4639 (done)
 - J4900 done: Verify condition for J4847 (Condition for J4847 NOT MET (verified 2026-12-05T18:40Z): HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, 0 reviews); J4846 (PR 932) and J4863 (PR 933) remain OPEN with advisory FIX unresolved (live Flow 'image Image' radio -> unknown_controls); Claude (only non-producer Chief ahead of Codex) beat at 17:51:50Z and is out of usage until 2026-12-05T21:50:00Z; acting Chief Codex and Claude Code both produced PR 928; no authorized non-producer delegation recorded on J4847, OWB #1353 (read to #7443284833), or HOS desk #694. J4847 kept blocked; wait --type input --recheck J4900 recorded, next check 2026-12-05T22:05:00Z. Zero Create, zero spend.)
 - J4899 done: Verify condition for J4837 (Condition NOT MET (Part 1 met, Part 2 unmet). Part 1 MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd8003f (merge b701f5053cb5 on origin/main, CI SUCCESS run 47512040707); Chief sweep 914bd988f4 closed J4843 and J4844. Part 2 UNMET: no independent non-producer picture KEEP/FIX review of the 42 merged Stuka candidates (33 crops + 9 graphics; producer codex) has been queued or completed (VALIDATION_v01.json independent_KEEP=false, status.json picture=review, no review PR or queue job, thread #1353 read through #7443200242). J4837 kept blocked and updated via jobs.py wait (--type input, --recheck J4899, --check-at 2026-12-05T22:30:00Z). No merge, PASS, upload, schedule change or spend.)
@@ -149,19 +149,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J4890 done: First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) ("How Did Newton Discover Gravity?" (9ETHUOUH5-A) · History of Science · Short · went live Sat 5 Dec 11:30 London
-At 6 h: views 181 · Studio rank 2 of 10 · shown in feed about 453 (from 162 feed views) · stayed to watch 35.8% · average viewed 53.9%
-Usual for this channel: stayed to watch 29.6%, average viewed 73.5%
-
-Verdict: AHEAD
-  - 181 views at 6 h; the last 10 checked at the same age had 33 (median).
-  - 181 views at 6 h; Studio says the usual for us at this age is 70.
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.
-
-Observation: 2026-12-05T17:46:42Z-17:48:44Z (6 h 16-18 m after 2026-12-05T11:30:15Z publish; readAt=2026-12-05T17:48Z). Read-only Mini Studio CDP 9224 (Content/Dashboard) & CDP 9460 (Details/Analytics), UCXp7HkBIl1LgaznXuZHJyRg verified, existing tabs reused and restored, 0 edits, no video played, £0. 0 faults (Public, Shorts tab, Notices empty, 0 claims, Not MFK, no age restriction, VIDEO_STATUS_PROCESSED / SD DONE / HD UNKNOWN matching sibling vertical HOS Shorts, Altered Yes, Paid No, Related wiyfRnsTfTY, title/description/tags match PACKAGE_MANIFEST.json). Studio: 181 views at 17:48Z (111 more than usual 9-70 -> typical 70; 180 at 17:47Z), rank 2 of 10, Shorts feed 162 views (55 engaged, 90.0%), YT search 17 (67 impr, 1.5% CTR), Other 2, 62 engaged views, 35.8% stayed / 64.2% swiped, 53.9% avg viewed (0:14 AVD), 6 likes; Shown in feed not displayed. Recorded: 05_Analytics/hos/launch/9ETHUOUH5-A.json (403872515f). Thread #7442560133, HOS desk #7442560439.)

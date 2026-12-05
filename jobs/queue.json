@@ -456237,13 +456237,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-05T19:46Z",
-      "eta": "2026-12-05T20:01Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T19:45Z",
-      "result": "",
+      "result": "Idempotent no-op (PR #1752): fresh Studio reload on CDP 9223 (19:49:52Z-19:49:54Z, Orbit With Ben UC_esArsDKd3GJvOkeO0DUog, reused tab 394F24A4) verified parent long F-jImX5h7ws live title is 'What Happens When a Star Enters Our Solar System?' and public Short BTuL_QBbEgY description line 1 already matches it verbatim (1025 chars / 1037 bytes, SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c; unchanged tail SHA-256 bbf646c1768e98bccf5f4ccfe83015aade6ed0a6db23b8bf235d9f28c1440a7f; API and DOM identical; Related F-jImX5h7ws and protected fields intact). Fix was already applied by J4864 at 2026-12-05T15:13:54Z (open PR #1734 awaiting Chief merge). No Studio write attempted, no reauth prompt encountered, £0 spend; left UPLOADS.json/status.json untouched to avoid conflicting with PR #1734.",
       "history": [
         {
           "at": "2026-12-05T19:45Z",
@@ -456264,6 +456264,11 @@
           "at": "2026-12-05T19:51Z",
           "by": "macbook-2",
           "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-05T20:00Z",
+          "by": "macbook-2",
+          "what": "done: Idempotent no-op (PR #1752): fresh Studio reload on CDP 9223 (19:49:52Z-19:49:54Z, Orbit With Ben UC_esArsDKd3GJvOkeO0DUog, reused tab 394F24A4) verified parent long F-jImX5h7ws live title is 'What Happens When a Star Enters Our Solar System?' and public Short BTuL_QBbEgY description line 1 already matches it verbatim (1025 chars / 1037 bytes, SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c; unchanged tail SHA-256 bbf646c1768e98bccf5f4ccfe83015aade6ed0a6db23b8bf235d9f28c1440a7f; API and DOM identical; Related F-jImX5h7ws and protected fields intact). Fix was already applied by J4864 at 2026-12-05T15:13:54Z (open PR #1734 awaiting Chief merge). No Studio write attempted, no reauth prompt encountered, £0 spend; left UPLOADS.json/status.json untouched to avoid conflicting with PR #1734."
         }
       ],
       "remaining_action": "Live Studio reload verified BTuL_QBbEgY line 1 already updated by J4864 (PR #1734); writing sanitized no-op receipt",
