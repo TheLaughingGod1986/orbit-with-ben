@@ -446587,13 +446587,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T02:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T02:20Z",
-      "result": "parked for Chief: merge HOS PR #927 (head 3fe8dea3, privacy review clean). Pushed without force; no ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T02:20Z",
@@ -446609,10 +446609,15 @@
           "at": "2026-12-05T02:22Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #927 (head 3fe8dea3, privacy review clean). Pushed without force; no ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-05T02:34Z",
+          "by": "codex",
+          "what": "rerouted to codex: Taking the assigned elected-Chief publication review to record merge ruling and follow-up; PR 927 merged, original production remains held."
         }
       ],
       "remaining_action": "Privacy-review and publish J4654's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@3fe8dea3",
       "progress": {
@@ -446622,6 +446627,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
