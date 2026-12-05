@@ -456826,9 +456826,14 @@
           "at": "2026-12-05T20:59Z",
           "by": "codex",
           "what": "remaining action: FIX: publish Chief ruling through Claude Code; J4915 corrects misleading tail and aircraft matches before independent review"
+        },
+        {
+          "at": "2026-12-05T21:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T18:30:00Z"
         }
       ],
-      "remaining_action": "FIX: publish Chief ruling through Claude Code; J4915 corrects misleading tail and aircraft matches before independent review",
+      "remaining_action": "Await corrected opening in J4915, independent picture review and explicit Chief coverage ruling",
       "due": "2026-12-07T18:00:00Z",
       "kind": "image",
       "plain": "Finding enough suitable archive photographs to open the Stuka film",
@@ -456844,9 +456849,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/owb-j4910-chief-review codex/j4910-chief-review",
-        "check_at": "2026-12-06T02:58:55+00:00"
+        "type": "dependency",
+        "condition": "Review publication completed by J4916: PR1756 merged e8a4df98f3f09fb0354b4cc81b01b19182153139. FIX remains; active J4915 correction, independent picture KEEP and explicit elected-Chief source-coverage ruling still required. J4902 stays held.",
+        "check_at": "2026-12-07T18:30:00Z"
       }
     },
     {
