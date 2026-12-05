@@ -1,5 +1,5 @@
 {
-  "next_id": 4844,
+  "next_id": 4845,
   "jobs": [
     {
       "id": "J0001",
@@ -450405,6 +450405,37 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J4844",
+      "title": "WW2 018 Stuka PR 326: remove historical postal detail and recheck publication",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief review J4843: FIX before merging ww2 PR #326, exact reviewed head 8ce31b859047c464a36266938514e77c716de4c2. PR is owner-authored, same repo, main base, mergeable, CI check SUCCESS. No earlier Chief ruling found through thread comment 7436679610.\n\nJ4843 publication brief excludes personal details. NARA 204917861 (archive row 04) has an unnecessary historical postal address in subject and description, duplicated in ARCHIVE_HARVEST_v01.json and PICTURE_POOL_v01.json (four fields). Do not repeat the address in reports. It is public historical catalogue content, not a studio credential or evidence of a current private-address leak; still remove this unnecessary detail before merge under the narrow publication brief.\n\nIn an isolated worktree of codex/J4837-stuka-picture, remove only the postal-address clause, retaining the historical person, action, location, catalogue ID, source URL and provenance. Fix harvest_archive.py so refresh cannot reintroduce the same address into tracked metadata; preserve unmodified catalogue evidence on the NAS. Add a focused regression check using synthetic address text. Audit all ten changed files again for personal contact details, secrets and private network details. No media regeneration or deletion, no history rewriting, no rule changes. Run the existing PR checks and show all four fields clean. Read the whole resulting diff before a normal push to existing PR #326. Then park for elected Chief with new exact head, check results and this ruling; do not merge or grant picture KEEP/PASS. J4843 and J4837 remain held. Chief next reviews revised PR and, if clean, merges and closes publication J4843 only; independent picture KEEP/FIX review must follow before J4837 can close. Deadline 10 Dec 18:00Z. £0; no live video changes.\n",
+      "ref": "",
+      "film": "018",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T10:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T10:51Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Clean the catalogue fields and importer, then submit the revised picture records for review",
+      "due": "2026-12-10T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Remove an unnecessary address from the Stuka picture records before merging them"
     }
   ],
   "focus": [

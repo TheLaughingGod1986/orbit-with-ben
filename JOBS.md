@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4838 | mini | blocked | gemini | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
 | J4839 | mini | blocked | gemini | – | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
 | J4843 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4837 via Claude Code after privacy review (8ce31b8590) |  |
+| J4844 | mini | open | – | – | 018 picture · for claudecode · assembly · WW2 018 Stuka PR 326: remove historical postal detail and recheck publication |  |
 
 Recently finished:
 
