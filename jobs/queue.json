@@ -456392,9 +456392,14 @@
           "at": "2026-12-05T21:06Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Demonstrated native audio_input on exact NAS WAV and two-cycle loop WAV."
+        },
+        {
+          "at": "2026-12-05T21:06Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Recorded audio_input capability and read J4432, J4433, J4438, J4439, and J4903 (commit 8be5cc3a35) artifacts."
         }
       ],
-      "remaining_action": "Reading J4432/J4433/J4438/J4439/J4903 docs and verifying all NAS artifact hashes",
+      "remaining_action": "Verifying all J4903 artifact SHA-256 hashes and measuring exact acoustic timings",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -456402,7 +456407,7 @@
       ],
       "plain": "Listen to the revised Hubble narration and explain what still needs fixing",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-05T21:06Z",
         "by": "gemini",
@@ -456413,7 +456418,7 @@
           "Resolve all rubric items & craft concrete remedy",
           "Write independent review PR, post report & park for Chief"
         ],
-        "note": "Demonstrated native audio_input on exact NAS WAV and two-cycle loop WAV."
+        "note": "Recorded audio_input capability and read J4432, J4433, J4438, J4439, and J4903 (commit 8be5cc3a35) artifacts."
       },
       "taskKeys": [
         "OWB:031"
