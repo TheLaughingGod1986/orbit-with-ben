@@ -447757,16 +447757,21 @@
           "at": "2026-12-05T20:01Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Read J4863: alias 'image Image'->Image in STILL_EVIDENCE_JS (Video no longer whitelisted), Image radio count==1 guard, outputs no unique(), visible-only settings trigger"
+        },
+        {
+          "at": "2026-12-05T20:04Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Pushed b8020d37+e800e122 to PR 928: live 'image Image' recognised, Video/unknown/duplicate x1 refuse; 116+105 tests pass; zero-Create live probe unknown_controls [] (x2 default still refused)"
         }
       ],
-      "remaining_action": "Add live Image-radio regression tests, rerun suites, zero-Create probe",
+      "remaining_action": "Wait for PR 928 CI, then park for independent re-review",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-05T20:01Z",
+        "at": "2026-12-05T20:04Z",
         "by": "claudecode",
         "plan": [
           "Read J4863 review and PR 928",
@@ -447774,7 +447779,7 @@
           "Rerun tests and zero-Create probe",
           "Push and park for re-review"
         ],
-        "note": "Read J4863: alias 'image Image'->Image in STILL_EVIDENCE_JS (Video no longer whitelisted), Image radio count==1 guard, o"
+        "note": "Pushed b8020d37+e800e122 to PR 928: live 'image Image' recognised, Video/unknown/duplicate x1 refuse; 116+105 tests pass"
       },
       "taskKeys": [
         "HOS:011"
