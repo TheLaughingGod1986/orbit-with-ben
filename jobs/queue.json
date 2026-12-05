@@ -447361,9 +447361,14 @@
           "at": "2026-12-05T10:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4815 fixes pushed to HOS PR 928 head 52f9e6dfc799f2b9773e7ece8a4a7e7ce19a3115 (on 17b277af: cb6c4007, 5a53f81c, 52f9e6df). Defect 1 two-step Account->close->Settings-only read; defect 2 disabled controls refused; defect 3 qualities pinned High + unknown_controls empty; H1/H2 taken. Flow regressions 25+43(+1 skip)+43 pass; check_all ALL PASS. Zero Create/probe/credits. Needs fresh independent review (not codex, not claudecode) and merge; J4654 stays held. Notes in jobs/reviews/J4806/REPAIR.md."
+        },
+        {
+          "at": "2026-12-05T11:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T13:00:00Z"
         }
       ],
-      "remaining_action": "Park PR 928 for a fresh non-codex review",
+      "remaining_action": "Await runner-pin repair, independent Gemini review and non-producer approval",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
@@ -447383,7 +447388,12 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/928"
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/928",
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 5 Dec 2026: HOLD/FIX on PR 928 head 52f9e6df. GitHub run 47511747611 failed: 464 tests, 2 failures, 18 errors, 8 skipped; J4682 runner pin changed. J4845 repairs integration preserving exact approval bindings; J4846 follows J4845 for independent Gemini review. Codex and Claude Code are producers, so neither approves. Requires independent non-producer Chief decision, green checks and merge at reviewed head. J4654 stays held; no generation, spend or approval waiver.",
+        "check_at": "2026-12-05T13:00:00Z"
+      }
     },
     {
       "id": "J4807",
