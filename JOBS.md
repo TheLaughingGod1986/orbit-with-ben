@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4836 | mini | blocked | codex | – | 018 vo · vo · WW2 film 018: narration in Ben's voice (Ju 87 Stuka, script v03 locked) |  |
 | J4837 | mini | blocked | codex | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
-| J4850 | mini | open | – | – | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
+| J4850 | mini | claimed | codex | 2026-12-05T15:13Z | 009 upload · studio · HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read |  |
 | J4853 | mini | blocked | codex | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4857 | mini | claimed | gemini | 2026-12-05T16:41Z | review · J4853: complete and correct the partial weekly audit |  |
 | J4859 | mini | blocked | macbook | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
