@@ -451435,9 +451435,14 @@
           "at": "2026-12-05T14:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T15:00Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Await completed audit corrections and Chief acceptance from J4857",
+      "remaining_action": "Await the four remaining audit corrections and Chief acceptance from J4857",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -451461,7 +451466,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4857 Chief review on 5 December is FIX; PR 1730 remains unmerged. J4857 must finish the correction scope recorded in its queue history and local ruling fa85f5cbe0 after privacy-reviewed publication, then receive Chief acceptance. Prior ruling d0defe3047 publication remains required. J4746 and all unrelated holds unchanged.",
+        "condition": "J4857 rev2 Chief review is FIX on PR 1730 head a8d3a45700. Await its four bounded corrections recorded in queue history and Chief acceptance; PR remains unmerged. Eight hashes, curves, settled sums, grades and launch notes are accepted evidence. Existing prior-ruling publication requirement and J4746 sign-in hold remain unchanged.",
         "check_at": "2026-12-06T14:00:00Z"
       }
     },
