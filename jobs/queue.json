@@ -434852,6 +434852,11 @@
           "at": "2026-12-05T18:31Z",
           "by": "relay",
           "what": "condition verification queued: J4898"
+        },
+        {
+          "at": "2026-12-05T18:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T07:00:00Z"
         }
       ],
       "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
@@ -434876,12 +434881,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Not met 5 Dec 06:32Z: HOS main 1918a918 still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 is still OPEN at head faf8f708 with no review decision; review PRs 917, 918, 919, 921 still open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
-        "check_at": "2026-12-05T19:31:09+00:00",
-        "last_recheck": "J4820",
-        "checked_at": "2026-12-05T06:32:28+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4898"
+        "condition": "Part met 5 Dec 18:45Z: HOS PR 916 merged 09:46Z at reviewed head faf8f708 after non-producer Chief PASS (J4682), and canonical 009/010 readers on HOS main now classify as implementation. Not met: deployment inventory (J4682 readers.inventory on live account e29594f7 and pure J2241 candidate, read-only, 218 s) still REFUSES: coverage incomplete (registered worktree root /Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt missing) and 377 blocking rows (107 incompatible_implementation, 154 incompatible_consumer, 116 unresolved), mostly stale 009/010 copies in old _desk and MiniWork worktrees. No queued job for the deployment ruling. Retry after a Chief deployment ruling clears or prunes those copies and the inventory passes require_compatible. Account and spend untouched; evidence ~/_desk/J4898/inventory_result.json.",
+        "check_at": "2026-12-06T07:00:00Z",
+        "last_recheck": "J4898",
+        "checked_at": "2026-12-05T18:36:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
