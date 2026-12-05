@@ -456040,13 +456040,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T19:50Z",
-      "eta": "2026-12-05T20:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T19:45Z",
-      "result": "",
+      "result": "Completed locally at /Volumes/MiniWork/scratch/j4903-wt on codex/j4903-hubble-retake, commit 8be5cc3a35. Automatic approval review rejected git push: evidence and spend-ledger export to unverified remote; explicitly forbids indirect publication. Publication approval required; do not auto-dispatch another publisher. J4906 can read local worktree evidence and exact NAS take for independent listening. Duration 21.040 s fails; J4423 remains held.",
       "history": [
         {
           "at": "2026-12-05T19:45Z",
@@ -456077,6 +456077,11 @@
           "at": "2026-12-05T19:55Z",
           "by": "codex",
           "what": "step 3 of 3 done: Recorded and measured the one authorised retake; 21.040 s fails duration, five Scribe gap flags retained, 142-credit debit verified. Independent listening queued as J4906; J4423 stays held."
+        },
+        {
+          "at": "2026-12-05T19:55Z",
+          "by": "codex",
+          "what": "blocked: Completed locally at /Volumes/MiniWork/scratch/j4903-wt on codex/j4903-hubble-retake, commit 8be5cc3a35. Automatic approval review rejected git push: evidence and spend-ledger export to unverified remote; explicitly forbids indirect publication. Publication approval required; do not auto-dispatch another publisher. J4906 can read local worktree evidence and exact NAS take for independent listening. Duration 21.040 s fails; J4423 remains held."
         }
       ],
       "remaining_action": "Await independent listening and an exact Chief remedy before any assembly",
@@ -456096,7 +456101,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Completed locally at /Volumes/MiniWork/scratch/j4903-wt on codex/j4903-hubble-retake, commit 8be5cc3a35. Automatic approval review rejected git push: evidence and spend-ledger export to unverified remote; explicitly forbids indirect publication. Publication approval required; do not auto-dispatch another publisher. J4906 can read local worktree evidence and exact NAS take for independent listening. Duration 21.040 s fails; J4423 remains held.",
+        "check_at": "2026-12-06T01:55:53+00:00"
+      }
     },
     {
       "id": "J4904",
