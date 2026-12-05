@@ -447016,9 +447016,14 @@
           "at": "2026-12-05T03:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T03:20Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read repair diff, provenance, prior ruling and PR checks. Codex authored candidate; independent tests are delegated, not claimed complete."
         }
       ],
-      "remaining_action": "Handing the repair to a reviewer who did not produce it",
+      "remaining_action": "Obtain independent Gemini findings before a non-producer Chief decides",
       "due": "2026-12-05T08:00:00Z",
       "kind": "chief",
       "plain": "Check the repaired free image controls before anesthesia pictures resume",
@@ -447026,12 +447031,16 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-05T03:20Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read repair and prior ruling",
+          "Test guards and live preflight",
+          "Record ruling and update production hold"
+        ],
+        "note": "Read repair diff, provenance, prior ruling and PR checks. Codex authored candidate; independent tests are delegated, not"
       }
     },
     {
