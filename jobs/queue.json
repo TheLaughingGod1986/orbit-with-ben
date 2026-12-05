@@ -445995,9 +445995,14 @@
           "at": "2026-12-05T01:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T01:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the newest video packs and record any missing checks",
+      "remaining_action": "Find the newest OWB and HOS packs with no gate output newer than their render",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -446010,11 +446015,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T01:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find ungated packs",
+          "Run OWB gates",
+          "Run HOS gates",
+          "Fix jobs and report"
+        ]
       }
     }
   ],
