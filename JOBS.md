@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4838 | mini | blocked | gemini | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
 | J4839 | mini | claimed | gemini | 2026-12-05T12:11Z | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
 | J4841 | any | open | – | – | 012 vo · for gemini · qa · WW2 012 Liberty Ships: independent listening of four v04 repaired spots |  |
-| J4842 | any | open | – | – | chief · J4838 follow-up: integrate earlier Betelgeuse and HOS compilation record PRs |  |
+| J4842 | any | claimed | codex | 2026-12-05T12:22Z | chief · J4838 follow-up: integrate earlier Betelgeuse and HOS compilation record PRs |  |
 
 Recently finished:
 
