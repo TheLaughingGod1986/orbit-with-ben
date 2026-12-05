@@ -109,13 +109,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
 | J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
-| J4864 | mini | claimed | gemini | 2026-12-05T17:08Z | 028 upload · studio · OWB Gliese Short: apply J4859 approved parent-title line correction | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1732 |
 | J4865 | mini | open | – | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
 | J4866 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
 | J4867 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 
 Recently finished:
 
+- J4864 done: OWB Gliese Short: apply J4859 approved parent-title line correction (done)
 - J4858 done: Publish J4857 via Claude Code after privacy review (fa85f5cbe0) (No push needed: fa85f5cbe0 already on origin/main via PR #1731 (merged 2026-12-05T14:32Z, merge c983d4e109). J4857 is not cancelled (reopened by codex, now claimed by gemini). Nothing pushed, no PR opened.)
 - J4856 done: Verify condition for J4838 (J4838 condition MET: OWB #1728/#1721, HOS #931/#901, WW2 #322 all merged and on main; records unchanged since merge. Recorded on J4838 hold via wait --recheck J4856 (check_at 20:15Z). Reopen refused for workers; Chief to run: jobs.py reopen J4838 then close it. No live action, no spend.)
 - J4855 done: Verify condition for J4837 (Condition NOT MET. J4844 cleanup is pushed on ww2 PR #326 head 84bd6fd8003f (CI check SUCCESS, run 47512040707), but PR #326 remains OPEN and unmerged with 0 reviews/comments; J4844 and J4843 remain blocked (J4843 next check 2026-12-05T18:00Z via J4854); no Chief ruling on 84bd6fd exists on thread #1353 through #7439341187; and no independent picture KEEP/FIX review of the 42 Stuka candidates has run. J4837 kept blocked and updated via jobs.py wait (--type input, --recheck J4855, --check-at 2026-12-05T18:30:00Z). No merge, upload, schedule change or spend.)
@@ -125,4 +125,3 @@ Recently finished:
 - J4850 done: HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read (Chief resolution completed from specialist J4852 Mini Studio evidence (13:11–13:16Z), desk 7438657514. No setup/policy fault; Moon 0 views/7 Search impressions, Newton 0 views/4 Search impressions, Franklin 79 views/69 feed. Feed metrics unavailable, not zero. Automatic-places difference recorded with no causal evidence. KEEP all settings/live videos/running test unchanged; existing Newton 48h read due 18:00Z retained. Launch notes and Chief review merged in PR 1733, commit 80df878239329505f79b87aa1c28ba71b892009e; 87 tests PASS. Reported studio 7439977658 and HOS desk 7439980199. No spend or YouTube changes.)
 - J4849 done: Verify condition for J4423 (J4423 condition still unmet; hold re-recorded, next check 2026-12-05T18:30Z. Change since last check: J4437 take published as PR #1727 (open, unmerged, awaiting elected Chief); PR #1689 merged. J4437 still blocked; J4438 and J4439 unstarted.)
 - J4848 done: Verify condition for J4684 (done)
-- J4846 done: HOS 011: Independently recheck repaired still controls and runner pins (done)
