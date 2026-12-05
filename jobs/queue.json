@@ -288886,9 +288886,14 @@
           "at": "2026-12-05T10:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:35Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Perform continuous 24-fps moving-video playback review of HOS 013 pass-1 rows 56-62 and 64-66 once continuous moving_video_input is demonstrated",
+      "remaining_action": "Verify archive SHA-256 hashes against BATCH_12/13/14 receipts and read locked part-05/06 plate boards and prompts",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -288904,11 +288909,17 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-20T01:19Z",
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-05T10:35Z",
         "by": "gemini",
-        "note": "Committed jobs/reviews/J3178/REVIEW.md with 11/11 Batch 12-14 hash verification, prompt audit, and read_file 1-fps video"
+        "plan": [
+          "Verify hashes and locked prompts",
+          "Extract and review 6fps sheets rows 56-60",
+          "Extract and review 6fps sheets rows 61-62 and 64-66",
+          "Write J3178 review report and commit",
+          "Post HOS desk report and hand to Chief"
+        ]
       },
       "taskKeys": [
         "HOS:013"
