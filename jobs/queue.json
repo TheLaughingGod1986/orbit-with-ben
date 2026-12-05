@@ -1,5 +1,5 @@
 {
-  "next_id": 4803,
+  "next_id": 4804,
   "jobs": [
     {
       "id": "J0001",
@@ -446455,6 +446455,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4803",
+      "title": "WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 5 Dec ~01:45Z: \"When did we have a audit of all FOH video? B29 seems to be picking up, do we need to cut or improve any of the live videos to improve the click rate\". There has been no all-films read yet: only per-film 6 h / 48 h / 7-day reads (001 7d 1 Dec, 002 7d 2 Dec, 003 48h 1 Dec, 004 48h 3 Dec, 005 48h 4 Dec). Data API 5 Dec 01:45Z: 001 Mulberry 43 views, 002 Atlantic 68, 003 B-29 5 (0 at 48 h), 004 Mark 14 0, 005 St Nazaire 5.\nRead-only Studio (Advanced mode) for all five live FOH longs: ek9F61FVYqY, qfc6EBStOfo, RqYjADxvJy8, 54sAav3iMQw, aW1cF9DPcY8. No edits, no playback, no new tests.\nFor each film: (a) since published and (b) the last 7 completed Pacific days: impressions, CTR, views, engaged views, avg view duration, avg % viewed, subscribers; the same split by traffic source (Suggested, Browse, Search, Direct/other, Shorts feed); retention at 0:30 and 1:00; daily impressions for the last 7 days (is it rising?); whether a Test & Compare is running (B-29's 3-way A $3 BILLION / B Wichita / C ENGINE FIRES) and its state.\nWrite one table to ww2-channel 05_Analytics/AUDIT_ALL_LONGS_2026-12-06.md (PR, parked for the Chief), and add each film's numbers to channels/ww2/05_Analytics/launch/<id>.json readings. The Chief uses it at the Sun 7 Dec 18:00 FOH checkpoint to decide any title or thumbnail change.",
+      "ref": "",
+      "film": "003",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T02:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T02:08Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit",
+      "due": "2026-12-06T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change"
     }
   ],
   "focus": [
