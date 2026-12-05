@@ -453220,18 +453220,30 @@
           "at": "2026-12-05T16:14Z",
           "by": "codex",
           "what": "reopened: Elected Chief verification complete: PR 1740 merged 797d9c98ab789917db31b3ae73e3744034de18ed; PR 1741 merged 07cdee2f0a8eb7b0eec5079482b356427fc0800d; main blobs equal reviewed commits. J4871 worker result explicitly says close J4871 once both are merged. Reopen only for required claim and completion; resolve J4857/J4853 next per brief."
+        },
+        {
+          "at": "2026-12-05T16:15Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication worker finished and handed closure to elected Chief. Both requested PRs merged and verified; transfer only final queue closure to Codex per explicit Chief review assignment."
         }
       ],
       "remaining_action": "Elected Chief merges the two review pull requests",
       "due": "2026-12-06T14:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Publish the review records for the corrected Orbit weekly audit",
       "mini_only": true,
       "taskKeys": [
         "OWB:028",
         "OWB:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J4872",
