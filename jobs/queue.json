@@ -456801,18 +456801,23 @@
           "at": "2026-12-05T20:57Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Audited PR 937/935 builders and word/SRT timelines: verified GAP_CUTS, reconciled HOOK_OUT (Bells 2.10, Marly 2.05) and exact 9.00-14.00 s title windows, created clean worktree off origin/main"
+        },
+        {
+          "at": "2026-12-05T20:59Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Rendered Bells v04 (16.033 s, 6/6 gates PASS) and Marly v05 (16.133 s, 5/6 PASS + unmodified vo_check FAIL on Marly/mali) on MiniWork with exact 9.00-14.00 s title windows"
         }
       ],
-      "remaining_action": "Writing Bells v04 and Marly v05 builders and rendering both fresh candidates on MiniWork",
+      "remaining_action": "Inspecting independent VERIFY.json, contact sheets, warnings, and listening to final Bells v04 and Marly v05 audio",
       "kind": "assembly",
       "required_capabilities": [
         "audio_input"
       ],
       "plain": "Correcting two Franklin Short titles and checking the spoken place name",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-05T20:57Z",
+        "at": "2026-12-05T20:59Z",
         "by": "gemini",
         "plan": [
           "Listen to Marly v04 and locked VO stem",
@@ -456822,7 +456827,7 @@
           "Inspect warnings, sheets and audio; archive to NAS",
           "Open evidence PR to main and post HOS desk report"
         ],
-        "note": "Audited PR 937/935 builders and word/SRT timelines: verified GAP_CUTS, reconciled HOOK_OUT (Bells 2.10, Marly 2.05) and "
+        "note": "Rendered Bells v04 (16.033 s, 6/6 gates PASS) and Marly v05 (16.133 s, 5/6 PASS + unmodified vo_check FAIL on Marly/mali"
       },
       "taskKeys": [
         "HOS:008"
