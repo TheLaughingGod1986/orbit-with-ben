@@ -457206,9 +457206,14 @@
           "at": "2026-12-05T21:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T21:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4910's commit, then park the PR for merge",
+      "remaining_action": "Check J4910 and the branch, review the diff, push and open the pull request",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@7834bfe228",
@@ -457218,8 +457223,11 @@
         "of": 3,
         "at": "2026-12-05T21:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check job and branch",
+          "Privacy review of diff",
+          "Push, open PR, park for Chief"
+        ]
       }
     },
     {
