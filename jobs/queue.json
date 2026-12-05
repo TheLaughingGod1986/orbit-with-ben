@@ -449020,9 +449020,14 @@
           "at": "2026-12-05T08:50Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J3962, J3012, J4077, J4829, thread, and board"
+        },
+        {
+          "at": "2026-12-05T08:51Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified studio_split --streak is 3 on 5 Dec (30 Nov test_scorecard.py and 2 Dec test_board_ok_handoff.py broke streak; clean 3-5 Dec; earliest 7th clean day 9 Dec). J4077/PR #1448 already completed privacy review of 29 Nov readiness record."
         }
       ],
-      "remaining_action": "Verifying studio_split streak history, J4077 privacy review, and cutover prerequisites",
+      "remaining_action": "Recording updated wait condition on J3962 with --recheck J4830",
       "kind": "review",
       "recheck_of": "J3962",
       "mini_only": true,
@@ -449037,9 +449042,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-05T08:50Z",
+        "at": "2026-12-05T08:51Z",
         "by": "gemini",
         "plan": [
           "Inspect J3962 and studio_split status",
@@ -449047,7 +449052,7 @@
           "Update J3962 wait or reopen state",
           "Finish J4830 and report"
         ],
-        "note": "Read J3962, J3012, J4077, J4829, thread, and board"
+        "note": "Verified studio_split --streak is 3 on 5 Dec (30 Nov test_scorecard.py and 2 Dec test_board_ok_handoff.py broke streak; "
       }
     }
   ],
