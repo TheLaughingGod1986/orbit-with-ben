@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4853 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4855 | mini | open | – | – | review · Verify condition for J4837 |  |
 | J4856 | mini | open | – | – | review · Verify condition for J4838 |  |
+| J4857 | mini | open | – | – | review · J4853: complete and correct the partial weekly audit |  |
 
 Recently finished:
 
