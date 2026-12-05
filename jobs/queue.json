@@ -1,5 +1,5 @@
 {
-  "next_id": 4893,
+  "next_id": 4894,
   "jobs": [
     {
       "id": "J0001",
@@ -454957,6 +454957,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4893",
+      "title": "Field Order History analytics read FY9D-R2ORPo 48h",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J4649 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video FY9D-R2ORPo (WW2 015 — Higgins Boat: How 23,000 Plywood Hulls Made D-Day); 48h read due at 2026-12-07T17:05:00Z (48 hours after verified normal go-public at 2026-12-05T17:00:06Z, moved from 8 Dec by J4798).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse_page / existing Studio tab; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single ONE RAMP launch thumbnail intact (no Test & Compare running).\n- Analytics period must be 2026-12-05 through 2026-12-06, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). Keep new Shorts paused (feeds J4101 004/005/015 verdict; no single film resumes Shorts).\n",
+      "ref": "",
+      "film": "015",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-05T17:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T17:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "At 2026-12-07T17:05Z read FY9D-R2ORPo 48h stranger impressions, CTR, AVD, views, retention (Pacific 5-6 Dec) and import strict dated read",
+      "due": "2026-12-07T17:05:00Z",
+      "kind": "studio",
+      "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days"
     }
   ],
   "focus": [
