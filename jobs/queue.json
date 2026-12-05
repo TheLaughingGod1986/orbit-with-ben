@@ -450348,9 +450348,14 @@
           "at": "2026-12-05T10:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4837's commit, then park the PR for merge",
+      "remaining_action": "Privacy review of the Stuka picture branch",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@8ce31b8590",
@@ -450360,9 +450365,15 @@
         "of": 3,
         "at": "2026-12-05T10:42Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4837 state and commit",
+          "Privacy review of whole diff",
+          "Push branch, open PR, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
