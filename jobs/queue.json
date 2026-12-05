@@ -452421,21 +452421,33 @@
           "at": "2026-12-05T15:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4860's commit, then park the PR for merge",
+      "remaining_action": "Privacy-review the J4860 diff and push it",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@6a59c63054",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T15:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check job state",
+          "Privacy review of diff",
+          "Push and open PR",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
