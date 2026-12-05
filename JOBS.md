@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
 | J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
 | J4863 | mini | open | – | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
+| J4864 | mini | open | – | – | 028 upload · studio · OWB Gliese Short: apply J4859 approved parent-title line correction | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1732 |
 
 Recently finished:
 
