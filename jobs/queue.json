@@ -450601,18 +450601,23 @@
           "at": "2026-12-05T11:08Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Cause: PR 928 edits the 013 runner that main's J4682 correction tool pins by hash (b1ad0a55)"
+        },
+        {
+          "at": "2026-12-05T11:10Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Frozen reviewed runner at jobs/reviews/J4682/pinned (still b1ad0a55); guard now also requires live runner accounting AST parity and pins live runner hash in plan+approval; 30 J4682 tests OK"
         }
       ],
-      "remaining_action": "Separating the J4682 pinned 013 runner from PR 928's new runner",
+      "remaining_action": "Running full unittest discovery, Flow runner/boundary/retake suites and check_all",
       "due": "2026-12-05T08:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
       "plain": "Fix the failing safety checks for the anesthesia image controls",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-05T11:08Z",
+        "at": "2026-12-05T11:10Z",
         "by": "claudecode",
         "plan": [
           "Read J4682 pin contract",
@@ -450620,7 +450625,7 @@
           "Run full CI + Flow suites + check_all",
           "Push to PR 928 and park for Gemini review"
         ],
-        "note": "Cause: PR 928 edits the 013 runner that main's J4682 correction tool pins by hash (b1ad0a55)"
+        "note": "Frozen reviewed runner at jobs/reviews/J4682/pinned (still b1ad0a55); guard now also requires live runner accounting AST"
       },
       "taskKeys": [
         "HOS:011"
