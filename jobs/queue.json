@@ -446516,16 +446516,21 @@
           "at": "2026-12-05T02:15Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Captured Studio Advanced mode + Data API + YTA retention for 001 Mulberry (43 views) and 002 Atlantic (68 views), HTTP 200 across all queries"
+        },
+        {
+          "at": "2026-12-05T02:17Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Captured Studio Advanced mode + Data API + YTA retention for 003 B-29, 004 Mark 14, and 005 St Nazaire (all HTTP 200; CDP 9222 restored cleanly)"
         }
       ],
-      "remaining_action": "Reading Studio Advanced mode metrics, Test & Compare status, and retention for 003 (RqYjADxvJy8), 004 (54sAav3iMQw) and 005 (aW1cF9DPcY8)",
+      "remaining_action": "Parsing captured Studio/API numbers, writing AUDIT_ALL_LONGS_2026-12-06.md, and updating launch JSON readings",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-05T02:15Z",
+        "at": "2026-12-05T02:17Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio tools and launch records",
@@ -446534,7 +446539,7 @@
           "Write audit report and update launch readings",
           "Run checks, push PRs for Chief and finish"
         ],
-        "note": "Captured Studio Advanced mode + Data API + YTA retention for 001 Mulberry (43 views) and 002 Atlantic (68 views), HTTP 2"
+        "note": "Captured Studio Advanced mode + Data API + YTA retention for 003 B-29, 004 Mark 14, and 005 St Nazaire (all HTTP 200; CD"
       },
       "taskKeys": [
         "WW2:001",
