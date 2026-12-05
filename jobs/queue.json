@@ -1,5 +1,5 @@
 {
-  "next_id": 4855,
+  "next_id": 4857,
   "jobs": [
     {
       "id": "J0001",
@@ -449992,6 +449992,11 @@
           "at": "2026-12-05T10:52Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T14:05:00Z"
+        },
+        {
+          "at": "2026-12-05T14:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4855"
         }
       ],
       "remaining_action": "Await corrected publication and independent review of the Stuka picture pool",
@@ -450015,7 +450020,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4843 Chief review found historical postal details in PR 326: J4844 must sanitize records and importer, then elected Chief must review and merge corrected PR 326. After merge, obtain independent picture KEEP/FIX of 42 candidates before any picture PASS or closing J4837. Publication alone grants no approval.",
-        "check_at": "2026-12-05T14:05:00Z"
+        "check_at": "2026-12-05T15:06:25+00:00",
+        "recheck_task": "J4855"
       }
     },
     {
@@ -450091,6 +450097,11 @@
           "at": "2026-12-05T11:14Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-05T14:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J4856"
         }
       ],
       "remaining_action": "Finish the earlier title and compilation record updates through the linked Chief follow-up",
@@ -450119,7 +450130,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling: reviewed and accepted the J4838 records-only diffs and 38-video Studio inventory; HOS 931, WW2 322 and OWB 1728 merged. Full reconciliation remains held until J4842 integrates earlier OWB 1721 retitle sidecars and HOS 901 compilation listing and verifies them on main. No new live action or film-stage PASS.",
-        "check_at": "2026-12-05T14:05:00Z"
+        "check_at": "2026-12-05T15:06:25+00:00",
+        "recheck_task": "J4856"
       },
       "escalated_at": "2026-12-05T11:14Z"
     },
@@ -451439,6 +451451,68 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J4855",
+      "title": "Verify condition for J4837",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4837: J4843 Chief review found historical postal details in PR 326: J4844 must sanitize records and importer, then elected Chief must review and merge corrected PR 326. After merge, obtain independent picture KEEP/FIX of 42 candidates before any picture PASS or closing J4837. Publication alone grants no approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4837 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T14:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await corrected publication and independent review of the Stuka picture pool",
+      "kind": "review",
+      "recheck_of": "J4837",
+      "due": "2026-12-05T15:06:25+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4856",
+      "title": "Verify condition for J4838",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4838: Chief ruling: reviewed and accepted the J4838 records-only diffs and 38-video Studio inventory; HOS 931, WW2 322 and OWB 1728 merged. Full reconciliation remains held until J4842 integrates earlier OWB 1721 retitle sidecars and HOS 901 compilation listing and verifies them on main. No new live action or film-stage PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4838 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T14:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Finish the earlier title and compilation record updates through the linked Chief follow-up",
+      "kind": "review",
+      "recheck_of": "J4838",
+      "due": "2026-12-05T15:06:25+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
