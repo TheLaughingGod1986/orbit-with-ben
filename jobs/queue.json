@@ -456095,18 +456095,27 @@
           "at": "2026-12-05T19:46Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T19:47Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "OWB Gliese Short: fix description line 1 to name the long's live title",
+      "remaining_action": "Reading live_fixes report and inspecting Studio via CDP 9223",
       "due": "2026-12-06T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T19:46Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-05T19:47Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live Studio titles & Short desc",
+          "Update line 1 in Studio & read back",
+          "Update local records & open PR",
+          "Finish job & post thread report"
+        ]
       }
     }
   ],
