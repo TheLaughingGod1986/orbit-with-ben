@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4581, J4909.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4906 | mini | open | – | – | 031 vo · for gemini · qa · OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy | J4903 |
 | J4907 | mini | claimed | claudecode | 2026-12-05T22:08Z | 008 edit · assembly · HOS 008: repair Bells and Marly gap-closed candidates before replacement review |  |
 | J4908 | mini | open (after J4907) | – | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
-| J4909 | mini | claimed | codex | 2026-12-05T22:13Z | review · Verify condition for J4560 |  |
 
 Recently finished:
 
+- J4909 done: Verify condition for J4560 (Chief review complete: J4560 condition satisfied and parent closed. Live #219 pairing timestamp and current file absence corroborate J4743/J4774/Gemini evidence. Ruling recorded on parent; no further cleanup, dependency or timed retry is needed. No spend or approval action. This run handled only this review.)
 - J4905 done: OWB Gliese Short: fix description line 1 to name the long's live title (Idempotent no-op (PR #1752): fresh Studio reload on CDP 9223 (19:49:52Z-19:49:54Z, Orbit With Ben UC_esArsDKd3GJvOkeO0DUog, reused tab 394F24A4) verified parent long F-jImX5h7ws live title is 'What Happens When a Star Enters Our Solar System?' and public Short BTuL_QBbEgY description line 1 already matches it verbatim (1025 chars / 1037 bytes, SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c; unchanged tail SHA-256 bbf646c1768e98bccf5f4ccfe83015aade6ed0a6db23b8bf235d9f28c1440a7f; API and DOM identical; Related F-jImX5h7ws and protected fields intact). Fix was already applied by J4864 at 2026-12-05T15:13:54Z (open PR #1734 awaiting Chief merge). No Studio write attempted, no reauth prompt encountered, £0 spend; left UPLOADS.json/status.json untouched to avoid conflicting with PR #1734.)
 - J4901 done: Verify condition for J4639 (done)
 - J4900 done: Verify condition for J4847 (Condition for J4847 NOT MET (verified 2026-12-05T18:40Z): HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, 0 reviews); J4846 (PR 932) and J4863 (PR 933) remain OPEN with advisory FIX unresolved (live Flow 'image Image' radio -> unknown_controls); Claude (only non-producer Chief ahead of Codex) beat at 17:51:50Z and is out of usage until 2026-12-05T21:50:00Z; acting Chief Codex and Claude Code both produced PR 928; no authorized non-producer delegation recorded on J4847, OWB #1353 (read to #7443284833), or HOS desk #694. J4847 kept blocked; wait --type input --recheck J4900 recorded, next check 2026-12-05T22:05:00Z. Zero Create, zero spend.)
@@ -132,22 +132,3 @@ Done (2026-12-05T13:19Z, gemini): J4852 read-only Mini Studio audit (ref J4850; 
 Done (2026-12-05T14:54Z, codex): J4850 acting Chief codex: accepted completed Mini specialist audit J4852 (Studio reads 2026-12-05 13:11–13:16Z; HOS desk 7438657514, studio thread 7438657223). KEEP all three live videos and settings unchanged. No visibility, copyright, audience, altered-content or remix fault was found. Automatic places OFF on Moon/Newton versus ON on Franklin is recorded, with no evidence of causation; do not toggle it speculatively. Moon: 0 views, 7 Search thumbnail impressions; feed shown/stayed/swiped unavailable, not zero. Newton: 0 views, 4 Search thumbnail impressions; retain running title/thumbnail test and existing 48h read due 2026-12-05T18:00Z. Franklin: 79 Analytics views, 69 from Shorts feed. Newer Newton Short had 46 views, so a channel-wide distribution stop is unsupported. Cause of Moon underdistribution remains undetermined; routine daily/weekly monitoring continues. This closes the settings investigation, grants no film-stage PASS and authorizes no live change. No fresh browser read by codex; reviewed Gemini evidence, no video played, no spend.)
 - J4895 done: Verify condition for J4860 (Condition not met. J4865 independent listening is complete (WW2 PR #328 head 730da90, both spots CLEAN) but PR #328 is open, unmerged, unreviewed and J4865 is still parked for Chief: no elected-Chief acceptance yet. J4860 kept blocked; wait recorded, recheck 2026-12-05T21:00Z. No PASS, merge, spend or live change.)
 - J4892 done: Verify condition for J4847 (Condition for J4847 NOT MET (checked 17:35Z): HOS PR 928 OPEN/unmerged at d3649f9f, CI green, J4846+J4863 advisory FIX unresolved; Claude (only non-producer Chief) out until 17:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4847 kept blocked; wait --type input --recheck J4892, next check 18:05Z.)
-- J4891 done: First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) (PR #1750 (macbook/J4891, awaiting Chief merge). 0 faults found (Visibility Public, listed under Shorts tab, Restrictions/Notices empty, Not Made for Kids, no age restriction, SD/HD/4K processing complete, Related video F-jImX5h7ws matches upload package, description SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c matches Chief-approved J4864 line-1 amendment + PACKAGE_MANIFEST.json). Read-only Studio check on CDP 9223, £0.
-
-"How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) · Orbit With Ben · Short · went live Sat 5 Dec 11:30 London
-At 6 h: views 1187 · Studio rank 1 of 10 · shown in feed about 3362 (from 1143 feed views) · stayed to watch 34.0% · average viewed 159.4%
-Usual for this channel: stayed to watch 32.6%, average viewed 68.0%
-
-Verdict: AHEAD
-  - 1187 views at 6 h; the last 10 checked at the same age had 208 (median).
-  - 1187 views at 6 h; Studio says the usual for us at this age is 390.
-  - Studio ranks it 1 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is a second upload of the same video (it replaced jJ5LkFGyzLI).
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
