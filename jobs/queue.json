@@ -447628,13 +447628,13 @@
       "stage": "picture",
       "after": "J4806",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T03:22Z",
-      "eta": "2026-12-05T05:22Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T03:20Z",
-      "result": "",
+      "result": "Advisory recommendation: FIX (worker technical review only; no Chief PASS, no merge, no generation/spend). Reviewed HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 against base 1918a918dc8bc1f5f9ac12e850f668d50ca02173 in an isolated worktree. Privacy audit clean; studio-core untouched; 75 required tests (6 new + 55 runner + 14 boundary) and 105 related tests passed; references/attachments, lock, accounting, pending-charge, duplicate and page-reuse protections intact. Zero-Create read-only live Flow probe (reused tab, tabs 2->2) and offline headless Chrome validation exposed 3 blocking defects: (1) Account details overlay mounts .cdk-overlay-backdrop over Start generation so STILL_EVIDENCE_JS(raw) in guarded_still_create always returns Create obstructed on live Flow when Account + Settings stay open together (while Settings-only has unobstructed Create but ultra=false); (2) STILL_EVIDENCE_JS accepts disabled x1 radio button; (3) live Low/Medium/High quality radio group is unrecorded/unpinned and High->Low drift goes undetected; plus 4 non-blocking hardening notes (duplicate identical 16:9 triggers collapsed by unique(), _pill_is_image_wide still allows crop_landscape and omits x1, test coverage gaps, _open_settings_trigger_if_needed visibility check). Privacy-clean review PR #929 (head 305e3f4a98e098646a87eb9a9f37e4f8960761e7, jobs/reviews/J4815/REVIEW.md) and HOS desk #694 comment 7431169675 posted; PR 928 and PR 929 left unmerged. J4807 remains final independent non-producer Chief gate; J4654, J4639 and runner/accounting holds unchanged.",
       "history": [
         {
           "at": "2026-12-05T03:20Z",
@@ -447680,6 +447680,11 @@
           "at": "2026-12-05T03:34Z",
           "by": "gemini",
           "what": "step 6 of 6 done: Published advisory FIX review PR #929 (305e3f4a) and HOS desk comment #7431169675 for PR #928 head 17b277af. Zero Create, zero spend, no merge."
+        },
+        {
+          "at": "2026-12-05T03:34Z",
+          "by": "gemini",
+          "what": "done: Advisory recommendation: FIX (worker technical review only; no Chief PASS, no merge, no generation/spend). Reviewed HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 against base 1918a918dc8bc1f5f9ac12e850f668d50ca02173 in an isolated worktree. Privacy audit clean; studio-core untouched; 75 required tests (6 new + 55 runner + 14 boundary) and 105 related tests passed; references/attachments, lock, accounting, pending-charge, duplicate and page-reuse protections intact. Zero-Create read-only live Flow probe (reused tab, tabs 2->2) and offline headless Chrome validation exposed 3 blocking defects: (1) Account details overlay mounts .cdk-overlay-backdrop over Start generation so STILL_EVIDENCE_JS(raw) in guarded_still_create always returns Create obstructed on live Flow when Account + Settings stay open together (while Settings-only has unobstructed Create but ultra=false); (2) STILL_EVIDENCE_JS accepts disabled x1 radio button; (3) live Low/Medium/High quality radio group is unrecorded/unpinned and High->Low drift goes undetected; plus 4 non-blocking hardening notes (duplicate identical 16:9 triggers collapsed by unique(), _pill_is_image_wide still allows crop_landscape and omits x1, test coverage gaps, _open_settings_trigger_if_needed visibility check). Privacy-clean review PR #929 (head 305e3f4a98e098646a87eb9a9f37e4f8960761e7, jobs/reviews/J4815/REVIEW.md) and HOS desk #694 comment 7431169675 posted; PR 928 and PR 929 left unmerged. J4807 remains final independent non-producer Chief gate; J4654, J4639 and runner/accounting holds unchanged."
         }
       ],
       "remaining_action": "Completed independent Gemini advisory technical review of HOS PR 928",
@@ -447705,7 +447710,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/929"
     },
     {
       "id": "J4816",
