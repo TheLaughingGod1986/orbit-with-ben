@@ -452520,13 +452520,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T15:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T15:09Z",
-      "result": "parked for Chief: merge PR #327 (head 6a59c63054408408dab9f5928d59d8815bee420d, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T15:09Z",
@@ -452562,10 +452562,15 @@
           "at": "2026-12-05T15:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #327 (head 6a59c63054408408dab9f5928d59d8815bee420d, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-05T15:25Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected-Chief handoff for closure only: PR 327 verified merged as 389787cdbbeba50de0b5880e8bfad166b123ca59; original J4860 kept held on J4865 until 18:00Z recheck. Publication work finished."
         }
       ],
       "remaining_action": "Chief to merge ww2 PR #327",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@6a59c63054",
       "mini_only": true,
@@ -452584,7 +452589,14 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J4867",
