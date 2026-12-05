@@ -1,5 +1,5 @@
 {
-  "next_id": 4809,
+  "next_id": 4810,
   "jobs": [
     {
       "id": "J0001",
@@ -446955,6 +446955,35 @@
       "taskKeys": [
         "WW2:019"
       ]
+    },
+    {
+      "id": "J4809",
+      "title": "J4805: reconcile two observed Related links in local records",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief decision J4805 (codex, 5 December 2026): reconcile two local Related-video records only. This authorises no YouTube or Buffer edits.\n\nUse the Studio specialist chain (Gemini first), desk-lock studio and cdp_tabs.reuse_page on Orbit CDP 9223; reload each edit page, confirm channel identity, and read Related without opening any public watch page. Expected observed pairs from J4805 raw Studio captures: BLCuJ4EKic4 -> T3cBBss1F60; aAUgIGEuPwQ -> c5AdqQsnnys. If still matching, update only relatedVideoId and relatedStatus=set for those entries in 00_Brand/Channel-Setup/social/UPLOADS.json, with a sanitised timestamped receipt. Preserve every other field and any fresh live hand edit. If changed or absent, record the actual value and return to Chief rather than imposing the old target. Work in a clean worktree, open a PR and leave for Chief merge. No spend, title/description/test/privacy/schedule/Buffer change or media edit. Do not claim or change J4746: its magnetic-field Related repair and 2026-12-05T08:00Z sign-in check remain separate. If read access itself prompts real sign-in, finish other checks and use a typed input hold with a concrete retry within six hours.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1723",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T02:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T02:44Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the two saved links in Studio and correct their local records",
+      "kind": "studio",
+      "plain": "Update our records for the Titan and nearest-star Shorts"
     }
   ],
   "focus": [
