@@ -451088,13 +451088,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T13:03Z",
-      "eta": "2026-12-05T15:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T13:02Z",
-      "result": "",
+      "result": "Condition NOT met; J4806 stays blocked. HOS PR 928 head d3649f9f: CI all green, but still open/unmerged; J4846 independent Gemini review (HOS PR 932) = FIX: live Flow Image radio reads unknown_controls=['image Image'], guarded still refuses; J4847 non-producer Chief decision blocked (Codex and Claude Code are producers). Wait recorded on J4806 (--type input --recheck J4851), next check 2026-12-05T18:00Z after Claude returns 17:50Z. No reopen, no Create/spend.",
       "history": [
         {
           "at": "2026-12-05T13:02Z",
@@ -451130,6 +451130,11 @@
           "at": "2026-12-05T13:04Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J4806 kept blocked; wait recorded with --recheck J4851, next check 2026-12-05T18:00Z"
+        },
+        {
+          "at": "2026-12-05T13:04Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met; J4806 stays blocked. HOS PR 928 head d3649f9f: CI all green, but still open/unmerged; J4846 independent Gemini review (HOS PR 932) = FIX: live Flow Image radio reads unknown_controls=['image Image'], guarded still refuses; J4847 non-producer Chief decision blocked (Codex and Claude Code are producers). Wait recorded on J4806 (--type input --recheck J4851), next check 2026-12-05T18:00Z after Claude returns 17:50Z. No reopen, no Create/spend."
         }
       ],
       "remaining_action": "Finish verification",
