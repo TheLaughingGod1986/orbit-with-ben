@@ -451837,13 +451837,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T14:43Z",
-      "eta": "2026-12-05T15:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T14:29Z",
-      "result": "",
+      "result": "No push needed: fa85f5cbe0 already on origin/main via PR #1731 (merged 2026-12-05T14:32Z, merge c983d4e109). J4857 is not cancelled (reopened by codex, now claimed by gemini). Nothing pushed, no PR opened.",
       "history": [
         {
           "at": "2026-12-05T14:29Z",
@@ -451879,6 +451879,11 @@
           "at": "2026-12-05T14:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T14:44Z",
+          "by": "claudecode",
+          "what": "done: No push needed: fa85f5cbe0 already on origin/main via PR #1731 (merged 2026-12-05T14:32Z, merge c983d4e109). J4857 is not cancelled (reopened by codex, now claimed by gemini). Nothing pushed, no PR opened."
         }
       ],
       "remaining_action": "Privacy-review and publish J4857's commit, then park the PR for merge",
@@ -451900,7 +451905,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "PR #1731"
     },
     {
       "id": "J4859",
