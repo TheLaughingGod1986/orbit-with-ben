@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4864 | mini | claimed | gemini | 2026-12-05T17:08Z | 028 upload · studio · OWB Gliese Short: apply J4859 approved parent-title line correction | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1732 |
 | J4865 | mini | open | – | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
 | J4866 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
+| J4867 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 
 Recently finished:
 
