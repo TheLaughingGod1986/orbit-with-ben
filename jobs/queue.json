@@ -446074,7 +446074,7 @@
       "title": "WW2 015 Higgins Boat: move the Private schedule to Sat 5 Dec 17:00 London (Ben's OK)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, chat 5 Dec 2026 ~01:10Z: \"Higgins film I'm ok for it to go live Saturday\". That is his OK for Sat 5 Dec 17:00 London, the slot J4601's watch card offered (\"Sat 5 Dec 17:00 London if you OK it by about 12:00 Sat, else Tue 8 Dec\"). Chief launch-day lane check 5 Dec 01:20Z: green (0.29 real English longs a day, no 100k+ channel), hook check clear (scores.json WW2:015 laneChecks). The board is down (Vercel 402), so this job carries the OK.\nFY9D-R2ORPo is Private, scheduled 2026-12-08T17:00:00Z (J4629, J4648). Never touch a public video. AGENTS.md lesson 8: reload first and read what is live.\n1. Fresh reload (Studio or Data API): still Private, publishAt 2026-12-08T17:00:00Z, title/description/thumbnail as J4648 read them. If anything differs from that read, Ben changed it: keep his version and only move the date.\n2. Set publishAt to 2026-12-05T17:00:00Z (17:00 London). Change nothing else (title, thumbnail, end screen, captions, AI-use Yes, playlist).\n3. Fresh reload and read back: Private, publishAt 2026-12-05T17:00:00Z, the rest unchanged. Record it on the thread.\n4. Records: ww2-channel 02_Video-Projects/015_*/status.json air 2026-12-05, release.publishAt and next; UPLOADS register; move any Buffer/Facebook mirror of the long to match; move J4649's hold check_at to 2026-12-05T17:05:00Z (launch check, sourced pinned comment, 48 h read). Short 015-S1 keeps its own slot (it now airs after the long, which is the order we want); record its slot.\n5. Deadline: if the move is not read back by 16:00Z, leave it on Tue 8 Dec 17:00, say so on the thread and park for the Chief. If Ben asks for a change to the cut before 17:00, move it back to 2026-12-08T17:00:00Z.",
+      "body": "Ben, chat 5 Dec 2026 ~01:10Z: \"Higgins film I'm ok for it to go live Saturday\". That is his OK for Sat 5 Dec 17:00 London, the slot J4601's watch card offered (\"Sat 5 Dec 17:00 London if you OK it by about 12:00 Sat, else Tue 8 Dec\"). Chief launch-day lane check 5 Dec 01:20Z: green (0.29 real English longs a day, no 100k+ channel), hook check clear (scores.json WW2:015 laneChecks). The board shows Ben's OK tick on card WW2:ASK:J4601 (3 Dec 19:28Z); this chat OK picks the Saturday slot.\nFY9D-R2ORPo is Private, scheduled 2026-12-08T17:00:00Z (J4629, J4648). Never touch a public video. AGENTS.md lesson 8: reload first and read what is live.\n1. Fresh reload (Studio or Data API): still Private, publishAt 2026-12-08T17:00:00Z, title/description/thumbnail as J4648 read them. If anything differs from that read, Ben changed it: keep his version and only move the date.\n2. Set publishAt to 2026-12-05T17:00:00Z (17:00 London). Change nothing else (title, thumbnail, end screen, captions, AI-use Yes, playlist).\n3. Fresh reload and read back: Private, publishAt 2026-12-05T17:00:00Z, the rest unchanged. Record it on the thread.\n4. Records: ww2-channel 02_Video-Projects/015_*/status.json air 2026-12-05, release.publishAt and next; UPLOADS register; move any Buffer/Facebook mirror of the long to match; move J4649's hold check_at to 2026-12-05T17:05:00Z (launch check, sourced pinned comment, 48 h read). Short 015-S1 keeps its own slot (it now airs after the long, which is the order we want); record its slot.\n5. Deadline: if the move is not read back by 16:00Z, leave it on Tue 8 Dec 17:00, say so on the thread and park for the Chief. If Ben asks for a change to the cut before 17:00, move it back to 2026-12-08T17:00:00Z.",
       "ref": "",
       "film": "015",
       "stage": "upload",
@@ -446132,6 +446132,11 @@
           "at": "2026-12-05T01:30Z",
           "by": "gemini",
           "what": "done: done"
+        },
+        {
+          "at": "2026-12-05T01:30Z",
+          "by": "claude",
+          "what": "note: board is up on Cloudflare (board.oppti.dev); the Vercel 402 was the retired project"
         }
       ],
       "remaining_action": "Done",
@@ -446167,18 +446172,23 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T01:19Z",
-      "result": "",
+      "result": "Cancelled by claude: wrong board. The live board is Cloudflare Pages (https://board.oppti.dev, studio-kanban.pages.dev), up and answering 200; the Vercel project is retired (05_Analytics/kanban/README.md). Ben, 5 Dec: 'Cloud flare remember not vercel'.",
       "history": [
         {
           "at": "2026-12-05T01:19Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-05T01:30Z",
+          "by": "claude",
+          "what": "cancelled: wrong board (Vercel retired; Cloudflare board is up)"
         }
       ],
       "remaining_action": "Board down (Vercel 402): read which limit stopped studio-kanban and what is using it",
