@@ -448927,9 +448927,14 @@
           "at": "2026-12-05T08:46Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-05T08:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: history.jsonl: 29 Nov reset row clean, but 30 Nov and 2 Dec each left 1 (one new-layout test failing: test_board_ok_handoff.py on 2 Dec); 3,4,5 Dec clean at 07:56-07:58Z; --streak reads 3"
         }
       ],
-      "remaining_action": "Reading the official studio_split daily streak record",
+      "remaining_action": "Record the unmet streak condition on J3012 and finish",
       "kind": "review",
       "recheck_of": "J3012",
       "due": "2026-11-27T18:00:00+00:00",
@@ -448943,15 +448948,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-05T08:46Z",
+        "at": "2026-12-05T08:47Z",
         "by": "claudecode",
         "plan": [
           "Read split streak evidence",
           "Decide condition",
           "Record wait or reopen"
-        ]
+        ],
+        "note": "history.jsonl: 29 Nov reset row clean, but 30 Nov and 2 Dec each left 1 (one new-layout test failing: test_board_ok_hand"
       }
     },
     {
