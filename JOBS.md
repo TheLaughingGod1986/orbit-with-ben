@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4837 | mini | open | – | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
 | J4838 | mini | blocked | gemini | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
 | J4839 | mini | blocked | gemini | – | 018 vo · qa · WW2 018: independent listening of Stuka narration |  |
-| J4841 | any | open | – | – | 012 vo · for gemini · qa · WW2 012 Liberty Ships: independent listening of four v04 repaired spots |  |
+| J4841 | any | claimed | gemini | 2026-12-05T12:27Z | 012 vo · for gemini · qa · WW2 012 Liberty Ships: independent listening of four v04 repaired spots |  |
 
 Recently finished:
 
