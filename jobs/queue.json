@@ -413680,9 +413680,14 @@
           "at": "2026-12-05T15:28Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-05T15:29Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all source/loop/text SHA-256 hashes match J4437/J4433; demonstrated direct audio_input via read_file on source WAV and registered capability"
         }
       ],
-      "remaining_action": "Verify file hashes on NAS and test audio_input capability",
+      "remaining_action": "Listen to two-cycle loop and measure exact waveform silences and pause boundaries",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -413698,9 +413703,9 @@
       "open_claim": true,
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T15:28Z",
+        "at": "2026-12-05T15:29Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and test audio_input",
@@ -413708,7 +413713,8 @@
           "Measure waveform silences, timings and pause boundaries",
           "Evaluate lexical, prosodic and editorial criteria",
           "Write review report, commit PR and park for Chief"
-        ]
+        ],
+        "note": "Verified all source/loop/text SHA-256 hashes match J4437/J4433; demonstrated direct audio_input via read_file on source "
       },
       "taskKeys": [
         "OWB:031"
