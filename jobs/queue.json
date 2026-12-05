@@ -448265,13 +448265,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-05T06:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T06:40Z",
-      "result": "parked for Chief: review and merge PR #1725 (Field Order History channel totals 2026-12-05: subscribers=2, watchHours=12.4)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T06:40Z",
@@ -448312,25 +448312,17 @@
           "at": "2026-12-05T06:51Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1725 (Field Order History channel totals 2026-12-05: subscribers=2, watchHours=12.4)"
+        },
+        {
+          "at": "2026-12-05T06:57Z",
+          "by": "codex",
+          "what": "reopened: Chief APPROVED: reviewed full PR 1725 diff and evidence at 427739ffa6; correct channel and Lifetime period, 2 subscribers and 12.4 watch hours, eligible hours unchanged. 22 tests pass and strict importer replay has zero diff. PR merged as 0781a32f73dd736f26ab5d4c9cc3607cfb017806. Release review hold solely to record completion. Next follow-up is automatic daily totals read on 2026-12-06; no external blocker."
         }
       ],
       "remaining_action": "Parking J4822 for Chief review and merge of PR #1725",
       "due": "2026-12-05T06:40:57Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-05T06:51Z",
-        "by": "gemini",
-        "plan": [
-          "Check rules and Studio CDP config",
-          "Read Lifetime channel totals in Studio",
-          "Import totals and commit analytics",
-          "Report results and finish job"
-        ],
-        "note": "Committed analytics on gemini/J4822-foh-channel-totals-2026-12-05 (427739ffa6), 22/22 vitest tests passed, opened PR #17"
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J4823",
