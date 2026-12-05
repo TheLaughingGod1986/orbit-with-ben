@@ -449585,13 +449585,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T09:54Z",
-      "eta": "2026-12-05T11:24Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:48Z",
-      "result": "",
+      "result": "Waiting for: Producer work submitted in WW2 PR321 (56b2f00), checks green; J4839 must independently listen to full stuka_vo_v01, timed Scribe differences and chapter joins. This producer session inspected its tools and has no demonstrated audio perception; ASR and measurements are not listening approval.",
       "history": [
         {
           "at": "2026-12-05T09:48Z",
@@ -449632,9 +449632,19 @@
           "at": "2026-12-05T10:06Z",
           "by": "codex",
           "what": "step 4 of 4 done: Narration and timed audit committed as 56b2f00; WW2 PR321 open with green checks. Independent non-producer listening queued as J4839; no voice approval granted."
+        },
+        {
+          "at": "2026-12-05T10:06Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Producer work submitted in WW2 PR321 (56b2f00), checks green; J4839 must independently listen to full stuka_vo_v01, timed Scribe differences and chapter joins. This producer session inspected its tools and has no demonstrated audio perception; ASR and measurements are not listening approval."
+        },
+        {
+          "at": "2026-12-05T10:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T10:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting independent listening of the Stuka narration",
+      "remaining_action": "Waiting for an independent listener to review the Stuka narration",
       "due": "2026-12-08T18:00:00Z",
       "kind": "vo",
       "progress": {
@@ -449652,6 +449662,17 @@
       },
       "taskKeys": [
         "WW2:018"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Producer work submitted in WW2 PR321 (56b2f00), checks green; J4839 must independently listen to full stuka_vo_v01, timed Scribe differences and chapter joins. This producer session inspected its tools and has no demonstrated audio perception; ASR and measurements are not listening approval.",
+        "check_at": "2026-12-06T10:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
