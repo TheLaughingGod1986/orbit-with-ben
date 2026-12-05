@@ -433883,6 +433883,11 @@
           "at": "2026-12-05T03:13Z",
           "by": "relay",
           "what": "condition verification queued: J4812"
+        },
+        {
+          "at": "2026-12-05T03:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
         }
       ],
       "remaining_action": "Waiting for independent review and merge of the repaired free image controls",
@@ -433906,9 +433911,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Repair candidate is HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. J4807 remains required before merge/reopen: Codex produced repair and cannot approve it; claudecode contributed design. Independent Gemini under valid Chief delegation or a non-producer elected Chief must review exact head. Direct reroute refused by authority guard; no bypass. Four stills unmade; J4639 reference review and all other holds unchanged.",
-        "check_at": "2026-12-05T04:13:18+00:00",
-        "recheck_task": "J4812"
+        "condition": "Unmet at 2026-12-05T03:20Z: HOS PR 928 still OPEN and unmerged at head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 with zero reviews; J4807 independent non-producer review still blocked for Chief (Gemini under valid delegation or non-producer elected Chief). Four stills unmade; J4639 and all other holds unchanged; no Create or spend.",
+        "check_at": "2026-12-05T08:20:09Z",
+        "last_recheck": "J4812",
+        "checked_at": "2026-12-05T03:14:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
