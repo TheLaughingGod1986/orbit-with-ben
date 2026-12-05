@@ -44,8 +44,9 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(block["plans"][0]["baseline"]["showings"],
                          "All 16 longs: about 4,050 showings (read 12 Nov)")
         texts = [row["text"] for row in block["plans"][0]["decisions"]]
-        self.assertTrue(texts[0].startswith("Lock the every-planet film"))
-        self.assertTrue(texts[1].startswith("Pause"))
+        self.assertTrue(texts[0].startswith("Pluto moved up"), "newest decision first (4 Dec lane-check swap)")
+        self.assertTrue(texts[1].startswith("Lock the every-planet film"))
+        self.assertTrue(texts[2].startswith("Pause"))
         self.assertTrue(texts[-1].startswith("Titles"))
         jan = block["plans"][1]
         self.assertEqual(jan["id"], "orbit-search-2027-01")

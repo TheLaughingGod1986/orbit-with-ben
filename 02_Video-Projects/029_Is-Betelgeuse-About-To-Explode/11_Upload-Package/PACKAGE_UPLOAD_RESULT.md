@@ -70,3 +70,30 @@ Authorised by the J0923 job brief (Chief ruling `6384887788`). £0. Read back in
 - **Pinned comment: blocked until Sun 6 Dec 2026 18:05 London.** Studio Comments shows no comments and no new-comment composer on this scheduled private video. The upload record already reports API 403. `Pinned-Comments/betelgeuse_pinned_v01.txt` is the copy to post and pin after go-public. No comment was posted.
 
 Next: post and pin that comment after go-public, and read it back. This worker makes no final OK or PASS.
+
+## 5. Private retitle for `'betelgeuse supernova'` — J4618, MacBook, 3 December 2026
+
+Authorised by the 3 Dec score decision (Chief, `claude`, J4618). £0 (15 vidIQ subscription credits used for 3 `vidiq_score_title` calls). Executed in Orbit Studio (CDP 9223, channel `UC_esArsDKd3GJvOkeO0DUog`, video `vP1BbqZ_dnM`).
+
+### vidIQ `score_title` candidates (channel `UC_esArsDKd3GJvOkeO0DUog`, type `long`, video `vP1BbqZ_dnM`)
+
+| Candidate | Length | vidIQ score | Selected |
+|---|---:|---:|:---:|
+| `Betelgeuse Supernova: Is It About to Explode?` | 45 | 85 | |
+| `Betelgeuse Supernova: What Happens When It Explodes?` | 52 | **94** | **Yes** |
+| `Betelgeuse Supernova: When Will This Star Explode?` | 50 | 85 | |
+
+Selected `Betelgeuse Supernova: What Happens When It Explodes?` (52 chars, vidIQ 94): exact searched phrase `'Betelgeuse Supernova'` at the front, winning `"What Happens When…"` long-form shape (`THUMBNAIL_AND_TITLE_RULES.md` §1 rule 8), wonder-not-threat framing, no hedging, and no repetition or contradiction of thumbnails A/B/C (`BRIGHT AS MOON`, `PAST MARS`, `IT WAS DUST`).
+
+### Studio before / after read-back (after Save + full page reload)
+
+- **Channel:** `UC_esArsDKd3GJvOkeO0DUog` (Orbit With Ben) — unchanged
+- **Privacy (`privacy`):** `VIDEO_PRIVACY_PRIVATE` before → `VIDEO_PRIVACY_PRIVATE` after — unchanged
+- **Visibility (`userSetVisibility`):** `VIDEO_USER_SET_VISIBILITY_SCHEDULED` (`Scheduled`) before → `VIDEO_USER_SET_VISIBILITY_SCHEDULED` (`Scheduled`) after — unchanged
+- **Schedule (`publishAt`):** `1796580000` (`2026-12-06T18:00:00.000Z`, Sun 6 Dec 2026 18:00 London) before → `1796580000` (`2026-12-06T18:00:00.000Z`) after — unchanged
+- **Test & Compare (`videoCreatorExperiment`):** `experimentId: 1`, `CREATOR_EXPERIMENT_ARM_COUNT_3`, `CREATOR_EXPERIMENT_STATE_INITIALIZED`, `hasThumbnails: true`, `hasTitles: false` (T010: `BRIGHT AS MOON` / `PAST MARS` / `IT WAS DUST`) before and after — untouched
+- **Title:** `Is Betelgeuse About to Explode? (We'd See It in the Daytime Sky)` → `Betelgeuse Supernova: What Happens When It Explodes?`
+- **Description line 1:** `Is Betelgeuse about to explode? Betelgeuse is a dying red supergiant star on Orion's shoulder — and when it explodes, it will shine in daylight.` → `Betelgeuse supernova: what happens when it explodes? Betelgeuse is a dying red supergiant star on Orion's shoulder — and when it explodes, it will shine in daylight.` (lines 2–17 verified identical byte-for-byte)
+- **Tags (8 → 12, `Betelgeuse supernova` first):** `Betelgeuse supernova`, `Betelgeuse`, `when will Betelgeuse explode`, `Betelgeuse explosion`, `what happens when Betelgeuse explodes`, `supernova`, `red supergiant`, `Orion constellation`, `Great Dimming`, `star explosion`, `supernova near Earth`, `astronomy`
+- **Built Shorts:** End cards unchanged per Chief ruling 3 Dec (Related link carries the viewer).
+- **Uploaded manifest:** `PACKAGE_MANIFEST.json` left untouched per Never list; updated copy recorded in `_v02` files beside `_v01`.

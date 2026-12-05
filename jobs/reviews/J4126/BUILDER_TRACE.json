@@ -1,0 +1,368 @@
+{
+  "seg0.mp4": {
+    "frame_count": 23,
+    "first_pts": [
+      {
+        "pts": 507,
+        "pts_time": "0.033008",
+        "best_effort_timestamp_time": "0.033008",
+        "side_data_list": [
+          {
+            "side_data_type": "H.26[45] User Data Unregistered SEI message"
+          }
+        ]
+      },
+      {
+        "pts": 1019,
+        "pts_time": "0.066341",
+        "best_effort_timestamp_time": "0.066341"
+      },
+      {
+        "pts": 1531,
+        "pts_time": "0.099674",
+        "best_effort_timestamp_time": "0.099674"
+      }
+    ],
+    "last_pts": [
+      {
+        "pts": 10747,
+        "pts_time": "0.699674",
+        "best_effort_timestamp_time": "0.699674"
+      },
+      {
+        "pts": 11259,
+        "pts_time": "0.733008",
+        "best_effort_timestamp_time": "0.733008"
+      },
+      {
+        "pts": 11771,
+        "pts_time": "0.766341",
+        "best_effort_timestamp_time": "0.766341"
+      }
+    ],
+    "sha256": "8de546f0c4f5d72d88c530cd1de5f6d4004d5bd93646cb939c45ac4fb0c18a98",
+    "last_frame_source40_mae": 0.4211
+  },
+  "seg1.mp4": {
+    "frame_count": 124,
+    "first_pts": [
+      {
+        "pts": 0,
+        "pts_time": "0.000000",
+        "best_effort_timestamp_time": "0.000000",
+        "side_data_list": [
+          {
+            "side_data_type": "H.26[45] User Data Unregistered SEI message"
+          }
+        ]
+      },
+      {
+        "pts": 512,
+        "pts_time": "0.033333",
+        "best_effort_timestamp_time": "0.033333"
+      },
+      {
+        "pts": 1024,
+        "pts_time": "0.066667",
+        "best_effort_timestamp_time": "0.066667"
+      }
+    ],
+    "last_pts": [
+      {
+        "pts": 61952,
+        "pts_time": "4.033333",
+        "best_effort_timestamp_time": "4.033333"
+      },
+      {
+        "pts": 62464,
+        "pts_time": "4.066667",
+        "best_effort_timestamp_time": "4.066667"
+      },
+      {
+        "pts": 62976,
+        "pts_time": "4.100000",
+        "best_effort_timestamp_time": "4.100000"
+      }
+    ],
+    "sha256": "6473095cde70092a93d320b2bc528b51052e533945408c409d5768bc5aa6a43d",
+    "final_frame23_to_segment_first_mae": 4.5934
+  },
+  "picture.mp4": {
+    "frame_count": 510,
+    "first_pts": [
+      {
+        "pts": 0,
+        "pts_time": "0.000000",
+        "best_effort_timestamp_time": "0.000000",
+        "side_data_list": [
+          {
+            "side_data_type": "H.26[45] User Data Unregistered SEI message"
+          }
+        ]
+      },
+      {
+        "pts": 512,
+        "pts_time": "0.033333",
+        "best_effort_timestamp_time": "0.033333"
+      },
+      {
+        "pts": 1024,
+        "pts_time": "0.066667",
+        "best_effort_timestamp_time": "0.066667"
+      }
+    ],
+    "last_pts": [
+      {
+        "pts": 259584,
+        "pts_time": "16.900000",
+        "best_effort_timestamp_time": "16.900000"
+      },
+      {
+        "pts": 260096,
+        "pts_time": "16.933333",
+        "best_effort_timestamp_time": "16.933333"
+      },
+      {
+        "pts": 260608,
+        "pts_time": "16.966667",
+        "best_effort_timestamp_time": "16.966667"
+      }
+    ],
+    "sha256": "f8e380a3ad2964a95bfc13036b4a9a4d89068e6e6ff8d3694a8c6c1dff1ee896",
+    "around_cut": [
+      {
+        "index": 21,
+        "pts": {
+          "pts": 10752,
+          "pts_time": "0.700000",
+          "best_effort_timestamp_time": "0.700000"
+        },
+        "final_mae": 4.8868,
+        "source40_mae": 1.7564
+      },
+      {
+        "index": 22,
+        "pts": {
+          "pts": 11264,
+          "pts_time": "0.733333",
+          "best_effort_timestamp_time": "0.733333"
+        },
+        "final_mae": 4.8905,
+        "source40_mae": 0.4211
+      },
+      {
+        "index": 23,
+        "pts": {
+          "pts": 11776,
+          "pts_time": "0.766667",
+          "best_effort_timestamp_time": "0.766667",
+          "side_data_list": [
+            {
+              "side_data_type": "H.26[45] User Data Unregistered SEI message"
+            }
+          ]
+        },
+        "final_mae": 4.5934,
+        "source40_mae": 58.9655
+      },
+      {
+        "index": 24,
+        "pts": {
+          "pts": 12288,
+          "pts_time": "0.800000",
+          "best_effort_timestamp_time": "0.800000"
+        },
+        "final_mae": 4.4748,
+        "source40_mae": 58.7275
+      },
+      {
+        "index": 25,
+        "pts": {
+          "pts": 12800,
+          "pts_time": "0.833333",
+          "best_effort_timestamp_time": "0.833333"
+        },
+        "final_mae": 4.4488,
+        "source40_mae": 58.7216
+      }
+    ]
+  },
+  "commands": [
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4",
+      "-an",
+      "-vf",
+      "scale=3008:1692:flags=lanczos,crop=952:1692:1028:0,setsar=1,scale=96:170,format=gray",
+      "-fps_mode",
+      "passthrough",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/hos_009_s03_apple_head_v04.mp4",
+      "-an",
+      "-vf",
+      "null,scale=96:170,format=gray",
+      "-fps_mode",
+      "passthrough",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_frames",
+      "-show_entries",
+      "frame=pts,pts_time,best_effort_timestamp_time,pkt_duration_time",
+      "-of",
+      "json",
+      "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4"
+    ],
+    [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_frames",
+      "-show_entries",
+      "frame=pts,pts_time,best_effort_timestamp_time,pkt_duration_time",
+      "-of",
+      "json",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/hos_009_s03_apple_head_v04.mp4"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-ss",
+      "1.6583333333333332",
+      "-i",
+      "/Volumes/data/mac-mini-archive/YouTube/History Of Science/02_Video-Projects/009_The-Falling-Moon-Gravity/04_Generated-Clips/part02/raw/v01/08_the_apple_t1.mp4",
+      "-frames:v",
+      "1",
+      "-vf",
+      "scale=3008:1692:flags=lanczos,crop=952:1692:1028:0,setsar=1,fps=30,scale=96:170,format=gray",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-ss",
+      "0.7583333333333334",
+      "-i",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/hos_009_s03_apple_head_v04.mp4",
+      "-frames:v",
+      "1",
+      "-vf",
+      "null,scale=96:170,format=gray",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/seg0.mp4",
+      "-an",
+      "-vf",
+      "null,scale=96:170,format=gray",
+      "-fps_mode",
+      "passthrough",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_frames",
+      "-show_entries",
+      "frame=pts,pts_time,best_effort_timestamp_time,pkt_duration_time",
+      "-of",
+      "json",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/seg0.mp4"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/seg1.mp4",
+      "-an",
+      "-vf",
+      "null,scale=96:170,format=gray",
+      "-fps_mode",
+      "passthrough",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_frames",
+      "-show_entries",
+      "frame=pts,pts_time,best_effort_timestamp_time,pkt_duration_time",
+      "-of",
+      "json",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/seg1.mp4"
+    ],
+    [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/picture.mp4",
+      "-an",
+      "-vf",
+      "null,scale=96:170,format=gray",
+      "-fps_mode",
+      "passthrough",
+      "-f",
+      "rawvideo",
+      "-"
+    ],
+    [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_frames",
+      "-show_entries",
+      "frame=pts,pts_time,best_effort_timestamp_time,pkt_duration_time",
+      "-of",
+      "json",
+      "/Volumes/MiniWork/scratch/J3871-build-v04/picture.mp4"
+    ]
+  ],
+  "builder": {
+    "path": "/Volumes/MiniWork/scratch/J3871-hos/02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/_build_s03_apple_head_v04.py",
+    "sha256": "4230a23be5171e46644027b45cc2247296d3d820659b602dc4fa0ba414b0beb9"
+  }
+}

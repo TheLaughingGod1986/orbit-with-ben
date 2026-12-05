@@ -1,0 +1,109 @@
+{
+  "job": "J4746",
+  "sourceAudit": "J4744",
+  "approvedBy": "Acting Chief (codex), PR #1711 reviewed at db3d583e349f14409a9a84418a0cbc6d5b0a3b02 and merged",
+  "worker": "gemini",
+  "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+  "videoId": "5qw8oW5Pwpc",
+  "title": "What Happens When Earth's Magnetic Field Flips?",
+  "parentVideoId": "G5uMANXHtNU",
+  "parentTitle": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
+  "parentPrivacyStatus": "public",
+  "descriptionAppliedAt": "2026-12-04T14:43:21.684Z",
+  "verifiedStudioReloadAt": "2026-12-04T14:43:50Z",
+  "verifiedDataApiAt": "2026-12-04T14:43:50.800Z",
+  "spendGbp": 0,
+  "status": "partial_blocked_on_studio_reauth",
+  "precondition": {
+    "expectedBeforeSha256": "69af643f4933f4ee76255e777027d0166035e7ca83c73d0bda9e0de24db1f9b4",
+    "observedBeforeSha256": "69af643f4933f4ee76255e777027d0166035e7ca83c73d0bda9e0de24db1f9b4",
+    "beforeLength": 1721,
+    "beforeRelated": null,
+    "parentPublic": true,
+    "parentTitleMatchesLinkText": true,
+    "match": true,
+    "handEditDetected": false,
+    "idempotentNoop": false
+  },
+  "fixes": {
+    "description_watch_next_link": {
+      "status": "applied_and_verified",
+      "method": "07_Content-Ops/scripts/redescribe-videos.ts (dry-run then live, part=snippet)",
+      "expectedAfterSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+      "observedAfterSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+      "afterLength": 1876,
+      "lengthDelta": 155,
+      "exactApprovedMatch": true,
+      "insertedParagraph": "Watch the full magnetic field film next: What Happens When Earth's Magnetic Field Flips? (183 Times So Far) (https://www.youtube.com/watch?v=G5uMANXHtNU)",
+      "studioDomMatchesCreatorApi": true,
+      "studioMatchesDataApi": true,
+      "saveDisabledAfterReload": true
+    },
+    "studio_related_video": {
+      "status": "blocked_google_reauth_required",
+      "targetVideoId": "G5uMANXHtNU",
+      "targetTitle": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
+      "observedAfterReload": null,
+      "relatedStatusInUploadsJson": "pending_studio",
+      "failure": "Google Studio CDP 9223 displayed 'Verify that it's you' reauthentication modal (tp-yt-iron-overlay-backdrop.opened + tp-yt-paper-dialog#dialog) after picking G5uMANXHtNU in the Related video picker, intercepting #save. Did not bypass authentication; discarded unsaved draft on hard reload.",
+      "capturedAt": "2026-12-04T14:43:19Z",
+      "dialogText": "Verify that it's you \u2014 To continue, we need to confirm that it's really you. This extra layer of security helps keep your account safe.",
+      "nextAction": "Ben own-login reauthentication in Orbit Studio CDP 9223 (or setting Related video on 5qw8oW5Pwpc to G5uMANXHtNU directly), followed by Studio reload verification and setting relatedStatus='set'."
+    }
+  },
+  "svs5587Recheck": {
+    "videoId": "GbELka8Yu9U",
+    "url": "https://svs.gsfc.nasa.gov/5587/",
+    "checkedAt": "2026-12-04T14:36:20Z",
+    "status": "unavailable_connection_refused",
+    "urlModified": false,
+    "probes": {
+      "default": {
+        "returncode": 7,
+        "stdout": "http_code=000 remote_ip= time_total=0.217769 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": "curl: (7) Failed to connect to svs.gsfc.nasa.gov port 443 after 217 ms: Couldn't connect to server"
+      },
+      "ipv4": {
+        "returncode": 7,
+        "stdout": "http_code=000 remote_ip= time_total=0.115260 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": "curl: (7) Failed to connect to svs.gsfc.nasa.gov port 443 after 115 ms: Couldn't connect to server"
+      },
+      "ipv6": {
+        "returncode": 7,
+        "stdout": "http_code=000 remote_ip= time_total=0.116570 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": "curl: (7) Failed to connect to svs.gsfc.nasa.gov port 443 after 116 ms: Couldn't connect to server"
+      }
+    },
+    "concreteRetryAt": "2026-12-04T20:30:00Z"
+  },
+  "protectedFieldsUnchanged": {
+    "title": true,
+    "tagsCount": 7,
+    "allNonDescriptionDataApiFields": true,
+    "captions": true,
+    "thumbnailVersions": true,
+    "videoCreatorExperiment": {},
+    "privacyStatus": "public",
+    "uploadStatus": "processed",
+    "publishedAt": "2026-12-04T11:30:33Z",
+    "madeForKids": false,
+    "alteredContentDisclosure": "VIDEO_HAS_ALTERED_CONTENT_YES",
+    "bufferUntouched": true,
+    "uploadedFileManifestsAndMediaHashesUntouched": true
+  },
+  "localRecordDiscrepancyNote": "Local UPLOADS.json and status.json still showed pre-air privacyStatus='private' (scheduled 2026-12-04T11:30:00Z). Live YouTube state is observed public since 2026-12-04T11:30:33Z (scheduled publish completed automatically; no agent privacy change was made).",
+  "recordsUpdated": [
+    "05_Analytics/live_fixes/2026-12-04_J4746_5qw8oW5Pwpc_BEFORE.json",
+    "05_Analytics/live_fixes/2026-12-04_J4746_5qw8oW5Pwpc_AFTER.json",
+    "05_Analytics/live_fixes/2026-12-04_J4746_5qw8oW5Pwpc_RESULT.json",
+    "05_Analytics/live_fixes/2026-12-04_J4746_5qw8oW5Pwpc_links_receipt.md",
+    "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/testA_opening_flip/07_Upload-Package/LIVE_LISTING_2026-12-04_J4746.json",
+    "00_Brand/Channel-Setup/social/UPLOADS.json",
+    "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/status.json"
+  ],
+  "preservedImmutableFiles": {
+    "PACKAGE_MANIFEST.json": "931da976e4fa63852fa67c20a511ee1be6abb5878fffb87840ca2c084f93cac1",
+    "PACKAGE_UPLOAD_RESULT_2026-11-15T13-21-12-088Z.json": "a76be31eb055d707184f7bb8ea15b0a122792ad763e2ce69c9532f47d1a3a302",
+    "videoMediaSha256": "6cce94c4499aff1c9994b433629fbb379acfd264e637d6236e36c2ea96ea13d0"
+  }
+}
