@@ -446373,13 +446373,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T02:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T02:00Z",
-      "result": "parked for Chief: J4654 condition MET (CDP answers after /json/activate; live Flow overlay Image 16:9 Nano Banana 2.1 x2 reads 'Generating will use 0 credits', 02:20Z). Recheck recorded on J4654. Chief run: python3 scripts/jobs.py reopen J4654 --agent <chief> --git, then close J4802. Flag: Nano Banana 2 is no longer offered (Pro / 2 Lite / 2.1); outputs default x2.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T02:00Z",
@@ -446410,6 +446410,11 @@
           "at": "2026-12-05T02:05Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J4654 condition MET (CDP answers after /json/activate; live Flow overlay Image 16:9 Nano Banana 2.1 x2 reads 'Generating will use 0 credits', 02:20Z). Recheck recorded on J4654. Chief run: python3 scripts/jobs.py reopen J4654 --agent <chief> --git, then close J4802. Flag: Nano Banana 2 is no longer offered (Pro / 2 Lite / 2.1); outputs default x2."
+        },
+        {
+          "at": "2026-12-05T02:13Z",
+          "by": "codex",
+          "what": "reopened: Chief review ruling recorded on J4654 and studio thread 7430035432; reopen verification solely for Chief claim and closure. No production work in this review."
         }
       ],
       "remaining_action": "Chief to reopen J4654",
@@ -446425,18 +446430,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-05T02:05Z",
-        "by": "claudecode",
-        "plan": [
-          "Probe Flow CDP tabs",
-          "Read live image price",
-          "Record hold or reopen"
-        ],
-        "note": "Flow thawed; CDP connects 0.4 s; live overlay reads Nano Banana 2.1 16:9, Generating will use 0 credits; recheck recorde"
-      },
       "taskKeys": [
         "HOS:011"
       ]
