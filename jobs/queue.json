@@ -457804,13 +457804,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T22:09Z",
-      "eta": "2026-12-05T22:39Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T21:44Z",
-      "result": "",
+      "result": "Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action.",
       "history": [
         {
           "at": "2026-12-05T21:44Z",
@@ -457841,6 +457841,11 @@
           "at": "2026-12-05T22:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T22:09Z",
+          "by": "codex",
+          "what": "done: Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action."
         }
       ],
       "remaining_action": "Privacy-review and publish J4915's commit, then park the PR for merge",
@@ -457863,7 +457868,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "607f3585353e6329c35140c38642e6da73b6a040"
     },
     {
       "id": "J4923",
