@@ -446000,9 +446000,14 @@
           "at": "2026-12-05T01:14Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-05T01:16Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inventory: HOS 007 s06 v03, 008 s06 marly v03, 008 s06 leyden v03, 008 s07 leyden v04, 009 s05 v02, 009 s06 v01 and OWB 064 short04 v11 already gated at build (all 3 PASS). Missing music_gate: OWB 028 lift_scholz_70k v03, 029 lift_when_explode_100k v03, 064 short03 v03; geminids v02 final rendered after its gate."
         }
       ],
-      "remaining_action": "Find the newest OWB and HOS packs with no gate output newer than their render",
+      "remaining_action": "Run all three gates on OWB 028 scholz v03, 029 explode v03, 064 short03 v03 and geminids v02",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -446014,17 +446019,26 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-05T01:14Z",
+        "at": "2026-12-05T01:16Z",
         "by": "claudecode",
         "plan": [
           "Find ungated packs",
           "Run OWB gates",
           "Run HOS gates",
           "Fix jobs and report"
-        ]
-      }
+        ],
+        "note": "Inventory: HOS 007 s06 v03, 008 s06 marly v03, 008 s06 leyden v03, 008 s07 leyden v04, 009 s05 v02, 009 s06 v01 and OWB "
+      },
+      "taskKeys": [
+        "OWB:028",
+        "OWB:029",
+        "OWB:064",
+        "HOS:007",
+        "HOS:008",
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
