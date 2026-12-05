@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 | J4902 | mini | open | – | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | open | – | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
-| J4904 | mini | open | – | – | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
+| J4904 | mini | claimed | macbook | 2026-12-05T20:46Z | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
 | J4905 | mini | claimed | macbook-2 | 2026-12-05T20:01Z | 028 upload · studio · OWB Gliese Short: fix description line 1 to name the long's live title |  |
 
 Recently finished:
