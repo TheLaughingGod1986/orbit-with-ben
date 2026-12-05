@@ -454607,9 +454607,14 @@
           "at": "2026-12-05T17:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the Codex critique before writing the panel decision",
+      "remaining_action": "Checking whether the Codex panel critique has landed",
       "kind": "review",
       "recheck_of": "J4883",
       "due": "2026-12-05T18:15:37+00:00",
@@ -454627,8 +454632,11 @@
         "of": 3,
         "at": "2026-12-05T17:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4883 history",
+          "Check J4880 and codex.md",
+          "Re-park or reopen J4883"
+        ]
       }
     }
   ],
