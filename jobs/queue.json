@@ -456396,16 +456396,21 @@
           "at": "2026-12-05T20:10Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Builders written: v02/v03 recipes unchanged except J4904's measured silence cuts removed from the VO stem; beats, captions, date card and tick mapped; title held at original 9.00/9.20 s"
+        },
+        {
+          "at": "2026-12-05T20:12Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: First renders: opening gate PASS both; picture QA failed only on terminal-loop duration rounding (fixed in builder, no check edit)"
         }
       ],
-      "remaining_action": "Render Bells v03 and Marly v04 and run every gate (tmux J4907-bells / J4907-marly)",
+      "remaining_action": "Re-render after loop-duration fix, then run all gates and readbacks",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Repairing the sound and title timing in two Franklin Shorts",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-05T20:10Z",
+        "at": "2026-12-05T20:12Z",
         "by": "claudecode",
         "plan": [
           "Read J4904 evidence + builders",
@@ -456414,7 +456419,7 @@
           "Render + run all gates",
           "Report + evidence PR"
         ],
-        "note": "Builders written: v02/v03 recipes unchanged except J4904's measured silence cuts removed from the VO stem; beats, captio"
+        "note": "First renders: opening gate PASS both; picture QA failed only on terminal-loop duration rounding (fixed in builder, no c"
       },
       "taskKeys": [
         "HOS:008"
