@@ -452944,19 +452944,30 @@
           "at": "2026-12-05T15:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:52Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4869; located J4868 PR #1738 (44c6866e99188e2092c24df0c66fececfb95ef9f)"
         }
       ],
-      "remaining_action": "Verify every revised claim and record source evidence",
+      "remaining_action": "Reading PR #1738 v02 solstice Short draft and J4868 result",
       "due": "2026-12-07T18:00:00Z",
       "kind": "facts",
       "plain": "Checking the solstice Short facts against original sources",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T15:51Z",
+        "of": 5,
+        "at": "2026-12-05T15:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR 1738 v02 draft",
+          "Query USNO/JPL/NASA primary sources",
+          "Audit all script and packaging claims",
+          "Verify footage licences and metadata",
+          "Commit evidence PR and report"
+        ],
+        "note": "Claimed J4869; located J4868 PR #1738 (44c6866e99188e2092c24df0c66fececfb95ef9f)"
       }
     },
     {
