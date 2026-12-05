@@ -447590,13 +447590,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-05T19:59Z",
-      "eta": "2026-12-05T21:59Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
-      "result": "",
+      "result": "parked for Chief: J4863 fix pushed to HOS PR 928 head e800e122d8f0ddc96c0f744544d923bbd1a7b8c6 (on d3649f9f: b8020d37 code+tests, e800e122 REPAIR.md evidence). STILL_EVIDENCE_JS aliases only exact 'image Image' to Image; Video dropped from still whitelist; duplicate x1 refuses; select_image_16x9 needs exactly one ^(image )?Image$ radio; settings trigger visible-only. Test harness now exercises checked radios (old harness returned [] so unknown_controls was never tested): 9/17 still-control tests fail on old head, 17/17 pass; 116+105 suites pass; core and board OK; CI green. Zero-Create live probe: unknown_controls [] on live Image radio, live x2 default still refused. 0 Create, 0 credits. Needs fresh independent re-review (not codex, not claudecode) and merge; J4654 stays held.",
       "history": [
         {
           "at": "2026-12-05T02:34Z",
@@ -447767,6 +447767,11 @@
           "at": "2026-12-05T20:06Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR 928 CI green at e800e122"
+        },
+        {
+          "at": "2026-12-05T20:06Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4863 fix pushed to HOS PR 928 head e800e122d8f0ddc96c0f744544d923bbd1a7b8c6 (on d3649f9f: b8020d37 code+tests, e800e122 REPAIR.md evidence). STILL_EVIDENCE_JS aliases only exact 'image Image' to Image; Video dropped from still whitelist; duplicate x1 refuses; select_image_16x9 needs exactly one ^(image )?Image$ radio; settings trigger visible-only. Test harness now exercises checked radios (old harness returned [] so unknown_controls was never tested): 9/17 still-control tests fail on old head, 17/17 pass; 116+105 suites pass; core and board OK; CI green. Zero-Create live probe: unknown_controls [] on live Image radio, live x2 default still refused. 0 Create, 0 credits. Needs fresh independent re-review (not codex, not claudecode) and merge; J4654 stays held."
         }
       ],
       "remaining_action": "Independent re-review (not codex, not claudecode) of PR 928 at e800e122",
