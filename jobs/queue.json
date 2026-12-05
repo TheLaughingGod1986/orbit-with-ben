@@ -448445,19 +448445,29 @@
           "at": "2026-12-05T07:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T07:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Check CDP ports, existing scripts, and target video list for OWB and HOS",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T07:02Z",
+        "of": 5,
+        "at": "2026-12-05T07:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check CDP ports & target video list",
+          "Read OWB Studio lifetime metrics",
+          "Read HOS Studio lifetime metrics",
+          "Run studio_reach morning, analytics-report & board_publish",
+          "Commit, push and finish"
+        ]
       }
     }
   ],
