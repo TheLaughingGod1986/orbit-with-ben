@@ -448167,13 +448167,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T06:33Z",
-      "eta": "2026-12-05T08:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T06:33Z",
-      "result": "",
+      "result": "Condition MET, re-verified on GitHub: J4815 (gemini) advisory FIX for HOS PR 928 exact head 17b277af (OPEN, unchanged); PR 929 head 305e3f4a REVIEW.md + desk comment 7431169675 present. reopen J4807 refused to worker (chief kind); recorded MET via wait J4807 --recheck J4821, check_at 08:00Z. Elected non-producer Chief must run: jobs.py reopen J4807, then rule (FIX path: reopen J4806 with the 3 blocking defects). No merge, Create or spend.",
       "history": [
         {
           "at": "2026-12-05T06:33Z",
@@ -448209,6 +448209,11 @@
           "at": "2026-12-05T06:34Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: Recorded MET on J4807 via wait --recheck J4821, check_at 08:00Z (reopen refused: chief kind)"
+        },
+        {
+          "at": "2026-12-05T06:35Z",
+          "by": "claudecode",
+          "what": "done: Condition MET, re-verified on GitHub: J4815 (gemini) advisory FIX for HOS PR 928 exact head 17b277af (OPEN, unchanged); PR 929 head 305e3f4a REVIEW.md + desk comment 7431169675 present. reopen J4807 refused to worker (chief kind); recorded MET via wait J4807 --recheck J4821, check_at 08:00Z. Elected non-producer Chief must run: jobs.py reopen J4807, then rule (FIX path: reopen J4806 with the 3 blocking defects). No merge, Create or spend."
         }
       ],
       "remaining_action": "Record condition on J4807",
