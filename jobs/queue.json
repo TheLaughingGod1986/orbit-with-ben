@@ -452461,9 +452461,14 @@
           "at": "2026-12-05T15:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:20Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4865; starting independent audio verification of J4860 two-sentence pickups"
         }
       ],
-      "remaining_action": "WW2 018 Stuka: independently listen to two repaired sentences",
+      "remaining_action": "Reading J4860 PR #327 files and verifying master and review-clip hashes",
       "due": "2026-12-06T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -452473,12 +452478,21 @@
       "plain": "Listen to the two repaired Stuka sentences and their joins",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T15:19Z",
+        "of": 5,
+        "at": "2026-12-05T15:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4860 artifacts and hashes",
+          "Directly listen to both review clips",
+          "Write LISTENING_REVIEW_v02.md and json",
+          "Open WW2 PR with review evidence",
+          "Update J4860 and report to Chief"
+        ],
+        "note": "Claimed J4865; starting independent audio verification of J4860 two-sentence pickups"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4866",
