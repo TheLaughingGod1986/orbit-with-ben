@@ -451675,13 +451675,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T14:27Z",
-      "eta": "2026-12-05T16:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T14:06Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-chief-review codex/j4857-chief-review",
       "history": [
         {
           "at": "2026-12-05T14:06Z",
@@ -451737,6 +451737,11 @@
           "at": "2026-12-05T14:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T14:28Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4857-chief-review codex/j4857-chief-review"
         }
       ],
       "remaining_action": "Chief accepts or fixes the corrected audit on PR 1730",
@@ -451767,6 +451772,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-chief-review codex/j4857-chief-review",
+        "check_at": "2026-12-05T20:28:06+00:00"
       }
     }
   ],
