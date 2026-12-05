@@ -288896,9 +288896,14 @@
           "at": "2026-12-05T10:36Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 11/11 Batch 12-14 NAS archive SHA-256 hashes and prompt_sha256 against BATCH_12/13/14_RECEIPT.json and part-05/06_plates_v02.json; all 10 unresolved clips are 1280x720 24fps"
+        },
+        {
+          "at": "2026-12-05T10:38Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Completed 6 fps review of Batch 12 (rows 56-60) + 12 fps row 58 face-exit crops: rows 56-60 clean on motion, hands, faces, props and edges; flagging Row 61 4.50-5.50s blossom-to-pod transition for 12 fps crop verification"
         }
       ],
-      "remaining_action": "Extract 6 fps (every 4th frame at 24 fps) numbered contact sheets for rows 56-60 and inspect them",
+      "remaining_action": "Inspect 6 fps contact sheets for rows 61, 62, 64, 65, 66 and verify Row 61 4.17-5.50s hand/blossom transition at 12 fps",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -288914,9 +288919,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T10:36Z",
+        "at": "2026-12-05T10:38Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and locked prompts",
@@ -288925,7 +288930,7 @@
           "Write J3178 review report and commit",
           "Post HOS desk report and hand to Chief"
         ],
-        "note": "Verified 11/11 Batch 12-14 NAS archive SHA-256 hashes and prompt_sha256 against BATCH_12/13/14_RECEIPT.json and part-05/"
+        "note": "Completed 6 fps review of Batch 12 (rows 56-60) + 12 fps row 58 face-exit crops: rows 56-60 clean on motion, hands, face"
       },
       "taskKeys": [
         "HOS:013"
