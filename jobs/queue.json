@@ -433030,6 +433030,11 @@
           "at": "2026-12-05T18:45Z",
           "by": "relay",
           "what": "condition verification queued: J4901"
+        },
+        {
+          "at": "2026-12-05T18:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T07:30:00Z"
         }
       ],
       "remaining_action": "Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
@@ -433056,12 +433061,11 @@
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
         "type": "input",
-        "condition": "J4823 check 5 Dec 07:00Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: J4659 guarded apply still blocked (next check 18:30Z); repair PR 916 (head faf8f708) OPEN, unmerged, checks green; HOS main 1918a918. (2) J4654 still blocked: PR 927 (merged 02:33Z) records HOLD before Create on still-guard refusal (x2 selected, aspect evidence empty, Ultra false); reviewed adapter repair needed; four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639.",
-        "check_at": "2026-12-05T19:45:15+00:00",
-        "last_recheck": "J4823",
-        "checked_at": "2026-12-05T06:52:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4901"
+        "condition": "J4901 check 5 Dec 18:50Z, both holds still unmet. (1) Ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: HOS PR 916 now MERGED 09:46Z at faf8f708, but J4659 guarded apply still blocked (wait 18:36Z): deployment inventory REFUSES (missing registered worktree root J3763_hos_wt; 377 blocking stale 009/010 copies); needs Chief deployment ruling; J4659 next check 6 Dec 07:00Z. (2) J4654 still blocked: HOS PR 928 (guarded still repair) OPEN unmerged; reviews J4846/J4863 (PRs 932/933) advisory FIX on live Image radio unknown_controls; J4847 Chief decision blocked; four pilot start frames unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639. HOS main 0a1e51cd. No Create or spend.",
+        "check_at": "2026-12-06T07:30:00Z",
+        "last_recheck": "J4901",
+        "checked_at": "2026-12-05T18:46:33+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
