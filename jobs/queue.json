@@ -420414,9 +420414,14 @@
           "at": "2026-12-05T10:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:56Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4513; discovered producer-independence conflict (gemini minted row 49 t3 still in J3759 and video in J3760 / HOS PR #832) plus stale moving_video_input capability pin"
         }
       ],
-      "remaining_action": "HOS 013 row 49: independent motion review before KEEP",
+      "remaining_action": "Verify producer provenance, clip integrity, and session capabilities",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -420426,11 +420431,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-05T10:53Z",
+        "at": "2026-12-05T10:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4513 brief and producer provenance",
+          "Record honest session capabilities and verify clip integrity",
+          "Park independence conflict for elected Chief and post reports"
+        ],
+        "note": "Claimed J4513; discovered producer-independence conflict (gemini minted row 49 t3 still in J3759 and video in J3760 / HO"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J4514",
