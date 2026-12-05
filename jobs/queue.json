@@ -452790,9 +452790,14 @@
           "at": "2026-12-05T15:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: dated-event Short script + slot (PR #1735, 02_Video-Projects/_dated_shorts/2026-12-21_solstice-closest-to-sun.md; December solstice 21 Dec 20:50 UTC; proposed Thu 17 Dec 11:30 UTC; rule on answer-share bar ~54%; Ben watch needed by Mon 14 Dec)"
+        },
+        {
+          "at": "2026-12-05T15:44Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-08T18:15:00Z"
         }
       ],
-      "remaining_action": "Chief: lock or FIX the script and confirm the slot",
+      "remaining_action": "Await corrected solstice script, Gemini facts and independent lock decision",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -452815,6 +452820,11 @@
           "PR and park for Chief"
         ],
         "note": "Record + PR #1735 (02_Video-Projects/_dated_shorts/2026-12-21_solstice-closest-to-sun.md): 47-word script, title, slot T"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded in PR 1737: J4868 corrects draft, J4869 verifies facts, J4870 independently decides lock and resolves J4867. No v01 lock or production approval; PR 1735 stays unmerged.",
+        "check_at": "2026-12-08T18:15:00Z"
       }
     },
     {
