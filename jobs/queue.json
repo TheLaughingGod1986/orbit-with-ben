@@ -449861,9 +449861,14 @@
           "at": "2026-12-05T10:40Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4837-stuka codex/J4837-stuka-picture"
+        },
+        {
+          "at": "2026-12-05T10:52Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T14:05:00Z"
         }
       ],
-      "remaining_action": "Publish the finished Stuka picture branch through Claude Code, then independently review the pool",
+      "remaining_action": "Await corrected publication and independent review of the Stuka picture pool",
       "due": "2026-12-10T18:00:00Z",
       "kind": "image",
       "progress": {
@@ -449882,9 +449887,9 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4837-stuka codex/J4837-stuka-picture",
-        "check_at": "2026-12-05T16:40:05+00:00"
+        "type": "dependency",
+        "condition": "J4843 Chief review found historical postal details in PR 326: J4844 must sanitize records and importer, then elected Chief must review and merge corrected PR 326. After merge, obtain independent picture KEEP/FIX of 42 candidates before any picture PASS or closing J4837. Publication alone grants no approval.",
+        "check_at": "2026-12-05T14:05:00Z"
       }
     },
     {
