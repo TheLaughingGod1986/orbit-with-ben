@@ -451497,9 +451497,14 @@
           "at": "2026-12-05T15:00Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T15:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Await the four remaining audit corrections and Chief acceptance from J4857",
+      "remaining_action": "Publish the accepted audit review records, then close the weekly audit",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -451523,7 +451528,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4857 rev2 Chief review is FIX on PR 1730 head a8d3a45700. Await its four bounded corrections recorded in queue history and Chief acceptance; PR remains unmerged. Eight hashes, curves, settled sums, grades and launch notes are accepted evidence. Existing prior-ruling publication requirement and J4746 sign-in hold remain unchanged.",
+        "condition": "Chief ACCEPT J4857 rev3: PR 1730 merged at 2026-12-05T15:56:05Z as 21ead39769025a95c13ba170bb434978350afffb. Audit corrections complete. Await Claude Code privacy-reviewed publication of acceptance ruling f28f6a3cd9 (J4857 handoff) and original local ruling d0defe3047 at /Volumes/MiniWork/scratch/j4853-chief-review, then Chief verifies published records and closes parent. No further audit rewrite. J4746 sign-in hold unchanged.",
         "check_at": "2026-12-06T14:00:00Z"
       }
     },
