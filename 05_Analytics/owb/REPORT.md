@@ -231,14 +231,15 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 43 h (early) | 133 | 34.7% | MISS | 150.2% | LOOP |
-| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 2 d | 630 | 11.4% | MISS | 46.5% | MISS |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 20 h (early) | 303 | 44.2% | MISS | 68.2% | WATCH |
+| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 44 h (early) | 271 | 30.9% | MISS | 118.2% | LOOP |
+| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 2 d | 635 | 11.7% | MISS | 47.5% | MISS |
 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 4 d | 353 | 32.4% | MISS | 60.0% | WATCH |
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 6 d | 526 | 29.9% | MISS | 77.4% | PASS |
+| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 6 d | 531 | 30.1% | MISS | 77.1% | PASS |
 | [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 7 d | 278 | 29.1% | MISS | 74.5% | PASS |
 | [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 8 d | 1203 | 35.2% | MISS | 77.7% | PASS |
 | [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 9 d | 1228 | 44.4% | MISS | 86.2% | PASS |
 | [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | 11 d | 38 | 45.7% | too few to judge | 51.3% | too few to judge |
 | [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | 13 d | 285 | 46.2% | WATCH | 73.5% | PASS |
 
-Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 6 of 8 at 70%+.
+Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 6 of 9 at 70%+.

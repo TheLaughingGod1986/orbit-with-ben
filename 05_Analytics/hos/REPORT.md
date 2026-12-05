@@ -143,8 +143,8 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 3 d | 79 | 10.1% | too few to judge | 57.8% | too few to judge |
-| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 5 d | 96 | 26.2% | too few to judge | 92.7% | too few to judge |
-| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 7 d | 10 | 33.3% | too few to judge | 107.3% | too few to judge |
+| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 5 d | 97 | 26.2% | too few to judge | 92.7% | too few to judge |
+| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 7 d | 12 | 25.0% | too few to judge | 107.3% | too few to judge |
 | [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | 12 d | 553 | 27.2% | MISS | 65.1% | WATCH |
 | [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | 13 d | 107 | 56.2% | WATCH | 87.7% | PASS |
 
