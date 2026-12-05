@@ -446484,20 +446484,38 @@
           "at": "2026-12-05T02:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:11Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4803; starting read-only Studio audit of all 5 live FOH longs"
         }
       ],
-      "remaining_action": "WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit",
+      "remaining_action": "Inspecting existing Studio scripts, CDP ports, and launch JSON schema",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T02:10Z",
+        "of": 5,
+        "at": "2026-12-05T02:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Studio tools and launch records",
+          "Read Studio metrics for 001 and 002",
+          "Read Studio metrics for 003, 004 and 005",
+          "Write audit report and update launch readings",
+          "Run checks, push PRs for Chief and finish"
+        ],
+        "note": "Claimed J4803; starting read-only Studio audit of all 5 live FOH longs"
+      },
+      "taskKeys": [
+        "WW2:001",
+        "WW2:002",
+        "WW2:003",
+        "WW2:004",
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
