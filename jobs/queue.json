@@ -1,5 +1,5 @@
 {
-  "next_id": 4919,
+  "next_id": 4920,
   "jobs": [
     {
       "id": "J0001",
@@ -457503,6 +457503,35 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1758"
+    },
+    {
+      "id": "J4919",
+      "title": "J4914: reconcile two public video states in local records",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling J4914, Codex acting Chief, 5 December 2026. Records-only reconciliation; no live YouTube or Buffer change authorised.\n\nRead accepted audit PR #1757, 05_Analytics/live_fixes/2026-12-05_J4914.md and its evidence JSON. G5uMANXHtNU and GbELka8Yu9U were Public in fresh Studio reads, but UPLOADS.json still said private. Use the Studio specialist chain (Gemini first), studio lock and cdp_tabs.reuse_page on Orbit CDP 9223. Reload both edit pages, confirm owning channel UC_esArsDKd3GJvOkeO0DUog and actual privacy. Do not open public watch pages. Reconcile only the observed privacyStatus fields in editable UPLOADS.json records and write a sanitised timestamped receipt. A scheduled transition is not an agent privacy change. Preserve all other fields; if state differs, record actual evidence rather than imposing this audit's observation.\n\nDo not duplicate PR #1734 (J4864, BTuL_QBbEgY) or PR #1724 (J4809, BLCuJ4EKic4 and aAUgIGEuPwQ); those remain existing Chief merge handoffs. Do not touch J4746, its Google reauthentication hold or Related on 5qw8oW5Pwpc. No title, description, tags, thumbnail/test, schedule, privacy, audience, disclosure, media, uploaded manifest or Buffer writes. No spend. Read-only Studio access and local records only. Work in own clean worktree; validate JSON and privacy checks, open PR for Chief review. If real sign-in blocks reading, record actual failure with a typed input hold and next verification within six hours.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1757",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T21:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T21:35Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read current Studio state and correct the two local records",
+      "kind": "studio",
+      "plain": "Update our records for two videos that are already public"
     }
   ],
   "focus": [
