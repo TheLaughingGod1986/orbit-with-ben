@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4915 | mini | blocked | codex | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
 | J4916 | mini | open | – | – | for claudecode · assembly · Publish J4910 via Claude Code after privacy review (7834bfe228) |  |
 | J4917 | mini | claimed | claudecode | 2026-12-05T23:08Z | 018 picture · review · WW2 018: independent review of corrected opening plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/336 |
+| J4918 | any | open | – | – | 018 picture · chief · WW2 018: Chief source-coverage ruling on corrected opening after J4917 review | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1754 |
 
 Recently finished:
 
