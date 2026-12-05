@@ -446403,9 +446403,14 @@
           "at": "2026-12-05T02:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for Flow to respond before making four free anesthesia start frames",
+      "remaining_action": "Probing the Flow browser and reading the live image price",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T03:00:43+00:00",
@@ -446423,9 +446428,15 @@
         "of": 3,
         "at": "2026-12-05T02:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Probe Flow CDP tabs",
+          "Read live image price",
+          "Record hold or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
