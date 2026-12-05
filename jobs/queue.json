@@ -1,5 +1,5 @@
 {
-  "next_id": 4907,
+  "next_id": 4908,
   "jobs": [
     {
       "id": "J0001",
@@ -456323,6 +456323,36 @@
         "audio_input"
       ],
       "plain": "Listen to the revised Hubble narration and explain what still needs fixing"
+    },
+    {
+      "id": "J4907",
+      "title": "HOS 008: repair Bells and Marly gap-closed candidates before replacement review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex ruling on J4904, 5 Dec 2026. Repair locally only; GBP 0 and zero generation credits. Evidence: HOS PR #935 head 46ecf53a80fd3837ffe6728ba10e41cde177cb33, 02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4904/REPORT.md and MEASUREMENTS.json. Chief independently matched all three original master hashes, both draft hashes and both draft-VO hashes on the NAS. No replacement is approved.\n\nBuild new versioned Bells (G0IcPkqhDCg) and Marly (Q06JznmpgyE) candidates from their existing approved picture sources and voice stems, preserving every locked spoken word and natural speed. Keep Leyden WRbU25M0joY unchanged. Close the measured >0.4 s pauses in the opening six seconds. Preserve the measured distinction between aligned word gaps and acoustic silence; Marly onset 0.28 s is alignment, not a measured 0.28 s silent lead-in. Do not trim the initial consonant based on alignment alone.\n\nRecompose the title at 9.00-14.00 s from source layers: existing ripple drafts advance it to 8.633/8.533 s. Do not cover or paint-patch burned lettering. Retime captions and sidecar captions, date/overlay and all timeline evidence. Keep 16-19 s, continuous bed, frame-zero rules and terminal loop. Bells must pass final AAC true peak <= -1.6 dBTP and integrated -14 +/-0.5 LUFS, using the unmodified gate. The recorded single-pass loudnorm and limiter/clipping experiments FAILED: do not reuse their recipes as a known fix. Correct that misleading trailing suggestion in check_opening.py in the evidence PR or a follow-up. No check edits or waivers.\n\nRe-run all applicable exact-file opening, picture, polish, music, voice/word, full decode, caption, duration and loop checks; retain full output and hashes for source stems, final files and sidecars. Technical metrics do not constitute listening or motion approval. Technical completion hands to independent QA, not a film-stage PASS. If any gate still fails, return explicit evidence to Chief rather than handing a failed file to Ben.\n\nNo upload, swap, schedule/privacy/metadata edits, public playback, deletion, original-master overwrite, original-manifest rewrite, or Buffer change. Existing scheduled originals remain the releases; local candidates must not become UPLOADS/Buffer inputs. Any later approved swap needs fresh Studio state read, Ben watch on the exact finished replacement, Chief decision and synchronized Buffer/UPLOADS/open-library updates in its own job. Stop at technical delivery and report paths/hashes for the dependent independent review. If this exceeds 20 minutes, detach the render and release with log/done paths per the session rules.\n",
+      "ref": "",
+      "film": "008",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T20:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T20:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and technically verify two local replacement candidates",
+      "due": "2026-12-06T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Repairing the sound and title timing in two Franklin Shorts"
     }
   ],
   "focus": [
