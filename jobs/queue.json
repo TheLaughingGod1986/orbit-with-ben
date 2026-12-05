@@ -451369,9 +451369,14 @@
           "at": "2026-12-05T22:09Z",
           "by": "relay",
           "what": "condition verification queued: J4924"
+        },
+        {
+          "at": "2026-12-05T22:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T02:10:00Z"
         }
       ],
-      "remaining_action": "Obtain a non-producer Chief decision on the failed image-control review",
+      "remaining_action": "Obtain an independent re-review of HOS PR 928 at e800e122, then a non-producer Chief decision and merge",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief ruling on HOS PR 928 after J4846 advisory FIX",
@@ -451392,12 +451397,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Non-producer Chief decision on HOS PR 928 still not possible (verified 2026-12-05T18:40Z): Claude (only non-producer Chief ahead of Codex) is out of usage until 2026-12-05T21:50:00Z (claude_beat.json 17:51:50Z; chief_relay status); acting Chief Codex and worker Claude Code both produced PR 928 in J4806; no authorized non-producer delegation recorded on J4847, OWB #1353 (read to #7443284833), or HOS desk #694. HOS PR 928 remains OPEN/unmerged at d3649f9f (CI green, 0 reviews); J4846 (PR 932) and J4863 (PR 933) remain OPEN with advisory FIX unresolved (live Flow \"image Image\" radio emits unknown_controls). J4654 and J4639 holds unchanged; zero Create/spend.",
-        "check_at": "2026-12-05T23:09:53+00:00",
-        "last_recheck": "J4900",
-        "checked_at": "2026-12-05T18:40:41+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4924"
+        "condition": "Checked 2026-12-05T22:15Z on GitHub and the queue. The d3649f9f question is already ruled: Claude (non-producer Chief) ruled FIX at 19:55Z from J4863 (HOS PR 933 merged) and reopened J4806; one ruling stands. J4806 (claudecode) then pushed the repair to HOS PR 928, now head e800e122 (b8020d37 live 'image Image' radio fix + tests, e800e122 REPAIR.md, zero-Create probe unknown_controls []), CI green, OPEN, 0 reviews, unmerged; J4806 parked for Chief. Still unmet: no independent re-review of e800e122 (not codex, not claudecode) is queued or done, and no non-producer Chief can decide/merge: Claude out until 2026-12-06T07:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4654 and J4639 holds unchanged; zero Create/spend.",
+        "check_at": "2026-12-06T02:10:00Z",
+        "last_recheck": "J4924",
+        "checked_at": "2026-12-05T22:11:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
