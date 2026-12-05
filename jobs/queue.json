@@ -414987,9 +414987,14 @@
           "at": "2026-12-05T17:53Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4452; starting inspection of WW2:004 (54sAav3iMQw) records and analytics."
+        },
+        {
+          "at": "2026-12-05T17:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified prior 72h read (READ_72H_2026-12-03.md + 4 Dec Chief ruling), detail.json (through 2026-12-03, 54sAav3iMQw 48h window intact), studio_read.json (J4538 30 Nov-1 Dec import intact), and J4539/J4096/J4693/J4700 states."
         }
       ],
-      "remaining_action": "Inspecting existing WW2:004 analytics, snapshots, detail.json, and prior jobs",
+      "remaining_action": "Taking fresh read-only Data API, Analytics API, and Field Order History Studio (CDP 9222) 120h read of 54sAav3iMQw",
       "kind": "studio",
       "plain": "Check whether the torpedo film is reaching new viewers after three days",
       "taskKeys": [
@@ -414997,9 +415002,9 @@
       ],
       "escalated_at": "2026-12-04T01:27Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-05T17:53Z",
+        "at": "2026-12-05T17:54Z",
         "by": "gemini",
         "plan": [
           "Inspect prior 004 records and snapshots",
@@ -415007,7 +415012,7 @@
           "Verify dated import and update 004 records",
           "Post report and finish J4452"
         ],
-        "note": "Claimed J4452; starting inspection of WW2:004 (54sAav3iMQw) records and analytics."
+        "note": "Verified prior 72h read (READ_72H_2026-12-03.md + 4 Dec Chief ruling), detail.json (through 2026-12-03, 54sAav3iMQw 48h "
       }
     },
     {
