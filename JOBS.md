@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 | J4897 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
-| J4901 | mini | open | – | – | review · Verify condition for J4639 |  |
+| J4901 | mini | claimed | claudecode | 2026-12-05T20:45Z | review · Verify condition for J4639 |  |
 
 Recently finished:
 
