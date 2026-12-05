@@ -433605,9 +433605,14 @@
           "at": "2026-12-05T17:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:30Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J4649 post-launch check for WW2 015 Higgins Boat (FY9D-R2ORPo, scheduled 2026-12-05T17:00:00Z via J4798)."
         }
       ],
-      "remaining_action": "At 2026-12-05T17:05:00Z verify FY9D-R2ORPo Public normally, processing/thumbnail/captions, post+pin sourced question comment, update records, queue 48h read for Mon 7 Dec 17:05Z and rule-12 review",
+      "remaining_action": "Verify FY9D-R2ORPo Public normally via Data API and Studio 9222 reload",
       "due": "2026-12-08T17:05:00Z",
       "kind": "studio",
       "plain": "Check the Higgins Boat launch and add its viewer question",
@@ -433616,11 +433621,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T17:28Z",
+        "of": 5,
+        "at": "2026-12-05T17:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify FY9D-R2ORPo Public, processing, thumbnail, captions, and listing",
+          "Post and pin sourced question comment and verify signed-out",
+          "Queue 48h read (Mon 7 Dec 17:05Z) and Rule-12 learnings review",
+          "Update WW2 records and open PR",
+          "Post studio thread report and finish J4649"
+        ],
+        "note": "Starting J4649 post-launch check for WW2 015 Higgins Boat (FY9D-R2ORPo, scheduled 2026-12-05T17:00:00Z via J4798)."
       }
     },
     {
