@@ -440253,16 +440253,21 @@
           "at": "2026-12-05T09:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-05T09:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Checked OWB Studio Comments on CDP 9223 (Unresponded=1 already logged skipped Ugy7H5n40E4DfnSJRUx4AaABAg; All Newest checked through 1 month ago; Held=0; snapshot diff 2026-12-04 vs 2026-12-05 = 0). 0 new unanswered viewer comments; 0 replies, 0 held."
         }
       ],
-      "remaining_action": "Inspecting OWB YouTube Studio comments via CDP 9223",
+      "remaining_action": "Queueing tomorrow's 09:00 London comment-check job",
       "due": "2026-12-05T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-05T09:03Z",
+        "at": "2026-12-05T09:04Z",
         "by": "gemini",
         "plan": [
           "Check OWB Studio comments",
@@ -440270,7 +440275,8 @@
           "Post allowed replies",
           "Log JSONL and queue tomorrow",
           "Post thread report"
-        ]
+        ],
+        "note": "Checked OWB Studio Comments on CDP 9223 (Unresponded=1 already logged skipped Ugy7H5n40E4DfnSJRUx4AaABAg; All Newest che"
       }
     },
     {
