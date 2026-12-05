@@ -449830,9 +449830,14 @@
           "at": "2026-12-05T16:15Z",
           "by": "relay",
           "what": "condition verification queued: J4874"
+        },
+        {
+          "at": "2026-12-05T16:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T22:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting independent listening of the four repaired spots",
+      "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
       "due": "2026-12-08T18:00:00Z",
       "kind": "vo",
       "progress": {
@@ -449853,9 +449858,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "parked for independent listening: J4841 must review the four changed v04 spots in ww2 PR 323; overlapped remains an unresolved Scribe flag, no VO PASS",
-        "check_at": "2026-12-05T17:15:58+00:00",
-        "recheck_task": "J4874"
+        "condition": "Independent listening is done (J4841, ww2 PR 325): Joins 2-4 and the v04 sentence seams are CLEAN, but direct listening confirms the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. No VO PASS or waiver exists yet.",
+        "check_at": "2026-12-05T22:00:00Z",
+        "last_recheck": "J4874",
+        "checked_at": "2026-12-05T16:19:16+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
