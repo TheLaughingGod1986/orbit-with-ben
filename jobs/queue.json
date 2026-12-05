@@ -449443,13 +449443,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T09:50Z",
-      "eta": "2026-12-05T10:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:46Z",
-      "result": "",
+      "result": "Pushed unchanged commit 2f682855c015ace3840b6447eac0c04c1666716d (codex/j4437-hubble-take) from clean worktree /Volumes/MiniWork/scratch/j4437-wt to public TheLaughingGod1986/orbit-with-ben after line-by-line review and regex privacy/secrets scan of all 5 files (401 insertions: zero emails, tokens, keys, credentials, or IPs). Opened PR #1727 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1727, state OPEN, head 2f682855c015ace3840b6447eac0c04c1666716d, mergeable CONFLICTING/DIRTY due to append-only ledger files advancing on main since 2 Dec; commit left unchanged per brief). Note on J4437 hold release: scripts/jobs.py restricts releasing verified holds and workflow metadata edits on J4437 to the elected Chief (Codex); per pattern J3926, PR #1727 is recorded here and on the studio thread for the elected Chief to merge PR #1727, record it on J4437, and release J4437's hold. No edits, retakes, merge, recording approval, or spend (£0).",
       "history": [
         {
           "at": "2026-12-05T09:46Z",
@@ -449485,6 +449485,11 @@
           "at": "2026-12-05T09:53Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Opened PR #1727 (CONFLICTING on append-only ledgers; commit 2f682855c0 unchanged per brief). jobs.py restricts J4437 hold release to elected Chief (Codex); recording PR #1727 on J4835 and studio thread per pattern J3926"
+        },
+        {
+          "at": "2026-12-05T09:54Z",
+          "by": "gemini",
+          "what": "done: Pushed unchanged commit 2f682855c015ace3840b6447eac0c04c1666716d (codex/j4437-hubble-take) from clean worktree /Volumes/MiniWork/scratch/j4437-wt to public TheLaughingGod1986/orbit-with-ben after line-by-line review and regex privacy/secrets scan of all 5 files (401 insertions: zero emails, tokens, keys, credentials, or IPs). Opened PR #1727 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1727, state OPEN, head 2f682855c015ace3840b6447eac0c04c1666716d, mergeable CONFLICTING/DIRTY due to append-only ledger files advancing on main since 2 Dec; commit left unchanged per brief). Note on J4437 hold release: scripts/jobs.py restricts releasing verified holds and workflow metadata edits on J4437 to the elected Chief (Codex); per pattern J3926, PR #1727 is recorded here and on the studio thread for the elected Chief to merge PR #1727, record it on J4437, and release J4437's hold. No edits, retakes, merge, recording approval, or spend (£0)."
         }
       ],
       "remaining_action": "Completing J4835 with PR #1727 ref and posting studio thread report for elected Chief",
@@ -449506,7 +449511,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "done_ref": "orbit-with-ben#1727"
     },
     {
       "id": "J4836",
