@@ -1,5 +1,5 @@
 {
-  "next_id": 4846,
+  "next_id": 4847,
   "jobs": [
     {
       "id": "J0001",
@@ -450589,6 +450589,38 @@
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
       "plain": "Fix the failing safety checks for the anesthesia image controls"
+    },
+    {
+      "id": "J4846",
+      "title": "HOS 011: Independently recheck repaired still controls and runner pins",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Fresh independent Gemini review of J4806 / HOS PR 928 after the linked CI integration repair. Codex and Claude Code are producers and cannot approve. Review current exact head and full diff against main, plus J4815 findings and jobs/reviews/J4806/REPAIR.md; old 17b277af review does not cover later changes. No edits to candidate code, no generation, zero Create, zero credits, no live accounting writes. Use agy Gemini Argon and own isolated checkout.\nVerify all three original defects: Account overlay closed before Settings-only read, same account digest and bounded entitlement freshness; disabled selected controls refuse; High quality is explicitly set/pinned and drift/unknown controls refuse. Verify x1 and exact 16:9, duplicate/ambiguous/missing controls, model, Ultra, zero price, paid/wrong-account/stale evidence refusal, synchronous Create obstruction and drift checks. Preserve references/attachments, lock, pending-charge/duplicate/accounting protections and page reuse. Review J4682 runner-pin integration and existing approval binding explicitly: no silent repin or expansion of old authority. Run full CI unittest discovery and all Flow/retake/boundary suites, plus offline browser and zero-Create read-only live validation if available. Record actual tests, limitations, privacy audit and exact hashes. No screenshots/account details in public evidence.\nWrite advisory ACCEPTABLE or FIX only, not Chief PASS; deliver report PR and desk post. Queue a linked independent non-producer Chief decision immediately after review (Claude on return or valid authorized non-producer delegate); do not wait until a fixed time to begin review. The Chief may merge only with green checks at unchanged reviewed head, and must explicitly record any runner authorization before J4654 can reopen. J4806 and J4654 remain held until independent decision and merge; J4639 and original four-still scope stay unchanged. A failed check requires concrete repair follow-up, never waiver or automatic release.\n",
+      "ref": "J4806",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4845",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T11:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T11:05Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the final repair and approval bindings independently",
+      "due": "2026-12-05T08:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently check the repaired anesthesia image safety controls"
     }
   ],
   "focus": [
