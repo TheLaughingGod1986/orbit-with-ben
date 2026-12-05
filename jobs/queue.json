@@ -457804,10 +457804,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-05T22:09Z",
+      "eta": "2026-12-05T22:39Z",
       "created_by": "relay",
       "created_at": "2026-12-05T21:44Z",
       "result": "",
@@ -457836,6 +457836,11 @@
           "at": "2026-12-05T22:07Z",
           "by": "codex",
           "what": "rerouted to codex: Publication is merged; elected Chief claims only the review completion record, not publication worker duties."
+        },
+        {
+          "at": "2026-12-05T22:09Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Privacy-review and publish J4915's commit, then park the PR for merge",
@@ -457850,7 +457855,15 @@
         "status": "open",
         "by": ""
       },
-      "urgent": 5
+      "urgent": 5,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T22:09Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4923",
