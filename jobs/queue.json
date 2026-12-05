@@ -454232,9 +454232,14 @@
           "at": "2026-12-05T17:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on RqYjADxvJy8, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/RqYjADxvJy8_7d.md",
+      "remaining_action": "Inspecting RSI, Studio Reach/CTR, launch files, and locating B-29 master MP4",
       "due": "2026-12-06T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -454246,12 +454251,20 @@
       "plain": "Analyse why viewers stayed or left on \"B-29: Why It Cost More Than the Atomic Bomb\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-05T17:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & Studio metrics",
+          "Cut & watch 3 proxy clips (video+audio)",
+          "Verify funnel & packaging state",
+          "Write 7d autopsy & learnings",
+          "Commit, push & post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     }
   ],
   "focus": [
