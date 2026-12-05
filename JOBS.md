@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4798 | mini | claimed | gemini | 2026-12-05T01:41Z | 015 upload · studio · WW2 015 Higgins Boat: move the Private schedule to Sat 5 Dec 17:00 London (Ben's OK) |  |
 | J4799 | mini | open | – | – | for gemini · studio · Board down (Vercel 402): read which limit stopped studio-kanban and what is using it |  |
 | J4800 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: retitle the Private long to 'Betelgeuse Supernova: How Long Does It Have Left?' (Ben's OK) |  |
+| J4801 | mini | open | – | – | review · Verify condition for J4437 |  |
 
 Recently finished:
 
