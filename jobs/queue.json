@@ -450492,13 +450492,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-05T10:55Z",
-      "eta": "2026-12-05T12:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T10:51Z",
-      "result": "",
+      "result": "parked for Chief: J4843 FIX done on ww2 PR #326, new exact head 84bd6fd8003f4e514f2e4d5f9d1f844fbd6b9c3d (one commit on 8ce31b8, no history rewrite). Row 04 NARA 204917861 subject+description cleaned in ARCHIVE_HARVEST_v01.json and PICTURE_POOL_v01.json (4 fields; person, action, Pilsen location, catalogue ID, URLs, provenance kept). New tools/catalogue_redact.py applied in harvest_archive.py and prepare_pool.py; tools/test_catalogue_redact.py (synthetic addresses + scan of tracked pool JSON) 5/5 OK and fails on 8ce31b8 data. NAS evidence/04_commons.json left unmodified. Audit of all 12 changed files: no contact details, secrets or private hosts (only /Volumes/data/studio-live mount paths, used repo-wide). Checks: test_pr_checks OK, channel_check OK, pr_checks clean 12 files, GitHub check pass run 47512040707, MERGEABLE. No media regenerated or deleted. Not merged; no picture KEEP/PASS. J4843 and J4837 remain held: Chief reviews and, if clean, merges and closes J4843 only; independent picture KEEP/FIX review before J4837.",
       "history": [
         {
           "at": "2026-12-05T10:51Z",
@@ -450524,6 +450524,11 @@
           "at": "2026-12-05T10:58Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Pushed 84bd6fd to PR 326; CI check pass (run 47512040707); local pr_checks 12 files privacy clean"
+        },
+        {
+          "at": "2026-12-05T10:58Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4843 FIX done on ww2 PR #326, new exact head 84bd6fd8003f4e514f2e4d5f9d1f844fbd6b9c3d (one commit on 8ce31b8, no history rewrite). Row 04 NARA 204917861 subject+description cleaned in ARCHIVE_HARVEST_v01.json and PICTURE_POOL_v01.json (4 fields; person, action, Pilsen location, catalogue ID, URLs, provenance kept). New tools/catalogue_redact.py applied in harvest_archive.py and prepare_pool.py; tools/test_catalogue_redact.py (synthetic addresses + scan of tracked pool JSON) 5/5 OK and fails on 8ce31b8 data. NAS evidence/04_commons.json left unmodified. Audit of all 12 changed files: no contact details, secrets or private hosts (only /Volumes/data/studio-live mount paths, used repo-wide). Checks: test_pr_checks OK, channel_check OK, pr_checks clean 12 files, GitHub check pass run 47512040707, MERGEABLE. No media regenerated or deleted. Not merged; no picture KEEP/PASS. J4843 and J4837 remain held: Chief reviews and, if clean, merges and closes J4843 only; independent picture KEEP/FIX review before J4837."
         }
       ],
       "remaining_action": "Chief to review revised PR 326",
