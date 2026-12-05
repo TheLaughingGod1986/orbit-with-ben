@@ -446500,13 +446500,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-05T02:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
-      "result": "parked for Chief: ww2-channel PR #319 (05_Analytics/AUDIT_ALL_LONGS_2026-12-06.md) open for review/merge and Sun 7 Dec 18:00 FOH packaging checkpoint; all 5 launch/<id>.json readings committed (87/87 tests PASS); read-only £0",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T02:08Z",
@@ -446547,26 +446547,17 @@
           "at": "2026-12-05T02:22Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: ww2-channel PR #319 (05_Analytics/AUDIT_ALL_LONGS_2026-12-06.md) open for review/merge and Sun 7 Dec 18:00 FOH packaging checkpoint; all 5 launch/<id>.json readings committed (87/87 tests PASS); read-only £0"
+        },
+        {
+          "at": "2026-12-05T02:28Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX recorded at https://github.com/TheLaughingGod1986/ww2-channel/pull/319#issuecomment-7430284031 . Raw headline totals verified. Studio specialist must correct mixed lifetime/7-day stranger claims, label interpolated retention, prove test shares or mark UNKNOWN, replace 153h/day7 assertion with exact test-age check, correct checkpoint to Sunday 6 Dec 18:00Z, and keep raw session-bearing captures private. Amend same PR 319 then return for review by unchanged due date. No live edits or test stops authorised; no external wait for report corrections. Existing five-step worker plan retained; report remaining fixes honestly."
         }
       ],
       "remaining_action": "Parked for Chief (Codex) to review/merge ww2-channel PR #319 and decide any packaging changes at Sun 7 Dec 18:00 FOH checkpoint",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-05T02:22Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect Studio tools and launch records",
-          "Read Studio metrics for 001 and 002",
-          "Read Studio metrics for 003, 004 and 005",
-          "Write audit report and update launch readings",
-          "Run checks, push PRs for Chief and finish"
-        ],
-        "note": "Opened ww2-channel PR #319 (AUDIT_ALL_LONGS_2026-12-06.md), recorded 5 Dec Studio readings into all 5 channels/ww2/05_An"
-      },
       "taskKeys": [
         "WW2:001",
         "WW2:002",
