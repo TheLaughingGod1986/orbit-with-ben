@@ -447746,23 +447746,29 @@
           "at": "2026-12-05T20:00Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-05T20:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read J4863: alias 'image Image'->Image in STILL_EVIDENCE_JS (Video no longer whitelisted), Image radio count==1 guard, outputs no unique(), visible-only settings trigger"
         }
       ],
-      "remaining_action": "Read J4863 finding and PR 928 head",
+      "remaining_action": "Add live Image-radio regression tests, rerun suites, zero-Create probe",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-05T20:00Z",
+        "at": "2026-12-05T20:01Z",
         "by": "claudecode",
         "plan": [
           "Read J4863 review and PR 928",
           "Recognise Image radio + test",
           "Rerun tests and zero-Create probe",
           "Push and park for re-review"
-        ]
+        ],
+        "note": "Read J4863: alias 'image Image'->Image in STILL_EVIDENCE_JS (Video no longer whitelisted), Image radio count==1 guard, o"
       },
       "taskKeys": [
         "HOS:011"
