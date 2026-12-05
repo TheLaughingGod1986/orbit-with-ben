@@ -1,5 +1,5 @@
 {
-  "next_id": 4865,
+  "next_id": 4866,
   "jobs": [
     {
       "id": "J0001",
@@ -452316,6 +452316,40 @@
       "remaining_action": "Read the live listing, correct the approved first line, and verify the saved result",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese 710 Short description"
+    },
+    {
+      "id": "J4865",
+      "title": "WW2 018 Stuka: independently listen to two repaired sentences",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J4860 repaired exactly two sentences in Stuka narration. Producer codex; the reviewer must be a non-producer with demonstrated audio_input. Read PICKUP_REPORT_v02.md, MEDIA_MANIFEST_v02.json and SPLICE_v02.json on the J4860 WW2 branch/PR. Verify master and review-clip hashes, then directly hear only review_stressed_skin_v02.mp3 and review_ordnance_v02.mp3, each including four seconds of surrounding master. Check stressed-skin (master ~100.54 s), two-syllable ordnance (~1360.32 s), sentence completeness, delivery match and both sides of each splice. Record what was actually heard with exact file hashes and time intervals. No whole-master re-listen: the other three PCM ranges are byte-identical to independently reviewed v01. No generation/spend. Write LISTENING_REVIEW_v02.md/json and a WW2 PR, then send a KEEP/FIX recommendation for the elected Chief and resolve the original J4860 condition only with evidence. Do not claim approval as producer. Candidate remains unapproved until this check. Ben watches finished film 16 Dec; air 19 Dec. Canonical audio folder: /Volumes/data/studio-live/ww2/02_Video-Projects/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/02_Voiceover/.\n",
+      "ref": "",
+      "film": "018",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T15:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T15:07Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: independently listen to two repaired sentences",
+      "due": "2026-12-06T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to the two repaired Stuka sentences and their joins"
     }
   ],
   "focus": [
