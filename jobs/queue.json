@@ -433778,9 +433778,14 @@
           "at": "2026-12-05T00:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T00:03Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Wait until 5 December to create the four anesthesia start frames",
+      "remaining_action": "Checking the approved references and live free image price for the anesthesia scenes",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -433792,8 +433797,11 @@
         "of": 3,
         "at": "2026-12-05T00:03Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify scope and free Flow route",
+          "Make and archive four frames",
+          "Record manifest and hand off"
+        ]
       }
     },
     {
