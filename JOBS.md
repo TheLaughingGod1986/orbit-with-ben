@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4911 | mini | claimed | gemini | 2026-12-05T22:51Z | 008 edit · assembly · HOS 008: correct candidate title windows and diagnose Marly word failure |  |
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 | J4914 | mini | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4915 | mini | open | – | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
+| J4915 | mini | claimed | codex | 2026-12-05T23:01Z | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
 | J4916 | mini | open | – | – | for claudecode · assembly · Publish J4910 via Claude Code after privacy review (7834bfe228) |  |
 
 Recently finished:
