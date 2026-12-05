@@ -434271,6 +434271,11 @@
           "at": "2026-12-05T17:21Z",
           "by": "relay",
           "what": "condition verification queued: J4889"
+        },
+        {
+          "at": "2026-12-05T17:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T21:20:00Z"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -434294,12 +434299,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J4833, 05 Dec 09:20Z, re-verified on GitHub). J4815 advisory FIX done (review PR 929, 3 blocking defects). Still unmet: J4807 still blocked with no non-producer Chief reopen or ruling; HOS PR 928 still OPEN and unmerged at 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (no revised head since 03:00Z). Four free stills still unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
-        "check_at": "2026-12-05T18:21:04+00:00",
-        "last_recheck": "J4833",
-        "checked_at": "2026-12-05T09:18:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4889"
+        "condition": "HOS PR 928 still OPEN and unmerged at d3649f9f (CI green, re-verified on GitHub 5 Dec 17:23Z); J4846 (HOS PR 932) and J4863 (HOS PR 933) independent reviews both advisory FIX: live Flow Image radio reads unknown_controls=['image Image'] so guarded still refuses; J4847 non-producer Chief decision blocked (Codex and Claude Code are producers). Repair must pass review and merge before the four free stills. J4639 reference review and accounting/runner holds remain. No Create or spend.",
+        "check_at": "2026-12-05T21:20:00Z",
+        "last_recheck": "J4889",
+        "checked_at": "2026-12-05T17:22:15+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
