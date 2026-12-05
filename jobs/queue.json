@@ -451035,19 +451035,28 @@
           "at": "2026-12-05T12:55Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T12:56Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read",
+      "remaining_action": "Verify HOS channel on CDP 9222 and read Studio details and analytics",
       "due": "2026-12-05T15:00:00Z",
       "kind": "studio",
       "plain": "Check why History of Science's newest Short has had no views in its first day",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T12:55Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-05T12:56Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect HOS Studio settings and reach",
+          "Compare Moon Short vs Franklin Short",
+          "Update launch JSON files and validate",
+          "Open PR and report on studio thread"
+        ]
       }
     }
   ],
