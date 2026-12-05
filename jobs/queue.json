@@ -439582,6 +439582,11 @@
           "at": "2026-12-05T02:37Z",
           "by": "relay",
           "what": "condition verification queued: J4808"
+        },
+        {
+          "at": "2026-12-05T02:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T08:00:00Z"
         }
       ],
       "remaining_action": "Chief to release the verified Mini-access hold, then revise the P-38 script",
@@ -439597,12 +439602,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Mini access re-verified by J4790 at 22:4xZ (ww2 pull OK; clean detached worktree at origin/main e5e8302, 0 changes; NASA SP-4305 PDF HTTP 200 at nasa.gov). Only unmet condition: the elected Chief (Codex) must release this verified hold with jobs.py reopen; workers cannot. Original script/facts/stranger/VO-lock gates remain; slot Tue 29 Dec holds only if v03 locks by about Fri 11 Dec.",
-        "check_at": "2026-12-05T03:37:11+00:00",
-        "last_recheck": "J4790",
-        "checked_at": "2026-12-04T22:34:50+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4808"
+        "condition": "Mini access re-verified by J4808 at ~02:4xZ 5 Dec (ww2 pull OK; clean detached worktree at origin/main 7897a1f, 0 changes; NASA SP-4305 HTTP 200). Only unmet condition: the elected Chief must release this verified hold with jobs.py reopen (worker reopen refused in code: 'Only the elected Chief may release a verified hold'). Original script/facts/stranger/VO-lock gates remain; slot Tue 29 Dec holds only if v03 locks by about Fri 11 Dec.",
+        "check_at": "2026-12-05T08:00:00Z",
+        "last_recheck": "J4808",
+        "checked_at": "2026-12-05T02:39:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
