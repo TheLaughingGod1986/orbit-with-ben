@@ -441598,6 +441598,11 @@
           "at": "2026-12-05T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J4825"
+        },
+        {
+          "at": "2026-12-05T08:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T14:10:00Z"
         }
       ],
       "remaining_action": "After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
@@ -441622,9 +441627,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Ben re-verifies Google on the Orbit Studio browser on the Mac Mini (CDP 9223 showed 'Verify that it's you' at 14:43Z, 4 Dec). His own login. Then set Related video G5uMANXHtNU on 5qw8oW5Pwpc; the description link is already done (PR #1712).",
-        "check_at": "2026-12-05T09:00:10+00:00",
-        "recheck_task": "J4825"
+        "condition": "Ben re-verifies Google on the Orbit Studio browser on the Mac Mini (CDP 9223 showed 'Verify that it's you' on save at 14:43Z, 4 Dec). His own login. Rechecked 08:05Z 5 Dec by claudecode: Studio signed in on UC_esArsDKd3GJvOkeO0DUog with no dialog open, but no record or message that Ben re-verified, and being signed in does not clear the sensitive-action prompt. Then set Related video G5uMANXHtNU on 5qw8oW5Pwpc; description link already done (PR #1712).",
+        "check_at": "2026-12-05T14:10:00Z",
+        "last_recheck": "J4825",
+        "checked_at": "2026-12-05T08:04:25+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-04T15:46Z"
     },
