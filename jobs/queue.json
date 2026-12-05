@@ -452174,9 +452174,14 @@
           "at": "2026-12-05T15:08Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J4860/wt codex/j4860-stuka-pickups"
+        },
+        {
+          "at": "2026-12-05T15:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T18:00:00Z"
         }
       ],
-      "remaining_action": "Publish the Stuka repair records and independently listen to the two joins",
+      "remaining_action": "Check the independent listen of the two repaired Stuka sentences before approving narration",
       "due": "2026-12-08T18:00:00Z",
       "kind": "vo",
       "progress": {
@@ -452196,9 +452201,9 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J4860/wt codex/j4860-stuka-pickups",
-        "check_at": "2026-12-05T21:08:42+00:00"
+        "type": "dependency",
+        "condition": "WW2 PR 327 merged after J4866 records review. Await J4865 independent non-producer audio review of the two v02 sentences and joins, with hashed listening evidence and elected-Chief acceptance; v02 remains unapproved.",
+        "check_at": "2026-12-05T18:00:00Z"
       }
     },
     {
