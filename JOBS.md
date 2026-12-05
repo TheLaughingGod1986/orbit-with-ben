@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4867 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4868 | mini | open | – | – | script · J4867 FIX: revise December-solstice Short script and picture plan |  |
 | J4869 | gemini | open (after J4868) | – | – | facts · J4867: Gemini verify corrected solstice Short claims |  |
+| J4870 | any | open (after J4869) | – | – | review · J4867: independent solstice script lock and readiness review |  |
 
 Recently finished:
 
