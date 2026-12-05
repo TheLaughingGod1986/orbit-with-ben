@@ -447100,6 +447100,11 @@
           "at": "2026-12-05T06:33Z",
           "by": "relay",
           "what": "condition verification queued: J4821"
+        },
+        {
+          "at": "2026-12-05T06:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T08:00:00Z"
         }
       ],
       "remaining_action": "Elected Chief decides on Gemini FIX findings for the image-control repair",
@@ -447123,12 +447128,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET (J4818, 05 Dec ~05:35Z): J4815 done by gemini, advisory FIX for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (still OPEN, head unchanged). Evidence: review PR 929 head 305e3f4a98e098646a87eb9a9f37e4f8960761e7 jobs/reviews/J4815/REVIEW.md (3 blocking defects: Account overlay backdrop obstructs Create, disabled x1 accepted, quality radios unpinned) and HOS desk #694 comment 7431169675. Non-producer elected Chief to run: jobs.py reopen J4807 then rule (likely reopen J4806 with these defects). J4654/J4639 holds unchanged; no merge, Create or spend.",
-        "check_at": "2026-12-05T07:33:03+00:00",
-        "last_recheck": "J4818",
-        "checked_at": "2026-12-05T04:33:07+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4821"
+        "condition": "MET (J4821, 05 Dec 06:40Z, re-verified on GitHub): J4815 done by gemini, advisory FIX for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (still OPEN, unchanged). Evidence: PR 929 head 305e3f4a98e098646a87eb9a9f37e4f8960761e7 jobs/reviews/J4815/REVIEW.md (3 blocking defects: Account overlay backdrop obstructs Create, disabled x1 accepted, quality radios unpinned) and HOS desk 694 comment 7431169675. Reopen refused to worker (chief kind). Non-producer elected Chief to run: jobs.py reopen J4807 then rule (likely reopen J4806 with these defects). J4654/J4639 holds unchanged; no merge, Create or spend.",
+        "check_at": "2026-12-05T08:00:00Z",
+        "last_recheck": "J4821",
+        "checked_at": "2026-12-05T06:34:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
