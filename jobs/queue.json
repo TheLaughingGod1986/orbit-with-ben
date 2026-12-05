@@ -446467,10 +446467,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T02:10Z",
+      "eta": "2026-12-05T02:50Z",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
       "result": "",
@@ -446479,12 +446479,25 @@
           "at": "2026-12-05T02:08Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T02:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
-      "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change"
+      "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T02:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
