@@ -448155,7 +448155,7 @@
     {
       "id": "J4821",
       "title": "Verify condition for J4807",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4807: MET (J4818, 05 Dec ~05:35Z): J4815 done by gemini, advisory FIX for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (still OPEN, head unchanged). Evidence: review PR 929 head 305e3f4a98e098646a87eb9a9f37e4f8960761e7 jobs/reviews/J4815/REVIEW.md (3 blocking defects: Account overlay backdrop obstructs Create, disabled x1 accepted, quality radios unpinned) and HOS desk #694 comment 7431169675. Non-producer elected Chief to run: jobs.py reopen J4807 then rule (likely reopen J4806 with these defects). J4654/J4639 holds unchanged; no merge, Create or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4807 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -448175,13 +448175,26 @@
           "at": "2026-12-05T06:33Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T06:33Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-05T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Elected Chief decides on Gemini FIX findings for the image-control repair",
       "kind": "review",
       "recheck_of": "J4807",
       "due": "2026-12-05T07:33:03+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
