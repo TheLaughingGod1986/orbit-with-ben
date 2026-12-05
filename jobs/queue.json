@@ -457182,13 +457182,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T21:43Z",
-      "eta": "2026-12-05T23:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:59Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4915-chief-ruling codex/J4915-chief-ruling",
       "history": [
         {
           "at": "2026-12-05T20:59Z",
@@ -457274,6 +457274,11 @@
           "at": "2026-12-05T21:43Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T21:44Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4915-chief-ruling codex/J4915-chief-ruling"
         }
       ],
       "remaining_action": "Await independent picture review J4920 on WW2 PR #337 and explicit elected-Chief source-coverage ruling; J4902 stays held",
@@ -457290,6 +457295,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4915-chief-ruling codex/J4915-chief-ruling",
+        "check_at": "2026-12-06T03:44:01+00:00"
       }
     },
     {
