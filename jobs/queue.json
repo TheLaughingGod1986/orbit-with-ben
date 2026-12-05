@@ -450316,9 +450316,14 @@
           "at": "2026-12-05T18:31Z",
           "by": "relay",
           "what": "condition verification queued: J4899"
+        },
+        {
+          "at": "2026-12-05T18:35Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-05T22:30:00Z"
         }
       ],
-      "remaining_action": "Await Chief review and merge of corrected ww2 PR #326 (84bd6fd), then independent picture KEEP/FIX review of all 42 Stuka candidates",
+      "remaining_action": "Await elected Chief queuing and completion of independent non-producer picture KEEP/FIX review of all 42 merged Stuka candidates, then Chief picture KEEP/PASS ruling before closing J4837",
       "due": "2026-12-10T18:00:00Z",
       "kind": "image",
       "progress": {
@@ -450338,12 +450343,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4844 cleanup pushed on ww2 PR #326 head 84bd6fd8003f (CI check SUCCESS, run 47512040707), but PR #326 remains OPEN/unmerged with 0 reviews/comments (checked 14:14Z; J4844/J4843 still blocked, thread read through #7439341187). Unmet: (1) elected Chief review and merge of corrected PR #326 at exact head 84bd6fd8003f, then (2) independent picture KEEP/FIX review of all 42 Stuka candidates before any picture PASS or closing J4837. Publication alone grants no approval.",
-        "check_at": "2026-12-05T19:31:09+00:00",
-        "last_recheck": "J4855",
-        "checked_at": "2026-12-05T14:13:51+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J4899"
+        "condition": "Part (1) MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd8003f (merge commit b701f5053cb5, CI check SUCCESS run 47512040707; Chief sweep 914bd988f4 closed J4843 and J4844). Part (2) UNMET (checked 18:36Z, thread #1353 read through #7443200242): no independent non-producer picture KEEP/FIX review of all 42 merged Stuka candidates (33 archive crops + 9 code graphics; producer codex) has been queued or completed (VALIDATION_v01.json independent_KEEP=false, status.json picture=review, no review PR or queue job). Chief must queue/complete independent 42-candidate KEEP/FIX review and rule before any picture PASS or closing J4837.",
+        "check_at": "2026-12-05T22:30:00Z",
+        "last_recheck": "J4899",
+        "checked_at": "2026-12-05T18:35:32+00:00",
+        "checked_by": "gemini"
       }
     },
     {
