@@ -446758,16 +446758,21 @@
           "at": "2026-12-05T02:35Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Read J4654 preflight and guard code: still reader only sees aria-selected items; 16:9 is a dropdown trigger; ULTRA only in account overlay"
+        },
+        {
+          "at": "2026-12-05T02:36Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Read-only CDP probe done (zero clicks). Causes: fast path skips x1 and accepts crop_landscape; aspect is an 'Aspect ratio: 16:9' menu trigger not a selected item; ULTRA only shows with Account overlay open; new Low/Medium/High quality radios not in schema. Spec: ~/_desk/J4806/FINDINGS.md"
         }
       ],
-      "remaining_action": "Probing live Flow settings markup read-only",
+      "remaining_action": "Repair x1/16:9 set+readback, aspect-trigger reader and two-step Ultra evidence; add tests; PRs",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T02:35Z",
+        "at": "2026-12-05T02:36Z",
         "by": "claudecode",
         "plan": [
           "Read preflight and adapter",
@@ -446776,7 +446781,7 @@
           "Regression tests (dropdown, x2, missing evidence, paid, wrong account)",
           "PRs with hashes to J4807 review"
         ],
-        "note": "Read J4654 preflight and guard code: still reader only sees aria-selected items; 16:9 is a dropdown trigger; ULTRA only "
+        "note": "Read-only CDP probe done (zero clicks). Causes: fast path skips x1 and accepts crop_landscape; aspect is an 'Aspect rati"
       },
       "taskKeys": [
         "HOS:011"
