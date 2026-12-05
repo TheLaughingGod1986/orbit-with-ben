@@ -337566,9 +337566,14 @@
           "at": "2026-12-05T09:07Z",
           "by": "relay",
           "what": "condition verification queued: J4832"
+        },
+        {
+          "at": "2026-12-05T09:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T15:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
+      "remaining_action": "Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
       "due": "2026-12-03T12:05:00Z",
       "kind": "studio",
       "plain": "Read 7-day stats for Mulberry Short NoQQqrW2meM and pilot 1 Shorts/Related traffic vs baseline, then record verdict in LEARNINGS.md",
@@ -337589,12 +337594,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4810 read-only probe at 2026-12-05T03:02:19Z: the only tab on 9224 is studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg with ytcfg CHANNEL_ID UCXp7HkBIl1LgaznXuZHJyRg (History of Science); 9222 has Flow plus a Studio edit tab. Fourth failed recheck: needs a Chief ruling to switch 9224 to Field Order History or authorise another port. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-05T10:07:30+00:00",
-        "last_recheck": "J4810",
-        "checked_at": "2026-12-05T03:02:28+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4832"
+        "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4832 read-only probe at 2026-12-05T09:1xZ (CDP /json/list): the only tab on 9224 is studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg (History of Science); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview) beside Flow. Fifth failed recheck: needs a Chief ruling to switch 9224 to Field Order History or authorise 9222. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
+        "check_at": "2026-12-05T15:15:00Z",
+        "last_recheck": "J4832",
+        "checked_at": "2026-12-05T09:09:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
