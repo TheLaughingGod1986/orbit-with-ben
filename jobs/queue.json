@@ -446221,9 +446221,14 @@
           "at": "2026-12-05T01:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T01:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve publication clearance for the saved Hubble take evidence (commit 2f682855c0), then deliver for independent J4438 review",
+      "remaining_action": "Check whether publication clearance for J4437 evidence exists",
       "kind": "review",
       "recheck_of": "J4437",
       "mini_only": true,
@@ -446242,8 +446247,11 @@
         "of": 3,
         "at": "2026-12-05T01:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check worktree, remote and NAS evidence",
+          "Check queue, PR and thread for clearance",
+          "Record condition and finish"
+        ]
       }
     }
   ],
