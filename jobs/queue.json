@@ -451742,9 +451742,14 @@
           "at": "2026-12-05T14:28Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4857-chief-review codex/j4857-chief-review"
+        },
+        {
+          "at": "2026-12-05T14:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Chief accepts or fixes the corrected audit on PR 1730",
+      "remaining_action": "Publish the reviewed ruling, finish the missing audit evidence and return for acceptance",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451774,9 +451779,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-chief-review codex/j4857-chief-review",
-        "check_at": "2026-12-05T20:28:06+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX recorded in queue history and local ruling fa85f5cbe0. Claude Code must privacy-review and publish the named branch under the existing publication handoff. After publication, Chief reopens this same correction job to complete the listed missing evidence and corrections, then re-review PR 1730. Publication does not approve the audit. No live repair or unrelated hold changes.",
+        "check_at": "2026-12-06T14:00:00Z"
       }
     }
   ],
