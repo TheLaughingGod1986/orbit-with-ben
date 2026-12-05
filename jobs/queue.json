@@ -447741,24 +447741,28 @@
           "at": "2026-12-05T19:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Await runner-pin repair, independent Gemini review and non-producer approval",
+      "remaining_action": "Read J4863 finding and PR 928 head",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-05T10:54Z",
+        "at": "2026-12-05T20:00Z",
         "by": "claudecode",
         "plan": [
-          "Read review and PR 928",
-          "Fix three blocking defects",
-          "Rerun regressions and push",
-          "Park for fresh review"
-        ],
-        "note": "Pushed 52f9e6df to PR 928: 25+43+43 Flow regressions pass, check_all ALL PASS, zero Create/spend"
+          "Read J4863 review and PR 928",
+          "Recognise Image radio + test",
+          "Rerun tests and zero-Create probe",
+          "Push and park for re-review"
+        ]
       },
       "taskKeys": [
         "HOS:011"
