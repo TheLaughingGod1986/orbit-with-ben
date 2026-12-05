@@ -446213,13 +446213,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T01:32Z",
-      "eta": "2026-12-05T01:47Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T01:24Z",
-      "result": "",
+      "result": "Retitled Private scheduled OWB 029 long vP1BbqZ_dnM in Studio from 'Betelgeuse Supernova: What Happens When It Explodes?' to 'Betelgeuse Supernova: How Long Does It Have Left?' (Ben's OK). Fresh Studio reload + Data API read-back (2026-12-05T01:37:58Z) verified private, publishAt 2026-12-13T18:00:00Z, and 3-way thumbnail-only test T010 intact. Verified live Buffer IG/FB/Threads posts do not carry the long's title. Records + readback evidence in PR #1721 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1721); thread posted.",
       "history": [
         {
           "at": "2026-12-05T01:24Z",
@@ -446245,16 +446245,31 @@
           "at": "2026-12-05T01:38Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Saved and verified via fresh Studio reload + Data API (2026-12-05T01:37:58Z): title='Betelgeuse Supernova: How Long Does It Have Left?', privacyStatus='private', publishAt='2026-12-13T18:00:00Z', 3-way thumbnail test T010 intact (same 3 custom thumbnails)"
+        },
+        {
+          "at": "2026-12-05T01:41Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated 029 status.json, STATUS.md, betelgeuse_title_live.txt, scores.json, UPLOADS.json, BUFFER_POSTS.json, STUDIO_TESTS.md, and J4800_retitle_readback.json in PR #1721 (58/58 unit tests + core_sync + status check PASS); live Buffer IG/FB/Threads posts read back and verified not to carry long title"
+        },
+        {
+          "at": "2026-12-05T01:41Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Posted thread report and opened PR #1721 for Chief merge"
+        },
+        {
+          "at": "2026-12-05T01:41Z",
+          "by": "gemini",
+          "what": "done: Retitled Private scheduled OWB 029 long vP1BbqZ_dnM in Studio from 'Betelgeuse Supernova: What Happens When It Explodes?' to 'Betelgeuse Supernova: How Long Does It Have Left?' (Ben's OK). Fresh Studio reload + Data API read-back (2026-12-05T01:37:58Z) verified private, publishAt 2026-12-13T18:00:00Z, and 3-way thumbnail-only test T010 intact. Verified live Buffer IG/FB/Threads posts do not carry the long's title. Records + readback evidence in PR #1721 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1721); thread posted."
         }
       ],
-      "remaining_action": "Checking Buffer mirror post text and updating repo records",
+      "remaining_action": "Closing J4800",
       "due": "2026-12-06T12:00:00Z",
       "kind": "studio",
       "plain": "Change the Betelgeuse film's title to the one Ben picked before it goes live on 13 December",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-05T01:38Z",
+        "at": "2026-12-05T01:41Z",
         "by": "gemini",
         "plan": [
           "Reload Studio and verify live state",
@@ -446263,7 +446278,7 @@
           "Update repo records and check Buffer",
           "Post thread update and close job"
         ],
-        "note": "Saved and verified via fresh Studio reload + Data API (2026-12-05T01:37:58Z): title='Betelgeuse Supernova: How Long Does"
+        "note": "Posted thread report and opened PR #1721 for Chief merge"
       },
       "taskKeys": [
         "OWB:029"
