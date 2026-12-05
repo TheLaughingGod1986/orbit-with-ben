@@ -425451,13 +425451,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T13:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T10:35Z",
-      "result": "Waiting for: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4560-pair-private.json. If used, delete Link Mac to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused, retain privately and record a bounded next check; never print or post the link or nonce.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T10:35Z",
@@ -425533,33 +425533,17 @@
           "at": "2026-12-05T20:02Z",
           "by": "relay",
           "what": "condition verification queued: J4909"
+        },
+        {
+          "at": "2026-12-05T20:12Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling for J4909: condition satisfied. Live #219 read confirms pair at 2026-12-03T15:04:22.834Z; J4743 documented its nonce match before deleting metadata, J4774 and J4909 corroborate. Independent current filesystem checks confirm the Mac pairing page and private metadata absent. Authorized delivery and cleanup complete; no money, approval action or new pairing performed. Follow-up: close J4560 and J4909 now; no external wait or retry remains."
         }
       ],
       "remaining_action": "Chief to close: all cleanup done and verified",
       "kind": "studio",
       "urgent": 4,
-      "due": "2026-12-03T13:45:31+00:00",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-03T14:01Z",
-        "by": "codex",
-        "plan": [
-          "Check private delivery location",
-          "Create Chrome pairing page",
-          "Record delivery and next-day cleanup check"
-        ],
-        "note": "Private page delivered for Chrome; ubiquitous metadata confirms iCloud item, shared resource value nil and no sharing at"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Cleanup verified twice (J4743, J4774): nonce used in #219 pairs 2026-12-03T15:04:22Z; iCloud page and private nonce metadata both gone. Nothing left to check. Only the elected Chief can release a verified hold: Chief to close J4560 (reopen then done).",
-        "check_at": "2026-12-05T21:02:48+00:00",
-        "last_recheck": "J4774",
-        "checked_at": "2026-12-04T20:01:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4909"
-      }
+      "due": "2026-12-03T13:45:31+00:00"
     },
     {
       "id": "J4561",
