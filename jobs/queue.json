@@ -452341,15 +452341,20 @@
           "at": "2026-12-05T15:12Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Pre-edit reads matched exact preconditions: UC_esArsDKd3GJvOkeO0DUog, BTuL_QBbEgY & F-jImX5h7ws both Public, parent title exact, BTuL_QBbEgY desc 1033 chars / 1045 bytes SHA-256 5e6aaeb577ae..."
+        },
+        {
+          "at": "2026-12-05T15:14Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Saved line-1 edit directly in Studio on BTuL_QBbEgY (metadata_update HTTP 200 at 2026-12-05T15:13:54Z, saveDisabledAfter=true, tabs 3->3)"
         }
       ],
-      "remaining_action": "Applying approved line-1 parent-title edit on BTuL_QBbEgY (Studio first, authorised Data API fallback if reauth prompted)",
+      "remaining_action": "Reloading Studio CDP 9223 and reading back YouTube Data API v3 to verify exact delta and unchanged protected fields",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese 710 Short description",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T15:12Z",
+        "at": "2026-12-05T15:14Z",
         "by": "gemini",
         "plan": [
           "Read live Studio and Data API",
@@ -452358,7 +452363,7 @@
           "Commit evidence and updated records",
           "Open PR and post thread receipt"
         ],
-        "note": "Pre-edit reads matched exact preconditions: UC_esArsDKd3GJvOkeO0DUog, BTuL_QBbEgY & F-jImX5h7ws both Public, parent titl"
+        "note": "Saved line-1 edit directly in Studio on BTuL_QBbEgY (metadata_update HTTP 200 at 2026-12-05T15:13:54Z, saveDisabledAfter"
       },
       "taskKeys": [
         "OWB:028"
