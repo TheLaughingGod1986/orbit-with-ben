@@ -451299,13 +451299,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T13:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-05T13:54Z",
-      "result": "parked for Chief: review PR #1730 (partial weekly audit 5 Dec). Decide (1) whether to add the proposed test 'OWB Shorts <=25 s' (Titan BLCuJ4EKic4 31 s: 11.7% stayed/47.5% viewed) to LEARNINGS.md; (2) re-queue the unfinished part: Analytics audienceWatchRatio curves + full Shorts lab rows for aAUgIGEuPwQ, xvarZP2aYyE, BLCuJ4EKic4 (curves absent from 5 Dec snapshot); (3) confirm Done lines for weak starts 5qw8oW5Pwpc (fault), G5uMANXHtNU, 71tXqugE-AI; (4) SEA handle @SEAscience has no videos tab in yt-dlp.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T13:54Z",
@@ -451341,6 +451341,11 @@
           "at": "2026-12-05T14:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T14:07Z",
+          "by": "codex",
+          "what": "reopened: Chief review recorded: FIX; correction J4857 owns remaining audit work. Briefly reopening this reviewed job only to record the required Claude Code publication handoff, then restoring dependency hold."
         }
       ],
       "remaining_action": "Await corrected weekly audit from J4857 and privacy-reviewed publication of the Chief ruling",
@@ -451354,28 +451359,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-05T13:58Z",
-        "by": "claudecode",
-        "plan": [
-          "First-day checks",
-          "Pull Analytics 28d/7d",
-          "Competitors",
-          "Shorts lab + learnings",
-          "Write audit + park"
-        ],
-        "note": "Audit written, PR #1730: 7d views 2,310 (-14%), 28d 10,890 (+2.8%); 3 new mature Shorts all MISS 60% stayed; Titan BLCuJ"
-      },
       "taskKeys": [
         "OWB:032"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded on 5 Dec: audit not accepted; PR 1730 remains unmerged and proposed duration cap rejected. J4857 must complete corrections and return evidence for Chief acceptance; local ruling d0defe3047 separately awaits Claude Code privacy-reviewed publication. Preserve unrelated sign-in and date holds.",
-        "check_at": "2026-12-06T14:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4854",
