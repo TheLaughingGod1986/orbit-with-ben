@@ -451649,9 +451649,14 @@
           "at": "2026-12-05T14:10Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; read Chief FIX ruling d0defe3047 and PR #1730 head"
+        },
+        {
+          "at": "2026-12-05T14:11Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Direct Analytics read 14:11Z (day rows 1 Sep-4 Dec): last returned row 2 Dec, 3-4 Dec not yet available (no zero inserted). Settled 7d 26 Nov-2 Dec 3,118 views vs 2,679 prior (+16.4%), 28d 5 Nov-2 Dec 10,897 vs 7,377 (+47.7%); all 7/28 rows present. PR 1730's -14% compared a 6-row window"
         }
       ],
-      "remaining_action": "Query YouTube Analytics for explicit daily rows 6 Nov-4 Dec",
+      "remaining_action": "Query retention curves for the three mature Shorts and fill cut timing fields",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451664,9 +451669,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T14:10Z",
+        "at": "2026-12-05T14:11Z",
         "by": "claudecode",
         "plan": [
           "Verify Analytics date coverage",
@@ -451675,7 +451680,7 @@
           "Correct claims, launch notes, revise PR 1730",
           "Return for Chief acceptance"
         ],
-        "note": "Claimed; read Chief FIX ruling d0defe3047 and PR #1730 head"
+        "note": "Direct Analytics read 14:11Z (day rows 1 Sep-4 Dec): last returned row 2 Dec, 3-4 Dec not yet available (no zero inserte"
       },
       "taskKeys": [
         "OWB:026",
