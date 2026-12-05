@@ -451701,9 +451701,14 @@
           "at": "2026-12-05T14:11Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Direct Analytics read 14:11Z (day rows 1 Sep-4 Dec): last returned row 2 Dec, 3-4 Dec not yet available (no zero inserted). Settled 7d 26 Nov-2 Dec 3,118 views vs 2,679 prior (+16.4%), 28d 5 Nov-2 Dec 10,897 vs 7,377 (+47.7%); all 7/28 rows present. PR 1730's -14% compared a 6-row window"
+        },
+        {
+          "at": "2026-12-05T14:16Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Eligible fortnight Shorts cohort is 8 (not 3): all 8 exact uploaded cuts SHA-matched to receipts; Analytics audienceWatchRatio curves returned 100 rows each (none unavailable); steepest-drop second + words + frame recorded for all 8 (most at 4.4-6.0 s)"
         }
       ],
-      "remaining_action": "Query retention curves for the three mature Shorts and fill cut timing fields",
+      "remaining_action": "Collect five competitor channels' last-30-day uploads with dated IDs and thumbnails",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451716,9 +451721,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T14:11Z",
+        "at": "2026-12-05T14:16Z",
         "by": "claudecode",
         "plan": [
           "Verify Analytics date coverage",
@@ -451727,11 +451732,14 @@
           "Correct claims, launch notes, revise PR 1730",
           "Return for Chief acceptance"
         ],
-        "note": "Direct Analytics read 14:11Z (day rows 1 Sep-4 Dec): last returned row 2 Dec, 3-4 Dec not yet available (no zero inserte"
+        "note": "Eligible fortnight Shorts cohort is 8 (not 3): all 8 exact uploaded cuts SHA-matched to receipts; Analytics audienceWatc"
       },
       "taskKeys": [
+        "OWB:024",
         "OWB:026",
+        "OWB:027",
         "OWB:028",
+        "OWB:030",
         "OWB:032"
       ]
     }
