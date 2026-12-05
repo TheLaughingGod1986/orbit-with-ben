@@ -1,5 +1,5 @@
 {
-  "next_id": 4833,
+  "next_id": 4834,
   "jobs": [
     {
       "id": "J0001",
@@ -433979,6 +433979,11 @@
           "at": "2026-12-05T05:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T08:20:00Z"
+        },
+        {
+          "at": "2026-12-05T09:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J4833"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -434003,10 +434008,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J4819, 05 Dec 05:16Z). Part 1 done: J4815 (gemini) delivered advisory FIX for HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5, review PR 929 (3 blocking defects). Still unmet: J4807 non-producer Chief decision (J4807 still blocked, hold MET, awaiting Chief reopen and ruling) and merge of HOS PR 928 (still OPEN at 17b277af, unmerged; FIX advice means a revised head is likely needed). Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
-        "check_at": "2026-12-05T08:20:00Z",
+        "check_at": "2026-12-05T10:17:29+00:00",
         "last_recheck": "J4819",
         "checked_at": "2026-12-05T05:16:06+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4833"
       }
     },
     {
@@ -449251,6 +449257,37 @@
         ],
         "note": "9224 still History of Science at 09:09Z; J3648 kept blocked, next check 15:15Z"
       }
+    },
+    {
+      "id": "J4833",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: NOT MET (J4819, 05 Dec 05:16Z). Part 1 done: J4815 (gemini) delivered advisory FIX for HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5, review PR 929 (3 blocking defects). Still unmet: J4807 non-producer Chief decision (J4807 still blocked, hold MET, awaiting Chief reopen and ruling) and merge of HOS PR 928 (still OPEN at 17b277af, unmerged; FIX advice means a revised head is likely needed). Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T09:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T09:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for independent repair review and merge before making four free pictures",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
