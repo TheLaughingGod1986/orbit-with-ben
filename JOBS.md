@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4867 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J4875 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J4876 | mini | claimed | gemini | 2026-12-05T19:31Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J4877 | mini | open | – | – | for claudecode · script · `mini-claude-opus-5-5` · Solstice v03: fix opening and clear literal footage | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
+| J4877 | mini | claimed | claudecode | 2026-12-05T18:31Z | for claudecode · script · `mini-claude-opus-5-5` · Solstice v03: fix opening and clear literal footage | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
 | J4878 | gemini | open (after J4877) | – | – | facts · Solstice v03: verify corrected claims and clearances | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
 | J4879 | any | open (after J4878) | – | – | for codex · review · Solstice v03: independent lock and packaging decision | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742 |
 
