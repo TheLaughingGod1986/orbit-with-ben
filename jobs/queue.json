@@ -447207,13 +447207,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-05T10:52Z",
-      "eta": "2026-12-05T12:52Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
-      "result": "",
+      "result": "parked for Chief: J4815 fixes pushed to HOS PR 928 head 52f9e6dfc799f2b9773e7ece8a4a7e7ce19a3115 (on 17b277af: cb6c4007, 5a53f81c, 52f9e6df). Defect 1 two-step Account->close->Settings-only read; defect 2 disabled controls refused; defect 3 qualities pinned High + unknown_controls empty; H1/H2 taken. Flow regressions 25+43(+1 skip)+43 pass; check_all ALL PASS. Zero Create/probe/credits. Needs fresh independent review (not codex, not claudecode) and merge; J4654 stays held. Notes in jobs/reviews/J4806/REPAIR.md.",
       "history": [
         {
           "at": "2026-12-05T02:34Z",
@@ -447324,6 +447324,11 @@
           "at": "2026-12-05T10:54Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Pushed 52f9e6df to PR 928: 25+43+43 Flow regressions pass, check_all ALL PASS, zero Create/spend"
+        },
+        {
+          "at": "2026-12-05T10:54Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4815 fixes pushed to HOS PR 928 head 52f9e6dfc799f2b9773e7ece8a4a7e7ce19a3115 (on 17b277af: cb6c4007, 5a53f81c, 52f9e6df). Defect 1 two-step Account->close->Settings-only read; defect 2 disabled controls refused; defect 3 qualities pinned High + unknown_controls empty; H1/H2 taken. Flow regressions 25+43(+1 skip)+43 pass; check_all ALL PASS. Zero Create/probe/credits. Needs fresh independent review (not codex, not claudecode) and merge; J4654 stays held. Notes in jobs/reviews/J4806/REPAIR.md."
         }
       ],
       "remaining_action": "Park PR 928 for a fresh non-codex review",
