@@ -29,7 +29,7 @@
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
   const POOLS = { elevenlabs: "ElevenLabs", flow: "Flow", vertex: "Vertex", cursor: "Cursor", codex: "Codex" };
-  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score", scoreSort = "schedule", scoreVerdict = "all";
+  let board = null, lastSha = "", filterCh = "all", filterType = "all", seg = "all", marketNiche = "all", marketFormat = "all", scoreCh = "all", topicsView = "score", scoreView = "upcoming";
   // Videos lane: smart default once per visit unless Ben taps a chip or the hash names a lane (Ben, 7 Nov 2026).
   let videosLaneChosen = false, videosLandingApplied = false;
   const sent = {};  // checkId -> the tick just sent, until board.json shows it
@@ -2578,13 +2578,46 @@
     return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
   }
 
-  function scoreCard(it, next) {
+  // Ben, 3 Dec: "can we have a timestamp to see when this was last checked ... Is it still valid today?"
+  function scoreFresh(it, now) {
+    if (it.aired || ["out", "history"].includes(it.stage)) return "";
+    const at = it.checkedAt ? new Date(String(it.checkedAt).slice(0, 10) + "T12:00:00Z") : null;
+    if (!at || isNaN(at)) return '<p class="meta score-checked"><span class="tag amber">Never checked: re-check due</span></p>';
+    const days = Math.max(0, Math.floor(((now ? +new Date(now) : Date.now()) - at.getTime()) / 86400000));
+    const ago = days === 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`;
+    const state = it.checkDue ? `<span class="tag amber">${esc(it.checkDue)}</span>` : '<span class="tag green">Still valid</span>';
+    return `<p class="meta score-checked">Score checked ${esc(scoreDate(it.checkedAt))} (${esc(ago)}) ${state}</p>`;
+  }
+
+  // Amber is one point short and often fixable; fail says why (Ben, 3 Dec: "what's the difference between amber and failed?").
+  function scoreFix(it) {
+    if (it.aired || ["out", "history"].includes(it.stage) || it.verdict === "pass") return "";
+    const p = it.points || {};
+    const why = [];
+    if (it.audience === "other") why.push("searched mostly outside English-speaking countries");
+    if (p.search === 1) why.push("search a little low: try a better-searched name");
+    if (p.search === 0) why.push("too few searches: needs a better-searched name or another topic");
+    if (p.competition === 1) why.push("competition a little high: a narrower angle");
+    if (p.competition === 0) why.push("too many rival videos: a narrower angle or another topic");
+    if (p.busy === 1) why.push("a busy week: move it to a quieter one");
+    if (p.busy === 0) why.push(it.bigChannel ? "a 100k+ channel just covered it: move it to a quieter week" : "a very busy week: move it to a quieter one");
+    if (it.verdict === "unscored") why.push("not scored yet");
+    if (!why.length) return "";
+    return `<p class="meta score-fix"><b>${it.verdict === "amber" ? "To fix" : "Why"}:</b> ${esc(why.join("; "))}.</p>`;
+  }
+
+  // The bar a dated film must clear to keep its date (Ben, 2 Dec): Field Order History 6/6; Orbit and HOS keep a
+  // finished film at 4/6 or better. New topics need 6/6 everywhere.
+  const scoreBar = it => it.channel === "ww2" ? 6 : 4;
+
+  function scoreCard(it, next, now) {
     const p = it.points || {};
     const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
     const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
     const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
     const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
     const o = it.outcome || {};
+    const views28 = o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "";
     let result = "";
     if (it.aired) {
       if (o.impressions48h != null) {
@@ -2593,24 +2626,25 @@
           <span><b>${esc(fmtCompact(o.impressions48h))}</b> impressions in 48 h</span>
           ${o.ctr48h != null ? `<span><b>${esc(o.ctr48h)}%</b> click rate</span>` : ""}
           ${it.prediction ? `<span class="tag ${pcls}">${esc(it.prediction[0].toUpperCase() + it.prediction.slice(1))}</span>` : ""}
+          ${views28}
         </div>`;
       } else {
-        result = `<div class="mkt-stats"><span>48-hour result pending${o.note ? `: ${esc(o.note)}` : ""}</span></div>`;
+        result = `<div class="mkt-stats"><span>48-hour result pending${o.note ? `: ${esc(o.note)}` : ""}</span>${views28}</div>`;
       }
     } else if (it.expect) {
       result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
     }
     const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
-    const checked = it.checkedAt ? `Checked ${scoreDate(it.checkedAt)}` : "";
-    const due = it.checkDue ? `<span class="tag amber">${esc(it.checkDue)}</span>` : "";
+    const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
+      ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";
     return `<article class="mkt-card score-card">
       <div class="score-head">
         <span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>
         <div class="mkt-head">
           <h3 class="mkt-title">${esc(it.film ? it.film + " " : "")}${esc(it.title)}</h3>
-          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span>${checked ? ` · ${esc(checked)}` : ""}</p>
-          ${due}
+          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span></p>
+          ${below}
         </div>
       </div>
       <div class="flags score-gates">
@@ -2619,6 +2653,8 @@
         ${scoreGate("Busy", busy, p.busy)}
         ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
       </div>
+      ${scoreFresh(it, now)}
+      ${scoreFix(it)}
       ${result}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
     </article>`;
@@ -2632,11 +2668,20 @@
       const [cls, label] = SCORE_VERDICT[v];
       return `<span><b class="${cls}">${esc(label)}</b> ${r.n ? `${esc(r.n)} launch${r.n === 1 ? "" : "es"}, median ${esc(fmtCompact(r.medianImpressions48h))} impressions` : "no launches yet"}</span>`;
     };
+    // Does a higher score go with a better result? +1 always, 0 no link, -1 the opposite (Ben, 2 Dec).
+    const corr = (field, label) => {
+      const r = (cal.correlation || {})[field] || {};
+      const n = r.n || 0;
+      const val = r.r != null ? `<b>${r.r >= 0 ? "+" : ""}${esc(r.r.toFixed(2))}</b>` : "too few films to say";
+      return `<span>${esc(label)}: ${val} (${esc(n)} film${n === 1 ? "" : "s"})</span>`;
+    };
     return `<section aria-label="Is the score working">
       <h2>Is the score working? <span class="n">${esc(cal.n || 0)}</span></h2>
       <div class="mkt-panel">
         <p class="meta">Called right: <b>${esc(cal.asPredicted || 0)} of ${esc(cal.n || 0)}</b> launches with a 48-hour read.</p>
         <div class="mkt-stats">${row("pass")}${row("amber")}${row("fail")}</div>
+        <p class="meta">Does a higher score go with a better result? +1 is always, 0 is no link, below 0 is the opposite.</p>
+        <div class="mkt-stats">${corr("impressions48h", "Impressions in 48 h")}${corr("views28d", "Views in 28 days")}</div>
         ${cal.note ? `<p class="meta">${esc(cal.note)}</p>` : ""}
       </div>
     </section>`;
@@ -2647,6 +2692,7 @@
     const nums = [
       r.views != null ? `<span><b>${esc(fmtCompact(r.views))}</b> views</span>` : "",
       r.views7d != null ? `<span><b>${esc(fmtCompact(r.views7d))}</b> in first 7 days</span>` : "",
+      r.views28d != null ? `<span><b>${esc(fmtCompact(r.views28d))}</b> in first 28 days</span>` : "",
       r.views48h != null ? `<span><b>${esc(fmtCompact(r.views48h))}</b> views in 48 h</span>` : "",
       r.impressions48h != null ? `<span><b>${esc(fmtCompact(r.impressions48h))}</b> impressions in 48 h</span>` : "",
       r.ctr48h != null ? `<span><b>${esc(r.ctr48h)}%</b> click rate</span>` : "",
@@ -2665,81 +2711,78 @@
     </article>`;
   }
 
-  function scoreTab(b) {
+  // Ben, 3 Dec: "I want to see the next video to go live ... and the ones after that, and the dates"; past films on their
+  // own view to see "why a particular film done badly". One row of views; Coming up is the default.
+  const SCORE_VIEWS = [["upcoming", "Coming up"], ["ready", "Ready for a slot"], ["fixable", "Fixable (amber)"],
+    ["shelved", "Shelved (fail)"], ["out", "Already out"]];
+
+  function scoreTab(b, now) {
     const sc = (b && b.scorecard) || {};
     const all = Array.isArray(sc.items) ? sc.items : [];
-    const inChannel = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
-    // Ben, 30 Nov: "can we filter with pass, amber and fail".
-    const items = inChannel.filter(it => scoreVerdict === "all" || it.verdict === scoreVerdict);
+    const items = all.filter(it => scoreCh === "all" || it.channel === scoreCh);
     const byScore = (x, y) => (y.total ?? -1) - (x.total ?? -1) || String(x.air || "9").localeCompare(String(y.air || "9"));
     const byAir = (x, y) => String(x.air).localeCompare(String(y.air)) || String(x.film || "").localeCompare(String(y.film || ""));
-    const upcoming = items.filter(it => it.stage === "upcoming").sort(scoreSort === "score" ? byScore : byAir);
-    const held = items.filter(it => it.stage === "held").sort(byScore);
-    const out = items.filter(it => it.stage === "out").sort(byAir).reverse();
-    const ideas = items.filter(it => it.stage === "idea").sort((x, y) => (y.total || 0) - (x.total || 0));
-    const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => (scoreCh === "all" || r.channel === scoreCh) &&
-      (scoreVerdict === "all" || r.verdict === scoreVerdict));
-    const count = v => inChannel.filter(it => !["out", "history"].includes(it.stage) && it.verdict === v).length;
-    const verdictChips = [["all", "All"], ["pass", "Pass"], ["amber", "Amber"], ["fail", "Fail"]].map(([v, label]) =>
-      `<button type="button" data-sv="${v}" class="${scoreVerdict === v ? "on" : ""}" aria-pressed="${scoreVerdict === v ? "true" : "false"}">${esc(label)}${v === "all" ? "" : ` ${count(v)}`}</button>`).join("");
-    // Schedule order (Ben, 30 Nov: "list the ... videos in the order they are scheduled"): one list by air date,
-    // aired films included, the next one to air marked; "Best score first" keeps the sectioned view.
-    const sortChips = [["schedule", "Schedule order"], ["score", "Best score first"]].map(([v, label]) =>
-      `<button type="button" data-ss="${v}" class="${scoreSort === v ? "on" : ""}" aria-pressed="${scoreSort === v ? "true" : "false"}">${esc(label)}</button>`).join("");
+    const undated = it => it.stage === "idea" || it.stage === "held";
+    const lists = {
+      upcoming: items.filter(it => it.stage === "upcoming").sort(byAir),
+      ready: items.filter(it => undated(it) && it.verdict === "pass").sort(byScore),
+      fixable: items.filter(it => undated(it) && (it.verdict === "amber" || it.verdict === "unscored")).sort(byScore),
+      shelved: items.filter(it => undated(it) && it.verdict === "fail").sort(byScore),
+      out: items.filter(it => it.stage === "out" || it.stage === "history").sort(byAir).reverse(),
+    };
+    const view = lists[scoreView] ? scoreView : "upcoming";
+    const list = lists[view];
     const chips = SCORE_CH.map(([v, label]) => `<button type="button" data-sc="${esc(v)}" class="${scoreCh === v ? "on" : ""}">${esc(label)}</button>`).join("");
-    const nextId = scoreSort === "score" ? "" : (upcoming[0] || {}).id;
-    const section = (title, list, empty) => `<section aria-label="${esc(title)}">
-        <h2>${esc(title)} <span class="n">${list.length}</span></h2>
-        ${list.length ? list.map(it => scoreCard(it, it.id === nextId)).join("") : `<p class="empty">${esc(empty)}</p>`}
-      </section>`;
-    if (scoreSort !== "score") {
-      const dated = items.filter(it => it.stage === "upcoming" || it.stage === "out").sort(byAir);
-      return `<div class="top"><h1>Score</h1></div>
-      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. A topic searched mostly outside English-speaking countries fails. Busy is re-checked 7 days and 2 days before air.</p>
-      <div class="seg">
-        <div><b class="green">${count("pass")}</b><span>Pass</span></div>
-        <div><b class="amber">${count("amber")}</b><span>Amber</span></div>
-        <div><b class="red">${count("fail")}</b><span>Fail</span></div>
-      </div>
-      <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
-      <div class="chips mkt-chips" role="group" aria-label="Filter by verdict">${verdictChips}</div>
-      <div class="chips mkt-chips" role="group" aria-label="Order">${sortChips}</div>
-      ${section("In schedule order", dated, all.length ? "Nothing scored has a date on this channel." : (sc.note || "No scores recorded yet."))}
-      ${held.length ? section("On hold: no date, score too low", held, "") : ""}
-      ${ideas.length ? section("Ideas", ideas, "") : ""}
-      <section aria-label="Published long videos">
-        <h2>Published long videos <span class="n">${pub.length}</span></h2>
-        <p class="meta">For reference: every published long with the numbers we have, newest first. Scoring the older ones (score at launch) is under way.</p>
+    const viewChips = SCORE_VIEWS.map(([v, label]) =>
+      `<button type="button" data-sw="${v}" class="${view === v ? "on" : ""}" aria-pressed="${view === v ? "true" : "false"}">${esc(label)} ${v === "upcoming" ? lists[v].filter(it => it.total != null && it.total >= scoreBar(it)).length : lists[v].length}</button>`).join("");
+    // Ben, 3 Dec: "I just need to see a clear view, what video goes out when, and what the score is." Coming up lists
+    // only the films that clear their channel's bar; dated films below it sit apart as under review, never as going out.
+    const clears = it => it.total != null && it.total >= scoreBar(it);
+    const going = view === "upcoming" ? list.filter(clears) : list;
+    const review = view === "upcoming" ? list.filter(it => !clears(it)) : [];
+    const nextId = view === "upcoming" ? (going[0] || {}).id : "";
+    const cards = going.map(it => scoreCard(it, it.id === nextId, now)).join("");
+    const reviewBlock = review.length ? `
+      <section aria-label="Under review">
+        <h2>Under review: not going out unless it reaches the bar <span class="n">${review.length}</span></h2>
+        <p class="meta">Scheduled before the 6/6 rule. Each is re-checked with better-searched names at the next score decision: it keeps its date only if it reaches the bar (Field Order History 6/6, Orbit and HOS 4/6); otherwise it is held (kept Private, never deleted) and a 6/6 topic takes the slot.</p>
+        ${review.map(it => scoreCard(it, false, now)).join("")}
+      </section>` : "";
+    const none = !all.length ? (sc.note || "No scores recorded yet.") : {
+      upcoming: "Nothing scored is dated on this channel. Ready for a slot shows the topics that can take a date.",
+      ready: "No 6/6 topic is waiting for a slot. The weekly search research adds new ones on Fridays.",
+      fixable: "Nothing is one point short.",
+      shelved: "Nothing shelved.",
+      out: "No scored video has aired on this channel yet.",
+    }[view];
+    const intro = {
+      upcoming: going.length ? "Films going out, next one first, with the score that cleared the bar." : "No film that clears the bar has a date yet. Ready for a slot shows the 6/6 topics being made next.",
+      ready: "6/6 topics with no date yet. New ones come from the weekly search research (Fridays); the score decision gives them free dates.",
+      fixable: "One point short. Which point is short says the fix: a better-searched name, a narrower angle, or a quieter week. Re-checked, they become Pass or are shelved.",
+      shelved: "Not made: the topic fails on searches, rival videos or audience. A film already made stays on hold, never deleted.",
+      out: "Aired films: the score at launch against what happened.",
+    }[view];
+    const pub = (Array.isArray(sc.published) ? sc.published : []).filter(r => scoreCh === "all" || r.channel === scoreCh);
+    const outExtras = view !== "out" ? "" : `
+      <details class="score-published">
+        <summary>Every published long with its numbers <span class="n">${pub.length}</span></summary>
         ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
-      </section>
+      </details>
       ${scoreCalibration(sc.calibration)}`;
-    }
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta">Search, competition and busy, 2 points each. Needs <b>6/6</b> to be made; 5 only with an angle few others used; 4 or less is not made. A topic searched mostly outside English-speaking countries fails. Busy is re-checked 7 days and 2 days before air.</p>
-      <div class="seg">
-        <div><b class="green">${count("pass")}</b><span>Pass</span></div>
-        <div><b class="amber">${count("amber")}</b><span>Amber</span></div>
-        <div><b class="red">${count("fail")}</b><span>Fail</span></div>
-      </div>
+      <p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
-      <div class="chips mkt-chips" role="group" aria-label="Filter by verdict">${verdictChips}</div>
-      <div class="chips mkt-chips" role="group" aria-label="Order">${sortChips}</div>
-      ${section("Coming up", upcoming, all.length ? "Nothing scored is waiting to air on this channel." : (sc.note || "No scores recorded yet."))}
-      ${held.length ? section("On hold: score too low", held, "") : ""}
-      ${section("Out: score against result", out, "No scored video has aired on this channel yet.")}
-      ${ideas.length ? section("Ideas", ideas, "") : ""}
-      <section aria-label="Published long videos">
-        <h2>Published long videos <span class="n">${pub.length}</span></h2>
-        <p class="meta">For reference: every published long with the numbers we have, newest first. Scoring the older ones (score at launch) is under way.</p>
-        ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
-      </section>
-      ${scoreCalibration(sc.calibration)}`;
+      <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>
+      <section aria-label="${esc((SCORE_VIEWS.find(([v]) => v === view) || [])[1] || "")}">
+        <p class="meta">${intro}</p>
+        ${cards || `<p class="empty">${esc(none)}</p>`}
+      </section>${reviewBlock}${outExtras}`;
   }
 
   // Topics (Ben, 30 Nov 2026: fewer tabs): the Score and Market views behind one tab.
   function topicsTab(b, now) {
     const chips = TOPIC_VIEWS.map(([v, label]) => `<button type="button" data-tv="${v}" class="${topicsView === v ? "on" : ""}" aria-pressed="${topicsView === v ? "true" : "false"}">${esc(label)}</button>`).join("");
-    return `<div class="chips topics-chips" role="group" aria-label="Topics view">${chips}</div>${topicsView === "market" ? market(b) : scoreTab(b)}`;
+    return `<div class="chips topics-chips" role="group" aria-label="Topics view">${chips}</div>${topicsView === "market" ? market(b) : scoreTab(b, now)}`;
   }
 
   function renderTab(tab, b, now) {
@@ -2833,9 +2876,8 @@
     });
     document.querySelectorAll(".chips button").forEach(btn => btn.onclick = () => {
       if (btn.dataset.tv) topicsView = btn.dataset.tv;
-      else if (btn.dataset.ss) scoreSort = btn.dataset.ss;
-      else if (btn.dataset.sv) scoreVerdict = btn.dataset.sv;
-      else if (btn.dataset.sc) scoreCh = btn.dataset.sc;
+      else if (btn.dataset.sw) scoreView = btn.dataset.sw;
+      else if (btn.dataset.sc) { scoreCh = btn.dataset.sc; scoreView = "upcoming"; }
       else if (btn.dataset.mf === "niche") marketNiche = btn.dataset.v;
       else if (btn.dataset.mf === "fmt") marketFormat = btn.dataset.v;
       else if (btn.dataset.f === "ch") filterCh = btn.dataset.v;

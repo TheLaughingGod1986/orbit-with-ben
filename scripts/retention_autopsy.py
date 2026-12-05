@@ -178,6 +178,22 @@ def niche_benchmark(slug: str, window: str) -> dict[str, float | str]:
     }
 
 
+def _lifetime_avg_pct(video: dict, *readings: dict | None) -> float | None:
+    """First lifetime average-viewed reading that measured someone; None when nobody watched or nothing was read.
+
+    Each reading is judged on its own views; one that doesn't carry views uses the public count.
+    """
+    for reading in readings:
+        row = reading or {}
+        pct = row.get("avgViewPct")
+        seen = row.get("views")
+        if seen is None:
+            seen = video.get("views")
+        if pct is not None and seen != 0:
+            return pct
+    return None
+
+
 def channel_baseline(slug: str, window: str, exclude_vid: str = "", before_iso: str = "") -> dict:
     """Channel's own median for longs at the same age, with lifetime fallback when <3 same-age readings exist."""
     hours = WINDOW_HOURS[window]
@@ -223,10 +239,7 @@ def channel_baseline(slug: str, window: str, exclude_vid: str = "", before_iso: 
         for v in all_longs
         if v["id"] in studio_ctr and (studio_ctr[v["id"]].get("impressions") or 0) >= 10
     ]
-    lt_avg = [
-        (studio_ctr.get(v["id"]) or {}).get("avgViewPct") or (lt_map.get(v["id"]) or {}).get("avgViewPct")
-        for v in all_longs
-    ]
+    lt_avg = [_lifetime_avg_pct(v, studio_ctr.get(v["id"]), lt_map.get(v["id"])) for v in all_longs]
     lt_views = [v.get("views") for v in all_longs]
     lt_r30 = [
         _retention_at(ret_map.get(v["id"]) or [], float(v.get("seconds") or 0), 30.0)
@@ -246,7 +259,8 @@ def channel_baseline(slug: str, window: str, exclude_vid: str = "", before_iso: 
         m = _med(fallback_vals)
         if m is not None:
             return m, f"{fb_label} (n={len([x for x in fallback_vals if isinstance(x, (int, float))])})"
-        return None, "insufficient history (<3 earlier longs)"
+        n = max(len([x for x in vals if isinstance(x, (int, float))]) for vals in (same_vals, fallback_vals))
+        return None, f"insufficient history (<{MIN_BASELINE_N} earlier longs measured, n={n})"
 
     impr, impr_b = pick([r.get("impressions") for r in same_age_rows], lt_impr, f"same-age {window} launch", "lifetime Studio longs")
     ctr, ctr_b = pick([r.get("ctr") for r in same_age_rows], lt_ctr, f"same-age {window} launch", "lifetime Studio longs")

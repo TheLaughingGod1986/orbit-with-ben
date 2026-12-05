@@ -75,13 +75,36 @@ export type { SocialCopy };
 export const DEFAULT_QUESTION = "What would you want to know next? Tell me below.";
 /** Frame 0 is often a fade from black, so the Reel cover comes from a moment in. */
 export const DEFAULT_COVER_MS = 1000;
+/** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md) and every Orbit / HOS Facebook video post. */
+export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
+const DISCLOSURE_PHRASE = "narrated\\s+with\\s+an\\s+ai\\s+version\\s+of\\s+my\\s+voice";
+const DISCLOSURE_RE = new RegExp(`\\b${DISCLOSURE_PHRASE}\\b`, "i");
+const DISCLOSURE_WRAPPED_RE = new RegExp(
+  `[ \\t]*(?:\\(\\s*${DISCLOSURE_PHRASE}\\b[.!]*\\s*\\)|\\[\\s*${DISCLOSURE_PHRASE}\\b[.!]*\\s*\\])`,
+  "gi",
+);
+const DISCLOSURE_SEP_BEFORE_RE = new RegExp(
+  `(?:[ \\t]*[—–|][ \\t]*|[ \\t]+-[ \\t]+)\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?(?=[ \\t]*(?:\\n|$|[—–|]|-[ \\t]+))`,
+  "gi",
+);
+const DISCLOSURE_SEP_AFTER_RE = new RegExp(
+  `\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?(?:[ \\t]*[—–|][ \\t]*|[ \\t]+-[ \\t]+)`,
+  "gi",
+);
+const DISCLOSURE_INLINE_RE = new RegExp(`\\b${DISCLOSURE_PHRASE}\\b(?:[.!]+)?`, "gi");
+
+/** Post and channel ids Meta holds itself (Facebook Reels, J4564); every other id is Buffer's. */
+export const META_PREFIX = "meta:";
+export const isMetaId = (id: unknown): id is string => typeof id === "string" && id.startsWith(META_PREFIX);
 
 export type LedgerEntry = {
   kind: "short" | "long";
   title: string;
   dueAt: string | null;
   mode: "customScheduled" | "shareNow";
-  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string }>>;
+  channels: Partial<Record<BufferChannel, { postId: string; recordedAt: string; dueAt?: string }>>;
+  /** Networks whose post was taken down only because its time moved: the next check sends them again. */
+  remake?: BufferChannel[];
   /**
    * Public Blob copies the posts use (the Short, or a long's thumbnail and trailer). Older
    * entries hold one URL as a string. Deleted once Buffer has sent every post.
@@ -98,7 +121,7 @@ export type ChannelIds = Partial<Record<BufferChannel, string>>;
 export type PlanAction =
   | { action: "create_post"; channel: BufferChannel; input: Record<string, unknown> }
   | { action: "edit_post"; channel: BufferChannel; input: { postId: string; mode: "customScheduled"; dueAt: string } }
-  | { action: "delete_post"; channel: BufferChannel; input: { postId: string } }
+  | { action: "delete_post"; channel: BufferChannel; input: { postId: string }; remake?: true }
   | { action: "skip"; channel: BufferChannel; reason: string };
 
 export type Plan = {
@@ -134,6 +157,8 @@ export type PlanOptions = {
   standalone?: boolean;
   /** Mirror a video that has been public for more than a day. */
   allowLate?: boolean;
+  /** `meta:<Page id>`: Facebook video posts go to Meta, with its AI label. Absent: Buffer, as before. */
+  facebookReels?: string;
   /** The networks to post to (the profile's). Default: Orbit's BUFFER_CHANNELS. */
   channels?: readonly BufferChannel[];
   /** Refuse longs (History of Science mirrors Shorts only). */
@@ -251,17 +276,56 @@ function longLead(channel: BufferChannel, opts: TextOptions): string {
 
 const same = (a: string, b: string) => words(a).join(" ") === words(b).join(" ");
 
+function stripDisclosures(text: string): string {
+  return text
+    .split(/\n\s*\n/)
+    .map((paragraph) => {
+      let cleaned = paragraph;
+      while (DISCLOSURE_RE.test(cleaned)) {
+        const next = cleaned
+          .replace(DISCLOSURE_WRAPPED_RE, "")
+          .replace(DISCLOSURE_SEP_BEFORE_RE, "")
+          .replace(DISCLOSURE_SEP_AFTER_RE, "")
+          .replace(DISCLOSURE_INLINE_RE, "");
+        if (next === cleaned) break;
+        cleaned = next;
+      }
+      return cleaned
+        .split("\n")
+        .map((line) => line.replace(/[ \t]{2,}/g, " ").trim())
+        .filter(Boolean)
+        .join("\n");
+    })
+    .filter(Boolean)
+    .join("\n\n");
+}
+
 export function buildText(video: YouTubeVideo, channel: BufferChannel, kind: "short" | "long", opts: TextOptions = {}): string {
-  const hook = opts.social?.hook?.trim();
-  const first = hook || video.title.trim();
-  const question = opts.social?.question?.trim() || DEFAULT_QUESTION;
-  let body = openingParagraph(video.description);
+  const facebookVideo = channel === "facebook" && (kind === "short" || Boolean(opts.trailer));
+  const rawHook = opts.social?.hook?.trim() ?? "";
+  const rawTitle = video.title.trim();
+  const rawQuestion = opts.social?.question?.trim() ?? "";
+  const hook = facebookVideo ? stripDisclosures(rawHook) : rawHook;
+  const title = facebookVideo ? stripDisclosures(rawTitle) : rawTitle;
+  const cleanedBody = facebookVideo
+    ? stripDisclosures(openingParagraph(stripDisclosures(video.description)))
+    : openingParagraph(video.description);
+  const cleanedQuestion = facebookVideo ? stripDisclosures(rawQuestion) : rawQuestion;
+  const first = hook || title;
+  const question = cleanedQuestion || DEFAULT_QUESTION;
+  let body = cleanedBody;
   // A Short's description often opens with its title: never print the same line twice.
-  if (same(body, first) || same(body, question) || (!hook && same(body, video.title))) body = "";
-  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [video.title, hook, openingParagraph(video.description)].join(" ")).join(" ");
+  if (same(body, first) || same(body, question) || (!hook && same(body, title))) body = "";
+  const tags = hashtags(video.tags, HASHTAG_LIMIT[channel], [title, hook, cleanedBody].join(" ")).join(" ");
   const lead =
     kind === "long" ? longLead(channel, opts) : opts.filmUrl ? longLead(channel, { trailer: true, youtubeUrl: opts.filmUrl }) : "";
-  return fit({ title: first, body, tail: [question, lead, tags] }, TEXT_LIMIT[channel]);
+  if (!facebookVideo) {
+    return fit({ title: first, body, tail: [question, lead, tags] }, TEXT_LIMIT[channel]);
+  }
+  // Facebook video posts always emit one canonical AI-voice line after the link (or after
+  // the question for standalone Shorts) and before trailing hashtags.
+  // Never cut: planBufferMirror refuses any Facebook video caption past TEXT_LIMIT.facebook.
+  return [first, body, question, lead, CLIP_DISCLOSURE_LINE, tags].filter(Boolean).join("\n\n");
 }
 
 /** Alt text for a long's thumbnail. */
@@ -364,7 +428,7 @@ function createInput(opts: {
     } else if (channel === "facebook") {
       // No first comment: Buffer's free plan rejects it. The film link is in the text.
       // FacebookPostMetadataInput has no title field; the Reel title goes on assets[0].video.metadata.title.
-      input.metadata = { facebook: { type: "reel" } };
+      input.metadata = { facebook: { type: "reel", ...(isMetaId(opts.channelId) ? { isAiGenerated: true } : {}) } };
     }
     return input;
   }
@@ -414,7 +478,10 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   }
 
   // Media and the long-first rule only matter when something new is being posted.
-  const needsCreate = channels.some((c) => !entry?.channels[c]);
+  // A Reel Meta holds can't be moved in place: a new time takes it down and sends it again.
+  const moves = (c: BufferChannel) =>
+    isMetaId(entry?.channels[c]?.postId) && timing.mode === "customScheduled" && entry?.dueAt !== timing.dueAt;
+  const needsCreate = channels.some((c) => !entry?.channels[c] || moves(c));
   // The manifest template's placeholders must never reach a post.
   for (const [field, value] of Object.entries(opts.social ?? {})) {
     if (needsCreate && typeof value === "string" && /\bREPLACE\b/.test(value)) errors.push(`social.${field} is still the template placeholder`);
@@ -455,7 +522,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
 
   for (const channel of channels) {
     const rec = entry?.channels[channel];
-    if (rec) {
+    if (rec && !moves(channel)) {
       if (timing.mode === "customScheduled" && entry?.dueAt !== timing.dueAt) {
         actions.push({ action: "edit_post", channel, input: { postId: rec.postId, mode: "customScheduled", dueAt: timing.dueAt } });
       } else {
@@ -463,7 +530,8 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       }
       continue;
     }
-    const channelId = channelIds[channel];
+    const reel = channel === "facebook" && (kind === "short" || Boolean(opts.trailerUrl));
+    const channelId = (reel ? opts.facebookReels : undefined) ?? channelIds[channel];
     if (!channelId) {
       errors.push(`No Buffer channel id for ${channel} in social/BUFFER_CHANNELS.json`);
       continue;
@@ -477,22 +545,29 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       actions.push({ action: "skip", channel, reason: "no public thumbnail or trailer URL" });
       continue;
     }
+    const input = createInput({
+      video,
+      channel,
+      channelId,
+      kind,
+      timing,
+      mediaUrl: opts.mediaUrl,
+      thumbUrl,
+      trailerUrl: kind === "long" ? opts.trailerUrl : undefined,
+      social: opts.social,
+      youtubeUrl,
+      filmUrl: kind === "short" && opts.parentLong && !opts.standalone ? `https://youtu.be/${opts.parentLong.id}` : undefined,
+    });
+    const text = typeof input.text === "string" ? input.text : "";
+    if (channel === "facebook" && (kind === "short" || Boolean(opts.trailerUrl)) && text.length > TEXT_LIMIT.facebook) {
+      errors.push(`facebook: the caption is ${text.length} characters; facebook takes ${TEXT_LIMIT.facebook}`);
+      continue;
+    }
+    if (rec) actions.push({ action: "delete_post", channel, input: { postId: rec.postId }, remake: true });
     actions.push({
       action: "create_post",
       channel,
-      input: createInput({
-        video,
-        channel,
-        channelId,
-        kind,
-        timing,
-        mediaUrl: opts.mediaUrl,
-        thumbUrl,
-        trailerUrl: kind === "long" ? opts.trailerUrl : undefined,
-        social: opts.social,
-        youtubeUrl,
-        filmUrl: kind === "short" && opts.parentLong && !opts.standalone ? `https://youtu.be/${opts.parentLong.id}` : undefined,
-      }),
+      input,
     });
   }
 
@@ -500,7 +575,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
     // Never hand over a half-valid plan.
     return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: [], errors, warnings };
   }
-  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions, errors, warnings };
+  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: takeDownsFirst(actions), errors, warnings };
 }
 
 export type ClipDisclosure = { isAiGenerated: boolean; decision: string };
@@ -518,6 +593,8 @@ export type ClipOptions = {
   long: YouTubeVideo;
   channelIds: ChannelIds;
   channels: readonly BufferChannel[];
+  /** `meta:<Page id>`: Facebook clips go to Meta, with its AI label. Absent: they are held. */
+  facebookReels?: string;
   ledger: Ledger;
   now: Date;
 };
@@ -545,8 +622,6 @@ export function parseClipCaption(raw: string): ClipCaption {
   return data as ClipCaption;
 }
 
-/** Said on every Field Order History clip (SOCIAL_PLAYBOOK.md). */
-export const CLIP_DISCLOSURE_LINE = "Narrated with an AI version of my voice.";
 /** Fewest and most hashtags on a Field Order History post. */
 export const CLIP_HASHTAGS = { instagram: [3, 5], facebook: [1, 3] } as const;
 export type ClipChannel = keyof typeof CLIP_HASHTAGS;
@@ -557,10 +632,10 @@ const tagsIn = (text: string): string[] => text.replace(URL_RE, "").match(/#[\p{
 /** Other spellings of #WW2 and #WorldWar2: never worth one of five places. */
 const SAME_WAR = new Set(["#ww2", "#wwii", "#worldwar2", "#worldwarii", "#worldwartwo", "#secondworldwar"]);
 
-/** Hashtags for a caption that has none: #WW2, then the long's own tags (Instagram also gets #WorldWar2, and #MilitaryHistory if short). */
+/** Defaults always include #WW2 and #WorldWar2, then film tags; Instagram gets a third tag even without film tags. */
 export function clipHashtags(long: YouTubeVideo, channel: ClipChannel, context = ""): string[] {
   const film = hashtags(long.tags, 50, [long.title, context].join(" ")).filter((h) => !SAME_WAR.has(h.toLowerCase()) && h.toLowerCase() !== "#militaryhistory");
-  const all = channel === "instagram" ? ["#WW2", "#WorldWar2", ...film, "#MilitaryHistory"] : ["#WW2", ...film];
+  const all = ["#WW2", "#WorldWar2", ...film, ...(channel === "instagram" ? ["#MilitaryHistory"] : [])];
   return all.slice(0, CLIP_HASHTAGS[channel][1]);
 }
 
@@ -621,8 +696,9 @@ function captionProblems(caption: ClipCaption, channel: ClipChannel, text: strin
   const [least, most] = CLIP_HASHTAGS[channel];
   const tags = tagsIn(text);
   if (tags.length > most) errors.push(`the caption has ${tags.length} hashtags; ${channel} takes ${most} (a caption JSON can give each network its own)`);
-  if (tags.length < least) warnings.push(`${channel}: ${tags.length} hashtags, the playbook asks for ${least}-${most}`);
-  if (tags.length && tags[0].toLowerCase() !== "#ww2") warnings.push(`${channel}: the hashtags don't start with #WW2`);
+  if (tags.length < least) errors.push(`${channel}: ${tags.length} hashtags, the playbook requires ${least}-${most}`);
+  if (tags.length && tags[0].toLowerCase() !== "#ww2") errors.push(`${channel}: the hashtags must start with #WW2`);
+  if (!tags.some((t) => ["#worldwar2", "#militaryhistory"].includes(t.toLowerCase()))) errors.push(`${channel}: include #WorldWar2 or #MilitaryHistory alongside #WW2`);
   if (!text.replace(URL_RE, "").includes("?")) warnings.push(`${channel}: no question to start comments`);
   return { errors, warnings };
 }
@@ -684,23 +760,28 @@ export function planClipPost(opts: ClipOptions): Plan {
   if (mediaErr) errors.push(mediaErr);
   if (entry && !entry.clip) errors.push(`${id} is already recorded as a YouTube upload`);
   if (entry && entry.clip?.long !== long.id && entry.clip) errors.push(`this clip is already recorded for long ${entry.clip.long}`);
-  if (entry && entry.dueAt !== dueAt && opts.channels.some((c) => entry.channels[c])) {
+  // Once its first posts are out, a clip's missing network (a Facebook Reel that had been held) may have its own time.
+  const firstOut = Boolean(entry?.dueAt && Date.parse(entry.dueAt) <= now.getTime());
+  if (entry && entry.dueAt !== dueAt && !firstOut && opts.channels.some((c) => entry.channels[c])) {
     errors.push(`this clip is already in Buffer for ${entry.dueAt}; use that --at to add a missing network, or move the posts first`);
   }
 
   for (const channel of opts.channels) {
+    if (channel === "facebook" && !opts.facebookReels) {
+      actions.push({ action: "skip", channel, reason: "Capability hold: Buffer Facebook cannot set the required Meta AI info label; caption disclosure alone is insufficient" });
+      continue;
+    }
     if (entry?.channels[channel]) {
       actions.push({ action: "skip", channel, reason: "already in Buffer for this clip" });
       continue;
     }
-    const channelId = opts.channelIds[channel];
+    const channelId = channel === "facebook" ? opts.facebookReels : opts.channelIds[channel];
     if (!channelId) {
       errors.push(`No Buffer channel id for ${channel} in BUFFER_CHANNELS.json`);
       continue;
     }
     const video: Record<string, unknown> = { url: opts.mediaUrl };
     if (channel === "instagram") video.metadata = { thumbnailOffset: DEFAULT_COVER_MS };
-    if (channel === "facebook") video.metadata = { title };
     actions.push({
       action: "create_post",
       channel,
@@ -712,9 +793,9 @@ export function planClipPost(opts: ClipOptions): Plan {
         text: texts.get(channel),
         assets: [{ video }],
         metadata:
-          channel === "instagram"
-            ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } }
-            : { facebook: { type: "reel" } },
+          channel === "facebook"
+            ? { facebook: { type: "reel", isAiGenerated: true } }
+            : { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: opts.disclosure?.isAiGenerated } },
       },
     });
   }
@@ -722,7 +803,7 @@ export function planClipPost(opts: ClipOptions): Plan {
   return { videoId: id, kind: "short", title, youtubeUrl: "", timing, actions: errors.length ? [] : actions, errors, warnings, clip };
 }
 
-export type LinkPostOptions = Omit<ClipOptions, "disclosure" | "id" | "mediaUrl" | "caption" | "channels"> & { caption: string };
+export type LinkPostOptions = Omit<ClipOptions, "disclosure" | "id" | "mediaUrl" | "caption" | "channels" | "facebookReels"> & { caption: string };
 
 /** A link post's record id: one per long, and longer than any YouTube or clip id, so it can't meet one. */
 export function linkPostId(longId: string): string {
@@ -777,12 +858,17 @@ export function recordPost(
   channel: BufferChannel,
   postId: string | null,
   now: Date,
+  remake = false,
 ): Ledger {
   const prev = ledger.videos[plan.videoId];
-  const dueAt = plan.timing.mode === "customScheduled" ? plan.timing.dueAt : prev?.dueAt ?? null;
+  // A Reel taken down to be sent again keeps the old time here until another post has really moved.
+  // A clip's later network keeps its own time, so the posts already out keep theirs.
+  const own = Boolean(prev?.clip && plan.clip && prev.dueAt && plan.timing.mode === "customScheduled" && prev.dueAt !== plan.timing.dueAt && Date.parse(prev.dueAt) <= now.getTime());
+  const dueAt = plan.timing.mode === "customScheduled" && !own && !(remake && !postId) ? plan.timing.dueAt : prev?.dueAt ?? null;
   const channels = { ...(prev?.channels ?? {}) };
-  if (postId) channels[channel] = { postId, recordedAt: now.toISOString() };
+  if (postId) channels[channel] = { postId, recordedAt: now.toISOString(), ...(own && plan.timing.mode === "customScheduled" ? { dueAt: plan.timing.dueAt } : {}) };
   else delete channels[channel];
+  const waiting = [...new Set([...(prev?.remake ?? []).filter((c) => c !== channel), ...(!postId && remake ? [channel] : [])])];
   const videos = { ...ledger.videos };
   if (Object.keys(channels).length === 0) {
     delete videos[plan.videoId];
@@ -793,6 +879,7 @@ export function recordPost(
       dueAt,
       mode: plan.timing.mode === "shareNow" ? "shareNow" : prev?.mode ?? "customScheduled",
       channels,
+      ...(waiting.length ? { remake: waiting } : {}),
       ...(prev?.media ? { media: prev.media } : {}),
       ...(plan.clip ?? prev?.clip ? { clip: plan.clip ?? prev?.clip } : {}),
     };
@@ -815,14 +902,20 @@ export function setEntryMedia(ledger: Ledger, videoId: string, urls: string[]): 
 /** Keep a Blob copy while any post may still need it; 14 days after go-public it goes regardless. */
 export const MEDIA_MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
 
+/** A moved Reel comes down before anything else, so a failed take-down stops the plan with the old time still recorded. */
+function takeDownsFirst(actions: PlanAction[]): PlanAction[] {
+  const isTakeDown = (a: PlanAction) => a.action === "delete_post" && Boolean(a.remake);
+  return [...actions.filter(isTakeDown), ...actions.filter((a) => !isTakeDown(a))];
+}
+
 /**
  * Keep Buffer in step with YouTube after the fact: a moved publish time moves the
  * Buffer posts, and a video that no longer goes public takes them down.
  */
 export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
-  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c]);
-  const alreadyOut = entry.mode === "shareNow" || (entry.dueAt !== null && Date.parse(entry.dueAt) <= now.getTime());
-  if (alreadyOut) return [];
+  const isOut = (dueAt: string | null) => entry.mode === "shareNow" || (dueAt !== null && Date.parse(dueAt) <= now.getTime());
+  const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c] && !isOut(entry.channels[c]!.dueAt ?? entry.dueAt));
+  if (!recorded.length) return [];
   if (entry.clip) {
     if (video && video.id !== entry.clip.long) throw new Error(`reconcile: ${video.id} is not parent ${entry.clip.long}`);
     // Withdraw pending clips if their parent ceases to be public, even if it has a new schedule.
@@ -834,11 +927,13 @@ export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTu
   if (video?.privacyStatus === "private" && video.publishAt) {
     const dueAt = new Date(video.publishAt).toISOString();
     if (dueAt === entry.dueAt || Date.parse(dueAt) <= now.getTime()) return [];
-    return recorded.map((channel) => ({
-      action: "edit_post",
-      channel,
-      input: { postId: entry.channels[channel]!.postId, mode: "customScheduled", dueAt },
-    }));
+    const actions = recorded.map((channel): PlanAction => {
+      const { postId } = entry.channels[channel]!;
+      return isMetaId(postId)
+        ? { action: "delete_post", channel, input: { postId }, remake: true }
+        : { action: "edit_post", channel, input: { postId, mode: "customScheduled", dueAt } };
+    });
+    return takeDownsFirst(actions);
   }
   // Gone, or no longer scheduled to go public: take the Buffer posts down.
   return recorded.map((channel) => ({ action: "delete_post", channel, input: { postId: entry.channels[channel]!.postId } }));

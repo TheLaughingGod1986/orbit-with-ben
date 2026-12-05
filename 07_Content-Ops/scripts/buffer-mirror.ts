@@ -39,11 +39,16 @@
  *   # Facebook gets the clickable link; Instagram says "Full N-minute film: link in bio …" with the film's real length.
  *   # The caption file is one text for both, or JSON {"facebook": "…", "instagram": "…"}. Its hashtags are kept; with
  *   # none, #WW2 and the long's own tags are added (Instagram 3-5, Facebook 1-3). The AI-voice line is added if missing,
- *   # and the disclosure JSON must say isAiGenerated true (Buffer sets Meta's AI label on Instagram only).
+ *   # and the disclosure JSON must say isAiGenerated true (Buffer sets Meta's AI label on Instagram only; Facebook needs the Meta token below).
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts post --channel ww2 --media <mp4> --long <longId> --caption-file <txt> --disclosure-file <json> --at <iso> [--dry-run]
  *   # Launch day, about 1 hour after the long goes public: a Facebook link post with the film's thumbnail card.
  *   # Same gates as a clip (long public and FOH's own, firstClipWatch); one per long.
  *   npx tsx --env-file=.env scripts/buffer-mirror.ts link-post --channel ww2 --long <longId> --caption-file <txt> --at <iso> [--dry-run]
+ *
+ * Facebook Reels with Meta's AI info label (J4564): once META_PAGE_TOKEN_<OWB|HOS|WW2> and META_PAGE_ID_<OWB|HOS|WW2>
+ * are both in .env, that channel's Facebook VIDEO posts go through Meta's own API; Buffer keeps everything else.
+ *   # Read-only: whose Page each token is, its permissions and its expiry. Posts nothing.
+ *   npx tsx --env-file=.env scripts/buffer-mirror.ts meta-check [--channel owb|hos|ww2]
  *
  * Needs .env: GOOGLE_CLIENT_ID/SECRET, YOUTUBE_REFRESH_TOKEN (scripts/youtube-auth.ts),
  * BUFFER_API_KEY, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_PUBLIC_URL. Without the Buffer key it
@@ -59,7 +64,7 @@ import fs from "fs";
 import { execFileSync } from "node:child_process";
 import path from "path";
 import { ALL_BUFFER_CHANNELS, parseClipCaption, type BufferChannel, type Plan } from "../src/lib/publishing/buffer-mirror";
-import { ENGINE_ROOT, REPO_ROOT, createMirrorDeps, postingHold, readChannelsFile } from "../src/lib/publishing/buffer-deps";
+import { ENGINE_ROOT, REPO_ROOT, createMirrorDeps, metaClient, postingHold, readChannelsFile } from "../src/lib/publishing/buffer-deps";
 import { fetchBufferChannels } from "../src/lib/publishing/buffer-api";
 import { PROFILES, getProfile, linkChannels, profileFiles } from "../src/lib/publishing/buffer-profile";
 import { loadRegistry, registerUpload } from "../src/lib/publishing/media-finder";
@@ -177,9 +182,11 @@ async function post() {
     createMirrorDeps({ profile: PROFILE }),
   );
   const savedPlan = savePlan(outcome.plan);
-  console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
-  // Asked to post and couldn't: never look like success.
-  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
+  const capabilityHold = outcome.plan.actions.find((a) => a.action === "skip" && a.reason.startsWith("Capability hold:"));
+  const clipHold = held ?? (capabilityHold?.action === "skip" ? capabilityHold.reason : null);
+  console.log(JSON.stringify({ ...outcome, held: clipHold, savedPlan }, null, 2));
+  // A partial delivery with a held destination must not look like complete success.
+  if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (clipHold && !dryRun)) process.exit(1);
 }
 
 /** A long's Facebook link post for launch day. */
@@ -198,6 +205,25 @@ async function linkPost() {
   const savedPlan = savePlan(outcome.plan);
   console.log(JSON.stringify({ ...outcome, held, savedPlan }, null, 2));
   if (outcome.plan.errors.length || outcome.results.some((r) => !r.ok) || (held && !dryRun)) process.exit(1);
+}
+
+/** Read-only check of each channel's Meta Page token. */
+async function metaCheck() {
+  if (channelArg && !(channelArg in PROFILES)) throw new Error(`unknown channel ${channelArg}: use owb, hos or ww2`);
+  const profiles = channelArg ? [PROFILE] : Object.values(PROFILES);
+  let failed = false;
+  for (const p of profiles) {
+    let row: Record<string, unknown>;
+    try {
+      const client = metaClient(p);
+      row = client ? { ...(await client.check()) } : { skipped: `${p.meta.tokenEnv} and ${p.meta.pageIdEnv} not set: Facebook video posts stay as they are` };
+    } catch (e) {
+      row = { ok: false, problems: [(e as Error).message] };
+    }
+    if (row.ok === false) failed = true;
+    console.log(JSON.stringify({ channel: p.id, ...row }, null, 2));
+  }
+  if (failed) process.exitCode = 1;
 }
 
 async function check() {
@@ -283,12 +309,13 @@ async function main() {
   else if (cmd === "plan") await mirror(true);
   else if (cmd === "check") await check();
   else if (cmd === "link") await link();
+  else if (cmd === "meta-check") await metaCheck();
   else if (cmd === "post") await post();
   else if (cmd === "link-post") await linkPost();
   else if (cmd === "record") await record();
   else if (cmd === "register") register();
   else {
-    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record|link|post|link-post  (see the header of this file)");
+    console.error("Usage: buffer-mirror.ts mirror|plan|check|register|record|link|meta-check|post|link-post  (see the header of this file)");
     process.exit(1);
   }
 }

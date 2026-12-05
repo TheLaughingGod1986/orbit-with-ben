@@ -180,15 +180,30 @@ class Build(unittest.TestCase):
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(two + [new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("a number once 3 launches", new["expect"])
+        self.assertIn("2 pass launches on this channel have a 48-hour read (1,000, 1,500 impressions)", new["expect"])
         three = two + [it("c", "pass", 2000, ch="xyz")]
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(three + [new])
-        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "all channels"))
+        self.assertIsNone(new["estimate"], "another channel's launch never counts (5 Dec 2026)")
+        three = two + [it("c", "pass", 2000)]
+        new = it("n", "pass", stage="upcoming")
+        scorecard.add_estimates(three + [new])
+        self.assertEqual((new["estimate"]["impressions48h"], new["estimate"]["n"], new["estimate"]["scope"]), (1500, 3, "this channel"))
         self.assertIn("about 1,500 impressions", new["expect"])
         four = three + [it("d", "pass", 1200)]
         scorecard.add_estimates(four)
         self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
+
+    def test_estimate_leaves_out_new_channel_trial_launches(self):
+        def it(i, impr=None, stage="out"):
+            return {"id": i, "channel": "ww2", "verdict": "pass", "stage": stage, "outcome": {"impressions48h": impr}}
+        new = it("WW2:019", stage="upcoming")
+        scorecard.add_estimates([it("WW2:001", 1561), it("WW2:005", 28), new])
+        self.assertIsNone(new["estimate"])
+        self.assertIn("1 pass launch on this channel has a 48-hour read (28 impressions)", new["expect"])
+        new = it("WW2:019", stage="upcoming")
+        scorecard.add_estimates([it("WW2:002", 1044), new])
+        self.assertIn("no pass launch on this channel has a 48-hour read", new["expect"])
 
     def test_board_dates_win_and_a_film_with_no_date_is_held(self):
         with tempfile.TemporaryDirectory() as d:
@@ -258,6 +273,91 @@ class Freshness(unittest.TestCase):
 
     def test_aired_films_are_never_due(self):
         self.assertEqual(self.g("2026-11-01", "2026-11-10", dt.date(2026, 11, 30))["checkDue"], "")
+
+
+class Views28(unittest.TestCase):
+    """28-day views come from the daily snapshot taken in the 24 hours after a film has been out 28 days."""
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.root = pathlib.Path(d.name)
+
+    def snap(self, day, views, vid="v1", out="2026-10-25T18:00:04Z", hour="06:40", slug="abc", folder=None, **more):
+        folder = self.root / (folder or f"05_Analytics/{slug}/snapshots")
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{day}.json").write_text(json.dumps({"takenAt": f"{day}T{hour}:00.000Z", "videos": [
+            {"id": vid, "publishedAt": out, "views": views, "privacy": "public", **more}]}))
+
+    def get(self, published="2026-10-25T18:00:04Z", slug="abc"):
+        return scorecard.views_28d(self.root, slug, "v1", published)
+
+    def test_takes_the_first_snapshot_after_28_full_days(self):
+        self.snap("2026-11-22", 200)   # 06:40 on day 28: 11 hours short
+        self.snap("2026-11-23", 210)
+        self.snap("2026-11-24", 220)
+        self.assertEqual(self.get(), {"views": 210, "at": "2026-11-23"})
+        self.assertEqual(self.get("2026-10-25"), {"views": 210, "at": "2026-11-23"}, "a bare air date finds it too")
+
+    def test_a_missing_day_is_blank_not_a_later_read_and_not_zero(self):
+        self.snap("2026-11-22", 200)
+        self.snap("2026-11-24", 220)
+        self.assertIsNone(self.get())
+
+    def test_blank_without_snapshots_a_count_or_a_date(self):
+        self.assertIsNone(self.get())
+        self.snap("2026-11-23", None)
+        self.assertIsNone(self.get())
+        self.assertIsNone(self.get(""))
+
+    def test_a_video_taken_private_is_blank_and_a_measured_zero_stays(self):
+        self.snap("2026-11-23", 210, privacy="private")
+        self.assertIsNone(self.get())
+        self.snap("2026-11-23", 0)
+        self.assertEqual(self.get()["views"], 0)
+
+    def test_channels_folder_is_read_too(self):
+        self.snap("2026-11-23", 77, slug="ww2", folder="channels/ww2/05_Analytics/snapshots")
+        self.assertEqual(self.get(slug="ww2")["views"], 77)
+
+    def test_an_unreadable_snapshot_is_blank(self):
+        self.snap("2026-11-23", 1)
+        (self.root / "05_Analytics/abc/snapshots/2026-11-23.json").write_text("[]")
+        self.assertIsNone(self.get())
+
+    def test_build_adds_it_to_items_and_published_rows(self):
+        (self.root / "05_Analytics/scorecard").mkdir(parents=True)
+        (self.root / "05_Analytics/dashboard").mkdir(parents=True)
+        score = {"searchMonthly": 20000, "competition": 45, "busyPerDay": 3}
+        (self.root / scorecard.LEDGER).write_text(json.dumps({"items": [
+            {"id": "ABC:1", "channel": "abc", "air": "2026-10-24", "videoId": "v1", "score": score},
+            {"id": "ABC:2", "channel": "abc", "air": "2026-11-20", "videoId": "v2", "score": score}]}))
+        (self.root / scorecard.TRACKER).write_text(json.dumps({"channels": [{"channel": "abc", "videos": [
+            {"id": "v1", "format": "long", "publishedAt": "2026-10-25T18:00:04Z", "views": 232},
+            {"id": "v2", "format": "long", "publishedAt": "2026-11-20T18:00:00Z", "views": 9}]}]}))
+        self.snap("2026-11-23", 210)
+        data = scorecard.build(self.root, today=dt.date(2026, 12, 2))
+        by = {i["id"]: i["outcome"] for i in data["items"]}
+        self.assertEqual((by["ABC:1"]["views28d"], by["ABC:1"]["views28dAt"]), (210, "2026-11-23"))
+        self.assertIsNone(by["ABC:2"]["views28d"], "under 28 days old")
+        self.assertEqual({r["videoId"]: r["views28d"] for r in data["published"]}, {"v1": 210, "v2": None})
+        self.assertEqual(data["calibration"]["correlation"]["views28d"], {"r": None, "n": 1})
+
+
+class Correlation(unittest.TestCase):
+    def test_ranks_ties_and_blanks(self):
+        rc = scorecard.rank_correlation
+        self.assertEqual(rc([(n, n * n) for n in range(6)]), 1.0)
+        self.assertEqual(rc([(n, -n) for n in range(6)]), -1.0)
+        self.assertEqual(rc([(1, 1), (1, 2), (2, 3), (2, 4), (3, 5)]), 0.95)
+        self.assertIsNone(rc([(1, 1), (2, 2), (3, 3), (4, 4)]), "too few")
+        self.assertIsNone(rc([(4, n) for n in range(6)]), "every score the same")
+
+    def test_only_films_with_a_score_and_a_result_count(self):
+        def it(total, views):
+            return {"total": total, "outcome": {"views28d": views}}
+        rows = [it(n, n * 10) for n in range(1, 6)] + [it(None, 500), it(6, None)]
+        self.assertEqual(scorecard.score_against(rows, "views28d"), {"r": 1.0, "n": 5})
 
 
 if __name__ == "__main__":

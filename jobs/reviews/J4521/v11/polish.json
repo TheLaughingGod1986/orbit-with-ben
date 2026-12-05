@@ -1,0 +1,302 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J4521_064_v11/exports/064_short04_uranus_sideways_v11.mp4",
+  "edge_floor": 0.0087,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "R07",
+      "cut": 6,
+      "t": 15.04,
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2310a_unannotated.png",
+      "why": [
+        "low detail: edge density 0.0074 < film p5 0.0087"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "R01",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2332a_hires.jpg",
+      "t": 1.1,
+      "std": 47.22,
+      "mean": 160.77,
+      "p95": 234.0,
+      "edge": 0.0316,
+      "hf": 12.79,
+      "lf": 40.82,
+      "std8": 42.23,
+      "edge8": 0.2679,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.011,
+        "trend_y": 0.01,
+        "max_off_trend_px": 0.21,
+        "reversals": 0,
+        "frames": 32,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "R02",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/PIA02963_borderless.jpg",
+      "t": 3.1,
+      "std": 58.15,
+      "mean": 42.43,
+      "p95": 177.0,
+      "edge": 0.012,
+      "hf": 4.44,
+      "lf": 55.86,
+      "std8": 57.18,
+      "edge8": 0.1656,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.006,
+        "trend_y": -0.001,
+        "max_off_trend_px": 0.023,
+        "reversals": 0,
+        "frames": 22,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "R03",
+      "source": "/Volumes/MiniWork/scratch/J4521_064_v11/exports/code_graphic_064_short04_r03_size_v11.mp4",
+      "t": 6.0,
+      "std": 76.19,
+      "mean": 93.92,
+      "p95": 230.0,
+      "edge": 0.038,
+      "hf": 7.13,
+      "lf": 72.8,
+      "std8": 74.48,
+      "edge8": 0.3024,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "R04",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/PIA18182.jpg",
+      "t": 8.5,
+      "std": 99.06,
+      "mean": 137.24,
+      "p95": 238.0,
+      "edge": 0.0119,
+      "hf": 6.6,
+      "lf": 97.59,
+      "std8": 97.87,
+      "edge8": 0.0831,
+      "seams": [],
+      "video": false,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "R05",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/PIA18033.jpg",
+      "t": 10.62,
+      "std": 66.54,
+      "mean": 96.64,
+      "p95": 202.0,
+      "edge": 0.3116,
+      "hf": 20.4,
+      "lf": 57.2,
+      "std8": 59.59,
+      "edge8": 0.4764,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.002,
+        "trend_y": 0.001,
+        "max_off_trend_px": 0.001,
+        "reversals": 0,
+        "frames": 57,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "R06",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2310a_unannotated.png",
+      "t": 13.12,
+      "std": 76.45,
+      "mean": 100.4,
+      "p95": 231.0,
+      "edge": 0.0481,
+      "hf": 16.04,
+      "lf": 70.39,
+      "std8": 72.32,
+      "edge8": 0.3529,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.001,
+        "reversals": 0,
+        "frames": 21,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "R07",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2310a_unannotated.png",
+      "t": 15.04,
+      "std": 71.19,
+      "mean": 134.29,
+      "p95": 232.0,
+      "edge": 0.0074,
+      "hf": 5.56,
+      "lf": 69.41,
+      "std8": 70.37,
+      "edge8": 0.2312,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.003,
+        "trend_y": 0.003,
+        "max_off_trend_px": 0.188,
+        "reversals": 0,
+        "frames": 29,
+        "fail": false
+      },
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0074 < film p5 0.0087"
+      ]
+    },
+    {
+      "cut": 7,
+      "row": "R08",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/PIA18033.jpg",
+      "t": 17.21,
+      "std": 52.69,
+      "mean": 114.54,
+      "p95": 196.0,
+      "edge": 0.3374,
+      "hf": 17.25,
+      "lf": 44.01,
+      "std8": 45.76,
+      "edge8": 0.493,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.005,
+        "trend_y": -0.002,
+        "max_off_trend_px": 0.001,
+        "reversals": 0,
+        "frames": 33,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 8,
+      "row": "R09",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/PIA02963_borderless.jpg",
+      "t": 20.0,
+      "std": 59.49,
+      "mean": 44.25,
+      "p95": 180.0,
+      "edge": 0.0146,
+      "hf": 5.75,
+      "lf": 56.36,
+      "std8": 58.13,
+      "edge8": 0.1755,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.002,
+        "trend_y": 0.001,
+        "max_off_trend_px": 0.03,
+        "reversals": 0,
+        "frames": 59,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 9,
+      "row": "R10",
+      "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/03_Reference-Material/harvest_J2299_v01/weic2332a_hires.jpg",
+      "t": 22.62,
+      "std": 38.1,
+      "mean": 168.49,
+      "p95": 234.0,
+      "edge": 0.0103,
+      "hf": 8.06,
+      "lf": 35.11,
+      "std8": 36.06,
+      "edge8": 0.1259,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.009,
+        "trend_y": 0.001,
+        "max_off_trend_px": 0.34,
+        "reversals": 0,
+        "frames": 25,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    }
+  ]
+}

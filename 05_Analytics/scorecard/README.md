@@ -12,6 +12,13 @@ over time."*
   less is not made. The latest lane check's busy number replaces the score's. It then adds each aired video's
   48-hour impressions from the channel's Studio read (or `outcome` in the ledger) and says whether the score
   called it. Run `python3 scripts/scorecard.py` for a terminal table.
+- **28-day views (Ben, 2 Dec: "justify that higher score does mean higher views").** Each aired film also gets its
+  total views from the tracker's daily snapshot taken in the 24 hours after it had been out 28 days (`views28d`,
+  with the snapshot's day in `views28dAt`). Blank when the film is younger or no snapshot covers that moment (they
+  start on 6 Oct 2026), never 0 for a missing read. `calibration.correlation` gives the score's rank correlation
+  with 48-hour impressions and with 28-day views, each with its film count; under 5 films it stays blank.
+- **Search-intent check (Chief, 3 Dec, after J4621):** before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.
+- **Busy covers every length (Chief, 4 Dec):** a vidIQ search filtered to medium (4-20 min) misses the 20-60 minute documentaries that big channels post (4 Dec: Drachinifel's 42-minute Iowa-class film on 2 Dec would have been missed). Each busy check runs the search twice, medium and long (>20 min), and counts both; the 100k+ rule applies to either.
 - **The board's Score tab** shows it, through `board_publish.add_scorecard`.
 
 **Impression estimate (Ben, 30 Nov: "worth estimating the impressions we will get"):** once 3 launches with the
@@ -19,7 +26,10 @@ same verdict have a 48-hour read (same channel first, else all channels), each u
 impressions in 48 h" with the range; until then it shows the verdict's range. Each aired launch is checked against
 the others' estimate, and the median error appears in the calibration (`estimateErrorPct`).
 
-Re-tune the numbers in `rules` once about 10 scored launches have a 48-hour read; the tab's "Is the score working?"
+**Re-tune it continually (Ben, 2 Dec: "keep adjusting it dynamically ... every 2 or 3 days we run a full audit, we
+benchmark against what the score is currently doing and we try to tweak").** A score audit runs Mon, Wed and Fri: it
+benchmarks the score against every aired long, tests one or two new inputs, and changes at most one thing when the
+data clearly backs it. Each audit is logged in `AUDIT_LOG.md`; the first baseline is `WEIGHTS_2026-12.md`. The tab's "Is the score working?"
 panel shows how often the score was right.
 
 Rules: `ww2-channel` `00_Brand/PLAYBOOK.md` §7 step 5; HOS and Orbit `studio/RULES.md`.

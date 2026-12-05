@@ -4,7 +4,7 @@ import fs from "fs";
 import type { BufferClient } from "../src/lib/publishing/buffer-api";
 import type { BufferStore } from "../src/lib/publishing/buffer-store";
 import { executeActions, runBufferCheck, type MirrorDeps } from "../src/lib/publishing/buffer-runner";
-import { planBufferMirror, type BufferChannel, type Ledger, type Plan, type YouTubeVideo } from "../src/lib/publishing/buffer-mirror";
+import { CLIP_DISCLOSURE_LINE, TEXT_LIMIT, planBufferMirror, type BufferChannel, type Ledger, type Plan, type YouTubeVideo } from "../src/lib/publishing/buffer-mirror";
 import {
   PROFILES,
   checkChannelsFile,
@@ -127,7 +127,67 @@ describe("History of Science profile (J0817)", () => {
     expect(text.startsWith(SOCIAL.hook)).toBe(true);
     expect(text).toContain("Full film on YouTube. Link in bio.");
     expect(text).not.toContain("http");
+    expect(text).not.toContain(CLIP_DISCLOSURE_LINE);
     expect(text.length).toBeLessThanOrEqual(2200);
+
+    const instagram = plan.actions.find((a) => a.channel === "instagram")!;
+    if (instagram.action !== "create_post") throw new Error("expected an instagram create");
+    expect(instagram.input.metadata).toEqual({ instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } });
+    expect(instagram.input.text as string).not.toContain(CLIP_DISCLOSURE_LINE);
+
+    const facebook = plan.actions.find((a) => a.channel === "facebook")!;
+    if (facebook.action !== "create_post") throw new Error("expected a facebook create");
+    expect((facebook.input.text as string).split("\n\n")).toEqual([
+      SOCIAL.hook,
+      "For 1,400 years doctors believed the heart warmed the blood.",
+      SOCIAL.question,
+      "Full film: https://youtu.be/wwcjcFfC-5M",
+      CLIP_DISCLOSURE_LINE,
+      "#Galen #HistoryOfScience #WilliamHarvey",
+    ]);
+  });
+
+  it("J4563: normalizes inline AI-voice disclosures across HOS Short fields into one canonical line after the link", () => {
+    const plan = planBufferMirror({
+      video: video({ description: `For 1,400 years doctors believed the heart warmed the blood. ${CLIP_DISCLOSURE_LINE}` }),
+      channelIds: HOS.channelIds,
+      ledger: { version: 1, videos: {} },
+      now: NOW,
+      mediaUrl: "https://pub.r2.dev/social/hos/5n7xFQRBUvI-ab.mp4",
+      social: { hook: `${SOCIAL.hook} ${CLIP_DISCLOSURE_LINE}`, question: SOCIAL.question },
+      parentLong: { id: LONG.id, goesPublicAt: LONG.publishAt },
+      channels: HOS.networks,
+      shortsOnly: true,
+    });
+    expect(plan.errors).toEqual([]);
+    const facebook = plan.actions.find((a) => a.channel === "facebook")!;
+    if (facebook.action !== "create_post") throw new Error("expected a facebook create");
+    const fbText = facebook.input.text as string;
+    expect(fbText.match(/narrated with an ai version of my voice/gi)).toHaveLength(1);
+    expect(fbText.split("\n\n")).toEqual([
+      SOCIAL.hook,
+      "For 1,400 years doctors believed the heart warmed the blood.",
+      SOCIAL.question,
+      "Full film: https://youtu.be/wwcjcFfC-5M",
+      CLIP_DISCLOSURE_LINE,
+      "#Galen #HistoryOfScience #WilliamHarvey",
+    ]);
+  });
+
+  it("J4563: refuses an HOS Short whose Facebook caption exceeds 5000 characters without cutting", () => {
+    const plan = planBufferMirror({
+      video: video({ description: "a".repeat(TEXT_LIMIT.facebook) }),
+      channelIds: HOS.channelIds,
+      ledger: { version: 1, videos: {} },
+      now: NOW,
+      mediaUrl: "https://pub.r2.dev/social/hos/5n7xFQRBUvI-ab.mp4",
+      social: SOCIAL,
+      parentLong: { id: LONG.id, goesPublicAt: LONG.publishAt },
+      channels: HOS.networks,
+      shortsOnly: true,
+    });
+    expect(plan.errors.join("; ")).toMatch(/facebook takes 5000/);
+    expect(plan.actions).toEqual([]);
   });
 
   it("refuses a long film: HOS mirrors Shorts only", () => {
@@ -210,8 +270,16 @@ describe("HOS daily check", () => {
       ["tiktok", true],
     ]);
     expect(d.host).toHaveBeenCalledWith("/uat/galen.mp4", "social/hos/5n7xFQRBUvI.mp4");
-    const ids = (d.client!.createPost as ReturnType<typeof vi.fn>).mock.calls.map((c) => (c[0] as { channelId: string }).channelId);
-    expect(ids.sort()).toEqual(Object.values(HOS.channelIds).sort());
+    const calls = (d.client!.createPost as ReturnType<typeof vi.fn>).mock.calls.map((c) => c[0] as { channelId: string; text: string; metadata?: Record<string, Record<string, unknown>> });
+    expect(calls.map((c) => c.channelId).sort()).toEqual(Object.values(HOS.channelIds).sort());
+    const fbCall = calls.find((c) => c.channelId === HOS.channelIds.facebook)!;
+    const igCall = calls.find((c) => c.channelId === HOS.channelIds.instagram)!;
+    const ttCall = calls.find((c) => c.channelId === HOS.channelIds.tiktok)!;
+    expect(fbCall.text.split("\n\n").slice(-3)).toEqual(["Full film: https://youtu.be/wwcjcFfC-5M", CLIP_DISCLOSURE_LINE, "#Galen #HistoryOfScience #WilliamHarvey"]);
+    expect(igCall.metadata?.instagram.isAiGenerated).toBe(true);
+    expect(igCall.text).not.toContain(CLIP_DISCLOSURE_LINE);
+    expect(ttCall.metadata?.tiktok.isAiGenerated).toBe(true);
+    expect(ttCall.text).not.toContain(CLIP_DISCLOSURE_LINE);
   });
 
   it("J1202: a registered Short that went public without a schedule is mirrored; an unregistered one is reported", async () => {
