@@ -451521,9 +451521,14 @@
           "at": "2026-12-05T14:13Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J4855; inspecting PR 326, J4843/J4844/J4854, and studio thread evidence"
+        },
+        {
+          "at": "2026-12-05T14:13Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified J4837, J4843, J4844, J4854, ww2 PR #326 (OPEN at 84bd6fd, CI SUCCESS, unmerged, 0 reviews/comments), ww2 main 03_Picture, and thread #1353 through #7439341187: condition NOT MET (awaiting Chief review/merge of PR #326 and independent 42-candidate picture KEEP/FIX)."
         }
       ],
-      "remaining_action": "Verify J4837 waiting conditions against PR 326, queue and studio thread",
+      "remaining_action": "Record unmet hold on J4837 with --recheck J4855 and finish J4855",
       "kind": "review",
       "recheck_of": "J4837",
       "due": "2026-12-05T15:06:25+00:00",
@@ -451537,7 +451542,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-05T14:13Z",
         "by": "gemini",
@@ -451546,7 +451551,7 @@
           "Verify merge and independent 42-candidate KEEP/FIX gates",
           "Update J4837 wait or reopen and close J4855"
         ],
-        "note": "Claimed J4855; inspecting PR 326, J4843/J4844/J4854, and studio thread evidence"
+        "note": "Verified J4837, J4843, J4844, J4854, ww2 PR #326 (OPEN at 84bd6fd, CI SUCCESS, unmerged, 0 reviews/comments), ww2 main 0"
       },
       "taskKeys": [
         "WW2:018"
