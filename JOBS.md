@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 | J4915 | mini | blocked | gemini | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
 | J4919 | mini | open | – | – | studio · J4914: reconcile two public video states in local records | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1757 |
-| J4920 | mini | claimed | claudecode | 2026-12-05T23:37Z | 018 picture · review · WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) | https://github.com/TheLaughingGod1986/ww2-channel/pull/337 |
+| J4920 | mini | blocked | claudecode | – | 018 picture · review · WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) | https://github.com/TheLaughingGod1986/ww2-channel/pull/337 |
 | J4921 | any | open | – | – | 018 picture · chief · WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1759 |
 
 Recently finished:
