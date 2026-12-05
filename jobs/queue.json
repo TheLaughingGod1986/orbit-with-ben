@@ -449701,16 +449701,21 @@
           "at": "2026-12-05T10:00Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read live Studio metadata read-only across all 3 channels (OWB 234, HOS 86, WW2 12)"
+        },
+        {
+          "at": "2026-12-05T10:05Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Compared all 38 live Private scheduled videos (29 OWB, 8 HOS, 1 WW2) vs repo records: 0 unrecorded Ben hand edits; found schedule/title drift across OWB, HOS, and WW2"
         }
       ],
-      "remaining_action": "Comparing live Studio scheduled videos against OWB, HOS, and WW2 records",
+      "remaining_action": "Updating drifted records in clean worktrees across OWB, HOS, and WW2 and running checks",
       "due": "2026-12-06T12:00:00Z",
       "kind": "studio",
       "plain": "Bring the records of every scheduled video back in line with what YouTube actually has",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T10:00Z",
+        "at": "2026-12-05T10:05Z",
         "by": "gemini",
         "plan": [
           "Read live Private scheduled videos across all 3 channels",
@@ -449719,7 +449724,7 @@
           "Open PRs per changed repo",
           "Report and park J4838 for Chief"
         ],
-        "note": "Read live Studio metadata read-only across all 3 channels (OWB 234, HOS 86, WW2 12)"
+        "note": "Compared all 38 live Private scheduled videos (29 OWB, 8 HOS, 1 WW2) vs repo records: 0 unrecorded Ben hand edits; found"
       },
       "taskKeys": [
         "OWB:029",
