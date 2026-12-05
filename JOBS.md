@@ -112,13 +112,31 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4883 | mini | blocked | claudecode | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4890 | mini | claimed | gemini | 2026-12-05T18:04Z | studio · First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) |  |
-| J4891 | mini | claimed | macbook | 2026-12-05T17:56Z | studio · First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) |  |
 | J4893 | mini | open | – | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 
 Recently finished:
 
 - J4892 done: Verify condition for J4847 (Condition for J4847 NOT MET (checked 17:35Z): HOS PR 928 OPEN/unmerged at d3649f9f, CI green, J4846+J4863 advisory FIX unresolved; Claude (only non-producer Chief) out until 17:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4847 kept blocked; wait --type input --recheck J4892, next check 18:05Z.)
+- J4891 done: First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) (PR #1750 (macbook/J4891, awaiting Chief merge). 0 faults found (Visibility Public, listed under Shorts tab, Restrictions/Notices empty, Not Made for Kids, no age restriction, SD/HD/4K processing complete, Related video F-jImX5h7ws matches upload package, description SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c matches Chief-approved J4864 line-1 amendment + PACKAGE_MANIFEST.json). Read-only Studio check on CDP 9223, £0.
+
+"How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) · Orbit With Ben · Short · went live Sat 5 Dec 11:30 London
+At 6 h: views 1187 · Studio rank 1 of 10 · shown in feed about 3362 (from 1143 feed views) · stayed to watch 34.0% · average viewed 159.4%
+Usual for this channel: stayed to watch 32.6%, average viewed 68.0%
+
+Verdict: AHEAD
+  - 1187 views at 6 h; the last 10 checked at the same age had 208 (median).
+  - 1187 views at 6 h; Studio says the usual for us at this age is 390.
+  - Studio ranks it 1 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is a second upload of the same video (it replaced jJ5LkFGyzLI).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J4889 done: Verify condition for J4654 (Condition for J4654 NOT MET: HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, checked on GitHub 17:23Z); J4846 and J4863 independent reviews both advisory FIX (live Flow Image radio -> unknown_controls, guarded still refuses); J4847 non-producer Chief decision blocked. wait J4654 --type input --recheck J4889 recorded, next check 2026-12-05T21:20Z. No Create, no spend.)
 - J4888 done: Verify condition for J4883 (Condition unmet at 17:20Z 5 Dec: J4880 open/unclaimed, codex.md absent on origin/main (cursor.md, gemini.md only); 24 h fallback not until 2026-12-06T16:45Z. J4883 kept blocked; next check 2026-12-05T23:20Z.)
 - J4887 done: Verify condition for J4452 (Condition met: the 120 h point (17:05Z) passed (date -u 17:16Z) and ww2 main dc991ad has no 120 h read of 004 yet. Worker reopen refused, so recorded a date hold with --release-at-time 17:18Z (--recheck J4887); J4452 auto-reopens for the read-only 120 h read + Rule 8. No live change, spend or Ben gate.)
@@ -127,4 +145,3 @@ Recently finished:
 - J4882 done: Packaging panel (cursor): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs (Single change: give each B one lit hero subject that proves its text (isolated galaxy / dim last star / tiny neutron star vs city), not busy multi-subject plates in the As' bar layout; also T053 title B is factually wrong ('300 million years old').)
 - J4881 done: Packaging panel (gemini): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs (done)
 - J4879 done: Solstice v03: independent lock and packaging decision (Independent DROP decision merged PR1747 bd2466bf9f4d. Third draft still fails opening/scope and cleared-footage readiness; original J4867 cancelled. No script lock, footage KEEP, packaging PASS or follow-on production. 13 privacy tests passed; no spend/live changes.)
-- J4878 done: Solstice v03: verify corrected claims and clearances (done)
