@@ -453686,13 +453686,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-05T16:31Z",
-      "eta": "2026-12-05T19:31Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-05T16:19Z",
-      "result": "",
+      "result": "parked for Chief: PR #1745 ready for review/merge; Packaging Panel owb-j4876-weekly-2026-12-05 (J4880-J4883) queued; needs Chief exact-file PASS on T053 (ziKBPJ6FY0U sha256 de0266c3afc1), T054 (m09jUdwC5hk sha256 50b68d1f39aa), T055 (Yk1tLh23rko sha256 e7df56a9994c) and explicit finished-test successor authorization over T039/T037/T025 before Studio arming",
       "history": [
         {
           "at": "2026-12-05T16:19Z",
@@ -453728,6 +453728,11 @@
           "at": "2026-12-05T16:46Z",
           "by": "gemini",
           "what": "step 5 of 6 done: PR #1745 opened; T027/T037/T039 read back; T053-T055 built & PASS thumb_preview --score; Packaging Panel owb-j4876-weekly-2026-12-05 queued (J4880-J4883)"
+        },
+        {
+          "at": "2026-12-05T16:46Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: PR #1745 ready for review/merge; Packaging Panel owb-j4876-weekly-2026-12-05 (J4880-J4883) queued; needs Chief exact-file PASS on T053 (ziKBPJ6FY0U sha256 de0266c3afc1), T054 (m09jUdwC5hk sha256 50b68d1f39aa), T055 (Yk1tLh23rko sha256 e7df56a9994c) and explicit finished-test successor authorization over T039/T037/T025 before Studio arming"
         }
       ],
       "remaining_action": "Parked for Chief PR #1745 review, Packaging Panel J4880-J4883, exact-file PASS on T053-T055, and finished-test successor authorization",
