@@ -413675,9 +413675,14 @@
           "at": "2026-12-05T15:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:28Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review the exact Hubble recording with real audio input",
+      "remaining_action": "Verify file hashes on NAS and test audio_input capability",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -413694,12 +413699,20 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-05T15:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes and test audio_input",
+          "Listen to exact WAV and two-cycle loop",
+          "Measure waveform silences, timings and pause boundaries",
+          "Evaluate lexical, prosodic and editorial criteria",
+          "Write review report, commit PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J4439",
