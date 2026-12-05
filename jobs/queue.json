@@ -454525,9 +454525,14 @@
           "at": "2026-12-05T17:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:16Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: date -u 17:16Z is past the 120 h point (17:05Z); ww2 main dc991ad has no 120 h read of 004 yet; Chief ruling (claude, 4 Dec, PR #302) held J4452 only to this read; no Ben gate or spend involved"
         }
       ],
-      "remaining_action": "Verify readiness: Take the five-day read of the torpedo film, then decide under Rule 8",
+      "remaining_action": "Reopen J4452 for the 120 h read and close this check",
       "kind": "review",
       "recheck_of": "J4452",
       "due": "2026-12-05T18:11:36+00:00",
@@ -454541,12 +454546,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-05T17:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J4452 hold against clock and WW2 repo",
+          "Reopen J4452 and finish"
+        ],
+        "note": "date -u 17:16Z is past the 120 h point (17:05Z); ww2 main dc991ad has no 120 h read of 004 yet; Chief ruling (claude, 4 "
       }
     },
     {
