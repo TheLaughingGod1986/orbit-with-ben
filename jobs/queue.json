@@ -447455,13 +447455,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T03:15Z",
-      "eta": "2026-12-05T05:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T03:15Z",
-      "result": "",
+      "result": "Condition for J4684 still unmet: read-only CDP cookie read (names only) at 2026-12-05T03:16:36Z found no Facebook c_user/xs in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4814, next check 2026-12-05T09:15:00Z. Needs Ben's own Meta sign-in on the Mini. No upload, post, schedule or spend. Local evidence ~/_desk/J4814/check.txt.",
       "history": [
         {
           "at": "2026-12-05T03:15Z",
@@ -447492,6 +447492,11 @@
           "at": "2026-12-05T03:16Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Read-only CDP cookie read 03:16:36Z: no c_user/xs in 9222/9223/9224 (9223 only datr, sb); condition unmet"
+        },
+        {
+          "at": "2026-12-05T03:17Z",
+          "by": "claudecode",
+          "what": "done: Condition for J4684 still unmet: read-only CDP cookie read (names only) at 2026-12-05T03:16:36Z found no Facebook c_user/xs in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4814, next check 2026-12-05T09:15:00Z. Needs Ben's own Meta sign-in on the Mini. No upload, post, schedule or spend. Local evidence ~/_desk/J4814/check.txt."
         }
       ],
       "remaining_action": "Record the unmet sign-in hold on J4684",
