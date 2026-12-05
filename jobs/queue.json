@@ -447382,6 +447382,11 @@
           "at": "2026-12-05T11:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T13:00:00Z"
+        },
+        {
+          "at": "2026-12-05T11:54Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await runner-pin repair, independent Gemini review and non-producer approval",
@@ -447409,7 +447414,8 @@
         "type": "dependency",
         "condition": "Chief ruling 5 Dec 2026: HOLD/FIX on PR 928 head 52f9e6df. GitHub run 47511747611 failed: 464 tests, 2 failures, 18 errors, 8 skipped; J4682 runner pin changed. J4845 repairs integration preserving exact approval bindings; J4846 follows J4845 for independent Gemini review. Codex and Claude Code are producers, so neither approves. Requires independent non-producer Chief decision, green checks and merge at reviewed head. J4654 stays held; no generation, spend or approval waiver.",
         "check_at": "2026-12-05T13:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T11:54Z"
     },
     {
       "id": "J4807",
