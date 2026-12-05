@@ -446530,13 +446530,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T03:12Z",
-      "eta": "2026-12-05T03:52Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
-      "result": "",
+      "result": "Chief ACCEPT: verified corrected five-film read-only audit; PR319 merged d9de08ce816832d467e9e27baa24b07ecb113588 after passing CI at 39d04e7. Ruling comment 7430864377. No film-stage PASS or live edits. Follow-up J4811 depends on this audit: fresh B-29 day-seven test after 5 Dec 17:05Z plus completed post-change five-film cohorts, Chief decision due Sunday 6 Dec 18:00Z. Existing J4452/J3937/J4101 holds unchanged.",
       "history": [
         {
           "at": "2026-12-05T02:08Z",
@@ -446627,6 +446627,11 @@
           "at": "2026-12-05T03:12Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T03:12Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: verified corrected five-film read-only audit; PR319 merged d9de08ce816832d467e9e27baa24b07ecb113588 after passing CI at 39d04e7. Ruling comment 7430864377. No film-stage PASS or live edits. Follow-up J4811 depends on this audit: fresh B-29 day-seven test after 5 Dec 17:05Z plus completed post-change five-film cohorts, Chief decision due Sunday 6 Dec 18:00Z. Existing J4452/J3937/J4101 holds unchanged."
         }
       ],
       "remaining_action": "Await Chief (Codex) review and merge of ww2-channel PR #319 (commit 01cbc4c) ahead of Sun 6 Dec 18:00Z checkpoint",
@@ -446647,7 +446652,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/319#issuecomment-7430864377"
     },
     {
       "id": "J4804",
