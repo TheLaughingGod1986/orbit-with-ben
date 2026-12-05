@@ -451876,9 +451876,14 @@
           "at": "2026-12-05T15:18Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Near-ties fixed: lab2.py now splits exact maxima from near-ties (<=0.02 pp); rerun on local MP4s (8/8 SHA ok). Gliese = single exact -5.27 pp + two -5.26 near-ties; also Titan 5-bkt = 4 exact + 1 near (was '5-way'). Appendix + LEARNINGS rows 185/186 relabelled"
+        },
+        {
+          "at": "2026-12-05T15:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: cutfields.py reads 4-column cuts.tsv (read_cuts + --parse-only: 8 rows parsed, no ASR/API rerun); curves8.py documents local ya.py dependency"
         }
       ],
-      "remaining_action": "Fix cutfields.py, drop 7-day impressions claim, shorten summary, push PR",
+      "remaining_action": "Drop 7-day impressions claim, shorten summary, push PR",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451900,7 +451905,7 @@
         "OWB:032"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-05T15:18Z",
         "by": "claudecode",
@@ -451911,7 +451916,7 @@
           "Summary to one page",
           "Push PR and park for Chief"
         ],
-        "note": "Near-ties fixed: lab2.py now splits exact maxima from near-ties (<=0.02 pp); rerun on local MP4s (8/8 SHA ok). Gliese = "
+        "note": "cutfields.py reads 4-column cuts.tsv (read_cuts + --parse-only: 8 rows parsed, no ASR/API rerun); curves8.py documents l"
       }
     },
     {
