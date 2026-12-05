@@ -62,7 +62,7 @@ out = {
     "snapshot_date": snap.get("date"),
     "yta_impressions_ctr_availability": "Unavailable via YouTube Analytics API v2 (API does not expose video impressions or impressionsCtr); Studio lifetime read studio_ctr.json (2026-12-05T07:07:40.464Z) is the sole CTR source.",
     "longs_ctr": {
-        "eligibility": "Lifetime Studio >=100 impressions (n=7 of 21 longs; no long reached >=100 new impressions in the last 7 d; 5 of 6 longs published since 1 Nov have only 22-64 impressions and are excluded as too small).",
+        "eligibility": "Lifetime Studio >=100 impressions (n=7 of 21 longs; single lifetime Studio read 2026-12-05T07:07:40Z, no dated impression delta computed; 5 of 6 longs published since 1 Nov have only 22-64 impressions and are excluded as too small).",
         "count": len(longs_ctr_sorted),
         "top3": longs_ctr_sorted[:3],
         "bottom3": list(reversed(longs_ctr_sorted[-3:])),

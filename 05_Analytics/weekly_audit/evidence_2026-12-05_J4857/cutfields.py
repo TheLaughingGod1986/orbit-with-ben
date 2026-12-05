@@ -1,9 +1,29 @@
 import subprocess,json,re,numpy as np
 from faster_whisper import WhisperModel
+import sys
+
+
+def read_cuts(path='cuts.tsv'):
+    # J4857 rev3: cuts.tsv has four tab-separated columns (video id, MP4 path, SHA-256, receipt ref).
+    # Accept that layout; refuse any row with fewer than two columns rather than guessing.
+    rows=[]
+    for n,line in enumerate(open(path),1):
+        parts=line.rstrip('\n').split('\t')
+        if not line.strip():
+            continue
+        if len(parts)<2:
+            raise ValueError(f'cuts.tsv line {n}: expected >=2 columns, got {len(parts)}')
+        rows.append((parts[0],parts[1]))
+    return rows
+
+
+if '--parse-only' in sys.argv:
+    # Validate the input file without running ffmpeg, ASR or any API read.
+    r=read_cuts(); print(f'{len(r)} rows parsed:',' '.join(v for v,_ in r)); sys.exit(0)
+
 m=WhisperModel("small.en",device="cpu",compute_type="int8")
 out={}
-for line in open('cuts.tsv'):
-    v,p,_=line.rstrip('\n').split('\t')
+for v,p in read_cuts():
     dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
     sc=subprocess.run(['ffmpeg','-v','info','-i',p,'-vf','scdet=threshold=10','-an','-f','null','-'],capture_output=True,text=True).stderr
     cuts=[float(x) for x in re.findall(r'lavfi\.scd\.time:\s*([\d.]+)',sc)]

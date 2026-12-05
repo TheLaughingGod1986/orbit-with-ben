@@ -1,3 +1,9 @@
+# Dependency: `ya` is the local read-only YouTube Analytics helper at ~/_desk/J4857/ya.py on the Mini
+# (not committed). It exchanges GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / YT_ANALYTICS_REFRESH_TOKEN_OWB
+# from 07_Content-Ops/.env for an access token and GETs youtubeanalytics.googleapis.com/v2/reports with
+# ids=channel==MINE, returning the JSON body or {"error": code, "body": text}. To rerun, run this script
+# from a directory holding ya.py. The committed curves8_2026-12-05.json is the raw response of the
+# 2026-12-05T14:40:14Z run; J4857 rev3 did not repeat the API read.
 import json,datetime
 from ya import q
 IDS=["2YiV_zDgLJg","Dm4xsF1Ateg","_dVWVUnbDzA","GbELka8Yu9U","aAUgIGEuPwQ","MScK2CK2ZFg","xvarZP2aYyE","BLCuJ4EKic4"]
