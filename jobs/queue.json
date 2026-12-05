@@ -1,5 +1,5 @@
 {
-  "next_id": 4858,
+  "next_id": 4859,
   "jobs": [
     {
       "id": "J0001",
@@ -451788,6 +451788,37 @@
         "condition": "Chief FIX recorded in queue history and local ruling fa85f5cbe0. Claude Code must privacy-review and publish the named branch under the existing publication handoff. After publication, Chief reopens this same correction job to complete the listed missing evidence and corrections, then re-review PR 1730. Publication does not approve the audit. No live repair or unrelated hold changes.",
         "check_at": "2026-12-06T14:00:00Z"
       }
+    },
+    {
+      "id": "J4858",
+      "title": "Publish J4857 via Claude Code after privacy review (fa85f5cbe0)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J4857 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/j4857-chief-review\nbranch: codex/j4857-chief-review\ncommit: fa85f5cbe0a015e28a8f68157a28ad172b06fa8b\nrepo: owb (treat it as PUBLIC)\n1. Read J4857. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T14:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T14:29Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J4857's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@fa85f5cbe0",
+      "mini_only": true
     }
   ],
   "focus": [
