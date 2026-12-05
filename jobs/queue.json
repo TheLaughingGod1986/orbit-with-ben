@@ -446087,16 +446087,21 @@
           "at": "2026-12-05T01:21Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-05T01:23Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Fresh Data API read at 2026-12-05T01:22:50Z confirmed FY9D-R2ORPo is Private scheduled 2026-12-08T17:00:00Z, exact title/description/tags/captions/playlist matching J4648; zero WW2 Buffer/Facebook mirror for FY9D-R2ORPo."
         }
       ],
-      "remaining_action": "Inspecting J4648 baseline, WW2 015 records, and reloading FY9D-R2ORPo live state",
+      "remaining_action": "Moving FY9D-R2ORPo publishAt to 2026-12-05T17:00:00Z after verifying live baseline",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "plain": "Move the Higgins Boat film so it goes live today, Saturday, at 5pm, as Ben asked",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T01:21Z",
+        "at": "2026-12-05T01:23Z",
         "by": "gemini",
         "plan": [
           "Reload and verify live video state",
@@ -446104,7 +446109,8 @@
           "Reload and read back live state",
           "Update WW2 records, Buffer/UPLOADS, and J4649",
           "Post thread record and finish J4798"
-        ]
+        ],
+        "note": "Fresh Data API read at 2026-12-05T01:22:50Z confirmed FY9D-R2ORPo is Private scheduled 2026-12-08T17:00:00Z, exact title"
       },
       "taskKeys": [
         "WW2:015"
