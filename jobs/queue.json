@@ -1,5 +1,5 @@
 {
-  "next_id": 4829,
+  "next_id": 4831,
   "jobs": [
     {
       "id": "J0001",
@@ -274321,6 +274321,11 @@
           "at": "2026-11-29T09:35Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T08:45:00Z"
+        },
+        {
+          "at": "2026-12-05T08:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J4829"
         }
       ],
       "remaining_action": "Complete the live move through J3962 after seven clean daily checks",
@@ -274357,7 +274362,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J3962 owns live move and operational proof. Its 29 Nov inspection found official split streak restarted to 1 after J4068 repair; seven clean daily results now required, earliest 5 Dec if uninterrupted. Parent stays 3/4. Production remains Orbit; no activation. Existing move authorization and token probe remain valid; update dated preceding-day notice for the next window.",
-        "check_at": "2026-12-05T08:45:00Z"
+        "check_at": "2026-12-05T09:45:36+00:00",
+        "recheck_task": "J4829"
       }
     },
     {
@@ -369242,6 +369248,11 @@
           "at": "2026-11-29T09:35Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T08:45:00Z"
+        },
+        {
+          "at": "2026-12-05T08:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J4830"
         }
       ],
       "remaining_action": "Wait for seven clean daily checks, then stage the coordinated move",
@@ -369264,7 +369275,8 @@
       "hold": {
         "type": "input",
         "condition": "Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication.",
-        "check_at": "2026-12-05T08:45:00Z"
+        "check_at": "2026-12-05T09:45:36+00:00",
+        "recheck_task": "J4830"
       }
     },
     {
@@ -448876,6 +448888,69 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4829",
+      "title": "Verify condition for J3012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3012: J3962 owns live move and operational proof. Its 29 Nov inspection found official split streak restarted to 1 after J4068 repair; seven clean daily results now required, earliest 5 Dec if uninterrupted. Parent stays 3/4. Production remains Orbit; no activation. Existing move authorization and token probe remain valid; update dated preceding-day notice for the next window.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T08:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete the live move through J3962 after seven clean daily checks",
+      "kind": "review",
+      "recheck_of": "J3012",
+      "due": "2026-11-27T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4830",
+      "title": "Verify condition for J3962",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3962: Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3962 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T08:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for seven clean daily checks, then stage the coordinated move",
+      "kind": "review",
+      "recheck_of": "J3962",
+      "mini_only": true,
+      "due": "2026-12-05T09:45:36+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
