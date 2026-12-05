@@ -448712,18 +448712,27 @@
           "at": "2026-12-05T08:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T08:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Read the last 10 public videos from the API and compare with J4805",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T08:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read API: new public videos, descriptions, chapters",
+          "Studio read: end screens and Related",
+          "Check source URLs",
+          "Write fix list, PR, finish"
+        ]
       }
     }
   ],
