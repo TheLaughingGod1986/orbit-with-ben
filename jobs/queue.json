@@ -1,5 +1,5 @@
 {
-  "next_id": 4879,
+  "next_id": 4880,
   "jobs": [
     {
       "id": "J0001",
@@ -453737,6 +453737,37 @@
       "due": "2026-12-07T18:00:00Z",
       "kind": "facts",
       "plain": "Checking the corrected solstice facts and footage sources"
+    },
+    {
+      "id": "J4879",
+      "title": "Solstice v03: independent lock and packaging decision",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Independent non-author review of corrected solstice draft after linked Gemini check. Read jobs/reviews/J4870/REVIEW.md, original J4867 ruling and both job histories; resolve all fixes with exact evidence. Check opening surprise, 44–52 words, natural loop, 17–19s target, answer START >=70% and by about 13s, shots <=4s, one overlay, literal cleared footage and complete credits. Arrange independent packaging panel on exact corrected package with packaging_panel.py and read decision before packaging PASS; missing panel is not PASS. Record KEEP/lock or exact FIX/drop on original J4867. Only successful lock queues gated VO/assembly/UAT. Provisional 17 Dec 11:30 UTC and conditional Related require fresh live/calendar/spacing checks before scheduling. Due 8 Dec 18:00 UTC; original hold verification 8 Dec 18:15 UTC; on 9 Dec readiness cutoff decide feasibility or drop. No endless revision loop, no live changes or spend, no reopening unrelated holds. Ben watches finished cut only, target 14 Dec if ready.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1742",
+      "film": "",
+      "stage": "",
+      "after": "J4878",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T16:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T16:28Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Solstice v03: independent lock and packaging decision",
+      "due": "2026-12-08T18:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Deciding whether the corrected solstice Short is ready to make"
     }
   ],
   "focus": [
