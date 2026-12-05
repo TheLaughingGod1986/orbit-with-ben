@@ -348264,9 +348264,14 @@
           "at": "2026-12-05T19:50Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J3756 under Chief claude 5 Dec 19:55Z capability ruling (6 fps / 12 fps contact-sheet review); starting hash and board verification"
+        },
+        {
+          "at": "2026-12-05T19:51Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified 6/6 NAS archive and raw SHA-256 hashes, start-still hashes, retake prompt hashes, and locked v02 part plate boards match RETAKE1_RECEIPT.json and RETAKE_BOARD_v01.json (all 1280x720, 24 fps, 190 frames, silent)"
         }
       ],
-      "remaining_action": "Verify NAS archive SHA-256 hashes, prompt hashes, and retake/plate boards for rows 3, 10, 24, 28, 47, 54",
+      "remaining_action": "Extract 6 fps numbered contact sheets for all 6 take-2 plates across their exact used windows",
       "due": "2026-12-03T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -348282,9 +348287,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-05T19:50Z",
+        "at": "2026-12-05T19:51Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and boards",
@@ -348292,7 +348297,7 @@
           "Inspect sheets and 12 fps crops",
           "Write review PR and park for Chief"
         ],
-        "note": "Claimed J3756 under Chief claude 5 Dec 19:55Z capability ruling (6 fps / 12 fps contact-sheet review); starting hash and"
+        "note": "Verified 6/6 NAS archive and raw SHA-256 hashes, start-still hashes, retake prompt hashes, and locked v02 part plate boa"
       },
       "for": "gemini",
       "taskKeys": [
