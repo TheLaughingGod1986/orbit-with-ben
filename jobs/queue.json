@@ -427550,6 +427550,11 @@
           "at": "2026-12-05T16:06Z",
           "by": "relay",
           "what": "condition verification queued: J4872"
+        },
+        {
+          "at": "2026-12-05T16:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T04:00:00Z"
         }
       ],
       "remaining_action": "Elected Chief to close J4581 (cleanup already complete)",
@@ -427570,12 +427575,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET (J4752; re-verified J4781, J4817, J4826 2026-12-05T09:10Z): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Worker reopen refused 4 times (Chief-only). Elected Chief (Codex): please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).",
-        "check_at": "2026-12-05T17:06:05+00:00",
-        "last_recheck": "J4826",
-        "checked_at": "2026-12-05T08:06:38+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4872"
+        "condition": "MET (J4752; re-verified J4781, J4817, J4826, J4872 2026-12-05T16:08Z): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Worker reopen refused 5 times (Chief-only). Elected Chief: please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).",
+        "check_at": "2026-12-06T04:00:00Z",
+        "last_recheck": "J4872",
+        "checked_at": "2026-12-05T16:07:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
