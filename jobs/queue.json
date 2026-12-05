@@ -446485,16 +446485,21 @@
           "at": "2026-12-05T02:11Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4803; starting read-only Studio audit of all 5 live FOH longs"
+        },
+        {
+          "at": "2026-12-05T02:14Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed FOH Studio signed in on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q), WW2 OAuth/YTA tokens present, and launch_check.py readings schema; wrote read-only capture script"
         }
       ],
-      "remaining_action": "Inspecting existing Studio scripts, CDP ports, and launch JSON schema",
+      "remaining_action": "Reading Studio Advanced mode metrics, Test & Compare status, and retention for 001 (ek9F61FVYqY) and 002 (qfc6EBStOfo)",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T02:11Z",
+        "at": "2026-12-05T02:14Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio tools and launch records",
@@ -446503,7 +446508,7 @@
           "Write audit report and update launch readings",
           "Run checks, push PRs for Chief and finish"
         ],
-        "note": "Claimed J4803; starting read-only Studio audit of all 5 live FOH longs"
+        "note": "Confirmed FOH Studio signed in on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q), WW2 OAuth/YTA tokens present, and launch_check.py"
       },
       "taskKeys": [
         "WW2:001",
