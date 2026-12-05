@@ -454672,13 +454672,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T17:21Z",
-      "eta": "2026-12-05T19:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T17:21Z",
-      "result": "",
+      "result": "Condition for J4654 NOT MET: HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, checked on GitHub 17:23Z); J4846 and J4863 independent reviews both advisory FIX (live Flow Image radio -> unknown_controls, guarded still refuses); J4847 non-producer Chief decision blocked. wait J4654 --type input --recheck J4889 recorded, next check 2026-12-05T21:20Z. No Create, no spend.",
       "history": [
         {
           "at": "2026-12-05T17:21Z",
@@ -454704,6 +454704,11 @@
           "at": "2026-12-05T17:22Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: wait recorded on J4654 (--type input --recheck J4889), next check 21:20Z"
+        },
+        {
+          "at": "2026-12-05T17:22Z",
+          "by": "claudecode",
+          "what": "done: Condition for J4654 NOT MET: HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, checked on GitHub 17:23Z); J4846 and J4863 independent reviews both advisory FIX (live Flow Image radio -> unknown_controls, guarded still refuses); J4847 non-producer Chief decision blocked. wait J4654 --type input --recheck J4889 recorded, next check 2026-12-05T21:20Z. No Create, no spend."
         }
       ],
       "remaining_action": "Record J4654 wait and finish verification",
