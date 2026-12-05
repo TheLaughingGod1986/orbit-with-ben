@@ -448455,16 +448455,21 @@
           "at": "2026-12-05T07:04Z",
           "by": "gemini",
           "what": "step 1 of 5 done: CDP 9223 (OWB) and 9460 (HOS) verified reachable; 2026-12-05 snapshots present; target list: 122 OWB + 49 HOS videos"
+        },
+        {
+          "at": "2026-12-05T07:07Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB read done: 122 videos (21 longs, 101 shorts, 0 omitted) via CDP 9223"
         }
       ],
-      "remaining_action": "Read OWB Studio lifetime metrics (21 longs, 101 Shorts) via CDP 9223",
+      "remaining_action": "Read HOS Studio lifetime metrics (9 longs, 40 Shorts) via CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T07:04Z",
+        "at": "2026-12-05T07:07Z",
         "by": "gemini",
         "plan": [
           "Check CDP ports & target video list",
@@ -448473,7 +448478,7 @@
           "Run studio_reach morning, analytics-report & board_publish",
           "Commit, push and finish"
         ],
-        "note": "CDP 9223 (OWB) and 9460 (HOS) verified reachable; 2026-12-05 snapshots present; target list: 122 OWB + 49 HOS videos"
+        "note": "OWB read done: 122 videos (21 longs, 101 shorts, 0 omitted) via CDP 9223"
       }
     }
   ],
