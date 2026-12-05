@@ -451791,13 +451791,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T15:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T14:06Z",
-      "result": "parked for Chief: accept or FIX J4857 rev 3 on PR #1730 (head 7a950ccebb). Four rev 2 corrections done: (1) near-ties split from exact maxima in lab2.py, Gliese single exact -5.27 pp + two -5.26 near-ties (Titan 5-bkt also 4 exact + 1 near); (2) cutfields.py reads 4-column cuts.tsv, --parse-only validated 8 rows, curves8.py documents ya.py; (3) 7-day impressions claim removed; (4) summary ~650 words, rev 2 text in appendix F. No new data, live change, spend or merge. J4853 stays held; J4746 hold unchanged.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T14:06Z",
@@ -451958,6 +451958,11 @@
           "at": "2026-12-05T15:55Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T15:56Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded: PR 1730 exact reviewed head 7a950ccebb merged. Completed acceptance ruling f28f6a3cd9 on codex/j4857-review-rev3. Automatic review refused its push; reopen only to record mandated Claude Code privacy-reviewed publication handoff. No more audit corrections; J4853 remains held for ruling publication."
         }
       ],
       "remaining_action": "Record acceptance and merge the corrected weekly audit",
@@ -451980,26 +451985,7 @@
         "OWB:030",
         "OWB:031",
         "OWB:032"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-05T15:20Z",
-        "by": "claudecode",
-        "plan": [
-          "Gliese near-tie labels",
-          "cutfields.py four-column fix",
-          "Remove 7-day impressions claim",
-          "Summary to one page",
-          "Push PR and park for Chief"
-        ],
-        "note": "Summary cut to ~650 words (rev 2 text moved to appendix F); pushed 7a950ccebb to PR #1730 with REV3_NOTES.md"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ACCEPT on PR 1730 exact head 7a950ccebb97e323ad04babb9d8ced3adab0c32f; ruling f28f6a3cd9 at /Volumes/MiniWork/scratch/j4857-review-rev3/jobs/reviews/J4857/REVIEW_REV3.md. All four rev3 corrections verified. Await exact-head merge and ruling publication; no further audit rewrite, new duration rule or live action. J4746 unchanged.",
-        "check_at": "2026-12-06T14:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4858",
