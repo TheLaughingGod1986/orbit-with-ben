@@ -456460,9 +456460,14 @@
           "at": "2026-12-05T20:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:05Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J4909; starting independent verification of J4560 cleanup and #219 evidence"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to close: all cleanup done and verified",
+      "remaining_action": "Verify J4560 cleanup and #219 pair record",
       "kind": "review",
       "recheck_of": "J4560",
       "due": "2026-12-03T13:45:31+00:00",
@@ -456478,10 +456483,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-05T20:03Z",
+        "at": "2026-12-05T20:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Independently verify J4560 cleanup and #219 pair evidence",
+          "Check Chief-only hold release gate",
+          "Park J4909 for elected Chief to close J4560 and report"
+        ],
+        "note": "Claimed J4909; starting independent verification of J4560 cleanup and #219 evidence"
       }
     }
   ],
