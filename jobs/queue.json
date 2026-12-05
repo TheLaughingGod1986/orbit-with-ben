@@ -1,5 +1,5 @@
 {
-  "next_id": 4898,
+  "next_id": 4900,
   "jobs": [
     {
       "id": "J0001",
@@ -434847,6 +434847,11 @@
           "at": "2026-12-05T06:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T18:30:00Z"
+        },
+        {
+          "at": "2026-12-05T18:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4898"
         }
       ],
       "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
@@ -434872,10 +434877,11 @@
       "hold": {
         "type": "input",
         "condition": "Not met 5 Dec 06:32Z: HOS main 1918a918 still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 is still OPEN at head faf8f708 with no review decision; review PRs 917, 918, 919, 921 still open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
-        "check_at": "2026-12-05T18:30:00Z",
+        "check_at": "2026-12-05T19:31:09+00:00",
         "last_recheck": "J4820",
         "checked_at": "2026-12-05T06:32:28+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4898"
       }
     },
     {
@@ -450305,6 +450311,11 @@
           "at": "2026-12-05T14:13Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-05T18:30:00Z"
+        },
+        {
+          "at": "2026-12-05T18:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J4899"
         }
       ],
       "remaining_action": "Await Chief review and merge of corrected ww2 PR #326 (84bd6fd), then independent picture KEEP/FIX review of all 42 Stuka candidates",
@@ -450328,10 +450339,11 @@
       "hold": {
         "type": "input",
         "condition": "J4844 cleanup pushed on ww2 PR #326 head 84bd6fd8003f (CI check SUCCESS, run 47512040707), but PR #326 remains OPEN/unmerged with 0 reviews/comments (checked 14:14Z; J4844/J4843 still blocked, thread read through #7439341187). Unmet: (1) elected Chief review and merge of corrected PR #326 at exact head 84bd6fd8003f, then (2) independent picture KEEP/FIX review of all 42 Stuka candidates before any picture PASS or closing J4837. Publication alone grants no approval.",
-        "check_at": "2026-12-05T18:30:00Z",
+        "check_at": "2026-12-05T19:31:09+00:00",
         "last_recheck": "J4855",
         "checked_at": "2026-12-05T14:13:51+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J4899"
       }
     },
     {
@@ -455552,6 +455564,69 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4898",
+      "title": "Verify condition for J4659",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4659: Not met 5 Dec 06:32Z: HOS main 1918a918 still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 is still OPEN at head faf8f708 with no review decision; review PRs 917, 918, 919, 921 still open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4659 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T18:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T18:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
+      "kind": "review",
+      "recheck_of": "J4659",
+      "mini_only": true,
+      "due": "2026-12-05T12:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J4899",
+      "title": "Verify condition for J4837",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4837: J4844 cleanup pushed on ww2 PR #326 head 84bd6fd8003f (CI check SUCCESS, run 47512040707), but PR #326 remains OPEN/unmerged with 0 reviews/comments (checked 14:14Z; J4844/J4843 still blocked, thread read through #7439341187). Unmet: (1) elected Chief review and merge of corrected PR #326 at exact head 84bd6fd8003f, then (2) independent picture KEEP/FIX review of all 42 Stuka candidates before any picture PASS or closing J4837. Publication alone grants no approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4837 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T18:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T18:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Chief review and merge of corrected ww2 PR #326 (84bd6fd), then independent picture KEEP/FIX review of all 42 Stuka candidates",
+      "kind": "review",
+      "recheck_of": "J4837",
+      "due": "2026-12-05T19:31:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
