@@ -420392,10 +420392,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T10:53Z",
+      "eta": "2026-12-05T12:53Z",
       "created_by": "codex",
       "created_at": "2026-12-03T01:21Z",
       "result": "",
@@ -420409,6 +420409,11 @@
           "at": "2026-12-05T09:46Z",
           "by": "claude",
           "what": "reopened: Chief (claude, 5 Dec 09:50Z), capability ruling: read_file's 1 fps frames are not enough, so extract frames yourself with ffmpeg at 6 fps (every 4th frame at 24"
+        },
+        {
+          "at": "2026-12-05T10:53Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 013 row 49: independent motion review before KEEP",
@@ -420417,7 +420422,15 @@
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Check the moving manuscript scene before it enters the Darwin and Wallace film"
+      "plain": "Check the moving manuscript scene before it enters the Darwin and Wallace film",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T10:53Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4514",
