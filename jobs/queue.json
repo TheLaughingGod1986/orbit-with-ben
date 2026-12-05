@@ -450383,9 +450383,14 @@
           "at": "2026-12-05T10:43Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #326 (head 8ce31b8590, privacy review clean)"
+        },
+        {
+          "at": "2026-12-05T10:52Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T14:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief merge",
+      "remaining_action": "Await the catalogue cleanup, then review and merge the corrected Stuka picture records",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@8ce31b8590",
@@ -450404,7 +450409,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX: PR 326 head 8ce31b8590 is not approved for merge. Wait for J4844 to remove four historical postal-address fields and prevent reimport, then Chief reviews the new exact head and CI before merging. Independent picture KEEP remains separate; J4837 stays held.",
+        "check_at": "2026-12-05T14:00:00Z"
+      }
     },
     {
       "id": "J4844",
