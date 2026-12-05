@@ -450676,9 +450676,14 @@
           "at": "2026-12-05T11:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T11:14Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the final repair and approval bindings independently",
+      "remaining_action": "Inspecting HOS PR 928 exact head, full diff against main, J4815 findings, REPAIR.md and related job records",
       "due": "2026-12-05T08:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -450686,12 +450691,19 @@
       "plain": "Independently check the repaired anesthesia image safety controls",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T11:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 928 diff, J4815 findings, REPAIR.md and runner-pin context",
+          "Audit still controls, safety guards, privacy and J4682 runner-pin binding",
+          "Run CI unittest suites, offline browser and zero-Create read-only checks",
+          "Deliver advisory report PR, HOS desk post and queue Chief decision"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
