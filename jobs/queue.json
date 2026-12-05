@@ -457306,13 +457306,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T21:22Z",
-      "eta": "2026-12-05T23:22Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T21:06Z",
-      "result": "",
+      "result": "Chief FIX upheld in merged PR1758; independent review PR1754 merged. Eight independent KEEP findings retained; beat2 replacement required. J4915 reopened for correction and independent review; J4902 remains held until fresh KEEP and explicit Chief reopening, verification7Dec18:30Z. No coverage PASS or spend.",
       "history": [
         {
           "at": "2026-12-05T21:06Z",
@@ -457363,6 +457363,11 @@
           "at": "2026-12-05T21:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T21:22Z",
+          "by": "codex",
+          "what": "done: Chief FIX upheld in merged PR1758; independent review PR1754 merged. Eight independent KEEP findings retained; beat2 replacement required. J4915 reopened for correction and independent review; J4902 remains held until fresh KEEP and explicit Chief reopening, verification7Dec18:30Z. No coverage PASS or spend."
         }
       ],
       "remaining_action": "Elected Chief rules in J4918; J4902 stays held",
@@ -457387,7 +457392,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1758"
     },
     {
       "id": "J4918",
