@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
 | J4904 | mini | blocked | macbook | – | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
 | J4906 | mini | open | – | – | 031 vo · for gemini · qa · OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy | J4903 |
-| J4907 | mini | open | – | – | 008 edit · assembly · HOS 008: repair Bells and Marly gap-closed candidates before replacement review |  |
+| J4907 | mini | claimed | claudecode | 2026-12-05T22:08Z | 008 edit · assembly · HOS 008: repair Bells and Marly gap-closed candidates before replacement review |  |
 | J4908 | mini | open (after J4907) | – | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
 | J4909 | mini | blocked | gemini | – | review · Verify condition for J4560 |  |
 
