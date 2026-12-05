@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4807 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
 | J4811 | mini | blocked | codex | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4822 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-05 |  |
-| J4823 | any | open | – | – | review · Verify condition for J4639 |  |
+| J4823 | mini | open | – | – | review · Verify condition for J4639 |  |
 
 Recently finished:
 
