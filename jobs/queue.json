@@ -451530,9 +451530,14 @@
           "at": "2026-12-05T14:07Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-05T14:08Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: All five record PRs merged on main (OWB 1721 97f7ff9c, 1728 00c12764; HOS 901 0a1e51cd, 931 4e116d3c; WW2 322 6ae03784); 029 title sidecar and HOS 099 manifest unchanged since merge"
         }
       ],
-      "remaining_action": "Check the five record pull requests are merged and on main",
+      "remaining_action": "Reopen J4838 with the evidence and finish this check",
       "kind": "review",
       "recheck_of": "J4838",
       "due": "2026-12-05T15:06:25+00:00",
@@ -451546,15 +451551,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-05T14:07Z",
+        "at": "2026-12-05T14:08Z",
         "by": "claudecode",
         "plan": [
           "Read J4838 hold and history",
           "Verify the five record PRs merged on main",
           "Reopen or re-wait J4838 and finish"
-        ]
+        ],
+        "note": "All five record PRs merged on main (OWB 1721 97f7ff9c, 1728 00c12764; HOS 901 0a1e51cd, 931 4e116d3c; WW2 322 6ae03784);"
       },
       "taskKeys": [
         "OWB:029"
