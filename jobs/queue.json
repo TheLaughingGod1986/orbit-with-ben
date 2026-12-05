@@ -455171,13 +455171,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T18:13Z",
-      "eta": "2026-12-05T20:13Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
-      "result": "",
+      "result": "Waiting for: 48-hour read is not due until 2026-12-07T17:05:00Z; required Pacific dates 2026-12-05 through 2026-12-06 are incomplete at the 2026-12-05 attempt. No analytics collected or imported. At due time collect this exact window; if reporting lag persists use an input wait rather than lifetime.",
       "history": [
         {
           "at": "2026-12-05T17:35Z",
@@ -455193,9 +455193,19 @@
           "at": "2026-12-05T18:14Z",
           "by": "codex",
           "what": "step 0 of 3 done: Brief checked: read due 7 Dec 17:05 UTC, for Pacific dates 5-6 Dec; that window is incomplete on 5 Dec."
+        },
+        {
+          "at": "2026-12-05T18:14Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: 48-hour read is not due until 2026-12-07T17:05:00Z; required Pacific dates 2026-12-05 through 2026-12-06 are incomplete at the 2026-12-05 attempt. No analytics collected or imported. At due time collect this exact window; if reporting lag persists use an input wait rather than lifetime."
+        },
+        {
+          "at": "2026-12-05T18:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T17:05:00Z"
         }
       ],
-      "remaining_action": "Wait until the two-day Higgins Boat analytics window is complete",
+      "remaining_action": "Read Higgins Boat performance after its first two days, then import the dated results",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -455213,7 +455223,13 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "48-hour read is not due until 2026-12-07T17:05:00Z; required Pacific dates 2026-12-05 through 2026-12-06 are incomplete at the 2026-12-05 attempt. No analytics collected or imported. At due time collect this exact window; if reporting lag persists use an input wait rather than lifetime.",
+        "check_at": "2026-12-07T17:05:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J4894",
