@@ -453897,6 +453897,11 @@
           "at": "2026-12-05T17:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
+        },
+        {
+          "at": "2026-12-05T17:52Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
@@ -453925,7 +453930,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded in review PR #1748 (38b818d44a). J4885 must complete corrected T053-T055 files and audit evidence after J4883 panel synthesis, with non-producer acceptance recorded. All v01 files denied exact-file PASS; PR #1745 stays unmerged; no successor tests authorized.",
         "check_at": "2026-12-06T17:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-05T17:52Z"
     },
     {
       "id": "J4877",
