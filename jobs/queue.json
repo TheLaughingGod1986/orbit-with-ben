@@ -434368,6 +434368,11 @@
           "at": "2026-12-05T06:30Z",
           "by": "relay",
           "what": "condition verification queued: J4820"
+        },
+        {
+          "at": "2026-12-05T06:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T19:45:00Z"
         }
       ],
       "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
@@ -434392,12 +434397,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Not met 4 Dec 18:40Z: HOS main 18cd8d8f still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 (head faf8f708) is still OPEN and unmerged; review PRs 917 (REQUEST CHANGES), 918, 919, 921 (KEEP advisory) are open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
-        "check_at": "2026-12-05T07:30:30+00:00",
-        "last_recheck": "J4770",
-        "checked_at": "2026-12-04T18:35:53+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4820"
+        "condition": "Not met 5 Dec 07:45Z: HOS main 1918a918 still carries unrepaired 009/010 Flow readers (no change to either file since 5d5d8934). Repair PR 916 is still OPEN at head faf8f708 with no review decision; review PRs 917, 918, 919, 921 still open, none merged. Retry after a revised PR 916 is non-producer approved and merged and the deployment inventory passes. Account and spend untouched.",
+        "check_at": "2026-12-05T19:45:00Z",
+        "last_recheck": "J4820",
+        "checked_at": "2026-12-05T06:32:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
