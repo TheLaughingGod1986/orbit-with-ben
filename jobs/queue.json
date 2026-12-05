@@ -348269,9 +348269,14 @@
           "at": "2026-12-05T19:51Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified 6/6 NAS archive and raw SHA-256 hashes, start-still hashes, retake prompt hashes, and locked v02 part plate boards match RETAKE1_RECEIPT.json and RETAKE_BOARD_v01.json (all 1280x720, 24 fps, 190 frames, silent)"
+        },
+        {
+          "at": "2026-12-05T19:52Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Completed 6 fps contact-sheet inspection (16 sheets, 211 frames) for all 6 take-2 plates (rows 3, 10, 24, 28, 47, 54); spotted suspected prop-spawn/morph on Row 10 around 2.0-3.3s; extracting 12 fps zoomed crops on all 6 rows"
         }
       ],
-      "remaining_action": "Extract 6 fps numbered contact sheets for all 6 take-2 plates across their exact used windows",
+      "remaining_action": "Inspect 12 fps zoomed crop contact sheets for fast motion, hands, props, and suspected Row 10 defect",
       "due": "2026-12-03T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -348287,9 +348292,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-05T19:51Z",
+        "at": "2026-12-05T19:52Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and boards",
@@ -348297,7 +348302,7 @@
           "Inspect sheets and 12 fps crops",
           "Write review PR and park for Chief"
         ],
-        "note": "Verified 6/6 NAS archive and raw SHA-256 hashes, start-still hashes, retake prompt hashes, and locked v02 part plate boa"
+        "note": "Completed 6 fps contact-sheet inspection (16 sheets, 211 frames) for all 6 take-2 plates (rows 3, 10, 24, 28, 47, 54); s"
       },
       "for": "gemini",
       "taskKeys": [
