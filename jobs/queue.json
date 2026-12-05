@@ -452346,13 +452346,18 @@
           "at": "2026-12-05T15:14Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Saved line-1 edit directly in Studio on BTuL_QBbEgY (metadata_update HTTP 200 at 2026-12-05T15:13:54Z, saveDisabledAfter=true, tabs 3->3)"
+        },
+        {
+          "at": "2026-12-05T15:14Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Fresh Studio reload + Data API v3 readback verified exact after desc 1025 chars / 1037 bytes (SHA-256 215b561e84a9...), tail 976 chars / 988 bytes (bbf646c1768e...) byte-identical, all protected fields unchanged"
         }
       ],
-      "remaining_action": "Reloading Studio CDP 9223 and reading back YouTube Data API v3 to verify exact delta and unchanged protected fields",
+      "remaining_action": "Building sanitized evidence, updating editable records in a clean worktree, and verifying checks",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese 710 Short description",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2026-12-05T15:14Z",
         "by": "gemini",
@@ -452363,7 +452368,7 @@
           "Commit evidence and updated records",
           "Open PR and post thread receipt"
         ],
-        "note": "Saved line-1 edit directly in Studio on BTuL_QBbEgY (metadata_update HTTP 200 at 2026-12-05T15:13:54Z, saveDisabledAfter"
+        "note": "Fresh Studio reload + Data API v3 readback verified exact after desc 1025 chars / 1037 bytes (SHA-256 215b561e84a9...), "
       },
       "taskKeys": [
         "OWB:028"
