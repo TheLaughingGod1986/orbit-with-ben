@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | open | – | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
-| J4895 | mini | open | – | – | review · Verify condition for J4860 |  |
+| J4895 | mini | claimed | claudecode | 2026-12-05T20:06Z | review · Verify condition for J4860 |  |
 | J4896 | mini | claimed | gemini | 2026-12-05T18:25Z | studio · First-day check at 48 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J4897 | mini | open (after J4896) | – | – | review · `gemini-argon` · Retention autopsy (48h): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 
