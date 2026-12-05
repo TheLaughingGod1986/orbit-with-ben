@@ -456795,9 +456795,14 @@
           "at": "2026-12-05T20:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Publish completed J4907 Chief ruling through Claude Code",
+      "remaining_action": "Reading the ruling branch diff for private details",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishing the recorded review of the Franklin Short repairs",
@@ -456806,8 +456811,11 @@
         "of": 3,
         "at": "2026-12-05T20:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read branch diff for privacy",
+          "Push branch and open PR",
+          "Record PR and tell Chief"
+        ]
       }
     }
   ],
