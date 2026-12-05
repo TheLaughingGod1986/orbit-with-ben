@@ -447621,10 +447621,10 @@
       "stage": "picture",
       "after": "J4806",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T03:22Z",
+      "eta": "2026-12-05T05:22Z",
       "created_by": "codex",
       "created_at": "2026-12-05T03:20Z",
       "result": "",
@@ -447633,6 +447633,11 @@
           "at": "2026-12-05T03:20Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-05T03:22Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Test the repaired controls and report independent findings",
@@ -447640,7 +447645,15 @@
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
-      "plain": "Independently check the repaired free image controls for anesthesia"
+      "plain": "Independently check the repaired free image controls for anesthesia",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T03:22Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4816",
