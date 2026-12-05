@@ -451762,9 +451762,14 @@
           "at": "2026-12-05T14:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T14:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed after Chief FIX fa85f5cbe0 (on main as jobs/reviews/J4857/REVIEW.md)"
         }
       ],
-      "remaining_action": "Publish the reviewed ruling, finish the missing audit evidence and return for acceptance",
+      "remaining_action": "Fetch the five missing retention curves and fix cohort.json",
       "due": "2026-12-06T14:00:00Z",
       "kind": "review",
       "plain": "Finish the missing evidence and correct the weekly Orbit growth report",
@@ -451787,11 +451792,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-05T14:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fetch all 8 curves + fix cohort",
+          "Fix grades and arithmetic",
+          "Exact-cut fields for 8 Shorts",
+          "Rankings + prior-audit compare",
+          "Canonical launch notes",
+          "Revise PR 1730 and return"
+        ],
+        "note": "Claimed after Chief FIX fa85f5cbe0 (on main as jobs/reviews/J4857/REVIEW.md)"
       }
     },
     {
