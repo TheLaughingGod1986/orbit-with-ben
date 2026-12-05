@@ -1,5 +1,5 @@
 {
-  "next_id": 4823,
+  "next_id": 4824,
   "jobs": [
     {
       "id": "J0001",
@@ -432637,6 +432637,11 @@
           "at": "2026-12-05T01:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T06:45:00Z"
+        },
+        {
+          "at": "2026-12-05T06:51Z",
+          "by": "relay",
+          "what": "condition verification queued: J4823"
         }
       ],
       "remaining_action": "Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
@@ -432664,10 +432669,11 @@
       "hold": {
         "type": "input",
         "condition": "J4796 check 5 Dec 01:10Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: HOS PR 908 merged (J4658 PASS) but J4659 guarded apply is blocked (next check 06:30Z) on repair PR 916 (head faf8f708), still OPEN and unmerged; HOS main 77fc742d. (2) J4654 blocked at 0/3 since 00:06Z: Flow CDP timed out, live zero-credit price unverified, four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval exists. J4679 (re-pin pilot approval after PR 908) is still open. J4640 stays behind J4639.",
-        "check_at": "2026-12-05T06:45:00Z",
+        "check_at": "2026-12-05T07:51:33+00:00",
         "last_recheck": "J4796",
         "checked_at": "2026-12-05T01:04:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4823"
       }
     },
     {
@@ -448321,6 +448327,37 @@
         ],
         "note": "Committed analytics on gemini/J4822-foh-channel-totals-2026-12-05 (427739ffa6), 22/22 vitest tests passed, opened PR #17"
       }
+    },
+    {
+      "id": "J4823",
+      "title": "Verify condition for J4639",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4639: J4796 check 5 Dec 01:10Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: HOS PR 908 merged (J4658 PASS) but J4659 guarded apply is blocked (next check 06:30Z) on repair PR 916 (head faf8f708), still OPEN and unmerged; HOS main 77fc742d. (2) J4654 blocked at 0/3 since 00:06Z: Flow CDP timed out, live zero-credit price unverified, four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval exists. J4679 (re-pin pilot approval after PR 908) is still open. J4640 stays behind J4639.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T06:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T06:51Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
+      "kind": "review",
+      "recheck_of": "J4639",
+      "due": "2026-12-05T07:51:33+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
