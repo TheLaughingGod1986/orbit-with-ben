@@ -448637,9 +448637,14 @@
           "at": "2026-12-05T08:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T08:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Elected Chief to close J4581 (cleanup already complete)",
+      "remaining_action": "Checking that Ben's Chrome board link was used and the file is gone",
       "kind": "review",
       "recheck_of": "J4581",
       "due": "2026-12-03T15:07:47+00:00",
@@ -448657,8 +448662,11 @@
         "of": 3,
         "at": "2026-12-05T08:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read job and evidence",
+          "Check the link was used and file gone",
+          "Reopen or re-park and close"
+        ]
       }
     }
   ],
