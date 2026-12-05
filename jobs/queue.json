@@ -1,5 +1,5 @@
 {
-  "next_id": 4828,
+  "next_id": 4829,
   "jobs": [
     {
       "id": "J0001",
@@ -436407,6 +436407,11 @@
           "at": "2026-12-04T22:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T08:30:00Z"
+        },
+        {
+          "at": "2026-12-05T08:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J4828"
         }
       ],
       "remaining_action": "Await J4696 independent evidence and J4689 decision before any code acceptance",
@@ -436433,10 +436438,11 @@
       "hold": {
         "type": "input",
         "condition": "Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, head unchanged, 0 reviews/comments, no ruling file or commit on HOS main or OWB as of 2026-12-04 22:40Z; Claude Chief out of usage until 07:50Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.",
-        "check_at": "2026-12-05T08:30:00Z",
+        "check_at": "2026-12-05T09:33:01+00:00",
         "last_recheck": "J4789",
         "checked_at": "2026-12-04T22:32:36+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4828"
       },
       "escalated_at": "2026-12-04T02:09Z"
     },
@@ -448750,6 +448756,37 @@
         "OWB:028",
         "OWB:032"
       ]
+    },
+    {
+      "id": "J4828",
+      "title": "Verify condition for J4682",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4682: Evidence part met: J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) both done. Still unmet: no elected non-producer Chief has recorded the protected decision accepting HOS PR 916 faf8f708 (PR open, head unchanged, 0 reviews/comments, no ruling file or commit on HOS main or OWB as of 2026-12-04 22:40Z; Claude Chief out of usage until 07:50Z). Separate deployment ruling and J4659 application gates still apply. Other holds unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4682 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T08:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T08:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J4696 independent evidence and J4689 decision before any code acceptance",
+      "kind": "review",
+      "recheck_of": "J4682",
+      "due": "2026-12-04T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
