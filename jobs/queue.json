@@ -446742,10 +446742,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-05T02:34Z",
-      "eta": "2026-12-05T04:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
       "result": "",
@@ -446769,6 +446769,11 @@
           "at": "2026-12-05T02:36Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Read-only CDP probe done (zero clicks). Causes: fast path skips x1 and accepts crop_landscape; aspect is an 'Aspect ratio: 16:9' menu trigger not a selected item; ULTRA only shows with Account overlay open; new Low/Medium/High quality radios not in schema. Spec: ~/_desk/J4806/FINDINGS.md"
+        },
+        {
+          "at": "2026-12-05T02:37Z",
+          "by": "claudecode",
+          "what": "released: Clean stop at 2/5 before the 25-min kill. Read-only probe done, zero clicks/Create/spend. No code changed yet. Full repair spec with live markup, root causes, fix design and test list: ~/_desk/J4806/FINDINGS.md (dom_idle.json there is local-only, has account name). Next: patch _flow_still_v01.select_image_16x9 + STILL_EVIDENCE_JS/two-step Ultra in a worktree, mocked tests, PR."
         }
       ],
       "remaining_action": "Repair x1/16:9 set+readback, aspect-trigger reader and two-step Ultra evidence; add tests; PRs",
