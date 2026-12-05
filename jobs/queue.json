@@ -453154,13 +453154,13 @@
       "stage": "",
       "after": "J4869",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-05T16:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T15:44Z",
-      "result": "parked for Chief: reviewer independence. claudecode authored both drafts under review (v01 J4867 PR #1735 a68251bf30; v02 J4868 PR #1738 44c6866e99), so it cannot give the independent lock the J4867 REVIEW.md asks for. Please reroute J4870 to claude (back 17:50Z), or to codex/cursor. Inputs are ready: Gemini facts J4869 PR #1739 acf6c93f4f (0 hard VO errors, 10 flags). No review work done; due 8 Dec 18:00Z unchanged.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T15:44Z",
@@ -453186,6 +453186,11 @@
           "at": "2026-12-05T16:05Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: reviewer independence. claudecode authored both drafts under review (v01 J4867 PR #1735 a68251bf30; v02 J4868 PR #1738 44c6866e99), so it cannot give the independent lock the J4867 REVIEW.md asks for. Please reroute J4870 to claude (back 17:50Z), or to codex/cursor. Inputs are ready: Gemini facts J4869 PR #1739 acf6c93f4f (0 hard VO errors, 10 flags). No review work done; due 8 Dec 18:00Z unchanged."
+        },
+        {
+          "at": "2026-12-05T16:23Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief taking independent review; Codex authored neither draft. Original J4867 stays held."
         }
       ],
       "remaining_action": "Chief to reroute the lock review to a reviewer that did not write the draft",
@@ -453199,18 +453204,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 2,
-        "at": "2026-12-05T16:05Z",
-        "by": "claudecode",
-        "plan": [
-          "Check reviewer independence",
-          "Lock review (by a non-author reviewer)"
-        ],
-        "note": "claudecode wrote v01 (J4867, PR #1735) and v02 (J4868, PR #1738); inputs ready: Gemini facts PR #1739 acf6c93f4f"
-      }
+      "open_claim": true
     },
     {
       "id": "J4871",
