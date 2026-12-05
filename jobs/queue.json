@@ -446964,13 +446964,13 @@
       "stage": "picture",
       "after": "J4806",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T03:20Z",
-      "eta": "2026-12-05T05:20Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T02:34Z",
-      "result": "",
+      "result": "Waiting for: J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Ruling: delegate technical checks now; no producer self-approval. Final decision remains with a non-producer elected Chief or valid job delegate after that evidence; no merge or production release yet.",
       "history": [
         {
           "at": "2026-12-05T02:34Z",
@@ -447021,9 +447021,19 @@
           "at": "2026-12-05T03:20Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read repair diff, provenance, prior ruling and PR checks. Codex authored candidate; independent tests are delegated, not claimed complete."
+        },
+        {
+          "at": "2026-12-05T03:20Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Ruling: delegate technical checks now; no producer self-approval. Final decision remains with a non-producer elected Chief or valid job delegate after that evidence; no merge or production release yet."
+        },
+        {
+          "at": "2026-12-05T03:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T04:00:00Z"
         }
       ],
-      "remaining_action": "Obtain independent Gemini findings before a non-producer Chief decides",
+      "remaining_action": "Waiting for independent checks of the repaired image controls",
       "due": "2026-12-05T08:00:00Z",
       "kind": "chief",
       "plain": "Check the repaired free image controls before anesthesia pictures resume",
@@ -447041,6 +447051,11 @@
           "Record ruling and update production hold"
         ],
         "note": "Read repair diff, provenance, prior ruling and PR checks. Codex authored candidate; independent tests are delegated, not"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Ruling: delegate technical checks now; no producer self-approval. Final decision remains with a non-producer elected Chief or valid job delegate after that evidence; no merge or production release yet.",
+        "check_at": "2026-12-05T04:00:00Z"
       }
     },
     {
