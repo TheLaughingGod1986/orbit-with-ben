@@ -449976,9 +449976,14 @@
           "at": "2026-12-05T10:15Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:18Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to close J4627 as superseded (PR 277 merged, J4585 done)",
+      "remaining_action": "Inspecting J4627 history, related jobs, and ww2 PR #277 live GitHub state",
       "kind": "review",
       "recheck_of": "J4627",
       "due": "2026-12-05T11:07:03+00:00",
@@ -449992,12 +449997,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T10:15Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-05T10:18Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4627 & PR 277",
+          "Verify condition & gates",
+          "Update J4627 state",
+          "Finish J4840 & report"
+        ]
       }
     },
     {
