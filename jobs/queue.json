@@ -1,5 +1,5 @@
 {
-  "next_id": 4901,
+  "next_id": 4902,
   "jobs": [
     {
       "id": "J0001",
@@ -433025,6 +433025,11 @@
           "at": "2026-12-05T06:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T18:45:00Z"
+        },
+        {
+          "at": "2026-12-05T18:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J4901"
         }
       ],
       "remaining_action": "Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
@@ -433052,10 +433057,11 @@
       "hold": {
         "type": "input",
         "condition": "J4823 check 5 Dec 07:00Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: J4659 guarded apply still blocked (next check 18:30Z); repair PR 916 (head faf8f708) OPEN, unmerged, checks green; HOS main 1918a918. (2) J4654 still blocked: PR 927 (merged 02:33Z) records HOLD before Create on still-guard refusal (x2 selected, aspect evidence empty, Ultra false); reviewed adapter repair needed; four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639.",
-        "check_at": "2026-12-05T18:45:00Z",
+        "check_at": "2026-12-05T19:45:15+00:00",
         "last_recheck": "J4823",
         "checked_at": "2026-12-05T06:52:49+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4901"
       }
     },
     {
@@ -455846,6 +455852,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4901",
+      "title": "Verify condition for J4639",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4639: J4823 check 5 Dec 07:00Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: J4659 guarded apply still blocked (next check 18:30Z); repair PR 916 (head faf8f708) OPEN, unmerged, checks green; HOS main 1918a918. (2) J4654 still blocked: PR 927 (merged 02:33Z) records HOLD before Create on still-guard refusal (x2 selected, aspect evidence empty, Ultra false); reviewed adapter repair needed; four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T18:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T18:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
+      "kind": "review",
+      "recheck_of": "J4639",
+      "due": "2026-12-05T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
