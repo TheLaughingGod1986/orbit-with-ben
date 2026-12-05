@@ -446860,16 +446860,21 @@
           "at": "2026-12-05T02:58Z",
           "by": "codex",
           "what": "step 2 of 4 done: Removed landscape fast path; exact dropdown and x1 must read back. Account and Settings are read together without copying older entitlement. Six focused regressions and 55 existing runner tests pass."
+        },
+        {
+          "at": "2026-12-05T02:59Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: 75 focused, existing runner and boundary regressions pass. Offline browser proves x2 correction with zero Create and blocked network. Live probe reads account, Ultra, exact 16:9 and zero price together and correctly refuses x2. No core files changed."
         }
       ],
-      "remaining_action": "Running regression checks and privacy review for the repaired still adapter",
+      "remaining_action": "Preparing the exact repair commit and independent review handoff",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-05T02:58Z",
+        "at": "2026-12-05T02:59Z",
         "by": "codex",
         "plan": [
           "Inspect preflight and guards",
@@ -446877,7 +446882,7 @@
           "Run regression checks and sync",
           "Publish for independent review"
         ],
-        "note": "Removed landscape fast path; exact dropdown and x1 must read back. Account and Settings are read together without copyin"
+        "note": "75 focused, existing runner and boundary regressions pass. Offline browser proves x2 correction with zero Create and blo"
       },
       "taskKeys": [
         "HOS:011"
