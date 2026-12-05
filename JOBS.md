@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4890 | mini | open | – | – | studio · First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) |  |
 | J4891 | mini | open | – | – | studio · First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) |  |
-| J4892 | mini | open | – | – | review · Verify condition for J4847 |  |
+| J4892 | mini | claimed | claudecode | 2026-12-05T19:33Z | review · Verify condition for J4847 |  |
 
 Recently finished:
 
