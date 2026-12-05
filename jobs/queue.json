@@ -433873,9 +433873,14 @@
           "at": "2026-12-05T02:34Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
+        },
+        {
+          "at": "2026-12-05T03:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
         }
       ],
-      "remaining_action": "Waiting for the free image controls to be repaired and independently checked",
+      "remaining_action": "Waiting for independent review and merge of the repaired free image controls",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -433896,7 +433901,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J4804 Chief ruling: HOS PR 927 merged 1918a918dc8bc1f5f9ac12e850f668d50ca02173 as failed-preflight evidence only. Zero stills delivered. Wait for J4806 guarded adapter repair and J4807 independent review plus merge at exact checked commits; J4807 then reopens J4654 for its original four free stills. No guard waiver, no image KEEP, no video release. J4639 reference review and other holds unchanged.",
+        "condition": "Repair candidate is HOS PR 928 head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. J4807 remains required before merge/reopen: Codex produced repair and cannot approve it; claudecode contributed design. Independent Gemini under valid Chief delegation or a non-producer elected Chief must review exact head. Direct reroute refused by authority guard; no bypass. Four stills unmade; J4639 reference review and all other holds unchanged.",
         "check_at": "2026-12-05T08:20:09Z"
       }
     },
