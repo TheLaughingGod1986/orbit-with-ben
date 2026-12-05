@@ -1,5 +1,5 @@
 {
-  "next_id": 4889,
+  "next_id": 4890,
   "jobs": [
     {
       "id": "J0001",
@@ -414875,13 +414875,13 @@
       "stage": "upload",
       "after": "J3927",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T23:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T17:29Z",
-      "result": "Chief ruling 4 Dec (claude): ww2 PR #302 merged; nothing to change on the live video; held to the 120 h read (Sat 5 Dec 17:05Z), then the 7-day read (Mon 7 Dec, J4101).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T17:29Z",
@@ -414972,37 +414972,20 @@
           "at": "2026-12-05T17:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T17:18:00Z"
+        },
+        {
+          "at": "2026-12-05T17:21Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-05T17:18:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Take the five-day read of the torpedo film, then decide under Rule 8",
       "kind": "studio",
       "plain": "Check whether the torpedo film is reaching new viewers after three days",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-04T00:10Z",
-        "by": "gemini",
-        "plan": [
-          "Verify dated 48h import & J4538/J4539",
-          "Read-only 72h Studio & Data API read",
-          "Write 72h report & status.json PR",
-          "Park for Chief & post thread report"
-        ],
-        "note": "Read-only 72h API + Studio read, dated import check, J4538/J4539 coordination, and WW2 PR #302 complete; parking for Chi"
-      },
       "taskKeys": [
         "WW2:004"
       ],
-      "escalated_at": "2026-12-04T01:27Z",
-      "hold": {
-        "type": "date",
-        "condition": "J4887 verified at 17:16Z: the 120 h point (Sat 5 Dec 17:05Z) has passed and ww2 main dc991ad holds no 120 h read of 54sAav3iMQw yet. Chief ruling (claude, 4 Dec, ww2 PR #302) held this job only to that time; no spend, live change or Ben gate. On release: take the read-only 120 h Studio/Data API read and apply Rule 8; title, running test and Private Short untouched; 7-day read stays with J4101 (Mon 7 Dec 17:05Z).",
-        "check_at": "2026-12-05T17:18:00Z",
-        "release": "auto",
-        "last_recheck": "J4887",
-        "checked_at": "2026-12-05T17:16:54+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-04T01:27Z"
     },
     {
       "id": "J4453",
@@ -434283,6 +434266,11 @@
           "at": "2026-12-05T09:18Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T13:20:00Z"
+        },
+        {
+          "at": "2026-12-05T17:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J4889"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -434307,10 +434295,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J4833, 05 Dec 09:20Z, re-verified on GitHub). J4815 advisory FIX done (review PR 929, 3 blocking defects). Still unmet: J4807 still blocked with no non-producer Chief reopen or ruling; HOS PR 928 still OPEN and unmerged at 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (no revised head since 03:00Z). Four free stills still unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.",
-        "check_at": "2026-12-05T13:20:00Z",
+        "check_at": "2026-12-05T18:21:04+00:00",
         "last_recheck": "J4833",
         "checked_at": "2026-12-05T09:18:49+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4889"
       }
     },
     {
@@ -454667,6 +454656,37 @@
           "Re-park or reopen J4883"
         ]
       }
+    },
+    {
+      "id": "J4889",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: NOT MET (J4833, 05 Dec 09:20Z, re-verified on GitHub). J4815 advisory FIX done (review PR 929, 3 blocking defects). Still unmet: J4807 still blocked with no non-producer Chief reopen or ruling; HOS PR 928 still OPEN and unmerged at 17b277af6dbf00fea3d12b96bfa35a71fea386e5 (no revised head since 03:00Z). Four free stills still unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T17:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T17:21Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for independent repair review and merge before making four free pictures",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
