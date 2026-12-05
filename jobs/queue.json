@@ -456025,10 +456025,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-05T19:50Z",
+      "eta": "2026-12-05T20:50Z",
       "created_by": "claude",
       "created_at": "2026-12-05T19:45Z",
       "result": "",
@@ -456037,11 +456037,24 @@
           "at": "2026-12-05T19:45Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T19:50Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake",
       "due": "2026-12-07T18:00:00Z",
-      "kind": "vo"
+      "kind": "vo",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T19:50Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4904",
