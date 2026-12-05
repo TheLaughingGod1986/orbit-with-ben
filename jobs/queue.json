@@ -456370,10 +456370,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T21:04Z",
+      "eta": "2026-12-05T23:04Z",
       "created_by": "codex",
       "created_at": "2026-12-05T19:54Z",
       "result": "",
@@ -456382,6 +456382,11 @@
           "at": "2026-12-05T19:54Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-05T21:04Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy",
@@ -456390,7 +456395,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "plain": "Listen to the revised Hubble narration and explain what still needs fixing"
+      "plain": "Listen to the revised Hubble narration and explain what still needs fixing",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T21:04Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4907",
