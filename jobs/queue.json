@@ -456757,9 +456757,14 @@
           "at": "2026-12-05T20:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T20:53Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "HOS 008: correct candidate title windows and diagnose Marly word failure",
+      "remaining_action": "Listening to original locked Marly stem and J4907 v04 VO around Marly (~5.98 s) and inspecting PR 937/935 builders",
       "kind": "assembly",
       "required_capabilities": [
         "audio_input"
@@ -456767,12 +456772,21 @@
       "plain": "Correcting two Franklin Short titles and checking the spoken place name",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T20:51Z",
+        "of": 6,
+        "at": "2026-12-05T20:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Listen to Marly v04 and locked VO stem",
+          "Inspect PR 937/935 builders and title/caption timing",
+          "Build Bells v04 and Marly v05 candidates on MiniWork",
+          "Run all unmodified exact-file gates and hash checks",
+          "Inspect warnings, sheets and audio; archive to NAS",
+          "Open evidence PR to main and post HOS desk report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4912",
