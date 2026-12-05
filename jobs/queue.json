@@ -455590,13 +455590,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T18:31Z",
-      "eta": "2026-12-05T20:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T18:31Z",
-      "result": "",
+      "result": "J4659 kept on hold (rechecked 6 Dec 07:00Z). PR 916 is merged and approved, and the canonical 009/010 readers now pass. The deployment inventory still REFUSES: 377 stale or incompatible copies and one missing worktree root (J3763_hos_wt). No job is queued for the Chief deployment ruling. Account and spend untouched.",
       "history": [
         {
           "at": "2026-12-05T18:31Z",
@@ -455622,6 +455622,11 @@
           "at": "2026-12-05T18:36Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Inventory on main 18:40Z: require_compatible REFUSED, 377 blocking rows, missing root J3763_hos_wt; canonical 009/010 now pass"
+        },
+        {
+          "at": "2026-12-05T18:37Z",
+          "by": "claudecode",
+          "what": "done: J4659 kept on hold (rechecked 6 Dec 07:00Z). PR 916 is merged and approved, and the canonical 009/010 readers now pass. The deployment inventory still REFUSES: 377 stale or incompatible copies and one missing worktree root (J3763_hos_wt). No job is queued for the Chief deployment ruling. Account and spend untouched."
         }
       ],
       "remaining_action": "Record J4659 hold result and report",
