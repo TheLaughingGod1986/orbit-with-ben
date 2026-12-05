@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4795 | mini | blocked | gemini | – | 012 vo · qa · WW2:012 Liberty Ships v03 VO: independent direct audio_input listening review | J4794; ww2-channel PR #316; liberty_vo_v03.wav 775ad525 |
-| J4803 | mini | claimed | gemini | 2026-12-05T03:18Z | 003 upload · studio · WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit |  |
+| J4803 | mini | blocked | gemini | – | 003 upload · studio · WW2: Studio read of all five live FOH longs (to date + last 7 days, by traffic source) for the Sun 7 Dec audit |  |
 | J4805 | any | claimed | codex | 2026-12-05T03:47Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4806 | mini | open | – | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
 | J4807 | any | open (after J4806) | – | – | 011 picture · chief · HOS 011: Independently review guarded still adapter repair | J4804 |
