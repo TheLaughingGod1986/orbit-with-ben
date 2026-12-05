@@ -446736,20 +446736,34 @@
           "at": "2026-12-05T02:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Read J4654 preflight and guard code: still reader only sees aria-selected items; 16:9 is a dropdown trigger; ULTRA only in account overlay"
         }
       ],
-      "remaining_action": "Repair and test the guarded still controls without generating images",
+      "remaining_action": "Probing live Flow settings markup read-only",
       "due": "2026-12-05T08:00:00Z",
       "kind": "assembly",
       "plain": "Repair the free image controls for the anesthesia start frames",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T02:34Z",
+        "of": 5,
+        "at": "2026-12-05T02:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read preflight and adapter",
+          "Read-only probe of live Flow settings markup",
+          "Repair x1/16:9 set+readback and evidence reader",
+          "Regression tests (dropdown, x2, missing evidence, paid, wrong account)",
+          "PRs with hashes to J4807 review"
+        ],
+        "note": "Read J4654 preflight and guard code: still reader only sees aria-selected items; 16:9 is a dropdown trigger; ULTRA only "
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4807",
