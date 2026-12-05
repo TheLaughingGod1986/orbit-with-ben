@@ -447042,6 +447042,11 @@
           "at": "2026-12-05T03:21Z",
           "by": "relay",
           "what": "condition verification queued: J4816"
+        },
+        {
+          "at": "2026-12-05T03:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T04:30:00Z"
         }
       ],
       "remaining_action": "Waiting for independent checks of the repaired image controls",
@@ -447064,10 +447069,12 @@
         "note": "Read repair diff, provenance, prior ruling and PR checks. Codex authored candidate; independent tests are delegated, not"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Ruling: delegate technical checks now; no producer self-approval. Final decision remains with a non-producer elected Chief or valid job delegate after that evidence; no merge or production release yet.",
-        "check_at": "2026-12-05T04:21:40+00:00",
-        "recheck_task": "J4816"
+        "type": "input",
+        "condition": "J4815 must deliver independent Gemini technical findings for HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5. At 03:23Z J4815 was claimed by gemini (03:22Z) with no result, report or PR yet. Final decision stays with a non-producer elected Chief or valid delegate; no merge or release.",
+        "check_at": "2026-12-05T04:30:00Z",
+        "last_recheck": "J4816",
+        "checked_at": "2026-12-05T03:23:05+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
