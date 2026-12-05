@@ -453738,9 +453738,14 @@
           "at": "2026-12-05T16:46Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: PR #1745 ready for review/merge; Packaging Panel owb-j4876-weekly-2026-12-05 (J4880-J4883) queued; needs Chief exact-file PASS on T053 (ziKBPJ6FY0U sha256 de0266c3afc1), T054 (m09jUdwC5hk sha256 50b68d1f39aa), T055 (Yk1tLh23rko sha256 e7df56a9994c) and explicit finished-test successor authorization over T039/T037/T025 before Studio arming"
+        },
+        {
+          "at": "2026-12-05T17:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief PR #1745 review, Packaging Panel J4880-J4883, exact-file PASS on T053-T055, and finished-test successor authorization",
+      "remaining_action": "Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
       "kind": "thumb",
       "backlog": "owb-weekly-thumb-audit",
       "progress": {
@@ -453761,7 +453766,12 @@
       "taskKeys": [
         "OWB:004",
         "OWB:007"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded in review PR #1748 (38b818d44a). J4885 must complete corrected T053-T055 files and audit evidence after J4883 panel synthesis, with non-producer acceptance recorded. All v01 files denied exact-file PASS; PR #1745 stays unmerged; no successor tests authorized.",
+        "check_at": "2026-12-06T17:00:00Z"
+      }
     },
     {
       "id": "J4877",
