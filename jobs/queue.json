@@ -452454,13 +452454,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-05T15:19Z",
-      "eta": "2026-12-05T17:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T15:07Z",
-      "result": "",
+      "result": "parked for Chief: Independent non-producer audio_input listening complete on SHA-256-verified stuka_vo_v02 (cfb483c0… / 05f90068…). All 8/8 MEDIA_MANIFEST_v02.json hashes and all 3 unchanged PCM ranges verified byte-for-byte against J4839-reviewed v01. Directly heard review_stressed_skin_v02.mp3 (debed30c…, 90.447-106.1165 s) and review_ordnance_v02.mp3 (1ae4bf91…, 1339.9185-1371.092188 s) plus 10 derived WAV word/seam clips (1.0x/0.60x/0.50x). Both spots CLEAN: Ch1 stressed-skin (100.54-101.38 s) has crisp /t/ release, Ch6 ordnance (1360.32-1360.84 s) is cleanly two-syllable /ˈɔːdnəns/, both sentences complete/verbatim, delivery/timbre match cleanly, and all 4 splice seams have zero clicks/pops/clipping. WW2 PR #328 (commit 730da90, LISTENING_REVIEW_v02.md/.json), cross-linked on PR #327, studio thread #7440426768. Recommend KEEP stuka_vo_v02; no VO PASS, merge, or spend performed by worker. Note J4860 producer is codex; non-producer Chief to issue KEEP/VO PASS, merge PR #327 and PR #328, and close J4860/J4865/J4866.",
       "history": [
         {
           "at": "2026-12-05T15:07Z",
@@ -452486,6 +452486,11 @@
           "at": "2026-12-05T15:26Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened WW2 PR #328 (730da90, LISTENING_REVIEW_v02.md/.json), cross-linked on PR #327 (#7440426518), posted studio thread report #7440426768; parking for Chief"
+        },
+        {
+          "at": "2026-12-05T15:26Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Independent non-producer audio_input listening complete on SHA-256-verified stuka_vo_v02 (cfb483c0… / 05f90068…). All 8/8 MEDIA_MANIFEST_v02.json hashes and all 3 unchanged PCM ranges verified byte-for-byte against J4839-reviewed v01. Directly heard review_stressed_skin_v02.mp3 (debed30c…, 90.447-106.1165 s) and review_ordnance_v02.mp3 (1ae4bf91…, 1339.9185-1371.092188 s) plus 10 derived WAV word/seam clips (1.0x/0.60x/0.50x). Both spots CLEAN: Ch1 stressed-skin (100.54-101.38 s) has crisp /t/ release, Ch6 ordnance (1360.32-1360.84 s) is cleanly two-syllable /ˈɔːdnəns/, both sentences complete/verbatim, delivery/timbre match cleanly, and all 4 splice seams have zero clicks/pops/clipping. WW2 PR #328 (commit 730da90, LISTENING_REVIEW_v02.md/.json), cross-linked on PR #327, studio thread #7440426768. Recommend KEEP stuka_vo_v02; no VO PASS, merge, or spend performed by worker. Note J4860 producer is codex; non-producer Chief to issue KEEP/VO PASS, merge PR #327 and PR #328, and close J4860/J4865/J4866."
         }
       ],
       "remaining_action": "Waiting on non-producer Chief KEEP/VO PASS ruling and merges of WW2 PRs #327 and #328",
