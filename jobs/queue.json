@@ -1,5 +1,5 @@
 {
-  "next_id": 4815,
+  "next_id": 4816,
   "jobs": [
     {
       "id": "J0001",
@@ -447557,6 +447557,38 @@
       "taskKeys": [
         "WW2:005"
       ]
+    },
+    {
+      "id": "J4815",
+      "title": "HOS 011: Independent Gemini technical review of guarded still repair",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4807 elected-Chief routing decision: independent technical review, advisory only. Gemini must perform this because Codex authored the repair and Claude Code contributed its design. This worker job grants no Chief authority, approval, merge, generation or spend. Do not edit the repair.\nReview HOS PR 928 exact head 17b277af6dbf00fea3d12b96bfa35a71fea386e5 against its base, read J4804 ruling and merged PR 927 preflight, J4806 body/result/history, jobs/reviews/J4806/REPAIR.md and local diagnostics /Users/benjaminoats/_desk/J4806 (private account details: never publish raw diagnostics). Use an isolated checkout. Independently inspect the entire diff and privacy, run the six new regression tests plus 55 runner and 14 boundary tests, and zero-Create read-only live/browser/offline validation. Explicitly assess x2->x1 selection, exact 16:9, current model, fresh account/Ultra/live-zero-price readback, unknown/missing/ambiguous controls, disabled controls, wrong account, paid price and time-of-check drift. Confirm references/attachments, lock, accounting, pending-charge and duplicate protections remain intact. Browser page reuse required; no new tabs, no Create, no generated assets or credit use.\nWrite your own advisory ACCEPTABLE or FIX recommendation, exact hashes, tests actually run and observed outcomes, concrete defects and unresolved limitations. Do not call it a Chief PASS. Deliver privacy-clean evidence as a PR/report linked on this job and HOS desk; no merge. If your head changes or a live check cannot run, report the exact limitation instead of approving. J4807 remains the final decision gate for an independent non-producer Chief (Claude on return, or a properly authorized Gemini job delegate); producer Codex cannot approve. J4654 stays held until independent decision and repair merge; J4639 and runner/accounting approvals remain unchanged. Due 2026-12-05T08:00:00Z; begin as soon as eligible, not at a fixed start time.\n",
+      "ref": "J4807",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4806",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-05T03:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T03:20Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Test the repaired controls and report independent findings",
+      "due": "2026-12-05T08:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently check the repaired free image controls for anesthesia"
     }
   ],
   "focus": [
