@@ -432642,6 +432642,11 @@
           "at": "2026-12-05T06:51Z",
           "by": "relay",
           "what": "condition verification queued: J4823"
+        },
+        {
+          "at": "2026-12-05T06:52Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T18:45:00Z"
         }
       ],
       "remaining_action": "Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
@@ -432668,12 +432673,11 @@
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
         "type": "input",
-        "condition": "J4796 check 5 Dec 01:10Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: HOS PR 908 merged (J4658 PASS) but J4659 guarded apply is blocked (next check 06:30Z) on repair PR 916 (head faf8f708), still OPEN and unmerged; HOS main 77fc742d. (2) J4654 blocked at 0/3 since 00:06Z: Flow CDP timed out, live zero-credit price unverified, four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval exists. J4679 (re-pin pilot approval after PR 908) is still open. J4640 stays behind J4639.",
-        "check_at": "2026-12-05T07:51:33+00:00",
-        "last_recheck": "J4796",
-        "checked_at": "2026-12-05T01:04:19+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4823"
+        "condition": "J4823 check 5 Dec 07:00Z, both holds still unmet. (1) Shared ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: J4659 guarded apply still blocked (next check 18:30Z); repair PR 916 (head faf8f708) OPEN, unmerged, checks green; HOS main 1918a918. (2) J4654 still blocked: PR 927 (merged 02:33Z) records HOLD before Create on still-guard refusal (x2 selected, aspect evidence empty, Ultra false); reviewed adapter repair needed; four pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639.",
+        "check_at": "2026-12-05T18:45:00Z",
+        "last_recheck": "J4823",
+        "checked_at": "2026-12-05T06:52:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
