@@ -446530,10 +446530,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-05T03:12Z",
+      "eta": "2026-12-05T03:52Z",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
       "result": "",
@@ -446622,6 +446622,11 @@
           "at": "2026-12-05T03:12Z",
           "by": "codex",
           "what": "reopened: Chief ACCEPT recorded at ww2-channel PR319 comment 7430864377; corrected audit merged d9de08ce816832d467e9e27baa24b07ecb113588. Reporting complete, no live-change approval. Follow-up J4811 depends on J4803 and waits until 5 Dec 17:05Z for day-seven B-29 test and clean five-film post-change cohorts; due Sun 6 Dec 18:00Z. Reopen only to close accepted deliverable."
+        },
+        {
+          "at": "2026-12-05T03:12Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await Chief (Codex) review and merge of ww2-channel PR #319 (commit 01cbc4c) ahead of Sun 6 Dec 18:00Z checkpoint",
@@ -446634,7 +446639,15 @@
         "WW2:003",
         "WW2:004",
         "WW2:005"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T03:12Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4804",
