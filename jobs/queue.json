@@ -451208,17 +451208,22 @@
           "at": "2026-12-05T13:09Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4852 on Mini; ports 9222, 9223, 9224, 9460 listening"
+        },
+        {
+          "at": "2026-12-05T13:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified HOS channel ID UCXp7HkBIl1LgaznXuZHJyRg live on Mini CDP ports 9224 and 9460 (no login needed)"
         }
       ],
-      "remaining_action": "Inspecting Mini CDP ports and existing HOS launch analytics schema",
+      "remaining_action": "Reading Content rows and Moon Short OhdDVA9kWBk Details and Analytics Reach (Since published)",
       "due": "2026-12-05T15:00:00Z",
       "kind": "studio",
       "plain": "Check the Moon Short settings and reach using the Mini’s History of Science account",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T13:09Z",
+        "at": "2026-12-05T13:11Z",
         "by": "gemini",
         "plan": [
           "Verify HOS channel on Mini CDP",
@@ -451227,7 +451232,7 @@
           "Save findings to launch JSON & commit",
           "Post report to thread & HOS desk"
         ],
-        "note": "Claimed J4852 on Mini; ports 9222, 9223, 9224, 9460 listening"
+        "note": "Verified HOS channel ID UCXp7HkBIl1LgaznXuZHJyRg live on Mini CDP ports 9224 and 9460 (no login needed)"
       },
       "taskKeys": [
         "HOS:009"
