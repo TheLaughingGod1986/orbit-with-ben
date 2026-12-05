@@ -452532,6 +452532,11 @@
           "at": "2026-12-05T18:04Z",
           "by": "relay",
           "what": "condition verification queued: J4895"
+        },
+        {
+          "at": "2026-12-05T18:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-05T21:00:00Z"
         }
       ],
       "remaining_action": "Check the independent listen of the two repaired Stuka sentences before approving narration",
@@ -452554,10 +452559,12 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "WW2 PR 327 merged after J4866 records review. Await J4865 independent non-producer audio review of the two v02 sentences and joins, with hashed listening evidence and elected-Chief acceptance; v02 remains unapproved.",
-        "check_at": "2026-12-05T19:04:32+00:00",
-        "recheck_task": "J4895"
+        "type": "input",
+        "condition": "Elected-Chief acceptance of J4865 independent listening review still missing: WW2 PR #328 (head 730da90, LISTENING_REVIEW_v02) open, unmerged, no reviews; J4865 blocked parked for Chief (KEEP/VO PASS on stuka_vo_v02). PR 327 merged 389787c. v02 remains unapproved.",
+        "check_at": "2026-12-05T21:00:00Z",
+        "last_recheck": "J4895",
+        "checked_at": "2026-12-05T18:07:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
