@@ -446092,16 +446092,21 @@
           "at": "2026-12-05T01:23Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Fresh Data API read at 2026-12-05T01:22:50Z confirmed FY9D-R2ORPo is Private scheduled 2026-12-08T17:00:00Z, exact title/description/tags/captions/playlist matching J4648; zero WW2 Buffer/Facebook mirror for FY9D-R2ORPo."
+        },
+        {
+          "at": "2026-12-05T01:24Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Data API PUT updated FY9D-R2ORPo publishAt 2026-12-08T17:00:00Z -> 2026-12-05T17:00:00Z (privacyStatus=private, containsSyntheticMedia=true); post-delay Data API readback at 2026-12-05T01:24:15Z confirmed Private scheduled 2026-12-05T17:00:00Z."
         }
       ],
-      "remaining_action": "Moving FY9D-R2ORPo publishAt to 2026-12-05T17:00:00Z after verifying live baseline",
+      "remaining_action": "Reloading FY9D-R2ORPo in Studio 9222 and Data API to verify all fields unchanged",
       "due": "2026-12-05T12:00:00Z",
       "kind": "studio",
       "plain": "Move the Higgins Boat film so it goes live today, Saturday, at 5pm, as Ben asked",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-05T01:23Z",
+        "at": "2026-12-05T01:24Z",
         "by": "gemini",
         "plan": [
           "Reload and verify live video state",
@@ -446110,7 +446115,7 @@
           "Update WW2 records, Buffer/UPLOADS, and J4649",
           "Post thread record and finish J4798"
         ],
-        "note": "Fresh Data API read at 2026-12-05T01:22:50Z confirmed FY9D-R2ORPo is Private scheduled 2026-12-08T17:00:00Z, exact title"
+        "note": "Data API PUT updated FY9D-R2ORPo publishAt 2026-12-08T17:00:00Z -> 2026-12-05T17:00:00Z (privacyStatus=private, contains"
       },
       "taskKeys": [
         "WW2:015"
