@@ -449868,9 +449868,14 @@
           "at": "2026-12-05T10:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4839; checking branch codex/j4836-stuka-vo and audio files"
         }
       ],
-      "remaining_action": "WW2 018: independent listening of Stuka narration",
+      "remaining_action": "Probing audio_input capability and verifying VO manifest hashes",
       "due": "2026-12-06T10:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -449887,12 +449892,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T10:11Z",
+        "of": 5,
+        "at": "2026-12-05T10:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Probe audio_input and verify VO hashes",
+          "Read VO report and timed diffs",
+          "Listen to full Stuka narration take",
+          "Check flagged lines and chapter joins",
+          "Write listening report and hand to Chief"
+        ],
+        "note": "Claimed J4839; checking branch codex/j4836-stuka-vo and audio files"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4840",
