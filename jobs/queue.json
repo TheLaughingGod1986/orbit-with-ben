@@ -450514,17 +450514,22 @@
           "at": "2026-12-05T10:57Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Four fields cleaned (row 04 subject+description in both JSONs); catalogue_redact.py wired into harvest_archive.py and prepare_pool.py; 5-test regression check passes; NAS evidence 04_commons.json left unmodified"
+        },
+        {
+          "at": "2026-12-05T10:58Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Pushed 84bd6fd to PR 326; CI check pass (run 47512040707); local pr_checks 12 files privacy clean"
         }
       ],
-      "remaining_action": "Audit all changed files, run the PR checks, push to PR 326 and park for Chief",
+      "remaining_action": "Chief to review revised PR 326",
       "due": "2026-12-10T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Remove an unnecessary address from the Stuka picture records before merging them",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-05T10:57Z",
+        "at": "2026-12-05T10:58Z",
         "by": "claudecode",
         "plan": [
           "Clean the four address fields",
@@ -450532,7 +450537,7 @@
           "Audit all ten files and run PR checks",
           "Push to PR 326 and park for Chief"
         ],
-        "note": "Four fields cleaned (row 04 subject+description in both JSONs); catalogue_redact.py wired into harvest_archive.py and pr"
+        "note": "Pushed 84bd6fd to PR 326; CI check pass (run 47512040707); local pr_checks 12 files privacy clean"
       },
       "taskKeys": [
         "WW2:018"
