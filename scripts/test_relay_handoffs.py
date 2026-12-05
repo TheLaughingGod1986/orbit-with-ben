@@ -123,9 +123,30 @@ class Publish(unittest.TestCase):
         self.assertEqual(added, ["J0001"])
         argv = run.call_args.args
         self.assertEqual(argv[argv.index("--for") + 1], "claudecode")
+        self.assertIn("--mini-only", argv)
         body = argv[argv.index("--body") + 1]
         for part in ("/scratch/J1", "codex/J1-x", "a5f0ee514b", "PUBLIC", "without force", "parked for Chief: merge PR"):
             self.assertIn(part, body)
+
+    def test_codex_is_told_to_finish_before_requesting_publication(self):
+        for leader in ("codex", "claude"):
+            prompt = cr.authority_prompt("codex", leader)
+            self.assertIn("keep working to completion", prompt)
+            self.assertIn("publish via Claude Code: <worktree> <branch>", prompt)
+            self.assertIn("original job stays held", prompt)
+        self.assertNotIn("publish via Claude Code:", cr.authority_prompt("gemini", "claude"))
+
+    def test_queue_failure_leaves_original_held_for_next_pass(self):
+        original = codex()
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cr, "STUDIO", pathlib.Path(tmp)), \
+                mock.patch.object(cr, "published_already", return_value=False), mock.patch.object(cr, "log"), \
+                mock.patch.object(cr, "jobs_py", return_value=None) as run:
+            path = pathlib.Path(tmp) / "jobs/queue.json"
+            cr.write_json(path, {"jobs": [original]})
+            self.assertEqual(cr.queue_publish_jobs(AT), [])
+            self.assertEqual(cr.queue_publish_jobs(AT), [])
+            self.assertEqual(run.call_count, 2)
+            self.assertEqual(cr.read_json(path)["jobs"], [original])
 
     def test_skips_published_unreadable_and_already_queued(self):
         for there, rows in ((True, None), (None, None), (False, [codex(), {"id": "J9", "publish_key": "owb@a5f0ee514b"}])):

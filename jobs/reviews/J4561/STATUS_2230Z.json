@@ -1,0 +1,112 @@
+{
+  "at": "2026-12-03T22:31:53.818839+00:00",
+  "agent": "gemini",
+  "target_met": true,
+  "initial_free_summary": {
+    "mini_heartbeat_1014Z": "185 MB free after repair",
+    "j4561_start_1402Z_data_gib": 3.5,
+    "j4561_start_1402Z_miniwork_mib": 711
+  },
+  "final_free_bytes": {
+    "/Users/benjaminoats": 32321531904,
+    "/Volumes/MiniWork": 131024568320
+  },
+  "final_free_human": {
+    "data_gib": 30.1,
+    "data_gb_decimal": 32.32,
+    "miniwork_gib": 122.03,
+    "miniwork_gb_decimal": 131.02
+  },
+  "verified_moves_this_continuation": {
+    "tmux_J4561_gemini_offload_exit_code": 0,
+    "tmux_J4561_gemini_offload_moved": [
+      {
+        "key": "owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/00_Brand/Channel-Setup/audits/APOPHIS_REPLICATION_TEST_2026-10",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_audits_APOPHIS_REPLICATION_TEST_2026-10",
+        "bytes": 3536185852,
+        "files": 5892,
+        "elapsed_s": 456.9,
+        "note": "Oct 2026 Apophis test untracked media (re-verified skipping AppleDouble ._*)",
+        "verified_at": "2026-12-03 21:35Z"
+      },
+      {
+        "key": "agent_history_gemini_conversations_gt3d",
+        "mode": "old_files",
+        "path": "/Users/benjaminoats/.gemini/antigravity-cli/conversations",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.gemini/antigravity-cli/conversations",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.gemini/antigravity-cli/conversations",
+        "bytes": 4081713152,
+        "files": 590,
+        "elapsed_s": 827.2,
+        "note": "Agent history >3d (.gemini/antigravity-cli/conversations, Ben 10-11 Nov OK)",
+        "verified_at": "2026-12-03 21:50Z"
+      },
+      {
+        "key": "agent_history_codex_sessions_gt3d",
+        "mode": "old_files",
+        "path": "/Users/benjaminoats/.codex/sessions",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.codex/sessions",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/agent-history-2026-12-03/.codex/sessions",
+        "bytes": 3734004962,
+        "files": 2040,
+        "elapsed_s": 1190.4,
+        "note": "Agent history >3d (.codex/sessions, Ben 10-11 Nov OK)",
+        "verified_at": "2026-12-03 22:04Z"
+      }
+    ],
+    "tmux_J4561_gemini_offload_retained": [
+      {
+        "key": "hos_008_Lightning-Franklin",
+        "reason": "Retained locally: initial walk skipped nested README.txt, and live-queue recheck confirmed J4589 is open on HOS 008 (rule 3: never delete anything belonging to an open/claimed/blocked job)."
+      }
+    ],
+    "fast_disjoint_offload_moved": [
+      {
+        "key": "desk_state_j2452proxy",
+        "mode": "folder",
+        "path": "/Users/benjaminoats/_desk/state/j2452proxy",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/desk_state_j2452proxy",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/desk_state_j2452proxy",
+        "bytes": 812950345,
+        "files": 3,
+        "elapsed_s": 257.5,
+        "note": "Done job J2452 sleep proxy (0 live job refs)",
+        "verified_at": "2026-12-03 22:20Z"
+      },
+      {
+        "key": "owb_030_Apophis-Closer-Than-Our-Satellites",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/030_Apophis-Closer-Than-Our-Satellites",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_030_Apophis-Closer-Than-Our-Satellites",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_030_Apophis-Closer-Than-Our-Satellites",
+        "bytes": 472654717,
+        "files": 109,
+        "elapsed_s": 147.5,
+        "note": "Shipped OWB 030 untracked media (all stages done, 0 live job refs)",
+        "verified_at": "2026-12-03 22:24Z"
+      },
+      {
+        "key": "owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "mode": "untracked",
+        "path": "/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "nas_staging": "/Volumes/nas-staging/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "nas_final": "/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4561_data/owb_024_What-Happens-If-You-Travel-Near-Light-Speed",
+        "bytes": 375024883,
+        "files": 141,
+        "elapsed_s": 121.3,
+        "note": "Shipped OWB 024 untracked media (all stages done, 0 live job refs)",
+        "verified_at": "2026-12-03 22:26Z"
+      }
+    ],
+    "fast_disjoint_offload_stopped_before_delete": "owb_audits_STANDALONE_SHORTS_TEST_2026-10 stopped during precheck/copy once Data exceeded 30.00 GiB binary free; 0 local files deleted; partial staging untouched on NAS."
+  },
+  "background_runner_note": {
+    "tmux_session": "J4561-data-offload",
+    "log": "/Users/benjaminoats/_desk/logs/J4561-data-offload.log",
+    "done_file": "/Users/benjaminoats/_desk/logs/J4561-data-offload.done",
+    "status": "Still running on desk_oppti-j2772 (70,219 files); left untouched. Because Data is already >30 GiB and SHA256SUMS.txt exists for verified targets, it will exit cleanly on TARGET_MET after finishing or skipping."
+  }
+}

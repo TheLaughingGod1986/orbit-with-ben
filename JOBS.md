@@ -16,18 +16,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J2708 | mini | blocked | cursor | – | assembly · HOS app: establish isolated hosted PostgreSQL for Preview validation | J2704 |
 | J2744 | mini | blocked | macbook | – | for gemini · review · `gemini-argon` · Readout: 4-6 s drop, stayed-to-watch and APV on the three J2683 Shorts (Supermoon v04, 032 strike-match, 033 Short 2) | 6829905842 |
 | J2857 | mini | blocked | claudecode | – | J01 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload OWB J01 long v03 (A Calm Journey From Venus to a Dying Star) Private + arm 3-way thumb Test & Compare | 6882810716 |
-| J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, slot Sat 19 Dec 11:30 |  |
-| J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, slot Fri 18 Dec 11:30 |  |
+| J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, PLANNED Fri 22 Jan 2027 11:30 London |  |
+| J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, CONDITIONAL PLANNED Sat 16 Jan 2027 11:30 London |  |
 | J2986 | mini | blocked | claudecode | – | 033 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
 | J3012 | mini | blocked | codex | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
-| J3065 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about ice mountains (v02) Private, slot Wed 23 Dec 11:30 |  |
-| J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, slot Mon 21 Dec 11:30 |  |
-| J3178 | mini | blocked | gemini | – | 013 picture · for gemini · qa · `gemini-argon` · HOS 013: continuous playback review of ten unresolved pass-one plates |  |
-| J3231 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J3065 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about ice mountains (v02) Private, PLANNED Wed 13 Jan 2027 11:30 London |  |
+| J3066 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Pluto Short about the frozen heart (v02, Test A opening) Private, PLANNED Fri 11 Dec 2026 11:30 London |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
-| J3497 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J3532 | mini | blocked | claude | – | for claudecode · assembly · History of Science: history rewrite window Mon 30 Nov 08:00 London (Ben's one-time exception), by the J2537 runbook |  |
-| J3536 | mini | blocked | gemini | – | WW2:012 vo · vo · WW2 film 012: narration in Ben's voice (Liberty Ships, post-reset) |  |
 | J3537 | mini | blocked | gemini | – | WW2:013 vo · vo · WW2 film 013: narration in Ben's voice (Ghost Army, post-reset) |  |
 | J3559 | mini | blocked | claudecode | – | WW2:017 vo · vo · WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset) |  |
 | J3577 | mini | blocked | claude | – | WW2:007 edit · assembly · WW2 007 Short 1: build 'WW2 Floating Dry Docks: 55ft Fold-Up Steel Walls' for Ben watch | J3563 |
@@ -47,11 +43,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3729 | mini | blocked | claude | – | WW2:017 edit · assembly · WW2 017 Short 1: Pearl Harbor salvage Short for the 7 Dec anniversary, from the film's narration, for Ben's watch |  |
 | J3739 | mini | open (after J3678) | – | – | 137 vo · vo · HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts | J3734 |
-| J3756 | mini | blocked | gemini | – | 013 picture · review · HOS 013: continuous 24-fps playback review of 6 visually clean take-2 retake plates (rows 3,10,24,28,47,54) | J3747 |
+| J3756 | mini | open | – | – | 013 picture · for gemini · review · HOS 013: continuous 24-fps playback review of 6 visually clean take-2 retake plates (rows 3,10,24,28,47,54) | J3747 |
 | J3760 | mini | blocked | gemini | – | 013 picture · for gemini · video · HOS 013: mint take-3 Veo 3.1 Quality clips for rows 49 and 63 (Option A, 200 Flow cr max, before 5 Dec) | J3757 |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3870 | mini | blocked | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
-| J3937 | mini | blocked | codex | – | WW2:005 upload · studio · WW2 005: first 48-hour performance and music test read |  |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
@@ -65,17 +60,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4297 | mini | blocked | macbook | – | 064 upload · studio · OWB 064 (E2 Gate 3): Set Studio end screen (Subscribe + OWB 034 jaAIgi5WuSM) once 064 is uploaded and 034 is Public | J4288 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4423 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4437 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble: one bounded new voice take | J4433 |
-| J4438 | mini | open (after J4437) | – | – | 031 vo · qa · OWB 031 Hubble: hear and measure the exact new take | J4433 |
-| J4439 | any | open (after J4438) | – | – | 031 vo · chief · OWB 031 Hubble: decide exact recording and assembly source scope | J4433 |
-| J4452 | mini | blocked | gemini | – | WW2:004 upload · studio · WW2 004: 72-hour exposure read and dated import verification |  |
-| J4461 | any | blocked | codex | – | WW2:012 script · chief · WW2:012 Chief ruling: score gate, 1,200-word read and Pilot 2 script impact before voicing |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4511 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
 | J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
-| J4533 | any | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J4533 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4560 | mini | blocked | codex | – | studio · Board: give Ben fresh one-time links so his Approve buttons work again (iPhone and Mac) |  |
 | J4581 | mini | blocked | gemini | – | studio · Board: one more link for Ben's Chrome (the first opened in another browser) |  |
@@ -87,42 +76,91 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4647 | mini | open (after J4722) | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
-| J4649 | mini | blocked | gemini | – | 015 upload · studio · Higgins Boat launch check and pinned source question |  |
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
-| J4679 | mini | open (after J4659) | – | – | 011 picture · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
-| J4682 | mini | blocked | codex | – | 011 picture · assembly · J4659: repair HOS 009/010 Flow account readers, inventory copies, build guarded apply wrapper (PR only) | J4659 |
+| J4679 | mini | open (after J4659) | – | – | 011 picture · for gemini · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
-| J4687 | mini | blocked | claudecode | – | 015 upload · studio · Higgins Boat lane check: 48 hours before and launch morning | J4648 |
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
-| J4722 | mini | blocked | macbook | – | 019 script · script · WW2 019 P-38 Lightning: script v03 fixing the v02 claims check |  |
-| J4728 | mini | blocked | macbook-2 | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4734 | mini | open (after J4747) | – | – | WW2:011 edit · for codex · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
-| J4749 | mini | blocked | gemini | – | 029 upload · studio · OWB: swap the Sunday slots of 029 Betelgeuse (red lane) and 034 Pluto (green): Pluto Sun 6 Dec, Betelgeuse Sun 13 Dec |  |
-| J4750 | mini | blocked | gemini | – | 009 edit · for gemini · qa · HOS 009 Short s05 'Why Do Astronauts Float in Space?': independent listen and watch before Short PASS |  |
-| J4753 | mini | blocked | claudecode | – | assembly · J4749 correction: reconcile schedule records and repair PR 1713 | 7415373668 |
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
-| J4755 | mini | blocked | codex | – | assembly · J4753 follow-up: reconcile unuploaded reservations and finish PR 1713 |  |
-| J4757 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4755 ruling via Claude Code after privacy review (37128b80dd) |  |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
-| J4763 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What Would Happen If the Moon Stopped Moving?" (OhdDVA9kWBk) |  |
-| J4764 | mini | blocked | macbook | – | studio · First-day check at 6 h: "What Happens When Earth's Magnetic Field Flips?" (5qw8oW5Pwpc) |  |
-| J4768 | mini | claimed | gemini | 2026-12-04T18:39Z | review · `gemini-argon` · Retention autopsy (48h): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) |  |
+| J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
+| J4806 | mini | open | – | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
+| J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
+| J4831 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
+| J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
+| J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
+| J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J4880 | mini | open | – | – | for codex · review · Packaging panel (codex): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
+| J4883 | mini | blocked | claudecode | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
+| J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
+| J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
+| J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
+| J4902 | mini | open | – | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
+| J4903 | mini | open | – | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
+| J4904 | mini | open | – | – | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
+| J4905 | mini | open | – | – | 028 upload · studio · OWB Gliese Short: fix description line 1 to name the long's live title |  |
 
 Recently finished:
 
-- J4767 done: Verify condition for J4755 (Condition for J4755 not met. J4757 publication is done: PR 1713 head 37128b80dd on origin, Rules CI pass, core skipped. PR 1713 is still OPEN and not merged. Elected-Chief final-head check and merge still needed. J4755 wait re-set with --recheck J4767, check-at 2026-12-04T22:00Z. J4749/J4753 stay held. No upload, spend or schedule change.)
-- J4766 done: Verify condition for J4682 (UNMET (partly): J4696 KEEP (HOS PR 919 2cd42cb4) and J4689 Gemini advisory KEEP (HOS PR 921 5cef8fee) are done, but no elected non-producer Chief has recorded the protected decision on HOS PR 916 faf8f708 (open, 0 reviews/comments, no ruling). J4682 kept blocked, next check 2026-12-04T22:30Z. Nothing merged, applied, spent or uploaded.)
-- J4765 done: Verify condition for J3536 (Condition NOT met (4 Dec 18:08Z); J3536 stays blocked (type input, --recheck J4765, next check 2026-12-05T00:00:00Z). Met: 3 Dec score decision (WW2:012 is 6/6, keeps Sat 26 Dec) and NARRATION_v02.txt on ww2 main matches SHA-256 de2b7565...ddb. Unmet: J4461 remains blocked (J4758 re-held to 2026-12-04T22:00:00Z; flagged self-blocking loop for Chief after 3 Dec score decision met) with no Rule-6 (brief calls it Rule-7) first-1,200-word read or Chief ruling on word-114 1940 turn / Pilot 2 script impact in ww2 main, ww2 PRs through #313, OWB PRs through #1717, jobs/reviews, queue or #1353. Live ElevenLabs balance + retake-margin read still required before voicing (ai_spend last logged 88,428/128,179 at 08:30Z). £0, 0 credits spent, no YouTube or schedule changes.)
-- J4762 done: Publish J4759 via Claude Code after privacy review (fafbaae866) (Chief KEEP and merged PR 1716 exact head fafbaae866 at e55ea94fa541ebeaec620c4105b21a0c160e18c3. Whole diff privacy-clean; 13 local privacy tests pass; CI intentionally excludes jobs-only files. Follow-up: J4761 date hold confirmed 2027-01-06T12:00Z due 18:00Z, J3065/J4678/J4691 holds preserved. Parent J4759 deliverable verified for closure; no live changes or film-stage PASS.)
-- J4759 done: J4756 Chief decision: Mercury 15 Jan 0-buffer violation, J4691/J4678 coordination and PR #1715 (Closed as follow-up to J4762 Chief review: decision at PR 1716 merged e55ea94fa541ebeaec620c4105b21a0c160e18c3; original audit PR 1715 already merged. Decision and queue actions verified. J4761 date hold 6 Jan 12:00Z, due 18:00Z; J3065/J4678/J4691 existing holds preserved. No spacing PASS, live changes or spend.)
-- J4758 done: Verify condition for J4461 (Condition for J4461 still unmet at 4 Dec 16:10Z: no Rule-6 first-1,200-word read of 012 NARRATION_v02 and no Chief ruling on the word-114 1940 turn or Pilot 2 script impact (ww2 PRs through #313, queue, studio thread checked; PR #312 covers only 002 Short + Pilot 2 packaging HOLD). J4461 re-held (input, recheck J4758, next check 22:00Z). No PR: queue-only change (51dbe17cae). £0, no YouTube change.)
-- J4756 done: J4755 follow-up: verify existing scheduled Short spacing warnings (Completed read-only Rule 35 spacing audit of all 8 flagged OWB scheduled Shorts (PR #1715, head 06a2ef0075; studio/evidence/J4756_spacing_audit.json and jobs/reviews/J4756/SPACING_AUDIT.md). Fresh owner-authenticated Studio read (CDP 9223, Orbit With Ben, 2026-12-04T16:12Z) confirmed all 23 scheduled Shorts and 6 scheduled longs match PR #1713 J4755_authenticated_calendar.json (15:50Z); none have aired yet. Result: 1 DEMONSTRATED live-calendar violation (Mercury 15 Jan LE2AFNPMdGQ has 0 live-scheduled non-064 buffers after hf4CslHYX_M 11 Jan; unuploaded J3065 does not count as guaranteed spacing) and 7 UNOBSERVED future-evidence entries (Gliese 9/19 Dec, Titan 21/25 Dec, Betelgeuse 1 Jan, Uranus 6/11 Jan — each has 1 live other-topic/other-parent buffer and an unaired preceding Short). Coordinated with J4691 and J4678 without duplicating work or altering holds (noted 3 J4691 updates: 9 Jan occupied by Xxql0289nJQ, 69v9sLTwkMI is parent oASsmqZfWU4 033 not 064, NTVD6GWjVrU matures 10 Jan 12:00Z). Queued elected-Chief decision J4759 (PR #1715 review/merge, Mercury 15 Jan ruling, J4691 notes) and pre-air check J4760 for the 6 uncovered dates starting 2026-12-07T12:00Z (needs date wait 2026-12-07T12:00Z applied). Zero YouTube/Buffer writes, no public playback, no upload/spend/hold changes.)
-- J4752 done: Verify condition for J4581 (J4581 condition met: nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata deleted. Reopen refused (Chief-only for verified hold), so J4581 hold was updated via wait --recheck J4752 for the Chief to close. Nothing printed, no spend.)
-- J4751 done: Verify condition for J4684 (Condition not met: 15:09:49Z read-only CDP cookie-name read found no Facebook login cookie (c_user/xs) in profiles 9222/9223/9224 (9223 only datr, sb). J4684 kept blocked; wait recorded with --recheck J4751, next check 2026-12-04T21:10Z. Nothing opened, posted or changed; zero spend. Ben's own Meta sign-in on the Mini is still the external blocker.)
-- J4748 cancelled: OWB Short 5qw8oW5Pwpc (magnetic field): set Related video and add the watch-next line (parked for Chief: duplicate of J4746 (same J4744 fixes on OWB:031 Short 5qw8oW5Pwpc). Reloaded Studio CDP 9223 at 2026-12-04T14:50:37Z (channel UC_esArsDKd3GJvOkeO0DUog, never played video): description watch-next link is already live at exact approved after-hash d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43 (1,876 chars, applied & receipted by J4746 in open PR #1712 head 3920aac92596eae1d4c6eab0a3b1df2439942f41); Studio Related video is still None (videoLinkageShortsAttribution absent) because CDP 9223 hit Google 'Verify that it's you' reauth modal blocking #save during J4746 at 14:43:19Z (no bypass attempted; typed input hold already set on J4746 with check-at 2026-12-04T20:30:00Z). No edits made and no conflicting PR opened; Chief should close/supersede J4748, review/merge PR #1712, and keep Related-video retry on J4746 after Ben completes Studio reauth.)
+- J4901 done: Verify condition for J4639 (done)
+- J4900 done: Verify condition for J4847 (Condition for J4847 NOT MET (verified 2026-12-05T18:40Z): HOS PR 928 still OPEN/unmerged at d3649f9f (CI green, 0 reviews); J4846 (PR 932) and J4863 (PR 933) remain OPEN with advisory FIX unresolved (live Flow 'image Image' radio -> unknown_controls); Claude (only non-producer Chief ahead of Codex) beat at 17:51:50Z and is out of usage until 2026-12-05T21:50:00Z; acting Chief Codex and Claude Code both produced PR 928; no authorized non-producer delegation recorded on J4847, OWB #1353 (read to #7443284833), or HOS desk #694. J4847 kept blocked; wait --type input --recheck J4900 recorded, next check 2026-12-05T22:05:00Z. Zero Create, zero spend.)
+- J4899 done: Verify condition for J4837 (Condition NOT MET (Part 1 met, Part 2 unmet). Part 1 MET: ww2 PR #326 merged 2026-12-05T14:43:51Z at exact head 84bd6fd8003f (merge b701f5053cb5 on origin/main, CI SUCCESS run 47512040707); Chief sweep 914bd988f4 closed J4843 and J4844. Part 2 UNMET: no independent non-producer picture KEEP/FIX review of the 42 merged Stuka candidates (33 crops + 9 graphics; producer codex) has been queued or completed (VALIDATION_v01.json independent_KEEP=false, status.json picture=review, no review PR or queue job, thread #1353 read through #7443200242). J4837 kept blocked and updated via jobs.py wait (--type input, --recheck J4899, --check-at 2026-12-05T22:30:00Z). No merge, PASS, upload, schedule change or spend.)
+- J4898 done: Verify condition for J4659 (J4659 kept on hold (rechecked 6 Dec 07:00Z). PR 916 is merged and approved, and the canonical 009/010 readers now pass. The deployment inventory still REFUSES: 377 stale or incompatible copies and one missing worktree root (J3763_hos_wt). No job is queued for the Chief deployment ruling. Account and spend untouched.)
+- J4897 done: Retention autopsy (48h): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) (48-hour autopsy of HOS 009 merged (OWB PR #1751). T052 and the end screen stay untouched until the 7-day autopsy on 10 Dec.)
+- J4896 done: First-day check at 48 h: "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) ("How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) · History of Science · long · went live Thu 3 Dec 18:00 London
+At 48 h: views 0 · impressions 5 · click rate 0.0% · average viewed not measured (no views)
+
+Verdict: UNKNOWN
+  - Nothing to compare it with yet: no usual figure or rank from Studio, and fewer than three earlier checks at this age.
+
+Do now
+  - Read it again from tomorrow morning's snapshot.
+
+Done (2026-12-05T13:19Z, gemini): J4852 read-only Mini Studio audit (ref J4850; worker gemini; CDP 9224 Content & CDP 9460 Details/Analytics, UCXp7HkBIl1LgaznXuZHJyRg verified, age 43h 15m; 48h check remains due at 2026-12-05T18:00Z). Content/Details (13:11:49Z, 13:12:30Z, 13:15:23Z): Public, 8:40, SD & HD DONE, Notices none / 0 copyright claims / prechecks done, Not Made for Kids, no 18+ restriction, Altered content Yes, Remix Allow video & audio remixing (ELIGIBLE), Education, en-GB, Allow automatic places unchecked (creatorOptOut=true), 2-arm Title & Thumbnail A/B test running (experimentId=1, NOT_ENOUGH_DATA: 'How Isaac Newton Proved Gravity Using the Moon' vs 'Why Doesn't the Moon Fall to Earth?'). Analytics Since published (3 Dec 18:00 - 5 Dec 13:15; Overview 13:12:37Z, Reach 13:12:43Z & 13:15:29Z, Engagement 13:12:49Z, Advanced 13:16:33Z): Thumbnail impressions 4 (up from 0 at 6h), Thumbnail CTR 0.0%, Views 0, Unique viewers 0, Engaged views from impressions 0, Watch time 0.0 h, AVD 0:00, Likes 0, Shares 0, Comments 1, Notifications 0 sent / 0.0% CTR / 0 views; Traffic sources: Advanced mode YouTube search 4 thumbnail impressions (0% CTR, views —), Direct or unknown 0 views (0.0%), External 0 views (0.0%); Overview traffic card & Search terms/Playlists/Suggesting 'Not enough data'; Audience retention unavailable ('Processing can take up to two days'); Shorts feed/Stayed/Swiped N/A (long); Typical/Rank unavailable. Full 3-video comparison with OhdDVA9kWBk and f_-BsKZf8X0 recorded in 05_Analytics/hos/launch/OhdDVA9kWBk.json. No YouTube changes, £0.
+
+Done (2026-12-05T14:54Z, codex): J4850 acting Chief codex: accepted completed Mini specialist audit J4852 (Studio reads 2026-12-05 13:11–13:16Z; HOS desk 7438657514, studio thread 7438657223). KEEP all three live videos and settings unchanged. No visibility, copyright, audience, altered-content or remix fault was found. Automatic places OFF on Moon/Newton versus ON on Franklin is recorded, with no evidence of causation; do not toggle it speculatively. Moon: 0 views, 7 Search thumbnail impressions; feed shown/stayed/swiped unavailable, not zero. Newton: 0 views, 4 Search thumbnail impressions; retain running title/thumbnail test and existing 48h read due 2026-12-05T18:00Z. Franklin: 79 Analytics views, 69 from Shorts feed. Newer Newton Short had 46 views, so a channel-wide distribution stop is unsupported. Cause of Moon underdistribution remains undetermined; routine daily/weekly monitoring continues. This closes the settings investigation, grants no film-stage PASS and authorizes no live change. No fresh browser read by codex; reviewed Gemini evidence, no video played, no spend.)
+- J4895 done: Verify condition for J4860 (Condition not met. J4865 independent listening is complete (WW2 PR #328 head 730da90, both spots CLEAN) but PR #328 is open, unmerged, unreviewed and J4865 is still parked for Chief: no elected-Chief acceptance yet. J4860 kept blocked; wait recorded, recheck 2026-12-05T21:00Z. No PASS, merge, spend or live change.)
+- J4892 done: Verify condition for J4847 (Condition for J4847 NOT MET (checked 17:35Z): HOS PR 928 OPEN/unmerged at d3649f9f, CI green, J4846+J4863 advisory FIX unresolved; Claude (only non-producer Chief) out until 17:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4847 kept blocked; wait --type input --recheck J4892, next check 18:05Z.)
+- J4891 done: First-day check at 6 h: "How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) (PR #1750 (macbook/J4891, awaiting Chief merge). 0 faults found (Visibility Public, listed under Shorts tab, Restrictions/Notices empty, Not Made for Kids, no age restriction, SD/HD/4K processing complete, Related video F-jImX5h7ws matches upload package, description SHA-256 215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c matches Chief-approved J4864 line-1 amendment + PACKAGE_MANIFEST.json). Read-only Studio check on CDP 9223, £0.
+
+"How Close Will Gliese 710 Come to the Sun?" (BTuL_QBbEgY) · Orbit With Ben · Short · went live Sat 5 Dec 11:30 London
+At 6 h: views 1187 · Studio rank 1 of 10 · shown in feed about 3362 (from 1143 feed views) · stayed to watch 34.0% · average viewed 159.4%
+Usual for this channel: stayed to watch 32.6%, average viewed 68.0%
+
+Verdict: AHEAD
+  - 1187 views at 6 h; the last 10 checked at the same age had 208 (median).
+  - 1187 views at 6 h; Studio says the usual for us at this age is 390.
+  - Studio ranks it 1 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is a second upload of the same video (it replaced jJ5LkFGyzLI).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
+- J4890 done: First-day check at 6 h: "How Did Newton Discover Gravity?" (9ETHUOUH5-A) ("How Did Newton Discover Gravity?" (9ETHUOUH5-A) · History of Science · Short · went live Sat 5 Dec 11:30 London
+At 6 h: views 181 · Studio rank 2 of 10 · shown in feed about 453 (from 162 feed views) · stayed to watch 35.8% · average viewed 53.9%
+Usual for this channel: stayed to watch 29.6%, average viewed 73.5%
+
+Verdict: AHEAD
+  - 181 views at 6 h; the last 10 checked at the same age had 33 (median).
+  - 181 views at 6 h; Studio says the usual for us at this age is 70.
+  - Studio ranks it 2 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.
+
+Observation: 2026-12-05T17:46:42Z-17:48:44Z (6 h 16-18 m after 2026-12-05T11:30:15Z publish; readAt=2026-12-05T17:48Z). Read-only Mini Studio CDP 9224 (Content/Dashboard) & CDP 9460 (Details/Analytics), UCXp7HkBIl1LgaznXuZHJyRg verified, existing tabs reused and restored, 0 edits, no video played, £0. 0 faults (Public, Shorts tab, Notices empty, 0 claims, Not MFK, no age restriction, VIDEO_STATUS_PROCESSED / SD DONE / HD UNKNOWN matching sibling vertical HOS Shorts, Altered Yes, Paid No, Related wiyfRnsTfTY, title/description/tags match PACKAGE_MANIFEST.json). Studio: 181 views at 17:48Z (111 more than usual 9-70 -> typical 70; 180 at 17:47Z), rank 2 of 10, Shorts feed 162 views (55 engaged, 90.0%), YT search 17 (67 impr, 1.5% CTR), Other 2, 62 engaged views, 35.8% stayed / 64.2% swiped, 53.9% avg viewed (0:14 AVD), 6 likes; Shown in feed not displayed. Recorded: 05_Analytics/hos/launch/9ETHUOUH5-A.json (403872515f). Thread #7442560133, HOS desk #7442560439.)
