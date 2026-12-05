@@ -451791,13 +451791,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-05T15:56Z",
-      "eta": "2026-12-05T17:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T14:06Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3",
       "history": [
         {
           "at": "2026-12-05T14:06Z",
@@ -451968,6 +451968,11 @@
           "at": "2026-12-05T15:56Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T15:56Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3"
         }
       ],
       "remaining_action": "Record acceptance and merge the corrected weekly audit",
@@ -451998,6 +452003,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3",
+        "check_at": "2026-12-05T21:56:48+00:00"
       }
     },
     {
