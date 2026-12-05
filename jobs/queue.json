@@ -439788,18 +439788,28 @@
           "at": "2026-12-05T09:52Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T09:53Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Chief to release the verified Mini-access hold, then revise the P-38 script",
+      "remaining_action": "Auditing CLAIMS_CHECK_v02.md FLAG and UNVERIFIABLE rows",
       "due": "2026-12-09T18:00:00Z",
       "kind": "script",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-04T08:14Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-05T09:53Z",
+        "by": "macbook-2",
+        "plan": [
+          "Audit v02 flags and sources",
+          "Verify primary sources",
+          "Draft v03 script, narration and SOURCES.md",
+          "Run checks and verify char/claim counts",
+          "Open PR, update status and post report"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
