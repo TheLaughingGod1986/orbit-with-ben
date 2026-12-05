@@ -451363,9 +451363,14 @@
           "at": "2026-12-05T14:09Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4853-chief-review codex/j4853-chief-review"
+        },
+        {
+          "at": "2026-12-05T14:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected weekly audit from J4857 and privacy-reviewed publication of the Chief ruling",
+      "remaining_action": "Await J4857 audit corrections and privacy-reviewed publication of the Chief ruling",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -451389,9 +451394,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4853-chief-review codex/j4853-chief-review",
-        "check_at": "2026-12-05T20:09:10+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX recorded on 5 Dec: audit not accepted; PR 1730 stays unmerged; proposed duration cap rejected. Correction J4857 must return completed evidence for Chief acceptance; ruling d0defe3047 separately awaits Claude Code privacy-reviewed publication. Unrelated holds unchanged.",
+        "check_at": "2026-12-06T14:00:00Z"
       }
     },
     {
