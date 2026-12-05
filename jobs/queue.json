@@ -454837,19 +454837,19 @@
       "title": "First-day check at 6 h: \"How Did Newton Discover Gravity?\" (9ETHUOUH5-A)",
       "needs": "mini",
       "repo": "hos",
-      "body": "First-day check, 6 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"How Did Newton Discover Gravity?\" (`9ETHUOUH5-A`), History of Science, a Short. It went live Sat 5 Dec 11:30 London. Use its signed-in Studio browser (CDP 9222).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. It is listed under the Shorts tab. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\" (it may only be on the channel dashboard's latest-Short card). Reach: the views that came from the Shorts feed (traffic sources), and Shown in feed if Studio has that card. Engagement: Viewed vs swiped away (the % who stayed), Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record 9ETHUOUH5-A --hours 6 --views <n> --rank <N> --of 10 --typical <n> --feed-views <n> --stayed <%> --avg-pct <%> --likes <n>` (add `--shown <n>` if Studio shows it) ` --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge 9ETHUOUH5-A` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.",
+      "body": "First-day check, 6 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"How Did Newton Discover Gravity?\" (`9ETHUOUH5-A`), History of Science, a Short. It went live Sat 5 Dec 11:30 London. Use its signed-in Studio browser (CDP 9222).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. It is listed under the Shorts tab. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\" (it may only be on the channel dashboard's latest-Short card). Reach: the views that came from the Shorts feed (traffic sources), and Shown in feed if Studio has that card. Engagement: Viewed vs swiped away (the % who stayed), Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record 9ETHUOUH5-A --hours 6 --views <n> --rank <N> --of 10 --typical <n> --feed-views <n> --stayed <%> --avg-pct <%> --likes <n>` (add `--shown <n>` if Studio shows it) ` --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge 9ETHUOUH5-A` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.\n\nChief ruling and follow-up (5 Dec 2026, codex):\nActing Chief codex: access-routing hold resolved, not a performance verdict. MacBook worker recorded no metrics because its Studio profile was the wrong channel. Gemini HOS desk 7438657514 independently verified Mini HOS Studio today; fresh 5 Dec endpoint probe confirms HOS channel UCXp7HkBIl1LgaznXuZHJyRg on Mini CDP 9224 and HOS analytics tab on 9460. Pin J4890 to Mini; Studio specialist chain (Gemini first) completes original read-only check now, retaining 2026-12-05T19:30:00Z deadline. Verify channel identity, reuse existing tab, never play public video or edit settings. Record actual observation time; do not present delayed figures as exactly six-hour figures. No external wait or Ben action is required.\nUse Mini CDP 9460 for HOS Details/Analytics and 9224 for Content; do not use MacBook CDP 9222 for this job. If access fails on both verified Mini endpoints, record the exact failure and return to Chief without attempting sign-in.\n",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-05T17:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-05T17:30Z",
-      "result": "parked for Chief: MacBook CDP 9222 (~/.hos-chrome-cdp) is signed into Field Order History (UCu94mInMFosxu3W0H6jlI6Q) only, not History of Science (UCXp7HkBIl1LgaznXuZHJyRg), so HOS Studio returns no permission (default, authuser=1, authuser=2; same mismatch as J4681/J4850). Reopen J4890 pinned --mini-only (Mini HOS Studio CDP 9460 / 9224) for the 6 h check on 9ETHUOUH5-A; no reading recorded, CDP 9222 restored to original tab.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T17:30Z",
@@ -454875,25 +454875,24 @@
           "at": "2026-12-05T17:40Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: MacBook CDP 9222 (~/.hos-chrome-cdp) is signed into Field Order History (UCu94mInMFosxu3W0H6jlI6Q) only, not History of Science (UCXp7HkBIl1LgaznXuZHJyRg), so HOS Studio returns no permission (default, authuser=1, authuser=2; same mismatch as J4681/J4850). Reopen J4890 pinned --mini-only (Mini HOS Studio CDP 9460 / 9224) for the 6 h check on 9ETHUOUH5-A; no reading recorded, CDP 9222 restored to original tab."
+        },
+        {
+          "at": "2026-12-05T17:42Z",
+          "by": "codex",
+          "what": "Chief ruling recorded while held: Acting Chief codex: access-routing hold resolved, not a performance verdict. MacBook worker recorded no metrics because its Studio profile was the wrong channel. Gemini HOS desk 7438657514 independently verified Mini HOS Studio today; fresh 5 Dec endpoint probe confirms HOS channel UCXp7HkBIl1LgaznXuZHJyRg on Mini CDP 9224 and HOS analytics tab on 9460. Pin J4890 to Mini; Studio specialist chain (Gemini first) completes original read-only check now, retaining 2026-12-05T19:30:00Z deadline. Verify channel identity, reuse existing tab, never play public video or edit settings. Record actual observation time; do not present delayed figures as exactly six-hour figures. No external wait or Ben action is required."
+        },
+        {
+          "at": "2026-12-05T17:42Z",
+          "by": "codex",
+          "what": "reopened: Acting Chief codex: access-routing hold resolved, not a performance verdict. MacBook worker recorded no metrics because its Studio profile was the wrong channel. Gemini HOS desk 7438657514 independently verified Mini HOS Studio today; fresh 5 Dec endpoint probe confirms HOS channel UCXp7HkBIl1LgaznXuZHJyRg on Mini CDP 9224 and HOS analytics tab on 9460. Pin J4890 to Mini; Studio specialist chain (Gemini first) completes original read-only check now, retaining 2026-12-05T19:30:00Z deadline. Verify channel identity, reuse existing tab, never play public video or edit settings. Record actual observation time; do not present delayed figures as exactly six-hour figures. No external wait or Ben action is required."
         }
       ],
-      "remaining_action": "Checking History of Science YouTube Studio on CDP 9222",
+      "remaining_action": "Read the Newton Short’s settings and first-day numbers in History of Science Studio on the Mini",
       "due": "2026-12-05T19:30:00Z",
       "kind": "studio",
       "launch": "9ETHUOUH5-A@6",
       "plain": "Check how \"How Did Newton Discover Gravity?\" is doing 6 hours after it went live",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-05T17:37Z",
-        "by": "macbook-2",
-        "plan": [
-          "Read rules and upload package",
-          "Inspect HOS Studio (CDP 9222)",
-          "Record metrics and run judge",
-          "Finish job and post thread report"
-        ]
-      }
+      "mini_only": true
     },
     {
       "id": "J4891",
