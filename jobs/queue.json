@@ -1,5 +1,5 @@
 {
-  "next_id": 4819,
+  "next_id": 4820,
   "jobs": [
     {
       "id": "J0001",
@@ -433913,6 +433913,11 @@
           "at": "2026-12-05T03:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T08:20:09Z"
+        },
+        {
+          "at": "2026-12-05T05:14Z",
+          "by": "relay",
+          "what": "condition verification queued: J4819"
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -433937,7 +433942,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4815 independent Gemini technical evidence, followed by J4807 independent non-producer Chief decision and merge of HOS PR 928, are required. PR remains OPEN at 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized by this routing decision.",
-        "check_at": "2026-12-05T08:20:09Z"
+        "check_at": "2026-12-05T06:14:58+00:00",
+        "recheck_task": "J4819"
       }
     },
     {
@@ -447970,6 +447976,37 @@
         "HOS:011"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/929"
+    },
+    {
+      "id": "J4819",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: J4815 independent Gemini technical evidence, followed by J4807 independent non-producer Chief decision and merge of HOS PR 928, are required. PR remains OPEN at 17b277af6dbf00fea3d12b96bfa35a71fea386e5. Original four free stills remain unmade; J4639 reference review and accounting/runner holds remain. No Create or spend authorized by this routing decision.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T05:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T05:14Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for independent repair review and merge before making four free pictures",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T06:14:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
