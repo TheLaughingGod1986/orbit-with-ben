@@ -1,5 +1,5 @@
 {
-  "next_id": 4838,
+  "next_id": 4839,
   "jobs": [
     {
       "id": "J0001",
@@ -449571,6 +449571,36 @@
       "remaining_action": "WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03",
       "due": "2026-12-10T18:00:00Z",
       "kind": "image"
+    },
+    {
+      "id": "J4838",
+      "title": "All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 5 Dec): the scheduled-video records drifted after the 4 Dec Pluto/Betelgeuse swap (J4749) and the Higgins move (J4798). PR #1688 (J4628, read 3 Dec 19:41Z) is being landed, but its Short dates for Betelgeuse are pre-swap, and main's package manifests are older still. Read-only, as J4628 did: list every Private scheduled video on all three channels from Studio / the Data API (no edits, never play a video), then update the records to match: 00_Brand/Channel-Setup/social/UPLOADS.json, each film's status.json, and the `schedule` field of each package manifest. Any difference that isn't explained by J4749, J4798 or a recorded job is a possible hand edit by Ben: keep his version and list it (AGENTS.md lesson 8). PR, park for the Chief.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-05T09:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T09:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move",
+      "due": "2026-12-06T12:00:00Z",
+      "kind": "studio",
+      "plain": "Bring the records of every scheduled video back in line with what YouTube actually has"
     }
   ],
   "focus": [

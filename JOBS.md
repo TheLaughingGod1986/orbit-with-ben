@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4834 | mini | open | – | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4836 | mini | open | – | – | 018 vo · vo · WW2 film 018: narration in Ben's voice (Ju 87 Stuka, script v03 locked) |  |
 | J4837 | mini | open | – | – | 018 picture · image · WW2 film 018 Stuka: archive picture pool, maps and diagrams for script v03 |  |
+| J4838 | mini | open | – | – | 029 upload · studio · All channels: re-sync scheduled-video records with live Studio after the Pluto/Betelgeuse swap and the Higgins move |  |
 
 Recently finished:
 
