@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
 | J4865 | mini | blocked | gemini | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
 | J4867 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J4869 | gemini | open (after J4868) | – | – | facts · J4867: Gemini verify corrected solstice Short claims |  |
+| J4869 | gemini | claimed | gemini | 2026-12-05T17:51Z | facts · J4867: Gemini verify corrected solstice Short claims |  |
 | J4870 | mini | open (after J4869) | – | – | review · J4867: independent solstice script lock and readiness review |  |
 
 Recently finished:
