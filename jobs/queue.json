@@ -450101,9 +450101,14 @@
           "at": "2026-12-05T10:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T10:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4841 for independent listening of four repaired spots in WW2 012 Liberty Ships v04"
         }
       ],
-      "remaining_action": "Listen to the repaired sentence and three pauses, then return findings for the Chief",
+      "remaining_action": "Reading VO_REPAIR_v04.md and verifying NAS J4834_v04 master SHA256",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -450112,12 +450117,20 @@
       "plain": "Listening to the repaired sentence and pauses in Liberty Ships",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T10:27Z",
+        "of": 4,
+        "at": "2026-12-05T10:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v04 repair notes and verify master hash",
+          "Extract four context clips and verify audio_input",
+          "Listen directly to all four spots and document findings",
+          "Report findings to thread and complete J4841"
+        ],
+        "note": "Claimed J4841 for independent listening of four repaired spots in WW2 012 Liberty Ships v04"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J4842",
