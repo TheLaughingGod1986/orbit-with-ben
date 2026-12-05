@@ -453184,13 +453184,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-05T16:06Z",
-      "eta": "2026-12-05T18:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T16:06Z",
-      "result": "",
+      "result": "J4581 condition still MET (file + nonce metadata gone, re-checked 16:08Z); worker reopen refused (Chief-only); J4581 re-held with --recheck J4872, next check 2026-12-06T04:00Z; Chief to close J4581",
       "history": [
         {
           "at": "2026-12-05T16:06Z",
@@ -453216,6 +453216,11 @@
           "at": "2026-12-05T16:07Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Re-checked 16:08Z: Link Chrome to the board.html absent from iCloud Drive root; no J4581 private nonce file in _desk/state. Reopen refused again (Chief-only)."
+        },
+        {
+          "at": "2026-12-05T16:07Z",
+          "by": "claudecode",
+          "what": "done: J4581 condition still MET (file + nonce metadata gone, re-checked 16:08Z); worker reopen refused (Chief-only); J4581 re-held with --recheck J4872, next check 2026-12-06T04:00Z; Chief to close J4581"
         }
       ],
       "remaining_action": "Re-hold J4581 for the Chief and finish",
