@@ -1,5 +1,5 @@
 {
-  "next_id": 4840,
+  "next_id": 4841,
   "jobs": [
     {
       "id": "J0001",
@@ -431638,6 +431638,11 @@
           "at": "2026-12-04T10:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T10:00:00Z"
+        },
+        {
+          "at": "2026-12-05T10:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J4840"
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (PR 277 merged, J4585 done)",
@@ -431662,10 +431667,11 @@
       "hold": {
         "type": "dependency",
         "condition": "Unmet and now moot: ww2 PR 277 head f82ae975 still has 0 check runs, 0 statuses, 0 workflow runs (gh API, 4 Dec 10:06Z); the only evidence run touching it (J4625 run 47211429882, head 11a67d29) failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR 277 was already merged by Chief sweep 3 Dec 19:43Z (merge c93f65a3) and J4585 closed done by claude 19:46Z, so nobody needs this hand-off. Parked for Chief: close J4627 as superseded.",
-        "check_at": "2026-12-05T10:00:00Z",
+        "check_at": "2026-12-05T11:07:03+00:00",
         "last_recheck": "J4732",
         "checked_at": "2026-12-04T10:03:45+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4840"
       }
     },
     {
@@ -449805,6 +449811,37 @@
         "audio_input"
       ],
       "plain": "Listening to the Stuka narration for mistakes and natural delivery"
+    },
+    {
+      "id": "J4840",
+      "title": "Verify condition for J4627",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4627: Unmet and now moot: ww2 PR 277 head f82ae975 still has 0 check runs, 0 statuses, 0 workflow runs (gh API, 4 Dec 10:06Z); the only evidence run touching it (J4625 run 47211429882, head 11a67d29) failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR 277 was already merged by Chief sweep 3 Dec 19:43Z (merge c93f65a3) and J4585 closed done by claude 19:46Z, so nobody needs this hand-off. Parked for Chief: close J4627 as superseded.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4627 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-05T10:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-05T10:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to close J4627 as superseded (PR 277 merged, J4585 done)",
+      "kind": "review",
+      "recheck_of": "J4627",
+      "due": "2026-12-05T11:07:03+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
