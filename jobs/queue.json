@@ -449010,9 +449010,14 @@
           "at": "2026-12-05T08:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T08:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for seven clean daily checks, then stage the coordinated move",
+      "remaining_action": "Reading J3962, thread, board, and studio_split readiness evidence",
       "kind": "review",
       "recheck_of": "J3962",
       "mini_only": true,
@@ -449028,11 +449033,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-05T08:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J3962 and studio_split status",
+          "Verify streak, prerequisites, privacy review, and notice",
+          "Update J3962 wait or reopen state",
+          "Finish J4830 and report"
+        ]
       }
     }
   ],
