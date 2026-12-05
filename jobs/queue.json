@@ -447645,9 +447645,14 @@
           "at": "2026-12-05T03:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T03:23Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Test the repaired controls and report independent findings",
+      "remaining_action": "Reading J4804, J4806, PR 927, PR 928, and local diagnostics",
       "due": "2026-12-05T08:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -447655,12 +447660,21 @@
       "plain": "Independently check the repaired free image controls for anesthesia",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T03:22Z",
+        "of": 6,
+        "at": "2026-12-05T03:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read context and diagnostics",
+          "Audit PR 928 diff and privacy",
+          "Run regression, runner, and boundary tests",
+          "Run zero-Create read-only validation",
+          "Assess all control, pricing, and safety invariants",
+          "Publish advisory review PR and desk report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4816",
