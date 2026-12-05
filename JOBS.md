@@ -114,10 +114,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4915 | mini | blocked | codex | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
 | J4920 | mini | blocked | claudecode | – | 018 picture · review · WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) | https://github.com/TheLaughingGod1986/ww2-channel/pull/337 |
 | J4921 | any | open | – | – | 018 picture · chief · WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1759 |
-| J4927 | mini | claimed | claudecode | 2026-12-06T01:23Z | review · Verify condition for J4883 |  |
 
 Recently finished:
 
+- J4927 done: Verify condition for J4883 (done)
 - J4926 done: First-day check at 6 h: "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) ("Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) · Field Order History · long · went live Sat 5 Dec 17:00 London
 At 6 h: views 1 · Studio rank 2 of 6 · impressions 13 · click rate 0.0% · average viewed 0.0%
 
@@ -137,4 +137,3 @@ Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-2
 - J4918 done: WW2 018: Chief source-coverage ruling on corrected opening after J4917 review (Duplicate decision handoff resolved by J4917 Chief ruling, merged PR1758: uphold beat2 FIX, reopen J4915 for narrow correction plus independent review, retain J4902 hold. Independent review PR1754 merged; no source coverage clearance. Same review, no second task performed.)
 - J4917 done: WW2 018: independent review of corrected opening plan (Chief FIX upheld in merged PR1758; independent review PR1754 merged. Eight independent KEEP findings retained; beat2 replacement required. J4915 reopened for correction and independent review; J4902 remains held until fresh KEEP and explicit Chief reopening, verification7Dec18:30Z. No coverage PASS or spend.)
 - J4916 done: Publish J4910 via Claude Code after privacy review (7834bfe228) (Chief publication APPROVED: full diff privacy clean; PR1756 exact head7834bfe228 merged main as e8a4df98f3f09fb0354b4cc81b01b19182153139. J4910 remains held on J4915 corrections, independent KEEP and explicit coverage ruling; recheck7Dec18:30Z. J4902 stays held, no film PASS or assembly reopening.)
-- J4914 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ruling ACCEPT: audit PR #1757 merged d463d66f3d at reviewed head 36c7d5ad0b. Zero new live fixes. Existing Related repair 5qw8oW5Pwpc -> G5uMANXHtNU remains solely J4746 with its unchanged Google reauthentication condition and retry. J4919 queued for records-only privacyStatus reconciliation of G5uMANXHtNU and GbELka8Yu9U; PRs #1734/J4864 and #1724/J4809 remain existing records merge handoffs. Chapter evidence confirms package equality/cut-boundary timing only, URL statuses reachability only; retain all source URLs. No audiovisual, scientific-claim or film-stage PASS. 13 privacy tests PASS; diff clean. No live edits or spend. Audit review complete; live repair remains open under J4746.)
