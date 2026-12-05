@@ -433736,13 +433736,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-03T23:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "Waiting for: The job brief forbids start-frame creation before 5 December 2026 00:00 UTC. No generation attempted; resume then with verified live zero-price guarded Flow still route.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -433768,33 +433768,20 @@
           "at": "2026-12-03T23:24Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-05T00:00:00Z"
+        },
+        {
+          "at": "2026-12-05T00:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-05T00:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 5 December to create the four anesthesia start frames",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-03T23:23Z",
-        "by": "codex",
-        "plan": [
-          "Check date and scope",
-          "Create four free frames",
-          "Archive and hand off for review"
-        ],
-        "note": "Brief checked against current UTC date: 3 December; creation must not start before 5 December 00:00 UTC."
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "The job brief forbids start-frame creation before 5 December 2026 00:00 UTC. No generation attempted; resume then with verified live zero-price guarded Flow still route.",
-        "check_at": "2026-12-05T00:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4655",
