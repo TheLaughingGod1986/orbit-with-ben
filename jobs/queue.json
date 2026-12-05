@@ -446511,10 +446511,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T02:38Z",
+      "eta": "2026-12-05T03:18Z",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
       "result": "",
@@ -446568,6 +446568,11 @@
           "at": "2026-12-05T02:29Z",
           "by": "codex",
           "what": "remaining action: Correct the five-film audit conclusions and test evidence, update the existing report, then return for review before Sunday 6 December at 18:00 UTC."
+        },
+        {
+          "at": "2026-12-05T02:38Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Correct the five-film audit conclusions and test evidence, update the existing report, then return for review before Sunday 6 December at 18:00 UTC.",
@@ -446580,7 +446585,15 @@
         "WW2:003",
         "WW2:004",
         "WW2:005"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T02:38Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4804",
