@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
 | J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
-| J4865 | mini | open | – | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
+| J4865 | mini | claimed | gemini | 2026-12-05T17:19Z | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
 | J4866 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
 | J4867 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 

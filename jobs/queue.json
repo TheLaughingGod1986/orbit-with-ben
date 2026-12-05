@@ -452439,10 +452439,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T15:19Z",
+      "eta": "2026-12-05T17:19Z",
       "created_by": "codex",
       "created_at": "2026-12-05T15:07Z",
       "result": "",
@@ -452451,6 +452451,11 @@
           "at": "2026-12-05T15:07Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-05T15:19Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2 018 Stuka: independently listen to two repaired sentences",
@@ -452460,7 +452465,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "plain": "Listen to the two repaired Stuka sentences and their joins"
+      "plain": "Listen to the two repaired Stuka sentences and their joins",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T15:19Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4866",
