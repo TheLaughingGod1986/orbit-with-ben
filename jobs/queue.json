@@ -454890,9 +454890,14 @@
           "at": "2026-12-05T17:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:45Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4890 on Mini for HOS:009 Short B (9ETHUOUH5-A)"
         }
       ],
-      "remaining_action": "Read the Newton Short’s settings and first-day numbers in History of Science Studio on the Mini",
+      "remaining_action": "Verify Mini CDP 9224/9460 endpoints and read HOS 009 Short B upload package",
       "due": "2026-12-05T19:30:00Z",
       "kind": "studio",
       "launch": "9ETHUOUH5-A@6",
@@ -454900,12 +454905,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T17:44Z",
+        "of": 4,
+        "at": "2026-12-05T17:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Mini CDP Studio endpoints & HOS 009 Short B package",
+          "Read Studio Content, Details & Analytics for 9ETHUOUH5-A",
+          "Record figures with launch_check.py & run judge",
+          "Report findings and finish or park for Chief"
+        ],
+        "note": "Claimed J4890 on Mini for HOS:009 Short B (9ETHUOUH5-A)"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J4891",
