@@ -446587,9 +446587,14 @@
           "at": "2026-12-05T02:40Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Reviewed Chief FIX (#7430284031) and existing raw captures; confirmed exact publication timestamps and why thumb_test lacked watch-time shares (inline Running badge only)"
+        },
+        {
+          "at": "2026-12-05T02:43Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Captured read-only /youtubei/v1/creator/get_creator_videos experiment payloads for 003/004/005 (all CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA, resultsDisplayed=false, winnerArm=UNSPECIFIED) and exact experimentStartTime timestamps (003: 2026-11-28T17:00:21Z, 153.26h at audit, 7d=2026-12-05T17:00:21Z); wrote allowlisted sanitized JSON outside git"
         }
       ],
-      "remaining_action": "Run strictly read-only Studio Test & Compare report check for 003/004/005 on CDP 9222",
+      "remaining_action": "Amend ww2-channel PR #319 AUDIT_ALL_LONGS_2026-12-06.md with all 5 Chief FIX corrections",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Read the latest Studio numbers for all five live Field Order History films so we can decide which titles or thumbnails to change",
@@ -446601,9 +446606,9 @@
         "WW2:005"
       ],
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-05T02:40Z",
+        "at": "2026-12-05T02:43Z",
         "by": "gemini",
         "plan": [
           "Inspect Chief FIX & raw captures",
@@ -446612,7 +446617,7 @@
           "Amend PR #319 audit report (all 5 fixes)",
           "Push PR #319, verify checks & park for Chief"
         ],
-        "note": "Reviewed Chief FIX (#7430284031) and existing raw captures; confirmed exact publication timestamps and why thumb_test la"
+        "note": "Captured read-only /youtubei/v1/creator/get_creator_videos experiment payloads for 003/004/005 (all CREATOR_EXPERIMENT_R"
       }
     },
     {
