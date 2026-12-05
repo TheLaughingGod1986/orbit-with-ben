@@ -448287,16 +448287,21 @@
           "at": "2026-12-05T06:48Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) on reused CDP 9222 Studio tab; Overview Lifetime (18 Nov 2026 - 3 Dec 2026) at 2026-12-05T06:47:59Z: subscribers=2, watchHours=12.4"
+        },
+        {
+          "at": "2026-12-05T06:49Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported studio_read_channel_totals_2026-12-05.json via field-order-studio-import.ts in clean worktree; updated studio_read.json and board.json (subscribers=2, watchHours=12.4, readAt=2026-12-05T06:47:59Z)"
         }
       ],
-      "remaining_action": "Import Lifetime channel totals with strict dated importer and commit from a clean worktree",
+      "remaining_action": "Commit analytics branch, open PR, remove clean worktree, report results, and park J4822 for Chief review",
       "due": "2026-12-05T06:40:57Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-05T06:48Z",
+        "at": "2026-12-05T06:49Z",
         "by": "gemini",
         "plan": [
           "Check rules and Studio CDP config",
@@ -448304,7 +448309,7 @@
           "Import totals and commit analytics",
           "Report results and finish job"
         ],
-        "note": "Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) on reused CDP 9222 Studio tab; Overview Lifetime (18 Nov 2026 - "
+        "note": "Imported studio_read_channel_totals_2026-12-05.json via field-order-studio-import.ts in clean worktree; updated studio_r"
       }
     }
   ],
