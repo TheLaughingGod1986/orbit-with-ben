@@ -414982,9 +414982,14 @@
           "at": "2026-12-05T17:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T17:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4452; starting inspection of WW2:004 (54sAav3iMQw) records and analytics."
         }
       ],
-      "remaining_action": "Take the five-day read of the torpedo film, then decide under Rule 8",
+      "remaining_action": "Inspecting existing WW2:004 analytics, snapshots, detail.json, and prior jobs",
       "kind": "studio",
       "plain": "Check whether the torpedo film is reaching new viewers after three days",
       "taskKeys": [
@@ -414993,11 +414998,16 @@
       "escalated_at": "2026-12-04T01:27Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-05T17:52Z",
+        "of": 4,
+        "at": "2026-12-05T17:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect prior 004 records and snapshots",
+          "Take read-only Studio and Data API read",
+          "Verify dated import and update 004 records",
+          "Post report and finish J4452"
+        ],
+        "note": "Claimed J4452; starting inspection of WW2:004 (54sAav3iMQw) records and analytics."
       }
     },
     {
