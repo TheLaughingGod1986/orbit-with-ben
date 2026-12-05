@@ -446530,13 +446530,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-05T02:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T02:08Z",
-      "result": "parked for Chief: ww2-channel PR #319 updated at 01cbc4c with all 5 Chief FIX corrections (#7430284031), CI 1/1 PASS, 87/87 launch_check tests PASS, sanitized T&C API report saved outside git (/Users/benjaminoats/_desk/J4803/tc_reports_003_004_005_sanitized.json); awaiting Chief review/merge for Sun 6 Dec 18:00Z FOH checkpoint; strictly read-only, £0",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T02:08Z",
@@ -446617,6 +446617,11 @@
           "at": "2026-12-05T02:47Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: ww2-channel PR #319 updated at 01cbc4c with all 5 Chief FIX corrections (#7430284031), CI 1/1 PASS, 87/87 launch_check tests PASS, sanitized T&C API report saved outside git (/Users/benjaminoats/_desk/J4803/tc_reports_003_004_005_sanitized.json); awaiting Chief review/merge for Sun 6 Dec 18:00Z FOH checkpoint; strictly read-only, £0"
+        },
+        {
+          "at": "2026-12-05T03:12Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded at ww2-channel PR319 comment 7430864377; corrected audit merged d9de08ce816832d467e9e27baa24b07ecb113588. Reporting complete, no live-change approval. Follow-up J4811 depends on J4803 and waits until 5 Dec 17:05Z for day-seven B-29 test and clean five-film post-change cohorts; due Sun 6 Dec 18:00Z. Reopen only to close accepted deliverable."
         }
       ],
       "remaining_action": "Await Chief (Codex) review and merge of ww2-channel PR #319 (commit 01cbc4c) ahead of Sun 6 Dec 18:00Z checkpoint",
@@ -446629,21 +446634,7 @@
         "WW2:003",
         "WW2:004",
         "WW2:005"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-05T02:47Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect Chief FIX & raw captures",
-          "Read-only Studio T&C check (003/004/005)",
-          "Verify test ages & sanitize T&C evidence",
-          "Amend PR #319 audit report (all 5 fixes)",
-          "Push PR #319, verify checks & park for Chief"
-        ],
-        "note": "Pushed commit 01cbc4c to ww2-channel PR #319 addressing all 5 Chief FIX items (#7430284031); CI 1/1 PASS, 87/87 launch_c"
-      }
+      ]
     },
     {
       "id": "J4804",
