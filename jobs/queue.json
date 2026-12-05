@@ -456218,9 +456218,14 @@
           "at": "2026-12-05T19:54Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: HOS PR #935 contains opening measurements and two local gap-closed drafts. Marly opening gate passes; Bells true-peak check fails. Both require title timing repair and full release QA before any swap. No YouTube changes."
+        },
+        {
+          "at": "2026-12-05T20:02Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T18:00:00Z"
         }
       ],
-      "remaining_action": "Publish measurements and local drafts for the Chief to review; no upload or swap",
+      "remaining_action": "Await local repairs J4907 and independent QA J4908 before deciding any replacement",
       "due": "2026-12-07T12:00:00Z",
       "kind": "assembly",
       "progress": {
@@ -456234,6 +456239,11 @@
           "Render and verify fixes",
           "Open PR and report"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 5 Dec: accept opening measurements only; reject Bells and Marly drafts for release (early titles and Bells true-peak failure); no Leyden recut. J4907 repairs locally; J4908 independently checks exact files after J4907. Both must deliver before Chief considers any swap; no release approval or live change. HOS PR 935 remains open pending the repair of its misleading audio-finish suggestion. Recheck these concrete deliveries on 6 Dec.",
+        "check_at": "2026-12-06T18:00:00Z"
       }
     },
     {
