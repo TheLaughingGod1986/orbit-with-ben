@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4560, J4581, J4866.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4560, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4862 | mini | open | – | – | 005 upload · for gemini · studio · WW2 005 St Nazaire: publish J3937's 48-hour read to the private ww2 repo (Codex's push was refused) |  |
 | J4863 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928's fixes (guarded Flow still controls) |  |
 | J4865 | mini | blocked | gemini | – | 018 vo · for gemini · review · WW2 018 Stuka: independently listen to two repaired sentences |  |
-| J4866 | mini | claimed | codex | 2026-12-05T15:57Z | for codex · assembly · Publish J4860 via Claude Code after privacy review (6a59c63054) |  |
 | J4867 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 
 Recently finished:
 
+- J4866 done: Publish J4860 via Claude Code after privacy review (6a59c63054) (Chief KEEP for publication records only. Reviewed 15-file diff, validated known-schema transcription records and unchanged locked pickup wording/settings, verified all eight NAS hashes/sizes. Owner-authored non-fork PR 327 targeted main, green CI, exact head 6a59c63054408408dab9f5928d59d8815bee420d; merged 2026-12-05T15:25:07Z as 389787cdbbeba50de0b5880e8bfad166b123ca59. J4860 remains held on independent non-producer J4865 listening evidence and Chief acceptance, retry 2026-12-05T18:00:00Z. No voice or film PASS; no live change or spend.)
 - J4864 done: OWB Gliese Short: apply J4859 approved parent-title line correction (done)
 - J4858 done: Publish J4857 via Claude Code after privacy review (fa85f5cbe0) (No push needed: fa85f5cbe0 already on origin/main via PR #1731 (merged 2026-12-05T14:32Z, merge c983d4e109). J4857 is not cancelled (reopened by codex, now claimed by gemini). Nothing pushed, no PR opened.)
 - J4856 done: Verify condition for J4838 (J4838 condition MET: OWB #1728/#1721, HOS #931/#901, WW2 #322 all merged and on main; records unchanged since merge. Recorded on J4838 hold via wait --recheck J4856 (check_at 20:15Z). Reopen refused for workers; Chief to run: jobs.py reopen J4838 then close it. No live action, no spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J4851 done: Verify condition for J4806 (Condition NOT met; J4806 stays blocked. HOS PR 928 head d3649f9f: CI all green, but still open/unmerged; J4846 independent Gemini review (HOS PR 932) = FIX: live Flow Image radio reads unknown_controls=['image Image'], guarded still refuses; J4847 non-producer Chief decision blocked (Codex and Claude Code are producers). Wait recorded on J4806 (--type input --recheck J4851), next check 2026-12-05T18:00Z after Claude returns 17:50Z. No reopen, no Create/spend.)
 - J4850 done: HOS: why did the Moon Short get 0 views in 24 hours? Studio settings and reach read (Chief resolution completed from specialist J4852 Mini Studio evidence (13:11–13:16Z), desk 7438657514. No setup/policy fault; Moon 0 views/7 Search impressions, Newton 0 views/4 Search impressions, Franklin 79 views/69 feed. Feed metrics unavailable, not zero. Automatic-places difference recorded with no causal evidence. KEEP all settings/live videos/running test unchanged; existing Newton 48h read due 18:00Z retained. Launch notes and Chief review merged in PR 1733, commit 80df878239329505f79b87aa1c28ba71b892009e; 87 tests PASS. Reported studio 7439977658 and HOS desk 7439980199. No spend or YouTube changes.)
 - J4849 done: Verify condition for J4423 (J4423 condition still unmet; hold re-recorded, next check 2026-12-05T18:30Z. Change since last check: J4437 take published as PR #1727 (open, unmerged, awaiting elected Chief); PR #1689 merged. J4437 still blocked; J4438 and J4439 unstarted.)
-- J4848 done: Verify condition for J4684 (done)
