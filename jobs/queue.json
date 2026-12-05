@@ -452299,10 +452299,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-05T15:08Z",
+      "eta": "2026-12-05T17:08Z",
       "created_by": "codex",
       "created_at": "2026-12-05T14:51Z",
       "result": "",
@@ -452311,11 +452311,24 @@
           "at": "2026-12-05T14:51Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-05T15:08Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read the live listing, correct the approved first line, and verify the saved result",
       "kind": "studio",
-      "plain": "Correct the linked film name in the Gliese 710 Short description"
+      "plain": "Correct the linked film name in the Gliese 710 Short description",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-05T15:08Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4865",
