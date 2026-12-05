@@ -453100,25 +453100,35 @@
           "at": "2026-12-05T16:00Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-05T16:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Both branches found unpushed, no existing PRs; each adds one review file only; privacy scan, email and network guards pass"
         }
       ],
-      "remaining_action": "Check the two review branches and existing pull requests",
+      "remaining_action": "Push the two review branches and open their pull requests",
       "due": "2026-12-06T14:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the review records for the corrected Orbit weekly audit",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-05T16:00Z",
+        "at": "2026-12-05T16:01Z",
         "by": "claudecode",
         "plan": [
           "Check branches and PR state",
           "Privacy-review and push both",
           "Open PRs and hand to Chief"
-        ]
-      }
+        ],
+        "note": "Both branches found unpushed, no existing PRs; each adds one review file only; privacy scan, email and network guards pa"
+      },
+      "taskKeys": [
+        "OWB:028",
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
