@@ -457684,9 +457684,14 @@
           "at": "2026-12-05T21:40Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent review delivered (orbit-with-ben PR #1759: Beat 2 v03 #57 KEEP, 8 prior KEEPs byte-identical, 31/31 hashes, timing/holds/IDs pass, cross-boundary carried to J4902). Source-coverage ruling, PR #337/#1759 merge and J4902 reopening queued as J4921. Outcome for J4915: Beat 2 replacement accepted by independent review."
+        },
+        {
+          "at": "2026-12-05T21:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T18:30:00Z"
         }
       ],
-      "remaining_action": "Parked for elected-Chief ruling J4921",
+      "remaining_action": "J4921 publishes existing ruling, records reviewed merges and assembly reopening; independent KEEP upheld",
       "due": "2026-12-07T18:00:00Z",
       "kind": "review",
       "plain": "Checking the replacement Beat 2 photograph for the Stuka film's opening",
@@ -457713,7 +457718,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review resolved: uphold independent Beat 2 KEEP (PR1759 head418881a88f) and source-coverage ruling a65030a7aa. J4921 owns publication, owner/base/check/head-verified merges of WW2 PR337 head975d978 and OWB PR1759, and recorded J4902 reopening. J4915/J4902 remain held under existing conditions. Preserve all nine end+60 reservations, safe crops/captions, credit correction, stuka_vo_v02, original four-step plan and dates. No full-timeline or finished-film PASS.",
+        "check_at": "2026-12-07T18:30:00Z"
+      }
     },
     {
       "id": "J4921",
