@@ -456415,16 +456415,21 @@
           "at": "2026-12-05T20:12Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: First renders: opening gate PASS both; picture QA failed only on terminal-loop duration rounding (fixed in builder, no check edit)"
+        },
+        {
+          "at": "2026-12-05T20:22Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: HOS PR #937 (e63039b): Bells v03 all gates PASS, -14.4 LUFS/-2.7 dBTP; Marly v04 gates PASS except inherited vo_check 'mali'"
         }
       ],
-      "remaining_action": "Re-render after loop-duration fix, then run all gates and readbacks",
+      "remaining_action": "Chief: rule on Marly vo_check FAIL (inherited) and route independent QA",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Repairing the sound and title timing in two Franklin Shorts",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-05T20:12Z",
+        "at": "2026-12-05T20:22Z",
         "by": "claudecode",
         "plan": [
           "Read J4904 evidence + builders",
@@ -456433,7 +456438,7 @@
           "Render + run all gates",
           "Report + evidence PR"
         ],
-        "note": "First renders: opening gate PASS both; picture QA failed only on terminal-loop duration rounding (fixed in builder, no c"
+        "note": "HOS PR #937 (e63039b): Bells v03 all gates PASS, -14.4 LUFS/-2.7 dBTP; Marly v04 gates PASS except inherited vo_check 'm"
       },
       "taskKeys": [
         "HOS:008"
