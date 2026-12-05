@@ -450775,9 +450775,14 @@
           "at": "2026-12-05T11:30Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T11:30Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Issue independent non-producer Chief ruling on HOS PR 928 based on J4846 advisory FIX (PR 932)",
+      "remaining_action": "Check reviewer independence before the anesthesia controls decision",
       "due": "2026-12-05T18:00:00Z",
       "kind": "chief",
       "plain": "Non-producer Chief ruling on HOS PR 928 after J4846 advisory FIX",
@@ -450786,9 +450791,15 @@
         "of": 3,
         "at": "2026-12-05T11:30Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check evidence and reviewer independence",
+          "Obtain independent Chief decision",
+          "Record decision and next action"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4848",
