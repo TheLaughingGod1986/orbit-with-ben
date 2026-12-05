@@ -446587,13 +446587,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-05T02:36Z",
-      "eta": "2026-12-05T03:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-05T02:20Z",
-      "result": "",
+      "result": "Chief review: MERGE evidence only. HOS PR 927 exact head 3fe8dea34385ff8d5fa0cc97b1b14a2fd2e8d7f6 privacy-clean, owner same-repo main, six checks successful; merged 1918a918dc8bc1f5f9ac12e850f668d50ca02173 at 02:33:46Z. Zero stills/Create/spend; no film PASS or references approval. Follow-up J4806 guarded adapter repair now, J4807 independent review after J4806, both due 08:00Z. J4654 stays dependency-held until repair review/merge, prior 08:20:09Z verification retained; J4639/J4640 unchanged. Desk 7430384977 and thread 7430394182 record ruling. Claim pacing was Codex early-out without a due date, not Cursor; inherited parent deadline allowed requested priority closeout.",
       "history": [
         {
           "at": "2026-12-05T02:20Z",
@@ -446629,6 +446629,11 @@
           "at": "2026-12-05T02:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T02:36Z",
+          "by": "codex",
+          "what": "done: Chief review: MERGE evidence only. HOS PR 927 exact head 3fe8dea34385ff8d5fa0cc97b1b14a2fd2e8d7f6 privacy-clean, owner same-repo main, six checks successful; merged 1918a918dc8bc1f5f9ac12e850f668d50ca02173 at 02:33:46Z. Zero stills/Create/spend; no film PASS or references approval. Follow-up J4806 guarded adapter repair now, J4807 independent review after J4806, both due 08:00Z. J4654 stays dependency-held until repair review/merge, prior 08:20:09Z verification retained; J4639/J4640 unchanged. Desk 7430384977 and thread 7430394182 record ruling. Claim pacing was Codex early-out without a due date, not Cursor; inherited parent deadline allowed requested priority closeout."
         }
       ],
       "remaining_action": "Privacy-review and publish J4654's commit, then park the PR for merge",
@@ -446651,7 +446656,8 @@
         "by": "claudecode"
       },
       "model": "gpt-6.1-sol",
-      "due": "2026-12-05T08:00:00Z"
+      "due": "2026-12-05T08:00:00Z",
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/927"
     },
     {
       "id": "J4805",
