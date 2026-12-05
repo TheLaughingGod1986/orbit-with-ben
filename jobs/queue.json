@@ -413731,6 +413731,11 @@
           "at": "2026-12-05T15:36Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Independent non-producer audio_input listening & measurement review complete on exact hubble_saa_short_vo_v02_t01.wav (0a697642..., 23.760 s) and 2x loop (40a638ae..., 47.520 s). PR #1736 (37cbce961c, jobs/reviews/J4438/REVIEW.md & EVIDENCE.json), studio thread #7440574243. Rulings: Why's vs Why is = PASS (heard contracted /waɪz/, Scribe tokenization artifact; all 47 words clean); all 8 gaps >=0.25 s (0.80, 0.76, 1.12, 0.34, 1.02, 0.50, 0.28, 0.46 s) = FAIL (real audible dead air -67 to -89.7 dBFS, incl. 0.76 s Scribe / 0.79 s acoustic stall in 4-8 s); Here contrast & flood high-background = PASS; so-to-whys loop seam = FAIL (terminal drop on detectors. + 0.32 s dead air + clipped So). Recommend REJECT t01 and order ONE bounded retake under J4439 only after fixing (1) single-paragraph formatting (zero \\n\\n breaks, fix em-dash drop before so) and (2) duration budget (pause-trimming t01 collapses to 20.08-20.80 s <22 s floor, and 47 words/80 syls at measured 4.37 syl/s projects ~20.06 s tight; expand to 50 words/~88-94 syls or explicitly rule on floor before spend). No PASS, merge, retake, spend, or J4423 amendment performed by worker; J4423 stays held."
+        },
+        {
+          "at": "2026-12-05T17:20Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Waiting on elected Chief to merge PR #1736, close J4438, and rule in J4439",
@@ -413764,7 +413769,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "escalated_at": "2026-12-05T17:20Z"
     },
     {
       "id": "J4439",
@@ -452790,6 +452796,11 @@
           "at": "2026-12-05T15:26Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Independent non-producer audio_input listening complete on SHA-256-verified stuka_vo_v02 (cfb483c0… / 05f90068…). All 8/8 MEDIA_MANIFEST_v02.json hashes and all 3 unchanged PCM ranges verified byte-for-byte against J4839-reviewed v01. Directly heard review_stressed_skin_v02.mp3 (debed30c…, 90.447-106.1165 s) and review_ordnance_v02.mp3 (1ae4bf91…, 1339.9185-1371.092188 s) plus 10 derived WAV word/seam clips (1.0x/0.60x/0.50x). Both spots CLEAN: Ch1 stressed-skin (100.54-101.38 s) has crisp /t/ release, Ch6 ordnance (1360.32-1360.84 s) is cleanly two-syllable /ˈɔːdnəns/, both sentences complete/verbatim, delivery/timbre match cleanly, and all 4 splice seams have zero clicks/pops/clipping. WW2 PR #328 (commit 730da90, LISTENING_REVIEW_v02.md/.json), cross-linked on PR #327, studio thread #7440426768. Recommend KEEP stuka_vo_v02; no VO PASS, merge, or spend performed by worker. Note J4860 producer is codex; non-producer Chief to issue KEEP/VO PASS, merge PR #327 and PR #328, and close J4860/J4865/J4866."
+        },
+        {
+          "at": "2026-12-05T17:20Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Waiting on non-producer Chief KEEP/VO PASS ruling and merges of WW2 PRs #327 and #328",
@@ -452816,7 +452827,8 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "escalated_at": "2026-12-05T17:20Z"
     },
     {
       "id": "J4866",
