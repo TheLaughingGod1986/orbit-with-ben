@@ -451841,13 +451841,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-05T15:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T14:06Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4857-review-rev3 codex/j4857-review-rev3",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T14:06Z",
@@ -452028,6 +452028,11 @@
           "at": "2026-12-05T15:58Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-05T16:16Z",
+          "by": "codex",
+          "what": "reopened: Publication dependency satisfied by completed J4871: PR 1740 and PR 1741 merged to main; exact acceptance and historical ruling blobs verified. Audit PR 1730 already merged and ACCEPT supersedes FIX. Reopen solely for elected-Chief closure as explicitly required by J4871 brief; no further work or unrelated hold change."
         }
       ],
       "remaining_action": "Wait for the assigned publication of the accepted audit review records",
@@ -452050,20 +452055,7 @@
         "OWB:030",
         "OWB:031",
         "OWB:032"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T15:56Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ACCEPT rev3 recorded; PR 1730 merged as 21ead39769025a95c13ba170bb434978350afffb. Publication job J4871 owns privacy review and publication of acceptance f28f6a3cd9 and original ruling d0defe3047. After its PRs merge, elected Chief verifies records and closes J4857/J4853. No audit rewrite or live change; J4746 unchanged.",
-        "check_at": "2026-12-06T14:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4858",
