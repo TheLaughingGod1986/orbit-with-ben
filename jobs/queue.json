@@ -452212,13 +452212,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-05T14:55Z",
-      "eta": "2026-12-05T15:55Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T14:46Z",
-      "result": "",
+      "result": "parked for Chief: independent re-review of HOS PR #928 head 52f9e6df (and current identical still-control files at d3649f9f) complete — advisory FIX in HOS PR #933 (fff76199, jobs/reviews/J4863/REVIEW.md) and desk #694 comment 7440132688. Original 3 J4815 defects fixed (80/80 required + 105/105 additional tests PASS), but zero-Create live Flow probe proved STILL_EVIDENCE_JS emits unknown_controls=['image Image'] on live Flow's checked Image radio and deadlocks every live still run. Zero Create, zero spend.",
       "history": [
         {
           "at": "2026-12-05T14:46Z",
@@ -452259,6 +452259,11 @@
           "at": "2026-12-05T15:06Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened HOS PR #933 (fff76199) and posted desk #694 comment 7440132688; parking J4863 for Chief"
+        },
+        {
+          "at": "2026-12-05T15:06Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: independent re-review of HOS PR #928 head 52f9e6df (and current identical still-control files at d3649f9f) complete — advisory FIX in HOS PR #933 (fff76199, jobs/reviews/J4863/REVIEW.md) and desk #694 comment 7440132688. Original 3 J4815 defects fixed (80/80 required + 105/105 additional tests PASS), but zero-Create live Flow probe proved STILL_EVIDENCE_JS emits unknown_controls=['image Image'] on live Flow's checked Image radio and deadlocks every live still run. Zero Create, zero spend."
         }
       ],
       "remaining_action": "Parked for independent non-producer Chief decision after opening HOS PR #933 (advisory FIX)",
