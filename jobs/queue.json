@@ -450165,6 +450165,11 @@
           "at": "2026-12-05T22:00Z",
           "by": "relay",
           "what": "condition verification queued: J4923"
+        },
+        {
+          "at": "2026-12-05T22:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T04:00:00Z"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -450188,12 +450193,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Independent listening is done (J4841, ww2 PR 325): Joins 2-4 and the v04 sentence seams are CLEAN, but direct listening confirms the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. No VO PASS or waiver exists yet.",
-        "check_at": "2026-12-05T23:00:40+00:00",
-        "last_recheck": "J4874",
-        "checked_at": "2026-12-05T16:19:16+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4923"
+        "condition": "Independent listening is done (J4841, ww2 PR 325, merged 14:43Z): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 22:05Z 5 Dec: no new queue job for WW2:012, no ruling on PR 323/325, no ww2 commit after 14:43Z touches 012 (the 19:46Z Chief sweep ruled Stuka only), nothing on the thread. No VO PASS or waiver exists.",
+        "check_at": "2026-12-06T04:00:00Z",
+        "last_recheck": "J4923",
+        "checked_at": "2026-12-05T22:02:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
