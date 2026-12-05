@@ -448085,9 +448085,14 @@
           "at": "2026-12-05T06:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-05T06:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
+      "remaining_action": "Checking whether the History of Science repair for videos 9 and 10 has merged",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -448106,8 +448111,11 @@
         "of": 3,
         "at": "2026-12-05T06:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read original job",
+          "Check HOS PR 916 and main",
+          "Record result"
+        ]
       }
     }
   ],
