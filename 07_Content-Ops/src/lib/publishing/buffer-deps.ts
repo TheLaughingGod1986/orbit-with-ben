@@ -10,7 +10,8 @@ import path from "path";
 import { parseTagsFile } from "@/lib/publishing/youtube-package";
 import { type ChannelIds } from "@/lib/publishing/buffer-mirror";
 import { createBufferApiClient } from "@/lib/publishing/buffer-api";
-import { checkChannelsFile, firstClipHold, getProfile, ownedByOtherProfile, profileFiles, refuseChannel, withLinkedChannels, type BufferProfile, type ChannelsFile } from "@/lib/publishing/buffer-profile";
+import { createMetaReelsClient, routeFacebookReels, type MetaReelsClient } from "@/lib/publishing/meta-api";
+import { checkChannelsFile, firstClipHold, getProfile, ownedByOtherProfile, profileFiles, refuseChannel, withLinkedChannels, withMetaPage, type BufferProfile, type ChannelsFile } from "@/lib/publishing/buffer-profile";
 import { createFileBufferStore } from "@/lib/publishing/buffer-store";
 import { checkMediaUrl } from "@/lib/publishing/media-host";
 import { createR2Host, r2Config } from "@/lib/publishing/media-host-r2";
@@ -81,11 +82,17 @@ export async function scheduledWithRegistry(token: string, now: Date, ids: strin
     .sort((a,b) => Date.parse(a.publishAt!) - Date.parse(b.publishAt!));
 }
 
+/** The profile's Meta client, or null when its token and Page id aren't in .env. */
+export function metaClient(profile: BufferProfile, env: NodeJS.ProcessEnv = process.env): MetaReelsClient | null {
+  const { facebookReels, meta } = withMetaPage(profile, env);
+  return facebookReels ? createMetaReelsClient({ token: env[meta.tokenEnv]!.trim(), pageId: env[meta.pageIdEnv]!.trim(), pageName: meta.pageName }) : null;
+}
+
 export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: string; profile?: BufferProfile } = {}): MirrorDeps {
   const base = opts.profile ?? getProfile("owb");
   const files = profileFiles(base, REPO_ROOT);
   const cfg = base.linked ? readChannelsFile(files.channels) : {};
-  const profile = withLinkedChannels(base, cfg);
+  const profile = withMetaPage(withLinkedChannels(base, cfg));
   // Held (no key, not linked, or the first clip not passed): no client, so nothing can be created, moved or deleted.
   const key = postingHold(profile, cfg) ? undefined : process.env[profile.keyEnv];
   // Old project records are scanned once per run, only if something needs them.
@@ -109,7 +116,8 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
     },
     listScheduled: (token, now) => scheduledWithRegistry(token, now, Object.keys(loadRegistry(files.uploads).videos)),
     listRecentlyPublic: (token, now) => listRecentlyPublic(token, now),
-    client: key ? createBufferApiClient(key) : null,
+    client: key ? routeFacebookReels(createBufferApiClient(key), metaClient(profile)) : null,
+    facebookReels: profile.facebookReels,
     store: createFileBufferStore(opts.ledgerFile ?? files.ledger),
     host: r2Host?.host ?? null,
     deleteMedia: r2Host?.deleteMedia,

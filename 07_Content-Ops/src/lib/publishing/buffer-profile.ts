@@ -16,7 +16,7 @@
  * Ids are not secret. Keys stay in 07_Content-Ops/.env.
  */
 import path from "path";
-import type { BufferChannel } from "@/lib/publishing/buffer-mirror";
+import { META_PREFIX, isMetaId, type BufferChannel } from "@/lib/publishing/buffer-mirror";
 
 export type ProfileId = "owb" | "hos" | "ww2";
 
@@ -31,6 +31,10 @@ export type BufferProfile = {
   shortsOnly: boolean;
   /** .env name of the Buffer key. */
   keyEnv: string;
+  /** .env names of the Facebook Page's token and id for Meta Reels (J4564), and the Page's exact name. */
+  meta: { tokenEnv: string; pageIdEnv: string; pageName: string };
+  /** `meta:<Page id>` once both are set (withMetaPage): Facebook video posts go there instead of Buffer. */
+  facebookReels?: string;
   /** .env name of the YouTube refresh token, and the channel it must belong to (null: not checked). */
   youtubeTokenEnv: string;
   youtubeChannelId: string | null;
@@ -59,6 +63,7 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     networks: ["instagram", "facebook", "threads"],
     shortsOnly: false,
     keyEnv: "BUFFER_API_KEY",
+    meta: { tokenEnv: "META_PAGE_TOKEN_OWB", pageIdEnv: "META_PAGE_ID_OWB", pageName: "Orbit with Ben" },
     youtubeTokenEnv: "YOUTUBE_REFRESH_TOKEN",
     youtubeChannelId: null,
     socialDir: SOCIAL,
@@ -73,6 +78,7 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     networks: ["instagram", "facebook", "tiktok"],
     shortsOnly: true,
     keyEnv: "BUFFER_HOS_API_KEY",
+    meta: { tokenEnv: "META_PAGE_TOKEN_HOS", pageIdEnv: "META_PAGE_ID_HOS", pageName: "History of Science" },
     youtubeTokenEnv: "YT_ANALYTICS_REFRESH_TOKEN_HOS",
     youtubeChannelId: "UCXp7HkBIl1LgaznXuZHJyRg",
     socialDir: `${SOCIAL}/hos`,
@@ -87,6 +93,7 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     networks: ["instagram", "facebook"],
     shortsOnly: true,
     keyEnv: "BUFFER_WW2_API_KEY",
+    meta: { tokenEnv: "META_PAGE_TOKEN_WW2", pageIdEnv: "META_PAGE_ID_WW2", pageName: "Field Order History" },
     youtubeTokenEnv: "YT_ANALYTICS_REFRESH_TOKEN_WW2",
     youtubeChannelId: "UCu94mInMFosxu3W0H6jlI6Q",
     socialDir: `${SOCIAL}/ww2`,
@@ -121,11 +128,27 @@ export function profileFiles(profile: BufferProfile, repoRoot: string) {
  */
 export function refuseChannel(profile: BufferProfile, channelId: unknown): string | null {
   const id = typeof channelId === "string" ? channelId : "";
+  if (isMetaId(id)) return id === profile.facebookReels ? null : `Refusing a ${profile.name} Reel to ${id}: not its own Facebook Page`;
   if (Object.values(profile.channelIds).includes(id)) return null;
   const other = Object.values(PROFILES).find((p) => p.id !== profile.id && Object.values(p.channelIds).includes(id));
   return other
     ? `Refusing a ${profile.name} post to ${other.name}'s Buffer channel ${id}`
     : `Refusing a post to Buffer channel ${id || "(none)"}: not one of ${profile.name}'s channels in org ${profile.organizationId}`;
+}
+
+/** The profile with its Meta Page from .env. Neither value set: unchanged (Buffer). Only one, or another profile's Page: throws. */
+export function withMetaPage(profile: BufferProfile, env: NodeJS.ProcessEnv = process.env): BufferProfile {
+  const { tokenEnv, pageIdEnv } = profile.meta;
+  const [token, pageId] = [env[tokenEnv]?.trim(), env[pageIdEnv]?.trim()];
+  if (!token && !pageId) return profile;
+  if (!token || !pageId) throw new Error(`${profile.name}: set both ${tokenEnv} and ${pageIdEnv}, or neither`);
+  if (!/^\d+$/.test(pageId)) throw new Error(`${pageIdEnv} must be the Page's number`);
+  for (const p of Object.values(PROFILES)) {
+    if (p.id !== profile.id && (env[p.meta.tokenEnv]?.trim() === token || env[p.meta.pageIdEnv]?.trim() === pageId)) {
+      throw new Error(`${profile.name} and ${p.name} have the same Meta Page or token in .env`);
+    }
+  }
+  return { ...profile, facebookReels: `${META_PREFIX}${pageId}` };
 }
 
 export type ChannelsFile = {

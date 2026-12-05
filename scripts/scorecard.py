@@ -248,19 +248,38 @@ def freshness(item: dict, score: dict, last: dict | None, air: str, aired: bool,
 
 
 MIN_LIKE = 3   # launches needed before the score gives a number instead of a range
+# Launches that rode YouTube's new-channel trial, not their score: Field Order History's two pilots got 1,000+
+# Suggested impressions in their first 48 hours as a new channel, which no later film has seen (AUDIT_LOG.md). Kept
+# out of the estimate pool so one trial launch can't stretch every card's range (Ben, 5 Dec 2026: "The expected range
+# is the same on all, is this a error").
+TRIAL_LAUNCHES = {"WW2:001", "WW2:002"}
 
 
 def estimate(item: dict, launched: list[dict]) -> dict | None:
-    """Expected 48-hour impressions for an item, from launches with the same verdict (Ben, 30 Nov: "worth estimating
-    the impressions we will get"). Same channel first; all channels if that channel has too few. None until MIN_LIKE
-    comparable launches have a 48-hour read, so the score never shows a number it can't back."""
-    like = [i for i in launched if i["verdict"] == item["verdict"] and i["id"] != item["id"]]
-    for pool, scope in (([i for i in like if i["channel"] == item["channel"]], "this channel"), (like, "all channels")):
-        vals = sorted(i["outcome"]["impressions48h"] for i in pool)
-        if len(vals) >= MIN_LIKE:
-            return {"impressions48h": round(statistics.median(vals)), "low": vals[0], "high": vals[-1],
-                    "n": len(vals), "scope": scope}
+    """Expected 48-hour impressions for an item, from launches with the same verdict on the same channel (Ben, 30 Nov:
+    "worth estimating the impressions we will get"). Channels are never pooled: an Orbit launch says nothing about a
+    Field Order History film (5 Dec 2026: pooling gave every pass card the same 28-1,561 range from 3 launches on two
+    channels). None until MIN_LIKE comparable launches have a 48-hour read, so the score never shows a number it can't
+    back."""
+    pool = [i for i in launched if i["verdict"] == item["verdict"] and i["id"] != item["id"]
+            and i["channel"] == item["channel"] and i["id"] not in TRIAL_LAUNCHES]
+    vals = sorted(i["outcome"]["impressions48h"] for i in pool)
+    if len(vals) >= MIN_LIKE:
+        return {"impressions48h": round(statistics.median(vals)), "low": vals[0], "high": vals[-1],
+                "n": len(vals), "scope": "this channel"}
     return None
+
+
+def _so_far(item: dict, launched: list[dict]) -> str:
+    """What the channel has so far for the item's verdict, in plain words, while there are too few for a number."""
+    vals = sorted(i["outcome"]["impressions48h"] for i in launched if i["verdict"] == item["verdict"]
+                  and i["id"] != item["id"] and i["channel"] == item["channel"] and i["id"] not in TRIAL_LAUNCHES)
+    if not vals:
+        return f"no estimate yet: no {item['verdict']} launch on this channel has a 48-hour read; a number once 3 do"
+    got = ", ".join(f"{v:,}" for v in vals)
+    one = len(vals) == 1
+    return (f"no estimate yet: {len(vals)} {item['verdict']} launch{'' if one else 'es'} on this channel "
+            f"{'has' if one else 'have'} a 48-hour read ({got} impressions); a number once 3 do")
 
 
 def add_estimates(items: list[dict]) -> None:
@@ -275,7 +294,7 @@ def add_estimates(items: list[dict]) -> None:
             got = it["outcome"]["impressions48h"]
             it["estimateError"] = round((got - est["impressions48h"]) / max(est["impressions48h"], 1) * 100)
         elif it["stage"] != "out" and it["verdict"] in EXPECT:
-            it["expect"] = EXPECT[it["verdict"]] + " (a number once 3 launches like it have a 48-hour read)"
+            it["expect"] = _so_far(it, launched)
 
 
 def rank_correlation(pairs: list[tuple]) -> float | None:
