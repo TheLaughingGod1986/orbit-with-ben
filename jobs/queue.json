@@ -449651,16 +449651,21 @@
           "at": "2026-12-05T09:56Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-05T10:00Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read live Studio metadata read-only across all 3 channels (OWB 234, HOS 86, WW2 12)"
         }
       ],
-      "remaining_action": "Inspecting Studio/Data API access and reading live Private scheduled videos on all 3 channels",
+      "remaining_action": "Comparing live Studio scheduled videos against OWB, HOS, and WW2 records",
       "due": "2026-12-06T12:00:00Z",
       "kind": "studio",
       "plain": "Bring the records of every scheduled video back in line with what YouTube actually has",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-05T09:56Z",
+        "at": "2026-12-05T10:00Z",
         "by": "gemini",
         "plan": [
           "Read live Private scheduled videos across all 3 channels",
@@ -449668,7 +449673,8 @@
           "Update drifted records in clean worktrees and run checks",
           "Open PRs per changed repo",
           "Report and park J4838 for Chief"
-        ]
+        ],
+        "note": "Read live Studio metadata read-only across all 3 channels (OWB 234, HOS 86, WW2 12)"
       },
       "taskKeys": [
         "OWB:029",
