@@ -454677,6 +454677,11 @@
           "at": "2026-12-05T23:21Z",
           "by": "relay",
           "what": "condition verification queued: J4927"
+        },
+        {
+          "at": "2026-12-05T23:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T05:25:00Z"
         }
       ],
       "remaining_action": "Waiting for the Codex critique before writing the panel decision",
@@ -454706,13 +454711,12 @@
         "OWB:007"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting on the Codex panel critique (J4880 still open/unclaimed at 17:20Z 5 Dec; codex.md absent on origin/main; only cursor.md + gemini.md present). Decide when codex.md lands on main, or with what is there from 2026-12-06T16:45Z (24 h). cursor.md was written by claudecode standing in for Cursor (J4882), so the decision should go to claude (cloud), not claudecode.",
-        "check_at": "2026-12-06T00:21:04+00:00",
-        "last_recheck": "J4888",
-        "checked_at": "2026-12-05T17:18:41+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4927"
+        "type": "input",
+        "condition": "Waiting on the Codex panel critique (J4880 still open/unclaimed at 23:25Z 5 Dec; codex.md absent on origin/main; only cursor.md + gemini.md present, rechecked by J4927). Decide when codex.md lands on main, or with what is there from 2026-12-06T16:45Z (24 h). cursor.md was written by claudecode standing in for Cursor (J4882), so the decision should go to claude (cloud), not claudecode.",
+        "check_at": "2026-12-06T05:25:00Z",
+        "last_recheck": "J4927",
+        "checked_at": "2026-12-05T23:24:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
