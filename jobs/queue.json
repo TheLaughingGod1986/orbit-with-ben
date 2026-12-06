@@ -434371,13 +434371,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T04:45Z",
-      "eta": "2026-12-06T06:45Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "",
+      "result": "Waiting for: The guarded Flow runner must connect to existing CDP 9222 and read live zero-credit image settings. On 6 Dec 04:49Z Playwright browser connection timed out at 20s and 60s after websocket connect, while direct existing Flow tab evaluation responded. All pinned refs match. Zero Create, zero images, zero spend. Diagnostic branch codex/J4654-free-frames commit bae99029.",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -434543,9 +434543,19 @@
           "at": "2026-12-06T04:50Z",
           "by": "codex",
           "what": "step 0 of 3 done: All 3 reference pins and picture-plan hash match. Guarded CDP attempts time out at 20s and 60s; direct existing-tab read responds with Flow home and no sampled sign-in text. Price remains unverified. Zero Create, zero stills, zero spend. Diagnostic commit bae99029."
+        },
+        {
+          "at": "2026-12-06T04:50Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The guarded Flow runner must connect to existing CDP 9222 and read live zero-credit image settings. On 6 Dec 04:49Z Playwright browser connection timed out at 20s and 60s after websocket connect, while direct existing Flow tab evaluation responded. All pinned refs match. Zero Create, zero images, zero spend. Diagnostic branch codex/J4654-free-frames commit bae99029."
+        },
+        {
+          "at": "2026-12-06T04:50Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T05:50:00Z"
         }
       ],
-      "remaining_action": "Restore the guarded Flow connection, then make four free start frames",
+      "remaining_action": "Restore the guarded Flow browser connection and verify free image settings",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -434563,6 +434573,11 @@
           "Archive hashes and hand off for review"
         ],
         "note": "All 3 reference pins and picture-plan hash match. Guarded CDP attempts time out at 20s and 60s; direct existing-tab read"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "The guarded Flow runner must connect to existing CDP 9222 and read live zero-credit image settings. On 6 Dec 04:49Z Playwright browser connection timed out at 20s and 60s after websocket connect, while direct existing Flow tab evaluation responded. All pinned refs match. Zero Create, zero images, zero spend. Diagnostic branch codex/J4654-free-frames commit bae99029.",
+        "check_at": "2026-12-06T05:50:00Z"
       }
     },
     {
