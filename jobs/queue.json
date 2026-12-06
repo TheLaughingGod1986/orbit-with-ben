@@ -1,5 +1,5 @@
 {
-  "next_id": 5019,
+  "next_id": 5021,
   "jobs": [
     {
       "id": "J0001",
@@ -465937,13 +465937,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T15:03Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-06T15:01Z",
-      "result": "parked for Chief: live fixes",
+      "result": "0 new fixes (OWB PR #1780, merged). The one open fix (5qw8oW5Pwpc Related video) stays with J4746, waiting on Ben's Google re-verify.",
       "history": [
         {
           "at": "2026-12-06T15:01Z",
@@ -466004,6 +466004,11 @@
           "at": "2026-12-06T18:00Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T21:55:00Z"
+        },
+        {
+          "at": "2026-12-06T19:44Z",
+          "by": "claude",
+          "what": "done: no new fixes; PR #1780 merged"
         }
       ],
       "remaining_action": "Await non-producer Chief (claude after 17:50Z) independent review and merge of OWB PR #1780 at 5e51eaf27e and closure of J5004; J4746 keeps 5qw8oW5Pwpc Related fix",
@@ -466028,14 +466033,6 @@
         "OWB:029",
         "OWB:031"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Non-producer Chief needed to independently verify and merge OWB PR #1780 (head 5e51eaf27ebf1e1f4221a296763b4e5dfe4020f1, still OPEN, 0 reviews at 18:02Z) and close J5004. At 18:02Z chief_relay status: Claude out of usage until 2026-12-06T21:50Z, elected Chief = Gemini (the PR author, cannot self-certify). J4746 still owns 5qw8oW5Pwpc Related -> G5uMANXHtNU; login hold unchanged.",
-        "check_at": "2026-12-06T21:55:00Z",
-        "last_recheck": "J5008",
-        "checked_at": "2026-12-06T18:00:52+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-06T16:11Z"
     },
     {
@@ -467196,6 +467193,66 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5019",
+      "title": "WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Producer was macbook (J5003, ww2 PR #346, merged). You are not the producer. Exact NAS master 07_Edit/J5003-first-cut-v02d-r2/p51_mustang_first_cut_v02d.mp4, sha256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5. Stills and measurements only (no audio/video capability needed): for each of the 40 changed windows and S057, a midpoint still against the timed narration and the J4734 finding it fixes; confirm right aircraft/variant/unit/person/document and provenance (rule 5); confirm the AAC packet sha is still 91532b2c... and 0 frames changed outside the 40 windows; hold/reuse checks. KEEP or FIX per shot on a ww2 PR; park for the Chief. If all KEEP, Mustang can still make Sat 12 Dec (upload J4938). £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T19:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "qa",
+      "for": "codex"
+    },
+    {
+      "id": "J5020",
+      "title": "WW2 018 Stuka v02: independent stills and measurement recheck",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Producer was macbook (J4902, ww2 PR #345, merged). You are not the producer. Check the exact v02 master in NAS_MANIFEST_v02.json: every one of J4932's FIX items and J4975's corrections (frame hole 36488, Beat 46, Beats 51-53 citations), the 11 newly cleared stills against the Chief's 6 Dec collection ruling (US federal incl. NARA RG 242 marked Unrestricted with NAID, UK Crown-expired official series; no CC BY-SA), the 31 code graphics for legibility at phone size, captions 50 characters or less, holds 12 s or less, no repeat inside 60 s, opening and the nine reservations, loudness. Midpoint stills and contact sheets only. KEEP or FIX per item on a ww2 PR; park for the Chief. Stuka keeps Sat 19 Dec only if it passes, then Ben's watch. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T19:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T19:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka v02: independent stills and measurement recheck",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "qa",
+      "for": "gemini"
     }
   ],
   "focus": [
