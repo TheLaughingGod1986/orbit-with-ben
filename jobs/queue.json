@@ -459965,19 +459965,31 @@
           "at": "2026-12-06T05:00Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T05:00Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Prior J4931 FIX stands; J4942 adds title mismatch, but no title-only rebuild is authorized."
         }
       ],
-      "remaining_action": "OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title)",
+      "remaining_action": "Record the existing rejection and delegate the remaining title audit",
       "kind": "chief",
       "urgent": 5,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-06T05:00Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check prior ruling and QA inputs",
+          "Decide defects and follow-up",
+          "Record ruling and queue links"
+        ],
+        "note": "Prior J4931 FIX stands; J4942 adds title mismatch, but no title-only rebuild is authorized."
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
