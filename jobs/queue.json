@@ -456739,9 +456739,14 @@
           "at": "2026-12-06T01:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T01:32Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review exact repaired files after technical checks pass",
+      "remaining_action": "Inspect J4904 repaired candidates and test audio/video input tools",
       "due": "2026-12-06T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -456758,12 +456763,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T01:31Z",
+        "of": 5,
+        "at": "2026-12-06T01:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4904 outputs & verify capabilities",
+          "Verify SHA-256 hashes & release gates",
+          "Audio & moving-video perception QA on Bells",
+          "Audio & moving-video perception QA on Marly",
+          "Write QA report, post to HOS desk & return to Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4909",
