@@ -465655,15 +465655,20 @@
           "at": "2026-12-06T15:06Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified Atom 10/10 match, all 10 API titles/descriptions byte-identical to J4939/J4968, both long chapter sets 7/7 verbatim against package and NAS cuts (max offsets 0.840s and 0.890s), and 44 per-video non-YT URLs (37x200, 7x403 on 5 scholarly DOIs all 200 at doi.org/api/handles)"
+        },
+        {
+          "at": "2026-12-06T15:08Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified Studio CDP 9223 (existing tab C20B1ED2 reused, tabs 3->3, studio lock acquired and released): 10/10 channelId/Public/NOT_MFK/title/desc match API; 7/8 Shorts Related set and 5qw8oW5Pwpc still unset; both long end screens confirmed (G5uMANXHtNU startMs 550720, F-jImX5h7ws startMs 477833, Subscribe + PLOw2VKzGCOWU 20s)"
         }
       ],
-      "remaining_action": "Read YouTube Studio edit and editor pages via CDP 9223 under studio lock to verify end screens and Related pills",
+      "remaining_action": "Write sanitised evidence JSON and dated fix report in clean worktree, open PR, block parked for Chief, and post thread report",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-06T15:06Z",
+        "at": "2026-12-06T15:08Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
@@ -465671,7 +465676,7 @@
           "Verify Studio end screens and Related pills via CDP 9223",
           "Write report, commit/PR, and update queue"
         ],
-        "note": "Verified Atom 10/10 match, all 10 API titles/descriptions byte-identical to J4939/J4968, both long chapter sets 7/7 verb"
+        "note": "Verified Studio CDP 9223 (existing tab C20B1ED2 reused, tabs 3->3, studio lock acquired and released): 10/10 channelId/P"
       },
       "taskKeys": [
         "OWB:026",
