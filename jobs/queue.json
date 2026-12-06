@@ -459528,13 +459528,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T02:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-06T02:54Z",
-      "result": "parked for Chief: live fixes — 0 new fixes across latest 10 public OWB videos; 1 existing open fix remains (5qw8oW5Pwpc Related -> G5uMANXHtNU, already approved J4744 and solely owned by blocked J4746). Audit + evidence in PR #1766.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T02:54Z",
@@ -459575,24 +459575,16 @@
           "at": "2026-12-06T03:02Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: live fixes — 0 new fixes across latest 10 public OWB videos; 1 existing open fix remains (5qw8oW5Pwpc Related -> G5uMANXHtNU, already approved J4744 and solely owned by blocked J4746). Audit + evidence in PR #1766."
+        },
+        {
+          "at": "2026-12-06T03:08Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded in merged PR 1766 (3abd00a5d1), jobs/reviews/J4939/REVIEW.md. Audit complete: zero new fixes. Reopen only to close this reviewed audit; J4746 remains sole implementation owner, dependent on Ben Google sensitive-action reauthentication and verified Related save. Existing login hold preserved."
         }
       ],
       "remaining_action": "Parked J4939 for Chief review of PR #1766",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-06T03:02Z",
-        "by": "gemini",
-        "plan": [
-          "Read live 10 videos in API and Studio",
-          "Verify chapters and source URLs",
-          "Write fix list and evidence",
-          "Push PR and post report"
-        ],
-        "note": "Opened PR #1766 (05_Analytics/live_fixes/2026-12-06.md + evidence); 0 new fixes, 1 existing open fix (5qw8oW5Pwpc Relate"
-      },
       "taskKeys": [
         "OWB:028",
         "OWB:031"
