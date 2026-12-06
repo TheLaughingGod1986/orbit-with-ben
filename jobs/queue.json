@@ -467046,9 +467046,14 @@
           "at": "2026-12-06T19:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T19:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
+      "remaining_action": "Check whether the Hubble Short drop pull request has been merged",
       "kind": "review",
       "recheck_of": "J4929",
       "due": "2026-12-06T20:02:30+00:00",
@@ -467066,9 +467071,15 @@
         "of": 3,
         "at": "2026-12-06T19:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check pull request state",
+          "Check job history",
+          "Record recheck result"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
