@@ -460749,13 +460749,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T06:40Z",
-      "eta": "2026-12-06T08:40Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T06:39Z",
-      "result": "",
+      "result": "Condition NOT met; J4639 stays blocked, J4640 stays blocked. At 06:42Z: J4951 replacement P1:01a frame still open, J4952 independent review open, no merged kind=references approval on HOS main (head c0328a0e, PR 942), J4659 accounting apply blocked, J4679 re-pin open. J4639 wait re-recorded --type input --recheck J4953, next check 2026-12-06T12:00Z (Chief's existing date). Nothing reopened, no spend/generation.",
       "history": [
         {
           "at": "2026-12-06T06:39Z",
@@ -460781,6 +460781,11 @@
           "at": "2026-12-06T06:40Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J4639 hold re-recorded, recheck 12:00Z"
+        },
+        {
+          "at": "2026-12-06T06:41Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met; J4639 stays blocked, J4640 stays blocked. At 06:42Z: J4951 replacement P1:01a frame still open, J4952 independent review open, no merged kind=references approval on HOS main (head c0328a0e, PR 942), J4659 accounting apply blocked, J4679 re-pin open. J4639 wait re-recorded --type input --recheck J4953, next check 2026-12-06T12:00Z (Chief's existing date). Nothing reopened, no spend/generation."
         }
       ],
       "remaining_action": "Finish verification",
