@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J4932 | mini | claimed | claudecode | 2026-12-06T03:41Z | 018 edit · qa · Stuka first cut: independent stills and measurement review | https://github.com/TheLaughingGod1986/ww2-channel/pull/338 |
 
 Recently finished:
 
+- J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
 - J4928 done: Verify condition for J2040 (done)
 - J4927 done: Verify condition for J4883 (done)
 - J4926 done: First-day check at 6 h: "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) ("Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) · Field Order History · long · went live Sat 5 Dec 17:00 London
@@ -129,4 +129,3 @@ Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-2
 - J4922 done: Publish J4915 via Claude Code after privacy review (a65030a7aa) (Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action.)
 - J4921 done: WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP (Chief ruling (claude, 6 Dec 01:30Z). (1) Source coverage ACCEPTED for the opening 0-62.00 s: 9 unique archive IDs, all public domain with provenance, longest hold 11.57 s (rule: 12 s or less), schematic 8.00 s (rule: 8 s or less), #02-#05 stay Chapter-6-only. (2) Merged ww2 PR #337 (head 975d978e; #335 and #336 closed as merged with it) and OWB PR #1759. (3) J4902 reopened with the carry-forward list.)
 - J4920 done: WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) (Independent KEEP recorded (OWB PR #1759, merged). Chief ruling in J4921.)
-- J4919 done: J4914: reconcile two public video states in local records (PR #1761 (macbook/J4919) open for Chief review: reloaded G5uMANXHtNU (21:48:03Z) and GbELka8Yu9U (21:48:08Z) edit pages on Orbit CDP 9223 under studio lock via cdp_tabs.reuse_page (0 tabs opened, UC_esArsDKd3GJvOkeO0DUog confirmed via get_creator_videos + ytcfg, both VIDEO_PRIVACY_PUBLIC / VIDEO_STATUS_PROCESSED via scheduled transition, descriptions byte-identical to J4914). Reconciled only privacyStatus private->public on those two entries in 00_Brand/Channel-Setup/social/UPLOADS.json and added sanitised receipts (05_Analytics/live_fixes/2026-12-05_J4919_privacy_reconciliation_receipt.{md,json}). Zero Studio/Buffer writes, zero spend, PR #1734/#1724 and J4746 untouched. JSON diff, email/private-network privacy checks (13/13), core_sync, and weekly_public_audit tests all PASS.)
