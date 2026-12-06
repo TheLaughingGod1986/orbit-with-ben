@@ -1,5 +1,5 @@
 {
-  "next_id": 4965,
+  "next_id": 4966,
   "jobs": [
     {
       "id": "J0001",
@@ -427769,6 +427769,11 @@
           "at": "2026-12-05T16:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T04:00:00Z"
+        },
+        {
+          "at": "2026-12-06T08:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J4965"
         }
       ],
       "remaining_action": "Elected Chief to close J4581 (cleanup already complete)",
@@ -427790,10 +427795,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J4752; re-verified J4781, J4817, J4826, J4872 2026-12-05T16:08Z): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Worker reopen refused 5 times (Chief-only). Elected Chief: please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).",
-        "check_at": "2026-12-06T04:00:00Z",
+        "check_at": "2026-12-06T09:10:31+00:00",
         "last_recheck": "J4872",
         "checked_at": "2026-12-05T16:07:21+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4965"
       }
     },
     {
@@ -461952,6 +461958,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J4965",
+      "title": "Verify condition for J4581",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4581: MET (J4752; re-verified J4781, J4817, J4826, J4872 2026-12-05T16:08Z): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Worker reopen refused 5 times (Chief-only). Elected Chief: please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4581 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T08:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T08:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief to close J4581 (cleanup already complete)",
+      "kind": "review",
+      "recheck_of": "J4581",
+      "due": "2026-12-03T15:07:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
