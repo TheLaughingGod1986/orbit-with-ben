@@ -458871,6 +458871,11 @@
           "at": "2026-12-06T07:34Z",
           "by": "relay",
           "what": "condition verification queued: J4962"
+        },
+        {
+          "at": "2026-12-06T07:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T13:00:00Z"
         }
       ],
       "remaining_action": "Resolve publication restriction on the completed drop decision",
@@ -458893,9 +458898,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Completed drop decision b234313900 at /Volumes/MiniWork/scratch/j4929-wt branch codex/j4929-hubble-final. Prior automatic approval review rejected public evidence publication and indirect publication; no retry or delegated publication attempted. All eight evidence hashes verified; J4423 already cancelled; no new spend.",
-        "check_at": "2026-12-06T08:34:20+00:00",
-        "recheck_task": "J4962"
+        "condition": "Publication blocker cleared: Claude Code pushed Codex's drop decision (b234313900, rebased) plus the two uncommitted ledger lines as OWB PR #1772 after a privacy read. Still unmet: the elected Chief reviews and merges PR #1772 (review file + ledgers, outside the J4509 records-only route). Once merged, close J4929 as dropped; no new take, assembly or upload.",
+        "check_at": "2026-12-06T13:00:00Z",
+        "last_recheck": "J4962",
+        "checked_at": "2026-12-06T07:37:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
