@@ -422947,6 +422947,11 @@
           "at": "2026-12-06T18:58Z",
           "by": "relay",
           "what": "condition verification queued: J5015"
+        },
+        {
+          "at": "2026-12-06T19:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T01:05:00Z"
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
@@ -422974,12 +422979,11 @@
       "open_claim": true,
       "hold": {
         "type": "input",
-        "condition": "MET (rechecked J4980, 6 Dec 10:55Z; also J4941 04:36Z, J4925 22:25Z, J4873 16:20Z): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on the HOS channel dashboard (UCXp7HkBIl1LgaznXuZHJyRg). HOS PR #930 still OPEN, CI green. Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4980: Mini ready for HOS live reads, then merge HOS PR #930' --git",
-        "check_at": "2026-12-06T19:58:01+00:00",
-        "last_recheck": "J4980",
-        "checked_at": "2026-12-06T10:53:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5015"
+        "condition": "MET (rechecked J5015, 6 Dec 19:02Z; also J4980 10:55Z, J4941 04:36Z, J4925 22:25Z, J4873 16:20Z): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on HOS (tab wwcjcFfC-5M, oEmbed History of Science). HOS PR #930 still OPEN, CI green (head aa1501f). Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5015: Mini ready for HOS live reads, then merge HOS PR #930' --git",
+        "check_at": "2026-12-07T01:05:00Z",
+        "last_recheck": "J5015",
+        "checked_at": "2026-12-06T19:01:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
