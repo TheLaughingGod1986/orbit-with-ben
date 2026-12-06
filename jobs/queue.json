@@ -464335,13 +464335,13 @@
       "stage": "picture",
       "after": "J4981",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T13:30Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T12:30Z",
-      "result": "Waiting for: HOS PR 955 (four-script amendment) reviewed by a non-producer (J4997, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4989 and appends the four-file line to J4983's brief",
+      "result": "J4997 independent Chief PASS: HOS PR 955 exact head 84407ce2 merged 01e89df9. Four live hashes match; keep list and reader safeguards verified. J4983 brief amended; night hold preserved. J4659 stays held.",
       "history": [
         {
           "at": "2026-12-06T12:30Z",
@@ -464382,33 +464382,33 @@
           "at": "2026-12-06T13:33Z",
           "by": "relay",
           "what": "condition verification queued: J4998"
+        },
+        {
+          "at": "2026-12-06T13:38Z",
+          "by": "codex",
+          "what": "done: administrative close explicitly required by J4997 after independent review and merge; producer attribution retained."
         }
       ],
       "remaining_action": "Independent review and Chief merge of HOS PR 955, then close",
       "kind": "assembly",
       "plain": "Add the four obsolete picture-account scripts to the reviewed overnight cleanup plan",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-06T13:32Z",
-        "by": "claudecode",
+        "at": "2026-12-06T13:38Z",
+        "by": "codex",
         "plan": [
           "Check parent job and PR merged",
           "Amend roots, ruling and J4983 brief",
           "Recheck queue, processes, hashes",
           "Open PR and queue review"
         ],
-        "note": "HOS PR 955 open (84407ce2): roots.json hos008-j2241 row registry->refresh with keep list + 4 SHA-256; RULING.md amendmen"
+        "note": "Independent Chief review and merge completed under J4997; cleanup brief amended."
       },
       "taskKeys": [
         "HOS:008"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "HOS PR 955 (four-script amendment) reviewed by a non-producer (J4997, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4989 and appends the four-file line to J4983's brief",
-        "check_at": "2026-12-06T14:33:24+00:00",
-        "recheck_task": "J4998"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/955"
     },
     {
       "id": "J4990",
