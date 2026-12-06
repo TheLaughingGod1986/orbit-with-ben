@@ -464192,9 +464192,14 @@
           "at": "2026-12-06T12:29Z",
           "by": "codex",
           "what": "step 1 of 3 done: Claimed independently; exact PR head, retired bytes, registry hashes and unchanged guard files verified."
+        },
+        {
+          "at": "2026-12-06T12:31Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: PASS; PR 954 merged 761c1d78, 39 tests no skips, ledgers unchanged. J4989 queued after J4981; J4983 now depends on J4989 and keeps its night hold."
         }
       ],
-      "remaining_action": "Finish the live-ledger checks and record the ruling",
+      "remaining_action": "Record the merged review and follow-up on the desk",
       "kind": "review",
       "plain": "Second agent checks the safety-check list fix before it is merged",
       "rerouted_from": {
@@ -464210,16 +464215,16 @@
         "HOS:008"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-06T12:29Z",
+        "at": "2026-12-06T12:31Z",
         "by": "codex",
         "plan": [
           "Check inputs and authority",
           "Review evidence and choose ruling",
           "Record ruling and follow-up"
         ],
-        "note": "Claimed independently; exact PR head, retired bytes, registry hashes and unchanged guard files verified."
+        "note": "PASS; PR 954 merged 761c1d78, 39 tests no skips, ledgers unchanged. J4989 queued after J4981; J4983 now depends on J4989"
       },
       "urgent": 4
     },
