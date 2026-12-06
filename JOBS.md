@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
 | J4994 | mini | open (after J4989) | – | – | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
+| J4995 | mini | open | – | – | review · Verify condition for J4517 |  |
 
 Recently finished:
 
