@@ -462181,7 +462181,7 @@
     {
       "id": "J4968",
       "title": "Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Read-only audit: chapter timestamps against the cut, source links in descriptions, end screen present, Shorts' Related pill set to their long. Write the fix list to 05_Analytics/live_fixes/<date>.md with exact proposed text. Block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
       "ref": "",
@@ -462236,6 +462236,11 @@
           "at": "2026-12-06T09:12Z",
           "by": "codex",
           "what": "reopened: Chief KEEP recorded on PR 1774 comment 7454941573; audit merged as bf1a3842419d9c67031b00e455573625e04c08c3. Reopen solely to close completed review. Zero new fixes; J4746 alone owns missing Related after Ben sensitive-action login and verified save; preserve its existing hold."
+        },
+        {
+          "at": "2026-12-06T09:12Z",
+          "by": "codex",
+          "what": "rerouted to codex"
         }
       ],
       "remaining_action": "Parking for Chief",
@@ -462244,7 +462249,15 @@
       "taskKeys": [
         "OWB:028",
         "OWB:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "codex"
     },
     {
       "id": "J4969",
