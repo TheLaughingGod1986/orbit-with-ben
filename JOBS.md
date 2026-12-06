@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
-| J4940 | mini | claimed | claudecode | 2026-12-06T06:02Z | review · Verify condition for J4834 |  |
 
 Recently finished:
 
+- J4940 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 22:00Z, PR 323/325, thread, status.json all checked 04:05Z). J4834 kept blocked; wait recorded, recheck 08:30Z 6 Dec.)
 - J4939 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: read-only audit and ruling merged in PR 1766 (3abd00a5d112b6823e998b2afa2b753a5fa80bf6; jobs/reviews/J4939/REVIEW.md). Zero new fixes. Independent raw API/Studio identity and description-hash checks, chapter-package comparisons, URL totals and 13 privacy tests passed. Chapter evidence is timing/records only; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU, after Ben Google sensitive-action reauthentication and fresh verified save; existing login hold preserved, no duplicate job. Records reconciliation stays with J4864/J4809/J4919. No Studio changes or spend.)
 - J4937 done: Verify condition for J4847 (done)
 - J4936 done: J4931 FIX: select a compliant existing-VO Short before rebuilding (Worker build ready for independent Chief review, not a PASS. 034 Short 5 'Why Did Astronomers Reclassify Pluto?' v02: NAS 034/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v02/034_short05_pluto_reclassify_v02.mp4, sha256 3fae63ce14d0766f07a7643196ecca7f0b88c007d0e8d7d31090d7b59f33cb78, 23.667 s. All 7 gates PASS. PR #1765 (branch claudecode/j4936-short05-build @ b5a41f9690). The E1 rubric is in jobs/reviews/J4936/HANDOVER_claudecode_run2.md. For the Chief: (1) the v01 native loop preroll can't be exempted, because scripts/terminal_loop.py only accepts the 16-19 s DUR_BAND and this brief is 22-27 s, so v02's 0.6 s tail is the PIA19952 still and there is no seamless loop; (2) does 'reclassify' count as the E1 surprise (onset 1.14 s, end 1.78 s); (3) S2 drops the source's 'Later in 2006,'; (4) the S1 mid-question cadence needs a real listen; (5) the live long title is unread. v01 and the failed v02 try 1 are kept on the NAS. No upload, UAT or spend.)
@@ -120,14 +120,3 @@ Recently finished:
 - J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
 - J4928 done: Verify condition for J2040 (done)
 - J4927 done: Verify condition for J4883 (done)
-- J4926 done: First-day check at 6 h: "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) ("Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) · Field Order History · long · went live Sat 5 Dec 17:00 London
-At 6 h: views 1 · Studio rank 2 of 6 · impressions 13 · click rate 0.0% · average viewed 0.0%
-
-Verdict: USUAL
-  - 1 views at 6 h; the last 5 checked at the same age had 1 (median).
-  - Studio ranks it 2 of 6 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-23:05Z (6h 03-04m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on existing CDP 9222 Studio tab (CDP 9224 holds HOS UCXp7HkBIl1LgaznXuZHJyRg; zero new tabs opened, nothing edited). Visibility Public (published 5 Dec 2026 17:00 London, 22:22); Content Notices column dash (no copyright claim); Not Made for Kids selected; no age restriction; Altered content Yes; SD/HD processing complete badges. Title 'Higgins Boat: How 23,000 Plywood Hulls Made D-Day' and 1,898-char description (sha256 7e3cfaf5b30b91c6a6663f87412ef2c9b113b48b9ccfd1a9c349d96f8bce302d) match PACKAGE_MANIFEST.json / DESCRIPTION_v04.txt byte-for-byte; single launch thumbnail ONE RAMP (no A/B test); long video has no Related video field and upload package specifies none. Dashboard Latest video performance (First 6 hours 3 minutes): Ranking by views 2 of 6, 1 view, 0 engaged views, 0% CTR, 0:00 AVD, 0 likes, 1 comment. Analytics Since published (5 Dec 17:00-23:04): 1 view (100% YouTube search), 0 engaged views, 0.0 watch hours, 0 subscribers, 0 unique viewers, 13 thumbnail impressions, 0.0% CTR (0 engaged views from impressions), 0:00 (0%) avg viewed, 0 likes, 0 shares, 1 comment (pinned), audience retention still processing; no Studio usual-views figure displayed (omitted). Zero faults, nothing edited, £0 spend. Verdict USUAL.)
