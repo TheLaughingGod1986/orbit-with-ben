@@ -467257,16 +467257,21 @@
           "at": "2026-12-06T19:47Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J5020; starting independent stills and measurement recheck of WW2 018 Stuka v02"
+        },
+        {
+          "at": "2026-12-06T19:50Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: NAS stuka_cut_captions_v02.mp4 SHA-256 and ffprobe verified (1920x1080, 25fps, 36989f, 1479.56s, AV diff 0.008s, mov_text eng)"
         }
       ],
-      "remaining_action": "Verify v02 master file, checksum, and read J4932/J4975 history",
+      "remaining_action": "Audit J4932 FIX items, J4975 corrections, opening reservations, and loudness/SRT",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-06T19:47Z",
+        "at": "2026-12-06T19:50Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master and manifest",
@@ -467276,7 +467281,7 @@
           "Measure captions, holds, repeats, opening and loudness",
           "Write KEEP/FIX report on WW2 PR and park for Chief"
         ],
-        "note": "Claimed J5020; starting independent stills and measurement recheck of WW2 018 Stuka v02"
+        "note": "Step 1 done: NAS stuka_cut_captions_v02.mp4 SHA-256 and ffprobe verified (1920x1080, 25fps, 36989f, 1479.56s, AV diff 0."
       },
       "taskKeys": [
         "WW2:018"
