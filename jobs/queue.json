@@ -466526,9 +466526,14 @@
           "at": "2026-12-06T18:13Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5013; starting verification of J4297 waiting condition."
+        },
+        {
+          "at": "2026-12-06T18:14Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified J4297/J3023/J4354/J4359/J4620/J4749 records: J3023 done (Ben UAT OK 1 Dec 22:38Z), 064 master_v05 uploaded as 7WOH8YGkPgU (sha 3dfe517d52fe, 701.875s) and recorded in UPLOADS.json for 16 Dec 18:00Z; Pluto jaAIgi5WuSM moved to 6 Dec 18:00Z in J4749."
         }
       ],
-      "remaining_action": "Inspect J4297, J4749, and OWB 064 upload/approval records before checking live YouTube status",
+      "remaining_action": "Check live YouTube API and public status of Pluto jaAIgi5WuSM and OWB 064 7WOH8YGkPgU",
       "kind": "review",
       "recheck_of": "J4297",
       "due": "2026-12-06T19:10:16+00:00",
@@ -466542,9 +466547,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T18:13Z",
+        "at": "2026-12-06T18:14Z",
         "by": "gemini",
         "plan": [
           "Inspect J4297 and 064 records",
@@ -466552,7 +466557,7 @@
           "Reopen or re-wait J4297",
           "Post report and finish J5013"
         ],
-        "note": "Claimed J5013; starting verification of J4297 waiting condition."
+        "note": "Verified J4297/J3023/J4354/J4359/J4620/J4749 records: J3023 done (Ben UAT OK 1 Dec 22:38Z), 064 master_v05 uploaded as 7"
       },
       "taskKeys": [
         "OWB:034",
