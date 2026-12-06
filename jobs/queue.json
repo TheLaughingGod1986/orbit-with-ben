@@ -458960,21 +458960,34 @@
           "at": "2026-12-06T01:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T01:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link)",
+      "remaining_action": "Find v02c master on NAS and verify its hash",
       "due": "2026-12-06T12:00:00Z",
       "kind": "assembly",
       "for": "claudecode",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-06T01:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master hash",
+          "Make and verify phone copy",
+          "Upload and test Play link",
+          "Post Ben's watch card",
+          "Check board and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     }
   ],
   "focus": [
