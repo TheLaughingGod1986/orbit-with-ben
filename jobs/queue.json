@@ -463205,9 +463205,14 @@
           "at": "2026-12-06T10:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T10:42Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Read HOS PR #948 QA.md, J4912 CHIEF_REVIEW.md, and J4912/J4978 queue records"
         }
       ],
-      "remaining_action": "Read current release state and prepare eligible exact-file watch entries",
+      "remaining_action": "Read fresh Studio release state for Bells G0IcPkqhDCg and Marly Q06JznmpgyE",
       "kind": "review",
       "plain": "Preparing the corrected Franklin Shorts for Ben to watch",
       "rerouted_from": {
@@ -463220,12 +463225,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T10:41Z",
+        "of": 5,
+        "at": "2026-12-06T10:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR 948 and J4912 ruling",
+          "Read fresh Studio state",
+          "Verify hashes and stage copies",
+          "Record watch hold and evidence",
+          "Post desk report and finish"
+        ],
+        "note": "Read HOS PR #948 QA.md, J4912 CHIEF_REVIEW.md, and J4912/J4978 queue records"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4979",
