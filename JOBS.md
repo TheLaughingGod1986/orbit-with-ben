@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4966 | any | open | – | – | chief · Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json |  |
 | J4968 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J4969 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4969 | mini | claimed | gemini | 2026-12-06T11:06Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
