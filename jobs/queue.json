@@ -464784,13 +464784,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T13:32Z",
-      "eta": "2026-12-06T15:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T13:31Z",
-      "result": "",
+      "result": "UNMET (2026-12-06T13:37Z): J4517 kept blocked and updated via wait --type input --recheck J4995 --check-at 2026-12-07T16:00:00Z. Four unmet gates verified: (1) 2026-12-05T00:00:00Z Quality cutoff expired (_mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; no post-cutoff fallback authorised without elected-Chief ruling); (2) runner_pass(J4546) fails on HOS main (unreviewed _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37); (3) HOS 013 held until Mon 7 Dec 15:30Z re-score >=4/6 (J4861/J4960); (4) live CDP 9222 Flow login/account/settings/price unverified (flow.google.com tab on landing page and unresponsive to Playwright connect_over_cdp and direct page WS Runtime.evaluate/Page.getFrameTree; J4948 06:01Z read not inferred). Recovery clean (reservation=none, records={}, no t4 media, 0 credits). Reports: OWB #7458336768, HOS desk #7458336807.",
       "history": [
         {
           "at": "2026-12-06T13:31Z",
@@ -464831,6 +464831,11 @@
           "at": "2026-12-06T13:39Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted OWB thread #7458336768 and HOS desk #7458336807; J4517 kept blocked with next check 2026-12-07T16:00:00Z."
+        },
+        {
+          "at": "2026-12-06T13:39Z",
+          "by": "gemini",
+          "what": "done: UNMET (2026-12-06T13:37Z): J4517 kept blocked and updated via wait --type input --recheck J4995 --check-at 2026-12-07T16:00:00Z. Four unmet gates verified: (1) 2026-12-05T00:00:00Z Quality cutoff expired (_mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; no post-cutoff fallback authorised without elected-Chief ruling); (2) runner_pass(J4546) fails on HOS main (unreviewed _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37); (3) HOS 013 held until Mon 7 Dec 15:30Z re-score >=4/6 (J4861/J4960); (4) live CDP 9222 Flow login/account/settings/price unverified (flow.google.com tab on landing page and unresponsive to Playwright connect_over_cdp and direct page WS Runtime.evaluate/Page.getFrameTree; J4948 06:01Z read not inferred). Recovery clean (reservation=none, records={}, no t4 media, 0 credits). Reports: OWB #7458336768, HOS desk #7458336807."
         }
       ],
       "remaining_action": "Verification complete; closing J4995",
@@ -464861,7 +464866,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7458336807"
     },
     {
       "id": "J4996",
