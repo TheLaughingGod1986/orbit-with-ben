@@ -461270,16 +461270,21 @@
           "at": "2026-12-06T07:06Z",
           "by": "gemini",
           "what": "step 2 of 6 done: OWB read complete: 21 longs + 102 Shorts (123 total, 0 omitted, 0 errors)"
+        },
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: HOS read complete: 9 longs + 40 Shorts (49 total, 1 omitted OhdDVA9kWBk with no Studio metrics yet, 0 errors)"
         }
       ],
-      "remaining_action": "Reading HOS longs and Shorts from YouTube Studio (CDP 9460)",
+      "remaining_action": "Running studio_reach.py morning and rebuilding analytics report",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-06T07:06Z",
+        "at": "2026-12-06T07:07Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio tools and video lists",
@@ -461289,7 +461294,7 @@
           "Rebuild analytics report and publish board",
           "Commit to main and post report"
         ],
-        "note": "OWB read complete: 21 longs + 102 Shorts (123 total, 0 omitted, 0 errors)"
+        "note": "HOS read complete: 9 longs + 40 Shorts (49 total, 1 omitted OhdDVA9kWBk with no Studio metrics yet, 0 errors)"
       }
     },
     {
