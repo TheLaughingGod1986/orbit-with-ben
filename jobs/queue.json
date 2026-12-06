@@ -466383,9 +466383,14 @@
           "at": "2026-12-06T18:12Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T18:13Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: PLANNED 2026-12-11 11:30Z; parent jaAIgi5WuSM must be Public; new package/dry-run + full spacing recheck.",
+      "remaining_action": "Reading J3066, J4749, J4755 history, Rule 35, and approval evidence",
       "kind": "review",
       "recheck_of": "J3066",
       "due": "2026-12-06T19:10:16+00:00",
@@ -466399,12 +466404,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-06T18:12Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-06T18:13Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3066 history and rules",
+          "Verify live Pluto long and calendar",
+          "Check Rule 35 spacing and gates",
+          "Update J3066, close J5011 and report"
+        ]
       }
     },
     {
