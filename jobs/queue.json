@@ -456368,6 +456368,11 @@
           "at": "2026-12-06T01:56Z",
           "by": "relay",
           "what": "condition verification queued: J4935"
+        },
+        {
+          "at": "2026-12-06T01:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T08:00:00Z"
         }
       ],
       "remaining_action": "Await independent listening and an exact Chief remedy before any assembly",
@@ -456390,9 +456395,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Completed locally at /Volumes/MiniWork/scratch/j4903-wt on codex/j4903-hubble-retake, commit 8be5cc3a35. Automatic approval review rejected git push: evidence and spend-ledger export to unverified remote; explicitly forbids indirect publication. Publication approval required; do not auto-dispatch another publisher. J4906 can read local worktree evidence and exact NAS take for independent listening. Duration 21.040 s fails; J4423 remains held.",
-        "check_at": "2026-12-06T02:56:50+00:00",
-        "recheck_task": "J4935"
+        "condition": "Unmet (verified 2026-12-06T02:05Z by claudecode): commit 8be5cc3a35 (codex/j4903-hubble-retake) is still local only - git ls-remote shows no codex/j4903* branch on origin, no PR, and no Chief publication approval on the thread or queue. The v03 take itself was REJECTED by Chief on J4906 (01:15Z) and superseded by J4929, which recorded the drop decision (b234313900, also local only); J4423 is cancelled. Nothing left to reopen: Chief to either approve publishing the J4903/J4929 evidence branches or close J4903 as superseded.",
+        "check_at": "2026-12-06T08:00:00Z",
+        "last_recheck": "J4935",
+        "checked_at": "2026-12-06T01:58:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
