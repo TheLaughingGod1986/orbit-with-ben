@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
-| J4941 | mini | claimed | claudecode | 2026-12-06T06:33Z | review · Verify condition for J4533 |  |
 
 Recently finished:
 
+- J4941 done: Verify condition for J4533 (J4533 hold still MET (04:36Z, third check): Mini has HOS 07_Content-Ops/.env; CDP 9460 up on HOS Studio tab f_-BsKZf8X0 (oEmbed author History of Science); HOS PR #930 OPEN, checks green; live reads not yet done. wait --type input --recheck J4941 recorded (check_at 6 Dec 10:40Z). Release is Chief-only; Chief pins to the Mini with: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4941: Mini ready for HOS live reads, then merge HOS PR #930' --git)
 - J4940 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 22:00Z, PR 323/325, thread, status.json all checked 04:05Z). J4834 kept blocked; wait recorded, recheck 08:30Z 6 Dec.)
 - J4939 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: read-only audit and ruling merged in PR 1766 (3abd00a5d112b6823e998b2afa2b753a5fa80bf6; jobs/reviews/J4939/REVIEW.md). Zero new fixes. Independent raw API/Studio identity and description-hash checks, chapter-package comparisons, URL totals and 13 privacy tests passed. Chapter evidence is timing/records only; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU, after Ben Google sensitive-action reauthentication and fresh verified save; existing login hold preserved, no duplicate job. Records reconciliation stays with J4864/J4809/J4919. No Studio changes or spend.)
 - J4937 done: Verify condition for J4847 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J4933 done: WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c (Acting Chief codex: KEEP S044 and S053 on exact v02c 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b, based on independent Gemini QA; accept S053 archival softness. NAS hash reverified; all ten evidence images and metrics inspected. WW2 PR 339 merged at 5d62773; ruling comment 7449872169. Follow-up: J4734 checks all other rows and measured audio by 9 Dec; Ben phone watch staged via J4934 covers sound/motion. No whole-film PASS, upload, schedule or spend.)
 - J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
 - J4928 done: Verify condition for J2040 (done)
-- J4927 done: Verify condition for J4883 (done)

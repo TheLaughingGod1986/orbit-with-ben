@@ -459727,13 +459727,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T04:33Z",
-      "eta": "2026-12-06T06:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T04:31Z",
-      "result": "",
+      "result": "J4533 hold still MET (04:36Z, third check): Mini has HOS 07_Content-Ops/.env; CDP 9460 up on HOS Studio tab f_-BsKZf8X0 (oEmbed author History of Science); HOS PR #930 OPEN, checks green; live reads not yet done. wait --type input --recheck J4941 recorded (check_at 6 Dec 10:40Z). Release is Chief-only; Chief pins to the Mini with: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4941: Mini ready for HOS live reads, then merge HOS PR #930' --git",
       "history": [
         {
           "at": "2026-12-06T04:31Z",
@@ -459759,6 +459759,11 @@
           "at": "2026-12-06T04:34Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: wait J4533 --type input --recheck J4941 accepted (5be069dcd2), check_at 6 Dec 10:40Z"
+        },
+        {
+          "at": "2026-12-06T04:34Z",
+          "by": "claudecode",
+          "what": "done: J4533 hold still MET (04:36Z, third check): Mini has HOS 07_Content-Ops/.env; CDP 9460 up on HOS Studio tab f_-BsKZf8X0 (oEmbed author History of Science); HOS PR #930 OPEN, checks green; live reads not yet done. wait --type input --recheck J4941 recorded (check_at 6 Dec 10:40Z). Release is Chief-only; Chief pins to the Mini with: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4941: Mini ready for HOS live reads, then merge HOS PR #930' --git"
         }
       ],
       "remaining_action": "Record the J4533 hold recheck and post the Chief reroute command",
@@ -459785,7 +459790,8 @@
           "Finish and report to Chief"
         ],
         "note": "wait J4533 --type input --recheck J4941 accepted (5be069dcd2), check_at 6 Dec 10:40Z"
-      }
+      },
+      "done_ref": "5be069dcd2"
     }
   ],
   "focus": [
