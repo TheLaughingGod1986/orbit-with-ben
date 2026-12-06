@@ -1,5 +1,5 @@
 {
-  "next_id": 4983,
+  "next_id": 4984,
   "jobs": [
     {
       "id": "J0001",
@@ -463727,6 +463727,34 @@
         "OWB:005",
         "OWB:007"
       ]
+    },
+    {
+      "id": "J4983",
+      "title": "J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4981 ruling steps 3-5 (HOS jobs/reviews/J4981/RULING.md and roots.json, merged by the J4981 PR). Night window only: start no earlier than 01:00 UTC and stop moving at 06:00 (AGENTS.md bulk-move rule), detached tmux. For every root in roots.json with action \"move\": skip it if any open/claimed/held job names it; for a registered git worktree push unpushed commits or uncommitted changes to rescue/J4981/<name> first; rsync to /Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-07/J4981-stale-readers/<name>/, SHA256SUMS.txt both sides, and only on a full match remove the Mini copy (git worktree remove for worktrees) and leave MOVED_TO_NAS.txt. For \"refresh\" roots: refresh clean git worktrees with git checkout --detach origin/main (rescue-push first if dirty); copy the three loose one-off scripts to the same NAS folder and move them off the roots; leave other live-job scratch and list it. For J4532-hos-sparse: move .git/worktrees/J4532-hos-sparse to ~/_desk/rescue/J4981/ (Mini only). Never delete or overwrite anything on the NAS; NAS not mounted = move nothing. Then run a read-only inventory rerun via stdin (python3 - <<EOF, not a saved file) and record coverage, blocking count by class and account sha unchanged. Do not reopen J4659 or touch any account, ledger, spend, generation or YouTube state.\n",
+      "ref": "J4981",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T11:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T11:47Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots",
+      "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass"
     }
   ],
   "focus": [
