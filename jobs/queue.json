@@ -435134,6 +435134,11 @@
           "at": "2026-12-06T10:38Z",
           "by": "relay",
           "what": "condition verification queued: J4979"
+        },
+        {
+          "at": "2026-12-06T10:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
         }
       ],
       "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
@@ -435158,12 +435163,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Part met 5 Dec 18:45Z: HOS PR 916 merged 09:46Z at reviewed head faf8f708 after non-producer Chief PASS (J4682), and canonical 009/010 readers on HOS main now classify as implementation. Not met: deployment inventory (J4682 readers.inventory on live account e29594f7 and pure J2241 candidate, read-only, 218 s) still REFUSES: coverage incomplete (registered worktree root /Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt missing) and 377 blocking rows (107 incompatible_implementation, 154 incompatible_consumer, 116 unresolved), mostly stale 009/010 copies in old _desk and MiniWork worktrees. No queued job for the deployment ruling. Retry after a Chief deployment ruling clears or prunes those copies and the inventory passes require_compatible. Account and spend untouched; evidence ~/_desk/J4898/inventory_result.json.",
-        "check_at": "2026-12-06T11:38:04+00:00",
-        "last_recheck": "J4898",
-        "checked_at": "2026-12-05T18:36:54+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4979"
+        "condition": "Deployment inventory still REFUSES at 6 Dec 10:45Z (read-only rerun, 238 s, account e29594f7 unchanged): coverage incomplete, J3763_hos_wt still registered and locked but missing; 398 blocking rows (105 incompatible_implementation, 151 incompatible_consumer, 142 unresolved), stale 009/010 copies in _desk and MiniWork worktrees. Needs Chief deployment ruling J4981 to prune or refresh them, then require_compatible must PASS. Evidence ~/_desk/J4979/",
+        "check_at": "2026-12-06T17:00:00Z",
+        "last_recheck": "J4979",
+        "checked_at": "2026-12-06T10:43:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
