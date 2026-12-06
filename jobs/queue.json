@@ -462496,20 +462496,32 @@
           "at": "2026-12-06T09:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T09:48Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011: publish J4654's resumed start-frame records (Codex's push was refused)",
+      "remaining_action": "Inspecting /Users/benjaminoats/_desk/J4654-resume worktree and checking diff for privacy, emails, tokens, credentials, and private paths",
       "due": "2026-12-06T14:00:00Z",
       "kind": "studio",
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T09:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect worktree and diff privacy",
+          "Run HOS checks",
+          "Push branch and open HOS PR",
+          "Record PR on J4654 and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
