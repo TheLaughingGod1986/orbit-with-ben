@@ -464626,9 +464626,14 @@
           "at": "2026-12-06T13:20Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T14:00:00Z"
+        },
+        {
+          "at": "2026-12-06T13:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T14:00:00Z"
         }
       ],
-      "remaining_action": "Await the corrected thumbnail audit from J4993, then review its evidence",
+      "remaining_action": "Await the independent audit check and corrected summary from J5002",
       "kind": "thumb",
       "backlog": "hos-weekly-thumb-audit",
       "progress": {
@@ -464655,7 +464660,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX recorded 6 Dec 2026: PR 1779 at 8d3c95a893923743e1c6815afcf94604b5f586ad is not approved. Await J4993 evidence repair and Chief review of its revised exact head. J0777 named tests have run inconclusively; no new B batch, title test, live change or rule amendment approved. Full ruling in J4993 body and jobs/reviews/J4992/REVIEW.md.",
+        "condition": "J4996 FIX at PR 1779 head 67420e5659: wait for J5002 to reconcile stale PATTERNS entry and independently review repaired audit, then elected-Chief decision on revised exact head. J0777 already settled; no builds, tests, live changes or film-stage PASS.",
         "check_at": "2026-12-07T14:00:00Z"
       }
     },
