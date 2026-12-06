@@ -109,12 +109,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
-| J4990 | mini | claimed | claudecode | 2026-12-06T15:02Z | review · Verify condition for J4903 |  |
 | J4991 | mini | open | – | – | review · Verify condition for J4929 |  |
 | J4992 | mini | open | – | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
 
+- J4990 done: Verify condition for J4903 (done)
 - J4988 done: J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix) (Independent Chief PASS on HOS PR 954 exact head 294e7bfe, merged 761c1d78. Retired script history hash and registry test pin verified; guard files/scope unchanged. 39 real-ledger tests OK, no skips, both live ledgers unchanged. Ruling and evidence: HOS desk 7457437054. Four-file amendment adopted via J4989 after J4981; J4983 depends on J4989, retains 2026-12-07T01:00:00Z and 01:00-06:00 window. J4659 remains held for full inventory compatibility and original approvals. No live accounting, spend or generation action.)
 - J4987 done: J4985: retire obsolete Flow consumer and correct false dependency registration (Producer PR HOS 954 (unmerged): J2642 reconcile_chained.py retired with RETIRED.md (commit 67c5f19f, sha 4b36a66c); false J2598 runner dynamic_consumer entry 9f9ed98a removed, script stays unresolved; AbsoluteLoaderMismatch regression tests; test-file read_only_test hash registered. review_check.py 39 OK no skips, ledgers unchanged. readers/guarded_apply/review_check, roots, SKIP unchanged. PR 951 still unmerged: exact J4983 amendment for the four hos008-j2241 scripts in jobs/reviews/J4987/J4983_AMENDMENT.md; nothing moved. Independent review queued as J4988. J4659 untouched.)
 - J4986 done: Verify condition for J4654 (J4654 condition not met: HOS PR 947 open (unmerged), J4960 Chief references approval blocked until Mon 7 Dec re-score (2026-12-07T15:30Z). J4654 kept blocked; wait re-recorded with check 2026-12-07T16:00Z. No reopen, no generation or spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J4980 done: Verify condition for J4533 (J4533 hold re-verified MET (HOS .env, CDP 9460 on HOS Studio UCXp7HkBIl1LgaznXuZHJyRg, PR #930 OPEN CI green); wait --recheck recorded, next check 17:00Z. Chief: jobs.py reroute J4533 --agent claude --to claudecode --git)
 - J4979 done: Verify condition for J4659 (done)
 - J4977 cancelled: Publish Stuka Chief ruling via Claude Code privacy review ()
-- J4976 cancelled: Stuka: record and publish the completed Chief archive ruling ()
