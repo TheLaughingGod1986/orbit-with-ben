@@ -441475,13 +441475,13 @@
       "stage": "edit",
       "after": "J4747",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T09:48Z",
-      "eta": "2026-12-06T11:48Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-04T10:36Z",
-      "result": "",
+      "result": "FIX: Mustang v02c has wrong-aircraft narration matches and S057 conflates first flight with later speed trials. Repair and recheck required; exact findings WW2 PR342. No cut PASS.",
       "history": [
         {
           "at": "2026-12-04T10:36Z",
@@ -441592,6 +441592,11 @@
           "at": "2026-12-06T10:13Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review complete: FIX recorded in WW2 PR342, commit 39ff85f; all 127 eligible midpoint stills reviewed and independent metrics recorded. No cut PASS."
+        },
+        {
+          "at": "2026-12-06T10:14Z",
+          "by": "codex",
+          "what": "blocked: FIX: Mustang v02c has wrong-aircraft narration matches and S057 conflates first flight with later speed trials. Repair and recheck required; exact findings WW2 PR342. No cut PASS."
         }
       ],
       "remaining_action": "Repair aircraft pictures and the trial label, then recheck the rebuilt cut",
@@ -441623,7 +441628,12 @@
         "WW2:011"
       ],
       "escalated_at": "2026-12-04T11:43Z",
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX: Mustang v02c has wrong-aircraft narration matches and S057 conflates first flight with later speed trials. Repair and recheck required; exact findings WW2 PR342. No cut PASS.",
+        "check_at": "2026-12-06T16:14:02+00:00"
+      }
     },
     {
       "id": "J4735",
