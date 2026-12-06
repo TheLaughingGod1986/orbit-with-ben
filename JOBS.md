@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5011 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5012 | mini | open | – | – | review · Verify condition for J4294 |  |
 | J5013 | mini | open | – | – | review · Verify condition for J4297 |  |
-| J5014 | mini | open | – | – | review · Verify condition for J4754 |  |
+| J5014 | mini | claimed | claudecode | 2026-12-06T20:11Z | review · Verify condition for J4754 |  |
 
 Recently finished:
 
