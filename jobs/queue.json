@@ -464346,22 +464346,28 @@
           "at": "2026-12-06T13:30Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T13:31Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: J4981 done, PR 951 merged bf52001c; 4 hashes match proposal, no process or other live job uses them"
         }
       ],
-      "remaining_action": "Check J4981 is done and HOS PR 951 is merged, then amend the cleanup manifest",
+      "remaining_action": "Amend roots.json, RULING.md and the J4983 brief note, then open the PR",
       "kind": "assembly",
       "plain": "Add the four obsolete picture-account scripts to the reviewed overnight cleanup plan",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T13:30Z",
+        "at": "2026-12-06T13:31Z",
         "by": "claudecode",
         "plan": [
           "Check parent job and PR merged",
           "Amend roots, ruling and J4983 brief",
           "Recheck queue, processes, hashes",
           "Open PR and queue review"
-        ]
+        ],
+        "note": "J4981 done, PR 951 merged bf52001c; 4 hashes match proposal, no process or other live job uses them"
       },
       "taskKeys": [
         "HOS:008"
