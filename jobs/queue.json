@@ -1,5 +1,5 @@
 {
-  "next_id": 4950,
+  "next_id": 4951,
   "jobs": [
     {
       "id": "J0001",
@@ -460525,6 +460525,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4950",
+      "title": "HOS 011: Independent review of four J4654 start frames for J4639",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4949 Chief publication review: HOS PR 941 merged at 3495565d482fc435dc76e9f761c09ddc02adbfb6, exact source f6ac54ab0424db69b8d27ae31c26c688752b1642. Independent non-producer still review for J4639: inspect all four actual NAS images using START_REFERENCES_J4654_v01.json and J4654_PRODUCTION_RECEIPT_v01.json in 011_Surgery-Before-Anaesthesia/07_Edit-Project. Verify hashes and compare house references and Explorer master pinned by HYBRID_SCOPE_v01_J4638.json. Check period accuracy, anatomy, no injury/text, character identity and composition. Explicitly resolve P1:01a Roman watch numerals against the no-text rule and 1376x768 dimensions against the 16:9 runner requirement. Do not silently approve exceptions or crop/paint-patch. Codex produced the images; claudecode publishes records but did not produce images and may independently inspect stills. Record per-row advisory KEEP/FIX in a PR and hand to J4639 elected Chief for a separate merged kind=references approval if acceptable. No generation, retakes, spending, motion/audio claims, pilot release or code approval. J4654 stays held until acceptance ruling. J4639 and J4640 retain accounting settlement and J4679 runner re-pin gates; this job does not reopen those holds. Ready for review now; no external waiting condition. Preserve all exact source hashes and PENDING_REVIEW until Chief rules.",
+      "ref": "J4949",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T06:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T06:24Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect four start frames and record each acceptance or fix for Chief",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check the four anesthesia scene pictures before animation"
     }
   ],
   "focus": [
