@@ -463208,13 +463208,13 @@
       "stage": "edit",
       "after": "J4912",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-06T10:41Z",
-      "eta": "2026-12-06T12:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T10:31Z",
-      "result": "",
+      "result": "Waiting for: Ben's exact-file phone watch of eligible corrected HOS 008 Shorts Bells v04 (HOS:ASK:J4978.1, SHA 81d36f51, due Mon 7 Dec 20:00 London before private scheduled G0IcPkqhDCg airs Tue 8 Dec 11:30) and Marly v05 (HOS:ASK:J4978.2, SHA 0e198306, due Thu 10 Dec 20:00 London before private scheduled Q06JznmpgyE airs Sat 12 Dec 11:30) — checking sound balance, spoken intelligibility (including 'Marly'), terminal audio/picture loops, and Marly spark transition (stills QA only; no listening/motion claimed). Evidence PR #950 (a32ea4bd) and HOS desk #694 (#7456194902). After Ben's approval, return to elected Chief for a separate scoped swap decision and fresh Studio read.",
       "history": [
         {
           "at": "2026-12-06T10:31Z",
@@ -463265,9 +463265,19 @@
           "at": "2026-12-06T10:54Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Published board watch cards HOS:ASK:J4978.1 (Bells v04 81d36f51) and HOS:ASK:J4978.2 (Marly v05 0e198306) with R2 stream SHA-256 match and board_check ok; opened HOS PR #950 (a32ea4bd, check_all PASS) and posted Ben watch ask on HOS desk #694 (#7456194902)"
+        },
+        {
+          "at": "2026-12-06T10:54Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Ben's exact-file phone watch of eligible corrected HOS 008 Shorts Bells v04 (HOS:ASK:J4978.1, SHA 81d36f51, due Mon 7 Dec 20:00 London before private scheduled G0IcPkqhDCg airs Tue 8 Dec 11:30) and Marly v05 (HOS:ASK:J4978.2, SHA 0e198306, due Thu 10 Dec 20:00 London before private scheduled Q06JznmpgyE airs Sat 12 Dec 11:30) — checking sound balance, spoken intelligibility (including 'Marly'), terminal audio/picture loops, and Marly spark transition (stills QA only; no listening/motion claimed). Evidence PR #950 (a32ea4bd) and HOS desk #694 (#7456194902). After Ben's approval, return to elected Chief for a separate scoped swap decision and fresh Studio read."
+        },
+        {
+          "at": "2026-12-06T10:54Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
         }
       ],
-      "remaining_action": "Await Ben exact-file phone watch on board cards J4978.1 and J4978.2, then return to elected Chief for swap decision",
+      "remaining_action": "Check Ben's board watch ticks for HOS:ASK:J4978.1 (Bells v04) and HOS:ASK:J4978.2 (Marly v05) and route any approval to elected Chief for separate swap decision",
       "kind": "review",
       "plain": "Preparing the corrected Franklin Shorts for Ben to watch",
       "rerouted_from": {
@@ -463324,7 +463334,12 @@
             "Rebuilt from approved v03 removing the opening pause (0.09 s onset); 5/6 unmodified gates PASS + Claude 01:30Z Marly/mali token waiver retained, -14.4 LUFS / -2.3 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
           ]
         }
-      ]
+      ],
+      "hold": {
+        "type": "ben",
+        "condition": "Ben's exact-file phone watch of eligible corrected HOS 008 Shorts Bells v04 (HOS:ASK:J4978.1, SHA 81d36f51, due Mon 7 Dec 20:00 London before private scheduled G0IcPkqhDCg airs Tue 8 Dec 11:30) and Marly v05 (HOS:ASK:J4978.2, SHA 0e198306, due Thu 10 Dec 20:00 London before private scheduled Q06JznmpgyE airs Sat 12 Dec 11:30) — checking sound balance, spoken intelligibility (including 'Marly'), terminal audio/picture loops, and Marly spark transition (stills QA only; no listening/motion claimed). Evidence PR #950 (a32ea4bd) and HOS desk #694 (#7456194902). After Ben's approval, return to elected Chief for a separate scoped swap decision and fresh Studio read.",
+        "check_at": "2026-12-07T18:00:00Z"
+      }
     },
     {
       "id": "J4979",
