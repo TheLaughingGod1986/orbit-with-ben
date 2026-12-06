@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4966 | any | open | – | – | chief · Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json |  |
+| J4968 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
