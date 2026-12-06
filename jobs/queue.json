@@ -459533,15 +459533,20 @@
           "at": "2026-12-06T02:57Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4939; checked thread (#7450213433) and prior J4914 audit"
+        },
+        {
+          "at": "2026-12-06T02:59Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Captured fresh YouTube Data API, RSS Atom feed (10/10 match), and Studio CDP 9223 edit/editor reads for all 10 live videos"
         }
       ],
-      "remaining_action": "Reading live 10 OWB public videos via Data API and Studio CDP 9223",
+      "remaining_action": "Verifying chapters against cuts and checking source URLs across all 10 live videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T02:57Z",
+        "at": "2026-12-06T02:59Z",
         "by": "gemini",
         "plan": [
           "Read live 10 videos in API and Studio",
@@ -459549,8 +459554,12 @@
           "Write fix list and evidence",
           "Push PR and post report"
         ],
-        "note": "Claimed J4939; checked thread (#7450213433) and prior J4914 audit"
-      }
+        "note": "Captured fresh YouTube Data API, RSS Atom feed (10/10 match), and Studio CDP 9223 edit/editor reads for all 10 live vide"
+      },
+      "taskKeys": [
+        "OWB:028",
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
