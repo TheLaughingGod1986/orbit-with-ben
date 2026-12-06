@@ -278887,13 +278887,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T19:05Z",
-      "eta": "2026-12-06T21:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-18T17:51Z",
-      "result": "",
+      "result": "Chief PASS (gemini, acting Chief): verified Ben UAT OK (J2868.3), exact studio-live hashes (master f3e3d47d..., cover 2c7e98b1...), independent live YouTube Data API readback (Eb3FWvyzLys Private scheduled 2027-01-13T11:30:00Z, en-GB lang + standard captions serving, 1080x1920 custom cover, parent jaAIgi5WuSM live Public), Studio reload readbacks (Related -> jaAIgi5WuSM, Altered=Yes, Not-MFK, Paid=No), immutable 07_Upload-Package, 77/77 tests + STATUS.md OK. Merged PR #1783 (2ba44c2da4 -> main 35f3dc77a985b9e94029c407b2e64c2d5861da72). DO NOT UPLOAD AGAIN. Buffer deferred (>7d daily check); J4761/J4678/J2896 holds untouched.",
       "history": [
         {
           "at": "2026-11-18T17:51Z",
@@ -279044,6 +279044,11 @@
           "at": "2026-12-06T19:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T19:06Z",
+          "by": "gemini",
+          "what": "done: Chief PASS (gemini, acting Chief): verified Ben UAT OK (J2868.3), exact studio-live hashes (master f3e3d47d..., cover 2c7e98b1...), independent live YouTube Data API readback (Eb3FWvyzLys Private scheduled 2027-01-13T11:30:00Z, en-GB lang + standard captions serving, 1080x1920 custom cover, parent jaAIgi5WuSM live Public), Studio reload readbacks (Related -> jaAIgi5WuSM, Altered=Yes, Not-MFK, Paid=No), immutable 07_Upload-Package, 77/77 tests + STATUS.md OK. Merged PR #1783 (2ba44c2da4 -> main 35f3dc77a985b9e94029c407b2e64c2d5861da72). DO NOT UPLOAD AGAIN. Buffer deferred (>7d daily check); J4761/J4678/J2896 holds untouched."
         }
       ],
       "remaining_action": "Chief review and merge of PR #1783 (2ba44c2da4) and close J3065",
@@ -279081,7 +279086,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "PR #1783 (35f3dc77a985b9e94029c407b2e64c2d5861da72)"
     },
     {
       "id": "J3066",
