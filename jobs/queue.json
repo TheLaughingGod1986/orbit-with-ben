@@ -461077,13 +461077,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T06:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
-      "result": "Waiting for: Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T06:40Z",
@@ -461114,6 +461114,11 @@
           "at": "2026-12-06T06:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T08:45:00Z"
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified by Chief: J4954 accepted and PR1770 merged at 07:23Z as 4cc47266ec98089973dff55c9f1927b0da1cee02; B-29 7d row now on main (49 impressions, 4.1 percent CTR). Proceed with rules/predictions review, respecting tiny sample and provisional audience data. Existing J4811 owns stalled thumbnail-test decision; no live edits in J4955."
         }
       ],
       "remaining_action": "Rules review once the B-29 7-day read is imported",
@@ -461128,24 +461133,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 1,
-        "at": "2026-12-06T06:42Z",
-        "by": "claudecode",
-        "plan": [
-          "Wait for the 7d read import, then score predictions and edit rules"
-        ],
-        "note": "06:44Z: 7d read J4954 claimed by gemini 06:41Z, no B-29 7d row in channels/ww2/05_Analytics/READS.md yet; brief says wai"
-      },
       "taskKeys": [
         "WW2:003"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
-        "check_at": "2026-12-06T08:45:00Z"
-      }
+      ]
     },
     {
       "id": "J4956",
