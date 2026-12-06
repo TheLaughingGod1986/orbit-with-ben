@@ -451434,6 +451434,11 @@
           "at": "2026-12-06T02:13Z",
           "by": "relay",
           "what": "condition verification queued: J4937"
+        },
+        {
+          "at": "2026-12-06T02:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T07:55:00Z"
         }
       ],
       "remaining_action": "Obtain an independent re-review of HOS PR 928 at e800e122, then a non-producer Chief decision and merge",
@@ -451457,12 +451462,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Checked 2026-12-05T22:15Z on GitHub and the queue. The d3649f9f question is already ruled: Claude (non-producer Chief) ruled FIX at 19:55Z from J4863 (HOS PR 933 merged) and reopened J4806; one ruling stands. J4806 (claudecode) then pushed the repair to HOS PR 928, now head e800e122 (b8020d37 live 'image Image' radio fix + tests, e800e122 REPAIR.md, zero-Create probe unknown_controls []), CI green, OPEN, 0 reviews, unmerged; J4806 parked for Chief. Still unmet: no independent re-review of e800e122 (not codex, not claudecode) is queued or done, and no non-producer Chief can decide/merge: Claude out until 2026-12-06T07:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4654 and J4639 holds unchanged; zero Create/spend.",
-        "check_at": "2026-12-06T03:13:57+00:00",
-        "last_recheck": "J4924",
-        "checked_at": "2026-12-05T22:11:50+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4937"
+        "condition": "Rechecked 2026-12-06T02:16Z. Now met: independent non-producer re-review of PR 928 exact head e800e122 done by Gemini (J4930, advisory PASS, HOS PR 939 head 541a7840 OPEN, desk #694 comment 7449196813); PR 928 still OPEN at e800e122, CI 5 success/1 skipped, 0 GitHub reviews, unmerged. Still unmet: no non-producer Chief decision/merge - Claude out until 2026-12-06T07:50Z, Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4806, J4654, J4639 holds unchanged; zero Create/spend.",
+        "check_at": "2026-12-06T07:55:00Z",
+        "last_recheck": "J4937",
+        "checked_at": "2026-12-06T02:15:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
