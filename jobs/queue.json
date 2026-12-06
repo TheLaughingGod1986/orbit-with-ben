@@ -400288,20 +400288,33 @@
           "at": "2026-12-06T18:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T18:19Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4297; confirmed jaAIgi5WuSM returns HTTP 200 public oEmbed and 7WOH8YGkPgU is recorded in UPLOADS.json."
         }
       ],
-      "remaining_action": "Set Studio end screen (Subscribe + Public Pluto jaAIgi5WuSM, 11:21.88-11:41.88) on OWB 064 7WOH8YGkPgU via CDP 9223 without touching T045",
+      "remaining_action": "Verify 064 master_v05 runtime, 034 public status, and existing Studio CDP scripts",
       "due": "2026-12-16T18:30:00Z",
       "kind": "studio",
       "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T18:18Z",
+        "of": 4,
+        "at": "2026-12-06T18:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify 064 master duration and live state",
+          "Set Studio end screen on 7WOH8YGkPgU",
+          "Reload and verify end screen and T045",
+          "Record evidence, update status, and close J4297"
+        ],
+        "note": "Claimed J4297; confirmed jaAIgi5WuSM returns HTTP 200 public oEmbed and 7WOH8YGkPgU is recorded in UPLOADS.json."
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4298",
