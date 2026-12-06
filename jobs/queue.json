@@ -461275,14 +461275,19 @@
           "at": "2026-12-06T07:07Z",
           "by": "gemini",
           "what": "step 3 of 6 done: HOS read complete: 9 longs + 40 Shorts (49 total, 1 omitted OhdDVA9kWBk with no Studio metrics yet, 0 errors)"
+        },
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Ran studio_reach.py morning --channel both (no-op on 6 Dec); confirmed OhdDVA9kWBk has 0 views"
         }
       ],
-      "remaining_action": "Running studio_reach.py morning and rebuilding analytics report",
+      "remaining_action": "Rebuilding analytics report, committing to main, and publishing board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
         "at": "2026-12-06T07:07Z",
         "by": "gemini",
@@ -461294,7 +461299,7 @@
           "Rebuild analytics report and publish board",
           "Commit to main and post report"
         ],
-        "note": "HOS read complete: 9 longs + 40 Shorts (49 total, 1 omitted OhdDVA9kWBk with no Studio metrics yet, 0 errors)"
+        "note": "Ran studio_reach.py morning --channel both (no-op on 6 Dec); confirmed OhdDVA9kWBk has 0 views"
       }
     },
     {
