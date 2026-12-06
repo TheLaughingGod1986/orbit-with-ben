@@ -421147,9 +421147,14 @@
           "at": "2026-12-06T13:31Z",
           "by": "relay",
           "what": "condition verification queued: J4995"
+        },
+        {
+          "at": "2026-12-06T13:38Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-07T16:00:00Z"
         }
       ],
-      "remaining_action": "Restore the studio Flow login before making the Darwin book reference image",
+      "remaining_action": "Await Mon 7 Dec HOS 013 re-score, post-5-Dec Chief model/runner ruling, and live CDP 9222 Flow verification",
       "due": "2026-12-04T23:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -421170,10 +421175,12 @@
         "note": "Approved runner stopped before Create at Flow landing page; app entry reaches Google sign-in/account chooser. Recovery: "
       },
       "hold": {
-        "type": "ben",
-        "condition": "Ben restores the studio Ultra Google Flow login in the existing CDP 9222 browser. Approved runner stopped before Create; landing-page app entry reached Google account sign-in/chooser. No intent, click, receipt, reservation or new media; 0 credits. Recheck live account/settings/price after login; no Quality submit at or after 2026-12-05T00:00:00Z.",
-        "check_at": "2026-12-06T14:31:41+00:00",
-        "recheck_task": "J4995"
+        "type": "input",
+        "condition": "UNMET (J4995, 2026-12-06T13:37Z): (1) Quality cutoff 2026-12-05T00:00:00Z passed — _mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; elected Chief must rule post-cutoff model (Omni 1.2 Flash 720p cap 24 OR Veo 3.1 - Lite cap 5 + first-use style UAT) with no fallback authorised. (2) runner_pass(J4546) now fails on HOS main (unreviewed runner dependency _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37). (3) HOS 013 is held until Mon 7 Dec 15:30Z re-score confirms >=4/6 (J4861/J4960). (4) Live CDP 9222 Flow login/account/settings/price not verified: flow.google.com tab is on landing page and unresponsive to CDP (Playwright connect_over_cdp timed out at 20s; page WS Runtime.evaluate/Page.getFrameTree timed out at 5-10s); J4948 06:01Z read not inferred. Recovery clean: reservation=none, records={}, no t4 media, 0 credits.",
+        "check_at": "2026-12-07T16:00:00Z",
+        "last_recheck": "J4995",
+        "checked_at": "2026-12-06T13:38:37+00:00",
+        "checked_by": "gemini"
       }
     },
     {
