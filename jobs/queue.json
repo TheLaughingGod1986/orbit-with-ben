@@ -464895,9 +464895,14 @@
           "at": "2026-12-06T13:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:35Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review the four-script cleanup amendment, merge if it passes and close the parent",
+      "remaining_action": "Checking the four-script cleanup amendment",
       "due": "2026-12-07T00:30:00Z",
       "for": "codex",
       "kind": "review",
@@ -464905,11 +464910,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-06T13:34Z",
+        "at": "2026-12-06T13:35Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check amendment and exact files",
+          "Review safety and merge",
+          "Update handoff and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4998",
