@@ -1,5 +1,5 @@
 {
-  "next_id": 4989,
+  "next_id": 4990,
   "jobs": [
     {
       "id": "J0001",
@@ -464217,6 +464217,35 @@
         "note": "Claimed independently; exact PR head, retired bytes, registry hashes and unchanged guard files verified."
       },
       "urgent": 4
+    },
+    {
+      "id": "J4989",
+      "title": "J4988: land the four-script amendment before the night cleanup",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4988 Chief ruling (codex, 6 Dec): adopt the four-file-only proposal in HOS jobs/reviews/J4987/J4983_AMENDMENT.md, with a hash check and fresh active-reference/process check immediately before any later move. This is documentation/manifest work only; no moves or account changes.\n\nAfter J4981 completes and PR 951 is merged, amend jobs/reviews/J4981/roots.json: change only the hos008-j2241 entry from registry to refresh, retain the four exact file paths, add the proposal's keep list, and pin all four SHA-256 values from the proposal. Update RULING.md and J4983's brief to say only those four named scripts may move, preserving all other files/media/manifests. Recheck the current queue and processes; a live use or hash mismatch stops that file for Chief review. Do not register these absolute-loader scripts or weaken inventory roots/SKIP/replay.\n\nOpen a PR, obtain independent non-producer review and elected-Chief merge, then complete this job only when the amendment is on main. J4983 must depend on this job as well as retain its 2026-12-07T01:00:00Z hold and 01:00-06:00 window. J4659 stays held until full inventory compatibility and its existing guarded-apply approvals. No spend, generation, account/ledger, YouTube or NAS write in this follow-up.\n",
+      "ref": "J4988",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "J4981",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T12:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T12:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Amend the cleanup manifest after its parent ruling lands, then obtain independent review",
+      "kind": "assembly",
+      "plain": "Add the four obsolete picture-account scripts to the reviewed overnight cleanup plan"
     }
   ],
   "focus": [
