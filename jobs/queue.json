@@ -466001,21 +466001,33 @@
           "at": "2026-12-06T17:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T17:32Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Locating HOS 009 Short upload package and verifying HOS Studio CDP session",
       "due": "2026-12-06T19:30:00Z",
       "kind": "studio",
       "launch": "3QEIJ2I8q9s@6",
       "plain": "Check how \"Did an Apple Fall on Newton's Head?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T17:31Z",
+        "of": 4,
+        "at": "2026-12-06T17:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check upload package and Studio CDP",
+          "Inspect video settings and faults in Studio",
+          "Read 6h analytics numbers",
+          "Record results, judge, and close or park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
