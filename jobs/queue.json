@@ -337648,6 +337648,11 @@
           "at": "2026-12-06T09:14Z",
           "by": "relay",
           "what": "condition verification queued: J4970"
+        },
+        {
+          "at": "2026-12-06T09:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T15:15:00Z"
         }
       ],
       "remaining_action": "Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
@@ -337671,12 +337676,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q); J4886 read-only probe at 2026-12-05T17:12Z (CDP /json/list): the only tab on 9224 is studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg (History of Science) videos/upload; 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/videos/upload) beside Flow. Sixth failed recheck, no Chief ruling on the thread: needs a Chief ruling to switch 9224 to Field Order History or authorise 9222. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-06T10:14:37+00:00",
-        "last_recheck": "J4886",
-        "checked_at": "2026-12-05T17:13:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4970"
+        "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q). J4970 read-only probe 2026-12-06T09:16Z (CDP /json/list): 9224's only page is studio.youtube.com/video/wiyfRnsTfTY/edit (oEmbed author History of Science, UCXp7HkBIl1LgaznXuZHJyRg); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview). Seventh failed recheck, still no Chief ruling on J3648 on the thread (other WW2 read jobs have used the 9222 tab under their own briefs): needs a Chief ruling to switch 9224 to Field Order History or authorise 9222 for J3648. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
+        "check_at": "2026-12-06T15:15:00Z",
+        "last_recheck": "J4970",
+        "checked_at": "2026-12-06T09:16:44+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
