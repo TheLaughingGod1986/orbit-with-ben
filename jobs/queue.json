@@ -1,5 +1,5 @@
 {
-  "next_id": 5005,
+  "next_id": 5006,
   "jobs": [
     {
       "id": "J0001",
@@ -450575,6 +450575,11 @@
           "at": "2026-12-06T08:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T14:30:00Z"
+        },
+        {
+          "at": "2026-12-06T16:32Z",
+          "by": "relay",
+          "what": "condition verification queued: J5005"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -450599,10 +450604,11 @@
       "hold": {
         "type": "input",
         "condition": "Independent listening is done (J4841, ww2 PR 325, merged 14:43Z 5 Dec): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 08:35Z 6 Dec: no new queue job for WW2:012, no ww2 commit since 04:00Z touches 012 (only B-29 rules review #340), no comments/reviews on PR 323/325, no new ww2 PR, nothing on the thread, no Codex jobs.py call on J4834, status.json vo still review. No VO PASS or waiver exists. Liberty airs Sat 26 Dec.",
-        "check_at": "2026-12-06T14:30:00Z",
+        "check_at": "2026-12-06T17:32:09+00:00",
         "last_recheck": "J4967",
         "checked_at": "2026-12-06T08:32:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5005"
       }
     },
     {
@@ -465807,6 +465813,37 @@
         "check_at": "2026-12-06T17:55:00Z"
       },
       "escalated_at": "2026-12-06T16:11Z"
+    },
+    {
+      "id": "J5005",
+      "title": "Verify condition for J4834",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4834: Independent listening is done (J4841, ww2 PR 325, merged 14:43Z 5 Dec): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 08:35Z 6 Dec: no new queue job for WW2:012, no ww2 commit since 04:00Z touches 012 (only B-29 rules review #340), no comments/reviews on PR 323/325, no new ww2 PR, nothing on the thread, no Codex jobs.py call on J4834, status.json vo still review. No VO PASS or waiver exists. Liberty airs Sat 26 Dec.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4834 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T16:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T16:32Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
+      "kind": "review",
+      "recheck_of": "J4834",
+      "due": "2026-12-06T17:32:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
