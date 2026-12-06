@@ -106,10 +106,33 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5007 | mini | claimed | gemini | 2026-12-06T18:08Z | studio · First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) |  |
 
 Recently finished:
 
+- J5007 done: First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) (Chief ruling (gemini, acting Chief): ACCEPTED completed read-only 6 h Studio check on "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s; commit 191419f3cb; HOS desk #7461772784, studio thread #7461772956; Chief note commit dfaaa2de03).
+
+Disposition: KEEP 3QEIJ2I8q9s and all metadata/schedule unchanged. Zero setup faults (Public under Shorts, Notices none, Not Made for Kids, no 18+ restriction, processed matching sibling Shorts, Related wiyfRnsTfTY, verbatim package title/description). At 6 h: 2 views (both YouTube search, 38 search thumb impressions), 0 Shorts feed views, rank 7/10 vs usual 9, 100.0% stayed (1 engaged view), 63.9% AVP, 0 likes; Shown in feed unavailable in Studio (judge's "about 0" is estimated from 0 feed views, not directly observed). Sample is too small to judge the edit or retention.
+
+Cadence & topic check: NOT 2 not-fed Shorts in a row and no channel-wide distribution stop — sibling HOS 009 Short 9ETHUOUH5-A ("How Did Newton Discover Gravity?") was fed and AHEAD yesterday (5 Dec, 181 views / 162 feed views at 6 h; 188 views on 6 Dec morning snapshot). Upcoming HOS 009 Shorts FZTj5Pt8ae4 (Fri 11 Dec) and TRkMMfqGez4 (Sun 13 Dec) remain as scheduled.
+
+Follow-up: Routine daily analytics snapshot tomorrow morning (05_Analytics/hos/snapshots/2026-12-07.json at 06:40Z) and weekly audit / launch_check.py report (no 3-video shared weak-start pattern yet on HOS). No YouTube edits, no spend (£0).
+
+Original 6 h judge output:
+"Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) · History of Science · Short · went live Sun 6 Dec 11:30 London
+At 6 h: views 2 · Studio rank 7 of 10 · shown in feed about 0 (from 0 feed views) · stayed to watch 100.0% · average viewed 63.9%
+Usual for this channel: stayed to watch 29.6%, average viewed 73.5%
+
+Verdict: BEHIND, not shown
+  - 2 views at 6 h; the last 10 checked at the same age had 60 (median).
+  - 2 views at 6 h; Studio says the usual for us at this age is 9.
+  - Studio ranks it 7 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing in the cut explains this yet: YouTube has shown it to too few people to judge it.
+  - Check the faults list is empty, then read tomorrow morning's snapshot. Under a tenth of the usual first day means the feed tried it and stopped: treat the subject and the title as the cause, not the edit.
+
+Carry forward
+  - If "What is different about this one" says earlier videos on its subject were weak too, take that subject off the next four weeks of the schedule and tell the topic go/no-go.)
 - J5006 done: Verify condition for J4876 (Verified J4876 condition UNMET at 17:06Z 6 Dec: J4885 still open/unclaimed (no v02 T053-T055, no REVIEW.md audit corrections, no non-producer acceptance); J4883 panel synthesis still blocked (no DECISION.md; codex.md absent); PR #1745 open/unmerged; Chief FIX PR #1748 merged. J4876 kept blocked, wait recorded (type input, recheck J5006), next check 2026-12-06T23:05Z.)
 - J5005 done: Verify condition for J4834 (Condition unmet: no Chief ruling on the Liberty v04 'overlap' defect (no new 012 job, no ww2 012 commit since 4e31ae4 5 Dec 14:43Z, PRs 323/325 silent, thread quiet, no Codex reopen). J4834 kept blocked; next verification 2026-12-06T22:30Z.)
 - J5003 done: WW2 011 Mustang: picture repair v02d (wrong-aircraft shots and the S057 graphic, narration unchanged) (WW2 PR #346 opened (macbook/J5003). Built v02d picture-only repair (40 J4734 Required-repair shots replaced; S044/S053/S070 retained; fixed S100 to exclude Chief-rejected 064_usaaf_a4436035 and use verified USAF 080306-F-3927A-059; fixed S057 graphic text). NAS master 07_Edit/J5003-first-cut-v02d-r2/p51_mustang_first_cut_v02d.mp4 SHA-256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5 (129,661,345 B). Audio AAC SHA 91532b2c... identical; 0 frames changed outside 40 swapped windows; max hold 11.375 s; min repeat gap 62.708 s; max 3 uses; archive share 85.94%. picture_qa PASS (0 fail, 13 warn), polish_gate PASS (0 fail), pr_checks clean. Parked for Chief: independent non-producer recheck of the 40 changed shots (neither claudecode nor macbook) and PR #346 merge. £0.)
@@ -119,4 +142,3 @@ Recently finished:
 - J4999 done: Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards (Chief J5001 verified original deliverable and publication: PR 956 merged 971d2611; review record PR 957 merged d41de64c at exact head 4d25077aba, privacy clean and CI green. J4994 done. J4983 depends on J4994 with 7 Dec 01:00Z hold and file-only/night-window guards unchanged. J4659 remains held. Publication complete.)
 - J4998 cancelled: Verify condition for J4989 ()
 - J4997 done: Review HOS PR 955: four-script amendment to the J4981 cleanup manifest (Independent Chief PASS on HOS PR 955 exact head 84407ce2, merged 01e89df9. All four live hashes match, manifest counts/keep scope verified, reader safeguards unchanged. J4983 brief amended and J4989 closed; J4983 night hold and J4659 hold unchanged. Desk report 7458328310.)
-- J4996 cancelled: Publish J4993 via Claude Code after privacy review (67420e5659) ()
