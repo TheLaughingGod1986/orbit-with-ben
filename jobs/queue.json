@@ -279009,9 +279009,14 @@
           "at": "2026-12-06T18:45Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Step 2 PASS: verified exact SHA-256 on studio-live and NAS OWB UAT (master f3e3d47d..., cover 2c7e98b1...); gate_shorts_open.py PASS for 2027-01-13 (25.8s, 0/26 & 0/52 padded); cover score checked"
+        },
+        {
+          "at": "2026-12-06T18:46Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Step 3 PASS: created versioned 11_Upload-Package (leaving immutable 07_Upload-Package untouched) with live parent title + jaAIgi5WuSM link and en-GB captions; listing_package missing=[]; youtube:package --dry-run PASS for private 2027-01-13T11:30:00.000Z"
         }
       ],
-      "remaining_action": "Create clean worktree, build new versioned package 07_Upload-Package_v02_2027-01-13, and run listing & youtube:package --dry-run checks",
+      "remaining_action": "Upload NEW Private Short scheduled 2027-01-13T11:30:00Z via youtube:package, set en-GB language & captions, and read back via YouTube Data API v3",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -279040,9 +279045,9 @@
         "OWB:034"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-06T18:45Z",
+        "at": "2026-12-06T18:46Z",
         "by": "gemini",
         "plan": [
           "Verify parent, calendar & Rule 35",
@@ -279052,7 +279057,7 @@
           "Verify Studio Related, Altered & captions",
           "Register media, update records & report"
         ],
-        "note": "Step 2 PASS: verified exact SHA-256 on studio-live and NAS OWB UAT (master f3e3d47d..., cover 2c7e98b1...); gate_shorts_"
+        "note": "Step 3 PASS: created versioned 11_Upload-Package (leaving immutable 07_Upload-Package untouched) with live parent title "
       }
     },
     {
