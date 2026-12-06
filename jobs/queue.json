@@ -1,5 +1,5 @@
 {
-  "next_id": 4986,
+  "next_id": 4987,
   "jobs": [
     {
       "id": "J0001",
@@ -434695,6 +434695,11 @@
           "at": "2026-12-06T10:00Z",
           "by": "codex",
           "what": "J4971 publication reconciliation: Chief J4971 ruling: publication already completed by J4949; HOS PR 941 merged exact f6ac54ab0424db69b8d27ae31c26c688752b1642 at 3495565d482fc435dc76e9f761c09ddc02adbfb6 on 2026-12-06T06:23:35Z. No duplicate publication required. J4959 delivered corrected prompt in open HOS PR 947; J4960 retains reference-approval hold for Monday re-score at 2026-12-07T15:30:00Z. J4654 remains blocked; all existing accounting, reference and J4679 gates preserved. No generation release."
+        },
+        {
+          "at": "2026-12-06T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J4986"
         }
       ],
       "remaining_action": "Await the corrected watch frame and its independent acceptance review",
@@ -434719,10 +434724,11 @@
       "hold": {
         "type": "input",
         "condition": "Replacement J4951 done (HOS PR 943 merged) and independent review J4952 merged as advisory KEEP (HOS PR 944). Still unmet: Chief ruling (HOS PR 946, CHIEF_DECISION.md) requires the watch motion prompt correction J4959 (open) and then Chief scope + merged kind=references approval of the new manifest J4960 (open). Originals PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-06T12:00:00Z",
+        "check_at": "2026-12-06T13:00:48+00:00",
         "last_recheck": "J4961",
         "checked_at": "2026-12-06T07:11:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J4986"
       }
     },
     {
@@ -463941,6 +463947,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4986",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: Replacement J4951 done (HOS PR 943 merged) and independent review J4952 merged as advisory KEEP (HOS PR 944). Still unmet: Chief ruling (HOS PR 946, CHIEF_DECISION.md) requires the watch motion prompt correction J4959 (open) and then Chief scope + merged kind=references approval of the new manifest J4960 (open). Originals PENDING_REVIEW; no pilot release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the corrected watch frame and its independent acceptance review",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
