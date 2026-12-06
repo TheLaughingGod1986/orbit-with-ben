@@ -465738,9 +465738,14 @@
           "at": "2026-12-06T15:10Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: live fixes"
+        },
+        {
+          "at": "2026-12-06T15:35Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-06T17:55:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review and merge of PR #1780",
+      "remaining_action": "Await non-producer Chief (claude after 17:50Z) independent review and merge of OWB PR #1780 at 5e51eaf27e and closure of J5004; J4746 keeps 5qw8oW5Pwpc Related fix",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
@@ -465761,7 +465766,12 @@
         "OWB:028",
         "OWB:029",
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Non-producer Chief (claude returning 2026-12-06T17:50:00Z, or non-producer delegate) required for independent verification and merge of OWB PR #1780 (head 5e51eaf27ebf1e1f4221a296763b4e5dfe4020f1) and closure of J5004; gemini authored J5004/PR #1780 so will not self-certify or self-merge. Audit reports 0 new fixes; J4746 remains sole owner of 5qw8oW5Pwpc Related -> G5uMANXHtNU (existing login hold unchanged).",
+        "check_at": "2026-12-06T17:55:00Z"
+      }
     }
   ],
   "focus": [
