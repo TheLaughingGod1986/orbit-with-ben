@@ -1,5 +1,5 @@
 {
-  "next_id": 4985,
+  "next_id": 4986,
   "jobs": [
     {
       "id": "J0001",
@@ -463833,6 +463833,35 @@
       ],
       "remaining_action": "J4981: register current HOS Flow consumers in the J4682 reader registry (producer, PR only)",
       "plain": "Add today's HOS Flow scripts to the safety check's list, for independent review"
+    },
+    {
+      "id": "J4985",
+      "title": "J4981: independent review of J4984 reader-registry PR",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review of the J4984 HOS PR (REGISTRY.json additions for J4682 readers, per J4981 RULING.md step 6). The reviewer must not be the J4984 producer. Check each new hash matches the file, each class follows J4682 REPORT.md, no root or SKIP is weakened, tests and review_check.py pass, and CI is green. PASS with merge (privacy check first) or FAIL with findings. Then run a read-only inventory rerun via stdin and record the result on J4659. No account, ledger, spend, generation or YouTube change.\n",
+      "ref": "J4981",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "J4984",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T11:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T11:48Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4981: independent review of J4984 reader-registry PR",
+      "kind": "review",
+      "plain": "Second agent checks the safety-check list change before it is merged"
     }
   ],
   "focus": [
