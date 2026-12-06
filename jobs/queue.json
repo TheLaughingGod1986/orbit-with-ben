@@ -465623,6 +465623,11 @@
           "at": "2026-12-06T15:16Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-06T17:16:43Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-06T15:17Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Codex out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Find 2 last pictures (S098, S119), make plates, render changed segments and rebuild v02d keeping the v02c audio",
@@ -465645,7 +465650,15 @@
       },
       "taskKeys": [
         "WW2:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5004",
