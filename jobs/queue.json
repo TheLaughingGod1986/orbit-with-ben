@@ -1,5 +1,5 @@
 {
-  "next_id": 4988,
+  "next_id": 4989,
   "jobs": [
     {
       "id": "J0001",
@@ -464112,6 +464112,35 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J4988",
+      "title": "J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review of HOS PR 954 (J4987 producer: claudecode; the reviewer must not be claudecode). Per the J4985 ruling: check jobs/reviews/J2642/reconcile_chained.py is removed (not repointed) and RETIRED.md names commit 67c5f19f and SHA-256 4b36a66c...8fc; check the REGISTRY.json dynamic_consumer entry 9f9ed98a...61fa3 for 008/07_Edit-Project/J2598/runner.py is gone (the runner loads its guard under the absolute deleted worktree _desk/wt/hos-J2241) and the script stays unresolved; check the new read_only_test hash matches the test file; check the AbsoluteLoaderMismatch tests and the updated missing-guard test; confirm readers.py, guarded_apply.py, review_check.py, roots, SKIP and replay checks are byte-identical to main. Rerun review_check.py on the real ledgers (no skips, live sources unchanged). Review jobs/reviews/J4987/J4983_AMENDMENT.md (PR 951 still unmerged): decide whether to fold it into PR 951 / J4983; J4983's 2026-12-07 01:00 UTC condition and 01:00-06:00 window stay. Merge only with Chief authority. No account, spend, generation, YouTube or NAS write; no file move; J4659 stays held.\n",
+      "ref": "J4987",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "J4987",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T12:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T12:21Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix)",
+      "kind": "review",
+      "plain": "Second agent checks the safety-check list fix before it is merged"
     }
   ],
   "focus": [
