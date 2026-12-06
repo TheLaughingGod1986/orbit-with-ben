@@ -1,5 +1,5 @@
 {
-  "next_id": 4999,
+  "next_id": 5000,
   "jobs": [
     {
       "id": "J0001",
@@ -465068,6 +465068,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4999",
+      "title": "Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review of HOS PR 956 (J4994 producer: claudecode; the reviewer must not be claudecode), per the J4981 delegated Chief ruling (gemini). Must merge before J4983 runs at 2026-12-07T01:00Z.\n\nCheck:\n1. 02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py is removed (git show 761c1d78:<path> hashes to 9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3), not repointed or registered; RETIRED.md cites the commit and SHA; CREATE.json, REPORT.md, TAKE.json unchanged.\n2. tests/test_j4682_flow_compatibility.py: AbsoluteLoaderMismatch coverage still strong with the inline J2598_FIXTURE (never executed); new test asserts runner.py absent and unregistered. REGISTRY.json changes only the test file's read_only_test hash (f41bc99d -> 48edcd30) and it matches the PR head. Rerun jobs/reviews/J4682/review_check.py on the real ledgers (zero skips, live_sources_unchanged true) and check_all.sh (link 07_Content-Ops/node_modules in a worktree).\n3. jobs/reviews/J4981/roots.json + RULING.md \"Follow-up (J4994)\": file-only move_only/keep guards on ~/_desk/logs, ~/_desk/rescue (rescue/J4981 stays), ~/_desk/J4898, J4979, J4981 (inv.py only, sha pinned); slot2 scoped to slot2/history-of-science with a live-use precheck; new rows J4985-hos, J4988-hos, ~/_desk/J4981, J4532-hos-review and J4532-hos-records (nas_root, unregister .git/worktrees only, no NAS file touched); J4806/wt and J4952-chief-hos registry->move, J4959/wt registry->refresh (PR 947 open). Re-check the queue and open PRs for each. readers.py, guarded_apply.py, review_check.py, roots, SKIP and replay checks untouched.\n\nPASS: merge with elected-Chief authority (privacy check first), link J4983 to depend on J4994/this review while preserving J4983's 2026-12-07T01:00:00Z hold and 01:00-06:00 window, append to J4983's brief \"Per RULING.md Follow-up (J4994): honour every file_only/move_only/keep/move_scope/precheck field in roots.json; never move ~/_desk/logs, ~/_desk/rescue, ~/_desk/J4898, J4979, J4981 or slot2 wholesale; unregister J4532-hos-{review,records,sparse} on the Mini only\", and close J4994. FAIL: findings back on J4994. J4659 stays held. No spend, generation, account/ledger, YouTube, NAS write or file move.\n",
+      "ref": "J4994",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T13:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:46Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards",
+      "due": "2026-12-07T00:30:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it"
     }
   ],
   "focus": [
