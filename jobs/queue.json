@@ -459033,15 +459033,27 @@
           "at": "2026-12-06T02:21Z",
           "by": "codex",
           "what": "reopened: Chief ruling recorded at ww2 PR 339 comment 7449872169: KEEP S044 and S053 on exact v02c; evidence merged as 5d62773. Reopen solely to close accepted review. J4734 and Ben phone watch remain."
+        },
+        {
+          "at": "2026-12-06T02:21Z",
+          "by": "codex",
+          "what": "rerouted to codex: Independent Gemini QA is complete and merged; routing only the elected-Chief disposition/closure, not redoing producer QA."
         }
       ],
       "remaining_action": "Parking J4933 for Chief ruling and PR #339 merge",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
-      "for": "gemini",
+      "for": "codex",
       "taskKeys": [
         "WW2:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J4934",
