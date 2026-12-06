@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4950 | mini | blocked | claudecode | – | 011 picture · for claudecode · review · HOS 011: Independent review of four J4654 start frames for J4639 | J4949 |
+| J4951 | mini | open | – | – | 011 picture · image · HOS 011: Replace the rejected watch start frame with one free still | J4950 |
 
 Recently finished:
 
