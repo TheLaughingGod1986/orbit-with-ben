@@ -457585,9 +457585,14 @@
           "at": "2026-12-06T09:54Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Captions: burned 10/10 per Short match words.json exactly (onset = word start); Bells SRT exact, Marly SRT cues lead words by 0.04 s (cue 1 0.22 s); live long title matches exactly via oEmbed. Gates still running"
+        },
+        {
+          "at": "2026-12-06T09:55Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Gates re-run on exact files with current main tools: Bells 6/6 PASS; Marly 5/6 PASS + vo_check exit 1 on 'Marly'/'mali' at 5.98 s (same as J4911; Chief waived it 01:30Z). Outputs identical to J4911 GATES.json"
         }
       ],
-      "remaining_action": "Re-run the unmodified gates on the exact files",
+      "remaining_action": "Frame sheets, opening gaps, loudness and credits",
       "kind": "qa",
       "required_capabilities": [],
       "plain": "Independently checking the repaired Franklin Shorts before approval",
@@ -457600,9 +457605,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-06T09:54Z",
+        "at": "2026-12-06T09:55Z",
         "by": "claudecode",
         "plan": [
           "Read J4911 evidence",
@@ -457612,7 +457617,7 @@
           "Loudness, credits, title",
           "Evidence PR and report"
         ],
-        "note": "Captions: burned 10/10 per Short match words.json exactly (onset = word start); Bells SRT exact, Marly SRT cues lead wor"
+        "note": "Gates re-run on exact files with current main tools: Bells 6/6 PASS; Marly 5/6 PASS + vo_check exit 1 on 'Marly'/'mali' "
       },
       "taskKeys": [
         "HOS:008"
