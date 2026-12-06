@@ -98,15 +98,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
-| J4902 | mini | blocked | macbook-2 | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
+| J4902 | mini | open | – | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
-| J4912 | mini | blocked | gemini | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
+| J4912 | mini | open (after J4911) | – | – | 008 edit · for claudecode · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
-| J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
+| J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J4971 | mini | open | – | – | 011 picture · for gemini · studio · HOS 011: publish J4654's resumed start-frame records (Codex's push was refused) |  |
 
 Recently finished:
 

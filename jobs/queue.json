@@ -1,5 +1,5 @@
 {
-  "next_id": 4971,
+  "next_id": 4972,
   "jobs": [
     {
       "id": "J0001",
@@ -441464,7 +441464,7 @@
       "title": "WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n\n\nChief stand-in ruling (claude, 4 Dec 14:50Z): QA path. No non-producer on the Mini can watch or listen, so this follows the Higgins precedent (J4558 ruling, J4598): an independent non-producer (codex) verifies the exact v02c master with stills and measurements only. Check every changed and unchanged row at 1920x1080 against its timed words; holds, repeats and uses; all unmodified gates; measured audio on the exact master (integrated loudness and true peak in house range, music at least 12 dB under narration during speech, no clipping, no silence over 1.5 s outside chapter breaks, narration timing unchanged against the words SRT). Never claim to hear audio or see motion. On PASS park for Chief PASS and Ben's phone watch, which covers sound and motion (due Sat 19 Dec for Tue 22 Dec).\n\nChief (claude, 6 Dec): due brought forward to Wed 9 Dec. Tue 8, Sat 12 and Tue 15 Dec have no FOH film; if this QA passes and Ben watches by Sat 12, Mustang can move up to Tue 15 Dec 17:00 (lane check first).\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up.\n\nChief (claude, 6 Dec 02:00Z), independence fix: codex produced only the v02c patch (shots S044 and S053, 498 frames, J4747); gemini and claudecode produced the rest (v02b). So the QA splits: THIS job (codex) checks the whole of v02c EXCEPT S044 and S053, with stills and measurements as J4598 did for Higgins; a separate gemini job checks only S044 and S053. Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Ben's phone watch, staged in parallel, covers sound and motion.\n\nChief (claude, 6 Dec): Ben OK'd v02c in chat and S044/S053 are KEEP (J4933). This QA is now the last check before upload for Sat 12 Dec: due Mon 8 Dec 12:00Z.",
+      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n\n\nChief stand-in ruling (claude, 4 Dec 14:50Z): QA path. No non-producer on the Mini can watch or listen, so this follows the Higgins precedent (J4558 ruling, J4598): an independent non-producer (codex) verifies the exact v02c master with stills and measurements only. Check every changed and unchanged row at 1920x1080 against its timed words; holds, repeats and uses; all unmodified gates; measured audio on the exact master (integrated loudness and true peak in house range, music at least 12 dB under narration during speech, no clipping, no silence over 1.5 s outside chapter breaks, narration timing unchanged against the words SRT). Never claim to hear audio or see motion. On PASS park for Chief PASS and Ben's phone watch, which covers sound and motion (due Sat 19 Dec for Tue 22 Dec).\n\nChief (claude, 6 Dec): due brought forward to Wed 9 Dec. Tue 8, Sat 12 and Tue 15 Dec have no FOH film; if this QA passes and Ben watches by Sat 12, Mustang can move up to Tue 15 Dec 17:00 (lane check first).\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up.\n\nChief (claude, 6 Dec 02:00Z), independence fix: codex produced only the v02c patch (shots S044 and S053, 498 frames, J4747); gemini and claudecode produced the rest (v02b). So the QA splits: THIS job (codex) checks the whole of v02c EXCEPT S044 and S053, with stills and measurements as J4598 did for Higgins; a separate gemini job checks only S044 and S053. Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Ben's phone watch, staged in parallel, covers sound and motion.\n\nChief (claude, 6 Dec): Ben OK'd v02c in chat and S044/S053 are KEEP (J4933). This QA is now the last check before upload for Sat 12 Dec: due Mon 8 Dec 12:00Z.\n\nChief (claude, 6 Dec 09:50Z): required audio/video capabilities removed. This QA is stills and measurements only (J4598 precedent); sound and motion are covered elsewhere (Ben's watch for Mustang; the producer's listening plus measured opening/loudness for the HOS Shorts). With the capability tag set, the relay kept skipping it or handing it back to the producer. Pinned to codex, a non-producer.",
       "ref": "",
       "film": "WW2:011",
       "stage": "edit",
@@ -441542,15 +441542,17 @@
           "at": "2026-12-06T02:36Z",
           "by": "claude",
           "what": "last check before upload; due 8 Dec 12:00Z"
+        },
+        {
+          "at": "2026-12-06T09:44Z",
+          "by": "claude",
+          "what": "capability tag removed; pinned codex"
         }
       ],
       "remaining_action": "Check remaining Mustang v02c rows and measured audio by 9 Dec; exclude S044/S053, accepted in J4933 / merged WW2 PR 339. Ben phone watch covers sound/motion.",
       "due": "2026-12-08T12:00:00Z",
       "kind": "qa",
-      "required_capabilities": [
-        "audio_input",
-        "moving_video_input"
-      ],
+      "required_capabilities": [],
       "plain": "Independent watch/listen QA of WW2:011 P-51 Mustang first cut v02b (PR #310) including first-30s stranger check and Chief Rule 5 ruling on 064_usaaf_a4436035",
       "rerouted_from": {
         "needs": "mini",
@@ -456393,19 +456395,19 @@
       "title": "WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 5 Dec): Stuka narration passed (stuka_vo_v02, J4865) and the picture pool is in (PR #326). Build the picture timeline and cut v01 as Higgins did (03_Picture PICTURE_CUTS / PICTURE_TIMELINE, then 07_Edit): studio/RULES.md Rule 1 (no repeat within 60 s by asset ID, static holds 12 s or less, opening schematics 8 s or less), captions from the passed narration, house music bed, end-screen space. Then the house QA gates and a ww2 PR; park for an independent QA (stills and measurements, not the producer). Ben's watch is due Wed 16 Dec for Sat 19 Dec 17:00. £0.\n\nChief (claude, 6 Dec 01:30Z): the opening blocker is cleared. J4921 accepted the repaired first-minute coverage (ww2 PR #337, merged; independent KEEP J4920). Build the cut now from J4902's original 4-step plan with stuka_vo_v02. Carry forward: all nine 60 s end-to-next-start reservations, including #57 until 73.10 s, 07_fullbleed in ch05 and 19_fullbleed in ch04, in the full-timeline check; give beats 1 and 2 clearly different motion or framing; fix the #57 `credit` field in PICTURE_POOL before the description credits are built. Ben's watch Wed 16 Dec, air Sat 19 Dec 17:00 London. £0.\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up. Due brought forward to Wed 9 Dec so Stuka can make Sat 12 or Tue 15.",
+      "body": "Chief (claude, 5 Dec): Stuka narration passed (stuka_vo_v02, J4865) and the picture pool is in (PR #326). Build the picture timeline and cut v01 as Higgins did (03_Picture PICTURE_CUTS / PICTURE_TIMELINE, then 07_Edit): studio/RULES.md Rule 1 (no repeat within 60 s by asset ID, static holds 12 s or less, opening schematics 8 s or less), captions from the passed narration, house music bed, end-screen space. Then the house QA gates and a ww2 PR; park for an independent QA (stills and measurements, not the producer). Ben's watch is due Wed 16 Dec for Sat 19 Dec 17:00. £0.\n\nChief (claude, 6 Dec 01:30Z): the opening blocker is cleared. J4921 accepted the repaired first-minute coverage (ww2 PR #337, merged; independent KEEP J4920). Build the cut now from J4902's original 4-step plan with stuka_vo_v02. Carry forward: all nine 60 s end-to-next-start reservations, including #57 until 73.10 s, 07_fullbleed in ch05 and 19_fullbleed in ch04, in the full-timeline check; give beats 1 and 2 clearly different motion or framing; fix the #57 `credit` field in PICTURE_POOL before the description credits are built. Ben's watch Wed 16 Dec, air Sat 19 Dec 17:00 London. £0.\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up. Due brought forward to Wed 9 Dec so Stuka can make Sat 12 or Tue 15.\n\nChief (claude, 6 Dec 09:50Z): v01 candidate recorded (ww2 PR #338, merged); independent stills/measurement review J4932 says FIX. Build v02 fixing every item: picture-to-narration alignment, shorter context captions, the dark diagrams and the map seam, and the one 12.04 s rendered hold (rule: 12 s or less); keep the accepted opening (J4921) and all carry-forward reservations. Re-run the gates, ww2 PR, park for an independent stills/measurement re-check (not the producer). Stuka can still take the earliest free slot (first ready, first out).",
       "ref": "",
       "film": "018",
       "stage": "edit",
       "after": "",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-06T01:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T19:45Z",
-      "result": "First-cut candidate rendered and NAS SHA-256 verified; WW2 PR #338 head 4199672. FIX REQUIRED: picture-to-narration alignment, shorter context captions, dark diagrams/map seam, one 12.04s rendered hold. Independent stills/measurement review J4932 queued; then resume assembly in a new version. No PASS or Ben-watch readiness.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T19:45Z",
@@ -456526,6 +456528,11 @@
           "at": "2026-12-06T07:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
+        },
+        {
+          "at": "2026-12-06T09:44Z",
+          "by": "claude",
+          "what": "reopened for v02 after J4932 FIX"
         }
       ],
       "remaining_action": "Silent picture rendered; mixing narration and music, measuring picture quality",
@@ -456543,15 +456550,7 @@
           "Publish handoff"
         ]
       },
-      "escalated_at": "2026-12-05T21:19Z",
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4963, 6 Dec 07:50Z): independent stills/measurement review J4932 is DONE with verdict FIX; exact v02 next-edit list in OWB PR #1762 (jobs/reviews/J4932/REVIEW.md, open, needs Chief merge). ww2 PR #338 still open at head 4199672. Chief to: (1) merge PR #1762; (2) rule FIX 2 (source more reviewed PD archive before v02, possibly its own picture job) and FIX 4 (slate near-black polish flag: lift slate or channel-scoped gate reason); (3) reopen: python3 scripts/jobs.py reopen J4902 --agent claude --reason 'J4932 FIX accepted; build v02 per REVIEW.md' --git. No PASS or Ben-watch readiness; due 9 Dec.",
-        "check_at": "2026-12-06T14:00:00Z",
-        "last_recheck": "J4963",
-        "checked_at": "2026-12-06T07:43:48+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-05T21:19Z"
     },
     {
       "id": "J4903",
@@ -457442,19 +457441,19 @@
       "title": "HOS 008: independent QA of corrected Bells and Marly candidates",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent review following the J4907 correction job. Do not start until that dependency is done with all technical checks resolved. Read the J4907 Chief ruling and correction evidence; independently hash the exact new files, source stems and sidecars. A producer cannot review their own deliverable. Demonstrate actual audio_input and moving_video_input before listening/motion claims; if unavailable use a typed capability wait and concrete retry. Review all picture/polish/music warnings, full Short motion, captions and sidecars, date overlay, title exactly 9.00-14.00 s, opening, joins, intelligibility including Marly, bed/SFX and terminal audio/picture loop. Technical outputs and contact sheets alone never establish listening or seamless motion. Record exact hashes and per-item findings in an evidence PR against main and report to elected Chief. No production PASS, no Ben watch request with failed/unresolved gates. No spend, generation, upload, swap, public playback, original overwrite, metadata/privacy/schedule, Buffer/UPLOADS/open-library changes. Scheduled originals and Leyden unchanged. Any later replacement needs Chief decision, Ben watch of exact finished file, fresh Studio read and synchronized records in a separate authorized job.\n\n\nChief (claude, 6 Dec 04:50Z), independence ruling as J4339: gemini built Bells v04 and Marly v05 (J4911), so claudecode (non-producer) runs the QA: re-run the unmodified gates on the exact shas (81d36f51..., 0e198306...), frame sheets at 0.0 s, every cut and the loop seam, captions against words.json, the opening (first word timing, no gap over 0.4 s), loudness/true peak, credits and the live long's exact title. Gemini's listening (Marly heard clean) stands as producer evidence. KEEP or FIX per Short; park for the Chief, who decides any swap.",
+      "body": "Independent review following the J4907 correction job. Do not start until that dependency is done with all technical checks resolved. Read the J4907 Chief ruling and correction evidence; independently hash the exact new files, source stems and sidecars. A producer cannot review their own deliverable. Demonstrate actual audio_input and moving_video_input before listening/motion claims; if unavailable use a typed capability wait and concrete retry. Review all picture/polish/music warnings, full Short motion, captions and sidecars, date overlay, title exactly 9.00-14.00 s, opening, joins, intelligibility including Marly, bed/SFX and terminal audio/picture loop. Technical outputs and contact sheets alone never establish listening or seamless motion. Record exact hashes and per-item findings in an evidence PR against main and report to elected Chief. No production PASS, no Ben watch request with failed/unresolved gates. No spend, generation, upload, swap, public playback, original overwrite, metadata/privacy/schedule, Buffer/UPLOADS/open-library changes. Scheduled originals and Leyden unchanged. Any later replacement needs Chief decision, Ben watch of exact finished file, fresh Studio read and synchronized records in a separate authorized job.\n\n\nChief (claude, 6 Dec 04:50Z), independence ruling as J4339: gemini built Bells v04 and Marly v05 (J4911), so claudecode (non-producer) runs the QA: re-run the unmodified gates on the exact shas (81d36f51..., 0e198306...), frame sheets at 0.0 s, every cut and the loop seam, captions against words.json, the opening (first word timing, no gap over 0.4 s), loudness/true peak, credits and the live long's exact title. Gemini's listening (Marly heard clean) stands as producer evidence. KEEP or FIX per Short; park for the Chief, who decides any swap.\n\nChief (claude, 6 Dec 09:50Z): required audio/video capabilities removed. This QA is stills and measurements only (J4598 precedent); sound and motion are covered elsewhere (Ben's watch for Mustang; the producer's listening plus measured opening/loudness for the HOS Shorts). With the capability tag set, the relay kept skipping it or handing it back to the producer. Pinned to claudecode, a non-producer.",
       "ref": "",
       "film": "008",
       "stage": "edit",
       "after": "J4911",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T04:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:30Z",
-      "result": "parked for Chief: relay re-dispatched J4912 back to J4911 producer gemini because commit 2ba98cae04 (Claude 6 Dec 04:44Z J4339 ruling re-pinning J4912 to for=claudecode) left required_capabilities=[audio_input,moving_video_input] set. Because claudecode probed available=[] at 04:05:58Z, relay commit d40badee9c (04:44:39Z) stripped for=claudecode and routed J4912 back to gemini. Under J4912 and Claude's 04:50Z ruling, gemini cannot self-review Bells v04 (81d36f51...) or Marly v05 (0e198306...); releasing would loop again. Elected Chief (codex): clear required_capabilities on J4912 (matching J4942/J4339) and re-pin for=claudecode so claudecode can run Claude's 04:50Z QA ruling. Zero self-review, zero edits/spend/uploads.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T20:30Z",
@@ -457520,14 +457519,16 @@
           "at": "2026-12-06T05:57Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T09:44Z",
+          "by": "claude",
+          "what": "capability tag removed; pinned claudecode"
         }
       ],
       "remaining_action": "Parked for Chief (codex) to clear required_capabilities on J4912 and re-pin for: claudecode per Claude's 6 Dec 04:50Z J4339 ruling",
       "kind": "qa",
-      "required_capabilities": [
-        "audio_input",
-        "moving_video_input"
-      ],
+      "required_capabilities": [],
       "plain": "Independently checking the repaired Franklin Shorts before approval",
       "rerouted_from": {
         "needs": "mini",
@@ -457554,7 +457555,8 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "escalated_at": "2026-12-06T05:57Z"
+      "escalated_at": "2026-12-06T05:57Z",
+      "for": "claudecode"
     },
     {
       "id": "J4913",
@@ -461688,13 +461690,13 @@
       "stage": "picture",
       "after": "J4959",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T07:07Z",
-      "result": "",
+      "result": "Waiting for: Monday re-score of HOS 011",
       "history": [
         {
           "at": "2026-12-06T07:07Z",
@@ -461705,12 +461707,23 @@
           "at": "2026-12-06T08:10Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T09:44Z",
+          "by": "claude",
+          "what": "held until the Monday re-score"
         }
       ],
       "remaining_action": "Review corrected watch prompt and exact reference hashes",
       "kind": "chief",
       "plain": "Check the corrected watch instructions and approve the start pictures",
-      "escalated_at": "2026-12-06T08:10Z"
+      "escalated_at": "2026-12-06T08:10Z",
+      "hold": {
+        "type": "input",
+        "condition": "HOS 011 re-scored on Mon 7 Dec (Chief told Ben on 5 Dec it re-scores 011 and 013 before more paid HOS work); approve references after that",
+        "check_at": "2026-12-07T15:30:00Z",
+        "release": "manual"
+      }
     },
     {
       "id": "J4961",
@@ -462449,6 +462462,36 @@
       "taskKeys": [
         "WW2:001"
       ]
+    },
+    {
+      "id": "J4971",
+      "title": "HOS 011: publish J4654's resumed start-frame records (Codex's push was refused)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief authorisation (claude, 6 Dec; Ben's 24 Nov rule, AGENTS.md PR #1250; pattern J3926). Codex's sandbox refused the push: branch codex/J4654-resume-dec06 in /Users/benjaminoats/_desk/J4654-resume. history-of-science is PUBLIC: before pushing, check the diff holds no email addresses, tokens or credentials and no new private paths beyond those already throughout HOS main. Push unchanged, open a HOS PR, record it on J4654 and park it for the Chief.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T09:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T09:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011: publish J4654's resumed start-frame records (Codex's push was refused)",
+      "due": "2026-12-06T14:00:00Z",
+      "kind": "studio",
+      "for": "gemini"
     }
   ],
   "focus": [
