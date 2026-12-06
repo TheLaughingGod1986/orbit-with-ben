@@ -460966,13 +460966,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T07:25Z",
-      "eta": "2026-12-06T09:25Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
-      "result": "",
+      "result": "Chief ACCEPT: PR1770 merged 4cc47266ec98089973dff55c9f1927b0da1cee02. Reviewed full diff and three sanitized screenshots: correct Pacific window; 49 impressions/4.1 percent CTR; returning zero observed but provisional; new viewers suppressed. API/prior windows preserved. 38 tests pass; importer rebuild unchanged. Follow-up J4955 rules review dependency met; existing J4811 owns stalled-test packaging decision, requiring fresh Studio verification before live action. No CTR success claim from tiny sample; no YouTube edits or spend.",
       "history": [
         {
           "at": "2026-12-06T06:40Z",
@@ -461033,6 +461033,11 @@
           "at": "2026-12-06T07:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: PR1770 merged 4cc47266ec98089973dff55c9f1927b0da1cee02. Reviewed full diff and three sanitized screenshots: correct Pacific window; 49 impressions/4.1 percent CTR; returning zero observed but provisional; new viewers suppressed. API/prior windows preserved. 38 tests pass; importer rebuild unchanged. Follow-up J4955 rules review dependency met; existing J4811 owns stalled-test packaging decision, requiring fresh Studio verification before live action. No CTR success claim from tiny sample; no YouTube edits or spend."
         }
       ],
       "remaining_action": "Await Chief review and merge of PR #1770",
@@ -461058,7 +461063,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1770"
     },
     {
       "id": "J4955",
