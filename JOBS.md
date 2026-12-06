@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J4993 | mini | open | – | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
 
 Recently finished:
 

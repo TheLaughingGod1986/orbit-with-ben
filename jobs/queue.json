@@ -1,5 +1,5 @@
 {
-  "next_id": 4993,
+  "next_id": 4994,
   "jobs": [
     {
       "id": "J0001",
@@ -464537,6 +464537,36 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4993",
+      "title": "J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# J4992 — Chief review, 6 December 2026\n\nCodex covering as elected acting Chief. **FIX. Do not merge audit PR #1779 at head 8d3c95a893923743e1c6815afcf94604b5f586ad.** Keep J4992 held until the evidence-repair follow-up is complete and the Chief reviews the revised report. No thumbnail, title, film-stage or publication PASS.\n\n## Evidence checked\n\nRead the original brief, result and complete history; J0777's complete history; HOS AGENTS.md, studio/RULES.md and THUMBNAIL_AND_TITLE_RULES.md; the audit report and evidence schemas; the competitor collector; the current thumbnail ledger and earlier HOS audit records. Inspected the saved long-thumbnail sheet and Studio reach screenshot directly. The screenshot supports 7,479 impressions / 2.8% CTR for 8 Nov–5 Dec. The 50 parsed reach rows and inventory both sum to 7,479 impressions. None of the ten long inventory entries has 1,000 impressions. No audio or motion review claimed.\n\n## Ruling\n\n1. **No new B batch or title test is approved.** With no qualifying long, the three proposed films are design candidates, not demonstrated CTR losers. The 500-impression rule is a minimum for judging CTR, not an automatic instruction to build or arm at 500. Reuse the existing approved variant pool before commissioning more art. Current live artwork and tests remain in place.\n2. **J0777's named tests have run; that historic waiting condition is satisfied.** T009 and T023 ledger results and the recorded 005 launch-test result are NOT_ENOUGH_DATA. This is not a win, an equivalence finding, or blanket permission for fresh builds. Replace the repeated claim that an absent Chief must lift J0777 with this decision. No backlog-wide unpause or rule amendment.\n3. **Title drafts remain unapproved.** Do not spend a separate facts job on speculative titles yet. Any later selected title must retain the searched subject, fit the actual film and receive Gemini fact verification before approval. The 002 draft drops “periodic table”; the 001 draft drops “germs”. Neither is ready for a live test.\n4. **007 and 008 have visible style deviations**, including missing small lower-left Explorer. The saved sheet supports this observation, not an instruction to replace live art. Reconcile their prior approved packages/exceptions before declaring a corrective build necessary. Never disturb the running 008/009 tests. Existing 004/005 and legacy no-rework protections stand.\n\n## Required repair before acceptance\n\n- Correct the seven inventory entries missing from the Studio table to null/UNKNOWN, with the reason (scheduled/unreported), rather than observed zero. The reported total reconciles, but a missing row does not establish its own zero. Identify metrics by video ID, explain the title join and validate field names: the parsed `avd` values appear to be the displayed duration, not established average view duration. Keep actual views from impressions UNKNOWN if unavailable; never substitute total views.\n- Add a row-level cover/frame-0 assessment for all 47 Shorts, with exact existing evidence references, file/hash and date where available; explicitly mark unverifiable items UNKNOWN. Do not call a previous gate this week's review without checking that it belongs to the exact uploaded master. No public playback, recut or upload. Motion remains outside a still-image review.\n- Fix the inconsistent thumbnail availability statement: assets.json records 3QEIJ2I8q9s as downloaded while the report says all six scheduled Shorts returned 404. Distinguish five missing Short thumbnails and the missing compilation thumbnail from six scheduled Shorts.\n- Complete the competitor evidence matrix requested in the brief (wording, size/colour, subject, contrast, composition, curiosity, title shape/length/hook), including Shorts or explicitly documenting the gap. Save source IDs and image hashes. Disclose duration-only format classification and validate ambiguous formats; do not treat all videos <=180 seconds as confirmed Shorts. Keep fast/slow comparison groups disjoint, or exclude undersized cohorts from comparative inference. Record the own-title search/out-ranking check, without playing videos. No unsupported winning-pattern or channel-rule change.\n- Fresh read-only Studio verification of relevant test states by channel + video + experiment identity, rather than ledger status alone. T050 is duplicated across WW2 and HOS in the current ledger, so use the channel/video tuple. Record any newly finished result with timestamp and screenshot; never press Continue or change a test. Preserve the established 008/009 readback dates.\n- Correct worker completion claims: no Bs, panel or Studio jobs were completed. Make the report explicit about the Chief-approved no-build decision and remaining evidence gaps. Describe NOT_ENOUGH_DATA as inconclusive, not evidence that a test caused no CTR change.\n\n## Follow-up and limits\n\nQueue one `studio` evidence-repair task, routed through the normal Gemini-first specialist chain. It may read Studio, inspect local stills/records, correct PR #1779 and its evidence, and report on the HOS desk. It may not generate art, spend credits, change live metadata, alter tests, or rewrite uploaded media/manifests. J4992 remains held on that task, with a dependency verification on 7 December 2026 at 14:00 UTC. Ready repair work starts immediately; this check time is not a start delay. Return the revised exact PR head for Chief review.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T13:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify thumbnail test states and complete the missing audit evidence",
+      "due": "2026-12-07T14:00:00Z",
+      "kind": "studio",
+      "plain": "Correcting the evidence in the History of Science thumbnail audit"
     }
   ],
   "focus": [
