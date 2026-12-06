@@ -106,6 +106,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J4933 | mini | open | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c |  |
+| J4934 | mini | open | – | – | 011 edit · for claudecode · assembly · WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) |  |
 
 Recently finished:
 
