@@ -434700,6 +434700,11 @@
           "at": "2026-12-06T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J4986"
+        },
+        {
+          "at": "2026-12-06T12:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T16:00:00Z"
         }
       ],
       "remaining_action": "Await the corrected watch frame and its independent acceptance review",
@@ -434723,12 +434728,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Replacement J4951 done (HOS PR 943 merged) and independent review J4952 merged as advisory KEEP (HOS PR 944). Still unmet: Chief ruling (HOS PR 946, CHIEF_DECISION.md) requires the watch motion prompt correction J4959 (open) and then Chief scope + merged kind=references approval of the new manifest J4960 (open). Originals PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-06T13:00:48+00:00",
-        "last_recheck": "J4961",
-        "checked_at": "2026-12-06T07:11:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4986"
+        "condition": "J4959 done (HOS PR 947 open at 3a4d846c, not merged). Still unmet: Chief J4960 review + merged kind=references approval of START_REFERENCES_J4950_v02 for P1:01a/P1:01b/P1:02b/P2:03a; J4960 itself held until the Mon 7 Dec HOS 011 re-score (check 2026-12-07T15:30Z). J4679 runner repoint to v02 scope/v05 plan and accounting gates also still open. Originals PENDING_REVIEW; no pilot release.",
+        "check_at": "2026-12-07T16:00:00Z",
+        "last_recheck": "J4986",
+        "checked_at": "2026-12-06T12:02:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
