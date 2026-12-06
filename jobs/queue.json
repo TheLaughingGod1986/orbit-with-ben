@@ -460515,16 +460515,29 @@
           "at": "2026-12-06T06:24Z",
           "by": "codex",
           "what": "reopened: Chief review inputs/evidence complete; PR 941 merged at 3495565d. Reopen publication handoff solely to claim and record final Chief ruling; J4654 remains held."
+        },
+        {
+          "at": "2026-12-06T06:24Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: User explicitly assigned elected Codex this publication Chief review. Claude Code publication finished; now record Chief merge ruling."
         }
       ],
       "remaining_action": "Park for Chief merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@f6ac54ab04",
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "gpt-6-astra"
     },
     {
       "id": "J4950",
