@@ -461632,9 +461632,14 @@
           "at": "2026-12-06T07:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve publication restriction on the completed drop decision",
+      "remaining_action": "Check the unpushed drop-decision branch for the Hubble Short",
       "kind": "review",
       "recheck_of": "J4929",
       "due": "2026-12-06T08:34:20+00:00",
@@ -461652,9 +461657,15 @@
         "of": 3,
         "at": "2026-12-06T07:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4929 history and evidence",
+          "Publish the drop decision for review",
+          "Record result on J4929 and close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
