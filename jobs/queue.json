@@ -457168,9 +457168,14 @@
           "at": "2026-12-06T01:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T01:38Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 008: independent QA of corrected Bells and Marly candidates",
+      "remaining_action": "Inspect J4907 evidence and probe audio/video input capabilities",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -457187,12 +457192,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T01:37Z",
+        "of": 5,
+        "at": "2026-12-06T01:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4907 evidence and probe audio/video capabilities",
+          "Hash and verify stems, candidates, sidecars, originals",
+          "Run independent technical checks on Bells and Marly",
+          "Direct audio/video review of Bells and Marly",
+          "Open evidence PR and report to elected Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4913",
