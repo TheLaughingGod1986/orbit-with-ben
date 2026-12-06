@@ -464080,19 +464080,32 @@
           "at": "2026-12-06T12:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T12:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "J4985: retire obsolete Flow consumer and correct false dependency registration",
+      "remaining_action": "Retire J2642 script and drop the false J2598 registry entry",
       "kind": "assembly",
       "plain": "Remove obsolete picture-account scripts from the safety list and prepare the remaining cleanup",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-06T12:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Retire J2642 script",
+          "Drop false J2598 registry entry",
+          "Regression tests",
+          "J4983 amendment note",
+          "Tests, PR, review job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
