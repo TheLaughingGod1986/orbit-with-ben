@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4971 | mini | open | – | – | 011 picture · for gemini · studio · HOS 011: publish J4654's resumed start-frame records (Codex's push was refused) |  |
+| J4971 | mini | claimed | gemini | 2026-12-06T10:03Z | 011 picture · for gemini · studio · HOS 011: publish J4654's resumed start-frame records (Codex's push was refused) |  |
 
 Recently finished:
 
