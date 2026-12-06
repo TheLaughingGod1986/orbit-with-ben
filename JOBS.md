@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5008 | mini | claimed | claudecode | 2026-12-06T20:00Z | review · Verify condition for J5004 |  |
+| J5009 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 
 Recently finished:
 
