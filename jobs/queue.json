@@ -433156,9 +433156,14 @@
           "at": "2026-12-05T18:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T07:30:00Z"
+        },
+        {
+          "at": "2026-12-06T06:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4659 to settle entry 8 and J4654 to make four free frames, then review them",
+      "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
@@ -433181,12 +433186,9 @@
       ],
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
-        "type": "input",
-        "condition": "J4901 check 5 Dec 18:50Z, both holds still unmet. (1) Ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 credits) unsettled: HOS PR 916 now MERGED 09:46Z at faf8f708, but J4659 guarded apply still blocked (wait 18:36Z): deployment inventory REFUSES (missing registered worktree root J3763_hos_wt; 377 blocking stale 009/010 copies); needs Chief deployment ruling; J4659 next check 6 Dec 07:00Z. (2) J4654 still blocked: HOS PR 928 (guarded still repair) OPEN unmerged; reviews J4846/J4863 (PRs 932/933) advisory FIX on live Image radio unknown_controls; J4847 Chief decision blocked; four pilot start frames unmade; no kind=references approval. J4679 still open. J4640 stays behind J4639. HOS main 0a1e51cd. No Create or spend.",
-        "check_at": "2026-12-06T07:30:00Z",
-        "last_recheck": "J4901",
-        "checked_at": "2026-12-05T18:46:33+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J4950 Chief ruling 6 Dec: independent HOS PR 942 merged c0328a0e, P1:01a FIX for generated watch numerals/lettering; no exception or kind=references approval. Replacement J4951 is ready, independent review J4952 depends on it. All original images/receipts preserved PENDING_REVIEW. Separate merged references approval must pin the new manifest and four row IDs. Existing accounting settlement via J4653/J4659 and J4679 runner re-pin remain required and are NOT verified or released by this review. J4640 stays blocked behind J4639.",
+        "check_at": "2026-12-06T12:00:00Z"
       }
     },
     {
