@@ -466317,9 +466317,14 @@
           "at": "2026-12-06T18:12Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T18:13Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: PLANNED 2027-01-13 11:30Z; parent jaAIgi5WuSM must be Public; new package/dry-run + full spacing recheck.",
+      "remaining_action": "Reading J3065 history, approvals, and calendar",
       "kind": "review",
       "recheck_of": "J3065",
       "due": "2026-12-06T19:10:16+00:00",
@@ -466333,12 +466338,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-06T18:12Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-06T18:13Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3065 history and gates",
+          "Verify jaAIgi5WuSM live public status",
+          "Update J3065 state and close J5010",
+          "Post report to studio thread"
+        ]
       }
     },
     {
