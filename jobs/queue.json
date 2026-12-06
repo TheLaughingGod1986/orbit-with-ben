@@ -455328,14 +455328,20 @@
           "at": "2026-12-06T20:03Z",
           "by": "gemini",
           "what": "handed back: Restore J4883 to needs=cloud for independent Claude cloud synthesis (claudecode wrote cursor.md J4882; gemini produced J4876 and wrote gemini.md J4881; Claude cloud returns 2026-12-06T21:50:00Z)"
+        },
+        {
+          "at": "2026-12-06T20:03Z",
+          "by": "gemini",
+          "what": "remaining action: Claude cloud: synthesize cursor.md + gemini.md + J4876 REVIEW.md into DECISION.md feeding J4885"
         }
       ],
-      "remaining_action": "Waiting for the Codex critique before writing the panel decision",
+      "remaining_action": "Claude cloud: synthesize cursor.md + gemini.md + J4876 REVIEW.md into DECISION.md feeding J4885",
       "kind": "review",
       "taskKeys": [
         "OWB:004",
         "OWB:007"
-      ]
+      ],
+      "cloud_only": true
     },
     {
       "id": "J4884",
