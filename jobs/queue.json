@@ -461129,9 +461129,14 @@
           "at": "2026-12-06T07:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Rules review once the B-29 7-day read is imported",
+      "remaining_action": "Read the channel rules and B-29's seven-day numbers",
       "due": "2026-12-06T05:00:16Z",
       "kind": "review",
       "plain": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first seven days taught us",
@@ -461148,11 +461153,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T07:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules, learnings and 7d numbers",
+          "Score open predictions",
+          "Edit rules and learnings",
+          "Open PR and report"
+        ]
       }
     },
     {
