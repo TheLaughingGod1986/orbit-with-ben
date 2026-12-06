@@ -1,5 +1,5 @@
 {
-  "next_id": 4959,
+  "next_id": 4960,
   "jobs": [
     {
       "id": "J0001",
@@ -461291,6 +461291,35 @@
         ],
         "note": "OWB read complete: 21 longs + 102 Shorts (123 total, 0 omitted, 0 errors)"
       }
+    },
+    {
+      "id": "J4959",
+      "title": "HOS 011: align watch motion prompt with open start frame",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4952 elected-Chief ruling: the replacement P1:01a still is visually KEEP, but the locked video prompt says snaps open while the exact approved candidate is already open. Fix the input contradiction before any generation; do not spend a pilot take testing it.\nIn HOS 011, make a new versioned prompt/plan/scope set preserving originals. Change only P1:01a action from \"snaps open a polished brass pocket watch\" to \"holds an already-open polished brass pocket watch, its lid remaining open and steady\". Keep the rest of that prompt, locked VO, timing, rows, caps and house references unchanged. Update the necessary prompt/file pins consistently; no runner/guard changes or weakening. Validate old-to-new diff proves only this action plus derived pins changed. Preserve all four START_REFERENCES_J4950_v02.json image paths/hashes and manifest SHA-256 4bdf2882d4bf4db4a9183384b9ab3d140e65cf94b18daac0cfbdec2f406460da. No new still, crop, patch, generation, spend or live operation. All production outputs remain PENDING_REVIEW.\nPublish a PR with evidence. Queue an elected-Chief review dependent on this job to check the exact changed prompt and pins, then issue the separate merged kind=references approval for exactly P1:01a, P1:01b, P1:02b, P2:03a under the corrected scope. That review must not re-release J4654/J4639/J4640 unless their existing accounting and J4679 code-pin conditions independently pass. No Ben approval or external timer is needed for this ready internal correction.\n",
+      "ref": "J4952",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T07:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Version the watch prompt and update its dependent hashes",
+      "kind": "assembly",
+      "plain": "Correct the watch movement instructions before animation"
     }
   ],
   "focus": [
