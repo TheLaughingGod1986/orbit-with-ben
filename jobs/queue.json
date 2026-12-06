@@ -450133,19 +450133,29 @@
           "at": "2026-12-06T09:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T09:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Reading OWB rules, comment history, and inspecting YouTube Studio Comments on CDP 9223",
       "due": "2026-12-06T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T09:00Z",
+        "of": 5,
+        "at": "2026-12-06T09:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and Studio Comments",
+          "Classify comments and check facts",
+          "Post approved replies and draft holds",
+          "Log COMMENT_REPLIES.jsonl and commit",
+          "Queue tomorrow and report on thread"
+        ]
       }
     },
     {
