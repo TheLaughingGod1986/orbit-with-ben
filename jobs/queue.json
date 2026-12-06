@@ -456687,9 +456687,14 @@
           "at": "2026-12-06T10:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v02 archive gaps need a collection ruling. Batches 1-2 are on ww2 PR #341 (ea6df39, 03_Picture/ARCHIVE_HARVEST_v02_batch1.json): 10 candidate KEEP (IWM/AWM/USAF) cover gaps 43 45 46 51 53 54 55 68. The remaining German, French and Soviet subjects (beats 5 6 9 28 29 31 32 35 47 62 66 67) have almost no NARA/LOC/NHHC/IWM/TNA pictures on Commons. The options are Bundesarchiv CC BY-SA, Polish or Russian PD claims, and private German albums; held candidates are #102-#104 and #106. The NARA catalog API needs a key. Chief: either accept named collections, with attribution rules, or route a NARA RG 242 / IWM HU search. Then resume step 2 (timeline). No render, NAS write, spend or live action. GBP 0."
+        },
+        {
+          "at": "2026-12-06T10:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T17:30:00Z"
         }
       ],
-      "remaining_action": "Chief ruling on archive collections, then close the remaining gaps and build the v02 timeline",
+      "remaining_action": "Await verified Stuka picture coverage and independent review, then resume the revised edit",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "progress": {
@@ -456708,7 +456713,12 @@
       "escalated_at": "2026-12-05T21:19Z",
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Codex ruling 6 Dec: FIX retained; existing Rule5 collections only, no new licence exceptions. J4974 bounded official-source search and all-22-gap fallback matrix, then J4975 independent image/provenance/sentence-fit review must provide adequate coverage before Chief reopening. J4932 fixes and original four-step plan remain. Ruling commit aac7e801ad is awaiting Claude Code publication; no cut PASS.",
+        "check_at": "2026-12-06T17:30:00Z"
+      }
     },
     {
       "id": "J4903",
