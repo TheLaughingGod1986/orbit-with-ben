@@ -1,5 +1,5 @@
 {
-  "next_id": 4996,
+  "next_id": 4997,
   "jobs": [
     {
       "id": "J0001",
@@ -464778,6 +464778,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4996",
+      "title": "Publish J4993 via Claude Code after privacy review (67420e5659)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J4993 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Users/benjaminoats/_desk/J4993/wt\nbranch: codex/j4993-evidence-repair\ncommit: 67420e565935164144cc79dbe502060271f403b6\nrepo: owb (treat it as PUBLIC)\n1. Read J4993. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T13:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:31Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J4993's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@67420e5659",
+      "mini_only": true
     }
   ],
   "focus": [
