@@ -465536,10 +465536,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 300,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-06T15:14Z",
+      "eta": "2026-12-06T20:14Z",
       "created_by": "claude",
       "created_at": "2026-12-06T14:45Z",
       "result": "",
@@ -465613,6 +465613,11 @@
           "at": "2026-12-06T15:12Z",
           "by": "claudecode",
           "what": "released: 3 of 6 steps done by claudecode (no render running). ~/_desk/J5003/REPAIR_MAP.md Updates 2-3 are the current plan: 39 of 41 rows have a picture checked by eye. New high-res sources in ~/_desk/J5003/raw (NEW_HARVEST.json: sha256, Commons title, licence): IWM CH 7064 (S026, S060 alt crop), CH 17966 (S038, S061 alt crop), E(MOS)1323 Spitfire IX (S050), CH 12876 Mustang III Malcolm hood (S105), NARA 342-FH-3A49584 P-51D (S106). The 800 px IWM picks from the first map fail v02b's sharpness gate and are dropped. No wartime Packard Detroit photo in allowed sources, so S067/S068/S072/S074 are new code graphics diag_12..15 (build_packard_cards_v04.py, 0 clips/overlaps). S057 graphic is diagrams_v04/diag_06. Picks that were on v02b EXCLUDE_KEYS were swapped for their clean twins (pick_audit.txt). Next: find S098 (not the 103/105 droptank frame used at S099) and S119 (not diag_10, adjacent), then plates (v02b auto_trim_borders + make_full_bleed_16_9), static-hold segments as in run_render_mix_qa_v02b.py render_segment (probe S070's segment pix_fmt first: v02c archive segments are yuvj420p), swap into a copy of J4747 concat.txt, concat -c copy, mux v02c audio -c copy, check AAC packet sha 91532b2c..., then gates, ww2 PR, park for independent recheck. Reviewer note: S067-S075 holds 6 graphics in ~100 s."
+        },
+        {
+          "at": "2026-12-06T15:14Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Find 2 last pictures (S098, S119), make plates, render changed segments and rebuild v02d keeping the v02c audio",
