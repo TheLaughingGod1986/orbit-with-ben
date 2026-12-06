@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4966 | any | open | – | – | chief · Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json |  |
-| J4967 | mini | claimed | claudecode | 2026-12-06T10:31Z | review · Verify condition for J4834 |  |
 
 Recently finished:
 
+- J4967 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 04:00Z, PR 323/325 + new PRs, thread, Codex rollouts, status.json all checked 08:35Z). J4834 kept blocked; wait recorded, recheck 14:30Z 6 Dec.)
 - J4965 done: Verify condition for J4581 (done)
 - J4964 done: Verify condition for J4903 (done)
 - J4963 done: Verify condition for J4902 (J4902 hold condition MET: J4932 independent review done (FIX, OWB PR #1762 open). Recheck recorded; J4902 kept blocked for Chief merge of #1762, rulings on FIX 2/FIX 4, and reopen for v02.)
@@ -121,4 +121,3 @@ Recently finished:
 - J4958 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (21 OWB + 9 HOS longs (142 Shorts, 1 HOS omitted OhdDVA9kWBk 0 views); CTR hits vs 4%: 4/21 OWB (6bbbvfCx6zY 5.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), 5/9 HOS (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.0%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%, YqCWYlv_LCY 4.0%); commit e34342585e; board published)
 - J4957 done: HOS 011: independent still review of the replacement watch frame (done)
 - J4956 done: Field Order History channel totals read 2026-12-06 (Chief ACCEPT: PR 1771 merged on main as fdffac2cace7d9cc7ed85e0c666c45962064f332. Documented Studio Lifetime read 2026-12-06T06:57:45Z: 2 subscribers, 12.5 total watch hours (not eligible hours). Four-file diff and evidence checked; 22 tests passed; importer rebuild identical. Resolved timestamp conflict preserving J4954 video reads; updated head 41038dbe4e passed Rules CI, core skipped. Next existing automatic daily read 2026-12-07 06:40Z; no blocker or extra job. No spend or YouTube changes.)
-- J4955 done: Field Order History rules review RqYjADxvJy8 7d (Chief ACCEPT: all five FIX points verified; ww2 PR340 checked head a809e4f87c merged as 62d53d3d47189d8ad17db94f1b39b1fbc400930a at 2026-12-06T08:03:28Z, CI green. No rule change justified on 49 impressions/two Browse clicks; dated Studio/API cohorts and original prediction windows preserved. Ruling comment 7454102768. Follow-up remains J4811 at 2026-12-06T18:00:00Z for live-thumbnail decision and J4101 after 015 48h read on 10 December. No remaining J4955 wait, no live edits, zero spend.)
