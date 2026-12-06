@@ -450385,6 +450385,11 @@
           "at": "2026-12-06T08:30Z",
           "by": "relay",
           "what": "condition verification queued: J4967"
+        },
+        {
+          "at": "2026-12-06T08:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T14:30:00Z"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -450408,12 +450413,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Independent listening is done (J4841, ww2 PR 325, merged 14:43Z 5 Dec): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 04:05Z 6 Dec: no new queue job for WW2:012, no comments on PR 323/325, no ww2 commit after 22:00Z 5 Dec touches 012 (only 011 Mustang and Rule 6), nothing on the thread, status.json vo still review. No VO PASS or waiver exists. Liberty airs Sat 26 Dec.",
-        "check_at": "2026-12-06T09:30:22+00:00",
-        "last_recheck": "J4940",
-        "checked_at": "2026-12-06T04:03:52+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4967"
+        "condition": "Independent listening is done (J4841, ww2 PR 325, merged 14:43Z 5 Dec): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 08:35Z 6 Dec: no new queue job for WW2:012, no ww2 commit since 04:00Z touches 012 (only B-29 rules review #340), no comments/reviews on PR 323/325, no new ww2 PR, nothing on the thread, no Codex jobs.py call on J4834, status.json vo still review. No VO PASS or waiver exists. Liberty airs Sat 26 Dec.",
+        "check_at": "2026-12-06T14:30:00Z",
+        "last_recheck": "J4967",
+        "checked_at": "2026-12-06T08:32:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
