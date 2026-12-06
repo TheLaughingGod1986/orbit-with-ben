@@ -462846,9 +462846,14 @@
           "at": "2026-12-06T10:16Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4973; starting condition verification for J4847 (HOS:011)"
+        },
+        {
+          "at": "2026-12-06T10:18Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J4847/J4973/J4930/J4806/J4654/J4639 history and chief_relay status (Chief: Codex; Claude down until 12:50Z)"
         }
       ],
-      "remaining_action": "Inspect J4847 history, PR 928/939 live GitHub state, desk #694, and non-producer Chief availability",
+      "remaining_action": "Verify HOS PR 928, PR 939, commit 2ba98cae04, and check worker authority rules for closing vs reopening J4847",
       "kind": "review",
       "recheck_of": "J4847",
       "due": "2026-12-05T18:00:00+00:00",
@@ -462862,9 +462867,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T10:16Z",
+        "at": "2026-12-06T10:18Z",
         "by": "gemini",
         "plan": [
           "Inspect J4847 history and Chief status",
@@ -462872,7 +462877,7 @@
           "Check non-producer Chief eligibility and related holds",
           "Update J4847 wait/reopen and finish J4973"
         ],
-        "note": "Claimed J4973; starting condition verification for J4847 (HOS:011)"
+        "note": "Read J4847/J4973/J4930/J4806/J4654/J4639 history and chief_relay status (Chief: Codex; Claude down until 12:50Z)"
       },
       "taskKeys": [
         "HOS:011"
