@@ -459958,13 +459958,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T05:00Z",
-      "eta": "2026-12-06T07:00Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T04:53Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review",
       "history": [
         {
           "at": "2026-12-06T04:53Z",
@@ -459985,6 +459985,11 @@
           "at": "2026-12-06T05:03Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX recorded on J4942; J4944 reviews replacement, J4945 audits older cards; J4931 hold retained. Local completed evidence 0ec24efa12; 13 privacy tests pass. Push refused; publication handoff next."
+        },
+        {
+          "at": "2026-12-06T05:04Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review"
         }
       ],
       "remaining_action": "Publish the completed ruling through Claude Code and verify its deliverable",
@@ -460004,7 +460009,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review",
+        "check_at": "2026-12-06T11:04:02+00:00"
+      }
     },
     {
       "id": "J4944",
