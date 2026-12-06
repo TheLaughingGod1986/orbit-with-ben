@@ -465643,15 +465643,20 @@
           "at": "2026-12-06T15:21Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: All 41 rows now have a checked pick: S098 = new code graphic diag_16 fuel burn order (0 clips/overlaps), S119 = harvest 142 Go 242 strafed by P-51s 1944 (3rd use, gaps 77/65 s). J4747 build_v02c.py found in the ww2 repo"
+        },
+        {
+          "at": "2026-12-06T15:27Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: All 41 rows picked and plated; fixed 3 reuse clashes the map missed (CH 17966 already at S015/S034, so S038 = IWM D 12100; 180 is the same photo as 028, so S106 = 028; S120 = 143 re-cropped on the Me 262). --check: 40 swaps, min gap 62.7 s, max 3 uses. Build started 15:26Z"
         }
       ],
-      "remaining_action": "Write build_v02d.py from J4747 build_v02c.py, make plates, rebuild v02d keeping the v02c audio",
+      "remaining_action": "v02d build running (tmux J5003-render): segments, concat, audio/frame checks, picture and polish gates",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-06T15:21Z",
+        "at": "2026-12-06T15:27Z",
         "by": "claudecode",
         "plan": [
           "Map repair rows to replacement sources",
@@ -465661,7 +465666,7 @@
           "Run picture/hold/reuse checks",
           "PR and park for recheck"
         ],
-        "note": "All 41 rows now have a checked pick: S098 = new code graphic diag_16 fuel burn order (0 clips/overlaps), S119 = harvest "
+        "note": "All 41 rows picked and plated; fixed 3 reuse clashes the map missed (CH 17966 already at S015/S034, so S038 = IWM D 1210"
       },
       "taskKeys": [
         "WW2:011"
