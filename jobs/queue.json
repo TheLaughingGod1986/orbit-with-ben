@@ -459314,15 +459314,20 @@
           "at": "2026-12-06T02:36Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Re-checked Gemini word map vs locked STT: S27[:5] + S30 from 'after' (drops 'Later in 2006,'), clauses complete, no speed change. Started short05 v01 builder detached"
+        },
+        {
+          "at": "2026-12-06T02:45Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: short05 v01 built (sha 6e9944b6…), branch claudecode/j4936-short05-build @ e859301e9c; 6/7 gates PASS; picture_qa FAIL only R08 loop reuse (needs --terminal-loop contract); title banner + R06 imagery fixed"
         }
       ],
-      "remaining_action": "Picture build + 7 gates running (tmux J4936-render); then inspect contact sheet, NAS master, PR",
+      "remaining_action": "Add terminal-loop contract for R08 preroll, rerun picture_qa, full-size frame checks, E1 rubric, PR for Chief review",
       "kind": "assembly",
       "plain": "Finding a stronger opening for the next space Short before rebuilding it",
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-06T02:36Z",
+        "at": "2026-12-06T02:45Z",
         "by": "claudecode",
         "plan": [
           "Audit 034 VO and prior rejections",
@@ -459330,7 +459335,7 @@
           "Verify E1/Keeper timestamps or compile exhausted inventory",
           "Build and gate compliant Short or deliver inventory for Chief"
         ],
-        "note": "Re-checked Gemini word map vs locked STT: S27[:5] + S30 from 'after' (drops 'Later in 2006,'), clauses complete, no spee"
+        "note": "short05 v01 built (sha 6e9944b6…), branch claudecode/j4936-short05-build @ e859301e9c; 6/7 gates PASS; picture_qa FAIL o"
       },
       "taskKeys": [
         "OWB:034"
