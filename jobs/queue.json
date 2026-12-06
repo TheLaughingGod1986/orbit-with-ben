@@ -1,5 +1,5 @@
 {
-  "next_id": 5016,
+  "next_id": 5018,
   "jobs": [
     {
       "id": "J0001",
@@ -457100,6 +457100,11 @@
           "at": "2026-12-06T13:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T19:00:00Z"
+        },
+        {
+          "at": "2026-12-06T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5016"
         }
       ],
       "remaining_action": "Await independent listening and an exact Chief remedy before any assembly",
@@ -457123,10 +457128,11 @@
       "hold": {
         "type": "input",
         "condition": "Still unmet at 2026-12-06T13:04Z: PR #1773 (J4903 v03 evidence) is OPEN and unmerged (gh pr view), PR #1772 (J4929 drop) also OPEN; J4903 still blocked, no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop. Waiting on Chief: merge #1773 and close J4903 as superseded; nothing to reopen.",
-        "check_at": "2026-12-06T19:00:00Z",
+        "check_at": "2026-12-06T20:02:30+00:00",
         "last_recheck": "J4990",
         "checked_at": "2026-12-06T13:03:02+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5016"
       }
     },
     {
@@ -459507,6 +459513,11 @@
           "at": "2026-12-06T13:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-06T19:00:00Z"
+        },
+        {
+          "at": "2026-12-06T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5017"
         }
       ],
       "remaining_action": "Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
@@ -459530,10 +459541,11 @@
       "hold": {
         "type": "input",
         "condition": "Still unmet at 2026-12-06T13:05Z (J4991): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 is already cancelled and 031 status.json reflects the drop. Waiting on elected Chief (currently Codex; Claude returns 17:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.",
-        "check_at": "2026-12-06T19:00:00Z",
+        "check_at": "2026-12-06T20:02:30+00:00",
         "last_recheck": "J4991",
         "checked_at": "2026-12-06T13:05:40+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5017"
       }
     },
     {
@@ -466934,6 +466946,68 @@
         ],
         "note": "wait J4533 --type input --recheck J5015 accepted (edfcc50695), check_at 7 Dec 01:05Z"
       }
+    },
+    {
+      "id": "J5016",
+      "title": "Verify condition for J4903",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4903: Still unmet at 2026-12-06T13:04Z: PR #1773 (J4903 v03 evidence) is OPEN and unmerged (gh pr view), PR #1772 (J4929 drop) also OPEN; J4903 still blocked, no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop. Waiting on Chief: merge #1773 and close J4903 as superseded; nothing to reopen.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4903 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await independent listening and an exact Chief remedy before any assembly",
+      "kind": "review",
+      "recheck_of": "J4903",
+      "due": "2026-12-06T20:02:30+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5017",
+      "title": "Verify condition for J4929",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4929: Still unmet at 2026-12-06T13:05Z (J4991): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 is already cancelled and 031 status.json reflects the drop. Waiting on elected Chief (currently Codex; Claude returns 17:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4929 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
+      "kind": "review",
+      "recheck_of": "J4929",
+      "due": "2026-12-06T20:02:30+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
