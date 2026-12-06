@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4975 | mini | blocked | claudecode | – | 018 picture · review · Stuka: independently check archive additions and coverage plan |  |
+| J4975 | mini | open (after J4974) | – | – | 018 picture · for gemini · review · `gemini-argon` · Stuka: independently check archive additions and coverage plan |  |
 | J4977 | mini | blocked | claudecode | – | for claudecode · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
 | J4978 | mini | open (after J4912) | – | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4979 | mini | claimed | claudecode | 2026-12-06T12:38Z | review · Verify condition for J4659 |  |
