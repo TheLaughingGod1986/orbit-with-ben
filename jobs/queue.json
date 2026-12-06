@@ -462749,9 +462749,14 @@
           "at": "2026-12-06T10:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T10:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Repair aircraft pictures and the trial label, then recheck the rebuilt cut",
+      "remaining_action": "Read J4734 history and the PR342 findings",
       "kind": "review",
       "recheck_of": "J4734",
       "due": "2026-12-06T11:14:13+00:00",
@@ -462769,8 +462774,11 @@
         "of": 3,
         "at": "2026-12-06T10:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4734 history",
+          "Check fix evidence",
+          "Record outcome"
+        ]
       }
     }
   ],
