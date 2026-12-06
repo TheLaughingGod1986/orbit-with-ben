@@ -461385,19 +461385,32 @@
           "at": "2026-12-06T07:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Version the watch prompt and update its dependent hashes",
+      "remaining_action": "Map which HOS 011 files pin the P1:01a prompt",
       "kind": "assembly",
       "plain": "Correct the watch movement instructions before animation",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-06T07:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Map prompt pins",
+          "Build versioned plan/scope",
+          "Validate diff + checks",
+          "PR with evidence",
+          "Queue Chief review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4960",
