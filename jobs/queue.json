@@ -459274,13 +459274,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T02:49Z",
-      "eta": "2026-12-06T04:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T02:12Z",
-      "result": "",
+      "result": "Worker build ready for independent Chief review, not a PASS. 034 Short 5 'Why Did Astronomers Reclassify Pluto?' v02: NAS 034/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v02/034_short05_pluto_reclassify_v02.mp4, sha256 3fae63ce14d0766f07a7643196ecca7f0b88c007d0e8d7d31090d7b59f33cb78, 23.667 s. All 7 gates PASS. PR #1765 (branch claudecode/j4936-short05-build @ b5a41f9690). The E1 rubric is in jobs/reviews/J4936/HANDOVER_claudecode_run2.md. For the Chief: (1) the v01 native loop preroll can't be exempted, because scripts/terminal_loop.py only accepts the 16-19 s DUR_BAND and this brief is 22-27 s, so v02's 0.6 s tail is the PIA19952 still and there is no seamless loop; (2) does 'reclassify' count as the E1 surprise (onset 1.14 s, end 1.78 s); (3) S2 drops the source's 'Later in 2006,'; (4) the S1 mid-question cadence needs a real listen; (5) the live long title is unread. v01 and the failed v02 try 1 are kept on the NAS. No upload, UAT or spend.",
       "history": [
         {
           "at": "2026-12-06T02:12Z",
@@ -459351,6 +459351,11 @@
           "at": "2026-12-06T03:01Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: v02 built on NAS (sha 3fae63ce…cb78), all 7 gates PASS; R08 tail now PIA19952 still (no native loop: terminal-loop contract only allows 16-19 s); PR #1765"
+        },
+        {
+          "at": "2026-12-06T03:01Z",
+          "by": "claudecode",
+          "what": "done: Worker build ready for independent Chief review, not a PASS. 034 Short 5 'Why Did Astronomers Reclassify Pluto?' v02: NAS 034/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v02/034_short05_pluto_reclassify_v02.mp4, sha256 3fae63ce14d0766f07a7643196ecca7f0b88c007d0e8d7d31090d7b59f33cb78, 23.667 s. All 7 gates PASS. PR #1765 (branch claudecode/j4936-short05-build @ b5a41f9690). The E1 rubric is in jobs/reviews/J4936/HANDOVER_claudecode_run2.md. For the Chief: (1) the v01 native loop preroll can't be exempted, because scripts/terminal_loop.py only accepts the 16-19 s DUR_BAND and this brief is 22-27 s, so v02's 0.6 s tail is the PIA19952 still and there is no seamless loop; (2) does 'reclassify' count as the E1 surprise (onset 1.14 s, end 1.78 s); (3) S2 drops the source's 'Later in 2006,'; (4) the S1 mid-question cadence needs a real listen; (5) the live long title is unread. v01 and the failed v02 try 1 are kept on the NAS. No upload, UAT or spend."
         }
       ],
       "remaining_action": "Parked for independent Chief review (PR #1765)",
@@ -459371,7 +459376,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "1765"
     },
     {
       "id": "J4937",
