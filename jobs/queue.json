@@ -464787,15 +464787,20 @@
           "at": "2026-12-06T13:43Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: runner.py removed (SHA 9f9ed98a verified at 761c1d78/bf52001c), J2598/RETIRED.md added; test uses inline J2598_FIXTURE, new retired+unregistered test; REGISTRY read_only_test hash f41bc99d->48edcd30; test file 38 passed 2 skipped"
+        },
+        {
+          "at": "2026-12-06T13:44Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: roots.json: file-only move_only/keep guards on _desk/logs, _desk/rescue, J4898/J4979/J4981 inv.py, slot2 scoped to history-of-science; new rows J4985-hos, J4988-hos, _desk/J4981, J4532-hos-review/records nas_root; J4806/wt+J4952-chief-hos registry->move, J4959/wt->refresh (PR 947 open); RULING.md follow-up section"
         }
       ],
-      "remaining_action": "Adding file-only move guards and new stale roots to J4981 roots.json + RULING.md",
+      "remaining_action": "Running J4682 review_check.py on real ledgers and check_all.sh",
       "kind": "assembly",
       "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-06T13:43Z",
+        "at": "2026-12-06T13:44Z",
         "by": "claudecode",
         "plan": [
           "Re-check refs",
@@ -464805,7 +464810,7 @@
           "Run checks",
           "PR + review"
         ],
-        "note": "runner.py removed (SHA 9f9ed98a verified at 761c1d78/bf52001c), J2598/RETIRED.md added; test uses inline J2598_FIXTURE, "
+        "note": "roots.json: file-only move_only/keep guards on _desk/logs, _desk/rescue, J4898/J4979/J4981 inv.py, slot2 scoped to histo"
       },
       "taskKeys": [
         "HOS:008"
