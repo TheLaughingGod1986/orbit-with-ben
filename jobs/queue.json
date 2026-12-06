@@ -464615,13 +464615,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T13:22Z",
-      "eta": "2026-12-06T15:22Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T13:19Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair",
       "history": [
         {
           "at": "2026-12-06T13:19Z",
@@ -464657,6 +464657,11 @@
           "at": "2026-12-06T13:31Z",
           "by": "codex",
           "what": "step 4 of 4 done: Committed 67420e5659 on codex/j4993-evidence-repair. JSON, row counts, metric sums, null handling, image hashes, all 58 competitor Short identities and cohort exclusions validated. Automatic review rejected direct push; PR 1779 is unchanged. Finished work goes through prescribed Claude Code publication route; J4992 remains held."
+        },
+        {
+          "at": "2026-12-06T13:31Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair"
         }
       ],
       "remaining_action": "Publishing the finished audit repairs through Claude Code privacy review",
@@ -464682,7 +464687,12 @@
         "HOS:007",
         "HOS:008",
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair",
+        "check_at": "2026-12-06T19:31:27+00:00"
+      }
     },
     {
       "id": "J4994",
