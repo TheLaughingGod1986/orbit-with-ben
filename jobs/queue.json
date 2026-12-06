@@ -460895,16 +460895,21 @@
           "at": "2026-12-06T06:43Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on CDP port 9222 existing Studio tab (port 9224 is HOS UCXp7HkBIl1LgaznXuZHJyRg, untouched). 06:40 analytics-snapshot.sh still finishing."
+        },
+        {
+          "at": "2026-12-06T06:49Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Collected 28 Nov-4 Dec 2026 Pacific Studio metrics for RqYjADxvJy8: 49 impressions (18 Suggested, 17 Search, 14 Browse), 4.1% CTR, 5 views / 4 engaged views, 0.1h watch time, 2:11 AVD (9.2%), returningViewers 0 (provisional), newViewers null, 3-arm T&C Running with no shares."
         }
       ],
-      "remaining_action": "Collect 7d Studio metrics for RqYjADxvJy8 (2026-11-28..2026-12-04 Pacific) on port 9222",
+      "remaining_action": "Import strict 7d Studio read for RqYjADxvJy8 and rebuild READS.md/board.json in clean worktree",
       "due": "2026-12-05T17:00:16Z",
       "kind": "studio",
       "plain": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first seven days",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-06T06:43Z",
+        "at": "2026-12-06T06:49Z",
         "by": "gemini",
         "plan": [
           "Check API detail and browser channel",
@@ -460913,7 +460918,7 @@
           "Push clean worktree commit/PR",
           "Report findings and complete J4954"
         ],
-        "note": "Verified Field Order History (UCu94mInMFosxu3W0H6jlI6Q) on CDP port 9222 existing Studio tab (port 9224 is HOS UCXp7HkBI"
+        "note": "Collected 28 Nov-4 Dec 2026 Pacific Studio metrics for RqYjADxvJy8: 49 impressions (18 Suggested, 17 Search, 14 Browse),"
       },
       "taskKeys": [
         "WW2:003"
