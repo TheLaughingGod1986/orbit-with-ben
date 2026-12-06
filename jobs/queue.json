@@ -434603,9 +434603,14 @@
           "at": "2026-12-06T06:25Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T12:15:31Z"
+        },
+        {
+          "at": "2026-12-06T06:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
         }
       ],
-      "remaining_action": "Await independent picture review and Chief reference approval",
+      "remaining_action": "Await the corrected watch frame and its independent acceptance review",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -434626,8 +434631,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Publication complete: HOS PR 941 merged at 3495565d. J4950 now queued to claudecode for independent exact-hash still review, then J4639 Chief references acceptance. Watch-face numerals and 1376x768 acceptance unresolved. Original remains held; no KEEP or pilot release. Accounting and J4679 runner re-pin gates unchanged.",
-        "check_at": "2026-12-06T12:15:31Z"
+        "condition": "J4950 Chief FIX recorded: HOS PR 942 merged c0328a0e. Original P1:01a rejected for generated numerals/lettering; no exception. Three other frames retained as advisory KEEP only. Wait for replacement J4951 then independent review J4952 and separate merged kind=references approval of the new manifest. Originals remain PENDING_REVIEW; no pilot release.",
+        "check_at": "2026-12-06T12:00:00Z"
       }
     },
     {
