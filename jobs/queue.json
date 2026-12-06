@@ -463599,13 +463599,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-06T11:44Z",
-      "eta": "2026-12-06T13:44Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T10:43Z",
-      "result": "",
+      "result": "Waiting for: NAS bulk-move window opens 01:00 UTC (AGENTS.md); J4981 ruling sweep may only move files 01:00-06:00",
       "history": [
         {
           "at": "2026-12-06T10:43Z",
@@ -463631,6 +463631,16 @@
           "at": "2026-12-06T11:45Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Evidence read: 398 blocking rows across ~90 stale roots, plus 4 unregistered consumers in HOS main and 4 in _desk/state/flow/hos008-j2241, so moving copies alone cannot pass. J3763_hos_wt registration unlocked and pruned (branch kept at e10499f2)."
+        },
+        {
+          "at": "2026-12-06T11:47Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: NAS bulk-move window opens 01:00 UTC (AGENTS.md); J4981 ruling sweep may only move files 01:00-06:00"
+        },
+        {
+          "at": "2026-12-06T11:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T01:00:00Z"
         }
       ],
       "remaining_action": "Write ruling while read-only inventory rerun runs (tmux J4981-inv)",
@@ -463652,7 +463662,13 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "NAS bulk-move window opens 01:00 UTC (AGENTS.md); J4981 ruling sweep may only move files 01:00-06:00",
+        "check_at": "2026-12-07T01:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J4982",
