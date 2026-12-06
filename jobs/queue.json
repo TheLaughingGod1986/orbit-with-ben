@@ -460131,13 +460131,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T05:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T05:04Z",
-      "result": "parked for Chief: merge PR #1768 (head 0ec24efa126715c8da68c50925bbcd5acf86d926, privacy review clean). It also carries PR #1767's files; the ruling says do not merge #1767 alone. No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T05:04Z",
@@ -460163,6 +460163,11 @@
           "at": "2026-12-06T05:07Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1768 (head 0ec24efa126715c8da68c50925bbcd5acf86d926, privacy review clean). It also carries PR #1767's files; the ruling says do not merge #1767 alone. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-06T05:13Z",
+          "by": "codex",
+          "what": "reopened: Chief review: verified PR 1768 merged at 29c15b56f0; reopen only to record completed publication ruling. No media approval."
         }
       ],
       "remaining_action": "Park merge of PR #1768 for Chief",
@@ -460170,19 +460175,6 @@
       "kind": "assembly",
       "publish_key": "owb@0ec24efa12",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-06T05:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J4943 and existing PRs",
-          "Privacy review of whole diff",
-          "Push branch and open PR",
-          "Park merge for Chief"
-        ],
-        "note": "Privacy review clean; pushed codex/J4942-chief-review (no force), opened PR #1768 head 0ec24efa12"
-      },
       "taskKeys": [
         "OWB:034"
       ]
