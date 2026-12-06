@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5010 | mini | claimed | macbook | 2026-12-06T20:12Z | review · Verify condition for J3065 |  |
-| J5011 | mini | open | – | – | review · Verify condition for J3066 |  |
+| J5011 | mini | claimed | macbook-2 | 2026-12-06T20:12Z | review · Verify condition for J3066 |  |
 | J5012 | mini | open | – | – | review · Verify condition for J4294 |  |
 | J5013 | mini | open | – | – | review · Verify condition for J4297 |  |
 | J5014 | mini | claimed | claudecode | 2026-12-06T20:11Z | review · Verify condition for J4754 |  |
