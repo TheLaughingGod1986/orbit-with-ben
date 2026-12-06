@@ -460591,20 +460591,34 @@
           "at": "2026-12-06T06:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T06:27Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: 8/8 NAS hashes (4 PNG + 4 create.json) match receipt and START_REFERENCES"
         }
       ],
-      "remaining_action": "Inspect four start frames and record each acceptance or fix for Chief",
+      "remaining_action": "Inspect four stills against house refs and Explorer master",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the four anesthesia scene pictures before animation",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-06T06:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes",
+          "Inspect four stills vs refs",
+          "Resolve numerals + 1376x768",
+          "Write review PR",
+          "Hand to Chief"
+        ],
+        "note": "8/8 NAS hashes (4 PNG + 4 create.json) match receipt and START_REFERENCES"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
