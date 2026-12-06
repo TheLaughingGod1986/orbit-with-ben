@@ -467262,16 +467262,21 @@
           "at": "2026-12-06T19:50Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Step 1 done: NAS stuka_cut_captions_v02.mp4 SHA-256 and ffprobe verified (1920x1080, 25fps, 36989f, 1479.56s, AV diff 0.008s, mov_text eng)"
+        },
+        {
+          "at": "2026-12-06T19:51Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Steps 2-3 done: audited all 181 cuts against J4932/J4975 and all 11 new stills (#101-#111) against Chief 6 Dec ruling; confirmed loudness -15.5 LUFS/-1.2 dBTP, SRT 100% parity, 0 frame holes, Beat 46 split & Beats 51-53 R7 fixed, #101-#105 J4975 SHA match, #106-#111 Rule 5 PD; flagged heavy archive reuse (14 assets >3x, up to 11x) and text-card graphics"
         }
       ],
-      "remaining_action": "Audit J4932 FIX items, J4975 corrections, opening reservations, and loudness/SRT",
+      "remaining_action": "Extract midpoint stills from rendered v02 MP4 and inspect all 31 code graphics at phone size and full res",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-06T19:50Z",
+        "at": "2026-12-06T19:51Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master and manifest",
@@ -467281,7 +467286,7 @@
           "Measure captions, holds, repeats, opening and loudness",
           "Write KEEP/FIX report on WW2 PR and park for Chief"
         ],
-        "note": "Step 1 done: NAS stuka_cut_captions_v02.mp4 SHA-256 and ffprobe verified (1920x1080, 25fps, 36989f, 1479.56s, AV diff 0."
+        "note": "Steps 2-3 done: audited all 181 cuts against J4932/J4975 and all 11 new stills (#101-#111) against Chief 6 Dec ruling; c"
       },
       "taskKeys": [
         "WW2:018"
