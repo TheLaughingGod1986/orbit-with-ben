@@ -466182,9 +466182,14 @@
           "at": "2026-12-06T18:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T18:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on F-jImX5h7ws, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/F-jImX5h7ws_7d.md",
+      "remaining_action": "Inspecting RSI, funnel data, prior 48h autopsy, and live packaging state for OWB 028",
       "due": "2026-12-07T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -466196,12 +466201,20 @@
       "plain": "Analyse why viewers stayed or left on \"What Happens When a Star Enters Our Solar System?\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T18:01Z",
+        "of": 5,
+        "at": "2026-12-06T18:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & analytics",
+          "Cut 40s watch clips",
+          "Watch clips with audio",
+          "Write 7d autopsy & learnings",
+          "Commit, verify & report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
