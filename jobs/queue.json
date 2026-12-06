@@ -459225,7 +459225,7 @@
     {
       "id": "J4937",
       "title": "Verify condition for J4847",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4847: Checked 2026-12-05T22:15Z on GitHub and the queue. The d3649f9f question is already ruled: Claude (non-producer Chief) ruled FIX at 19:55Z from J4863 (HOS PR 933 merged) and reopened J4806; one ruling stands. J4806 (claudecode) then pushed the repair to HOS PR 928, now head e800e122 (b8020d37 live 'image Image' radio fix + tests, e800e122 REPAIR.md, zero-Create probe unknown_controls []), CI green, OPEN, 0 reviews, unmerged; J4806 parked for Chief. Still unmet: no independent re-review of e800e122 (not codex, not claudecode) is queued or done, and no non-producer Chief can decide/merge: Claude out until 2026-12-06T07:50Z, acting Chief Codex and Claude Code are producers, no authorized non-producer delegation recorded. J4654 and J4639 holds unchanged; zero Create/spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4847 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -459245,13 +459245,26 @@
           "at": "2026-12-06T02:13Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-06T02:14Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-06T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Obtain an independent re-review of HOS PR 928 at e800e122, then a non-producer Chief decision and merge",
       "kind": "review",
       "recheck_of": "J4847",
       "due": "2026-12-05T18:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [

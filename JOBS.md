@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4933 | mini | claimed | gemini | 2026-12-06T02:35Z | 011 edit · for gemini · qa · WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c |  |
 | J4936 | mini | open | – | – | 034 edit · assembly · J4931 FIX: select a compliant existing-VO Short before rebuilding |  |
-| J4937 | any | open | – | – | review · Verify condition for J4847 |  |
+| J4937 | mini | open | – | – | review · Verify condition for J4847 |  |
 
 Recently finished:
 
