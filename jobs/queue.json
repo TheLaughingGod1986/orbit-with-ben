@@ -465650,15 +465650,20 @@
           "at": "2026-12-06T15:04Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Identified latest 10 public OWB uploads via Data API v3 (2 longs: G5uMANXHtNU, F-jImX5h7ws; 8 Shorts: BTuL_QBbEgY, 5qw8oW5Pwpc, 71tXqugE-AI, BLCuJ4EKic4, xvarZP2aYyE, MScK2CK2ZFg, aAUgIGEuPwQ, GbELka8Yu9U; same 10 as J4968)"
+        },
+        {
+          "at": "2026-12-06T15:06Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified Atom 10/10 match, all 10 API titles/descriptions byte-identical to J4939/J4968, both long chapter sets 7/7 verbatim against package and NAS cuts (max offsets 0.840s and 0.890s), and 44 per-video non-YT URLs (37x200, 7x403 on 5 scholarly DOIs all 200 at doi.org/api/handles)"
         }
       ],
-      "remaining_action": "Audit API descriptions, chapters against cuts, and source URLs across all 10 live videos",
+      "remaining_action": "Read YouTube Studio edit and editor pages via CDP 9223 under studio lock to verify end screens and Related pills",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-06T15:04Z",
+        "at": "2026-12-06T15:06Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
@@ -465666,7 +465671,7 @@
           "Verify Studio end screens and Related pills via CDP 9223",
           "Write report, commit/PR, and update queue"
         ],
-        "note": "Identified latest 10 public OWB uploads via Data API v3 (2 longs: G5uMANXHtNU, F-jImX5h7ws; 8 Shorts: BTuL_QBbEgY, 5qw8o"
+        "note": "Verified Atom 10/10 match, all 10 API titles/descriptions byte-identical to J4939/J4968, both long chapter sets 7/7 verb"
       },
       "taskKeys": [
         "OWB:026",
