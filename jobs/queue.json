@@ -1,5 +1,5 @@
 {
-  "next_id": 4994,
+  "next_id": 4995,
   "jobs": [
     {
       "id": "J0001",
@@ -464638,6 +464638,35 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J4994",
+      "title": "J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4981 delegated Chief follow-up (gemini, 6 Dec 2026; PR only, independent non-producer review + elected-Chief merge required before J4983 runs). Runs after J4989 lands on HOS main so both manifest updates compose cleanly without conflicts.\n\nEvidence: post-J4988 read-only stdin inventory on HOS main 761c1d78 at 2026-12-06T13:22:24Z (227.6 s, ~/_desk/J4981/post_j4988_inventory_result.json and post_j4988_blocking.json; live account e29594f7 and spend 01085fe7 unchanged): 354 blocking rows, coverage_complete False (SMB ENOENT on J4532-hos-review AppleDouble file).\n\nRequired changes (PR only; zero file moves or NAS/account/spend/YouTube writes in this job):\n\n1. Retire obsolete HOS-main script 02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/runner.py (SHA-256 9f9ed98a394647ba149b7d2fe091b98ccfd55020d83914bfc1ef0fb18f161fa3; currently the SOLE remaining blocking file on HOS main after J4987 removed its inaccurate registry entry).\n   - Re-verify no open, claimed or held job references J2598/runner.py.\n   - Remove runner.py from the tree (do not repoint or register it); keep CREATE.json, REPORT.md and TAKE.json untouched.\n   - Add 02_Video-Projects/008_Lightning-Franklin/07_Edit-Project/J2598/RETIRED.md citing the last commit holding runner.py (bf52001c / 761c1d78) and its SHA-256, matching jobs/reviews/J2642/RETIRED.md.\n   - Update tests/test_j4682_flow_compatibility.py so AbsoluteLoaderMismatch regression coverage remains strong (using a temporary fixture / inline test) and asserts J2598/runner.py is absent and unregistered; update the test file's read_only_test hash in jobs/reviews/J4682/REGISTRY.json.\n   - Run jobs/reviews/J4682/review_check.py on the real ledgers (zero skips, live_sources_unchanged true) and check_all.sh.\n\n2. Add mandatory file-only move guards in jobs/reviews/J4981/roots.json and RULING.md so J4983 never moves live/shared directories wholesale:\n   - ~/_desk/logs: move ONLY the 3 listed .py files (J2033-codex-probe.py, J2033-verify-completion.py, J2915/preflight_j2915.py); preserve all other logs and .done files in place.\n   - ~/_desk/rescue: move ONLY ~/_desk/rescue/j3262_pr705_untracked/_mint_hos_009_thumbs_flow_v01.py; preserve all other rescue folders (including J4983's own ~/_desk/rescue/J4981/) in place.\n   - ~/_desk/J4898, ~/_desk/J4979, and newly created ~/_desk/J4981: move ONLY inv.py from each, preserving inventory_result.json, blocking.json, and reports locally.\n   - /Volumes/MiniWork/desk/worker/slot2: scope move to /Volumes/MiniWork/desk/worker/slot2/history-of-science only (verify no active worker uses slot2 first).\n\n3. Add post-J4979 stale roots to jobs/reviews/J4981/roots.json (re-check live jobs and open PRs first):\n   - /Volumes/MiniWork/scratch/J4985-hos (2 blocking rows, J4985 done) -> move\n   - /Volumes/MiniWork/scratch/J4988-hos (1 blocking row, J4988 done) -> move\n   - ~/_desk/J4981 (inv.py only, file-only guard above) -> move\n   - Re-check former registry worktrees ~/_desk/J4806/wt, ~/_desk/J4959/wt (note open HOS PR 947), and /Volumes/MiniWork/desk/worktrees/J4952-chief-hos so none leave a stale J2598/runner.py after retirement (refresh to post-retirement origin/main if an open PR/job still needs the branch, or move if closed).\n\n4. Add NAS-hosted J4532 worktrees J4532-hos-review and J4532-hos-records to action nas_root alongside J4532-hos-sparse (J4532 is done; at 13:22Z J4532-hos-review/00_Brand/Channel-Setup/audits/._start_studio_chrome_cdp.sh caused coverage_complete=False via SMB ENOENT). J4983 unregisters all three on the Mini ONLY by moving .git/worktrees/J4532-hos-{review,records,sparse} to ~/_desk/rescue/J4981/; never touch any file on the NAS.\n\nGuards unchanged: do not edit readers.py, guarded_apply.py, review_check.py, roots, SKIP or replay checks. Open a HOS PR and queue independent non-producer review + elected-Chief merge (the merging Chief links J4983 to depend on this follow-up while preserving J4983's 2026-12-07T01:00:00Z hold and 01:00-06:00 window). J4659 stays held.\n",
+      "ref": "J4981",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "J4989",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-06T13:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:28Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Retire obsolete J2598/runner.py and add file-only guards + post-J4988 roots to J4981 roots.json/RULING.md (PR only)",
+      "kind": "assembly",
+      "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe"
     }
   ],
   "focus": [
