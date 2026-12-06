@@ -460707,19 +460707,31 @@
           "at": "2026-12-06T06:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T06:45Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011: Replace the rejected watch start frame with one free still",
+      "remaining_action": "Checking the watch scene references and free image route",
       "kind": "image",
       "plain": "Fix the watch picture at the start of the anesthesia film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T06:44Z",
+        "of": 4,
+        "at": "2026-12-06T06:45Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check pinned inputs and guarded route",
+          "Make one free replacement still",
+          "Record and check evidence",
+          "Publish for independent review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4952",
