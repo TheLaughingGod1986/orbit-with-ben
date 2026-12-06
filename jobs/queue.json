@@ -463224,9 +463224,14 @@
           "at": "2026-12-06T10:45Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Fresh Data API (10:44:01Z) and HOS Studio CDP 9460 (10:44:45Z) confirm both G0IcPkqhDCg (8 Dec 11:30Z) and Q06JznmpgyE (12 Dec 11:30Z) are Private+Scheduled; both eligible; WRbU25M0joY unchanged"
+        },
+        {
+          "at": "2026-12-06T10:47Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified NAS SHA-256s and copied exact faststart masters to HOS UAT (Bells v04 81d36f51, Marly v05 0e198306); originals v02/v03 untouched"
         }
       ],
-      "remaining_action": "Verify NAS candidate SHA-256 hashes and stage exact-file UAT/watch copies",
+      "remaining_action": "Arm awaits_ben watch cards, publish board watch links, and record watch hold",
       "kind": "review",
       "plain": "Preparing the corrected Franklin Shorts for Ben to watch",
       "rerouted_from": {
@@ -463238,9 +463243,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-06T10:45Z",
+        "at": "2026-12-06T10:47Z",
         "by": "gemini",
         "plan": [
           "Read PR 948 and J4912 ruling",
@@ -463249,7 +463254,7 @@
           "Record watch hold and evidence",
           "Post desk report and finish"
         ],
-        "note": "Fresh Data API (10:44:01Z) and HOS Studio CDP 9460 (10:44:45Z) confirm both G0IcPkqhDCg (8 Dec 11:30Z) and Q06JznmpgyE ("
+        "note": "Verified NAS SHA-256s and copied exact faststart masters to HOS UAT (Bells v04 81d36f51, Marly v05 0e198306); originals "
       },
       "taskKeys": [
         "HOS:008"
