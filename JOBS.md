@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4933 | mini | blocked | gemini | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c |  |
 | J4936 | mini | open | – | – | 034 edit · assembly · J4931 FIX: select a compliant existing-VO Short before rebuilding |  |
-| J4937 | mini | claimed | claudecode | 2026-12-06T04:14Z | review · Verify condition for J4847 |  |
 
 Recently finished:
 
+- J4937 done: Verify condition for J4847 (done)
 - J4935 done: Verify condition for J4903 (J4903 condition unmet: 8be5cc3a35 still local only (no origin branch, no PR, no Chief publication approval). v03 rejected on J4906 and superseded by J4929 drop decision; J4423 cancelled. J4903 kept blocked, wait recorded (recheck 2026-12-06T08:00Z); Chief to approve evidence publication or close J4903 as superseded.)
 - J4934 done: WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) (done)
 - J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
@@ -131,4 +131,3 @@ Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-2
 - J4925 done: Verify condition for J4533 (J4533 hold still MET (22:25Z): Mini has HOS 07_Content-Ops/.env; CDP 9460 up on HOS Studio tab f_-BsKZf8X0 (oEmbed author History of Science); HOS PR #930 OPEN, CI green; live reads not yet done. wait --type input --recheck J4925 recorded (check_at 6 Dec 04:30Z). Release is Chief-only; Chief pins to the Mini with: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4925: Mini ready for HOS live reads, then merge HOS PR #930' --git)
 - J4924 done: Verify condition for J4847 (Condition for J4847 NOT MET (checked 22:15Z). d3649f9f question already ruled: Claude Chief FIX 19:55Z (J4863), J4806 repaired HOS PR 928 to e800e122 (CI green, OPEN, 0 reviews). Still needed: independent re-review of e800e122 (not codex/claudecode), then non-producer Chief decision; Claude out until 07:50Z, no delegation. wait J4847 --recheck J4924 recorded, next check 2026-12-06T02:10Z. No merge, Create or spend.)
 - J4923 done: Verify condition for J4834 (Condition still unmet: no Chief ruling on the Liberty Ships v04 'overlap' defect (checked queue, ww2 PRs 323/325, ww2 commits after 14:43Z, studio thread). J4834 kept blocked; next check 2026-12-06T04:00Z.)
-- J4922 done: Publish J4915 via Claude Code after privacy review (a65030a7aa) (Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action.)
