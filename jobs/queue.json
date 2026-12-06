@@ -465536,10 +465536,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 300,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-06T15:18Z",
-      "eta": "2026-12-06T20:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T14:45Z",
       "result": "",
@@ -465653,6 +465653,11 @@
           "at": "2026-12-06T15:37Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: First v02d build: 40 shots swapped, audio packet hash identical (91532b2c...), frames changed only inside swapped windows, max hold 11.4 s, min repeat gap 62.7 s, max 3 uses. Picture QA failed 1 row: new S098 graphic too dark (p95 48 < 50); fixed as diag_16_fuel_burn_order_b (p95 62, checked by eye) and rebuild queued"
+        },
+        {
+          "at": "2026-12-06T15:37Z",
+          "by": "claudecode",
+          "what": "released: 4 of 6 steps done by claudecode. Branch j5003-v02d-picture-repair (ww2, pushed; worktree /Volumes/MiniWork/scratch/wt-ww2-j5003), script 07_Edit/J5003/build_v02d.py (J4747 pattern; --check validates picks/reuse without rendering). First run (tmux J5003-render, log ~/_desk/logs/J5003-render.log, .done) passed patch checks (audio hash identical, frame diffs only in swapped windows, hold 11.4 s, gap 62.7 s, uses <=3) but picture_qa FAILED S098 near-black; it ends with an assert after polish_gate. Fixed graphic = diag_16_fuel_burn_order_b. RERUN is queued in tmux J5003-render2: it waits for J5003-render.done, then runs the full build; log ~/_desk/logs/J5003-render2.log, exit code in ~/_desk/logs/J5003-render2.done. Missing .done = still running, do not start another. On exit 0: commit the v02d outputs in the worktree (03_Picture/*v02d*, 07_Edit/*v02d*), open the ww2 PR, then block 'parked for Chief: independent recheck of the 40 changed shots (not claudecode)'. Pick changes vs REPAIR_MAP: S038=017 IWM D 12100 (CH 17966 already at S015/S034), S061=CH 17966 crop (3rd use), S106=028 (180 is the same photo), S119=142 (3rd use), S120=143 re-cropped on the Me 262. Reviewer notes: S067-S075 holds 6 graphics in ~100 s; S038 is a generic Rolls-Royce factory floor."
         }
       ],
       "remaining_action": "Read the v02d rebuild result (tmux J5003-render2), commit gate outputs, ww2 PR, park for independent recheck",
