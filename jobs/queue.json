@@ -466511,9 +466511,14 @@
           "at": "2026-12-06T18:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T18:13Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5013; starting verification of J4297 waiting condition."
         }
       ],
-      "remaining_action": "Verify readiness: Finish the planet tour end screen after Pluto is public and all original prerequisites are verified",
+      "remaining_action": "Inspect J4297, J4749, and OWB 064 upload/approval records before checking live YouTube status",
       "kind": "review",
       "recheck_of": "J4297",
       "due": "2026-12-06T19:10:16+00:00",
@@ -466528,12 +466533,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T18:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4297 and 064 records",
+          "Verify live status of jaAIgi5WuSM and 7WOH8YGkPgU",
+          "Reopen or re-wait J4297",
+          "Post report and finish J5013"
+        ],
+        "note": "Claimed J5013; starting verification of J4297 waiting condition."
+      },
+      "taskKeys": [
+        "OWB:034",
+        "OWB:064"
+      ]
     },
     {
       "id": "J5014",
