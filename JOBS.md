@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4954 | mini | blocked | gemini | – | studio · Field Order History analytics read RqYjADxvJy8 7d |  |
 | J4955 | mini | blocked | claudecode | – | review · Field Order History rules review RqYjADxvJy8 7d |  |
 | J4956 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-06 |  |
-| J4959 | mini | open | – | – | 011 picture · assembly · HOS 011: align watch motion prompt with open start frame | J4952 |
+| J4959 | mini | claimed | claudecode | 2026-12-06T09:12Z | 011 picture · assembly · HOS 011: align watch motion prompt with open start frame | J4952 |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 
 Recently finished:
