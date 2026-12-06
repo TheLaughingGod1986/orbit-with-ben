@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
-| J4994 | mini | claimed | claudecode | 2026-12-06T15:39Z | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
+| J4994 | mini | blocked | claudecode | – | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
 | J4996 | mini | open | – | – | for claudecode · assembly · Publish J4993 via Claude Code after privacy review (67420e5659) |  |
 | J4999 | mini | open | – | – | HOS:008 picture · for codex · review · Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards | J4994 |
 
