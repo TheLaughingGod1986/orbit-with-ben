@@ -459520,7 +459520,7 @@
     {
       "id": "J4939",
       "title": "Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Read-only audit: chapter timestamps against the cut, source links in descriptions, end screen present, Shorts' Related pill set to their long. Write the fix list to 05_Analytics/live_fixes/<date>.md with exact proposed text. Block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
       "ref": "",
@@ -459580,6 +459580,11 @@
           "at": "2026-12-06T03:08Z",
           "by": "codex",
           "what": "reopened: Chief KEEP recorded in merged PR 1766 (3abd00a5d1), jobs/reviews/J4939/REVIEW.md. Audit complete: zero new fixes. Reopen only to close this reviewed audit; J4746 remains sole implementation owner, dependent on Ben Google sensitive-action reauthentication and verified Related save. Existing login hold preserved."
+        },
+        {
+          "at": "2026-12-06T03:09Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief completing the already merged review, not rerunning specialist listing work; exact-id claim was excluded by normal listing routing."
         }
       ],
       "remaining_action": "Parked J4939 for Chief review of PR #1766",
@@ -459588,7 +459593,15 @@
       "taskKeys": [
         "OWB:028",
         "OWB:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "codex"
     }
   ],
   "focus": [
