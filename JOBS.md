@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4977 | mini | blocked | claudecode | – | for claudecode · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
 | J4978 | mini | open (after J4912) | – | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4979 | mini | claimed | claudecode | 2026-12-06T12:38Z | review · Verify condition for J4659 |  |
+| J4980 | mini | open | – | – | review · Verify condition for J4533 |  |
 
 Recently finished:
 
