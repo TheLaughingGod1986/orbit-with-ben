@@ -279004,9 +279004,14 @@
           "at": "2026-12-06T18:43Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Step 1 PASS: parent jaAIgi5WuSM confirmed live Public (publishedAt 2026-12-06T18:00:28Z, title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'); full authenticated YouTube API calendar (216+2 IDs) confirms Wed 2027-01-13T11:30:00Z OPEN, zero duplicate, Rule 35 PASS with 18 live-scheduled non-Pluto/non-034 intervening Shorts after planned J3066 (20 after live fpc_Z3RkN_U)"
+        },
+        {
+          "at": "2026-12-06T18:45Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Step 2 PASS: verified exact SHA-256 on studio-live and NAS OWB UAT (master f3e3d47d..., cover 2c7e98b1...); gate_shorts_open.py PASS for 2027-01-13 (25.8s, 0/26 & 0/52 padded); cover score checked"
         }
       ],
-      "remaining_action": "Verify exact master & cover SHA-256 hashes and run gate_shorts_open.py for air-date 2027-01-13",
+      "remaining_action": "Create clean worktree, build new versioned package 07_Upload-Package_v02_2027-01-13, and run listing & youtube:package --dry-run checks",
       "due": "2026-12-18T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -279035,9 +279040,9 @@
         "OWB:034"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-06T18:43Z",
+        "at": "2026-12-06T18:45Z",
         "by": "gemini",
         "plan": [
           "Verify parent, calendar & Rule 35",
@@ -279047,7 +279052,7 @@
           "Verify Studio Related, Altered & captions",
           "Register media, update records & report"
         ],
-        "note": "Step 1 PASS: parent jaAIgi5WuSM confirmed live Public (publishedAt 2026-12-06T18:00:28Z, title 'Why Does Pluto Have a He"
+        "note": "Step 2 PASS: verified exact SHA-256 on studio-live and NAS OWB UAT (master f3e3d47d..., cover 2c7e98b1...); gate_shorts_"
       }
     },
     {
