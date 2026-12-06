@@ -459230,19 +459230,32 @@
           "at": "2026-12-06T02:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T02:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4936; starting bounded 20-minute source-selection pass"
         }
       ],
-      "remaining_action": "Check recorded opening timing before rendering a replacement Short",
+      "remaining_action": "Auditing 034 locked VO alignment, PR #1763, and prior J4113/J4117/J4396/J4423 rejections",
       "kind": "assembly",
       "plain": "Finding a stronger opening for the next space Short before rebuilding it",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T02:15Z",
+        "of": 4,
+        "at": "2026-12-06T02:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit 034 VO and prior rejections",
+          "Scan eligible longs for compliant existing-VO Short",
+          "Verify E1/Keeper timestamps or compile exhausted inventory",
+          "Build and gate compliant Short or deliver inventory for Chief"
+        ],
+        "note": "Claimed J4936; starting bounded 20-minute source-selection pass"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J4937",
