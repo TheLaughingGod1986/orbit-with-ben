@@ -1,5 +1,5 @@
 {
-  "next_id": 4966,
+  "next_id": 4967,
   "jobs": [
     {
       "id": "J0001",
@@ -462031,6 +462031,34 @@
           "Record recheck and finish"
         ]
       }
+    },
+    {
+      "id": "J4966",
+      "title": "Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Found by claudecode on J4965 (6 Dec 08:15Z). The studio thread, issue #1353 \"Studio thread: November 2026 (cont. 2)\", reached GitHub's 2,500-comment cap at 2026-12-06T08:10:30Z. Every `studio_thread.py post` now returns HTTP 403, so no agent can report to the thread. The December rollover from scripts/thread.json (\"On the 1st of each month ... open a new issue 'Studio thread: <Month YYYY>'\") has not happened yet.\n\nChief action: open \"Studio thread: December 2026\" as an issue. Then, in a PR, add #1353 to \"previous\" in scripts/thread.json (full at 2,500 comments, posts return 403 since 6 Dec 2026), set \"number\" to the new issue, and merge.\n\nUndelivered report waiting to be posted: J4965 is done. J4581 was re-verified at 08:13Z: the iCloud file and the nonce file are gone, and the condition is MET. Please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T08:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T08:12Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Open the December 2026 studio thread and point scripts/thread.json at it",
+      "kind": "chief"
     }
   ],
   "focus": [
