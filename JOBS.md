@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
-| J4952 | mini | claimed | claudecode | 2026-12-06T08:51Z | 011 picture · for claudecode · review · HOS 011: Independently review the replacement watch start frame | J4950 |
+| J4952 | mini | blocked | claudecode | – | 011 picture · for claudecode · review · HOS 011: Independently review the replacement watch start frame | J4950 |
 | J4954 | mini | blocked | gemini | – | studio · Field Order History analytics read RqYjADxvJy8 7d |  |
 | J4955 | mini | blocked | claudecode | – | review · Field Order History rules review RqYjADxvJy8 7d |  |
 | J4956 | mini | claimed | gemini | 2026-12-06T08:55Z | studio · Field Order History channel totals read 2026-12-06 |  |
