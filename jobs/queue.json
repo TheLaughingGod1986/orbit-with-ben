@@ -467252,20 +467252,35 @@
           "at": "2026-12-06T19:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T19:47Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5020; starting independent stills and measurement recheck of WW2 018 Stuka v02"
         }
       ],
-      "remaining_action": "WW2 018 Stuka v02: independent stills and measurement recheck",
+      "remaining_action": "Verify v02 master file, checksum, and read J4932/J4975 history",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-06T19:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v02 master and manifest",
+          "Audit J4932 FIX items and J4975 corrections",
+          "Audit 11 newly cleared stills provenance",
+          "Visually inspect 31 code graphics at phone size",
+          "Measure captions, holds, repeats, opening and loudness",
+          "Write KEEP/FIX report on WW2 PR and park for Chief"
+        ],
+        "note": "Claimed J5020; starting independent stills and measurement recheck of WW2 018 Stuka v02"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
