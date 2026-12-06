@@ -194,6 +194,16 @@ class Build(unittest.TestCase):
         scorecard.add_estimates(four)
         self.assertEqual(four[0]["estimateError"], round((1000 - 1500) / 1500 * 100), "an aired launch is checked against the others")
 
+    def test_big_channel_long_that_ages_out_before_launch_does_not_count(self):
+        item = {"id": "WW2:011", "channel": "ww2", "film": "011", "air": "2026-12-12",
+                "score": {"searchMonthly": 12586, "competition": 44},
+                "laneChecks": [{"at": "2026-12-06", "busyRealPerDay": 1.9, "bigChannel": True, "bigChannelUntil": "2026-12-09", "lane": "red"}]}
+        g = scorecard.grade(item, scorecard.RULES, {}, dt.date(2026, 12, 6))
+        self.assertEqual((g["points"]["busy"], g["verdict"], g["bigChannel"]), (2, "pass", False))
+        item["air"] = "2026-12-08"
+        g = scorecard.grade(item, scorecard.RULES, {}, dt.date(2026, 12, 6))
+        self.assertEqual((g["points"]["busy"], g["verdict"]), (0, "fail"), "inside the window it still counts")
+
     def test_estimate_leaves_out_new_channel_trial_launches(self):
         def it(i, impr=None, stage="out"):
             return {"id": i, "channel": "ww2", "verdict": "pass", "stage": stage, "outcome": {"impressions48h": impr}}
