@@ -1,5 +1,5 @@
 {
-  "next_id": 4997,
+  "next_id": 4998,
   "jobs": [
     {
       "id": "J0001",
@@ -464822,6 +464822,37 @@
       "kind": "assembly",
       "publish_key": "owb@67420e5659",
       "mini_only": true
+    },
+    {
+      "id": "J4997",
+      "title": "Review HOS PR 955: four-script amendment to the J4981 cleanup manifest",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review of HOS PR 955 (J4989 producer: claudecode; the reviewer must not be claudecode), per the J4988 Chief ruling.\n\nCheck: in jobs/reviews/J4981/roots.json only the ~/_desk/state/flow/hos008-j2241 row changed (registry -> refresh), with the same root, rows, classes and four file paths, the keep list (manifest.json, recipe_dry_run.json, SPEND_PR.md, *_create.json, __pycache__/) and the four SHA-256 values from jobs/reviews/J4987/J4983_AMENDMENT.md; re-hash the four files in ~/_desk/state/flow/hos008-j2241 against them. Check RULING.md's counts (move 50/315, refresh 12/60, registry 4/16, nas_root 1/7) and that its Amendment section lets only those four named scripts move, with a hash and live-use recheck immediately before the move. Confirm readers.py, roots, SKIP and replay checks are untouched and none of the four scripts is registered.\n\nPASS: merge with elected-Chief authority (privacy check first), append to J4983's brief \"Per RULING.md Amendment (J4989): for ~/_desk/state/flow/hos008-j2241 move only the four hash-pinned .py files; keep the rest of the folder\", and close J4989 once the amendment is on main. FAIL: findings back on J4989. J4983 keeps its 2026-12-07T01:00:00Z hold and 01:00-06:00 window; J4659 stays held. No spend, generation, account/ledger, YouTube, NAS write or file move.\n",
+      "ref": "J4989",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T13:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:32Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Review the four-script cleanup amendment, merge if it passes and close the parent",
+      "due": "2026-12-07T00:30:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Double-check the plan to archive four old picture scripts tonight, then approve it"
     }
   ],
   "focus": [

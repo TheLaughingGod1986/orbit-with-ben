@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4994 | mini | open (after J4989) | – | – | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
 | J4995 | mini | claimed | gemini | 2026-12-06T15:32Z | review · Verify condition for J4517 |  |
 | J4996 | mini | open | – | – | for claudecode · assembly · Publish J4993 via Claude Code after privacy review (67420e5659) |  |
+| J4997 | mini | open | – | – | HOS:008 picture · for codex · review · Review HOS PR 955: four-script amendment to the J4981 cleanup manifest | J4989 |
 
 Recently finished:
 
