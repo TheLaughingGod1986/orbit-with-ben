@@ -422768,6 +422768,11 @@
           "at": "2026-12-06T04:31Z",
           "by": "relay",
           "what": "condition verification queued: J4941"
+        },
+        {
+          "at": "2026-12-06T04:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T10:40:00Z"
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
@@ -422795,12 +422800,11 @@
       "open_claim": true,
       "hold": {
         "type": "input",
-        "condition": "MET (rechecked J4925, 5 Dec 22:25Z; first J4873 16:20Z): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on a HOS tab (f_-BsKZf8X0, oEmbed author History of Science). HOS PR #930 still OPEN, CI green. Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4925: Mini ready for HOS live reads, then merge HOS PR #930' --git",
-        "check_at": "2026-12-06T05:31:20+00:00",
-        "last_recheck": "J4925",
-        "checked_at": "2026-12-05T22:23:58+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4941"
+        "condition": "MET (rechecked J4941, 6 Dec 04:36Z; also J4925 22:25Z, J4873 16:20Z): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 on a HOS tab (f_-BsKZf8X0, oEmbed author History of Science). HOS PR #930 still OPEN, CI green. Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4941: Mini ready for HOS live reads, then merge HOS PR #930' --git",
+        "check_at": "2026-12-06T10:40:00Z",
+        "last_recheck": "J4941",
+        "checked_at": "2026-12-06T04:34:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
