@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
 | J4990 | mini | open | – | – | review · Verify condition for J4903 |  |
 | J4991 | mini | open | – | – | review · Verify condition for J4929 |  |
+| J4992 | mini | open | – | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
 
