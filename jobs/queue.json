@@ -465663,16 +465663,21 @@
           "at": "2026-12-06T15:38Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T15:43Z",
+          "by": "macbook",
+          "what": "step 4 of 6 done"
         }
       ],
-      "remaining_action": "Read the v02d rebuild result (tmux J5003-render2), commit gate outputs, ww2 PR, park for independent recheck",
+      "remaining_action": "Waiting for Mini J5003-render2 output on NAS, then verifying v02d, updating provenance/FIRST_CUT_v02d, opening WW2 PR and parking for independent recheck",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-06T15:37Z",
-        "by": "claudecode",
+        "at": "2026-12-06T15:43Z",
+        "by": "macbook",
         "plan": [
           "Map repair rows to replacement sources",
           "Collect PD/Crown images",
@@ -465680,8 +465685,7 @@
           "Rebuild v02d keeping audio",
           "Run picture/hold/reuse checks",
           "PR and park for recheck"
-        ],
-        "note": "First v02d build: 40 shots swapped, audio packet hash identical (91532b2c...), frames changed only inside swapped window"
+        ]
       },
       "taskKeys": [
         "WW2:011"
