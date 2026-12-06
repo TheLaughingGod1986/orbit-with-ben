@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5015 | mini | claimed | claudecode | 2026-12-06T21:01Z | review · Verify condition for J4533 |  |
 
 Recently finished:
 
+- J5015 done: Verify condition for J4533 (J4533 hold re-verified MET 19:02Z (fifth check): HOS .env present; CDP 9460 on HOS Studio (tab wwcjcFfC-5M, oEmbed History of Science); HOS PR #930 OPEN, CI green; live reads not yet done. wait --recheck J5015 recorded (edfcc50695), next check 7 Dec 01:05Z. Chief: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5015: Mini ready for HOS live reads, then merge HOS PR #930' --git)
 - J5014 done: Verify condition for J4754 (done)
 - J5013 done: Verify condition for J4297 (Verified J4297 waiting condition PASS (2026-12-06T18:15:31Z): Pluto OWB 034 jaAIgi5WuSM live Public via YouTube Data API v3 (publishedAt 2026-12-06T18:00:28Z, UC_esArsDKd3GJvOkeO0DUog) and public oEmbed HTTP 200; OWB 064 7WOH8YGkPgU verified live Private scheduled 2026-12-16T18:00:00Z, processed, PT11M42S (master_v05 701.875s, sha 3dfe517d52fe), title 'Solar System Explained: Every Planet in 12 Minutes', matching J3023 Ben UAT OK + J4354/J4359/J4620 records. Reopened J4297 (acting Chief gemini) with live evidence and updated remaining_action; posted studio thread report #7462351478. £0 spend; no YouTube edits made.)
 - J5012 done: Verify condition for J4294 (MET: jaAIgi5WuSM public via Data API 18:19Z; fpc_Z3RkN_U private, publishAt 2026-12-07T11:30Z. Recorded on J4294 (wait --recheck J5012); reopen refused to workers, so the Chief must reopen J4294 before 7 Dec 11:30Z.)
@@ -141,4 +141,3 @@ Do now
 Carry forward
   - If "What is different about this one" says earlier videos on its subject were weak too, take that subject off the next four weeks of the schedule and tell the topic go/no-go.)
 - J5006 done: Verify condition for J4876 (Verified J4876 condition UNMET at 17:06Z 6 Dec: J4885 still open/unclaimed (no v02 T053-T055, no REVIEW.md audit corrections, no non-producer acceptance); J4883 panel synthesis still blocked (no DECISION.md; codex.md absent); PR #1745 open/unmerged; Chief FIX PR #1748 merged. J4876 kept blocked, wait recorded (type input, recheck J5006), next check 2026-12-06T23:05Z.)
-- J5005 done: Verify condition for J4834 (Condition unmet: no Chief ruling on the Liberty v04 'overlap' defect (no new 012 job, no ww2 012 commit since 4e31ae4 5 Dec 14:43Z, PRs 323/325 silent, thread quiet, no Codex reopen). J4834 kept blocked; next verification 2026-12-06T22:30Z.)
