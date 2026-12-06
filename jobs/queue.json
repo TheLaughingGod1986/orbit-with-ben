@@ -464085,15 +464085,20 @@
           "at": "2026-12-06T12:17Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-06T12:20Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: J2642 script retired with RETIRED.md; false J2598 registry entry removed; AbsoluteLoaderMismatch tests pass (39 OK); J4983 amendment written (PR 951 still open)"
         }
       ],
-      "remaining_action": "Retire J2642 script and drop the false J2598 registry entry",
+      "remaining_action": "Run review_check.py, open the PR and queue the independent review",
       "kind": "assembly",
       "plain": "Remove obsolete picture-account scripts from the safety list and prepare the remaining cleanup",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-06T12:17Z",
+        "at": "2026-12-06T12:20Z",
         "by": "claudecode",
         "plan": [
           "Retire J2642 script",
@@ -464101,7 +464106,8 @@
           "Regression tests",
           "J4983 amendment note",
           "Tests, PR, review job"
-        ]
+        ],
+        "note": "J2642 script retired with RETIRED.md; false J2598 registry entry removed; AbsoluteLoaderMismatch tests pass (39 OK); J49"
       },
       "taskKeys": [
         "HOS:008"
