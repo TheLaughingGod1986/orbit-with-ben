@@ -441557,9 +441557,14 @@
           "at": "2026-12-06T09:48Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-06T09:50Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact v02c SHA-256 and 134597811 bytes verified; 129 shots, max hold 11.375 s, minimum asset repeat gap 74.583 s. Extracted 127 eligible full-size stills; S044/S053 excluded."
         }
       ],
-      "remaining_action": "Checking Mustang still frames and technical evidence",
+      "remaining_action": "Inspecting Mustang shot frames and measured audio",
       "due": "2026-12-08T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [],
@@ -441573,15 +441578,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-06T09:48Z",
+        "at": "2026-12-06T09:50Z",
         "by": "codex",
         "plan": [
           "Verify master and evidence",
           "Inspect eligible shot rows and measurements",
           "Record findings and hand off"
-        ]
+        ],
+        "note": "Exact v02c SHA-256 and 134597811 bytes verified; 129 shots, max hold 11.375 s, minimum asset repeat gap 74.583 s. Extrac"
       },
       "taskKeys": [
         "WW2:011"
