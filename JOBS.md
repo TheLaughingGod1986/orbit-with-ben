@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5001.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
 | J4999 | mini | blocked | codex | – | HOS:008 picture · for codex · review · Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards | J4994 |
-| J5001 | mini | claimed | codex | 2026-12-06T14:37Z | for codex · assembly · Publish J4999 via Claude Code after privacy review (4d25077aba) |  |
 | J5002 | mini | claimed | gemini | 2026-12-06T16:00Z | for gemini · review · J4996 FIX: reconcile HOS audit pattern log and independently check revised evidence |  |
 
 Recently finished:
 
+- J5001 done: Publish J4999 via Claude Code after privacy review (4d25077aba) (Chief ACCEPT: full 24-line diff privacy-clean; exact head 4d25077aba checks green, owner/non-fork verified. HOS PR 957 merged d41de64c1b0589d0b95505138e61b0b965ac62a5. Parent J4999 checked against merged PR 956 and queue. Follow-up: close J4999; J4994 done; J4983 retains J4994 dependency, 2026-12-07T01:00:00Z hold, 01:00-06:00 window and file-only guards. J4659 remains held.)
 - J5000 cancelled: Verify condition for J4994 ()
 - J4998 cancelled: Verify condition for J4989 ()
 - J4997 done: Review HOS PR 955: four-script amendment to the J4981 cleanup manifest (Independent Chief PASS on HOS PR 955 exact head 84407ce2, merged 01e89df9. All four live hashes match, manifest counts/keep scope verified, reader safeguards unchanged. J4983 brief amended and J4989 closed; J4983 night hold and J4659 hold unchanged. Desk report 7458328310.)
@@ -124,4 +124,3 @@ Recently finished:
 - J4991 done: Verify condition for J4929 (Condition UNMET at 2026-12-06T13:05Z. Verified OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is still OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, Studio core check SKIPPED, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are absent from main. J4423 is already cancelled and 031 status.json already notes the optional Hubble Short drop. Kept J4929 blocked via jobs.py wait --type input --recheck J4991 (next check 2026-12-06T19:00:00Z) and updated its remaining_action to await elected-Chief review/merge of PR #1772 and drop close. No spend, no take, no YouTube/Buffer changes.)
 - J4990 done: Verify condition for J4903 (done)
 - J4989 done: J4988: land the four-script amendment before the night cleanup (J4997 independent Chief PASS: HOS PR 955 exact head 84407ce2 merged 01e89df9. Four live hashes match; keep list and reader safeguards verified. J4983 brief amended; night hold preserved. J4659 stays held.)
-- J4988 done: J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix) (Independent Chief PASS on HOS PR 954 exact head 294e7bfe, merged 761c1d78. Retired script history hash and registry test pin verified; guard files/scope unchanged. 39 real-ledger tests OK, no skips, both live ledgers unchanged. Ruling and evidence: HOS desk 7457437054. Four-file amendment adopted via J4989 after J4981; J4983 depends on J4989, retains 2026-12-07T01:00:00Z and 01:00-06:00 window. J4659 remains held for full inventory compatibility and original approvals. No live accounting, spend or generation action.)
