@@ -1,5 +1,5 @@
 {
-  "next_id": 4953,
+  "next_id": 4954,
   "jobs": [
     {
       "id": "J0001",
@@ -433161,6 +433161,11 @@
           "at": "2026-12-06T06:38Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
+        },
+        {
+          "at": "2026-12-06T06:39Z",
+          "by": "relay",
+          "what": "condition verification queued: J4953"
         }
       ],
       "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
@@ -433188,7 +433193,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4950 Chief ruling 6 Dec: independent HOS PR 942 merged c0328a0e, P1:01a FIX for generated watch numerals/lettering; no exception or kind=references approval. Replacement J4951 is ready, independent review J4952 depends on it. All original images/receipts preserved PENDING_REVIEW. Separate merged references approval must pin the new manifest and four row IDs. Existing accounting settlement via J4653/J4659 and J4679 runner re-pin remain required and are NOT verified or released by this review. J4640 stays blocked behind J4639.",
-        "check_at": "2026-12-06T12:00:00Z"
+        "check_at": "2026-12-06T07:39:17+00:00",
+        "recheck_task": "J4953"
       }
     },
     {
@@ -460724,6 +460730,37 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the corrected watch picture before animation"
+    },
+    {
+      "id": "J4953",
+      "title": "Verify condition for J4639",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4639: J4950 Chief ruling 6 Dec: independent HOS PR 942 merged c0328a0e, P1:01a FIX for generated watch numerals/lettering; no exception or kind=references approval. Replacement J4951 is ready, independent review J4952 depends on it. All original images/receipts preserved PENDING_REVIEW. Separate merged references approval must pin the new manifest and four row IDs. Existing accounting settlement via J4653/J4659 and J4679 runner re-pin remain required and are NOT verified or released by this review. J4640 stays blocked behind J4639.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T06:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T06:39Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await replacement review, merged reference approval, accounting settlement and runner re-pin",
+      "kind": "review",
+      "recheck_of": "J4639",
+      "due": "2026-12-05T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
