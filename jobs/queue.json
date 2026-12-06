@@ -459518,6 +459518,11 @@
           "at": "2026-12-06T19:02Z",
           "by": "relay",
           "what": "condition verification queued: J5017"
+        },
+        {
+          "at": "2026-12-06T19:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T01:10:00Z"
         }
       ],
       "remaining_action": "Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
@@ -459540,12 +459545,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Still unmet at 2026-12-06T13:05Z (J4991): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 is already cancelled and 031 status.json reflects the drop. Waiting on elected Chief (currently Codex; Claude returns 17:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.",
-        "check_at": "2026-12-06T20:02:30+00:00",
-        "last_recheck": "J4991",
-        "checked_at": "2026-12-06T13:05:40+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5017"
+        "condition": "Still unmet at 2026-12-06T19:08Z (J5017): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 already cancelled. Waiting on elected Chief (now Gemini; Claude back 21:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.",
+        "check_at": "2026-12-07T01:10:00Z",
+        "last_recheck": "J5017",
+        "checked_at": "2026-12-06T19:04:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
