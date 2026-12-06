@@ -459273,15 +459273,20 @@
           "at": "2026-12-06T02:23Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Step 1 done: 034 Charon opener rejected (no compliant clause in S16-S26); 031/033/064/032 exhausted; 034 S27[:5]+S30[3:] (Why did astronomers reclassify Pluto?) identified as compliant existing-VO candidate (23.72s, Pluto 1.88s, reclassify onset 1.14s, max S1 gap 0.10s, payoff 72-85%)"
+        },
+        {
+          "at": "2026-12-06T02:27Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Steps 1-3 done and pushed on gemini/j4936-pluto-reclassify (9de6a3b785): 034 Charon S17 rejected; 031/033/064/032/J01 audited; 034 S27[:5]+S30[3:] (Why Did Astronomers Reclassify Pluto?) selected and NAS VO stem built (23.667s, sha256 259ecfd7...353fb, Pluto 1.88s, reclassify onset 1.14s/end 1.78s, max S1 gap 0.10s, bridge 0.22s, payoff 72.3-84.7%, loop tail 0.727s, clean splice envelopes -45.9 to -92.5 dBFS); probed 0% black Pluto_Flyby opener at 22.0s"
         }
       ],
-      "remaining_action": "Verifying 034 Pluto reclassification media assets, exact timings, and all-channel rejection table",
+      "remaining_action": "Step 4 remaining: build 034_short05_pluto_reclassify_v01 picture/mix from branch gemini/j4936-pluto-reclassify, run all 7 gates + E1 rubric, verify NAS master, open PR",
       "kind": "assembly",
       "plain": "Finding a stronger opening for the next space Short before rebuilding it",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-06T02:23Z",
+        "at": "2026-12-06T02:27Z",
         "by": "gemini",
         "plan": [
           "Audit 034 VO and prior rejections",
@@ -459289,7 +459294,7 @@
           "Verify E1/Keeper timestamps or compile exhausted inventory",
           "Build and gate compliant Short or deliver inventory for Chief"
         ],
-        "note": "Step 1 done: 034 Charon opener rejected (no compliant clause in S16-S26); 031/033/064/032 exhausted; 034 S27[:5]+S30[3:]"
+        "note": "Steps 1-3 done and pushed on gemini/j4936-pluto-reclassify (9de6a3b785): 034 Charon S17 rejected; 031/033/064/032/J01 au"
       },
       "taskKeys": [
         "OWB:034"
