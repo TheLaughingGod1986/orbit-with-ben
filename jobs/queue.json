@@ -463905,13 +463905,13 @@
       "stage": "picture",
       "after": "J4984",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T12:08Z",
-      "eta": "2026-12-06T14:08Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:48Z",
-      "result": "",
+      "result": "Independent PASS: HOS PR 952 exact head ed8acf37 merged add52f55; record PR 953 merged after green CI; desk 7457217440. Four registry hashes and actual dependencies verified, guard scope unchanged, review_check 34 tests no skips, repository checks PASS. Full stdin inventory: coverage complete, no errors/writers, 345 blockers (102 implementations, 174 consumers, 69 unresolved), both ledgers unchanged. J4659 stays held with existing 2026-12-06T17:00:00Z retry pending J4981/J4983/J4987 and compatible inventory. J4987 queues specific obsolete-consumer repair with independent review. No live accounting or generation action.",
       "history": [
         {
           "at": "2026-12-06T11:48Z",
@@ -463967,6 +463967,11 @@
           "at": "2026-12-06T12:16Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR 952 and review record PR 953 merged after checks; desk 7457217440 posted. J4659 retains measured deployment hold and 17:00 retry."
+        },
+        {
+          "at": "2026-12-06T12:16Z",
+          "by": "codex",
+          "what": "done: Independent PASS: HOS PR 952 exact head ed8acf37 merged add52f55; record PR 953 merged after green CI; desk 7457217440. Four registry hashes and actual dependencies verified, guard scope unchanged, review_check 34 tests no skips, repository checks PASS. Full stdin inventory: coverage complete, no errors/writers, 345 blockers (102 implementations, 174 consumers, 69 unresolved), both ledgers unchanged. J4659 stays held with existing 2026-12-06T17:00:00Z retry pending J4981/J4983/J4987 and compatible inventory. J4987 queues specific obsolete-consumer repair with independent review. No live accounting or generation action."
         }
       ],
       "remaining_action": "Review complete; remaining repairs assigned to J4987",
@@ -463996,7 +464001,8 @@
         ],
         "note": "PR 952 and review record PR 953 merged after checks; desk 7457217440 posted. J4659 retains measured deployment hold and "
       },
-      "urgent": 4
+      "urgent": 4,
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/953"
     },
     {
       "id": "J4986",
