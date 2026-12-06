@@ -456456,6 +456456,11 @@
           "at": "2026-12-06T07:42Z",
           "by": "relay",
           "what": "condition verification queued: J4963"
+        },
+        {
+          "at": "2026-12-06T07:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T14:00:00Z"
         }
       ],
       "remaining_action": "Silent picture rendered; mixing narration and music, measuring picture quality",
@@ -456476,9 +456481,11 @@
       "escalated_at": "2026-12-05T21:19Z",
       "hold": {
         "type": "input",
-        "condition": "First-cut candidate rendered and NAS SHA-256 verified; WW2 PR #338 head 4199672. FIX REQUIRED: picture-to-narration alignment, shorter context captions, dark diagrams/map seam, one 12.04s rendered hold. Independent stills/measurement review J4932 queued; then resume assembly in a new version. No PASS or Ben-watch readiness.",
-        "check_at": "2026-12-06T08:42:20+00:00",
-        "recheck_task": "J4963"
+        "condition": "MET (J4963, 6 Dec 07:50Z): independent stills/measurement review J4932 is DONE with verdict FIX; exact v02 next-edit list in OWB PR #1762 (jobs/reviews/J4932/REVIEW.md, open, needs Chief merge). ww2 PR #338 still open at head 4199672. Chief to: (1) merge PR #1762; (2) rule FIX 2 (source more reviewed PD archive before v02, possibly its own picture job) and FIX 4 (slate near-black polish flag: lift slate or channel-scoped gate reason); (3) reopen: python3 scripts/jobs.py reopen J4902 --agent claude --reason 'J4932 FIX accepted; build v02 per REVIEW.md' --git. No PASS or Ben-watch readiness; due 9 Dec.",
+        "check_at": "2026-12-06T14:00:00Z",
+        "last_recheck": "J4963",
+        "checked_at": "2026-12-06T07:43:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
