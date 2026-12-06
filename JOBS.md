@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4955 | mini | open | – | – | review · Field Order History rules review RqYjADxvJy8 7d |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
-| J4963 | mini | open | – | – | review · Verify condition for J4902 |  |
+| J4963 | mini | claimed | claudecode | 2026-12-06T09:42Z | review · Verify condition for J4902 |  |
 
 Recently finished:
 
