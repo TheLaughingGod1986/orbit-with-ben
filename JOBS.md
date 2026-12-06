@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4581, J4955.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4581.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -106,7 +106,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
-| J4955 | mini | claimed | codex | 2026-12-06T10:05Z | for codex · review · `gpt-6-astra` · Field Order History rules review RqYjADxvJy8 7d |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 
 Recently finished:
@@ -119,5 +118,5 @@ Recently finished:
 - J4958 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (21 OWB + 9 HOS longs (142 Shorts, 1 HOS omitted OhdDVA9kWBk 0 views); CTR hits vs 4%: 4/21 OWB (6bbbvfCx6zY 5.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), 5/9 HOS (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.0%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%, YqCWYlv_LCY 4.0%); commit e34342585e; board published)
 - J4957 done: HOS 011: independent still review of the replacement watch frame (done)
 - J4956 done: Field Order History channel totals read 2026-12-06 (Chief ACCEPT: PR 1771 merged on main as fdffac2cace7d9cc7ed85e0c666c45962064f332. Documented Studio Lifetime read 2026-12-06T06:57:45Z: 2 subscribers, 12.5 total watch hours (not eligible hours). Four-file diff and evidence checked; 22 tests passed; importer rebuild identical. Resolved timestamp conflict preserving J4954 video reads; updated head 41038dbe4e passed Rules CI, core skipped. Next existing automatic daily read 2026-12-07 06:40Z; no blocker or extra job. No spend or YouTube changes.)
+- J4955 done: Field Order History rules review RqYjADxvJy8 7d (Chief ACCEPT: all five FIX points verified; ww2 PR340 checked head a809e4f87c merged as 62d53d3d47189d8ad17db94f1b39b1fbc400930a at 2026-12-06T08:03:28Z, CI green. No rule change justified on 49 impressions/two Browse clicks; dated Studio/API cohorts and original prediction windows preserved. Ruling comment 7454102768. Follow-up remains J4811 at 2026-12-06T18:00:00Z for live-thumbnail decision and J4101 after 015 48h read on 10 December. No remaining J4955 wait, no live edits, zero spend.)
 - J4954 done: Field Order History analytics read RqYjADxvJy8 7d (Chief ACCEPT: PR1770 merged 4cc47266ec98089973dff55c9f1927b0da1cee02. Reviewed full diff and three sanitized screenshots: correct Pacific window; 49 impressions/4.1 percent CTR; returning zero observed but provisional; new viewers suppressed. API/prior windows preserved. 38 tests pass; importer rebuild unchanged. Follow-up J4955 rules review dependency met; existing J4811 owns stalled-test packaging decision, requiring fresh Studio verification before live action. No CTR success claim from tiny sample; no YouTube edits or spend.)
-- J4953 done: Verify condition for J4639 (Condition NOT met; J4639 stays blocked, J4640 stays blocked. At 06:42Z: J4951 replacement P1:01a frame still open, J4952 independent review open, no merged kind=references approval on HOS main (head c0328a0e, PR 942), J4659 accounting apply blocked, J4679 re-pin open. J4639 wait re-recorded --type input --recheck J4953, next check 2026-12-06T12:00Z (Chief's existing date). Nothing reopened, no spend/generation.)
