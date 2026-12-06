@@ -460690,13 +460690,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T06:44Z",
-      "eta": "2026-12-06T08:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:36Z",
-      "result": "",
+      "result": "Exactly one zero-credit replacement archived and published in HOS PR 943 (7b77508b); HOS checks pass; independent review J4957 queued. All rows PENDING_REVIEW and pilot holds unchanged.",
       "history": [
         {
           "at": "2026-12-06T06:36Z",
@@ -460732,6 +460732,11 @@
           "at": "2026-12-06T06:51Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published HOS PR 943 at 7b77508b; required checks ALL CHECKS PASS; independent claudecode review queued as J4957. No acceptance or pilot release."
+        },
+        {
+          "at": "2026-12-06T06:51Z",
+          "by": "codex",
+          "what": "done: Exactly one zero-credit replacement archived and published in HOS PR 943 (7b77508b); HOS checks pass; independent review J4957 queued. All rows PENDING_REVIEW and pilot holds unchanged."
         }
       ],
       "remaining_action": "Replacement evidence published; independent still review is next",
@@ -460752,7 +460757,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/943"
     },
     {
       "id": "J4952",
