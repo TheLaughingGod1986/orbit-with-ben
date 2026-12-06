@@ -465543,19 +465543,33 @@
           "at": "2026-12-06T14:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T14:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 011 Mustang: picture repair v02d (wrong-aircraft shots and the S057 graphic, narration unchanged)",
+      "remaining_action": "Map each required repair row to a source-proven replacement",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T14:46Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 6,
+        "at": "2026-12-06T14:50Z",
+        "by": "claudecode",
+        "plan": [
+          "Map repair rows to replacement sources",
+          "Collect PD/Crown images",
+          "Make code graphics",
+          "Rebuild v02d keeping audio",
+          "Run picture/hold/reuse checks",
+          "PR and park for recheck"
+        ]
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     }
   ],
   "focus": [
