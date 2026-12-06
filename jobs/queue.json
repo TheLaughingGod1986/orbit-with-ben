@@ -464782,15 +464782,20 @@
           "at": "2026-12-06T13:40Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: No open/claimed/held job but J4994 references J2598/runner.py; no open HOS PR touches it, roots.json, the J4682 test or REGISTRY; no running process; REGISTRY already has no 9f9ed98a entry"
+        },
+        {
+          "at": "2026-12-06T13:43Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: runner.py removed (SHA 9f9ed98a verified at 761c1d78/bf52001c), J2598/RETIRED.md added; test uses inline J2598_FIXTURE, new retired+unregistered test; REGISTRY read_only_test hash f41bc99d->48edcd30; test file 38 passed 2 skipped"
         }
       ],
-      "remaining_action": "Removing J2598/runner.py and writing RETIRED.md",
+      "remaining_action": "Adding file-only move guards and new stale roots to J4981 roots.json + RULING.md",
       "kind": "assembly",
       "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-06T13:40Z",
+        "at": "2026-12-06T13:43Z",
         "by": "claudecode",
         "plan": [
           "Re-check refs",
@@ -464800,7 +464805,7 @@
           "Run checks",
           "PR + review"
         ],
-        "note": "No open/claimed/held job but J4994 references J2598/runner.py; no open HOS PR touches it, roots.json, the J4682 test or "
+        "note": "runner.py removed (SHA 9f9ed98a verified at 761c1d78/bf52001c), J2598/RETIRED.md added; test uses inline J2598_FIXTURE, "
       },
       "taskKeys": [
         "HOS:008"
