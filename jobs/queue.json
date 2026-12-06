@@ -461196,13 +461196,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:41Z",
-      "result": "",
+      "result": "Chief ACCEPT: PR 1771 merged on main as fdffac2cace7d9cc7ed85e0c666c45962064f332. Documented Studio Lifetime read 2026-12-06T06:57:45Z: 2 subscribers, 12.5 total watch hours (not eligible hours). Four-file diff and evidence checked; 22 tests passed; importer rebuild identical. Resolved timestamp conflict preserving J4954 video reads; updated head 41038dbe4e passed Rules CI, core skipped. Next existing automatic daily read 2026-12-07 06:40Z; no blocker or extra job. No spend or YouTube changes.",
       "history": [
         {
           "at": "2026-12-06T06:41Z",
@@ -461248,9 +461248,14 @@
           "at": "2026-12-06T07:33Z",
           "by": "codex",
           "what": "rerouted to codex: Route only the accepted merged work closure to its reviewing Chief; no new Studio read."
+        },
+        {
+          "at": "2026-12-06T07:33Z",
+          "by": "codex",
+          "what": "Chief review closure after confirmed merge (no new Studio work claimed): Chief ACCEPT: PR 1771 merged on main as fdffac2cace7d9cc7ed85e0c666c45962064f332. Documented Studio Lifetime read 2026-12-06T06:57:45Z: 2 subscribers, 12.5 total watch hours (not eligible hours). Four-file diff and evidence checked; 22 tests passed; importer rebuild identical. Resolved timestamp conflict preserving J4954 video reads; updated head 41038dbe4e passed Rules CI, core skipped. Next existing automatic daily read 2026-12-07 06:40Z; no blocker or extra job. No spend or YouTube changes."
         }
       ],
-      "remaining_action": "Parking J4956 for Chief review and merge of PR #1771",
+      "remaining_action": "Complete; next routine daily totals read on 7 December",
       "due": "2026-12-06T06:40:44Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
@@ -461261,7 +461266,8 @@
         "status": "open",
         "by": ""
       },
-      "for": "codex"
+      "for": "codex",
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1771"
     },
     {
       "id": "J4957",
