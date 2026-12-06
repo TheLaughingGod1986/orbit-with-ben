@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4950 | mini | blocked | claudecode | – | 011 picture · for claudecode · review · HOS 011: Independent review of four J4654 start frames for J4639 | J4949 |
 | J4951 | mini | open | – | – | 011 picture · image · HOS 011: Replace the rejected watch start frame with one free still | J4950 |
+| J4952 | mini | open (after J4951) | – | – | 011 picture · for claudecode · review · HOS 011: Independently review the replacement watch start frame | J4950 |
 
 Recently finished:
 

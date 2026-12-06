@@ -1,5 +1,5 @@
 {
-  "next_id": 4952,
+  "next_id": 4953,
   "jobs": [
     {
       "id": "J0001",
@@ -460663,6 +460663,36 @@
       "remaining_action": "HOS 011: Replace the rejected watch start frame with one free still",
       "kind": "image",
       "plain": "Fix the watch picture at the start of the anesthesia film"
+    },
+    {
+      "id": "J4952",
+      "title": "HOS 011: Independently review the replacement watch start frame",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4950 elected-Chief follow-up: independently inspect the replacement P1:01a actual image and versioned manifest/receipt from the predecessor. claudecode is the designated non-producer still reviewer. If you produced the replacement, stop and reroute for independence.\nRecheck image/evidence hashes, compare the same pinned house refs, check anatomy, period composition, no injury and absolutely no generated lettering/numerals. Verify no conflicts with the unchanged locked shot/video prompt. 1376x768 is within the existing runner aspect tolerance (abs ratio difference 0.013889 < 0.02); do not crop or rewrite a guard. Preserve the other three original hashes and prior advisory KEEP from HOS PR 942; inspect again if any changed.\nWrite per-row advisory findings in a PR, keeping all production records PENDING_REVIEW. Hand to elected Chief for separate merged kind=references approval pinning the NEW manifest hash and exact four row IDs. FIX must name the concrete defect; do not start another generation. No spend, no pilot release, no code approval or change to accounting/J4679 gates. J4654/J4639/J4640 remain held until their conditions are actually satisfied.\n",
+      "ref": "J4950",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4951",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T06:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T06:36Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 011: Independently review the replacement watch start frame",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check the corrected watch picture before animation"
     }
   ],
   "focus": [
