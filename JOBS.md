@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
-| J4942 | mini | open | – | – | 034 edit · for claudecode · qa · OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS |  |
+| J4942 | mini | claimed | claudecode | 2026-12-06T05:15Z | 034 edit · for claudecode · qa · OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS |  |
 
 Recently finished:
 
