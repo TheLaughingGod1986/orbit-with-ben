@@ -463284,9 +463284,14 @@
           "at": "2026-12-06T10:38Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-06T10:43Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Inventory rerun 10:45Z read-only, 238 s: REFUSED, coverage incomplete (J3763_hos_wt still registered+locked but missing), 398 blocking rows; account e29594f7 unchanged"
         }
       ],
-      "remaining_action": "Reading J4659 history and checking for a Chief deployment ruling",
+      "remaining_action": "Record J4659 wait and queue the Chief deployment ruling",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -463301,15 +463306,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-06T10:38Z",
+        "at": "2026-12-06T10:43Z",
         "by": "claudecode",
         "plan": [
           "Read J4659 history and evidence",
           "Re-run read-only deployment inventory",
           "Record wait or reopen"
-        ]
+        ],
+        "note": "Inventory rerun 10:45Z read-only, 238 s: REFUSED, coverage incomplete (J3763_hos_wt still registered+locked but missing)"
       },
       "taskKeys": [
         "HOS:008"
