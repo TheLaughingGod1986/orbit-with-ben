@@ -463241,6 +463241,11 @@
           "at": "2026-12-06T10:47Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Verified NAS SHA-256s and copied exact faststart masters to HOS UAT (Bells v04 81d36f51, Marly v05 0e198306); originals v02/v03 untouched"
+        },
+        {
+          "at": "2026-12-06T10:48Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA). (by 2026-12-07 20:00 London)"
         }
       ],
       "remaining_action": "Arm awaits_ben watch cards, publish board watch links, and record watch hold",
@@ -463270,7 +463275,21 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4",
+        "version": "v04",
+        "due": "2026-12-07T20:00Z",
+        "airs": "2026-12-08T11:30Z",
+        "ifNot": "Retain scheduled v02 (G0IcPkqhDCg) for Tue 8 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
+        "title": "What Were Franklin's Bells? (v04 correction)",
+        "number": "008 Short s05",
+        "type": "short",
+        "fixed": [
+          "Rebuilt from approved v02 removing the opening pause (0.04 s onset); 6/6 unmodified gates PASS, -14.4 LUFS / -2.7 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
+        ]
+      }
     },
     {
       "id": "J4979",
