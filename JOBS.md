@@ -109,12 +109,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4975 | mini | open (after J4974) | – | – | 018 picture · for gemini · review · `gemini-argon` · Stuka: independently check archive additions and coverage plan |  |
 | J4977 | mini | blocked | claudecode | – | for claudecode · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
 | J4978 | mini | claimed | gemini | 2026-12-06T12:41Z | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
-| J4979 | mini | claimed | claudecode | 2026-12-06T12:38Z | review · Verify condition for J4659 |  |
 | J4980 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 
 Recently finished:
 
+- J4979 done: Verify condition for J4659 (done)
 - J4976 cancelled: Stuka: record and publish the completed Chief archive ruling ()
 - J4974 done: Stuka: official archive search and complete coverage fallback matrix (Bounded evidence pass complete: WW2 PR343 (71b7731), all22 timed gaps mapped,491.500s archive deficit remains uncleared. Official USMA Kursk reference traced/visually inspected and NAS SHA256 copy matched. IWM/Commons403 and public NARA access limitations logged; candidate5 original untraced, no archive/photo KEEP, no collection waiver. Full Chief ruling still Mini-local; trusted owner operational ruling cited. J4975 independently reviews proposals/originals before build; J4902 stays held. No render/spend/live action. WW2 and OWB on main.)
 - J4973 done: Verify condition for J4847 (J4847 condition MET AND SUPERSEDED (verified 2026-12-06T10:21Z): non-producer Chief Claude already ruled PASS on J4930 (OWB commit 2ba98cae04, 04:44Z) and merged HOS PR #928 (exact head e800e122, merge 34f1b62f at 04:43:27Z) and HOS PR #939 (head 541a7840, merge f0528de4 at 04:43:31Z), both verified ancestors of HOS origin/main (28b12574). J4806 and J4930 are done; 0 jobs depend on J4847; downstream HOS 011 already proceeded through PR #941-#946. Reopen/cancel is Chief-only, so recorded wait --type input --recheck J4973 on J4847 (check_at 2026-12-06T13:00:00Z, after Claude's 12:50Z return) for Chief to cancel/close obsolete J4847. All downstream holds (J4654/J4639/J4960/J4679) unchanged; zero Create/spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J4968 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: audit accepted; PR 1774 merged as bf1a3842419d9c67031b00e455573625e04c08c3; ruling comment 7454941573. Ten raw API titles/public states/hashes and J4939 baseline, raw Studio Related/end-screen records and URL totals checked; 13 privacy tests passed. Zero new fixes; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU after Ben Google sensitive-action login verification and fresh saved read-back. Its existing typed login hold/check date remains unchanged. No duplicate task, live changes or spend.)
 - J4967 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 04:00Z, PR 323/325 + new PRs, thread, Codex rollouts, status.json all checked 08:35Z). J4834 kept blocked; wait recorded, recheck 14:30Z 6 Dec.)
 - J4966 done: Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json (done)
-- J4965 done: Verify condition for J4581 (done)
