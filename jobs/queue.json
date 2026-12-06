@@ -460884,13 +460884,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-06T06:42Z",
-      "eta": "2026-12-06T08:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
-      "result": "",
+      "result": "Waiting for: Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
       "history": [
         {
           "at": "2026-12-06T06:40Z",
@@ -460911,9 +460911,19 @@
           "at": "2026-12-06T06:42Z",
           "by": "claudecode",
           "what": "step 0 of 1 done: 06:44Z: 7d read J4954 claimed by gemini 06:41Z, no B-29 7d row in channels/ww2/05_Analytics/READS.md yet; brief says wait, not guess"
+        },
+        {
+          "at": "2026-12-06T06:42Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess."
+        },
+        {
+          "at": "2026-12-06T06:42Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T08:45:00Z"
         }
       ],
-      "remaining_action": "Wait for the B-29 7-day numbers to be imported, then do the rules review",
+      "remaining_action": "Rules review once the B-29 7-day read is imported",
       "due": "2026-12-06T05:00:16Z",
       "kind": "review",
       "plain": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first seven days taught us",
@@ -460937,7 +460947,12 @@
       },
       "taskKeys": [
         "WW2:003"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
+        "check_at": "2026-12-06T08:45:00Z"
+      }
     },
     {
       "id": "J4956",
