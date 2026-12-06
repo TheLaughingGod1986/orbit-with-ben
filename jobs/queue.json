@@ -464772,19 +464772,33 @@
           "at": "2026-12-06T13:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:40Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Retire obsolete J2598/runner.py and add file-only guards + post-J4988 roots to J4981 roots.json/RULING.md (PR only)",
+      "remaining_action": "Re-checking jobs and PRs that touch J2598/runner.py and the J4981 roots",
       "kind": "assembly",
       "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T13:39Z",
+        "of": 6,
+        "at": "2026-12-06T13:40Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-check refs",
+          "Retire runner.py",
+          "Test + registry",
+          "Roots guards",
+          "Run checks",
+          "PR + review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4995",
