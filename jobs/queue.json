@@ -463962,9 +463962,14 @@
           "at": "2026-12-06T12:14Z",
           "by": "codex",
           "what": "step 2 of 3 done: Full inventory complete: 345 blockers, coverage complete, ledgers unchanged. J4659 hold updated; J4987 repair queued. Evidence PR 953."
+        },
+        {
+          "at": "2026-12-06T12:16Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: PR 952 and review record PR 953 merged after checks; desk 7457217440 posted. J4659 retains measured deployment hold and 17:00 retry."
         }
       ],
-      "remaining_action": "Publish final review report and close this review",
+      "remaining_action": "Review complete; remaining repairs assigned to J4987",
       "kind": "review",
       "plain": "Second agent checks the safety-check list change before it is merged",
       "rerouted_from": {
@@ -463980,16 +463985,16 @@
         "HOS:008"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-06T12:14Z",
+        "at": "2026-12-06T12:16Z",
         "by": "codex",
         "plan": [
           "Check inputs and authority",
           "Review code and rerun inventory",
           "Record ruling and follow-up"
         ],
-        "note": "Full inventory complete: 345 blockers, coverage complete, ledgers unchanged. J4659 hold updated; J4987 repair queued. Ev"
+        "note": "PR 952 and review record PR 953 merged after checks; desk 7457217440 posted. J4659 retains measured deployment hold and "
       },
       "urgent": 4
     },
