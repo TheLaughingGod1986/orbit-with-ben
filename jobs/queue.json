@@ -434628,6 +434628,11 @@
           "at": "2026-12-06T07:09Z",
           "by": "relay",
           "what": "condition verification queued: J4961"
+        },
+        {
+          "at": "2026-12-06T07:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
         }
       ],
       "remaining_action": "Await the corrected watch frame and its independent acceptance review",
@@ -434650,10 +434655,12 @@
         "note": "Four zero-credit stills and evidence committed as HOS f6ac54ab; all checks pass. Independent J4639 review still required"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J4950 Chief FIX recorded: HOS PR 942 merged c0328a0e. Original P1:01a rejected for generated numerals/lettering; no exception. Three other frames retained as advisory KEEP only. Wait for replacement J4951 then independent review J4952 and separate merged kind=references approval of the new manifest. Originals remain PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-06T08:09:55+00:00",
-        "recheck_task": "J4961"
+        "type": "input",
+        "condition": "Replacement J4951 done (HOS PR 943 merged) and independent review J4952 merged as advisory KEEP (HOS PR 944). Still unmet: Chief ruling (HOS PR 946, CHIEF_DECISION.md) requires the watch motion prompt correction J4959 (open) and then Chief scope + merged kind=references approval of the new manifest J4960 (open). Originals PENDING_REVIEW; no pilot release.",
+        "check_at": "2026-12-06T12:00:00Z",
+        "last_recheck": "J4961",
+        "checked_at": "2026-12-06T07:11:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
