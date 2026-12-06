@@ -459341,15 +459341,20 @@
           "at": "2026-12-06T02:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T02:52Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Terminal-loop contract can't be used: scripts/terminal_loop.py only accepts the 16-19 s DUR_BAND and this brief is 22-27 s. v02 swaps R08 to a fresh flyby stretch at 11.00 s, written to 06_Final-Exports/v02/ so v01 is kept. Render running in tmux J4936-v02-render"
         }
       ],
-      "remaining_action": "Add terminal-loop contract for R08 preroll, rerun picture_qa, full-size frame checks, E1 rubric, PR for Chief review",
+      "remaining_action": "Render v02 (R08 swapped to fresh flyby stretch), rerun 7 gates, full-size frame checks, E1 rubric, PR for Chief review",
       "kind": "assembly",
       "plain": "Finding a stronger opening for the next space Short before rebuilding it",
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-06T02:45Z",
+        "at": "2026-12-06T02:52Z",
         "by": "claudecode",
         "plan": [
           "Audit 034 VO and prior rejections",
@@ -459357,7 +459362,7 @@
           "Verify E1/Keeper timestamps or compile exhausted inventory",
           "Build and gate compliant Short or deliver inventory for Chief"
         ],
-        "note": "short05 v01 built (sha 6e9944b6…), branch claudecode/j4936-short05-build @ e859301e9c; 6/7 gates PASS; picture_qa FAIL o"
+        "note": "Terminal-loop contract can't be used: scripts/terminal_loop.py only accepts the 16-19 s DUR_BAND and this brief is 22-27"
       },
       "taskKeys": [
         "OWB:034"
