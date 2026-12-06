@@ -460356,9 +460356,14 @@
           "at": "2026-12-06T05:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T05:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Restore the guarded Flow browser connection and verify free image settings",
+      "remaining_action": "Test whether the guarded Flow runner can connect to CDP 9222",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T08:00:00+00:00",
@@ -460376,9 +460381,15 @@
         "of": 3,
         "at": "2026-12-06T05:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history and diagnostics",
+          "Test guarded CDP connection",
+          "Record outcome on J4654"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
