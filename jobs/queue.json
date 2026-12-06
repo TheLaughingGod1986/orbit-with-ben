@@ -463708,9 +463708,14 @@
           "at": "2026-12-06T13:27Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Fresh stdin inventory on HOS main 761c1d78 (227.6 s): 354 blockers, live ledgers unchanged; confirmed only J2598/runner.py blocks HOS main and J4532-hos-review SMB ._ file broke coverage_complete"
+        },
+        {
+          "at": "2026-12-06T13:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Merged HOS PR 951 at bf52001c (exact reviewed head d9f1d62c, green CI, privacy clean)"
         }
       ],
-      "remaining_action": "Verifying delegation and merging HOS PR 951 at exact head d9f1d62c",
+      "remaining_action": "Queueing bounded follow-up for J2598/runner.py retirement and shared-dir/post-J4988 roots guards, then recording ruling and closing J4981",
       "kind": "chief",
       "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction",
       "escalated_at": "2026-12-06T11:44Z",
@@ -463718,7 +463723,7 @@
         "HOS:008"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-06T13:27Z",
         "by": "gemini",
@@ -463729,7 +463734,7 @@
           "Run fresh read-only stdin inventory to verify post-J4987 state",
           "Record ruling on HOS desk and OWB thread and finish J4981"
         ],
-        "note": "Fresh stdin inventory on HOS main 761c1d78 (227.6 s): 354 blockers, live ledgers unchanged; confirmed only J2598/runner."
+        "note": "Merged HOS PR 951 at bf52001c (exact reviewed head d9f1d62c, green CI, privacy clean)"
       }
     },
     {
