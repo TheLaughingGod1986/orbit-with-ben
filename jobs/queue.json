@@ -1,5 +1,5 @@
 {
-  "next_id": 4932,
+  "next_id": 4933,
   "jobs": [
     {
       "id": "J0001",
@@ -458691,6 +458691,35 @@
       "remaining_action": "Prepare the next Orbit Short from approved existing material",
       "kind": "assembly",
       "backlog": "owb-short-from-locked"
+    },
+    {
+      "id": "J4932",
+      "title": "Stuka first cut: independent stills and measurement review",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independently review the Stuka J4902 first-cut candidate and write KEEP/FIX with an exact next-edit list. Producer is macbook-2: this review must be by another worker. WW2 PR #338, branch macbook/J4902. Read 07_Edit/FIRST_CUT_v01.md, NAS_MANIFEST_v01.json, EDIT_TIMELINE_v01.json (every cut has its narration excerpt), raw house QA and POLISH_GATE_v01.json. Inspect actual rendered stills and measurements, not claims of having watched/heard it. This is not Ben-watch-ready.\n\nKnown producer FIX items: chapter-domain LRU picture allocation is a draft, not sentence-level matching; mechanism graphics appear in repeated blocks and are not precisely aligned with their explanation; trim/split those blocks and intercut relevant archive. Context identity captions are too long (catalogue prose); shorten to subject/date/location without losing non-Stuka or later-variant disclosure. Polish reports 15 near-black diagram uses plus an Eastern map seam; inspect and fix/assess against this channel, no invented waiver. Generic source gate flags diagram/reuse rules that differ from WW2 Rule 1; raw report retained, no PASS granted. Final cut must retain all nine opening source reservations, >=60s exit-to-next-start gap by asset ID, <=12s holds, <=8s total opening schematics, >=50% archive time. Preserve passed stuka_vo_v02. No upload or schedule action; £0. Return fixes to J4902 for a new media version and rerun gates. Ben watch due 16 Dec, intended air 19 Dec 17:00 London.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/338",
+      "film": "018",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-06T01:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T01:35Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the candidate and return an exact fix list to the assembly job",
+      "kind": "qa",
+      "plain": "Checking the Stuka first cut and listing the edits it still needs"
     }
   ],
   "focus": [
