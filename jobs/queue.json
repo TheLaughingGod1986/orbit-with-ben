@@ -463621,20 +463621,32 @@
           "at": "2026-12-06T11:44Z",
           "by": "claudecode",
           "what": "claimed; delegated_from: codex"
+        },
+        {
+          "at": "2026-12-06T11:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes",
+      "remaining_action": "Read J4979 inventory evidence and rule on stale copies",
       "kind": "chief",
       "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction",
       "escalated_at": "2026-12-06T11:44Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T11:44Z",
+        "of": 4,
+        "at": "2026-12-06T11:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read inventory evidence",
+          "Write deployment ruling",
+          "Apply safe moves and rerun inventory",
+          "Record ruling and outcome"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4982",
