@@ -464809,9 +464809,14 @@
           "at": "2026-12-06T13:34Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J4517 history, J4514/J4546 approvals, _mint_flow_v01_retake3.py (hard CUTOFF 2026-12-05T00:00Z), and 5 Dec HOS 013 Monday re-score hold (J4861/J4960)."
+        },
+        {
+          "at": "2026-12-06T13:37Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Checked live CDP 9222 (Playwright connect_over_cdp timed out at 20s; Flow tab at https://flow.google.com/ timed out on Runtime.evaluate/Page.getFrameTree, so live account/settings/price unverified), verified _mint_flow_v01_retake3.py cutoff() hard-refuses post-2026-12-05T00:00Z, and confirmed HOS 013 Mon 7 Dec re-score hold (J4861/J4960)."
         }
       ],
-      "remaining_action": "Checking live CDP 9222 Flow login, runner recovery/cutoff state, and HOS 013 re-score hold",
+      "remaining_action": "Recording updated unmet wait condition on J4517 with --recheck J4995",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-04T23:00:00+00:00",
@@ -464825,9 +464830,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-06T13:34Z",
+        "at": "2026-12-06T13:37Z",
         "by": "gemini",
         "plan": [
           "Read J4517 history and rules",
@@ -464835,7 +464840,7 @@
           "Update J4517 hold or reopen with evidence",
           "Post report and finish J4995"
         ],
-        "note": "Read J4517 history, J4514/J4546 approvals, _mint_flow_v01_retake3.py (hard CUTOFF 2026-12-05T00:00Z), and 5 Dec HOS 013 "
+        "note": "Checked live CDP 9222 (Playwright connect_over_cdp timed out at 20s; Flow tab at https://flow.google.com/ timed out on R"
       },
       "taskKeys": [
         "HOS:013"
