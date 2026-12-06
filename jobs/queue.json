@@ -278887,13 +278887,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-18T17:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-18T17:51Z",
-      "result": "Waiting for: 034 Pluto long is public (airs Sun 13 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2868; if not scheduled by Fri 18 Dec, park for the Chief)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-18T17:51Z",
@@ -278979,6 +278979,11 @@
           "at": "2026-12-06T18:10Z",
           "by": "relay",
           "what": "condition verification queued: J5010"
+        },
+        {
+          "at": "2026-12-06T18:38Z",
+          "by": "gemini",
+          "what": "reopened: Chief (gemini) accepted J5010 verification: independently verified live via YouTube Data API v3 + public oEmbed (2026-12-06T18:37Z) that parent 034 Pluto long jaAIgi5WuSM is Public (publishedAt 2026-12-06T18:00:28Z, UC_esArsDKd3GJvOkeO0DUog, title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'), Wed 13 Jan 2027 11:30Z is OPEN on YouTube and UPLOADS.json with no duplicate upload, Ben UAT OK (J2868.3) + J2868 5-part KEEP + NAS SHA-256 hashes (master f3e3d47d0c86be1d297fbf5fade3383126f9c01d94ab2b78444d60dd6a66be73, cover 2c7e98b123e3b8864c5be3d989d1c75510b99590aa647f4abded6c54cbb3d3cd) match. Upload worker must build a NEW versioned package for 2027-01-13T11:30:00Z (leaving immutable 07_Upload-Package intact), update description line 1 to match the live parent title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)' and link jaAIgi5WuSM, and rerun full live-calendar/Rule 35, dry-run, hash, opening gate, en-GB caption/language, Altered/Not-MFK, and Related checks before uploading as a NEW Private video, reading back privacy/publishAt, registering in UPLOADS.json, and reporting on the thread."
         }
       ],
       "remaining_action": "PLANNED 2027-01-13 11:30Z; parent jaAIgi5WuSM must be Public; new package/dry-run + full spacing recheck.",
@@ -279006,22 +279011,9 @@
       },
       "for": "gemini",
       "model": "gemini-argon",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-11-18T18:06Z",
-        "by": "gemini",
-        "note": "Built and committed 10_Shorts/short02_water_ice_mountains/07_Upload-Package (PACKAGE_MANIFEST.json + 12-cue en-GB.srt) a"
-      },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "public",
-        "condition": "J4749 swap: 034 Pluto long jaAIgi5WuSM moved 2026-12-13T18:00:00Z -> 2026-12-06T18:00:00Z; Mon 28 Dec & Fri 1 Jan are occupied by Betelgeuse Shorts, next open slot is Wed 13 Jan 11:30Z",
-        "check_at": "2026-12-06T19:10:16+00:00",
-        "recheck_task": "J5010"
-      }
+      ]
     },
     {
       "id": "J3066",
