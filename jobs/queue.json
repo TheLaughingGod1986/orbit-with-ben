@@ -1,5 +1,5 @@
 {
-  "next_id": 4987,
+  "next_id": 4988,
   "jobs": [
     {
       "id": "J0001",
@@ -464047,6 +464047,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J4987",
+      "title": "J4985: retire obsolete Flow consumer and correct false dependency registration",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4985 Chief ruling (codex, 6 Dec): HOS PR 952 passed and merged; deployment and J4659 remain held. This is a producer PR-only follow-up, independently reviewed before merge.\n\nRetire the obsolete executable jobs/reviews/J2642/reconcile_chained.py from the current tree (preserve its original bytes in git history and document the retirement). Do not retarget its old apply operation to today's account. For 008/07_Edit-Project/J2598/runner.py, remove the inaccurate hash-pinned dynamic_consumer registry entry whose declared repo-relative dependency differs from its actual absolute deleted-worktree loader. Keep that script unresolved unless separately retired with proof no live job needs it. Add regression tests showing the absolute-loader mismatch is not accepted. Do not change roots, SKIP, or weaken replay checks.\n\nAfter the J4981 ruling PR 951 is merged, propose a reviewed amendment to its roots manifest adding the four obsolete _desk/state/flow/hos008-j2241 scripts to the J4983 night-window move; preserve all manifests/media and check active references before any move. No move in this producer job. J4983's 01:00-06:00 date condition stays intact. Record the exact J4983 amendment required if PR 951 remains unmerged.\n\nRun the relevant tests and review_check.py. Open a PR and queue an independent non-producer review. No account or spend writes, generation, YouTube change, NAS deletion, or release of J4659. J4659 may resume only after full inventory compatibility and its original guarded-apply approvals.\n",
+      "ref": "J4985",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T12:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T12:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4985: retire obsolete Flow consumer and correct false dependency registration",
+      "kind": "assembly",
+      "plain": "Remove obsolete picture-account scripts from the safety list and prepare the remaining cleanup"
     }
   ],
   "focus": [
