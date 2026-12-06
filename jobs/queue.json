@@ -1,5 +1,5 @@
 {
-  "next_id": 4958,
+  "next_id": 4962,
   "jobs": [
     {
       "id": "J0001",
@@ -434623,6 +434623,16 @@
           "at": "2026-12-06T06:37Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
+        },
+        {
+          "at": "2026-12-06T07:09Z",
+          "by": "relay",
+          "what": "condition verification queued: J4961"
+        },
+        {
+          "at": "2026-12-06T07:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
         }
       ],
       "remaining_action": "Await the corrected watch frame and its independent acceptance review",
@@ -434645,9 +434655,12 @@
         "note": "Four zero-credit stills and evidence committed as HOS f6ac54ab; all checks pass. Independent J4639 review still required"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J4950 Chief FIX recorded: HOS PR 942 merged c0328a0e. Original P1:01a rejected for generated numerals/lettering; no exception. Three other frames retained as advisory KEEP only. Wait for replacement J4951 then independent review J4952 and separate merged kind=references approval of the new manifest. Originals remain PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-06T12:00:00Z"
+        "type": "input",
+        "condition": "Replacement J4951 done (HOS PR 943 merged) and independent review J4952 merged as advisory KEEP (HOS PR 944). Still unmet: Chief ruling (HOS PR 946, CHIEF_DECISION.md) requires the watch motion prompt correction J4959 (open) and then Chief scope + merged kind=references approval of the new manifest J4960 (open). Originals PENDING_REVIEW; no pilot release.",
+        "check_at": "2026-12-06T12:00:00Z",
+        "last_recheck": "J4961",
+        "checked_at": "2026-12-06T07:11:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
@@ -448449,9 +448462,14 @@
           "at": "2026-12-05T18:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "remaining action: Review stalled B-29 test decision using merged J4954/PR1770 evidence; recheck live test and preserve hand edits before any separately scoped change."
         }
       ],
-      "remaining_action": "Parked for Chief codex review of PR #331 and Sun 6 Dec 18:00Z Rule 8 rulings",
+      "remaining_action": "Review stalled B-29 test decision using merged J4954/PR1770 evidence; recheck live test and preserve hand edits before any separately scoped change.",
       "due": "2026-12-06T18:00:00Z",
       "kind": "studio",
       "plain": "Check the five war films again and decide which packaging needs attention",
@@ -460771,13 +460789,13 @@
       "stage": "picture",
       "after": "J4951",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T06:51Z",
+      "status": "cancelled",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:36Z",
-      "result": "parked for Chief: HOS PR 944 advisory review. P1:01a v02 c37034fd advisory KEEP (no numerals/pseudo-script; paired top mark = doubled 12 baton, not II; all-male adult gallery). Condition: inherited 'snaps open' prompt vs open-lid start, check in motion review or Chief prompt edit. Chief: merge PR 943, then separate kind=references approval pinning START_REFERENCES_J4950_v02.json 4bdf2882 for P1:01a/P1:01b/P1:02b/P2:03a; close duplicate J4957. All rows PENDING_REVIEW; J4654/J4639/J4640/J4679 holds unchanged; no spend.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T06:36Z",
@@ -460813,10 +460831,30 @@
           "at": "2026-12-06T06:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR 944 advisory review. P1:01a v02 c37034fd advisory KEEP (no numerals/pseudo-script; paired top mark = doubled 12 baton, not II; all-male adult gallery). Condition: inherited 'snaps open' prompt vs open-lid start, check in motion review or Chief prompt edit. Chief: merge PR 943, then separate kind=references approval pinning START_REFERENCES_J4950_v02.json 4bdf2882 for P1:01a/P1:01b/P1:02b/P2:03a; close duplicate J4957. All rows PENDING_REVIEW; J4654/J4639/J4640/J4679 holds unchanged; no spend."
+        },
+        {
+          "at": "2026-12-06T07:08Z",
+          "by": "codex",
+          "what": "remaining action: Chief ruling recorded: still KEEP; prompt FIX in J4959, then references approval in dependent J4960."
+        },
+        {
+          "at": "2026-12-06T07:10Z",
+          "by": "codex",
+          "what": "rerouted to codex: Independent worker review complete; elected-Chief ruling recorded in PR 946 and queue. Route only final review bookkeeping to elected Chief; J4959/J4960 own remaining work."
+        },
+        {
+          "at": "2026-12-06T07:11Z",
+          "by": "codex",
+          "what": "cancelled: Resolved by merged Chief ruling HOS PR 946 (28b12574), independent review PR 944 and evidence PR 943. Superseded remaining action: J4959 prompt correction, then dependent J4960 references approval. KEEP still / FIX prompt, all production holds preserved. Closing this obsolete review dispatch prevents duplicate review; another Codex claim prevented next --id, and that other job was untouched. Desk 7453482962."
+        },
+        {
+          "at": "2026-12-06T07:11Z",
+          "by": "codex",
+          "what": "cancelled: Clarification of closure note: exact-ID claim returned no eligible job; cause was not established and a subsequent read found no active Codex claim. Independent review and Chief ruling are complete in merged HOS PRs 944/946. J4952 dispatch is superseded by J4959 then J4960, not awaiting another review. No other job or hold was released."
         }
       ],
-      "remaining_action": "Chief: merge PR 943 then kind=references approval",
-      "for": "claudecode",
+      "remaining_action": "Chief ruling recorded: still KEEP; prompt FIX in J4959, then references approval in dependent J4960.",
+      "for": "codex",
       "kind": "review",
       "plain": "Check the corrected watch picture before animation",
       "progress": {
@@ -460835,7 +460873,14 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J4953",
@@ -460926,13 +460971,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T06:41Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-06T07:25Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
-      "result": "parked for Chief: PR #1770 ready for Chief review and merge (Field Order History 7d Studio read for RqYjADxvJy8 WW2:003, 2026-11-28..2026-12-04 Pacific; impressions=49 [18 Suggested 0%, 17 Search 0%, 14 Browse 14.3%], ctr=4.1%, Studio 5 views / 4 engaged views / 0.1h / 2:11 AVD / 9.2%, API 3 views / 5m / 155s / 10.85% preserved, returningViewers=0 provisional [2-4 Dec lag], newViewers=null, 3-arm T&C Running past day 7 with no shares; 22/22 field-order and 16/16 email-ratchet/core_sync pass; zero YouTube edits; unblocks J4955 once merged)",
+      "result": "Chief ACCEPT: PR1770 merged 4cc47266ec98089973dff55c9f1927b0da1cee02. Reviewed full diff and three sanitized screenshots: correct Pacific window; 49 impressions/4.1 percent CTR; returning zero observed but provisional; new viewers suppressed. API/prior windows preserved. 38 tests pass; importer rebuild unchanged. Follow-up J4955 rules review dependency met; existing J4811 owns stalled-test packaging decision, requiring fresh Studio verification before live action. No CTR success claim from tiny sample; no YouTube edits or spend.",
       "history": [
         {
           "at": "2026-12-06T06:40Z",
@@ -460978,29 +461023,53 @@
           "at": "2026-12-06T06:54Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: PR #1770 ready for Chief review and merge (Field Order History 7d Studio read for RqYjADxvJy8 WW2:003, 2026-11-28..2026-12-04 Pacific; impressions=49 [18 Suggested 0%, 17 Search 0%, 14 Browse 14.3%], ctr=4.1%, Studio 5 views / 4 engaged views / 0.1h / 2:11 AVD / 9.2%, API 3 views / 5m / 155s / 10.85% preserved, returningViewers=0 provisional [2-4 Dec lag], newViewers=null, 3-arm T&C Running past day 7 with no shares; 22/22 field-order and 16/16 email-ratchet/core_sync pass; zero YouTube edits; unblocks J4955 once merged)"
+        },
+        {
+          "at": "2026-12-06T07:23Z",
+          "by": "codex",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-06T07:23Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief closing reviewed and merged deliverable; collection already complete, no new Studio task."
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: PR1770 merged 4cc47266ec98089973dff55c9f1927b0da1cee02. Reviewed full diff and three sanitized screenshots: correct Pacific window; 49 impressions/4.1 percent CTR; returning zero observed but provisional; new viewers suppressed. API/prior windows preserved. 38 tests pass; importer rebuild unchanged. Follow-up J4955 rules review dependency met; existing J4811 owns stalled-test packaging decision, requiring fresh Studio verification before live action. No CTR success claim from tiny sample; no YouTube edits or spend."
         }
       ],
       "remaining_action": "Await Chief review and merge of PR #1770",
       "due": "2026-12-05T17:00:16Z",
       "kind": "studio",
       "plain": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first seven days",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-06T06:54Z",
-        "by": "gemini",
-        "plan": [
-          "Check API detail and browser channel",
-          "Collect 7d Studio metrics (2026-11-28..2026-12-04)",
-          "Import read and rebuild READS.md/board.json",
-          "Push clean worktree commit/PR",
-          "Report findings and complete J4954"
-        ],
-        "note": "Posted Gemini covering report on studio thread and parking J4954 for Chief review/merge of PR #1770."
-      },
       "taskKeys": [
         "WW2:003"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "codex",
+      "urgent": 5,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T07:25Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1770"
     },
     {
       "id": "J4955",
@@ -461015,11 +461084,11 @@
       "eta_min": 120,
       "status": "blocked",
       "by": "claudecode",
-      "since": "2026-12-06T06:42Z",
+      "since": "2026-12-06T07:26Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
-      "result": "Waiting for: Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
+      "result": "parked for Chief: ww2-channel PR #340 ready for review and merge (B-29 7d: 49 impr, 4.1% CTR on 2 clicks, 3 views, 10.85% avg viewed; predictions scored, #13 held, rest not yet testable; no RULES.md change, Row #33 says why; thread issuecomment-7453706538; no live edits, £0)",
       "history": [
         {
           "at": "2026-12-06T06:40Z",
@@ -461050,9 +461119,44 @@
           "at": "2026-12-06T06:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T08:45:00Z"
+        },
+        {
+          "at": "2026-12-06T07:25Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified by Chief: J4954 accepted and PR1770 merged at 07:23Z as 4cc47266ec98089973dff55c9f1927b0da1cee02; B-29 7d row now on main (49 impressions, 4.1 percent CTR). Proceed with rules/predictions review, respecting tiny sample and provisional audience data. Existing J4811 owns stalled thumbnail-test decision; no live edits in J4955."
+        },
+        {
+          "at": "2026-12-06T07:26Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T07:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 7d read: 49 impr, 4.1% CTR (2 clicks), 3 views, 10.85% avg viewed, no curve, 3-arm test still no shares"
+        },
+        {
+          "at": "2026-12-06T07:29Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: ww2-channel PR #340 opened: predictions scored, no rule change (Row #33)"
+        },
+        {
+          "at": "2026-12-06T07:29Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Thread line posted (issuecomment-7453706538); PR #340 awaits Chief merge"
+        },
+        {
+          "at": "2026-12-06T07:29Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: ww2-channel PR #340 ready for review and merge (B-29 7d: 49 impr, 4.1% CTR on 2 clicks, 3 views, 10.85% avg viewed; predictions scored, #13 held, rest not yet testable; no RULES.md change, Row #33 says why; thread issuecomment-7453706538; no live edits, £0)"
         }
       ],
-      "remaining_action": "Rules review once the B-29 7-day read is imported",
+      "remaining_action": "Post the thread line and park the PR for the Chief",
       "due": "2026-12-06T05:00:16Z",
       "kind": "review",
       "plain": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first seven days taught us",
@@ -461064,23 +461168,21 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 1,
-        "at": "2026-12-06T06:42Z",
-        "by": "claudecode",
-        "plan": [
-          "Wait for the 7d read import, then score predictions and edit rules"
-        ],
-        "note": "06:44Z: 7d read J4954 claimed by gemini 06:41Z, no B-29 7d row in channels/ww2/05_Analytics/READS.md yet; brief says wai"
-      },
       "taskKeys": [
         "WW2:003"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Waiting on J4954 (Field Order History analytics read RqYjADxvJy8 7d, claimed by gemini 06:41Z). Met when READS.md in channels/ww2/05_Analytics has a B-29 7d row merged on main. Checked 06:44Z: only the 48h row exists. Brief: wait rather than guess.",
-        "check_at": "2026-12-06T08:45:00Z"
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-06T07:29Z",
+        "by": "claudecode",
+        "plan": [
+          "Read rules, learnings and 7d numbers",
+          "Score open predictions",
+          "Edit rules and learnings",
+          "Open PR and report"
+        ],
+        "note": "Thread line posted (issuecomment-7453706538); PR #340 awaits Chief merge"
       }
     },
     {
@@ -461094,13 +461196,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-06T06:55Z",
-      "eta": "2026-12-06T08:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:41Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #1771 (Field Order History channel totals 2026-12-06: subscribers=2, watchHours=12.5)",
       "history": [
         {
           "at": "2026-12-06T06:41Z",
@@ -461126,16 +461228,26 @@
           "at": "2026-12-06T06:58Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) Lifetime (18 Nov - 4 Dec 2026) at 2026-12-06T06:57:45Z: subscribers=2, watchHours=12.5 (views=999, 48h=17)"
+        },
+        {
+          "at": "2026-12-06T07:00Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Committed analytics on gemini/J4956-foh-channel-totals-2026-12-06 (d5f34cfe5a), 22/22 vitest tests passed, opened PR #1771, removed worktree, posted thread report."
+        },
+        {
+          "at": "2026-12-06T07:00Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #1771 (Field Order History channel totals 2026-12-06: subscribers=2, watchHours=12.5)"
         }
       ],
-      "remaining_action": "Importing dated read in clean worktree, verifying rebuild, pushing branch and opening PR",
+      "remaining_action": "Parking J4956 for Chief review and merge of PR #1771",
       "due": "2026-12-06T06:40:44Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-06T06:58Z",
+        "at": "2026-12-06T07:00Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP Studio tab and verify channel",
@@ -461143,7 +461255,7 @@
           "Import dated read and commit from clean worktree",
           "Report on studio thread and close job"
         ],
-        "note": "Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) Lifetime (18 Nov - 4 Dec 2026) at 2026-12-06T06:57:45Z: subscrib"
+        "note": "Committed analytics on gemini/J4956-foh-channel-totals-2026-12-06 (d5f34cfe5a), 22/22 vitest tests passed, opened PR #17"
       }
     },
     {
@@ -461157,13 +461269,13 @@
       "stage": "picture",
       "after": "J4951",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T06:56Z",
-      "eta": "2026-12-06T08:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T06:50Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-06T06:50Z",
@@ -461179,27 +461291,296 @@
           "at": "2026-12-06T06:56Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T06:58Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Records verified (hashes, 3 rows unchanged, 22500 before/after, 0 credits, 1 Create); still inspected: advisory KEEP, open-lid prompt mismatch flagged"
+        },
+        {
+          "at": "2026-12-06T06:59Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: HOS PR 945 review posted; desk #694 comment 7453360703"
+        },
+        {
+          "at": "2026-12-06T07:00Z",
+          "by": "claudecode",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "Read PR 943 records and hashes",
+      "remaining_action": "Finished; Chief rules on kind=references approval",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checking the replacement pocket watch picture for the surgery film",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-06T06:56Z",
+        "at": "2026-12-06T06:59Z",
         "by": "claudecode",
         "plan": [
           "Read PR 943 records",
           "Inspect still",
           "Write review PR",
           "Desk post + close"
-        ]
+        ],
+        "note": "HOS PR 945 review posted; desk #694 comment 7453360703"
       },
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4958",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-06T07:02Z",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-06T07:00Z",
+      "result": "21 OWB + 9 HOS longs (142 Shorts, 1 HOS omitted OhdDVA9kWBk 0 views); CTR hits vs 4%: 4/21 OWB (6bbbvfCx6zY 5.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), 5/9 HOS (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.0%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%, YqCWYlv_LCY 4.0%); commit e34342585e; board published",
+      "history": [
+        {
+          "at": "2026-12-06T07:00Z",
+          "by": "refill",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-06T07:02Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:02Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-06T07:04Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified 2026-12-06 snapshots (123 OWB, 50 HOS), Playwright, and CDP tabs on 9223/9460"
+        },
+        {
+          "at": "2026-12-06T07:06Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: OWB read complete: 21 longs + 102 Shorts (123 total, 0 omitted, 0 errors)"
+        },
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: HOS read complete: 9 longs + 40 Shorts (49 total, 1 omitted OhdDVA9kWBk with no Studio metrics yet, 0 errors)"
+        },
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Ran studio_reach.py morning --channel both (no-op on 6 Dec); confirmed OhdDVA9kWBk has 0 views"
+        },
+        {
+          "at": "2026-12-06T07:08Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Committed e34342585e to main (21 OWB + 9 HOS longs, 142 Shorts) and ran board_publish.py"
+        },
+        {
+          "at": "2026-12-06T07:09Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: Posted thread report and finishing J4958"
+        },
+        {
+          "at": "2026-12-06T07:09Z",
+          "by": "gemini",
+          "what": "done: 21 OWB + 9 HOS longs (142 Shorts, 1 HOS omitted OhdDVA9kWBk 0 views); CTR hits vs 4%: 4/21 OWB (6bbbvfCx6zY 5.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), 5/9 HOS (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.0%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%, YqCWYlv_LCY 4.0%); commit e34342585e; board published"
+        }
+      ],
+      "remaining_action": "Done",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0,
+      "progress": {
+        "step": 6,
+        "of": 6,
+        "at": "2026-12-06T07:09Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect Studio tools and video lists",
+          "Read OWB longs and Shorts in Studio",
+          "Read HOS longs and Shorts in Studio",
+          "Write studio_ctr.json and run studio_reach",
+          "Rebuild analytics report and publish board",
+          "Commit to main and post report"
+        ],
+        "note": "Posted thread report and finishing J4958"
+      }
+    },
+    {
+      "id": "J4959",
+      "title": "HOS 011: align watch motion prompt with open start frame",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4952 elected-Chief ruling: the replacement P1:01a still is visually KEEP, but the locked video prompt says snaps open while the exact approved candidate is already open. Fix the input contradiction before any generation; do not spend a pilot take testing it.\nIn HOS 011, make a new versioned prompt/plan/scope set preserving originals. Change only P1:01a action from \"snaps open a polished brass pocket watch\" to \"holds an already-open polished brass pocket watch, its lid remaining open and steady\". Keep the rest of that prompt, locked VO, timing, rows, caps and house references unchanged. Update the necessary prompt/file pins consistently; no runner/guard changes or weakening. Validate old-to-new diff proves only this action plus derived pins changed. Preserve all four START_REFERENCES_J4950_v02.json image paths/hashes and manifest SHA-256 4bdf2882d4bf4db4a9183384b9ab3d140e65cf94b18daac0cfbdec2f406460da. No new still, crop, patch, generation, spend or live operation. All production outputs remain PENDING_REVIEW.\nPublish a PR with evidence. Queue an elected-Chief review dependent on this job to check the exact changed prompt and pins, then issue the separate merged kind=references approval for exactly P1:01a, P1:01b, P1:02b, P2:03a under the corrected scope. That review must not re-release J4654/J4639/J4640 unless their existing accounting and J4679 code-pin conditions independently pass. No Ben approval or external timer is needed for this ready internal correction.\n",
+      "ref": "J4952",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-06T07:12Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T07:07Z",
+      "result": "HOS PR 947 (head 3a4d846c12727f6adbd911736351ee99d602fe48): PICTURE_PLAN_v05 + part-01_plates_v05 + HYBRID_SCOPE_v02_J4959 + PROMPT_CORRECTION record; only P1:01a action phrase and derived pins changed (validator 30/30 PASS, check_all ALL PASS); START_REFERENCES v02 4bdf2882 + 4 NAS images re-hash. Runner still hard-codes v01 scope/v04 plan; repoint is a J4679 code change for Chief. Existing J4960 is the dependent Chief review. No spend/generation; all PENDING_REVIEW.",
+      "history": [
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-06T07:12Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-06T07:14Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v05 plan/part-01 + scope v02 built; validator 30/30 PASS; NAS start-frame hashes match"
+        },
+        {
+          "at": "2026-12-06T07:15Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: HOS PR 947 head 3a4d846c12727f6adbd911736351ee99d602fe48; existing J4960 is the dependent Chief review (no duplicate added)"
+        },
+        {
+          "at": "2026-12-06T07:15Z",
+          "by": "claudecode",
+          "what": "done: HOS PR 947 (head 3a4d846c12727f6adbd911736351ee99d602fe48): PICTURE_PLAN_v05 + part-01_plates_v05 + HYBRID_SCOPE_v02_J4959 + PROMPT_CORRECTION record; only P1:01a action phrase and derived pins changed (validator 30/30 PASS, check_all ALL PASS); START_REFERENCES v02 4bdf2882 + 4 NAS images re-hash. Runner still hard-codes v01 scope/v04 plan; repoint is a J4679 code change for Chief. Existing J4960 is the dependent Chief review. No spend/generation; all PENDING_REVIEW."
+        }
+      ],
+      "remaining_action": "Done; J4960 Chief review is next",
+      "kind": "assembly",
+      "plain": "Correct the watch movement instructions before animation",
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-06T07:15Z",
+        "by": "claudecode",
+        "plan": [
+          "Map prompt pins",
+          "Build versioned plan/scope",
+          "Validate diff + checks",
+          "PR with evidence",
+          "Queue Chief review"
+        ],
+        "note": "HOS PR 947 head 3a4d846c12727f6adbd911736351ee99d602fe48; existing J4960 is the dependent Chief review (no duplicate add"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ],
+      "done_ref": "3a4d846c12727f6adbd911736351ee99d602fe48"
+    },
+    {
+      "id": "J4960",
+      "title": "HOS 011: approve corrected watch prompt and exact start references",
+      "needs": "any",
+      "repo": "hos",
+      "body": "J4952 elected-Chief follow-up after J4959: review the versioned P1:01a prompt/scope correction at exact PR head and verify only the prescribed already-open watch action and derived hashes changed. Reconfirm four images and START_REFERENCES_J4950_v02.json hash 4bdf2882d4bf4db4a9183384b9ab3d140e65cf94b18daac0cfbdec2f406460da; use independent claudecode review in merged HOS PR 944 and J4952/CHIEF_DECISION.md. If correct, merge corrected scope records and a separate kind=references approval for exactly P1:01a/P1:01b/P1:02b/P2:03a using the runner schema. Keep J4654/J4639/J4640 held until each existing condition actually passes, including accounting settlement and J4679 independent code pins. No generation, spend, motion/audio claims, pilot release or weakened guards. Elected Chief only for approval and merge, checked again at call time. This is the dependent review already requested in J4959; do not add a duplicate.",
+      "ref": "J4952",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4959",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T07:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T07:07Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review corrected watch prompt and exact reference hashes",
+      "kind": "chief",
+      "plain": "Check the corrected watch instructions and approve the start pictures"
+    },
+    {
+      "id": "J4961",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: J4950 Chief FIX recorded: HOS PR 942 merged c0328a0e. Original P1:01a rejected for generated numerals/lettering; no exception. Three other frames retained as advisory KEEP only. Wait for replacement J4951 then independent review J4952 and separate merged kind=references approval of the new manifest. Originals remain PENDING_REVIEW; no pilot release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-06T07:10Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T07:09Z",
+      "result": "Condition not yet met: J4951 done (HOS PR 943) and J4952 review merged KEEP (PR 944), but Chief PR 946 requires J4959 prompt fix then J4960 kind=references approval, both open. J4654 kept held, recheck 2026-12-06T12:00Z.",
+      "history": [
+        {
+          "at": "2026-12-06T07:09Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-06T07:10Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-06T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-06T07:10Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T07:11Z",
+          "by": "claudecode",
+          "what": "done: Condition not yet met: J4951 done (HOS PR 943) and J4952 review merged KEEP (PR 944), but Chief PR 946 requires J4959 prompt fix then J4960 kind=references approval, both open. J4654 kept held, recheck 2026-12-06T12:00Z."
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the corrected watch frame and its independent acceptance review",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T07:10Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
@@ -461222,7 +461603,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-12-05T01:12Z",
-    "studio-ctr-daily": "2026-12-05T07:01Z",
+    "studio-ctr-daily": "2026-12-06T07:00Z",
     "owb-weekly-thumb-audit": "2026-12-05T16:19Z",
     "hos-weekly-thumb-audit": "2026-11-29T12:59Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",
