@@ -465645,23 +465645,35 @@
           "at": "2026-12-06T15:03Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T15:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Identified latest 10 public OWB uploads via Data API v3 (2 longs: G5uMANXHtNU, F-jImX5h7ws; 8 Shorts: BTuL_QBbEgY, 5qw8oW5Pwpc, 71tXqugE-AI, BLCuJ4EKic4, xvarZP2aYyE, MScK2CK2ZFg, aAUgIGEuPwQ, GbELka8Yu9U; same 10 as J4968)"
         }
       ],
-      "remaining_action": "Query live YouTube API and latest snapshot to identify the last 10 live OWB videos",
+      "remaining_action": "Audit API descriptions, chapters against cuts, and source URLs across all 10 live videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T15:03Z",
+        "at": "2026-12-06T15:04Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
           "Audit API descriptions, chapters, sources",
           "Verify Studio end screens and Related pills via CDP 9223",
           "Write report, commit/PR, and update queue"
-        ]
-      }
+        ],
+        "note": "Identified latest 10 public OWB uploads via Data API v3 (2 longs: G5uMANXHtNU, F-jImX5h7ws; 8 Shorts: BTuL_QBbEgY, 5qw8o"
+      },
+      "taskKeys": [
+        "OWB:026",
+        "OWB:028",
+        "OWB:029",
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
