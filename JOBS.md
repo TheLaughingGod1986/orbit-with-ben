@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
-| J4991 | mini | claimed | gemini | 2026-12-06T15:03Z | review · Verify condition for J4929 |  |
 | J4992 | mini | claimed | claudecode | 2026-12-06T16:05Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
 
+- J4991 done: Verify condition for J4929 (Condition UNMET at 2026-12-06T13:05Z. Verified OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is still OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, Studio core check SKIPPED, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are absent from main. J4423 is already cancelled and 031 status.json already notes the optional Hubble Short drop. Kept J4929 blocked via jobs.py wait --type input --recheck J4991 (next check 2026-12-06T19:00:00Z) and updated its remaining_action to await elected-Chief review/merge of PR #1772 and drop close. No spend, no take, no YouTube/Buffer changes.)
 - J4990 done: Verify condition for J4903 (done)
 - J4988 done: J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix) (Independent Chief PASS on HOS PR 954 exact head 294e7bfe, merged 761c1d78. Retired script history hash and registry test pin verified; guard files/scope unchanged. 39 real-ledger tests OK, no skips, both live ledgers unchanged. Ruling and evidence: HOS desk 7457437054. Four-file amendment adopted via J4989 after J4981; J4983 depends on J4989, retains 2026-12-07T01:00:00Z and 01:00-06:00 window. J4659 remains held for full inventory compatibility and original approvals. No live accounting, spend or generation action.)
 - J4987 done: J4985: retire obsolete Flow consumer and correct false dependency registration (Producer PR HOS 954 (unmerged): J2642 reconcile_chained.py retired with RETIRED.md (commit 67c5f19f, sha 4b36a66c); false J2598 runner dynamic_consumer entry 9f9ed98a removed, script stays unresolved; AbsoluteLoaderMismatch regression tests; test-file read_only_test hash registered. review_check.py 39 OK no skips, ledgers unchanged. readers/guarded_apply/review_check, roots, SKIP unchanged. PR 951 still unmerged: exact J4983 amendment for the four hos008-j2241 scripts in jobs/reviews/J4987/J4983_AMENDMENT.md; nothing moved. Independent review queued as J4988. J4659 untouched.)
@@ -123,4 +123,3 @@ Recently finished:
 - J4982 done: Verify condition for J4883 (done)
 - J4980 done: Verify condition for J4533 (J4533 hold re-verified MET (HOS .env, CDP 9460 on HOS Studio UCXp7HkBIl1LgaznXuZHJyRg, PR #930 OPEN CI green); wait --recheck recorded, next check 17:00Z. Chief: jobs.py reroute J4533 --agent claude --to claudecode --git)
 - J4979 done: Verify condition for J4659 (done)
-- J4977 cancelled: Publish Stuka Chief ruling via Claude Code privacy review ()

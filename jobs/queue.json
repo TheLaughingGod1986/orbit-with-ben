@@ -464361,13 +464361,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T13:03Z",
-      "eta": "2026-12-06T15:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T13:01Z",
-      "result": "",
+      "result": "Condition UNMET at 2026-12-06T13:05Z. Verified OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is still OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, Studio core check SKIPPED, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are absent from main. J4423 is already cancelled and 031 status.json already notes the optional Hubble Short drop. Kept J4929 blocked via jobs.py wait --type input --recheck J4991 (next check 2026-12-06T19:00:00Z) and updated its remaining_action to await elected-Chief review/merge of PR #1772 and drop close. No spend, no take, no YouTube/Buffer changes.",
       "history": [
         {
           "at": "2026-12-06T13:01Z",
@@ -464403,6 +464403,11 @@
           "at": "2026-12-06T13:05Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet condition on J4929 (--type input, --recheck J4991, next check 2026-12-06T19:00:00Z); OWB PR #1772 remains OPEN and unmerged"
+        },
+        {
+          "at": "2026-12-06T13:06Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET at 2026-12-06T13:05Z. Verified OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is still OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, Studio core check SKIPPED, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are absent from main. J4423 is already cancelled and 031 status.json already notes the optional Hubble Short drop. Kept J4929 blocked via jobs.py wait --type input --recheck J4991 (next check 2026-12-06T19:00:00Z) and updated its remaining_action to await elected-Chief review/merge of PR #1772 and drop close. No spend, no take, no YouTube/Buffer changes."
         }
       ],
       "remaining_action": "Closing verification task J4991 and posting thread report",
