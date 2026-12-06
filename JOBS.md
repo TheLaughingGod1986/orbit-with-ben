@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4942 | mini | blocked | claudecode | – | 034 edit · for claudecode · qa · OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS |  |
 | J4943 | any | claimed | codex | 2026-12-06T07:00Z | 034 edit · chief · OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title) |  |
+| J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 
 Recently finished:
 
