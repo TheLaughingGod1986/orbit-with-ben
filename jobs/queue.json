@@ -464788,9 +464788,14 @@
           "at": "2026-12-06T13:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:33Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Restore the studio Flow login before making the Darwin book reference image",
+      "remaining_action": "Reading J4517 history, rules, and previous verification evidence",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-04T23:00:00+00:00",
@@ -464805,12 +464810,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T13:32Z",
+        "of": 4,
+        "at": "2026-12-06T13:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4517 history and rules",
+          "Check live CDP 9222 Flow login and cutoff gates",
+          "Update J4517 hold or reopen with evidence",
+          "Post report and finish J4995"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J4996",
