@@ -467272,16 +467272,21 @@
           "at": "2026-12-06T19:53Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Step 4 done: visually inspected all 32 rendered graphics at 400px phone width + key graphics at 1920x1080 + rendered archive sheet; caught Orel/subtitle label collision on 018_map_kursk_1943, unlabelled arrows on 018_map_hardest_day_intercept, text-only stat/box cards (018_map_crete_naval, 018_diag_chain_home, 018_diag_anti_tank_1943, 018_diag_v1_kestrel), low-contrast red-on-slate labels, and missing POLISH_GATE_v02.json"
+        },
+        {
+          "at": "2026-12-06T19:54Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Step 5 done: verified WCAG contrast (RED #d96b52 on #304b5a = 2.71:1), 181/181 rendered midpoint luma/border scan (0 dark, 0 wide border), confirmed missing POLISH_GATE_v02.json, and audited all residual SBD/He 111 mismatches and 14-asset reuse counts"
         }
       ],
-      "remaining_action": "Run full 181-cut rendered midpoint luma/border check and verify polish gate status",
+      "remaining_action": "Write item-by-item KEEP/FIX review and audit JSON on clean WW2 PR and park for Chief",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-06T19:53Z",
+        "at": "2026-12-06T19:54Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master and manifest",
@@ -467291,7 +467296,7 @@
           "Measure captions, holds, repeats, opening and loudness",
           "Write KEEP/FIX report on WW2 PR and park for Chief"
         ],
-        "note": "Step 4 done: visually inspected all 32 rendered graphics at 400px phone width + key graphics at 1920x1080 + rendered arc"
+        "note": "Step 5 done: verified WCAG contrast (RED #d96b52 on #304b5a = 2.71:1), 181/181 rendered midpoint luma/border scan (0 dar"
       },
       "taskKeys": [
         "WW2:018"
