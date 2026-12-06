@@ -458983,23 +458983,29 @@
           "at": "2026-12-06T02:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T02:07Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS master p51_mustang_first_cut_v02c.mp4 sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b (1920x1080, 24fps, 33186 frames, 1382.75s)"
         }
       ],
-      "remaining_action": "Locating WW2 011 v02c NAS master, checking J4747 patch details, and verifying sha256",
+      "remaining_action": "Extracting 6 fps & exact boundary stills for S044/S053 and checking pool, timeline, provenance, and captions",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T02:06Z",
+        "at": "2026-12-06T02:07Z",
         "by": "gemini",
         "plan": [
           "Locate NAS master & verify sha256",
           "Extract 6 fps & join stills for S044/S053",
           "Verify provenance, holds, captions & inspect stills",
           "Commit QA PR, park for Chief & report"
-        ]
+        ],
+        "note": "Verified NAS master p51_mustang_first_cut_v02c.mp4 sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f936"
       },
       "taskKeys": [
         "WW2:011"
