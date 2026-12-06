@@ -1,5 +1,5 @@
 {
-  "next_id": 5025,
+  "next_id": 5026,
   "jobs": [
     {
       "id": "J0001",
@@ -454795,6 +454795,11 @@
           "at": "2026-12-06T17:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T23:05:00Z"
+        },
+        {
+          "at": "2026-12-06T23:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5025"
         }
       ],
       "remaining_action": "Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
@@ -454822,10 +454827,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 17:06Z 6 Dec: J4885 (v02 T053-T055 rebuild + REVIEW.md audit corrections) still open/unclaimed with no history beyond \"added\"; it must follow J4883 panel synthesis, which is itself still blocked (no DECISION.md in 05_Analytics/tests/panels/owb-j4876-weekly-2026-12-05/ on origin/main: only cursor.md + gemini.md; codex.md absent). No v02 files, no linked replacement or amendment of PR #1745 (still open, unmerged), no non-producer acceptance recorded. Chief FIX ruling PR #1748 merged. All v01 files stay denied exact-file PASS; no successor tests authorized.",
-        "check_at": "2026-12-06T23:05:00Z",
+        "check_at": "2026-12-07T00:05:41+00:00",
         "last_recheck": "J5006",
         "checked_at": "2026-12-06T17:04:21+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5025"
       },
       "escalated_at": "2026-12-05T17:52Z"
     },
@@ -467664,6 +467670,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5025",
+      "title": "Verify condition for J4876",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4876: Unmet at 17:06Z 6 Dec: J4885 (v02 T053-T055 rebuild + REVIEW.md audit corrections) still open/unclaimed with no history beyond \"added\"; it must follow J4883 panel synthesis, which is itself still blocked (no DECISION.md in 05_Analytics/tests/panels/owb-j4876-weekly-2026-12-05/ on origin/main: only cursor.md + gemini.md; codex.md absent). No v02 files, no linked replacement or amendment of PR #1745 (still open, unmerged), no non-producer acceptance recorded. Chief FIX ruling PR #1748 merged. All v01 files stay denied exact-file PASS; no successor tests authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4876 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T23:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T23:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
+      "kind": "review",
+      "recheck_of": "J4876",
+      "due": "2026-12-07T00:05:41+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
