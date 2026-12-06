@@ -463693,9 +463693,14 @@
           "at": "2026-12-06T13:18Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-06T13:20Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read J4981 PR 951 (d9f1d62c), J4984/J4985/J4987/J4988 history, and J4989 follow-up; confirmed PR 951 is open with green CI and blocked only by claudecode accidental hold"
         }
       ],
-      "remaining_action": "Reading thread, rules, J4659/J4979 artifacts, and J4682 readers inventory code",
+      "remaining_action": "Auditing PR 951 roots.json, privacy, CI checks, and post-J4987 inventory drift",
       "kind": "chief",
       "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction",
       "escalated_at": "2026-12-06T11:44Z",
@@ -463703,17 +463708,18 @@
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-06T13:18Z",
+        "at": "2026-12-06T13:20Z",
         "by": "gemini",
         "plan": [
-          "Inspect J4659/J4979 inventory and rules",
-          "Audit blocking roots and J3763 worktree",
-          "Execute Chief ruling on safe worktree/scratch handling",
-          "Rerun read-only inventory to verify",
-          "Record ruling on thread/desk and finish job"
-        ]
+          "Inspect J4659/J4979/J4981 state and PR 951",
+          "Audit PR 951 roots.json, privacy, CI and post-J4987 drift",
+          "Review and merge PR 951 under delegated Chief authority",
+          "Run fresh read-only stdin inventory to verify post-J4987 state",
+          "Record ruling on HOS desk and OWB thread and finish J4981"
+        ],
+        "note": "Read J4981 PR 951 (d9f1d62c), J4984/J4985/J4987/J4988 history, and J4989 follow-up; confirmed PR 951 is open with green "
       }
     },
     {
