@@ -463430,9 +463430,14 @@
           "at": "2026-12-06T10:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T10:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
+      "remaining_action": "Re-verify Mini readiness for J4533",
       "kind": "review",
       "recheck_of": "J4533",
       "due": "2026-12-06T11:40:28+00:00",
@@ -463450,8 +463455,11 @@
         "of": 3,
         "at": "2026-12-06T10:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Re-verify .env, CDP 9460 HOS tab, PR #930",
+          "Record recheck on J4533",
+          "Finish and post Chief command"
+        ]
       }
     },
     {
