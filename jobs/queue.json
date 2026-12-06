@@ -463626,14 +463626,19 @@
           "at": "2026-12-06T11:45Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T11:45Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Evidence read: 398 blocking rows across ~90 stale roots, plus 4 unregistered consumers in HOS main and 4 in _desk/state/flow/hos008-j2241, so moving copies alone cannot pass. J3763_hos_wt registration unlocked and pruned (branch kept at e10499f2)."
         }
       ],
-      "remaining_action": "Read J4979 inventory evidence and rule on stale copies",
+      "remaining_action": "Write ruling while read-only inventory rerun runs (tmux J4981-inv)",
       "kind": "chief",
       "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction",
       "escalated_at": "2026-12-06T11:44Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-06T11:45Z",
         "by": "claudecode",
@@ -463642,7 +463647,8 @@
           "Write deployment ruling",
           "Apply safe moves and rerun inventory",
           "Record ruling and outcome"
-        ]
+        ],
+        "note": "Evidence read: 398 blocking rows across ~90 stale roots, plus 4 unregistered consumers in HOS main and 4 in _desk/state/"
       },
       "taskKeys": [
         "HOS:008"
