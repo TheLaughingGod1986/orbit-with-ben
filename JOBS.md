@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5009 | mini | claimed | gemini | 2026-12-06T18:26Z | review · `gemini-argon` · Retention autopsy (7d): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) |  |
 
 Recently finished:
 
+- J5009 done: Retention autopsy (7d): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) (done)
 - J5008 done: Verify condition for J5004 (Condition unmet: PR #1780 OPEN, 0 reviews; Claude out until 21:50Z, elected Chief Gemini = PR author. J5004 kept blocked, wait --recheck J5008, next check 2026-12-06T21:55Z)
 - J5007 done: First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) (Chief ruling (gemini, acting Chief): ACCEPTED completed read-only 6 h Studio check on "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s; commit 191419f3cb; HOS desk #7461772784, studio thread #7461772956; Chief note commit dfaaa2de03).
 
@@ -142,4 +142,3 @@ Carry forward
 - J5001 done: Publish J4999 via Claude Code after privacy review (4d25077aba) (Chief ACCEPT: full 24-line diff privacy-clean; exact head 4d25077aba checks green, owner/non-fork verified. HOS PR 957 merged d41de64c1b0589d0b95505138e61b0b965ac62a5. Parent J4999 checked against merged PR 956 and queue. Follow-up: close J4999; J4994 done; J4983 retains J4994 dependency, 2026-12-07T01:00:00Z hold, 01:00-06:00 window and file-only guards. J4659 remains held.)
 - J5000 cancelled: Verify condition for J4994 ()
 - J4999 done: Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards (Chief J5001 verified original deliverable and publication: PR 956 merged 971d2611; review record PR 957 merged d41de64c at exact head 4d25077aba, privacy clean and CI green. J4994 done. J4983 depends on J4994 with 7 Dec 01:00Z hold and file-only/night-window guards unchanged. J4659 remains held. Publication complete.)
-- J4998 cancelled: Verify condition for J4989 ()
