@@ -458504,13 +458504,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T01:17Z",
-      "eta": "2026-12-06T02:17Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T01:15Z",
-      "result": "",
+      "result": "Completed drop decision b234313900 at /Volumes/MiniWork/scratch/j4929-wt branch codex/j4929-hubble-final. Prior automatic approval review rejected public evidence publication and indirect publication; no retry or delegated publication attempted. All eight evidence hashes verified; J4423 already cancelled; no new spend.",
       "history": [
         {
           "at": "2026-12-06T01:15Z",
@@ -458551,6 +458551,11 @@
           "at": "2026-12-06T01:32Z",
           "by": "codex",
           "what": "step 3 of 3 done: Recovered existing completed take and local decision b234313900; all eight evidence hashes match. No new take or spend. J4423 already cancelled. Previous recorded automatic review refused public publication and indirect publication; no retry made."
+        },
+        {
+          "at": "2026-12-06T01:32Z",
+          "by": "codex",
+          "what": "blocked: Completed drop decision b234313900 at /Volumes/MiniWork/scratch/j4929-wt branch codex/j4929-hubble-final. Prior automatic approval review rejected public evidence publication and indirect publication; no retry or delegated publication attempted. All eight evidence hashes verified; J4423 already cancelled; no new spend."
         }
       ],
       "remaining_action": "Resolve publication restriction on the completed drop decision",
@@ -458570,7 +458575,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Completed drop decision b234313900 at /Volumes/MiniWork/scratch/j4929-wt branch codex/j4929-hubble-final. Prior automatic approval review rejected public evidence publication and indirect publication; no retry or delegated publication attempted. All eight evidence hashes verified; J4423 already cancelled; no new spend.",
+        "check_at": "2026-12-06T07:32:36+00:00"
+      }
     },
     {
       "id": "J4930",
