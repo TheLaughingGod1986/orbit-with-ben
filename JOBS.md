@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
-| J4955 | mini | open | – | – | for codex · review · `gpt-6-astra` · Field Order History rules review RqYjADxvJy8 7d |  |
+| J4955 | mini | claimed | codex | 2026-12-06T10:05Z | for codex · review · `gpt-6-astra` · Field Order History rules review RqYjADxvJy8 7d |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 
 Recently finished:

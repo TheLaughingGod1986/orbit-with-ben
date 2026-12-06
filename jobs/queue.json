@@ -461118,10 +461118,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-06T08:05Z",
+      "eta": "2026-12-06T10:05Z",
       "created_by": "codex",
       "created_at": "2026-12-06T06:40Z",
       "result": "",
@@ -461255,6 +461255,11 @@
           "at": "2026-12-06T08:04Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra: Chief review already accepted and PR340 merged. Route only completion bookkeeping to acting Chief; ordinary review pool still maps to unavailable Claude and prevented exact-id claim."
+        },
+        {
+          "at": "2026-12-06T08:05Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "PR #340 amended (head a809e4f87c), CI green, thread posted (#7453979855); parking for Chief review and merge",
@@ -461274,7 +461279,15 @@
       ],
       "for": "codex",
       "model": "gpt-6-astra",
-      "urgent": 5
+      "urgent": 5,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T08:05Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4956",
