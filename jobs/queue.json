@@ -463611,13 +463611,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T11:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T10:43Z",
-      "result": "Waiting for: NAS bulk-move window opens 01:00 UTC (AGENTS.md); J4981 ruling sweep may only move files 01:00-06:00",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T10:43Z",
@@ -463658,34 +463658,20 @@
           "at": "2026-12-06T11:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T12:15:00Z"
+        },
+        {
+          "at": "2026-12-06T12:16Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-06T12:15:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Write ruling while read-only inventory rerun runs (tmux J4981-inv)",
       "kind": "chief",
       "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction",
       "escalated_at": "2026-12-06T11:44Z",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-06T11:45Z",
-        "by": "claudecode",
-        "plan": [
-          "Read inventory evidence",
-          "Write deployment ruling",
-          "Apply safe moves and rerun inventory",
-          "Record ruling and outcome"
-        ],
-        "note": "Evidence read: 398 blocking rows across ~90 stale roots, plus 4 unregistered consumers in HOS main and 4 in _desk/state/"
-      },
       "taskKeys": [
         "HOS:008"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Mistaken hold (meant for sweep job J4983): J4981 is mid-run. Ruling written and PR pending; reopen for the Chief to finish: merge ruling PR, queue registry job, record outcome",
-        "check_at": "2026-12-06T12:15:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4982",
