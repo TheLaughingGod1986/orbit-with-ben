@@ -464777,13 +464777,18 @@
           "at": "2026-12-06T13:40Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-06T13:40Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: No open/claimed/held job but J4994 references J2598/runner.py; no open HOS PR touches it, roots.json, the J4682 test or REGISTRY; no running process; REGISTRY already has no 9f9ed98a entry"
         }
       ],
-      "remaining_action": "Re-checking jobs and PRs that touch J2598/runner.py and the J4981 roots",
+      "remaining_action": "Removing J2598/runner.py and writing RETIRED.md",
       "kind": "assembly",
       "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
         "at": "2026-12-06T13:40Z",
         "by": "claudecode",
@@ -464794,7 +464799,8 @@
           "Roots guards",
           "Run checks",
           "PR + review"
-        ]
+        ],
+        "note": "No open/claimed/held job but J4994 references J2598/runner.py; no open HOS PR touches it, roots.json, the J4682 test or "
       },
       "taskKeys": [
         "HOS:008"
