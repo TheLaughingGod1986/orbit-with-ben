@@ -458351,9 +458351,14 @@
           "at": "2026-12-06T00:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T00:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 5 Dec 13:00 UTC, then resolve draft PR490.",
+      "remaining_action": "Re-check J2040 condition",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-06T01:51:17+00:00",
@@ -458369,10 +458374,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-06T00:53Z",
+        "at": "2026-12-06T00:54Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J2040 history",
+          "Check hashes, PR490, threads",
+          "Record wait and finish"
+        ]
       }
     }
   ],
