@@ -460136,13 +460136,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T05:14Z",
-      "eta": "2026-12-06T05:44Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T05:04Z",
-      "result": "",
+      "result": "Chief review: merged PR #1768 at 29c15b56f01d41a3b0ae3285c38df0fcd66743d0 from reviewed head 0ec24efa12; all nine files and gate log checked. CI excludes jobs-only records. FIX retained, no Short PASS or title-only rebuild. J4944 reviews replacement after completed J4936; J4945 audits older cards, already claimed. J4931 stays held with existing retry. Parent J4943 publication deliverable now verified on main.",
       "history": [
         {
           "at": "2026-12-06T05:04Z",
@@ -460183,6 +460183,11 @@
           "at": "2026-12-06T05:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T05:15Z",
+          "by": "codex",
+          "what": "done: Chief review: merged PR #1768 at 29c15b56f01d41a3b0ae3285c38df0fcd66743d0 from reviewed head 0ec24efa12; all nine files and gate log checked. CI excludes jobs-only records. FIX retained, no Short PASS or title-only rebuild. J4944 reviews replacement after completed J4936; J4945 audits older cards, already claimed. J4931 stays held with existing retry. Parent J4943 publication deliverable now verified on main."
         }
       ],
       "remaining_action": "Park merge of PR #1768 for Chief",
@@ -460208,7 +460213,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1768"
     }
   ],
   "focus": [

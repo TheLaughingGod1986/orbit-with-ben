@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4581, J4943, J4946.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J4581, J4943.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4943 | any | blocked | codex | – | 034 edit · chief · OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title) |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4945 | mini | claimed | macbook-2 | 2026-12-06T07:03Z | 034 edit · review · OWB 034 Shorts 1-3: audit burned parent-title cards before next air |  |
-| J4946 | mini | claimed | codex | 2026-12-06T05:44Z | for codex · assembly · Publish J4943 via Claude Code after privacy review (0ec24efa12) |  |
 
 Recently finished:
 
+- J4946 done: Publish J4943 via Claude Code after privacy review (0ec24efa12) (Chief review: merged PR #1768 at 29c15b56f01d41a3b0ae3285c38df0fcd66743d0 from reviewed head 0ec24efa12; all nine files and gate log checked. CI excludes jobs-only records. FIX retained, no Short PASS or title-only rebuild. J4944 reviews replacement after completed J4936; J4945 audits older cards, already claimed. J4931 stays held with existing retry. Parent J4943 publication deliverable now verified on main.)
 - J4942 cancelled: OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS (parked for Chief: QA verdict FIX on 034 Short 4 v01 sha baae5a93: title card 9.50-13.50 s says 'Why Pluto's Frozen Heart Has Zero Craters' but live long jaAIgi5WuSM is 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'. 7/7 gates rc=0, frames/loop/captions/'Charon,' clean; 2 CC BY credits for description. Review PR #1767; ruling queued as J4943. £0, no upload.)
 - J4941 done: Verify condition for J4533 (J4533 hold still MET (04:36Z, third check): Mini has HOS 07_Content-Ops/.env; CDP 9460 up on HOS Studio tab f_-BsKZf8X0 (oEmbed author History of Science); HOS PR #930 OPEN, checks green; live reads not yet done. wait --type input --recheck J4941 recorded (check_at 6 Dec 10:40Z). Release is Chief-only; Chief pins to the Mini with: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J4941: Mini ready for HOS live reads, then merge HOS PR #930' --git)
 - J4940 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 22:00Z, PR 323/325, thread, status.json all checked 04:05Z). J4834 kept blocked; wait recorded, recheck 08:30Z 6 Dec.)
@@ -121,4 +121,3 @@ Recently finished:
 - J4935 done: Verify condition for J4903 (J4903 condition unmet: 8be5cc3a35 still local only (no origin branch, no PR, no Chief publication approval). v03 rejected on J4906 and superseded by J4929 drop decision; J4423 cancelled. J4903 kept blocked, wait recorded (recheck 2026-12-06T08:00Z); Chief to approve evidence publication or close J4903 as superseded.)
 - J4934 done: WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) (done)
 - J4933 done: WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c (Acting Chief codex: KEEP S044 and S053 on exact v02c 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b, based on independent Gemini QA; accept S053 archival softness. NAS hash reverified; all ten evidence images and metrics inspected. WW2 PR 339 merged at 5d62773; ruling comment 7449872169. Follow-up: J4734 checks all other rows and measured audio by 9 Dec; Ben phone watch staged via J4934 covers sound/motion. No whole-film PASS, upload, schedule or spend.)
-- J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
