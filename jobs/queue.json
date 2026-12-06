@@ -459014,16 +459014,21 @@
           "at": "2026-12-06T02:12Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Inspected all 75+74 6fps stills, 40 native 24fps join frames, full-res 1920x1080 frames, and raw NAS prints; verified provenance, holds (10.458s/10.292s), gaps (>=78.29s), captions, and zero flash/jump joins. Worker recommendation: KEEP S044, KEEP S053."
+        },
+        {
+          "at": "2026-12-06T02:13Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Opened ww2 PR #339 (07_Edit/QA_REVIEW_J4933_v02c.md): S044 KEEP, S053 KEEP on exact NAS master 6bf23d74d6d4; parking for Chief."
         }
       ],
-      "remaining_action": "Opening clean ww2 PR with QA_REVIEW_J4933_v02c.md, parking J4933 for Chief, and posting studio report",
+      "remaining_action": "Parking J4933 for Chief ruling and PR #339 merge",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-06T02:12Z",
+        "at": "2026-12-06T02:13Z",
         "by": "gemini",
         "plan": [
           "Locate NAS master & verify sha256",
@@ -459031,7 +459036,7 @@
           "Verify provenance, holds, captions & inspect stills",
           "Commit QA PR, park for Chief & report"
         ],
-        "note": "Inspected all 75+74 6fps stills, 40 native 24fps join frames, full-res 1920x1080 frames, and raw NAS prints; verified pr"
+        "note": "Opened ww2 PR #339 (07_Edit/QA_REVIEW_J4933_v02c.md): S044 KEEP, S053 KEEP on exact NAS master 6bf23d74d6d4; parking for"
       },
       "taskKeys": [
         "WW2:011"
