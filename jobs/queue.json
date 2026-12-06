@@ -465157,15 +465157,20 @@
           "at": "2026-12-06T13:51Z",
           "by": "codex",
           "what": "step 1 of 3 done: Exact head 21f28861 reviewed: retired bytes and evidence preservation verified; only test hash changes in registry; root hashes, clean pushed worktrees, queue and open PR 947 confirmed."
+        },
+        {
+          "at": "2026-12-06T13:51Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 40 real-ledger tests OK, zero skips, live_sources_unchanged true; check_all ALL CHECKS PASS; GitHub checks green. Initial sandbox ps restriction resolved by permitted process inspection."
         }
       ],
-      "remaining_action": "Recording check results and the cleanup handoff",
+      "remaining_action": "Merging the reviewed safeguards and updating the overnight cleanup dependency",
       "due": "2026-12-07T00:30:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-06T13:51Z",
         "by": "codex",
@@ -465174,7 +465179,7 @@
           "Run required checks",
           "Record ruling and dependency handoff"
         ],
-        "note": "Exact head 21f28861 reviewed: retired bytes and evidence preservation verified; only test hash changes in registry; root"
+        "note": "40 real-ledger tests OK, zero skips, live_sources_unchanged true; check_all ALL CHECKS PASS; GitHub checks green. Initia"
       },
       "taskKeys": [
         "HOS:008"
