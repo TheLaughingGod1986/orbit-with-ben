@@ -461116,23 +461116,29 @@
           "at": "2026-12-06T06:55Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-06T06:57Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified CDP 9224 holds HOS UCXp7HkBIl1LgaznXuZHJyRg (untouched); CDP 9222 tab 032A2F1F622DB9EC21AB5F61AB18B738 holds Field Order History UCu94mInMFosxu3W0H6jlI6Q"
         }
       ],
-      "remaining_action": "Inspecting Field Order History Studio CDP tab and verifying channel identity",
+      "remaining_action": "Navigating existing CDP 9222 Studio tab to Field Order History Analytics Overview (Lifetime) to read subscribers and watch hours",
       "due": "2026-12-06T06:40:44Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T06:55Z",
+        "at": "2026-12-06T06:57Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP Studio tab and verify channel",
           "Read Lifetime subscribers and watch hours",
           "Import dated read and commit from clean worktree",
           "Report on studio thread and close job"
-        ]
+        ],
+        "note": "Verified CDP 9224 holds HOS UCXp7HkBIl1LgaznXuZHJyRg (untouched); CDP 9222 tab 032A2F1F622DB9EC21AB5F61AB18B738 holds Fi"
       }
     },
     {
