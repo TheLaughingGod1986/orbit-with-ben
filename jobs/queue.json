@@ -464964,7 +464964,7 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -465011,6 +465011,11 @@
           "at": "2026-12-06T14:00Z",
           "by": "codex",
           "what": "rerouted to codex: Publication finished; elected Chief takes only its review closure. J5002 owns corrections; no repush or merge authorized."
+        },
+        {
+          "at": "2026-12-06T14:00Z",
+          "by": "codex",
+          "what": "cancelled: Chief review resolved: publication already succeeded at PR 1779 head 67420e565935164144cc79dbe502060271f403b6; retire this publication handoff without another push. Merge ruling FIX: stale PATTERNS entry contradicts repaired report and settled J0777 decision. J5002 now owns narrow correction and independent Gemini review. J4992/J4993 remain held until J5002 plus exact-head Chief decision, verification 7 Dec 14:00Z. No merge or production approval. Publication jobs cannot be claimed by codex, so this superseded handoff is cancelled rather than falsely marked completed by its publisher."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR 1779",
