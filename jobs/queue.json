@@ -464587,20 +464587,36 @@
           "at": "2026-12-06T13:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:22Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify thumbnail test states and complete the missing audit evidence",
+      "remaining_action": "Checking the thumbnail audit evidence before correcting the report",
       "due": "2026-12-07T14:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence in the History of Science thumbnail audit",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T13:22Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check audit inputs",
+          "Repair inventory and Shorts evidence",
+          "Verify competitors and Studio tests",
+          "Validate and return revised report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:001",
+        "HOS:002",
+        "HOS:007",
+        "HOS:008",
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
