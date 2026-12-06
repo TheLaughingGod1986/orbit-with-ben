@@ -467419,10 +467419,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-06T21:21Z",
+      "eta": "2026-12-06T22:21Z",
       "created_by": "refill",
       "created_at": "2026-12-06T21:02Z",
       "result": "",
@@ -467471,6 +467471,11 @@
           "at": "2026-12-06T21:21Z",
           "by": "gemini",
           "what": "rerouted to gemini on gemini-argon: Elected acting-Chief review completed; assign queue closeout only to gemini."
+        },
+        {
+          "at": "2026-12-06T21:21Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for the Chief to review PR #1784",
@@ -467490,7 +467495,15 @@
         "OWB:033"
       ],
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T21:21Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5023",
