@@ -400293,16 +400293,21 @@
           "at": "2026-12-06T18:19Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4297; confirmed jaAIgi5WuSM returns HTTP 200 public oEmbed and 7WOH8YGkPgU is recorded in UPLOADS.json."
+        },
+        {
+          "at": "2026-12-06T18:20Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: API verified: 7WOH8YGkPgU is private scheduled 2026-12-16T18:00:00Z (PT11M42S, master_v05 701.875s -> final 20s 11:21.88-11:41.88); jaAIgi5WuSM is public."
         }
       ],
-      "remaining_action": "Verify 064 master_v05 runtime, 034 public status, and existing Studio CDP scripts",
+      "remaining_action": "Inspect 7WOH8YGkPgU in Studio CDP 9223 and set Subscribe + OWB 034 (jaAIgi5WuSM) end screen",
       "due": "2026-12-16T18:30:00Z",
       "kind": "studio",
       "plain": "Link OWB 064's end screen to the public Pluto film (jaAIgi5WuSM) after upload",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-06T18:19Z",
+        "at": "2026-12-06T18:20Z",
         "by": "gemini",
         "plan": [
           "Verify 064 master duration and live state",
@@ -400310,7 +400315,7 @@
           "Reload and verify end screen and T045",
           "Record evidence, update status, and close J4297"
         ],
-        "note": "Claimed J4297; confirmed jaAIgi5WuSM returns HTTP 200 public oEmbed and 7WOH8YGkPgU is recorded in UPLOADS.json."
+        "note": "API verified: 7WOH8YGkPgU is private scheduled 2026-12-16T18:00:00Z (PT11M42S, master_v05 701.875s -> final 20s 11:21.88"
       },
       "taskKeys": [
         "OWB:064"
