@@ -463834,18 +463834,32 @@
           "at": "2026-12-06T11:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T11:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading J4981 ruling and J4682 registry"
         }
       ],
-      "remaining_action": "J4981: register current HOS Flow consumers in the J4682 reader registry (producer, PR only)",
+      "remaining_action": "Read J4682 registry rules and the 8 consumer scripts",
       "plain": "Add today's HOS Flow scripts to the safety check's list, for independent review",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-06T11:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read registry rules and consumers",
+          "Classify each consumer",
+          "Write registry entries and tests",
+          "Run checks and open PR",
+          "Report"
+        ],
+        "note": "Claimed; reading J4981 ruling and J4682 registry"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4985",
