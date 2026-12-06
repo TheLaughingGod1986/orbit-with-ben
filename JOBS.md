@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4994 | mini | blocked | claudecode | – | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
 | J4996 | mini | open | – | – | for claudecode · assembly · Publish J4993 via Claude Code after privacy review (67420e5659) |  |
 | J4999 | mini | open | – | – | HOS:008 picture · for codex · review · Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards | J4994 |
+| J5000 | mini | open | – | – | review · Verify condition for J4994 |  |
 
 Recently finished:
 

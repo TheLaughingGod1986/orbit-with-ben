@@ -1,5 +1,5 @@
 {
-  "next_id": 5000,
+  "next_id": 5001,
   "jobs": [
     {
       "id": "J0001",
@@ -464807,6 +464807,11 @@
           "at": "2026-12-06T13:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T16:00:00Z"
+        },
+        {
+          "at": "2026-12-06T13:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J5000"
         }
       ],
       "remaining_action": "Waiting for independent review J4999 (codex) and elected-Chief merge of HOS PR 956",
@@ -464833,7 +464838,8 @@
       "hold": {
         "type": "dependency",
         "condition": "HOS PR 956 (J2598 runner retirement + J4981 file-only move guards) reviewed by a non-producer (J4999, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4994 and links/amends J4983 (hold 2026-12-07T01:00:00Z unchanged)",
-        "check_at": "2026-12-06T16:00:00Z"
+        "check_at": "2026-12-06T14:47:10+00:00",
+        "recheck_task": "J5000"
       }
     },
     {
@@ -465119,6 +465125,37 @@
       "for": "codex",
       "kind": "review",
       "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it"
+    },
+    {
+      "id": "J5000",
+      "title": "Verify condition for J4994",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4994: HOS PR 956 (J2598 runner retirement + J4981 file-only move guards) reviewed by a non-producer (J4999, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4994 and links/amends J4983 (hold 2026-12-07T01:00:00Z unchanged). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4994 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T13:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T13:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for independent review J4999 (codex) and elected-Chief merge of HOS PR 956",
+      "kind": "review",
+      "recheck_of": "J4994",
+      "due": "2026-12-06T14:47:10+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
