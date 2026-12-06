@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4951 | mini | open | – | – | 011 picture · image · HOS 011: Replace the rejected watch start frame with one free still | J4950 |
 | J4952 | mini | open (after J4951) | – | – | 011 picture · for claudecode · review · HOS 011: Independently review the replacement watch start frame | J4950 |
 | J4953 | mini | claimed | claudecode | 2026-12-06T08:40Z | review · Verify condition for J4639 |  |
+| J4954 | mini | open | – | – | studio · Field Order History analytics read RqYjADxvJy8 7d |  |
 
 Recently finished:
 
