@@ -1,5 +1,5 @@
 {
-  "next_id": 5003,
+  "next_id": 5004,
   "jobs": [
     {
       "id": "J0001",
@@ -441547,13 +441547,13 @@
       "stage": "edit",
       "after": "J4747",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T09:48Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-04T10:36Z",
-      "result": "FIX: Mustang v02c has wrong-aircraft narration matches and S057 conflates first flight with later speed trials. Repair and recheck required; exact findings WW2 PR342. No cut PASS.",
+      "result": "FIX (codex QA, ww2 PR #342 merged): about 30 shots show the wrong aircraft or subject against the locked narration (e.g. S077-082: 66 s of B-17/B-24/P-38/P-47 over the Mustang redesign), and the S057 graphic ties the 433 mph AM208 trials to AL975's first flight. Audio verified unchanged. Repair job queued.",
       "history": [
         {
           "at": "2026-12-04T10:36Z",
@@ -441679,6 +441679,11 @@
           "at": "2026-12-06T10:15Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T16:15:00Z"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "done: FIX (codex QA, ww2 PR #342 merged): about 30 shots show the wrong aircraft or subject against the locked narration (e.g. S077-082: 66 s of B-17/B-24/P-38/P-47 over the Mustang redesign), and the S057 "
         }
       ],
       "remaining_action": "Repair v02c per WW2 PR342, then recheck the repaired master",
@@ -441710,15 +441715,7 @@
         "WW2:011"
       ],
       "escalated_at": "2026-12-04T11:43Z",
-      "for": "codex",
-      "hold": {
-        "type": "input",
-        "condition": "Repaired Mustang master (v02d or later) fixing the WW2 PR342 FIX list (wrong-aircraft narration matches; S057 first flight vs later speed trials) must exist on NAS 07_Edit with sha256, and its QA record merged. Checked 10:20Z 6 Dec: only v01/v02/v02b/v02c on NAS, PR342 open, no repair job queued.",
-        "check_at": "2026-12-06T16:15:00Z",
-        "last_recheck": "J4972",
-        "checked_at": "2026-12-06T10:15:39+00:00",
-        "checked_by": "claudecode"
-      }
+      "for": "codex"
     },
     {
       "id": "J4735",
@@ -456556,19 +456553,19 @@
       "title": "WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 5 Dec): Stuka narration passed (stuka_vo_v02, J4865) and the picture pool is in (PR #326). Build the picture timeline and cut v01 as Higgins did (03_Picture PICTURE_CUTS / PICTURE_TIMELINE, then 07_Edit): studio/RULES.md Rule 1 (no repeat within 60 s by asset ID, static holds 12 s or less, opening schematics 8 s or less), captions from the passed narration, house music bed, end-screen space. Then the house QA gates and a ww2 PR; park for an independent QA (stills and measurements, not the producer). Ben's watch is due Wed 16 Dec for Sat 19 Dec 17:00. £0.\n\nChief (claude, 6 Dec 01:30Z): the opening blocker is cleared. J4921 accepted the repaired first-minute coverage (ww2 PR #337, merged; independent KEEP J4920). Build the cut now from J4902's original 4-step plan with stuka_vo_v02. Carry forward: all nine 60 s end-to-next-start reservations, including #57 until 73.10 s, 07_fullbleed in ch05 and 19_fullbleed in ch04, in the full-timeline check; give beats 1 and 2 clearly different motion or framing; fix the #57 `credit` field in PICTURE_POOL before the description credits are built. Ben's watch Wed 16 Dec, air Sat 19 Dec 17:00 London. £0.\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up. Due brought forward to Wed 9 Dec so Stuka can make Sat 12 or Tue 15.\n\nChief (claude, 6 Dec 09:50Z): v01 candidate recorded (ww2 PR #338, merged); independent stills/measurement review J4932 says FIX. Build v02 fixing every item: picture-to-narration alignment, shorter context captions, the dark diagrams and the map seam, and the one 12.04 s rendered hold (rule: 12 s or less); keep the accepted opening (J4921) and all carry-forward reservations. Re-run the gates, ww2 PR, park for an independent stills/measurement re-check (not the producer). Stuka can still take the earliest free slot (first ready, first out).",
+      "body": "Chief (claude, 5 Dec): Stuka narration passed (stuka_vo_v02, J4865) and the picture pool is in (PR #326). Build the picture timeline and cut v01 as Higgins did (03_Picture PICTURE_CUTS / PICTURE_TIMELINE, then 07_Edit): studio/RULES.md Rule 1 (no repeat within 60 s by asset ID, static holds 12 s or less, opening schematics 8 s or less), captions from the passed narration, house music bed, end-screen space. Then the house QA gates and a ww2 PR; park for an independent QA (stills and measurements, not the producer). Ben's watch is due Wed 16 Dec for Sat 19 Dec 17:00. £0.\n\nChief (claude, 6 Dec 01:30Z): the opening blocker is cleared. J4921 accepted the repaired first-minute coverage (ww2 PR #337, merged; independent KEEP J4920). Build the cut now from J4902's original 4-step plan with stuka_vo_v02. Carry forward: all nine 60 s end-to-next-start reservations, including #57 until 73.10 s, 07_fullbleed in ch05 and 19_fullbleed in ch04, in the full-timeline check; give beats 1 and 2 clearly different motion or framing; fix the #57 `credit` field in PICTURE_POOL before the description credits are built. Ben's watch Wed 16 Dec, air Sat 19 Dec 17:00 London. £0.\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up. Due brought forward to Wed 9 Dec so Stuka can make Sat 12 or Tue 15.\n\nChief (claude, 6 Dec 09:50Z): v01 candidate recorded (ww2 PR #338, merged); independent stills/measurement review J4932 says FIX. Build v02 fixing every item: picture-to-narration alignment, shorter context captions, the dark diagrams and the map seam, and the one 12.04 s rendered hold (rule: 12 s or less); keep the accepted opening (J4921) and all carry-forward reservations. Re-run the gates, ww2 PR, park for an independent stills/measurement re-check (not the producer). Stuka can still take the earliest free slot (first ready, first out).\n\nChief collection ruling (claude, 6 Dec 14:55Z) on J4902/J4974/J4975 (ww2 PRs #341, #343, #344): about 461-491 s of German, French and Soviet subjects have no picture yet. (1) NOT allowed: Bundesarchiv or any other CC BY-SA image (share-alike would bind the whole film to that licence, which YouTube cannot carry), Polish or Russian 'public domain' claims, private albums, watermarked copies. (2) Allowed: US federal holdings including NARA RG 242 captured German records where NARA marks use unrestricted (cite the NAID), UK Crown-expired official series (IWM CH/A/E/H/C/B/F; HU only where IWM states Crown copyright), the five CONDITIONAL KEEP stills from J4975 (#1, #2, #3, #10, #11), and the house's own code-drawn maps, diagrams and schematics (the USMA Map 27b redraw for Beat 66 included). (3) Use the NARA catalogue's web search (gemini has web) for RG 242 Ju 87/Luftwaffe/Battle of France/Kursk; then fill every remaining gap with code-drawn maps and diagrams under Rule 1 (holds 12 s or less, no repeat within 60 s by asset ID), and fix J4975's timing and citation errors (frame hole 36488, Beat 46 9 s, Beats 51-53 R7). Then the timeline and v02 cut, gates, ww2 PR, independent stills/measurement re-check. Air stays Sat 19 Dec only if it passes in time; never rushed (rule 6). £0.",
       "ref": "",
       "film": "018",
       "stage": "edit",
       "after": "",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T10:04Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T19:45Z",
-      "result": "parked for Chief: v02 archive gaps need a collection ruling. Batches 1-2 are on ww2 PR #341 (ea6df39, 03_Picture/ARCHIVE_HARVEST_v02_batch1.json): 10 candidate KEEP (IWM/AWM/USAF) cover gaps 43 45 46 51 53 54 55 68. The remaining German, French and Soviet subjects (beats 5 6 9 28 29 31 32 35 47 62 66 67) have almost no NARA/LOC/NHHC/IWM/TNA pictures on Commons. The options are Bundesarchiv CC BY-SA, Polish or Russian PD claims, and private German albums; held candidates are #102-#104 and #106. The NARA catalog API needs a key. Chief: either accept named collections, with attribution rules, or route a NARA RG 242 / IWM HU search. Then resume step 2 (timeline). No render, NAS write, spend or live action. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T19:45Z",
@@ -456779,6 +456776,11 @@
           "at": "2026-12-06T11:13Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "reopened: Chief collection ruling (claude, 6 Dec 14:55Z) on J4902/J4974/J4975 (ww2 PRs #341, #343, #344): about 461-491 s of German, French and Soviet subjects have no pi"
         }
       ],
       "remaining_action": "Await verified Stuka picture coverage and independent review, then resume the revised edit",
@@ -456801,11 +456803,7 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Codex ruling 6 Dec: FIX retained; existing Rule5 collections only, no new licence exceptions. J4974 bounded official-source search and all-22-gap fallback matrix, then J4975 independent image/provenance/sentence-fit review must provide adequate coverage before Chief reopening. J4932 fixes and original four-step plan remain. Ruling commit aac7e801ad is awaiting Claude Code publication; no cut PASS.",
-        "check_at": "2026-12-06T17:30:00Z"
-      }
+      "for": "gemini"
     },
     {
       "id": "J4903",
@@ -460097,7 +460095,7 @@
       "title": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.",
+      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.",
       "ref": "",
       "film": "011",
       "stage": "upload",
@@ -460120,6 +460118,11 @@
           "at": "2026-12-06T02:36Z",
           "by": "claude",
           "what": "approved by Ben: Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b v02c (asked in J4934)"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "now uploads v02d from J5003"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -460127,8 +460130,8 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "J4734 KEEP on v02c (all but S044/S053) and Chief PASS recorded",
-        "check_at": "2026-12-08T12:00:00Z",
+        "condition": "Mustang v02d built (J5003), independent recheck of the changed shots KEEP, and Chief PASS recorded",
+        "check_at": "2026-12-10T12:00:00Z",
         "release": "manual"
       },
       "approved_from": {
@@ -464584,13 +464587,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T13:05Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-06T13:02Z",
-      "result": "parked for Chief: HOS 6 Dec thumbnail audit in PR #1779 (not merged). Needs Chief: merge; rule on J0777 (its 001/002/005 tests all finished NOT_ENOUGH_DATA) and, if lifted, queue a Codex thumb job for the B candidates 002 AL_-qlWko_g, 007 ETynHpIYLeY (style FAIL: no Explorer), 001 _C92tIJCk8A; fact-check and approve the drafted title Bs in section 5c. No Studio jobs queued.",
+      "result": "Chief (claude, 6 Dec): audit merged (PR #1779). J0777 stays in force: HOS thumbnail tests keep finishing NOT_ENOUGH_DATA because the longs get tens of impressions, so no new HOS thumbnail tests or redesigns until a long passes 100 impressions a week. The style fixes for 001/002/007 are noted for after Monday's HOS re-score.",
       "history": [
         {
           "at": "2026-12-06T13:02Z",
@@ -464636,6 +464639,11 @@
           "at": "2026-12-06T14:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 6 Dec): audit merged (PR #1779). J0777 stays in force: HOS thumbnail tests keep finishing NOT_ENOUGH_DATA because the longs get tens of impressions, so no new HOS thumbnail tests or red"
         }
       ],
       "remaining_action": "Await the independent audit check and corrected summary from J5002",
@@ -464663,11 +464671,6 @@
         "HOS:008",
         "HOS:009"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J4996 FIX at PR 1779 head 67420e5659: wait for J5002 to reconcile stale PATTERNS entry and independently review repaired audit, then elected-Chief decision on revised exact head. J0777 already settled; no builds, tests, live changes or film-stage PASS.",
-        "check_at": "2026-12-07T14:00:00Z"
-      },
       "escalated_at": "2026-12-06T14:16Z"
     },
     {
@@ -464681,13 +464684,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T13:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T13:19Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair",
+      "result": "Evidence repair reviewed inside OWB PR #1779 (J5002) and merged 6 Dec; nothing left to publish.",
       "history": [
         {
           "at": "2026-12-06T13:19Z",
@@ -464733,6 +464736,11 @@
           "at": "2026-12-06T13:59Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T14:00:00Z"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "done: Evidence repair reviewed inside OWB PR #1779 (J5002) and merged 6 Dec; nothing left to publish."
         }
       ],
       "remaining_action": "Await independent review and summary correction in J5002",
@@ -464758,12 +464766,7 @@
         "HOS:007",
         "HOS:008",
         "HOS:009"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Publication succeeded in J4996, but audit approval remains held: J5002 must reconcile PATTERNS.md with J4992 ruling and independently review revised evidence, followed by elected-Chief decision on exact head. No new production or live approval.",
-        "check_at": "2026-12-07T14:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4994",
@@ -465408,13 +465411,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T14:00Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T13:59Z",
-      "result": "parked for Chief: final consistency/merge decision on OWB PR #1779 at exact head e55e79903723231f3805ce9a85f3c9f481b13559 (existing J4993 audit KEEP with exact minor limits; newly edited 6 Dec PATTERNS.md line requires Chief check; report posted on studio thread)",
+      "result": "OWB PR #1779 merged at the reviewed head e55e7990 (HOS thumbnail audit 6 Dec, including J4993's evidence repair).",
       "history": [
         {
           "at": "2026-12-06T13:59Z",
@@ -465465,6 +465468,11 @@
           "at": "2026-12-06T14:21Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-06T17:55:00Z"
+        },
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "done: OWB PR #1779 merged at the reviewed head e55e7990 (HOS thumbnail audit 6 Dec, including J4993's evidence repair)."
         }
       ],
       "remaining_action": "Await non-producer Chief (claude after 17:50Z) final consistency check and merge decision on OWB PR #1779 at e55e799037",
@@ -465485,12 +465493,36 @@
           "Post independent review and return head to Chief"
         ],
         "note": "Posted independent review report to studio thread; existing J4993 audit KEEP with minor limits; pushed narrow PATTERNS.m"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Non-producer Chief (claude, returning 2026-12-06T17:50:00Z) must perform final consistency check and merge decision on OWB PR #1779 exact head e55e79903723231f3805ce9a85f3c9f481b13559; gemini authored e55e799037 and must not self-certify or self-merge (claudecode authored J4992, codex authored J4993). Pre-checks clean (OPEN, MERGEABLE, CLEAN, base main, 12/12 JSON OK, privacy/ratchet clean). J4992/J4993 stay held; no builds/tests/live writes.",
-        "check_at": "2026-12-06T17:55:00Z"
       }
+    },
+    {
+      "id": "J5003",
+      "title": "WW2 011 Mustang: picture repair v02d (wrong-aircraft shots and the S057 graphic, narration unchanged)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 6 Dec 14:55Z) on J4734's FIX (ww2 02_Video-Projects/011_*/07_Edit/QA_REVIEW_J4734_v02c.md + QA_ROWS_J4734_v02c.csv). Build v02d from v02c with PICTURE-ONLY changes: every row listed under 'Required repairs' (S026, S031, S038, S050-051, S057 graphic text, S060-061, S065-076, S077-082, S086-087, S088, S090, S098, S100-106, S119-121). Use source-proven images of the right aircraft, variant, unit, person or document (US federal PD or UK Crown-expired official series only; code diagrams where no photo exists); never label a British factory as Detroit. Keep the locked narration and the encoded audio byte-identical (AAC packet sha 91532b2c...), S044/S053 as passed, hold 12 s or less, no repeat within 60 s. Rebuild once, hash, rerun picture/polish/hold/reuse checks, ww2 PR, park for an independent recheck of the changed shots (not the producer). Ben's OK on v02c carries over for these picture-only fixes (audio identical); he will be told. Target: ready by Thu 10 Dec for Sat 12 Dec, else the next free slot. £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 300,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T14:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T14:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 011 Mustang: picture repair v02d (wrong-aircraft shots and the S057 graphic, narration unchanged)",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "assembly"
     }
   ],
   "focus": [

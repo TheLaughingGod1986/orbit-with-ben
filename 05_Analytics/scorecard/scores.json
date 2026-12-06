@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:45:33Z",
+  "updatedAt": "2026-12-06T14:45:32Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -155,7 +155,7 @@
       "film": "015",
       "title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day",
       "phrase": "higgins boat",
-      "air": "2026-12-08",
+      "air": "2026-12-05",
       "score": {
         "at": "2026-11-30",
         "searchMonthly": 21237,
@@ -1180,6 +1180,14 @@
           "bigChannel": true,
           "lane": "red",
           "basis": "50 space journey documentaries over 20 min in 6 days to 1 Dec (vidIQ caps at 50), 29 titled sleep/calm; Sufiyan Alam (1.3M) posted a Voyager journey 29 Nov. Busy scores 0, so 4/6 (fail). Goes to the Thursday 3 Dec score decision."
+        },
+        {
+          "at": "2026-12-06",
+          "daysBefore": 2,
+          "busyRealPerDay": 2.25,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "2-day check (Chief sweep 14:41): same searched name as the sleep film, read 5 Dec 14:45Z (24 h): 2.25 English longs a day from 1k+ channels, no 100k+. Hook check: 'calm journey' is the sleep genre's standard label (3 titles in 1.8 days); our hook 'From Venus to a Dying Star' is used by none. Title kept."
         }
       ]
     },
@@ -1219,6 +1227,15 @@
           "bigChannel": true,
           "lane": "red",
           "basis": "vidIQ 'betelgeuse supernova', last 7 days, medium and long: 11 English longs from 1k+ channels in 2.2 days (4-20 min) plus 13 over 20 min in 7 days. BRIGHT SIDE Series (393k) 'Betelgeuse Is Starting to Expand' (3 h) on 30 Nov. Hook check: 16 titles in 14 days use 'What happens when Betelgeuse explodes'; 0 use 'how long does Betelgeuse have left'."
+        },
+        {
+          "at": "2026-12-06",
+          "daysBefore": 7,
+          "busyRealPerDay": 3.6,
+          "bigChannel": true,
+          "bigChannelUntil": "2026-12-07",
+          "lane": "amber",
+          "basis": "7-day check (Chief sweep 14:41): vidIQ 'betelgeuse supernova' medium (8 English 1k+ in 2.6 days) + long (6 in 6.8 days) = about 3.6/day, amber. BRIGHT SIDE Series (393k) 3-hour film on 30 Nov leaves the window on 7 Dec, before 13 Dec; Sleep On Science 93.9k (6 Dec) is under 100k; Séries do Incrível 146k is Portuguese. Hook: 0 titles use 'how long ... left'. Keeps Sun 13 Dec."
         }
       ],
       "score_previous": {

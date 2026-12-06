@@ -80,7 +80,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
-| J4734 | mini | blocked | codex | – | WW2:011 edit · for codex · qa · WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b |  |
 | J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
@@ -97,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
-| J4902 | mini | blocked | claudecode | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
+| J4902 | mini | open | – | – | 018 edit · for gemini · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
@@ -107,12 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
-| J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
-| J5002 | mini | blocked | gemini | – | for gemini · review · J4996 FIX: reconcile HOS audit pattern log and independently check revised evidence |  |
+| J5003 | mini | open | – | – | 011 edit · assembly · WW2 011 Mustang: picture repair v02d (wrong-aircraft shots and the S057 graphic, narration unchanged) |  |
 
 Recently finished:
 
+- J5002 done: J4996 FIX: reconcile HOS audit pattern log and independently check revised evidence (OWB PR #1779 merged at the reviewed head e55e7990 (HOS thumbnail audit 6 Dec, including J4993's evidence repair).)
 - J5001 done: Publish J4999 via Claude Code after privacy review (4d25077aba) (Chief ACCEPT: full 24-line diff privacy-clean; exact head 4d25077aba checks green, owner/non-fork verified. HOS PR 957 merged d41de64c1b0589d0b95505138e61b0b965ac62a5. Parent J4999 checked against merged PR 956 and queue. Follow-up: close J4999; J4994 done; J4983 retains J4994 dependency, 2026-12-07T01:00:00Z hold, 01:00-06:00 window and file-only guards. J4659 remains held.)
 - J5000 cancelled: Verify condition for J4994 ()
 - J4999 done: Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards (Chief J5001 verified original deliverable and publication: PR 956 merged 971d2611; review record PR 957 merged d41de64c at exact head 4d25077aba, privacy clean and CI green. J4994 done. J4983 depends on J4994 with 7 Dec 01:00Z hold and file-only/night-window guards unchanged. J4659 remains held. Publication complete.)
@@ -121,5 +119,4 @@ Recently finished:
 - J4996 cancelled: Publish J4993 via Claude Code after privacy review (67420e5659) ()
 - J4995 done: Verify condition for J4517 (UNMET (2026-12-06T13:37Z): J4517 kept blocked and updated via wait --type input --recheck J4995 --check-at 2026-12-07T16:00:00Z. Four unmet gates verified: (1) 2026-12-05T00:00:00Z Quality cutoff expired (_mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; no post-cutoff fallback authorised without elected-Chief ruling); (2) runner_pass(J4546) fails on HOS main (unreviewed _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37); (3) HOS 013 held until Mon 7 Dec 15:30Z re-score >=4/6 (J4861/J4960); (4) live CDP 9222 Flow login/account/settings/price unverified (flow.google.com tab on landing page and unresponsive to Playwright connect_over_cdp and direct page WS Runtime.evaluate/Page.getFrameTree; J4948 06:01Z read not inferred). Recovery clean (reservation=none, records={}, no t4 media, 0 credits). Reports: OWB #7458336768, HOS desk #7458336807.)
 - J4994 done: J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 (J4999 independent Chief PASS: head 21f28861 reviewed; HOS PR 956 merged 971d2611. 40 real-ledger tests OK, zero skips, ledgers unchanged; check_all PASS. J4983 depends on J4994, file-only handoff appended, original date hold/window intact. J4659 remains held.)
-- J4991 done: Verify condition for J4929 (Condition UNMET at 2026-12-06T13:05Z. Verified OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is still OPEN and unmerged (MERGEABLE/CLEAN, Rules check SUCCESS, Studio core check SKIPPED, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are absent from main. J4423 is already cancelled and 031 status.json already notes the optional Hubble Short drop. Kept J4929 blocked via jobs.py wait --type input --recheck J4991 (next check 2026-12-06T19:00:00Z) and updated its remaining_action to await elected-Chief review/merge of PR #1772 and drop close. No spend, no take, no YouTube/Buffer changes.)
-- J4990 done: Verify condition for J4903 (done)
+- J4993 done: J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 (Evidence repair reviewed inside OWB PR #1779 (J5002) and merged 6 Dec; nothing left to publish.)
