@@ -463077,9 +463077,14 @@
           "at": "2026-12-06T10:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T10:58Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Stuka: independently check archive additions and coverage plan",
+      "remaining_action": "Reading Chief collection ruling, PR #341 ea6df39, PR #343 71b7731, and J4932 FIX review",
       "due": "2026-12-06T17:00:00Z",
       "kind": "review",
       "plain": "Checking the replacement Stuka pictures and remaining gaps",
@@ -463093,14 +463098,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T10:31Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-06T10:58Z",
+        "by": "gemini",
+        "plan": [
+          "Read ruling, PR341, PR343 and J4932",
+          "Inspect candidate stills and provenance",
+          "Audit 22-gap matrix, maps and arithmetic",
+          "Write WW2 review PR and notify Chief"
+        ]
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J4976",
