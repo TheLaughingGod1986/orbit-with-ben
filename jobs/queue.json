@@ -1,5 +1,5 @@
 {
-  "next_id": 5024,
+  "next_id": 5025,
   "jobs": [
     {
       "id": "J0001",
@@ -433406,6 +433406,11 @@
           "at": "2026-12-06T06:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T12:00:00Z"
+        },
+        {
+          "at": "2026-12-06T22:43Z",
+          "by": "relay",
+          "what": "condition verification queued: J5024"
         }
       ],
       "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
@@ -433433,10 +433438,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 06:42Z 6 Dec: J4951 (replacement P1:01a start frame) still open, J4952 independent review still open, no merged kind=references approval pinning the new manifest + four row IDs on HOS main (head c0328a0e = PR 942); J4659 accounting apply blocked; J4679 runner re-pin open. J4640 stays blocked.",
-        "check_at": "2026-12-06T12:00:00Z",
+        "check_at": "2026-12-06T23:43:39+00:00",
         "last_recheck": "J4953",
         "checked_at": "2026-12-06T06:40:34+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5024"
       }
     },
     {
@@ -467581,6 +467587,37 @@
         "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Spins on Its Side' before updating jaAIgi5WuSM's series line. Evidence 2026-12-06T21:05Z (J5022 api.json): oASsmqZfWU4 is private, publishAt 2026-12-09T18:00:00Z; calendar date alone never releases this hold.",
         "check_at": "2026-12-09T18:05:00Z"
       }
+    },
+    {
+      "id": "J5024",
+      "title": "Verify condition for J4639",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4639: Unmet at 06:42Z 6 Dec: J4951 (replacement P1:01a start frame) still open, J4952 independent review still open, no merged kind=references approval pinning the new manifest + four row IDs on HOS main (head c0328a0e = PR 942); J4659 accounting apply blocked; J4679 runner re-pin open. J4640 stays blocked.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T22:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T22:43Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await replacement review, merged reference approval, accounting settlement and runner re-pin",
+      "kind": "review",
+      "recheck_of": "J4639",
+      "due": "2026-12-05T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
