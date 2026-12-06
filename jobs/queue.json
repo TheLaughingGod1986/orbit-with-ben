@@ -459857,16 +459857,21 @@
           "at": "2026-12-06T04:46Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-06T04:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: 7/7 unmodified gates re-run on sha baae5a93 (unchanged before/after): all rc=0, 0 FAIL; WARNs = duration 25.77 s outside 16-19 band (warn only, RULES 189), R08 low-detail edge 0.0448<0.0462 (same as build)"
         }
       ],
-      "remaining_action": "Re-running the 7 gates on the exact v01 sha",
+      "remaining_action": "Frame sheets at 0.0 s, each cut and the loop seam",
       "due": "2026-12-07T12:00:00Z",
       "kind": "qa",
       "for": "claudecode",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-06T04:46Z",
+        "at": "2026-12-06T04:47Z",
         "by": "claudecode",
         "plan": [
           "Verify sha + rerun 7 gates",
@@ -459874,7 +459879,8 @@
           "Captions vs words.json",
           "Credits + live long title",
           "Records PR + park for Chief"
-        ]
+        ],
+        "note": "7/7 unmodified gates re-run on sha baae5a93 (unchanged before/after): all rc=0, 0 FAIL; WARNs = duration 25.77 s outside"
       },
       "taskKeys": [
         "OWB:034"
