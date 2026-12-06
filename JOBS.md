@@ -109,6 +109,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
+| J4990 | mini | open | – | – | review · Verify condition for J4903 |  |
+| J4991 | mini | open | – | – | review · Verify condition for J4929 |  |
 
 Recently finished:
 
