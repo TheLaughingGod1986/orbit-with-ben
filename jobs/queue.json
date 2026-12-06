@@ -465171,10 +465171,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-06T14:07Z",
+      "eta": "2026-12-06T16:07Z",
       "created_by": "claudecode",
       "created_at": "2026-12-06T13:46Z",
       "result": "",
@@ -465218,6 +465218,11 @@
           "at": "2026-12-06T14:07Z",
           "by": "codex",
           "what": "reopened: Chief J5001 review verified publication merged in HOS PR 957 d41de64c; original deliverable and dependency handoff checked. Release publication hold solely for closure."
+        },
+        {
+          "at": "2026-12-06T14:07Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the committed review record through Claude Code",
@@ -465227,7 +465232,15 @@
       "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it",
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T14:07Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5000",
