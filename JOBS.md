@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5010 | mini | claimed | macbook | 2026-12-06T20:12Z | review · Verify condition for J3065 |  |
 | J5011 | mini | claimed | macbook-2 | 2026-12-06T20:12Z | review · Verify condition for J3066 |  |
-| J5012 | mini | open | – | – | review · Verify condition for J4294 |  |
+| J5012 | mini | claimed | claudecode | 2026-12-06T20:16Z | review · Verify condition for J4294 |  |
 | J5013 | mini | claimed | gemini | 2026-12-06T20:13Z | review · Verify condition for J4297 |  |
 
 Recently finished:
