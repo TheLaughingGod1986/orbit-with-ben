@@ -457156,13 +457156,13 @@
       "stage": "edit",
       "after": "J4911",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-06T01:37Z",
-      "eta": "2026-12-06T03:37Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:30Z",
-      "result": "",
+      "result": "parked for Chief: producer-independence conflict — gemini produced J4911 Bells v04 (81d36f51...) and Marly v05 (0e198306...) in HOS PR #938 (40cb0ce8 -> dcc9de72) and cannot self-review under J4912/J4907 rules, while gemini is currently the only Mini worker with probed audio_input+moving_video_input in capabilities.json (codex/claudecode/cursor empty; cursor down until 10 Dec; claude down until 07:50Z). Releasing would re-dispatch to gemini. All NAS candidate and scheduled original hashes verified intact read-only; no self-review performed. Elected Chief (codex): decide authorized non-producer QA/capability route (alongside superseded parked J4908).",
       "history": [
         {
           "at": "2026-12-05T20:30Z",
@@ -457188,6 +457188,11 @@
           "at": "2026-12-06T01:40Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified J4911 producer-independence conflict (gemini produced Bells v04/Marly v05 in PR #938) and read-only NAS hashes; stopping before self-review"
+        },
+        {
+          "at": "2026-12-06T01:41Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: producer-independence conflict — gemini produced J4911 Bells v04 (81d36f51...) and Marly v05 (0e198306...) in HOS PR #938 (40cb0ce8 -> dcc9de72) and cannot self-review under J4912/J4907 rules, while gemini is currently the only Mini worker with probed audio_input+moving_video_input in capabilities.json (codex/claudecode/cursor empty; cursor down until 10 Dec; claude down until 07:50Z). Releasing would re-dispatch to gemini. All NAS candidate and scheduled original hashes verified intact read-only; no self-review performed. Elected Chief (codex): decide authorized non-producer QA/capability route (alongside superseded parked J4908)."
         }
       ],
       "remaining_action": "Parked for elected Chief (codex) to route non-producer QA path",
