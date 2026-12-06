@@ -458993,16 +458993,21 @@
           "at": "2026-12-06T02:10Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Extracted 299 frames (75 at 6fps) for S044+1s and 295 frames (74 at 6fps) for S053+1s from exact NAS master; verified Commons provenance metadata, raw SHA-256 hashes, uniform yuvj420p/pc/bt470bg framing, and exact cut transitions"
+        },
+        {
+          "at": "2026-12-06T02:12Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Inspected all 75+74 6fps stills, 40 native 24fps join frames, full-res 1920x1080 frames, and raw NAS prints; verified provenance, holds (10.458s/10.292s), gaps (>=78.29s), captions, and zero flash/jump joins. Worker recommendation: KEEP S044, KEEP S053."
         }
       ],
-      "remaining_action": "Visually inspecting 6 fps sheets, 24 fps join frames, and full-res 1920x1080 stills of S044 and S053",
+      "remaining_action": "Opening clean ww2 PR with QA_REVIEW_J4933_v02c.md, parking J4933 for Chief, and posting studio report",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-06T02:10Z",
+        "at": "2026-12-06T02:12Z",
         "by": "gemini",
         "plan": [
           "Locate NAS master & verify sha256",
@@ -459010,7 +459015,7 @@
           "Verify provenance, holds, captions & inspect stills",
           "Commit QA PR, park for Chief & report"
         ],
-        "note": "Extracted 299 frames (75 at 6fps) for S044+1s and 295 frames (74 at 6fps) for S053+1s from exact NAS master; verified Co"
+        "note": "Inspected all 75+74 6fps stills, 40 native 24fps join frames, full-res 1920x1080 frames, and raw NAS prints; verified pr"
       },
       "taskKeys": [
         "WW2:011"
