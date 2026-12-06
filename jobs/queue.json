@@ -459958,13 +459958,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-06T05:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T04:53Z",
-      "result": "publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T04:53Z",
@@ -459990,31 +459990,19 @@
           "at": "2026-12-06T05:04Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review"
+        },
+        {
+          "at": "2026-12-06T05:15Z",
+          "by": "codex",
+          "what": "reopened: J4946 Chief decision recorded: PR 1768 merged and exact ruling verified on main. Publication hold satisfied; reopen solely to close completed ruling. J4931 FIX and J4944/J4945 follow-ups remain."
         }
       ],
       "remaining_action": "Publish the completed ruling through Claude Code and verify its deliverable",
       "kind": "chief",
       "urgent": 5,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-06T05:03Z",
-        "by": "codex",
-        "plan": [
-          "Check prior ruling and QA inputs",
-          "Decide defects and follow-up",
-          "Record ruling and queue links"
-        ],
-        "note": "FIX recorded on J4942; J4944 reviews replacement, J4945 audits older cards; J4931 hold retained. Local completed evidenc"
-      },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J4942-chief-review codex/J4942-chief-review",
-        "check_at": "2026-12-06T11:04:02+00:00"
-      }
+      ]
     },
     {
       "id": "J4944",
