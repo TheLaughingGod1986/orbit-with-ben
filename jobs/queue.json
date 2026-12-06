@@ -467621,9 +467621,14 @@
           "at": "2026-12-06T22:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T22:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await replacement review, merged reference approval, accounting settlement and runner re-pin",
+      "remaining_action": "Check J4951/J4952/J4659/J4679 and HOS main approvals",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-05T10:00:00+00:00",
@@ -467641,9 +467646,15 @@
         "of": 3,
         "at": "2026-12-06T22:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4639 history + blockers",
+          "Check blocker jobs + HOS main",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
