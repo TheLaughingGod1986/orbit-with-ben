@@ -464341,19 +464341,31 @@
           "at": "2026-12-06T13:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Amend the cleanup manifest after its parent ruling lands, then obtain independent review",
+      "remaining_action": "Check J4981 is done and HOS PR 951 is merged, then amend the cleanup manifest",
       "kind": "assembly",
       "plain": "Add the four obsolete picture-account scripts to the reviewed overnight cleanup plan",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T13:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check parent job and PR merged",
+          "Amend roots, ruling and J4983 brief",
+          "Recheck queue, processes, hashes",
+          "Open PR and queue review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4990",
