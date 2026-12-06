@@ -467591,7 +467591,7 @@
     {
       "id": "J5024",
       "title": "Verify condition for J4639",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4639: Unmet at 06:42Z 6 Dec: J4951 (replacement P1:01a start frame) still open, J4952 independent review still open, no merged kind=references approval pinning the new manifest + four row IDs on HOS main (head c0328a0e = PR 942); J4659 accounting apply blocked; J4679 runner re-pin open. J4640 stays blocked.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -467611,13 +467611,26 @@
           "at": "2026-12-06T22:43Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-06T22:43Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-07T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Await replacement review, merged reference approval, accounting settlement and runner re-pin",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-05T10:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
