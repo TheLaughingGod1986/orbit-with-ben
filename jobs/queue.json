@@ -1,5 +1,5 @@
 {
-  "next_id": 4943,
+  "next_id": 4944,
   "jobs": [
     {
       "id": "J0001",
@@ -459916,6 +459916,34 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J4943",
+      "title": "OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Chief ruling on J4942 QA (OWB PR #1767, jobs/reviews/J4942/REVIEW.md): 034 Pluto Short 4 'double world' v01 (sha baae5a930e8683cc62df1b22489eefc8954a536953b12d3b607eff2f8387a524, built by Gemini in J4931). Worker verdict: FIX. The promoted-long title card at 9.50-13.50 s reads \"Why Pluto's / Frozen Heart / Has Zero Craters\" (s2.TITLE_ROWS from the short02 v02 builder). The live long jaAIgi5WuSM is \"Why Does Pluto Have a Heart? (And Why It Has Zero Craters)\" (Data API, 06 Dec ~04:50Z; fixed since 28 Nov, no title test). Clean: all 7 gates re-run unmodified with rc=0; frames at 0.0 s, all cuts and the loop seam; captions match words.json verbatim including the 'Charon,' clause; no on-screen credits (Shorts carry none). Rule on: (1) merge PR #1767; (2) queue a v02 rebuild that overrides TITLE_ROWS and LONG_TITLE with the live title (the Chief chooses the rows), writes v02/ outputs, re-runs the 7 gates and gets a fresh non-producer QA; (3) the description must attribute R05 (James Jones, CC BY 2.0) and R06 (brewbooks, CC BY-SA 2.0); (4) Shorts 1-3 builders carry the same old LONG_TITLE string. Check whether their cards (Short 3 fpc_Z3RkN_U is already uploaded) show it. £0, never upload.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T04:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T04:53Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title)",
+      "kind": "chief"
     }
   ],
   "focus": [
