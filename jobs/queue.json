@@ -462972,7 +462972,7 @@
     {
       "id": "J4975",
       "title": "Stuka: independently check archive additions and coverage plan",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Independent source and coverage review for J4902 Stuka v02, after the linked archive task. Read jobs/reviews/J4902/CHIEF_COLLECTION_RULING_2026-12-06.md and all source/fallback matrix rows, PR341 ea6df39 and J4932 FIX. Must be a different worker from the sourcing producer; if assigned producer, release for another worker. Inspect actual candidate stills/original provenance, rights basis, exact sentence/event/date/type match, map source date/front and coverage arithmetic, not just Commons labels or producer KEEP. Verify all 22 gaps are accounted for; no AWM/SA-kuva/Bundesarchiv/private/TASS exception. Give item-level KEEP/FIX and exact remaining deficit. Review proposed code fallbacks before their build; do not claim an unrendered cut passed. Preserve opening and all reservations, >=50% archive, >=60s same-ID gap, <=12s actual holds and every J4932 fix. Record findings in a WW2 PR and notify elected Chief to verify/reopen parent only if adequate. No motion/audio review, spend, media generation, render, upload or scheduling. GBP0.\n",
       "ref": "",
@@ -462992,12 +462992,25 @@
           "at": "2026-12-06T10:22Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-06T10:25Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-06T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Stuka: independently check archive additions and coverage plan",
       "due": "2026-12-06T17:00:00Z",
       "kind": "review",
-      "plain": "Checking the replacement Stuka pictures and remaining gaps"
+      "plain": "Checking the replacement Stuka pictures and remaining gaps",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J4976",

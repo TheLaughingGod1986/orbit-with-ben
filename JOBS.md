@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4974 | any | claimed | macbook-2 | 2026-12-06T10:47Z | 018 picture · image · Stuka: official archive search and complete coverage fallback matrix |  |
-| J4975 | any | open (after J4974) | – | – | 018 picture · review · Stuka: independently check archive additions and coverage plan |  |
+| J4975 | mini | open (after J4974) | – | – | 018 picture · review · Stuka: independently check archive additions and coverage plan |  |
 | J4977 | mini | open | – | – | for claudecode · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
 
 Recently finished:
