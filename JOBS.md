@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4975 | mini | open (after J4974) | – | – | 018 picture · for gemini · review · `gemini-argon` · Stuka: independently check archive additions and coverage plan |  |
 | J4978 | mini | claimed | gemini | 2026-12-06T12:41Z | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
-| J4980 | mini | claimed | claudecode | 2026-12-06T12:52Z | review · Verify condition for J4533 |  |
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 
 Recently finished:
 
+- J4980 done: Verify condition for J4533 (J4533 hold re-verified MET (HOS .env, CDP 9460 on HOS Studio UCXp7HkBIl1LgaznXuZHJyRg, PR #930 OPEN CI green); wait --recheck recorded, next check 17:00Z. Chief: jobs.py reroute J4533 --agent claude --to claudecode --git)
 - J4979 done: Verify condition for J4659 (done)
 - J4977 cancelled: Publish Stuka Chief ruling via Claude Code privacy review ()
 - J4976 cancelled: Stuka: record and publish the completed Chief archive ruling ()
@@ -122,4 +122,3 @@ Recently finished:
 - J4971 cancelled: HOS 011: publish J4654's resumed start-frame records (Codex's push was refused) (Chief J4971 ruling: publication already completed by J4949; HOS PR 941 merged exact f6ac54ab0424db69b8d27ae31c26c688752b1642 at 3495565d482fc435dc76e9f761c09ddc02adbfb6 on 2026-12-06T06:23:35Z. No duplicate publication required. J4959 delivered corrected prompt in open HOS PR 947; J4960 retains reference-approval hold for Monday re-score at 2026-12-07T15:30:00Z. J4654 remains blocked; all existing accounting, reference and J4679 gates preserved. No generation release.)
 - J4970 done: Verify condition for J3648 (Condition unmet: CDP 9224 still shows History of Science (studio.youtube.com/video/wiyfRnsTfTY/edit, oEmbed author History of Science) at 2026-12-06T09:16Z; 9222 holds the Field Order History Studio tab. No Chief ruling on J3648 on the thread. J3648 kept blocked; wait recorded with --recheck J4970, next check 2026-12-06T15:15Z. Needs Chief ruling: switch 9224 to Field Order History or authorise 9222. Read-only, £0.)
 - J4968 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: audit accepted; PR 1774 merged as bf1a3842419d9c67031b00e455573625e04c08c3; ruling comment 7454941573. Ten raw API titles/public states/hashes and J4939 baseline, raw Studio Related/end-screen records and URL totals checked; 13 privacy tests passed. Zero new fixes; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU after Ben Google sensitive-action login verification and fresh saved read-back. Its existing typed login hold/check date remains unchanged. No duplicate task, live changes or spend.)
-- J4967 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 04:00Z, PR 323/325 + new PRs, thread, Codex rollouts, status.json all checked 08:35Z). J4834 kept blocked; wait recorded, recheck 14:30Z 6 Dec.)
