@@ -435180,9 +435180,14 @@
           "at": "2026-12-06T10:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
+        },
+        {
+          "at": "2026-12-06T12:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-06T17:00:00Z"
         }
       ],
-      "remaining_action": "Finish and independently review J4682 (reader repair, inventory, guarded wrapper) before applying correction",
+      "remaining_action": "Complete reviewed reader cleanup, then verify compatibility before accounting correction",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
@@ -435203,12 +435208,9 @@
         "HOS:008"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Deployment inventory still REFUSES at 6 Dec 10:45Z (read-only rerun, 238 s, account e29594f7 unchanged): coverage incomplete, J3763_hos_wt still registered and locked but missing; 398 blocking rows (105 incompatible_implementation, 151 incompatible_consumer, 142 unresolved), stale 009/010 copies in _desk and MiniWork worktrees. Needs Chief deployment ruling J4981 to prune or refresh them, then require_compatible must PASS. Evidence ~/_desk/J4979/",
-        "check_at": "2026-12-06T17:00:00Z",
-        "last_recheck": "J4979",
-        "checked_at": "2026-12-06T10:43:57+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J4985: PR 952 independently PASSed and merged add52f55. Full stdin inventory at 2026-12-06T12:09:58Z (222.7 s) has complete coverage, no errors/writers, but REFUSES: 345 blockers (102 incompatible implementations, 174 incompatible consumers, 69 unresolved). Both live ledgers unchanged. Requires J4981 ruling, J4983 deployment sweep and J4987 consumer repair with independent review, then a fresh compatible inventory and original guarded-apply approvals. Evidence HOS jobs/reviews/J4985/REVIEW.md and local _desk/J4985.",
+        "check_at": "2026-12-06T17:00:00Z"
       }
     },
     {
