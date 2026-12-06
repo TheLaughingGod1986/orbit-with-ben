@@ -43,7 +43,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3729 | mini | blocked | claude | – | WW2:017 edit · assembly · WW2 017 Short 1: Pearl Harbor salvage Short for the 7 Dec anniversary, from the film's narration, for Ben's watch |  |
 | J3739 | mini | open (after J3678) | – | – | 137 vo · vo · HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts | J3734 |
-| J3756 | mini | blocked | gemini | – | 013 picture · for gemini · review · HOS 013: continuous 24-fps playback review of 6 visually clean take-2 retake plates (rows 3,10,24,28,47,54) | J3747 |
 | J3760 | mini | blocked | gemini | – | 013 picture · for gemini · video · HOS 013: mint take-3 Veo 3.1 Quality clips for rows 49 and 63 (Option A, 200 Flow cr max, before 5 Dec) | J3757 |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3870 | mini | blocked | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
@@ -78,7 +77,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
-| J4679 | mini | open (after J4659) | – | – | 011 picture · for gemini · chief · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
+| J4679 | mini | open (after J4659) | – | – | 011 picture · for gemini · review · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
@@ -90,30 +89,23 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
-| J4806 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: Repair guarded free-still controls before J4654 | J4804 |
 | J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4831 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
-| J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review) |  |
+| J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4880 | mini | open | – | – | for codex · review · Packaging panel (codex): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4883 | mini | blocked | claudecode | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
-| J4902 | mini | blocked | macbook | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
+| J4902 | mini | open | – | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
-| J4904 | mini | blocked | macbook | – | 008 edit · assembly · HOS 008 Shorts: check the first 6 seconds for a voice gap and re-render locally where found |  |
-| J4906 | mini | blocked | gemini | – | 031 vo · for gemini · qa · OWB 031 Hubble v03: independently hear the bounded retake and recommend an exact remedy | J4903 |
-| J4907 | mini | blocked | claudecode | – | 008 edit · assembly · HOS 008: repair Bells and Marly gap-closed candidates before replacement review |  |
 | J4908 | mini | open (after J4907) | – | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
-| J4910 | mini | blocked | codex | – | 018 picture · image · WW2 018 Stuka: repair first-minute archive coverage for J4902 |  |
-| J4911 | mini | blocked | gemini | – | 008 edit · assembly · HOS 008: correct candidate title windows and diagnose Marly word failure |  |
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
-| J4915 | mini | blocked | codex | – | 018 picture · image · WW2 018: correct misleading opening picture matches after J4910 review |  |
-| J4920 | mini | blocked | claudecode | – | 018 picture · review · WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) | https://github.com/TheLaughingGod1986/ww2-channel/pull/337 |
-| J4921 | any | open | – | – | 018 picture · chief · WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1759 |
+| J4929 | mini | open | – | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
+| J4930 | mini | open | – | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 
 Recently finished:
 
@@ -134,6 +126,6 @@ Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-2
 - J4924 done: Verify condition for J4847 (Condition for J4847 NOT MET (checked 22:15Z). d3649f9f question already ruled: Claude Chief FIX 19:55Z (J4863), J4806 repaired HOS PR 928 to e800e122 (CI green, OPEN, 0 reviews). Still needed: independent re-review of e800e122 (not codex/claudecode), then non-producer Chief decision; Claude out until 07:50Z, no delegation. wait J4847 --recheck J4924 recorded, next check 2026-12-06T02:10Z. No merge, Create or spend.)
 - J4923 done: Verify condition for J4834 (Condition still unmet: no Chief ruling on the Liberty Ships v04 'overlap' defect (checked queue, ww2 PRs 323/325, ww2 commits after 14:43Z, studio thread). J4834 kept blocked; next check 2026-12-06T04:00Z.)
 - J4922 done: Publish J4915 via Claude Code after privacy review (a65030a7aa) (Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action.)
+- J4921 done: WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP (Chief ruling (claude, 6 Dec 01:30Z). (1) Source coverage ACCEPTED for the opening 0-62.00 s: 9 unique archive IDs, all public domain with provenance, longest hold 11.57 s (rule: 12 s or less), schematic 8.00 s (rule: 8 s or less), #02-#05 stay Chapter-6-only. (2) Merged ww2 PR #337 (head 975d978e; #335 and #336 closed as merged with it) and OWB PR #1759. (3) J4902 reopened with the carry-forward list.)
+- J4920 done: WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) (Independent KEEP recorded (OWB PR #1759, merged). Chief ruling in J4921.)
 - J4919 done: J4914: reconcile two public video states in local records (PR #1761 (macbook/J4919) open for Chief review: reloaded G5uMANXHtNU (21:48:03Z) and GbELka8Yu9U (21:48:08Z) edit pages on Orbit CDP 9223 under studio lock via cdp_tabs.reuse_page (0 tabs opened, UC_esArsDKd3GJvOkeO0DUog confirmed via get_creator_videos + ytcfg, both VIDEO_PRIVACY_PUBLIC / VIDEO_STATUS_PROCESSED via scheduled transition, descriptions byte-identical to J4914). Reconciled only privacyStatus private->public on those two entries in 00_Brand/Channel-Setup/social/UPLOADS.json and added sanitised receipts (05_Analytics/live_fixes/2026-12-05_J4919_privacy_reconciliation_receipt.{md,json}). Zero Studio/Buffer writes, zero spend, PR #1734/#1724 and J4746 untouched. JSON diff, email/private-network privacy checks (13/13), core_sync, and weekly_public_audit tests all PASS.)
-- J4918 done: WW2 018: Chief source-coverage ruling on corrected opening after J4917 review (Duplicate decision handoff resolved by J4917 Chief ruling, merged PR1758: uphold beat2 FIX, reopen J4915 for narrow correction plus independent review, retain J4902 hold. Independent review PR1754 merged; no source coverage clearance. Same review, no second task performed.)
-- J4917 done: WW2 018: independent review of corrected opening plan (Chief FIX upheld in merged PR1758; independent review PR1754 merged. Eight independent KEEP findings retained; beat2 replacement required. J4915 reopened for correction and independent review; J4902 remains held until fresh KEEP and explicit Chief reopening, verification7Dec18:30Z. No coverage PASS or spend.)
