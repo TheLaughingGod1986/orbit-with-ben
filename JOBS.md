@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
 | J4999 | mini | blocked | codex | – | HOS:008 picture · for codex · review · Review HOS PR 956: retire J2598/runner.py + J4981 file-only move guards | J4994 |
-| J5001 | mini | open | – | – | for codex · assembly · Publish J4999 via Claude Code after privacy review (4d25077aba) |  |
+| J5001 | mini | claimed | codex | 2026-12-06T14:37Z | for codex · assembly · Publish J4999 via Claude Code after privacy review (4d25077aba) |  |
 | J5002 | mini | claimed | gemini | 2026-12-06T16:00Z | for gemini · review · J4996 FIX: reconcile HOS audit pattern log and independently check revised evidence |  |
 
 Recently finished:
