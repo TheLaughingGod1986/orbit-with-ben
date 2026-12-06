@@ -463631,13 +463631,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T13:17Z",
-      "eta": "2026-12-06T15:17Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T10:43Z",
-      "result": "",
+      "result": "PASS and merged HOS PR 951 (exact head d9f1d62c -> merge commit bf52001c) after independent privacy/CI/bijection review as delegated Chief. Fresh post-J4988 stdin inventory on HOS main 761c1d78 (227.6 s, live account e29594f7 & spend 01085fe7 unchanged): 354 blocking rows, only 008/07_Edit-Project/J2598/runner.py blocks HOS main, and J4532-hos-review SMB ._ file caused coverage_complete=False. Queued PR-only follow-up J4994 (after J4989) for J2598/runner.py retirement, file-only move guards (_desk/logs, _desk/rescue, inv.py, slot2/history-of-science), post-J4979 stale roots (J4985-hos, J4988-hos, J4981/inv.py), and J4532-hos-{review,records} Mini-only unregister. J4983 (2026-12-07T01:00Z hold) and J4659 holds remain untouched.",
       "history": [
         {
           "at": "2026-12-06T10:43Z",
@@ -463718,6 +463718,11 @@
           "at": "2026-12-06T13:29Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Merged HOS PR 951 (bf52001c), ran post-J4988 stdin inventory (354 blockers), queued J4994 after J4989, posted HOS desk and OWB thread rulings; J4983 and J4659 holds untouched"
+        },
+        {
+          "at": "2026-12-06T13:29Z",
+          "by": "gemini",
+          "what": "done: PASS and merged HOS PR 951 (exact head d9f1d62c -> merge commit bf52001c) after independent privacy/CI/bijection review as delegated Chief. Fresh post-J4988 stdin inventory on HOS main 761c1d78 (227.6 s, live account e29594f7 & spend 01085fe7 unchanged): 354 blocking rows, only 008/07_Edit-Project/J2598/runner.py blocks HOS main, and J4532-hos-review SMB ._ file caused coverage_complete=False. Queued PR-only follow-up J4994 (after J4989) for J2598/runner.py retirement, file-only move guards (_desk/logs, _desk/rescue, inv.py, slot2/history-of-science), post-J4979 stale roots (J4985-hos, J4988-hos, J4981/inv.py), and J4532-hos-{review,records} Mini-only unregister. J4983 (2026-12-07T01:00Z hold) and J4659 holds remain untouched."
         }
       ],
       "remaining_action": "Done: HOS PR 951 merged, follow-up J4994 queued, rulings posted",
