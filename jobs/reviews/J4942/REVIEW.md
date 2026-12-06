@@ -1,5 +1,7 @@
 # J4942: non-producer QA of OWB 034 Pluto Short 4 "double world" v01
 
+> Chief disposition: see [CHIEF_RULING.md](CHIEF_RULING.md). The earlier opening FIX remains in force. This worker note does not establish that the title is the only defect or authorize a title-only rebuild.
+
 Reviewer: claudecode (Claude Code on the Mac mini). Not a producer of this cut: J4931 run 1 (claudecode) built the VO stem only, and Gemini built the picture, mix and render in run 2. This is a worker QA note. It is not a PASS. The Chief rules.
 
 **Verdict: FIX.** One defect: the promoted-long title card does not match the live long's title. Everything else checked out clean.
