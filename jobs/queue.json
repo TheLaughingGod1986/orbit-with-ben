@@ -433411,6 +433411,11 @@
           "at": "2026-12-06T22:43Z",
           "by": "relay",
           "what": "condition verification queued: J5024"
+        },
+        {
+          "at": "2026-12-06T22:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T16:00:00Z"
         }
       ],
       "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
@@ -433437,12 +433442,11 @@
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
         "type": "input",
-        "condition": "Unmet at 06:42Z 6 Dec: J4951 (replacement P1:01a start frame) still open, J4952 independent review still open, no merged kind=references approval pinning the new manifest + four row IDs on HOS main (head c0328a0e = PR 942); J4659 accounting apply blocked; J4679 runner re-pin open. J4640 stays blocked.",
-        "check_at": "2026-12-06T23:43:39+00:00",
-        "last_recheck": "J4953",
-        "checked_at": "2026-12-06T06:40:34+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5024"
+        "condition": "Unmet at 22:47Z 6 Dec: J4951 done (HOS PR 943) and J4952 superseded by J4959 (done, prompt fix in HOS PR 947 head 3a4d846c, still OPEN/unmerged); J4960 references approval blocked until Monday re-score 2026-12-07T15:30Z, so no merged kind=references approval pinning the new manifest + four row IDs on HOS main; J4659 accounting apply still blocked (reader repair, d9f1d62c ruling only); J4679 runner re-pin (v05 plan/v02 scope) still open. J4640 stays blocked.",
+        "check_at": "2026-12-07T16:00:00Z",
+        "last_recheck": "J5024",
+        "checked_at": "2026-12-06T22:44:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
