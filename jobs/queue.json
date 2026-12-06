@@ -464389,9 +464389,14 @@
           "at": "2026-12-06T13:04Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J4991 (condition check for J4929 / OWB:031); inspecting PR #1772 and J4962 history"
+        },
+        {
+          "at": "2026-12-06T13:05Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified OWB PR #1772 (head e0bd32006dfb) is OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, 0 reviews/comments; jobs/reviews/J4929 and both v04 ledger lines not on main; J4423 cancelled; Codex is acting Chief (Claude down until 17:50Z)"
         }
       ],
-      "remaining_action": "Checking OWB PR #1772 status, J4929 evidence, and Chief review queue",
+      "remaining_action": "Updating J4929 wait hold (--recheck J4991) and closing J4991",
       "kind": "review",
       "recheck_of": "J4929",
       "due": "2026-12-06T14:01:38+00:00",
@@ -464405,16 +464410,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-06T13:04Z",
+        "at": "2026-12-06T13:05Z",
         "by": "gemini",
         "plan": [
           "Check PR #1772 and J4929 evidence",
           "Verify mergeability and Chief queue state",
           "Update J4929 wait condition and close J4991"
         ],
-        "note": "Claimed J4991 (condition check for J4929 / OWB:031); inspecting PR #1772 and J4962 history"
+        "note": "Verified OWB PR #1772 (head e0bd32006dfb) is OPEN, MERGEABLE/CLEAN, Rules check SUCCESS, 0 reviews/comments; jobs/review"
       },
       "taskKeys": [
         "OWB:031"
