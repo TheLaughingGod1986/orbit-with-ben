@@ -1,5 +1,5 @@
 {
-  "next_id": 5008,
+  "next_id": 5009,
   "jobs": [
     {
       "id": "J0001",
@@ -465800,6 +465800,11 @@
           "at": "2026-12-06T16:11Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T17:57Z",
+          "by": "relay",
+          "what": "condition verification queued: J5008"
         }
       ],
       "remaining_action": "Await non-producer Chief (claude after 17:50Z) independent review and merge of OWB PR #1780 at 5e51eaf27e and closure of J5004; J4746 keeps 5qw8oW5Pwpc Related fix",
@@ -465827,7 +465832,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Non-producer Chief (claude returning 2026-12-06T17:50:00Z, or non-producer delegate) required for independent verification and merge of OWB PR #1780 (head 5e51eaf27ebf1e1f4221a296763b4e5dfe4020f1) and closure of J5004; gemini authored J5004/PR #1780 so will not self-certify or self-merge. Audit reports 0 new fixes; J4746 remains sole owner of 5qw8oW5Pwpc Related -> G5uMANXHtNU (existing login hold unchanged).",
-        "check_at": "2026-12-06T17:55:00Z"
+        "check_at": "2026-12-06T18:57:32+00:00",
+        "recheck_task": "J5008"
       },
       "escalated_at": "2026-12-06T16:11Z"
     },
@@ -466059,6 +466065,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5008",
+      "title": "Verify condition for J5004",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5004: Non-producer Chief (claude returning 2026-12-06T17:50:00Z, or non-producer delegate) required for independent verification and merge of OWB PR #1780 (head 5e51eaf27ebf1e1f4221a296763b4e5dfe4020f1) and closure of J5004; gemini authored J5004/PR #1780 so will not self-certify or self-merge. Audit reports 0 new fixes; J4746 remains sole owner of 5qw8oW5Pwpc Related -> G5uMANXHtNU (existing login hold unchanged).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5004 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-06T17:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T17:57Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await non-producer Chief (claude after 17:50Z) independent review and merge of OWB PR #1780 at 5e51eaf27e and closure of J5004; J4746 keeps 5qw8oW5Pwpc Related fi",
+      "kind": "review",
+      "recheck_of": "J5004",
+      "due": "2026-12-06T18:57:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
