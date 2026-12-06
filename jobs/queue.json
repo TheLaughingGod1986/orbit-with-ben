@@ -456556,6 +456556,11 @@
           "at": "2026-12-06T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J4964"
+        },
+        {
+          "at": "2026-12-06T08:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T13:00:00Z"
         }
       ],
       "remaining_action": "Await independent listening and an exact Chief remedy before any assembly",
@@ -456578,12 +456583,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Unmet (verified 2026-12-06T02:05Z by claudecode): commit 8be5cc3a35 (codex/j4903-hubble-retake) is still local only - git ls-remote shows no codex/j4903* branch on origin, no PR, and no Chief publication approval on the thread or queue. The v03 take itself was REJECTED by Chief on J4906 (01:15Z) and superseded by J4929, which recorded the drop decision (b234313900, also local only); J4423 is cancelled. Nothing left to reopen: Chief to either approve publishing the J4903/J4929 evidence branches or close J4903 as superseded.",
-        "check_at": "2026-12-06T09:00:26+00:00",
-        "last_recheck": "J4935",
-        "checked_at": "2026-12-06T01:58:39+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4964"
+        "condition": "J4903 evidence now published as PR #1773 (claudecode/j4903-hubble-v03, Codex 8be5cc3a35 cherry-picked, privacy-read clean), open and unmerged. v03 already REJECTED by Chief on J4906 and superseded by J4929 drop (PR #1772, also open). Waiting on Chief: merge #1773 and close J4903 as superseded; nothing to reopen.",
+        "check_at": "2026-12-06T13:00:00Z",
+        "last_recheck": "J4964",
+        "checked_at": "2026-12-06T08:03:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
