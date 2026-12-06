@@ -400039,6 +400039,11 @@
           "at": "2026-12-06T18:10Z",
           "by": "relay",
           "what": "condition verification queued: J5012"
+        },
+        {
+          "at": "2026-12-06T18:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T21:00:00Z"
         }
       ],
       "remaining_action": "Wait for jaAIgi5WuSM Public on 6 Dec 18:00Z, then run Studio + API finish on fpc_Z3RkN_U before Mon 7 Dec 11:30Z (keep publishAt 2026-12-07T11:30:00Z)",
@@ -400054,10 +400059,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "public",
-        "condition": "J4749 swap: Parent long jaAIgi5WuSM (OWB 034 Pluto) moved 2026-12-13T18:00:00Z -> 2026-12-06T18:00:00Z, and Short fpc_Z3RkN_U moved 2026-12-23T11:30:00Z -> 2026-12-07T11:30:00Z; verify jaAIgi5WuSM Public via API after 6 Dec 18:00Z and finish fpc_Z3RkN_U before Mon 7 Dec 11:30Z (preserve 2026-12-07T11:30:00Z publishAt)",
-        "check_at": "2026-12-06T19:10:16+00:00",
-        "recheck_task": "J5012"
+        "type": "input",
+        "condition": "MET 2026-12-06 18:19Z (J5012): Data API videos.list jaAIgi5WuSM privacy=public, title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)', oEmbed 200; fpc_Z3RkN_U private, publishAt 2026-12-07T11:30:00Z (J4749 swap, PR #1713). Chief to run: python3 scripts/jobs.py reopen J4294 --agent <chief> --reason 'J5012: parent public' --git. DEADLINE: Studio/API finish before 2026-12-07T11:30Z; preserve publishAt 2026-12-07T11:30:00Z, not the 23 Dec date in the brief. Readback ~/_desk/J5012/readback_1819.txt",
+        "check_at": "2026-12-06T21:00:00Z",
+        "last_recheck": "J5012",
+        "checked_at": "2026-12-06T18:17:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
