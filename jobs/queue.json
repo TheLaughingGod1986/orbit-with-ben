@@ -458981,13 +458981,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T02:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T01:45Z",
-      "result": "parked for Chief: WW2 011 Mustang v02c independent two-shot QA complete on ww2 PR #339 (07_Edit/QA_REVIEW_J4933_v02c.md — S044 KEEP, S053 KEEP on exact NAS master 6bf23d74d6d4; 6fps+1s stills, 24fps joins, provenance, holds, captions, and v02b/v02c isolation all clean). Worker grants no PASS or merge.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T01:45Z",
@@ -459028,25 +459028,17 @@
           "at": "2026-12-06T02:14Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 011 Mustang v02c independent two-shot QA complete on ww2 PR #339 (07_Edit/QA_REVIEW_J4933_v02c.md — S044 KEEP, S053 KEEP on exact NAS master 6bf23d74d6d4; 6fps+1s stills, 24fps joins, provenance, holds, captions, and v02b/v02c isolation all clean). Worker grants no PASS or merge."
+        },
+        {
+          "at": "2026-12-06T02:21Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded at ww2 PR 339 comment 7449872169: KEEP S044 and S053 on exact v02c; evidence merged as 5d62773. Reopen solely to close accepted review. J4734 and Ben phone watch remain."
         }
       ],
       "remaining_action": "Parking J4933 for Chief ruling and PR #339 merge",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-06T02:13Z",
-        "by": "gemini",
-        "plan": [
-          "Locate NAS master & verify sha256",
-          "Extract 6 fps & join stills for S044/S053",
-          "Verify provenance, holds, captions & inspect stills",
-          "Commit QA PR, park for Chief & report"
-        ],
-        "note": "Opened ww2 PR #339 (07_Edit/QA_REVIEW_J4933_v02c.md): S044 KEEP, S053 KEEP on exact NAS master 6bf23d74d6d4; parking for"
-      },
       "taskKeys": [
         "WW2:011"
       ]
