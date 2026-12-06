@@ -443339,6 +443339,11 @@
           "at": "2026-12-06T18:10Z",
           "by": "relay",
           "what": "condition verification queued: J5014"
+        },
+        {
+          "at": "2026-12-06T18:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T00:15:00Z"
         }
       ],
       "remaining_action": "After authenticated Public confirmation on 6 Dec 18:05Z, post and pin approved Pluto long comment on jaAIgi5WuSM and register commentId",
@@ -443358,9 +443363,11 @@
       },
       "hold": {
         "type": "public",
-        "condition": "034 Pluto long jaAIgi5WuSM authenticated YouTube state must confirm Public and Orbit With Ben identity after J4749 schedule swap to 2026-12-06T18:00:00Z (fresh read-only CDP 9223 Studio check 2026-12-04T15:39Z confirmed Orbit With Ben session active, no sign-in challenge, and jaAIgi5WuSM is Scheduled / Your video is not public; time alone is not approval)",
-        "check_at": "2026-12-06T19:10:16+00:00",
-        "recheck_task": "J5014"
+        "condition": "MET 2026-12-06T18:15Z (J5014, claudecode): read-only Studio read on CDP 9223, ytcfg CHANNEL_ID UC_esArsDKd3GJvOkeO0DUog (Orbit With Ben), no sign-in challenge; /video/jaAIgi5WuSM/edit shows Visibility Public, 0 views, 11 minutes ago; channel content list shows 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)' Public, Published 6 Dec 2026, A/B test running; public oEmbed returns 200 with author Orbit With Ben. Evidence ~/_desk/J5014/studio.json + PNGs. Chief to reopen: python3 scripts/jobs.py reopen J4754 --agent <chief> --git",
+        "check_at": "2026-12-07T00:15:00Z",
+        "last_recheck": "J5014",
+        "checked_at": "2026-12-06T18:12:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
