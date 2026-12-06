@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
-| J4989 | mini | claimed | claudecode | 2026-12-06T15:30Z | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
+| J4989 | mini | blocked | claudecode | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
 | J4992 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J4993 | mini | blocked | codex | – | studio · J4992 repair: complete HOS thumbnail audit evidence and correct PR 1779 |  |
 | J4994 | mini | open (after J4989) | – | – | HOS:008 picture · assembly · J4981 follow-up: retire HOS 008 J2598/runner.py and tighten J4981 roots guards before J4983 | J4981 |
