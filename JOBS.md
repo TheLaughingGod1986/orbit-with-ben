@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4975 | mini | open (after J4974) | – | – | 018 picture · for gemini · review · `gemini-argon` · Stuka: independently check archive additions and coverage plan |  |
-| J4977 | mini | blocked | claudecode | – | for claudecode · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
+| J4977 | mini | open | – | – | for codex · assembly · Publish Stuka Chief ruling via Claude Code privacy review |  |
 | J4978 | mini | claimed | gemini | 2026-12-06T12:41Z | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4980 | mini | open | – | – | review · Verify condition for J4533 |  |
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
