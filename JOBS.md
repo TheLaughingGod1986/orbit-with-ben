@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J5015 | mini | open | – | – | review · Verify condition for J4533 |  |
 
 Recently finished:
 
