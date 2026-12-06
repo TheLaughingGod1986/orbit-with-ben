@@ -464966,9 +464966,14 @@
           "at": "2026-12-06T13:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T13:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J4993's commit, then park the PR for merge",
+      "remaining_action": "Privacy review of the J4993 diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@67420e5659",
@@ -464978,9 +464983,15 @@
         "of": 3,
         "at": "2026-12-06T13:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4993 and branch",
+          "Privacy review of whole diff",
+          "Push to PR 1779 and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:001"
+      ]
     },
     {
       "id": "J4997",
