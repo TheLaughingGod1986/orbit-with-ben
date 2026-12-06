@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5007 | mini | open | – | – | studio · First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) |  |
+| J5007 | mini | claimed | gemini | 2026-12-06T18:08Z | studio · First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) |  |
 
 Recently finished:
 
