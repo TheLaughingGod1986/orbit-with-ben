@@ -465151,13 +465151,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-06T13:48Z",
-      "eta": "2026-12-06T15:48Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T13:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review",
       "history": [
         {
           "at": "2026-12-06T13:46Z",
@@ -465188,6 +465188,11 @@
           "at": "2026-12-06T13:53Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR 956 merged 971d2611; J4994 closed; J4983 dependency and mandatory file-only brief updated with date/window unchanged. Review record committed locally at 4d25077a; publication goes to Claude Code after push rejection."
+        },
+        {
+          "at": "2026-12-06T13:53Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review"
         }
       ],
       "remaining_action": "Publish the committed review record through Claude Code",
@@ -465209,7 +465214,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review",
+        "check_at": "2026-12-06T19:53:43+00:00"
+      }
     },
     {
       "id": "J5000",
