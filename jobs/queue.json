@@ -465521,10 +465521,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 300,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-06T14:50Z",
-      "eta": "2026-12-06T19:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T14:45Z",
       "result": "",
@@ -465563,6 +465563,11 @@
           "at": "2026-12-06T14:56Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Map done; S057 graphic fixed (AL975 first flight / AM208 later trials, 0 clips); 3 NASA XP-51B photos downloaded and checked; 30 harvest picks checked by eye. Still missing: Spitfire IX airframe (S051), Packard Detroit (S067/S068/S072/S074). Files in ~/_desk/J5003"
+        },
+        {
+          "at": "2026-12-06T14:56Z",
+          "by": "claudecode",
+          "what": "released: 2 of 6 steps done by claudecode. Repair map for all 41 shots in ~/_desk/J5003/REPAIR_MAP.md (mini): 33 from already-harvested PD/Crown images (checked by eye, contact.png), XP-51B x3 from NASA Ames downloaded to ~/_desk/J5003/raw (NEW_HARVEST.json has sha/URL/licence), S057 diagram fixed (diagrams_v04, generator build_diagrams_p51_v04.py). Next: find a Spitfire IX airframe shot (S051) and wartime Packard Detroit photos (S067/S068/S072/S074; 061_supp Packard is a modern museum shot with an Fw 190 swastika tail behind, do not use), make plates, rebuild v02d with the J4747 build_v02c.py segment-swap pattern (audio packet hash 91532b2c... must match), rerun gates, ww2 PR, park for independent recheck. No render running."
         }
       ],
       "remaining_action": "Find Spitfire IX and wartime Packard photos, then make plates and rebuild v02d",
