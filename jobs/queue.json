@@ -465152,23 +465152,29 @@
           "at": "2026-12-06T13:49Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-06T13:51Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact head 21f28861 reviewed: retired bytes and evidence preservation verified; only test hash changes in registry; root hashes, clean pushed worktrees, queue and open PR 947 confirmed."
         }
       ],
-      "remaining_action": "Reviewing the cleanup safeguards and retired runner",
+      "remaining_action": "Recording check results and the cleanup handoff",
       "due": "2026-12-07T00:30:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-06T13:49Z",
+        "at": "2026-12-06T13:51Z",
         "by": "codex",
         "plan": [
           "Review exact diff and live guards",
           "Run required checks",
           "Record ruling and dependency handoff"
-        ]
+        ],
+        "note": "Exact head 21f28861 reviewed: retired bytes and evidence preservation verified; only test hash changes in registry; root"
       },
       "taskKeys": [
         "HOS:008"
