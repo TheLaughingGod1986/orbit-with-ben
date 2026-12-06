@@ -467521,19 +467521,33 @@
           "at": "2026-12-06T21:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T21:21Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Confirmed oASsmqZfWU4 is private (publishAt 2026-12-09T18:00:00Z) in J5022 API read (21:05Z); placing typed public hold."
         }
       ],
-      "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public on 9 Dec 18:05Z, then apply the approved series-line edit on 034 Pluto (jaAIgi5WuSM)",
+      "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public on 9 Dec 18:05Z",
       "kind": "studio",
       "plain": "Update the Uranus series title and link in the Pluto long description once Uranus is public",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T21:20Z",
+        "of": 4,
+        "at": "2026-12-06T21:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify oASsmqZfWU4 public",
+          "Fresh Studio read",
+          "Apply approved series line",
+          "Reload verify + records"
+        ],
+        "note": "Confirmed oASsmqZfWU4 is private (publishAt 2026-12-09T18:00:00Z) in J5022 API read (21:05Z); placing typed public hold."
+      },
+      "taskKeys": [
+        "OWB:034",
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
