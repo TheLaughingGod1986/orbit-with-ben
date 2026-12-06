@@ -464631,6 +464631,11 @@
           "at": "2026-12-06T13:59Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T14:00:00Z"
+        },
+        {
+          "at": "2026-12-06T14:16Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the independent audit check and corrected summary from J5002",
@@ -464662,7 +464667,8 @@
         "type": "dependency",
         "condition": "J4996 FIX at PR 1779 head 67420e5659: wait for J5002 to reconcile stale PATTERNS entry and independently review repaired audit, then elected-Chief decision on revised exact head. J0777 already settled; no builds, tests, live changes or film-stage PASS.",
         "check_at": "2026-12-07T14:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-06T14:16Z"
     },
     {
       "id": "J4993",
