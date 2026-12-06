@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4952 | mini | claimed | claudecode | 2026-12-06T08:51Z | 011 picture · for claudecode · review · HOS 011: Independently review the replacement watch start frame | J4950 |
 | J4954 | mini | blocked | gemini | – | studio · Field Order History analytics read RqYjADxvJy8 7d |  |
 | J4955 | mini | blocked | claudecode | – | review · Field Order History rules review RqYjADxvJy8 7d |  |
-| J4956 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-06 |  |
+| J4956 | mini | claimed | gemini | 2026-12-06T08:55Z | studio · Field Order History channel totals read 2026-12-06 |  |
 | J4957 | mini | open (after J4951) | – | – | 011 picture · for claudecode · review · HOS 011: independent still review of the replacement watch frame | https://github.com/TheLaughingGod1986/history-of-science/pull/943 |
 
 Recently finished:
