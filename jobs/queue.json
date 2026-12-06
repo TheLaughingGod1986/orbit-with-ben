@@ -459958,13 +459958,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-06T05:15Z",
-      "eta": "2026-12-06T07:15Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T04:53Z",
-      "result": "",
+      "result": "Publication verified by J4946 Chief review: combined QA and CHIEF_RULING.md merged in PR #1768 at 29c15b56f0, exact source 0ec24efa12 present on main. FIX retained for rejected Short 4; no title-only rebuild or Short PASS. J4944 independent replacement review after J4936 and J4945 older-card audit carry the remaining work. J4931 hold and existing retry unchanged.",
       "history": [
         {
           "at": "2026-12-06T04:53Z",
@@ -460000,6 +460000,11 @@
           "at": "2026-12-06T05:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T05:15Z",
+          "by": "codex",
+          "what": "done: Publication verified by J4946 Chief review: combined QA and CHIEF_RULING.md merged in PR #1768 at 29c15b56f0, exact source 0ec24efa12 present on main. FIX retained for rejected Short 4; no title-only rebuild or Short PASS. J4944 independent replacement review after J4936 and J4945 older-card audit carry the remaining work. J4931 hold and existing retry unchanged."
         }
       ],
       "remaining_action": "Publish the completed ruling through Claude Code and verify its deliverable",
@@ -460015,7 +460020,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1768"
     },
     {
       "id": "J4944",
