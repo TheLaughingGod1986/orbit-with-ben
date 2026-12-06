@@ -427692,13 +427692,13 @@
       "stage": "",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T15:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T15:07Z",
-      "result": "Waiting for: Check the #219 store pairs for the nonce saved privately in /Users/benjaminoats/_desk/state/J4581-pair-private.json. If used (or after 24h expiry window), delete Link Chrome to the board.html from personal iCloud Drive and the private nonce metadata, then record cleanup. If unused before deletion, retain privately only if still needed or follow Chief instruction; never print or post the link or nonce.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T15:07Z",
@@ -427799,32 +427799,17 @@
           "at": "2026-12-06T08:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T14:15:00Z"
+        },
+        {
+          "at": "2026-12-06T11:07Z",
+          "by": "codex",
+          "what": "reopened: Chief verified 6 Dec 11:09Z: both named pairing page and private nonce metadata absent. Completed J4965 and original hold record nonce used 3 Dec 15:37:12Z; all cleanup already done. Owner request 7455076277 claimed at 7456357689. Reopen solely for fulfilled closure, no new link or live action."
         }
       ],
       "remaining_action": "Elected Chief to close J4581 (cleanup already complete)",
       "due": "2026-12-03T15:07:47Z",
       "kind": "studio",
-      "urgent": 4,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-03T15:17Z",
-        "by": "gemini",
-        "plan": [
-          "Check iCloud Drive and delete used J4560 link",
-          "Mint new link and write Chrome pairing page",
-          "Post plain thread line and set 24h cleanup wait"
-        ],
-        "note": "Posted plain thread line (#7382887002) telling Ben where Link Chrome to the board.html is; setting 24h nonce-use verific"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J4752; re-verified J4781, J4817, J4826, J4872, J4965 2026-12-06T08:13Z): nonce used in #219 pairs at 2026-12-03T15:37:12Z; Link Chrome to the board.html and private nonce metadata are gone. Cleanup complete; nothing left to do. Worker reopen is Chief-only. Elected Chief: please close J4581 (jobs.py reopen J4581, next --id J4581, done J4581).",
-        "check_at": "2026-12-06T14:15:00Z",
-        "last_recheck": "J4965",
-        "checked_at": "2026-12-06T08:11:37+00:00",
-        "checked_by": "claudecode"
-      }
+      "urgent": 4
     },
     {
       "id": "J4582",
