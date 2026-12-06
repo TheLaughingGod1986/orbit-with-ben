@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4942 | mini | blocked | claudecode | – | 034 edit · for claudecode · qa · OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS |  |
 | J4943 | any | claimed | codex | 2026-12-06T07:00Z | 034 edit · chief · OWB 034 Short 4 v01: Chief ruling on J4942 FIX (title card vs live long title) |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
+| J4945 | mini | open | – | – | 034 edit · review · OWB 034 Shorts 1-3: audit burned parent-title cards before next air |  |
 
 Recently finished:
 
