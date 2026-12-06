@@ -89,7 +89,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J4880 | mini | open | – | – | for codex · review · Packaging panel (codex): J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4883 | cloud | open (after J4882) | – | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
