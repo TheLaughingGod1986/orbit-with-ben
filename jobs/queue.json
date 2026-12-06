@@ -461617,13 +461617,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T07:36Z",
-      "eta": "2026-12-06T09:36Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T07:34Z",
-      "result": "",
+      "result": "Condition partly met. Codex's refused push is now published as OWB PR #1772: drop decision b234313900, rebased, plus the two uncommitted ElevenLabs and spend ledger lines. I read the whole diff for privacy first and did not merge it, because it falls outside the records-only route. J4929 stays held (input) until the elected Chief reviews and merges #1772; recheck 2026-12-06T13:00Z. No spend, no take, no YouTube change.",
       "history": [
         {
           "at": "2026-12-06T07:34Z",
@@ -461654,6 +461654,11 @@
           "at": "2026-12-06T07:37Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4929 kept held: waits for the Chief to merge PR #1772; recheck 13:00Z"
+        },
+        {
+          "at": "2026-12-06T07:37Z",
+          "by": "claudecode",
+          "what": "done: Condition partly met. Codex's refused push is now published as OWB PR #1772: drop decision b234313900, rebased, plus the two uncommitted ElevenLabs and spend ledger lines. I read the whole diff for privacy first and did not merge it, because it falls outside the records-only route. J4929 stays held (input) until the elected Chief reviews and merges #1772; recheck 2026-12-06T13:00Z. No spend, no take, no YouTube change."
         }
       ],
       "remaining_action": "Set J4929 to wait for the Chief's merge of PR #1772 and close this check",
@@ -461683,7 +461688,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "done_ref": "PR #1772"
     }
   ],
   "focus": [
