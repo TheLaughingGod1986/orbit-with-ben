@@ -441602,9 +441602,14 @@
           "at": "2026-12-06T10:14Z",
           "by": "relay",
           "what": "condition verification queued: J4972"
+        },
+        {
+          "at": "2026-12-06T10:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T16:15:00Z"
         }
       ],
-      "remaining_action": "Repair aircraft pictures and the trial label, then recheck the rebuilt cut",
+      "remaining_action": "Repair v02c per WW2 PR342, then recheck the repaired master",
       "due": "2026-12-08T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [],
@@ -441635,10 +441640,12 @@
       "escalated_at": "2026-12-04T11:43Z",
       "for": "codex",
       "hold": {
-        "type": "dependency",
-        "condition": "FIX: Mustang v02c has wrong-aircraft narration matches and S057 conflates first flight with later speed trials. Repair and recheck required; exact findings WW2 PR342. No cut PASS.",
-        "check_at": "2026-12-06T11:14:13+00:00",
-        "recheck_task": "J4972"
+        "type": "input",
+        "condition": "Repaired Mustang master (v02d or later) fixing the WW2 PR342 FIX list (wrong-aircraft narration matches; S057 first flight vs later speed trials) must exist on NAS 07_Edit with sha256, and its QA record merged. Checked 10:20Z 6 Dec: only v01/v02/v02b/v02c on NAS, PR342 open, no repair job queued.",
+        "check_at": "2026-12-06T16:15:00Z",
+        "last_recheck": "J4972",
+        "checked_at": "2026-12-06T10:15:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
