@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J4972 | mini | claimed | claudecode | 2026-12-06T12:14Z | review · Verify condition for J4734 |  |
 | J4973 | mini | open | – | – | review · Verify condition for J4847 |  |
 
 Recently finished:
 
+- J4972 done: Verify condition for J4734 (done)
 - J4971 cancelled: HOS 011: publish J4654's resumed start-frame records (Codex's push was refused) (Chief J4971 ruling: publication already completed by J4949; HOS PR 941 merged exact f6ac54ab0424db69b8d27ae31c26c688752b1642 at 3495565d482fc435dc76e9f761c09ddc02adbfb6 on 2026-12-06T06:23:35Z. No duplicate publication required. J4959 delivered corrected prompt in open HOS PR 947; J4960 retains reference-approval hold for Monday re-score at 2026-12-07T15:30:00Z. J4654 remains blocked; all existing accounting, reference and J4679 gates preserved. No generation release.)
 - J4970 done: Verify condition for J3648 (Condition unmet: CDP 9224 still shows History of Science (studio.youtube.com/video/wiyfRnsTfTY/edit, oEmbed author History of Science) at 2026-12-06T09:16Z; 9222 holds the Field Order History Studio tab. No Chief ruling on J3648 on the thread. J3648 kept blocked; wait recorded with --recheck J4970, next check 2026-12-06T15:15Z. Needs Chief ruling: switch 9224 to Field Order History or authorise 9222. Read-only, £0.)
 - J4968 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: audit accepted; PR 1774 merged as bf1a3842419d9c67031b00e455573625e04c08c3; ruling comment 7454941573. Ten raw API titles/public states/hashes and J4939 baseline, raw Studio Related/end-screen records and URL totals checked; 13 privacy tests passed. Zero new fixes; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU after Ben Google sensitive-action login verification and fresh saved read-back. Its existing typed login hold/check date remains unchanged. No duplicate task, live changes or spend.)
@@ -121,4 +121,3 @@ Recently finished:
 - J4964 done: Verify condition for J4903 (done)
 - J4963 done: Verify condition for J4902 (J4902 hold condition MET: J4932 independent review done (FIX, OWB PR #1762 open). Recheck recorded; J4902 kept blocked for Chief merge of #1762, rulings on FIX 2/FIX 4, and reopen for v02.)
 - J4962 done: Verify condition for J4929 (Condition partly met. Codex's refused push is now published as OWB PR #1772: drop decision b234313900, rebased, plus the two uncommitted ElevenLabs and spend ledger lines. I read the whole diff for privacy first and did not merge it, because it falls outside the records-only route. J4929 stays held (input) until the elected Chief reviews and merges #1772; recheck 2026-12-06T13:00Z. No spend, no take, no YouTube change.)
-- J4961 done: Verify condition for J4654 (Condition not yet met: J4951 done (HOS PR 943) and J4952 review merged KEEP (PR 944), but Chief PR 946 requires J4959 prompt fix then J4960 kind=references approval, both open. J4654 kept held, recheck 2026-12-06T12:00Z.)
