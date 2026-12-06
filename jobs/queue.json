@@ -464964,13 +464964,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T13:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T13:31Z",
-      "result": "parked for Chief: merge PR #1779 (head 67420e565935164144cc79dbe502060271f403b6, privacy review clean). J4993 evidence repair pushed fast-forward onto the existing PR branch; Chief review of the revised report is still due per J4992. No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T13:31Z",
@@ -465001,6 +465001,11 @@
           "at": "2026-12-06T13:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1779 (head 67420e565935164144cc79dbe502060271f403b6, privacy review clean). J4993 evidence repair pushed fast-forward onto the existing PR branch; Chief review of the revised report is still due per J4992. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-06T13:59Z",
+          "by": "codex",
+          "what": "reopened: Elected-Chief review completed: publication verified; merge refused pending J5002 correction and independent check. Reopen solely to claim and close this review handoff; original J4992/J4993 remain held."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR 1779",
@@ -465008,18 +465013,6 @@
       "kind": "assembly",
       "publish_key": "owb@67420e5659",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-06T13:51Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J4993 and branch",
-          "Privacy review of whole diff",
-          "Push to PR 1779 and park for Chief"
-        ],
-        "note": "Pushed 67420e5659 fast-forward (no force) onto j4992-hos-thumb-audit-2026-12-06; PR #1779 head now 67420e565935164144cc7"
-      },
       "taskKeys": [
         "HOS:001"
       ]
