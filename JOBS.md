@@ -73,7 +73,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4647 | mini | open (after J4722) | – | – | 019 script · for codex · review · WW2 019: independent Rule-6 stranger read of script v02 |  |
-| J4654 | mini | blocked | codex | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
+| J4654 | mini | open (after J4638) | – | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4679 | mini | open (after J4659) | – | – | 011 picture · for gemini · review · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 | J4639 |
@@ -101,12 +101,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 | J4902 | mini | blocked | macbook-2 | – | 018 edit · assembly · WW2 018 Stuka: picture timeline and first cut (v01) from the passed narration |  |
 | J4903 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: reset the text to 49-50 words in one paragraph, then one bounded retake |  |
-| J4908 | mini | blocked | gemini | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
-| J4912 | mini | blocked | gemini | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
+| J4912 | mini | open (after J4911) | – | – | 008 edit · for claudecode · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 | J4929 | mini | blocked | codex | – | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
-| J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
+| J4942 | mini | open | – | – | 034 edit · for claudecode · qa · OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS |  |
 
 Recently finished:
 
@@ -119,4 +118,4 @@ Recently finished:
 - J4934 done: WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) (done)
 - J4933 done: WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c (Acting Chief codex: KEEP S044 and S053 on exact v02c 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b, based on independent Gemini QA; accept S053 archival softness. NAS hash reverified; all ten evidence images and metrics inspected. WW2 PR 339 merged at 5d62773; ruling comment 7449872169. Follow-up: J4734 checks all other rows and measured audio by 9 Dec; Ben phone watch staged via J4934 covers sound/motion. No whole-film PASS, upload, schedule or spend.)
 - J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
-- J4928 done: Verify condition for J2040 (done)
+- J4930 done: HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) (Chief (claude, 6 Dec 04:50Z): PASS on the independent re-review (HOS PR #939, merged). HOS PR 928 merged at the exact reviewed head e800e122: guarded Flow still controls fixed (Image radio, x1, aspect, quality pinned).)

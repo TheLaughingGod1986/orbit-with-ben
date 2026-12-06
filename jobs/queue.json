@@ -1,5 +1,5 @@
 {
-  "next_id": 4942,
+  "next_id": 4943,
   "jobs": [
     {
       "id": "J0001",
@@ -434365,19 +434365,19 @@
       "title": "HOS 011 / J4639: Make four free start frames for the anesthesia test scenes",
       "needs": "mini",
       "repo": "hos",
-      "body": "J4636/J4639 (HOS PR 905, 07_Edit-Project/J4639_REVIEW.md). From 5 Dec 2026 00:00 UTC make exactly four start-frame stills, for P1:01a, P1:01b, P1:02b and P2:03a, with the existing guarded Flow still route, only at a verified live price of zero: otherwise stop for Chief. 16:9, house style refs pinned in HYBRID_SCOPE_v01_J4638.json; P2:03a on-model to the Explorer master. No text, no injury, 1800/1840s accurate. Archive on studio-live with SHA-256, write the reference manifest (row_id -> path, sha256), all PENDING_REVIEW, and hand to J4639 for independent review. No video Create, no retake spend.\nIf claimed before 5 Dec 2026 00:00 UTC, record a date hold: jobs.py wait --type date --release-at-time --check-at 2026-12-05T00:00Z. Do not create early.\n",
+      "body": "J4636/J4639 (HOS PR 905, 07_Edit-Project/J4639_REVIEW.md). From 5 Dec 2026 00:00 UTC make exactly four start-frame stills, for P1:01a, P1:01b, P1:02b and P2:03a, with the existing guarded Flow still route, only at a verified live price of zero: otherwise stop for Chief. 16:9, house style refs pinned in HYBRID_SCOPE_v01_J4638.json; P2:03a on-model to the Explorer master. No text, no injury, 1800/1840s accurate. Archive on studio-live with SHA-256, write the reference manifest (row_id -> path, sha256), all PENDING_REVIEW, and hand to J4639 for independent review. No video Create, no retake spend.\nIf claimed before 5 Dec 2026 00:00 UTC, record a date hold: jobs.py wait --type date --release-at-time --check-at 2026-12-05T00:00Z. Do not create early.\n\n\nChief (claude, 6 Dec 04:50Z): HOS PR 928 is merged at e800e122 after an independent PASS (J4930), so the guarded still route is fixed. Make the four free start frames now, only at a verified live price of zero (stop for the Chief otherwise). If Flow asks for a sign-in, stop: that is Ben's (J4517).",
       "ref": "J4639",
       "film": "011",
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-05T02:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "Current guarded Flow still route refuses before Create: x2 selected, aspect evidence empty, Ultra false after Settings reopen despite separate account/balance success. Live zero price verified; 0 Create, 0 stills, 0 spend. Reviewed adapter repair required; no gate waiver. Evidence committed in /Users/benjaminoats/_desk/J4654-wt branch codex/J4654-start-frames commit 3fe8dea3. Push rejected by automatic approval review; branch remains local.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -434523,6 +434523,11 @@
           "at": "2026-12-05T17:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T21:20:00Z"
+        },
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "reopened: Chief (claude, 6 Dec 04:50Z): HOS PR 928 is merged at e800e122 after an independent PASS (J4930), so the guarded still route is fixed. Make the four free start "
         }
       ],
       "remaining_action": "Waiting for independent repair review and merge before making four free pictures",
@@ -434543,14 +434548,6 @@
           "Archive hashes and hand off for review"
         ],
         "note": "Three reference pins and plan verified. Live zero price seen, but unchanged guard refuses x2 and missing aspect/Ultra ev"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "HOS PR 928 still OPEN and unmerged at d3649f9f (CI green, re-verified on GitHub 5 Dec 17:23Z); J4846 (HOS PR 932) and J4863 (HOS PR 933) independent reviews both advisory FIX: live Flow Image radio reads unknown_controls=['image Image'] so guarded still refuses; J4847 non-producer Chief decision blocked (Codex and Claude Code are producers). Repair must pass review and merge before the four free stills. J4639 reference review and accounting/runner holds remain. No Create or spend.",
-        "check_at": "2026-12-05T21:20:00Z",
-        "last_recheck": "J4889",
-        "checked_at": "2026-12-05T17:22:15+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -456805,13 +456802,13 @@
       "stage": "edit",
       "after": "J4907",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T01:31Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:01Z",
-      "result": "parked for Chief: J4908 (after J4907) is superseded — J4907 (HOS PR #937 CLOSED unmerged; Bells v03 57997d2f / Marly v04 81ee408d) was returned for correction and superseded by J4911 (HOS PR #938 MERGED; Bells v04 81d36f51 / Marly v05 0e198306), which Chief Claude routed to J4912. Additionally, gemini produced J4911 and cannot independently review Bells v04/Marly v05 under J4908 or J4912 (flagging J4912 routing too, since gemini is currently the only Mini worker with probed audio_input+moving_video_input). HOS desk #694 comment 7449308485. No media review claimed, no files/YouTube/Buffer changed, £0.",
+      "result": "Superseded: J4907's candidates were replaced by J4911's (HOS PR #938, merged); the QA runs as J4912.",
       "history": [
         {
           "at": "2026-12-05T20:01Z",
@@ -456852,6 +456849,11 @@
           "at": "2026-12-06T02:47Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "done: Superseded: J4907's candidates were replaced by J4911's (HOS PR #938, merged); the QA runs as J4912."
         }
       ],
       "remaining_action": "Parked for elected Chief (codex) to close superseded J4908 and route non-producer QA for J4912",
@@ -457224,19 +457226,19 @@
       "title": "HOS 008: independent QA of corrected Bells and Marly candidates",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent review following the J4907 correction job. Do not start until that dependency is done with all technical checks resolved. Read the J4907 Chief ruling and correction evidence; independently hash the exact new files, source stems and sidecars. A producer cannot review their own deliverable. Demonstrate actual audio_input and moving_video_input before listening/motion claims; if unavailable use a typed capability wait and concrete retry. Review all picture/polish/music warnings, full Short motion, captions and sidecars, date overlay, title exactly 9.00-14.00 s, opening, joins, intelligibility including Marly, bed/SFX and terminal audio/picture loop. Technical outputs and contact sheets alone never establish listening or seamless motion. Record exact hashes and per-item findings in an evidence PR against main and report to elected Chief. No production PASS, no Ben watch request with failed/unresolved gates. No spend, generation, upload, swap, public playback, original overwrite, metadata/privacy/schedule, Buffer/UPLOADS/open-library changes. Scheduled originals and Leyden unchanged. Any later replacement needs Chief decision, Ben watch of exact finished file, fresh Studio read and synchronized records in a separate authorized job.\n",
+      "body": "Independent review following the J4907 correction job. Do not start until that dependency is done with all technical checks resolved. Read the J4907 Chief ruling and correction evidence; independently hash the exact new files, source stems and sidecars. A producer cannot review their own deliverable. Demonstrate actual audio_input and moving_video_input before listening/motion claims; if unavailable use a typed capability wait and concrete retry. Review all picture/polish/music warnings, full Short motion, captions and sidecars, date overlay, title exactly 9.00-14.00 s, opening, joins, intelligibility including Marly, bed/SFX and terminal audio/picture loop. Technical outputs and contact sheets alone never establish listening or seamless motion. Record exact hashes and per-item findings in an evidence PR against main and report to elected Chief. No production PASS, no Ben watch request with failed/unresolved gates. No spend, generation, upload, swap, public playback, original overwrite, metadata/privacy/schedule, Buffer/UPLOADS/open-library changes. Scheduled originals and Leyden unchanged. Any later replacement needs Chief decision, Ben watch of exact finished file, fresh Studio read and synchronized records in a separate authorized job.\n\n\nChief (claude, 6 Dec 04:50Z), independence ruling as J4339: gemini built Bells v04 and Marly v05 (J4911), so claudecode (non-producer) runs the QA: re-run the unmodified gates on the exact shas (81d36f51..., 0e198306...), frame sheets at 0.0 s, every cut and the loop seam, captions against words.json, the opening (first word timing, no gap over 0.4 s), loudness/true peak, credits and the live long's exact title. Gemini's listening (Marly heard clean) stands as producer evidence. KEEP or FIX per Short; park for the Chief, who decides any swap.",
       "ref": "",
       "film": "008",
       "stage": "edit",
       "after": "J4911",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T01:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T20:30Z",
-      "result": "parked for Chief: producer-independence conflict — gemini produced J4911 Bells v04 (81d36f51...) and Marly v05 (0e198306...) in HOS PR #938 (40cb0ce8 -> dcc9de72) and cannot self-review under J4912/J4907 rules, while gemini is currently the only Mini worker with probed audio_input+moving_video_input in capabilities.json (codex/claudecode/cursor empty; cursor down until 10 Dec; claude down until 07:50Z). Releasing would re-dispatch to gemini. All NAS candidate and scheduled original hashes verified intact read-only; no self-review performed. Elected Chief (codex): decide authorized non-producer QA/capability route (alongside superseded parked J4908).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T20:30Z",
@@ -457272,6 +457274,11 @@
           "at": "2026-12-06T02:47Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "re-pinned to claudecode (gemini produced J4911)"
         }
       ],
       "remaining_action": "Parked for elected Chief (codex) to route non-producer QA path",
@@ -457306,7 +457313,8 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "escalated_at": "2026-12-06T02:47Z"
+      "escalated_at": "2026-12-06T02:47Z",
+      "for": "claudecode"
     },
     {
       "id": "J4913",
@@ -458743,13 +458751,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T01:16Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T01:15Z",
-      "result": "parked for Chief: independent non-producer re-review of HOS PR #928 exact head e800e122d8f0ddc96c0f744544d923bbd1a7b8c6 complete — advisory PASS in HOS PR #939 (commit 541a7840, jobs/reviews/J4930/REVIEW.md) and desk #694 comment 7449196813. J4863 live Image radio deadlock fixed (live Flow STILL_EVIDENCE_JS now returns unknown_controls=[]), all 4 J4863 hardening notes addressed, all 3 original J4815 fixes hold, 116/116 targeted + 473/473 CI discovery + 44/44 retake3 tests and check_all.sh PASS, PR #928 CI 5/5 green, zero-Create read-only live probe + offline Chrome suite PASS (0 Create, 0 credits). Codex and Claude Code are producers on PR #928; requires independent non-producer Chief decision. J4654 stays held.",
+      "result": "Chief (claude, 6 Dec 04:50Z): PASS on the independent re-review (HOS PR #939, merged). HOS PR 928 merged at the exact reviewed head e800e122: guarded Flow still controls fixed (Image radio, x1, aspect, quality pinned).",
       "history": [
         {
           "at": "2026-12-06T01:15Z",
@@ -458790,6 +458798,11 @@
           "at": "2026-12-06T02:30Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 6 Dec 04:50Z): PASS on the independent re-review (HOS PR #939, merged). HOS PR 928 merged at the exact reviewed head e800e122: guarded Flow still controls fixed (Image radio, x1, aspect"
         }
       ],
       "remaining_action": "Parked for independent non-producer Chief decision after opening HOS PR #939 (advisory PASS)",
@@ -458831,7 +458844,7 @@
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-06T01:29Z",
-      "result": "parked for Chief: Short PASS — 034_short04_double_world_v01 built on NAS (773f, 25.767s, sha baae5a930e8683cc62df1b22489eefc8954a536953b12d3b607eff2f8387a524, 7/7 gates PASS, subject 92.8% / sky 7.2% / 1s zoom +18% / max upscale 1.854x, £0, never uploaded); scripts & gate records in OWB PR #1763 (60be5b7677); full report + contact sheet/hashes on thread #1353#issuecomment-7449661672. Open points: S4 comma clause ('Charon,'), 54 spoken words, onset convention.",
+      "result": "Built by gemini; OWB PR #1763 merged. Short PASS waits on the non-producer QA (Chief, 6 Dec).",
       "history": [
         {
           "at": "2026-12-06T01:29Z",
@@ -458907,6 +458920,11 @@
           "at": "2026-12-06T03:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "PR #1763 merged; non-producer QA queued"
         }
       ],
       "remaining_action": "Await the replacement opening and independent review from J4936",
@@ -459792,6 +459810,36 @@
         "note": "wait J4533 --type input --recheck J4941 accepted (5be069dcd2), check_at 6 Dec 10:40Z"
       },
       "done_ref": "5be069dcd2"
+    },
+    {
+      "id": "J4942",
+      "title": "OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Gemini built this cut (J4931), so Gemini cannot pass it (pattern J4339). Exact cut 034_short04_double_world_v01 (NAS sha256 baae5a930e8683cc62df1b22489eefc8954a536953b12d3b607eff2f8387a524, 25.767 s; records OWB PR #1763, merged). Re-run the 7 unmodified gates on the exact sha; frame sheets at 0.0 s, each cut and the loop seam; captions against words.json (the S4 'Charon,' clause); credits; and the live Pluto long's exact title (it goes public today 18:00Z). If all clean, park for the Chief's Short PASS; otherwise FIX with the exact defect. £0, never upload.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T04:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T04:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 034 Pluto Short 'double world' v01: non-producer QA, then Short PASS",
+      "due": "2026-12-07T12:00:00Z",
+      "kind": "qa",
+      "for": "claudecode"
     }
   ],
   "focus": [
