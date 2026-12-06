@@ -464722,9 +464722,14 @@
           "at": "2026-12-06T13:31Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair"
+        },
+        {
+          "at": "2026-12-06T13:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-07T14:00:00Z"
         }
       ],
-      "remaining_action": "Publishing the finished audit repairs through Claude Code privacy review",
+      "remaining_action": "Await independent review and summary correction in J5002",
       "due": "2026-12-07T14:00:00Z",
       "kind": "studio",
       "plain": "Correcting the evidence in the History of Science thumbnail audit",
@@ -464749,9 +464754,9 @@
         "HOS:009"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J4993/wt codex/j4993-evidence-repair",
-        "check_at": "2026-12-06T19:31:27+00:00"
+        "type": "dependency",
+        "condition": "Publication succeeded in J4996, but audit approval remains held: J5002 must reconcile PATTERNS.md with J4992 ruling and independently review revised evidence, followed by elected-Chief decision on exact head. No new production or live approval.",
+        "check_at": "2026-12-07T14:00:00Z"
       }
     },
     {
