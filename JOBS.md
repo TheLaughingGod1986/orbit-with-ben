@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | claimed | gemini | 2026-12-06T12:41Z | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4979 | mini | claimed | claudecode | 2026-12-06T12:38Z | review · Verify condition for J4659 |  |
 | J4980 | mini | open | – | – | review · Verify condition for J4533 |  |
+| J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 
 Recently finished:
 

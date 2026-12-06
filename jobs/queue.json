@@ -1,5 +1,5 @@
 {
-  "next_id": 4981,
+  "next_id": 4982,
   "jobs": [
     {
       "id": "J0001",
@@ -463364,6 +463364,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J4981",
+      "title": "J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief deployment ruling for J4659 (HOS:008 J2241 failed-generation apply). J4659 cannot pass its condition until this is done; four verifications in a row (J4898, J4979) found no such job in the queue.\n\nState at 6 Dec 10:45Z (J4979, read-only rerun of J4682 readers.inventory against live account e29594f7 and the pure J2241 candidate, 238 s, account bytes unchanged): require_compatible REFUSES.\n1. Coverage incomplete: HOS worktree /Volumes/data/mac-mini-archive/mini-tmp-scratch/J3763_hos_wt is still registered (and locked, branch gemini/J3763-hos008-short-s04-no-patent) but its directory is missing. Needs a ruling to unlock and prune that registration (git worktree unlock + prune; no NAS deletion).\n2. 398 blocking rows (105 incompatible_implementation, 151 incompatible_consumer, 142 unresolved), mostly stale 009/010 copies in old ~/_desk/J* and /Volumes/MiniWork/{desk/worktrees,scratch/J*} worktrees. Largest: MiniWork/desk/worktrees 29, _desk/J4773 18, MiniWork/scratch/J4638-v02 14, J4653-review 12, J4675-hos 12. Full list ~/_desk/J4979/blocking.json; summary ~/_desk/J4979/inventory_result.json.\n\nRule which copies may be moved off the scanned roots (copy-first to NAS per AGENTS.md \"Render scratch\", never delete on NAS) or refreshed to HOS main, or whether the inventory scope should exclude archived scratch. Then rerun the inventory; J4659 reopens only when require_compatible PASSES. No account, ledger, spend, generation or YouTube change in this job.\n",
+      "ref": "J4659",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T10:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T10:43Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes",
+      "kind": "chief",
+      "plain": "Chief decides how to clear the old copies of the picture-account code that are blocking the HOS 008 credit correction"
     }
   ],
   "focus": [
