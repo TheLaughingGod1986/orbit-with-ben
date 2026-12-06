@@ -1,5 +1,5 @@
 {
-  "next_id": 4957,
+  "next_id": 4958,
   "jobs": [
     {
       "id": "J0001",
@@ -461034,6 +461034,36 @@
       "due": "2026-12-06T06:40:44Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+    },
+    {
+      "id": "J4957",
+      "title": "HOS 011: independent still review of the replacement watch frame",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independently review the J4951 replacement start still and records in HOS PR 943, head 7b77508b, branch codex/J4951-watch-still. Codex produced this image; claudecode did not. Read HOS AGENTS.md and studio/RULES.md. Review the actual NAS still using still-image input, not motion or audio. No generation, retake, crop, patch, spend, acceptance or runner re-pin.\n\nImage: /Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_J4950_v02/P1_01a_t1.png\nSHA-256 c37034fd912d8991e8bd7f3c74082fd24aaa87d7d3657fb1151c26ebdf174439, 1376x768.\n\nCheck the new START_REFERENCES_J4950_v02.json replaces only P1:01a and retains the exact original other three path/hash pairs. All rows stay PENDING_REVIEW. Confirm receipt hashes, fresh zero price, before/after balance 22500, one Create and two pinned house references. Review house style, anatomy, adult period student audience, linen table, identifiable pocket watch, no text/numerals or maker pseudo lettering. Pay particular attention to the paired top dial mark: does it read as ticks or numeral II? Assess the unchanged video prompt's snap-open watch action against the already open start still, without modifying that prompt or any scope pin. Give advisory KEEP or FIX with concrete reasons.\n\nPublish findings in an independent HOS review PR and post to the desk. This is advisory only; acceptance requires a separate elected-Chief merged kind=references approval. J4654/J4639/J4640 remain held on all existing conditions; J4679 runner pins and shared accounting unchanged. No media-perception capability requirement beyond still viewing should be added.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/943",
+      "film": "011",
+      "stage": "picture",
+      "after": "J4951",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-06T06:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T06:50Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Reviewing the watch still and its no-lettering evidence",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checking the replacement pocket watch picture for the surgery film"
     }
   ],
   "focus": [
