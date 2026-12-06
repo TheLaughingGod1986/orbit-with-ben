@@ -460788,20 +460788,34 @@
           "at": "2026-12-06T06:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T06:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: started; J4957 looks like a duplicate of this review (same image, PR 943); will cover its checklist here"
         }
       ],
-      "remaining_action": "HOS 011: Independently review the replacement watch start frame",
+      "remaining_action": "verify PR 943 hashes and manifest",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the corrected watch picture before animation",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T06:51Z",
+        "of": 5,
+        "at": "2026-12-06T06:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes and manifest",
+          "Inspect replacement still",
+          "Check video prompt fit",
+          "Open review PR",
+          "Hand to Chief"
+        ],
+        "note": "started; J4957 looks like a duplicate of this review (same image, PR 943); will cover its checklist here"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4953",
