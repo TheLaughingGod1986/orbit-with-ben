@@ -460334,13 +460334,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-06T05:51Z",
-      "eta": "2026-12-06T07:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T05:50Z",
-      "result": "",
+      "result": "parked for Chief: J4654 condition VERIFIED SATISFIED at 05:55Z; please reopen J4654 (jobs.py refused the worker reopen: only the elected Chief may release a verified hold). Cause of the Playwright CDP hang: four frozen background Chrome tabs (Studio, claude.ai, x.ai, Cloud console) not answering Runtime.evaluate; /json/activate thawed them (no tab closed, no restart), Flow re-focused. connect_over_cdp to 9222 now 0.2 s. Read-only live read in an existing Flow project: Nano Banana 2.1, Image checked, High checked, 16:9, 'Generating will use 0 credits', no sign-in text (x2 default; runner sets x1). No prompt, no setting changed, zero Create, zero credits. If connect hangs again, re-run /json/activate on hanging page tabs first.",
       "history": [
         {
           "at": "2026-12-06T05:50Z",
@@ -460366,6 +460366,11 @@
           "at": "2026-12-06T05:55Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: CDP hang cause: four frozen background tabs; thawed by /json/activate; Playwright connects 0.2 s; live Flow Settings reads 'Generating will use 0 credits' (Nano Banana 2.1, Image, High, 16:9); zero Create"
+        },
+        {
+          "at": "2026-12-06T05:55Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J4654 condition VERIFIED SATISFIED at 05:55Z; please reopen J4654 (jobs.py refused the worker reopen: only the elected Chief may release a verified hold). Cause of the Playwright CDP hang: four frozen background Chrome tabs (Studio, claude.ai, x.ai, Cloud console) not answering Runtime.evaluate; /json/activate thawed them (no tab closed, no restart), Flow re-focused. connect_over_cdp to 9222 now 0.2 s. Read-only live read in an existing Flow project: Nano Banana 2.1, Image checked, High checked, 16:9, 'Generating will use 0 credits', no sign-in text (x2 default; runner sets x1). No prompt, no setting changed, zero Create, zero credits. If connect hangs again, re-run /json/activate on hanging page tabs first."
         }
       ],
       "remaining_action": "Chief to reopen J4654 (condition verified satisfied)",
