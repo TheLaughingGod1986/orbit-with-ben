@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5019 | mini | open | – | – | 011 edit · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
-| J5021 | mini | open | – | – | review · Verify condition for J4294 |  |
+| J5021 | mini | claimed | claudecode | 2026-12-06T23:00Z | review · Verify condition for J4294 |  |
 
 Recently finished:
 
