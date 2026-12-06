@@ -460906,9 +460906,14 @@
           "at": "2026-12-06T06:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T06:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 1 done: 06:44Z: 7d read J4954 claimed by gemini 06:41Z, no B-29 7d row in channels/ww2/05_Analytics/READS.md yet; brief says wait, not guess"
         }
       ],
-      "remaining_action": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first seven days taught us",
+      "remaining_action": "Wait for the B-29 7-day numbers to be imported, then do the rules review",
       "due": "2026-12-06T05:00:16Z",
       "kind": "review",
       "plain": "Update the channel's rules from what B-29: Why It Cost More Than the Atomic Bomb's first seven days taught us",
@@ -460922,12 +460927,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 1,
         "at": "2026-12-06T06:42Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Wait for the 7d read import, then score predictions and edit rules"
+        ],
+        "note": "06:44Z: 7d read J4954 claimed by gemini 06:41Z, no B-29 7d row in channels/ww2/05_Analytics/READS.md yet; brief says wai"
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J4956",
