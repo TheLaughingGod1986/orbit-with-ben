@@ -467267,16 +467267,21 @@
           "at": "2026-12-06T19:51Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Steps 2-3 done: audited all 181 cuts against J4932/J4975 and all 11 new stills (#101-#111) against Chief 6 Dec ruling; confirmed loudness -15.5 LUFS/-1.2 dBTP, SRT 100% parity, 0 frame holes, Beat 46 split & Beats 51-53 R7 fixed, #101-#105 J4975 SHA match, #106-#111 Rule 5 PD; flagged heavy archive reuse (14 assets >3x, up to 11x) and text-card graphics"
+        },
+        {
+          "at": "2026-12-06T19:53Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Step 4 done: visually inspected all 32 rendered graphics at 400px phone width + key graphics at 1920x1080 + rendered archive sheet; caught Orel/subtitle label collision on 018_map_kursk_1943, unlabelled arrows on 018_map_hardest_day_intercept, text-only stat/box cards (018_map_crete_naval, 018_diag_chain_home, 018_diag_anti_tank_1943, 018_diag_v1_kestrel), low-contrast red-on-slate labels, and missing POLISH_GATE_v02.json"
         }
       ],
-      "remaining_action": "Extract midpoint stills from rendered v02 MP4 and inspect all 31 code graphics at phone size and full res",
+      "remaining_action": "Run full 181-cut rendered midpoint luma/border check and verify polish gate status",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-06T19:51Z",
+        "at": "2026-12-06T19:53Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master and manifest",
@@ -467286,7 +467291,7 @@
           "Measure captions, holds, repeats, opening and loudness",
           "Write KEEP/FIX report on WW2 PR and park for Chief"
         ],
-        "note": "Steps 2-3 done: audited all 181 cuts against J4932/J4975 and all 11 new stills (#101-#111) against Chief 6 Dec ruling; c"
+        "note": "Step 4 done: visually inspected all 32 rendered graphics at 400px phone width + key graphics at 1920x1080 + rendered arc"
       },
       "taskKeys": [
         "WW2:018"
