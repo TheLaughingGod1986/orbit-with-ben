@@ -464760,13 +464760,13 @@
       "stage": "picture",
       "after": "J4989",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-06T13:39Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-06T13:28Z",
-      "result": "Waiting for: HOS PR 956 (J2598 runner retirement + J4981 file-only move guards) reviewed by a non-producer (J4999, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4994 and links/amends J4983 (hold 2026-12-07T01:00:00Z unchanged)",
+      "result": "J4999 independent Chief PASS: head 21f28861 reviewed; HOS PR 956 merged 971d2611. 40 real-ledger tests OK, zero skips, ledgers unchanged; check_all PASS. J4983 depends on J4994, file-only handoff appended, original date hold/window intact. J4659 remains held.",
       "history": [
         {
           "at": "2026-12-06T13:28Z",
@@ -464817,9 +464817,14 @@
           "at": "2026-12-06T13:47Z",
           "by": "relay",
           "what": "condition verification queued: J5000"
+        },
+        {
+          "at": "2026-12-06T13:53Z",
+          "by": "codex",
+          "what": "Closed by elected Chief under J4999 explicit producer-close instruction: J4999 independent Chief PASS: head 21f28861 reviewed; HOS PR 956 merged 971d2611. 40 real-ledger tests OK, zero skips, ledgers unchanged; check_all PASS. J4983 depends on J4994, file-only handoff appended, original date hold/window intact. J4659 remains held."
         }
       ],
-      "remaining_action": "Waiting for independent review J4999 (codex) and elected-Chief merge of HOS PR 956",
+      "remaining_action": "Reviewed deliverable merged; cleanup assigned to J4983",
       "kind": "assembly",
       "plain": "Retire the last obsolete Flow script on HOS main and tighten the overnight cleanup list so live logs and rescue folders stay safe",
       "progress": {
@@ -464840,12 +464845,7 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "HOS PR 956 (J2598 runner retirement + J4981 file-only move guards) reviewed by a non-producer (J4999, codex) and merged on HOS main by the elected Chief; the merging Chief closes J4994 and links/amends J4983 (hold 2026-12-07T01:00:00Z unchanged)",
-        "check_at": "2026-12-06T14:47:10+00:00",
-        "recheck_task": "J5000"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/956"
     },
     {
       "id": "J4995",
