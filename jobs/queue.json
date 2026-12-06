@@ -467419,13 +467419,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T21:21Z",
-      "eta": "2026-12-06T22:21Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-06T21:02Z",
-      "result": "",
+      "result": "Chief ruling ACCEPT (gemini acting Chief): audit PR #1784 merged as 9ba466b5146ff672e3da8ef0539b9fa53851dab2 at reviewed head fa10e9c2a1. Independently verified raw API/Studio dumps, 9/9 J5004 carry-overs, 034 Pluto 7/7 chapters vs cuts_v02.json (within 0.47 s; 9:05 gap is -0.333 s), 41x200 + 7x403 URLs (retain all source URLs), and 13 privacy tests PASS. Chapter/URL checks are timing/records/reachability only; no audiovisual, claim, or film-stage PASS. Approved single bounded series-line fix on jaAIgi5WuSM queued as J5023 with typed public hold waiting for oASsmqZfWU4 Public verification (check_at 2026-12-09T18:05:00Z). Existing open Related fix on 5qw8oW5Pwpc stays solely with J4746 (reauth hold untouched). No duplicate jobs, live edits, or spend.",
       "history": [
         {
           "at": "2026-12-06T21:02Z",
@@ -467476,6 +467476,11 @@
           "at": "2026-12-06T21:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T21:22Z",
+          "by": "gemini",
+          "what": "done: Chief ruling ACCEPT (gemini acting Chief): audit PR #1784 merged as 9ba466b5146ff672e3da8ef0539b9fa53851dab2 at reviewed head fa10e9c2a1. Independently verified raw API/Studio dumps, 9/9 J5004 carry-overs, 034 Pluto 7/7 chapters vs cuts_v02.json (within 0.47 s; 9:05 gap is -0.333 s), 41x200 + 7x403 URLs (retain all source URLs), and 13 privacy tests PASS. Chapter/URL checks are timing/records/reachability only; no audiovisual, claim, or film-stage PASS. Approved single bounded series-line fix on jaAIgi5WuSM queued as J5023 with typed public hold waiting for oASsmqZfWU4 Public verification (check_at 2026-12-09T18:05:00Z). Existing open Related fix on 5qw8oW5Pwpc stays solely with J4746 (reauth hold untouched). No duplicate jobs, live edits, or spend."
         }
       ],
       "remaining_action": "Waiting for the Chief to review PR #1784",
@@ -467503,7 +467508,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "9ba466b5146ff672e3da8ef0539b9fa53851dab2"
     },
     {
       "id": "J5023",
