@@ -458484,20 +458484,32 @@
           "at": "2026-12-06T01:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T01:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix)",
+      "remaining_action": "Inspecting PR 928 head e800e122 and prior J4815/J4863 findings",
       "due": "2026-12-06T18:00:00Z",
       "kind": "review",
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T01:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 928 diff and J4815/J4863 findings",
+          "Run unit tests and check_all.sh at e800e122",
+          "Run zero-Create read-only live Flow probe",
+          "Publish HOS review PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
