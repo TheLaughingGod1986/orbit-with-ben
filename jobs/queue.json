@@ -465648,15 +465648,20 @@
           "at": "2026-12-06T15:27Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: All 41 rows picked and plated; fixed 3 reuse clashes the map missed (CH 17966 already at S015/S034, so S038 = IWM D 12100; 180 is the same photo as 028, so S106 = 028; S120 = 143 re-cropped on the Me 262). --check: 40 swaps, min gap 62.7 s, max 3 uses. Build started 15:26Z"
+        },
+        {
+          "at": "2026-12-06T15:37Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: First v02d build: 40 shots swapped, audio packet hash identical (91532b2c...), frames changed only inside swapped windows, max hold 11.4 s, min repeat gap 62.7 s, max 3 uses. Picture QA failed 1 row: new S098 graphic too dark (p95 48 < 50); fixed as diag_16_fuel_burn_order_b (p95 62, checked by eye) and rebuild queued"
         }
       ],
-      "remaining_action": "v02d build running (tmux J5003-render): segments, concat, audio/frame checks, picture and polish gates",
+      "remaining_action": "Read the v02d rebuild result (tmux J5003-render2), commit gate outputs, ww2 PR, park for independent recheck",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-06T15:27Z",
+        "at": "2026-12-06T15:37Z",
         "by": "claudecode",
         "plan": [
           "Map repair rows to replacement sources",
@@ -465666,7 +465671,7 @@
           "Run picture/hold/reuse checks",
           "PR and park for recheck"
         ],
-        "note": "All 41 rows picked and plated; fixed 3 reuse clashes the map missed (CH 17966 already at S015/S034, so S038 = IWM D 1210"
+        "note": "First v02d build: 40 shots swapped, audio packet hash identical (91532b2c...), frames changed only inside swapped window"
       },
       "taskKeys": [
         "WW2:011"
