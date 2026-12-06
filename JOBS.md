@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4908 | mini | open (after J4907) | – | – | 008 edit · qa · HOS 008: independently review repaired Bells and Marly candidates |  |
 | J4912 | mini | open (after J4911) | – | – | 008 edit · qa · HOS 008: independent QA of corrected Bells and Marly candidates |  |
 | J4929 | mini | claimed | codex | 2026-12-06T02:17Z | 031 vo · vo · OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short |  |
-| J4930 | mini | claimed | gemini | 2026-12-06T02:01Z | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
+| J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 
 Recently finished:
 
