@@ -463246,6 +463246,11 @@
           "at": "2026-12-06T10:48Z",
           "by": "gemini",
           "what": "waits on Ben: Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA). (by 2026-12-07 20:00 London)"
+        },
+        {
+          "at": "2026-12-06T10:48Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch corrected HOS 008 Short s06 v05 (16.1 s, Who Proved Lightning Is Electricity?, SHA 0e198306) on your phone to approve replacing private scheduled v03 before Sat 12 Dec 11:30 London. Check sound balance, spoken intelligibility (including 'Marly'), the terminal audio/picture loop, and especially the Marly spark transition across the loop seam (J4912 QA was stills/measurements only; not heard or watched in motion in QA). (by 2026-12-10 20:00 London)"
         }
       ],
       "remaining_action": "Arm awaits_ben watch cards, publish board watch links, and record watch hold",
@@ -463276,20 +463281,36 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "awaits_ben": {
-        "what": "Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
-        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4",
-        "version": "v04",
-        "due": "2026-12-07T20:00Z",
-        "airs": "2026-12-08T11:30Z",
-        "ifNot": "Retain scheduled v02 (G0IcPkqhDCg) for Tue 8 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
-        "title": "What Were Franklin's Bells? (v04 correction)",
-        "number": "008 Short s05",
-        "type": "short",
-        "fixed": [
-          "Rebuilt from approved v02 removing the opening pause (0.04 s onset); 6/6 unmodified gates PASS, -14.4 LUFS / -2.7 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
-        ]
-      }
+      "awaits_ben": [
+        {
+          "what": "Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
+          "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4",
+          "version": "v04",
+          "due": "2026-12-07T20:00Z",
+          "airs": "2026-12-08T11:30Z",
+          "ifNot": "Retain scheduled v02 (G0IcPkqhDCg) for Tue 8 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
+          "title": "What Were Franklin's Bells? (v04 correction)",
+          "number": "008 Short s05",
+          "type": "short",
+          "fixed": [
+            "Rebuilt from approved v02 removing the opening pause (0.04 s onset); 6/6 unmodified gates PASS, -14.4 LUFS / -2.7 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
+          ]
+        },
+        {
+          "what": "Watch corrected HOS 008 Short s06 v05 (16.1 s, Who Proved Lightning Is Electricity?, SHA 0e198306) on your phone to approve replacing private scheduled v03 before Sat 12 Dec 11:30 London. Check sound balance, spoken intelligibility (including 'Marly'), the terminal audio/picture loop, and especially the Marly spark transition across the loop seam (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
+          "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4",
+          "version": "v05",
+          "due": "2026-12-10T20:00Z",
+          "airs": "2026-12-12T11:30Z",
+          "ifNot": "Retain scheduled v03 (Q06JznmpgyE) for Sat 12 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
+          "title": "Who Proved Lightning Is Electricity? (v05 correction)",
+          "number": "008 Short s06",
+          "type": "short",
+          "fixed": [
+            "Rebuilt from approved v03 removing the opening pause (0.09 s onset); 5/6 unmodified gates PASS + Claude 01:30Z Marly/mali token waiver retained, -14.4 LUFS / -2.3 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
+          ]
+        }
+      ]
     },
     {
       "id": "J4979",
