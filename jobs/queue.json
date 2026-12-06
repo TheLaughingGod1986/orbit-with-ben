@@ -465635,18 +465635,27 @@
           "at": "2026-12-06T15:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T15:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Query live YouTube API and latest snapshot to identify the last 10 live OWB videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-06T15:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Identify last 10 live OWB videos",
+          "Audit API descriptions, chapters, sources",
+          "Verify Studio end screens and Related pills via CDP 9223",
+          "Write report, commit/PR, and update queue"
+        ]
       }
     }
   ],
