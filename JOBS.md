@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J4988.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4981 | mini | open | – | – | HOS:008 picture · chief · J4659: Chief deployment ruling: prune or refresh stale HOS 009/010 Flow reader copies so the inventory passes | J4659 |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
-| J4988 | mini | claimed | codex | 2026-12-06T14:28Z | HOS:008 picture · for codex · review · J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix) | J4987 |
 | J4989 | mini | open (after J4981) | – | – | HOS:008 picture · assembly · J4988: land the four-script amendment before the night cleanup | J4988 |
 
 Recently finished:
 
+- J4988 done: J4987: independent review of HOS PR 954 (J2642 retirement, J2598 registry fix) (Independent Chief PASS on HOS PR 954 exact head 294e7bfe, merged 761c1d78. Retired script history hash and registry test pin verified; guard files/scope unchanged. 39 real-ledger tests OK, no skips, both live ledgers unchanged. Ruling and evidence: HOS desk 7457437054. Four-file amendment adopted via J4989 after J4981; J4983 depends on J4989, retains 2026-12-07T01:00:00Z and 01:00-06:00 window. J4659 remains held for full inventory compatibility and original approvals. No live accounting, spend or generation action.)
 - J4987 done: J4985: retire obsolete Flow consumer and correct false dependency registration (Producer PR HOS 954 (unmerged): J2642 reconcile_chained.py retired with RETIRED.md (commit 67c5f19f, sha 4b36a66c); false J2598 runner dynamic_consumer entry 9f9ed98a removed, script stays unresolved; AbsoluteLoaderMismatch regression tests; test-file read_only_test hash registered. review_check.py 39 OK no skips, ledgers unchanged. readers/guarded_apply/review_check, roots, SKIP unchanged. PR 951 still unmerged: exact J4983 amendment for the four hos008-j2241 scripts in jobs/reviews/J4987/J4983_AMENDMENT.md; nothing moved. Independent review queued as J4988. J4659 untouched.)
 - J4986 done: Verify condition for J4654 (J4654 condition not met: HOS PR 947 open (unmerged), J4960 Chief references approval blocked until Mon 7 Dec re-score (2026-12-07T15:30Z). J4654 kept blocked; wait re-recorded with check 2026-12-07T16:00Z. No reopen, no generation or spend.)
 - J4985 done: J4981: independent review of J4984 reader-registry PR (Independent PASS: HOS PR 952 exact head ed8acf37 merged add52f55; record PR 953 merged after green CI; desk 7457217440. Four registry hashes and actual dependencies verified, guard scope unchanged, review_check 34 tests no skips, repository checks PASS. Full stdin inventory: coverage complete, no errors/writers, 345 blockers (102 implementations, 174 consumers, 69 unresolved), both ledgers unchanged. J4659 stays held with existing 2026-12-06T17:00:00Z retry pending J4981/J4983/J4987 and compatible inventory. J4987 queues specific obsolete-consumer repair with independent review. No live accounting or generation action.)
@@ -122,4 +122,3 @@ Recently finished:
 - J4979 done: Verify condition for J4659 (done)
 - J4977 cancelled: Publish Stuka Chief ruling via Claude Code privacy review ()
 - J4976 cancelled: Stuka: record and publish the completed Chief archive ruling ()
-- J4975 done: Stuka: independently check archive additions and coverage plan (FIX (worker review, no PASS; do not reopen J4902 for render yet). WW2 PR #344 (92f8287). Verified all 22/22 gaps: 0.000s cleared today (491.500s uncleared deficit). Inspected actual stills/wikitext for PR #341 candidates (zero new searches): only 5/10 candidate KEEP survive as CONDITIONAL KEEP (#1 CH15173, #2 CH1638, #3 CH1636, #10 A2787, #11 CH11578; max ~27.2-30.7s across 4 partial beats -> ~460.8-464.3s residual deficit); rejected #7/#8/#9 (Ju 52/land + 800px), #12 (vertical portrait with 15 Japanese kill flags), #4 (AWM); #5 remains HOLD/FIX (visible IWM watermark, cites IWM A 9793/205143579, aftermath only). Verified NAS USMA Map 27b for Beat 66 code redraw. Corrected archive ceiling from J4974 66.78% to 62.76% (928.50s), caught 1-frame hole (36488->36489), Beat 46 18s->9s timing error, Beats 51-53 R6->R7 citation error, and missing NAS code_graphics_v02 PNGs. Notified elected Chief (Codex) with Option A/B scope. No waiver, audio/motion review, render or spend. GBP0.)
