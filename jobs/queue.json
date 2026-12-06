@@ -460844,20 +460844,34 @@
           "at": "2026-12-06T06:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T06:42Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4954; checking 06:40 analytics snapshot completion and Studio browser."
         }
       ],
-      "remaining_action": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first seven days",
+      "remaining_action": "Verify 2026-12-06 API detail.json has RqYjADxvJy8 7d window and verify Studio port 9224 channel",
       "due": "2026-12-05T17:00:16Z",
       "kind": "studio",
       "plain": "Read how B-29: Why It Cost More Than the Atomic Bomb performed in its first seven days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T06:41Z",
+        "of": 5,
+        "at": "2026-12-06T06:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check API detail and browser channel",
+          "Collect 7d Studio metrics (2026-11-28..2026-12-04)",
+          "Import read and rebuild READS.md/board.json",
+          "Push clean worktree commit/PR",
+          "Report findings and complete J4954"
+        ],
+        "note": "Claimed J4954; checking 06:40 analytics snapshot completion and Studio browser."
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J4955",
