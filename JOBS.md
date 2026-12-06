@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5018 | mini | blocked | claudecode | – | review · Verify condition for J4883 |  |
 | J5019 | mini | open | – | – | 011 edit · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
-| J5020 | mini | open | – | – | 018 edit · for gemini · qa · WW2 018 Stuka v02: independent stills and measurement recheck |  |
+| J5020 | mini | claimed | gemini | 2026-12-06T20:47Z | 018 edit · for gemini · qa · WW2 018 Stuka v02: independent stills and measurement recheck |  |
 
 Recently finished:
 
