@@ -462841,9 +462841,14 @@
           "at": "2026-12-06T10:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T10:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4973; starting condition verification for J4847 (HOS:011)"
         }
       ],
-      "remaining_action": "Verify readiness: Obtain an independent re-review of HOS PR 928 at e800e122, then a non-producer Chief decision and merge",
+      "remaining_action": "Inspect J4847 history, PR 928/939 live GitHub state, desk #694, and non-producer Chief availability",
       "kind": "review",
       "recheck_of": "J4847",
       "due": "2026-12-05T18:00:00+00:00",
@@ -462858,12 +462863,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T10:15Z",
+        "of": 4,
+        "at": "2026-12-06T10:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4847 history and Chief status",
+          "Verify HOS PR 928, PR 939, and desk #694 state",
+          "Check non-producer Chief eligibility and related holds",
+          "Update J4847 wait/reopen and finish J4973"
+        ],
+        "note": "Claimed J4973; starting condition verification for J4847 (HOS:011)"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
