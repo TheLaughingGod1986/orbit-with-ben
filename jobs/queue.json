@@ -456872,6 +456872,11 @@
           "at": "2026-12-06T13:01Z",
           "by": "relay",
           "what": "condition verification queued: J4990"
+        },
+        {
+          "at": "2026-12-06T13:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T19:00:00Z"
         }
       ],
       "remaining_action": "Await independent listening and an exact Chief remedy before any assembly",
@@ -456894,12 +456899,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4903 evidence now published as PR #1773 (claudecode/j4903-hubble-v03, Codex 8be5cc3a35 cherry-picked, privacy-read clean), open and unmerged. v03 already REJECTED by Chief on J4906 and superseded by J4929 drop (PR #1772, also open). Waiting on Chief: merge #1773 and close J4903 as superseded; nothing to reopen.",
-        "check_at": "2026-12-06T14:01:38+00:00",
-        "last_recheck": "J4964",
-        "checked_at": "2026-12-06T08:03:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J4990"
+        "condition": "Still unmet at 2026-12-06T13:04Z: PR #1773 (J4903 v03 evidence) is OPEN and unmerged (gh pr view), PR #1772 (J4929 drop) also OPEN; J4903 still blocked, no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop. Waiting on Chief: merge #1773 and close J4903 as superseded; nothing to reopen.",
+        "check_at": "2026-12-06T19:00:00Z",
+        "last_recheck": "J4990",
+        "checked_at": "2026-12-06T13:03:02+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
