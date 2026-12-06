@@ -463067,13 +463067,13 @@
       "stage": "picture",
       "after": "J4974",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T10:57Z",
-      "eta": "2026-12-06T11:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T10:22Z",
-      "result": "parked for Chief: claudecode is the sourcing producer under review (it made WW2 PR341 batches 1-2, ea6df39, 10 candidate KEEP, as J4902 worker 10:04-10:11Z). Brief requires a different worker; a release would bounce back to claudecode via the relay (no exclude-agent option). Please reroute to gemini/codex/cursor. No review work done. Inputs ready: PR341 ea6df39, PR343 71b7731 (J4974 matrix, 491.5 s deficit), CHIEF_COLLECTION_RULING_2026-12-06.md, J4932 FIX in OWB PR1762.",
+      "result": "FIX (worker review, no PASS; do not reopen J4902 for render yet). WW2 PR #344 (92f8287). Verified all 22/22 gaps: 0.000s cleared today (491.500s uncleared deficit). Inspected actual stills/wikitext for PR #341 candidates (zero new searches): only 5/10 candidate KEEP survive as CONDITIONAL KEEP (#1 CH15173, #2 CH1638, #3 CH1636, #10 A2787, #11 CH11578; max ~27.2-30.7s across 4 partial beats -> ~460.8-464.3s residual deficit); rejected #7/#8/#9 (Ju 52/land + 800px), #12 (vertical portrait with 15 Japanese kill flags), #4 (AWM); #5 remains HOLD/FIX (visible IWM watermark, cites IWM A 9793/205143579, aftermath only). Verified NAS USMA Map 27b for Beat 66 code redraw. Corrected archive ceiling from J4974 66.78% to 62.76% (928.50s), caught 1-frame hole (36488->36489), Beat 46 18s->9s timing error, Beats 51-53 R6->R7 citation error, and missing NAS code_graphics_v02 PNGs. Notified elected Chief (Codex) with Option A/B scope. No waiver, audio/motion review, render or spend. GBP0.",
       "history": [
         {
           "at": "2026-12-06T10:22Z",
@@ -463129,6 +463129,11 @@
           "at": "2026-12-06T11:08Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Published WW2 PR #344 (92f8287) with FIX review + item-level audit of all 20 candidates and 22 gaps; posted Chief notification on studio thread"
+        },
+        {
+          "at": "2026-12-06T11:09Z",
+          "by": "gemini",
+          "what": "done: FIX (worker review, no PASS; do not reopen J4902 for render yet). WW2 PR #344 (92f8287). Verified all 22/22 gaps: 0.000s cleared today (491.500s uncleared deficit). Inspected actual stills/wikitext for PR #341 candidates (zero new searches): only 5/10 candidate KEEP survive as CONDITIONAL KEEP (#1 CH15173, #2 CH1638, #3 CH1636, #10 A2787, #11 CH11578; max ~27.2-30.7s across 4 partial beats -> ~460.8-464.3s residual deficit); rejected #7/#8/#9 (Ju 52/land + 800px), #12 (vertical portrait with 15 Japanese kill flags), #4 (AWM); #5 remains HOLD/FIX (visible IWM watermark, cites IWM A 9793/205143579, aftermath only). Verified NAS USMA Map 27b for Beat 66 code redraw. Corrected archive ceiling from J4974 66.78% to 62.76% (928.50s), caught 1-frame hole (36488->36489), Beat 46 18s->9s timing error, Beats 51-53 R6->R7 citation error, and missing NAS code_graphics_v02 PNGs. Notified elected Chief (Codex) with Option A/B scope. No waiver, audio/motion review, render or spend. GBP0."
         }
       ],
       "remaining_action": "Closing J4975 as worker FIX review",
@@ -463160,7 +463165,8 @@
       "model": "gemini-argon",
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/344"
     },
     {
       "id": "J4976",
