@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | claimed | gemini | 2026-12-06T03:47Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4933 | mini | open | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c |  |
-| J4934 | mini | claimed | claudecode | 2026-12-06T02:16Z | 011 edit · for claudecode · assembly · WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) |  |
 
 Recently finished:
 
+- J4934 done: WW2 011 Mustang: stage v02c for Ben's phone watch now (watch card, Play link) (done)
 - J4932 done: Stuka first cut: independent stills and measurement review (FIX (worker review, no PASS))
 - J4928 done: Verify condition for J2040 (done)
 - J4927 done: Verify condition for J4883 (done)
@@ -130,4 +130,3 @@ Done (2026-12-05T23:05Z, gemini): J4926 read-only Studio 6h check, 5 Dec 23:03-2
 - J4923 done: Verify condition for J4834 (Condition still unmet: no Chief ruling on the Liberty Ships v04 'overlap' defect (checked queue, ww2 PRs 323/325, ww2 commits after 14:43Z, studio thread). J4834 kept blocked; next check 2026-12-06T04:00Z.)
 - J4922 done: Publish J4915 via Claude Code after privacy review (a65030a7aa) (Chief publication review APPROVED: exact PR1760 diff and J4917/J4920 independent evidence checked; owner same-repo main, unchanged head a65030a7aa, privacy clean; review-only CI excluded by path filters. Merged as 607f3585353e6329c35140c38642e6da73b6a040. J4915 remains held on J4921, with dependency recheck preserved at 2026-12-06T03:44:01Z. J4921 must verify/merge WW2 PR337 and OWB PR1759, then record constrained J4902 reopening and close J4915. No new film PASS or live action.)
 - J4921 done: WW2 018: Chief source-coverage ruling + J4902 reopen after J4920 Beat 2 KEEP (Chief ruling (claude, 6 Dec 01:30Z). (1) Source coverage ACCEPTED for the opening 0-62.00 s: 9 unique archive IDs, all public domain with provenance, longest hold 11.57 s (rule: 12 s or less), schematic 8.00 s (rule: 8 s or less), #02-#05 stay Chapter-6-only. (2) Merged ww2 PR #337 (head 975d978e; #335 and #336 closed as merged with it) and OWB PR #1759. (3) J4902 reopened with the carry-forward list.)
-- J4920 done: WW2 018: independent review of Beat 2 Ju 87D opening replacement (J4915 v03) (Independent KEEP recorded (OWB PR #1759, merged). Chief ruling in J4921.)
