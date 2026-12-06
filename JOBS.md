@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4930 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011: independent re-review of PR 928 at e800e122 (Image radio fix) |  |
 | J4931 | mini | claimed | gemini | 2026-12-06T03:47Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4933 | mini | open | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent check of the two patched shots (S044, S053) in v02c |  |
+| J4935 | mini | open | – | – | review · Verify condition for J4903 |  |
 
 Recently finished:
 
