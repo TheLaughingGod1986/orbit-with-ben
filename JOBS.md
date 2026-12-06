@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | open (after J4959) | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4966 | any | open | – | – | chief · Studio thread #1353 full (2,500 comments): open December 2026 thread + update scripts/thread.json |  |
-| J4968 | mini | open | – | – | for codex · listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
+- J4968 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief KEEP: audit accepted; PR 1774 merged as bf1a3842419d9c67031b00e455573625e04c08c3; ruling comment 7454941573. Ten raw API titles/public states/hashes and J4939 baseline, raw Studio Related/end-screen records and URL totals checked; 13 privacy tests passed. Zero new fixes; no audiovisual PASS. Follow-up dependency: J4746 alone owns Related 5qw8oW5Pwpc -> G5uMANXHtNU after Ben Google sensitive-action login verification and fresh saved read-back. Its existing typed login hold/check date remains unchanged. No duplicate task, live changes or spend.)
 - J4967 done: Verify condition for J4834 (Condition unmet: still no Chief ruling on the 012 'overlap' pickup (queue, ww2 commits since 04:00Z, PR 323/325 + new PRs, thread, Codex rollouts, status.json all checked 08:35Z). J4834 kept blocked; wait recorded, recheck 14:30Z 6 Dec.)
 - J4965 done: Verify condition for J4581 (done)
 - J4964 done: Verify condition for J4903 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J4959 done: HOS 011: align watch motion prompt with open start frame (HOS PR 947 (head 3a4d846c12727f6adbd911736351ee99d602fe48): PICTURE_PLAN_v05 + part-01_plates_v05 + HYBRID_SCOPE_v02_J4959 + PROMPT_CORRECTION record; only P1:01a action phrase and derived pins changed (validator 30/30 PASS, check_all ALL PASS); START_REFERENCES v02 4bdf2882 + 4 NAS images re-hash. Runner still hard-codes v01 scope/v04 plan; repoint is a J4679 code change for Chief. Existing J4960 is the dependent Chief review. No spend/generation; all PENDING_REVIEW.)
 - J4958 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (21 OWB + 9 HOS longs (142 Shorts, 1 HOS omitted OhdDVA9kWBk 0 views); CTR hits vs 4%: 4/21 OWB (6bbbvfCx6zY 5.7%, h8HGfyShEHI 5.2%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%), 5/9 HOS (wwcjcFfC-5M 13.6%, VbPubYd6Fbs 6.0%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.3%, YqCWYlv_LCY 4.0%); commit e34342585e; board published)
 - J4957 done: HOS 011: independent still review of the replacement watch frame (done)
-- J4956 done: Field Order History channel totals read 2026-12-06 (Chief ACCEPT: PR 1771 merged on main as fdffac2cace7d9cc7ed85e0c666c45962064f332. Documented Studio Lifetime read 2026-12-06T06:57:45Z: 2 subscribers, 12.5 total watch hours (not eligible hours). Four-file diff and evidence checked; 22 tests passed; importer rebuild identical. Resolved timestamp conflict preserving J4954 video reads; updated head 41038dbe4e passed Rules CI, core skipped. Next existing automatic daily read 2026-12-07 06:40Z; no blocker or extra job. No spend or YouTube changes.)
