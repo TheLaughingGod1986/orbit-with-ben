@@ -459528,18 +459528,28 @@
           "at": "2026-12-06T02:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-06T02:57Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4939; checked thread (#7450213433) and prior J4914 audit"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Reading live 10 OWB public videos via Data API and Studio CDP 9223",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-06T02:56Z",
+        "of": 4,
+        "at": "2026-12-06T02:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live 10 videos in API and Studio",
+          "Verify chapters and source URLs",
+          "Write fix list and evidence",
+          "Push PR and post report"
+        ],
+        "note": "Claimed J4939; checked thread (#7450213433) and prior J4914 audit"
       }
     }
   ],
