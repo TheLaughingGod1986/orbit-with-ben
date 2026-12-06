@@ -465171,13 +465171,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-06T13:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T13:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T13:46Z",
@@ -465213,6 +465213,11 @@
           "at": "2026-12-06T13:53Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review"
+        },
+        {
+          "at": "2026-12-06T14:07Z",
+          "by": "codex",
+          "what": "reopened: Chief J5001 review verified publication merged in HOS PR 957 d41de64c; original deliverable and dependency handoff checked. Release publication hold solely for closure."
         }
       ],
       "remaining_action": "Publish the committed review record through Claude Code",
@@ -465220,26 +465225,9 @@
       "for": "codex",
       "kind": "review",
       "plain": "Double-check the plan to retire one old picture script and fence tonight's cleanup to named files, then approve it",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-06T13:53Z",
-        "by": "codex",
-        "plan": [
-          "Review exact diff and live guards",
-          "Run required checks",
-          "Record ruling and dependency handoff"
-        ],
-        "note": "PR 956 merged 971d2611; J4994 closed; J4983 dependency and mandatory file-only brief updated with date/window unchanged."
-      },
       "taskKeys": [
         "HOS:008"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4999-hos codex/J4999-review",
-        "check_at": "2026-12-06T19:53:43+00:00"
-      }
+      ]
     },
     {
       "id": "J5000",
