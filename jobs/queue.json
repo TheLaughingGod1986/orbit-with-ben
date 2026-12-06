@@ -1,5 +1,5 @@
 {
-  "next_id": 4984,
+  "next_id": 4985,
   "jobs": [
     {
       "id": "J0001",
@@ -463805,6 +463805,34 @@
         "check_at": "2026-12-07T01:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J4984",
+      "title": "J4981: register current HOS Flow consumers in the J4682 reader registry (producer, PR only)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J4981 ruling step 6 (HOS jobs/reviews/J4981/RULING.md). Producer job, HOS repo, PR only. Classify and propose hash-pinned REGISTRY.json entries (HOS jobs/reviews/J4682) for the current consumers the inventory marks unresolved: HOS main 02_Video-Projects/009_The-Falling-Moon-Gravity/08_Thumbnail/_mint_hos_009_thumbs_flow_v01.py, jobs/reviews/J2642/reconcile_chained.py, jobs/reviews/J4653/audit.py, jobs/reviews/J4725/post_entry9.py, and ~/_desk/state/flow/hos008-j2241/{j2575_t2,j2589_t3,j2598_t4,resume_t2}.py (j2598_t4 names a missing dependency). A consumer that cannot replay session_blocked and generation_failed is not registered as compatible: propose a fix or a move instead. Follow J4682 REPORT.md classes; never weaken roots or SKIP. Include tests and the J4682 review_check.py run. Leave the PR for the independent non-producer review job; do not merge. No account, ledger, spend, generation or YouTube change.\n",
+      "ref": "J4981",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-06T11:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-06T11:48Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J4981: register current HOS Flow consumers in the J4682 reader registry (producer, PR only)",
+      "plain": "Add today's HOS Flow scripts to the safety check's list, for independent review"
     }
   ],
   "focus": [
