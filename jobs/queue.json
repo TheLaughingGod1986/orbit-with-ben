@@ -458438,10 +458438,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-06T01:17Z",
+      "eta": "2026-12-06T02:17Z",
       "created_by": "claude",
       "created_at": "2026-12-06T01:15Z",
       "result": "",
@@ -458450,11 +458450,24 @@
           "at": "2026-12-06T01:15Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-06T01:17Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "OWB 031 Hubble Short: final v04 take (58-60 words, clean ending), or drop the Short",
       "due": "2026-12-08T18:00:00Z",
-      "kind": "vo"
+      "kind": "vo",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-06T01:17Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4930",
