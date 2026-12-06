@@ -104,11 +104,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5004 | any | blocked | gemini | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5016 | mini | claimed | macbook-2 | 2026-12-06T21:03Z | review · Verify condition for J4903 |  |
 
 Recently finished:
 
 - J5017 done: Verify condition for J4929 (Condition still unmet at 19:08Z: OWB PR #1772 OPEN, unmerged (CLEAN, check SUCCESS, 0 reviews); J4929 review folder and v04 ledger lines not on main. J4929 kept waiting (type input, recheck J5017), next check 2026-12-07T01:10Z. Needs elected Chief (Gemini now) to review/merge #1772 and close J4929 as dropped.)
+- J5016 done: Verify condition for J4903 (J4903 condition still UNMET at 2026-12-06T19:05Z: OWB PR #1773 (head f6e2f3dcf8) and PR #1772 (head e0bd32006d) are both still OPEN and unmerged (Rules check SUCCESS, 0 reviews); jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 remains blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json reflects drop). Kept J4903 blocked, recorded wait (recheck J5016, type input, next check 2026-12-07T01:05:00Z) and updated its remaining_action for elected Chief to merge #1773/#1772 and close J4903 as superseded; nothing reopened, spent, or changed.)
 - J5015 done: Verify condition for J4533 (J4533 hold re-verified MET 19:02Z (fifth check): HOS .env present; CDP 9460 on HOS Studio (tab wwcjcFfC-5M, oEmbed History of Science); HOS PR #930 OPEN, CI green; live reads not yet done. wait --recheck J5015 recorded (edfcc50695), next check 7 Dec 01:05Z. Chief: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5015: Mini ready for HOS live reads, then merge HOS PR #930' --git)
 - J5014 done: Verify condition for J4754 (done)
 - J5013 done: Verify condition for J4297 (Verified J4297 waiting condition PASS (2026-12-06T18:15:31Z): Pluto OWB 034 jaAIgi5WuSM live Public via YouTube Data API v3 (publishedAt 2026-12-06T18:00:28Z, UC_esArsDKd3GJvOkeO0DUog) and public oEmbed HTTP 200; OWB 064 7WOH8YGkPgU verified live Private scheduled 2026-12-16T18:00:00Z, processed, PT11M42S (master_v05 701.875s, sha 3dfe517d52fe), title 'Solar System Explained: Every Planet in 12 Minutes', matching J3023 Ben UAT OK + J4354/J4359/J4620 records. Reopened J4297 (acting Chief gemini) with live evidence and updated remaining_action; posted studio thread report #7462351478. £0 spend; no YouTube edits made.)
@@ -117,27 +117,3 @@ Recently finished:
 - J5010 done: Verify condition for J3065 (Accepted by elected acting Chief (gemini): parent 034 Pluto long jaAIgi5WuSM independently verified Public live via YouTube Data API v3 (publishedAt 2026-12-06T18:00:28Z, UC_esArsDKd3GJvOkeO0DUog) + oEmbed HTTP 200; Wed 13 Jan 2027 11:30Z verified OPEN live and in UPLOADS.json with no duplicate upload; Ben UAT OK (J2868.3), J2868 5-part KEEP, and NAS master/cover SHA-256 hashes verified intact. Reopened J3065 for Wed 13 Jan 2027 11:30Z Private upload (new versioned package with live parent title in description line 1 + full pre-upload gates). £0 spend; zero YouTube/Buffer writes.)
 - J5009 done: Retention autopsy (7d): "What Happens When a Star Enters Our Solar System?" (F-jImX5h7ws) (done)
 - J5008 done: Verify condition for J5004 (Condition unmet: PR #1780 OPEN, 0 reviews; Claude out until 21:50Z, elected Chief Gemini = PR author. J5004 kept blocked, wait --recheck J5008, next check 2026-12-06T21:55Z)
-- J5007 done: First-day check at 6 h: "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) (Chief ruling (gemini, acting Chief): ACCEPTED completed read-only 6 h Studio check on "Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s; commit 191419f3cb; HOS desk #7461772784, studio thread #7461772956; Chief note commit dfaaa2de03).
-
-Disposition: KEEP 3QEIJ2I8q9s and all metadata/schedule unchanged. Zero setup faults (Public under Shorts, Notices none, Not Made for Kids, no 18+ restriction, processed matching sibling Shorts, Related wiyfRnsTfTY, verbatim package title/description). At 6 h: 2 views (both YouTube search, 38 search thumb impressions), 0 Shorts feed views, rank 7/10 vs usual 9, 100.0% stayed (1 engaged view), 63.9% AVP, 0 likes; Shown in feed unavailable in Studio (judge's "about 0" is estimated from 0 feed views, not directly observed). Sample is too small to judge the edit or retention.
-
-Cadence & topic check: NOT 2 not-fed Shorts in a row and no channel-wide distribution stop — sibling HOS 009 Short 9ETHUOUH5-A ("How Did Newton Discover Gravity?") was fed and AHEAD yesterday (5 Dec, 181 views / 162 feed views at 6 h; 188 views on 6 Dec morning snapshot). Upcoming HOS 009 Shorts FZTj5Pt8ae4 (Fri 11 Dec) and TRkMMfqGez4 (Sun 13 Dec) remain as scheduled.
-
-Follow-up: Routine daily analytics snapshot tomorrow morning (05_Analytics/hos/snapshots/2026-12-07.json at 06:40Z) and weekly audit / launch_check.py report (no 3-video shared weak-start pattern yet on HOS). No YouTube edits, no spend (£0).
-
-Original 6 h judge output:
-"Did an Apple Fall on Newton's Head?" (3QEIJ2I8q9s) · History of Science · Short · went live Sun 6 Dec 11:30 London
-At 6 h: views 2 · Studio rank 7 of 10 · shown in feed about 0 (from 0 feed views) · stayed to watch 100.0% · average viewed 63.9%
-Usual for this channel: stayed to watch 29.6%, average viewed 73.5%
-
-Verdict: BEHIND, not shown
-  - 2 views at 6 h; the last 10 checked at the same age had 60 (median).
-  - 2 views at 6 h; Studio says the usual for us at this age is 9.
-  - Studio ranks it 7 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing in the cut explains this yet: YouTube has shown it to too few people to judge it.
-  - Check the faults list is empty, then read tomorrow morning's snapshot. Under a tenth of the usual first day means the feed tried it and stopped: treat the subject and the title as the cause, not the edit.
-
-Carry forward
-  - If "What is different about this one" says earlier videos on its subject were weak too, take that subject off the next four weeks of the schedule and tell the topic go/no-go.)

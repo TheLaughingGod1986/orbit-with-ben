@@ -466975,13 +466975,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-06T19:03Z",
-      "eta": "2026-12-06T21:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-06T19:02Z",
-      "result": "",
+      "result": "J4903 condition still UNMET at 2026-12-06T19:05Z: OWB PR #1773 (head f6e2f3dcf8) and PR #1772 (head e0bd32006d) are both still OPEN and unmerged (Rules check SUCCESS, 0 reviews); jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 remains blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json reflects drop). Kept J4903 blocked, recorded wait (recheck J5016, type input, next check 2026-12-07T01:05:00Z) and updated its remaining_action for elected Chief to merge #1773/#1772 and close J4903 as superseded; nothing reopened, spent, or changed.",
       "history": [
         {
           "at": "2026-12-06T19:02Z",
@@ -467012,6 +467012,11 @@
           "at": "2026-12-06T19:05Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-06T19:06Z",
+          "by": "macbook-2",
+          "what": "done: J4903 condition still UNMET at 2026-12-06T19:05Z: OWB PR #1773 (head f6e2f3dcf8) and PR #1772 (head e0bd32006d) are both still OPEN and unmerged (Rules check SUCCESS, 0 reviews); jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 remains blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json reflects drop). Kept J4903 blocked, recorded wait (recheck J5016, type input, next check 2026-12-07T01:05:00Z) and updated its remaining_action for elected Chief to merge #1773/#1772 and close J4903 as superseded; nothing reopened, spent, or changed."
         }
       ],
       "remaining_action": "Recording unmet wait condition on J4903 (recheck J5016)",
