@@ -463940,9 +463940,14 @@
           "at": "2026-12-06T12:07Z",
           "by": "codex",
           "what": "rerouted to codex: User dispatch names codex independent review; claudecode produced J4984 and cannot review it."
+        },
+        {
+          "at": "2026-12-06T12:08Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Independent codex reviewer; exact owner PR 952 head checked. Explicit user priority resolves plan-pacing claim restriction."
         }
       ],
-      "remaining_action": "J4981: independent review of J4984 reader-registry PR",
+      "remaining_action": "Check registry tests and deployment inventory",
       "kind": "review",
       "plain": "Second agent checks the safety-check list change before it is merged",
       "rerouted_from": {
@@ -463953,7 +463958,22 @@
         "by": ""
       },
       "open_claim": true,
-      "for": "codex"
+      "for": "codex",
+      "taskKeys": [
+        "HOS:008"
+      ],
+      "progress": {
+        "step": 1,
+        "of": 3,
+        "at": "2026-12-06T12:08Z",
+        "by": "codex",
+        "plan": [
+          "Check inputs and authority",
+          "Review code and rerun inventory",
+          "Record ruling and follow-up"
+        ],
+        "note": "Independent codex reviewer; exact owner PR 952 head checked. Explicit user priority resolves plan-pacing claim restricti"
+      }
     },
     {
       "id": "J4986",
