@@ -463957,9 +463957,14 @@
           "at": "2026-12-06T12:10Z",
           "by": "codex",
           "what": "step 1 of 3 done: PR 952 PASS and merged at reviewed head ed8acf37; 34 tests no skips, ledger hashes unchanged. Full inventory running."
+        },
+        {
+          "at": "2026-12-06T12:14Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Full inventory complete: 345 blockers, coverage complete, ledgers unchanged. J4659 hold updated; J4987 repair queued. Evidence PR 953."
         }
       ],
-      "remaining_action": "Finish read-only inventory and record remaining blockers",
+      "remaining_action": "Publish final review report and close this review",
       "kind": "review",
       "plain": "Second agent checks the safety-check list change before it is merged",
       "rerouted_from": {
@@ -463975,16 +463980,16 @@
         "HOS:008"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-06T12:10Z",
+        "at": "2026-12-06T12:14Z",
         "by": "codex",
         "plan": [
           "Check inputs and authority",
           "Review code and rerun inventory",
           "Record ruling and follow-up"
         ],
-        "note": "PR 952 PASS and merged at reviewed head ed8acf37; 34 tests no skips, ledger hashes unchanged. Full inventory running."
+        "note": "Full inventory complete: 345 blockers, coverage complete, ledgers unchanged. J4659 hold updated; J4987 repair queued. Ev"
       },
       "urgent": 4
     },
