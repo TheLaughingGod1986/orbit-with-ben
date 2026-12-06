@@ -1,0 +1,10 @@
+# J4956: Field Order History Channel Totals Read (`2026-12-06`)
+
+Gemini covering (worker; Codex is Chief for Field Order History). Read-only, £0.
+
+- **Channel verification:** First checked configured CDP port `9224` (`/json/list` tab `8E09B60E8ABC7F34FABB0D779A23E2B8`, `https://studio.youtube.com/video/wiyfRnsTfTY/edit`), which reported `ytcfg.get('CHANNEL_ID') === 'UCXp7HkBIl1LgaznXuZHJyRg'` (`History of Science`, different channel — left untouched). Reused the existing YouTube Studio tab (`032A2F1F622DB9EC21AB5F61AB18B738`, open on Field Order History video `RqYjADxvJy8` analytics) on CDP port `9222` via direct page-level CDP (zero new tabs created; no other `studio` job claimed), which was already signed into `UCu94mInMFosxu3W0H6jlI6Q`. Verified `ytcfg.get('CHANNEL_ID') === 'UCu94mInMFosxu3W0H6jlI6Q'` and sidebar channel label `Field Order History` on Analytics Overview both before and after switching the period. No account switching, setting saves, sign-ins, or public changes occurred.
+- **Studio view & period:** Channel insights / Analytics Overview (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview`), Key metrics period explicitly switched via `More` to **`Lifetime`** (`18 Nov 2026` – `4 Dec 2026`, `aria-selected="true"` on `Lifetime` combobox), verified in both DOM text and visual screenshot.
+- **Observed totals (`readAt`: `2026-12-06T06:57:45Z`):**
+  - **Total subscribers:** `2` (`Total subscribers` card: `2`; Lifetime `Subscribers` card for `18 Nov 2026` – `4 Dec 2026`: `+2`)
+  - **Total watch time (hours):** `12.5` (`Watch time (hours)` Lifetime card: `12.5`; `Views` Lifetime card: `999`; `48-hour views`: `17`)
+- **Import & rebuild:** Imported `jobs/reviews/J4956/studio_read_channel_totals_2026-12-06.json` with `07_Content-Ops/scripts/field-order-studio-import.ts`, updating `channels/ww2/05_Analytics/studio_read.json` (`readAt`, `channelTotals`, and `channelTotalsReadAt`, preserving prior `eligibleWatchHours`, channel `missing`, `whenViewersTimezone`, and all video windows) and rebuilding `channels/ww2/05_Analytics/board.json` and `channels/ww2/05_Analytics/READS.md`.
