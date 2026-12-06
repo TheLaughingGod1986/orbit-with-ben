@@ -463641,6 +463641,11 @@
           "at": "2026-12-06T11:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T01:00:00Z"
+        },
+        {
+          "at": "2026-12-06T11:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-06T12:15:00Z"
         }
       ],
       "remaining_action": "Write ruling while read-only inventory rerun runs (tmux J4981-inv)",
@@ -463665,8 +463670,8 @@
       ],
       "hold": {
         "type": "date",
-        "condition": "NAS bulk-move window opens 01:00 UTC (AGENTS.md); J4981 ruling sweep may only move files 01:00-06:00",
-        "check_at": "2026-12-07T01:00:00Z",
+        "condition": "Mistaken hold (meant for sweep job J4983): J4981 is mid-run. Ruling written and PR pending; reopen for the Chief to finish: merge ruling PR, queue registry job, record outcome",
+        "check_at": "2026-12-06T12:15:00Z",
         "release": "auto"
       }
     },
