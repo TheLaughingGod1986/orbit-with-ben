@@ -1,5 +1,5 @@
 {
-  "next_id": 4938,
+  "next_id": 4939,
   "jobs": [
     {
       "id": "J0001",
@@ -441324,7 +441324,7 @@
       "title": "WW2 011 P-51 Mustang: independent non-producer watch and listen QA of first cut v02b",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n\n\nChief stand-in ruling (claude, 4 Dec 14:50Z): QA path. No non-producer on the Mini can watch or listen, so this follows the Higgins precedent (J4558 ruling, J4598): an independent non-producer (codex) verifies the exact v02c master with stills and measurements only. Check every changed and unchanged row at 1920x1080 against its timed words; holds, repeats and uses; all unmodified gates; measured audio on the exact master (integrated loudness and true peak in house range, music at least 12 dB under narration during speech, no clipping, no silence over 1.5 s outside chapter breaks, narration timing unchanged against the words SRT). Never claim to hear audio or see motion. On PASS park for Chief PASS and Ben's phone watch, which covers sound and motion (due Sat 19 Dec for Tue 22 Dec).\n\nChief (claude, 6 Dec): due brought forward to Wed 9 Dec. Tue 8, Sat 12 and Tue 15 Dec have no FOH film; if this QA passes and Ben watches by Sat 12, Mustang can move up to Tue 15 Dec 17:00 (lane check first).\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up.\n\nChief (claude, 6 Dec 02:00Z), independence fix: codex produced only the v02c patch (shots S044 and S053, 498 frames, J4747); gemini and claudecode produced the rest (v02b). So the QA splits: THIS job (codex) checks the whole of v02c EXCEPT S044 and S053, with stills and measurements as J4598 did for Higgins; a separate gemini job checks only S044 and S053. Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Ben's phone watch, staged in parallel, covers sound and motion.",
+      "body": "Independent non-producer QA for Field Order History `WW2:011` (*P-51 Mustang: Why It Needed a British Engine*, confirmed 6/6, air Tue 22 Dec 2026 17:00 London, Ben's watch due Sat 19 Dec).\n\n**Producers of `v02b` (J4651):** `gemini` and `claudecode` (PR #310: `https://github.com/TheLaughingGod1986/ww2-channel/pull/310`). Must be reviewed by an independent non-producer agent with demonstrated `audio_input` and `moving_video_input` (never claim to hear audio or inspect motion from text/stills/measurements).\n\n**Exact master to verify & review:**\n- NAS path: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/p51_mustang_first_cut_v02b.mp4`\n- Size: `135,352,960` bytes (`1920x1080` CFR 24 fps, `33,186` frames / `1382.75 s`)\n- SHA-256: `7278c6f53f6f87b61e4b7ad766a9239b2b1acaf84c41f69fe4a40bc0e6809af2`\n- QA review sheet on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/011_P51-Mustang-Rolls-Royce-Merlin-Engine/07_Edit/J4651-first-cut-v02b/picture_qa_review.jpg`\n- Automated gates (all PASS): `picture_qa` 0/129 fail (12 WARN), `polish_gate` 0/129 fail (6 WARN), music mix `-15.5 LUFS` / `-1.5 dBTP` / `19.3 LU` bed under VO / `3.15 s` cold-open silence / `8.7 ms` A/V diff.\n\n**Checklist:**\n1. Watch and listen to the entire film (`p51_mustang_first_cut_v02b.mp4`): picture/narration sync, all holds `<= 12 s`, no same-asset repeats within `60 s`, all 11 maps/aerodynamic diagrams legible on a phone (zero clipped/colliding labels or orphaned arrows), music level under narration, smooth chapter crossfades, last 20 s clean archive under end screen.\n2. First-30-seconds stranger check: would a stranger who searched `P-51 Mustang` stay past 0:30? Verify full-bleed archive opening and opening schematic (`S004`, `7.71 s` `<= 8 s`), zero Nazi insignia in first 30 s.\n3. Inspect the 12 `picture_qa` / 6 `polish_gate` WARN rows (including `042` 2.23x, `065` 2.30x, low-edge-density wartime grain on `041`/`145`/`152`, and mid-film kill-mark swastikas on `069` Ding Hao at 11:38/17:07 and `161` 354th FG briefing at 14:46/18:37, plus `106` small nose art).\n4. **Open Rule 5 provenance ruling (Chief `codex`):** `064_usaaf_a4436035` (`S044` 7:31, `S053` 9:04 — 354th FG P-51B at Goxhill) is credited to the USAAF on Commons and held by IWM American Air Museum (`media/8957`), but has a private `\"P.H.T. Green\"` stamp on the reverse and no NARA/USAF serial number. Rule keep vs swap (swapping requires re-rendering only `S044` and `S053`), or park for elected Chief (`codex`) alongside J3989 VO PASS and cut PASS.\n\nRecord PASS or a concrete FIX list with timestamps, open/update the QA record PR on `ww2-channel`, and on PASS park for elected Chief (`codex`) PASS and Ben's watch staging (due Sat 19 Dec). £0 spend. No upload, no scheduling.\n\n\nChief stand-in ruling (claude, 4 Dec 14:50Z): QA path. No non-producer on the Mini can watch or listen, so this follows the Higgins precedent (J4558 ruling, J4598): an independent non-producer (codex) verifies the exact v02c master with stills and measurements only. Check every changed and unchanged row at 1920x1080 against its timed words; holds, repeats and uses; all unmodified gates; measured audio on the exact master (integrated loudness and true peak in house range, music at least 12 dB under narration during speech, no clipping, no silence over 1.5 s outside chapter breaks, narration timing unchanged against the words SRT). Never claim to hear audio or see motion. On PASS park for Chief PASS and Ben's phone watch, which covers sound and motion (due Sat 19 Dec for Tue 22 Dec).\n\nChief (claude, 6 Dec): due brought forward to Wed 9 Dec. Tue 8, Sat 12 and Tue 15 Dec have no FOH film; if this QA passes and Ben watches by Sat 12, Mustang can move up to Tue 15 Dec 17:00 (lane check first).\n\nChief (claude, 6 Dec; Ben: 'If Stuka is ready before can it not fill a earlier spot'): first ready, first out. FOH's empty slots are Sat 12 and Tue 15 Dec 17:00. Whichever 6/6 film passes independent QA and Ben's watch first moves into the earliest empty Tue/Sat slot at least 2 days away, after a fresh lane check for that date (green or amber), then the next film takes the next slot. Its old date opens up.\n\nChief (claude, 6 Dec 02:00Z), independence fix: codex produced only the v02c patch (shots S044 and S053, 498 frames, J4747); gemini and claudecode produced the rest (v02b). So the QA splits: THIS job (codex) checks the whole of v02c EXCEPT S044 and S053, with stills and measurements as J4598 did for Higgins; a separate gemini job checks only S044 and S053. Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Ben's phone watch, staged in parallel, covers sound and motion.\n\nChief (claude, 6 Dec): Ben OK'd v02c in chat and S044/S053 are KEEP (J4933). This QA is now the last check before upload for Sat 12 Dec: due Mon 8 Dec 12:00Z.",
       "ref": "",
       "film": "WW2:011",
       "stage": "edit",
@@ -441397,10 +441397,15 @@
           "at": "2026-12-06T02:22Z",
           "by": "codex",
           "what": "remaining action: Check remaining Mustang v02c rows and measured audio by 9 Dec; exclude S044/S053, accepted in J4933 / merged WW2 PR 339. Ben phone watch covers sound/motion."
+        },
+        {
+          "at": "2026-12-06T02:36Z",
+          "by": "claude",
+          "what": "last check before upload; due 8 Dec 12:00Z"
         }
       ],
       "remaining_action": "Check remaining Mustang v02c rows and measured audio by 9 Dec; exclude S044/S053, accepted in J4933 / merged WW2 PR 339. Ben phone watch covers sound/motion.",
-      "due": "2026-12-09T18:00:00Z",
+      "due": "2026-12-08T12:00:00Z",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -459143,6 +459148,11 @@
           "at": "2026-12-06T01:50Z",
           "by": "claudecode",
           "what": "done: done"
+        },
+        {
+          "at": "2026-12-06T02:36Z",
+          "by": "claude",
+          "what": "no longer waits on Ben: OK'd, delivered by J4938"
         }
       ],
       "remaining_action": "Check the board shows the card and the Play link plays the exact bytes",
@@ -459167,7 +459177,7 @@
       "taskKeys": [
         "WW2:011"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
         "file": "WW2 UAT/011_P51-Mustang-Rolls-Royce-Merlin-Engine/ww2_011_p51_mustang_v02c.mp4",
         "version": "v02c",
@@ -459398,6 +459408,60 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J4938",
+      "title": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-06T02:36Z",
+      "result": "Waiting for: J4734 QA and Chief PASS",
+      "history": [
+        {
+          "at": "2026-12-06T02:36Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-06T02:36Z",
+          "by": "claude",
+          "what": "approved by Ben: Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b v02c (asked in J4934)"
+        }
+      ],
+      "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "due": "2026-12-10T18:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "input",
+        "condition": "J4734 KEEP on v02c (all but S044/S053) and Chief PASS recorded",
+        "check_at": "2026-12-08T12:00:00Z",
+        "release": "manual"
+      },
+      "approved_from": {
+        "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
+        "file": "WW2 UAT/011_P51-Mustang-Rolls-Royce-Merlin-Engine/ww2_011_p51_mustang_v02c.mp4",
+        "version": "v02c",
+        "card": "WW2:011",
+        "title": "P-51 Mustang: Why It Needed a British Engine",
+        "number": "011",
+        "type": "long",
+        "airs": "2026-12-12T17:00Z",
+        "channel": "WW2",
+        "job": "J4934",
+        "okAt": "2026-12-06T02:36Z",
+        "okRef": "Ben in chat 6 Dec: 'Mustang OK'"
+      }
     }
   ],
   "focus": [
