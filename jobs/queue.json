@@ -421484,6 +421484,11 @@
           "at": "2026-12-07T16:10Z",
           "by": "relay",
           "what": "condition verification queued: J5096"
+        },
+        {
+          "at": "2026-12-07T16:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T21:30:00Z"
         }
       ],
       "remaining_action": "Await Mon 7 Dec HOS 013 re-score, post-5-Dec Chief model/runner ruling, and live CDP 9222 Flow verification",
@@ -421508,12 +421513,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "UNMET (J4995, 2026-12-06T13:37Z): (1) Quality cutoff 2026-12-05T00:00:00Z passed — _mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; elected Chief must rule post-cutoff model (Omni 1.2 Flash 720p cap 24 OR Veo 3.1 - Lite cap 5 + first-use style UAT) with no fallback authorised. (2) runner_pass(J4546) now fails on HOS main (unreviewed runner dependency _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37). (3) HOS 013 is held until Mon 7 Dec 15:30Z re-score confirms >=4/6 (J4861/J4960). (4) Live CDP 9222 Flow login/account/settings/price not verified: flow.google.com tab is on landing page and unresponsive to CDP (Playwright connect_over_cdp timed out at 20s; page WS Runtime.evaluate/Page.getFrameTree timed out at 5-10s); J4948 06:01Z read not inferred. Recovery clean: reservation=none, records={}, no t4 media, 0 credits.",
-        "check_at": "2026-12-07T17:10:25+00:00",
-        "last_recheck": "J4995",
-        "checked_at": "2026-12-06T13:38:37+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5096"
+        "condition": "UNMET (J5096, 2026-12-07T16:20Z): (1) Quality cutoff 2026-12-05T00:00Z passed: _mint_flow_v01_retake3.py cutoff() raises \"Quality cutoff reached; no fallback\"; no elected-Chief post-cutoff model ruling (Omni 1.2 Flash 720p cap 24 OR Veo 3.1 - Lite cap 5, plus first-use style UAT) found in the queue, OWB or HOS git. (2) runner_pass(jobs/reviews/J4546/RUNNER_PASS.json) still FAILS on HOS origin/main c0875536: unreviewed runner dependency _mint_flow_v01_pass1.py (changed by J4806 b8020d37); needs a fresh independent runner review. (3) HOS 013 re-scored 7 Dec 14:41 but scripts/scorecard.py shows HOS:013 ?/6 unscored and no 7 Dec Chief score decision >=4/6 is recorded (same as J5089 on J4861). (4) Flow: J5089 15:45Z saw the studio account signed in on CDP 9222; plan, settings and price not read (not re-read here: gates 1-3 block first). Recovery unchanged: no intent, receipt or reservation; 0 credits.",
+        "check_at": "2026-12-07T21:30:00Z",
+        "last_recheck": "J5096",
+        "checked_at": "2026-12-07T16:13:02+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
