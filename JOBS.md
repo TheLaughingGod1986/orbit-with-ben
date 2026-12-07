@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5120 | mini | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5121 | mini | open | – | – | review · Verify condition for J4517 |  |
 | J5122 | mini | open | – | – | review · Verify condition for J4861 |  |
-| J5123 | any | open | – | – | review · Verify condition for J4960 |  |
+| J5123 | mini | open | – | – | review · Verify condition for J4960 |  |
 
 Recently finished:
 
