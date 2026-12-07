@@ -473974,7 +473974,7 @@
     {
       "id": "J5093",
       "title": "Field Order History rules review YR4Hbvg5-iw 48h",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Rule 12 review after J5092 imports the 48-hour read for WW2 018 (YR4Hbvg5-iw, Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts). Read ww2/studio/RULES.md, ww2/studio/LEARNINGS.md and ww2/05_Analytics/READS.md: 1) Check the 48h numbers against Rule 8 bars and open LEARNINGS.md predictions. 2) Sharpen, add or delete rules in RULES.md the same day with data beside them, or record one LEARNINGS.md line stating why nothing changed. 3) One ww2-channel PR (Chief merges), one line on the thread. Never change a live film's title, thumbnail or schedule in this job: propose it as a separate job. £0.",
       "ref": "",
@@ -473994,12 +473994,25 @@
           "at": "2026-12-07T15:49Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-07T15:53Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-07T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "After J5092 imports YR4Hbvg5-iw 48h numbers, test open LEARNINGS.md predictions and update RULES.md / LEARNINGS.md per Rule 12",
       "due": "2026-12-15T05:05:00Z",
       "kind": "review",
-      "plain": "Update the channel's rules from what Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts's first two days taught us"
+      "plain": "Update the channel's rules from what Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts's first two days taught us",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5094",
