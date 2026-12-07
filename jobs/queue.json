@@ -475723,9 +475723,14 @@
           "at": "2026-12-07T18:16Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified FOH Shorts pause still in force: J4101 blocked to 2026-12-10T18:00:00Z (rescoped to 004/005/015 via J4693/J4700; 015 FY9D-R2ORPo strict 48h read J4893 blocked to 2026-12-08T06:55:00Z); both pilot Shorts failed 0/10 long referrals (J4105/J4740, J3648/PR #351 pending J5049)."
+        },
+        {
+          "at": "2026-12-07T18:16Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified WW2:017 7 Dec Monday re-score (OWB commit 272c9db6a1 / scorecard.py): still 3/6 fail ('pearl harbor' 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%); status.json air=null; J3559 VO still blocked to 2026-12-14T18:00:00Z (J5103); NAS 017 folder has only 03_Picture (no 02_Voiceover); 0 open ww2 PRs for 017; Mon 7 Dec 12:30 London anniversary slot passed."
         }
       ],
-      "remaining_action": "Verify WW2:017 7 Dec Monday re-score in scores.json, J3559 VO hold, and open WW2 PRs",
+      "remaining_action": "Update J3729 hold via jobs.py wait --recheck J5111, finish J5111, and post thread report",
       "kind": "review",
       "recheck_of": "J3729",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475739,7 +475744,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-07T18:16Z",
         "by": "gemini",
@@ -475748,7 +475753,7 @@
           "Verify J3559 VO and WW2:017 score/air state",
           "Update J3729 hold and report on thread"
         ],
-        "note": "Verified FOH Shorts pause still in force: J4101 blocked to 2026-12-10T18:00:00Z (rescoped to 004/005/015 via J4693/J4700"
+        "note": "Verified WW2:017 7 Dec Monday re-score (OWB commit 272c9db6a1 / scorecard.py): still 3/6 fail ('pearl harbor' 1,248,578/"
       },
       "taskKeys": [
         "WW2:017"
