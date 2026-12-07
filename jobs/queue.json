@@ -1,5 +1,5 @@
 {
-  "next_id": 5094,
+  "next_id": 5095,
   "jobs": [
     {
       "id": "J0001",
@@ -472840,6 +472840,11 @@
           "at": "2026-12-07T15:06Z",
           "by": "relay",
           "what": "no longer waits on Ben: OK'd, delivered by J5086"
+        },
+        {
+          "at": "2026-12-07T15:51Z",
+          "by": "claude",
+          "what": "Ben OK in chat; upload J5094"
         }
       ],
       "remaining_action": "Report",
@@ -472863,13 +472868,8 @@
         "WW2:018"
       ],
       "awaits_was": {
-        "what": "Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023",
-        "file": "WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4",
-        "version": "v03c",
-        "due": "2026-12-17T12:00Z",
-        "ifNot": "It waits; the next ready film takes the Sat 19 Dec slot.",
-        "card": "WW2:018",
-        "type": "long"
+        "what": "Stuka v03c watch",
+        "answered": "Ben OK in chat 7 Dec"
       }
     },
     {
@@ -473990,6 +473990,53 @@
       "due": "2026-12-15T05:05:00Z",
       "kind": "review",
       "plain": "Update the channel's rules from what Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts's first two days taught us"
+    },
+    {
+      "id": "J5094",
+      "title": "Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd Stuka v03c in chat, Mon 7 Dec ~16:20 London: \"I just approved the [Ju] 87 Stuka film on FOH, but an error came out after ... even though I said yes.\" The board refused his tap because his new phone is not paired yet; this job carries the OK.\nSlot: Tue 15 Dec 17:00 London, the earliest empty FOH slot at least 2 days away (rule 6, first ready, first out; Sat 12 Dec stays Mustang's until its Thu 10 Dec re-check). Chief checks: stills/measurement QA chain J5020 -> J5029 -> J5054 KEEP (v03c); score 6/6 (ju 87 stuka 51,680/month, competition 46, busy 0.14/day green today; passes the audience check on 3,975 US searches a month, OWB PR #1797).\nAs J4938/J4629 did: exact master 07_Edit/J5053-cut-v03c/stuka_cut_captions_v03c.mp4 sha256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023; package dry run; locked title 'Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts' (the Chief may still change it after the 2-day hook check, with Ben's OK); the single strongest thumbnail from PACKAGING.md concepts A/B/C (Rule 2/13, no insignia), description and chapters from NARRATION_v03, sources, en-GB captions, AI-use Yes, Not made for kids, series playlist; end screen = Subscribe + its air-war pair (011 Mustang if public by upload time, else 003 B-29) + Best for viewer, and a 'Next' card at the last chapter to the same pair (J5072 pattern); upload Private scheduled 2026-12-15T17:00:00Z (no Premiere); fresh API + Studio readback; UPLOADS register; ww2 status.json air 2026-12-15. Never touch a live video. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T15:51Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-07T15:51Z",
+          "by": "claude",
+          "what": "approved by Ben: Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023 v03c (asked in J5077)"
+        }
+      ],
+      "remaining_action": "Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK)",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023",
+        "file": "WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4",
+        "version": "v03c",
+        "card": "WW2:018",
+        "type": "long",
+        "airs": "2026-12-15T17:00Z",
+        "channel": "WW2",
+        "number": "018",
+        "job": "J5077",
+        "okAt": "2026-12-07T15:51Z",
+        "okRef": "chat 7 Dec (board tap failed: phone not paired)"
+      }
     }
   ],
   "focus": [
