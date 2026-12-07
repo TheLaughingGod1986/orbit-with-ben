@@ -470742,13 +470742,13 @@
       "stage": "edit",
       "after": "J5053",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T10:27Z",
-      "eta": "2026-12-07T11:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:45Z",
-      "result": "",
+      "result": "KEEP (independent non-producer recheck of J5053 v03c R081 fix; £0). WW2 PR #354 opened (e0265f7: 07_Edit/J5054/REVIEW.md + AUDIT_v03c.json, pr_checks clean). Visually confirmed R081 (018_diag_sedan_shock, draw_explainers_v03.py:975) label 'French ridge / gun lines disrupted' clear of coral dive arrow at 1920x1080 and 400 px phone width. Independent 36,989-frame encoded+decoded framemd5 diff vs v03b proves 207/207 decoded frames changed strictly inside R081 (frames 16160..16366, 646.40-654.68 s) and 0 diffs outside. Audio (MD5 4575d385db38970a61f1636af632ba41 / SHA256 b13611425dfc8f4d8bb5eeaa30ee1795f4613ebefd06f99447c1725f3e01bebf) and subtitles (MD5 0ba2b74e5d111387d04f819c68fc0c8f / SHA256 ad66dd077db33dfa564f99dba67f165fe73de03bb332c322e62adafdea37ecf5) byte-identical to v02/v03b. POLISH_GATE_v03c.json present (PASS, 0/181 failed, 181/181 parity, R001 jitter 0.002 px, R081 clean). NAS stuka_cut_captions_v03c.mp4 (197,246,635 B, SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023) + PNGs + untouched v03b/v02 stems verified exact. No audio heard/motion watched; parked for Chief merge of PRs #353/#354 and Ben watch staging.",
       "history": [
         {
           "at": "2026-12-07T09:45Z",
@@ -470779,6 +470779,11 @@
           "at": "2026-12-07T10:38Z",
           "by": "gemini",
           "what": "step 4 of 4 done: WW2 PR #354 opened (07_Edit/J5054/REVIEW.md + AUDIT_v03c.json, pr_checks clean) and thread #99 report posted: KEEP"
+        },
+        {
+          "at": "2026-12-07T10:38Z",
+          "by": "gemini",
+          "what": "done: KEEP (independent non-producer recheck of J5053 v03c R081 fix; £0). WW2 PR #354 opened (e0265f7: 07_Edit/J5054/REVIEW.md + AUDIT_v03c.json, pr_checks clean). Visually confirmed R081 (018_diag_sedan_shock, draw_explainers_v03.py:975) label 'French ridge / gun lines disrupted' clear of coral dive arrow at 1920x1080 and 400 px phone width. Independent 36,989-frame encoded+decoded framemd5 diff vs v03b proves 207/207 decoded frames changed strictly inside R081 (frames 16160..16366, 646.40-654.68 s) and 0 diffs outside. Audio (MD5 4575d385db38970a61f1636af632ba41 / SHA256 b13611425dfc8f4d8bb5eeaa30ee1795f4613ebefd06f99447c1725f3e01bebf) and subtitles (MD5 0ba2b74e5d111387d04f819c68fc0c8f / SHA256 ad66dd077db33dfa564f99dba67f165fe73de03bb332c322e62adafdea37ecf5) byte-identical to v02/v03b. POLISH_GATE_v03c.json present (PASS, 0/181 failed, 181/181 parity, R001 jitter 0.002 px, R081 clean). NAS stuka_cut_captions_v03c.mp4 (197,246,635 B, SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023) + PNGs + untouched v03b/v02 stems verified exact. No audio heard/motion watched; parked for Chief merge of PRs #353/#354 and Ben watch staging."
         }
       ],
       "remaining_action": "Close J5054; parked for Chief merge of WW2 PRs #353/#354 and Ben watch staging",
