@@ -464390,14 +464390,19 @@
           "at": "2026-12-07T02:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T02:28Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 02:30Z: tmux J4983-sweep alive; [1/37] and [2/37] DONE with SHA match; [3/37] desk-J4806-wt 136M of 427M on NAS. No .done yet."
         }
       ],
-      "remaining_action": "Sweep still moving folders in tmux J4983-sweep (3 of 37 under way)",
+      "remaining_action": "Sweep running in tmux J4983-sweep; then verify, inventory rerun, close-out",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T02:27Z",
+        "at": "2026-12-07T02:28Z",
         "by": "claudecode",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464407,7 +464412,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "02:28Z: tmux J4983-sweep alive; [1/37] and [2/37] DONE with SHA match; [3/37] desk-J4806-wt 105M of 427M on NAS. No .don"
+        "note": "02:30Z: tmux J4983-sweep alive; [1/37] and [2/37] DONE with SHA match; [3/37] desk-J4806-wt 136M of 427M on NAS. No .don"
       },
       "taskKeys": [
         "HOS:008"
