@@ -474270,9 +474270,14 @@
           "at": "2026-12-07T16:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T16:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Claimed; read J4517, J4995, J4861/J5089 and J4960/J5090 history"
         }
       ],
-      "remaining_action": "Verify readiness: Await Mon 7 Dec HOS 013 re-score, post-5-Dec Chief model/runner ruling, and live CDP 9222 Flow verification",
+      "remaining_action": "Check whether the Darwin book shot job can restart: model ruling, runner check, 013 score, Flow sign-in",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-04T23:00:00+00:00",
@@ -474288,11 +474293,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T16:11Z",
+        "at": "2026-12-07T16:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the four waiting conditions",
+          "Re-hold the Darwin shot job with the findings",
+          "Report"
+        ],
+        "note": "Claimed; read J4517, J4995, J4861/J5089 and J4960/J5090 history"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5097",
