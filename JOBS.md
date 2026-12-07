@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5072 | mini | open | – | – | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
-| J5077 | mini | claimed | claudecode | 2026-12-07T13:48Z | 018 edit · assembly · WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link) |  |
 | J5078 | mini | blocked | claudecode | – | thumb · FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look |  |
 
 Recently finished:
 
+- J5077 done: WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link) (Staged exact v03c (sha256 adb25194..., already faststart H.264/AAC, no re-encode) at WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4 (hash matches, full decode clean); R2 watch id ww2-018-v03c-cbf45f94d661b28f7ce0 registered in ~/.config/studio-kanban/watch_uploads.json; Play link tested (302 -> 206 video/mp4); watch card on WW2:018 due Thu 17 Dec 12:00 London naming sound balance, narration clarity, pacing over the new diagrams 10:46-10:55. No YouTube upload/schedule, £0.)
 - J5076 done: Verify condition for J5049 (done)
 - J5074 done: Verify condition for J4754 (Verified J4754 condition MET via fresh authenticated YouTube Data API v3 + oEmbed at 2026-12-07T12:45:43Z (~/_desk/J5074/readback.json): jaAIgi5WuSM Public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), publishAt null, publishedAt 2026-12-06T18:00:28Z, 0 comments, PINNED_COMMENTS.json commentId empty, original approvals valid (J4754/J3115/J3119). Reopened J4754 as acting Chief gemini.)
 - J5071 done: FOH 004: retitle Mark 14 (54sAav3iMQw) to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (Ben's OK) (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J5060 done: Verify condition for J3823 (Condition NOT met. Lane re-read 7 Dec 12:02Z (YouTube Data API search, 'the man who never was' + 'operation mincemeat', medium+long, 30 Nov-7 Dec): English longs from 1k+ channels technosaze 117k (30 Nov), ValorLedgerWWII 1.1k (2 Dec), WildEraClips 3.0k (4 Dec), Explained Hub 102k (5 Dec 13:00Z, TjdUIv8nbbQ) = 0.57/day, but the 102k long means busy scores 0 until 12 Dec; 008 stays 4/6. J3823 kept blocked, next check 2026-12-12T13:05Z. 10 Dec slot is a Chief call. Raw read: ~/_desk/J5060/lane_raw.json)
 - J5059 done: Verify condition for J4533 (J4533 hold re-verified MET (HOS .env, CDP 9460 on HOS, PR #930 open + green aa1501f); wait --recheck recorded (9d2db7463b), check_at 17:10Z; Chief reroute command in condition)
 - J5058 done: Verify condition for J4659 (done)
-- J5057 done: Verify condition for J3760 (Verified J3760 condition: UNMET. J4513 (row 49 independent motion review) still open/unclaimed; pinned to claudecode but needs moving_video_input, which this session lacks (capabilities recorded available=[]); gemini made the clips so can't review. No row 49 KEEP/RETAKE on HOS desk #694 since 5 Dec or in 013 status.json; keep flags false. Row 63 sits with J4517 (Ben Flow sign-in). Wait recorded on J3760, next verification 2026-12-07T18:00Z.)
