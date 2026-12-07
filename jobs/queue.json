@@ -473288,9 +473288,14 @@
           "at": "2026-12-07T14:56Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5084; beginning lineage and delivery verification before any packaging or upload"
+        },
+        {
+          "at": "2026-12-07T14:57Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed J5084 (HOS:OK:J5065) is recursive relay duplicate of cancelled J5065; Ben-OK'd Marly v05 (sha256 0e198306) is already delivered by J5063 as WFg4FpyoEkE (Private + 2026-12-12T11:30:00Z, readback ok:true, HOS PR #960, OWB PR #1795)"
         }
       ],
-      "remaining_action": "Inspect J5084 lineage, J5065 cancellation, and J5063 Marly v05 delivery evidence",
+      "remaining_action": "Verify approved_deliver guard in live board-wt and dry-simulate no-respawn on cancel",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473313,9 +473318,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-07T14:56Z",
+        "at": "2026-12-07T14:57Z",
         "by": "gemini",
         "plan": [
           "Inspect J5084 lineage and J5063 delivery",
@@ -473323,7 +473328,7 @@
           "Confirm Chief authority and zero-side-effect state",
           "Park J5084 for Chief and post reports"
         ],
-        "note": "Claimed J5084; beginning lineage and delivery verification before any packaging or upload"
+        "note": "Confirmed J5084 (HOS:OK:J5065) is recursive relay duplicate of cancelled J5065; Ben-OK'd Marly v05 (sha256 0e198306) is "
       },
       "taskKeys": [
         "HOS:008"
