@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5046 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
-| J5050 | mini | open | – | – | for claudecode · studio · HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window |  |
+| J5050 | mini | claimed | claudecode | 2026-12-07T13:42Z | for claudecode · studio · HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window |  |
 
 Recently finished:
 
