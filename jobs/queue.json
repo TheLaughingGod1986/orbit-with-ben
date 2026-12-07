@@ -470694,13 +470694,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T10:02Z",
-      "eta": "2026-12-07T12:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T10:00Z",
-      "result": "",
+      "result": "J4627 condition rechecked 7 Dec 10:05Z: unmet. PR #277 merged, head f82ae975 has 0 checks/statuses/runs, J4585 done, J4625 cancelled, WW2 019 at v03 (J4722 done); no Chief closure yet. J4627 kept blocked, next check 2026-12-09T10:00Z; parked for Chief to close as superseded.",
       "history": [
         {
           "at": "2026-12-07T10:00Z",
@@ -470716,6 +470716,11 @@
           "at": "2026-12-07T10:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T10:03Z",
+          "by": "claudecode",
+          "what": "done: J4627 condition rechecked 7 Dec 10:05Z: unmet. PR #277 merged, head f82ae975 has 0 checks/statuses/runs, J4585 done, J4625 cancelled, WW2 019 at v03 (J4722 done); no Chief closure yet. J4627 kept blocked, next check 2026-12-09T10:00Z; parked for Chief to close as superseded."
         }
       ],
       "remaining_action": "Verify readiness: Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
