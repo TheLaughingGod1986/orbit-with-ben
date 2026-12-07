@@ -459841,6 +459841,11 @@
           "at": "2026-12-07T03:00Z",
           "by": "relay",
           "what": "condition verification queued: J5034"
+        },
+        {
+          "at": "2026-12-07T03:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T09:00:00Z"
         }
       ],
       "remaining_action": "Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
@@ -459863,10 +459868,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 6 Dec in PR #1764: v01 names Pluto at 4.36s, surprise 1.70s and sentence-1 pause 0.46s; no PASS. Wait for J4936 bounded existing-media selection/repair and independent review, or its exhausted-source inventory for cancellation. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
-        "check_at": "2026-12-07T04:00:09+00:00",
-        "recheck_task": "J5034"
+        "type": "input",
+        "condition": "Chief FIX (PR #1764) stands on v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s; plus J4942 title-card defect). J4936 delivered replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 OPEN, unreviewed). Wait for J4944 independent review of that replacement (still open, unclaimed at 2026-12-07T03:08Z) and the Chief ruling on it. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
+        "check_at": "2026-12-07T09:00:00Z",
+        "last_recheck": "J5034",
+        "checked_at": "2026-12-07T03:05:50+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
