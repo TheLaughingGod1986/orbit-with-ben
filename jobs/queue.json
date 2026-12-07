@@ -434006,20 +434006,34 @@
           "at": "2026-12-07T09:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T09:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4647 for WW2 019 script v03 on ww2 main; no other reviews read yet"
         }
       ],
-      "remaining_action": "Read the opening and first eight minutes of the rewritten P-38 story",
+      "remaining_action": "Starting cold stranger read of WW2 019 script v03 (first 300 words, then ~1,200 words) before inspecting any other reviews",
       "for": "gemini",
       "kind": "review",
       "plain": "Checking whether the rewritten P-38 story holds a new viewer",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T09:50Z",
+        "of": 5,
+        "at": "2026-12-07T09:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Cold stranger read (first 300w then ~1200w)",
+          "Full script Rule-1/3/4/6 audit",
+          "Draft VIEWER_TEST_v03.md with hashes",
+          "Privacy check and PR from clean worktree",
+          "Chief merge and thread report"
+        ],
+        "note": "Claimed J4647 for WW2 019 script v03 on ww2 main; no other reviews read yet"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J4648",
