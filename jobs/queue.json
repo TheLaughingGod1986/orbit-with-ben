@@ -474252,13 +474252,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T16:11Z",
-      "eta": "2026-12-07T18:11Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T16:10Z",
-      "result": "",
+      "result": "UNMET (2026-12-07T16:20Z): J4517 kept blocked via wait --type input --recheck J5096, next check 2026-12-07T21:30Z. (1) 5 Dec Quality cutoff passed, cutoff() refuses, no Chief post-cutoff model ruling; (2) runner_pass(J4546) FAILS on HOS origin/main c0875536 (unreviewed _mint_flow_v01_pass1.py); (3) HOS:013 ?/6 unscored after the 7 Dec re-score, no Chief score decision; (4) Flow signed in per J5089, plan/settings/price not read. 0 credits, nothing generated. Reports: OWB #7488263936, HOS desk #7488267679.",
       "history": [
         {
           "at": "2026-12-07T16:10Z",
@@ -474289,6 +474289,11 @@
           "at": "2026-12-07T16:13Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: J4517 re-held (next check 21:30Z); reported OWB #7488263936 and HOS desk #7488267679"
+        },
+        {
+          "at": "2026-12-07T16:13Z",
+          "by": "claudecode",
+          "what": "done: UNMET (2026-12-07T16:20Z): J4517 kept blocked via wait --type input --recheck J5096, next check 2026-12-07T21:30Z. (1) 5 Dec Quality cutoff passed, cutoff() refuses, no Chief post-cutoff model ruling; (2) runner_pass(J4546) FAILS on HOS origin/main c0875536 (unreviewed _mint_flow_v01_pass1.py); (3) HOS:013 ?/6 unscored after the 7 Dec re-score, no Chief score decision; (4) Flow signed in per J5089, plan/settings/price not read. 0 credits, nothing generated. Reports: OWB #7488263936, HOS desk #7488267679."
         }
       ],
       "remaining_action": "None: verification finished",
