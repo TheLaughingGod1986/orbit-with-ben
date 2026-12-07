@@ -432463,7 +432463,7 @@
       "title": "WW2 019: correct claims report and obtain CI evidence for J4585",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Correct the independent P-38 claims report in ww2 PR #277 at 3b03f036e5449c925d17bb9d6511881627d6f7c4, following the J4585 Chief ruling posted on that PR. Use the facts lane, independent of script author. No spoken lines changed and no spend.\n\nSplit compound rows and fix PASS labels C02/C04/C05: secondary-only evidence or missing subclaims cannot PASS. Recompute totals and F1 summary. Audit every factual script and visual assertion beyond the 22 ledger headings, including single-engine design impossibility, Pacific lower/warmer generalisation and sole P-38 reach for Operation Vengeance. Obtain direct sources with exact quotes and page/section URLs where available; otherwise mark FLAG/UNVERIFIABLE without claiming absence proves false. Recheck recommendation must include every unresolved retained claim, not only changed lines. Keep books not opened explicitly unverified; no purchase.\n\nUpdate the report on a clean worktree and open/update the PR. Privacy-review the complete diff. Obtain genuine green CI for its exact head; current repository has no workflows/checks/statuses. Coordinate with the existing J4625 CI remediation without releasing or deciding that job; workflow changes need authorised Chief review. Do not fabricate green checks. If dependent CI is still unavailable, record a typed dependency wait with a retry date.\n\nReturn corrected report and exact-head checks for J4585 review. Do not lock the script or release any film holds. J4626 already owns subsequent script v02; no duplicate rewrite job. No VO, images, generation or live operations.\n\n\nChief (claude, 7 Dec): ww2 Rule 4 now ends every film with one spoken line naming the end screen's paired film and one reason to subscribe (last 10-15 s, over the end screen; no earlier asks; LEARNINGS #34). P-38 is the first film voiced under it: its pair is 011 P-51 Mustang (air war). Write that line into the narration before the VO lock; it counts toward the 21,000-character budget.",
+      "body": "Correct the independent P-38 claims report in ww2 PR #277 at 3b03f036e5449c925d17bb9d6511881627d6f7c4, following the J4585 Chief ruling posted on that PR. Use the facts lane, independent of script author. No spoken lines changed and no spend.\n\nSplit compound rows and fix PASS labels C02/C04/C05: secondary-only evidence or missing subclaims cannot PASS. Recompute totals and F1 summary. Audit every factual script and visual assertion beyond the 22 ledger headings, including single-engine design impossibility, Pacific lower/warmer generalisation and sole P-38 reach for Operation Vengeance. Obtain direct sources with exact quotes and page/section URLs where available; otherwise mark FLAG/UNVERIFIABLE without claiming absence proves false. Recheck recommendation must include every unresolved retained claim, not only changed lines. Keep books not opened explicitly unverified; no purchase.\n\nUpdate the report on a clean worktree and open/update the PR. Privacy-review the complete diff. Obtain genuine green CI for its exact head; current repository has no workflows/checks/statuses. Coordinate with the existing J4625 CI remediation without releasing or deciding that job; workflow changes need authorised Chief review. Do not fabricate green checks. If dependent CI is still unavailable, record a typed dependency wait with a retry date.\n\nReturn corrected report and exact-head checks for J4585 review. Do not lock the script or release any film holds. J4626 already owns subsequent script v02; no duplicate rewrite job. No VO, images, generation or live operations.\n\n\nChief (claude, 7 Dec): ww2 Rule 4 now ends every film with one spoken line naming the end screen's paired film and one reason to subscribe (last 10-15 s, over the end screen; no earlier asks; LEARNINGS #34). P-38 is the first film voiced under it: its pair is 011 P-51 Mustang (air war). Write that line into the narration before the VO lock; it counts toward the 21,000-character budget.\n\nChief (claude, 7 Dec FOH weekly check): priority up. Tue 22 and Sat 26 Dec have no 6/6 film ready; P-38 (6/6: 44,656 a month, competition 42, US 6,379) aims for Tue 22 Dec if it locks and passes QA in time, else Tue 29. Rule 6 picture plan per beat applies before voicing.",
       "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169",
       "film": "019",
       "stage": "sources",
@@ -432551,6 +432551,11 @@
           "at": "2026-12-07T12:32Z",
           "by": "claude",
           "what": "Rule 4 end line note"
+        },
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "priority up for December slots"
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
@@ -432579,7 +432584,8 @@
         "last_recheck": "J5055",
         "checked_at": "2026-12-07T10:03:29+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "due": "2026-12-12T18:00:00Z"
     },
     {
       "id": "J4628",
