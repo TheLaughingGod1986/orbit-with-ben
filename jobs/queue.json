@@ -464629,26 +464629,32 @@
           "at": "2026-12-07T04:18Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed 04:18Z inside 01-06Z window; NAS mounted"
+        },
+        {
+          "at": "2026-12-07T04:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 04:22Z: restored 6-step plan (my 04:18 call reset it by mistake). tmux J4983-sweep alive (pid 37609); [6/37] J3045 and [7/37] J4952-chief-hos DONE with SHA match; [8/37] hos-013-pass1-sheets copying; [5/37] slot2/history-of-science failed SHA on NAS-only AppleDouble ._ files (.git/objects/._info, .git/refs/._tags), Mini copy kept"
         }
       ],
-      "remaining_action": "Prechecking 72 roots against queue, processes and git state",
+      "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 5,
-        "at": "2026-12-07T04:18Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-12-07T04:19Z",
         "by": "claudecode",
         "plan": [
-          "Prechecks: queue, processes, git state",
-          "Move stale roots to NAS (detached)",
-          "Refresh live-job worktrees and loose scripts",
-          "Unregister J4532 NAS worktrees",
-          "Read-only inventory rerun and record"
+          "Prechecks, NAS mount and live-job/PR/process audit",
+          "Prepare verified sweep script and launch detached night-window tmux",
+          "Wait for/monitor sweep completion (move, refresh, file-only, NAS unregister)",
+          "Verify SHA256SUMS, MOVED_TO_NAS.txt, git worktree state and NAS integrity",
+          "Run stdin read-only inventory rerun and verify account sha unchanged",
+          "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "Claimed 04:18Z inside 01-06Z window; NAS mounted"
+        "note": "04:22Z: restored 6-step plan (my 04:18 call reset it by mistake). tmux J4983-sweep alive (pid 37609); [6/37] J3045 and ["
       }
     },
     {
