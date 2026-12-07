@@ -476700,13 +476700,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T21:37Z",
-      "eta": "2026-12-07T23:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T21:30Z",
-      "result": "",
+      "result": "J4960 condition still UNMET at 7 Dec 21:41Z: HOS:011 in 05_Analytics/scorecard/scores.json unchanged since 272c9db6a1 (searchMonthly null, missing belowFloor, comp 42, topMarkets none), so scripts/scorecard.py still shows ?/6 unscored with no 7 Dec Chief score decision (note still 3 Dec 4/6). HOS PR #947 still OPEN at 3a4d846c (HOS main c0875536). J4960 kept blocked (jobs.py wait --type input --recheck J5123 --check-at 2026-12-08T03:30:00Z). Zero spend, zero generation, no YouTube/schedule/PR changes.",
       "history": [
         {
           "at": "2026-12-07T21:30Z",
@@ -476742,6 +476742,11 @@
           "at": "2026-12-07T21:40Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Updated J4960 hold (type input, recheck J5123, next check 2026-12-08T03:30:00Z)"
+        },
+        {
+          "at": "2026-12-07T21:40Z",
+          "by": "gemini",
+          "what": "done: J4960 condition still UNMET at 7 Dec 21:41Z: HOS:011 in 05_Analytics/scorecard/scores.json unchanged since 272c9db6a1 (searchMonthly null, missing belowFloor, comp 42, topMarkets none), so scripts/scorecard.py still shows ?/6 unscored with no 7 Dec Chief score decision (note still 3 Dec 4/6). HOS PR #947 still OPEN at 3a4d846c (HOS main c0875536). J4960 kept blocked (jobs.py wait --type input --recheck J5123 --check-at 2026-12-08T03:30:00Z). Zero spend, zero generation, no YouTube/schedule/PR changes."
         }
       ],
       "remaining_action": "Closing J5123 and posting studio thread report",
