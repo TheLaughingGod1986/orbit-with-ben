@@ -473927,13 +473927,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-07T15:54Z",
-      "eta": "2026-12-07T17:54Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-07T15:47Z",
-      "result": "",
+      "result": "Waiting for: YR4Hbvg5-iw (WW2:018 Ju 87 Stuka) is scheduled Private for Sat 12 Dec 2026 17:00:00Z (J5088 reload-verified 2026-12-07T15:46:09Z); post-publish launch check and pinned comment start at 2026-12-12T17:05:00Z (never publish early)",
       "history": [
         {
           "at": "2026-12-07T15:47Z",
@@ -473949,9 +473949,19 @@
           "at": "2026-12-07T15:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed J5088 readback (2026-12-07T15:46Z): YR4Hbvg5-iw Private for Sat 12 Dec 17:00Z; PINNED_COMMENT_v01.txt intact. Parking until 17:05Z."
+        },
+        {
+          "at": "2026-12-07T15:56Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: YR4Hbvg5-iw (WW2:018 Ju 87 Stuka) is scheduled Private for Sat 12 Dec 2026 17:00:00Z (J5088 reload-verified 2026-12-07T15:46:09Z); post-publish launch check and pinned comment start at 2026-12-12T17:05:00Z (never publish early)"
+        },
+        {
+          "at": "2026-12-07T15:56Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-12T17:05:00Z"
         }
       ],
-      "remaining_action": "At 2026-12-12T17:05:00Z verify YR4Hbvg5-iw Public normally, pin PINNED_COMMENT_v01.txt, and commit receipt",
+      "remaining_action": "At 2026-12-12T17:05:00Z verify YR4Hbvg5-iw Public normally, pin PINNED_COMMENT_v01.txt in FOH Studio CDP 9222, verify signed-out, and commit receipt via ww2 PR",
       "due": "2026-12-12T17:05:00Z",
       "kind": "studio",
       "plain": "Check Ju 87 Stuka went public cleanly and pin its sourced question comment",
@@ -473970,7 +473980,13 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "YR4Hbvg5-iw (WW2:018 Ju 87 Stuka) is scheduled Private for Sat 12 Dec 2026 17:00:00Z (J5088 reload-verified 2026-12-07T15:46:09Z); post-publish launch check and pinned comment start at 2026-12-12T17:05:00Z (never publish early)",
+        "check_at": "2026-12-12T17:05:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J5092",
