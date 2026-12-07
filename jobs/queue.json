@@ -469771,9 +469771,14 @@
           "at": "2026-12-07T09:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T09:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief m",
+      "remaining_action": "Re-read YTA for the iyvWYFP_ETA 23 Nov anomaly and channel vs per-video gaps",
       "kind": "review",
       "recheck_of": "J4089",
       "due": "2026-12-01T09:00:00+00:00",
@@ -469788,12 +469793,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T09:01Z",
+        "of": 4,
+        "at": "2026-12-07T09:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4089 history and evidence",
+          "Fresh read-only YTA recheck",
+          "Record wait or reopen on J4089",
+          "Finish and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J5044",
