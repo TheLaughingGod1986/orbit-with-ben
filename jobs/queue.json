@@ -456495,13 +456495,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-05T18:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
-      "result": "Waiting for: 48-hour read is not due until 2026-12-07T17:05:00Z; required Pacific dates 2026-12-05 through 2026-12-06 are incomplete at the 2026-12-05 attempt. No analytics collected or imported. At due time collect this exact window; if reporting lag persists use an input wait rather than lifetime.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T17:35Z",
@@ -456527,33 +456527,20 @@
           "at": "2026-12-05T18:14Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T17:05:00Z"
+        },
+        {
+          "at": "2026-12-07T17:16Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-07T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read Higgins Boat performance after its first two days, then import the dated results",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-05T18:14Z",
-        "by": "codex",
-        "plan": [
-          "Check the dated window",
-          "Collect the two-day analytics",
-          "Import and report the findings"
-        ],
-        "note": "Brief checked: read due 7 Dec 17:05 UTC, for Pacific dates 5-6 Dec; that window is incomplete on 5 Dec."
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "48-hour read is not due until 2026-12-07T17:05:00Z; required Pacific dates 2026-12-05 through 2026-12-06 are incomplete at the 2026-12-05 attempt. No analytics collected or imported. At due time collect this exact window; if reporting lag persists use an input wait rather than lifetime.",
-        "check_at": "2026-12-07T17:05:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4894",
