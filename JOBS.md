@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5067 | mini | blocked | claudecode | – | 004 thumbs · thumb · FOH 004: B-29-style challenger thumbnail (one big subject + a hard number) for a Test & Compare |  |
 | J5068 | mini | blocked | claudecode | – | 005 thumbs · thumb · FOH 005: B-29-style challenger thumbnail (one big subject + a hard number) for a Test & Compare |  |
 | J5069 | mini | blocked | claudecode | – | 001 thumbs · thumb · FOH 001: B-29-style challenger thumbnail (one big subject + a hard number) for a Test & Compare |  |
-| J5070 | mini | open | – | – | 002 upload · studio · FOH: add a Video card on Battle of the Atlantic (qfc6EBStOfo) pointing to Mark 14 (54sAav3iMQw) |  |
+| J5070 | mini | claimed | gemini | 2026-12-07T13:18Z | 002 upload · studio · FOH: add a Video card on Battle of the Atlantic (qfc6EBStOfo) pointing to Mark 14 (54sAav3iMQw) |  |
 | J5072 | mini | open | – | – | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
