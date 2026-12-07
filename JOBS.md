@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
-| J4983 | mini | claimed | claudecode | 2026-12-07T03:30Z | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
+| J4983 | mini | open (after J4994) | – | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5019 | mini | open | – | – | 011 picture · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5028 | mini | claimed | macbook-2 | 2026-12-07T06:12Z | 018 edit · for gemini · assembly · WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged |  |
