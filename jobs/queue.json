@@ -471606,15 +471606,20 @@
           "at": "2026-12-07T14:08Z",
           "by": "gemini",
           "what": "step 5 of 7 done: Unscheduled Q06JznmpgyE to Private (publishAt null, never deleted); verify-swap.ts PASS (ok:true, problems:[]) written to jobs/readbacks/J5063.json"
+        },
+        {
+          "at": "2026-12-07T14:12Z",
+          "by": "gemini",
+          "what": "step 6 of 7 done: Buffer check --channel hos OK (cancelled Q06JznmpgyE IG/FB-Meta/TikTok + R2 cleaned; mirrored WFg4FpyoEkE IG/FB-Meta/TikTok); updated HOS/OWB UPLOADS, SHORTS_RELEASE, library.json, LEARNINGS rule 49; check_all.sh PASS, channel:audit 0 errors, OWB 28/28 tests OK"
         }
       ],
-      "remaining_action": "Updating HOS/OWB UPLOADS, Shorts gate, Buffer mirror, LEARNINGS rule 49, and running repo checks",
+      "remaining_action": "Opening and merging HOS and OWB PRs, posting HOS desk #694 and OWB thread #99 reports, and closing J5063",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 7,
-        "at": "2026-12-07T14:08Z",
+        "at": "2026-12-07T14:12Z",
         "by": "gemini",
         "plan": [
           "Inspect original and verify v05 master",
@@ -471625,7 +471630,7 @@
           "Update HOS/OWB records, Buffer, gate, run checks",
           "Commit/PR, merge as acting Chief, post reports"
         ],
-        "note": "Unscheduled Q06JznmpgyE to Private (publishAt null, never deleted); verify-swap.ts PASS (ok:true, problems:[]) written t"
+        "note": "Buffer check --channel hos OK (cancelled Q06JznmpgyE IG/FB-Meta/TikTok + R2 cleaned; mirrored WFg4FpyoEkE IG/FB-Meta/Tik"
       },
       "taskKeys": [
         "HOS:008"
