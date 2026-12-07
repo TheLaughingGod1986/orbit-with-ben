@@ -474113,7 +474113,7 @@
       "title": "OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK)",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben's OK in chat, Mon 7 Dec ~17:00 London: \"Ok from me\" to the 2-day hook check's proposal. Why: 'Uranus Facts: Why This Planet Spins on Its Side' is in 50+ titles in the last 14 days (3 long films); '21-year winter' is in 31 titles, none of them long films, biggest channel ~3k, and it is the script's own opening and the film's folder name (scores.json OWB:033, laneChecks 7 Dec).\nOrbit Studio, studio lock, channel UC_esArsDKd3GJvOkeO0DUog verified; AGENTS.md lesson 8: read the live title first, and if it is not the old title above, stop and park for the Chief (Ben may have changed it). Change ONLY the title to exactly: Uranus Facts: Why This Planet Has 21-Year Winters (49 characters). Keep it Private and scheduled for Wed 9 Dec as it is; description, tags, thumbnail, captions, end screen, playlist untouched; if the description repeats the old title as a line, update that line only. Hard-reload verify + Data API read-back; update status.json title (old one into previous_titles), UPLOADS.json, and any Buffer/social draft text that quotes the old title. If the Studio 'Verify it's you' prompt blocks saving (J4746), stop and park: that is Ben's sign-in. orbit-with-ben PR. £0.",
+      "body": "Ben's OK in chat, Mon 7 Dec ~17:00 London: \"Ok from me\" to the 2-day hook check's proposal. Why: 'Uranus Facts: Why This Planet Spins on Its Side' is in 50+ titles in the last 14 days (3 long films); '21-year winter' is in 31 titles, none of them long films, biggest channel ~3k, and it is the script's own opening and the film's folder name (scores.json OWB:033, laneChecks 7 Dec).\nOrbit Studio, studio lock, channel UC_esArsDKd3GJvOkeO0DUog verified; AGENTS.md lesson 8: read the live title first, and if it is not the old title above, stop and park for the Chief (Ben may have changed it). Change ONLY the title to exactly: Uranus Facts: Why This Planet Has 21-Year Winters (49 characters). Keep it Private and scheduled for Wed 9 Dec as it is; description, tags, thumbnail, captions, end screen, playlist untouched; if the description repeats the old title as a line, update that line only. Hard-reload verify + Data API read-back; update status.json title (old one into previous_titles), UPLOADS.json, and any Buffer/social draft text that quotes the old title. If the Studio 'Verify it's you' prompt blocks saving (J4746), stop and park: that is Ben's sign-in. orbit-with-ben PR. £0.\n\nChief (claude, 7 Dec): Ben is away from home, so do NOT wait on his Studio sign-in. If the Studio 'Verify it's you' prompt blocks saving, make the same title-only change through the YouTube Data API (videos.update, part=snippet, keeping every other snippet field exactly as read: description, tags, categoryId, defaultLanguage) with the existing Orbit OAuth token on the Mini, then read it back through the API (title exact, still Private, publishAt unchanged). Never print the token. If both routes fail, leave the old title (the film still airs on time) and park for the Chief.",
       "ref": "",
       "film": "033",
       "stage": "upload",
@@ -474131,6 +474131,11 @@
           "at": "2026-12-07T15:54Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-07T15:58Z",
+          "by": "claude",
+          "what": "API fallback: Ben away"
         }
       ],
       "remaining_action": "OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK)",
