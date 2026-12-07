@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:38:00Z",
+  "updatedAt": "2026-12-07T15:30:00Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -144,6 +144,16 @@
       "air": "",
       "videoId": "9YeKm3e2xto",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 14972,
+        "competition": 45,
+        "busyPerDay": 4.1,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'de havilland mosquito' 14,972 searches a month, competition 45, top markets none. Busy from the latest lane check."
+      },
+      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
         "belowFloor": true,
@@ -151,8 +161,7 @@
         "busyPerDay": 4.1,
         "bigChannel": false,
         "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."
-      },
-      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private."
+      }
     },
     {
       "id": "WW2:015",
@@ -195,21 +204,20 @@
       "title": "Operation Mincemeat: One Briefcase Fooled Hitler",
       "phrase": "the man who never was",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 11693,
+        "competition": 46,
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'the man who never was' 11,693 searches a month, competition 46, top markets none. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held at 4/6 under 'the man who never was'. Re-check after 7 Dec; 6/6 if no 100k+ channel posts again.",
+      "score_previous": {
         "at": "2026-12-03",
         "searchMonthly": 11666,
         "competition": 46,
         "basis": "vidIQ 3 Dec, rename candidate for Operation Mincemeat (was 'operation mincemeat' 175,888/61, IN/PK/BD)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held at 4/6 under 'the man who never was'. Re-check after 7 Dec; 6/6 if no 100k+ channel posts again.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 175888,
-        "competition": 61,
-        "busyPerDay": 6.5,
-        "bigChannel": false,
-        "topMarkets": "IN 15%, PK 10%, BD 10%",
-        "basis": "Plus about 50 copy-paste Shorts in 11 hours on 29 Nov. Lane check 3 Dec decides a swap with 010.",
-        "phrase": "operation mincemeat"
       },
       "laneChecks": [
         {
@@ -229,18 +237,19 @@
       "phrase": "operation pedestal",
       "air": "",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 14439,
+        "competition": 60,
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'operation pedestal' 14,439 searches a month, competition 60, top markets none. Busy from the latest lane check."
+      },
+      "score_previous": {
         "at": "2026-12-03",
         "searchMonthly": 11121,
         "competition": 60,
         "basis": "vidIQ 3 Dec 19:50."
-      },
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 15431,
-        "competition": 60,
-        "busyPerDay": 0.6,
-        "bigChannel": false,
-        "phrase": "operation pedestal"
       },
       "laneChecks": [
         {
@@ -268,6 +277,16 @@
       "phrase": "hobart's funnies",
       "air": "",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": null,
+        "competition": 61,
+        "busyPerDay": 0.4,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'hobart's funnies' under 750 searches a month, competition 61, top markets none. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held, no date. Every name under 750 searches a month ('hobarts funnies', 'd day tanks'), so the most it can reach is 4/6.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
         "belowFloor": true,
@@ -275,23 +294,23 @@
         "busyPerDay": 0.4,
         "bigChannel": false,
         "basis": "A 550k channel's 44-minute Royal Engineers film on 25 Nov (over 7 days old by air)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. Every name under 750 searches a month ('hobarts funnies', 'd day tanks'), so the most it can reach is 4/6."
+      }
     },
     {
       "id": "WW2:011",
       "channel": "ww2",
       "film": "011",
       "title": "P-51 Mustang: Why It Needed a British Engine",
-      "phrase": "p51 mustang",
+      "phrase": "p-51 mustang",
       "air": "2026-12-12",
       "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 12586,
-        "competition": 44,
+        "at": "2026-12-07",
+        "searchMonthly": 103661,
+        "competition": 66,
         "busyPerDay": 7.3,
         "bigChannel": false,
-        "basis": "Noisy count: model kits, flight sims and edits share the name."
+        "topMarkets": "IT 15%, US 15%, FR 9%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'p-51 mustang' 103,661 searches a month, competition 66, top markets IT 15%, US 15%, FR 9%. Busy from the latest lane check. Phrase now 'p-51 mustang' (the title's searched name); 'p51 mustang' reads under 750 / competition 60 today (12,586 / 44 on 30 Nov)."
       },
       "laneChecks": [
         {
@@ -311,7 +330,15 @@
           "bigChannelUntil": "2026-12-09"
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Tue 22 Dec 17:00; narration J3989 released."
+      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Tue 22 Dec 17:00; narration J3989 released.",
+      "score_previous": {
+        "at": "2026-11-30",
+        "searchMonthly": 12586,
+        "competition": 44,
+        "busyPerDay": 7.3,
+        "bigChannel": false,
+        "basis": "Noisy count: model kits, flight sims and edits share the name."
+      }
     },
     {
       "id": "WW2:012",
@@ -321,12 +348,13 @@
       "phrase": "liberty ships",
       "air": "2026-12-26",
       "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 24561,
+        "at": "2026-12-07",
+        "searchMonthly": 25094,
         "competition": 43,
         "busyPerDay": 8.3,
         "bigChannel": false,
-        "basis": "Our 'built in 4 days' hook is hot this week."
+        "topMarkets": "IN 30%, VN 20%, LK 10%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'liberty ships' 25,094 searches a month, competition 43, top markets IN 30%, VN 20%, LK 10%. Busy from the latest lane check. US volume not reported; fails the English-audience check on today's top markets."
       },
       "laneChecks": [
         {
@@ -337,7 +365,15 @@
           "basis": "vidIQ 'liberty ships', last 7 days: 4 English longs from 1k+ channels; no 100k+ channel."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only."
+      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only.",
+      "score_previous": {
+        "at": "2026-11-30",
+        "searchMonthly": 24561,
+        "competition": 43,
+        "busyPerDay": 8.3,
+        "bigChannel": false,
+        "basis": "Our 'built in 4 days' hook is hot this week."
+      }
     },
     {
       "id": "WW2:013",
@@ -346,13 +382,13 @@
       "title": "Ghost Army WW2: 93-Pound Tanks Fooled Germany",
       "phrase": "ghost army",
       "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 207710,
-        "competition": 44,
+        "at": "2026-12-07",
+        "searchMonthly": 257280,
+        "competition": 54,
         "busyPerDay": 3.1,
         "bigChannel": false,
-        "topMarkets": "DE 30%, IN 20%, KE 10%",
-        "basis": "About 39 Shorts a day on it."
+        "topMarkets": "US 22%, IN 12%, BR 9%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ghost army' 257,280 searches a month, competition 54, top markets US 22%, IN 12%, BR 9%. Busy from the latest lane check."
       },
       "note": "3 Dec score decision (Chief, claude): held. A 100k+ channel posted on topic 3 Dec and the top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
       "laneChecks": [
@@ -363,7 +399,16 @@
           "lane": "red",
           "basis": "The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec: busy scores 0 until 10 Dec."
         }
-      ]
+      ],
+      "score_previous": {
+        "at": "2026-11-30",
+        "searchMonthly": 207710,
+        "competition": 44,
+        "busyPerDay": 3.1,
+        "bigChannel": false,
+        "topMarkets": "DE 30%, IN 20%, KE 10%",
+        "basis": "About 39 Shorts a day on it."
+      }
     },
     {
       "id": "WW2:014",
@@ -373,13 +418,22 @@
       "phrase": "dambusters",
       "air": "",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 24533,
+        "competition": 44,
+        "busyPerDay": 3.2,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'dambusters' 24,533 searches a month, competition 44, top markets none. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held, no date. Best name 'dambusters' 17,186/mo at competition 52 (1 point); 'bouncing bomb' 36,388/48 fails the audience gate (NG, PK, ID); 'operation chastise' 3,462; 'dambusters raid' under 750. Most it can reach is 5/6. Re-check competition at each research.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": 17186,
         "competition": 52,
         "busyPerDay": 3.2,
         "bigChannel": false
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. Best name 'dambusters' 17,186/mo at competition 52 (1 point); 'bouncing bomb' 36,388/48 fails the audience gate (NG, PK, ID); 'operation chastise' 3,462; 'dambusters raid' under 750. Most it can reach is 5/6. Re-check competition at each research."
+      }
     },
     {
       "id": "WW2:017",
@@ -388,6 +442,16 @@
       "title": "Pearl Harbor: How 6 Battleships Returned to War",
       "phrase": "pearl harbor",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 1248578,
+        "competition": 60,
+        "busyPerDay": 4.9,
+        "bigChannel": false,
+        "topMarkets": "US 13%, PK 12%, VN 10%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'pearl harbor' 1,248,578 searches a month, competition 60, top markets US 13%, PK 12%, VN 10%. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held. 'pearl harbor salvage' under 750 (competition 47); 'pearl harbor' competition 63 with PK/BR/VN markets.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": 1139337,
         "competition": 63,
@@ -395,8 +459,7 @@
         "bigChannel": false,
         "topMarkets": "PK 15%, BR 13%, VN 12%",
         "basis": "Salvage-angle search; 7 Dec anniversary week ahead. Swapped with 015 on 30 Nov (J4166): airs 29 Dec."
-      },
-      "note": "3 Dec score decision (Chief, claude): held. 'pearl harbor salvage' under 750 (competition 47); 'pearl harbor' competition 63 with PK/BR/VN markets."
+      }
     },
     {
       "id": "WW2:016",
@@ -405,6 +468,16 @@
       "title": "Battle of the Bulge: Patton's 133,000-Vehicle Turn",
       "phrase": "battle of the bulge",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 229158,
+        "competition": 54,
+        "busyPerDay": 15.6,
+        "bigChannel": true,
+        "topMarkets": "VN 30%, US 13%, NG 7%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'battle of the bulge' 229,158 searches a month, competition 54, top markets VN 30%, US 13%, NG 7%. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held. Competition 59 and a 100k+ channel in the lane.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": 210083,
         "competition": 59,
@@ -412,8 +485,7 @@
         "bigChannel": true,
         "topMarkets": "VN 38%, US 13%, IN 9%",
         "basis": "WW2 Wayfinder (260k subscribers) long film on 29 Nov; 16 Dec anniversary."
-      },
-      "note": "3 Dec score decision (Chief, claude): held. Competition 59 and a 100k+ channel in the lane."
+      }
     },
     {
       "id": "WW2:007",
@@ -423,14 +495,23 @@
       "phrase": "ulithi",
       "air": "",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": null,
+        "competition": 28,
+        "busyPerDay": 0.2,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ulithi' under 750 searches a month, competition 28, top markets none. Busy from the latest lane check."
+      },
+      "note": "3 Dec score decision (Chief, claude): held, no date. 'floating dry dock' and 'ulithi' under 750 searches a month, so the most it can reach is 4/6.",
+      "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
         "belowFloor": true,
         "competition": 28,
         "busyPerDay": 0.2,
         "bigChannel": false
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. 'floating dry dock' and 'ulithi' under 750 searches a month, so the most it can reach is 4/6."
+      }
     },
     {
       "id": "OWB:031",
@@ -1076,15 +1157,24 @@
       "title": "Ju 87 Stuka: how the automatic dive pull-out worked",
       "phrase": "ju 87 stuka",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 51680,
+        "competition": 46,
+        "busyPerDay": 1.0,
+        "bigChannel": false,
+        "topMarkets": "DE 25%, PH 17%, PL 8%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ju 87 stuka' 51,680 searches a month, competition 46, top markets DE 25%, PH 17%, PL 8%. Busy from the latest lane check. US volume 3,975 a month (about 8%); fails the English-audience check on today's top markets."
+      },
+      "air": "2026-12-19",
+      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Sat 19 Dec 17:00 if finished in time (an unready film skips its slot).",
+      "score_previous": {
         "at": "2026-12-01",
         "searchMonthly": 40984,
         "competition": 46,
         "busyPerDay": 1.0,
         "bigChannel": false,
         "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 7 English documentary longs on the Stuka in 7 days to 1 Dec, none from a 100k+ channel; small-channel hits on it this week (a 17-subscriber channel's Rudel film at 6,859 views, an 82-subscriber Italian film at 10,956). No top markets listed."
-      },
-      "air": "2026-12-19",
-      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Sat 19 Dec 17:00 if finished in time (an unready film skips its slot)."
+      }
     },
     {
       "id": "WW2:019",
@@ -1093,6 +1183,17 @@
       "title": "P-38 Lightning: twin booms, turbochargers and the dive problem",
       "phrase": "p-38 lightning",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 44656,
+        "competition": 42,
+        "busyPerDay": 2.3,
+        "bigChannel": false,
+        "topMarkets": "US 15%, ID 15%, PK 8%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'p-38 lightning' 44,656 searches a month, competition 42, top markets US 15%, ID 15%, PK 8%. Busy from the latest lane check."
+      },
+      "air": "2026-12-29",
+      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Tue 29 Dec 17:00 if finished in time.",
+      "score_previous": {
         "at": "2026-12-01",
         "searchMonthly": 45875,
         "competition": 42,
@@ -1100,9 +1201,7 @@
         "bigChannel": false,
         "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 15 English longs on the P-38 in 6.5 days to 1 Dec, none from a 100k+ channel; a 6k-subscriber channel's Yamamoto shoot-down film reached 16,528 views. Search trend -40%.",
         "topMarkets": "ID 15%, US 15%, VN 8%"
-      },
-      "air": "2026-12-29",
-      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Tue 29 Dec 17:00 if finished in time."
+      }
     },
     {
       "id": "WW2:idea-yamato",
@@ -1179,13 +1278,13 @@
       "phrase": "space documentary for sleep",
       "air": "2026-12-08",
       "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 53740,
+        "at": "2026-12-07",
+        "searchMonthly": 82954,
         "competition": 43,
         "busyPerDay": 8.3,
         "bigChannel": true,
-        "topMarkets": "VN 38%, GB 13%, BD 6%",
-        "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
+        "topMarkets": "VN 43%, PK 9%, GB 9%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'space documentary for sleep' 82,954 searches a month, competition 43, top markets VN 43%, PK 9%, GB 9%. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1204,7 +1303,16 @@
           "lane": "green",
           "basis": "2-day check (Chief sweep 14:41): same searched name as the sleep film, read 5 Dec 14:45Z (24 h): 2.25 English longs a day from 1k+ channels, no 100k+. Hook check: 'calm journey' is the sleep genre's standard label (3 titles in 1.8 days); our hook 'From Venus to a Dying Star' is used by none. Title kept."
         }
-      ]
+      ],
+      "score_previous": {
+        "at": "2026-12-01",
+        "searchMonthly": 53740,
+        "competition": 43,
+        "busyPerDay": 8.3,
+        "bigChannel": true,
+        "topMarkets": "VN 38%, GB 13%, BD 6%",
+        "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
+      }
     },
     {
       "id": "OWB:029",
@@ -1214,10 +1322,13 @@
       "phrase": "betelgeuse supernova",
       "air": "2026-12-13",
       "score": {
-        "at": "2026-12-03",
-        "searchMonthly": 21704,
-        "competition": 50,
-        "basis": "vidIQ 3 Dec. Renamed from 'betelgeuse' (252,358/58, PH/ID/US)."
+        "at": "2026-12-07",
+        "searchMonthly": 26499,
+        "competition": 56,
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "VN 30%, BR 20%, PK 20%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'betelgeuse supernova' 26,499 searches a month, competition 56, top markets VN 30%, BR 20%, PK 20%. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1254,14 +1365,10 @@
         }
       ],
       "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 252358,
-        "competition": 58,
-        "busyPerDay": 12,
-        "bigChannel": false,
-        "topMarkets": "PH 19%, ID 11%, US 10%",
-        "basis": "Added at its lane check (7-day check was due 29 Nov; done 1 Dec). Scheduled before the score existed. Demand +39%: a Betelgeuse news spike.",
-        "phrase": "betelgeuse"
+        "at": "2026-12-03",
+        "searchMonthly": 21704,
+        "competition": 50,
+        "basis": "vidIQ 3 Dec. Renamed from 'betelgeuse' (252,358/58, PH/ID/US)."
       },
       "note": "4 Dec: red at 2 days (busy 6.85/day, a 100k+ long, crowded hook). Swapped with Pluto: now Sun 13 Dec. Retitled in Studio on 5 Dec (J4800, Ben's OK) from 'Betelgeuse Supernova: What Happens When It Explodes?' to 'Betelgeuse Supernova: How Long Does It Have Left?'; Private, 2026-12-13T18:00:00Z, thumbnail test T010 intact.",
       "videoId": "vP1BbqZ_dnM",
@@ -1278,10 +1385,13 @@
       "phrase": "uranus facts",
       "air": "2026-12-09",
       "score": {
-        "at": "2026-12-03",
-        "searchMonthly": 8483,
+        "at": "2026-12-07",
+        "searchMonthly": 8503,
         "competition": 48,
-        "basis": "vidIQ 3 Dec. Renamed from 'uranus' (445,211/71). 'why is uranus tilted' under 750 (44)."
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'uranus facts' 8,503 searches a month, competition 48, top markets none. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1298,17 +1408,21 @@
           "bigChannel": false,
           "lane": "green",
           "basis": "vidIQ 'uranus facts', last 7 days: 1 English long from a 1k+ channel; no 100k+ channel."
+        },
+        {
+          "at": "2026-12-07",
+          "daysBefore": 2,
+          "busyRealPerDay": 3.13,
+          "bigChannel": false,
+          "lane": "amber",
+          "basis": "2-day check (Chief sweep 14:41): vidIQ 'uranus planet' medium (3 English 1k+ longs in 1.38 days) + long (3 in 3.16 days) = about 3.1/day; games, horoscopes and non-English filtered out. Biggest: Proof 90.1k (under 100k). Hook check: 'spins on its side' in 50+ titles in 14 days (3 longs, the rest tiny Shorts); '21-year winter' in 31 titles, 0 longs, biggest channel 3k: retitle proposed to Ben."
         }
       ],
       "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 445211,
-        "competition": 71,
-        "busyPerDay": 12,
-        "bigChannel": false,
-        "topMarkets": "PK 14%, IN 10%, US 9%",
-        "basis": "Added at its 7-day lane check. Scheduled before the score existed.",
-        "phrase": "uranus"
+        "at": "2026-12-03",
+        "searchMonthly": 8483,
+        "competition": 48,
+        "basis": "vidIQ 3 Dec. Renamed from 'uranus' (445,211/71). 'why is uranus tilted' under 750 (44)."
       },
       "note": "3 Dec score decision (Chief, claude): 5/6 as 'uranus facts'. Keeps Wed 9 Dec; private video oASsmqZfWU4 retitled (J4619, vidIQ 94).",
       "videoId": "oASsmqZfWU4",
@@ -1324,13 +1438,13 @@
       "phrase": "space documentary for sleep",
       "air": "2026-12-12",
       "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 53740,
+        "at": "2026-12-07",
+        "searchMonthly": 82954,
         "competition": 43,
         "busyPerDay": 8.3,
         "bigChannel": true,
-        "topMarkets": "VN 38%, GB 13%, BD 6%",
-        "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
+        "topMarkets": "VN 43%, PK 9%, GB 9%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'space documentary for sleep' 82,954 searches a month, competition 43, top markets VN 43%, PK 9%, GB 9%. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1342,7 +1456,16 @@
           "lane": "green",
           "basis": "7-day check (Chief sweep 14:41): vidIQ 'space documentary for sleep', long + medium, newest first. 50 longs in the last 1.8 days (sleep channels upload constantly), but only 4 English longs from 1k+ channels (Dark Beyond 3.5k, About Earth & Time 1.3k, The Loop Horizon 1.0k x2) = 2.25/day; one Bengali 4.8k excluded. No 1k+ channel in the 4-20 min results. No 100k+ channel."
         }
-      ]
+      ],
+      "score_previous": {
+        "at": "2026-12-01",
+        "searchMonthly": 53740,
+        "competition": 43,
+        "busyPerDay": 8.3,
+        "bigChannel": true,
+        "topMarkets": "VN 38%, GB 13%, BD 6%",
+        "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
+      }
     },
     {
       "id": "OWB:034",
@@ -1402,20 +1525,20 @@
       "phrase": "solar system explained",
       "air": "2026-12-16",
       "score": {
+        "at": "2026-12-07",
+        "searchMonthly": 82514,
+        "competition": 48,
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "PK 19%, US 11%, IN 7%",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'solar system explained' 82,514 searches a month, competition 48, top markets PK 19%, US 11%, IN 7%. Busy from the latest lane check."
+      },
+      "score_previous": {
         "at": "2026-12-03",
         "searchMonthly": 95603,
         "competition": 48,
         "topMarkets": "PK 19%, IN 10%, US 10%",
         "basis": "vidIQ 3 Dec. Renamed from 'planets explained' (52,123/40), whose markets (PK, IN, JO) fail the audience gate."
-      },
-      "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 52123,
-        "competition": 40,
-        "bigChannel": false,
-        "topMarkets": "PK 27%, IN 20%, JO 13%",
-        "basis": "vidIQ: 'planets explained' 52,123 a month at 40, but top markets PK/IN/JO with no English market, so it fails the audience gate. Busy at the 7-day check (9 Dec). Format Test 3.",
-        "phrase": "planets explained"
       },
       "laneChecks": [
         {
@@ -1440,11 +1563,13 @@
       "phrase": "history of anesthesia",
       "air": "2026-12-17",
       "score": {
-        "at": "2026-12-03",
+        "at": "2026-12-07",
         "searchMonthly": null,
-        "belowFloor": true,
         "competition": 42,
-        "basis": "vidIQ 3 Dec: 'history of anesthesia' under 750 searches a month, competition 42."
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'history of anesthesia' under 750 searches a month, competition 42, top markets none. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1455,7 +1580,14 @@
           "basis": "vidIQ 'history of anesthesia surgery', last 7 days: 2 English longs from 1k+ channels; no 100k+ channel."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date."
+      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date.",
+      "score_previous": {
+        "at": "2026-12-03",
+        "searchMonthly": null,
+        "belowFloor": true,
+        "competition": 42,
+        "basis": "vidIQ 3 Dec: 'history of anesthesia' under 750 searches a month, competition 42."
+      }
     },
     {
       "id": "HOS:013",
@@ -1465,11 +1597,13 @@
       "phrase": "darwin and wallace",
       "air": "2026-12-31",
       "score": {
-        "at": "2026-12-03",
+        "at": "2026-12-07",
         "searchMonthly": null,
-        "belowFloor": true,
         "competition": 38,
-        "basis": "vidIQ 3 Dec: 'darwin and wallace' under 750 searches a month, competition 38."
+        "busyPerDay": null,
+        "bigChannel": false,
+        "topMarkets": "none",
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'darwin and wallace' under 750 searches a month, competition 38, top markets none. Busy from the latest lane check."
       },
       "laneChecks": [
         {
@@ -1480,7 +1614,14 @@
           "basis": "vidIQ 'darwin and wallace evolution', last 7 days: no English long from a 1k+ channel (Rai 6.69M and a 155k channel posted in Italian and Spanish: not counted)."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date."
+      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date.",
+      "score_previous": {
+        "at": "2026-12-03",
+        "searchMonthly": null,
+        "belowFloor": true,
+        "competition": 38,
+        "basis": "vidIQ 3 Dec: 'darwin and wallace' under 750 searches a month, competition 38."
+      }
     },
     {
       "id": "WW2:idea-seabees",
