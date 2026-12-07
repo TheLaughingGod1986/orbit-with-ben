@@ -1,5 +1,5 @@
 {
-  "next_id": 5085,
+  "next_id": 5086,
   "jobs": [
     {
       "id": "J0001",
@@ -460228,6 +460228,11 @@
           "at": "2026-12-07T09:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T15:00:00Z"
+        },
+        {
+          "at": "2026-12-07T15:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5085"
         }
       ],
       "remaining_action": "Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
@@ -460252,10 +460257,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief FIX (PR #1764 + PR #1768) stands on 034 Short 4 v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s, burned title-card defect). J4936 replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 @ b5a41f9690) remains OPEN with 0 reviews/comments; J4944 independent review (pinned to codex; Gemini and Claude Code produced J4936) is still open/unclaimed at 2026-12-07T09:06Z while Codex is out of usage (reset Dec 10 07:38) and Claude returns 12:50Z. Wait for J4944 independent review and Chief ruling. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
-        "check_at": "2026-12-07T15:00:00Z",
+        "check_at": "2026-12-07T16:01:02+00:00",
         "last_recheck": "J5044",
         "checked_at": "2026-12-07T09:06:11+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5085"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
@@ -473343,6 +473349,37 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J5085",
+      "title": "Verify condition for J4931",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4931: Chief FIX (PR #1764 + PR #1768) stands on 034 Short 4 v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s, burned title-card defect). J4936 replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 @ b5a41f9690) remains OPEN with 0 reviews/comments; J4944 independent review (pinned to codex; Gemini and Claude Code produced J4936) is still open/unclaimed at 2026-12-07T09:06Z while Codex is out of usage (reset Dec 10 07:38) and Claude returns 12:50Z. Wait for J4944 independent review and Chief ruling. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4931 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T15:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T15:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
+      "kind": "review",
+      "recheck_of": "J4931",
+      "due": "2026-12-07T16:01:02+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

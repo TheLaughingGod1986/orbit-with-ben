@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5082 | mini | blocked | gemini | – | 005 thumbs · studio · FOH 005: deploy Chief-PASSed challenger E v02 '4 TONS' on aW1cF9DPcY8 after day-7 launch T&C |  |
 | J5083 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s05 short v04 (Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04) Private, 2026-12-18T11:30Z |  |
 | J5084 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v05 (Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electric) Private, 2026-12-19T11:30Z |  |
+| J5085 | mini | open | – | – | review · Verify condition for J4931 |  |
 
 Recently finished:
 
