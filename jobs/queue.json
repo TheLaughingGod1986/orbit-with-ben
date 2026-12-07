@@ -473293,9 +473293,14 @@
           "at": "2026-12-07T14:57Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed J5084 (HOS:OK:J5065) is recursive relay duplicate of cancelled J5065; Ben-OK'd Marly v05 (sha256 0e198306) is already delivered by J5063 as WFg4FpyoEkE (Private + 2026-12-12T11:30:00Z, readback ok:true, HOS PR #960, OWB PR #1795)"
+        },
+        {
+          "at": "2026-12-07T14:59Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified live board-wt/owb (37d631fb42) has cancelled_ok_card and dry simulation with J5084 cancelled skips HOS:OK:J5065 with zero respawn; live chief_relay.py status flipped to Chief: Gemini after Codex limit, but this run was dispatched as worker so parking cancellation for an elected Chief run. Zero upload/edits, £0."
         }
       ],
-      "remaining_action": "Verify approved_deliver guard in live board-wt and dry-simulate no-respawn on cancel",
+      "remaining_action": "Park J5084 for Chief cancellation and post OWB thread and HOS desk reports",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473318,9 +473323,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-07T14:57Z",
+        "at": "2026-12-07T14:59Z",
         "by": "gemini",
         "plan": [
           "Inspect J5084 lineage and J5063 delivery",
@@ -473328,7 +473333,7 @@
           "Confirm Chief authority and zero-side-effect state",
           "Park J5084 for Chief and post reports"
         ],
-        "note": "Confirmed J5084 (HOS:OK:J5065) is recursive relay duplicate of cancelled J5065; Ben-OK'd Marly v05 (sha256 0e198306) is "
+        "note": "Verified live board-wt/owb (37d631fb42) has cancelled_ok_card and dry simulation with J5084 cancelled skips HOS:OK:J5065"
       },
       "taskKeys": [
         "HOS:008"
