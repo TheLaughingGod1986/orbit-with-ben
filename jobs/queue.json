@@ -467779,16 +467779,21 @@
           "at": "2026-12-07T04:49Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Verified NAS master sha256 (63aa8d4e...), AAC packet sha256 identical (91532b2c...), 33,186 decoded frames with 10,610 changed strictly inside 40 swapped windows (0 outside), max hold 11.375s, min gap 62.708s, max 3 uses, 064_usaaf_a4436035 absent, and extracted all 40 exact midpoint stills."
+        },
+        {
+          "at": "2026-12-07T04:54Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Inspected all 40 midpoint stills (incl. S057) at full 1920x1080 against timed narration, J4734 findings, and live Wikimedia Commons provenance. Result: 39 KEEP, 1 FIX (S104: 068_usaaf_nara_27964 is AAM UPL 27964 user upload / IWM Non-Commercial Licence with no NARA/USAF serial + forehead cropped off; incidental film-wide UPL findings on unchanged S096/S097)."
         }
       ],
-      "remaining_action": "Inspect all 40 midpoint stills (including S057) at full resolution against timed narration and J4734 findings",
+      "remaining_action": "Write QA report + CSV in clean ww2 worktree, open PR, and report on studio thread",
       "due": "2026-12-08T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T04:49Z",
+        "at": "2026-12-07T04:54Z",
         "by": "gemini",
         "plan": [
           "Verify NAS master, audio, and frame diff",
@@ -467797,7 +467802,7 @@
           "Inspect all 41 stills against narration and J4734",
           "Write QA report, open PR, and report"
         ],
-        "note": "Verified NAS master sha256 (63aa8d4e...), AAC packet sha256 identical (91532b2c...), 33,186 decoded frames with 10,610 c"
+        "note": "Inspected all 40 midpoint stills (incl. S057) at full 1920x1080 against timed narration, J4734 findings, and live Wikime"
       },
       "taskKeys": [
         "WW2:011"
