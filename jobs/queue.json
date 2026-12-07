@@ -470906,16 +470906,21 @@
           "at": "2026-12-07T16:30Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected J5051 PR #365, ARCHIVE_PROVENANCE.md diff, NAS_MANIFEST_v02e.json, and QA_REVIEW_J5019_v02d.md"
+        },
+        {
+          "at": "2026-12-07T16:36Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Independent full-film framemd5 diff (811/811 frames strictly inside S096/S097/S104, 0 outside), AAC SHA byte-identical (91532b2c...), live Commons NAID/serial provenance + 9 extracted stills inspected (all 3 KEEP), holds/repeats/gates PASS"
         }
       ],
-      "remaining_action": "Verifying v02e SHA-256, audio packet SHA, full-film framemd5 diff, and extracting stills",
+      "remaining_action": "Writing QA_REVIEW_J5052_v02e.md and QA_AUDIT_J5052_v02e.json in clean ww2 worktree and opening PR",
       "due": "2026-12-09T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T16:30Z",
+        "at": "2026-12-07T16:36Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 365 and provenance",
@@ -470924,7 +470929,7 @@
           "Check holds repeats and gates",
           "Write review PR and park for Chief"
         ],
-        "note": "Inspected J5051 PR #365, ARCHIVE_PROVENANCE.md diff, NAS_MANIFEST_v02e.json, and QA_REVIEW_J5019_v02d.md"
+        "note": "Independent full-film framemd5 diff (811/811 frames strictly inside S096/S097/S104, 0 outside), AAC SHA byte-identical ("
       },
       "taskKeys": [
         "WW2:011"
