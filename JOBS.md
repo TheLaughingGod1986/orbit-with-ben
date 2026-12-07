@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
-| J5045 | mini | claimed | macbook | 2026-12-07T11:08Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5046 | any | claimed | claudecode | 2026-12-07T10:09Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
