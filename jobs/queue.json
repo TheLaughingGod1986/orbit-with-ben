@@ -476557,9 +476557,14 @@
           "at": "2026-12-07T21:31Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T21:32Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: All three gates still unmet; J4517 held to 03:30Z"
         }
       ],
-      "remaining_action": "Checking whether the held picture job can restart",
+      "remaining_action": "Close the check",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-04T23:00:00+00:00",
@@ -476573,16 +476578,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-07T21:31Z",
+        "at": "2026-12-07T21:32Z",
         "by": "claudecode",
         "plan": [
           "Read the held job and its history",
           "Check each waiting condition",
           "Record the result"
-        ]
-      }
+        ],
+        "note": "All three gates still unmet; J4517 held to 03:30Z"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5122",
