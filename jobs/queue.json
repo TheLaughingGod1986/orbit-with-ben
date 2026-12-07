@@ -433734,6 +433734,11 @@
           "at": "2026-12-07T22:45Z",
           "by": "relay",
           "what": "condition verification queued: J5127"
+        },
+        {
+          "at": "2026-12-07T22:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T04:00:00Z"
         }
       ],
       "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
@@ -433760,12 +433765,11 @@
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
         "type": "input",
-        "condition": "Unmet at 22:47Z 6 Dec: J4951 done (HOS PR 943) and J4952 superseded by J4959 (done, prompt fix in HOS PR 947 head 3a4d846c, still OPEN/unmerged); J4960 references approval blocked until Monday re-score 2026-12-07T15:30Z, so no merged kind=references approval pinning the new manifest + four row IDs on HOS main; J4659 accounting apply still blocked (reader repair, d9f1d62c ruling only); J4679 runner re-pin (v05 plan/v02 scope) still open. J4640 stays blocked.",
-        "check_at": "2026-12-07T23:45:02+00:00",
-        "last_recheck": "J5024",
-        "checked_at": "2026-12-06T22:44:52+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5127"
+        "condition": "Unmet at 22:50Z 7 Dec (J5127): HOS PR 947 (J4959 prompt fix) still OPEN/unmerged at head 3a4d846c; HOS main tip c0875536 has no merged kind=references approval pinning the new manifest + four row IDs; J4960 references approval still blocked on the HOS 011 Monday re-score (no 7 Dec Chief score decision; its next check 8 Dec 03:30Z); J4659 accounting apply still blocked (J4983 NAS sweep unfinished, inventory 206 blockers; next check 9 Dec 08:00Z); J4679 runner re-pin (v05 plan/v02 scope) still open, unclaimed. J4640 stays held.",
+        "check_at": "2026-12-08T04:00:00Z",
+        "last_recheck": "J5127",
+        "checked_at": "2026-12-07T22:46:34+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
