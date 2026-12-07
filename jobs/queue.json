@@ -1,5 +1,5 @@
 {
-  "next_id": 5050,
+  "next_id": 5051,
   "jobs": [
     {
       "id": "J0001",
@@ -326817,10 +326817,10 @@
     },
     {
       "id": "J3532",
-      "title": "History of Science: history rewrite window Mon 30 Nov 08:00 London (Ben's one-time exception), by the J2537 runbook",
+      "title": "History of Science: history rewrite window Thu 10 Dec 08:00-10:00 London (Ben's one-time exception), by the J2537 runbook",
       "needs": "mini",
       "repo": "hos",
-      "body": "**Why (Ben, Tue 24 Nov ~12:30 London, in chat: \"the three answers. 1, yes, Claude Code publish, codexes work. 2, yes, if you think it's beneficial. 3, yes.\")** This is Ben's explicit one-time exception for J2537's history rewrite, which the never-push-the-desk rule needed (J2537 stage 4; private rehearsal recorded in PR657). Claude's advice to Ben: worth doing. History of Science is public and its old commits hold the addresses behind the studio's accounts (8 addresses counted on 10 Nov), which invites spam and targeted phishing. The rehearsal is done, so the cost is one planned morning.\n\n**When:** **Mon 30 Nov, 08:00-10:00 London.** Start only if all of these hold: the studio move (J3012) is done, or not due within 24 hours; no History of Science job is claimed or running a picture job; and the day-before notice was posted on the thread on Sun 29 Nov (one plain message to Ben: the window, what he will notice, which should be nothing, and that every machine takes a fresh copy). If any fails, move to the next quiet weekday morning and say so.\n\n**Do (Claude Code on the Mini; follow J2537 stages 3 to 5 exactly):**\n1. Keep one full bundle of the old history on the NAS. Never delete it and never push it anywhere.\n2. Re-run the rehearsal check on a fresh mirror: zero addresses on every branch and tag, and the newest files byte for byte the same as main.\n3. Hold History of Science jobs. Push the rewritten branches and tags, keeping desk PR #180 open. Every machine takes a fresh copy (Mini, both MacBook slots, cloud sessions) and runs its checks. Lift the hold.\n4. Draft the GitHub support request that clears cached old commits, for Ben to send under his name.\nReport on the thread. No video is made, changed or published by this. £0.",
+      "body": "**Why (Ben, Tue 24 Nov ~12:30 London, in chat: \"the three answers. 1, yes, Claude Code publish, codexes work. 2, yes, if you think it's beneficial. 3, yes.\")** This is Ben's explicit one-time exception for J2537's history rewrite, which the never-push-the-desk rule needed (J2537 stage 4; private rehearsal recorded in PR657). Claude's advice to Ben: worth doing. History of Science is public and its old commits hold the addresses behind the studio's accounts (8 addresses counted on 10 Nov), which invites spam and targeted phishing. The rehearsal is done, so the cost is one planned morning.\n\n**When:** **Mon 30 Nov, 08:00-10:00 London.** Start only if all of these hold: the studio move (J3012) is done, or not due within 24 hours; no History of Science job is claimed or running a picture job; and the day-before notice was posted on the thread on Sun 29 Nov (one plain message to Ben: the window, what he will notice, which should be nothing, and that every machine takes a fresh copy). If any fails, move to the next quiet weekday morning and say so.\n\n**Do (Claude Code on the Mini; follow J2537 stages 3 to 5 exactly):**\n1. Keep one full bundle of the old history on the NAS. Never delete it and never push it anywhere.\n2. Re-run the rehearsal check on a fresh mirror: zero addresses on every branch and tag, and the newest files byte for byte the same as main.\n3. Hold History of Science jobs. Push the rewritten branches and tags, keeping desk PR #180 open. Every machine takes a fresh copy (Mini, both MacBook slots, cloud sessions) and runs its checks. Lift the hold.\n4. Draft the GitHub support request that clears cached old commits, for Ben to send under his name.\nReport on the thread. No video is made, changed or published by this. £0.\n\nChief (claude, 7 Dec 09:50Z): window moved Tue 8 Dec -> Thu 10 Dec 08:00-10:00 London. Re-pin and fresh rehearsal: J5050. Allowlist recorded there (37 PRs open on 7 Dec). Ben told 7 Dec.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -326888,6 +326888,11 @@
           "at": "2026-12-07T08:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T13:00:00Z"
+        },
+        {
+          "at": "2026-12-07T09:41Z",
+          "by": "claude",
+          "what": "window moved to Thu 10 Dec; prerequisites in J5050"
         }
       ],
       "remaining_action": "Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
@@ -326897,11 +326902,9 @@
       "mini_only": true,
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 7 Dec 08:10Z (J5041, claudecode). Done: J4212 evidence ACCEPTED by Chief 30 Nov; J4215 done (open PRs kept, allowlist = what is open on 7 Dec); approval cb8d6a5fed SATISFIED; PR180 OPEN. Unmet: (1) Chief ruling 2 'PR561 RE-PIN at 44cbd78a so the rehearsal passes cleanly' has no recorded evidence: branch review/013-pass1-sheets is still 44cbd78a, no HOS commit or job since 30 Nov 14:00Z re-pins it or reruns the rehearsal with exit 0 (last recorded run: exit 5). (2) No day-before notice for Tue 8 Dec has been posted (none on #99 or in the queue). (3) J3012/J3962 studio move: streak 5 (3-7 Dec clean, 7 Dec 07:55Z left=0); earliest move 9 Dec after the 08:45Z check, under 24 h after the 8 Dec window closes, so 'not due within 24h' is not clearly met. Chief to decide: get the PR561 re-pin plus a clean rehearsal recorded and post the notice today, or move the window to a later weekday after the J3012 move (for example Thu 10 Dec 08:00-10:00, notice Wed 9 Dec). PR180 stays open, no mirror push, keep both old bundles, no clock release.",
-        "check_at": "2026-12-07T13:00:00Z",
-        "last_recheck": "J5041",
-        "checked_at": "2026-12-07T08:03:22+00:00",
-        "checked_by": "claudecode"
+        "condition": "Moved by the Chief on 7 Dec from Tue 8 Dec (J5041 found it not ready). Runs Thu 10 Dec 08:00 London only when ALL hold: (1) J5050 recorded the PR561 re-pin at 44cbd78a and a fresh rehearsal with exit 0, and the Chief accepted it; (2) the Chief posted the day-before notice to Ben on Wed 9 Dec; (3) the J3012/J3962 studio move is either done and proven, or not due before Fri 11 Dec 10:00 London (never on the same or adjacent day as the rewrite); (4) no History of Science job is running. Allowlist = the 37 HOS PRs open on 7 Dec; PR180 stays open; no mirror push; keep both old bundles. If any is unmet, it does not run and the Chief sets a new window with a new notice.",
+        "check_at": "2026-12-09T12:30:00Z",
+        "release": "Chief"
       }
     },
     {
@@ -470356,6 +470359,36 @@
         "condition": "Non-producer Chief (claude returning 2026-12-07T12:50:00Z, codex if quota restored, or non-producer delegate) required to independently review/merge ww2 PR #351 (head 2a2de84355e53156ea514447817a0401974d9e44) and record the Pilot 1 Short experiment ruling; gemini authored J3648/PR #351 so will not self-certify or self-merge, and chief_relay.py status flipped to Chief: Codex at 09:38:42Z",
         "check_at": "2026-12-07T12:55:00Z"
       }
+    },
+    {
+      "id": "J5050",
+      "title": "HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief (claude, 7 Dec 09:50Z). The Tue 8 Dec window moves to Thu 10 Dec 08:00-10:00 London because J4212 ruling 2 was never done (J5041). Do, on the Mini, as J4212 did (STUDIO_SCRATCH on the working SSD):\n1. Re-pin PR561 at its branch head 44cbd78a59c5805cf67b23e022753b2ede5dec62 (review/013-pass1-sheets: two index updates and eleven new contact sheets since 3a47bd83). Keep the original 3a47bd83 pin record as history; write the new pin alongside it.\n2. Rehearse on a fresh private mirror of the CURRENT heads (main, every branch and tag; the 30 Nov run is stale). Required: exit 0; zero personal-address matches in reachable objects and every ref; all pinned inputs preserved (PR551, PR561 at 44cbd78a, PR651); git fsck clean; main tree unchanged; commit and ref maps with counts.\n3. Final allowlist = the HOS PRs open on Mon 7 Dec (J4212 ruling 3), 37 PRs: #180 #660 #661 #683 #684 #690 #692 #707 #727 #728 #729 #734 #735 #740 #741 #743 #788 #811 #814 #820 #833 #836 #860 #879 #903 #917 #918 #919 #921 #924 #925 #926 #930 #940 #945 #947 #950. PR180 stays open and is never merged or closed. List any PR opened after 7 Dec separately for the Chief; do not add it yourself.\n4. Re-verify the NAS backup bundles (18 Nov and 30 Nov) by hash; make a fresh one only if the current heads are not covered. Record hashes, counts and paths only.\nPublish the evidence as a HOS PR (fingerprints only, never an address), then park for Chief by Wed 9 Dec 12:00Z. Never push --mirror, never push or delete any bundle, no live history change, no writer freeze in this job. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T09:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:41Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window",
+      "due": "2026-12-09T12:00:00Z",
+      "for": "claudecode",
+      "kind": "studio"
     }
   ],
   "focus": [
