@@ -355794,6 +355794,11 @@
           "at": "2026-12-07T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J5060"
+        },
+        {
+          "at": "2026-12-07T12:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T13:05:00Z"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -355802,11 +355807,12 @@
       "mini_only": true,
       "not_before": "2026-12-03T18:00Z",
       "hold": {
-        "type": "date",
-        "condition": "FOH 6/6 rule: 008 Mincemeat held at 4/6 under 'the man who never was' (11,666 a month, competition 46): technosaze (117k) posted on topic 30 Nov, so busy is 0 until 7 Dec. Re-check after 7 Dec; no narration before 6/6.",
-        "check_at": "2026-12-07T13:00:06+00:00",
-        "release": "manual",
-        "recheck_task": "J5060"
+        "type": "input",
+        "condition": "FOH 6/6 rule: 008 Mincemeat still 4/6 under 'the man who never was' (11,666 a month, competition 46). Lane re-read 7 Dec 12:02Z (YouTube Data API search, both phrases, medium+long, 30 Nov-7 Dec): English longs from 1k+ channels = technosaze 117k (30 Nov), ValorLedgerWWII 1.1k (2 Dec), WildEraClips 3.0k (4 Dec), Explained Hub 102k (5 Dec, TjdUIv8nbbQ) = 0.57/day, but Explained Hub's 102k long sets bigChannelUntil 12 Dec, so busy scores 0 for the 10 Dec slot. Re-check after 12 Dec 13:00Z; no narration before 6/6. The 10 Dec air slot is now a Chief call (move or swap).",
+        "check_at": "2026-12-12T13:05:00Z",
+        "last_recheck": "J5060",
+        "checked_at": "2026-12-07T12:03:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
