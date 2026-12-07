@@ -464199,14 +464199,19 @@
           "at": "2026-12-07T01:17Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Prechecks done: /Volumes/data mounted (8.7 TiB free), 72 roots audited, all pinned SHA-256s match, slot2/hos008-j2241 idle, J3455-review/hos already offloaded 6 Dec 11:16Z, j4215-batch2-close publication restriction noted (local branch + NAS bundle instead of public push)"
+        },
+        {
+          "at": "2026-12-07T01:19Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Launched detached tmux J4983-sweep at 01:19Z (log ~/_desk/logs/J4983-sweep.log, done ~/_desk/logs/J4983-sweep.done); Phase A (3 NAS unregisters) complete, Phase B (9 refreshes) underway"
         }
       ],
-      "remaining_action": "Writing verified resumable sweep script and launching detached tmux J4983-sweep",
+      "remaining_action": "Monitoring detached tmux J4983-sweep (Phases A-G: NAS unregisters, refreshes, file-only, loose scripts, directory moves)",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-07T01:17Z",
+        "at": "2026-12-07T01:19Z",
         "by": "gemini",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464216,7 +464221,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "Prechecks done: /Volumes/data mounted (8.7 TiB free), 72 roots audited, all pinned SHA-256s match, slot2/hos008-j2241 id"
+        "note": "Launched detached tmux J4983-sweep at 01:19Z (log ~/_desk/logs/J4983-sweep.log, done ~/_desk/logs/J4983-sweep.done); Pha"
       },
       "taskKeys": [
         "HOS:008"
