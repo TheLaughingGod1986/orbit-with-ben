@@ -464289,14 +464289,19 @@
           "at": "2026-12-07T02:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T02:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 02:01Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 90M of 424M on NAS. No .done yet."
         }
       ],
-      "remaining_action": "Detached sweep J4983-sweep moving 36 remaining stale directories to the NAS (self-stops 06:00 UTC); then inventory rerun and close-out",
+      "remaining_action": "Detached sweep J4983-sweep moving 35 remaining stale directories to the NAS (self-stops 06:00 UTC); then inventory rerun and close-out",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T01:56Z",
+        "at": "2026-12-07T02:01Z",
         "by": "claudecode",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464306,7 +464311,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "01:56Z: with the nested-SHA256SUMS fix [1/37] desk-J4773-wt verified 10,969 files incl. 15 nested SHA256SUMS.txt (398 MB"
+        "note": "02:01Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 90M of 424M on NAS. No .done yet."
       },
       "taskKeys": [
         "HOS:008"
