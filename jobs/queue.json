@@ -473829,9 +473829,14 @@
           "at": "2026-12-07T15:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T15:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Review corrected watch prompt and exact reference hashes",
+      "remaining_action": "Find whether HOS 011 re-score happened today",
       "kind": "review",
       "recheck_of": "J4960",
       "due": "2026-12-07T16:30:09+00:00",
@@ -473847,10 +473852,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T15:37Z",
+        "at": "2026-12-07T15:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find re-score evidence",
+          "Check gates",
+          "Record hold/recheck"
+        ]
       }
     }
   ],
