@@ -467736,7 +467736,7 @@
       "title": "WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Producer was macbook (J5003, ww2 PR #346, merged). You are not the producer. Exact NAS master 07_Edit/J5003-first-cut-v02d-r2/p51_mustang_first_cut_v02d.mp4, sha256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5. Stills and measurements only (no audio/video capability needed): for each of the 40 changed windows and S057, a midpoint still against the timed narration and the J4734 finding it fixes; confirm right aircraft/variant/unit/person/document and provenance (rule 5); confirm the AAC packet sha is still 91532b2c... and 0 frames changed outside the 40 windows; hold/reuse checks. KEEP or FIX per shot on a ww2 PR; park for the Chief. If all KEEP, Mustang can still make Sat 12 Dec (upload J4938). £0.",
+      "body": "Producer was macbook (J5003, ww2 PR #346, merged). You are not the producer. Exact NAS master 07_Edit/J5003-first-cut-v02d-r2/p51_mustang_first_cut_v02d.mp4, sha256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5. Stills and measurements only (no audio/video capability needed): for each of the 40 changed windows and S057, a midpoint still against the timed narration and the J4734 finding it fixes; confirm right aircraft/variant/unit/person/document and provenance (rule 5); confirm the AAC packet sha is still 91532b2c... and 0 frames changed outside the 40 windows; hold/reuse checks. KEEP or FIX per shot on a ww2 PR; park for the Chief. If all KEEP, Mustang can still make Sat 12 Dec (upload J4938). £0.\n\nChief (claude, 7 Dec 04:50Z): re-pinned codex -> gemini (codex out of usage, Mini idle). macbook built v02d (J5003), so Gemini is independent; stills and measurements only, Ben's watch covered sound and motion (audio identical).",
       "ref": "",
       "film": "011",
       "stage": "picture",
@@ -467759,12 +467759,17 @@
           "at": "2026-12-07T00:45Z",
           "by": "claude",
           "what": "stage edit -> picture (it rechecks the v02d picture repair; air-gap alarm)"
+        },
+        {
+          "at": "2026-12-07T04:43Z",
+          "by": "claude",
+          "what": "re-pinned to gemini: producer was macbook"
         }
       ],
       "remaining_action": "WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic",
       "due": "2026-12-08T18:00:00Z",
       "kind": "qa",
-      "for": "codex"
+      "for": "gemini"
     },
     {
       "id": "J5020",
@@ -468521,7 +468526,7 @@
       "title": "WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Recheck the v03 cut from J5028 against J5020's five FIX items and the reuse cap of 6 per canonical asset. Gemini built v03, so Gemini cannot pass it; Codex or Claude Code. Stills and measurements only (J4598 precedent): rendered midpoints, labels/contrast on the redrawn graphics, subject match on the swapped rows against NARRATION_v03, asset-ID repeat gaps, holds, archive share, audio sha unchanged, polish gate present. Ben's phone watch covers sound and motion. Write 07_Edit/<job>/REVIEW.md with KEEP or FIX per item, ww2 PR, park for Chief. £0.",
+      "body": "Recheck the v03 cut from J5028 against J5020's five FIX items and the reuse cap of 6 per canonical asset. Gemini built v03, so Gemini cannot pass it; Codex or Claude Code. Stills and measurements only (J4598 precedent): rendered midpoints, labels/contrast on the redrawn graphics, subject match on the swapped rows against NARRATION_v03, asset-ID repeat gaps, holds, archive share, audio sha unchanged, polish gate present. Ben's phone watch covers sound and motion. Write 07_Edit/<job>/REVIEW.md with KEEP or FIX per item, ww2 PR, park for Chief. £0.\n\nChief (claude, 7 Dec 04:50Z): re-pinned codex -> gemini (codex out of usage to 05:16, Mini idle). Correction: macbook-2 built v03 (J5028; ww2 PR #348 merged), not Gemini, so Gemini is independent and may pass it; macbook/macbook-2 may not.",
       "ref": "",
       "film": "018",
       "stage": "edit",
@@ -468539,11 +468544,16 @@
           "at": "2026-12-07T00:45Z",
           "by": "claude",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-07T04:43Z",
+          "by": "claude",
+          "what": "re-pinned to gemini: producer was macbook-2"
         }
       ],
       "remaining_action": "WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini)",
       "due": "2026-12-12T12:00:00Z",
-      "for": "codex",
+      "for": "gemini",
       "kind": "qa"
     },
     {
