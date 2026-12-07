@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5082 | mini | blocked | gemini | – | 005 thumbs · studio · FOH 005: deploy Chief-PASSed challenger E v02 '4 TONS' on aW1cF9DPcY8 after day-7 launch T&C |  |
 | J5084 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v05 (Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electric) Private, 2026-12-19T11:30Z |  |
 | J5087 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5088 | mini | open | – | – | 018 upload · studio · WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) |  |
+| J5088 | mini | claimed | gemini | 2026-12-07T17:29Z | 018 upload · studio · WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) |  |
 
 Recently finished:
 
