@@ -470393,16 +470393,21 @@
           "at": "2026-12-07T09:43Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; reading J4212 tooling (rehearse.py, backup layout)"
+        },
+        {
+          "at": "2026-12-07T09:44Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Step 1 done: RETAINED_PR_561_TREE_44cbd78a.json written beside the 3a47bd83 pin (69 files: 2 index changed, 11 sheets added; method reproduces old inventory hash). Allowlist: 37/37 open, none new."
         }
       ],
-      "remaining_action": "Re-pin PR561 at 44cbd78a and take a fresh mirror of HOS",
+      "remaining_action": "Fresh HOS mirror, NAS bundle check and private rehearsal running (tmux j5050-rehearsal)",
       "due": "2026-12-09T12:00:00Z",
       "for": "claudecode",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-07T09:43Z",
+        "at": "2026-12-07T09:44Z",
         "by": "claudecode",
         "plan": [
           "Re-pin PR561 at 44cbd78a",
@@ -470411,8 +470416,11 @@
           "Allowlist check (37 PRs)",
           "Evidence PR + park for Chief"
         ],
-        "note": "Claimed; reading J4212 tooling (rehearse.py, backup layout)"
-      }
+        "note": "Step 1 done: RETAINED_PR_561_TREE_44cbd78a.json written beside the 3a47bd83 pin (69 files: 2 index changed, 11 sheets ad"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
