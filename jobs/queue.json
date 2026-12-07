@@ -475341,9 +475341,14 @@
           "at": "2026-12-07T18:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:22Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 Shorts resumption, WW2:009 6/6 clearance & air date (J4505), and Chief title/hook/excerpt alignment to locked NARRATION_v06 [S19]-[S20]; then cut f",
+      "remaining_action": "Inspect J3581 history, J4101/J4693/J4505 state, and WW2 repo evidence",
       "kind": "review",
       "recheck_of": "J3581",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475358,12 +475363,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T18:01Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 4,
+        "at": "2026-12-07T18:22Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J3581 and linked WW2 jobs",
+          "Verify WW2 009, J4101, and Shorts plan evidence",
+          "Update J3581 wait or reopen and finish J5106",
+          "Post studio thread report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:009"
+      ]
     },
     {
       "id": "J5107",
