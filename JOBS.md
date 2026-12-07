@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5094 | mini | open | – | – | 018 upload · studio · Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK) |  |
-| J5096 | mini | open | – | – | review · Verify condition for J4517 |  |
+| J5096 | mini | claimed | claudecode | 2026-12-07T18:11Z | review · Verify condition for J4517 |  |
 | J5097 | mini | open | – | – | review · Verify condition for J4654 |  |
 
 Recently finished:
