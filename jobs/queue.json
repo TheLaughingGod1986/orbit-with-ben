@@ -435590,6 +435590,11 @@
           "at": "2026-12-07T10:44Z",
           "by": "relay",
           "what": "condition verification queued: J5058"
+        },
+        {
+          "at": "2026-12-07T10:45Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T08:00:00Z"
         }
       ],
       "remaining_action": "Complete reviewed reader cleanup, then verify compatibility before accounting correction",
@@ -435613,10 +435618,12 @@
         "HOS:008"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J4985: PR 952 independently PASSed and merged add52f55. Full stdin inventory at 2026-12-06T12:09:58Z (222.7 s) has complete coverage, no errors/writers, but REFUSES: 345 blockers (102 incompatible implementations, 174 incompatible consumers, 69 unresolved). Both live ledgers unchanged. Requires J4981 ruling, J4983 deployment sweep and J4987 consumer repair with independent review, then a fresh compatible inventory and original guarded-apply approvals. Evidence HOS jobs/reviews/J4985/REVIEW.md and local _desk/J4985.",
-        "check_at": "2026-12-07T11:44:04+00:00",
-        "recheck_task": "J5058"
+        "type": "input",
+        "condition": "J4983 NAS sweep of stale HOS 009/010 Flow reader copies unfinished: 14 of 37 folders moved, 24 left, resumes 8 Dec 01:00Z window and needs 9 Dec window too. Latest stdin inventory 2026-12-07T06:13Z (J4983) REFUSES require_compatible with 206 blockers (95 incompatible consumers, 59 incompatible implementations, 52 unresolved), plus 2 new folders not in roots.json (J4989-hos, J4997-review). J4981 ruling and J4987/J4988 consumer repair+review are done. Needs: J4983 done, a fresh compatible inventory with 0 blockers, then original guarded-apply approvals (J4658 review, HOS PR 908 merged) re-checked. Account e29594f7 and spend 86205435 unchanged.",
+        "check_at": "2026-12-09T08:00:00Z",
+        "last_recheck": "J5058",
+        "checked_at": "2026-12-07T10:45:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
