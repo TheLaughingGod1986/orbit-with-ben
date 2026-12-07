@@ -470918,9 +470918,14 @@
           "at": "2026-12-07T10:25Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T10:26Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: UNMET: J4513 row 49 review still open; J3760 wait recorded, recheck 7 Dec 18:00Z"
         }
       ],
-      "remaining_action": "Checking whether row 49 has an independent KEEP/RETAKE",
+      "remaining_action": "Finish verification",
       "kind": "review",
       "recheck_of": "J3760",
       "mini_only": true,
@@ -470935,16 +470940,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-07T10:25Z",
+        "at": "2026-12-07T10:26Z",
         "by": "claudecode",
         "plan": [
           "Read J3760 history and J4513 state",
           "Check HOS 013 for a row 49 KEEP/RETAKE",
           "Record wait on J3760 and finish"
-        ]
-      }
+        ],
+        "note": "UNMET: J4513 row 49 review still open; J3760 wait recorded, recheck 7 Dec 18:00Z"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
