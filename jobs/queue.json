@@ -471416,19 +471416,34 @@
           "at": "2026-12-07T12:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T12:10Z",
+          "by": "gemini",
+          "what": "step 0 of 7 done"
         }
       ],
-      "remaining_action": "Swap HOS Short G0IcPkqhDCg (008 Franklin's Bells) to Ben-OK'd v04 (Private, same slot Tue 8 Dec 11:30)",
+      "remaining_action": "Inspecting J1222/J1223 precedent, HOS PR #950 manifest, NAS master sha256, and live Studio/API state for G0IcPkqhDCg",
       "due": "2026-12-08T09:30:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 7,
         "at": "2026-12-07T12:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio & verify NAS master",
+          "Upload v04 Private at slot",
+          "Copy metadata, playlist, Related, captions",
+          "Unschedule original G0IcPkqhDCg",
+          "Update UPLOADS, Buffer & Shorts gate",
+          "Verify swap read-back & commit",
+          "Post HOS desk & thread reports"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J5063",
