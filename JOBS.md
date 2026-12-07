@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
-| J5101 | mini | open | – | – | studio · First-day check at 6 h: "Was Pluto a Frozen Fossil Where Nothing Changes?" (fpc_Z3RkN_U) |  |
+| J5101 | mini | claimed | gemini | 2026-12-07T17:58Z | studio · First-day check at 6 h: "Was Pluto a Frozen Fossil Where Nothing Changes?" (fpc_Z3RkN_U) |  |
 
 Recently finished:
 
