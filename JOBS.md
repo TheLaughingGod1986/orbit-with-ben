@@ -103,6 +103,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
+| J5103 | mini | open | – | – | review · Verify condition for J3559 |  |
+| J5104 | mini | open | – | – | review · Verify condition for J3579 |  |
+| J5105 | mini | open | – | – | review · Verify condition for J3580 |  |
+| J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
+| J5107 | mini | open | – | – | review · Verify condition for J3582 |  |
+| J5108 | mini | open | – | – | review · Verify condition for J3583 |  |
+| J5109 | mini | open | – | – | review · Verify condition for J3584 |  |
+| J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
+| J5111 | mini | open | – | – | review · Verify condition for J3729 |  |
 
 Recently finished:
 
