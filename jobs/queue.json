@@ -464669,17 +464669,22 @@
           "at": "2026-12-07T06:13Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: 06:15Z: sweep stopped cleanly at 06:13Z (.done=2, window end). Tonight [1/37]-[14/37]: 12 folders moved with full SHA match, worktrees unregistered, rescue branches pushed (J3501-hos, J3512-hos, J3512-resume, J3519-hos), 1 already missing, slot2 kept on Mini after false ._ mismatch (fixed for next run). 24 left. Stdin inventory started"
+        },
+        {
+          "at": "2026-12-07T06:17Z",
+          "by": "claudecode",
+          "what": "step 5 of 6 done: 06:17Z stdin inventory (213 s): coverage_complete True, errors none, require_compatible REFUSED, blocking 206 (incompatible_consumer 95, unresolved 52, incompatible_implementation 59; was 354 at J4988), all in the 24 unmoved MiniWork roots plus 2 new folders not in roots.json (J4989-hos, J4997-review); HOS main 0. account sha e29594f7 unchanged. Result ~/_desk/J4983/inventory_result_0615.json"
         }
       ],
-      "remaining_action": "Read-only inventory rerun running; then report and hold the 24 leftover folders for the next night window",
+      "remaining_action": "In the 8 Dec 01:00-06:00 UTC window, restart the sweep for the 24 folders still to move (including the slot2 retry), then rerun the inventory and close",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-07T06:13Z",
+        "at": "2026-12-07T06:17Z",
         "by": "claudecode",
         "plan": [
           "Check brief and NAS",
@@ -464689,7 +464694,7 @@
           "Read-only inventory rerun",
           "Report and hold leftovers"
         ],
-        "note": "06:15Z: sweep stopped cleanly at 06:13Z (.done=2, window end). Tonight [1/37]-[14/37]: 12 folders moved with full SHA ma"
+        "note": "06:17Z stdin inventory (213 s): coverage_complete True, errors none, require_compatible REFUSED, blocking 206 (incompati"
       }
     },
     {
