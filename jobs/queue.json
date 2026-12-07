@@ -1,5 +1,5 @@
 {
-  "next_id": 5118,
+  "next_id": 5119,
   "jobs": [
     {
       "id": "J0001",
@@ -476237,6 +476237,36 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J5118",
+      "title": "WW2 022 Yamato: script v02 fixing Rule-6 stranger read (J5117) and claims check (J5115)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J5117 (merged ww2 PR #371, 01_Script/STRANGER_READ_v01.md) — consolidated with J5115 (ww2 PR #370, 01_Script/CLAIMS_CHECK_v01.md, gated --after J5115 so primary Chief Claude's ruling on PR #370 lands on ww2 main first).\n\nRevise WW2 022 Yamato (02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go) from v01 to v02, addressing BOTH merged reviews in one clean pass:\n\n1. From STRANGER_READ_v01.md (J5117, Chief FIX ruling):\n   - Rule 4 end line (MUST FIX): Add one spoken line in the final 10-15 s over the end screen naming the paired air/sea-war film (004 Why US Submarine Torpedoes Failed for 21 Months preferred as the Pacific naval-weapons/torpedo pair, or 002 Battle of the Atlantic) and giving one concrete reason to subscribe. Keep zero like/subscribe/channel asks anywhere earlier. Record the chosen paired film in SCRIPT.md and PACKAGING.md.\n   - Figure run ~1:50-5:30 (MUST FIX, Rules 4 & 6): Thin paras 7-19 (~22 figures across mixed units, three consecutive \"Each...\" paragraphs in paras 10-12, 5 figures in ~22 s at para 18, 3 in one sentence at para 19) to one rounded headline figure per beat; move secondary specs into on-screen code diagrams and pick one consistent spoken unit system. Also fix the two stranger snags: para 27 (\"the war she had been built to win had already ended\" in Dec 1941 — make clear it was the battleship-duel era, not WW2) and para 18 vs para 74 (\"twenty-five inches\" vs \"twenty-six-inch\" for the same 650 mm turret face — use one consistent rounded figure).\n   - Opening promise timing (Chief call): Tighten words 45-99 by ~15-20 words so the promise question finishes cleanly at or before 0:45 even at the conservative ~128 wpm rate (keep the 0:21 concrete moment intact, Chapter 1 moving before 1:00, and do not answer the title in the opening).\n   - Rule 6 / Rule 1 / Rule 5 picture plan (MUST FIX):\n     * Remove all wrong-subject stand-ins in SCRIPT.md cues: IWM A 51 (HMS Repulse) for US shipyards (para 4), USS Missouri for Yamato's guns (para 9), IWM A 1333 (RN gunnery) for Yamato's broadside blast (para 13), and 80-G-421130 (Tokyo Bay flyover) for the Dahlgren armour-plate test (para 74).\n     * Give every unsourced beat a matching Rule-5 US Federal PD / UK Crown-expired photo or a planned code diagram — or rewrite/cut any beat with neither: paras 22-23 (Musashi curtains at Nagasaki / Kempeitai), para 26 (Aug 1940 launch / Allied intel guess), paras 31-32 (Midway — add verified US Navy Midway PD photos), para 35 (Shinano / Archerfish), para 37 (Leyte landings), paras 46-48 (AA refit / Type 3 / radar & proximity fuze vs hand-cranked 25 mm — add code comparison diagram or matching US Navy PD photos), paras 50-52 (Okinawa landing), paras 53-54 (Threadfin/Hackleback & flying boats).\n     * Expand SCRIPT.md cue blocks so every static photo or schematic hold is <=12 s (opening schematics <=8 s, zero same-ID repeats within 60 s per Rule 1), using the verified photo pool plus staged diagram beats.\n     * Tighten 03_Picture/ARCHIVE_PROVENANCE.md Rule-5 labels: replace the 6 descriptive placeholders (\"DPLA USS Iowa Pedro Miguel\", \"USS Missouri Pacific 1945\", \"USS Essex (CV-9) underway\", \"USS Hornet Island April 1945\", \"Mk XIII Torpedoes Bennington\", \"TBM-3 Avenger Shamrock Bay ordnance loading\") with official archive collection IDs (underlying NARA/NHHC IDs), and replace or note higher-res masters for low-res assets (IWM A 1333 1278x972, #41 887x664, #42 1024x851).\n\n2. From CLAIMS_CHECK_v01.md (J5115, once merged on ww2 main by Chief Claude):\n   - Read merged 01_Script/CLAIMS_CHECK_v01.md and Chief Claude's ruling on J5115, apply every required FLAG fix (including C19 closing-line scope, C04 muzzle-blast trope, C06 Musashi Nagasaki palm-fiber curtains, C07 Feb 1944 Truk recon vs ONI manuals, C09 Shinano Aug-Nov 1941 halt vs post-Midway conversion, plus any additions from Claude's ruling) and fold the SOURCES.md polish notes into SOURCES.md.\n\n3. Deliverables & guardrails:\n   - Write 01_Script/NARRATION_v02.txt and updated 01_Script/SCRIPT.md (exact paragraph parity, <=21,000 stripped spoken chars per Rule 9), updated 01_Script/SOURCES.md, 03_Picture/ARCHIVE_PROVENANCE.md, PACKAGING.md (end-screen pair), and status.json (new NARRATION_v02.txt SHA-256, word/char counts, parity).\n   - Keep Rule 13 ad-safety and unseen-photo guard intact.\n   - Open a ww2 PR from a clean worktree (scripts/pr_checks.py privacy scan clean) and park for Chief. After v02 merges, queue a short independent non-producer re-read (opening 0:45 promise, words 120-1,200, last 15 s, picture-plan diff) and changed-claims recheck before Chief script lock.\n   - No VO or picture spend (£0; no narration before Chief script lock and the 30 Dec ElevenLabs reset unless Chief releases it). Target slot Sat 26 Dec (or Jan 2027) only if every gate passes in time.\n",
+      "ref": "J5117",
+      "film": "022",
+      "stage": "script",
+      "after": "J5115",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T20:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T20:23Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for J5115 (Claude Chief ruling on PR #370), then draft consolidated WW2 022 script v02, picture-plan cues, provenance IDs, and Rule 4 end line",
+      "due": "2026-12-10T18:00:00Z",
+      "kind": "script",
+      "plain": "Revise Yamato script to v02 fixing stranger-read, picture-plan, end-line, and claims-check notes before re-read and lock"
     }
   ],
   "focus": [
