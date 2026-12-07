@@ -471907,19 +471907,33 @@
           "at": "2026-12-07T12:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T12:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5070; checked J4303 precedent and CDP ports"
         }
       ],
-      "remaining_action": "FOH: add a Video card on Battle of the Atlantic (qfc6EBStOfo) pointing to Mark 14 (54sAav3iMQw)",
+      "remaining_action": "Inspect Battle of the Atlantic SRT and Mark 14 metadata to pick card timestamp",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T12:48Z",
+        "of": 5,
+        "at": "2026-12-07T12:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Choose card timestamp from Atlantic SRT",
+          "Verify FOH Studio channel and live video state",
+          "Add Mark 14 Video card in Studio",
+          "Reload-verify card and untouched metadata",
+          "Write receipt, open ww2 PR, and report"
+        ],
+        "note": "Claimed J5070; checked J4303 precedent and CDP ports"
+      },
+      "taskKeys": [
+        "WW2:002"
+      ]
     },
     {
       "id": "J5071",
