@@ -472261,7 +472261,7 @@
     {
       "id": "J5076",
       "title": "Verify condition for J5049",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J5049: Non-producer Chief (claude returning 2026-12-07T12:50:00Z, codex if quota restored, or non-producer delegate) required to independently review/merge ww2 PR #351 (head 2a2de84355e53156ea514447817a0401974d9e44) and record the Pilot 1 Short experiment ruling; gemini authored J3648/PR #351 so will not self-certify or self-merge, and chief_relay.py status flipped to Chief: Codex at 09:38:42Z. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5049 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -472281,13 +472281,26 @@
           "at": "2026-12-07T12:55Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-07T12:55Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-07T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Await non-producer Chief (claude after 12:50Z) to independently review/merge ww2 PR #351 at 2a2de84355 and close Pilot 1 Short 001-S1 experiment",
       "kind": "review",
       "recheck_of": "J5049",
       "due": "2026-12-07T13:55:07+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
