@@ -471581,15 +471581,20 @@
           "at": "2026-12-07T13:59Z",
           "by": "gemini",
           "what": "step 0 of 7 done"
+        },
+        {
+          "at": "2026-12-07T14:01Z",
+          "by": "gemini",
+          "what": "step 1 of 7 done: Verified NAS v05 master sha256 0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5 (11022564 bytes) and en-GB srt sha256 a9f19217... match HOS PR #950 exact manifest"
         }
       ],
-      "remaining_action": "Inspecting Q06JznmpgyE, HOS PR #950 manifest, and NAS v05 master",
+      "remaining_action": "Running fresh Studio CDP 9460 read of Q06JznmpgyE",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 7,
-        "at": "2026-12-07T13:59Z",
+        "at": "2026-12-07T14:01Z",
         "by": "gemini",
         "plan": [
           "Inspect original and verify v05 master",
@@ -471599,7 +471604,8 @@
           "Unschedule old Q06JznmpgyE and verify-swap readback",
           "Update HOS/OWB records, Buffer, gate, run checks",
           "Commit/PR, merge as acting Chief, post reports"
-        ]
+        ],
+        "note": "Verified NAS v05 master sha256 0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5 (11022564 bytes) and en-"
       },
       "taskKeys": [
         "HOS:008"
