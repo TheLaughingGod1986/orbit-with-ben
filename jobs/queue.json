@@ -475776,19 +475776,32 @@
           "at": "2026-12-07T18:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04)",
+      "remaining_action": "Reading 9YeKm3e2xto baseline (API + Studio)",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-07T18:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fresh read: Studio + API baseline",
+          "Set publishAt 12 Dec 17:00Z",
+          "End screen + Next card to B-29",
+          "Records: status.json, UPLOADS, Buffer",
+          "PR + report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J5113",
