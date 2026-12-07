@@ -104,10 +104,25 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5019 | mini | open | – | – | 011 edit · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
-| J5026 | mini | claimed | macbook-2 | 2026-12-07T00:22Z | studio · First-day check at 6 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 
 Recently finished:
 
+- J5026 done: First-day check at 6 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (PR #1785 (macbook/J5026, 05_Analytics/owb/launch/jaAIgi5WuSM.json; 0 faults, read-only Studio CDP 9223).
+
+"Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) · Orbit With Ben · long · went live Sun 6 Dec 18:00 London
+At 6 h: views 3 · Studio rank 1 of 10 · impressions 9 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: AHEAD
+  - 3 views at 6 h; the last 4 checked at the same age had 0 (median).
+  - 3 views at 6 h; Studio says the usual for us at this age is 2.
+  - Studio ranks it 1 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J5025 done: Verify condition for J4876 (done)
 - J5024 done: Verify condition for J4639 (J4639 condition still unmet: PR 947 open, J4960 references approval held to Mon 7 Dec 15:30Z re-score, J4659 blocked, J4679 open. Recorded wait on J4639 with recheck 2026-12-07T16:00Z. No reopen, no generation, no spend.)
 - J5022 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ruling ACCEPT (gemini acting Chief): audit PR #1784 merged as 9ba466b5146ff672e3da8ef0539b9fa53851dab2 at reviewed head fa10e9c2a1. Independently verified raw API/Studio dumps, 9/9 J5004 carry-overs, 034 Pluto 7/7 chapters vs cuts_v02.json (within 0.47 s; 9:05 gap is -0.333 s), 41x200 + 7x403 URLs (retain all source URLs), and 13 privacy tests PASS. Chapter/URL checks are timing/records/reachability only; no audiovisual, claim, or film-stage PASS. Approved single bounded series-line fix on jaAIgi5WuSM queued as J5023 with typed public hold waiting for oASsmqZfWU4 Public verification (check_at 2026-12-09T18:05:00Z). Existing open Related fix on 5qw8oW5Pwpc stays solely with J4746 (reauth hold untouched). No duplicate jobs, live edits, or spend.)
@@ -117,4 +132,3 @@ Recently finished:
 - J5017 done: Verify condition for J4929 (Condition still unmet at 19:08Z: OWB PR #1772 OPEN, unmerged (CLEAN, check SUCCESS, 0 reviews); J4929 review folder and v04 ledger lines not on main. J4929 kept waiting (type input, recheck J5017), next check 2026-12-07T01:10Z. Needs elected Chief (Gemini now) to review/merge #1772 and close J4929 as dropped.)
 - J5016 done: Verify condition for J4903 (J4903 condition still UNMET at 2026-12-06T19:05Z: OWB PR #1773 (head f6e2f3dcf8) and PR #1772 (head e0bd32006d) are both still OPEN and unmerged (Rules check SUCCESS, 0 reviews); jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 remains blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json reflects drop). Kept J4903 blocked, recorded wait (recheck J5016, type input, next check 2026-12-07T01:05:00Z) and updated its remaining_action for elected Chief to merge #1773/#1772 and close J4903 as superseded; nothing reopened, spent, or changed.)
 - J5015 done: Verify condition for J4533 (J4533 hold re-verified MET 19:02Z (fifth check): HOS .env present; CDP 9460 on HOS Studio (tab wwcjcFfC-5M, oEmbed History of Science); HOS PR #930 OPEN, CI green; live reads not yet done. wait --recheck J5015 recorded (edfcc50695), next check 7 Dec 01:05Z. Chief: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5015: Mini ready for HOS live reads, then merge HOS PR #930' --git)
-- J5014 done: Verify condition for J4754 (done)
