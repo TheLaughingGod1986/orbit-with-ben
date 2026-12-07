@@ -475289,9 +475289,14 @@
           "at": "2026-12-07T18:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; the",
+      "remaining_action": "Reading J3582 history and blocker jobs",
       "kind": "review",
       "recheck_of": "J3582",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475309,9 +475314,15 @@
         "of": 3,
         "at": "2026-12-07T18:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3582 and blockers",
+          "Check current state",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:009"
+      ]
     },
     {
       "id": "J5108",
