@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5071 | mini | claimed | gemini | 2026-12-07T13:00Z | 004 upload · studio · FOH 004: retitle Mark 14 (54sAav3iMQw) to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (Ben's OK) |  |
 | J5072 | mini | open | – | – | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
+| J5074 | mini | open | – | – | review · Verify condition for J4754 |  |
 
 Recently finished:
 
