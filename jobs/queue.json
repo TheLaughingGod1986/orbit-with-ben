@@ -464334,6 +464334,11 @@
           "at": "2026-12-07T02:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T02:15Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 02:16Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 440M on NAS (source 424M, finishing). No .done yet."
         }
       ],
       "remaining_action": "Wait for the detached sweep to finish, then verify and run the inventory rerun",
@@ -464341,7 +464346,7 @@
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T02:12Z",
+        "at": "2026-12-07T02:15Z",
         "by": "claudecode",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464351,7 +464356,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "02:11Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 407M of 424M on NAS (~33 MB/min). No .done y"
+        "note": "02:16Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 440M on NAS (source 424M, finishing). No .do"
       },
       "taskKeys": [
         "HOS:008"
