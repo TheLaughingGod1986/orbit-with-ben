@@ -471055,9 +471055,14 @@
           "at": "2026-12-07T10:45Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T10:45Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J4981 ruled (done); J4987 repair + J4988 review done; J4983 sweep NOT finished: 14/37 folders moved, 24 left, parked to 8 Dec 01:00Z window (needs 9 Dec too). No sweep running (tmux gone, .done=2). Latest inventory 07 Dec 06:13Z: coverage complete but require_compatible REFUSED, 206 blockers. Account e29594f7 unchanged. No compatible inventory, so guarded apply not re-approved"
         }
       ],
-      "remaining_action": "Read J4659 history and check its prerequisite jobs",
+      "remaining_action": "Record J4659 still waiting and close this check",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -471072,7 +471077,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-07T10:45Z",
         "by": "claudecode",
@@ -471080,8 +471085,12 @@
           "Read J4659 and its gates",
           "Check J4981 J4983 J4987 and new inventory",
           "Record recheck result"
-        ]
-      }
+        ],
+        "note": "J4981 ruled (done); J4987 repair + J4988 review done; J4983 sweep NOT finished: 14/37 folders moved, 24 left, parked to "
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
