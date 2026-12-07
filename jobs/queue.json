@@ -432417,6 +432417,11 @@
           "at": "2026-12-07T10:00Z",
           "by": "relay",
           "what": "condition verification queued: J5055"
+        },
+        {
+          "at": "2026-12-07T10:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T10:00:00Z"
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
@@ -432440,12 +432445,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Verified 5 Dec 2026 10:19Z by J4840: condition still unmet and moot. ww2 PR #277 exact head f82ae975256679a32cee958320f24ed47a3e1b80 has 0 check runs, 0 commit statuses, and 0 workflow runs (gh API); J4625 run 47211429882 (head 11a67d29) remains failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR #277 was merged 3 Dec 19:43Z (c93f65a3, on origin/main), J4585 closed done by claude 3 Dec 19:46Z, and WW2 019 has advanced through v02 (J4631/J4646) to v03 (J4722 PR #320). Thread #1353 read to #7436310868: no Chief closure posted yet. Parked for Chief: close J4627 as superseded.",
-        "check_at": "2026-12-07T11:00:07+00:00",
-        "last_recheck": "J4840",
-        "checked_at": "2026-12-05T10:21:03+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5055"
+        "condition": "Verified 7 Dec 2026 10:05Z by J5055: still unmet and moot. ww2 PR #277 MERGED 3 Dec 19:43Z (c93f65a3); exact head f82ae975 still has 0 check runs, 0 statuses, 0 workflow runs (gh API). J4585 done, J4625 cancelled, J4626 and J4722 (v03) done. No Chief closure of J4627 on the thread. Parked for Chief: close J4627 as superseded.",
+        "check_at": "2026-12-09T10:00:00Z",
+        "last_recheck": "J5055",
+        "checked_at": "2026-12-07T10:03:29+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
