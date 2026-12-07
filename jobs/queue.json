@@ -474167,15 +474167,20 @@
           "at": "2026-12-07T16:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified live state on both YouTube Data API and Orbit Studio (UC_esArsDKd3GJvOkeO0DUog): title matches 'Uranus Facts: Why This Planet Spins on Its Side', privacyStatus=private, publishAt=2026-12-09T18:00:00Z, no A/B test running, description does not repeat old title as a line"
+        },
+        {
+          "at": "2026-12-07T16:05Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Retitled oASsmqZfWU4 directly in Orbit Studio (no Verify prompt) to 'Uranus Facts: Why This Planet Has 21-Year Winters' (49 chars). Hard-reload verified in Studio (Scheduled, vidIQ 83) and Data API read-back confirmed title exact, privacyStatus=private, publishAt=2026-12-09T18:00:00Z, description/tags/category/language untouched"
         }
       ],
-      "remaining_action": "Applying title-only update to oASsmqZfWU4 and verifying via Studio hard-reload + Data API",
+      "remaining_action": "Checking Buffer/social drafts and updating repo records in clean worktree",
       "due": "2026-12-08T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-07T16:02Z",
+        "at": "2026-12-07T16:05Z",
         "by": "gemini",
         "plan": [
           "Check live video state",
@@ -474183,7 +474188,7 @@
           "Update repo records via PR",
           "Post thread report and close"
         ],
-        "note": "Verified live state on both YouTube Data API and Orbit Studio (UC_esArsDKd3GJvOkeO0DUog): title matches 'Uranus Facts: W"
+        "note": "Retitled oASsmqZfWU4 directly in Orbit Studio (no Verify prompt) to 'Uranus Facts: Why This Planet Has 21-Year Winters' "
       },
       "taskKeys": [
         "OWB:033"
