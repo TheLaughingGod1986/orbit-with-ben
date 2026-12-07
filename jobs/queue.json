@@ -464237,13 +464237,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-07T04:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "Waiting for: Timed check after run_sweep.py's clean 06:00Z stop: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). At 04:28Z: 7/37 dirs done, [8/37] hos-013-pass1-sheets copying, slot2 false SHA mismatch (fixed in script for next window). Then verify, run stdin read-only inventory rerun, and hold leftover dirs for the 8 Dec 01:00Z window",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -464649,34 +464649,18 @@
           "at": "2026-12-07T04:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T06:05:00Z"
+        },
+        {
+          "at": "2026-12-07T06:06Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-07T06:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z; then verify, stdin inventory rerun, close or hold for next window",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-07T04:19Z",
-        "by": "claudecode",
-        "plan": [
-          "Prechecks, NAS mount and live-job/PR/process audit",
-          "Prepare verified sweep script and launch detached night-window tmux",
-          "Wait for/monitor sweep completion (move, refresh, file-only, NAS unregister)",
-          "Verify SHA256SUMS, MOVED_TO_NAS.txt, git worktree state and NAS integrity",
-          "Run stdin read-only inventory rerun and verify account sha unchanged",
-          "Record J4983 report PR, desk/thread updates and close or release job"
-        ],
-        "note": "04:28Z: patched ~/_desk/J4983/run_sweep.py for the NEXT window only (running pid 37609 unaffected; v2 kept as run_sweep."
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Timed check after run_sweep.py's clean 06:00Z stop: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). At 04:28Z: 7/37 dirs done, [8/37] hos-013-pass1-sheets copying, slot2 false SHA mismatch (fixed in script for next window). Then verify, run stdin read-only inventory rerun, and hold leftover dirs for the 8 Dec 01:00Z window",
-        "check_at": "2026-12-07T06:05:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4984",
