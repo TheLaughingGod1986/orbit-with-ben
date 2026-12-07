@@ -331580,20 +331580,24 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5106"
+        },
+        {
+          "at": "2026-12-07T18:24Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T22:30:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 Shorts resumption, WW2:009 6/6 clearance & air date (J4505), and Chief title/hook/excerpt alignment to locked NARRATION_v06 [S19]-[S20]; then cut from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "Wait for J4101 004/005/015 Shorts-pause verdict (10 Dec), WW2:009 6/6 clearance/redating and J4505 QA, and Chief title/hook/diagram alignment to locked NARRATION_v06 [S19]-[S20]; then cut 009-S1 from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and stage for Ben watch",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the first Operation Pedestal Short about how SS Ohio's all-welded bulkheads kept her steaming after a 27-foot torpedo hole",
       "hold": {
         "type": "input",
-        "condition": "Not lifted: (1) Chief J4096 ruling (codex, 2 Dec 20:29Z, ww2 PR #270; corroborated 3 Dec J4538 OWB PR #1665 / J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused under Rule 1 until J4101's channel verdict (still blocked, check_at 2026-12-07T17:30:00Z; flag for Chief: J4101 waits on J3947, cancelled 3 Dec when film 006 was held at 3/6 in J4573, so J4101 needs re-basing). (2) Parent film WW2:009 Operation Pedestal was held with no air date by Chief claude on 3 Dec 19:55Z (ww2 commit cc039cc, J4621 PR #287: 'siege of malta' failed search-intent check; best honest WW2 name 'operation pedestal' is 4/6 at competition 60; Sat 12 Dec cleared; first-cut QA J4505 held to 2026-12-10T20:13:00Z until 6/6). (3) Although post-reset VO pedestal_vo_v06b passed (J3838, 30 Nov) and first-cut archive harvest completed (J4240), J3581's brief/title/hook ('27ft Torpedo Hole', '16 knots', '[S26]-[S27]', welded-bulkhead diagram) still cites claims removed from locked NARRATION_v06.txt (excerpt aligned in SHORTS_PLAN_2026-12.md to [S19]-[S20], 88 words, parked for Chief), and its Fri 11 Dec (-1d) / Wed 9 Dec watch dates are stale under Rule 1 (+1d after public long) and 009's cleared air slot.",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4665",
-        "checked_at": "2026-12-03T22:45:00+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J5106"
+        "condition": "Not lifted (J5106 recheck 7 Dec 18:24Z): (1) ww2 studio/RULES.md Rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305 and hold moved by J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z, due 2026-12-10T22:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z with 60 impr/4 Search views/0% CTR in J5098, strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z, followed by J4894). Both pilot 7d Short reads also showed 0/10 attributed long views (002-S1 ZCnSldSJzME J4105/J4740; 001-S1 NoQQqrW2meM J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049). (2) Parent film WW2:009 Operation Pedestal remains held with no air date (status.json air=''), failing 6/6 in the 7 Dec Monday re-score (OWB commit 272c9db6a1, 7 Dec 14:41Z; scores.json and scorecard.py confirm 4/6 fail under 'operation pedestal': 14,439/mo, comp 60 > 50, topMarkets none; 'siege of malta' rejected for 1565 search intent in J4621 / ww2 PR #287 / commit cc039cc); first-cut QA J4505 remains blocked to 2026-12-10T20:13:00Z (manual release until 6/6). (3) Although post-reset VO pedestal_vo_v06b passed (J3838, vo=done, verified on studio-live) and first-cut harvest/edit v01 completed (J4240), J3581's brief/title/hook ('27ft Torpedo Hole', '16 knots' post-hit, '[S26]-[S27]', welded-bulkhead diagram) still cites claims absent from locked NARRATION_v06.txt (sha256 8e670990; SHORTS_PLAN_2026-12.md aligns excerpt to [S19]-[S20], 88 words, with title/hook/diagram mismatch still parked for Chief), and its Fri 11 Dec (-1d) / Wed 9 Dec watch dates are stale/void under Rule 1 (+1d after public long) and 009's cleared air slot. Next check 2026-12-10T22:30:00Z (after both J4101 10 Dec verdict window and J4505 20:13Z recheck).",
+        "check_at": "2026-12-10T22:30:00Z",
+        "last_recheck": "J5106",
+        "checked_at": "2026-12-07T18:24:48+00:00",
+        "checked_by": "gemini"
       }
     },
     {
