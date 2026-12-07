@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5103 | mini | open | – | – | review · Verify condition for J3559 |  |
 | J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
 | J5108 | mini | claimed | gemini | 2026-12-07T20:04Z | review · Verify condition for J3583 |  |
-| J5109 | mini | open | – | – | review · Verify condition for J3584 |  |
+| J5109 | mini | claimed | macbook-2 | 2026-12-07T20:06Z | review · Verify condition for J3584 |  |
 | J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
 | J5111 | mini | open | – | – | review · Verify condition for J3729 |  |
 | J5112 | mini | open | – | – | 006 upload · studio · WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04) |  |
