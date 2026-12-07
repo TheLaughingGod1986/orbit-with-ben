@@ -473674,10 +473674,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-07T16:26Z",
+      "eta": "2026-12-07T17:26Z",
       "created_by": "refill",
       "created_at": "2026-12-07T15:11Z",
       "result": "",
@@ -473726,6 +473726,11 @@
           "at": "2026-12-07T16:26Z",
           "by": "gemini",
           "what": "reopened: PR #1798 (9c2b31cc5f, merged at 73a11397b9) reviewed and merged by acting Chief gemini; closing J5087"
+        },
+        {
+          "at": "2026-12-07T16:26Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: review + merge PR #1798",
@@ -473734,7 +473739,15 @@
       "taskKeys": [
         "OWB:034"
       ],
-      "escalated_at": "2026-12-07T16:22Z"
+      "escalated_at": "2026-12-07T16:22Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-07T16:26Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5088",
