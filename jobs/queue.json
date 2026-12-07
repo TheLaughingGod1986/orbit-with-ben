@@ -475718,9 +475718,14 @@
           "at": "2026-12-07T18:15Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T18:16Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified FOH Shorts pause still in force: J4101 blocked to 2026-12-10T18:00:00Z (rescoped to 004/005/015 via J4693/J4700; 015 FY9D-R2ORPo strict 48h read J4893 blocked to 2026-12-08T06:55:00Z); both pilot Shorts failed 0/10 long referrals (J4105/J4740, J3648/PR #351 pending J5049)."
         }
       ],
-      "remaining_action": "Verify J4101 Shorts pause, J3559 VO, and WW2:017 status",
+      "remaining_action": "Verify WW2:017 7 Dec Monday re-score in scores.json, J3559 VO hold, and open WW2 PRs",
       "kind": "review",
       "recheck_of": "J3729",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475734,15 +475739,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-07T18:15Z",
+        "at": "2026-12-07T18:16Z",
         "by": "gemini",
         "plan": [
           "Verify J4101 Shorts pause and pilot reads",
           "Verify J3559 VO and WW2:017 score/air state",
           "Update J3729 hold and report on thread"
-        ]
+        ],
+        "note": "Verified FOH Shorts pause still in force: J4101 blocked to 2026-12-10T18:00:00Z (rescoped to 004/005/015 via J4693/J4700"
       },
       "taskKeys": [
         "WW2:017"
