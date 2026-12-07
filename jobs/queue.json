@@ -469865,13 +469865,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T09:03Z",
-      "eta": "2026-12-07T11:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T09:01Z",
-      "result": "",
+      "result": "Condition unmet at 2026-12-07T09:06Z: Chief FIX (PR #1764 + PR #1768) still stands on 034 Short 4 v01; J4936 replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 @ b5a41f9690) remains OPEN with 0 reviews/comments; J4944 independent review (pinned to codex; Gemini and Claude Code produced J4936) is still open/unclaimed while Codex is out of usage (reset Dec 10) and Claude returns 12:50Z. J4931 kept blocked with wait recorded (type input, recheck J5044, next check 2026-12-07T15:00:00Z); v01, PR #1763 and 4/4 history preserved. Zero spend, no upload or schedule change.",
       "history": [
         {
           "at": "2026-12-07T09:01Z",
@@ -469902,6 +469902,11 @@
           "at": "2026-12-07T09:06Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J4931 wait (type input, recheck J5044, next check 2026-12-07T15:00:00Z); finishing J5044"
+        },
+        {
+          "at": "2026-12-07T09:07Z",
+          "by": "gemini",
+          "what": "done: Condition unmet at 2026-12-07T09:06Z: Chief FIX (PR #1764 + PR #1768) still stands on 034 Short 4 v01; J4936 replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 @ b5a41f9690) remains OPEN with 0 reviews/comments; J4944 independent review (pinned to codex; Gemini and Claude Code produced J4936) is still open/unclaimed while Codex is out of usage (reset Dec 10) and Claude returns 12:50Z. J4931 kept blocked with wait recorded (type input, recheck J5044, next check 2026-12-07T15:00:00Z); v01, PR #1763 and 4/4 history preserved. Zero spend, no upload or schedule change."
         }
       ],
       "remaining_action": "Close J5044 and post thread report",
