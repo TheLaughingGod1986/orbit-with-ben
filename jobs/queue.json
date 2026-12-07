@@ -470523,6 +470523,11 @@
           "at": "2026-12-07T12:55Z",
           "by": "relay",
           "what": "condition verification queued: J5076"
+        },
+        {
+          "at": "2026-12-07T12:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T17:55:00Z"
         }
       ],
       "remaining_action": "Await non-producer Chief (claude after 12:50Z) to independently review/merge ww2 PR #351 at 2a2de84355 and close Pilot 1 Short 001-S1 experiment",
@@ -470538,9 +470543,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Non-producer Chief (claude returning 2026-12-07T12:50:00Z, codex if quota restored, or non-producer delegate) required to independently review/merge ww2 PR #351 (head 2a2de84355e53156ea514447817a0401974d9e44) and record the Pilot 1 Short experiment ruling; gemini authored J3648/PR #351 so will not self-certify or self-merge, and chief_relay.py status flipped to Chief: Codex at 09:38:42Z",
-        "check_at": "2026-12-07T13:55:07+00:00",
-        "recheck_task": "J5076"
+        "condition": "ww2 PR #351 (head 2a2de84) is already merged by automated channel_pr_sweep (Chief sweep) at 2026-12-07T09:44:32Z as b6febf7 with checks SUCCESS, but no independent non-producer review of the J3648 read is on record and the Pilot 1 Short 001-S1 (NoQQqrW2meM) experiment ruling (close alongside J4740, link into J4101 10 Dec, 0 new Shorts per film recommendation) is not recorded. Needs a non-producer Chief: Claude out of usage until 2026-12-07T17:50Z, Codex down (usage limit), Cursor down; current Chief Gemini produced PR #351.",
+        "check_at": "2026-12-07T17:55:00Z",
+        "last_recheck": "J5076",
+        "checked_at": "2026-12-07T12:58:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
