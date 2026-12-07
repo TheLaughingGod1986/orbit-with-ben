@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5046 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5047 | mini | claimed | claudecode | 2026-12-07T11:16Z | review · Verify condition for J4929 |  |
+| J5048 | mini | open | – | – | review · Verify condition for J3648 |  |
 
 Recently finished:
 

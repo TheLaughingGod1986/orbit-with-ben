@@ -1,5 +1,5 @@
 {
-  "next_id": 5048,
+  "next_id": 5049,
   "jobs": [
     {
       "id": "J0001",
@@ -337751,6 +337751,11 @@
           "at": "2026-12-06T09:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-06T15:15:00Z"
+        },
+        {
+          "at": "2026-12-07T09:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J5048"
         }
       ],
       "remaining_action": "Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
@@ -337775,10 +337780,11 @@
       "hold": {
         "type": "input",
         "condition": "Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q). J4970 read-only probe 2026-12-06T09:16Z (CDP /json/list): 9224's only page is studio.youtube.com/video/wiyfRnsTfTY/edit (oEmbed author History of Science, UCXp7HkBIl1LgaznXuZHJyRg); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview). Seventh failed recheck, still no Chief ruling on J3648 on the thread (other WW2 read jobs have used the 9222 tab under their own briefs): needs a Chief ruling to switch 9224 to Field Order History or authorise 9222 for J3648. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.",
-        "check_at": "2026-12-06T15:15:00Z",
+        "check_at": "2026-12-07T10:17:22+00:00",
         "last_recheck": "J4970",
         "checked_at": "2026-12-06T09:16:44+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5048"
       }
     },
     {
@@ -470156,6 +470162,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5048",
+      "title": "Verify condition for J3648",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3648: Studio on the job-authorized port 9224 must show Field Order History (UCu94mInMFosxu3W0H6jlI6Q). J4970 read-only probe 2026-12-06T09:16Z (CDP /json/list): 9224's only page is studio.youtube.com/video/wiyfRnsTfTY/edit (oEmbed author History of Science, UCXp7HkBIl1LgaznXuZHJyRg); 9222 has a Field Order History Studio tab (channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview). Seventh failed recheck, still no Chief ruling on J3648 on the thread (other WW2 read jobs have used the 9222 tab under their own briefs): needs a Chief ruling to switch 9224 to Field Order History or authorise 9222 for J3648. Still need stayed-to-watch, current Related target and parent Advanced traffic. Partial read remains local commit c175d34 in /Volumes/MiniWork/scratch/J3648-ww2; publication rejected by automatic approval review, do not bypass.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3648 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T09:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for Field Order History on job-authorized Studio port 9224 (or Chief ruling to use port 9222 / switch 9224) to finish the Mulberry Short 7-day read",
+      "kind": "review",
+      "recheck_of": "J3648",
+      "due": "2026-12-03T12:05:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
