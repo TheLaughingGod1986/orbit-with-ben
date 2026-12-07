@@ -349142,6 +349142,11 @@
           "at": "2026-12-07T10:24Z",
           "by": "relay",
           "what": "condition verification queued: J5057"
+        },
+        {
+          "at": "2026-12-07T10:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
         }
       ],
       "remaining_action": "J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
@@ -349170,12 +349175,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4733 verification (2026-12-04T10:3xZ, claudecode): UNMET. Row 49 KEEP still waits on J4513 (independent continuous-motion review): J4513 is open and unclaimed, no review recorded on HOS desk #694 or in HOS 013 status.json/REVIEW_STATE; both take-3 keep flags remain false. Only gemini shows moving_video_input today (relay probe 09:53Z) but gemini minted these clips, so it is not a non-producer reviewer (Ben 30 Nov); codex, cursor, claudecode available=[] (probes 09:53-10:21Z). Row 63 take-3 is RETAKE (J4508, PR 886); its replacement runs as J4514 PASS -> J4517 (take-4), blocked on Ben's Flow :9222 sign-in, not on J3760. Keep J3760 held until J4513 records KEEP/RETAKE for row 49.",
-        "check_at": "2026-12-07T11:24:28+00:00",
-        "last_recheck": "J4733",
-        "checked_at": "2026-12-04T10:22:08+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5057"
+        "condition": "J5057 (2026-12-07T10:3xZ, claudecode): UNMET. Row 49 KEEP still waits on J4513 (independent continuous-motion review): J4513 open/unclaimed, pinned to claudecode but requires moving_video_input; gemini parked it 5 Dec (producer of row 49 t3, cannot self-review); no row 49 KEEP/RETAKE on HOS desk #694 since 5 Dec or in HOS 013 status.json; both take-3 keep flags false. claudecode available=[] (capability probe 7 Dec 10:3xZ). Row 63 is J4517 (take-4, blocked on Ben Flow :9222 sign-in), not J3760. Keep J3760 held until J4513 records KEEP/RETAKE for row 49.",
+        "check_at": "2026-12-07T18:00:00Z",
+        "last_recheck": "J5057",
+        "checked_at": "2026-12-07T10:26:15+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
