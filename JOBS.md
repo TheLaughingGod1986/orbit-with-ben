@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5103 | mini | claimed | gemini | 2026-12-07T20:09Z | review · Verify condition for J3559 |  |
 | J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
-| J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
+| J5110 | mini | claimed | macbook-2 | 2026-12-07T20:10Z | review · Verify condition for J3585 |  |
 | J5111 | mini | open | – | – | review · Verify condition for J3729 |  |
 | J5112 | mini | open | – | – | 006 upload · studio · WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04) |  |
 | J5113 | mini | claimed | claudecode | 2026-12-07T18:26Z | 003 thumbs · studio · FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception) |  |
