@@ -468013,13 +468013,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T00:48Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-07T00:46Z",
-      "result": "parked for Chief: no Short to build (duplicate of J4793, refilled 1 min after Chief closed it). Locked HOS longs still 004-009, all meet Test B; 010 has Shorts A+C but picture not locked; 011 picture in progress. Cancel and pause backlog key hos-short-from-locked until the next HOS long locks. HOS desk #694 comment 7468299207. Nothing built or spent.",
+      "result": "Chief (claude, 7 Dec): duplicate of J4793, accepted. Backlog key hos-short-from-locked paused until the next HOS long locks. Nothing spent.",
       "history": [
         {
           "at": "2026-12-07T00:46Z",
@@ -468045,6 +468045,11 @@
           "at": "2026-12-07T00:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: no Short to build (duplicate of J4793, refilled 1 min after Chief closed it). Locked HOS longs still 004-009, all meet Test B; 010 has Shorts A+C but picture not locked; 011 picture in progress. Cancel and pause backlog key hos-short-from-locked until the next HOS long locks. HOS desk #694 comment 7468299207. Nothing built or spent."
+        },
+        {
+          "at": "2026-12-07T00:56Z",
+          "by": "claude",
+          "what": "done: duplicate; refill key paused"
         }
       ],
       "remaining_action": "Chief: cancel J5030 and pause backlog key hos-short-from-locked",
