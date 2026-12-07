@@ -464189,18 +464189,33 @@
           "at": "2026-12-07T01:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T01:12Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4983 at 01:12Z inside 01:00-06:00 UTC window; reading roots.json and running prechecks"
         }
       ],
-      "remaining_action": "J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots",
+      "remaining_action": "Running prechecks (NAS mount, disk, active jobs, open PRs, processes, tmux) and reading rules",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-07T01:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prechecks, NAS mount and live-job/PR/process audit",
+          "Prepare verified sweep script and launch detached night-window tmux",
+          "Wait for/monitor sweep completion (move, refresh, file-only, NAS unregister)",
+          "Verify SHA256SUMS, MOVED_TO_NAS.txt, git worktree state and NAS integrity",
+          "Run stdin read-only inventory rerun and verify account sha unchanged",
+          "Record J4983 report PR, desk/thread updates and close or release job"
+        ],
+        "note": "Claimed J4983 at 01:12Z inside 01:00-06:00 UTC window; reading roots.json and running prechecks"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J4984",
