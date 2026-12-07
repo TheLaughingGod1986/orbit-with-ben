@@ -1,5 +1,5 @@
 {
-  "next_id": 5031,
+  "next_id": 5032,
   "jobs": [
     {
       "id": "J0001",
@@ -459574,6 +459574,11 @@
           "at": "2026-12-06T19:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T01:10:00Z"
+        },
+        {
+          "at": "2026-12-07T01:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5031"
         }
       ],
       "remaining_action": "Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
@@ -459597,10 +459602,11 @@
       "hold": {
         "type": "input",
         "condition": "Still unmet at 2026-12-06T19:08Z (J5017): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 already cancelled. Waiting on elected Chief (now Gemini; Claude back 21:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.",
-        "check_at": "2026-12-07T01:10:00Z",
+        "check_at": "2026-12-07T02:10:38+00:00",
         "last_recheck": "J5017",
         "checked_at": "2026-12-06T19:04:41+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5031"
       }
     },
     {
@@ -464127,13 +464133,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-06T11:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "Waiting for: NAS bulk-move window opens 01:00 UTC (AGENTS.md); this sweep may only move files 01:00-06:00, after the J4981 ruling PR is merged",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -464169,24 +464175,15 @@
           "at": "2026-12-06T13:52Z",
           "by": "codex",
           "what": "J4999 Chief PASS: PR 956 merged 971d2611; depend on J4994 (after completed J4989); file-only handoff appended; original date hold and window preserved."
+        },
+        {
+          "at": "2026-12-07T01:10Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-07T01:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots",
-      "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-06T11:48Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "NAS bulk-move window opens 01:00 UTC (AGENTS.md); this sweep may only move files 01:00-06:00, after the J4981 ruling PR is merged",
-        "check_at": "2026-12-07T01:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass"
     },
     {
       "id": "J4984",
@@ -468086,6 +468083,37 @@
         ],
         "note": "Reported on HOS desk #694 comment 7468299207"
       }
+    },
+    {
+      "id": "J5031",
+      "title": "Verify condition for J4929",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4929: Still unmet at 2026-12-06T19:08Z (J5017): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (CLEAN, Rules check SUCCESS, 0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main. J4423 already cancelled. Waiting on elected Chief (now Gemini; Claude back 21:50Z) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly, or upload.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4929 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T01:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T01:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
+      "kind": "review",
+      "recheck_of": "J4929",
+      "due": "2026-12-07T02:10:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
