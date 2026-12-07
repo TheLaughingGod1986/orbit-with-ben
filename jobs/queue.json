@@ -467742,13 +467742,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T04:45Z",
-      "eta": "2026-12-07T05:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-06T19:44Z",
-      "result": "",
+      "result": "Verdict: FIX (WW2 PR #349, commit 4f6a3d2, 07_Edit/QA_REVIEW_J5019_v02d.md + QA_ROWS_J5019_v02d.csv; parked for Chief; no PASS/merge/upload/audio/motion claim; £0). Verified NAS master v02d SHA-256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5 (129,661,345 B, 33,186f), AAC packet SHA-256 identical (91532b2c...), full-film framemd5 10,610 changed strictly inside 40 swapped windows (0 outside), max hold 11.375s, min canonical gap 62.708s, max 3 uses, 85.94% archive, 064_usaaf_a4436035 absent, S057 graphic PASS. 39/40 changed shots KEEP. 1/40 FIX: S104 (068_usaaf_nara_27964) fails Rule 5 (Commons File:Jim Howard onboard his P-51B.jpg is IWM American Air Museum UPL 27964 user upload / IWM Non-Commercial Licence / PD-Pre1978 with zero NARA/USAF serial, same defect as J4747-rejected 064_usaaf_a4436035; plus 16:9 crop slices pilot forehead and ledger misidentifies P-51B-1-NA 43-12175 as Howard's 43-6315; drop-in replacement 024_nara_342_fh_3a16458_53135ac). Incidental film-wide Rule 5 Chief call: unchanged S096 (068, UPL 27964) and unchanged S097 (069_usaaf_nara_70991, UPL 70991) carry the same UPL defect; Chief to rule whether v02e patches S104 only or S096+S097+S104. Hold J4938 until v02e passes.",
       "history": [
         {
           "at": "2026-12-06T19:44Z",
@@ -467789,6 +467789,11 @@
           "at": "2026-12-07T04:57Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened WW2 PR #349 (commit 4f6a3d2, 07_Edit/QA_REVIEW_J5019_v02d.md + QA_ROWS_J5019_v02d.csv, pr_checks clean, zero media in git): Verdict FIX (39 KEEP, 1 FIX on S104 UPL 27964 Rule 5 fail + forehead crop; incidental UPL escalation on unchanged S096/S097), parked for Chief."
+        },
+        {
+          "at": "2026-12-07T04:58Z",
+          "by": "gemini",
+          "what": "done: Verdict: FIX (WW2 PR #349, commit 4f6a3d2, 07_Edit/QA_REVIEW_J5019_v02d.md + QA_ROWS_J5019_v02d.csv; parked for Chief; no PASS/merge/upload/audio/motion claim; £0). Verified NAS master v02d SHA-256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5 (129,661,345 B, 33,186f), AAC packet SHA-256 identical (91532b2c...), full-film framemd5 10,610 changed strictly inside 40 swapped windows (0 outside), max hold 11.375s, min canonical gap 62.708s, max 3 uses, 85.94% archive, 064_usaaf_a4436035 absent, S057 graphic PASS. 39/40 changed shots KEEP. 1/40 FIX: S104 (068_usaaf_nara_27964) fails Rule 5 (Commons File:Jim Howard onboard his P-51B.jpg is IWM American Air Museum UPL 27964 user upload / IWM Non-Commercial Licence / PD-Pre1978 with zero NARA/USAF serial, same defect as J4747-rejected 064_usaaf_a4436035; plus 16:9 crop slices pilot forehead and ledger misidentifies P-51B-1-NA 43-12175 as Howard's 43-6315; drop-in replacement 024_nara_342_fh_3a16458_53135ac). Incidental film-wide Rule 5 Chief call: unchanged S096 (068, UPL 27964) and unchanged S097 (069_usaaf_nara_70991, UPL 70991) carry the same UPL defect; Chief to rule whether v02e patches S104 only or S096+S097+S104. Hold J4938 until v02e passes."
         }
       ],
       "remaining_action": "Done — WW2 PR #349 opened with FIX verdict and parked for Chief",
