@@ -476718,9 +476718,14 @@
           "at": "2026-12-07T21:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T21:38Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Review corrected watch prompt and exact reference hashes",
+      "remaining_action": "Inspecting HOS 011 scorecard, OWB commit history, and HOS PR 947",
       "kind": "review",
       "recheck_of": "J4960",
       "due": "2026-12-07T22:30:02+00:00",
@@ -476736,11 +476741,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T21:37Z",
+        "at": "2026-12-07T21:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect scorecard and HOS 011 evidence",
+          "Verify J4960 waiting condition and gates",
+          "Update J4960 state and finish J5123"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
