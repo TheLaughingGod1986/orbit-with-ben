@@ -473475,9 +473475,14 @@
           "at": "2026-12-07T15:12Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T15:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS master v03c sha256 adb25194..., inspected 01-07 NARA/IWM raw scans, exact SRT/cut chapter timestamps, sources, and WW2 015 package layout"
         }
       ],
-      "remaining_action": "Inspecting WW2 018 packaging, script, chapters, sources, and recent WW2 upload packages",
+      "remaining_action": "Building WW2 018 thumbnails A/B/C (choosing single strongest), DESCRIPTION_v01.txt, CHAPTERS_v01.txt, PINNED_COMMENT_v01.txt, and PACKAGE_MANIFEST.json",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473500,9 +473505,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-07T15:12Z",
+        "at": "2026-12-07T15:15Z",
         "by": "gemini",
         "plan": [
           "Inspect WW2 018 assets & packaging rules",
@@ -473510,7 +473515,8 @@
           "Merge package PR",
           "Upload v03c as Private & schedule 2026-12-12T17:00Z",
           "Read back listing & update UPLOADS + status"
-        ]
+        ],
+        "note": "Verified NAS master v03c sha256 adb25194..., inspected 01-07 NARA/IWM raw scans, exact SRT/cut chapter timestamps, sourc"
       },
       "taskKeys": [
         "WW2:018"
