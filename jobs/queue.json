@@ -468004,13 +468004,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 300,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-07T01:12Z",
-      "eta": "2026-12-07T06:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T00:45Z",
-      "result": "",
+      "result": "WW2 PR #348 open (macbook/J5028 -> main, not merged). Built WW2:018 Stuka v03 picture repair applying all 5 J5020 fixes + canonical archive reuse cap <=6: 181 cuts / 36,989f (1479.56s, 0 holes), 64.06% archive (46 archive + 59 graphic = 105 visuals), max canonical archive uses 6, min gap 60.28s, max hold 11.60s (new max 11.40s), opening 8.00s schematic preserved, audio MD5 4575d385db38970a61f1636af632ba41 & subtitle MD5 0ba2b74e5d111387d04f819c68fc0c8f byte-identical to v02. Full polish_gate.py PASS (0/181 failed, R001 jitter 0.002px, 0 reversals; 07_Edit/POLISH_GATE_v03.json committed). Master stuka_cut_captions_v03b.mp4 (SHA-256 a6a2517dd0c85dc0d90d0774c2de3f6bc967ccd9c6db02b91e4dbf43eeceff89) + 4 graphics contact sheets SHA-256 verified on NAS 07_Edit/J5028-cut-v03b/. Spend £0. No PASS/merge claimed; ready for J5029 recheck.",
       "history": [
         {
           "at": "2026-12-07T00:45Z",
@@ -468081,6 +468081,11 @@
           "at": "2026-12-07T01:30Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-07T01:37Z",
+          "by": "macbook-2",
+          "what": "done: WW2 PR #348 open (macbook/J5028 -> main, not merged). Built WW2:018 Stuka v03 picture repair applying all 5 J5020 fixes + canonical archive reuse cap <=6: 181 cuts / 36,989f (1479.56s, 0 holes), 64.06% archive (46 archive + 59 graphic = 105 visuals), max canonical archive uses 6, min gap 60.28s, max hold 11.60s (new max 11.40s), opening 8.00s schematic preserved, audio MD5 4575d385db38970a61f1636af632ba41 & subtitle MD5 0ba2b74e5d111387d04f819c68fc0c8f byte-identical to v02. Full polish_gate.py PASS (0/181 failed, R001 jitter 0.002px, 0 reversals; 07_Edit/POLISH_GATE_v03.json committed). Master stuka_cut_captions_v03b.mp4 (SHA-256 a6a2517dd0c85dc0d90d0774c2de3f6bc967ccd9c6db02b91e4dbf43eeceff89) + 4 graphics contact sheets SHA-256 verified on NAS 07_Edit/J5028-cut-v03b/. Spend £0. No PASS/merge claimed; ready for J5029 recheck."
         }
       ],
       "remaining_action": "Running full polish_gate.py (with jitter), technical checks, and NAS SHA-256 copy",
