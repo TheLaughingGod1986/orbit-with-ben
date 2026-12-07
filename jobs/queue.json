@@ -470439,16 +470439,21 @@
           "at": "2026-12-07T09:44Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Step 1 done: RETAINED_PR_561_TREE_44cbd78a.json written beside the 3a47bd83 pin (69 files: 2 index changed, 11 sheets added; method reproduces old inventory hash). Allowlist: 37/37 open, none new."
+        },
+        {
+          "at": "2026-12-07T09:54Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Step 2 done: fresh mirror 1,800 refs; 18 Nov (d88b84f2) and 30 Nov (ac66d8c7) NAS bundles re-hashed unchanged; 284 refs not covered so fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342, local = NAS."
         }
       ],
-      "remaining_action": "Fresh HOS mirror, NAS bundle check and private rehearsal running (tmux j5050-rehearsal)",
+      "remaining_action": "Private rehearsal on the 7 Dec mirror running (tmux j5050-rehearsal), then evidence PR",
       "due": "2026-12-09T12:00:00Z",
       "for": "claudecode",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-07T09:44Z",
+        "at": "2026-12-07T09:54Z",
         "by": "claudecode",
         "plan": [
           "Re-pin PR561 at 44cbd78a",
@@ -470457,7 +470462,7 @@
           "Allowlist check (37 PRs)",
           "Evidence PR + park for Chief"
         ],
-        "note": "Step 1 done: RETAINED_PR_561_TREE_44cbd78a.json written beside the 3a47bd83 pin (69 files: 2 index changed, 11 sheets ad"
+        "note": "Step 2 done: fresh mirror 1,800 refs; 18 Nov (d88b84f2) and 30 Nov (ac66d8c7) NAS bundles re-hashed unchanged; 284 refs "
       },
       "taskKeys": [
         "HOS:013"
