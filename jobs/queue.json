@@ -471828,19 +471828,32 @@
           "at": "2026-12-07T12:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T12:30Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "FOH 004: retitle Mark 14 (54sAav3iMQw) to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (Ben's OK)",
+      "remaining_action": "Inspecting FOH Studio CDP, studio lock, and existing WW2/OWB records",
       "due": "2026-12-08T12:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-07T12:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect FOH Studio CDP & existing records",
+          "Acquire studio lock & retitle 54sAav3iMQw in FOH Studio",
+          "Hard-reload verify & Data API read-back",
+          "Update WW2 records, receipt & open/merge PR",
+          "Update OWB scorecard, post report & finish J5071"
+        ]
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J5072",
