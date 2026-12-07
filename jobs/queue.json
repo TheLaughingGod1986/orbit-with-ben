@@ -331928,20 +331928,24 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5110"
+        },
+        {
+          "at": "2026-12-07T18:12Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 FOH Shorts resumption, 7-day 10+ long-view referral pass for a third Short, WW2:010 6/6 clearance/redating, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
+      "remaining_action": "Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the 10+ long-views referral gate for a third Short (failed 0/10 on both pilot 7d reads J4105/J3648), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
       "due": "2026-12-15T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the third Hobart's Funnies Short about the Churchill AVRE tank's 290mm spigot mortar firing 40-pound demolition bombs",
       "hold": {
         "type": "input",
-        "condition": "Not lifted: Chief J4096 ruling (codex, 2 Dec 20:28Z, ww2 PR #270; reconciled 3 Dec J4538/J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused under Rule 1 until J4101 (still blocked to 2026-12-07T17:30Z; flag for Chief: J4101 waits on J3947, cancelled 3 Dec when film 006 was held at 3/6, so J4101 needs re-basing). Also unmet: (1) 010-S3 is a reserve third Short requiring a live Short to send 10+ long views in 7 days (J3928/J4179/J4377 show 0 attributed long views; J3648 blocked to 4 Dec 13:30Z, J4105 auto-releases 4 Dec 12:35Z); (2) parent film WW2:010 was held with no air date on 3 Dec (Chief score decision, 4/6 at most, Tue 15 Dec cleared; J3517 VO is done); (3) 010 archive picture harvest is not done (only 02_Voiceover on studio-live). Needs J4101 resumption, 7-day 10+ referral pass (or Chief waiver), WW2:010 6/6 clearance/redating, and 010 picture harvest.",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4669",
-        "checked_at": "2026-12-03T22:16:20+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J5110"
+        "condition": "Not lifted (J5110 recheck 7 Dec 18:13Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798/J4649, 48h check J5098 saw 60 impr/4 views, and strict 5-6 Dec PT 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S3 is a reserve third Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views -- U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed failed) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3585 15 Dec due / 17 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).",
+        "check_at": "2026-12-10T19:00:00Z",
+        "last_recheck": "J5110",
+        "checked_at": "2026-12-07T18:12:57+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
