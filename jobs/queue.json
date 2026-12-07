@@ -476835,9 +476835,14 @@
           "at": "2026-12-07T22:01Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5124 as gemini; verifying J5049 waiting condition read-only"
+        },
+        {
+          "at": "2026-12-07T22:02Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Checked ww2 PR #351 (merged at b6febf7 with 0 reviews/0 comments), ww2 git log since b6febf7 (no J5049/J3648/001-S1 ruling commits), and local ~/_desk/J3648/capture_20261207 SHA256SUMS (13/13 OK)"
         }
       ],
-      "remaining_action": "Verify whether a non-producer Chief has reviewed ww2 PR #351 and ruled on J5049 (Pilot 1 Mulberry Short 001-S1)",
+      "remaining_action": "Check Chief availability and verify J5049 wait condition before updating hold",
       "kind": "review",
       "recheck_of": "J5049",
       "due": "2026-12-07T22:57:26+00:00",
@@ -476851,16 +476856,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-07T22:01Z",
+        "at": "2026-12-07T22:02Z",
         "by": "gemini",
         "plan": [
           "Check ww2 PR #351, git history, and thread for non-producer Chief ruling",
           "Check Chief availability and J3648 local evidence",
           "Update J5049 hold or reopen and finish J5124"
         ],
-        "note": "Claimed J5124 as gemini; verifying J5049 waiting condition read-only"
+        "note": "Checked ww2 PR #351 (merged at b6febf7 with 0 reviews/0 comments), ww2 git log since b6febf7 (no J5049/J3648/001-S1 ruli"
       },
       "taskKeys": [
         "WW2:001"
