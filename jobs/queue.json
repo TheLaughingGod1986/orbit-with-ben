@@ -1,5 +1,5 @@
 {
-  "next_id": 5082,
+  "next_id": 5083,
   "jobs": [
     {
       "id": "J0001",
@@ -473010,6 +473010,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5082",
+      "title": "FOH 005: deploy Chief-PASSed challenger E v02 '4 TONS' on aW1cF9DPcY8 after day-7 launch T&C",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief (`gemini`) follow-up to exact-file PASS on J5068 v02 / ww2 PR #358 (Ben 7 Dec request: test B-29 thumbnail style on underperforming films). Held until `2026-12-08T17:10:00Z` so `aW1cF9DPcY8`'s launch 3-way Thumbnail Test & Compare completes its full 7 days (`2026-12-01T17:00:01Z` -> `2026-12-08T17:00:01Z`) under Rule 8 before any thumbnail swap or new test.\n\nTarget: Field Order History film 005, St Nazaire Raid: Disguised as a German Warship (`aW1cF9DPcY8`, channel `UCu94mInMFosxu3W0H6jlI6Q`, FOH Studio CDP 9222 under `desk-lock.sh studio`, reuse existing Studio tab, never play public video).\n\nExact approved challenger file (verify SHA-256 before uploading):\n- `/Volumes/data/studio-live/ww2/02_Video-Projects/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/10_Thumbnail/ww2_005_thumb_E_4_tons_v02.jpg`\n- Required SHA-256: `01e524aadfb4124fafb59af822de0b28a5bb52012b00858380c0afc05214ebde`\n\nSteps (after `2026-12-08T17:10:00Z`):\n1. Reload `aW1cF9DPcY8` in FOH Studio and verify channel `UCu94mInMFosxu3W0H6jlI6Q`, live title, live thumbnail, 7-day views/impressions/CTR, and the launch 3-way Thumbnail Test & Compare state (Standing Lesson 8: preserve any Ben hand edit; if Ben already changed the thumbnail or a new test is running with shares/winner, park for Chief).\n2. Evaluate the completed day-7 launch 3-way T&C state under Rule 2 & Rule 8:\n   - If the launch 3-way T&C has still produced no shares/winner (Rule 8 day-7 no-shares exception) or has already ended: stop the stalled 3-way test if still running, and deploy exact verified `ww2_005_thumb_E_4_tons_v02.jpg` ('4 TONS'):\n     - If `aW1cF9DPcY8` shows >=100 views in 7 days (or clear ongoing impression flow >=1,000 impr/7d so a 2-way test can gather clicks), arm a 2-way Thumbnail-only Test & Compare (Arm 1 = current live baseline vs Arm 2 = exact PASSed `ww2_005_thumb_E_4_tons_v02.jpg`).\n     - Otherwise (still low-volume under Rule 2/Rule 8), swap directly to single thumbnail `ww2_005_thumb_E_4_tons_v02.jpg` so a low-volume video is not starved across multiple arms.\n   - If the launch 3-way T&C already shows real watch-time shares/winner or CTR >=2% on >=100 impressions, make NO change and park for Chief with the readback.\n3. Do NOT touch title, description, tags, end screen, cards, captions, trims or privacy.\n4. Save, hard-reload Studio (`ignoreCache: true`) and Data API verify, record receipt in `ww2/02_Video-Projects/005_St-Nazaire-Raid-HMS-Campbeltown-Dry-Dock/11_Upload-Package/` + `status.json` (and `THUMB_LEDGER.json` in OWB if a 2-way T&C is armed), and open clean PR(s) (no media in git). £0.\n",
+      "ref": "",
+      "film": "005",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T14:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T14:21Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-08T17:10Z (day 7 of aW1cF9DPcY8 launch 3-way T&C), then check live Studio state and deploy approved E v02 '4 TONS'",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "studio",
+      "plain": "Deploy approved challenger E v02 '4 TONS' on FOH 005 after its 8 Dec day-7 launch test completes"
     }
   ],
   "focus": [

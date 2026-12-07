@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5080 | mini | open (after J5075) | – | – | 004 thumbs · studio · FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read |  |
 | J5081 | mini | open | – | – | review · Verify condition for J4876 |  |
+| J5082 | mini | open | – | – | 005 thumbs · studio · FOH 005: deploy Chief-PASSed challenger E v02 '4 TONS' on aW1cF9DPcY8 after day-7 launch T&C |  |
 
 Recently finished:
 
