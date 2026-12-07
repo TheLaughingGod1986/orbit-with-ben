@@ -470769,16 +470769,21 @@
           "at": "2026-12-07T10:31Z",
           "by": "gemini",
           "what": "step 1 of 4 done: PR #353 diff audited (R081-only change in draw_explainers_v03.py:975 + 6 JSON refs); all 6 NAS v03c/v03b/v02 files match manifest bytes and SHA-256"
+        },
+        {
+          "at": "2026-12-07T10:35Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Independent 36,989-frame diff proves 207/207 decoded diffs strictly inside R081 (16160..16366, 646.40-654.68 s) & 0 outside; audio/subs byte-identical (MD5/SHA-256); POLISH_GATE_v03c 181/181 PASS; R081 visually clear at 1080p & 400 px -> KEEP"
         }
       ],
-      "remaining_action": "Finish independent 36,989-frame decoded framemd5 diff and stream/polish-gate audit",
+      "remaining_action": "Write 07_Edit/J5054/REVIEW.md & AUDIT_v03c.json, open WW2 PR, and post report on #99",
       "due": "2026-12-09T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-07T10:31Z",
+        "at": "2026-12-07T10:35Z",
         "by": "gemini",
         "plan": [
           "Verify PR #353 files & NAS SHA-256",
@@ -470786,7 +470791,7 @@
           "Visually inspect rendered R081 at 1080p & 400 px",
           "Write J5054 REVIEW.md, open WW2 PR & post Chief report"
         ],
-        "note": "PR #353 diff audited (R081-only change in draw_explainers_v03.py:975 + 6 JSON refs); all 6 NAS v03c/v03b/v02 files match"
+        "note": "Independent 36,989-frame diff proves 207/207 decoded diffs strictly inside R081 (16160..16366, 646.40-654.68 s) & 0 outs"
       },
       "taskKeys": [
         "WW2:018"
