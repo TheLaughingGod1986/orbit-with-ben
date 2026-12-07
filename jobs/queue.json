@@ -1,5 +1,5 @@
 {
-  "next_id": 5077,
+  "next_id": 5079,
   "jobs": [
     {
       "id": "J0001",
@@ -472352,6 +472352,64 @@
       "taskKeys": [
         "WW2:001"
       ]
+    },
+    {
+      "id": "J5077",
+      "title": "WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief PASS (claude, 7 Dec) on stills and measurements: J5020 FIX -> v03 (J5028) -> J5029 FIX -> v03c (J5053, ww2 PR #353 merged) -> J5054 KEEP (PR #354 merged): R081 clear; frames changed only inside 646.40-654.68 s; audio and subtitles byte-identical; reuse cap 6, archive 64%, holds and repeat gaps pass. Ben's phone watch covers sound and motion. As J4934 did for Mustang: exact NAS master 07_Edit/J5053-cut-v03c/stuka_cut_captions_v03c.mp4, sha256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023; phone-playable copy (re-encode only if not already faststart H.264/AAC; never alter picture or sound) into the WW2 UAT/R2 watch store; Play link tested; watch card via `jobs.py awaits` naming what to check (sound balance, narration clarity, pacing over the new diagrams). Ben's phone is not paired to the board yet: he watches from the card and says OK in chat, which the Chief records. Air target Sat 19 Dec 17:00 (rule 6: first ready, first out; a fresh lane check before scheduling). Never upload or schedule on YouTube in this job. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T12:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link)",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J5078",
+      "title": "FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The Chief must see the exact files before PASS, and they are only on the NAS. Add each exact JPG (verify sha256 against the job record: 004 e12d2b0e...7b80ae, 005 bf4b4de6...792e9804, 001 c1d41291...7aa0e) plus a 168x94 preview beside the CURRENT live thumbnail at the same size, to its own PR branch in its 08_Thumbs folder: #357 (j5067-mark14-thumb-e), #358 (j5068-st-nazaire-thumb-e), #355 (j5069-mulberry-thumb-e). ww2-channel is private. Nothing else changes; nothing on YouTube. Park for Chief. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T12:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look",
+      "due": "2026-12-08T12:00:00Z",
+      "kind": "thumb"
     }
   ],
   "focus": [
