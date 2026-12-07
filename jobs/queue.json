@@ -474814,21 +474814,33 @@
           "at": "2026-12-07T17:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T17:39Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading fpc_Z3RkN_U upload package and checking CDP 9223",
       "due": "2026-12-07T19:38:00Z",
       "kind": "studio",
       "launch": "fpc_Z3RkN_U@6",
       "plain": "Check how \"Was Pluto a Frozen Fossil Where Nothing Changes?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T17:38Z",
+        "of": 4,
+        "at": "2026-12-07T17:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read upload package",
+          "Inspect Studio details and Shorts tab",
+          "Read 6h Analytics figures",
+          "Record figures and judge verdict"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
