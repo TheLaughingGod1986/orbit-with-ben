@@ -472679,16 +472679,21 @@
           "at": "2026-12-07T13:30Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Verified challenger ww2_001_thumb_E_6000_tons_v05.jpg SHA-256 matches c1d412915289f74161e69f39635efcd4b4fff537515081fd520f560288f7aa0e"
+        },
+        {
+          "at": "2026-12-07T13:35Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 complete: reloaded ek9F61FVYqY on FOH Studio CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q). Confirmed no test running (experimentId=1 FINISHED/STOPPED_BY_USER), live thumb D byte-identical to J4199 (maxres sha256 de8679c5...), title and description unchanged."
         }
       ],
-      "remaining_action": "Verify challenger file, check desk-lock.sh, and inspect FOH Studio CDP 9222 state for ek9F61FVYqY",
+      "remaining_action": "Open Test & Compare UI in FOH Studio and arm 2-way test (Arm 1 live D vs Arm 2 exact E 6,000 TONS)",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Arm a 2-way thumbnail test on FOH 001 Mulberry (live D vs approved E '6,000 TONS') after J5072",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-07T13:30Z",
+        "at": "2026-12-07T13:35Z",
         "by": "gemini",
         "plan": [
           "Check Studio state and live D thumb",
@@ -472697,7 +472702,7 @@
           "Record THUMB_LEDGER, receipt and status.json",
           "Open clean ww2 + OWB PRs, merge and report"
         ],
-        "note": "Verified challenger ww2_001_thumb_E_6000_tons_v05.jpg SHA-256 matches c1d412915289f74161e69f39635efcd4b4fff537515081fd52"
+        "note": "Step 1 complete: reloaded ek9F61FVYqY on FOH Studio CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q). Confirmed no test running (expe"
       },
       "taskKeys": [
         "WW2:001"
