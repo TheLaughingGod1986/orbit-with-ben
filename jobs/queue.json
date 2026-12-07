@@ -471323,9 +471323,14 @@
           "at": "2026-12-07T12:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Checked 7 Dec 12:10Z: no re-score of WW2:016 since 3 Dec hold (scores.json last 016 score 30 Nov, 2/6); Monday re-score job J4776 still open"
         }
       ],
-      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "remaining_action": "record J3870 hold and finish verification",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -471340,13 +471345,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-07T12:04Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-07T12:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check 016 score decision and gates",
+          "Record hold and finish"
+        ],
+        "note": "Checked 7 Dec 12:10Z: no re-score of WW2:016 since 3 Dec hold (scores.json last 016 score 30 Nov, 2/6); Monday re-score "
+      },
+      "taskKeys": [
+        "WW2:016"
+      ]
     },
     {
       "id": "J5062",
