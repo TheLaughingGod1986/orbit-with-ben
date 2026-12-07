@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5043 | mini | claimed | claudecode | 2026-12-07T11:01Z | review · Verify condition for J4089 |  |
-| J5044 | mini | open | – | – | review · Verify condition for J4931 |  |
+| J5044 | mini | claimed | gemini | 2026-12-07T11:03Z | review · Verify condition for J4931 |  |
 
 Recently finished:
 
