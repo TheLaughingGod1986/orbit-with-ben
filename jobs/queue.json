@@ -471050,9 +471050,14 @@
           "at": "2026-12-07T10:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T10:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete reviewed reader cleanup, then verify compatibility before accounting correction",
+      "remaining_action": "Read J4659 history and check its prerequisite jobs",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -471069,10 +471074,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T10:44Z",
+        "at": "2026-12-07T10:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4659 and its gates",
+          "Check J4981 J4983 J4987 and new inventory",
+          "Record recheck result"
+        ]
       }
     }
   ],
