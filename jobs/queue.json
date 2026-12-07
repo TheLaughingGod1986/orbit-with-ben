@@ -326883,6 +326883,11 @@
           "at": "2026-12-07T08:01Z",
           "by": "relay",
           "what": "condition verification queued: J5041"
+        },
+        {
+          "at": "2026-12-07T08:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T13:00:00Z"
         }
       ],
       "remaining_action": "Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
@@ -326891,10 +326896,12 @@
       "kind": "assembly",
       "mini_only": true,
       "hold": {
-        "type": "dependency",
-        "condition": "J4212 Chief review 30 Nov: 1 Dec 08:00-10:00 window CANCELLED. J4215 resolves ordinary HOS PRs, then J4212 corrects PR561 preservation inventories/verifier, amends PR844, refreshes verified NAS backup/rehearsal and exact every-branch/tag lease/disposition plan plus writer drain/fresh-copy checks. Elected Chief must accept final evidence. Approval cb8d6a5fed remains SATISFIED. Candidate Tue 8 Dec 08:00-10:00 London/UTC only; on 7 Dec 08:00 verify readiness and J3012 done or not due within 24h, then post new day-before notice if quiet. Otherwise choose later weekday and new prior-day notice. At execution no HOS job/picture run active, drain writers, compare fresh refs and re-backup/rehearse drift. PR180 stays open, no mirror push, preserve both old bundles, no clock release. J2537 remains after J3532; Orbit cleanup separate after studio move.",
-        "check_at": "2026-12-07T09:01:12+00:00",
-        "recheck_task": "J5041"
+        "type": "input",
+        "condition": "NOT MET at 7 Dec 08:10Z (J5041, claudecode). Done: J4212 evidence ACCEPTED by Chief 30 Nov; J4215 done (open PRs kept, allowlist = what is open on 7 Dec); approval cb8d6a5fed SATISFIED; PR180 OPEN. Unmet: (1) Chief ruling 2 'PR561 RE-PIN at 44cbd78a so the rehearsal passes cleanly' has no recorded evidence: branch review/013-pass1-sheets is still 44cbd78a, no HOS commit or job since 30 Nov 14:00Z re-pins it or reruns the rehearsal with exit 0 (last recorded run: exit 5). (2) No day-before notice for Tue 8 Dec has been posted (none on #99 or in the queue). (3) J3012/J3962 studio move: streak 5 (3-7 Dec clean, 7 Dec 07:55Z left=0); earliest move 9 Dec after the 08:45Z check, under 24 h after the 8 Dec window closes, so 'not due within 24h' is not clearly met. Chief to decide: get the PR561 re-pin plus a clean rehearsal recorded and post the notice today, or move the window to a later weekday after the J3012 move (for example Thu 10 Dec 08:00-10:00, notice Wed 9 Dec). PR180 stays open, no mirror push, keep both old bundles, no clock release.",
+        "check_at": "2026-12-07T13:00:00Z",
+        "last_recheck": "J5041",
+        "checked_at": "2026-12-07T08:03:22+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
