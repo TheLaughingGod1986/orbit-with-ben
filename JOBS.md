@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
-| J5099 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
+| J5099 | mini | claimed | gemini | 2026-12-07T17:52Z | review · `gemini-argon` · Retention autopsy (7d): "Mark 14 Torpedo: Why Perfect Hits Failed" (54sAav3iMQw) |  |
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 
 Recently finished:
