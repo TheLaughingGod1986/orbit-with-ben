@@ -469530,16 +469530,21 @@
           "at": "2026-12-07T07:04Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T07:10Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 22/22 OWB longs, 102/102 OWB shorts (port 9223) and 9/9 HOS longs, 41/42 HOS shorts (port 9224; OhdDVA9kWBk has no Studio data yet)"
         }
       ],
-      "remaining_action": "Inspect Studio CDP sessions and video list for OWB and HOS",
+      "remaining_action": "Write studio_ctr.json for OWB and HOS and run studio_reach.py morning",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-07T07:04Z",
+        "at": "2026-12-07T07:10Z",
         "by": "gemini",
         "plan": [
           "Read OWB Studio metrics",
@@ -469547,7 +469552,8 @@
           "Write studio_ctr.json & run studio_reach",
           "Rebuild analytics & publish board",
           "Commit & close job"
-        ]
+        ],
+        "note": "Read 22/22 OWB longs, 102/102 OWB shorts (port 9223) and 9/9 HOS longs, 41/42 HOS shorts (port 9224; OhdDVA9kWBk has no "
       }
     }
   ],
