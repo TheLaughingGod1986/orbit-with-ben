@@ -467831,13 +467831,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T00:17Z",
-      "eta": "2026-12-07T02:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T00:16Z",
-      "result": "",
+      "result": "J4754 hold still MET: jaAIgi5WuSM public on Orbit With Ben (Data API + oEmbed 2026-12-07T00:18Z); pin not yet posted. wait --recheck J5027 recorded (check 06:20Z). Chief to run: python3 scripts/jobs.py reopen J4754 --agent <chief> --git",
       "history": [
         {
           "at": "2026-12-07T00:16Z",
@@ -467868,6 +467868,11 @@
           "at": "2026-12-07T00:18Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: Met hold re-recorded on J4754 (wait --recheck J5027 accepted, check 06:20Z); Chief to reopen it"
+        },
+        {
+          "at": "2026-12-07T00:18Z",
+          "by": "claudecode",
+          "what": "done: J4754 hold still MET: jaAIgi5WuSM public on Orbit With Ben (Data API + oEmbed 2026-12-07T00:18Z); pin not yet posted. wait --recheck J5027 recorded (check 06:20Z). Chief to run: python3 scripts/jobs.py reopen J4754 --agent <chief> --git"
         }
       ],
       "remaining_action": "Chief to reopen the Pluto pin-comment job",
