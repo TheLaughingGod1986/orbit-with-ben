@@ -471915,15 +471915,20 @@
           "at": "2026-12-07T12:37Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Title changed in FOH Studio CDP 9222 under studio lock to exact 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars), verified after hard reload at 2026-12-07T12:37:40.415Z; description (2249), tags (8), Public visibility, 3-way T&C Running, MFK/Altered, playlist, subtitles and end screen all untouched."
+        },
+        {
+          "at": "2026-12-07T12:40Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Data API read-back verified exact title (48 chars, sha256 description unchanged, 8 tags, Public 2026-11-30T17:00:28Z, en-GB captions serving); WW2 and OWB commits passed local pr_checks/scorecard/privacy tests and PRs are being opened."
         }
       ],
-      "remaining_action": "Updating WW2 records (status.json, UPLOADS.json, metadata_v04.json, receipt) and opening WW2 PR",
+      "remaining_action": "Waiting on PR checks, merging as elected Chief if green, queuing 7-day follow-up read, posting report, and finishing J5071",
       "due": "2026-12-08T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T12:37Z",
+        "at": "2026-12-07T12:40Z",
         "by": "gemini",
         "plan": [
           "Inspect FOH Studio CDP & existing records",
@@ -471932,7 +471937,7 @@
           "Update WW2 records, receipt & open/merge PR",
           "Update OWB scorecard, post report & finish J5071"
         ],
-        "note": "Title changed in FOH Studio CDP 9222 under studio lock to exact 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 c"
+        "note": "Data API read-back verified exact title (48 chars, sha256 description unchanged, 8 tags, Public 2026-11-30T17:00:28Z, en"
       },
       "taskKeys": [
         "WW2:004"
