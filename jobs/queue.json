@@ -451925,8 +451925,8 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-05T11:30Z",
       "eta": "",
       "created_by": "gemini",
@@ -452012,6 +452012,11 @@
           "at": "2026-12-07T02:20Z",
           "by": "relay",
           "what": "condition verification queued: J5032"
+        },
+        {
+          "at": "2026-12-07T02:24Z",
+          "by": "gemini",
+          "what": "cancelled: Obsolete/superseded (verified in J5032 by elected non-producer acting Chief gemini): non-producer Chief Claude already ruled PASS on J4930 (OWB 2ba98cae04) and merged HOS PR #928 (exact reviewed head e800e122, merge 34f1b62f, CI 5 success/1 skipped) and HOS PR #939 (head 541a7840, merge f0528de4), both verified ancestors of HOS origin/main (798f3341). J4806 and J4930 are done; 0 jobs depend on J4847; downstream HOS 011 holds (J4654, J4639, J4960, J4679) unchanged; zero Create/spend."
         }
       ],
       "remaining_action": "Chief bookkeeping: cancel/close obsolete J4847 (non-producer Chief Claude already passed J4930 and merged HOS PR #928 and PR #939 at 2026-12-06T04:43Z)",
