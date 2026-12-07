@@ -1,5 +1,5 @@
 {
-  "next_id": 5043,
+  "next_id": 5045,
   "jobs": [
     {
       "id": "J0001",
@@ -381047,6 +381047,11 @@
           "at": "2026-12-03T09:18Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T09:00:00Z"
+        },
+        {
+          "at": "2026-12-07T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5043"
         }
       ],
       "remaining_action": "Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief may decide permanent-quarantine closeout",
@@ -381083,10 +381088,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 2026-12-03 09:13-09:16Z (J4552): iyvWYFP_ETA 23 Nov anomaly persists unchanged in settled YTA through 2026-11-30 (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV; lifetime 1,079v / 441 eng / 147m / 17s / 67.60%) and fresh Studio CDP 9223 capture at 09:16Z (24h AVD bin 1795519810000 = 583,116 ms; hourly +5 Views 1074->1079 and +1 Engaged view 440->441 at 1795444210000; 1,079v / 441 eng / 2.5h / 0:17 / 67% / 38.9% stayed). Channel vs per-video watch-minute gaps remain unresolved (2026-11-23 single day: 16 channel vs 13 per-video across 10 videos, 3-min gap; last7 25-30 Nov: 425 channel agg / 421 daily sum vs 415 per-video; last28 4-30 Nov: 1,529 channel agg / 1,515 daily sum vs 1,509 per-video; views and engagedViews match with 0 gap). Progressed since 1 Dec: PR #1512 / J4276 merged by Claude Chief 1 Dec 14:48Z (Rule 16 weekly slot kept; Learning 40 & Rule 31 stay test; Mars quarantine upheld), and MScK2CK2ZFg YTA is now settled through 28-30 Nov (518v / 159 eng / 46m / 13s / 76.97%; Studio 09:15Z 521v / 160 eng / 29.8% stayed). Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-07T09:00:00Z",
+        "check_at": "2026-12-07T10:01:05+00:00",
         "last_recheck": "J4552",
         "checked_at": "2026-12-03T09:18:15+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5043"
       }
     },
     {
@@ -459933,6 +459939,11 @@
           "at": "2026-12-07T03:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T09:00:00Z"
+        },
+        {
+          "at": "2026-12-07T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5044"
         }
       ],
       "remaining_action": "Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
@@ -459957,10 +459968,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief FIX (PR #1764) stands on v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s; plus J4942 title-card defect). J4936 delivered replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 OPEN, unreviewed). Wait for J4944 independent review of that replacement (still open, unclaimed at 2026-12-07T03:08Z) and the Chief ruling on it. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
-        "check_at": "2026-12-07T09:00:00Z",
+        "check_at": "2026-12-07T10:01:05+00:00",
         "last_recheck": "J5034",
         "checked_at": "2026-12-07T03:05:50+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5044"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
@@ -463093,13 +463105,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-06T09:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-06T09:04Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Mon 7 Dec 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T09:04Z",
@@ -463120,26 +463132,17 @@
           "at": "2026-12-06T09:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T09:00:00Z"
+        },
+        {
+          "at": "2026-12-07T09:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-07T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run daily Orbit With Ben viewer comments check at 09:00 London on Mon 7 Dec 2026",
       "due": "2026-12-07T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-06T09:06Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Mon 7 Dec 2026",
-        "check_at": "2026-12-07T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J4970",
@@ -469734,6 +469737,68 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J5043",
+      "title": "Verify condition for J4089",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4089: Observed 2026-12-03 09:13-09:16Z (J4552): iyvWYFP_ETA 23 Nov anomaly persists unchanged in settled YTA through 2026-11-30 (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV; lifetime 1,079v / 441 eng / 147m / 17s / 67.60%) and fresh Studio CDP 9223 capture at 09:16Z (24h AVD bin 1795519810000 = 583,116 ms; hourly +5 Views 1074->1079 and +1 Engaged view 440->441 at 1795444210000; 1,079v / 441 eng / 2.5h / 0:17 / 67% / 38.9% stayed). Channel vs per-video watch-minute gaps remain unresolved (2026-11-23 single day: 16 channel vs 13 per-video across 10 videos, 3-min gap; last7 25-30 Nov: 425 channel agg / 421 daily sum vs 415 per-video; last28 4-30 Nov: 1,529 channel agg / 1,515 daily sum vs 1,509 per-video; views and engagedViews match with 0 gap). Progressed since 1 Dec: PR #1512 / J4276 merged by Claude Chief 1 Dec 14:48Z (Rule 16 weekly slot kept; Learning 40 & Rule 31 stay test; Mars quarantine upheld), and MScK2CK2ZFg YTA is now settled through 28-30 Nov (518v / 159 eng / 46m / 13s / 76.97%; Studio 09:15Z 521v / 160 eng / 29.8% stayed). Quarantine intact; no rule promotion; GBP0 spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4089 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T09:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief m",
+      "kind": "review",
+      "recheck_of": "J4089",
+      "due": "2026-12-01T09:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5044",
+      "title": "Verify condition for J4931",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4931: Chief FIX (PR #1764) stands on v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s; plus J4942 title-card defect). J4936 delivered replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 OPEN, unreviewed). Wait for J4944 independent review of that replacement (still open, unclaimed at 2026-12-07T03:08Z) and the Chief ruling on it. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4931 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T09:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
+      "kind": "review",
+      "recheck_of": "J4931",
+      "due": "2026-12-07T10:01:05+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
