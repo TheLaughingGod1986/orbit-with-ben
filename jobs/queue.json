@@ -467774,16 +467774,21 @@
           "at": "2026-12-07T04:46Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T04:49Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified NAS master sha256 (63aa8d4e...), AAC packet sha256 identical (91532b2c...), 33,186 decoded frames with 10,610 changed strictly inside 40 swapped windows (0 outside), max hold 11.375s, min gap 62.708s, max 3 uses, 064_usaaf_a4436035 absent, and extracted all 40 exact midpoint stills."
         }
       ],
-      "remaining_action": "Verify NAS master sha256, AAC packet hash, and zero outside-window frame diffs",
+      "remaining_action": "Inspect all 40 midpoint stills (including S057) at full resolution against timed narration and J4734 findings",
       "due": "2026-12-08T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-07T04:46Z",
+        "at": "2026-12-07T04:49Z",
         "by": "gemini",
         "plan": [
           "Verify NAS master, audio, and frame diff",
@@ -467791,7 +467796,8 @@
           "Extract midpoint stills for 41 shots",
           "Inspect all 41 stills against narration and J4734",
           "Write QA report, open PR, and report"
-        ]
+        ],
+        "note": "Verified NAS master sha256 (63aa8d4e...), AAC packet sha256 identical (91532b2c...), 33,186 decoded frames with 10,610 c"
       },
       "taskKeys": [
         "WW2:011"
