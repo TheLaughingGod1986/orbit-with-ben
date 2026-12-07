@@ -456537,9 +456537,14 @@
           "at": "2026-12-07T17:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T17:17Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read Higgins Boat performance after its first two days, then import the dated results",
+      "remaining_action": "Reading WW2 rules, import script, and prior FY9D-R2ORPo analytics",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -456548,11 +456553,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-07T17:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and prior analytics",
+          "Collect Studio 48h metrics via CDP 9222",
+          "Import dated read and check Rule 8",
+          "Commit analytics from clean worktree",
+          "Report on studio thread and close job"
+        ]
       }
     },
     {
