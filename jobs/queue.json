@@ -456495,10 +456495,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-07T17:17Z",
+      "eta": "2026-12-07T19:17Z",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
       "result": "",
@@ -456532,6 +456532,11 @@
           "at": "2026-12-07T17:16Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-07T17:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-07T17:17Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read Higgins Boat performance after its first two days, then import the dated results",
@@ -456540,7 +456545,15 @@
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-07T17:17Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4894",
