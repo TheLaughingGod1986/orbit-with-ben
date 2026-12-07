@@ -77,7 +77,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
 | J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
 | J4754 | mini | blocked | macbook-2 | – | 034 upload · studio · 034 Pluto: post and pin approved long comment after public | J4749 |
-| J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
+| J4760 | mini | open | – | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
@@ -99,6 +99,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
 | J5051 | macbook | open | – | – | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
+| J5060 | mini | open | – | – | review · Verify condition for J3823 |  |
+| J5061 | mini | open | – | – | review · Verify condition for J3870 |  |
 
 Recently finished:
 

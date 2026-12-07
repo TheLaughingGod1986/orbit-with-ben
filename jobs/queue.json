@@ -1,5 +1,5 @@
 {
-  "next_id": 5060,
+  "next_id": 5062,
   "jobs": [
     {
       "id": "J0001",
@@ -355789,6 +355789,11 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "hold updated by the 3 Dec score decision"
+        },
+        {
+          "at": "2026-12-07T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5060"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -355799,8 +355804,9 @@
       "hold": {
         "type": "date",
         "condition": "FOH 6/6 rule: 008 Mincemeat held at 4/6 under 'the man who never was' (11,666 a month, competition 46): technosaze (117k) posted on topic 30 Nov, so busy is 0 until 7 Dec. Re-check after 7 Dec; no narration before 6/6.",
-        "check_at": "2026-12-07T12:00:00Z",
-        "release": "manual"
+        "check_at": "2026-12-07T13:00:06+00:00",
+        "release": "manual",
+        "recheck_task": "J5060"
       }
     },
     {
@@ -360672,6 +360678,11 @@
           "at": "2026-12-04T12:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T12:00:00Z"
+        },
+        {
+          "at": "2026-12-07T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5061"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -360683,10 +360694,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision IS now recorded (OWB commit 50d4d741da, 3 Dec 19:00Z; scores.json WW2:016 note) and it HELD 016: 2/6, competition 59 and a 100k+ channel in the lane; no rename or re-score since (scores.json, OWB/WW2 git, WW2 PRs). The top-markets concern (VN 38%, US 13%, IN 9%) is still unaddressed. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. Next: the Monday 7 Dec re-score.",
-        "check_at": "2026-12-07T12:00:00Z",
+        "check_at": "2026-12-07T13:00:06+00:00",
         "last_recheck": "J4738",
         "checked_at": "2026-12-04T12:06:07+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5061"
       }
     },
     {
@@ -444219,13 +444231,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-04T16:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "Waiting for: Wait until 2026-12-07T12:00Z (48h maturity of BTuL_QBbEgY from 5 Dec 11:30Z and post-air of fpc_Z3RkN_U at 7 Dec 11:30Z) before running pre-air Rule 35 check #1 for Gliese 9 Dec lsOCcIYCud0 (J4756 PR #1715); zero writes performed",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -444251,39 +444263,23 @@
           "at": "2026-12-04T16:26Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T12:00:00Z"
+        },
+        {
+          "at": "2026-12-07T12:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-07T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "At 2026-12-07T12:00Z verify fpc_Z3RkN_U Public and BTuL_QBbEgY 48h stayed-to-watch >= 32.5% before lsOCcIYCud0 airs 9 Dec",
       "due": "2026-12-08T18:00:00Z",
       "kind": "studio",
       "plain": "Check 48h stayed-to-watch and intervening Shorts before air for six uncovered OWB Shorts (starting Gliese 9 Dec)",
-      "progress": {
-        "step": 0,
-        "of": 6,
-        "at": "2026-12-04T16:26Z",
-        "by": "gemini",
-        "plan": [
-          "Check Gliese 9 Dec (7 Dec 12:00Z)",
-          "Check Gliese 19 Dec (18 Dec 12:00Z)",
-          "Check Titan 21 Dec (20 Dec 12:00Z)",
-          "Check Titan 25 Dec (23 Dec 12:00Z)",
-          "Check Betelgeuse 1 Jan (30 Dec 12:00Z)",
-          "Check Uranus 6 Jan (4 Jan 12:00Z)"
-        ],
-        "note": "Verified J4756 PR #1715 baseline; earliest check is 2026-12-07T12:00Z; installing typed date wait"
-      },
       "taskKeys": [
         "OWB:028",
         "OWB:029",
         "OWB:032",
         "OWB:033"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Wait until 2026-12-07T12:00Z (48h maturity of BTuL_QBbEgY from 5 Dec 11:30Z and post-air of fpc_Z3RkN_U at 7 Dec 11:30Z) before running pre-air Rule 35 check #1 for Gliese 9 Dec lsOCcIYCud0 (J4756 PR #1715); zero writes performed",
-        "check_at": "2026-12-07T12:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4761",
@@ -471180,6 +471176,70 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5060",
+      "title": "Verify condition for J3823",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3823: FOH 6/6 rule: 008 Mincemeat held at 4/6 under 'the man who never was' (11,666 a month, competition 46): technosaze (117k) posted on topic 30 Nov, so busy is 0 until 7 Dec. Re-check after 7 Dec; no narration before 6/6.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3823 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
+      "kind": "review",
+      "recheck_of": "J3823",
+      "mini_only": true,
+      "due": "2026-12-02T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5061",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision IS now recorded (OWB commit 50d4d741da, 3 Dec 19:00Z; scores.json WW2:016 note) and it HELD 016: 2/6, competition 59 and a 100k+ channel in the lane; no rename or re-score since (scores.json, OWB/WW2 git, WW2 PRs). The top-markets concern (VN 38%, US 13%, IN 9%) is still unaddressed. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. Next: the Monday 7 Dec re-score.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-07T13:00:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
