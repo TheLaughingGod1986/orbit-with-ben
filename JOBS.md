@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5078 | mini | blocked | claudecode | – | thumb · FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look |  |
+| J5079 | mini | open (after J5072) | – | – | 001 thumbs · studio · FOH 001: arm 2-way Thumbnail Test & Compare (live D vs Chief-PASSed E '6,000 TONS') on ek9F61FVYqY |  |
 
 Recently finished:
 

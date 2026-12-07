@@ -1,5 +1,5 @@
 {
-  "next_id": 5079,
+  "next_id": 5080,
   "jobs": [
     {
       "id": "J0001",
@@ -472566,6 +472566,36 @@
         "WW2:005",
         "WW2:001"
       ]
+    },
+    {
+      "id": "J5079",
+      "title": "FOH 001: arm 2-way Thumbnail Test & Compare (live D vs Chief-PASSed E '6,000 TONS') on ek9F61FVYqY",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief (`gemini`) follow-up to exact-file PASS on J5069 / ww2 PR #355 (Ben 7 Dec request: test B-29 thumbnail style with real clicks). Runs after J5072 so Studio end-screen/card edits on ek9F61FVYqY do not collide.\n\nTarget: Field Order History film 001, Mulberry Harbours: D-Day's Floating Ports (`ek9F61FVYqY`, channel `UCu94mInMFosxu3W0H6jlI6Q`, FOH Studio CDP 9222 under `desk-lock.sh studio`, reuse existing Studio tab, never play public video).\n\nExact approved challenger file (verify SHA-256 before uploading):\n- `/Volumes/data/studio-live/ww2/02_Video-Projects/001_Mulberry-Harbours-Floating-Ports-D-Day/10_Thumbnail/ww2_001_thumb_E_6000_tons_v05.jpg`\n- Required SHA-256: `c1d412915289f74161e69f39635efcd4b4fff537515081fd520f560288f7aa0e`\n\nSteps:\n1. Reload `ek9F61FVYqY` in FOH Studio and verify channel `UCu94mInMFosxu3W0H6jlI6Q`, live title, live thumbnail, and Test & Compare state (Standing Lesson 8: preserve any Ben hand edit; if a Test & Compare is already running or Ben changed the thumbnail by hand, do not overwrite — park for Chief with both versions).\n2. Confirm no Test & Compare is currently running (J4199 stopped the launch test on 30 Nov and set single thumbnail D 'TOWED BY TUGS').\n3. Arm a 2-way Thumbnail-only Test & Compare:\n   - Arm 1 (baseline): unchanged current live thumbnail D ('TOWED BY TUGS').\n   - Arm 2 (challenger): exact verified `ww2_001_thumb_E_6000_tons_v05.jpg` ('6,000 TONS', sha256 `c1d412915289f74161e69f39635efcd4b4fff537515081fd520f560288f7aa0e`).\n   - Do NOT touch title, description, tags, end screen, cards, captions, trims or privacy.\n4. Save, hard-reload Studio (`ignoreCache: true`) and verify `Test running...` with both arms intact, plus Data API readback.\n5. Record the test in `orbit-with-ben/05_Analytics/tests/THUMB_LEDGER.json` (`scripts/thumb_ledger.py`), write a receipt in `ww2/02_Video-Projects/001_Mulberry-Harbours-Floating-Ports-D-Day/11_Upload-Package/`, update `001/status.json` with exact test-start UTC timestamp and 14-day readback date, and open clean ww2 + OWB PRs (no media in git). £0.\n",
+      "ref": "",
+      "film": "001",
+      "stage": "thumbs",
+      "after": "J5072",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T13:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T13:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload FOH Studio ek9F61FVYqY, verify no running test/hand edits, arm 2-way T&C (live D vs exact PASSed E 6,000 TONS)",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "studio",
+      "plain": "Arm a 2-way thumbnail test on FOH 001 Mulberry (live D vs approved E '6,000 TONS') after J5072"
     }
   ],
   "focus": [
