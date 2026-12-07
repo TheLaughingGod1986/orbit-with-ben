@@ -470803,18 +470803,29 @@
           "at": "2026-12-07T15:59Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T16:02Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged)",
+      "remaining_action": "Selecting source-proven replacements for S096, S097, S104",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-07T09:50Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-07T16:02Z",
+        "by": "macbook-2",
+        "plan": [
+          "Inspect v02d, S096/S097/S104 narration & verified pool",
+          "Pick & verify Rule-5 replacements + crops",
+          "Build v02e master with byte-identical AAC",
+          "Run QA/polish/hold/reuse/framemd5 gates",
+          "Copy & SHA-256 verify v02e on NAS",
+          "Open ww2 PR, clean up & post report"
+        ]
       }
     },
     {
