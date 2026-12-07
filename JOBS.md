@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5088 | mini | claimed | gemini | 2026-12-07T17:29Z | 018 upload · studio · WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) |  |
 | J5091 | mini | open | – | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
+| J5093 | any | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 
 Recently finished:
 
