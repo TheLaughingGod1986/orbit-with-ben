@@ -473283,9 +473283,14 @@
           "at": "2026-12-07T14:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T14:56Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5084; beginning lineage and delivery verification before any packaging or upload"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Inspect J5084 lineage, J5065 cancellation, and J5063 Marly v05 delivery evidence",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473309,12 +473314,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T14:55Z",
+        "of": 4,
+        "at": "2026-12-07T14:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5084 lineage and J5063 delivery",
+          "Verify approved_deliver guard and no-respawn",
+          "Confirm Chief authority and zero-side-effect state",
+          "Park J5084 for Chief and post reports"
+        ],
+        "note": "Claimed J5084; beginning lineage and delivery verification before any packaging or upload"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
