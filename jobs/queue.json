@@ -474567,21 +474567,34 @@
           "at": "2026-12-07T17:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T17:04Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5098; read upload package PACKAGE_MANIFEST.json and DESCRIPTION_v04.txt"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Verify signed-in Field Order History Studio tab and check FY9D-R2ORPo status, restrictions, HD, related video, and description",
       "due": "2026-12-07T19:02:00Z",
       "kind": "studio",
       "launch": "FY9D-R2ORPo@48",
       "plain": "Check how \"Higgins Boat: How 23,000 Plywood Hulls Made D-Day\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T17:03Z",
+        "of": 4,
+        "at": "2026-12-07T17:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio status and upload package",
+          "Read 48h Studio Analytics numbers",
+          "Record numbers and run launch_check judge",
+          "Post report and close or park J5098"
+        ],
+        "note": "Claimed J5098; read upload package PACKAGE_MANIFEST.json and DESCRIPTION_v04.txt"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5099",
