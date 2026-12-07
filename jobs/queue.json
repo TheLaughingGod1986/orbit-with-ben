@@ -1,5 +1,5 @@
 {
-  "next_id": 5066,
+  "next_id": 5067,
   "jobs": [
     {
       "id": "J0001",
@@ -471564,6 +471564,46 @@
         "at": "2026-12-07T12:04:07.194Z",
         "version": "v05",
         "handled": true
+      }
+    },
+    {
+      "id": "J5066",
+      "title": "FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 7 Dec: \"On video 1 and 2 ... we were able to read off where the user dropped off and the watch rate, and we were able to improve the click-through rate and watch rate. Are we able to do this on these two videos?\" Both now get Browse/Suggested impressions, but at the 5 Dec read each had about 5 views and Studio said the retention curve 'isn't ready yet' (05_Analytics/AUDIT_ALL_LONGS_2026-12-06.md). Average viewed: B-29 9% (2:11 of 23:49), St Nazaire 12% (1:46 of 14:47); the pilots sit at 22-28%.\nWhen a curve exists for either film (FOH Studio, read-only, studio lock, channel verified): run `python3 scripts/retention_autopsy.py inspect <id> --window 28d --channel ww2`, then cut and watch the three steepest drops (`clips`, 20 s either side, audio on) exactly as J4377/J4323 did for the pilots. Report per drop what is on screen and in the voice, the stranger cohort (Suggested/Browse) kept separate from Direct, and which fixes a live film allows: a Studio trim (only where the drop is dead air or repeated material, never cutting the narration's hook), chapters, end screen, title/thumbnail via Test & Compare. Read-only: propose, park for Chief; no live edit in this job. Already known from B-29's watch (J4229/J4884): 22 s opening bar chart, 21-23 s still holds from 1:42, a photo repeated within 60 s (0:38 -> 1:33.75); these are baked into the picture and already in Rule 1 for new films. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T12:10Z",
+      "result": "Waiting for: a retention curve in Studio for B-29 or St Nazaire",
+      "history": [
+        {
+          "at": "2026-12-07T12:10Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-07T12:10Z",
+          "by": "claude",
+          "what": "queued for Ben (7 Dec); held until a curve exists"
+        }
+      ],
+      "remaining_action": "FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
+      "due": "2026-12-11T18:00:00Z",
+      "kind": "review",
+      "hold": {
+        "type": "input",
+        "condition": "Studio shows a retention curve for RqYjADxvJy8 or aW1cF9DPcY8 (needs more views; ~5 each on 5 Dec). Checked at each FOH checkpoint (Chief) and the J4101 reads on 10 Dec.",
+        "check_at": "2026-12-10T18:00:00Z",
+        "release": "Chief"
       }
     }
   ],

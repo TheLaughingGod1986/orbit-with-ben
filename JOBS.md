@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5063 | mini | open | – | – | 008 upload · studio · Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30) |  |
 | J5064 | mini | open | – | – | studio · Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z |  |
 | J5065 | mini | open | – | – | studio · Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z |  |
+| J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
 
 Recently finished:
 
