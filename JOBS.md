@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5070 | mini | open | – | – | 002 upload · studio · FOH: add a Video card on Battle of the Atlantic (qfc6EBStOfo) pointing to Mark 14 (54sAav3iMQw) |  |
 | J5072 | mini | open | – | – | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
-| J5074 | mini | open | – | – | review · Verify condition for J4754 |  |
+| J5074 | mini | claimed | gemini | 2026-12-07T14:44Z | review · Verify condition for J4754 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 
 Recently finished:
