@@ -471945,15 +471945,20 @@
           "at": "2026-12-07T13:02Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Saved Mark 14 (54sAav3iMQw) Video card at 18:20:00 on qfc6EBStOfo at 2026-12-07T13:01:44Z and hard-reload verified all 3 cards (17:50:00 B-29, 18:20:00 Mark 14, 20:11:08 St Nazaire) at 13:01:56Z"
+        },
+        {
+          "at": "2026-12-07T13:03Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Post-save Data API read-back (13:02:25Z) and read-only End Screen check confirmed title, description SHA-256, tags, duration, thumbnail, A/B test state, end screen, and both prior cards untouched"
         }
       ],
-      "remaining_action": "Run post-save Data API read-back and End Screen untouched check",
+      "remaining_action": "Write J5070 receipt in 002/11_Upload-Package, update status/UPLOADS, open ww2 PR, and post report",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T13:02Z",
+        "at": "2026-12-07T13:03Z",
         "by": "gemini",
         "plan": [
           "Choose card timestamp from Atlantic SRT",
@@ -471962,7 +471967,7 @@
           "Reload-verify card and untouched metadata",
           "Write receipt, open ww2 PR, and report"
         ],
-        "note": "Saved Mark 14 (54sAav3iMQw) Video card at 18:20:00 on qfc6EBStOfo at 2026-12-07T13:01:44Z and hard-reload verified all 3"
+        "note": "Post-save Data API read-back (13:02:25Z) and read-only End Screen check confirmed title, description SHA-256, tags, dura"
       },
       "taskKeys": [
         "WW2:002"
