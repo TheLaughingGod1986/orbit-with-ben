@@ -331661,6 +331661,11 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5107"
+        },
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; then cut 009-S2 from pedestal_vo_v06b and put on Ben watch",
@@ -331669,12 +331674,11 @@
       "plain": "Build the second Operation Pedestal Short about lashing two destroyers alongside broken-backed SS Ohio to push her into Malta",
       "hold": {
         "type": "input",
-        "condition": "Not lifted: Chief J4096 ruling (codex, 2 Dec, ww2 PR #270; corroborated 3 Dec J4538/J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused until J4101's channel verdict (FOH Rule 1; J4101 is still blocked with check_at 7 Dec 17:30Z, and its prerequisite J3947 was cancelled 3 Dec after film 006 was held at 3/6 in J4573, so Chief must re-base J4101). Also unmet: (1) 009-S2 is a reserve second Short requiring a live Short to pass the 7-day 10+ long-view referral check (J3928/J4179/J4377 show 0 attributed long views; J3648 blocked, J4105 due 4 Dec 13:00Z); (2) parent film WW2:009 Operation Pedestal was held with no air date by Chief Claude on 3 Dec 19:55Z (J4621, ww2 PR #287: 4/6 under 'operation pedestal', Sat 12 Dec cleared; post-reset VO pedestal_vo_v06b passed in J3838).",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4666",
-        "checked_at": "2026-12-03T22:11:24+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5107"
+        "condition": "Not lifted (J5107 recheck 7 Dec 18:05Z): ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, still blocked; its next check is 10 Dec 18:00Z after 015's 48-hour read; 015 replaces held 006, J4693). No single film read resumes them. Also unmet: (1) 009-S2 is a reserve second Short needing a live Short to pass the 7-day 10+ long-view referral bar; J4105 (U-boat Short, 0 attributed long views) and J3648 (Mulberry Short, 0 SHORTS views on the long, done 7 Dec) both fail it; (2) parent WW2:009 Pedestal is still held with no air date (status.json air empty; Chief 3 Dec, J4621 / ww2 PR #287), so the Sun 13 Dec slot and Fri 11 Dec watch are void. Restart needs J4101's verdict to lift the pause plus a new 009 air date.",
+        "check_at": "2026-12-10T19:00:00Z",
+        "last_recheck": "J5107",
+        "checked_at": "2026-12-07T18:04:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
