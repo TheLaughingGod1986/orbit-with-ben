@@ -470896,20 +470896,33 @@
           "at": "2026-12-07T16:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T16:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills)",
+      "remaining_action": "Inspecting J5051 PR #365, v02e metadata, and prior QA review",
       "due": "2026-12-09T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T16:28Z",
+        "of": 5,
+        "at": "2026-12-07T16:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 365 and provenance",
+          "Verify hashes audio and frame-diff",
+          "Check S096 S097 S104 stills and crops",
+          "Check holds repeats and gates",
+          "Write review PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     },
     {
       "id": "J5053",
