@@ -470417,13 +470417,13 @@
       "stage": "",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-07T09:42Z",
-      "eta": "2026-12-07T13:42Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:41Z",
-      "result": "",
+      "result": "parked for Chief: evidence at HOS PR958 (jobs/reviews/J2537/J5050_2026-12-07/EVIDENCE.md). PR561 re-pinned at 44cbd78a (RETAINED_PR_561_TREE_44cbd78a.json, old pin kept). Fresh 7 Dec rehearsal exit 0/passed: 9,607 matches to 0, 1,800 refs unchanged, 3,571 commits mapped/0 dropped, fsck clean, main tree 2df538ea unchanged, pins 211/211 (PR551 138, PR561 69 at 44cbd78a, PR651 4). Allowlist: 37/37 open, none opened after 7 Dec (only new PR is this evidence PR958, for Chief to merge before the window). NAS: 18 Nov d88b84f2 and 30 Nov ac66d8c7 unchanged; fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342 local=NAS, verify ok. Needs Chief: accept evidence (J3532 window condition 1) and merge PR958. Scratch kept at /Volumes/MiniWork/scratch/j5050-{backup,rehearsal}-20261207; no tmux running.",
       "history": [
         {
           "at": "2026-12-07T09:41Z",
@@ -470454,6 +470454,11 @@
           "at": "2026-12-07T09:57Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Rehearsal exit 0 (9,607->0, 3,571 mapped/0 dropped, fsck ok, main tree unchanged, 211/211 pins). Allowlist 37/37. Evidence HOS PR958."
+        },
+        {
+          "at": "2026-12-07T09:57Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: evidence at HOS PR958 (jobs/reviews/J2537/J5050_2026-12-07/EVIDENCE.md). PR561 re-pinned at 44cbd78a (RETAINED_PR_561_TREE_44cbd78a.json, old pin kept). Fresh 7 Dec rehearsal exit 0/passed: 9,607 matches to 0, 1,800 refs unchanged, 3,571 commits mapped/0 dropped, fsck clean, main tree 2df538ea unchanged, pins 211/211 (PR551 138, PR561 69 at 44cbd78a, PR651 4). Allowlist: 37/37 open, none opened after 7 Dec (only new PR is this evidence PR958, for Chief to merge before the window). NAS: 18 Nov d88b84f2 and 30 Nov ac66d8c7 unchanged; fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342 local=NAS, verify ok. Needs Chief: accept evidence (J3532 window condition 1) and merge PR958. Scratch kept at /Volumes/MiniWork/scratch/j5050-{backup,rehearsal}-20261207; no tmux running."
         }
       ],
       "remaining_action": "Elected Chief to review HOS PR958 evidence",

@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
-| J5050 | mini | claimed | claudecode | 2026-12-07T13:42Z | for claudecode · studio · HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window |  |
+| J5050 | mini | blocked | claudecode | – | for claudecode · studio · HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window |  |
 | J5051 | macbook | open | – | – | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
 | J5053 | macbook | open | – | – | 018 edit · assembly · WW2 018 Stuka: v03c one-diagram fix (R081 018_diag_sedan_shock arrow across its label) |  |
