@@ -475351,9 +475351,14 @@
           "at": "2026-12-07T18:23Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected J3581, J4101, J4693, J4893, J4505, J4621, and J3729/J5111 reference in queue.json; all three conditions remain unmet."
+        },
+        {
+          "at": "2026-12-07T18:24Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified 7 Dec Monday re-score (OWB 272c9db6a1 / scores.json / scorecard.py): WW2:009 still 4/6 fail (operation pedestal 14,439/mo, comp 60, topMarkets none, air=''). Verified J4101 rescoped to 004/005/015 (J4693/J4700, blocked to 2026-12-10T18:00:00Z; 015 strict 48h J4893 blocked to 2026-12-08T06:55:00Z), J4505 blocked to 2026-12-10T20:13:00Z, and NARRATION_v06.txt still lacks '27ft'/pump room/bulkhead claims cited in J3581."
         }
       ],
-      "remaining_action": "Verify WW2 009 7 Dec re-score, J4101/J4505/J4893 holds, and SHORTS_PLAN/NARRATION_v06 alignment",
+      "remaining_action": "Record updated J3581 wait condition (recheck=J5106, check_at=2026-12-10T22:30:00Z) and finish J5106",
       "kind": "review",
       "recheck_of": "J3581",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475367,9 +475372,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-07T18:23Z",
+        "at": "2026-12-07T18:24Z",
         "by": "gemini",
         "plan": [
           "Inspect J3581 and linked WW2 jobs",
@@ -475377,7 +475382,7 @@
           "Update J3581 wait or reopen and finish J5106",
           "Post studio thread report"
         ],
-        "note": "Inspected J3581, J4101, J4693, J4893, J4505, J4621, and J3729/J5111 reference in queue.json; all three conditions remain"
+        "note": "Verified 7 Dec Monday re-score (OWB 272c9db6a1 / scores.json / scorecard.py): WW2:009 still 4/6 fail (operation pedestal"
       },
       "taskKeys": [
         "WW2:009"
