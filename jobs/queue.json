@@ -476043,20 +476043,34 @@
           "at": "2026-12-07T19:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T19:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5115 as gemini; starting independent facts-lane claims check of WW2 022 Yamato v01"
         }
       ],
-      "remaining_action": "WW2 022 Yamato: independent facts-lane claims check of script v01 (CLAIMS_CHECK_v01.md)",
+      "remaining_action": "Reading WW2 022 Yamato script v01, NARRATION_v01.txt, SOURCES.md, and status.json",
       "due": "2026-12-10T18:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T19:45Z",
+        "of": 5,
+        "at": "2026-12-07T19:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read 022 script and sources",
+          "Verify claims C01-C10",
+          "Verify claims C11-C20 and checkpoints F1-F5",
+          "Write CLAIMS_CHECK_v01.md and run checks",
+          "Open ww2 PR and park for Chief"
+        ],
+        "note": "Claimed J5115 as gemini; starting independent facts-lane claims check of WW2 022 Yamato v01"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J5116",
