@@ -467849,9 +467849,14 @@
           "at": "2026-12-07T00:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T00:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After authenticated Public confirmation on 6 Dec 18:05Z, post and pin approved Pluto long comment on jaAIgi5WuSM and register commentId",
+      "remaining_action": "Recheck that the Pluto film is public and re-record the pin-comment hold",
       "kind": "review",
       "recheck_of": "J4754",
       "due": "2026-12-06T20:00:00+00:00",
@@ -467867,11 +467872,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T00:17Z",
+        "at": "2026-12-07T00:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read original job",
+          "Recheck Pluto film is public",
+          "Re-record hold and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
