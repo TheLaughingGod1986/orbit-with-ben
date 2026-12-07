@@ -470776,13 +470776,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-07T15:59Z",
-      "eta": "2026-12-07T17:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:45Z",
-      "result": "",
+      "result": "Built v02e picture-only patch (ww2-channel PR #365, open, not merged) replacing S096 (028_nara_3a49233_3a49759), S097 (034_nara_342_fh_3a16475_58049ac), S104 (024_nara_342_fh_3a16458_53135ac); removed UPL 27964/70991 completely and fixed 43-12175 vs 43-6315 ledger misID. NAS master 07_Edit/J5051-first-cut-v02e/p51_mustang_first_cut_v02e.mp4 SHA-256 300a6ada0fa801686826158acc83ac1e521003a3359293128f20fe91f24826fc (129,900,059 B, verified); 811/33,186 frames changed strictly inside S096/S097/S104 (0 outside); AAC packet SHA 91532b2c... byte-identical; max hold 11.375 s, min gap 62.708 s, max 3 uses; picture_qa (0/129 fail) & polish_gate (0/129 fail) & pr_checks PASS; ready for queued Gemini recheck. £0.",
       "history": [
         {
           "at": "2026-12-07T09:45Z",
@@ -470843,6 +470843,11 @@
           "at": "2026-12-07T16:22Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-07T16:24Z",
+          "by": "macbook-2",
+          "what": "done: Built v02e picture-only patch (ww2-channel PR #365, open, not merged) replacing S096 (028_nara_3a49233_3a49759), S097 (034_nara_342_fh_3a16475_58049ac), S104 (024_nara_342_fh_3a16458_53135ac); removed UPL 27964/70991 completely and fixed 43-12175 vs 43-6315 ledger misID. NAS master 07_Edit/J5051-first-cut-v02e/p51_mustang_first_cut_v02e.mp4 SHA-256 300a6ada0fa801686826158acc83ac1e521003a3359293128f20fe91f24826fc (129,900,059 B, verified); 811/33,186 frames changed strictly inside S096/S097/S104 (0 outside); AAC packet SHA 91532b2c... byte-identical; max hold 11.375 s, min gap 62.708 s, max 3 uses; picture_qa (0/129 fail) & polish_gate (0/129 fail) & pr_checks PASS; ready for queued Gemini recheck. £0."
         }
       ],
       "remaining_action": "v02e master passed picture_qa & polish_gate (exit 0); copying to NAS & opening ww2 PR",
