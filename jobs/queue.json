@@ -470909,9 +470909,14 @@
           "at": "2026-12-07T10:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T10:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
+      "remaining_action": "Checking whether row 49 has an independent KEEP/RETAKE",
       "kind": "review",
       "recheck_of": "J3760",
       "mini_only": true,
@@ -470930,8 +470935,11 @@
         "of": 3,
         "at": "2026-12-07T10:25Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3760 history and J4513 state",
+          "Check HOS 013 for a row 49 KEEP/RETAKE",
+          "Record wait on J3760 and finish"
+        ]
       }
     }
   ],
