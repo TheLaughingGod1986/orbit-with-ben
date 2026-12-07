@@ -331395,6 +331395,11 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5104"
+        },
+        {
+          "at": "2026-12-07T18:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
@@ -331403,12 +331408,11 @@
       "plain": "Build the first Operation Mincemeat Short about the fake bills, theatre stubs and worn ID card planted in Major Martin's pockets",
       "hold": {
         "type": "input",
-        "condition": "Not lifted: J4096 done 2 Dec (004 48 h: 5 Search impressions, 0 views; reach did not recover) kept new Field Order History Shorts paused until the J4101 channel verdict (FOH Rule 1). Both are needed: (1) a Chief/Ben decision from J4101 that resumes Shorts; J4101 as written waits on J3947, cancelled 3 Dec with film 006 held, so the Chief must re-base it; (2) film 008 cleared to 6/6 with its v02 narration (J3823, held at 4/6 until after 7 Dec) and a confirmed air date.",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4663",
-        "checked_at": "2026-12-03T22:05:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5104"
+        "condition": "Not lifted (J5104, 7 Dec 18:05Z). Both still unmet: (1) J4101 channel verdict still blocked, no Chief/Ben decision resuming FOH Shorts; it was based on J3947, which was cancelled 3 Dec, and its next recheck is 10 Dec 18:00Z; (2) film 008 narration J3823 is still held at score 2/6 with no v02 VO and no confirmed air date; its next recheck is 12 Dec 13:05Z. Recheck after the J4101 recheck.",
+        "check_at": "2026-12-10T18:30:00Z",
+        "last_recheck": "J5104",
+        "checked_at": "2026-12-07T18:02:18+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
