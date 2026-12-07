@@ -345788,19 +345788,23 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5111"
+        },
+        {
+          "at": "2026-12-07T18:17Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 FOH Shorts resumption, WW2:017 6/6 clearance/redating (or Chief cancellation of stale 7 Dec anniversary brief), and completed J3559 narration; then cut 35-45 s salvage Short 017-S1 from 017 narration + verified archive, update SHORTS_PLAN/status.json, and stage for Ben watch",
+      "remaining_action": "Wait for J4101 FOH Shorts resumption (or Chief cancellation of passed 7 Dec anniversary brief), WW2:017 6/6 clearance/redating (next re-score Mon 14 Dec), and completed J3559 narration; then cut 35-45 s salvage Short 017-S1 from 017 narration + verified archive, update SHORTS_PLAN/status.json, and stage for Ben watch",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "hold": {
         "type": "input",
-        "condition": "Not lifted: Chief J4096 ruling (codex, 2 Dec 20:28Z, ww2 PR #270; corroborated 3 Dec J4538 OWB PR #1665 / J4539 ww2 PR #275) found film 004 reach did not recover (5-6 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept new Field Order History Shorts paused under Rule 1 until the J4101 channel verdict (still blocked, check_at 2026-12-07T17:30:00Z; flag for Chief: J4101 waits on J3947, cancelled 3 Dec when film 006 was held at 3/6 in J4573, so J4101 needs re-basing). Also unmet: (1) prerequisite narration J3559 (--after J3559) is still blocked (re-checked 3 Dec 18:30Z in J4609, next check 2026-12-04T12:00:00Z; studio-live/ww2/02_Video-Projects/017_* has only 03_Picture and no 02_Voiceover); (2) parent film WW2:017 (Pearl Harbor Salvage) was held with no air date on the 3 Dec Chief score decision (claude, commit 50d4d741da, scores.json: 3/6 fail, 'pearl harbor salvage' <750/mo, 'pearl harbor' competition 63 and top markets PK/BR/VN; 017 status.json air=null); (3) J3729's Mon 7 Dec anniversary / Tue 8 Dec long link and Sat 5 Dec watch target are stale (015 Higgins Boat holds Tue 8 Dec). Needs J4101 Shorts resumption, WW2:017 6/6 clearance/redating (or Chief cancellation), and completed J3559 narration.",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4670",
-        "checked_at": "2026-12-03T22:20:18+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J5111"
+        "condition": "Not lifted (J5111 recheck 7 Dec 18:17Z): (1) ww2 studio/RULES.md Rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305 and hold moved by J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z, J5098 saw 60 impr/4 views, strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z, followed by J4894). Both pilot 7d Short reads also showed 0/10 attributed long views (002-S1 ZCnSldSJzME J4105/J4740 closed failed; 001-S1 NoQQqrW2meM J3648/ww2 PR #351 merged b6febf7 recommends 0 new Shorts/film, non-producer Chief ruling pending in J5049). (2) Prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-14T18:00:00Z (J5103 recheck 7 Dec 18:12Z); 017 status.json vo=todo and studio-live/ww2/02_Video-Projects/017_* has only 03_Picture (no 02_Voiceover). (3) Parent film WW2:017 stays held at 3/6 fail with air=null after Monday re-score (OWB commit 272c9db6a1, 7 Dec 14:41Z; scorecard.py confirms 3/6 fail: pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%; 0 open ww2 PRs for 017). (4) J3729 brief dates are now passed/stale (Mon 7 Dec 12:30 London anniversary passed, Sat 5 Dec watch passed, Tue 8 Dec long link invalid). Next check 2026-12-14T19:00:00Z (after both J4101 10 Dec verdict and J3559 Mon 14 Dec 18:00Z re-score check).",
+        "check_at": "2026-12-14T19:00:00Z",
+        "last_recheck": "J5111",
+        "checked_at": "2026-12-07T18:17:19+00:00",
+        "checked_by": "gemini"
       }
     },
     {
