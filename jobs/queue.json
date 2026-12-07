@@ -470901,16 +470901,21 @@
           "at": "2026-12-07T16:29Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T16:30Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected J5051 PR #365, ARCHIVE_PROVENANCE.md diff, NAS_MANIFEST_v02e.json, and QA_REVIEW_J5019_v02d.md"
         }
       ],
-      "remaining_action": "Inspecting J5051 PR #365, v02e metadata, and prior QA review",
+      "remaining_action": "Verifying v02e SHA-256, audio packet SHA, full-film framemd5 diff, and extracting stills",
       "due": "2026-12-09T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-07T16:29Z",
+        "at": "2026-12-07T16:30Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 365 and provenance",
@@ -470918,7 +470923,8 @@
           "Check S096 S097 S104 stills and crops",
           "Check holds repeats and gates",
           "Write review PR and park for Chief"
-        ]
+        ],
+        "note": "Inspected J5051 PR #365, ARCHIVE_PROVENANCE.md diff, NAS_MANIFEST_v02e.json, and QA_REVIEW_J5019_v02d.md"
       },
       "taskKeys": [
         "WW2:011"
