@@ -474381,9 +474381,14 @@
           "at": "2026-12-07T16:13Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected J4654, J4959, J4960, J5090, J4679, J4659, J4639, HOS PR 947, and HOS:011 scorecard entry"
+        },
+        {
+          "at": "2026-12-07T16:14Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified all J4654 conditions unmet at 2026-12-07T16:15Z: HOS PR 947 still OPEN at 3a4d846c; J4960 blocked (011 ?/6 unscored in 272c9db6a1, next check 21:30Z via J5090); no merged kind=references approval on HOS main c0875536; START_REFERENCES_J4950_v02 4bdf2882... rows PENDING_REVIEW; J4679 open; J4659 accounting blocked to 9 Dec 08:00Z"
         }
       ],
-      "remaining_action": "Verify exact HOS 011 approval files, manifest hash, and choose next check-at UTC time for J4654",
+      "remaining_action": "Record updated wait hold on J4654 with --recheck J5097 and check-at 2026-12-07T22:00:00Z",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T08:00:00+00:00",
@@ -474397,9 +474402,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-07T16:13Z",
+        "at": "2026-12-07T16:14Z",
         "by": "gemini",
         "plan": [
           "Inspect J4654 and dependent HOS 011 jobs and PRs",
@@ -474407,7 +474412,7 @@
           "Update J4654 hold or reopen with --recheck J5097",
           "Finish J5097 and post studio report"
         ],
-        "note": "Inspected J4654, J4959, J4960, J5090, J4679, J4659, J4639, HOS PR 947, and HOS:011 scorecard entry"
+        "note": "Verified all J4654 conditions unmet at 2026-12-07T16:15Z: HOS PR 947 still OPEN at 3a4d846c; J4960 blocked (011 ?/6 unsc"
       },
       "taskKeys": [
         "HOS:011"
