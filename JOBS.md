@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5115 | mini | blocked | gemini | – | 022 sources · for gemini · facts · WW2 022 Yamato: independent facts-lane claims check of script v01 (CLAIMS_CHECK_v01.md) |  |
 | J5116 | mini | blocked | macbook-2 | – | 022 script · for claudecode · review · WW2 022 Yamato: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
+| J5117 | mini | open | – | – | 022 script · for claudecode · review · WW2 022 Yamato: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) | J5116 |
 
 Recently finished:
 

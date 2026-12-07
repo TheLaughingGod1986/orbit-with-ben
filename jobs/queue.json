@@ -1,5 +1,5 @@
 {
-  "next_id": 5117,
+  "next_id": 5118,
   "jobs": [
     {
       "id": "J0001",
@@ -476149,6 +476149,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5117",
+      "title": "WW2 022 Yamato: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Replaces cancelled J5116 (same scope, now pinned --mini-only so macbook-2 cannot re-claim via macbook_portable).\n\nAs J4647 for P-38. Writer macbook-2 (authored WW2 022 v01 in J4624 on gemini) and Gemini (ran J5115 claims check in PR #370) are excluded; Mini claudecode is the independent non-producer reviewer.\n\nRead the first 300 words, then the first ~1,200, of 02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/01_Script/NARRATION_v01.txt (already on ww2 main, SHA-256 8bd73153bccd9b33819888fae7cf91a89afa937ad7cc66d6b440661366e4abb0) BEFORE reading SCRIPT.md cues, PR #370 / CLAIMS_CHECK_v01.md, or any other review:\n- Say where a stranger would stop, what the promise is by 0:45, whether concrete moment lands by 0:30 and main story moves by 1:00, and whether there is any background detour or figure run in the first ~1,200 words (ww2 Rules 3, 4, 6).\n- Check whether every beat in SCRIPT.md has a planned Rule-5 archive source or planned code diagram (Rule 6 picture plan; note any >12 s static holds or same-ID repeats within 60 s per Rule 1).\n- Also check ww2 Rule 4: the last 10-15 s must name the paired film (air/sea war: 004 Mark 14 or 002 Atlantic) and give one reason to subscribe (and no like/subscribe ask before then).\n- Do not rewrite spoken lines or lock the script. State that timings are estimated, not heard.\n\nWrite 01_Script/STRANGER_READ_v01.md with script SHA-256 and PASS/FIX recommendation; open a ww2 PR from a clean worktree (pr_checks.py privacy scan clean); park for Chief. £0.\n",
+      "ref": "J5116",
+      "film": "022",
+      "stage": "script",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T20:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T20:07Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Run independent Rule-6 stranger read of WW2 022 Yamato script v01 on Mini claudecode and open ww2 PR with 01_Script/STRANGER_READ_v01.md",
+      "due": "2026-12-10T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checking whether the Yamato script holds a new viewer before voice recording",
+      "mini_only": true
     }
   ],
   "focus": [
