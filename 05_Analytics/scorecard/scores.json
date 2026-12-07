@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:45:32Z",
+  "updatedAt": "2026-12-07T12:00:00Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -459,7 +459,12 @@
           "lane": "red",
           "basis": "Launch-morning check: about 17 English 4-20 min videos on Earth's magnetic field in 19 hours (1 Dec 14:00 to 2 Dec 09:30; vidIQ caps at 50), mostly faceless 'What if Earth lost its magnetic field' films. Every one is from a channel under 800 subscribers with near-zero views; 0 would count under re-tune (a) (1k+ subscribers or 100+ views). Date kept by the Chief: busy-by-count is the score part the backtest doubts, this film is the Orbit data point for the 3 Dec score decision, and a week back lands on 033's 9 Dec slot."
         }
-      ]
+      ],
+      "outcome": {
+        "impressions48h": 29,
+        "ctr48h": 3.4,
+        "note": "First-day check at 48 h (J4502, 4 Dec): 29 impressions, 3.4% click rate, 3 views, 33% average viewed."
+      }
     },
     {
       "id": "OWB:028",
@@ -1154,7 +1159,12 @@
           "lane": "green",
           "basis": "Launch-morning check (09:41 sweep): vidIQ 'newton gravity', videos 4-20 min, newest 50 (back to 1 Dec 19:46, 1.59 days): 47 English, of which 3 from channels with 1,000+ subscribers (largest 4,200); no 100k+ channel. Launch kept at 18:00."
         }
-      ]
+      ],
+      "outcome": {
+        "impressions48h": 5,
+        "ctr48h": 0.0,
+        "note": "First-day check (J4896, read at 43 h on 5 Dec): 5 impressions, 0 views."
+      }
     },
     {
       "id": "OWB:J01",
