@@ -460412,6 +460412,11 @@
           "at": "2026-12-07T21:07Z",
           "by": "relay",
           "what": "condition verification queued: J5119"
+        },
+        {
+          "at": "2026-12-07T21:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T08:00:00Z"
         }
       ],
       "remaining_action": "Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
@@ -460435,12 +460440,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief FIX (PR #1764 + PR #1768) stands on 034 Short 4 v01 (Pluto 4.36s, surprise 1.70s, pause 0.46s, burned title-card defect). J4936 replacement 034 Short 5 v02 (sha 3fae63ce...cb78, PR #1765 @ b5a41f9690) still OPEN, unmerged, 0 reviews/0 comments at 2026-12-07T15:05Z; no jobs/reviews/J4944 or J4936 note exists. J4944 independent review (Gemini and Claude Code produced J4936, so neither may review; Codex out until Dec 10 07:38) is still open and unclaimed. Wait for J4944 independent review and Chief ruling. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
-        "check_at": "2026-12-07T22:07:03+00:00",
-        "last_recheck": "J5085",
-        "checked_at": "2026-12-07T15:04:18+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5119"
+        "condition": "Recheck 2026-12-07T21:12Z: J4944 independent review still open and unclaimed (only history entry codex 2026-12-06T05:02Z); PR #1765 (034 Short 5 v02, head b5a41f9690) still OPEN, unmerged, 0 reviews/0 comments; no jobs/reviews/J4944 or J4936 note. Chief FIX (PR #1764 + PR #1768) stands on Short 4 v01. J4944 pins Codex (Gemini and Claude Code produced J4936, so neither may review); Codex out until Dec 10 07:38. Wait for J4944 independent review and Chief ruling. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
+        "check_at": "2026-12-10T08:00:00Z",
+        "last_recheck": "J5119",
+        "checked_at": "2026-12-07T21:10:27+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
