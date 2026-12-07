@@ -467920,10 +467920,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 300,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-07T00:47Z",
-      "eta": "2026-12-07T05:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T00:45Z",
       "result": "",
@@ -467962,6 +467962,11 @@
           "at": "2026-12-07T01:10Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Built & rendered full v03 cut (181 cuts, 36989f, 64.38% archive, max canonical uses 6, min gap 60.28s, audio/subs MD5 byte-identical to v02); full polish_gate ran and caught 10 fixable fails; releasing cleanly before 25-min cap"
+        },
+        {
+          "at": "2026-12-07T01:10Z",
+          "by": "gemini",
+          "what": "released: Clean checkpoint before 25-min cap. Worktree: /Users/benjaminoats/_desk/scratch/j5028-ww2 (branch j5028-stuka-v03). Scratch: /Volumes/data/studio-live/scratch/J5028-v03/ (#101-#111 SHA-verified crops, 57 WCAG>=4.88:1 graphics visually verified, 181 rendered parts in render_v03/). v03 master rendered & byte-identical audio/subs verified (audio MD5 4575d385db38970a61f1636af632ba41, sub MD5 0ba2b74e5d111387d04f819c68fc0c8f, 64.38% archive, max canonical uses 6, min gap 60.28s). Remaining (~6 min): fix 10 POLISH_GATE_v03.json fails: (a) R001 zoompan jitter 1.954px -> supersample 2x/4x before zoompan; (b) 6 horizontal-seam false positives on R010/R042/R057/R076/R081/R124 -> shorten full-width [0,100] ground/water lines to [4,96] and narrow R010 bottom strip width; (c) low-detail on R071/R088 018_map_france & R180 018_endcard_a -> add graticule/labels & blueprint Stuka icon. Re-render only changed segments, re-mux identical v02 audio/subs, copy to NAS J5028-cut-v03, rerun check_cut_v03.py to 0 polish_gate fails, write CUT_v03_REPORT.md + update status.json, push branch & open ww2 PR."
         }
       ],
       "remaining_action": "Fix 10 polish_gate failures (R001 zoompan jitter, 6 full-width ground/box lines, map_france & endcard_a detail), re-render changed rows, rerun polish_gate to 0 fails, open ww2 PR",
