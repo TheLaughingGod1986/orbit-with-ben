@@ -472684,16 +472684,21 @@
           "at": "2026-12-07T13:35Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Step 1 complete: reloaded ek9F61FVYqY on FOH Studio CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q). Confirmed no test running (experimentId=1 FINISHED/STOPPED_BY_USER), live thumb D byte-identical to J4199 (maxres sha256 de8679c5...), title and description unchanged."
+        },
+        {
+          "at": "2026-12-07T13:40Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Step 2 complete: uploaded verified ww2_001_thumb_E_6000_tons_v05.jpg into Thumbnail 2 slot under Thumbnail-only mode alongside unchanged live Thumbnail 1 (D TOWED BY TUGS); visually verified both arms ready."
         }
       ],
-      "remaining_action": "Open Test & Compare UI in FOH Studio and arm 2-way test (Arm 1 live D vs Arm 2 exact E 6,000 TONS)",
+      "remaining_action": "Save Test & Compare, hard-reload verify Test running... and run Data API readback",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Arm a 2-way thumbnail test on FOH 001 Mulberry (live D vs approved E '6,000 TONS') after J5072",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-07T13:35Z",
+        "at": "2026-12-07T13:40Z",
         "by": "gemini",
         "plan": [
           "Check Studio state and live D thumb",
@@ -472702,7 +472707,7 @@
           "Record THUMB_LEDGER, receipt and status.json",
           "Open clean ww2 + OWB PRs, merge and report"
         ],
-        "note": "Step 1 complete: reloaded ek9F61FVYqY on FOH Studio CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q). Confirmed no test running (expe"
+        "note": "Step 2 complete: uploaded verified ww2_001_thumb_E_6000_tons_v05.jpg into Thumbnail 2 slot under Thumbnail-only mode alo"
       },
       "taskKeys": [
         "WW2:001"
