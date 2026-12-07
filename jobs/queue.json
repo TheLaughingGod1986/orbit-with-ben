@@ -456495,13 +456495,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-07T17:17Z",
-      "eta": "2026-12-07T19:17Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
-      "result": "",
+      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows empty, so field-order-studio-import.ts rejects the strict 2026-12-05..2026-12-06 Pacific 48h import until the 2026-12-08 06:40Z daily analytics-snapshot lands through 2026-12-06 (Studio 5-6 Dec returning viewers also shows processing lag '—' on both days).",
       "history": [
         {
           "at": "2026-12-05T17:35Z",
@@ -456552,6 +456552,16 @@
           "at": "2026-12-07T17:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Read-only CDP 9222 check (UCu94mInMFosxu3W0H6jlI6Q, tab reused): single ONE RAMP thumb intact (v=6b11d07e, no T&C); provisional 5-6 Dec PT Studio read = 52 impr (51 Search, 1 Browse, 0 Suggested; 29 on 5 Dec + 23 on 6 Dec), 0% CTR, 3 non-impr views, 0.0h, AVD/APV '—', returning 0 ('—' lag both days), new '—', retention suppressed. API detail.json still through 2026-12-05 (windows empty), so field-order-studio-import.ts cannot import until 2026-12-08 06:40Z daily snapshot lands through 2026-12-06."
+        },
+        {
+          "at": "2026-12-07T17:26Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: channels/ww2/05_Analytics/detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows empty, so field-order-studio-import.ts rejects the strict 2026-12-05..2026-12-06 Pacific 48h import until the 2026-12-08 06:40Z daily analytics-snapshot lands through 2026-12-06 (Studio 5-6 Dec returning viewers also shows processing lag '—' on both days)."
+        },
+        {
+          "at": "2026-12-07T17:26Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-08T06:55:00Z"
         }
       ],
       "remaining_action": "Wait for 8 Dec 06:40Z snapshot (detail.json through 2026-12-06), then collect and import strict 5-6 Dec PT Studio read",
@@ -456574,6 +456584,11 @@
           "Report on studio thread and close job"
         ],
         "note": "Read-only CDP 9222 check (UCu94mInMFosxu3W0H6jlI6Q, tab reused): single ONE RAMP thumb intact (v=6b11d07e, no T&C); prov"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "channels/ww2/05_Analytics/detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows empty, so field-order-studio-import.ts rejects the strict 2026-12-05..2026-12-06 Pacific 48h import until the 2026-12-08 06:40Z daily analytics-snapshot lands through 2026-12-06 (Studio 5-6 Dec returning viewers also shows processing lag '—' on both days).",
+        "check_at": "2026-12-08T06:55:00Z"
       }
     },
     {
