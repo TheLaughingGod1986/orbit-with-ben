@@ -467957,16 +467957,21 @@
           "at": "2026-12-07T01:05Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Rendered stuka_cut_captions_v03.mp4 and verified byte-identical audio MD5=4575d385db38970a61f1636af632ba41 & subtitle MD5=0ba2b74e5d111387d04f819c68fc0c8f on NAS"
+        },
+        {
+          "at": "2026-12-07T01:10Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Built & rendered full v03 cut (181 cuts, 36989f, 64.38% archive, max canonical uses 6, min gap 60.28s, audio/subs MD5 byte-identical to v02); full polish_gate ran and caught 10 fixable fails; releasing cleanly before 25-min cap"
         }
       ],
-      "remaining_action": "Running full house polish/jitter gate and technical checks on v03 master",
+      "remaining_action": "Fix 10 polish_gate failures (R001 zoompan jitter, 6 full-width ground/box lines, map_france & endcard_a detail), re-render changed rows, rerun polish_gate to 0 fails, open ww2 PR",
       "due": "2026-12-10T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-07T01:05Z",
+        "at": "2026-12-07T01:10Z",
         "by": "gemini",
         "plan": [
           "Audit v02 timeline and NAS assets",
@@ -467976,7 +467981,7 @@
           "Run full polish and QA gates",
           "Open ww2 PR and report"
         ],
-        "note": "Rendered stuka_cut_captions_v03.mp4 and verified byte-identical audio MD5=4575d385db38970a61f1636af632ba41 & subtitle MD"
+        "note": "Built & rendered full v03 cut (181 cuts, 36989f, 64.38% archive, max canonical uses 6, min gap 60.28s, audio/subs MD5 by"
       },
       "taskKeys": [
         "WW2:018"
