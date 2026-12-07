@@ -450877,6 +450877,11 @@
           "at": "2026-12-07T08:34Z",
           "by": "relay",
           "what": "condition verification queued: J5042"
+        },
+        {
+          "at": "2026-12-07T08:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T14:40:00Z"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -450900,12 +450905,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Independent listening is done (J4841, ww2 PR 325, merged 14:43Z 5 Dec): Joins 2-4 and the v04 sentence seams are CLEAN, but the narrator still says 'overlap', not the locked 'overlapped' (831.08-831.66 s, /t/ absent). The one authorised take is spent. Still waiting on a Chief ruling: scope and authorise one further sentence pickup (or another fix) for liberty_vo_v04, or rule otherwise. Checked 16:40Z 6 Dec: no new queue job for WW2:012, last ww2 commit touching 012 is 4e31ae4 (5 Dec 14:43Z), no comments/reviews on PR 323/325, open ww2 PRs are only 345 (Stuka) and 346 (Mustang), nothing new on the thread, no Codex jobs.py reopen of J4834, status.json unchanged. No VO PASS or waiver exists. Liberty airs Sat 26 Dec.",
-        "check_at": "2026-12-07T09:34:28+00:00",
-        "last_recheck": "J5005",
-        "checked_at": "2026-12-06T16:33:43+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5042"
+        "condition": "Chief ruling still needed: liberty_vo_v04 narrator says 'overlap' not the locked 'overlapped' (831.08-831.66 s, /t/ absent; J4841, ww2 PR 325). One authorised take is spent; Chief must authorise and scope one further sentence pickup (or another fix) or rule otherwise. Checked 08:40Z 7 Dec: no new WW2:012 queue job, no ww2 commit/PR touching 012 since 4e31ae4 (5 Dec 14:43Z; latest PRs 347-350 are Stuka/Mustang), nothing on the thread, no Codex reopen of J4834 in 6-7 Dec rollouts. No VO PASS or waiver. Liberty airs Sat 26 Dec.",
+        "check_at": "2026-12-07T14:40:00Z",
+        "last_recheck": "J5042",
+        "checked_at": "2026-12-07T08:35:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
