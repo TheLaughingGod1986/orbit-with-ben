@@ -1,5 +1,5 @@
 {
-  "next_id": 5041,
+  "next_id": 5042,
   "jobs": [
     {
       "id": "J0001",
@@ -326878,6 +326878,11 @@
           "at": "2026-11-30T13:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-07T08:00:00Z"
+        },
+        {
+          "at": "2026-12-07T08:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5041"
         }
       ],
       "remaining_action": "Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
@@ -326888,7 +326893,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J4212 Chief review 30 Nov: 1 Dec 08:00-10:00 window CANCELLED. J4215 resolves ordinary HOS PRs, then J4212 corrects PR561 preservation inventories/verifier, amends PR844, refreshes verified NAS backup/rehearsal and exact every-branch/tag lease/disposition plan plus writer drain/fresh-copy checks. Elected Chief must accept final evidence. Approval cb8d6a5fed remains SATISFIED. Candidate Tue 8 Dec 08:00-10:00 London/UTC only; on 7 Dec 08:00 verify readiness and J3012 done or not due within 24h, then post new day-before notice if quiet. Otherwise choose later weekday and new prior-day notice. At execution no HOS job/picture run active, drain writers, compare fresh refs and re-backup/rehearse drift. PR180 stays open, no mirror push, preserve both old bundles, no clock release. J2537 remains after J3532; Orbit cleanup separate after studio move.",
-        "check_at": "2026-12-07T08:00:00Z"
+        "check_at": "2026-12-07T09:01:12+00:00",
+        "recheck_task": "J5041"
       }
     },
     {
@@ -469575,6 +469581,38 @@
         ],
         "note": "Published /tracker via board_publish.py (commit 7a59cf0e5b)"
       }
+    },
+    {
+      "id": "J5041",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: J4212 Chief review 30 Nov: 1 Dec 08:00-10:00 window CANCELLED. J4215 resolves ordinary HOS PRs, then J4212 corrects PR561 preservation inventories/verifier, amends PR844, refreshes verified NAS backup/rehearsal and exact every-branch/tag lease/disposition plan plus writer drain/fresh-copy checks. Elected Chief must accept final evidence. Approval cb8d6a5fed remains SATISFIED. Candidate Tue 8 Dec 08:00-10:00 London/UTC only; on 7 Dec 08:00 verify readiness and J3012 done or not due within 24h, then post new day-before notice if quiet. Otherwise choose later weekday and new prior-day notice. At execution no HOS job/picture run active, drain writers, compare fresh refs and re-backup/rehearse drift. PR180 stays open, no mirror push, preserve both old bundles, no clock release. J2537 remains after J3532; Orbit cleanup separate after studio move.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T08:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T08:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
