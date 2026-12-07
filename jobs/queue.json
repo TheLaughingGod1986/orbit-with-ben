@@ -471586,15 +471586,20 @@
           "at": "2026-12-07T14:01Z",
           "by": "gemini",
           "what": "step 1 of 7 done: Verified NAS v05 master sha256 0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5 (11022564 bytes) and en-GB srt sha256 a9f19217... match HOS PR #950 exact manifest"
+        },
+        {
+          "at": "2026-12-07T14:02Z",
+          "by": "gemini",
+          "what": "step 2 of 7 done: Fresh API + Studio CDP 9460 read confirmed Q06JznmpgyE is Private + scheduled 2026-12-12T11:30:00Z on UCXp7HkBIl1LgaznXuZHJyRg (Not MFK, Altered=YES, 0 playlists); gate_shorts_open PASS on v05 (16.13s, 0/33 padded)"
         }
       ],
-      "remaining_action": "Running fresh Studio CDP 9460 read of Q06JznmpgyE",
+      "remaining_action": "Preparing v05 upload package in clean worktree and running lint + dry-run",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 7,
-        "at": "2026-12-07T14:01Z",
+        "at": "2026-12-07T14:02Z",
         "by": "gemini",
         "plan": [
           "Inspect original and verify v05 master",
@@ -471605,7 +471610,7 @@
           "Update HOS/OWB records, Buffer, gate, run checks",
           "Commit/PR, merge as acting Chief, post reports"
         ],
-        "note": "Verified NAS v05 master sha256 0e198306524402d67d717933b6b3f1d8a32230167af829e694334ec8a30c8cd5 (11022564 bytes) and en-"
+        "note": "Fresh API + Studio CDP 9460 read confirmed Q06JznmpgyE is Private + scheduled 2026-12-12T11:30:00Z on UCXp7HkBIl1LgaznXu"
       },
       "taskKeys": [
         "HOS:008"
