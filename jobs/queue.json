@@ -475653,9 +475653,14 @@
           "at": "2026-12-07T18:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception)",
+      "remaining_action": "Open FOH Studio, read the B-29 thumbnail test state",
       "due": "2026-12-08T12:00:00Z",
       "kind": "studio",
       "rerouted_from": {
@@ -475668,12 +475673,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-07T18:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read test state in Studio",
+          "Stop test choosing Design A",
+          "Reload and read back",
+          "Receipt in ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J5114",
