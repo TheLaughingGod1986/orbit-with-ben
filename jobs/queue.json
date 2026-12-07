@@ -464148,10 +464148,10 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-07T02:46Z",
-      "eta": "2026-12-07T04:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
       "result": "",
@@ -464455,6 +464455,11 @@
           "at": "2026-12-07T02:46Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 02:47Z: tmux J4983-sweep alive (run_sweep.py pid 37609); [1/37]-[3/37] DONE with SHA match (desk-J4806-wt 11026 files, 401 MB); [4/37] desk-J4951-wt 52M of 425M on NAS. No .done yet."
+        },
+        {
+          "at": "2026-12-07T02:47Z",
+          "by": "claudecode",
+          "what": "released: Sweep running in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, state ~/_desk/J4983/sweep_state.json; ~/_desk/logs/J4983-sweep.done missing = still running, do not start a second copy). 02:47Z: tmux J4983-sweep alive (run_sweep.py pid 37609); [1/37]-[3/37] DONE with SHA match (desk-J4806-wt 11026 files, 401 MB); [4/37] desk-J4951-wt 52M of 425M on NAS. No .done yet. Next run: check .done, then read-only stdin inventory rerun and close-out."
         }
       ],
       "remaining_action": "Sweep running in tmux J4983-sweep; then verify, inventory rerun, close-out",
