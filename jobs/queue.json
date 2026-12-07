@@ -464209,14 +464209,19 @@
           "at": "2026-12-07T01:25Z",
           "by": "gemini",
           "what": "step 2 of 6 done: 01:25Z check: Phases A-E finished cleanly in 12s (3 NAS unregisters, 9 refreshes + J4517 rescue-push, hos008-j2241 4 scripts, 5 file_only roots, 16 loose scripts); dir [1/37] desk-J4773-wt actively rsyncing over NFS in detached tmux J4983-sweep"
+        },
+        {
+          "at": "2026-12-07T01:26Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Phases A-E verified complete (34/71 roots); Phase F/G [1/37] desk-J4773-wt actively rsyncing in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, state ~/_desk/J4983/sweep_state.json, done ~/_desk/logs/J4983-sweep.done)"
         }
       ],
-      "remaining_action": "Monitoring detached tmux J4983-sweep (Phase A-E done; Phase F/G dir [1/37] desk-J4773-wt rsyncing to NAS)",
+      "remaining_action": "Detached tmux J4983-sweep running Phase F/G (37 dir moves, 01:00-06:00 UTC); Phases A-E (34/71 roots) done — releasing claim while tmux completes",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T01:25Z",
+        "at": "2026-12-07T01:26Z",
         "by": "gemini",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464226,7 +464231,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "01:25Z check: Phases A-E finished cleanly in 12s (3 NAS unregisters, 9 refreshes + J4517 rescue-push, hos008-j2241 4 scr"
+        "note": "Phases A-E verified complete (34/71 roots); Phase F/G [1/37] desk-J4773-wt actively rsyncing in tmux J4983-sweep (log ~/"
       },
       "taskKeys": [
         "HOS:008"
