@@ -475732,9 +475732,14 @@
           "at": "2026-12-07T18:16Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified WW2:017 7 Dec Monday re-score (OWB commit 272c9db6a1 / scorecard.py): still 3/6 fail ('pearl harbor' 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%); status.json air=null; J3559 VO still blocked to 2026-12-14T18:00:00Z (J5103); NAS 017 folder has only 03_Picture (no 02_Voiceover); 0 open ww2 PRs for 017; Mon 7 Dec 12:30 London anniversary slot passed."
+        },
+        {
+          "at": "2026-12-07T18:17Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Updated J3729 hold (type=input, recheck=J5111, check_at=2026-12-14T19:00:00Z) with verified 7 Dec evidence."
         }
       ],
-      "remaining_action": "Update J3729 hold via jobs.py wait --recheck J5111, finish J5111, and post thread report",
+      "remaining_action": "Mark J5111 done and post summary report to studio thread",
       "kind": "review",
       "recheck_of": "J3729",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475748,16 +475753,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-07T18:16Z",
+        "at": "2026-12-07T18:17Z",
         "by": "gemini",
         "plan": [
           "Verify J4101 Shorts pause and pilot reads",
           "Verify J3559 VO and WW2:017 score/air state",
           "Update J3729 hold and report on thread"
         ],
-        "note": "Verified WW2:017 7 Dec Monday re-score (OWB commit 272c9db6a1 / scorecard.py): still 3/6 fail ('pearl harbor' 1,248,578/"
+        "note": "Updated J3729 hold (type=input, recheck=J5111, check_at=2026-12-14T19:00:00Z) with verified 7 Dec evidence."
       },
       "taskKeys": [
         "WW2:017"
