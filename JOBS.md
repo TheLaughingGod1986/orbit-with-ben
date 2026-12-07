@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5019 | mini | open | – | – | 011 picture · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5029 | mini | open (after J5028) | – | – | 018 edit · for codex · qa · WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini) |  |
-| J5036 | any | claimed | gemini | 2026-12-07T04:23Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J5036 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief PASS (gemini acting Chief): reviewed and squash-merged PR #1786 (8b22c74db9) into main; verified 10/10 titles, description SHA-256s, Related targets, end-screen elements and 48 source URL codes (41x200, 7x403) match J5022, raw ~/_desk/J5036 dumps present with studio.done=0, and safety tests pass (13 OK). 0 new fixes; existing open fixes remain owned by J5023 (Pluto series line, public hold for oASsmqZfWU4) and J4746 (5qw8oW5Pwpc Related, Ben reauth hold).)
 - J5035 done: Verify condition for J4903 (Verified 2026-12-07T03:10Z: condition for J4903 still unmet. PR #1773 (head f6e2f3dcf8) and #1772 (head e0bd32006d) both OPEN, unmerged, 0 reviews/comments; jobs/reviews/J4903/ and 10_Shorts/hubble_saa/SOURCES.md not on main. J4903 kept blocked; wait --recheck J5035 recorded, next check 2026-12-07T09:10Z (after Claude returns 07:50Z). Needs elected Chief to merge #1773/#1772 and close J4903 as superseded.)
 - J5034 done: Verify condition for J4931 (Condition unmet: J4944 (independent review of J4936 replacement, 034 Short 5 v02 sha 3fae63ce...cb78) still open/unclaimed; PR #1765 open with 0 reviews; no exhausted-source inventory. J4931 kept blocked, wait recorded (type input, recheck J5034, next check 2026-12-07T09:00Z). No upload, spend or schedule change.)
 - J5033 done: Verify condition for J4294 (Verified 2026-12-07T03:02:46Z (~/_desk/J5033/readback.json): jaAIgi5WuSM public (oEmbed 200), fpc_Z3RkN_U private publishAt 2026-12-07T11:30:00Z, all gates valid. Reopened J4294 as acting Chief (gemini) and updated J4294 due to 2026-12-07T11:30:00Z (preserve 7 Dec 11:30Z publishAt). Zero YouTube writes, £0 spend.)
@@ -131,4 +131,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J5025 done: Verify condition for J4876 (done)
