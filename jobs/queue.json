@@ -473813,13 +473813,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T15:37Z",
-      "eta": "2026-12-07T17:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T15:30Z",
-      "result": "",
+      "result": "J4960 condition NOT met at 7 Dec 15:50Z: HOS 011 re-scored in Chief sweep 7 Dec 14:41 (272c9db6a1, under 750 / comp 42) but the record drops belowFloor and busy, so scorecard.py shows ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c. J4960 kept blocked (wait input, recheck J5090, next check 21:30Z). No spend, no generation, no YouTube change.",
       "history": [
         {
           "at": "2026-12-07T15:30Z",
@@ -473845,6 +473845,11 @@
           "at": "2026-12-07T15:39Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: 011 re-scored 7 Dec 14:41 (OWB 272c9db6a1) but record lacks belowFloor and busy: scorecard.py prints ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c"
+        },
+        {
+          "at": "2026-12-07T15:39Z",
+          "by": "claudecode",
+          "what": "done: J4960 condition NOT met at 7 Dec 15:50Z: HOS 011 re-scored in Chief sweep 7 Dec 14:41 (272c9db6a1, under 750 / comp 42) but the record drops belowFloor and busy, so scorecard.py shows ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c. J4960 kept blocked (wait input, recheck J5090, next check 21:30Z). No spend, no generation, no YouTube change."
         }
       ],
       "remaining_action": "Record J4960 hold with recheck",
