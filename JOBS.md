@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5103 | mini | open | – | – | review · Verify condition for J3559 |  |
 | J5105 | mini | claimed | macbook-2 | 2026-12-07T20:02Z | review · Verify condition for J3580 |  |
 | J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
-| J5107 | mini | claimed | claudecode | 2026-12-07T20:03Z | review · Verify condition for J3582 |  |
 | J5108 | mini | claimed | gemini | 2026-12-07T20:04Z | review · Verify condition for J3583 |  |
 | J5109 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
@@ -116,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5107 done: Verify condition for J3582 (Condition not met; J3582 kept blocked, next check 2026-12-10T19:00Z. New Shorts are still paused under ww2 RULES rule 1 until J4101's 004/005/015 verdict (J4101 still blocked, next check 10 Dec 18:00Z). The referral bar still fails: J4105 and J3648 found 0 attributed long views. WW2:009 is still held with no air date (J4621).)
 - J5104 done: Verify condition for J3579 (done)
 - J5102 done: Verify condition for J5049 (Condition still unmet: PR #351 merged by sweep (b6febf7, checks green) but no non-producer review or Pilot 1 Short 001-S1 ruling on record; no non-producer Chief up. J5049 held, next check 2026-12-07T21:55Z (after Claude returns 21:50Z).)
 - J5101 done: First-day check at 6 h: "Was Pluto a Frozen Fossil Where Nothing Changes?" (fpc_Z3RkN_U) ("Was Pluto a Frozen Fossil Where Nothing Changes?" (fpc_Z3RkN_U) · Orbit With Ben · Short · went live Mon 7 Dec 11:30 London
@@ -148,4 +148,3 @@ Done (2026-12-07T17:15Z, gemini): J5098 read-only Studio 48h check, 7 Dec 17:12-
 - J5096 done: Verify condition for J4517 (UNMET (2026-12-07T16:20Z): J4517 kept blocked via wait --type input --recheck J5096, next check 2026-12-07T21:30Z. (1) 5 Dec Quality cutoff passed, cutoff() refuses, no Chief post-cutoff model ruling; (2) runner_pass(J4546) FAILS on HOS origin/main c0875536 (unreviewed _mint_flow_v01_pass1.py); (3) HOS:013 ?/6 unscored after the 7 Dec re-score, no Chief score decision; (4) Flow signed in per J5089, plan/settings/price not read. 0 credits, nothing generated. Reports: OWB #7488263936, HOS desk #7488267679.)
 - J5095 done: OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK) (done)
 - J5094 cancelled: Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK) (parked for Chief: duplicate. WW2 018 v03c (sha adb25194...) is already uploaded as YR4Hbvg5-iw by J5086 (gemini, 15:22Z today, PR #362/#363): Private, publishAt 2026-12-12T17:00Z, thumb C, captions, AI-use Yes, playlist; J5088 finished end screen (Subscribe + Best for viewer + B-29 RqYjADxvJy8) + Next card 19:52, Studio reload readback PR #364; J5091-J5093 follow-ups queued for 12 Dec. Not uploaded again (it would be a second copy). Chief to decide: keep Stuka on Sat 12 Dec, OR move YR4Hbvg5-iw to 2026-12-15T17:00Z so Sat 12 stays Mustang's (J4938) as this brief intends; if moved, J5091/J5092/J5093 dates and UPLOADS/status air date move with it. Nothing changed on YouTube. GBP 0.)
-- J5090 done: Verify condition for J4960 (J4960 condition NOT met at 7 Dec 15:50Z: HOS 011 re-scored in Chief sweep 7 Dec 14:41 (272c9db6a1, under 750 / comp 42) but the record drops belowFloor and busy, so scorecard.py shows ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c. J4960 kept blocked (wait input, recheck J5090, next check 21:30Z). No spend, no generation, no YouTube change.)
