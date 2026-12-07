@@ -464560,15 +464560,20 @@
           "at": "2026-12-07T03:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T03:10Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: 03:12Z: tmux J4983-sweep alive (pid 37609); [1/37]-[4/37] (all four ~/_desk worktrees, ~1.6 GB) DONE with full SHA-256 match and unregistered; [5/37] slot2/history-of-science passed precheck (HEAD=c8787ce6 clean, 0 live hits) and copying (289/696 MB on NAS); hos008-j2241 and J4994 file-only guards verified intact"
         }
       ],
-      "remaining_action": "Sweep running in tmux J4983-sweep; then verify, inventory rerun, close-out",
+      "remaining_action": "Detached tmux J4983-sweep moving remaining 33 dirs until 06:00Z; next timed check 04:15Z, then post-06:00Z verify + stdin inventory",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T03:02Z",
-        "by": "claudecode",
+        "at": "2026-12-07T03:10Z",
+        "by": "gemini",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
           "Prepare verified sweep script and launch detached night-window tmux",
@@ -464577,7 +464582,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "03:01Z: tmux J4983-sweep alive; [1/37]-[3/37] DONE with SHA match; [4/37] desk-J4951-wt 416 of ~426 MB on NAS (copy near"
+        "note": "03:12Z: tmux J4983-sweep alive (pid 37609); [1/37]-[4/37] (all four ~/_desk worktrees, ~1.6 GB) DONE with full SHA-256 m"
       },
       "taskKeys": [
         "HOS:008"
