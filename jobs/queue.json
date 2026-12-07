@@ -472526,13 +472526,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T13:18Z",
-      "eta": "2026-12-07T13:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T12:59Z",
-      "result": "",
+      "result": "Chief (gemini) exact-file visual review complete across all 3 PRs (#357/#358/#355; all 6 SHA-256 hashes verified byte-identical to NAS 10_Thumbnail/). Rulings recorded: (1) J5067 / 004 '12 HITS' PASS -> stripped temporary J5078 media (01c1532), CI green, squash-merged PR #357 (a24b9a55), queued J5080 (--after J5075); (2) J5069 / 001 '6,000 TONS' PASS -> stripped temporary J5078 media (fff58d6), CI green, squash-merged PR #355 (86292890), queued J5079 (--after J5072); (3) J5068 / 005 '4 TONS' FIX -> PR #358 left unmerged with review #7483144818, J5068 reopened for clean single-subject v02 rebuild and media removal. Nothing changed on YouTube. £0.",
       "history": [
         {
           "at": "2026-12-07T12:59Z",
@@ -472573,6 +472573,11 @@
           "at": "2026-12-07T13:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T13:18Z",
+          "by": "gemini",
+          "what": "done: Chief (gemini) exact-file visual review complete across all 3 PRs (#357/#358/#355; all 6 SHA-256 hashes verified byte-identical to NAS 10_Thumbnail/). Rulings recorded: (1) J5067 / 004 '12 HITS' PASS -> stripped temporary J5078 media (01c1532), CI green, squash-merged PR #357 (a24b9a55), queued J5080 (--after J5075); (2) J5069 / 001 '6,000 TONS' PASS -> stripped temporary J5078 media (fff58d6), CI green, squash-merged PR #355 (86292890), queued J5079 (--after J5072); (3) J5068 / 005 '4 TONS' FIX -> PR #358 left unmerged with review #7483144818, J5068 reopened for clean single-subject v02 rebuild and media removal. Nothing changed on YouTube. £0."
         }
       ],
       "remaining_action": "Chief's exact-file look on ww2 PRs #357/#358/#355",
