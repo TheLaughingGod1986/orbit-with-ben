@@ -469776,9 +469776,14 @@
           "at": "2026-12-07T09:02Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-07T09:03Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Fresh read-only YTA 09:05Z (populated through 2026-12-04): iyvWYFP_ETA 23 Nov still 5v/1 eng/9m/583s/2242.75%, no rows after 23 Nov; gaps persist (23 Nov 16 vs 13; 29 Nov-5 Dec 194 chan/192 daily/188 per-video; 8 Nov-5 Dec 1,509/1,494/1,488)"
         }
       ],
-      "remaining_action": "Re-read YTA for the iyvWYFP_ETA 23 Nov anomaly and channel vs per-video gaps",
+      "remaining_action": "Record the unmet condition on J4089 and finish J5043",
       "kind": "review",
       "recheck_of": "J4089",
       "due": "2026-12-01T09:00:00+00:00",
@@ -469792,19 +469797,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-07T09:02Z",
+        "at": "2026-12-07T09:03Z",
         "by": "claudecode",
         "plan": [
           "Read J4089 history and evidence",
           "Fresh read-only YTA recheck",
           "Record wait or reopen on J4089",
           "Finish and report"
-        ]
+        ],
+        "note": "Fresh read-only YTA 09:05Z (populated through 2026-12-04): iyvWYFP_ETA 23 Nov still 5v/1 eng/9m/583s/2242.75%, no rows a"
       },
       "taskKeys": [
-        "OWB:031"
+        "OWB:025"
       ]
     },
     {
