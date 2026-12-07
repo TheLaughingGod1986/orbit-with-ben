@@ -1,5 +1,5 @@
 {
-  "next_id": 5051,
+  "next_id": 5055,
   "jobs": [
     {
       "id": "J0001",
@@ -460588,7 +460588,7 @@
       "title": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.",
+      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.\n\nChief (claude, 7 Dec): J5019 passed 39/40 v02d shots; three user-upload stills fail Rule 5, so upload v02e (J5051) at its new sha instead. Ben's OK still carries over (picture-only, audio identical). Same fallback: not passed by Thu 10 Dec 12:00Z -> next free Tue/Sat.",
       "ref": "",
       "film": "011",
       "stage": "upload",
@@ -460616,6 +460616,11 @@
           "at": "2026-12-06T14:45Z",
           "by": "claude",
           "what": "now uploads v02d from J5003"
+        },
+        {
+          "at": "2026-12-07T09:45Z",
+          "by": "claude",
+          "what": "now uploads v02e from J5051"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -460623,7 +460628,7 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "Mustang v02d built (J5003), independent recheck of the changed shots KEEP, and Chief PASS recorded",
+        "condition": "Mustang v02e patch (J5051) built, its independent recheck (J5052) KEEP, and Chief PASS recorded",
         "check_at": "2026-12-10T12:00:00Z",
         "release": "manual"
       },
@@ -470421,6 +470426,124 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5051",
+      "title": "WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged)",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Chief (claude, 7 Dec 10:05Z) on J5019's FIX (ww2 PR #349 merged: 07_Edit/QA_REVIEW_J5019_v02d.md + QA_ROWS_J5019_v02d.csv). Ruling: patch all three, not S104 alone. 068_usaaf_nara_27964 (S096, S104) and 069_usaaf_nara_70991 (S097) are IWM American Air Museum user uploads (UPL 27964 / UPL 70991) under a non-commercial licence with no NARA or USAF serial: they fail Rule 5 like the rejected 064_usaaf_a4436035, wherever they appear. Build v02e from v02d with PICTURE-ONLY swaps: S104 -> 024_nara_342_fh_3a16458_53135ac (the reviewer's drop-in) or another source-proven NARA/USAF/IWM-official image of the right aircraft or person; S096 and S097 likewise. Fix the ledger's 43-12175 vs 43-6315 misidentification; no 16:9 crop that slices a face. Keep audio byte-identical (AAC packet sha 91532b2c...), holds 12 s or less, no repeat within 60 s by asset ID, max 3 uses. Rebuild, hash, rerun picture/polish/hold/reuse checks, ww2 PR, stop: the recheck is queued. Ben's OK carries over (picture-only). Built by a MacBook, so Gemini rechecks. £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged)",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J5052",
+      "title": "WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Recheck J5051's v02e: the swapped shots S096, S097, S104 (Rule 5 provenance with NAID/serial, right subject against NARRATION_v02, crop), plus frame-diff confined to those windows, audio sha unchanged, holds, repeat gaps, max uses. Stills and measurements only (J4598). If a MacBook built it, Gemini may pass it; never the producer. REVIEW in 07_Edit, ww2 PR, park for Chief. £0.",
+      "ref": "",
+      "film": "011",
+      "stage": "edit",
+      "after": "J5051",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills)",
+      "due": "2026-12-09T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J5053",
+      "title": "WW2 018 Stuka: v03c one-diagram fix (R081 018_diag_sedan_shock arrow across its label)",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Chief (claude, 7 Dec 10:05Z) on J5029's FIX (ww2 PR #350 merged: 07_Edit/J5029/REVIEW.md). Not waived: Rule 1 bans colliding labels. In draw_explainers_v03.py (~line 975), route the dive arrow clear of 'French ridge / gun lines disrupted' or give it a colour distinct from the label; redraw R081 only, rebuild v03c, hash, confirm frames change only inside R081 (646.40-654.68 s), audio and subtitles byte-identical, rerun the polish gate. ww2 PR, stop: the recheck is queued. Built by a MacBook, so Gemini rechecks. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: v03c one-diagram fix (R081 018_diag_sedan_shock arrow across its label)",
+      "due": "2026-12-08T18:00:00Z",
+      "kind": "assembly"
+    },
+    {
+      "id": "J5054",
+      "title": "WW2 018 Stuka: independent recheck of the v03c R081 fix",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Recheck J5053: R081 label and arrow clear at full size and 400 px phone width, frame-diff confined to 646.40-654.68 s, audio/subtitle sha unchanged, polish gate present. Never the producer. REVIEW in 07_Edit, ww2 PR, park for Chief; on KEEP the Chief queues Ben's watch. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "J5053",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: independent recheck of the v03c R081 fix",
+      "due": "2026-12-09T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa"
     }
   ],
   "focus": [
