@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5064 | mini | open | – | – | studio · Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z |  |
 | J5065 | mini | open | – | – | studio · Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z |  |
 | J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
-| J5068 | mini | blocked | claudecode | – | 005 thumbs · thumb · FOH 005: B-29-style challenger thumbnail (one big subject + a hard number) for a Test & Compare |  |
+| J5068 | mini | open | – | – | 005 thumbs · thumb · FOH 005: B-29-style challenger thumbnail (one big subject + a hard number) for a Test & Compare |  |
 | J5072 | mini | claimed | claudecode | 2026-12-07T14:38Z | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
