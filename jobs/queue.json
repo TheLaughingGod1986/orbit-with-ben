@@ -475401,9 +475401,14 @@
           "at": "2026-12-07T18:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:06Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified all three conditions remain unmet: (1) FOH Shorts paused under Rule 1 pending J4101 (blocked to 10 Dec 18:00Z; 015 48h read J4893 blocked to 8 Dec 06:55Z); (2) WW2:010 held with no air date (<=4/6, 3 Dec score decision); (3) no 010 archive picture harvest on studio-live (only 02_Voiceover present)"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, WW2:010 6/6 clearance/redating, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman DD excerpt, assembl",
+      "remaining_action": "Record unmet waiting condition on J3583 with --recheck J5108",
       "kind": "review",
       "recheck_of": "J3583",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475417,13 +475422,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-07T18:04Z",
+        "at": "2026-12-07T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3583, J4101 and WW2:010 evidence",
+          "Record J3583 wait or reopen",
+          "Finish J5108 and post report"
+        ],
+        "note": "Verified all three conditions remain unmet: (1) FOH Shorts paused under Rule 1 pending J4101 (blocked to 10 Dec 18:00Z; "
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J5109",
