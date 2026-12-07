@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
 | J5051 | macbook | open | – | – | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
-| J5054 | mini | open (after J5053) | – | – | 018 edit · for gemini · qa · WW2 018 Stuka: independent recheck of the v03c R081 fix |  |
+| J5054 | mini | claimed | gemini | 2026-12-07T11:12Z | 018 edit · for gemini · qa · WW2 018 Stuka: independent recheck of the v03c R081 fix |  |
 
 Recently finished:
 
