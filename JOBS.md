@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5115 | mini | blocked | gemini | – | 022 sources · for gemini · facts · WW2 022 Yamato: independent facts-lane claims check of script v01 (CLAIMS_CHECK_v01.md) |  |
 | J5118 | mini | open (after J5115) | – | – | 022 script · script · WW2 022 Yamato: script v02 fixing Rule-6 stranger read (J5117) and claims check (J5115) | J5117 |
 | J5124 | mini | open | – | – | review · Verify condition for J5049 |  |
-| J5125 | mini | claimed | gemini | 2026-12-07T23:57Z | review · Verify condition for J5115 |  |
+| J5125 | mini | open | – | – | review · Verify condition for J5115 |  |
 
 Recently finished:
 
