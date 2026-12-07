@@ -468006,26 +468006,30 @@
           "at": "2026-12-07T01:12Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T01:18Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Fix 10 polish_gate failures (R001 zoompan jitter, 6 full-width ground/box lines, map_france & endcard_a detail), re-render changed rows, rerun polish_gate to 0 fails, open ww2 PR",
+      "remaining_action": "Auditing v02 timeline, scripts, and polish_gate",
       "due": "2026-12-10T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "progress": {
-        "step": 4,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-07T01:10Z",
-        "by": "gemini",
+        "at": "2026-12-07T01:18Z",
+        "by": "macbook-2",
         "plan": [
-          "Audit v02 timeline and NAS assets",
-          "Redraw fixed and new graphics",
-          "Update v03 timeline and reuse cap",
-          "Render v03 picture with identical audio",
-          "Run full polish and QA gates",
-          "Open ww2 PR and report"
-        ],
-        "note": "Built & rendered full v03 cut (181 cuts, 36989f, 64.38% archive, max canonical uses 6, min gap 60.28s, audio/subs MD5 by"
+          "Audit v02 timeline and J5020 fixes",
+          "Write draw_explainers_v03.py and render graphics",
+          "Build v03 timeline (FIX-4 + reuse cap 6)",
+          "Render v03 video with identical v02 audio/subs",
+          "Run polish_gate and full QA checks to 0 fails",
+          "Copy to NAS, open ww2 PR and report"
+        ]
       },
       "taskKeys": [
         "WW2:018"
