@@ -1,5 +1,5 @@
 {
-  "next_id": 5047,
+  "next_id": 5048,
   "jobs": [
     {
       "id": "J0001",
@@ -459714,6 +459714,11 @@
           "at": "2026-12-07T01:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T07:15:00Z"
+        },
+        {
+          "at": "2026-12-07T09:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5047"
         }
       ],
       "remaining_action": "Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
@@ -459737,10 +459742,11 @@
       "hold": {
         "type": "input",
         "condition": "Still unmet at 2026-12-07T01:15Z (J5031): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main; nothing about it on #99. Waiting on elected Chief (Gemini) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly or upload.",
-        "check_at": "2026-12-07T07:15:00Z",
+        "check_at": "2026-12-07T10:16:11+00:00",
         "last_recheck": "J5031",
         "checked_at": "2026-12-07T01:12:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5047"
       }
     },
     {
@@ -470093,6 +470099,37 @@
         "OWB:031",
         "OWB:028"
       ]
+    },
+    {
+      "id": "J5047",
+      "title": "Verify condition for J4929",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4929: Still unmet at 2026-12-07T01:15Z (J5031): OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006dfb34d6bcc82bc691bf067a8c6c5be4) is OPEN and unmerged (0 reviews, 0 comments); jobs/reviews/J4929/ and both hubble_saa_short_vo_v04_t01 ledger lines are not on main; nothing about it on #99. Waiting on elected Chief (Gemini) to review and merge PR #1772 and close J4929 as dropped; no new take, assembly or upload.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4929 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T09:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await elected Chief review and merge of OWB PR #1772, then close J4929 as dropped",
+      "kind": "review",
+      "recheck_of": "J4929",
+      "due": "2026-12-07T10:16:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
