@@ -464634,9 +464634,14 @@
           "at": "2026-12-07T04:19Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 04:22Z: restored 6-step plan (my 04:18 call reset it by mistake). tmux J4983-sweep alive (pid 37609); [6/37] J3045 and [7/37] J4952-chief-hos DONE with SHA match; [8/37] hos-013-pass1-sheets copying; [5/37] slot2/history-of-science failed SHA on NAS-only AppleDouble ._ files (.git/objects/._info, .git/refs/._tags), Mini copy kept"
+        },
+        {
+          "at": "2026-12-07T04:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 04:28Z: patched ~/_desk/J4983/run_sweep.py for the NEXT window only (running pid 37609 unaffected; v2 kept as run_sweep.py.v2): build_nas_manifest now also drops NAS-only AppleDouble ._ files whose twin is an empty source dir, the cause of the false [5/37] slot2 mismatch. Offline test: ._info/._tags dropped, unknown ._ still flagged. slot2 state error_sha, Mini copy intact, will retry"
         }
       ],
-      "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z",
+      "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z; then verify, stdin inventory rerun, close or hold for next window",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
@@ -464654,7 +464659,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "04:22Z: restored 6-step plan (my 04:18 call reset it by mistake). tmux J4983-sweep alive (pid 37609); [6/37] J3045 and ["
+        "note": "04:28Z: patched ~/_desk/J4983/run_sweep.py for the NEXT window only (running pid 37609 unaffected; v2 kept as run_sweep."
       }
     },
     {
