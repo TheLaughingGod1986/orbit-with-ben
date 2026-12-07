@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:00:00Z",
+  "updatedAt": "2026-12-07T12:38:00Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -73,8 +73,12 @@
       "id": "WW2:004",
       "channel": "ww2",
       "film": "004",
-      "title": "Mark 14 Torpedo: Why Perfect Hits Failed",
+      "title": "WW2 Submarine Torpedoes: Why Perfect Hits Failed",
+      "previousTitles": [
+        "Mark 14 Torpedo: Why Perfect Hits Failed"
+      ],
       "phrase": "mark 14 torpedo",
+      "retitlePhrase": "ww2 submarine",
       "air": "2026-12-01",
       "videoId": "54sAav3iMQw",
       "score": {
@@ -85,7 +89,8 @@
         "busyPerDay": 1.2,
         "bigChannel": false,
         "basis": "About 11 English longs in 9 days; Shorts on the angle at 14k to 114k views. This launch tests whether search matters."
-      }
+      },
+      "note": "7 Dec 2026 (J5071, Ben OK): retitled from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars); new searched name phrase 'ww2 submarine' (~75,100/mo, competition 41, +56%, vidIQ 7 Dec; 'mark 14 torpedo' and variants under 750/mo; 6 impressions and 0 views in first 5 days). Original launch score kept for 48h calibration; read impressions again 7 days after the change (from 14 Dec 2026)."
     },
     {
       "id": "WW2:005",
