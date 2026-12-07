@@ -462800,6 +462800,11 @@
           "at": "2026-12-07T15:30Z",
           "by": "relay",
           "what": "condition verification queued: J5090"
+        },
+        {
+          "at": "2026-12-07T15:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T21:30:00Z"
         }
       ],
       "remaining_action": "Review corrected watch prompt and exact reference hashes",
@@ -462808,10 +462813,11 @@
       "escalated_at": "2026-12-06T08:10Z",
       "hold": {
         "type": "input",
-        "condition": "HOS 011 re-scored on Mon 7 Dec (Chief told Ben on 5 Dec it re-scores 011 and 013 before more paid HOS work); approve references after that",
-        "check_at": "2026-12-07T16:30:09+00:00",
-        "release": "manual",
-        "recheck_task": "J5090"
+        "condition": "UNMET at 7 Dec 15:50Z (J5090): HOS 011 was re-scored in the Chief sweep 7 Dec 14:41 (OWB 272c9db6a1: vidIQ 'history of anesthesia' under 750, competition 42, top markets none), but the new record drops belowFloor and has busyPerDay null, so scripts/scorecard.py shows HOS:011 ?/6 unscored, and there is no 7 Dec Chief score decision for 011 (3 Dec decision was 4/6 keep date). Needed: Chief completes/confirms the 011 score (e.g. restore belowFloor so it scores), then J4960 reference review can proceed. HOS PR 947 still OPEN at head 3a4d846c (unchanged). No spend, no generation.",
+        "check_at": "2026-12-07T21:30:00Z",
+        "last_recheck": "J5090",
+        "checked_at": "2026-12-07T15:39:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
