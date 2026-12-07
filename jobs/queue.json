@@ -470449,16 +470449,21 @@
           "at": "2026-12-07T09:54Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Step 2 done: fresh mirror 1,800 refs; 18 Nov (d88b84f2) and 30 Nov (ac66d8c7) NAS bundles re-hashed unchanged; 284 refs not covered so fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342, local = NAS."
+        },
+        {
+          "at": "2026-12-07T09:57Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Rehearsal exit 0 (9,607->0, 3,571 mapped/0 dropped, fsck ok, main tree unchanged, 211/211 pins). Allowlist 37/37. Evidence HOS PR958."
         }
       ],
-      "remaining_action": "Private rehearsal on the 7 Dec mirror running (tmux j5050-rehearsal), then evidence PR",
+      "remaining_action": "Elected Chief to review HOS PR958 evidence",
       "due": "2026-12-09T12:00:00Z",
       "for": "claudecode",
       "kind": "studio",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T09:54Z",
+        "at": "2026-12-07T09:57Z",
         "by": "claudecode",
         "plan": [
           "Re-pin PR561 at 44cbd78a",
@@ -470467,7 +470472,7 @@
           "Allowlist check (37 PRs)",
           "Evidence PR + park for Chief"
         ],
-        "note": "Step 2 done: fresh mirror 1,800 refs; 18 Nov (d88b84f2) and 30 Nov (ac66d8c7) NAS bundles re-hashed unchanged; 284 refs "
+        "note": "Rehearsal exit 0 (9,607->0, 3,571 mapped/0 dropped, fsck ok, main tree unchanged, 211/211 pins). Allowlist 37/37. Eviden"
       },
       "taskKeys": [
         "HOS:013"
