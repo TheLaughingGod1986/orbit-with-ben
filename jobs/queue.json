@@ -400075,10 +400075,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-07T03:34Z",
+      "eta": "2026-12-07T05:34Z",
       "created_by": "gemini",
       "created_at": "2026-12-01T12:32Z",
       "result": "",
@@ -400172,6 +400172,11 @@
           "at": "2026-12-07T03:29Z",
           "by": "macbook",
           "what": "released: MacBook worker run on gemini ended (exit 124) with the job still open; picked up again next run"
+        },
+        {
+          "at": "2026-12-07T03:34Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Update PACKAGE_MANIFEST.json, write J4294_READBACK.md, and open PR on macbook/J4294",
