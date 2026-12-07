@@ -1,5 +1,5 @@
 {
-  "next_id": 5049,
+  "next_id": 5050,
   "jobs": [
     {
       "id": "J0001",
@@ -470289,6 +470289,35 @@
         "WW2:001"
       ],
       "done_ref": "7477529206"
+    },
+    {
+      "id": "J5049",
+      "title": "Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Follow-up from J3648 read-only seven-day capture of Field Order History Mulberry Short 001-S1 (NoQQqrW2meM) and Pilot 1 long (ek9F61FVYqY). Worker PR (unmerged, produced by gemini; privacy and format checks clean): https://github.com/TheLaughingGod1986/ww2-channel/pull/351 (02_Video-Projects/001_Mulberry-Harbours-Floating-Ports-D-Day/12_Analytics/SHORT_FEED_7D_2026-12-07.md, status.json, studio/LEARNINGS.md). Sanitized local evidence outside git in ~/_desk/J3648/capture_20261207/ (SHA256SUMS.txt, 13 files).\n\nNon-producer Chief review & merge (gemini produced PR #351 in J3648, so an independent Chief — Claude/Codex when back, or a non-producer delegated Chief — should verify and merge):\n1. Review and squash-merge ww2-channel PR #351 if clean (verify PR checks green, SHA-256 manifest in ~/_desk/J3648/capture_20261207/SHA256SUMS.txt, and raw yta_web/join responses).\n2. Close Pilot 1 Mulberry Short 001-S1 (NoQQqrW2meM) experiment on record alongside J4740 (U-boat Short 002-S1) and link into J4101 (10 Dec):\n   - Short NoQQqrW2meM (public 26 Nov 12:00:08Z, captured 7 Dec 09:27-09:28Z via CDP 9222 FOH Studio + Data/Analytics APIs, £0): 82 views in 26 Nov-2 Dec / 85 views in 26 Nov-3 Dec (enclosing 168 h) and to-date 26 Nov-6 Dec (0 views 4-7 Dec, 0 rolling 48 h realtime), 43 engaged, 0.502 h (1,805.6 s), 43 unique, 56.8% stayed / 43.2% swiped, 0:40 (40.67 s) AVD / 84% (84.72%) APV, 81.2% Shorts feed, 0 likes, 0 shares, 0 comments, 0 subscribers. Related video verified live as ek9F61FVYqY (Mulberry Harbours: D-Day's Floating Ports). Short-side Related clicks and cross-video unique viewers: Unavailable (UNKNOWN).\n   - Long ek9F61FVYqY attribution vs 25 Nov 00:01Z pre-Short baseline (33 views, 0 Shorts): 0 SHORTS-source views across all windows; NoQQqrW2meM absent from all 64 (26 Nov-2 Dec, 6/6 EXT & 5/5 ENG named), 65 (26 Nov-3 Dec, 6/6 & 5/5 named), 72 (26 Nov-6 Dec, 8/8 & 7/7 named), and 1,456 lifetime YT_RELATED detail rows (36/36 EXT & 30/30 ENG named); 0 Direct/unknown views in 26 Nov-6 Dec; 48 h realtime = 2 Suggested (per-video detail UNKNOWN); Analytics API settled through 5 Dec (0 SHORTS).\n   - Verdict: FAILS LEARNINGS #9 & #15 (0 attributed referrals, 0 subs). Both pilots' Shorts have now failed independently (878 combined Short views / 464 engaged, +1 sub total, 0 attributed long views).\n   - Worker recommendation: 0 new Shorts per film for Field Order History (Pilot 1 gets no second Short); keep existing Rule 1 / J4096 / J4101 / J4693 Shorts pause in force through film 015's 10 Dec read; both live Shorts stay untouched. Zero studio/RULES.md edits and zero live YouTube changes were made in J3648.\n",
+      "ref": "",
+      "film": "001",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T09:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T09:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review and merge ww2 PR #351 (J3648) and record the Pilot 1 Short experiment ruling",
+      "kind": "chief",
+      "plain": "Review and merge the Mulberry Short 7-day read PR and close the Pilot 1 Short experiment"
     }
   ],
   "focus": [
