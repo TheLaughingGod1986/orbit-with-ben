@@ -470388,19 +470388,30 @@
           "at": "2026-12-07T09:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T09:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading J4212 tooling (rehearse.py, backup layout)"
         }
       ],
-      "remaining_action": "HOS history rewrite: re-pin PR561 at 44cbd78a and a fresh clean rehearsal before the Thu 10 Dec window",
+      "remaining_action": "Re-pin PR561 at 44cbd78a and take a fresh mirror of HOS",
       "due": "2026-12-09T12:00:00Z",
       "for": "claudecode",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T09:42Z",
+        "of": 5,
+        "at": "2026-12-07T09:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Re-pin PR561 at 44cbd78a",
+          "Fresh mirror + NAS bundle check",
+          "Fresh rehearsal",
+          "Allowlist check (37 PRs)",
+          "Evidence PR + park for Chief"
+        ],
+        "note": "Claimed; reading J4212 tooling (rehearse.py, backup layout)"
       }
     }
   ],
