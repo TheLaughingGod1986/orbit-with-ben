@@ -469766,13 +469766,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-07T09:01Z",
-      "eta": "2026-12-07T11:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T09:01Z",
-      "result": "",
+      "result": "Condition NOT met: J4089 stays blocked on a typed input wait (recheck J5043, next check 2026-12-10T09:00Z). Read-only YTA API read about 09:03Z, data through 2026-12-04 (I did not take a Studio CDP read this pass): iyvWYFP_ETA 23 Nov still 5v / 1 eng / 9m / 583s / 2,242.75% APV, with no views on any later day; lifetime 1,079v / 441 eng / 147m. Watch-minute gaps still there: 23 Nov 16 channel vs 13 per-video; 29 Nov-5 Dec 194 / 192 / 188; 8 Nov-5 Dec 1,509 / 1,494 / 1,488. Views and engagedViews match exactly. The 23 Nov figures have not moved across three reads, so un-quarantine needs a Chief reconciliation ruling rather than more waiting. Quarantine intact; no rule promotion; GBP0 spend. Evidence: ~/_desk/J5043/yta_2026-12-07.json (local, not committed).",
       "history": [
         {
           "at": "2026-12-07T09:01Z",
@@ -469803,6 +469803,11 @@
           "at": "2026-12-07T09:03Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Recorded typed input wait on J4089 (--recheck J5043), next check 2026-12-10T09:00Z"
+        },
+        {
+          "at": "2026-12-07T09:03Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: J4089 stays blocked on a typed input wait (recheck J5043, next check 2026-12-10T09:00Z). Read-only YTA API read about 09:03Z, data through 2026-12-04 (I did not take a Studio CDP read this pass): iyvWYFP_ETA 23 Nov still 5v / 1 eng / 9m / 583s / 2,242.75% APV, with no views on any later day; lifetime 1,079v / 441 eng / 147m. Watch-minute gaps still there: 23 Nov 16 channel vs 13 per-video; 29 Nov-5 Dec 194 / 192 / 188; 8 Nov-5 Dec 1,509 / 1,494 / 1,488. Views and engagedViews match exactly. The 23 Nov figures have not moved across three reads, so un-quarantine needs a Chief reconciliation ruling rather than more waiting. Quarantine intact; no rule promotion; GBP0 spend. Evidence: ~/_desk/J5043/yta_2026-12-07.json (local, not committed)."
         }
       ],
       "remaining_action": "Finish J5043 and post the report",
