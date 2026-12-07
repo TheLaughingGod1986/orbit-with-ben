@@ -59,6 +59,16 @@ class Gates(unittest.TestCase):
         g = scorecard.grade(item, R, {}, dt.date(2026, 11, 30))
         self.assertEqual((g["total"], g["verdict"], g["audience"]), (6, "fail", "other"))
 
+    def test_us_volume_passes_the_audience_check_when_other_countries_lead(self):
+        # Ben, 7 Dec: the US alone counts; Stuka 51,680 a month, DE/PH/PL on top, 3,975 from the US
+        self.assertEqual(scorecard.audience("DE 25%, PH 17%, PL 8%", 3975)[0], "english")
+        self.assertEqual(scorecard.audience("IN 30%, VN 20%, LK 10%", None)[0], "other")
+        self.assertEqual(scorecard.audience("IN 30%, VN 20%, LK 10%", 1200)[0], "other")
+        item = {"id": "X", "channel": "abc", "score": {"searchMonthly": 51680, "competition": 46, "busyPerDay": 1,
+                                                       "topMarkets": "DE 25%, PH 17%, PL 8%", "usMonthly": 3975}}
+        g = scorecard.grade(item, R, {}, dt.date(2026, 12, 7))
+        self.assertEqual((g["total"], g["verdict"], g["audience"]), (6, "pass", "english"))
+
     def test_prediction(self):
         self.assertEqual(scorecard.prediction("pass", "strong"), "as predicted")
         self.assertEqual(scorecard.prediction("pass", "middling"), "worse than predicted")
