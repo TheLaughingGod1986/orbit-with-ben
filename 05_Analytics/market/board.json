@@ -1,14 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T06:43:42Z",
+  "updatedAt": "2026-12-07T06:43:58Z",
   "watchlistTotal": 88,
-  "farmFilteredCount": 238,
-  "weeklyReport": "05_Analytics/market/weekly/2026-11-30.md",
+  "farmFilteredCount": 240,
+  "weeklyReport": "05_Analytics/market/weekly/2026-12-07.md",
   "quota": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "used": 134,
     "cap": 1500,
-    "remaining": 1366,
     "by_endpoint": {
       "channels.list": 2,
       "playlistItems.list": 88,
@@ -21,7 +20,7 @@
       "channel": "Orbit With Ben",
       "watchlist": 30,
       "rising": 15,
-      "breakouts": 2
+      "breakouts": 4
     },
     "hos": {
       "label": "History of Science",
@@ -35,36 +34,63 @@
       "channel": "Field Order History",
       "watchlist": 30,
       "rising": 15,
-      "breakouts": 26
+      "breakouts": 25
     }
   },
   "patterns": {
-    "count": 30,
+    "count": 31,
     "title_openers": [
       {
         "key": "other",
         "label": "Other opener",
         "count": 18,
-        "pct": 60.0
+        "pct": 58.1
       },
       {
         "key": "searched_name",
         "label": "Searched subject first",
         "count": 11,
-        "pct": 36.7
+        "pct": 35.5
       },
       {
         "key": "how_why",
         "label": "How / Why opener",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.2
+      },
+      {
+        "key": "what_when",
+        "label": "What / When opener",
+        "count": 1,
+        "pct": 3.2
       }
     ],
-    "thumbnail_traits": [],
-    "avg_word_count": 10.0,
-    "pct_searched_name": 36.7,
-    "pct_how_why": 3.3,
-    "pct_has_number": 30.0
+    "thumbnail_traits": [
+      {
+        "label": "Dark grade",
+        "count": 21,
+        "pct": 67.7
+      },
+      {
+        "label": "Normal grade",
+        "count": 9,
+        "pct": 29.0
+      },
+      {
+        "label": "Bright grade",
+        "count": 1,
+        "pct": 3.2
+      },
+      {
+        "label": "Avg 168px subject fill 46.8%",
+        "count": 31,
+        "pct": null
+      }
+    ],
+    "avg_word_count": 10.2,
+    "pct_searched_name": 35.5,
+    "pct_how_why": 3.2,
+    "pct_has_number": 25.8
   },
   "breakouts": [
     {
@@ -95,8 +121,8 @@
         "words": 14
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "bright",
+        "fillPct": 89.6,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -130,8 +156,8 @@
         "words": 9
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 70.3,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -148,11 +174,11 @@
       "subscribers": 1140,
       "tier": "rising",
       "publishedAt": "2026-12-02T21:18:02Z",
-      "ageHours": 81.4,
-      "views": 4425,
-      "viewsPerHour": 54.3,
-      "channelMedian": 559.5,
-      "multiple": 7.91,
+      "ageHours": 105.4,
+      "views": 4597,
+      "viewsPerHour": 43.6,
+      "channelMedian": 562.0,
+      "multiple": 8.18,
       "reasons": [
         "3x_median_24h"
       ],
@@ -165,8 +191,43 @@
         "words": 15
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 33.0,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "yw7Do5-nE9I",
+      "niche": "owb",
+      "format": "long",
+      "title": "James Webb Confirms a Massive Object Racing Through Space — What Is It?",
+      "thumbnail": "https://i.ytimg.com/vi/yw7Do5-nE9I/hqdefault.jpg",
+      "channel": "Tactikick",
+      "channelId": "UC_wNm6CAgx3RwEQE0zt4Ffg",
+      "subscribers": 3100,
+      "tier": "rising",
+      "publishedAt": "2026-12-05T18:00:21Z",
+      "ageHours": 36.7,
+      "views": 158,
+      "viewsPerHour": 4.3,
+      "channelMedian": 48.5,
+      "multiple": 3.26,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Orbit long: real NASA/ESA + animated data-scale explainer on 'James Webb Confirms a Massive Object Racing' (searched phrase first, wonder not dread).",
+      "titleTags": {
+        "opener": "searched_name",
+        "searchedName": true,
+        "howWhy": false,
+        "number": false,
+        "words": 13
+      },
+      "thumbTags": {
+        "grade": "dark",
+        "fillPct": 24.6,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -200,8 +261,8 @@
         "words": 5
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 52.2,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -235,43 +296,8 @@
         "words": 13
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
-        "words": null,
-        "hasFace": null,
-        "subject": null
-      }
-    },
-    {
-      "videoId": "TRkQvigtdHo",
-      "niche": "ww2",
-      "format": "short",
-      "title": "POV: Inside the Bf 109 – The Most-Built Fighter Ever",
-      "thumbnail": "https://i.ytimg.com/vi/TRkQvigtdHo/hqdefault.jpg",
-      "channel": "INSIDER INK",
-      "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 611,
-      "tier": "rising",
-      "publishedAt": "2026-11-24T04:00:21Z",
-      "ageHours": 146.7,
-      "views": 1374,
-      "viewsPerHour": 9.4,
-      "channelMedian": 17.0,
-      "multiple": 80.82,
-      "reasons": [
-        "3x_median_24h"
-      ],
-      "angle": "Field Order Short: 45s archive-photo engineering fact on 'POV', linked to a matching long.",
-      "titleTags": {
-        "opener": "searched_name",
-        "searchedName": true,
-        "howWhy": false,
-        "number": true,
-        "words": 10
-      },
-      "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 59.2,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -285,14 +311,14 @@
       "thumbnail": "https://i.ytimg.com/vi/51h5ps-wwaU/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 892,
+      "subscribers": 960,
       "tier": "rising",
       "publishedAt": "2026-12-03T23:00:30Z",
-      "ageHours": 55.7,
-      "views": 996,
-      "viewsPerHour": 17.9,
+      "ageHours": 79.7,
+      "views": 1006,
+      "viewsPerHour": 12.6,
       "channelMedian": 17.0,
-      "multiple": 58.59,
+      "multiple": 59.18,
       "reasons": [
         "3x_median_24h"
       ],
@@ -305,8 +331,8 @@
         "words": 13
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 81.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -340,8 +366,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 74.5,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -355,14 +381,14 @@
       "thumbnail": "https://i.ytimg.com/vi/vyO4uUeYHX4/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 892,
+      "subscribers": 960,
       "tier": "rising",
       "publishedAt": "2026-12-02T23:00:16Z",
-      "ageHours": 79.7,
-      "views": 706,
-      "viewsPerHour": 8.9,
+      "ageHours": 103.7,
+      "views": 718,
+      "viewsPerHour": 6.9,
       "channelMedian": 17.0,
-      "multiple": 41.53,
+      "multiple": 42.24,
       "reasons": [
         "3x_median_24h"
       ],
@@ -375,8 +401,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 74.3,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -390,14 +416,14 @@
       "thumbnail": "https://i.ytimg.com/vi/fUYOSY8cJtQ/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 892,
+      "subscribers": 960,
       "tier": "rising",
       "publishedAt": "2026-12-04T04:00:02Z",
-      "ageHours": 50.7,
-      "views": 532,
-      "viewsPerHour": 10.5,
+      "ageHours": 74.7,
+      "views": 534,
+      "viewsPerHour": 7.1,
       "channelMedian": 17.0,
-      "multiple": 31.29,
+      "multiple": 31.41,
       "reasons": [
         "3x_median_24h"
       ],
@@ -410,8 +436,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 60.5,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -445,8 +471,8 @@
         "words": 8
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 33.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -480,8 +506,8 @@
         "words": 9
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 42.5,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -515,8 +541,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 50.2,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -550,8 +576,8 @@
         "words": 10
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 52.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -585,8 +611,8 @@
         "words": 8
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 45.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -600,12 +626,12 @@
       "thumbnail": "https://i.ytimg.com/vi/KPNqjKTaE6c/hqdefault.jpg",
       "channel": "INSIDER INK",
       "channelId": "UC_Xw_LxnxJmYfzAGoe8f13g",
-      "subscribers": 892,
+      "subscribers": 960,
       "tier": "rising",
       "publishedAt": "2026-12-03T14:00:34Z",
-      "ageHours": 64.7,
+      "ageHours": 88.7,
       "views": 200,
-      "viewsPerHour": 3.1,
+      "viewsPerHour": 2.3,
       "channelMedian": 17.0,
       "multiple": 11.76,
       "reasons": [
@@ -620,8 +646,8 @@
         "words": 12
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 50.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -655,8 +681,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 29.2,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -690,8 +716,8 @@
         "words": 10
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 20.6,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -725,8 +751,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 56.8,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -760,8 +786,8 @@
         "words": 12
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 26.9,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -795,8 +821,8 @@
         "words": 6
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 43.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -830,8 +856,8 @@
         "words": 13
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 49.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -865,8 +891,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 23.3,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -900,8 +926,8 @@
         "words": 10
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 41.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -935,8 +961,8 @@
         "words": 7
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 54.5,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -970,8 +996,8 @@
         "words": 11
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 21.1,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -1005,8 +1031,8 @@
         "words": 4
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "normal",
+        "fillPct": 42.0,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -1040,8 +1066,8 @@
         "words": 10
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 42.4,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -1058,11 +1084,11 @@
       "subscribers": 1450,
       "tier": "rising",
       "publishedAt": "2026-12-03T01:28:14Z",
-      "ageHours": 77.3,
-      "views": 3156,
-      "viewsPerHour": 40.9,
-      "channelMedian": 781.0,
-      "multiple": 4.04,
+      "ageHours": 101.3,
+      "views": 3165,
+      "viewsPerHour": 31.3,
+      "channelMedian": 789.0,
+      "multiple": 4.01,
       "reasons": [
         "3x_median_24h"
       ],
@@ -1075,8 +1101,8 @@
         "words": 7
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 39.3,
         "words": null,
         "hasFace": null,
         "subject": null
@@ -1110,8 +1136,43 @@
         "words": 8
       },
       "thumbTags": {
-        "grade": "unknown",
-        "fillPct": null,
+        "grade": "dark",
+        "fillPct": 29.5,
+        "words": null,
+        "hasFace": null,
+        "subject": null
+      }
+    },
+    {
+      "videoId": "WOYNV4hu2Uk",
+      "niche": "owb",
+      "format": "short",
+      "title": "What If Earth Gradually Came to a Standstill? #Shorts #Earth #Science #Gravity",
+      "thumbnail": "https://i.ytimg.com/vi/WOYNV4hu2Uk/hqdefault.jpg",
+      "channel": "What If",
+      "channelId": "UCphTF9wHwhCt-BzIq-s4V-g",
+      "subscribers": 9000000,
+      "tier": "benchmark",
+      "publishedAt": "2026-11-30T16:00:39Z",
+      "ageHours": 158.7,
+      "views": 329610,
+      "viewsPerHour": 2076.8,
+      "channelMedian": 105015.0,
+      "multiple": 3.14,
+      "reasons": [
+        "3x_median_24h"
+      ],
+      "angle": "Orbit Short: 22-27s wonder-led question on 'What If Earth Gradually Came to a', real space imagery at frame 0 (no Orbit at 0:00).",
+      "titleTags": {
+        "opener": "what_when",
+        "searchedName": false,
+        "howWhy": false,
+        "number": false,
+        "words": 12
+      },
+      "thumbTags": {
+        "grade": "normal",
+        "fillPct": 40.6,
         "words": null,
         "hasFace": null,
         "subject": null

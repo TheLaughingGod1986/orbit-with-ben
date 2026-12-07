@@ -19,6 +19,7 @@ over time."*
   with 48-hour impressions and with 28-day views, each with its film count; under 5 films it stays blank.
 - **Search-intent check (Chief, 3 Dec, after J4621):** before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.
 - **Busy covers every length (Chief, 4 Dec):** a vidIQ search filtered to medium (4-20 min) misses the 20-60 minute documentaries that big channels post (4 Dec: Drachinifel's 42-minute Iowa-class film on 2 Dec would have been missed). Each busy check runs the search twice, medium and long (>20 min), and counts both; the 100k+ rule applies to either.
+- **A big channel's long counts only in the 7 days before launch (Chief, 6 Dec):** when a lane check finds a 100k+ channel's on-topic long, record `bigChannelUntil` = that long's date + 7 days. A film launching after that date is not marked crowded by it (Mustang, moved to 12 Dec, showed 'fail' for a 2 Dec film; PR #1777).
 - **The board's Score tab** shows it, through `board_publish.add_scorecard`.
 
 **Impression estimate (Ben, 30 Nov: "worth estimating the impressions we will get"):** once 3 launches with the

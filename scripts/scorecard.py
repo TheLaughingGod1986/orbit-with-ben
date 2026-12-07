@@ -183,6 +183,12 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         item = {**item, "air": airs[item["id"]] or ""}
     checks = [c for c in (item.get("laneChecks") or []) if isinstance(c, dict)]
     last = checks[-1] if checks else None
+    # A 100k+ channel's long counts against a film only inside the 7 days before its launch (scorecard README, busy).
+    # A read taken early can record when that long leaves the window (`bigChannelUntil`); a launch after that date
+    # is not crowded by it (6 Dec 2026: Mustang, moved to 12 Dec, showed 'fail' for a 2 Dec film gone by 9 Dec).
+    air_day = str(item.get("air") or "")[:10]
+    if last and last.get("bigChannel") and last.get("bigChannelUntil") and air_day and air_day > str(last["bigChannelUntil"])[:10]:
+        last = {**last, "bigChannel": False}
     pts = gates(score, rules, last)
     total, v = verdict(pts, rules)
     aud, markets = audience(score.get("topMarkets"))
