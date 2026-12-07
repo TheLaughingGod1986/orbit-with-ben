@@ -1,5 +1,5 @@
 {
-  "next_id": 5088,
+  "next_id": 5089,
   "jobs": [
     {
       "id": "J0001",
@@ -473611,6 +473611,36 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5088",
+      "title": "WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Complete Studio-only finish on Field Order History (UCu94mInMFosxu3W0H6jlI6Q) video YR4Hbvg5-iw (WW2:018 Ju 87 Stuka v03c, Private scheduled 2026-12-12T17:00:00Z, uploaded in J5086): 1) Open https://studio.youtube.com/video/YR4Hbvg5-iw/edit in the FOH Studio CDP browser under desk-lock studio (reload first per Lesson 8). 2) Visually confirm HD processed, Altered content = Yes, Not made for kids, single custom thumbnail C (6-G DIVE, no Test & Compare under Rule 2), en-GB captions serving, playlist PLPPi-oWEDYtA, Private + 2026-12-12 17:00 London (no Premiere). 3) Set End Screen on the last 20 s (24:19-24:39): Subscribe (Field Order History) + Best for viewer + topic pair / playlist PLPPi-oWEDYtA, and add a 'Next' Video card near the last chapter transition (PLAYBOOK §4). 4) Save, hard-reload Studio, verify all settings persist with zero unintended edits, and commit J5086/Studio read-back receipt (11_Upload-Package/STUDIO_READBACK_v03c.json) + update UPLOADS.json and status.json via PR. Also ensure post-publish pin (PINNED_COMMENT_v01.txt, 12 Dec 17:05Z) and 48h read (14 Dec 17:05Z) are queued once live. Never publish early; £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T15:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T15:28Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify Altered content=Yes, HD processed, and add End Screen + final-chapter Next card in Field Order History Studio",
+      "due": "2026-12-11T17:00:00Z",
+      "kind": "studio",
+      "plain": "Finish Studio-only settings on WW2 018 YR4Hbvg5-iw before Sat 12 Dec 17:00 London launch"
     }
   ],
   "focus": [

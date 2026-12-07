@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5084 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v05 (Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electric) Private, 2026-12-19T11:30Z |  |
 | J5086 | mini | claimed | gemini | 2026-12-07T17:11Z | studio · Package and upload WW2 018 long v03c (Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts) Private, 2026-12-12T17:00Z |  |
 | J5087 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J5088 | mini | open | – | – | 018 upload · studio · WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) |  |
 
 Recently finished:
 
