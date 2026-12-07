@@ -471426,15 +471426,20 @@
           "at": "2026-12-07T12:14Z",
           "by": "gemini",
           "what": "step 1 of 7 done: Fresh API (12:13:19Z) + Studio CDP 9460 (12:13:53Z) read confirmed G0IcPkqhDCg is Private + Scheduled 2026-12-08T11:30:00Z (0 views, 0 playlists); NAS v04 sha256 81d36f510aae... matched PR #950 and gate_shorts_open PASSed"
+        },
+        {
+          "at": "2026-12-07T12:16Z",
+          "by": "gemini",
+          "what": "step 2 of 7 done: UPLOADED Bells v04 as zNcWUK-9SzU (Private, publishAt 2026-12-08T11:30:00Z, frame-0 thumbnail set, sha256 81d36f510aae...). DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Preparing s05_franklins_bells_v04 upload package, frame-0 cover, dry-run lint, and uploading v04 Private scheduled 2026-12-08T11:30:00Z",
+      "remaining_action": "Uploading en-GB captions to zNcWUK-9SzU, reading back API state, and setting Related video -> YqCWYlv_LCY & verifying Altered=YES in HOS Studio CDP 9460",
       "due": "2026-12-08T09:30:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 7,
-        "at": "2026-12-07T12:14Z",
+        "at": "2026-12-07T12:16Z",
         "by": "gemini",
         "plan": [
           "Read Studio & verify NAS master",
@@ -471445,7 +471450,7 @@
           "Verify swap read-back & commit",
           "Post HOS desk & thread reports"
         ],
-        "note": "Fresh API (12:13:19Z) + Studio CDP 9460 (12:13:53Z) read confirmed G0IcPkqhDCg is Private + Scheduled 2026-12-08T11:30:0"
+        "note": "UPLOADED Bells v04 as zNcWUK-9SzU (Private, publishAt 2026-12-08T11:30:00Z, frame-0 thumbnail set, sha256 81d36f510aae.."
       },
       "taskKeys": [
         "HOS:008"
