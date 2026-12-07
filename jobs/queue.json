@@ -471940,15 +471940,20 @@
           "at": "2026-12-07T12:58Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified FOH Studio CDP 9222 channel UCu94mInMFosxu3W0H6jlI6Q, qfc6EBStOfo Public with no A/B test, and 2 existing Video cards (17:50:00 B-29, 20:11:08 St Nazaire)"
+        },
+        {
+          "at": "2026-12-07T13:02Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Saved Mark 14 (54sAav3iMQw) Video card at 18:20:00 on qfc6EBStOfo at 2026-12-07T13:01:44Z and hard-reload verified all 3 cards (17:50:00 B-29, 18:20:00 Mark 14, 20:11:08 St Nazaire) at 13:01:56Z"
         }
       ],
-      "remaining_action": "Add Mark 14 (54sAav3iMQw) Video card at 18:20:00 in FOH Studio and save",
+      "remaining_action": "Run post-save Data API read-back and End Screen untouched check",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-07T12:58Z",
+        "at": "2026-12-07T13:02Z",
         "by": "gemini",
         "plan": [
           "Choose card timestamp from Atlantic SRT",
@@ -471957,7 +471962,7 @@
           "Reload-verify card and untouched metadata",
           "Write receipt, open ww2 PR, and report"
         ],
-        "note": "Verified FOH Studio CDP 9222 channel UCu94mInMFosxu3W0H6jlI6Q, qfc6EBStOfo Public with no A/B test, and 2 existing Video"
+        "note": "Saved Mark 14 (54sAav3iMQw) Video card at 18:20:00 on qfc6EBStOfo at 2026-12-07T13:01:44Z and hard-reload verified all 3"
       },
       "taskKeys": [
         "WW2:002"
