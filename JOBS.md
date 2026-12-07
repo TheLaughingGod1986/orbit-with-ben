@@ -79,7 +79,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
@@ -111,6 +110,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5109 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
 | J5111 | mini | open | – | – | review · Verify condition for J3729 |  |
+| J5112 | mini | open | – | – | 006 upload · studio · WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04) |  |
+| J5113 | mini | open | – | – | 003 thumbs · studio · FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception) |  |
+| J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 
 Recently finished:
 

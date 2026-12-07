@@ -1,5 +1,5 @@
 {
-  "next_id": 5112,
+  "next_id": 5115,
   "jobs": [
     {
       "id": "J0001",
@@ -449171,13 +449171,13 @@
       "stage": "",
       "after": "J4803",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T17:12Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-05T03:11Z",
-      "result": "parked for Chief: review/merge ww2-channel PR #331 (947f00b50c, CI green) and decide Rule 8 actions for Sun 6 Dec 2026 18:00Z FOH checkpoint (003 B-29 day-7 no-shares exception verified met at 17:19:02Z -> recommend stopping 3-way test and setting single Design A ' BILLION'; 002 Atlantic J4740 threshold flagged; 001/004/005 defer with dated retries; zero live edits or spend made)",
+      "result": "Chief (claude, 7 Dec FOH weekly check): PR #331 merged; B-29 test stop + Design A queued as J5113. 002 Atlantic: 218 impressions and 2.29% in the last 7 days, above the 2% bar, so no change. 001/004/005: under 100 impressions, a reach problem, no packaging change (001 has its D vs E test from J5079; 004 waits on the J5075 retitle read; 005's test reaches day 7 on 8 Dec).",
       "history": [
         {
           "at": "2026-12-05T03:11Z",
@@ -449253,6 +449253,11 @@
           "at": "2026-12-06T07:25Z",
           "by": "codex",
           "what": "remaining action: Review stalled B-29 test decision using merged J4954/PR1770 evidence; recheck live test and preserve hand edits before any separately scoped change."
+        },
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "done: ruled"
         }
       ],
       "remaining_action": "Review stalled B-29 test decision using merged J4954/PR1770 evidence; recheck live test and preserve hand edits before any separately scoped change.",
@@ -460948,7 +460953,7 @@
       "title": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.\n\nChief (claude, 7 Dec): J5019 passed 39/40 v02d shots; three user-upload stills fail Rule 5, so upload v02e (J5051) at its new sha instead. Ben's OK still carries over (picture-only, audio identical). Same fallback: not passed by Thu 10 Dec 12:00Z -> next free Tue/Sat.\n\nChief (claude, 7 Dec): end screen = Subscribe + 003 B-29 (air war pair) + Best for viewer; one card at the last chapter to B-29 ('Next: ...'). The rewire job (see log) then points B-29 back at Mustang.",
+      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.\n\nChief (claude, 7 Dec): J5019 passed 39/40 v02d shots; three user-upload stills fail Rule 5, so upload v02e (J5051) at its new sha instead. Ben's OK still carries over (picture-only, audio identical). Same fallback: not passed by Thu 10 Dec 12:00Z -> next free Tue/Sat.\n\nChief (claude, 7 Dec): end screen = Subscribe + 003 B-29 (air war pair) + Best for viewer; one card at the last chapter to B-29 ('Next: ...'). The rewire job (see log) then points B-29 back at Mustang.\n\nChief (claude, 7 Dec FOH weekly check): target Sat 19 Dec 17:00 (2026-12-19T17:00:00Z) instead of Sat 12, only if Mustang is 6/6 again on Thu 10 Dec; Ben told.",
       "ref": "",
       "film": "011",
       "stage": "upload",
@@ -460986,6 +460991,11 @@
           "at": "2026-12-07T12:26Z",
           "by": "claude",
           "what": "end screen: B-29 pair"
+        },
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "target Sat 19 Dec if 6/6 on Thu"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -460993,8 +461003,8 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "Mustang v02e patch (J5051) built, its independent recheck (J5052) KEEP, and Chief PASS recorded",
-        "check_at": "2026-12-10T12:00:00Z",
+        "condition": "Mustang v02e (J5051) built and rechecked KEEP (J5052), Chief PASS, AND the Thu 10 Dec 14:41 re-check scores it 6/6 again (re-scored 4/6 on 7 Dec: 'p-51 mustang' competition 66). Target moved to Sat 19 Dec 17:00 London (Mosquito, 6/6 and ready, takes Sat 12). If it is still under 6/6, it stays held (Private, unscheduled).",
+        "check_at": "2026-12-10T15:00:00Z",
         "release": "manual"
       },
       "approved_from": {
@@ -475499,6 +475509,99 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5112",
+      "title": "WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "FOH weekly check (Chief, 7 Dec): Mosquito re-scored 6/6 (de havilland mosquito 14,972 a month, +92%, competition 45, busy 0.29/day green today; scores.json WW2:006). It is finished, Ben-approved (v04, sha256 3aa60441...dd33) and already uploaded Private with no date since J4573. Rule 6, first ready first out: Sat 12 Dec is the earliest 6/6-eligible slot (Mustang re-scored 4/6 today and moves to Sat 19 if its Thu 10 Dec re-check and v02e patch pass).\nFOH Studio, studio lock, channel UCu94mInMFosxu3W0H6jlI6Q verified. Fresh reload first (AGENTS.md lesson 8): still Private, title/thumbnail/description as the J4573 read; if anything differs, keep Ben's version. Set publishAt 2026-12-12T17:00:00Z (normal publish, no Premiere). End screen = Subscribe + 003 B-29 (air war pair) + Best for viewer, and a 'Next' card at the last chapter to B-29 (J5072 pattern); check the single-thumbnail rule (one strongest, Rule 2/13). Reload + Data API read-back: Private, publishAt exact. Records: ww2 006 status.json air 2026-12-12 and next, UPLOADS register, any Buffer mirror. The Chief's 2-day lane and hook check runs Thu 10 Dec 14:41; red there moves it back a week. Never touch a live video. £0.",
+      "ref": "",
+      "film": "006",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T18:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04)",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J5113",
+      "title": "FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J4811 (ww2 PR #331 merged): the test started 2026-11-28T17:00:21Z, passed 7 days with Studio NOT_ENOUGH_DATA and no shares, and the film is under 100 impressions a week, so rule 2 row 26 applies: one strongest thumbnail until films pass ~100 views in 7 days. Keep Design A ($3 BILLION; strongest by J4884/J4811 and the Chief's side-by-side of all five FOH thumbnails). FOH Studio, studio lock, channel verified; read the test state first (before), stop it choosing Design A, reload and read back (after): no test running, live thumbnail = Design A. Change nothing else (title, end screen, cards, description). Never press 'Run a new test'. Rollback: if Studio applies the wrong arm, set Design A from the test's own image. Receipt in 003 12_Analytics, ww2 PR. £0.",
+      "ref": "",
+      "film": "003",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T18:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception)",
+      "due": "2026-12-08T12:00:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J5114",
+      "title": "FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Rule 2 row 26 / rule 8 day-7 exception, as for B-29: the test started 2026-12-01T17:00:03Z; St Nazaire had 42 impressions at 96 h, far under 100 a week. At or after 2026-12-08T17:05Z read the test (before); if Studio still shows NOT_ENOUGH_DATA, stop it keeping arm A (the default, FLOATING BOMB); if Studio declares a winner, keep the winner. Reload and read back (after). Challenger E ('4 TONS', J5068) is in FIX; once the Chief passes its fixed file, it gets its own 2-way test then, not now. Change nothing else. Receipt in 005 12_Analytics, ww2 PR. £0.",
+      "ref": "",
+      "film": "005",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 20,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T18:04Z",
+      "result": "Waiting for: day 7 of the St Nazaire test (8 Dec 17:05Z)",
+      "history": [
+        {
+          "at": "2026-12-07T18:04Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A",
+      "due": "2026-12-09T18:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "St Nazaire test reaches 7 completed days at 2026-12-08T17:00:03Z",
+        "check_at": "2026-12-08T17:05:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [

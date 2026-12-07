@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:48:00Z",
+  "updatedAt": "2026-12-07T18:04:12Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -141,7 +141,7 @@
       "film": "006",
       "title": "De Havilland Mosquito: Why It Was Made of Wood",
       "phrase": "de havilland mosquito",
-      "air": "",
+      "air": "2026-12-12",
       "videoId": "9YeKm3e2xto",
       "score": {
         "at": "2026-12-07",
@@ -152,7 +152,7 @@
         "topMarkets": "none",
         "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'de havilland mosquito' 14,972 searches a month, competition 45, top markets none. Busy from the latest lane check."
       },
-      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private.",
+      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again (search 14,972, competition 45, busy 0.29 green); scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
       "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
@@ -161,7 +161,18 @@
         "busyPerDay": 4.1,
         "bigChannel": false,
         "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."
-      }
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-07",
+          "daysBefore": 5,
+          "busyPerDay": 2.57,
+          "busyRealPerDay": 0.29,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "FOH weekly check (Chief, 7 Dec 18:30Z): vidIQ 'de havilland mosquito' medium (10) + long (8), 30 Nov-7 Dec. Dedicated English Mosquito longs from 1k+ channels: WWII Soldier Untold 2.2k (Tsetse cannon, 4 Dec) and WW2 Prison Camps 2.9k (night fighters, 7 Dec) = 0.29/day. Excluded: model-kit builds (Maple Models 2.2k, Japanese kit), museum visits, Spanish/Swedish films, the Manston crash film (420 subs), sub-1k channels incl. 'Why the Mosquito Was Built from Wood' (1 sub). No 100k+ channel. Hook: 'made of / built from wood' in 3-4 titles this week: check again at 2 days."
+        }
+      ]
     },
     {
       "id": "WW2:015",
@@ -302,7 +313,7 @@
       "film": "011",
       "title": "P-51 Mustang: Why It Needed a British Engine",
       "phrase": "p-51 mustang",
-      "air": "2026-12-12",
+      "air": "2026-12-19",
       "score": {
         "at": "2026-12-07",
         "searchMonthly": 103661,
