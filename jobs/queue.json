@@ -463007,20 +463007,24 @@
           "at": "2026-12-07T21:30Z",
           "by": "relay",
           "what": "condition verification queued: J5123"
+        },
+        {
+          "at": "2026-12-07T21:40Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-08T03:30:00Z"
         }
       ],
-      "remaining_action": "Review corrected watch prompt and exact reference hashes",
+      "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
       "kind": "chief",
       "plain": "Check the corrected watch instructions and approve the start pictures",
       "escalated_at": "2026-12-06T08:10Z",
       "hold": {
         "type": "input",
-        "condition": "UNMET at 7 Dec 15:50Z (J5090): HOS 011 was re-scored in the Chief sweep 7 Dec 14:41 (OWB 272c9db6a1: vidIQ 'history of anesthesia' under 750, competition 42, top markets none), but the new record drops belowFloor and has busyPerDay null, so scripts/scorecard.py shows HOS:011 ?/6 unscored, and there is no 7 Dec Chief score decision for 011 (3 Dec decision was 4/6 keep date). Needed: Chief completes/confirms the 011 score (e.g. restore belowFloor so it scores), then J4960 reference review can proceed. HOS PR 947 still OPEN at head 3a4d846c (unchanged). No spend, no generation.",
-        "check_at": "2026-12-07T22:30:02+00:00",
-        "last_recheck": "J5090",
-        "checked_at": "2026-12-07T15:39:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5123"
+        "condition": "UNMET at 7 Dec 21:41Z (J5123): HOS:011 in 05_Analytics/scorecard/scores.json is unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none, laneChecks 3 Dec busyRealPerDay 0.29). scripts/scorecard.py still reports HOS:011 ?/6 unscored, and no 7 Dec Chief score decision is recorded in scores.json, OWB/HOS git, studio thread, or HOS desk #694 (note still holds 3 Dec 4/6 decision). HOS PR #947 (claudecode/J4959-watch-prompt) remains OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief completes/confirms the 7 Dec score decision for HOS 011 (e.g. restore belowFloor and record 7 Dec decision), then J4960 reference review can proceed. No spend, no generation.",
+        "check_at": "2026-12-08T03:30:00Z",
+        "last_recheck": "J5123",
+        "checked_at": "2026-12-07T21:40:27+00:00",
+        "checked_by": "gemini"
       }
     },
     {
