@@ -474151,22 +474151,28 @@
           "at": "2026-12-07T15:59Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-07T16:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified live state on both YouTube Data API and Orbit Studio (UC_esArsDKd3GJvOkeO0DUog): title matches 'Uranus Facts: Why This Planet Spins on Its Side', privacyStatus=private, publishAt=2026-12-09T18:00:00Z, no A/B test running, description does not repeat old title as a line"
         }
       ],
-      "remaining_action": "Reading live YouTube state for oASsmqZfWU4 and checking Studio lock",
+      "remaining_action": "Applying title-only update to oASsmqZfWU4 and verifying via Studio hard-reload + Data API",
       "due": "2026-12-08T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-07T15:59Z",
+        "at": "2026-12-07T16:02Z",
         "by": "gemini",
         "plan": [
           "Check live video state",
           "Retitle oASsmqZfWU4 and verify",
           "Update repo records via PR",
           "Post thread report and close"
-        ]
+        ],
+        "note": "Verified live state on both YouTube Data API and Orbit Studio (UC_esArsDKd3GJvOkeO0DUog): title matches 'Uranus Facts: W"
       },
       "taskKeys": [
         "OWB:033"
