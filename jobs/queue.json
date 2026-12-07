@@ -476083,13 +476083,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-07T19:45Z",
-      "eta": "2026-12-07T20:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T19:44Z",
-      "result": "",
+      "result": "parked for Chief: J5116 brief explicitly excludes writer macbook-2 (authored WW2 022 v01 in J4624 on gemini), and macbook-2 claimed J5116 via macbook_portable while falling back to gemini (MacBook claude paused until 2026-12-07T20:02:09Z). Stopped before reading script v01 so the Rule-6 stranger read stays uncontaminated; please reopen with --mini-only for independent claudecode (or codex) review so macbook-2 does not re-claim in a loop.",
       "history": [
         {
           "at": "2026-12-07T19:44Z",
@@ -476100,6 +476100,11 @@
           "at": "2026-12-07T19:45Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T19:47Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J5116 brief explicitly excludes writer macbook-2 (authored WW2 022 v01 in J4624 on gemini), and macbook-2 claimed J5116 via macbook_portable while falling back to gemini (MacBook claude paused until 2026-12-07T20:02:09Z). Stopped before reading script v01 so the Rule-6 stranger read stays uncontaminated; please reopen with --mini-only for independent claudecode (or codex) review so macbook-2 does not re-claim in a loop."
         }
       ],
       "remaining_action": "WW2 022 Yamato: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200)",
