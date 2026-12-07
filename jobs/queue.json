@@ -474141,19 +474141,31 @@
           "at": "2026-12-07T15:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T15:59Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK)",
+      "remaining_action": "Reading live YouTube state for oASsmqZfWU4 and checking Studio lock",
       "due": "2026-12-08T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T15:58Z",
+        "of": 4,
+        "at": "2026-12-07T15:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check live video state",
+          "Retitle oASsmqZfWU4 and verify",
+          "Update repo records via PR",
+          "Post thread report and close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
