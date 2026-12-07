@@ -473187,8 +473187,8 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-07T14:48Z",
       "eta": "",
       "created_by": "relay",
@@ -473224,6 +473224,11 @@
           "at": "2026-12-07T14:53Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: cancel recursive relay duplicate J5083 (HOS:OK:J5064, spawned 14:44Z/ad235306fd by pre-0a9825346e approved_deliver race before PR #1796 merged at 14:45:25Z). Bells v04 (sha256 81d36f51) was already packaged, uploaded and verified by J5062 as zNcWUK-9SzU (Private + publishAt 2026-12-08T11:30:00Z; verify-swap ok:true, HOS PR #959, OWB PR #1791). Live board-wt/owb has cancelled_ok_card and dry simulation confirms cancelling J5083 skips HOS:OK:J5064 with zero respawn. Handed back because chief_relay.py status (14:52:44Z) now reports Chief: Codex. Zero upload, zero edits, £0. (Sibling J5084 untouched under single-job scope.)"
+        },
+        {
+          "at": "2026-12-07T15:09Z",
+          "by": "gemini",
+          "what": "cancelled"
         }
       ],
       "remaining_action": "Park recursive relay duplicate J5083 for elected Chief (Codex) cancellation and post reports",
