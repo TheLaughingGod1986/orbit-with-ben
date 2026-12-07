@@ -471863,15 +471863,20 @@
           "at": "2026-12-07T12:30Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T12:32Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Pre-change Data API verified UCu94mInMFosxu3W0H6jlI6Q, Public (2026-11-30T17:00:28Z), exact title 'Mark 14 Torpedo: Why Perfect Hits Failed', description sha256 unchanged, 8 tags, en-GB captions serving; studio.lock free; FOH Studio live on CDP 9222."
         }
       ],
-      "remaining_action": "Inspecting FOH Studio CDP, studio lock, and existing WW2/OWB records",
+      "remaining_action": "Inspecting live Studio page for 54sAav3iMQw and applying title-only change under studio lock",
       "due": "2026-12-08T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-07T12:30Z",
+        "at": "2026-12-07T12:32Z",
         "by": "gemini",
         "plan": [
           "Inspect FOH Studio CDP & existing records",
@@ -471879,7 +471884,8 @@
           "Hard-reload verify & Data API read-back",
           "Update WW2 records, receipt & open/merge PR",
           "Update OWB scorecard, post report & finish J5071"
-        ]
+        ],
+        "note": "Pre-change Data API verified UCu94mInMFosxu3W0H6jlI6Q, Public (2026-11-30T17:00:28Z), exact title 'Mark 14 Torpedo: Why "
       },
       "taskKeys": [
         "WW2:004"
