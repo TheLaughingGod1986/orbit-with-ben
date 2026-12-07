@@ -471800,10 +471800,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-07T12:30Z",
+      "eta": "2026-12-07T13:00Z",
       "created_by": "claude",
       "created_at": "2026-12-07T12:24Z",
       "result": "",
@@ -471817,11 +471817,24 @@
           "at": "2026-12-07T12:24Z",
           "by": "claude",
           "what": "queued on Ben's OK"
+        },
+        {
+          "at": "2026-12-07T12:30Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "FOH 004: retitle Mark 14 (54sAav3iMQw) to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (Ben's OK)",
       "due": "2026-12-08T12:00:00Z",
-      "kind": "studio"
+      "kind": "studio",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-07T12:30Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5072",
