@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
 | J5111 | mini | open | – | – | review · Verify condition for J3729 |  |
 | J5112 | mini | open | – | – | 006 upload · studio · WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04) |  |
-| J5113 | mini | open | – | – | 003 thumbs · studio · FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception) |  |
+| J5113 | mini | claimed | claudecode | 2026-12-07T18:26Z | 003 thumbs · studio · FOH 003 B-29 (RqYjADxvJy8): stop the 3-way thumbnail test and keep Design A '$3 BILLION' (rule 8 day-7 exception) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 
 Recently finished:
