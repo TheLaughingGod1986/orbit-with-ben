@@ -473194,9 +473194,14 @@
           "at": "2026-12-07T14:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T14:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Detected existing merged J5062 (zNcWUK-9SzU) and J5063 (WFg4FpyoEkE) swaps plus 14:47Z approved_deliver commit ad235306fd; auditing root cause before touching YouTube"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify whether J5083 is a spurious relay respawn of already-completed swap J5062 (zNcWUK-9SzU)",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473220,12 +473225,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T14:48Z",
+        "of": 4,
+        "at": "2026-12-07T14:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J5062/J5063 completion & respawn cause",
+          "Fix any approved_deliver gap if needed",
+          "Cancel duplicate J5083 (and verify J5084)",
+          "Post Chief report & stop"
+        ],
+        "note": "Detected existing merged J5062 (zNcWUK-9SzU) and J5063 (WFg4FpyoEkE) swaps plus 14:47Z approved_deliver commit ad235306f"
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J5084",
