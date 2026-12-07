@@ -464237,13 +464237,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-07T04:17Z",
-      "eta": "2026-12-07T06:17Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "",
+      "result": "Waiting for: Timed check after run_sweep.py's clean 06:00Z stop: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). At 04:28Z: 7/37 dirs done, [8/37] hos-013-pass1-sheets copying, slot2 false SHA mismatch (fixed in script for next window). Then verify, run stdin read-only inventory rerun, and hold leftover dirs for the 8 Dec 01:00Z window",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -464639,6 +464639,16 @@
           "at": "2026-12-07T04:19Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 04:28Z: patched ~/_desk/J4983/run_sweep.py for the NEXT window only (running pid 37609 unaffected; v2 kept as run_sweep.py.v2): build_nas_manifest now also drops NAS-only AppleDouble ._ files whose twin is an empty source dir, the cause of the false [5/37] slot2 mismatch. Offline test: ._info/._tags dropped, unknown ._ still flagged. slot2 state error_sha, Mini copy intact, will retry"
+        },
+        {
+          "at": "2026-12-07T04:20Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Timed check after run_sweep.py's clean 06:00Z stop: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). At 04:28Z: 7/37 dirs done, [8/37] hos-013-pass1-sheets copying, slot2 false SHA mismatch (fixed in script for next window). Then verify, run stdin read-only inventory rerun, and hold leftover dirs for the 8 Dec 01:00Z window"
+        },
+        {
+          "at": "2026-12-07T04:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T06:05:00Z"
         }
       ],
       "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z; then verify, stdin inventory rerun, close or hold for next window",
@@ -464660,6 +464670,12 @@
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
         "note": "04:28Z: patched ~/_desk/J4983/run_sweep.py for the NEXT window only (running pid 37609 unaffected; v2 kept as run_sweep."
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Timed check after run_sweep.py's clean 06:00Z stop: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). At 04:28Z: 7/37 dirs done, [8/37] hos-013-pass1-sheets copying, slot2 false SHA mismatch (fixed in script for next window). Then verify, run stdin read-only inventory rerun, and hold leftover dirs for the 8 Dec 01:00Z window",
+        "check_at": "2026-12-07T06:05:00Z",
+        "release": "auto"
       }
     },
     {
