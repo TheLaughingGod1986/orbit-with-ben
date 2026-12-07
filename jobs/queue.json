@@ -1,5 +1,5 @@
 {
-  "next_id": 5035,
+  "next_id": 5036,
   "jobs": [
     {
       "id": "J0001",
@@ -457190,6 +457190,11 @@
           "at": "2026-12-06T19:05Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-07T01:05:00Z"
+        },
+        {
+          "at": "2026-12-07T03:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5035"
         }
       ],
       "remaining_action": "Await elected Chief review/merge of OWB PR #1773 (and #1772) and close J4903 as superseded (nothing to reopen)",
@@ -457213,10 +457218,11 @@
       "hold": {
         "type": "input",
         "condition": "Still unmet at 2026-12-06T19:05Z (J5016): OWB PR #1773 (claudecode/j4903-hubble-v03, head f6e2f3dcf8, Rules check SUCCESS, 0 reviews) and OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006d, Rules check SUCCESS, 0 reviews) are both still OPEN and unmerged; jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 still blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json records drop). Waiting on elected Chief (currently Gemini; Claude returns 21:50Z) to merge #1773 (and #1772) and close J4903 as superseded; nothing to reopen.",
-        "check_at": "2026-12-07T01:05:00Z",
+        "check_at": "2026-12-07T04:06:22+00:00",
         "last_recheck": "J5016",
         "checked_at": "2026-12-06T19:05:30+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5035"
       }
     },
     {
@@ -468838,6 +468844,37 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5035",
+      "title": "Verify condition for J4903",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4903: Still unmet at 2026-12-06T19:05Z (J5016): OWB PR #1773 (claudecode/j4903-hubble-v03, head f6e2f3dcf8, Rules check SUCCESS, 0 reviews) and OWB PR #1772 (claudecode/j4929-hubble-drop, head e0bd32006d, Rules check SUCCESS, 0 reviews) are both still OPEN and unmerged; jobs/reviews/J4903/, 10_Shorts/hubble_saa/SOURCES.md, and v03 ledger lines are not on main; J4903 still blocked with no Chief close. v03 was REJECTED on J4906 and superseded by the J4929 drop (J4423 cancelled; 031 status.json records drop). Waiting on elected Chief (currently Gemini; Claude returns 21:50Z) to merge #1773 (and #1772) and close J4903 as superseded; nothing to reopen.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4903 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T03:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T03:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await elected Chief review/merge of OWB PR #1773 (and #1772) and close J4903 as superseded (nothing to reopen)",
+      "kind": "review",
+      "recheck_of": "J4903",
+      "due": "2026-12-07T04:06:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

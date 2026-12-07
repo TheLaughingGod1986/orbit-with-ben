@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5019 | mini | open | – | – | 011 picture · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5029 | mini | open (after J5028) | – | – | 018 edit · for codex · qa · WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini) |  |
+| J5035 | mini | open | – | – | review · Verify condition for J4903 |  |
 
 Recently finished:
 
