@@ -464355,14 +464355,19 @@
           "at": "2026-12-07T02:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T02:20Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 02:21Z: [2/37] desk-J4773-wt3 DONE (10959 files, 398 MB, SHA match); [3/37] desk-J4806-wt rsync started 02:20Z. ~10-25 min per worktree, so the 06:00 self-stop will likely leave folders for the next night window."
         }
       ],
-      "remaining_action": "Wait for the detached sweep to finish, then verify and run the inventory rerun",
+      "remaining_action": "Sweep still moving folders in tmux J4983-sweep (3 of 37 under way)",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T02:15Z",
+        "at": "2026-12-07T02:20Z",
         "by": "claudecode",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464372,7 +464377,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "02:16Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 440M on NAS (source 424M, finishing). No .do"
+        "note": "02:21Z: [2/37] desk-J4773-wt3 DONE (10959 files, 398 MB, SHA match); [3/37] desk-J4806-wt rsync started 02:20Z. ~10-25 m"
       },
       "taskKeys": [
         "HOS:008"
