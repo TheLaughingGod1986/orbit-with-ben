@@ -97,8 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
 | J5051 | macbook | open | – | – | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
-| J5064 | mini | blocked | claudecode | – | studio · Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z |  |
-| J5065 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z |  |
 | J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5080 | mini | open (after J5075) | – | – | 004 thumbs · studio · FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read |  |

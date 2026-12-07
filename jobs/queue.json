@@ -471671,13 +471671,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claudecode",
       "since": "2026-12-07T14:18Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T12:05Z",
-      "result": "parked for Chief: cancel relay duplicate J5064 (auto-spawned 12:05Z from HOS:ASK:J4978.1 with standalone slot 2026-12-18T11:30Z). Bells v04 (SHA 81d36f51) was already packaged, uploaded and registered by J5062 as zNcWUK-9SzU (Private + publishAt 2026-12-08T11:30Z; HOS PR #959, OWB PR #1791; package 008/10_Shorts/11_Upload-Package/s05_franklins_bells_v04, HOS social/UPLOADS.json, SHORTS_RELEASE.json). A second upload would put the same cut on two ids. Same ruling as the twin J5065 (gemini, 13:56Z). Nothing uploaded, no PR/Studio/Buffer changes, £0.",
+      "result": "Cancelled by Chief (claude, 7 Dec): relay duplicate of J5062, which already swapped Bells v04 in as zNcWUK-9SzU (Private, publishAt 2026-12-08T11:30Z; HOS PR #959, OWB PR #1791). No second upload.",
       "history": [
         {
           "at": "2026-12-07T12:05Z",
@@ -471703,6 +471703,11 @@
           "at": "2026-12-07T14:19Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: cancel relay duplicate J5064 (auto-spawned 12:05Z from HOS:ASK:J4978.1 with standalone slot 2026-12-18T11:30Z). Bells v04 (SHA 81d36f51) was already packaged, uploaded and registered by J5062 as zNcWUK-9SzU (Private + publishAt 2026-12-08T11:30Z; HOS PR #959, OWB PR #1791; package 008/10_Shorts/11_Upload-Package/s05_franklins_bells_v04, HOS social/UPLOADS.json, SHORTS_RELEASE.json). A second upload would put the same cut on two ids. Same ruling as the twin J5065 (gemini, 13:56Z). Nothing uploaded, no PR/Studio/Buffer changes, £0."
+        },
+        {
+          "at": "2026-12-07T14:45Z",
+          "by": "claude",
+          "what": "cancelled: duplicate"
         }
       ],
       "remaining_action": "Park duplicate for Chief cancel",
@@ -471754,13 +471759,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "gemini",
       "since": "2026-12-07T13:52Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T12:05Z",
-      "result": "parked for Chief: cancel spurious relay duplicate J5065 (auto-spawned from HOS:ASK:J4978.2 at 12:05Z with standalone slot 2026-12-19T11:30Z and literal UAT card title 'Who Proved Lightning Is Electricity? (v05 correction)'); Chief Claude already queued the authoritative swap job J5063 (open) to swap Q06JznmpgyE -> Ben-OK'd Marly v05 at Sat 12 Dec 11:30Z and unschedule Q06JznmpgyE. Also cancel open twin relay duplicate J5064 (HOS:ASK:J4978.1, Bells v04, already completed by J5062 -> zNcWUK-9SzU, HOS PR #959, OWB PR #1791). Nothing uploaded, no PR/Studio/Buffer changes, £0.",
+      "result": "Cancelled by Chief (claude, 7 Dec): relay duplicate of J5063 (open), the authoritative swap of Q06JznmpgyE to Ben-OK'd Marly v05 at its Sat 12 Dec 11:30 slot. No standalone upload.",
       "history": [
         {
           "at": "2026-12-07T12:05Z",
@@ -471791,6 +471796,11 @@
           "at": "2026-12-07T13:56Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: cancel spurious relay duplicate J5065 (auto-spawned from HOS:ASK:J4978.2 at 12:05Z with standalone slot 2026-12-19T11:30Z and literal UAT card title 'Who Proved Lightning Is Electricity? (v05 correction)'); Chief Claude already queued the authoritative swap job J5063 (open) to swap Q06JznmpgyE -> Ben-OK'd Marly v05 at Sat 12 Dec 11:30Z and unschedule Q06JznmpgyE. Also cancel open twin relay duplicate J5064 (HOS:ASK:J4978.1, Bells v04, already completed by J5062 -> zNcWUK-9SzU, HOS PR #959, OWB PR #1791). Nothing uploaded, no PR/Studio/Buffer changes, £0."
+        },
+        {
+          "at": "2026-12-07T14:45Z",
+          "by": "claude",
+          "what": "cancelled: duplicate"
         }
       ],
       "remaining_action": "Park J5065 for Chief cancellation and report conflict with J5063 (plus twin J5064)",
