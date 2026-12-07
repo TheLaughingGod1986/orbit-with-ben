@@ -453801,16 +453801,22 @@
           "at": "2026-12-07T15:30Z",
           "by": "relay",
           "what": "condition verification queued: J5089"
+        },
+        {
+          "at": "2026-12-07T15:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T21:30:00Z"
         }
       ],
       "remaining_action": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
       "kind": "video",
       "hold": {
         "type": "input",
-        "condition": "HOS 013 re-scored on Mon 7 Dec at 4/6 or better, and Ben has restored the Flow sign-in (J4517)",
-        "check_at": "2026-12-07T16:30:09+00:00",
-        "release": "manual",
-        "recheck_task": "J5089"
+        "condition": "UNMET (J5089, 7 Dec 15:45Z): (a) HOS 013 was re-scored 7 Dec 14:41 (scores.json) but scripts/scorecard.py prints it ?/6 unscored: searchMonthly null with the belowFloor flag dropped, top markets none (may now fail the English-audience check); no 7 Dec Chief score decision at 4/6 or better is recorded (note still the 3 Dec 4/6). Chief must record the 7 Dec score. (b) Flow sign-in looks back: CDP 9222 flow.google.com shows the studio Google account label and project list (latest Dec 06 06:08); plan, settings and price not read. J4517 itself stays held on its own cutoff/runner_pass items. 0 credits, no generation.",
+        "check_at": "2026-12-07T21:30:00Z",
+        "last_recheck": "J5089",
+        "checked_at": "2026-12-07T15:34:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
