@@ -279197,6 +279197,11 @@
           "at": "2026-12-07T12:29Z",
           "by": "relay",
           "what": "condition verification queued: J5073"
+        },
+        {
+          "at": "2026-12-07T14:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-07T20:30:00Z"
         }
       ],
       "remaining_action": "Chief to reopen J3066 (or hold past J4760 7 Dec 12:00Z Gliese 48h check); build new versioned 11 Dec package + gates + upload Private.",
@@ -279236,12 +279241,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "MET 2026-12-06T18:17Z (J5011, macbook-2): live read-only Studio CDP 9223 (UC_esArsDKd3GJvOkeO0DUog Orbit With Ben) + public oEmbed HTTP 200 confirm parent jaAIgi5WuSM ('Why Does Pluto Have a Heart? (And Why It Has Zero Craters)') is Public (Published 6 Dec 2026, A/B test running). Live Shorts calendar confirms Fri 11 Dec 2026 11:30Z is OPEN with 2 live-scheduled other-topic Shorts after Mon 7 Dec fpc_Z3RkN_U (Wed 9 Dec lsOCcIYCud0 Gliese + Thu 10 Dec 8A81QH9kNAA Geminids). Original Ben UAT approval (J2868.2, 18 Nov), J2868 KEEP, and 034_short01_testA_opening_v02.mp4 (53,859,275 B, sha256 c9a02052ff7a33cba10adc52e440cfe793c6cca1f31e355262acf9fd9c4ba677) verified intact on studio-live & NAS OWB UAT. Workers cannot reopen verified holds; Chief to decide reopening now vs after J4760's 2026-12-07T12:00Z 48h Rule 35 check on BTuL_QBbEgY (1,262 views at ~31h, 34.0% stayed at 6h; if <32.5% at 48h, J4760 contingency moves lsOCcIYCud0 9 Dec -> Fri 11 Dec, displacing J3066). Note: new versioned package needed (current manifest has 21 Dec + pre-J3115 desc line 1). Evidence: ~/_desk/J5011/studio_readback.json.",
-        "check_at": "2026-12-07T13:29:16+00:00",
-        "last_recheck": "J5011",
-        "checked_at": "2026-12-06T18:19:21+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5073"
+        "condition": "MET 2026-12-07T14:3xZ (J5073, claudecode, live owner Data API + oEmbed): parent jaAIgi5WuSM Public (oEmbed 200). Full 235-upload calendar read: Fri 11 Dec 11:30Z OPEN; after Pluto fpc_Z3RkN_U (Public 7 Dec 11:30Z) two other-topic Shorts stay scheduled: lsOCcIYCud0 Gliese (private, publishAt 9 Dec 11:30Z) + 8A81QH9kNAA Geminids (private, publishAt 10 Dec 11:30Z). J4760 check #1 PASSED 12:06Z (BTuL_QBbEgY 48h 34.7% >= 32.5%), so its contingency move of lsOCcIYCud0 to 11 Dec no longer applies and nothing displaces J3066. NAS studio-live master 034_short01_testA_opening_v02.mp4 53,859,275 B sha256 c9a02052...a677 matches J2868 (iCloud copy is an evicted placeholder). Ben OK J2868.2 (18 Nov) + J2868 KEEP still stand. Workers cannot release verified holds. Chief run: python3 scripts/jobs.py reopen J3066 --agent chief --reason 'J5073: parent public, 11 Dec slot clear' --git (deadline: upload before 11 Dec 11:30Z). Then J3066 needs a new versioned 11 Dec package (current manifest says 21 Dec + pre-J3115 desc line 1), dry-run, hash, opening gate, lang/caption, Related, then Private upload. FYI: older standalone test Short z5V6gIXXYs8 'Why Does Pluto's Giant Ice Heart Have Zero Craters?' (Public 13 Nov) covers the same topic. Evidence ~/_desk/J5073/calendar_full.json",
+        "check_at": "2026-12-07T20:30:00Z",
+        "last_recheck": "J5073",
+        "checked_at": "2026-12-07T14:23:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
