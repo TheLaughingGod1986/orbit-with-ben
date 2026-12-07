@@ -475713,9 +475713,14 @@
           "at": "2026-12-07T18:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:15Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 FOH Shorts resumption, WW2:017 6/6 clearance/redating (or Chief cancellation of stale 7 Dec anniversary brief), and completed J3559 narration; then",
+      "remaining_action": "Verify J4101 Shorts pause, J3559 VO, and WW2:017 status",
       "kind": "review",
       "recheck_of": "J3729",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475731,11 +475736,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T18:14Z",
+        "at": "2026-12-07T18:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4101 Shorts pause and pilot reads",
+          "Verify J3559 VO and WW2:017 score/air state",
+          "Update J3729 hold and report on thread"
+        ]
+      },
+      "taskKeys": [
+        "WW2:017"
+      ]
     },
     {
       "id": "J5112",
