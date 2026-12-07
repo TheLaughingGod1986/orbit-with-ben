@@ -477109,9 +477109,14 @@
           "at": "2026-12-07T22:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T22:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await replacement review, merged reference approval, accounting settlement and runner re-pin",
+      "remaining_action": "Check whether the anaesthesia picture safeguards review can resume",
       "kind": "review",
       "recheck_of": "J4639",
       "due": "2026-12-05T10:00:00+00:00",
@@ -477127,11 +477132,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T22:45Z",
+        "at": "2026-12-07T22:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and linked jobs",
+          "Check each prerequisite on the History of Science repo",
+          "Record the result and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
