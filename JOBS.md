@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5094 | mini | open | – | – | 018 upload · studio · Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK) |  |
-| J5095 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK) |  |
+| J5095 | mini | claimed | gemini | 2026-12-07T16:28Z | 033 upload · studio · OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK) |  |
 
 Recently finished:
 
