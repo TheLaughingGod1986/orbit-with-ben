@@ -476405,7 +476405,7 @@
     {
       "id": "J5120",
       "title": "Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Read-only audit: chapter timestamps against the cut, source links in descriptions, end screen present, Shorts' Related pill set to their long. Write the fix list to 05_Analytics/live_fixes/<date>.md with exact proposed text. Block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
       "ref": "",
@@ -476413,10 +476413,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-07T21:09Z",
-      "eta": "2026-12-07T22:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-07T21:11Z",
       "result": "",
@@ -476435,6 +476435,11 @@
           "at": "2026-12-07T21:14Z",
           "by": "macbook-2",
           "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-12-07T21:18Z",
+          "by": "macbook-2",
+          "what": "opened to any worker in its chain (preferred claudecode on mini-claude-opus-5-5): MacBook lacks 07_Content-Ops/.env and signed-in Orbit Studio CDP 9223 (profile ~/.orbit-chrome-youtube-studio hit macOS Keychain token decryption failure and redirected to accounts.google.com; stopped cleanly so 9223 stays down). Routing to Mini for live Data API + Studio CDP 9223 read (end screens, Shorts Related, full descriptions). Public Atom feed at 21:16Z shows the exact same 10 public videos as J5087 (no new upload since fpc_Z3RkN_U)."
         }
       ],
       "remaining_action": "Inspect Studio CDP 9223 and read the last 10 public OWB listings",
@@ -476452,7 +476457,15 @@
           "Open PR & return to main",
           "Update job & post thread report"
         ]
-      }
+      },
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "macbook-2"
+      },
+      "open_claim": true
     }
   ],
   "focus": [
