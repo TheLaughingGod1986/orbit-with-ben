@@ -234,12 +234,12 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 43 h (early) | 1225 | 34.5% | MISS | 175.0% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 2 d | 473 | 46.1% | WATCH | 73.4% | PASS |
-| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 3 d | 279 | 29.7% | MISS | 118.2% | LOOP |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 44 h (early) | 1272 | 34.8% | MISS | 176.6% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 2 d | 496 | 47.0% | WATCH | 75.1% | PASS |
+| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 3 d | 280 | 29.8% | MISS | 117.2% | LOOP |
 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 4 d | 638 | 11.9% | MISS | 47.2% | MISS |
 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 6 d | 353 | 32.4% | MISS | 60.0% | WATCH |
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 8 d | 533 | 30.3% | MISS | 76.4% | PASS |
+| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 8 d | 534 | 30.3% | MISS | 76.4% | PASS |
 | [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 9 d | 278 | 29.1% | MISS | 74.5% | PASS |
 | [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | 10 d | 1204 | 35.2% | MISS | 77.7% | PASS |
 | [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | 11 d | 1228 | 44.4% | MISS | 86.2% | PASS |
