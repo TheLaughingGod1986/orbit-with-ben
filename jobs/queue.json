@@ -472412,6 +472412,11 @@
           "at": "2026-12-07T13:06Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Master hash matches adb25194; already faststart H.264/AAC, exact copy in WW2 UAT, hash matches"
+        },
+        {
+          "at": "2026-12-07T13:07Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023 (by 2026-12-17 12:00 London)"
         }
       ],
       "remaining_action": "Uploading the exact copy to the R2 watch store",
@@ -472433,7 +472438,16 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023",
+        "file": "WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4",
+        "version": "v03c",
+        "due": "2026-12-17T12:00Z",
+        "ifNot": "It waits; the next ready film takes the Sat 19 Dec slot.",
+        "card": "WW2:018",
+        "type": "long"
+      }
     },
     {
       "id": "J5078",
