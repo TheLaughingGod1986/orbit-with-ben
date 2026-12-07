@@ -473714,16 +473714,21 @@
           "at": "2026-12-07T15:41Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Saved End Screen (Subscribe Field Order History + Best for viewer + B-29 RqYjADxvJy8, 24:19:14-24:39:14) and B-29 Next Video card at 19:52:00 (last chapter transition)"
+        },
+        {
+          "at": "2026-12-07T15:46Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Hard-reload Studio (15:46:09Z) and Data API (15:43:47Z) read-backs verified: End Screen (Subscribe + Best for viewer + B-29 RqYjADxvJy8, 24:19:14-24:39:14) and B-29 Next Video card (19:52:00) persisted cleanly with zero unintended edits"
         }
       ],
-      "remaining_action": "Hard-reload Studio and run Data API read-back to verify End Screen, Next card, and all settings persisted untouched",
+      "remaining_action": "Commit STUDIO_READBACK_v03c.json, UPLOADS.json and status.json via WW2 PR, and verify/queue post-publish pin & 48h read jobs",
       "due": "2026-12-11T17:00:00Z",
       "kind": "studio",
       "plain": "Finish Studio-only settings on WW2 018 YR4Hbvg5-iw before Sat 12 Dec 17:00 London launch",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T15:41Z",
+        "at": "2026-12-07T15:46Z",
         "by": "gemini",
         "plan": [
           "Inspect WW2 018 & Studio browser",
@@ -473732,7 +473737,7 @@
           "Save, reload & verify persistence",
           "Commit receipt, updates & follow-up jobs"
         ],
-        "note": "Saved End Screen (Subscribe Field Order History + Best for viewer + B-29 RqYjADxvJy8, 24:19:14-24:39:14) and B-29 Next V"
+        "note": "Hard-reload Studio (15:46:09Z) and Data API (15:43:47Z) read-backs verified: End Screen (Subscribe + Best for viewer + B"
       },
       "taskKeys": [
         "WW2:018"
