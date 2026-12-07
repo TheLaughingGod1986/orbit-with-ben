@@ -472417,9 +472417,14 @@
           "at": "2026-12-07T14:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T14:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to reopen J3066 (or hold past J4760 7 Dec 12:00Z Gliese 48h check); build new versioned 11 Dec package + gates + upload Private.",
+      "remaining_action": "Re-read jaAIgi5WuSM public state and the 11 Dec Shorts calendar",
       "kind": "review",
       "recheck_of": "J3066",
       "due": "2026-12-07T13:29:16+00:00",
@@ -472437,9 +472442,15 @@
         "of": 3,
         "at": "2026-12-07T14:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-read live parent + calendar",
+          "Check J4760 contingency + gates",
+          "Reopen or re-wait J3066"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5074",
