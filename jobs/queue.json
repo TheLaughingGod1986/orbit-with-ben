@@ -1,5 +1,5 @@
 {
-  "next_id": 5096,
+  "next_id": 5098,
   "jobs": [
     {
       "id": "J0001",
@@ -421479,6 +421479,11 @@
           "at": "2026-12-06T13:38Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T16:00:00Z"
+        },
+        {
+          "at": "2026-12-07T16:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5096"
         }
       ],
       "remaining_action": "Await Mon 7 Dec HOS 013 re-score, post-5-Dec Chief model/runner ruling, and live CDP 9222 Flow verification",
@@ -421504,10 +421509,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET (J4995, 2026-12-06T13:37Z): (1) Quality cutoff 2026-12-05T00:00:00Z passed — _mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; elected Chief must rule post-cutoff model (Omni 1.2 Flash 720p cap 24 OR Veo 3.1 - Lite cap 5 + first-use style UAT) with no fallback authorised. (2) runner_pass(J4546) now fails on HOS main (unreviewed runner dependency _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37). (3) HOS 013 is held until Mon 7 Dec 15:30Z re-score confirms >=4/6 (J4861/J4960). (4) Live CDP 9222 Flow login/account/settings/price not verified: flow.google.com tab is on landing page and unresponsive to CDP (Playwright connect_over_cdp timed out at 20s; page WS Runtime.evaluate/Page.getFrameTree timed out at 5-10s); J4948 06:01Z read not inferred. Recovery clean: reservation=none, records={}, no t4 media, 0 credits.",
-        "check_at": "2026-12-07T16:00:00Z",
+        "check_at": "2026-12-07T17:10:25+00:00",
         "last_recheck": "J4995",
         "checked_at": "2026-12-06T13:38:37+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5096"
       }
     },
     {
@@ -435152,6 +435158,11 @@
           "at": "2026-12-06T12:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T16:00:00Z"
+        },
+        {
+          "at": "2026-12-07T16:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5097"
         }
       ],
       "remaining_action": "Await the corrected watch frame and its independent acceptance review",
@@ -435176,10 +435187,11 @@
       "hold": {
         "type": "input",
         "condition": "J4959 done (HOS PR 947 open at 3a4d846c, not merged). Still unmet: Chief J4960 review + merged kind=references approval of START_REFERENCES_J4950_v02 for P1:01a/P1:01b/P1:02b/P2:03a; J4960 itself held until the Mon 7 Dec HOS 011 re-score (check 2026-12-07T15:30Z). J4679 runner repoint to v02 scope/v05 plan and accounting gates also still open. Originals PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-07T16:00:00Z",
+        "check_at": "2026-12-07T17:10:25+00:00",
         "last_recheck": "J4986",
         "checked_at": "2026-12-06T12:02:01+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5097"
       }
     },
     {
@@ -474213,6 +474225,68 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J5096",
+      "title": "Verify condition for J4517",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4517: UNMET (J4995, 2026-12-06T13:37Z): (1) Quality cutoff 2026-12-05T00:00:00Z passed — _mint_flow_v01_retake3.py cutoff() hard-refuses both still and video; elected Chief must rule post-cutoff model (Omni 1.2 Flash 720p cap 24 OR Veo 3.1 - Lite cap 5 + first-use style UAT) with no fallback authorised. (2) runner_pass(J4546) now fails on HOS main (unreviewed runner dependency _mint_flow_v01_pass1.py after J4806/PR #928 b8020d37). (3) HOS 013 is held until Mon 7 Dec 15:30Z re-score confirms >=4/6 (J4861/J4960). (4) Live CDP 9222 Flow login/account/settings/price not verified: flow.google.com tab is on landing page and unresponsive to CDP (Playwright connect_over_cdp timed out at 20s; page WS Runtime.evaluate/Page.getFrameTree timed out at 5-10s); J4948 06:01Z read not inferred. Recovery clean: reservation=none, records={}, no t4 media, 0 credits.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4517 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T16:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T16:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Mon 7 Dec HOS 013 re-score, post-5-Dec Chief model/runner ruling, and live CDP 9222 Flow verification",
+      "kind": "review",
+      "recheck_of": "J4517",
+      "due": "2026-12-04T23:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5097",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: J4959 done (HOS PR 947 open at 3a4d846c, not merged). Still unmet: Chief J4960 review + merged kind=references approval of START_REFERENCES_J4950_v02 for P1:01a/P1:01b/P1:02b/P2:03a; J4960 itself held until the Mon 7 Dec HOS 011 re-score (check 2026-12-07T15:30Z). J4679 runner repoint to v02 scope/v05 plan and accounting gates also still open. Originals PENDING_REVIEW; no pilot release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T16:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T16:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the corrected watch frame and its independent acceptance review",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
