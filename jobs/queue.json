@@ -475313,13 +475313,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T18:21Z",
-      "eta": "2026-12-07T20:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T18:00Z",
-      "result": "",
+      "result": "Condition not satisfied (verified 7 Dec 18:24Z): kept J3581 blocked via jobs.py wait (type=input, recheck=J5106, check_at=2026-12-10T22:30:00Z). Unmet: (1) ww2 studio/RULES.md Rule 1 keeps new FOH Shorts paused until J4101 004/005/015 channel verdict (rescoped via J4693/J4700; blocked to 2026-12-10T18:00:00Z, due 2026-12-10T22:00:00Z; 015 FY9D-R2ORPo strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z); both pilot 7d Short reads failed 0/10 long referrals (J4105/J4740, J3648/PR #351 pending J5049); (2) parent WW2:009 Operation Pedestal stays held at 4/6 fail with air='' after 7 Dec Monday re-score (OWB 272c9db6a1, scores.json/scorecard.py: operation pedestal 14,439/mo, comp 60 > 50, topMarkets none; siege of malta rejected in J4621/PR #287) and first-cut QA J4505 stays blocked to 2026-12-10T20:13:00Z; (3) J3581 title/hook/brief ('27ft Torpedo Hole', post-hit '16 knots', '[S26]-[S27]', welded-bulkhead diagram) still cites claims absent from locked NARRATION_v06.txt (sha256 8e670990; SHORTS_PLAN_2026-12.md aligns excerpt to [S19]-[S20], 88 words, parked for Chief) and Fri 11 Dec (-1d) / Wed 9 Dec watch dates are void. Studio thread report posted (#7491936643). Queue-only update; £0 spend.",
       "history": [
         {
           "at": "2026-12-07T18:00Z",
@@ -475365,6 +475365,11 @@
           "at": "2026-12-07T18:25Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J3581 wait (recheck=J5106, check_at=2026-12-10T22:30:00Z) and posted studio thread report (#7491936643)."
+        },
+        {
+          "at": "2026-12-07T18:25Z",
+          "by": "gemini",
+          "what": "done: Condition not satisfied (verified 7 Dec 18:24Z): kept J3581 blocked via jobs.py wait (type=input, recheck=J5106, check_at=2026-12-10T22:30:00Z). Unmet: (1) ww2 studio/RULES.md Rule 1 keeps new FOH Shorts paused until J4101 004/005/015 channel verdict (rescoped via J4693/J4700; blocked to 2026-12-10T18:00:00Z, due 2026-12-10T22:00:00Z; 015 FY9D-R2ORPo strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z); both pilot 7d Short reads failed 0/10 long referrals (J4105/J4740, J3648/PR #351 pending J5049); (2) parent WW2:009 Operation Pedestal stays held at 4/6 fail with air='' after 7 Dec Monday re-score (OWB 272c9db6a1, scores.json/scorecard.py: operation pedestal 14,439/mo, comp 60 > 50, topMarkets none; siege of malta rejected in J4621/PR #287) and first-cut QA J4505 stays blocked to 2026-12-10T20:13:00Z; (3) J3581 title/hook/brief ('27ft Torpedo Hole', post-hit '16 knots', '[S26]-[S27]', welded-bulkhead diagram) still cites claims absent from locked NARRATION_v06.txt (sha256 8e670990; SHORTS_PLAN_2026-12.md aligns excerpt to [S19]-[S20], 88 words, parked for Chief) and Fri 11 Dec (-1d) / Wed 9 Dec watch dates are void. Studio thread report posted (#7491936643). Queue-only update; £0 spend."
         }
       ],
       "remaining_action": "Close J5106 as done",
