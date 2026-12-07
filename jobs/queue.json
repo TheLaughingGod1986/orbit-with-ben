@@ -475084,9 +475084,14 @@
           "at": "2026-12-07T18:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
+      "remaining_action": "Reading J3579 history",
       "kind": "review",
       "recheck_of": "J3579",
       "due": "2026-12-07T18:00:00+00:00",
@@ -475104,9 +475109,15 @@
         "of": 3,
         "at": "2026-12-07T18:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3579 and conditions",
+          "Check J4101 and J3823 status",
+          "Record result"
+        ]
+      },
+      "taskKeys": [
+        "WW2:008"
+      ]
     },
     {
       "id": "J5105",
