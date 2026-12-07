@@ -360689,6 +360689,11 @@
           "at": "2026-12-07T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J5061"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T12:00:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -360699,12 +360704,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision IS now recorded (OWB commit 50d4d741da, 3 Dec 19:00Z; scores.json WW2:016 note) and it HELD 016: 2/6, competition 59 and a 100k+ channel in the lane; no rename or re-score since (scores.json, OWB/WW2 git, WW2 PRs). The top-markets concern (VN 38%, US 13%, IN 9%) is still unaddressed. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled on for this script, Rule 6 stranger read of the first 1,200 words, NARRATION_v02 SHA 0f8afe81 and a live ElevenLabs balance covering 18,492 chars plus retakes. Next: the Monday 7 Dec re-score.",
-        "check_at": "2026-12-07T13:00:06+00:00",
-        "last_recheck": "J4738",
-        "checked_at": "2026-12-04T12:06:07+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5061"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 7 Dec 12:10Z: still unmet. scores.json WW2:016 unchanged since the 3 Dec Chief hold (score read 30 Nov: 2/6, competition 59, big channel in lane, top markets VN 38%/US 13%/IN 9%); no rename or re-score in OWB or WW2 git since. The Monday re-score (J4776 weekly search research, cloud lane) is still open and unrun. Note for the re-score: the 6 Dec scorecard rule (b67f93d8b9) lets a 100k+ long stop counting once outside the 7 days before launch via a laneCheck bigChannelUntil; the WW2 Wayfinder long (29 Nov) is well outside 016 air 31 Dec, but competition 59 still fails. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled for this script, Rule 6 stranger read of first 1,200 words, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance covering 18,492 chars plus retakes. Next: after J4776 records the re-score and a Chief score decision.",
+        "check_at": "2026-12-08T12:00:00Z",
+        "last_recheck": "J5061",
+        "checked_at": "2026-12-07T12:05:34+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
