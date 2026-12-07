@@ -473199,9 +473199,14 @@
           "at": "2026-12-07T14:49Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Detected existing merged J5062 (zNcWUK-9SzU) and J5063 (WFg4FpyoEkE) swaps plus 14:47Z approved_deliver commit ad235306fd; auditing root cause before touching YouTube"
+        },
+        {
+          "at": "2026-12-07T14:53Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified J5062 (zNcWUK-9SzU, sha256 81d36f51) complete on disk, verified ad235306fd was a pre-0a9825346e race and live board-wt/owb has cancelled_ok_card (dry-run op=skip); chief_relay.py status at 14:52:44Z shows Chief: Codex, so handing cancel back to Chief"
         }
       ],
-      "remaining_action": "Verify whether J5083 is a spurious relay respawn of already-completed swap J5062 (zNcWUK-9SzU)",
+      "remaining_action": "Park recursive relay duplicate J5083 for elected Chief (Codex) cancellation and post reports",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -473224,9 +473229,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-07T14:49Z",
+        "at": "2026-12-07T14:53Z",
         "by": "gemini",
         "plan": [
           "Verify J5062/J5063 completion & respawn cause",
@@ -473234,7 +473239,7 @@
           "Cancel duplicate J5083 (and verify J5084)",
           "Post Chief report & stop"
         ],
-        "note": "Detected existing merged J5062 (zNcWUK-9SzU) and J5063 (WFg4FpyoEkE) swaps plus 14:47Z approved_deliver commit ad235306f"
+        "note": "Verified J5062 (zNcWUK-9SzU, sha256 81d36f51) complete on disk, verified ad235306fd was a pre-0a9825346e race and live b"
       },
       "taskKeys": [
         "HOS:008"
