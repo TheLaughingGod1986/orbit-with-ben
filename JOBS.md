@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5028 | mini | open | – | – | 018 edit · for gemini · assembly · WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged |  |
 | J5029 | mini | open (after J5028) | – | – | 018 edit · for codex · qa · WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini) |  |
+| J5030 | mini | open | – | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
