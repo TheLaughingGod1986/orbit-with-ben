@@ -1,5 +1,5 @@
 {
-  "next_id": 5055,
+  "next_id": 5057,
   "jobs": [
     {
       "id": "J0001",
@@ -432412,6 +432412,11 @@
           "at": "2026-12-05T10:21Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-07T10:00:00Z"
+        },
+        {
+          "at": "2026-12-07T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5055"
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
@@ -432436,10 +432441,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified 5 Dec 2026 10:19Z by J4840: condition still unmet and moot. ww2 PR #277 exact head f82ae975256679a32cee958320f24ed47a3e1b80 has 0 check runs, 0 commit statuses, and 0 workflow runs (gh API); J4625 run 47211429882 (head 11a67d29) remains failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR #277 was merged 3 Dec 19:43Z (c93f65a3, on origin/main), J4585 closed done by claude 3 Dec 19:46Z, and WW2 019 has advanced through v02 (J4631/J4646) to v03 (J4722 PR #320). Thread #1353 read to #7436310868: no Chief closure posted yet. Parked for Chief: close J4627 as superseded.",
-        "check_at": "2026-12-07T10:00:00Z",
+        "check_at": "2026-12-07T11:00:07+00:00",
         "last_recheck": "J4840",
         "checked_at": "2026-12-05T10:21:03+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5055"
       }
     },
     {
@@ -455023,6 +455029,11 @@
           "at": "2026-12-06T23:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T10:00:00Z"
+        },
+        {
+          "at": "2026-12-07T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5056"
         }
       ],
       "remaining_action": "Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
@@ -455050,10 +455061,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 23:10Z 6 Dec: J4883 panel synthesis reopened by Chief at 20:03Z for Claude cloud (out of usage until 2026-12-07T07:50Z) but still open/unclaimed; origin/main panel dir owb-j4876-weekly-2026-12-05 holds only cursor.md + gemini.md, no DECISION.md, and no open PR adds one. J4885 (v02 T053-T055 rebuild + REVIEW.md corrections) still open with history only \"added\". PR #1745 still OPEN/unmerged, no v02 files, no non-producer acceptance. v01 files stay denied exact-file PASS; no successor tests authorized.",
-        "check_at": "2026-12-07T10:00:00Z",
+        "check_at": "2026-12-07T11:00:07+00:00",
         "last_recheck": "J5025",
         "checked_at": "2026-12-06T23:09:22+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5056"
       },
       "escalated_at": "2026-12-05T17:52Z"
     },
@@ -470651,6 +470663,68 @@
       "due": "2026-12-09T18:00:00Z",
       "for": "gemini",
       "kind": "qa"
+    },
+    {
+      "id": "J5055",
+      "title": "Verify condition for J4627",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4627: Verified 5 Dec 2026 10:19Z by J4840: condition still unmet and moot. ww2 PR #277 exact head f82ae975256679a32cee958320f24ed47a3e1b80 has 0 check runs, 0 commit statuses, and 0 workflow runs (gh API); J4625 run 47211429882 (head 11a67d29) remains failed on the pre-fix RPM scanner, and J4672 refreshed CI only for #289/#300. PR #277 was merged 3 Dec 19:43Z (c93f65a3, on origin/main), J4585 closed done by claude 3 Dec 19:46Z, and WW2 019 has advanced through v02 (J4631/J4646) to v03 (J4722 PR #320). Thread #1353 read to #7436310868: no Chief closure posted yet. Parked for Chief: close J4627 as superseded.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4627 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
+      "kind": "review",
+      "recheck_of": "J4627",
+      "due": "2026-12-07T11:00:07+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5056",
+      "title": "Verify condition for J4876",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4876: Unmet at 23:10Z 6 Dec: J4883 panel synthesis reopened by Chief at 20:03Z for Claude cloud (out of usage until 2026-12-07T07:50Z) but still open/unclaimed; origin/main panel dir owb-j4876-weekly-2026-12-05 holds only cursor.md + gemini.md, no DECISION.md, and no open PR adds one. J4885 (v02 T053-T055 rebuild + REVIEW.md corrections) still open with history only \"added\". PR #1745 still OPEN/unmerged, no v02 files, no non-producer acceptance. v01 files stay denied exact-file PASS; no successor tests authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4876 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J4885 revisions after the packaging panel and independently review the corrected audit and thumbnails",
+      "kind": "review",
+      "recheck_of": "J4876",
+      "due": "2026-12-07T11:00:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
