@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5072 | mini | open | – | – | studio · FOH: rewire end screens and last-chapter cards by topic pair so films with traffic feed the newer ones (6 live longs) |  |
 | J5073 | mini | open | – | – | review · Verify condition for J3066 |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
-| J5077 | mini | open | – | – | 018 edit · assembly · WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link) |  |
+| J5077 | mini | claimed | claudecode | 2026-12-07T13:48Z | 018 edit · assembly · WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link) |  |
 | J5078 | mini | blocked | claudecode | – | thumb · FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look |  |
 
 Recently finished:
