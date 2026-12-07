@@ -475161,9 +475161,14 @@
           "at": "2026-12-07T18:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T18:03Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Inspect J3580, J4101, 015 read, and 008-S1 records",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-07T19:00:08+00:00",
@@ -475177,12 +475182,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-07T18:02Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-07T18:03Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read job history and WW2 rules",
+          "Verify J4101, 015 and 008-S1 status",
+          "Reopen J3580 or update its wait",
+          "Finish J5105 and post report"
+        ]
       }
     },
     {
