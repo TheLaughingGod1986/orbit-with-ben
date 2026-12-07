@@ -470457,13 +470457,13 @@
       "stage": "",
       "after": "",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-07T09:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:41Z",
-      "result": "parked for Chief: evidence at HOS PR958 (jobs/reviews/J2537/J5050_2026-12-07/EVIDENCE.md). PR561 re-pinned at 44cbd78a (RETAINED_PR_561_TREE_44cbd78a.json, old pin kept). Fresh 7 Dec rehearsal exit 0/passed: 9,607 matches to 0, 1,800 refs unchanged, 3,571 commits mapped/0 dropped, fsck clean, main tree 2df538ea unchanged, pins 211/211 (PR551 138, PR561 69 at 44cbd78a, PR651 4). Allowlist: 37/37 open, none opened after 7 Dec (only new PR is this evidence PR958, for Chief to merge before the window). NAS: 18 Nov d88b84f2 and 30 Nov ac66d8c7 unchanged; fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342 local=NAS, verify ok. Needs Chief: accept evidence (J3532 window condition 1) and merge PR958. Scratch kept at /Volumes/MiniWork/scratch/j5050-{backup,rehearsal}-20261207; no tmux running.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-07T09:41Z",
@@ -470499,11 +470499,16 @@
           "at": "2026-12-07T09:57Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: evidence at HOS PR958 (jobs/reviews/J2537/J5050_2026-12-07/EVIDENCE.md). PR561 re-pinned at 44cbd78a (RETAINED_PR_561_TREE_44cbd78a.json, old pin kept). Fresh 7 Dec rehearsal exit 0/passed: 9,607 matches to 0, 1,800 refs unchanged, 3,571 commits mapped/0 dropped, fsck clean, main tree 2df538ea unchanged, pins 211/211 (PR551 138, PR561 69 at 44cbd78a, PR651 4). Allowlist: 37/37 open, none opened after 7 Dec (only new PR is this evidence PR958, for Chief to merge before the window). NAS: 18 Nov d88b84f2 and 30 Nov ac66d8c7 unchanged; fresh bundle repo-backups/J5050-20261207 sha256 0c0a4342 local=NAS, verify ok. Needs Chief: accept evidence (J3532 window condition 1) and merge PR958. Scratch kept at /Volumes/MiniWork/scratch/j5050-{backup,rehearsal}-20261207; no tmux running."
+        },
+        {
+          "at": "2026-12-07T10:13Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Chief review PASS (gemini); HOS PR #958 merged at a577da9d6c; closing J5050"
         }
       ],
       "remaining_action": "Elected Chief to review HOS PR958 evidence",
       "due": "2026-12-09T12:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "studio",
       "progress": {
         "step": 4,
@@ -470521,7 +470526,14 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5051",
