@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
-| J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
+| J5106 | mini | claimed | gemini | 2026-12-07T20:21Z | review · Verify condition for J3581 |  |
 | J5112 | mini | claimed | claudecode | 2026-12-07T18:45Z | 006 upload · studio · WW2 006 Mosquito: schedule the Private 9YeKm3e2xto for Sat 12 Dec 17:00 London (6/6 again; Ben-approved v04) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 
