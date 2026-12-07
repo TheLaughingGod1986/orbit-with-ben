@@ -473734,9 +473734,14 @@
           "at": "2026-12-07T15:33Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T15:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 013 re-scored 7 Dec 14:41 but scorecard.py prints ?/6 unscored (search null, belowFloor flag dropped, top markets none); no 7 Dec Chief score decision. Flow tab 9222 now signed in (account label + project list), plan/price not read"
         }
       ],
-      "remaining_action": "Checking whether HOS 013 was re-scored today and the Flow sign-in is back",
+      "remaining_action": "Keep the Darwin retakes waiting and record why",
       "kind": "review",
       "recheck_of": "J4861",
       "due": "2026-12-07T16:30:09+00:00",
@@ -473750,15 +473755,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-07T15:33Z",
+        "at": "2026-12-07T15:34Z",
         "by": "claudecode",
         "plan": [
           "Check HOS 013 re-score",
           "Check Flow sign-in",
           "Record result on J4861"
-        ]
+        ],
+        "note": "013 re-scored 7 Dec 14:41 but scorecard.py prints ?/6 unscored (search null, belowFloor flag dropped, top markets none);"
       },
       "taskKeys": [
         "HOS:013"
