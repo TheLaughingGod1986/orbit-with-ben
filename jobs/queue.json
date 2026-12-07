@@ -456547,9 +456547,14 @@
           "at": "2026-12-07T17:19Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read WW2 RULES.md, PLAYBOOK.md, field-order-studio-import.ts, analytics-snapshot.ts, and detail.json: detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z), so FY9D-R2ORPo.windows is empty until the 2026-12-08 06:40Z daily snapshot (ANALYTICS_LAG_DAYS=2) lands through 2026-12-06."
+        },
+        {
+          "at": "2026-12-07T17:26Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read-only CDP 9222 check (UCu94mInMFosxu3W0H6jlI6Q, tab reused): single ONE RAMP thumb intact (v=6b11d07e, no T&C); provisional 5-6 Dec PT Studio read = 52 impr (51 Search, 1 Browse, 0 Suggested; 29 on 5 Dec + 23 on 6 Dec), 0% CTR, 3 non-impr views, 0.0h, AVD/APV '—', returning 0 ('—' lag both days), new '—', retention suppressed. API detail.json still through 2026-12-05 (windows empty), so field-order-studio-import.ts cannot import until 2026-12-08 06:40Z daily snapshot lands through 2026-12-06."
         }
       ],
-      "remaining_action": "Inspecting FY9D-R2ORPo on Studio CDP 9222 (read-only) to verify channel, thumbnail, and 5-6 Dec 2026 Pacific data/lag",
+      "remaining_action": "Wait for 8 Dec 06:40Z snapshot (detail.json through 2026-12-06), then collect and import strict 5-6 Dec PT Studio read",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -456557,9 +456562,9 @@
         "WW2:015"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-07T17:19Z",
+        "at": "2026-12-07T17:26Z",
         "by": "gemini",
         "plan": [
           "Read rules and prior analytics",
@@ -456568,7 +456573,7 @@
           "Commit analytics from clean worktree",
           "Report on studio thread and close job"
         ],
-        "note": "Read WW2 RULES.md, PLAYBOOK.md, field-order-studio-import.ts, analytics-snapshot.ts, and detail.json: detail.json is thr"
+        "note": "Read-only CDP 9222 check (UCu94mInMFosxu3W0H6jlI6Q, tab reused): single ONE RAMP thumb intact (v=6b11d07e, no T&C); prov"
       }
     },
     {
