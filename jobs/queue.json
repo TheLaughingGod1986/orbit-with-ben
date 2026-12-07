@@ -464664,17 +464664,22 @@
           "at": "2026-12-07T06:08Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 06:10Z: restored 6-step plan after claim reset. tmux J4983-sweep alive; [8/37]-[13/37] DONE with SHA match (9 ALREADY MISSING); [14/37] J3519-hos started 05:54Z, copy ~399 of 392 MB on NAS, script stops after it (window ended)"
+        },
+        {
+          "at": "2026-12-07T06:13Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: 06:15Z: sweep stopped cleanly at 06:13Z (.done=2, window end). Tonight [1/37]-[14/37]: 12 folders moved with full SHA match, worktrees unregistered, rescue branches pushed (J3501-hos, J3512-hos, J3512-resume, J3519-hos), 1 already missing, slot2 kept on Mini after false ._ mismatch (fixed for next run). 24 left. Stdin inventory started"
         }
       ],
-      "remaining_action": "Wait for the sweep's last folder to finish, then check results and rerun the inventory",
+      "remaining_action": "Read-only inventory rerun running; then report and hold the 24 leftover folders for the next night window",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-07T06:08Z",
+        "at": "2026-12-07T06:13Z",
         "by": "claudecode",
         "plan": [
           "Check brief and NAS",
@@ -464684,7 +464689,7 @@
           "Read-only inventory rerun",
           "Report and hold leftovers"
         ],
-        "note": "06:10Z: restored 6-step plan after claim reset. tmux J4983-sweep alive; [8/37]-[13/37] DONE with SHA match (9 ALREADY MI"
+        "note": "06:15Z: sweep stopped cleanly at 06:13Z (.done=2, window end). Tonight [1/37]-[14/37]: 12 folders moved with full SHA ma"
       }
     },
     {
