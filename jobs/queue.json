@@ -464237,13 +464237,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-07T06:08Z",
-      "eta": "2026-12-07T08:08Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "",
+      "result": "Waiting for: Next NAS move window opens 8 Dec 01:00 UTC. Then: check that ~/_desk/logs/J4983-sweep.done exists and tmux J4983-sweep is gone, move the old .done aside, and start it again: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py (it resumes from sweep_state.json and skips the 14 finished folders). 24 folders left at about 20 min each, so this will also need the 9 Dec window. Then rerun the read-only stdin inventory and close",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -464674,6 +464674,16 @@
           "at": "2026-12-07T06:17Z",
           "by": "claudecode",
           "what": "step 5 of 6 done: 06:17Z stdin inventory (213 s): coverage_complete True, errors none, require_compatible REFUSED, blocking 206 (incompatible_consumer 95, unresolved 52, incompatible_implementation 59; was 354 at J4988), all in the 24 unmoved MiniWork roots plus 2 new folders not in roots.json (J4989-hos, J4997-review); HOS main 0. account sha e29594f7 unchanged. Result ~/_desk/J4983/inventory_result_0615.json"
+        },
+        {
+          "at": "2026-12-07T06:17Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Next NAS move window opens 8 Dec 01:00 UTC. Then: check that ~/_desk/logs/J4983-sweep.done exists and tmux J4983-sweep is gone, move the old .done aside, and start it again: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py (it resumes from sweep_state.json and skips the 14 finished folders). 24 folders left at about 20 min each, so this will also need the 9 Dec window. Then rerun the read-only stdin inventory and close"
+        },
+        {
+          "at": "2026-12-07T06:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T01:00:00Z"
         }
       ],
       "remaining_action": "In the 8 Dec 01:00-06:00 UTC window, restart the sweep for the 24 folders still to move (including the slot2 retry), then rerun the inventory and close",
@@ -464695,6 +464705,12 @@
           "Report and hold leftovers"
         ],
         "note": "06:17Z stdin inventory (213 s): coverage_complete True, errors none, require_compatible REFUSED, blocking 206 (incompati"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Next NAS move window opens 8 Dec 01:00 UTC. Then: check that ~/_desk/logs/J4983-sweep.done exists and tmux J4983-sweep is gone, move the old .done aside, and start it again: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py (it resumes from sweep_state.json and skips the 14 finished folders). 24 folders left at about 20 min each, so this will also need the 9 Dec window. Then rerun the read-only stdin inventory and close",
+        "check_at": "2026-12-08T01:00:00Z",
+        "release": "auto"
       }
     },
     {
