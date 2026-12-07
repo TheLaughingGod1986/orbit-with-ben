@@ -464239,14 +464239,19 @@
           "at": "2026-12-07T01:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T01:36Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 01:35Z check: tmux J4983-sweep alive, Phases A-E done; [1/37] desk-J4773-wt rsync at 363M of 424M (~30 MB/min, up from ~13). No .done file yet; script self-stops at 06:00 UTC."
         }
       ],
-      "remaining_action": "Detached tmux J4983-sweep still moving 37 folders to the NAS (stops itself at 06:00 UTC); then verify checksums, inventory rerun, report",
+      "remaining_action": "Detached sweep moving 37 stale directories to the NAS; then inventory rerun and close-out",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-07T01:30Z",
+        "at": "2026-12-07T01:36Z",
         "by": "claudecode",
         "plan": [
           "Prechecks, NAS mount and live-job/PR/process audit",
@@ -464256,7 +464261,7 @@
           "Run stdin read-only inventory rerun and verify account sha unchanged",
           "Record J4983 report PR, desk/thread updates and close or release job"
         ],
-        "note": "01:31Z check: tmux J4983-sweep alive, Phases A-E done (34/71 roots, all status done); [1/37] desk-J4773-wt rsync live bu"
+        "note": "01:35Z check: tmux J4983-sweep alive, Phases A-E done; [1/37] desk-J4773-wt rsync at 363M of 424M (~30 MB/min, up from ~"
       },
       "taskKeys": [
         "HOS:008"
