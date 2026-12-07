@@ -472694,16 +472694,21 @@
           "at": "2026-12-07T13:41Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Step 3 complete: saved and hard-reloaded Studio (ignoreCache=true) + Data API readback verified. Test running (experimentId=2, CREATOR_EXPERIMENT_STATE_STARTED, 2-way Thumbnail-only, started 2026-12-07T13:40:40.840Z, 13d 23h left); Arm 1 D TOWED BY TUGS vs Arm 2 E 6,000 TONS; title/desc/privacy/duration/captions unchanged."
+        },
+        {
+          "at": "2026-12-07T13:44Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Step 4 complete: recorded T053 in OWB THUMB_LEDGER.json (21/21 tests pass), wrote J5079_THUMB_TEST_RECEIPT.json/.md and updated 001/status.json with exact test-start UTC 2026-12-07T13:40:40.840Z and 14-day readback 2026-12-21."
         }
       ],
-      "remaining_action": "Record T053 in THUMB_LEDGER.json, write J5079 receipt in ww2 11_Upload-Package, and update 001/status.json in clean worktrees",
+      "remaining_action": "Push branches, open clean ww2 + OWB PRs, post report, and close J5079",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Arm a 2-way thumbnail test on FOH 001 Mulberry (live D vs approved E '6,000 TONS') after J5072",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-07T13:41Z",
+        "at": "2026-12-07T13:44Z",
         "by": "gemini",
         "plan": [
           "Check Studio state and live D thumb",
@@ -472712,7 +472717,7 @@
           "Record THUMB_LEDGER, receipt and status.json",
           "Open clean ww2 + OWB PRs, merge and report"
         ],
-        "note": "Step 3 complete: saved and hard-reloaded Studio (ignoreCache=true) + Data API readback verified. Test running (experimen"
+        "note": "Step 4 complete: recorded T053 in OWB THUMB_LEDGER.json (21/21 tests pass), wrote J5079_THUMB_TEST_RECEIPT.json/.md and "
       },
       "taskKeys": [
         "WW2:001"
