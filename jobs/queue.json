@@ -473834,9 +473834,14 @@
           "at": "2026-12-07T15:38Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-07T15:39Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 011 re-scored 7 Dec 14:41 (OWB 272c9db6a1) but record lacks belowFloor and busy: scorecard.py prints ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c"
         }
       ],
-      "remaining_action": "Find whether HOS 011 re-score happened today",
+      "remaining_action": "Record J4960 hold with recheck",
       "kind": "review",
       "recheck_of": "J4960",
       "due": "2026-12-07T16:30:09+00:00",
@@ -473850,16 +473855,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-07T15:38Z",
+        "at": "2026-12-07T15:39Z",
         "by": "claudecode",
         "plan": [
           "Find re-score evidence",
           "Check gates",
           "Record hold/recheck"
-        ]
-      }
+        ],
+        "note": "011 re-scored 7 Dec 14:41 (OWB 272c9db6a1) but record lacks belowFloor and busy: scorecard.py prints ?/6 unscored; no 7 "
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
