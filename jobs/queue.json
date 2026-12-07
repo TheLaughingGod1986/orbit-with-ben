@@ -329567,9 +329567,14 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5103"
+        },
+        {
+          "at": "2026-12-07T18:12Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
-      "remaining_action": "Chief score decision: give Pearl Harbor salvage a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
       "due": "2026-12-15T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 017 (Pearl Harbor Salvage) after the 30 Nov ElevenLabs reset and Pilot 2 check",
@@ -329585,12 +329590,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 4 Dec 12:10Z: the 3 Dec score decision (Chief claude, OWB commit 50d4d741da) HELD it at 3/6 ('pearl harbor salvage' <750/mo comp 47; 'pearl harbor' comp 63, busy 4.9/day, top markets PK/BR/VN); scores.json unchanged, ww2 017 status.json air=null, and no later rename/re-score in OWB/ww2 git or queue. Still to confirm at release: Pilot 2 7-day read (J3706) ruled on for this script, Rule 6 read of the first 1,200 words, NARRATION_v02 SHA 8703a537 (matches ww2 main 4 Dec) and a live ElevenLabs balance covering 18,296 chars plus retakes (not read; no spend). Next: Mon 7 Dec re-score.",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4737",
-        "checked_at": "2026-12-04T12:04:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5103"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 7 Dec 18:12Z (J5103): today's Monday re-score (OWB commit 272c9db6a1, Chief sweep 7 Dec 14:41Z) kept WW2:017 at 3/6 fail ('pearl harbor': 1,248,578/mo, comp 60 > 50, busy 4.9/day, bigChannel false; top markets improved to US 13%/PK 12%/VN 10%, passing audience gate under 7 Dec Rule 2 1b513ab); scorecard.py confirms 3/6 fail; ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git, PRs, queue, or #1775. Still to confirm if ever released: Rule 6 read of first 1,200 words (only 300-word VIEWER_TEST_v01 exists), 7 Dec Rule 4 spoken paired-film/subscribe last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537 (matches ww2 main 9dc4f21), and live ElevenLabs balance covering 18,296 chars plus retakes (not read; £0 spend). Next: Mon 14 Dec re-score.",
+        "check_at": "2026-12-14T18:00:00Z",
+        "last_recheck": "J5103",
+        "checked_at": "2026-12-07T18:12:38+00:00",
+        "checked_by": "gemini"
       },
       "not_before": "2026-12-03T18:00Z"
     },
