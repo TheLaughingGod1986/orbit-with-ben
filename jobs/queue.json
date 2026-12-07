@@ -435167,9 +435167,14 @@
           "at": "2026-12-07T16:10Z",
           "by": "relay",
           "what": "condition verification queued: J5097"
+        },
+        {
+          "at": "2026-12-07T16:14Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-07T22:00:00Z"
         }
       ],
-      "remaining_action": "Await the corrected watch frame and its independent acceptance review",
+      "remaining_action": "Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -435190,12 +435195,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J4959 done (HOS PR 947 open at 3a4d846c, not merged). Still unmet: Chief J4960 review + merged kind=references approval of START_REFERENCES_J4950_v02 for P1:01a/P1:01b/P1:02b/P2:03a; J4960 itself held until the Mon 7 Dec HOS 011 re-score (check 2026-12-07T15:30Z). J4679 runner repoint to v02 scope/v05 plan and accounting gates also still open. Originals PENDING_REVIEW; no pilot release.",
-        "check_at": "2026-12-07T17:10:25+00:00",
-        "last_recheck": "J4986",
-        "checked_at": "2026-12-06T12:02:01+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5097"
+        "condition": "UNMET at 2026-12-07T16:15Z (J5097): (1) HOS PR 947 (J4959 P1:01a prompt fix) still OPEN at 3a4d846c (unmerged on HOS main c0875536); (2) J4960 (Chief review + merged kind=references approval of START_REFERENCES_J4950_v02 sha256 4bdf2882... for P1:01a/P1:01b/P1:02b/P2:03a) still blocked (recheck J5090 at 15:39Z -> next check 2026-12-07T21:30Z) because 7 Dec Chief sweep 272c9db6a1 left HOS:011 ?/6 unscored (missing belowFloor, busyPerDay null) with no 7 Dec Chief score decision; (3) no merged kind=references approval in HOS 011 07_Edit-Project and all four rows remain PENDING_REVIEW; (4) J4679 runner approval re-pin still open and J4659 accounting apply still blocked (recheck J5058 -> 2026-12-09T08:00Z). No pilot release, no generation, no spend.",
+        "check_at": "2026-12-07T22:00:00Z",
+        "last_recheck": "J5097",
+        "checked_at": "2026-12-07T16:14:58+00:00",
+        "checked_by": "gemini"
       }
     },
     {
