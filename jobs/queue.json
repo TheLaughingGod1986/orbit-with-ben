@@ -469883,9 +469883,14 @@
           "at": "2026-12-07T09:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T09:05Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5044; checking J4944, PR #1765, thread #1775, and J4943 ruling records"
         }
       ],
-      "remaining_action": "Verify readiness: Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
+      "remaining_action": "Inspect J4931, J4936, J4944, PR 1765 and Chief ruling records",
       "kind": "review",
       "recheck_of": "J4931",
       "due": "2026-12-07T10:01:05+00:00",
@@ -469901,11 +469906,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-07T09:03Z",
+        "at": "2026-12-07T09:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4931, J4936, J4944, PR 1765 and ruling records",
+          "Evaluate waiting condition and next sensible check time",
+          "Record J4931 wait or reopen and finish J5044"
+        ],
+        "note": "Claimed J5044; checking J4944, PR #1765, thread #1775, and J4943 ruling records"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
