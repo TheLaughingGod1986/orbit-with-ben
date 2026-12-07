@@ -474363,9 +474363,14 @@
           "at": "2026-12-07T16:13Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-07T16:13Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected J4654, J4959, J4960, J5090, J4679, J4659, J4639, HOS PR 947, and HOS:011 scorecard entry"
         }
       ],
-      "remaining_action": "Inspect J4654, J4959, J4960, J4679, HOS PR 947, and HOS 011 re-score/accounting status",
+      "remaining_action": "Verify exact HOS 011 approval files, manifest hash, and choose next check-at UTC time for J4654",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T08:00:00+00:00",
@@ -474379,7 +474384,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-07T16:13Z",
         "by": "gemini",
@@ -474388,7 +474393,8 @@
           "Verify each waiting condition against live records",
           "Update J4654 hold or reopen with --recheck J5097",
           "Finish J5097 and post studio report"
-        ]
+        ],
+        "note": "Inspected J4654, J4959, J4960, J5090, J4679, J4659, J4639, HOS PR 947, and HOS:011 scorecard entry"
       },
       "taskKeys": [
         "HOS:011"
