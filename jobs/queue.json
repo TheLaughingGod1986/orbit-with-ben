@@ -471642,13 +471642,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-07T13:52Z",
-      "eta": "2026-12-07T15:52Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-07T12:05Z",
-      "result": "",
+      "result": "parked for Chief: cancel spurious relay duplicate J5065 (auto-spawned from HOS:ASK:J4978.2 at 12:05Z with standalone slot 2026-12-19T11:30Z and literal UAT card title 'Who Proved Lightning Is Electricity? (v05 correction)'); Chief Claude already queued the authoritative swap job J5063 (open) to swap Q06JznmpgyE -> Ben-OK'd Marly v05 at Sat 12 Dec 11:30Z and unschedule Q06JznmpgyE. Also cancel open twin relay duplicate J5064 (HOS:ASK:J4978.1, Bells v04, already completed by J5062 -> zNcWUK-9SzU, HOS PR #959, OWB PR #1791). Nothing uploaded, no PR/Studio/Buffer changes, £0.",
       "history": [
         {
           "at": "2026-12-07T12:05Z",
@@ -471674,6 +471674,11 @@
           "at": "2026-12-07T13:56Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Confirmed J5065 (relay, 12:05Z, HOS:ASK:J4978.2) is a duplicate standalone upload (2026-12-19, literal '(v05 correction)' title) conflicting with Chief Claude's open swap job J5063 (swap Q06JznmpgyE -> v05 at Sat 12 Dec 11:30Z). Twin J5064 also duplicates completed J5062 (zNcWUK-9SzU). Zero writes."
+        },
+        {
+          "at": "2026-12-07T13:56Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: cancel spurious relay duplicate J5065 (auto-spawned from HOS:ASK:J4978.2 at 12:05Z with standalone slot 2026-12-19T11:30Z and literal UAT card title 'Who Proved Lightning Is Electricity? (v05 correction)'); Chief Claude already queued the authoritative swap job J5063 (open) to swap Q06JznmpgyE -> Ben-OK'd Marly v05 at Sat 12 Dec 11:30Z and unschedule Q06JznmpgyE. Also cancel open twin relay duplicate J5064 (HOS:ASK:J4978.1, Bells v04, already completed by J5062 -> zNcWUK-9SzU, HOS PR #959, OWB PR #1791). Nothing uploaded, no PR/Studio/Buffer changes, £0."
         }
       ],
       "remaining_action": "Park J5065 for Chief cancellation and report conflict with J5063 (plus twin J5064)",
