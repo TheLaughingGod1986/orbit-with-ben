@@ -444241,13 +444241,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-07T12:03Z",
-      "eta": "2026-12-07T14:03Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "",
+      "result": "Waiting for: Check #1 PASS (lsOCcIYCud0 9 Dec cleared: fpc_Z3RkN_U Public 7 Dec 11:30Z; BTuL_QBbEgY 48h36m mature 1,269v / 34.7% stayed >= 32.5%). Wait until 2026-12-18T12:00Z (48h maturity of f17XCtUmN-g from 16 Dec 11:30Z and post-air of McBNig_XScA at 18 Dec 11:30Z) before pre-air Rule 35 check #2 for Gliese 19 Dec v6euXX2omz4 (COUPLING: sole non-Titan buffer before 21 Dec Titan); zero writes performed",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -444298,6 +444298,16 @@
           "at": "2026-12-07T12:09Z",
           "by": "gemini",
           "what": "deadline: 2026-12-18T18:00:00Z"
+        },
+        {
+          "at": "2026-12-07T12:09Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Check #1 PASS (lsOCcIYCud0 9 Dec cleared: fpc_Z3RkN_U Public 7 Dec 11:30Z; BTuL_QBbEgY 48h36m mature 1,269v / 34.7% stayed >= 32.5%). Wait until 2026-12-18T12:00Z (48h maturity of f17XCtUmN-g from 16 Dec 11:30Z and post-air of McBNig_XScA at 18 Dec 11:30Z) before pre-air Rule 35 check #2 for Gliese 19 Dec v6euXX2omz4 (COUPLING: sole non-Titan buffer before 21 Dec Titan); zero writes performed"
+        },
+        {
+          "at": "2026-12-07T12:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T12:00:00Z"
         }
       ],
       "remaining_action": "At 2026-12-18T12:00Z verify McBNig_XScA Public and f17XCtUmN-g 48h stayed-to-watch >= 32.5% before Gliese 19 Dec v6euXX2omz4 airs",
@@ -444324,6 +444334,12 @@
           "Check Uranus 6 Jan (4 Jan)"
         ],
         "note": "Check #1 PASS (2026-12-07T12:06Z): fpc_Z3RkN_U Public (2026-12-07T11:30:20Z, 31v), BTuL_QBbEgY mature 48h36m (1,269v, 34"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Check #1 PASS (lsOCcIYCud0 9 Dec cleared: fpc_Z3RkN_U Public 7 Dec 11:30Z; BTuL_QBbEgY 48h36m mature 1,269v / 34.7% stayed >= 32.5%). Wait until 2026-12-18T12:00Z (48h maturity of f17XCtUmN-g from 16 Dec 11:30Z and post-air of McBNig_XScA at 18 Dec 11:30Z) before pre-air Rule 35 check #2 for Gliese 19 Dec v6euXX2omz4 (COUPLING: sole non-Titan buffer before 21 Dec Titan); zero writes performed",
+        "check_at": "2026-12-18T12:00:00Z",
+        "release": "auto"
       }
     },
     {
