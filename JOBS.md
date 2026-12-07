@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
-| J5103 | mini | open | – | – | review · Verify condition for J3559 |  |
+| J5103 | mini | claimed | gemini | 2026-12-07T20:09Z | review · Verify condition for J3559 |  |
 | J5106 | mini | open | – | – | review · Verify condition for J3581 |  |
 | J5109 | mini | claimed | macbook-2 | 2026-12-07T20:06Z | review · Verify condition for J3584 |  |
 | J5110 | mini | open | – | – | review · Verify condition for J3585 |  |
