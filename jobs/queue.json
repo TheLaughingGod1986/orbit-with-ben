@@ -467937,20 +467937,35 @@
           "at": "2026-12-07T00:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T00:48Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5028; read J5020 REVIEW.md and AUDIT_v02.json"
         }
       ],
-      "remaining_action": "WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged",
+      "remaining_action": "Inspecting v02 scripts, graphics generator, archive pool, and NAS files",
       "due": "2026-12-10T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-07T00:47Z",
+        "of": 6,
+        "at": "2026-12-07T00:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit v02 timeline and NAS assets",
+          "Redraw fixed and new graphics",
+          "Update v03 timeline and reuse cap",
+          "Render v03 picture with identical audio",
+          "Run full polish and QA gates",
+          "Open ww2 PR and report"
+        ],
+        "note": "Claimed J5028; read J5020 REVIEW.md and AUDIT_v02.json"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J5029",
