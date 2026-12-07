@@ -1,5 +1,5 @@
 {
-  "next_id": 5086,
+  "next_id": 5087,
   "jobs": [
     {
       "id": "J0001",
@@ -472791,6 +472791,11 @@
           "at": "2026-12-07T13:08Z",
           "by": "claudecode",
           "what": "done: Staged exact v03c (sha256 adb25194..., already faststart H.264/AAC, no re-encode) at WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4 (hash matches, full decode clean); R2 watch id ww2-018-v03c-cbf45f94d661b28f7ce0 registered in ~/.config/studio-kanban/watch_uploads.json; Play link tested (302 -> 206 video/mp4); watch card on WW2:018 due Thu 17 Dec 12:00 London naming sound balance, narration clarity, pacing over the new diagrams 10:46-10:55. No YouTube upload/schedule, £0."
+        },
+        {
+          "at": "2026-12-07T15:06Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J5086"
         }
       ],
       "remaining_action": "Report",
@@ -472813,7 +472818,7 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the Stuka film on your phone; your watch is the sound and motion check. Listen for sound balance (music under the narration) and narration clarity, and check the pacing over the new diagrams around 10:46-10:55. If you OK it and its checks pass, it can go out Sat 19 Dec 17:00 (first ready, first out). Exact v03c SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023",
         "file": "WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4",
         "version": "v03c",
@@ -473426,6 +473431,59 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5086",
+      "title": "Package and upload WW2 018 long v03c (Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts) Private, 2026-12-12T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:018; cut: v03c.\nApproval/watch job: J5077.\nWatch file: WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T15:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T15:06Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-07T15:06Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03c (asked in J5077)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4",
+        "version": "v03c",
+        "card": "WW2:018",
+        "type": "long",
+        "airs": "2026-12-12T17:00Z",
+        "channel": "WW2",
+        "title": "Package and upload WW2 018 long v03c (Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts) Private, 2026-12-12T17:00Z",
+        "number": "018",
+        "destination": "youtube",
+        "job": "J5077",
+        "okAt": "2026-12-07T15:02:27.841Z"
+      },
+      "board_ok": {
+        "id": "WW2-018",
+        "at": "2026-12-07T15:02:27.841Z",
+        "version": "v03c",
+        "handled": true
+      }
     }
   ],
   "focus": [
