@@ -476139,6 +476139,11 @@
           "at": "2026-12-07T21:57Z",
           "by": "relay",
           "what": "condition verification queued: J5125"
+        },
+        {
+          "at": "2026-12-07T21:59Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T08:00:00Z"
         }
       ],
       "remaining_action": "Wait for non-producer Chief (Claude at 21:50Z) to independently review and merge ww2 PR #370 (7cfe258)",
@@ -476164,9 +476169,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Non-producer Chief (Claude returning 2026-12-07T21:50:00Z, or non-producer delegate) required to independently review and merge ww2 PR #370 (head 7cfe258137b59a2587cbda1c427bab7bd4d7dc3b, CLAIMS_CHECK_v01.md, CI green, 15 PASS / 5 FLAG, £0); gemini authored J5115/PR #370 (and J4624 v01 ran on gemini via macbook-2) so acting Chief gemini will not self-certify or self-merge PR #370; consolidate v02 script rewrite with J5117 (ww2 PR #371)",
-        "check_at": "2026-12-07T22:57:26+00:00",
-        "recheck_task": "J5125"
+        "condition": "Non-producer Chief must independently review and merge ww2 PR #370 (head 7cfe258, CLAIMS_CHECK_v01.md, 15 PASS / 5 FLAG, GBP0). Checked 2026-12-07T22:01Z: PR OPEN, 0 reviews, not merged; Claude out of usage until 2026-12-08T07:50Z (chief_relay status); acting Chief gemini authored the PR so cannot self-merge; claudecode is a worker, not Chief. Consolidate v02 rewrite with J5117 (ww2 PR #371).",
+        "check_at": "2026-12-08T08:00:00Z",
+        "last_recheck": "J5125",
+        "checked_at": "2026-12-07T21:59:06+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-07T21:03Z"
     },
