@@ -469467,16 +469467,21 @@
           "at": "2026-12-07T06:59Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Imported channelTotals {subscribers: 2, watchHours: 12.6}, all local checks passed (13/13 ratchet/network, 8/8 desk-lock, 22/22 vitest), pushed branch and opened PR"
+        },
+        {
+          "at": "2026-12-07T07:01Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: PR #1789 merged to main; reported subscribers=2 and watchHours=12.6 to studio thread"
         }
       ],
-      "remaining_action": "Waiting for PR checks, merging PR as elected Chief, reporting to thread and closing J5039",
+      "remaining_action": "Completed and reported",
       "due": "2026-12-07T06:40:43Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-07T06:59Z",
+        "at": "2026-12-07T07:01Z",
         "by": "gemini",
         "plan": [
           "Inspect importer and CDP Studio tab",
@@ -469484,7 +469489,7 @@
           "Import and commit analytics from clean worktree",
           "Report numbers and close job"
         ],
-        "note": "Imported channelTotals {subscribers: 2, watchHours: 12.6}, all local checks passed (13/13 ratchet/network, 8/8 desk-lock"
+        "note": "PR #1789 merged to main; reported subscribers=2 and watchHours=12.6 to studio thread"
       }
     }
   ],
