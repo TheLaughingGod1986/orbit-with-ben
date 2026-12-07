@@ -100,6 +100,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
 | J5062 | mini | open | – | – | 008 upload · studio · Swap HOS Short G0IcPkqhDCg (008 Franklin's Bells) to Ben-OK'd v04 (Private, same slot Tue 8 Dec 11:30) |  |
 | J5063 | mini | open | – | – | 008 upload · studio · Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30) |  |
+| J5064 | mini | open | – | – | studio · Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z |  |
+| J5065 | mini | open | – | – | studio · Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z |  |
 
 Recently finished:
 

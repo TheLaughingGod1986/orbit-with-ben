@@ -1,5 +1,5 @@
 {
-  "next_id": 5064,
+  "next_id": 5066,
   "jobs": [
     {
       "id": "J0001",
@@ -464081,6 +464081,16 @@
           "at": "2026-12-07T12:05Z",
           "by": "claude",
           "what": "done: Ben PASS in chat; swaps J5062, J5063"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "no longer waits on Ben (entry 1): OK'd, delivered by J5064"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J5065"
         }
       ],
       "remaining_action": "Check Ben's board watch ticks for HOS:ASK:J4978.1 (Bells v04) and HOS:ASK:J4978.2 (Marly v05) and route any approval to elected Chief for separate swap decision",
@@ -464111,36 +464121,20 @@
       "taskKeys": [
         "HOS:008"
       ],
-      "awaits_ben": [
-        {
-          "what": "Watch corrected HOS 008 Short s05 v04 (16.0 s, What Were Franklin's Bells?, SHA 81d36f51) on your phone to approve replacing private scheduled v02 before Tue 8 Dec 11:30 London. Check sound balance, spoken intelligibility, and the terminal audio/picture loop (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
-          "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4",
-          "version": "v04",
-          "due": "2026-12-07T20:00Z",
-          "airs": "2026-12-08T11:30Z",
-          "ifNot": "Retain scheduled v02 (G0IcPkqhDCg) for Tue 8 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
-          "title": "What Were Franklin's Bells? (v04 correction)",
-          "number": "008 Short s05",
-          "type": "short",
-          "fixed": [
-            "Rebuilt from approved v02 removing the opening pause (0.04 s onset); 6/6 unmodified gates PASS, -14.4 LUFS / -2.7 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
-          ]
-        },
-        {
-          "what": "Watch corrected HOS 008 Short s06 v05 (16.1 s, Who Proved Lightning Is Electricity?, SHA 0e198306) on your phone to approve replacing private scheduled v03 before Sat 12 Dec 11:30 London. Check sound balance, spoken intelligibility (including 'Marly'), the terminal audio/picture loop, and especially the Marly spark transition across the loop seam (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
-          "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4",
-          "version": "v05",
-          "due": "2026-12-10T20:00Z",
-          "airs": "2026-12-12T11:30Z",
-          "ifNot": "Retain scheduled v03 (Q06JznmpgyE) for Sat 12 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
-          "title": "Who Proved Lightning Is Electricity? (v05 correction)",
-          "number": "008 Short s06",
-          "type": "short",
-          "fixed": [
-            "Rebuilt from approved v03 removing the opening pause (0.09 s onset); 5/6 unmodified gates PASS + Claude 01:30Z Marly/mali token waiver retained, -14.4 LUFS / -2.3 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
-          ]
-        }
-      ]
+      "awaits_was": {
+        "what": "Watch corrected HOS 008 Short s06 v05 (16.1 s, Who Proved Lightning Is Electricity?, SHA 0e198306) on your phone to approve replacing private scheduled v03 before Sat 12 Dec 11:30 London. Check sound balance, spoken intelligibility (including 'Marly'), the terminal audio/picture loop, and especially the Marly spark transition across the loop seam (J4912 QA was stills/measurements only; not heard or watched in motion in QA).",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-10T20:00Z",
+        "airs": "2026-12-12T11:30Z",
+        "ifNot": "Retain scheduled v03 (Q06JznmpgyE) for Sat 12 Dec 11:30 London; no swap without your exact-file OK and a separate Chief swap decision.",
+        "title": "Who Proved Lightning Is Electricity? (v05 correction)",
+        "number": "008 Short s06",
+        "type": "short",
+        "fixed": [
+          "Rebuilt from approved v03 removing the opening pause (0.09 s onset); 5/6 unmodified gates PASS + Claude 01:30Z Marly/mali token waiver retained, -14.4 LUFS / -2.3 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
+        ]
+      }
     },
     {
       "id": "J4979",
@@ -471425,6 +471419,113 @@
       "remaining_action": "Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio"
+    },
+    {
+      "id": "J5064",
+      "title": "Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"What Were Franklin's Bells? (v04 correction)\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4978.1; cut: v04.\nApproval/watch job: J4978.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v04 (asked in J4978)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s05_franklins_bells_v04.mp4",
+        "version": "v04",
+        "airs": "2026-12-18T11:30Z",
+        "title": "Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z",
+        "number": "008 Short s05",
+        "type": "short",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4978.1",
+        "destination": "youtube",
+        "job": "J4978",
+        "askId": "J4978.1",
+        "okAt": "2026-12-07T12:04:03.032Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4978.1",
+        "at": "2026-12-07T12:04:03.032Z",
+        "version": "v04",
+        "handled": true
+      }
+    },
+    {
+      "id": "J5065",
+      "title": "Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Who Proved Lightning Is Electricity? (v05 correction)\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:ASK:J4978.2; cut: v05.\nApproval/watch job: J4978.\nWatch file: HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J4978)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/008_Lightning-Franklin/10_Shorts/hos_008_s06_marly_lightning_v05.mp4",
+        "version": "v05",
+        "airs": "2026-12-19T11:30Z",
+        "title": "Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electricity? (v05 correction)) Private, 2026-12-19T11:30Z",
+        "number": "008 Short s06",
+        "type": "short",
+        "channel": "HOS",
+        "card": "HOS:ASK:J4978.2",
+        "destination": "youtube",
+        "job": "J4978",
+        "okAt": "2026-12-07T12:04:07.194Z"
+      },
+      "board_ok": {
+        "id": "HOS-J4978.2",
+        "at": "2026-12-07T12:04:07.194Z",
+        "version": "v05",
+        "handled": true
+      }
     }
   ],
   "focus": [
