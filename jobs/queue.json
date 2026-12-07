@@ -473944,20 +473944,33 @@
           "at": "2026-12-07T15:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T15:56Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed J5088 readback (2026-12-07T15:46Z): YR4Hbvg5-iw Private for Sat 12 Dec 17:00Z; PINNED_COMMENT_v01.txt intact. Parking until 17:05Z."
         }
       ],
-      "remaining_action": "Wait until 2026-12-12T17:05:00Z, then verify YR4Hbvg5-iw Public normally and pin PINNED_COMMENT_v01.txt",
+      "remaining_action": "At 2026-12-12T17:05:00Z verify YR4Hbvg5-iw Public normally, pin PINNED_COMMENT_v01.txt, and commit receipt",
       "due": "2026-12-12T17:05:00Z",
       "kind": "studio",
       "plain": "Check Ju 87 Stuka went public cleanly and pin its sourced question comment",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-07T15:54Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-07T15:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify schedule & pin copy",
+          "Verify Public & Studio at 17:05Z",
+          "Post & pin comment",
+          "Commit receipt & report"
+        ],
+        "note": "Confirmed J5088 readback (2026-12-07T15:46Z): YR4Hbvg5-iw Private for Sat 12 Dec 17:00Z; PINNED_COMMENT_v01.txt intact. "
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J5092",
