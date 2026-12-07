@@ -1,5 +1,5 @@
 {
-  "next_id": 5062,
+  "next_id": 5064,
   "jobs": [
     {
       "id": "J0001",
@@ -464005,13 +464005,13 @@
       "stage": "edit",
       "after": "J4912",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-06T10:41Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T10:31Z",
-      "result": "Waiting for: Ben's exact-file phone watch of eligible corrected HOS 008 Shorts Bells v04 (HOS:ASK:J4978.1, SHA 81d36f51, due Mon 7 Dec 20:00 London before private scheduled G0IcPkqhDCg airs Tue 8 Dec 11:30) and Marly v05 (HOS:ASK:J4978.2, SHA 0e198306, due Thu 10 Dec 20:00 London before private scheduled Q06JznmpgyE airs Sat 12 Dec 11:30) — checking sound balance, spoken intelligibility (including 'Marly'), terminal audio/picture loops, and Marly spark transition (stills QA only; no listening/motion claimed). Evidence PR #950 (a32ea4bd) and HOS desk #694 (#7456194902). After Ben's approval, return to elected Chief for a separate scoped swap decision and fresh Studio read.",
+      "result": "Ben PASS on both exact files (chat, 7 Dec ~12:20 London): Bells v04 (SHA 81d36f51) and Marly v05 (SHA 0e198306). Chief swap decision: swaps queued as J5062 (Bells, before Tue 8 Dec 11:30) and J5063 (Marly, before Sat 12 Dec 11:30).",
       "history": [
         {
           "at": "2026-12-06T10:31Z",
@@ -464072,6 +464072,11 @@
           "at": "2026-12-06T10:54Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
+        },
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "claude",
+          "what": "done: Ben PASS in chat; swaps J5062, J5063"
         }
       ],
       "remaining_action": "Check Ben's board watch ticks for HOS:ASK:J4978.1 (Bells v04) and HOS:ASK:J4978.2 (Marly v05) and route any approval to elected Chief for separate swap decision",
@@ -464131,12 +464136,7 @@
             "Rebuilt from approved v03 removing the opening pause (0.09 s onset); 5/6 unmodified gates PASS + Claude 01:30Z Marly/mali token waiver retained, -14.4 LUFS / -2.3 dBTP, title 9.00-14.00 s (J4912 technical/stills QA KEEP)."
           ]
         }
-      ],
-      "hold": {
-        "type": "ben",
-        "condition": "Ben's exact-file phone watch of eligible corrected HOS 008 Shorts Bells v04 (HOS:ASK:J4978.1, SHA 81d36f51, due Mon 7 Dec 20:00 London before private scheduled G0IcPkqhDCg airs Tue 8 Dec 11:30) and Marly v05 (HOS:ASK:J4978.2, SHA 0e198306, due Thu 10 Dec 20:00 London before private scheduled Q06JznmpgyE airs Sat 12 Dec 11:30) — checking sound balance, spoken intelligibility (including 'Marly'), terminal audio/picture loops, and Marly spark transition (stills QA only; no listening/motion claimed). Evidence PR #950 (a32ea4bd) and HOS desk #694 (#7456194902). After Ben's approval, return to elected Chief for a separate scoped swap decision and fresh Studio read.",
-        "check_at": "2026-12-07T18:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4979",
@@ -471347,6 +471347,64 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5062",
+      "title": "Swap HOS Short G0IcPkqhDCg (008 Franklin's Bells) to Ben-OK'd v04 (Private, same slot Tue 8 Dec 11:30)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd both in chat, Mon 7 Dec ~12:20 London (his phone isn't paired to the board yet, so Claude records it): \"These both pass\" (board UAT cards 'What Were Franklin's Bells? (v04 correction)' and 'Who Proved Lightning Is Electricity? (v05 correction)').\nMaster: /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/bells_v04/ (sha256 prefix 81d36f51; J4978, HOS PR #950). Original: G0IcPkqhDCg, Private, scheduled Tue 8 Dec 11:30 London.\nLike J1222/J1223. First a fresh Studio read (HOS channel UCXp7HkBIl1LgaznXuZHJyRg, studio lock): if the original is already PUBLIC, stop and touch nothing (it stays; record the candidate as an unused correction). Otherwise: verify the NAS master's full sha256 against HOS PR #950's manifest (prefix below); upload it Private with publishAt at the original's exact slot; copy title, description, tags, playlist and Related video from the original; en-GB captions; then set the original to Private with no schedule (never delete it). Update UPLOADS, Buffer, the Shorts gate and any test retarget; verify-swap read-back (new one Private + scheduled at the slot, old one Private + unscheduled); post on HOS desk #694. Never touch a live video. £0.\nURGENT: it airs tomorrow. If the swap cannot be finished and read back by Tue 8 Dec 10:30 London, set G0IcPkqhDCg to Private with no schedule (so the uncorrected cut never airs), record that, and leave the slot empty for the Chief.",
+      "ref": "",
+      "film": "008",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap HOS Short G0IcPkqhDCg (008 Franklin's Bells) to Ben-OK'd v04 (Private, same slot Tue 8 Dec 11:30)",
+      "due": "2026-12-08T09:30:00Z",
+      "kind": "studio"
+    },
+    {
+      "id": "J5063",
+      "title": "Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd both in chat, Mon 7 Dec ~12:20 London (his phone isn't paired to the board yet, so Claude records it): \"These both pass\" (board UAT cards 'What Were Franklin's Bells? (v04 correction)' and 'Who Proved Lightning Is Electricity? (v05 correction)').\nMaster: /Volumes/data/studio-live/History Of Science/02_Video-Projects/008_Lightning-Franklin/10_Shorts/J4911/marly_v05/ (sha256 prefix 0e198306; J4978, HOS PR #950). Original: Q06JznmpgyE, Private, scheduled Sat 12 Dec 11:30 London.\nLike J1222/J1223. First a fresh Studio read (HOS channel UCXp7HkBIl1LgaznXuZHJyRg, studio lock): if the original is already PUBLIC, stop and touch nothing (it stays; record the candidate as an unused correction). Otherwise: verify the NAS master's full sha256 against HOS PR #950's manifest (prefix below); upload it Private with publishAt at the original's exact slot; copy title, description, tags, playlist and Related video from the original; en-GB captions; then set the original to Private with no schedule (never delete it). Update UPLOADS, Buffer, the Shorts gate and any test retarget; verify-swap read-back (new one Private + scheduled at the slot, old one Private + unscheduled); post on HOS desk #694. Never touch a live video. £0.\nIf not done and read back by Fri 11 Dec 18:00 London, unschedule the original the same way and park for the Chief.",
+      "ref": "",
+      "film": "008",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T12:05Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30)",
+      "due": "2026-12-11T18:00:00Z",
+      "kind": "studio"
     }
   ],
   "focus": [

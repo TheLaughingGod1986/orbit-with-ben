@@ -92,7 +92,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
-| J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
@@ -100,6 +99,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5051 | macbook | open | – | – | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
 | J5061 | mini | claimed | claudecode | 2026-12-07T14:04Z | review · Verify condition for J3870 |  |
+| J5062 | mini | open | – | – | 008 upload · studio · Swap HOS Short G0IcPkqhDCg (008 Franklin's Bells) to Ben-OK'd v04 (Private, same slot Tue 8 Dec 11:30) |  |
+| J5063 | mini | open | – | – | 008 upload · studio · Swap HOS Short Q06JznmpgyE (008 Marly, who proved lightning) to Ben-OK'd v05 (Private, same slot Sat 12 Dec 11:30) |  |
 
 Recently finished:
 
