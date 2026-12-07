@@ -1,5 +1,5 @@
 {
-  "next_id": 5080,
+  "next_id": 5081,
   "jobs": [
     {
       "id": "J0001",
@@ -472596,6 +472596,36 @@
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Arm a 2-way thumbnail test on FOH 001 Mulberry (live D vs approved E '6,000 TONS') after J5072"
+    },
+    {
+      "id": "J5080",
+      "title": "FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief (`gemini`) follow-up to exact-file PASS on J5067 / ww2 PR #357 (Ben 7 Dec request: test B-29 thumbnail style on underperforming films). Held behind `--after J5075` (14 Dec 7-day post-retitle read) so the 7 Dec retitle (`J5071`) is measured cleanly without confounding packaging changes (Rule 8).\n\nTarget: Field Order History film 004, WW2 Submarine Torpedoes: Why Perfect Hits Failed (`54sAav3iMQw`, channel `UCu94mInMFosxu3W0H6jlI6Q`, FOH Studio CDP 9222 under `desk-lock.sh studio`, reuse existing Studio tab, never play public video).\n\nExact approved challenger file (verify SHA-256 before uploading):\n- `/Volumes/data/studio-live/ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/10_Thumbnail/ww2_004_thumb_E_12_hits_v01.jpg`\n- Required SHA-256: `e12d2b0ea3ba4cdb1c45135dceeb78b8a4d1fe92a5d4d84c612fa74ffe7b80ae`\n\nSteps (after J5075 is done):\n1. Reload `54sAav3iMQw` in FOH Studio and verify channel `UCu94mInMFosxu3W0H6jlI6Q`, live title, live thumbnail, and the launch 3-way Thumbnail Test & Compare state (Standing Lesson 8: preserve any Ben hand edit; if Ben already changed the thumbnail or a new test is running with shares/winner, park for Chief).\n2. Read the J5075 post-retitle report and the live 3-way T&C state (past day 7 since 7 Dec 17:00Z):\n   - If the launch 3-way T&C has still produced no shares/winner (Rule 8 day-7 no-shares exception) or has already ended: stop the stalled 3-way test if still running, and deploy exact verified `ww2_004_thumb_E_12_hits_v01.jpg` ('12 HITS'):\n     - If J5075 shows >=100 views in 7 days (or clear ongoing impression flow >=1,000 impr/7d so a 2-way test can gather clicks), arm a 2-way Thumbnail-only Test & Compare (Arm 1 = current live baseline vs Arm 2 = exact PASSed `ww2_004_thumb_E_12_hits_v01.jpg`).\n     - Otherwise (still low-volume under Rule 2/Rule 8), swap directly to single thumbnail `ww2_004_thumb_E_12_hits_v01.jpg` so a low-volume video is not starved across multiple arms.\n   - If the launch 3-way T&C already shows real watch-time shares/winner or CTR >=2% on >=100 post-retitle impressions, make NO change and park for Chief with the readback.\n3. Do NOT touch title, description, tags, end screen, cards, captions, trims or privacy.\n4. Save, hard-reload Studio (`ignoreCache: true`) and Data API verify, record receipt in `ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/11_Upload-Package/` + `status.json` (and `THUMB_LEDGER.json` if a 2-way T&C is armed), and open clean PR(s) (no media in git). £0.\n",
+      "ref": "",
+      "film": "004",
+      "stage": "thumbs",
+      "after": "J5075",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T13:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T13:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for J5075 (14 Dec); reload FOH Studio 54sAav3iMQw, stop stalled day-7+ 3-way T&C if shareless, deploy approved E '12 HITS'",
+      "due": "2026-12-15T18:00:00Z",
+      "kind": "studio",
+      "plain": "Deploy approved challenger E '12 HITS' on FOH 004 after its 14 Dec post-retitle read (J5075)"
     }
   ],
   "focus": [
