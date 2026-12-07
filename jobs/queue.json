@@ -1,5 +1,5 @@
 {
-  "next_id": 5092,
+  "next_id": 5093,
   "jobs": [
     {
       "id": "J0001",
@@ -473930,6 +473930,36 @@
       "due": "2026-12-12T17:05:00Z",
       "kind": "studio",
       "plain": "Check Ju 87 Stuka went public cleanly and pin its sourced question comment"
+    },
+    {
+      "id": "J5092",
+      "title": "Field Order History analytics read YR4Hbvg5-iw 48h",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5088 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video YR4Hbvg5-iw (WW2 018 — Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts); 48h read due at 2026-12-14T17:05:00Z (48 hours after scheduled normal go-public at 2026-12-12T17:00:00Z).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse existing Studio tab under desk-lock studio; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single C launch thumbnail (6-G DIVE) intact (no Test & Compare running).\n- Analytics period must be 2026-12-12 through 2026-12-13, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "upload",
+      "after": "J5091",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-07T15:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T15:49Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-14T17:05:00Z, then collect and import YR4Hbvg5-iw 48h analytics for Pacific 2026-12-12..2026-12-13",
+      "due": "2026-12-14T17:05:00Z",
+      "kind": "studio",
+      "plain": "Read how Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts performed in its first two days"
     }
   ],
   "focus": [

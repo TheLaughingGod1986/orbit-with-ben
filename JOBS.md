@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5087 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5088 | mini | claimed | gemini | 2026-12-07T17:29Z | 018 upload · studio · WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) |  |
 | J5091 | mini | open | – | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
+| J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 
 Recently finished:
 
