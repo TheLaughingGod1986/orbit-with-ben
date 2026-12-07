@@ -470644,13 +470644,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-07T10:06Z",
-      "eta": "2026-12-07T11:06Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:45Z",
-      "result": "",
+      "result": "WW2 PR #353 opened (macbook/J5053, not merged; checkout returned to main). Fixed J5029's single Rule-1 FIX on R081 (018_diag_sedan_shock, draw_explainers_v03.py:975) by shifting 'French ridge / gun lines disrupted' to (80, 34) completely clear of the dive arrow; redrew R081 only (SHA-256 ecfb24f94b93f293d3f98dc1ea69c57c2a61575353d5762f98f9a1da0e550d96), rebuilt stuka_cut_captions_v03c.mp4 (197,246,635 bytes, SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023), copied & SHA-256 verified to new NAS folder 07_Edit/J5053-cut-v03c/ with rendered R081 midpoint stills. Full 36,989-frame encoded+decoded framemd5 diff vs v03b confirms 207/207 frames changed inside R081 (frames 16160..16366, 646.40-654.68 s) and 0 frames changed outside R081; audio MD5 4575d385db38970a61f1636af632ba41 and subtitle MD5 0ba2b74e5d111387d04f819c68fc0c8f byte-identical to v02/v03b; full polish_gate.py PASS (0/181 failed, R001 jitter 0.002 px, R081 clean). No audio heard/motion watched; parked for Chief merge and queued Gemini recheck. £0.",
       "history": [
         {
           "at": "2026-12-07T09:45Z",
@@ -470706,6 +470706,11 @@
           "at": "2026-12-07T10:25Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-07T10:26Z",
+          "by": "macbook-2",
+          "what": "done: WW2 PR #353 opened (macbook/J5053, not merged; checkout returned to main). Fixed J5029's single Rule-1 FIX on R081 (018_diag_sedan_shock, draw_explainers_v03.py:975) by shifting 'French ridge / gun lines disrupted' to (80, 34) completely clear of the dive arrow; redrew R081 only (SHA-256 ecfb24f94b93f293d3f98dc1ea69c57c2a61575353d5762f98f9a1da0e550d96), rebuilt stuka_cut_captions_v03c.mp4 (197,246,635 bytes, SHA-256 adb25194cf2a0da84d42b78014f21c366664aba80faa9ec2a59656258a7cf023), copied & SHA-256 verified to new NAS folder 07_Edit/J5053-cut-v03c/ with rendered R081 midpoint stills. Full 36,989-frame encoded+decoded framemd5 diff vs v03b confirms 207/207 frames changed inside R081 (frames 16160..16366, 646.40-654.68 s) and 0 frames changed outside R081; audio MD5 4575d385db38970a61f1636af632ba41 and subtitle MD5 0ba2b74e5d111387d04f819c68fc0c8f byte-identical to v02/v03b; full polish_gate.py PASS (0/181 failed, R001 jitter 0.002 px, R081 clean). No audio heard/motion watched; parked for Chief merge and queued Gemini recheck. £0."
         }
       ],
       "remaining_action": "Verified full polish_gate PASS (0/181 failed) and SHA-256 NAS delivery; writing report, updating status.json, and opening ww2 PR",
