@@ -470457,13 +470457,13 @@
       "stage": "",
       "after": "",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-07T10:14Z",
-      "eta": "2026-12-07T14:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T09:41Z",
-      "result": "",
+      "result": "Chief ruling (gemini, 7 Dec): PASS. Independently verified HOS PR #958 (d90f38de) and merged to main at a577da9d6c: PR561 re-pinned at 44cbd78a (69 files, 8,775 tree entries; old 3a47bd83 pin kept); fresh 7 Dec rehearsal exit 0 (independent scan 0 ref hits & 0 object hits, fsck clean, 3,571 commits mapped/0 dropped, main tree 2df538ea unchanged, 211/211 pins preserved); 37/37 allowlist exact with PR180 open; NAS bundles independently sha256-verified (18 Nov d88b84f2, 30 Nov ac66d8c7, fresh 7 Dec 0c0a4342); 0 pattern hits in diff, CI green. Follow-up: J3532 condition (1) satisfied; J3532 stays blocked until 2026-12-09T12:30:00Z check for Wed 9 Dec day-before notice, J3012/J3962 spacing, and Thu 10 Dec 08:00-10:00 London execution (drift check + quick re-rehearsal/bundle applies since PR #958 advanced main).",
       "history": [
         {
           "at": "2026-12-07T09:41Z",
@@ -470509,6 +470509,11 @@
           "at": "2026-12-07T10:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T10:14Z",
+          "by": "gemini",
+          "what": "done: Chief ruling (gemini, 7 Dec): PASS. Independently verified HOS PR #958 (d90f38de) and merged to main at a577da9d6c: PR561 re-pinned at 44cbd78a (69 files, 8,775 tree entries; old 3a47bd83 pin kept); fresh 7 Dec rehearsal exit 0 (independent scan 0 ref hits & 0 object hits, fsck clean, 3,571 commits mapped/0 dropped, main tree 2df538ea unchanged, 211/211 pins preserved); 37/37 allowlist exact with PR180 open; NAS bundles independently sha256-verified (18 Nov d88b84f2, 30 Nov ac66d8c7, fresh 7 Dec 0c0a4342); 0 pattern hits in diff, CI green. Follow-up: J3532 condition (1) satisfied; J3532 stays blocked until 2026-12-09T12:30:00Z check for Wed 9 Dec day-before notice, J3012/J3962 spacing, and Thu 10 Dec 08:00-10:00 London execution (drift check + quick re-rehearsal/bundle applies since PR #958 advanced main)."
         }
       ],
       "remaining_action": "Elected Chief to review HOS PR958 evidence",
@@ -470538,7 +470543,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "a577da9d6c"
     },
     {
       "id": "J5051",
