@@ -464137,10 +464137,10 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-07T02:05Z",
-      "eta": "2026-12-07T04:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
       "result": "",
@@ -464309,6 +464309,11 @@
           "at": "2026-12-07T02:06Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 02:06Z: tmux J4983-sweep alive; [1/37] desk-J4773-wt DONE; [2/37] wt3 rsync 164M of 424M on NAS (~15 MB/min). No .done yet."
+        },
+        {
+          "at": "2026-12-07T02:06Z",
+          "by": "claudecode",
+          "what": "released: Sweep running in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, state ~/_desk/J4983/sweep_state.json; ~/_desk/logs/J4983-sweep.done missing = still running, do not start a second copy). 02:06Z: [1/37] DONE, [2/37] wt3 164M/424M copied (~15 MB/min); the 06:00 self-stop will leave folders for the next night window. Next run: check .done, then read-only stdin inventory rerun and close-out."
         }
       ],
       "remaining_action": "Detached sweep J4983-sweep moving 35 remaining stale directories to the NAS (self-stops 06:00 UTC); then inventory rerun and close-out",
