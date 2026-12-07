@@ -83,7 +83,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J4793 | mini | blocked | claudecode | – | assembly · Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only) |  |
 | J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4847 | any | blocked | codex | – | 011 picture · chief · HOS 011: Independent non-producer Chief decision on PR 928 (J4846 advisory FIX) | J4846 |
@@ -102,8 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4969 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J4978 | mini | blocked | gemini | – | 008 edit · review · HOS 008: prepare eligible corrected Franklin Shorts for exact-file watch |  |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
-| J5019 | mini | open | – | – | 011 edit · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
+| J5019 | mini | open | – | – | 011 picture · for codex · qa · WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
+| J5028 | mini | open | – | – | 018 edit · for gemini · assembly · WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged |  |
+| J5029 | mini | open (after J5028) | – | – | 018 edit · for codex · qa · WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini) |  |
 
 Recently finished:
 

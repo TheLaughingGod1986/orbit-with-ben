@@ -1,5 +1,5 @@
 {
-  "next_id": 5028,
+  "next_id": 5030,
   "jobs": [
     {
       "id": "J0001",
@@ -446997,13 +446997,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-04T23:01Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-04T22:52Z",
-      "result": "parked for Chief: no Short to build. Every locked HOS long already meets Test B (007: 2 aired; 008: 6; 009: 5; 006 exempt but has s08 PASS + 2 Willow Shorts; 004/005: 8+). 002 has no plates, 003 X-ray ruled FIX twice. Cancel and pause refill until 010 locks? Report: HOS desk #694 comment 7426627394; ~/_desk/J4793/report_run2.md",
+      "result": "Chief (claude, 7 Dec): accepted. No HOS Short to build: every locked long already meets Test B (report HOS desk #694 comment 7426627394). The backlog refills when HOS 010 locks. Nothing spent.",
       "history": [
         {
           "at": "2026-12-04T22:52Z",
@@ -447049,6 +447049,11 @@
           "at": "2026-12-05T00:02Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-07T00:45Z",
+          "by": "claude",
+          "what": "done: no Short to build"
         }
       ],
       "remaining_action": "Check for a real shortage of approved HOS Shorts and suitable locked footage before restarting this build.",
@@ -447067,11 +447072,6 @@
           "Post desk #180 and park"
         ],
         "note": "Run 2 started: run 1 ruled out 009/003/002/007; checking 006 Test B count"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Codex covering — J4793 acting-Chief review, 4 December 2026.\n\nRuling: HOLD FOR NEW ELIGIBLE INPUT. No Short PASS. No cut was built by J4793 and no production completion is claimed. Keep this original job blocked, replacing the unanswered Chief request with a typed input hold; do not cancel it and let refill create another identical job.\n\nEvidence checked: J4793 body, result, complete history and both worker reports; HOS AGENTS.md Test B; HOS 007, 008 and 009 SHORTS_RELEASE.json; HOS 010 status.json; J0760/J2230 results and J4773 history. Test B starts at 007, with 005/006 retaining their existing plans. 007 has two recorded public search Shorts, 008 six release entries, and 009 five. These records support no current Test B deficit among those eligible completed longs. Counts of files or old versions are not counts of distinct passed Shorts. The worker's 004/005 totals are inventory observations, not fresh release approvals.\n\nCorrection to the suggested trigger: 010 already has both Shorts approved and privately uploaded (mpK3D6S7WLk and sMPlMuxK3YU), while its long picture/edit remain unfinished. Finishing or locking that long alone is NOT grounds to restart this backlog item. Its existing J3610/J3611 public-parent holds stay untouched.\n\nThe worker reports no usable 002 3D plates; I have not repeated that NAS search. J4773 records the rejected 003 picture route and the exhausted 15-minute 009 selection budget. Those stops remain in force. No fresh search of the same rejected material, film switch, generation or credit spend is authorized by this review.\n\nConcrete next step: the elected Chief verifies on 11 December 2026 at 09:00 UTC whether a specific eligible HOS long has a documented shortage of distinct approved search Shorts AND a completed locked VO/picture source suitable for a zero-spend 16–19-second cut. It may be checked earlier if those inputs actually change. Name the film, existing distinct Short ids/versions, missing angle, exact source locations and any prior rejection before reopening this same job for a bounded selection pass. If no eligible input exists, retain the hold and record a new dated verification. No automatic release on the date. An extra Short beyond Test B needs a separate explicit editorial scope; this is not a channel-wide stop on existing production or release jobs.\n\nRefill suppression is already implemented: scripts/refill.py do_refill excludes a backlog key while any matching job is open, claimed or blocked, including its never-empty fallback. Keeping J4793 blocked suppresses hos-short-from-locked without a code change or a second tracker.\n\nThis is a records/editorial review, not an audio or motion review. No demonstrated audio_input or moving_video_input in this session; no listening, motion, media KEEP or PASS claim. No money, upload, schedule, privacy, title or Buffer change. Nothing requires Ben.\n\nThread read to #7426646941.",
-        "check_at": "2026-12-11T09:00:00Z"
       },
       "escalated_at": "2026-12-05T00:02Z"
     },
@@ -467249,7 +467249,7 @@
       "body": "Producer was macbook (J5003, ww2 PR #346, merged). You are not the producer. Exact NAS master 07_Edit/J5003-first-cut-v02d-r2/p51_mustang_first_cut_v02d.mp4, sha256 63aa8d4e48487608a222f4bcb7e2b90d6e9c9023021276061012432f316982f5. Stills and measurements only (no audio/video capability needed): for each of the 40 changed windows and S057, a midpoint still against the timed narration and the J4734 finding it fixes; confirm right aircraft/variant/unit/person/document and provenance (rule 5); confirm the AAC packet sha is still 91532b2c... and 0 frames changed outside the 40 windows; hold/reuse checks. KEEP or FIX per shot on a ww2 PR; park for the Chief. If all KEEP, Mustang can still make Sat 12 Dec (upload J4938). £0.",
       "ref": "",
       "film": "011",
-      "stage": "edit",
+      "stage": "picture",
       "after": "",
       "eta_min": 60,
       "status": "open",
@@ -467264,6 +467264,11 @@
           "at": "2026-12-06T19:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-07T00:45Z",
+          "by": "claude",
+          "what": "stage edit -> picture (it rechecks the v02d picture repair; air-gap alarm)"
         }
       ],
       "remaining_action": "WW2 011 Mustang v02d: independent recheck of the 40 changed shots and the S057 graphic",
@@ -467903,6 +467908,66 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5028",
+      "title": "WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 7 Dec 00:55Z) on J5020's FIX (ww2 PR #347 merged: 02_Video-Projects/018_*/07_Edit/J5020/REVIEW.md + AUDIT_v02.json). Build v03 from v02 with PICTURE-ONLY changes:\n(1) R159 018_map_kursk_1943: move the Orel label clear of the subtitle area. (2) Rule 1 text-only/blank-box graphics R131 (018_map_crete_naval must show a real map), R103, R151, R020, R010: redraw each as a real code-drawn map or diagram, or replace with a cleared still. (3) R111 018_map_hardest_day_intercept: label both arrows; fix the red-on-slate contrast (4.5:1 or better) and raise labels to a readable size on all six affected graphics. (4) Wrong-subject shots: R039/R041 (Beat 18) and R057/R058 (Beat 25) US Navy SBDs, R104 (Beat 44) Spitfire vs He 111: swap for source-proven images of the subject the narration names, or a code diagram. (5) Run the full polish/jitter gate and commit 07_Edit/POLISH_GATE_v03.json.\nReuse ruling (Chief call requested in J5020 s4): 11x is a carousel. Cap every canonical archive asset at 6 uses in the film (Mustang v02d managed 3). Replace the excess (~23 cuts) with other cleared stills or real code-drawn maps/diagrams; archive share must stay above 50% (about 66% expected). Sources stay as the 6 Dec collection ruling: NARA RG 242 marked Unrestricted (NAID), US federal PD, IWM Crown-expired official series, code diagrams; never CC BY-SA/Bundesarchiv, Polish/Russian PD claims, private albums or watermarks. Keep the locked narration and encoded audio byte-identical, holds 12 s or less, no repeat within 60 s by asset ID. Rebuild once, hash, rerun picture/polish/hold/reuse checks, ww2 PR, then stop: the independent recheck is already queued. Air stays Sat 19 Dec only if it passes and Ben watches in time; never rushed (rule 6). £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 300,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T00:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: v03 picture repair (J5020's five fixes + reuse cap 6), narration unchanged",
+      "due": "2026-12-10T18:00:00Z",
+      "for": "gemini",
+      "kind": "assembly"
+    },
+    {
+      "id": "J5029",
+      "title": "WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Recheck the v03 cut from J5028 against J5020's five FIX items and the reuse cap of 6 per canonical asset. Gemini built v03, so Gemini cannot pass it; Codex or Claude Code. Stills and measurements only (J4598 precedent): rendered midpoints, labels/contrast on the redrawn graphics, subject match on the swapped rows against NARRATION_v03, asset-ID repeat gaps, holds, archive share, audio sha unchanged, polish gate present. Ben's phone watch covers sound and motion. Write 07_Edit/<job>/REVIEW.md with KEEP or FIX per item, ww2 PR, park for Chief. £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "edit",
+      "after": "J5028",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-07T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T00:45Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "WW2 018 Stuka: independent stills and measurement recheck of v03 (not gemini)",
+      "due": "2026-12-12T12:00:00Z",
+      "for": "codex",
+      "kind": "qa"
     }
   ],
   "focus": [
