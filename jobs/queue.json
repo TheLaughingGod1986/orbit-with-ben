@@ -331493,20 +331493,24 @@
           "at": "2026-12-07T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5105"
+        },
+        {
+          "at": "2026-12-07T18:05Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
         }
       ],
-      "remaining_action": "Build this Short only if the 7-day Shorts check passes",
+      "remaining_action": "Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
       "due": "2026-12-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second Operation Mincemeat Short about the single black eyelash placed inside the letter fold to prove Germany read it",
       "hold": {
         "type": "input",
-        "condition": "New Field Order History Shorts stay paused: Chief J4096 ruling (codex, 2 Dec 20:29Z, WW2 PR 270 merged) found film 004 reach did not recover (5 Search impressions, 0 Suggested/Browse, 0 views at 48 h) and kept Shorts paused until J4101 gives the films 004-006 verdict after J3947 (006 48-hour read, 7 Dec 17:05Z). J4101 still blocked at 3 Dec 22:10Z. Even then, this is a reserve Short: built only if 008-S1 passes the 7-day check (ww2 rule 1).",
-        "check_at": "2026-12-07T19:00:08+00:00",
-        "last_recheck": "J4664",
-        "checked_at": "2026-12-03T22:07:44+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J5105"
+        "condition": "Not lifted (J5105, 7 Dec 18:05Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4096/J4693/J4700): J4101 (004/005/015 verdict; 015 replaced cancelled 006/J3947) is still blocked (check_at 10 Dec 18:00Z; 015 strict 48h read J4893 still held to 8 Dec 06:55Z for API lag; J4894 open), with no Chief/Ben decision resuming Shorts; (2) reserve second-Short gate unmet: 008-S1 (J3579) is still blocked (J5104, check_at 10 Dec 18:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, check_at 12 Dec 13:05Z) with air: null. Recheck after J4101.",
+        "check_at": "2026-12-10T18:30:00Z",
+        "last_recheck": "J5105",
+        "checked_at": "2026-12-07T18:05:09+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
