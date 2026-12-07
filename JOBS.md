@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
 | J5053 | macbook | claimed | macbook-2 | 2026-12-07T11:06Z | 018 edit · assembly · WW2 018 Stuka: v03c one-diagram fix (R081 018_diag_sedan_shock arrow across its label) |  |
 | J5054 | mini | open (after J5053) | – | – | 018 edit · for gemini · qa · WW2 018 Stuka: independent recheck of the v03c R081 fix |  |
+| J5057 | mini | open | – | – | review · Verify condition for J3760 |  |
 
 Recently finished:
 

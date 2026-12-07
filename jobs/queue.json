@@ -1,5 +1,5 @@
 {
-  "next_id": 5057,
+  "next_id": 5058,
   "jobs": [
     {
       "id": "J0001",
@@ -349137,6 +349137,11 @@
           "at": "2026-12-04T10:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-04T18:00:00Z"
+        },
+        {
+          "at": "2026-12-07T10:24Z",
+          "by": "relay",
+          "what": "condition verification queued: J5057"
         }
       ],
       "remaining_action": "J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
@@ -349166,10 +349171,11 @@
       "hold": {
         "type": "input",
         "condition": "J4733 verification (2026-12-04T10:3xZ, claudecode): UNMET. Row 49 KEEP still waits on J4513 (independent continuous-motion review): J4513 is open and unclaimed, no review recorded on HOS desk #694 or in HOS 013 status.json/REVIEW_STATE; both take-3 keep flags remain false. Only gemini shows moving_video_input today (relay probe 09:53Z) but gemini minted these clips, so it is not a non-producer reviewer (Ben 30 Nov); codex, cursor, claudecode available=[] (probes 09:53-10:21Z). Row 63 take-3 is RETAKE (J4508, PR 886); its replacement runs as J4514 PASS -> J4517 (take-4), blocked on Ben's Flow :9222 sign-in, not on J3760. Keep J3760 held until J4513 records KEEP/RETAKE for row 49.",
-        "check_at": "2026-12-04T18:00:00Z",
+        "check_at": "2026-12-07T11:24:28+00:00",
         "last_recheck": "J4733",
         "checked_at": "2026-12-04T10:22:08+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5057"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
@@ -470864,6 +470870,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5057",
+      "title": "Verify condition for J3760",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3760: J4733 verification (2026-12-04T10:3xZ, claudecode): UNMET. Row 49 KEEP still waits on J4513 (independent continuous-motion review): J4513 is open and unclaimed, no review recorded on HOS desk #694 or in HOS 013 status.json/REVIEW_STATE; both take-3 keep flags remain false. Only gemini shows moving_video_input today (relay probe 09:53Z) but gemini minted these clips, so it is not a non-producer reviewer (Ben 30 Nov); codex, cursor, claudecode available=[] (probes 09:53-10:21Z). Row 63 take-3 is RETAKE (J4508, PR 886); its replacement runs as J4514 PASS -> J4517 (take-4), blocked on Ben's Flow :9222 sign-in, not on J3760. Keep J3760 held until J4513 records KEEP/RETAKE for row 49.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3760 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-07T10:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-07T10:24Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
+      "kind": "review",
+      "recheck_of": "J3760",
+      "mini_only": true,
+      "due": "2026-12-02T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
