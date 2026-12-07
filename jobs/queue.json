@@ -464659,20 +464659,32 @@
           "at": "2026-12-07T06:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-07T06:08Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 06:10Z: restored 6-step plan after claim reset. tmux J4983-sweep alive; [8/37]-[13/37] DONE with SHA match (9 ALREADY MISSING); [14/37] J3519-hos started 05:54Z, copy ~399 of 392 MB on NAS, script stops after it (window ended)"
         }
       ],
-      "remaining_action": "Sweep running in tmux J4983-sweep; 30 MiniWork dirs left, self-stops 06:00Z; then verify, stdin inventory rerun, close or hold for next window",
+      "remaining_action": "Wait for the sweep's last folder to finish, then check results and rerun the inventory",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 2,
+        "of": 6,
         "at": "2026-12-07T06:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check brief and NAS",
+          "Start night sweep",
+          "Let sweep reach its 06:00 stop",
+          "Verify moves and SHA results",
+          "Read-only inventory rerun",
+          "Report and hold leftovers"
+        ],
+        "note": "06:10Z: restored 6-step plan after claim reset. tmux J4983-sweep alive; [8/37]-[13/37] DONE with SHA match (9 ALREADY MI"
       }
     },
     {
