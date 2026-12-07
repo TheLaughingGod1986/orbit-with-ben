@@ -472407,15 +472407,20 @@
           "at": "2026-12-07T13:04Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-07T13:06Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Master hash matches adb25194; already faststart H.264/AAC, exact copy in WW2 UAT, hash matches"
         }
       ],
-      "remaining_action": "Verifying the v03c NAS master hash",
+      "remaining_action": "Uploading the exact copy to the R2 watch store",
       "due": "2026-12-08T18:00:00Z",
       "kind": "assembly",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-07T13:04Z",
+        "at": "2026-12-07T13:06Z",
         "by": "claudecode",
         "plan": [
           "Verify NAS master hash",
@@ -472423,7 +472428,8 @@
           "Upload to R2 watch store",
           "Test Play link",
           "Set watch card"
-        ]
+        ],
+        "note": "Master hash matches adb25194; already faststart H.264/AAC, exact copy in WW2 UAT, hash matches"
       },
       "taskKeys": [
         "WW2:018"
