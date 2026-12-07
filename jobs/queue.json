@@ -464237,10 +464237,10 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-07T04:17Z",
+      "eta": "2026-12-07T06:17Z",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
       "result": "",
@@ -464619,13 +464619,26 @@
           "at": "2026-12-07T04:15Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-07T04:15:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-07T04:17Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check J4983-sweep.log/.done at 04:15Z (set 06:05Z check if still running cleanly; after .done, verify SHA256SUMS/markers and run stdin read-only inventory)",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-07T04:17Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4984",
