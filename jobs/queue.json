@@ -1,5 +1,5 @@
 {
-  "next_id": 5167,
+  "next_id": 5168,
   "jobs": [
     {
       "id": "J0001",
@@ -480574,6 +480574,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5167",
+      "title": "HOS 013 row 63: Chief decision after take-7 still FAIL (J5166: arms open, shadow R-B gate)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief decision after the HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take-7 still FAIL from J5166 (HOS PR #984, https://github.com/TheLaughingGod1986/history-of-science/pull/984). Reviewer claudecode (non-maker); maker gemini. £0, 0 credits, 0 Create.\n\nTake 7 fixes the book: one green book, closed, flat and clean, with the spine foot flush. Items 1, 2, 4, 6, 7 and 8 PASS (gaps L266 R~273 T336 B191; group 61% wide).\n\nThe two FAILs:\n- **Item 3:** the spectacle arms are open (temples extended, earpieces at ~x940,y355 and ~x1100,y390). The board says \"with folded arms\". Take 6 had the same pose, and J5154 passed it without checking: that was a reviewer miss.\n- **Item 5:** the shadow on the wood is dark red-brown, R-B 52.5-53.9, against lit letter paper R-B 11.3. The board requires shadow R-B <= paper R-B. The shadow is darker than the paper (that half passes), and the light is cool grey from the upper left with no warm patch. On a red mahogany desk this gate is probably unachievable as written.\n\nChief decides:\n(a) merge PR #984;\n(b) whether to waive or revise item 5 (for example, compare the shadow to the open wood, R-B 64.2) and item 3 on a v07 board, or remint with a stronger \"temples folded flat across the lenses\" line;\n(c) whether to abandon reservation HOS013_ROW63_T7.\n\nNo automatic remint. Stage 2 (24-cr Omni 1.2 Flash) stays locked: there is no STILL_PASS.json.\n",
+      "ref": "J5166",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T07:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T07:22Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: Chief decision after take-7 still FAIL (J5166: arms open, shadow R-B gate)",
+      "kind": "chief",
+      "plain": "Chief decides what to do after the row 63 take-7 still failed review on two items"
     }
   ],
   "focus": [

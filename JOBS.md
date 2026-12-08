@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
 | J5166 | mini | claimed | claudecode | 2026-12-08T09:18Z | HOS:013 picture · qa · HOS 013 row 63: independent non-maker review of take-7 still (STILL_PASS/FAIL, £0) | J5165 |
+| J5167 | any | open | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief decision after take-7 still FAIL (J5166: arms open, shadow R-B gate) | J5166 |
 
 Recently finished:
 
