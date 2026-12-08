@@ -1,5 +1,5 @@
 {
-  "next_id": 5157,
+  "next_id": 5158,
   "jobs": [
     {
       "id": "J0001",
@@ -479757,6 +479757,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5157",
+      "title": "HOS 013 row 63: Chief board review of take-7 board v06 (PR #980, £0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-author Chief board review of HOS 013 row 63 take-7 board v06 (J5156, author claudecode). HOS PR #980, branch claudecode/j5156-row63-t7-board. £0, 0 Flow credits, 0 Create clicks.\n\nFiles: 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v06_row63.json (sha256 59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7), RETAKE_BOARD_v06_row63.md, _build_retake_board_v06.py. Still prompt sha 956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386, video prompt sha aa852c74ec7ca88cd1b90fea11862bf98dc8ee87df8d9bbbbbff551143670bcf.\n\nCheck against J5155 CHIEF_DECISION.md: closed-flat green book pose (item 2 and its 200%/300% acceptance crops); items 1, 3, 4, 6 kept; item 5 cool-light test now compares lit paper with the book's cast shadow; stronger item 7 shape language with style_ref none; item 8 refuses take-4, take-5 and take-6 artefacts; video keeps the book closed and still from 0 to 8 s; Option B1 route unchanged; take-7 paths, reservation HOS013_ROW63_T7/_T7_VIDEO and runner _mint_flow_v01_retake6.py (not written); prior files pinned and unchanged.\n\nRun _build_retake_board_v06.py --check and _build_retake_board_v05.py --check. On PASS, record the board PASS naming the board sha and both prompt hashes, merge PR #980 and queue the take-7 runner build (_mint_flow_v01_retake6.py + tests) and its independent runner review (RUNNER_PASS.json). On FAIL, say which items to fix. The board author (claudecode) cannot give this PASS. Generation stays locked until both steps are done.\n",
+      "ref": "J5156",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5156",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T06:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T06:27Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: Chief board review of take-7 board v06 (PR #980, £0)",
+      "kind": "chief",
+      "plain": "Chief checks the new take-7 plan (closed book) before any picture is made"
     }
   ],
   "focus": [
