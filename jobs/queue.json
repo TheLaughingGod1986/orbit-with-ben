@@ -480353,19 +480353,29 @@
           "at": "2026-12-08T07:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Reading OWB lifetime figures in Studio",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T07:03Z",
+        "of": 5,
+        "at": "2026-12-08T07:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read OWB Studio",
+          "Read HOS Studio",
+          "Write studio_ctr.json",
+          "Morning + rebuild tracker",
+          "Commit and finish"
+        ]
       }
     }
   ],
