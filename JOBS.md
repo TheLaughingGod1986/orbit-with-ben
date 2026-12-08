@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5170 | mini | open (after J5169) | – | – | HOS:013 picture · assembly · HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0) | J5169 |
 | J5171 | mini | open (after J5169) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0) | J5169 |
 | J5172 | mini | open (after J5170) | – | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0) | J5170 |
-| J5173 | mini | claimed | claudecode | 2026-12-08T10:09Z | review · Verify condition for J4746 |  |
 | J5174 | mini | open | – | – | review · Verify condition for J5049 |  |
 
 Recently finished:
 
+- J5173 done: Verify condition for J4746 (Condition MET: Studio saves on CDP 9223 succeed without reauth (J4864 5 Dec 15:13Z, J5095 7 Dec 16:09Z); recorded on J4746 with wait --recheck; Chief to reopen J4746)
 - J5168 done: HOS 013 row 63: design revised board v07 reusing take-7 still (RETAKE_BOARD_v07_row63, £0) (done)
 - J5167 done: HOS 013 row 63: Chief decision after take-7 still FAIL (J5166: arms open, shadow R-B gate) (Merged HOS PR #984 (eac4a7cd, J5166 non-maker take-7 still FAIL) and PR #985 (2583577f, J5167 Chief decision + RESERVATION_ABANDON.json + status.json); abandoned unspent 24-cr v06 reservation HOS013_ROW63_T7 (decision_sha256 6a622dd0...bb3d, remaining_reservations=0); queued J5168 (£0 RETAKE_BOARD_v07_row63 revising items 3 & 5 and reusing pinned clean t7.png 0d59003c...54fb with zero still remint; strict non-maker v07 STILL_PASS.json + Chief board PASS + video-only retake7 RUNNER_PASS required before Stage 2). Posted to HOS desk #694 and OWB thread. £0, 0 Flow credits, 0 Create.)
 - J5166 done: HOS 013 row 63: independent non-maker review of take-7 still (STILL_PASS/FAIL, £0) (STILL_FAIL take 7: items 3 (spectacle arms open) and 5 (shadow R-B 52.5-53.9 vs lit paper 11.3) fail; 1,2,4,6,7,8 pass. HOS PR #984 (REVIEW.md + STILL_FAIL.json). Chief decision J5167 queued.)
@@ -122,4 +122,3 @@ Recently finished:
 - J5162 done: Field Order History channel totals read 2026-12-08 (done)
 - J5160 done: Field Order History analytics read 54sAav3iMQw 7d (done)
 - J5159 done: HOS 013 row 63: independent Chief review of take-7 runner _mint_flow_v01_retake6.py (RUNNER_PASS, £0) (RUNNER PASS: merged J5158 HOS PR #982 (6652b510) + J5159 HOS PR #983 (7eef061c: RUNNER_PASS.json, REVIEW.md, 013 status.json); live runner_pass verified PASS; queued Stage 1 J5165 (0-cr take-7 still mint, no ref) -> J5166 (non-maker still review); Stage 2 video remains locked; £0/0 cr/0 Create; desk #694 comment 7509205613, thread #1775 comment 7509205921.)
-- J5158 done: HOS 013 row 63: build & test take-7 runner _mint_flow_v01_retake6.py (no Create, £0) (Take-7 runner _mint_flow_v01_retake6.py + test_mint_flow_v01_retake6.py in HOS PR #982 (head 4e96cdf8, unmerged, for J5159 independent runner review). 82 tests OK; retake3/4/5 tests unchanged/OK; board v06 --check PASS; check_all 013 ALL PASS. Take-6 artefacts + T6 reservation refused; style ref none; B1 guards intact. £0, 0 credits, 0 Create. Desk #694 comment 7508544257.)
