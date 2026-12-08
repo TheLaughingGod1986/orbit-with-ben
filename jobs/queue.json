@@ -456993,9 +456993,14 @@
           "at": "2026-12-08T12:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T12:11Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Chief to reopen; then import the strict 5-6 Dec PT read (suppressed retention/returning = null with reason)",
+      "remaining_action": "Verify FY9D-R2ORPo API detail and Studio port 9222 channel session",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -457004,11 +457009,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T12:10Z",
+        "of": 5,
+        "at": "2026-12-08T12:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify API detail & Studio session",
+          "Read Studio 48h analytics & thumbnail state",
+          "Import strict dated Studio read & verify reports",
+          "Commit & merge PR from clean worktree",
+          "Report evidence & close job"
+        ]
       }
     },
     {
