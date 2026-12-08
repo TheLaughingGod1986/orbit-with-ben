@@ -480449,13 +480449,18 @@
           "at": "2026-12-08T07:14Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5165; starting preflight verification for HOS 013 row 63 Stage 1 still mint"
+        },
+        {
+          "at": "2026-12-08T07:14Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Preflight PASS: dry-run clean, CDP 9222 up, NAS mounted, no prior t7 state/outputs"
         }
       ],
-      "remaining_action": "Verify preflight checks, Flow CDP, NAS mount, and runner dry-run",
+      "remaining_action": "Run approved _mint_flow_v01_retake6.py still (0-cr, no ref, --maker gemini)",
       "kind": "image",
       "plain": "Mint one 0-credit take-7 start still for HOS 013 row 63 with no image style ref",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-08T07:14Z",
         "by": "gemini",
@@ -480465,7 +480470,7 @@
           "Verify outputs, hashes & reservations",
           "Post HOS desk report & finish"
         ],
-        "note": "Claimed J5165; starting preflight verification for HOS 013 row 63 Stage 1 still mint"
+        "note": "Preflight PASS: dry-run clean, CDP 9222 up, NAS mounted, no prior t7 state/outputs"
       },
       "taskKeys": [
         "HOS:013"
