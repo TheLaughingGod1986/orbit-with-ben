@@ -478117,10 +478117,10 @@
       "stage": "picture",
       "after": "J5133",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T03:47Z",
+      "eta": "2026-12-08T05:47Z",
       "created_by": "gemini",
       "created_at": "2026-12-08T03:36Z",
       "result": "",
@@ -478129,11 +478129,24 @@
           "at": "2026-12-08T03:36Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T03:47Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting on J5133 FRAMES_JS/ATTACHED_JS fix on HOS PR #962 before independent Chief re-review and merge",
       "kind": "chief",
-      "plain": "Re-review HOS PR #962 after J5133 fixes live Start/End slot detection; merge and issue RUNNER_PASS.json if PASS"
+      "plain": "Re-review HOS PR #962 after J5133 fixes live Start/End slot detection; merge and issue RUNNER_PASS.json if PASS",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T03:47Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
