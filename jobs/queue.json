@@ -479955,19 +479955,32 @@
           "at": "2026-12-08T07:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review J5158 take-7 runner PR against RETAKE_BOARD_v06_row63.json, run tests & dry-run, merge and record RUNNER_PASS.json if clean",
+      "remaining_action": "Inspecting HOS PR #982 diff, pinned dependencies, and prior runner review conventions",
       "kind": "chief",
       "plain": "Independent non-producer Chief code review of the take-7 runner PR before authorising Stage 1 still mint (£0)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T07:01Z",
+        "of": 5,
+        "at": "2026-12-08T07:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #982 diff & pins",
+          "Verify guards & prior art untouched",
+          "Run tests, dry-run & check_all",
+          "Merge & record RUNNER_PASS",
+          "Queue Stage 1 & report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5160",
