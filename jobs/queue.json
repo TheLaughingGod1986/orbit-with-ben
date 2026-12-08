@@ -1,5 +1,5 @@
 {
-  "next_id": 5149,
+  "next_id": 5150,
   "jobs": [
     {
       "id": "J0001",
@@ -479054,6 +479054,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5149",
+      "title": "HOS 013 row 63: design take-6 open-flat book board and prompts (RETAKE_BOARD_v05_row63, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief decision J5148 (gemini, elected acting Chief, 8 Dec 2026) following independent non-maker take-5 still FAIL in J5147 (claudecode, HOS PR #972 merged 0a8d6169) and abandonment of take-5 reservation HOS013_ROW63_T5.\n\nScope: HOS 013 (`013_Darwin-Wallace-Evolution`), row 63 (`P6:06a_origin_fifth_edition`, take 6) ONLY. Planning and board design ONLY: £0, 0 Flow credits, 0 Create clicks, `generation_authorized: false`, `mint: false`.\n\nRead first:\n- `jobs/reviews/J5147/REVIEW.md` and `STILL_FAIL.json` (take-5 still `91959820…37d0` PASSED items 1, 3, 5, 6, 7, 8 — fixing take 4's gutter slab and photoreal style — and FAILED only items 2 and 4)\n- `jobs/reviews/J5148/CHIEF_DECISION.md` and `RESERVATION_ABANDON.json`\n- `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v04_row63.json`, `RETAKE_BOARD_v04_row63.md`, `_build_retake_board_v04.py`, and `J4517_POST_CUTOFF_CHIEF_RULING.md`\n- Inspect `P06_06a_origin_fifth_edition_t5.png` on `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/` to see the exact framing spread (43 px left, ~21 px right) and spine-foot raised green cover hump.\n\nDeliverables (clean HOS worktree PR, no media in git):\n1. Build `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v05_row63.json`, `RETAKE_BOARD_v05_row63.md`, and `_build_retake_board_v05.py` (with `--check`, matching v04 conventions) for take 6 (`P06_06a_origin_fifth_edition_t6.png` / `_t6.mp4`, archive `archive_v01_retake5/`, state dir `~/_desk/state/flow/hos013-row63-t6/`, reservation `HOS013_ROW63_T6` / `HOS013_ROW63_T6_VIDEO`, runner `_mint_flow_v01_retake5.py`).\n2. Fix BOTH take-5 failures in the still & video prompts and acceptance criteria while preserving every item that passed:\n   - **Item 4 (push-in headroom — primary miss):** Replace `\"Close on a mahogany desk...\"` with a **medium-wide view stepped back** from the mahogany desk, scaling the open book, folded letter, and round spectacles smaller and grouping all three compactly inside the **central ~60–75% of the frame width** (well inside the central 83% needed for a 1.20x centred push-in) with wide bare mahogany margins on left, right, top, and bottom. Keep the numeric gate: >=115 px from left/right edges and >=64 px from top/bottom at 1376x768 (scaled proportionally for other sizes).\n   - **Item 2 (flat spine-foot cover):** Combine a **slightly higher three-quarter camera angle looking down onto the desk** with explicit flat-binding wording: the green cloth cover is one continuous, straight-edged flat board lying completely flush against the mahogany surface across the entire width — including directly beneath the middle crease — with **no raised arch, no hollow spine tunnel, no rounded green hump or lip, and no kink, buckle, fold, or lifted ledge at the spine foot**. Both cream page blocks rest directly on the flat cover and curve smoothly into a soft dark grey shadowed V-crease with nothing lying in the crease.\n   - **Preserve items 1, 3, 5, 6, 7, 8:** Keep `style_ref: none` (no image reference — proved clean on take 5), chunky rounded painterly Animistry-class 3D cartoon style, cool grey overcast window light from the upper left (`crease R-B <= paper R-B` and crease visibly darker than paper), clean cast (one open green book, one folded letter, one pair of chunky round spectacles, bare wood between props, plain cool muted wall, simple chunky window frame, zero extra clutter), zero readable text at 100%/200%, and non-maker provenance refusing BOTH take-4 (`7fc5f54e…`, `f2e9d338…`, `aa6bfc99…`, `HOS013_ROW63_T4`) and take-5 (`91959820…`, `e2fedc0c…`, `715fc3b3…`, `HOS013_ROW63_T5`) artefacts.\n3. Keep post-cutoff **Option B1** unchanged (`Flow Omni 1.2 Flash`, 720p, 8 s, x1, 16:9, Frames with approved t6 start frame only, empty End, `allow_omni_1_2=True`, audio stripped, hard cap 24 Flow credits total, floor 3000, first-use style UAT vs Part 06 KEEP plates, 0.00-5.16 s use + 5.16-8.00 s tail review).\n4. Leave untouched: prior boards (`RETAKE_BOARD_v01`, `v02`, `v03_row63`, `v04_row63`), `_mint_flow_v01_retake3.py`, `_mint_flow_v01_retake4.py` and their tests, `REVIEW_STATE.json`, locked VO, `PICTURE_PLAN_v03f.json`, all prior media and receipts, and all holds (row 49 `J4513`, `J3760`, `J4861`, `J2652`, `J3178`).\n5. Run `_build_retake_board_v05.py --check`, `status_board.py --check`, and `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`. Open HOS PR, post on HOS desk #694, and queue a `kind=chief` job for independent non-author Chief board review & PASS. Generation stays locked until Chief board PASS and a reviewed take-6 runner + `RUNNER_PASS.json`.\n",
+      "ref": "J5148",
+      "film": "013",
+      "stage": "picture",
+      "after": "J5148",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T05:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T05:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build RETAKE_BOARD_v05_row63 fixing J5147 items 2 and 4, open HOS PR, and queue Chief board review",
+      "kind": "review",
+      "plain": "Design take-6 row 63 board fixing framing headroom and spine-foot cover hump (£0)"
     }
   ],
   "focus": [
