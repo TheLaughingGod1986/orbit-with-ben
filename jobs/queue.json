@@ -479296,19 +479296,31 @@
           "at": "2026-12-08T05:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T05:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Copy _mint_flow_v01_retake4.py and tests to take-6 retake5 with v05 hashes, dual take-4/take-5 refusals, and Option B1 guards, then open PR",
+      "remaining_action": "Copy retake4 runner to retake5 with take-6 pins and take-4/5 refusals",
       "kind": "assembly",
       "plain": "Build and unit-test the HOS 013 row 63 take-6 Flow runner from Chief-approved board v05 (no Flow Create, £0)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T05:45Z",
+        "of": 4,
+        "at": "2026-12-08T05:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build runner retake5",
+          "Extend tests",
+          "Run checks",
+          "PR + desk post"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5152",
