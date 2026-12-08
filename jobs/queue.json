@@ -485370,7 +485370,7 @@
     {
       "id": "J5218",
       "title": "Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Read-only audit: chapter timestamps against the cut, source links in descriptions, end screen present, Shorts' Related pill set to their long. Write the fix list to 05_Analytics/live_fixes/<date>.md with exact proposed text. Block 'parked for Chief: live fixes' if anything needs a change. Change nothing in Studio.",
       "ref": "",
@@ -485420,6 +485420,11 @@
           "at": "2026-12-08T21:40Z",
           "by": "gemini",
           "what": "reopened: Chief ruling ready: PR #1820 merged (e0468823); Option A queued as J5219 (immediate Studio fix) and J5220 (--after J5219, conditional on authenticated Public verification of vP1BbqZ_dnM on/after 13 Dec 18:05Z). Reopen solely to claim and close out J5218."
+        },
+        {
+          "at": "2026-12-08T21:40Z",
+          "by": "gemini",
+          "what": "rerouted to gemini on gemini-argon: Elected acting-Chief review completed; assign queue closeout only to gemini."
         }
       ],
       "remaining_action": "Parked for Chief: live-fix ruling + PR #1820 merge",
@@ -485428,7 +485433,16 @@
       "taskKeys": [
         "OWB:028",
         "OWB:029"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J5219",
