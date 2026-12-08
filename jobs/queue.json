@@ -480368,16 +480368,21 @@
           "at": "2026-12-08T07:07Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Read OWB (142 rows) and HOS (52 rows) lifetime tables via Studio yta_web/join replay, range to 6 Dec Pacific"
+        },
+        {
+          "at": "2026-12-08T07:08Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Wrote studio_ctr.json: OWB 22 longs + 102 Shorts, HOS 9 longs + 41 Shorts; studio_reach morning: no archive due"
         }
       ],
-      "remaining_action": "Writing studio_ctr.json for both channels",
+      "remaining_action": "Rebuilding tracker and publishing board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T07:07Z",
+        "at": "2026-12-08T07:08Z",
         "by": "claudecode",
         "plan": [
           "Read OWB Studio",
@@ -480386,7 +480391,7 @@
           "Morning + rebuild tracker",
           "Commit and finish"
         ],
-        "note": "Read OWB (142 rows) and HOS (52 rows) lifetime tables via Studio yta_web/join replay, range to 6 Dec Pacific"
+        "note": "Wrote studio_ctr.json: OWB 22 longs + 102 Shorts, HOS 9 longs + 41 Shorts; studio_reach morning: no archive due"
       }
     }
   ],
