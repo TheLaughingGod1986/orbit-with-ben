@@ -480760,10 +480760,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-08T07:59Z",
-      "eta": "2026-12-08T09:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-08T07:38Z",
       "result": "",
@@ -480807,6 +480807,11 @@
           "at": "2026-12-08T07:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T08:04Z",
+          "by": "gemini",
+          "what": "released: Dispatched at 07:58:25Z with specialist-worker prompt (21s before current.json flipped to Chief: Gemini at 07:58:46Z after Claude's 07:55:14Z --out heartbeat until 12:50:00Z). Per worker authority rules, took zero Chief actions (no merge, no PASS, £0, 0 credits). Verified HOS PR #987 (BOARD_PASS.json, REVIEW.md, 013/status.json) is MERGEABLE with all 5 CI checks green, PR #986 merged at eeaa16c1, and J5170/J5171/J5172 queued open. Releasing cleanly for immediate elected acting-Chief wake to merge PR #987 and close J5169."
         }
       ],
       "remaining_action": "Committing BOARD_PASS.json, REVIEW.md, and 013 status.json via HOS PR",
