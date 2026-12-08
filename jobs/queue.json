@@ -480980,9 +480980,14 @@
           "at": "2026-12-08T08:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T08:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
+      "remaining_action": "Check for a Ben re-verify record and read Studio state",
       "kind": "review",
       "recheck_of": "J4746",
       "due": "2026-12-08T09:06:41+00:00",
@@ -481000,9 +481005,15 @@
         "of": 3,
         "at": "2026-12-08T08:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4746 history and thread",
+          "Check Studio state read-only",
+          "Record result"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J5174",
