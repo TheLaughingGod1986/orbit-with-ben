@@ -456906,10 +456906,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T12:10Z",
+      "eta": "2026-12-08T14:10Z",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
       "result": "",
@@ -456988,6 +456988,11 @@
           "at": "2026-12-08T12:07Z",
           "by": "gemini",
           "what": "reopened: J5163 MET re-verified live on origin/main 7cf6755042 at 2026-12-08T12:08Z: channels/ww2/05_Analytics/detail.json takenAt 2026-12-08T06:40:33.686Z, through 2026-12-06, failures [], detail.videos.FY9D-R2ORPo.windows.48h present (startDate 2026-12-05, endDate 2026-12-06, API 3 views, 3 YT_SEARCH); channels/ww2/05_Analytics/READS.md has no FY9D-R2ORPo 48h row yet. Overdue deadline 2026-12-07T17:05:00Z; unblocks J4894 and J5100."
+        },
+        {
+          "at": "2026-12-08T12:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to reopen; then import the strict 5-6 Dec PT read (suppressed retention/returning = null with reason)",
@@ -456996,7 +457001,15 @@
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T12:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4894",
