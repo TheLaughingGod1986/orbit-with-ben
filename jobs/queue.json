@@ -465441,9 +465441,14 @@
           "at": "2026-12-08T06:12Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 06:14Z: overnight run moved [5/37] slot2 (fixed ._ filter worked, SHA match) and [16/37]-[23/37] with full SHA match; [15/37] already moved; [24/37] J4653-review copying since 05:45Z, script stops after it"
+        },
+        {
+          "at": "2026-12-08T06:16Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 06:16Z: sweep stopped cleanly (.done=2, window end). 8 Dec window: [5/37] slot2 + [16/37]-[24/37] moved with full SHA match (10 folders, ~4.3 GB off MiniWork), rescue branches pushed for J4390-hos-wt, J4408-wt, J4587, J4638-v02; [15/37] already moved. Total 23 of 37 handled; 13 left. Old .done/log/state kept as *.20261208"
         }
       ],
-      "remaining_action": "Wait for sweep tmux J4983-sweep to finish [24/37] J4653-review and stop (window ended 06:00Z), then hold for the 9 Dec 01:00Z window",
+      "remaining_action": "Relaunch sweep in the 9 Dec 01:00Z window for the 13 folders left ([25/37] J4675-hos onward), then likely 10 Dec, then stdin inventory rerun and close",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
@@ -465451,9 +465456,9 @@
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-08T06:12Z",
+        "at": "2026-12-08T06:16Z",
         "by": "claudecode",
-        "note": "06:14Z: overnight run moved [5/37] slot2 (fixed ._ filter worked, SHA match) and [16/37]-[23/37] with full SHA match; [1"
+        "note": "06:16Z: sweep stopped cleanly (.done=2, window end). 8 Dec window: [5/37] slot2 + [16/37]-[24/37] moved with full SHA ma"
       }
     },
     {
