@@ -477428,21 +477428,33 @@
           "at": "2026-12-08T01:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T01:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200)",
+      "remaining_action": "Reading WW2 rules and locating Yamato script v02",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T01:05Z",
+        "of": 4,
+        "at": "2026-12-08T01:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read WW2 rules and script v02",
+          "Blind stranger read (300w then 1200w)",
+          "Write STRANGER_READ_v02.md and open ww2 PR",
+          "Park for Chief and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J5131",
