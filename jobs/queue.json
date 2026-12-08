@@ -464954,13 +464954,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-08T01:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "Waiting for: Timed check after run_sweep.py stops at the 06:00Z window end: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). Restarted 01:04Z on 8 Dec; retrying [5/37] slot2/history-of-science then the 24 remaining folders, about 20 min each, so the 9 Dec window will likely be needed too (move .done/log aside as *.20261208 and relaunch). After the last folder: stdin inventory rerun, report and close",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -465426,34 +465426,18 @@
           "at": "2026-12-08T01:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T06:05:00Z"
+        },
+        {
+          "at": "2026-12-08T06:05Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-08T06:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Sweep tmux J4983-sweep moving the remaining 24 folders until 06:00Z",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-08T01:04Z",
-        "by": "claudecode",
-        "plan": [
-          "Claim and read history",
-          "Restart sweep in tmux",
-          "Sweep moves folders (01-06Z)",
-          "Check stop and state",
-          "Stdin inventory rerun",
-          "Report and close"
-        ],
-        "note": "01:04Z: NAS mounted, no tmux alive; old .done (2) and log kept as *.20261207, state copied to sweep_state.20261207.json;"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Timed check after run_sweep.py stops at the 06:00Z window end: read ~/_desk/logs/J4983-sweep.done and J4983-sweep.log (tmux J4983-sweep, state ~/_desk/J4983/sweep_state.json; never start a second copy while tmux is alive). Restarted 01:04Z on 8 Dec; retrying [5/37] slot2/history-of-science then the 24 remaining folders, about 20 min each, so the 9 Dec window will likely be needed too (move .done/log aside as *.20261208 and relaunch). After the last folder: stdin inventory rerun, report and close",
-        "check_at": "2026-12-08T06:05:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4984",
