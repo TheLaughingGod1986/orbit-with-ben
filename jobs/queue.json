@@ -438178,6 +438178,11 @@
           "at": "2026-12-08T11:37Z",
           "by": "relay",
           "what": "condition verification queued: J5197"
+        },
+        {
+          "at": "2026-12-08T11:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T17:40:00Z"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -438202,12 +438207,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-05T11:28:37Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb), so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
-        "check_at": "2026-12-08T12:37:50+00:00",
-        "last_recheck": "J4848",
-        "checked_at": "2026-12-05T11:28:42+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5197"
+        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-08T11:39:10Z a read-only CDP Storage.getCookies read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb), so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
+        "check_at": "2026-12-08T17:40:00Z",
+        "last_recheck": "J5197",
+        "checked_at": "2026-12-08T11:39:16+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
