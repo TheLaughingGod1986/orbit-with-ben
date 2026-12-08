@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5147 | mini | claimed | claudecode | 2026-12-08T07:08Z | HOS:013 picture · qa · HOS 013 row 63: independent non-maker review of take-5 still (STILL_PASS/FAIL, £0) | J5146 |
 | J5148 | any | open | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972) | J5147 |
 
 Recently finished:
 
+- J5147 done: HOS 013 row 63: independent non-maker review of take-5 still (STILL_PASS/FAIL, £0) (done)
 - J5146 done: HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) (done)
 - J5145 done: HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0) (done)
 - J5144 done: HOS 013 row 63: build & test take-5 runner _mint_flow_v01_retake4.py (no Create, £0) (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5140 done: Verify condition for J4517 (done)
 - J5139 done: HOS 013 row 63: independent non-maker review of take-4 still (blocks J4517 Stage 2) (Take-4 still FAIL (items 2 book geometry, 7 house style); STILL_FAIL.json + REVIEW.md in HOS PR #966 (unmerged, for Chief); desk #694 issuecomment-7505716440; Chief decision job J5141 queued. £0, 0 credits.)
 - J5138 done: HOS 013 row 63: independent Chief re-review of J5133 Option B1 PR #962 (round 2) (Independent non-producer Chief PASS: merged HOS PR #962 (fe7257ae1149adccb5724204640fc8935c93c198) and HOS PR #965 (a0844e06607a2b78471557e374f0bb20094e710d, jobs/reviews/J5138/RUNNER_PASS.json); verified runner_pass() PASS on HOS origin/main, 68+31+38 tests, dry-run, and live zero-Create CDP 9222 probe; updated J4517 to Option B1 (Omni 1.2 Flash 720p, 24 cr cap, first-use style UAT, zero retired Quality/100-cr wording) and reopened J4517. £0, 0 credits, 0 Create; no KEEP/film PASS.)
-- J5137 done: Verify condition for J4960 (Condition still UNMET at 8 Dec 03:40Z: HOS:011 still ?/6 unscored in scores.json (only later change a077da157e scored HOS:013, not 011); no 011 decision on HOS git/thread/desk; HOS PR 947 still OPEN at 3a4d846c. J4960 held (wait --recheck J5137), next check 2026-12-08T09:30Z.)
