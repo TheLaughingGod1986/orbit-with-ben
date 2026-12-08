@@ -479186,19 +479186,31 @@
           "at": "2026-12-08T05:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T05:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief board review of take-6 board v05 (PR #974, £0)",
+      "remaining_action": "Reading PR #974, J5147/J5148 decisions, and HOS studio rules",
       "kind": "chief",
       "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T05:27Z",
+        "of": 4,
+        "at": "2026-12-08T05:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR #974 and prior review docs",
+          "Verify board v05 files, hashes, and --check",
+          "Write Chief board PASS/FAIL decision and merge PR #974",
+          "Queue take-6 runner build and RUNNER_PASS review, post desk report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
