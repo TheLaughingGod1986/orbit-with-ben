@@ -481108,15 +481108,20 @@
           "at": "2026-12-08T08:43Z",
           "by": "gemini",
           "what": "step 4 of 6 done: All tests and checks PASS (73/73 retake7 + 216 subtests, 308/308 retake6..3 + 449 subtests, 69/69 Flow guards + 60 subtests, board v07 check, zero-Create dry-run, check_all.sh ALL CHECKS PASS). J5171 returned STILL_FAIL.json (PR #989, queued as J5175), so Stage 2 remains LOCKED."
+        },
+        {
+          "at": "2026-12-08T08:45Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Merged HOS PR #988 (d70dfaa64103aeec7d4959c37d60d92423330cde), verified runner_pass(RUNNER_PASS.json) PASS and status_board.py --check PASS, and opened HOS PR #990 for RUNNER_PASS.json + REVIEW.md + status.json"
         }
       ],
-      "remaining_action": "Merge green HOS PR #988, commit J5172 RUNNER_PASS.json + REVIEW.md + status.json, and verify runner_pass()",
+      "remaining_action": "Wait for HOS PR #990 CI green, merge PR #990, post HOS desk + OWB thread reports, and close J5172",
       "kind": "chief",
       "plain": "Independent non-producer Chief code review of the video-only take-8 runner PR before Stage 2 can unlock (£0)",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-08T08:43Z",
+        "at": "2026-12-08T08:45Z",
         "by": "gemini",
         "plan": [
           "Read rules and inspect PR #988 diff",
@@ -481126,7 +481131,7 @@
           "Record Chief verdict and merge if PASS",
           "Update status, finish job, and post reports"
         ],
-        "note": "All tests and checks PASS (73/73 retake7 + 216 subtests, 308/308 retake6..3 + 449 subtests, 69/69 Flow guards + 60 subte"
+        "note": "Merged HOS PR #988 (d70dfaa64103aeec7d4959c37d60d92423330cde), verified runner_pass(RUNNER_PASS.json) PASS and status_bo"
       },
       "taskKeys": [
         "HOS:013"
