@@ -1,5 +1,5 @@
 {
-  "next_id": 5183,
+  "next_id": 5184,
   "jobs": [
     {
       "id": "J0001",
@@ -481888,6 +481888,36 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J5183",
+      "title": "HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "**Chief-authorised surgical runner fix (`gemini`, elected acting Chief, ref `J5180`).**\n\nDuring `J5180` Stage-2 take-8 execution (`_mint_flow_v01_retake7.py video --maker gemini`), the runner stopped deterministically **before** `accounting.reserve`, `intent_once`, or `mouse.click` (0 Create clicks, 0 Flow credits, £0, live balance unchanged at `22,500`, `HOS013_ROW63_T8` status `none`, `shared_pending: false`) with:\n```\nSTOP unknown/mismatched Frames, one start image, empty End or 720p settings\n```\n\n## Live Mini DOM Root Cause (verified read-only on CDP `:9222`, saved at `~/_desk/logs/J5180-dom-evidence.json`)\nEvery other guard in `_mint_flow_v01_retake7.py` passed on live Flow (`Omni 1.2 Flash`, `720p`, `8s`, `x1`, `16:9`, `\"Generating will use 24 credits\"`, `ultra: true`, `video_settings` PASS, `VIDEO_EVIDENCE_JS` `ready: true`, `coords: [1342.0, 880.0]`, and wired image pixel distance to `t7.png` = `0.375` vs lookalikes `44.658..69.399`).\n\nOnly the **populated Start-slot selector** in `FRAMES_JS` and `ATTACHED_JS` failed:\n- When empty (what `J5133`/`J5135` probed), Flow renders `<button class=\"empty-chip\">Start</button>` and `<button class=\"empty-chip\">End</button>`.\n- When the Start slot is **populated**, Flow's live DOM inside `<div class=\"ingredient-bar-container\">` has 3 ordered children:\n  - `children[0]`: `<div class=\"frame-trigger\">` containing `<button class=\"chip-container\" aria-label=\"Image ingredient\"><img alt=\"Ingredient image\" ...> cancel</button>` (1 `<img>` — the wired Start frame; `aria-label` is `\"Image ingredient\"`, NOT `\"Start\"`!).\n  - `children[1]`: `<button aria-label=\"Swap first and last frames\">swap_horiz</button>` (0 `<img>`).\n  - `children[2]`: `<div class=\"frame-trigger\">` containing `<button class=\"empty-chip\">End</button>` (0 `<img>` — empty End).\n- Because `FRAMES_JS` (`slot('Start')`) and `ATTACHED_JS` (`label(e)==='Start'`) only matched a visible button labelled `\"Start\"`, live Flow returned `FRAMES_JS.start = false` and `ATTACHED_JS = null`.\n\n## Exact Surgical Scope (HOS PR from clean worktree — £0, 0 Flow credits, 0 Create clicks)\n1. Edit ONLY `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py` (`FRAMES_JS` and `ATTACHED_JS`) and `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py` (plus a small review note + DOM evidence copy under `jobs/reviews/<this_job_id>/`).\n2. Fix `FRAMES_JS` and `ATTACHED_JS` strictly and fail-closed for live populated Frames slots:\n   - Locate the single visible, enabled, non-`gone` `button[aria-label=\"Swap first and last frames\"]` inside the composer, check its parent container (`ingredient-bar-container`) has **exactly 3 visible children**: `[startSlot, swapBtn, endSlot]` (all outside `flow-image-tile,flow-tile-container,flow-grid-tile-container,.cdk-overlay-pane,[role=\"dialog\"]`).\n   - Support BOTH the live populated DOM (`children[0]` holding exactly one visible enabled `button.chip-container[aria-label=\"Image ingredient\"]` with 1 `<img>`, and `children[2]` holding exactly one visible enabled `button.empty-chip` labelled `End` with 0 `<img>`) AND the explicit `Start`/`End` slot form tested in existing unit tests — while strictly refusing any ambiguity:\n     - Refuse if `Swap first and last frames` is missing or duplicated (unless explicit unique `Start` + `End` buttons exist without a swap container, or keep the rule strictly anchored so gallery/overlay `chip-container` elements can NEVER match!).\n     - Refuse if `children[2]` (End) contains an `<img>` or `chip-container` (e.g. swapped into End or both slots filled).\n     - Refuse if `children[0]` (Start) has 0 `<img>` or >1 `<img>`, or if Start is still `empty-chip` (`Start`).\n     - Refuse if `ATTACHED_JS` (`mode === 'video'`) sees 0 or >1 `<img>` in the Start slot, or any `<img>` in the End slot, or any gallery/overlay/dialog match.\n3. Keep `runner_pass()` unchanged (`reviewer in ('gemini', 'grok')`), and do NOT create or modify `RUNNER_PASS.json` (independent Chief `gemini` will review, merge, and issue the new `RUNNER_PASS.json` after verifying the PR!).\n4. Add unit tests in `test_mint_flow_v01_retake7.py` exercising the exact live `div.ingredient-bar-container` DOM (populated Start `chip-container` + swap + empty End `empty-chip`), plus adversarial negative cases: End populated, both populated, Start empty, Start with 2 imgs, gallery/overlay/dialog `chip-container`, missing/duplicated swap button, disabled slot button, and `ATTACHED_JS('video')` returning `[src]` only for populated Start + empty End.\n5. Run `python3 -m unittest 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py`, `00_Brand/Channel-Setup/tools/check_all.sh`, and a **strictly read-only** CDP `:9222` probe (0 clicks, 0 credits) if the live project tab is still open (confirming `FRAMES_JS` returns `{frames: true, resolution: ['720p'], start: true, end_empty: true}` and `ATTACHED_JS('video')` returns the 1 `t7.png` src).\n6. Open a HOS PR (no merge — leave for independent Chief `gemini` review & merge), post on HOS desk #694 (`--to gemini --status review`), and close this job with the PR URL and commit SHA.\n\n## Never Touch\n- Never click Create, never spend Flow credits or £, never touch `_mint_flow_v01_retake3..6.py`, `RETAKE_BOARD_v01..v07`, `REVIEW_STATE.json`, `jobs/reviews/J5172/RUNNER_PASS.json`, `jobs/reviews/J5177/STILL_PASS.json`, locked VO, or any media/receipts.\n",
+      "ref": "J5180",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T09:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:23Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix FRAMES_JS and ATTACHED_JS in _mint_flow_v01_retake7.py for live populated Start chip-container DOM, add tests, open HOS PR for Chief review",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fix the populated Start-slot selector in HOS 013 row 63 take-8 runner so Stage 2 can mint"
     }
   ],
   "focus": [
