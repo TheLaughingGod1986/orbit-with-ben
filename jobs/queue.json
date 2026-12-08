@@ -479103,9 +479103,14 @@
           "at": "2026-12-08T05:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T05:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build RETAKE_BOARD_v05_row63 fixing J5147 items 2 and 4, open HOS PR, and queue Chief board review",
+      "remaining_action": "Reading take-5 review and v04 board",
       "kind": "review",
       "plain": "Design take-6 row 63 board fixing framing headroom and spine-foot cover hump (£0)",
       "rerouted_from": {
@@ -479118,12 +479123,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T05:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read take-5 review and v04 board",
+          "Build v05 board and builder",
+          "Run checks and open HOS PR",
+          "Desk post and queue Chief review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
