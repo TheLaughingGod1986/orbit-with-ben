@@ -483681,19 +483681,33 @@
           "at": "2026-12-08T13:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T13:16Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Run 6/12/24 fps dense-frame + Option B1 style UAT review of HOS 013 row 63 take 8, open HOS PR (keep=false), and queue non-producer Chief decision",
+      "remaining_action": "Verify provenance, hashes, ffprobe specs, receipt, and RETAKE_BOARD_v07_row63.json",
       "for": "gemini",
       "kind": "qa",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-08T13:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify provenance, hashes, ffprobe and board v07",
+          "Extract 6/12/24 fps sheets, crops and 192-frame telemetry",
+          "Build Option B1 style UAT sheets vs Part 06 KEEP plates",
+          "Inspect all sheets via read_file and score items 1-10",
+          "Commit review artifacts in clean HOS worktree and run check_all",
+          "Open HOS PR, post desk #694 report and queue Chief decision"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
