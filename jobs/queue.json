@@ -480982,13 +480982,13 @@
       "stage": "picture",
       "after": "J5169",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T08:33Z",
-      "eta": "2026-12-08T10:33Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T07:46Z",
-      "result": "",
+      "result": "FAIL (item 5 check 1: window glass R-B -11.8..-15.5 vs |R-B|<=10, cool side); all else PASS. REVIEW.md + STILL_FAIL.json in HOS PR #989; Chief decision queued J5175; desk 7511129615",
       "history": [
         {
           "at": "2026-12-08T07:46Z",
@@ -481019,6 +481019,11 @@
           "at": "2026-12-08T08:36Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: FAIL item 5(1) glass R-B -15; PR #989; desk 7511129615"
+        },
+        {
+          "at": "2026-12-08T08:36Z",
+          "by": "claudecode",
+          "what": "done: FAIL (item 5 check 1: window glass R-B -11.8..-15.5 vs |R-B|<=10, cool side); all else PASS. REVIEW.md + STILL_FAIL.json in HOS PR #989; Chief decision queued J5175; desk 7511129615"
         }
       ],
       "remaining_action": "done; Chief decision J5175",
@@ -481047,7 +481052,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/989"
     },
     {
       "id": "J5172",
