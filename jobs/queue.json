@@ -485505,15 +485505,20 @@
           "at": "2026-12-08T21:48Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Saved directly in YouTube Studio CDP 9223 (metadata_update HTTP 200 at 21:47:58Z, saveDisabledAfter=true)"
+        },
+        {
+          "at": "2026-12-08T21:49Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reload & API read-back PASS: desc sha256 e62b9754 (4483 chars/4561 B); 0 diffs across T040, end screens, playlist, captions, privacy, tags"
         }
       ],
-      "remaining_action": "Reloading Studio and reading back via YouTube Data API v3 to verify description delta and protected fields",
+      "remaining_action": "Writing sanitised receipts, j01_description_v03.txt, status.json, and UPLOADS.json in a clean worktree",
       "kind": "studio",
       "plain": "Fixing the stale Nearest Star title and removing the private Betelgeuse link in the Journey Film 01 description",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T21:48Z",
+        "at": "2026-12-08T21:49Z",
         "by": "gemini",
         "plan": [
           "Pre-check API and Studio",
@@ -485522,7 +485527,7 @@
           "Reconcile records and evidence",
           "Open PR and report"
         ],
-        "note": "Saved directly in YouTube Studio CDP 9223 (metadata_update HTTP 200 at 21:47:58Z, saveDisabledAfter=true)"
+        "note": "Reload & API read-back PASS: desc sha256 e62b9754 (4483 chars/4561 B); 0 diffs across T040, end screens, playlist, capti"
       }
     },
     {
