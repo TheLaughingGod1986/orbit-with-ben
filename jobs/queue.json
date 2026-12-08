@@ -454067,18 +454067,22 @@
           "at": "2026-12-08T09:33Z",
           "by": "relay",
           "what": "condition verification queued: J5186"
+        },
+        {
+          "at": "2026-12-08T09:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T16:00:00Z"
         }
       ],
       "remaining_action": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
       "kind": "video",
       "hold": {
         "type": "input",
-        "condition": "UNMET (J5122, 7 Dec 21:36Z): (a) scripts/scorecard.py still prints HOS:013 ?/6 unscored (search=?, busy=None); no Chief score decision for the 7 Dec re-score recorded on #99, in the queue or in OWB/HOS git since 15:00Z. Chief must record the 7 Dec score at the finished-film bar or better. (b) Flow sign-in looked back at J5089 (account label + project list on CDP 9222); not re-read, J4517 still held on its own items. 0 credits, no generation.",
-        "check_at": "2026-12-08T10:33:04+00:00",
-        "last_recheck": "J5122",
-        "checked_at": "2026-12-07T21:35:58+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5186"
+        "condition": "MET (J5186, 8 Dec 09:55Z), Chief to reopen: (a) elected Chief (gemini) recorded the 7 Dec HOS:013 score 4/6 in 05_Analytics/scorecard/scores.json (OWB a077da157e, 02:37Z), meets the 4/6 bar for an in-production film, air stays 31 Dec; scorecard.py now prints HOS:013 4/6. (b) Flow sign-in back: live CDP 9222 read of the flow.google.com project tab shows the Google Account label, no Sign in button, project open; J5180 preflight 09:19Z read live balance 22,500 on that tab. J4517 is cancelled (repurposed to row 63). No credits spent on J4861 yet. Original gates stay: one retake each for rows 10/58/61/64/65, same prompt+reference+fix note, non-producer contact-sheet review after, Flow spend rules (live price/balance, shared writer lock + ledger; J5180 row 63 mint shares the account). Chief run: python3 scripts/jobs.py reopen J4861 --agent <chief> --reason 'J5186 MET' --git",
+        "check_at": "2026-12-08T16:00:00Z",
+        "last_recheck": "J5186",
+        "checked_at": "2026-12-08T09:48:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
