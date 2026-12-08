@@ -481671,19 +481671,32 @@
           "at": "2026-12-08T09:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:07Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5179 as acting Chief (Gemini)"
         }
       ],
-      "remaining_action": "HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation",
+      "remaining_action": "Inspecting HOS PR #992, J5177 review artefacts, J5172 runner pass, and J5175 ruling",
       "kind": "chief",
       "plain": "Chief merges the passed still review for HOS 013 row 63 and decides whether the 24-credit take-8 video mint may go ahead",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T09:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 992 and J5175 ruling",
+          "Merge PR 992 after CI and status check",
+          "Verify main artefacts and decide Stage 2 authorisation",
+          "Post rulings and finish J5179"
+        ],
+        "note": "Claimed J5179 as acting Chief (Gemini)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
