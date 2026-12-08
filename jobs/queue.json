@@ -481681,15 +481681,20 @@
           "at": "2026-12-08T09:09Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified PR #992 CI green, hashes match disk, claudecode != gemini non-maker, J5172 RUNNER_PASS.json on main, 8 prior reservations inactive"
+        },
+        {
+          "at": "2026-12-08T09:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Merged HOS PR #992 at 79b2efcf; verified runner_pass(J5172) and still_pass(J5177) both PASS on origin/main"
         }
       ],
-      "remaining_action": "Merging HOS PR #992 after verifying CI, hashes, non-maker independence, and Chief status",
+      "remaining_action": "Recording Chief Stage 2 authorisation decision, updating 013 status.json, and queueing Stage 2 take-8 video mint + non-maker moving-video review jobs",
       "kind": "chief",
       "plain": "Chief merges the passed still review for HOS 013 row 63 and decides whether the 24-credit take-8 video mint may go ahead",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T09:09Z",
+        "at": "2026-12-08T09:10Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 992 and J5175 ruling",
@@ -481697,7 +481702,7 @@
           "Verify main artefacts and decide Stage 2 authorisation",
           "Post rulings and finish J5179"
         ],
-        "note": "Verified PR #992 CI green, hashes match disk, claudecode != gemini non-maker, J5172 RUNNER_PASS.json on main, 8 prior re"
+        "note": "Merged HOS PR #992 at 79b2efcf; verified runner_pass(J5172) and still_pass(J5177) both PASS on origin/main"
       },
       "taskKeys": [
         "HOS:013"
