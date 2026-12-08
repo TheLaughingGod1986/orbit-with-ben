@@ -463215,16 +463215,21 @@
           "at": "2026-12-08T09:48Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Visually reconfirmed all four start-frame PNGs (P1:01a/P1:01b/P1:02b/P2:03a), verified START_REFERENCES_J4950_v02.json sha256 4bdf2882..., and ran 51/51 HOS 011 hybrid tests PASS; Chief: Gemini confirmed"
+        },
+        {
+          "at": "2026-12-08T09:50Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Merged HOS PR #947 at 877f4f7f (head 3a4d846c); wrote J4960_REFERENCES_APPROVAL_v02_PILOT.json, CHIEF_DECISION.md, and status.json update"
         }
       ],
-      "remaining_action": "Merging HOS PR #947 at verified head 3a4d846c as elected acting Chief",
+      "remaining_action": "Validating and opening separate kind=references approval PR",
       "kind": "chief",
       "plain": "Check the corrected watch instructions and approve the start pictures",
       "escalated_at": "2026-12-06T08:10Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T09:48Z",
+        "at": "2026-12-08T09:50Z",
         "by": "gemini",
         "plan": [
           "Audit PR #947 prompt diff & pins",
@@ -463233,7 +463238,7 @@
           "Write & merge kind=references approval PR",
           "Verify holds & post desk/thread reports"
         ],
-        "note": "Visually reconfirmed all four start-frame PNGs (P1:01a/P1:01b/P1:02b/P2:03a), verified START_REFERENCES_J4950_v02.json s"
+        "note": "Merged HOS PR #947 at 877f4f7f (head 3a4d846c); wrote J4960_REFERENCES_APPROVAL_v02_PILOT.json, CHIEF_DECISION.md, and s"
       },
       "taskKeys": [
         "HOS:011"
