@@ -480614,19 +480614,31 @@
           "at": "2026-12-08T07:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief decision after take-7 still FAIL (J5166: arms open, shadow R-B gate)",
+      "remaining_action": "Inspecting HOS PR #984, take-7 still, and channel/studio rules",
       "kind": "chief",
       "plain": "Chief decides what to do after the row 63 take-7 still failed review on two items",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T07:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 984, rules and take-7 still",
+          "Verify non-maker and Chief authority rules",
+          "Execute Chief ruling and PR/queue/board updates",
+          "Report to desk and thread and finish J5167"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
