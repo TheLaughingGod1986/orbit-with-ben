@@ -484008,9 +484008,14 @@
           "at": "2026-12-08T16:03Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-08T16:04Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Re-checked 16:08Z: scorecard.py HOS:013 4/6 (scores.json 7 Dec re-score); Flow 9222 project tab signed in (1 Google Account label, 0 Sign in buttons). Ledger: 0 J4861 spends; last flow spend row63 T8 24 cr 10:08Z, left 22,500 before it."
         }
       ],
-      "remaining_action": "Re-checking HOS 013 score and Flow sign-in for J4861",
+      "remaining_action": "Recording verdict on J4861 hold",
       "kind": "review",
       "recheck_of": "J4861",
       "due": "2026-12-08T17:00:22+00:00",
@@ -484024,15 +484029,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-08T16:03Z",
+        "at": "2026-12-08T16:04Z",
         "by": "claudecode",
         "plan": [
           "Read J4861 hold",
           "Re-check score + Flow sign-in",
           "Record verdict"
-        ]
+        ],
+        "note": "Re-checked 16:08Z: scorecard.py HOS:013 4/6 (scores.json 7 Dec re-score); Flow 9222 project tab signed in (1 Google Acco"
       },
       "taskKeys": [
         "HOS:013"
