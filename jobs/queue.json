@@ -1,5 +1,5 @@
 {
-  "next_id": 5148,
+  "next_id": 5149,
   "jobs": [
     {
       "id": "J0001",
@@ -478979,6 +478979,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5148",
+      "title": "HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief decision for HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take 5. The independent non-maker still review J5147 (claudecode; maker gemini) FAILED the take-5 still `919598203ac9e44e031b915b26ed51d3fb4b2431075efe0faf88864d2c0837d0` against Board v04 `715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0`.\n\n- Item 2 FAIL: the green cover swells into a raised rounded hump at the spine foot.\n- Item 4 FAIL: headroom. Book 43 px from the left edge, spectacles ~21 px from the right; 115 px needed.\n- Items 1, 3, 5, 6, 7 and 8 PASS. Take 4's slab and photoreal style failures are fixed.\n\nReview PR (REVIEW.md + STILL_FAIL.json only, no media): https://github.com/TheLaughingGod1986/history-of-science/pull/972\n\nChief to do:\n1. Merge PR 972.\n2. Decide the next step: remint (needs tighter framing, all props inside the central ~83% width, and a cover lying flat at the spine) or abandon `HOS013_ROW63_T5`.\n\nNo automatic remint. No Stage 2 video Create. Spend so far on this review: £0, 0 credits, 0 Create.\n",
+      "ref": "J5147",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T05:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T05:10Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972)",
+      "kind": "chief",
+      "plain": "Chief reviews the failed take-5 still for HOS 013 row 63 and decides whether to remint or abandon"
     }
   ],
   "focus": [
