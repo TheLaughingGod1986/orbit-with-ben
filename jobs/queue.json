@@ -484194,15 +484194,20 @@
           "at": "2026-12-08T16:37Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Merged HOS PR #998 at bd1e280b (RETAKE_BOARD_v08_j4861.json sha256 9089e17f...); queued J5207 (guarded runner build) and J5208 (independent Chief RUNNER_PASS); committing BOARD_PASS PR."
+        },
+        {
+          "at": "2026-12-08T16:40Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Merged HOS PR #998 (bd1e280b), merged J5206 BOARD_PASS HOS PR #999 (59a1e031), merged OWB PR #1815 REVIEW_STATE.json update (f297a082), queued J5207 & J5208, posted HOS desk & OWB thread reports."
         }
       ],
-      "remaining_action": "Merging BOARD_PASS PR once CI passes and recording J3178/J3756 marks in OWB REVIEW_STATE.json",
+      "remaining_action": "Complete",
       "kind": "chief",
       "plain": "Review and pass the post-5-Dec retake board for HOS 013 rows 10, 58, 61, 64 and 65, then queue the guarded runner",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-08T16:37Z",
+        "at": "2026-12-08T16:40Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #998 & related jobs",
@@ -484211,7 +484216,7 @@
           "Merge PR #998 & commit BOARD_PASS",
           "Update REVIEW_STATE & queue runner jobs"
         ],
-        "note": "Merged HOS PR #998 at bd1e280b (RETAKE_BOARD_v08_j4861.json sha256 9089e17f...); queued J5207 (guarded runner build) and"
+        "note": "Merged HOS PR #998 (bd1e280b), merged J5206 BOARD_PASS HOS PR #999 (59a1e031), merged OWB PR #1815 REVIEW_STATE.json upd"
       },
       "taskKeys": [
         "HOS:013"
