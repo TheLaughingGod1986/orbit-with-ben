@@ -1,5 +1,5 @@
 {
-  "next_id": 5170,
+  "next_id": 5171,
   "jobs": [
     {
       "id": "J0001",
@@ -480814,6 +480814,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5170",
+      "title": "HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Build and unit-test the row-63 take-8 VIDEO-ONLY Stage-2 runner (`_mint_flow_v01_retake7.py` + `test_mint_flow_v01_retake7.py`) following Chief Board PASS `J5169` on `RETAKE_BOARD_v07_row63.json` (HOS PR #986 merged at `eeaa16c17c048c5c1a803c1b23f9beb856c12df0`).\n\n**Strict zero-spend / zero-Create scope:** £0 cash, 0 Flow credits, 0 Create clicks. No still or video generation is authorised here. Do NOT merge your own PR.\n\n## Required Deliverables (clean HOS worktree PR, no media in git)\n1. **Add `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py`** (adapted from `_mint_flow_v01_retake6.py`; `_mint_flow_v01_retake3.py`, `_mint_flow_v01_retake4.py`, `_mint_flow_v01_retake5.py`, `_mint_flow_v01_retake6.py`, and `test_mint_flow_v01_retake3.py`..`retake6.py` MUST remain byte-identical):\n   - **VIDEO-ONLY Stage-2 runner:** `still` mode MUST be absent or explicitly refused (zero Stage-1 Create). No still mint code path may ever invoke Flow Create.\n   - **Board & take pins:**\n     - `BOARD = 'RETAKE_BOARD_v07_row63.json'`\n     - `BOARD_SHA = '4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c'`\n     - `take = 8` (`still_take = 7`)\n     - Video prompt pin: `46d099cfd876275757da0cca770fd7909bfcdeccdbe50ecce8930490581a7006`\n     - Origin still prompt pin (for receipt verification only): `956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386`\n   - **Paths, archive, state & reservations:**\n     - Video output: `P06_06a_origin_fifth_edition_t8.mp4` (raw download `P06_06a_origin_fifth_edition_t8_download.mp4`)\n     - Archive dir: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/`\n     - State dir: `~/_desk/state/flow/hos013-row63-t8/`\n     - Abandoned marker: `reservation_t8.abandoned.json`\n     - Reservations: `HOS013_ROW63_T8` and `HOS013_ROW63_T8_VIDEO` (24 credits)\n   - **Reused take-7 start frame & origin receipt verification (before any Flow action):**\n     - Start frame path: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png`\n     - Verify exact `still_sha256 == 0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb`\n     - Receipt path: `~/_desk/state/flow/hos013-row63-t7/still_t7.receipt.json`\n     - Verify exact receipt file `sha256 == 5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9`\n     - Verify receipt contents: `receipt['sha256'] == '0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb'`, `receipt['row_id'] == 'P6:06a_origin_fifth_edition'`, `receipt['take'] == 7`, `receipt['mode'] == 'still'`, `receipt['maker'] == 'gemini'`, `receipt['record']['maker'] == 'gemini'`, `receipt['record']['board_sha256'] == '59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7'` (v06), `receipt['record']['prompt_sha256'] == '956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386'`. Refuse otherwise.\n   - **v07 non-maker `STILL_PASS.json` gate (`still_pass()`):**\n     - Read `jobs/reviews/<v07 still review job>/STILL_PASS.json` matching:\n       - `status == 'PASS'`, `kind == 'still'`, `row_id == 'P6:06a_origin_fifth_edition'`, `take == 8`, `still_take == 7`\n       - `board_sha256 == '4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c'`\n       - `still_sha256 == '0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb'`\n       - `still_receipt_sha256 == '5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9'`\n       - `maker == 'gemini'`, `reviewer in ('claude', 'claudecode', 'codex', 'grok', 'ben')`, `family(reviewer) != family('gemini')` (NEVER `gemini`)\n       - `bool(ref)` and `acceptance == {'1': 'PASS', ..., '8': 'PASS'}`\n     - Refuse `jobs/reviews/J5166/STILL_FAIL.json` and ANY file under refused review jobs `J5139`, `J5141`, `J5147`, `J5148`, `J5154`, `J5155`, `J5166`, `J5167`.\n   - **Refusals & abandoned reservations:**\n     - Refuse to run unless ALL EIGHT abandoned reservation ids are inactive in `SharedFlowAccounting`: `HOS013_ROW63_T4`, `HOS013_ROW63_T4_VIDEO`, `HOS013_ROW63_T5`, `HOS013_ROW63_T5_VIDEO`, `HOS013_ROW63_T6`, `HOS013_ROW63_T6_VIDEO`, `HOS013_ROW63_T7`, `HOS013_ROW63_T7_VIDEO`.\n     - Refuse EVERY take-4, take-5, and take-6 artefact in `refused_artefacts` (stills, receipts, boards, reservations).\n   - **Runner PASS check (`runner_pass()`):**\n     - Require non-producer Chief `RUNNER_PASS.json` pinning v07 `board_sha256` and a 40-char commit on `origin/main` (strictly disallow the runner author's family from self-approving).\n   - **Keep every Option B1 guard of retake6 intact:** post-cutoff clock (`>= 2026-12-05T00:00:00Z`), `Omni 1.2 Flash`, `720p`, `8 s`, `x1`, `16:9`, `Frames` (pinned t7 start frame only, empty End), `allow_omni_1_2=True`, 24-credit hard cap, live exact price read (`24`), balance floor `3,000` after open reservations, audio strip (`-an`) + ffprobe verification, uncertain-submit recovery (never resubmit), abandon path, and refusal of retired models and `Veo 3.1 - Lite` fallback.\n2. **Add `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py`** (adapted/extended from `test_mint_flow_v01_retake6.py`):\n   - Cover all retake6 refusal paths plus: `still` mode absent/refused; wrong `t7.png` sha256 refused; wrong `still_t7.receipt.json` file sha256 refused; receipt with non-v06 `board_sha256` or non-`gemini` maker refused; `STILL_PASS.json` with `reviewer == 'gemini'` refused; `STILL_PASS.json` with wrong v07 board hash or wrong receipt hash refused; `J5166/STILL_FAIL.json` and every prior review job (`J5139..J5167`) refused; each of the 8 abandoned reservation ids active in `SharedFlowAccounting` -> refused; take-4/5/6 artefacts refused; Option B1 guards (price, floor, model, retired/Lite refusal, audio strip, uncertain submit, abandon).\n3. **Validation & handoff:** Run `test_mint_flow_v01_retake7.py`, verify `test_mint_flow_v01_retake6.py`..`retake3.py` unchanged and passing, run `_build_retake_board_v07.py --check` and `_build_retake_board_v06.py --check`, run `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`, open a clean HOS PR, and post on HOS desk #694 for the queued independent Chief runner review.\n\nUnchanged holds: `_mint_flow_v01_retake3.py`..`retake6.py` and their tests, `RETAKE_BOARD_v01`..`v07_row63`, `REVIEW_STATE.json`, row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5169",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5169",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T07:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T07:46Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0)",
+      "kind": "assembly",
+      "plain": "Build and unit-test the video-only take-8 runner for HOS 013 row 63 reusing the pinned take-7 still (£0)"
     }
   ],
   "focus": [
