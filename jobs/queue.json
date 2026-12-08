@@ -481686,15 +481686,20 @@
           "at": "2026-12-08T09:10Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Merged HOS PR #992 at 79b2efcf; verified runner_pass(J5172) and still_pass(J5177) both PASS on origin/main"
+        },
+        {
+          "at": "2026-12-08T09:14Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Queued Stage 2 mint J5180 (--after J5179) and moving-video review J5181 (--after J5180, --requires moving_video_input); check_all.sh ALL PASS"
         }
       ],
-      "remaining_action": "Recording Chief Stage 2 authorisation decision, updating 013 status.json, and queueing Stage 2 take-8 video mint + non-maker moving-video review jobs",
+      "remaining_action": "Waiting for J5179 HOS PR CI green, merging PR, posting HOS desk + OWB thread reports, and closing J5179",
       "kind": "chief",
       "plain": "Chief merges the passed still review for HOS 013 row 63 and decides whether the 24-credit take-8 video mint may go ahead",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T09:10Z",
+        "at": "2026-12-08T09:14Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 992 and J5175 ruling",
@@ -481702,7 +481707,7 @@
           "Verify main artefacts and decide Stage 2 authorisation",
           "Post rulings and finish J5179"
         ],
-        "note": "Merged HOS PR #992 at 79b2efcf; verified runner_pass(J5172) and still_pass(J5177) both PASS on origin/main"
+        "note": "Queued Stage 2 mint J5180 (--after J5179) and moving-video review J5181 (--after J5180, --requires moving_video_input); "
       },
       "taskKeys": [
         "HOS:013"
