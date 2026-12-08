@@ -1,5 +1,5 @@
 {
-  "next_id": 5197,
+  "next_id": 5198,
   "jobs": [
     {
       "id": "J0001",
@@ -438173,6 +438173,11 @@
           "at": "2026-12-05T11:28Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T17:30:00Z"
+        },
+        {
+          "at": "2026-12-08T11:37Z",
+          "by": "relay",
+          "what": "condition verification queued: J5197"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -438198,10 +438203,11 @@
       "hold": {
         "type": "input",
         "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-05T11:28:37Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb), so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
-        "check_at": "2026-12-05T17:30:00Z",
+        "check_at": "2026-12-08T12:37:50+00:00",
         "last_recheck": "J4848",
         "checked_at": "2026-12-05T11:28:42+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5197"
       }
     },
     {
@@ -483141,6 +483147,38 @@
         ]
       },
       "done_ref": "a5a74bd277"
+    },
+    {
+      "id": "J5197",
+      "title": "Verify condition for J4684",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4684: Ben's own Meta sign-in on the Mini is still missing: at 2026-12-05T11:28:37Z a read-only CDP cookie read (names only) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb), so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4684 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T11:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T11:37Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
+      "kind": "review",
+      "recheck_of": "J4684",
+      "mini_only": true,
+      "due": "2026-12-04T01:30:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
