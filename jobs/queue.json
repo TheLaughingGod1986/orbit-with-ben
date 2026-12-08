@@ -1,5 +1,5 @@
 {
-  "next_id": 5208,
+  "next_id": 5209,
   "jobs": [
     {
       "id": "J0001",
@@ -484240,6 +484240,35 @@
       "remaining_action": "HOS 013 Darwin (J4861): build & unit-test guarded post-5-Dec runner _mint_flow_v01_retake8.py (£0, zero Create)",
       "kind": "assembly",
       "plain": "Build and unit-test the guarded post-5-Dec Flow runner for HOS 013 rows 10, 58, 61, 64 and 65 (no Create clicks)"
+    },
+    {
+      "id": "J5208",
+      "title": "HOS 013 Darwin (J4861): independent Chief RUNNER_PASS review of _mint_flow_v01_retake8.py (£0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-author Chief code review and `RUNNER_PASS` on the HOS PR from `J5207` (`_mint_flow_v01_retake8.py` + `test_mint_flow_v01_retake8.py`) for HOS 013 Darwin rows **10, 58, 61, 64, and 65** (parent `J4861`).\n\n### Requirements (GBP 0 cash, 0 Flow credits, 0 Create clicks)\n1. **Strict non-author independence:** The Chief claiming this job MUST NOT be in the same agent family as the author of `J5207` (never self-merge). Verify `chief_relay.py status` immediately before merging or ruling.\n2. **Audit the `J5207` PR in a clean worktree:**\n   - Verify exact pins matching `RETAKE_BOARD_v08_j4861.json` (`9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd`) and `jobs/reviews/J5206/BOARD_PASS.json`: all 5 `prompt_retake_sha256` pins, all 5 reused `t1.png` `start_still_sha256` pins, and video-only mode (0 stills, 0 still Create).\n   - Verify all mandatory gates are enforced and unit-tested (both pass and refuse paths): `board_pass()`, `runner_pass()`, **`style_uat_pass()` refusing until `J5202` (or a later independent Chief ruling) accepts Option B1 `Omni 1.2 Flash` style UAT**, exact 24-cr live price check, `<= 120` total credit cap, `>= 3,000` balance floor, shared writer lock + `SharedFlowAccounting` per-row reservations (`HOS013_R10_T3`, `HOS013_R58_T2`, `HOS013_R61_T2`, `HOS013_R64_T2`, `HOS013_R65_T2` + `_VIDEO`), zero retries, audio stripped (`-an`) + ffprobe validation, populated-start-slot handling inherited from `_retake7.py`, new filenames only (`archive_v01_retake8/`), `keep: false` receipts.\n   - Verify zero changes to prior boards (`v01..v07`), prior runners/tests (`pass1`, `retake1..7`), row 49 (`J4513`), row 63 (`J5201`/`J5202`), `J2652`, `J3760`, locked VO, `REVIEW_STATE.json`, or prior media/receipts.\n   - Verify all unit tests and `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` PASS, and GitHub CI is green.\n3. **If PASS:**\n   - Merge the `J5207` PR onto HOS `main` and commit `RUNNER_PASS.json` + `REVIEW.md` pinning the exact merged commit SHA on `origin/main`.\n   - **Keep `J4861` gated (do NOT authorise live Create)** until BOTH `RUNNER_PASS` AND independent Chief `J5202` Option B1 style-UAT acceptance are on `origin/main`.\n4. **Runner PASS alone authorises no Flow spend or Create click.**\n",
+      "ref": "J5207",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5207",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T16:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T16:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 Darwin (J4861): independent Chief RUNNER_PASS review of _mint_flow_v01_retake8.py (£0)",
+      "kind": "chief",
+      "plain": "Independent Chief code review and RUNNER_PASS for the HOS 013 J4861 retake runner"
     }
   ],
   "focus": [

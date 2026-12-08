@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5206 | any | claimed | gemini | 2026-12-08T18:31Z | HOS:013 picture · chief · HOS 013 Darwin (J4861): independent Chief review & PASS on RETAKE_BOARD_v08_j4861, then queue guarded runner (£0) | J5205 |
 | J5207 | mini | open (after J5206) | – | – | HOS:013 picture · assembly · HOS 013 Darwin (J4861): build & unit-test guarded post-5-Dec runner _mint_flow_v01_retake8.py (£0, zero Create) | J5206 |
+| J5208 | any | open (after J5207) | – | – | HOS:013 picture · chief · HOS 013 Darwin (J4861): independent Chief RUNNER_PASS review of _mint_flow_v01_retake8.py (£0) | J5207 |
 
 Recently finished:
 
