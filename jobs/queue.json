@@ -485821,9 +485821,14 @@
           "at": "2026-12-08T23:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T23:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief resolves J01 upload handoff and records the next owner/action",
+      "remaining_action": "Inspecting J2857 completion evidence, open PRs, and J01 upload state",
       "kind": "chief",
       "handoff": {
         "film": "J01",
@@ -485833,11 +485838,15 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T23:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J2857/J5219/J5220 results and open PRs",
+          "Verify J01 upload evidence, pinned comment, and status.json",
+          "Merge or apply Chief resolution for J01 upload stage",
+          "Verify checks, post report, and close J5222"
+        ]
       }
     }
   ],
