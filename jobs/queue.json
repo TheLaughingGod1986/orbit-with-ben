@@ -485555,13 +485555,13 @@
       "stage": "",
       "after": "J5219",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-08T21:57Z",
-      "eta": "2026-12-08T22:57Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T21:38Z",
-      "result": "",
+      "result": "Waiting for: YouTube Data API v3 (authenticated) reads vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public with title 'Betelgeuse Supernova: How Long Does It Have Left?', and ileYnHpLLCU public. Read 2026-12-08 21:57Z: ileYnHpLLCU public; vP1BbqZ_dnM private, publishAt 2026-12-13T18:00:00Z, title matches. Step 1 (J5219) done, PR 1821.",
       "history": [
         {
           "at": "2026-12-08T21:38Z",
@@ -485572,9 +485572,19 @@
           "at": "2026-12-08T21:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T21:57Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: YouTube Data API v3 (authenticated) reads vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public with title 'Betelgeuse Supernova: How Long Does It Have Left?', and ileYnHpLLCU public. Read 2026-12-08 21:57Z: ileYnHpLLCU public; vP1BbqZ_dnM private, publishAt 2026-12-13T18:00:00Z, title matches. Step 1 (J5219) done, PR 1821."
+        },
+        {
+          "at": "2026-12-08T21:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T18:05:00Z"
         }
       ],
-      "remaining_action": "Wait for J5219 and authenticated Public check on vP1BbqZ_dnM (13 Dec 18:05Z), then re-add the verified Betelgeuse link to ileYnHpLLCU",
+      "remaining_action": "Once the Betelgeuse film is public, add its link to the Journey film description in Studio and verify",
       "kind": "studio",
       "plain": "Re-adding the Betelgeuse link to the Journey Film 01 description once Betelgeuse is public",
       "progress": {
@@ -485584,6 +485594,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "public",
+        "condition": "YouTube Data API v3 (authenticated) reads vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public with title 'Betelgeuse Supernova: How Long Does It Have Left?', and ileYnHpLLCU public. Read 2026-12-08 21:57Z: ileYnHpLLCU public; vP1BbqZ_dnM private, publishAt 2026-12-13T18:00:00Z, title matches. Step 1 (J5219) done, PR 1821.",
+        "check_at": "2026-12-13T18:05:00Z"
       }
     }
   ],
