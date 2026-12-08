@@ -479796,19 +479796,32 @@
           "at": "2026-12-08T06:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5157 as elected acting Chief (gemini)"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief board review of take-7 board v06 (PR #980, £0)",
+      "remaining_action": "Inspecting HOS PR #980, J5155 CHIEF_DECISION.md, and RETAKE_BOARD_v06_row63 files",
       "kind": "chief",
       "plain": "Chief checks the new take-7 plan (closed book) before any picture is made",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T06:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 980 and J5155 decision",
+          "Audit board v06 and run checks",
+          "Record PASS and merge PR 980",
+          "Queue runner build and review"
+        ],
+        "note": "Claimed J5157 as elected acting Chief (gemini)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
