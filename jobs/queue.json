@@ -463114,10 +463114,10 @@
       "stage": "picture",
       "after": "J4959",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T09:45Z",
+      "eta": "2026-12-08T11:45Z",
       "created_by": "codex",
       "created_at": "2026-12-06T07:07Z",
       "result": "",
@@ -463181,12 +463181,25 @@
           "at": "2026-12-08T09:44Z",
           "by": "claude",
           "what": "reopened: the Monday re-score of HOS 011 is recorded (scores.json, 8 Dec): 4/6 again, keeps 17 Dec. Do the review in the body."
+        },
+        {
+          "at": "2026-12-08T09:45Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
       "kind": "chief",
       "plain": "Check the corrected watch instructions and approve the start pictures",
-      "escalated_at": "2026-12-06T08:10Z"
+      "escalated_at": "2026-12-06T08:10Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T09:45Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4961",
