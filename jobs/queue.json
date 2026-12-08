@@ -470726,19 +470726,29 @@
           "at": "2026-12-08T09:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run Tue 8 Dec 2026 daily Orbit With Ben viewer comments check at 09:00 London",
+      "remaining_action": "Inspecting existing comment tooling and checking OWB YouTube Studio comments on CDP 9223",
       "due": "2026-12-08T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T09:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "List unreplied 14d comments",
+          "Classify and fact-check",
+          "Post replies and draft holds",
+          "Log and commit JSONL",
+          "Queue tomorrow and report"
+        ]
       }
     },
     {
