@@ -479505,9 +479505,14 @@
           "at": "2026-12-08T06:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; maker=gemini, reviewer=claudecode (different family)"
         }
       ],
-      "remaining_action": "Reviewing take-6 start still against all 8 board v05 acceptance items",
+      "remaining_action": "Verifying still sha256, board and receipt",
       "kind": "qa",
       "plain": "Review the HOS 013 row 63 take-6 still against all 8 board v05 items",
       "rerouted_from": {
@@ -479520,12 +479525,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T06:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify inputs and receipt",
+          "Measure margins and crease colour",
+          "Visual review at all scales vs KEEP plates",
+          "Write review and verdict files",
+          "Open PR, post desk, queue Chief job"
+        ],
+        "note": "Claimed; maker=gemini, reviewer=claudecode (different family)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
