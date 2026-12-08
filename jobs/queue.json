@@ -478713,15 +478713,20 @@
           "at": "2026-12-08T04:47Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: retake4 runner written: v04 board/prompt pins, _t5 paths, no-style-ref guard (CLI + composer), take-4 still/receipt/board/reservation refusals"
+        },
+        {
+          "at": "2026-12-08T04:50Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: tests: 78 pass, 1 skip (same skip as retake3); board --check PASS; dry-run OK"
         }
       ],
-      "remaining_action": "Writing and running the take-5 test suite",
+      "remaining_action": "Running check_all, then PR and desk post",
       "kind": "assembly",
       "plain": "Build and unit-test the row 63 take-5 Flow runner (_mint_flow_v01_retake4.py) with no style ref and Option B1 guards (zero Create, £0).",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T04:47Z",
+        "at": "2026-12-08T04:50Z",
         "by": "claudecode",
         "plan": [
           "Read retake3 + board v04",
@@ -478730,7 +478735,7 @@
           "Board check + check_all",
           "PR + desk post"
         ],
-        "note": "retake4 runner written: v04 board/prompt pins, _t5 paths, no-style-ref guard (CLI + composer), take-4 still/receipt/boar"
+        "note": "tests: 78 pass, 1 skip (same skip as retake3); board --check PASS; dry-run OK"
       },
       "taskKeys": [
         "HOS:013"
