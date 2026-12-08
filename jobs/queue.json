@@ -484003,9 +484003,14 @@
           "at": "2026-12-08T16:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T16:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
+      "remaining_action": "Re-checking HOS 013 score and Flow sign-in for J4861",
       "kind": "review",
       "recheck_of": "J4861",
       "due": "2026-12-08T17:00:22+00:00",
@@ -484023,9 +484028,15 @@
         "of": 3,
         "at": "2026-12-08T16:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4861 hold",
+          "Re-check score + Flow sign-in",
+          "Record verdict"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
