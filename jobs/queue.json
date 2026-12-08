@@ -423343,6 +423343,11 @@
           "at": "2026-12-08T11:06Z",
           "by": "relay",
           "what": "condition verification queued: J5196"
+        },
+        {
+          "at": "2026-12-08T11:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T17:15:00Z"
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
@@ -423370,12 +423375,11 @@
       "open_claim": true,
       "hold": {
         "type": "input",
-        "condition": "MET (rechecked J5059, 7 Dec 11:08Z; also J5015, J4980, J4941, J4925, J4873): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 up (Chrome 158, tab wwcjcFfC-5M, oEmbed author History of Science). HOS PR #930 still OPEN, CI green (head aa1501f). Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5059: Mini ready for HOS live reads, then merge HOS PR #930' --git",
-        "check_at": "2026-12-08T12:06:27+00:00",
-        "last_recheck": "J5059",
-        "checked_at": "2026-12-07T11:05:45+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5196"
+        "condition": "MET (rechecked J5196, 8 Dec 11:12Z; also J5059, J5015, J4980, J4941, J4925, J4873): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 up (Chrome 158.0.8127.91, tab on studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg = History of Science). HOS PR #930 still OPEN, CI green (head aa1501f). Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5196: Mini ready for HOS live reads, then merge HOS PR #930' --git",
+        "check_at": "2026-12-08T17:15:00Z",
+        "last_recheck": "J5196",
+        "checked_at": "2026-12-08T11:09:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
