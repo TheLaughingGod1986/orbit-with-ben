@@ -477595,23 +477595,33 @@
           "at": "2026-12-08T01:16Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T01:19Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Inventory since J4797 (5 Dec): OWB 034 short04 v01, short05 v01/v02 and HOS 008 bells v04 / marly v05 all gated at build, picture/polish/music exit 0. Nothing ungated, no FAIL, no fix jobs."
         }
       ],
-      "remaining_action": "Checking gate status of the newest OWB and HOS packs",
+      "remaining_action": "Post the sweep report",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T01:16Z",
+        "at": "2026-12-08T01:19Z",
         "by": "claudecode",
         "plan": [
           "Inventory newest packs",
           "Run missing gates",
           "Add fix jobs for FAILs",
           "Post report"
-        ]
-      }
+        ],
+        "note": "Inventory since J4797 (5 Dec): OWB 034 short04 v01, short05 v01/v02 and HOS 008 bells v04 / marly v05 all gated at build"
+      },
+      "taskKeys": [
+        "OWB:034",
+        "HOS:008"
+      ]
     }
   ],
   "focus": [
