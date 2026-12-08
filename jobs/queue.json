@@ -463196,20 +463196,34 @@
           "at": "2026-12-08T09:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4960 as elected acting Chief (Chief: Gemini); checking PR #947, J4952 records, and runner schema"
         }
       ],
-      "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
+      "remaining_action": "Auditing PR #947 diff, hashes, and runner schema",
       "kind": "chief",
       "plain": "Check the corrected watch instructions and approve the start pictures",
       "escalated_at": "2026-12-06T08:10Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T09:45Z",
+        "of": 5,
+        "at": "2026-12-08T09:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit PR #947 prompt diff & pins",
+          "Reconfirm four start-frame images & v02 manifest",
+          "Merge PR #947 after Chief check",
+          "Write & merge kind=references approval PR",
+          "Verify holds & post desk/thread reports"
+        ],
+        "note": "Claimed J4960 as elected acting Chief (Chief: Gemini); checking PR #947, J4952 records, and runner schema"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4961",
