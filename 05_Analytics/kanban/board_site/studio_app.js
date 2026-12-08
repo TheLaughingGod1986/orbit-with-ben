@@ -2662,7 +2662,10 @@
     } else if (it.expect) {
       result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
     }
-    const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    // Each fact once (Ben, 8 Dec: "Seems to repeated text"): the gates above already show search, competition and
+    // audience, so top markets are added only when the basis does not already name them, and never as "none".
+    const markets = it.topMarkets && !/^none$/i.test(it.topMarkets) && !/top markets/i.test(it.basis || "") ? `Top markets: ${it.topMarkets}` : "";
+    const extra = [markets, it.basis || "", it.note || ""].filter(Boolean).join(" · ");
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
       ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";

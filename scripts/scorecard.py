@@ -288,11 +288,13 @@ def _so_far(item: dict, launched: list[dict]) -> str:
     vals = sorted(i["outcome"]["impressions48h"] for i in launched if i["verdict"] == item["verdict"]
                   and i["id"] != item["id"] and i["channel"] == item["channel"] and i["id"] not in TRIAL_LAUNCHES)
     if not vals:
-        return f"no estimate yet: no {item['verdict']} launch on this channel has a 48-hour read; a number once 3 do"
-    got = ", ".join(f"{v:,}" for v in vals)
+        return f"no guide yet: no {item['verdict']} launch on this channel has a 48-hour read; a firm number once 3 do"
+    # Ben, 8 Dec: "why no estimated [impressions]". Until 3 launches back a number, show what the earlier ones got as
+    # an early guide rather than nothing.
     one = len(vals) == 1
-    return (f"no estimate yet: {len(vals)} {item['verdict']} launch{'' if one else 'es'} on this channel "
-            f"{'has' if one else 'have'} a 48-hour read ({got} impressions); a number once 3 do")
+    guide = f"about {vals[0]:,}" if one else f"{vals[0]:,}–{vals[-1]:,}"
+    return (f"early guide: {guide} impressions in 48 h ({len(vals)} {item['verdict']} launch{'' if one else 'es'} "
+            f"on this channel so far); a firm number once 3 do")
 
 
 def add_estimates(items: list[dict]) -> None:

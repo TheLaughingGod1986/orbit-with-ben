@@ -190,7 +190,7 @@ class Build(unittest.TestCase):
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(two + [new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("2 pass launches on this channel have a 48-hour read (1,000, 1,500 impressions)", new["expect"])
+        self.assertIn("early guide: 1,000–1,500 impressions in 48 h (2 pass launches on this channel so far)", new["expect"])
         three = two + [it("c", "pass", 2000, ch="xyz")]
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(three + [new])
@@ -220,7 +220,7 @@ class Build(unittest.TestCase):
         new = it("WW2:019", stage="upcoming")
         scorecard.add_estimates([it("WW2:001", 1561), it("WW2:005", 28), new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("1 pass launch on this channel has a 48-hour read (28 impressions)", new["expect"])
+        self.assertIn("early guide: about 28 impressions in 48 h (1 pass launch on this channel so far)", new["expect"])
         new = it("WW2:019", stage="upcoming")
         scorecard.add_estimates([it("WW2:002", 1044), new])
         self.assertIn("no pass launch on this channel has a 48-hour read", new["expect"])
