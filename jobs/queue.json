@@ -257496,9 +257496,14 @@
           "at": "2026-12-08T23:13Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Starting J2857 final pass on public ileYnHpLLCU (upload, T040 3-way thumb test, and end screen already done; DO NOT upload again)"
+        },
+        {
+          "at": "2026-12-08T23:15Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified ileYnHpLLCU live via YouTube API + Orbit Studio CDP 9223: Public (publishedAt 2026-12-08T18:00:18Z), title/description match PACKAGE_MANIFEST.json (no Ben hand edits), playlist Real Worlds set, T040 3-way thumb test shows Running…, 0 existing comments."
         }
       ],
-      "remaining_action": "Verify ileYnHpLLCU live state, T040, end screen, and existing comments before posting",
+      "remaining_action": "Post J01 pinned comment via update-pinned-comment.ts --create",
       "kind": "studio",
       "plain": "Uploading Journey Film 01 as Private on YouTube and starting its 3-thumbnail test",
       "mini_only": true,
@@ -257515,9 +257520,9 @@
         "okRef": "6882810716"
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T23:13Z",
+        "at": "2026-12-08T23:15Z",
         "by": "gemini",
         "plan": [
           "Check live video and Studio state",
@@ -257525,7 +257530,7 @@
           "Pin comment in Orbit Studio",
           "Update records and close J2857"
         ],
-        "note": "Starting J2857 final pass on public ileYnHpLLCU (upload, T040 3-way thumb test, and end screen already done; DO NOT uplo"
+        "note": "Verified ileYnHpLLCU live via YouTube API + Orbit Studio CDP 9223: Public (publishedAt 2026-12-08T18:00:18Z), title/desc"
       }
     },
     {
