@@ -482806,24 +482806,30 @@
           "at": "2026-12-08T10:07Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T10:08Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Pins verified (runner 4defc29a, board 4d699bfc, still 0d59003c, receipt 5692eb5d); dry-run PASS. Create running in tmux J5193-mint, log ~/_desk/logs/J5193-mint.log"
         }
       ],
-      "remaining_action": "Pull HOS and verify pinned runner, passes and still",
+      "remaining_action": "Mint take 8 on Flow Omni 1.2 Flash (24 cr)",
       "for": "claudecode",
       "kind": "video",
       "plain": "Mint HOS 013 row 63 take-8 silent video clip on Flow Omni 1.2 Flash (720p, 8 s, 24-credit cap) from approved take-7 still",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T10:07Z",
+        "at": "2026-12-08T10:08Z",
         "by": "claudecode",
         "plan": [
           "Pull HOS + verify pins",
           "Mint take 8 (24 cr)",
           "Verify outputs + balance",
           "Post handoff on desk"
-        ]
+        ],
+        "note": "Pins verified (runner 4defc29a, board 4d699bfc, still 0d59003c, receipt 5692eb5d); dry-run PASS. Create running in tmux "
       },
       "taskKeys": [
         "HOS:013"
