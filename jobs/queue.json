@@ -478718,15 +478718,20 @@
           "at": "2026-12-08T04:50Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: tests: 78 pass, 1 skip (same skip as retake3); board --check PASS; dry-run OK"
+        },
+        {
+          "at": "2026-12-08T04:52Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: HOS PR #970 opened (2d9d926d); desk #694 posted"
         }
       ],
-      "remaining_action": "Running check_all, then PR and desk post",
+      "remaining_action": "Done; waiting for independent runner review J5145",
       "kind": "assembly",
       "plain": "Build and unit-test the row 63 take-5 Flow runner (_mint_flow_v01_retake4.py) with no style ref and Option B1 guards (zero Create, £0).",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-08T04:50Z",
+        "at": "2026-12-08T04:52Z",
         "by": "claudecode",
         "plan": [
           "Read retake3 + board v04",
@@ -478735,7 +478740,7 @@
           "Board check + check_all",
           "PR + desk post"
         ],
-        "note": "tests: 78 pass, 1 skip (same skip as retake3); board --check PASS; dry-run OK"
+        "note": "HOS PR #970 opened (2d9d926d); desk #694 posted"
       },
       "taskKeys": [
         "HOS:013"
