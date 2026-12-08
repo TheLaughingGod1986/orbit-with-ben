@@ -483915,18 +483915,27 @@
           "at": "2026-12-08T15:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T15:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Read latest 10 public OWB uploads via YouTube Data API v3 and check all source URLs",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T15:22Z",
+        "of": 4,
+        "at": "2026-12-08T15:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read YouTube Data API and check source URLs",
+          "Read Studio CDP 9223 for Related and end screens",
+          "Write audit report and evidence in worktree",
+          "Verify checks, merge, report and close J5203"
+        ]
       }
     }
   ],
