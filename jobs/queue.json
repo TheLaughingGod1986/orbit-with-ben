@@ -443382,15 +443382,20 @@
           "at": "2026-12-08T14:58Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Selected Related video G5uMANXHtNU and clicked Save on CDP 9223; metadata_update HTTP 200 at 14:57:45Z, no reauth prompt, Save returned to disabled"
+        },
+        {
+          "at": "2026-12-08T14:59Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Hard-reload readback PASS at 14:58:48Z: videoLinkageShortsAttribution.links[0].targetExternalVideoId=G5uMANXHtNU, DOM Related=What Happens When Earths Magnetic Field Flips? (183 Times So Far), desc=1876 chars / d927001fa1a3..., all protected fields unchanged"
         }
       ],
-      "remaining_action": "Hard-reload 5qw8oW5Pwpc in Studio CDP 9223 and Data API v3 to verify Related video G5uMANXHtNU and unchanged fields",
+      "remaining_action": "Build sanitized receipts and update UPLOADS.json, LIVE_LISTING record, and 031/status.json in a clean worktree",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T14:58Z",
+        "at": "2026-12-08T14:59Z",
         "by": "gemini",
         "plan": [
           "Preflight reload Studio and API plus SVS 5587",
@@ -443399,7 +443404,7 @@
           "Update local records and evidence",
           "Commit push receipt and report"
         ],
-        "note": "Selected Related video G5uMANXHtNU and clicked Save on CDP 9223; metadata_update HTTP 200 at 14:57:45Z, no reauth prompt"
+        "note": "Hard-reload readback PASS at 14:58:48Z: videoLinkageShortsAttribution.links[0].targetExternalVideoId=G5uMANXHtNU, DOM Re"
       },
       "taskKeys": [
         "OWB:031"
