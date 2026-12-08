@@ -477709,18 +477709,23 @@
           "at": "2026-12-08T03:17Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: All 3 defects fixed in 071f1920; live Omni+Frames probe: 0 backdrops, 24 cr, popover clear of Create; 64 tests pass; check_all ALL PASS"
+        },
+        {
+          "at": "2026-12-08T03:18Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #962 head 071f1920 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
         }
       ],
-      "remaining_action": "Waiting on PR #962 tests CI, then finish",
+      "remaining_action": "Done; PR #962 awaits J5135 re-review",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
       "taskKeys": [
         "HOS:013"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-08T03:17Z",
+        "at": "2026-12-08T03:18Z",
         "by": "claudecode",
         "plan": [
           "Fix video_evidence two-step entitlement",
@@ -477728,7 +477733,7 @@
           "Reject disabled/hidden controls + tests",
           "Live Frames probe, check_all, push PR #962"
         ],
-        "note": "All 3 defects fixed in 071f1920; live Omni+Frames probe: 0 backdrops, 24 cr, popover clear of Create; 64 tests pass; che"
+        "note": "PR #962 head 071f1920 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
       }
     },
     {
