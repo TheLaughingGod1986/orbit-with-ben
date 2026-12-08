@@ -482925,9 +482925,14 @@
           "at": "2026-12-08T10:39Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5194; verified maker=claudecode (non-maker family ok) and all J5193 media/receipt hashes."
+        },
+        {
+          "at": "2026-12-08T10:39Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified J5193 provenance (maker=claudecode, all hashes/ffprobe match, keep=false) and probed read_file on delivered t8.mp4: returns 8 discrete 1-fps static frames only, not native 24-fps moving-video playback."
         }
       ],
-      "remaining_action": "Verify J5193 provenance, disk scratch, and session moving_video_input capability",
+      "remaining_action": "Park J5194 with typed moving_video_input capability hold and post desk/thread reports",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -482942,7 +482947,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-08T10:39Z",
         "by": "gemini",
@@ -482951,7 +482956,7 @@
           "Probe native 24-fps moving_video_input capability",
           "Park J5194 on typed capability hold and report"
         ],
-        "note": "Claimed J5194; verified maker=claudecode (non-maker family ok) and all J5193 media/receipt hashes."
+        "note": "Verified J5193 provenance (maker=claudecode, all hashes/ffprobe match, keep=false) and probed read_file on delivered t8."
       },
       "taskKeys": [
         "HOS:013"
