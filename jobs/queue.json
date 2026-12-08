@@ -477744,9 +477744,14 @@
           "at": "2026-12-08T03:38Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T03:40Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: FRAMES_JS/ATTACHED_JS match accessible label (aria-label||innerText), visible+enabled+composer-only; duplicate import time removed; 4 new real-Node tests (fail on 071f1920, pass now): 68 passed, 1 skipped"
         }
       ],
-      "remaining_action": "fix Start/End accessible-label match in FRAMES_JS/ATTACHED_JS",
+      "remaining_action": "live CDP 9222 zero-Create FRAMES_JS probe, then checks + push to PR #962",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
       "taskKeys": [
@@ -477754,16 +477759,17 @@
       ],
       "done_ref": "071f1920",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T03:38Z",
+        "at": "2026-12-08T03:40Z",
         "by": "claudecode",
         "plan": [
           "Fix FRAMES_JS/ATTACHED_JS + import",
           "Node JS regression tests",
           "Live CDP 9222 zero-Create probe",
           "Checks, push PR #962, CI"
-        ]
+        ],
+        "note": "FRAMES_JS/ATTACHED_JS match accessible label (aria-label||innerText), visible+enabled+composer-only; duplicate import ti"
       }
     },
     {
