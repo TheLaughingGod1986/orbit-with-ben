@@ -481493,9 +481493,14 @@
           "at": "2026-12-08T09:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Re-score reused take-7 still against board v07 with J5175 item 5(1) ruling and open review PR",
+      "remaining_action": "Verifying board, ruling, still and receipt hashes",
       "kind": "qa",
       "plain": "Independent non-maker (never gemini) v07 still review of reused t7 still under J5175 one-sided glass-bound ruling (£0)",
       "rerouted_from": {
@@ -481508,12 +481513,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T09:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify inputs + receipt",
+          "Measure margins + RGB",
+          "Visual crops review",
+          "Write REVIEW + verdict JSON, checks",
+          "PR, desk post, chief job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
