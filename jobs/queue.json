@@ -1,5 +1,5 @@
 {
-  "next_id": 5175,
+  "next_id": 5176,
   "jobs": [
     {
       "id": "J0001",
@@ -481245,6 +481245,35 @@
       "taskKeys": [
         "WW2:001"
       ]
+    },
+    {
+      "id": "J5175",
+      "title": "HOS 013 row 63: Chief decision on J5171 t7 still FAIL (item 5 glass |R-B|), PR #989",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief decision on J5171 (HOS 013 row 63, reused take-7 still against board v07).\n\nThe non-maker review (claudecode, HOS PR #989) is a FAIL on item 5 check (1) only. The window glass measures R-B -11.8 to -15.5 in every sample, and board v07 requires |R-B| <= 10. The glass is pale blue-white overcast with no sun or gold, so it fails on the cool side. Items 1-4 and 6-8 pass, and so do item 5 checks (2), (3) and (4):\n- wall R-B -20.6\n- letter paper R-B 11.3\n- shadow R-B 52.5-53.9, against open wood 64.2\n\nMargins: L266, R273, T336, B191. The group is 61% of the frame width. Spend £0, 0 credits, 0 Create clicks.\n\nDecide one of these:\n(a) Rule that the glass bound is one-sided, or revise it in a board v08. Then send the same t7 still to a fresh non-gemini still review, with £0 and no mint.\n(b) Keep the bound and plan a new still take.\n\nThen merge or close PR #989. Stage 2 video stays unauthorised until a STILL_PASS.json and RUNNER_PASS.json are both on origin/main.\n",
+      "ref": "J5171",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T08:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T08:36Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: Chief decision on J5171 t7 still FAIL (item 5 glass |R-B|), PR #989",
+      "kind": "chief",
+      "plain": "Chief rules on the window-glass colour bound for the row 63 still"
     }
   ],
   "focus": [

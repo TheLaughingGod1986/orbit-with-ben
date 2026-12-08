@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
 | J5171 | mini | claimed | claudecode | 2026-12-08T10:33Z | HOS:013 picture · qa · HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0) | J5169 |
 | J5172 | mini | open (after J5170) | – | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0) | J5170 |
+| J5175 | any | open | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief decision on J5171 t7 still FAIL (item 5 glass |R-B|), PR #989 | J5171 |
 
 Recently finished:
 
