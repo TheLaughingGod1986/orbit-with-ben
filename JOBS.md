@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5130 | mini | blocked | gemini | – | 022 script · for gemini · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5139 | mini | claimed | claudecode | 2026-12-08T06:13Z | 013 picture · for claudecode · review · HOS 013 row 63: independent non-maker review of take-4 still (blocks J4517 Stage 2) | J4517 |
 | J5140 | mini | claimed | gemini | 2026-12-08T06:13Z | review · Verify condition for J4517 |  |
+| J5141 | any | open | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief decision after take-4 still FAIL (J5139, PR #966) | J4517 |
 
 Recently finished:
 
