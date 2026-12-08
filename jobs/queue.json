@@ -479601,19 +479601,31 @@
           "at": "2026-12-08T06:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:13Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief decision on take-6 still FAIL (spine foot), PR #978",
+      "remaining_action": "Inspect PR #978, J5154 review, still images, and HOS 013 row 63 history",
       "kind": "chief",
       "plain": "Chief decides what to do after the take-6 book still failed review at the spine foot",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T06:12Z",
+        "of": 4,
+        "at": "2026-12-08T06:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 978, still & row 63 history",
+          "Verify Chief rules, maker separation & options",
+          "Execute decision (PR, reservation, next job)",
+          "Update HOS desk, status & finish J5155"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
