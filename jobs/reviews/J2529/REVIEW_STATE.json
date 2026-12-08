@@ -2,12 +2,12 @@
   "job_id": "J2529",
   "film": "HOS:013",
   "reservation": "HOS013_PASS1",
-  "updated_at": "2026-11-19T21:55:00Z",
-  "runner_ledger_note": "Raw pass-1 runner ledger (~/_desk/state/flow/hos013-pass1/ledger.jsonl) and raw BATCH_NN_RECEIPT.json stay PENDING_REVIEW / keep:false per runner guard contract; Chief rulings are recorded here.",
+  "updated_at": "2026-12-08T16:38:00Z",
+  "runner_ledger_note": "Raw pass-1 runner ledger (~/_desk/state/flow/hos013-pass1/ledger.jsonl), raw BATCH_01..14_RECEIPT.json, and HOS jobs/reviews/J3747/RETAKE1_RECEIPT.json stay PENDING_REVIEW / keep:false per runner guard contract; Chief rulings are recorded here.",
   "summary": {
     "minted_rows": 66,
-    "ruled_rows": 56,
-    "keep_count": 48,
+    "ruled_rows": 66,
+    "keep_count": 54,
     "keep_rows": [
       1,
       2,
@@ -56,9 +56,15 @@
       51,
       52,
       53,
-      55
+      55,
+      56,
+      57,
+      59,
+      60,
+      62,
+      66
     ],
-    "retake_count": 8,
+    "retake_count": 12,
     "retake_rows": [
       3,
       10,
@@ -67,7 +73,11 @@
       47,
       49,
       54,
-      63
+      58,
+      61,
+      63,
+      64,
+      65
     ],
     "retake_row_ids": [
       "P1:03a_unlabelled_birds",
@@ -77,22 +87,15 @@
       "P4:10_fairness_25_june",
       "P4:12_lyell_hooker_bundle",
       "P5:05a_darwin_writes_origin",
-      "P6:06a_origin_fifth_edition"
+      "P5:10_darwin_worried_shelf",
+      "P6:04a_mendel_pea_garden",
+      "P6:06a_origin_fifth_edition",
+      "P6:06b_spencer_coined",
+      "P6:07_key_in_lock"
     ],
     "retake_reservation_credits": 700,
-    "retake_timing": "8 RETAKE rows on hold (3, 10, 24, 28, 47, 49, 54, 63); 700-credit retake hold is not raised by 7020824090/7023130641 and no retake pass is authorised until a separate Chief allowance post names the remint under >=3,000 Flow credit headroom floor (\u00a30 cash).",
-    "pending_review_rows": [
-      56,
-      57,
-      58,
-      59,
-      60,
-      61,
-      62,
-      64,
-      65,
-      66
-    ]
+    "retake_timing": "Pass-1 marks complete (66/66 ruled: 54 KEEP, 12 RETAKE). Of the 8 take-2 rows minted under J3747 (RETAKE_BOARD_v01), J3756 confirmed 5 KEEP (3, 24, 28, 47, 54) and 1 RETAKE (10); rows 49 (J4513) and 63 (J5201 PASS, awaiting independent Chief J5202 ruling) are tracked separately. The 5 open J4861 retakes (10 take 3; 58, 61, 64, 65 take 2) have BOARD_PASS on RETAKE_BOARD_v08_j4861.json (J5206, HOS PR #998) and remain gated on J5207/J5208 runner build + RUNNER_PASS and J5202 Option B1 style-UAT acceptance.",
+    "pending_review_rows": []
   },
   "rulings": [
     {
@@ -266,6 +269,48 @@
       "keep": [],
       "retake": [],
       "note": "Chief archive motion inspection of row 66 P6:08b_darwin_mendel_synthesis (0.00-4.00 s): stands (one slow push-in, objects-only prompt satisfied, scribble-only pages, no reversal), keep stays unset. All 66 Pass 1 rows have now had a reviewer read and a Chief call; confirms 8-row hold list (3, 10, 24, 28, 47, 49, 54, 63). J2529 stays open until the marks pass."
+    },
+    {
+      "job_id": "J5206",
+      "review_job": "J3178",
+      "batches": [
+        12,
+        13,
+        14
+      ],
+      "rows": "56-62, 64-66",
+      "keep": [
+        56,
+        57,
+        59,
+        60,
+        62,
+        66
+      ],
+      "retake": [
+        58,
+        61,
+        64,
+        65
+      ],
+      "note": "Confirmed and recorded in REVIEW_STATE.json by Acting Chief gemini (J5206, 8 Dec 2026) following OWB jobs/reviews/J3178/REVIEW.md (6/12 fps dense-frame review) and Chief claude's 5 Dec 2026 J4861 ruling. Resolves all 10 remaining Pass-1 STANDS_KEEP_UNSET rows; raw runner receipts stay keep:false."
+    },
+    {
+      "job_id": "J5206",
+      "review_job": "J3756",
+      "take": 2,
+      "rows": "3, 10, 24, 28, 47, 54 (RETAKE_BOARD_v01 / J3747 take 2)",
+      "keep": [
+        3,
+        24,
+        28,
+        47,
+        54
+      ],
+      "retake": [
+        10
+      ],
+      "note": "Confirmed and recorded in REVIEW_STATE.json by Acting Chief gemini (J5206, 8 Dec 2026) following HOS jobs/reviews/J3756/REVIEW.md (HOS PR #936) and Chief claude's 6 Dec 2026 J4861 ruling. Row 10 take 3 queued with rows 58, 61, 64, 65 on RETAKE_BOARD_v08_j4861.json; raw RETAKE1_RECEIPT.json stays keep:false."
     }
   ],
   "rows": [
@@ -322,7 +367,14 @@
         7.9,
         11.9
       ],
-      "note": "Retake in held pass-1 retake batch after Batches 01-14 under >=3,000 floor."
+      "note": "Retake in held pass-1 retake batch after Batches 01-14 under >=3,000 floor.",
+      "take2_clip": "archive_v01_retake1/P01_03a_unlabelled_birds_t2.mp4",
+      "take2_clip_sha256": "d79aa36d4bbe7969e687dc7e1ea42e806c7b8c9c5a60437f9828d87ce357882d",
+      "take2_keep": true,
+      "take2_status": "KEEP",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 KEEP (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): take-1 fist/sleeve defect resolved; clean 6/12 fps across 0.00-4.00 s."
     },
     {
       "n": 4,
@@ -449,7 +501,14 @@
         33.44,
         39.4
       ],
-      "note": "Retake in held pass-1 retake batch after Batches 01-14 under >=3,000 floor."
+      "note": "Retake in held pass-1 retake batch after Batches 01-14 under >=3,000 floor.",
+      "take2_clip": "archive_v01_retake1/P01_07_darwin_1837_desk_t2.mp4",
+      "take2_clip_sha256": "25657b8900284e6d4937091bd3f8206e0775f6c702f40516291441cc5d108b7f",
+      "take2_keep": false,
+      "take2_status": "RETAKE",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 RETAKE (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): 2.000-3.250 s dip pen swells into upright wooden post, tan egg spawns, empty hand spawns 2nd dip pen mid-air. Queued for take 3 on RETAKE_BOARD_v08_j4861.json (J4861)."
     },
     {
       "n": 11,
@@ -705,7 +764,14 @@
         172.58,
         178.8
       ],
-      "note": "Flame climbs clear of top of chimney glass at 4.5-5.0 s inside 6.22 s slot; same locked prompt, one Quality take."
+      "note": "Flame climbs clear of top of chimney glass at 4.5-5.0 s inside 6.22 s slot; same locked prompt, one Quality take.",
+      "take2_clip": "archive_v01_retake1/P03_02a_malthus_lamplight_t2.mp4",
+      "take2_clip_sha256": "13461c0772667a5d0412a386436136ecf51e63511cdd98334c19b629d889a3f2",
+      "take2_keep": true,
+      "take2_status": "KEEP",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 KEEP (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): oil lamp flame stays inside chimney across 0.00-6.22 s."
     },
     {
       "n": 25,
@@ -779,7 +845,14 @@
         201.96,
         206.5
       ],
-      "note": "Parent finch beak shifts dark grey (0.0-2.0 s) to bright orange (3.0-4.5 s) with head/body morph inside 0-4.54 s window. Retake brief: same locked prompt and start still, parent finch beak dark/black for whole clip, no change in size or colour."
+      "note": "Parent finch beak shifts dark grey (0.0-2.0 s) to bright orange (3.0-4.5 s) with head/body morph inside 0-4.54 s window. Retake brief: same locked prompt and start still, parent finch beak dark/black for whole clip, no change in size or colour.",
+      "take2_clip": "archive_v01_retake1/P03_05a_chicks_deep_beaks_t2.mp4",
+      "take2_clip_sha256": "f87f137aadc97d21e66733eda1c6e142d64341ffe6dddda0c7411ef871e4cce9",
+      "take2_keep": true,
+      "take2_status": "KEEP",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 KEEP (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): parent beak stays dark grey-black across 0.00-4.54 s."
     },
     {
       "n": 29,
@@ -1125,7 +1198,14 @@
         349.5,
         355.58
       ],
-      "note": "RETAKE (6830884885 / 6830918005): tied bundle rises off book ~2.5s without hand and vanishes by ~3.0s inside 0-6.08s window; retake with same locked prompt & start still."
+      "note": "RETAKE (6830884885 / 6830918005): tied bundle rises off book ~2.5s without hand and vanishes by ~3.0s inside 0-6.08s window; retake with same locked prompt & start still.",
+      "take2_clip": "archive_v01_retake1/P04_10_fairness_25_june_t2.mp4",
+      "take2_clip_sha256": "82c4d00dcd95bc791fad566a1cc1d500b9acaebc540f8cc68784fae3c1c18a0e",
+      "take2_keep": true,
+      "take2_status": "KEEP",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 KEEP (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): tied bundle stays stationary on desk across 0.00-6.08 s."
     },
     {
       "n": 48,
@@ -1258,7 +1338,14 @@
         404.66,
         411.56
       ],
-      "note": "RETAKE (6831422974, confirmed by 6831444565 & 6831536663; 6831390300 withdrawn on row 54): sheet under hand turns from white written page at 2.80 s to blank tan curl at 2.90 s inside 0-6.90 s window."
+      "note": "RETAKE (6831422974, confirmed by 6831444565 & 6831536663; 6831390300 withdrawn on row 54): sheet under hand turns from white written page at 2.80 s to blank tan curl at 2.90 s inside 0-6.90 s window.",
+      "take2_clip": "archive_v01_retake1/P05_05a_darwin_writes_origin_t2.mp4",
+      "take2_clip_sha256": "dec05f4a3fd86b0cf2140b45e05d7e7703c647452d8a6d96253903cb6c9ae250",
+      "take2_keep": true,
+      "take2_status": "KEEP",
+      "take2_ruling_job": "J5206",
+      "take2_review_source": "HOS jobs/reviews/J3756/REVIEW.md",
+      "take2_note": "Take-2 KEEP (J3756 HOS PR #936 + Chief claude 6 Dec J4861 + confirmed J5206): written sheet stays flat across 0.00-6.90 s."
     },
     {
       "n": 55,
@@ -1285,8 +1372,8 @@
       "row_id": "P5:08a_wallace_opens_origin",
       "take": 2,
       "clip_sha256": "4f831312a32c9d8f8a6b2520842af608f7c8ccddafb10906d2ed52b48137aa5c",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7019983519,
       "clip_window_s": [
         0.0,
@@ -1296,7 +1383,9 @@
         424.58,
         428.0
       ],
-      "note": "Stands on stills (7019983519); every-2nd-frame pull f000..f082 (0.000-3.417 s) verified clean one-way motion (hands untie centre knot 0.00-2.58 s and lift freed twine loop upward 2.67-3.42 s, no reversal). keep stays unset for Chief mark pass."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean one-way twine untie across 0.00-3.42 s, zero reversal.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 57,
@@ -1304,8 +1393,8 @@
       "row_id": "P5:08b_wallace_reads_origin",
       "take": 1,
       "clip_sha256": "641b40ba5cf30290bda56b64b401422e801a7800d79d1327376dc44357edfffa",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7019983519,
       "clip_window_s": [
         0.0,
@@ -1315,7 +1404,9 @@
         428.0,
         434.24
       ],
-      "note": "Stands on stills (7019983519: Wallace reading open green book); keep stays unset for Chief mark pass."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean push-in on Wallace reading open green book across 0.00-6.24 s.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 58,
@@ -1323,8 +1414,8 @@
       "row_id": "P5:10_darwin_worried_shelf",
       "take": 1,
       "clip_sha256": "1bb721296dba13e0f98a187c0bc40b0cac456452ea6db3b3e6babc13de820862",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": false,
+      "status": "RETAKE",
       "ruling_comment": 7019983519,
       "clip_window_s": [
         0.0,
@@ -1334,7 +1425,9 @@
         440.5,
         448.16
       ],
-      "note": "Stands on stills (7019983519); every-2nd-frame pull f080..f110 (3.333-4.583 s) verified continuous passing exit (~0.42 s from f092 3.833 s to f102 4.250 s, completely out of frame by f104 4.333 s; face stays whole up to 3.750 s and never holds or changes shape during exit). keep stays unset for Chief mark pass."
+      "note": "RETAKE (J3178 6/12 fps review + Chief claude 5 Dec J4861 + confirmed J5206): 0.500-0.833 s duplicate white quill spawns in right hand while grey-tan quill stays in inkwell (3.833-4.250 s face exit itself passed). Queued for take 2 on RETAKE_BOARD_v08_j4861.json (J4861).",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 59,
@@ -1342,8 +1435,8 @@
       "row_id": "P6:02a_jenkin_study",
       "take": 1,
       "clip_sha256": "9337659ea233b9343f26bf5b7a3a61febd6c407ea5247459486bb3a70ea9b141",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7019983519,
       "clip_window_s": [
         0.0,
@@ -1353,7 +1446,9 @@
         449.66,
         453.5
       ],
-      "note": "Stands on stills (7019983519: red drip matches red jar); keep stays unset for Chief mark pass."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean Fleeming Jenkin study across 0.00-3.84 s.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 60,
@@ -1361,8 +1456,8 @@
       "row_id": "P6:02b_paint_pots_mix",
       "take": 1,
       "clip_sha256": "8a0efce2f9faac951dc4da36e0ff74757b37ce46624436cd21aa7dfca2a19ab9",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7019983519,
       "clip_window_s": [
         0.0,
@@ -1372,7 +1467,9 @@
         453.5,
         458.78
       ],
-      "note": "Stands on stills (7019983519: grey-white mix is after the 5.28 s window); keep stays unset for Chief mark pass."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean paint pour and wooden-spoon stir across 0.00-5.28 s.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 61,
@@ -1380,8 +1477,8 @@
       "row_id": "P6:04a_mendel_pea_garden",
       "take": 1,
       "clip_sha256": "ce83b71a50ffb743e48cfd2b4b92059f211240b4a96b271206a1aa20896a38f0",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": false,
+      "status": "RETAKE",
       "ruling_comment": 7020824090,
       "clip_window_s": [
         0.0,
@@ -1391,7 +1488,9 @@
         471.06,
         476.56
       ],
-      "note": "Stands on Chief archive motion inspection (7020824090: one friar, round glasses, habit, pea blossom, one push-in); keep stays unset."
+      "note": "RETAKE (J3178 6/12 fps review + Chief claude 5 Dec J4861 + confirmed J5206): 4.583-4.917 s purple/white blossom vanishes and green pea pod materializes in right fingers. Queued for take 2 on RETAKE_BOARD_v08_j4861.json (J4861).",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 62,
@@ -1399,8 +1498,8 @@
       "row_id": "P6:05_beads_not_paint",
       "take": 1,
       "clip_sha256": "727f49def4209db9634955f4a669bc972c4b85e331f35d1878078d99c04e95be",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7020824090,
       "clip_window_s": [
         0.0,
@@ -1410,7 +1509,9 @@
         479.92,
         485.64
       ],
-      "note": "Stands on Chief archive motion inspection (7020824090: beads move toward jar across whole 0.00-5.72 s window, green and yellow separate); keep stays unset."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean green and yellow glass beads rolling into horizontal glass jar across 0.00-5.72 s.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 63,
@@ -1437,8 +1538,8 @@
       "row_id": "P6:06b_spencer_coined",
       "take": 1,
       "clip_sha256": "2f725db7cd3cfb50a90a7c009513f22c6bfdac4dbed04ff640757f65a7d7af5c",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": false,
+      "status": "RETAKE",
       "ruling_comment": 7020824090,
       "clip_window_s": [
         0.0,
@@ -1448,7 +1549,9 @@
         490.6,
         496.54
       ],
-      "note": "Stands on Chief archive motion inspection (7020824090: quill changes hands and does not vanish; scribble only); keep stays unset."
+      "note": "RETAKE (J3178 6/8 fps review + Chief claude 5 Dec J4861 + confirmed J5206): 3.333-5.833 s broken writing gesture, right hand and quill jammed behind right hip for 1.75 s. Queued for take 2 on RETAKE_BOARD_v08_j4861.json (J4861).",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 65,
@@ -1456,8 +1559,8 @@
       "row_id": "P6:07_key_in_lock",
       "take": 1,
       "clip_sha256": "96f01dfb0f802512cce411f14eb2b79e6c4d3c8be8f6d576f1dbc55ac264f996",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": false,
+      "status": "RETAKE",
       "ruling_comment": 7020824090,
       "clip_window_s": [
         0.0,
@@ -1467,7 +1570,9 @@
         496.54,
         504.08
       ],
-      "note": "Stands on Chief archive motion inspection (7020824090, withdrawing stills fail in 7020556581: key bit stays in keyhole across 0.00-7.00 s while bow turns and lid lifts; not RETAKE and not on hold list); keep stays unset."
+      "note": "RETAKE (J3178 6/12 fps review + Chief claude 5 Dec J4861 + confirmed J5206): 4.167-4.583 s mid-clip gold-keyhole pullout + 6.917-7.542 s iron lock plate shears in half and key teleports upward to lift lid. Queued for take 2 on RETAKE_BOARD_v08_j4861.json (J4861, Short B frame 0).",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     },
     {
       "n": 66,
@@ -1475,8 +1580,8 @@
       "row_id": "P6:08b_darwin_mendel_synthesis",
       "take": 1,
       "clip_sha256": "45c388088bcb4fb561967df348232f38d6fc4377c23d0c6efcbffbc9ea06531c",
-      "keep": null,
-      "status": "STANDS_KEEP_UNSET",
+      "keep": true,
+      "status": "KEEP",
       "ruling_comment": 7023130641,
       "clip_window_s": [
         0.0,
@@ -1486,7 +1591,159 @@
         508.48,
         512.48
       ],
-      "note": "Stands on Chief archive motion inspection (7023130641: one slow push-in across 0.00-4.00 s; objects-only prompt satisfied; book, bowl, peas, jars and window stay put; scribble only); keep stays unset."
+      "note": "KEEP (J3178 6 fps review + Chief claude 5 Dec J4861 + confirmed J5206): clean slow push-in on open red-leather notebook and porcelain dish of green/yellow peas across 0.00-4.00 s.",
+      "ruling_job": "J5206",
+      "review_source": "OWB jobs/reviews/J3178/REVIEW.md"
     }
-  ]
+  ],
+  "updated_by": "gemini (elected acting Chief, J5206)",
+  "retake1_take2_rulings": {
+    "source_receipt": "HOS jobs/reviews/J3747/RETAKE1_RECEIPT.json (raw receipt stays keep: false)",
+    "review": "HOS jobs/reviews/J3756/REVIEW.md (HOS PR #936 merged 2026-12-06T01:14:11Z)",
+    "ruled_by": "Chief claude (6 Dec 2026, J4861) & confirmed by Acting Chief gemini (8 Dec 2026, J5206)",
+    "keep_rows": [
+      3,
+      24,
+      28,
+      47,
+      54
+    ],
+    "retake_rows": [
+      10
+    ],
+    "prior_retake_rows_from_j3747": [
+      49,
+      63
+    ],
+    "clips": [
+      {
+        "n": 3,
+        "row_id": "P1:03a_unlabelled_birds",
+        "take": 2,
+        "archive": "archive_v01_retake1/P01_03a_unlabelled_birds_t2.mp4",
+        "clip_sha256": "d79aa36d4bbe7969e687dc7e1ea42e806c7b8c9c5a60437f9828d87ce357882d",
+        "keep": true,
+        "status": "KEEP"
+      },
+      {
+        "n": 24,
+        "row_id": "P3:02a_malthus_lamplight",
+        "take": 2,
+        "archive": "archive_v01_retake1/P03_02a_malthus_lamplight_t2.mp4",
+        "clip_sha256": "13461c0772667a5d0412a386436136ecf51e63511cdd98334c19b629d889a3f2",
+        "keep": true,
+        "status": "KEEP"
+      },
+      {
+        "n": 28,
+        "row_id": "P3:05a_chicks_deep_beaks",
+        "take": 2,
+        "archive": "archive_v01_retake1/P03_05a_chicks_deep_beaks_t2.mp4",
+        "clip_sha256": "f87f137aadc97d21e66733eda1c6e142d64341ffe6dddda0c7411ef871e4cce9",
+        "keep": true,
+        "status": "KEEP"
+      },
+      {
+        "n": 47,
+        "row_id": "P4:10_fairness_25_june",
+        "take": 2,
+        "archive": "archive_v01_retake1/P04_10_fairness_25_june_t2.mp4",
+        "clip_sha256": "82c4d00dcd95bc791fad566a1cc1d500b9acaebc540f8cc68784fae3c1c18a0e",
+        "keep": true,
+        "status": "KEEP"
+      },
+      {
+        "n": 54,
+        "row_id": "P5:05a_darwin_writes_origin",
+        "take": 2,
+        "archive": "archive_v01_retake1/P05_05a_darwin_writes_origin_t2.mp4",
+        "clip_sha256": "dec05f4a3fd86b0cf2140b45e05d7e7703c647452d8a6d96253903cb6c9ae250",
+        "keep": true,
+        "status": "KEEP"
+      },
+      {
+        "n": 10,
+        "row_id": "P1:07_darwin_1837_desk",
+        "take": 2,
+        "archive": "archive_v01_retake1/P01_07_darwin_1837_desk_t2.mp4",
+        "clip_sha256": "25657b8900284e6d4937091bd3f8206e0775f6c702f40516291441cc5d108b7f",
+        "keep": false,
+        "status": "RETAKE"
+      }
+    ]
+  },
+  "effective_plate_status": {
+    "total_rows": 66,
+    "confirmed_keep_count": 59,
+    "confirmed_keep_rows": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      59,
+      60,
+      62,
+      66
+    ],
+    "open_j4861_retake_rows": [
+      10,
+      58,
+      61,
+      64,
+      65
+    ],
+    "open_row_49_hold": "J4513 (row 49 P4:12_lyell_hooker_bundle)",
+    "open_row_63_chief_ruling": "J5202 (row 63 P6:06a_origin_fifth_edition take 8; J5201 PASS awaiting independent Chief ruling)"
+  }
 }
