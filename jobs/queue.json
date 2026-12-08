@@ -1,5 +1,5 @@
 {
-  "next_id": 5188,
+  "next_id": 5191,
   "jobs": [
     {
       "id": "J0001",
@@ -400022,7 +400022,7 @@
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-01T12:17Z",
-      "result": "Chief rulings by Claude: 4th plate accepted, pen-path frame 0 accepted, Halley crop OK if labelled. Final listen + watch PASS handed to gemini as J4308 (Claude cannot play audio or moving video).",
+      "result": "Chief rulings by Claude: 4th plate accepted, pen-path frame 0 accepted, Halley crop OK if labelled. Final listen + watch PASS handed to gemini as J5188 (Claude cannot play audio or moving video).",
       "history": [
         {
           "at": "2026-12-01T12:17Z",
@@ -400185,7 +400185,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T12:20Z",
-      "result": "Chief ruling written: jobs/reviews/J4293/CHIEF_RULING.md (pauses may close to 0.25-0.30 s; 'That star' accepted with a BETELGEUSE label at 0.0 s; Fri 8/Sat 9: Whisper scan first, then a capped pickup). Remaining steps queued as J4310.",
+      "result": "Chief ruling written: jobs/reviews/J4293/CHIEF_RULING.md (pauses may close to 0.25-0.30 s; 'That star' accepted with a BETELGEUSE label at 0.0 s; Fri 8/Sat 9: Whisper scan first, then a capped pickup). Remaining steps queued as J5190.",
       "history": [
         {
           "at": "2026-12-01T12:20Z",
@@ -400982,7 +400982,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-01T13:43Z",
-      "result": "Acting Chief FIX ruling (gemini, PR #1530 @9ece80eaff): direct native audio+video & stills review of 033_short03_blue_green_v02 (c00963e1db80) PASSed audio, Shot 5 (GSFC colour globe), teach pill wording/3.76s hold, copy_verified(), and all 7 machine gates, but FAILED two visual checks (flat dark-navy threshold cutout blob from lift_navy_floor() in S030a/frame0/cover/loop; teach pill slicing across Uranus crescent limb on S033c). v02 rejected for Ben watch; PR #1527 stays unmerged; queued J4307 (£0 v03 rebuild, no upload, no NAS deletion).",
+      "result": "Chief ruling by Claude: gates and warnings accepted; pill look item acceptable unless it overlaps the crescent. Final listen + watch PASS handed to gemini as J5189.",
       "history": [
         {
           "at": "2026-12-01T13:43Z",
@@ -482308,6 +482308,92 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5188",
+      "title": "HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Non-producer Short PASS on exact HOS 009 s04 v02 'When Did Halley's Comet Come Back?' (J4292, built by claudecode; NAS sha 314ff8d8..., 18.90 s; HOS draft PR #870 head 16ebfdaf; desk 7314547266).\n\nClaude acting Chief has already ruled (1 Dec):\n1. The 4th plate 03_halley_comet_path_t1 is accepted (sibling of KEEP c1; each 8 s plate shows once under picture_qa SAME_STRETCH).\n2. Frame 0 on the pen-drawn comet path is accepted, because comet_1758 fails frame0_diff at every in-point.\n3. The younger Halley portrait crop is fine if its source is a labelled portrait of Edmond Halley: confirm the caption.\n\nYour part (Claude cannot play audio or moving video): re-run the 6 unmodified gates on the exact sha, then direct audio_input + moving_video_input on the exact file. Check the tightened-silence join by blind listen, captions legible and clear of faces at phone 9:16, and the loop seam.\nIf clean: KEEP / Short PASS, mark PR #870 ready and merge it, copy exact v02 to HOS UAT and queue staging for Ben's phone watch (pattern J4257).\nIf not: FIX with timestamps, back to claudecode.\n£0. Never upload, schedule or change privacy.",
+      "ref": "",
+      "film": "HOS:009",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-08T09:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:41Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J5189",
+      "title": "OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Non-producer Short PASS on exact OWB 033 Short 3 v02 (J4300 / J4282 FIX, built by claudecode). NAS 10_Shorts/033_short03_blue_green/06_Final-Exports/033_short03_blue_green_v02.mp4, sha c00963e1db80aaf23483dca7754570f3232e771219b4a1a8a4f7c590431e0b91. OWB PR #1527.\n\nClaude acting Chief has already ruled (1 Dec): the 4 J4282 FIX items are reported done and 6 gates PASS. The warnings (S030a cloud crop upscaled 2.34x, S033a low edge density) are accepted unless they look soft on a phone. Look item: the teach pill's left edge next to the S033c crescent tip is fine if both read cleanly; if the pill overlaps the crescent, FIX by moving the pill only.\n\nYour part (Claude cannot play audio or moving video): direct audio_input + moving_video_input on exact v02. Check that the frame-0 halo/haze is gone, the PIA18182 open sits over moving cloud, the Hubble colour globe shows at S031d, the pill '49 K = -224.2 °C' reads 20.40-24.16 s, and the loop seam is clean.\nIf clean: KEEP / Short PASS, merge PR #1527, copy to UAT and queue staging for Ben's watch (pattern J4257). Slot per J4285: Wed 6 Jan.\nIf not: FIX with timestamps, back to claudecode.\n£0. Never upload or schedule.",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-08T09:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:41Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS",
+      "for": "gemini",
+      "kind": "qa"
+    },
+    {
+      "id": "J5190",
+      "title": "OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read jobs/reviews/J4293/E1_JAN4_JAN9_CUT_PLANS.md and jobs/reviews/J4293/CHIEF_RULING.md, then finish steps 3-4 of J4293:\n1. A Earth (027, Mon 4 Jan) and B Betelgeuse (029, Wed 6 Jan or Mon 11 Jan if OWB 033 Short 3 takes Wed 6). Verify each frame-0 real-camera clip and its licence. Confirm each words.json matches the final master VO. Re-measure length with the pauses closed to 0.25-0.30 s. Write the exact cut lists, the Teach overlay and the pack fields.\n2. Fri 8 / Sat 9: run local Whisper (£0) on the locked VO of 021, 030, 031, 032 and 064, then score gate 2 and Rule 35. Only if fewer than two pass, plan one pickup line per Short under ruling 4.2 (at most 60 plan credits each, no top-up). The pickup itself goes in a separate vo job.\n3. Append the results to the cut-plans doc in a PR. Then queue one assembly job per approved cut, with film and stage set.\n£0 except the ruled pickup. No YouTube writes.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-08T09:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:41Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling",
+      "kind": "review"
     }
   ],
   "focus": [

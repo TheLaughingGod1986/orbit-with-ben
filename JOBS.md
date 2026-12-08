@@ -109,6 +109,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5182 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5184 | mini | claimed | gemini | 2026-12-08T11:34Z | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
 | J5186 | mini | open | – | – | review · Verify condition for J4861 |  |
+| J5188 | mini | open | – | – | HOS:009 edit · for gemini · qa · HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS |  |
+| J5189 | mini | open | – | – | 033 edit · for gemini · qa · OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS |  |
+| J5190 | mini | open | – | – | review · OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling |  |
 
 Recently finished:
 
