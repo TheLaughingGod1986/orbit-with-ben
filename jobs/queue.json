@@ -1,5 +1,5 @@
 {
-  "next_id": 5140,
+  "next_id": 5141,
   "jobs": [
     {
       "id": "J0001",
@@ -421649,6 +421649,11 @@
           "at": "2026-12-08T04:11Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T05:15:00Z"
+        },
+        {
+          "at": "2026-12-08T04:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J5140"
         }
       ],
       "remaining_action": "After J5139 records non-maker STILL_PASS.json on HOS main, run _mint_flow_v01_retake3.py video with --runner-pass jobs/reviews/J5138/RUNNER_PASS.json and --still-pass jobs/reviews/J5139/STILL_PASS.json (Option B1 Omni 1.2 Flash 720p, 24 cr cap)",
@@ -421674,7 +421679,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting for independent non-maker still review J5139 (claudecode) on P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8, maker gemini) to record hash-pinned STILL_PASS.json on HOS main (or FAIL returning to Chief with no auto-remint). No Stage 2 video Create before explicit non-maker STILL_PASS.",
-        "check_at": "2026-12-08T05:15:00Z"
+        "check_at": "2026-12-08T05:12:27+00:00",
+        "recheck_task": "J5140"
       }
     },
     {
@@ -478274,6 +478280,37 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Independent review of the replacement Darwin book still before video generation"
+    },
+    {
+      "id": "J5140",
+      "title": "Verify condition for J4517",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4517: Waiting for independent non-maker still review J5139 (claudecode) on P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8, maker gemini) to record hash-pinned STILL_PASS.json on HOS main (or FAIL returning to Chief with no auto-remint). No Stage 2 video Create before explicit non-maker STILL_PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4517 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T04:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T04:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J5139 records non-maker STILL_PASS.json on HOS main, run _mint_flow_v01_retake3.py video with --runner-pass jobs/reviews/J5138/RUNNER_PASS.json and --still-",
+      "kind": "review",
+      "recheck_of": "J4517",
+      "due": "2026-12-08T05:12:27+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
