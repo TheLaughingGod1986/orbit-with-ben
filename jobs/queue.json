@@ -1,5 +1,5 @@
 {
-  "next_id": 5222,
+  "next_id": 5223,
   "jobs": [
     {
       "id": "J0001",
@@ -485791,6 +485791,40 @@
           "Finish and report"
         ],
         "note": "J5216 done (PR #1745 repaired, head 8bc8120240); J5217 blocked until 2026-12-09T07:50Z; PR #1745 OPEN unmerged; PR #1817"
+      }
+    },
+    {
+      "id": "J5222",
+      "title": "Chief: resolve J01 upload orphan-review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Resolve recorded workflow gap: {\"film\": \"J01\", \"stage\": \"upload\", \"kind\": \"orphan-review\", \"signature\": \"17851e2a685f594ad5ef\"}. Read the current film status, original job results, approval history and actual evidence. Record a specific PASS/FIX or queue the missing next action with film/stage and dependencies. Unknown records are not approvals. Never mark media approved from a filename, prose lock, or job completion alone. If review needs media, verify on the Mini and perform required listening/viewing. Preserve all Chief/Ben gates, focus priority, holds and scheduling. No paid generation, upload or visibility change is authorized by this repair task. Before closing, resolve the stage state or create a linked successor/correction/review job; otherwise keep this task on a structured hold with a specific condition and next check.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T23:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T23:25Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief resolves J01 upload handoff and records the next owner/action",
+      "kind": "chief",
+      "handoff": {
+        "film": "J01",
+        "stage": "upload",
+        "kind": "orphan-review",
+        "signature": "17851e2a685f594ad5ef"
       }
     }
   ],
