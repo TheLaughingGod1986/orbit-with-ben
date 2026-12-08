@@ -482057,15 +482057,20 @@
           "at": "2026-12-08T09:34Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5184 as elected acting Chief (gemini); starting independent audit of J5183."
+        },
+        {
+          "at": "2026-12-08T09:35Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Audited PR #994 diff (1ca317fe): surgical FRAMES_JS/ATTACHED_JS fix via FRAME_SLOTS_JS, fail-closed DOM guards verified, zero other runner/board changes."
         }
       ],
-      "remaining_action": "Auditing J5183 HOS PR diff, unit tests, and fail-closed DOM guards",
+      "remaining_action": "Running independent unit tests, dry-run, and check_all.sh on PR #994",
       "kind": "chief",
       "plain": "Chief review of HOS 013 row 63 take-8 runner fix so Stage 2 can mint",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-08T09:34Z",
+        "at": "2026-12-08T09:35Z",
         "by": "gemini",
         "plan": [
           "Audit J5183 PR diff and DOM guards",
@@ -482074,7 +482079,7 @@
           "Commit and merge J5184 RUNNER_PASS PR",
           "Re-dispatch Stage-2 mint job and report"
         ],
-        "note": "Claimed J5184 as elected acting Chief (gemini); starting independent audit of J5183."
+        "note": "Audited PR #994 diff (1ca317fe): surgical FRAMES_JS/ATTACHED_JS fix via FRAME_SLOTS_JS, fail-closed DOM guards verified,"
       },
       "taskKeys": [
         "HOS:013"
