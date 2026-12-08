@@ -481521,9 +481521,14 @@
           "at": "2026-12-08T09:00Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T09:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Hashes/receipt verified; margins L263 R276 T335 B191 (60.8%); glass R-B -13.4/-15.0 (in -25..10), wall -21.1, letter 11.2, shadow 50.0 < wood 62-67; crops reviewed, all 8 items PASS"
         }
       ],
-      "remaining_action": "Verifying board, ruling, still and receipt hashes",
+      "remaining_action": "Writing REVIEW.md + STILL_PASS.json in a clean HOS worktree, then running checks",
       "kind": "qa",
       "plain": "Independent non-maker (never gemini) v07 still review of reused t7 still under J5175 one-sided glass-bound ruling (£0)",
       "rerouted_from": {
@@ -481535,9 +481540,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T09:00Z",
+        "at": "2026-12-08T09:03Z",
         "by": "claudecode",
         "plan": [
           "Verify inputs + receipt",
@@ -481545,7 +481550,8 @@
           "Visual crops review",
           "Write REVIEW + verdict JSON, checks",
           "PR, desk post, chief job"
-        ]
+        ],
+        "note": "Hashes/receipt verified; margins L263 R276 T335 B191 (60.8%); glass R-B -13.4/-15.0 (in -25..10), wall -21.1, letter 11."
       },
       "taskKeys": [
         "HOS:013"
