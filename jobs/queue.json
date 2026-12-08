@@ -481009,9 +481009,14 @@
           "at": "2026-12-08T08:33Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T08:35Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: hashes+receipt OK; margins L266 R273 T336 B191 (60.5%); glass R-B -14.7 fails literal |R-B|<=10; all else pass"
         }
       ],
-      "remaining_action": "verifying still, board and receipt hashes",
+      "remaining_action": "committing review PR, desk post and Chief job",
       "kind": "qa",
       "plain": "Independent non-maker (never gemini) review of reused take-7 still against all 8 board v07 items (£0)",
       "rerouted_from": {
@@ -481023,16 +481028,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T08:33Z",
+        "at": "2026-12-08T08:35Z",
         "by": "claudecode",
         "plan": [
           "Verify hashes + receipt",
           "Measure margins + RGB",
           "Visual crops review",
           "Commit review PR + report"
-        ]
+        ],
+        "note": "hashes+receipt OK; margins L266 R273 T336 B191 (60.5%); glass R-B -14.7 fails literal |R-B|<=10; all else pass"
       },
       "taskKeys": [
         "HOS:013"
