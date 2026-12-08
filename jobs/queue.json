@@ -455694,6 +455694,11 @@
           "at": "2026-12-08T22:17Z",
           "by": "relay",
           "what": "condition verification queued: J5221"
+        },
+        {
+          "at": "2026-12-08T22:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T09:00:00Z"
         }
       ],
       "remaining_action": "Await J5216 PR #1745 ledger fix and J5217 non-producer Chief Claude merge/PASS",
@@ -455719,10 +455724,12 @@
         "OWB:007"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Held pending J5216 (PR #1745 THUMB_LEDGER.json FIX by producer gemini) and J5217 (non-producer Chief Claude sign-off after J5216: merge repaired PR #1745, formal exact-file PASS on v02 hashes 046e4b80/840b6d0d/1f4d1e4a, close J4876, and rule on Round-1 arming; independent Mini review PR #1817 merged at 8fecbefb55).",
-        "check_at": "2026-12-08T23:17:28+00:00",
-        "recheck_task": "J5221"
+        "type": "input",
+        "condition": "NOT MET at 2026-12-08T22:22Z (claudecode J5221 check): J5216 is done (PR #1745 repaired, head 8bc8120240, Rules check green), but J5217 (non-producer Chief Claude: merge PR #1745, exact-file PASS on v02 hashes 046e4b80/840b6d0d/1f4d1e4a, close J4876, rule on Round-1 arming) is still blocked until Claude returns 2026-12-09T07:50Z, and PR #1745 is OPEN, unmerged. PR #1817 merged (8fecbefb55). Still waiting on J5217.",
+        "check_at": "2026-12-09T09:00:00Z",
+        "last_recheck": "J5221",
+        "checked_at": "2026-12-08T22:20:37+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-05T17:52Z"
     },
