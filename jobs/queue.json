@@ -463171,6 +463171,11 @@
           "at": "2026-12-08T09:33Z",
           "by": "relay",
           "what": "condition verification queued: J5187"
+        },
+        {
+          "at": "2026-12-08T09:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T15:40:00Z"
         }
       ],
       "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
@@ -463179,12 +463184,11 @@
       "escalated_at": "2026-12-06T08:10Z",
       "hold": {
         "type": "input",
-        "condition": "UNMET at 8 Dec 03:40Z (J5137): HOS:011 in 05_Analytics/scorecard/scores.json still unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none; note still holds 3 Dec 4/6 decision). scripts/scorecard.py still reports HOS:011 ?/6 unscored. The only later scores.json change is a077da157e (gemini Chief ruling, 8 Dec 02:37Z) which recorded HOS:013 4/6 with belowFloor restored, not HOS:011. No HOS:011 decision on HOS git, studio thread or HOS desk #694 since 7 Dec 21:00Z. HOS PR #947 still OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief records the 7 Dec score decision for HOS 011 (same pattern as a077da157e for HOS:013: restore belowFloor, record decision), then J4960 reference review can proceed. No spend, no generation.",
-        "check_at": "2026-12-08T10:33:04+00:00",
-        "last_recheck": "J5137",
-        "checked_at": "2026-12-08T03:33:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5187"
+        "condition": "UNMET at 8 Dec 09:40Z (J5187): HOS:011 in OWB 05_Analytics/scorecard/scores.json unchanged; only scores.json commit since 7 Dec 21:00Z is a077da157e (HOS:013). scorecard.py still shows HOS:011 ?/6 unscored. No HOS:011 score commit in OWB or HOS git, nor on studio thread, since 03:40Z. HOS PR #947 still OPEN at 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief records the 7 Dec HOS 011 score decision (same pattern as a077da157e: restore belowFloor, record decision); then J4960 reference review can go ahead. No spend, no generation.",
+        "check_at": "2026-12-08T15:40:00Z",
+        "last_recheck": "J5187",
+        "checked_at": "2026-12-08T09:37:37+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
