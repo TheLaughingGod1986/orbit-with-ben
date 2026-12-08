@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5154 | mini | claimed | claudecode | 2026-12-08T08:06Z | HOS:013 picture · qa · HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) | J5153 |
 | J5155 | any | open | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief decision on take-6 still FAIL (spine foot), PR #978 | J5154 |
 
 Recently finished:
 
+- J5154 done: HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) (done)
 - J5153 done: HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) (done)
 - J5152 done: HOS 013 row 63: independent Chief review of take-6 runner _mint_flow_v01_retake5.py (RUNNER_PASS, £0) (done)
 - J5151 done: HOS 013 row 63: build & test take-6 runner _mint_flow_v01_retake5.py (no Create, £0) (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5147 done: HOS 013 row 63: independent non-maker review of take-5 still (STILL_PASS/FAIL, £0) (done)
 - J5146 done: HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) (done)
 - J5145 done: HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0) (done)
-- J5144 done: HOS 013 row 63: build & test take-5 runner _mint_flow_v01_retake4.py (no Create, £0) (done)
