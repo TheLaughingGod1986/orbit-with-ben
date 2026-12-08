@@ -1,5 +1,5 @@
 {
-  "next_id": 5199,
+  "next_id": 5200,
   "jobs": [
     {
       "id": "J0001",
@@ -360804,6 +360804,11 @@
           "at": "2026-12-07T12:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T12:00:00Z"
+        },
+        {
+          "at": "2026-12-08T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5199"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -360815,10 +360820,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 7 Dec 12:10Z: still unmet. scores.json WW2:016 unchanged since the 3 Dec Chief hold (score read 30 Nov: 2/6, competition 59, big channel in lane, top markets VN 38%/US 13%/IN 9%); no rename or re-score in OWB or WW2 git since. The Monday re-score (J4776 weekly search research, cloud lane) is still open and unrun. Note for the re-score: the 6 Dec scorecard rule (b67f93d8b9) lets a 100k+ long stop counting once outside the 7 days before launch via a laneCheck bigChannelUntil; the WW2 Wayfinder long (29 Nov) is well outside 016 air 31 Dec, but competition 59 still fails. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled for this script, Rule 6 stranger read of first 1,200 words, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance covering 18,492 chars plus retakes. Next: after J4776 records the re-score and a Chief score decision.",
-        "check_at": "2026-12-08T12:00:00Z",
+        "check_at": "2026-12-08T13:00:35+00:00",
         "last_recheck": "J5061",
         "checked_at": "2026-12-07T12:05:34+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5199"
       }
     },
     {
@@ -483297,6 +483303,38 @@
       "taskKeys": [
         "HOS:010"
       ]
+    },
+    {
+      "id": "J5199",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge must reach 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 7 Dec 12:10Z: still unmet. scores.json WW2:016 unchanged since the 3 Dec Chief hold (score read 30 Nov: 2/6, competition 59, big channel in lane, top markets VN 38%/US 13%/IN 9%); no rename or re-score in OWB or WW2 git since. The Monday re-score (J4776 weekly search research, cloud lane) is still open and unrun. Note for the re-score: the 6 Dec scorecard rule (b67f93d8b9) lets a 100k+ long stop counting once outside the 7 days before launch via a laneCheck bigChannelUntil; the WW2 Wayfinder long (29 Nov) is well outside 016 air 31 Dec, but competition 59 still fails. Still to confirm at release: Pilot 2 7-day read (J3706) and its Rule-12 review ruled for this script, Rule 6 stranger read of first 1,200 words, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance covering 18,492 chars plus retakes. Next: after J4776 records the re-score and a Chief score decision.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-08T13:00:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
