@@ -476394,9 +476394,14 @@
           "at": "2026-12-08T00:47Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-08T00:49Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Read ww2 RULES.md, J5115 CLAIMS_CHECK_v01, J5117 STRANGER_READ_v01, v01 script/sources/provenance/packaging/status, and 004 paired film details"
         }
       ],
-      "remaining_action": "Reading ww2 rules, J5115/J5117 reviews, and 022 Yamato v01 files",
+      "remaining_action": "Querying Wikimedia Commons API for official NARA/NHHC IDs and missing-beat US Federal PD photos",
       "due": "2026-12-10T18:00:00Z",
       "kind": "script",
       "plain": "Revise Yamato script to v02 fixing stranger-read, picture-plan, end-line, and claims-check notes before re-read and lock",
@@ -476409,9 +476414,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-08T00:47Z",
+        "at": "2026-12-08T00:49Z",
         "by": "gemini",
         "plan": [
           "Read rules, reviews and v01 script",
@@ -476420,7 +476425,8 @@
           "Update SOURCES, provenance, packaging and status",
           "Run WW2 checks and verify parity",
           "Open PR and post report"
-        ]
+        ],
+        "note": "Read ww2 RULES.md, J5115 CLAIMS_CHECK_v01, J5117 STRANGER_READ_v01, v01 script/sources/provenance/packaging/status, and "
       },
       "taskKeys": [
         "WW2:022"
