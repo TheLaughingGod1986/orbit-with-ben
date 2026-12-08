@@ -480699,9 +480699,14 @@
           "at": "2026-12-08T07:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; worktree ~/_desk/wt/J5168"
         }
       ],
-      "remaining_action": "Drafting RETAKE_BOARD_v07_row63 (items 3 & 5 revised, reusing take-7 still, zero Create)",
+      "remaining_action": "Building RETAKE_BOARD_v07_row63 from v06",
       "kind": "review",
       "plain": "Design revised row-63 board v07 fixing items 3 and 5 and reusing the clean take-7 still for Stage 2",
       "rerouted_from": {
@@ -480714,12 +480719,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T07:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v06 board + J5166/J5167",
+          "Build v07 board + builder",
+          "Validate checks",
+          "PR, desk post, Chief job"
+        ],
+        "note": "Claimed; worktree ~/_desk/wt/J5168"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
