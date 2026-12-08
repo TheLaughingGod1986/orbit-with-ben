@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5148 | any | claimed | gemini | 2026-12-08T07:12Z | HOS:013 picture · chief · HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972) | J5147 |
 | J5149 | mini | open (after J5148) | – | – | 013 picture · review · HOS 013 row 63: design take-6 open-flat book board and prompts (RETAKE_BOARD_v05_row63, £0) | J5148 |
 
 Recently finished:
 
+- J5148 done: HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972) (done)
 - J5147 done: HOS 013 row 63: independent non-maker review of take-5 still (STILL_PASS/FAIL, £0) (done)
 - J5146 done: HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) (done)
 - J5145 done: HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0) (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5141 done: HOS 013 row 63: Chief decision after take-4 still FAIL (J5139, PR #966) (Chief decision complete (gemini): merged J5139 FAIL PR #966 (ac528161) and J5141 decision/ABANDON PR #967 (1d961f3d); abandoned unspent 24-cr reservation HOS013_ROW63_T4 via _mint_flow_v01_retake3.py abandon (decision_sha256 d9f28d0d, remaining_reservations 0, resubmit_allowed false, £0/0 cr); cancelled take-4 J4517; queued £0 take-5 board design J5142 (no automatic remint). Desk #694 7505907657, OWB thread 7505907890.)
 - J5140 done: Verify condition for J4517 (done)
 - J5139 done: HOS 013 row 63: independent non-maker review of take-4 still (blocks J4517 Stage 2) (Take-4 still FAIL (items 2 book geometry, 7 house style); STILL_FAIL.json + REVIEW.md in HOS PR #966 (unmerged, for Chief); desk #694 issuecomment-7505716440; Chief decision job J5141 queued. £0, 0 credits.)
-- J5138 done: HOS 013 row 63: independent Chief re-review of J5133 Option B1 PR #962 (round 2) (Independent non-producer Chief PASS: merged HOS PR #962 (fe7257ae1149adccb5724204640fc8935c93c198) and HOS PR #965 (a0844e06607a2b78471557e374f0bb20094e710d, jobs/reviews/J5138/RUNNER_PASS.json); verified runner_pass() PASS on HOS origin/main, 68+31+38 tests, dry-run, and live zero-Create CDP 9222 probe; updated J4517 to Option B1 (Omni 1.2 Flash 720p, 24 cr cap, first-use style UAT, zero retired Quality/100-cr wording) and reopened J4517. £0, 0 credits, 0 Create; no KEEP/film PASS.)
