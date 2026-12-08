@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
-| J5215 | mini | open | – | – | review · Verify condition for J2857 |  |
+| J5215 | mini | claimed | claudecode | 2026-12-08T20:33Z | review · Verify condition for J2857 |  |
 
 Recently finished:
 
