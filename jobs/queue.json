@@ -479441,15 +479441,20 @@
           "at": "2026-12-08T06:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5153; verifying pinned inputs and dry-run before running Stage 1 still mint"
+        },
+        {
+          "at": "2026-12-08T06:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Preflight verified: board sha256 d1bd2a42..., still prompt sha256 7aa78cba..., dry-run clean, CDP 9222 up, no prior t6 state/outputs"
         }
       ],
-      "remaining_action": "Verifying pinned board, runner PASS, dry-run output, and Flow CDP availability",
+      "remaining_action": "Minting take-6 0-cr still via _mint_flow_v01_retake5.py still (no ref, no video)",
       "kind": "image",
       "plain": "Mint one 0-credit take-6 start still for HOS 013 row 63 with no image style ref",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T06:01Z",
+        "at": "2026-12-08T06:02Z",
         "by": "gemini",
         "plan": [
           "Verify pinned inputs and dry-run runner",
@@ -479457,7 +479462,7 @@
           "Verify still outputs, hashes and reservation",
           "Post handoff report on HOS desk and finish job"
         ],
-        "note": "Claimed J5153; verifying pinned inputs and dry-run before running Stage 1 still mint"
+        "note": "Preflight verified: board sha256 d1bd2a42..., still prompt sha256 7aa78cba..., dry-run clean, CDP 9222 up, no prior t6 s"
       },
       "taskKeys": [
         "HOS:013"
