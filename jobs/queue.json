@@ -483394,8 +483394,8 @@
       "after": "",
       "eta_min": 120,
       "status": "open",
-      "by": "gemini",
-      "since": "2026-12-08T17:59Z",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T10:33Z",
@@ -483485,6 +483485,11 @@
           "at": "2026-12-08T19:44Z",
           "by": "claude",
           "what": "review lane: pinned to claudecode (needs the NAS); ledger warning added"
+        },
+        {
+          "at": "2026-12-08T19:47Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-08T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Non-producer Chief Claude (at 21:50Z) to read J5214 claudecode Mini inspection PR (jobs/reviews/J5195/REVIEW.md) + PR #1745 (8bc507b147), rule PASS/FIX on T053-T055 and PR #1745, merge if green, close J4876, and decide Round-1 T&C arming",
@@ -483503,7 +483508,15 @@
         ],
         "note": "Queued independent non-producer Mini inspection job J5214 for claudecode (mini-claude-opus-5-5) to inspect NAS v02 JPEGs"
       },
-      "for_agent": "claudecode"
+      "for_agent": "claudecode",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": "gemini"
+      },
+      "open_claim": true
     },
     {
       "id": "J5196",
