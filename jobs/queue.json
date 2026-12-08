@@ -480928,15 +480928,20 @@
           "at": "2026-12-08T08:24Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; reading retake6 runner and tests"
+        },
+        {
+          "at": "2026-12-08T08:27Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Runner _mint_flow_v01_retake7.py drafted: video-only, v07 pins, real t7.png + receipt verify OK, 8 abandoned reservations inactive"
         }
       ],
-      "remaining_action": "Adapting retake6 runner into take-8 video-only runner",
+      "remaining_action": "Adapting retake6 tests to the take-8 video-only runner",
       "kind": "assembly",
       "plain": "Build and unit-test the video-only take-8 runner for HOS 013 row 63 reusing the pinned take-7 still (£0)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T08:24Z",
+        "at": "2026-12-08T08:27Z",
         "by": "claudecode",
         "plan": [
           "Adapt runner from retake6",
@@ -480944,7 +480949,7 @@
           "Run tests + board checks + check_all",
           "Open HOS PR + desk post"
         ],
-        "note": "Claimed; reading retake6 runner and tests"
+        "note": "Runner _mint_flow_v01_retake7.py drafted: video-only, v07 pins, real t7.png + receipt verify OK, 8 abandoned reservation"
       },
       "taskKeys": [
         "HOS:013"
