@@ -476748,15 +476748,20 @@
           "at": "2026-12-08T17:17Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Playwright connect_over_cdp hung on 9222 browser attach; checking direct page CDP / studio helper"
+        },
+        {
+          "at": "2026-12-08T17:18Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read before at 17:18Z: Test running (10 views, NOT_ENOUGH_DATA, all 3 arms —); arm 1 confirmed FLOATING BOMB (A)"
         }
       ],
-      "remaining_action": "Connecting directly to the existing Studio tab on CDP 9222 (Playwright connect_over_cdp timed out on multi-tab attach)",
+      "remaining_action": "Stopping 3-way test keeping arm 1 (A: FLOATING BOMB)",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T17:17Z",
+        "at": "2026-12-08T17:18Z",
         "by": "gemini",
         "plan": [
           "Read St Nazaire thumbnail test (before)",
@@ -476764,7 +476769,7 @@
           "Reload and read back (after)",
           "Write receipt in 005 12_Analytics and open ww2 PR"
         ],
-        "note": "Playwright connect_over_cdp hung on 9222 browser attach; checking direct page CDP / studio helper"
+        "note": "Read before at 17:18Z: Test running (10 views, NOT_ENOUGH_DATA, all 3 arms —); arm 1 confirmed FLOATING BOMB (A)"
       },
       "taskKeys": [
         "WW2:005"
