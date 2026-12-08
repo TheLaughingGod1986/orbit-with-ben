@@ -479584,10 +479584,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T06:12Z",
+      "eta": "2026-12-08T08:12Z",
       "created_by": "claudecode",
       "created_at": "2026-12-08T06:10Z",
       "result": "",
@@ -479596,11 +479596,24 @@
           "at": "2026-12-08T06:10Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T06:12Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 013 row 63: Chief decision on take-6 still FAIL (spine foot), PR #978",
       "kind": "chief",
-      "plain": "Chief decides what to do after the take-6 book still failed review at the spine foot"
+      "plain": "Chief decides what to do after the take-6 book still failed review at the spine foot",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T06:12Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
