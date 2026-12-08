@@ -451379,7 +451379,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:46Z",
-      "result": "parked for independent listening: J4841 must review the four changed v04 spots in ww2 PR 323; overlapped remains an unresolved Scribe flag, no VO PASS",
+      "result": "Waiting for: Liberty Ships to get a date again (fails the English-audience check, 8 Dec); the overlap/overlapped pickup is not authorised until then.",
       "history": [
         {
           "at": "2026-12-05T09:46Z",
@@ -451490,6 +451490,11 @@
           "at": "2026-12-08T08:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T14:45:00Z"
+        },
+        {
+          "at": "2026-12-08T16:59Z",
+          "by": "claude",
+          "what": "parked: film off its date (audience check)"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -451513,8 +451518,8 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief ruling still needed: liberty_vo_v04 narrator says 'overlap' not the locked 'overlapped' (831.08-831.66 s, /t/ absent; J4841, ww2 PR 325). One authorised take is spent; Chief must authorise and scope one further sentence pickup (or another fix) or rule otherwise. Checked 08:45Z 8 Dec: no new WW2:012 queue job, no ww2 commit/PR touching 012 since 4e31ae4 (5 Dec 14:43Z; latest PRs 362-373 are Stuka/Mosquito/Mustang/B-29/Yamato), nothing on the thread, no Codex reopen of J4834 in 7-8 Dec rollouts. No VO PASS or waiver. J4834 due 8 Dec 18:00Z; Liberty airs Sat 26 Dec.",
-        "check_at": "2026-12-08T14:45:00Z",
+        "condition": "Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.",
+        "check_at": "2026-12-14T15:00:00Z",
         "last_recheck": "J5176",
         "checked_at": "2026-12-08T08:39:07+00:00",
         "checked_by": "claudecode"
