@@ -483337,9 +483337,14 @@
           "at": "2026-12-08T12:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T12:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Checking WW2 016 score and J4776 re-score",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -483358,9 +483363,15 @@
         "of": 3,
         "at": "2026-12-08T12:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read score and re-score state",
+          "Check Chief decision",
+          "Re-hold or reopen J3870"
+        ]
+      },
+      "taskKeys": [
+        "WW2:016"
+      ]
     }
   ],
   "focus": [
