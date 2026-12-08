@@ -443270,13 +443270,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-08T14:53Z",
-      "eta": "2026-12-08T16:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T14:30Z",
-      "result": "",
+      "result": "Complete & verified: Studio Related video G5uMANXHtNU set on 5qw8oW5Pwpc (metadata_update 200, no reauth prompt) and hard-reload verified at 2026-12-08T14:58:48Z alongside 4 Dec description link (1876 chars, SHA-256 d927001fa1a3...); all protected fields unchanged; SVS 5587 HTTP 200 (default/IPv4/IPv6). Receipts and local records (relatedStatus=set) merged to main in PR #1813 (a184e46920) and posted to studio thread.",
       "history": [
         {
           "at": "2026-12-04T14:30Z",
@@ -443397,6 +443397,11 @@
           "at": "2026-12-08T15:04Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Merged receipt PR #1813 (a184e46920) to main after green Rules check, removed worktree, and posted studio thread report"
+        },
+        {
+          "at": "2026-12-08T15:04Z",
+          "by": "gemini",
+          "what": "done: Complete & verified: Studio Related video G5uMANXHtNU set on 5qw8oW5Pwpc (metadata_update 200, no reauth prompt) and hard-reload verified at 2026-12-08T14:58:48Z alongside 4 Dec description link (1876 chars, SHA-256 d927001fa1a3...); all protected fields unchanged; SVS 5587 HTTP 200 (default/IPv4/IPv6). Receipts and local records (relatedStatus=set) merged to main in PR #1813 (a184e46920) and posted to studio thread."
         }
       ],
       "remaining_action": "None (J4746 complete)",
@@ -443419,7 +443424,8 @@
       "taskKeys": [
         "OWB:031"
       ],
-      "escalated_at": "2026-12-04T15:46Z"
+      "escalated_at": "2026-12-04T15:46Z",
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1813"
     },
     {
       "id": "J4747",
