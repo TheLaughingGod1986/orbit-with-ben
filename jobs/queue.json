@@ -478351,9 +478351,14 @@
           "at": "2026-12-08T04:15Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Starting condition verification for J4517 (HOS 013 row 63 take-4 still review gate)"
+        },
+        {
+          "at": "2026-12-08T04:16Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified UNMET at 04:16Z: J5139 (claudecode) is still claimed at step 3/5 (writing REVIEW + STILL_FAIL, leaning FAIL on items 2 & 7); HOS origin/main a0844e06 has no jobs/reviews/J5139/*, no J5139 PR, no desk report; Stage 1 still sha256 7fc5f54e... and J5138 RUNNER_PASS intact, reservation HOS013_ROW63_T4 held_for_still_review"
         }
       ],
-      "remaining_action": "Verifying J5139 status, HOS main/PRs, and J4517 Stage 1 receipt/still evidence",
+      "remaining_action": "Recording unmet condition on J4517 with --type input --recheck J5140 and next check 2026-12-08T05:15:00Z",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-08T05:12:27+00:00",
@@ -478367,16 +478372,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-08T04:15Z",
+        "at": "2026-12-08T04:16Z",
         "by": "gemini",
         "plan": [
           "Verify J4517 evidence, J5139 status, and HOS main/PRs",
           "Update J4517 wait or reopen based on verified evidence",
           "Post verification reports and close J5140"
         ],
-        "note": "Starting condition verification for J4517 (HOS 013 row 63 take-4 still review gate)"
+        "note": "Verified UNMET at 04:16Z: J5139 (claudecode) is still claimed at step 3/5 (writing REVIEW + STILL_FAIL, leaning FAIL on "
       },
       "taskKeys": [
         "HOS:013"
