@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5179 | any | claimed | gemini | 2026-12-08T11:07Z | HOS:013 picture · chief · HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation | J5177 |
 | J5180 | mini | open (after J5179) | – | – | HOS:013 picture · video · HOS 013 row 63: Stage 2 — mint take-8 Omni 1.2 Flash 720p video via approved _mint_flow_v01_retake7.py (24-cr cap) | J5179 |
+| J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 
 Recently finished:
 
