@@ -480777,19 +480777,32 @@
           "at": "2026-12-08T07:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:42Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief board review of RETAKE_BOARD_v07_row63 (PR #986)",
+      "remaining_action": "Inspecting HOS rules, PR #986, and J5167 decision",
       "kind": "chief",
       "plain": "Chief checks the revised row-63 board that reuses the take-7 still, then passes or fails it",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T07:41Z",
+        "of": 5,
+        "at": "2026-12-08T07:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #986 & J5167 ruling",
+          "Verify v07 board, diffs & guards",
+          "Re-check Chief, merge PR #986 & record PASS",
+          "Queue runner, RUNNER_PASS & STILL_PASS jobs",
+          "Post HOS desk ruling & finish J5169"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
