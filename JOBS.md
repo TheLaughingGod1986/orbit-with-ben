@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | blocked | gemini | – | 022 script · for gemini · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5133 | mini | open | – | – | 013 picture · assembly · HOS 013 row 63: update retake3 runner for post-cutoff Option B1 (Omni 1.2 Flash 720p, 24 cr cap) | J4517 |
+| J5133 | mini | claimed | claudecode | 2026-12-08T05:38Z | 013 picture · assembly · HOS 013 row 63: update retake3 runner for post-cutoff Option B1 (Omni 1.2 Flash 720p, 24 cr cap) | J4517 |
 | J5138 | mini | open (after J5133) | – | – | 013 picture · chief · HOS 013 row 63: independent Chief re-review of J5133 Option B1 PR #962 (round 2) | J4517 |
 
 Recently finished:

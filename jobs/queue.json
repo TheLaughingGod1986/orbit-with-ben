@@ -477662,10 +477662,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-08T03:38Z",
+      "eta": "2026-12-08T05:38Z",
       "created_by": "gemini",
       "created_at": "2026-12-08T02:40Z",
       "result": "",
@@ -477734,6 +477734,11 @@
           "at": "2026-12-08T03:36Z",
           "by": "gemini",
           "what": "reopened: J5135 Chief FIX (HOS PR #964 merge d6f7f5f5, jobs/reviews/J5135/REVIEW.md; PR #962 comment 7504852981): all 3 J5134 defects PASS, 1 live-proven blocking defect caught in FRAMES_JS/ATTACHED_JS — live Flow renders Start/End as <button class='empty-chip'>Start</button> / <button class='empty-chip'>End</button> with aria-label=null, so FRAMES_JS reads end_empty=false and guarantees a live GuardError on every video run. Fix FRAMES_JS and ATTACHED_JS to match accessible label (aria-label || innerText) with composer-only gone(e) exclusion + full visibility/display/enabled checks, add real Node.js JS tests, prove FRAMES_JS returns end_empty=true on live CDP 9222 (0 Create), remove duplicate import time, push to PR #962 (do not merge)."
+        },
+        {
+          "at": "2026-12-08T03:38Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Done; PR #962 awaits J5135 re-review",
@@ -477742,7 +477747,15 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "done_ref": "071f1920"
+      "done_ref": "071f1920",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T03:38Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5134",
