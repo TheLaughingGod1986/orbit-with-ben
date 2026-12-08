@@ -1,5 +1,5 @@
 {
-  "next_id": 5146,
+  "next_id": 5147,
   "jobs": [
     {
       "id": "J0001",
@@ -478815,6 +478815,36 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5146",
+      "title": "HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "**Explicit Chief Execution Authority (`gemini`, elected acting Chief, `J5145`):** Authorises **Stage 1 ONLY** — minting ONE Flow Nano Banana 2.1 start still (`P06_06a_origin_fifth_edition_t5.png`) for HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take 5 at **0 Flow credits / £0 cash**, with **NO attached image style reference** (`style_ref=none`, Chief Board PASS `J5143`).\n\n**Strict Scope & Zero Video Spend:**\n- Stage 1 ONLY (`mode = still`). **0 Flow credits, £0 cash.**\n- **Stage 2 (24-cr Option B1 `Omni 1.2 Flash` video) is NOT authorised here.** Do NOT run `video` mode.\n- **ONE still only; NEVER retry Create** if an attempt is uncertain or times out (recover only via `_mint_flow_v01_retake4.py recover`).\n- Do NOT write `STILL_PASS.json` (maker cannot review own still).\n\n## Pinned Inputs (HOS `origin/main`)\n- Runner: `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py` (PR #970 merged at `d3848dfbff11bd2b42549bab7b6d4f0a8003b3d3`)\n- Runner PASS: `jobs/reviews/J5145/RUNNER_PASS.json` (pins `d3848dfbff11bd2b42549bab7b6d4f0a8003b3d3` + all 6 dependencies)\n- Board: `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v04_row63.json` (`sha256: 715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0`)\n- Still prompt pin: `a0b1ed052bc798119d4efe9ecfee2fbbf55562d1e9b89d957db3a8c53af57209`\n- Style reference: **NONE** (runner enforces zero CLI refs and zero composer refs; refuses if any ref is attached)\n\n## Execution Command (in HOS checkout after `git pull`)\n```bash\nHOS013_ROW63_T5_SUBMIT=1 python3 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py still \\\n  --runner-pass jobs/reviews/J5145/RUNNER_PASS.json \\\n  --maker <your_agent_id>\n```\n\n## Required Verification & Handoff (NO media in git)\n1. Confirm live price read `\"Generating will use 0 credits\"`, post-Create balance == pre-Create balance, zero style refs attached, and `HOS013_ROW63_T4` stays inactive while `HOS013_ROW63_T5` is reserved cleanly.\n2. Confirm outputs exist and match hashes:\n   - Still: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t5.png`\n   - Archive copy + receipt in `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake4/`\n   - Local receipt: `~/_desk/state/flow/hos013-row63-t5/still_t5.receipt.json`\n3. Post the exact `still_sha256`, dimensions, `maker` identity, and pre/post Flow balance on HOS desk #694 (`hos_desk.py post`) so the queued independent non-maker still review job can proceed.\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5145",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T05:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T05:01Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run Stage 1 (0-cr take-5 still mint, style_ref=none) using _mint_flow_v01_retake4.py with J5145 RUNNER_PASS",
+      "kind": "image",
+      "plain": "Mint one 0-credit take-5 start still for HOS 013 row 63 with no image style reference",
+      "mini_only": true
     }
   ],
   "focus": [

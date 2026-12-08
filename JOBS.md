@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5145 | mini | claimed | gemini | 2026-12-08T06:53Z | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0) | J5144 |
+| J5146 | mini | open | – | – | HOS:013 picture · image · HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) | J5145 |
 
 Recently finished:
 
