@@ -435293,6 +435293,11 @@
           "at": "2026-12-08T00:17Z",
           "by": "relay",
           "what": "condition verification queued: J5128"
+        },
+        {
+          "at": "2026-12-08T00:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T08:30:00Z"
         }
       ],
       "remaining_action": "Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
@@ -435316,12 +435321,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "UNMET at 2026-12-07T16:15Z (J5097): (1) HOS PR 947 (J4959 P1:01a prompt fix) still OPEN at 3a4d846c (unmerged on HOS main c0875536); (2) J4960 (Chief review + merged kind=references approval of START_REFERENCES_J4950_v02 sha256 4bdf2882... for P1:01a/P1:01b/P1:02b/P2:03a) still blocked (recheck J5090 at 15:39Z -> next check 2026-12-07T21:30Z) because 7 Dec Chief sweep 272c9db6a1 left HOS:011 ?/6 unscored (missing belowFloor, busyPerDay null) with no 7 Dec Chief score decision; (3) no merged kind=references approval in HOS 011 07_Edit-Project and all four rows remain PENDING_REVIEW; (4) J4679 runner approval re-pin still open and J4659 accounting apply still blocked (recheck J5058 -> 2026-12-09T08:00Z). No pilot release, no generation, no spend.",
-        "check_at": "2026-12-08T01:17:36+00:00",
-        "last_recheck": "J5097",
-        "checked_at": "2026-12-07T16:14:58+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5128"
+        "condition": "UNMET at 2026-12-08T00:25Z (J5128): (1) HOS PR 947 (J4959 P1:01a prompt fix) still OPEN at 3a4d846c, HOS main still c0875536; (2) J4960 (Chief review + kind=references approval of START_REFERENCES_J4950_v02, sha256 4bdf2882... re-verified) still blocked; (3) only kind=runner approval (J4639_RUNNER_APPROVAL_v02_PILOT.json) in HOS 011 07_Edit-Project, no kind=references approval; (4) J4679 runner re-pin still open, J4659 accounting apply still blocked (its recheck 2026-12-09T08:00Z). No release, no generation, no spend.",
+        "check_at": "2026-12-09T08:30:00Z",
+        "last_recheck": "J5128",
+        "checked_at": "2026-12-08T00:18:58+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
