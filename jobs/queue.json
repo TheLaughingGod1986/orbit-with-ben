@@ -484920,21 +484920,35 @@
           "at": "2026-12-08T18:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T18:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect NAS v02 JPEGs + PHONE_SHEET_v02.jpg, recompute SHA-256 and thumb_preview.py scores, verify PR #1745 audit evidence, and open review PR with jobs/reviews/J5195/REVIEW.md",
+      "remaining_action": "Recompute v02 hashes and thumb_preview scores",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently inspect NAS v02 thumbnails (T053-T055), hashes, and PR #1745 audit evidence for J5195",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T18:07Z",
+        "of": 4,
+        "at": "2026-12-08T18:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Hash + score v02 JPEGs",
+          "View JPEGs + sheets",
+          "Check PR #1745 audit",
+          "Review PR + report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:004",
+        "OWB:005",
+        "OWB:007"
+      ]
     }
   ],
   "focus": [
