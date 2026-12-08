@@ -479191,22 +479191,28 @@
           "at": "2026-12-08T05:28Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T05:29Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J5147 STILL_FAIL, J5148 CHIEF_DECISION, J5143/J5144/J5145 precedents, and PR #974 metadata (all 5 CI checks green)"
         }
       ],
-      "remaining_action": "Reading PR #974, J5147/J5148 decisions, and HOS studio rules",
+      "remaining_action": "Inspecting PR #974 files, hashes, and running --check in clean worktree",
       "kind": "chief",
       "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T05:28Z",
+        "at": "2026-12-08T05:29Z",
         "by": "gemini",
         "plan": [
           "Read PR #974 and prior review docs",
           "Verify board v05 files, hashes, and --check",
           "Write Chief board PASS/FAIL decision and merge PR #974",
           "Queue take-6 runner build and RUNNER_PASS review, post desk report"
-        ]
+        ],
+        "note": "Read J5147 STILL_FAIL, J5148 CHIEF_DECISION, J5143/J5144/J5145 precedents, and PR #974 metadata (all 5 CI checks green)"
       },
       "taskKeys": [
         "HOS:013"
