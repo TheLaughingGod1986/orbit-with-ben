@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5180 | mini | blocked | gemini | – | HOS:013 picture · video · HOS 013 row 63: Stage 2 — mint take-8 Omni 1.2 Flash 720p video via approved _mint_flow_v01_retake7.py (24-cr cap) | J5179 |
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5182 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5184 | mini | claimed | gemini | 2026-12-08T11:34Z | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
+| J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
 | J5186 | mini | open | – | – | review · Verify condition for J4861 |  |
 
 Recently finished:

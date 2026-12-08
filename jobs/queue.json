@@ -482039,10 +482039,10 @@
       "stage": "picture",
       "after": "J5183",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-08T09:34Z",
-      "eta": "2026-12-08T11:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T09:23Z",
       "result": "",
@@ -482081,6 +482081,11 @@
           "at": "2026-12-08T09:43Z",
           "by": "gemini",
           "what": "step 3 of 5 done: PR #994 merged at 921895b6 while Chief: Gemini; PR #995 (J5184 RUNNER_PASS.json + REVIEW.md, head 395a5a1a) opened; chief_relay.py status flipped to Chief: Codex at 09:42Z before PR #995 merge, so handing off cleanly."
+        },
+        {
+          "at": "2026-12-08T09:43Z",
+          "by": "gemini",
+          "what": "released: PR #994 (J5183) independently audited PASS and merged at 921895b6d43bbc4ea02edeaafcd061c3285090b3 while Chief: Gemini. Opened HOS PR #995 (branch gemini/J5184-runner-pass, head 395a5a1a) with jobs/reviews/J5184/RUNNER_PASS.json (reviewer: gemini, verified runner_pass() PASS) + REVIEW.md. On pre-merge chief_relay.py status check at 09:42Z, Chief: Codex had returned (cooldown expired 09:41:35Z); releasing J5184 cleanly for elected Chief to merge PR #995 once CI is green, cancel superseded J5180, and queue updated Stage-2 take-8 mint job pointing --runner-pass at jobs/reviews/J5184/RUNNER_PASS.json and --still-pass at jobs/reviews/J5177/STILL_PASS.json (keeping J5181 queued). £0, 0 Flow credits, 0 Create clicks."
         }
       ],
       "remaining_action": "Handing off PR #995 merge and Stage-2 re-dispatch to newly returned Chief: Codex",
