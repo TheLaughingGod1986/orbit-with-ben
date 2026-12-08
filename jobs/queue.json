@@ -1,5 +1,5 @@
 {
-  "next_id": 5221,
+  "next_id": 5222,
   "jobs": [
     {
       "id": "J0001",
@@ -455689,6 +455689,11 @@
           "at": "2026-12-08T20:02Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T22:15:00Z"
+        },
+        {
+          "at": "2026-12-08T22:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J5221"
         }
       ],
       "remaining_action": "Await J5216 PR #1745 ledger fix and J5217 non-producer Chief Claude merge/PASS",
@@ -455716,7 +455721,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Held pending J5216 (PR #1745 THUMB_LEDGER.json FIX by producer gemini) and J5217 (non-producer Chief Claude sign-off after J5216: merge repaired PR #1745, formal exact-file PASS on v02 hashes 046e4b80/840b6d0d/1f4d1e4a, close J4876, and rule on Round-1 arming; independent Mini review PR #1817 merged at 8fecbefb55).",
-        "check_at": "2026-12-08T22:15:00Z"
+        "check_at": "2026-12-08T23:17:28+00:00",
+        "recheck_task": "J5221"
       },
       "escalated_at": "2026-12-05T17:52Z"
     },
@@ -485626,6 +485632,37 @@
         "condition": "YouTube Data API v3 (authenticated) reads vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public with title 'Betelgeuse Supernova: How Long Does It Have Left?', and ileYnHpLLCU public. Read 2026-12-08 21:57Z: ileYnHpLLCU public; vP1BbqZ_dnM private, publishAt 2026-12-13T18:00:00Z, title matches. Step 1 (J5219) done, PR 1821.",
         "check_at": "2026-12-13T18:05:00Z"
       }
+    },
+    {
+      "id": "J5221",
+      "title": "Verify condition for J4876",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4876: Held pending J5216 (PR #1745 THUMB_LEDGER.json FIX by producer gemini) and J5217 (non-producer Chief Claude sign-off after J5216: merge repaired PR #1745, formal exact-file PASS on v02 hashes 046e4b80/840b6d0d/1f4d1e4a, close J4876, and rule on Round-1 arming; independent Mini review PR #1817 merged at 8fecbefb55).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4876 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T22:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T22:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5216 PR #1745 ledger fix and J5217 non-producer Chief Claude merge/PASS",
+      "kind": "review",
+      "recheck_of": "J4876",
+      "due": "2026-12-08T23:17:28+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
