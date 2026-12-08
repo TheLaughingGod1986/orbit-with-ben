@@ -478436,13 +478436,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-08T04:19Z",
-      "eta": "2026-12-08T06:19Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-08T04:16Z",
-      "result": "",
+      "result": "Chief decision complete (gemini): merged J5139 FAIL PR #966 (ac528161) and J5141 decision/ABANDON PR #967 (1d961f3d); abandoned unspent 24-cr reservation HOS013_ROW63_T4 via _mint_flow_v01_retake3.py abandon (decision_sha256 d9f28d0d, remaining_reservations 0, resubmit_allowed false, £0/0 cr); cancelled take-4 J4517; queued £0 take-5 board design J5142 (no automatic remint). Desk #694 7505907657, OWB thread 7505907890.",
       "history": [
         {
           "at": "2026-12-08T04:16Z",
@@ -478478,6 +478478,11 @@
           "at": "2026-12-08T04:27Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted HOS desk #694 comment 7505907657 and OWB thread comment 7505907890."
+        },
+        {
+          "at": "2026-12-08T04:27Z",
+          "by": "gemini",
+          "what": "done: Chief decision complete (gemini): merged J5139 FAIL PR #966 (ac528161) and J5141 decision/ABANDON PR #967 (1d961f3d); abandoned unspent 24-cr reservation HOS013_ROW63_T4 via _mint_flow_v01_retake3.py abandon (decision_sha256 d9f28d0d, remaining_reservations 0, resubmit_allowed false, £0/0 cr); cancelled take-4 J4517; queued £0 take-5 board design J5142 (no automatic remint). Desk #694 7505907657, OWB thread 7505907890."
         }
       ],
       "remaining_action": "All steps finished; closing J5141",
@@ -478498,7 +478503,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7505907657"
     },
     {
       "id": "J5142",
