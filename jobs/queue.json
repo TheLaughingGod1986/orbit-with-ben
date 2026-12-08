@@ -482801,21 +482801,33 @@
           "at": "2026-12-08T10:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T10:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Run _mint_flow_v01_retake7.py video with J5184 RUNNER_PASS + J5177 STILL_PASS (24-cr cap) and hand off hashes for non-maker QA",
+      "remaining_action": "Pull HOS and verify pinned runner, passes and still",
       "for": "claudecode",
       "kind": "video",
       "plain": "Mint HOS 013 row 63 take-8 silent video clip on Flow Omni 1.2 Flash (720p, 8 s, 24-credit cap) from approved take-7 still",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T10:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Pull HOS + verify pins",
+          "Mint take 8 (24 cr)",
+          "Verify outputs + balance",
+          "Post handoff on desk"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5194",
