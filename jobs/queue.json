@@ -477198,9 +477198,14 @@
           "at": "2026-12-08T00:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T00:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
+      "remaining_action": "checking the four J4654 gates",
       "kind": "review",
       "recheck_of": "J4654",
       "due": "2026-12-05T08:00:00+00:00",
@@ -477218,9 +477223,15 @@
         "of": 3,
         "at": "2026-12-08T00:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4654 history",
+          "Check four gates",
+          "Record wait + finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
