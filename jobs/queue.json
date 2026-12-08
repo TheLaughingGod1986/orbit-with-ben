@@ -481972,16 +481972,21 @@
           "at": "2026-12-08T09:28Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Read runner/tests + J5180 DOM evidence: populated Start is button.chip-container[aria-label=Image ingredient] in ingredient-bar-container[0]"
+        },
+        {
+          "at": "2026-12-08T09:30Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: FRAMES_JS/ATTACHED_JS now share FRAME_SLOTS_JS anchored on the single swap button in div.ingredient-bar-container; 77 unit tests OK incl. 30 adversarial bar cases"
         }
       ],
-      "remaining_action": "rewriting FRAMES_JS/ATTACHED_JS around the swap-button bar",
+      "remaining_action": "running check_all and the read-only CDP probe",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the populated Start-slot selector in HOS 013 row 63 take-8 runner so Stage 2 can mint",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-08T09:28Z",
+        "at": "2026-12-08T09:30Z",
         "by": "claudecode",
         "plan": [
           "Read runner + tests",
@@ -481990,7 +481995,7 @@
           "Read-only CDP probe",
           "Open PR, post desk, close"
         ],
-        "note": "Read runner/tests + J5180 DOM evidence: populated Start is button.chip-container[aria-label=Image ingredient] in ingredi"
+        "note": "FRAMES_JS/ATTACHED_JS now share FRAME_SLOTS_JS anchored on the single swap button in div.ingredient-bar-container; 77 un"
       },
       "taskKeys": [
         "HOS:013"
