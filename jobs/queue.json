@@ -477859,18 +477859,27 @@
           "at": "2026-12-08T03:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T03:14Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Fetching YouTube Data API v3 metadata for latest 10 public OWB videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T03:12Z",
+        "of": 4,
+        "at": "2026-12-08T03:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fetch live YouTube API metadata and check source URLs",
+          "Read YouTube Studio end screens and Shorts Related via CDP 9223",
+          "Compare with J5120 baseline and write 2026-12-08_J5136 audit report",
+          "Commit via PR, post report, and finish or park J5136"
+        ]
       }
     }
   ],
