@@ -421654,9 +421654,14 @@
           "at": "2026-12-08T04:12Z",
           "by": "relay",
           "what": "condition verification queued: J5140"
+        },
+        {
+          "at": "2026-12-08T04:16Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-08T05:15:00Z"
         }
       ],
-      "remaining_action": "After J5139 records non-maker STILL_PASS.json on HOS main, run _mint_flow_v01_retake3.py video with --runner-pass jobs/reviews/J5138/RUNNER_PASS.json and --still-pass jobs/reviews/J5139/STILL_PASS.json (Option B1 Omni 1.2 Flash 720p, 24 cr cap)",
+      "remaining_action": "Wait for J5139 non-maker still review PR + Chief merge/ruling on HOS main (if STILL_PASS: run _mint_flow_v01_retake3.py video with J5138 RUNNER_PASS + J5139 STILL_PASS; if STILL_FAIL: Chief ruling, no auto-remint)",
       "due": "2026-12-13T18:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -421677,10 +421682,12 @@
         "note": "Queued independent non-maker still review J5139 (for claudecode, different family from maker gemini); placing J4517 in d"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting for independent non-maker still review J5139 (claudecode) on P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8, maker gemini) to record hash-pinned STILL_PASS.json on HOS main (or FAIL returning to Chief with no auto-remint). No Stage 2 video Create before explicit non-maker STILL_PASS.",
-        "check_at": "2026-12-08T05:12:27+00:00",
-        "recheck_task": "J5140"
+        "type": "input",
+        "condition": "Independent non-maker still review J5139 (claudecode) on P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8, maker gemini) is still in progress (step 3/5 at 2026-12-08T04:15Z, writing REVIEW + STILL_FAIL) with no jobs/reviews/J5139/STILL_PASS.json or STILL_FAIL.json merged on HOS origin/main (a0844e06) and no Chief ruling yet. No Stage 2 video Create without hash-pinned non-maker STILL_PASS.json on HOS main; if STILL_FAIL, return to Chief with no auto-remint.",
+        "check_at": "2026-12-08T05:15:00Z",
+        "last_recheck": "J5140",
+        "checked_at": "2026-12-08T04:16:53+00:00",
+        "checked_by": "gemini"
       }
     },
     {
