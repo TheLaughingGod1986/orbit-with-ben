@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5153 | mini | claimed | gemini | 2026-12-08T08:01Z | HOS:013 picture · image · HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) | J5152 |
 | J5154 | mini | open (after J5153) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) | J5153 |
 
 Recently finished:
 
+- J5153 done: HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) (done)
 - J5152 done: HOS 013 row 63: independent Chief review of take-6 runner _mint_flow_v01_retake5.py (RUNNER_PASS, £0) (done)
 - J5151 done: HOS 013 row 63: build & test take-6 runner _mint_flow_v01_retake5.py (no Create, £0) (done)
 - J5150 done: HOS 013 row 63: Chief board review of take-6 board v05 (PR #974, £0) (Independent non-author Chief BOARD PASS (gemini, acting Chief) for HOS 013 row 63 take-6 board v05 (PR #974 merged df2a4b72; board sha d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72; still prompt 7aa78cba3f3badf23067b160d41d978aada65b52fe1cbaf103a5c2f58dfe6a55; video prompt 2d02fb0d8913dfe9e539d358ebcb39a2677bc104437523561c8b87b0ae154381). Merged green PR #975 at 354bb981 (jobs/reviews/J5150/BOARD_PASS.json, REVIEW.md, status.json); _build_retake_board_v05.py --check, v04 --check, status_board.py --check, and check_all.sh ALL PASS on main. Posted HOS desk #694 #7507354773. Unlocks J5151 (build & test _mint_flow_v01_retake5.py) -> J5152 (independent Chief RUNNER_PASS). £0, 0 Flow credits, 0 Create clicks; generation stays locked.)
@@ -117,4 +117,3 @@ Recently finished:
 - J5146 done: HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) (done)
 - J5145 done: HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0) (done)
 - J5144 done: HOS 013 row 63: build & test take-5 runner _mint_flow_v01_retake4.py (no Create, £0) (done)
-- J5143 done: HOS 013 row 63: Chief board review of take-5 RETAKE_BOARD_v04_row63 (PR #968, £0) (done)
