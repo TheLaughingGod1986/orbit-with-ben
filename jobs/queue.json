@@ -423358,9 +423358,14 @@
           "at": "2026-12-08T11:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T11:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
+      "remaining_action": "Read the 7 named HOS videos live through the Data API and Studio, then update HOS PR #930",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -423373,11 +423378,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T11:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Live Data API read",
+          "Studio 9460 read",
+          "Compare and update PR #930",
+          "Hand back for Chief"
+        ]
       }
     },
     {
