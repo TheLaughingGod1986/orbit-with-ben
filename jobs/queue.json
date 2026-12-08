@@ -478539,9 +478539,14 @@
           "at": "2026-12-08T04:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T04:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Draft RETAKE_BOARD_v04_row63.json/.md fixing J5139 geometry & cartoon style fails, no generation",
+      "remaining_action": "Reading J5139 review, J5141 decision, v03 board and Part 06 KEEP stills",
       "due": "2026-12-10T18:00:00Z",
       "kind": "review",
       "plain": "Design take-5 open-flat book board and prompts for Darwin row 63 (£0, no minting)",
@@ -478555,12 +478560,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T04:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5139/J5141 and inspect Part 06 stills",
+          "Build RETAKE_BOARD_v04_row63 json+md",
+          "check_all and HOS PR",
+          "Desk post and chief review job",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
