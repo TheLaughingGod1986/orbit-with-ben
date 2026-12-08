@@ -57,8 +57,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4513 | mini | open | – | – | 013 picture · for claudecode · qa · HOS 013 row 49: independent motion review before KEEP | J4508 |
-| J4517 | mini | blocked | codex | – | 013 picture · video · HOS 013 row 63: take-4 still, independent still PASS, then one Quality take | J4514 |
-| J4533 | mini | blocked | macbook | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4627 | mini | blocked | claudecode | – | 019 sources · facts · WW2 019: correct claims report and obtain CI evidence for J4585 | https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169 |
 | J4639 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4636: Review the safeguards for anesthesia picture generation | J4636 |
@@ -75,49 +73,61 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4721 | mini | blocked | – | – | 064 upload · studio · OWB 064 Short 2: set Related video to the 064 long once it is public |  |
-| J4746 | mini | blocked | gemini | – | studio · OWB magnetic-field Short: apply J4744 approved Related and description links | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1711 |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J4811 | mini | blocked | gemini | – | studio · FOH: fresh day-seven B-29 test report and dated five-film packaging cohorts |  |
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J4883 | cloud | open (after J4882) | – | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
-| J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
-| J4893 | mini | blocked | codex | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
-| J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J4944 | mini | open (after J4936) | – | – | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
-| J4960 | any | blocked | – | – | 011 picture · chief · HOS 011: approve corrected watch prompt and exact start references | J4952 |
 | J4983 | mini | blocked | claudecode | – | HOS:008 picture · J4981: night-window sweep of stale HOS 009/010 Flow reader copies off the scanned roots | J4981 |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
-| J5045 | mini | blocked | macbook | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5049 | any | blocked | gemini | – | 001 upload · chief · Chief: review J3648 Mulberry Short 7-day read and merge ww2 PR #351 |  |
-| J5051 | macbook | claimed | macbook-2 | 2026-12-07T17:59Z | 011 picture · assembly · WW2 011 Mustang: v02e picture patch, replace the three user-upload stills S096, S097, S104 (narration unchanged) |  |
-| J5052 | mini | open (after J5051) | – | – | 011 edit · for gemini · qa · WW2 011 Mustang: independent recheck of the v02e patch (three swapped stills) |  |
 | J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5080 | mini | open (after J5075) | – | – | 004 thumbs · studio · FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read |  |
-| J5082 | mini | blocked | gemini | – | 005 thumbs · studio · FOH 005: deploy Chief-PASSed challenger E v02 '4 TONS' on aW1cF9DPcY8 after day-7 launch T&C |  |
-| J5084 | mini | blocked | gemini | – | studio · Package and upload HOS 008 Short s06 short v05 (Package and upload HOS 008 Short s06 short v05 (Who Proved Lightning Is Electric) Private, 2026-12-19T11:30Z |  |
-| J5087 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
-| J5094 | mini | open | – | – | 018 upload · studio · Package and upload WW2 018 Stuka v03c, Private, Tue 15 Dec 17:00 London (Ben's OK) |  |
-| J5095 | mini | claimed | gemini | 2026-12-07T16:28Z | 033 upload · studio · OWB 033 Uranus: retitle the Private scheduled oASsmqZfWU4 to 'Uranus Facts: Why This Planet Has 21-Year Winters' (Ben's OK) |  |
+| J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
+| J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
+| J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5195 | mini | open | gemini | – | review · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
+| J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 
 Recently finished:
 
-- J5090 done: Verify condition for J4960 (J4960 condition NOT met at 7 Dec 15:50Z: HOS 011 re-scored in Chief sweep 7 Dec 14:41 (272c9db6a1, under 750 / comp 42) but the record drops belowFloor and busy, so scorecard.py shows ?/6 unscored; no 7 Dec Chief score decision on 011. HOS PR 947 still OPEN at 3a4d846c. J4960 kept blocked (wait input, recheck J5090, next check 21:30Z). No spend, no generation, no YouTube change.)
-- J5089 done: Verify condition for J4861 (Condition NOT met at 7 Dec 15:45Z: HOS 013 re-scored 7 Dec but scorecard.py shows ?/6 unscored (belowFloor flag dropped, top markets none) and no 7 Dec Chief score decision; Flow tab on 9222 is signed in to the studio account (plan/price not read). J4861 stays blocked, next check 21:30Z. 0 credits, no generation, no YouTube change.)
-- J5088 done: WW2 018 Stuka (YR4Hbvg5-iw): Studio finish (Altered content check, End Screen + Next card, reload read-back) (WW2 018 Ju 87 Stuka (YR4Hbvg5-iw) Studio finish verified after hard reload (2026-12-07T15:46:09Z) & Data API read-back (15:43:47Z) on FOH CDP 9222 under desk-lock studio: HD processed, Altered content=Yes, Not made for kids, single C thumb (6-G DIVE, no T&C), exact title/DESCRIPTION_v01.txt/9 tags (0 unintended edits), en-GB captions serving, PLPPi-oWEDYtA pos 8, Private scheduled 2026-12-12T17:00:00Z (no Premiere). Saved & reload-verified End Screen (24:19:14-24:39:14: Subscribe Field Order History + Best for viewer + B-29 RqYjADxvJy8) and 19:52:00 Next Video card (-> B-29 RqYjADxvJy8). Merged ww2-channel PR #364 (d62764a: STUDIO_READBACK_v03c.json, UPLOADS.json, status.json) as elected acting Chief; queued J5091 (12 Dec 17:05Z pin), J5092 (14 Dec 17:05Z 48h read), J5093 (Rule-12 review). £0.)
-- J5086 done: Package and upload WW2 018 long v03c (Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts) Private, 2026-12-12T17:00Z (Built and merged WW2:018 listing package (PR #362; single strongest launch thumb C 6-G DIVE from NARA 205002000, Rule 2/13 clean), uploaded exact Ben-approved v03c (sha256 adb25194...) via youtube:package as brand-new id YR4Hbvg5-iw on Field Order History (UCu94mInMFosxu3W0H6jlI6Q), uploaded en-GB captions (AUieDaagpu86LOxyir1dhCIJdA6z10dW_NbWD5LbvF9VnhA2VXhpqmlu_M8pbw8JybU) and confirmed containsSyntheticMedia=true. Data API read-back verified Private + publishAt 2026-12-12T17:00:00Z (HD, PT24M40S, exact title/description/9 tags, custom thumb C, PLPPi-oWEDYtA; excluded ids untouched). Recorded in UPLOADS.json, status.json and 11_Upload-Package receipts (PR #363 merged); queued Studio finish follow-up. £0.)
-- J5085 done: Verify condition for J4931 (done)
-- J5083 cancelled: Package and upload HOS 008 Short s05 short v04 (Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04) Private, 2026-12-18T11:30Z (parked for Chief: cancel recursive relay duplicate J5083 (HOS:OK:J5064, spawned 14:44Z/ad235306fd by pre-0a9825346e approved_deliver race before PR #1796 merged at 14:45:25Z). Bells v04 (sha256 81d36f51) was already packaged, uploaded and verified by J5062 as zNcWUK-9SzU (Private + publishAt 2026-12-08T11:30:00Z; verify-swap ok:true, HOS PR #959, OWB PR #1791). Live board-wt/owb has cancelled_ok_card and dry simulation confirms cancelling J5083 skips HOS:OK:J5064 with zero respawn. Handed back because chief_relay.py status (14:52:44Z) now reports Chief: Codex. Zero upload, zero edits, £0. (Sibling J5084 untouched under single-job scope.))
-- J5081 done: Verify condition for J4876 (J4876 condition still unmet at 14:27Z 7 Dec: J4883 still open/unclaimed (cloud_only; Claude cloud out of usage until 17:50Z), panel dir owb-j4876-weekly-2026-12-05 has only cursor.md + gemini.md (no DECISION.md in main, PRs, or branches), J4885 untouched, PR #1745 open/unmerged at c7efd7b150 with no v02 files or non-producer review. J4876 kept blocked; wait updated with --type input --recheck J5081, next check 2026-12-07T18:30:00Z. Reported on #1775#issuecomment-7485170475.)
-- J5079 done: FOH 001: arm 2-way Thumbnail Test & Compare (live D vs Chief-PASSed E '6,000 TONS') on ek9F61FVYqY (done)
-- J5078 done: FOH: commit the three exact challenger thumbnails (004 '12 HITS', 005 '4 TONS', 001 '6,000 TONS') to their PRs for the Chief's look (Chief (gemini) exact-file visual review complete across all 3 PRs (#357/#358/#355; all 6 SHA-256 hashes verified byte-identical to NAS 10_Thumbnail/). Rulings recorded: (1) J5067 / 004 '12 HITS' PASS -> stripped temporary J5078 media (01c1532), CI green, squash-merged PR #357 (a24b9a55), queued J5080 (--after J5075); (2) J5069 / 001 '6,000 TONS' PASS -> stripped temporary J5078 media (fff58d6), CI green, squash-merged PR #355 (86292890), queued J5079 (--after J5072); (3) J5068 / 005 '4 TONS' FIX -> PR #358 left unmerged with review #7483144818, J5068 reopened for clean single-subject v02 rebuild and media removal. Nothing changed on YouTube. £0.)
-- J5077 done: WW2 018 Stuka: stage v03c for Ben's phone watch now (watch card, Play link) (Staged exact v03c (sha256 adb25194..., already faststart H.264/AAC, no re-encode) at WW2 UAT/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/ww2_018_stuka_v03c.mp4 (hash matches, full decode clean); R2 watch id ww2-018-v03c-cbf45f94d661b28f7ce0 registered in ~/.config/studio-kanban/watch_uploads.json; Play link tested (302 -> 206 video/mp4); watch card on WW2:018 due Thu 17 Dec 12:00 London naming sound balance, narration clarity, pacing over the new diagrams 10:46-10:55. No YouTube upload/schedule, £0.)
+- J5215 done: Verify condition for J2857 (done)
+- J5214 done: Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) (Review PR #1817 (jobs/reviews/J5195/REVIEW.md): v02 JPEG hashes + scores verified, advisory PASS on images; PR #1745 audit items 1-5 verified, advisory FIX before merge (THUMB_LEDGER conflict, T053 taken by FOH ek9F61FVYqY, hand-typed T053-T056 ids); Round-1 arming preconditions met, advisory PASS after #1745 merges. For Chief on J5195.)
+- J5213 done: Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (48h retention autopsy complete for OWB 034 jaAIgi5WuSM. PR #1818 (994015c300, not self-merged): 05_Analytics/owb/autopsy/jaAIgi5WuSM_48h.md + LEARNINGS.md Rule 38 (21/21 test_retention_autopsy.py PASS). RSI: Showings 73↑↑/0↓↓ · CTR 0↓↓/0↓↓ · Views 50→/0↓↓ · Avg% 0↓↓/0↓↓ · 0:30 —/— · Subs/1k —/—. Primary bottleneck: Step 1 Showings (60 impr, 0.0% CTR, 5 views / 2 unique, 0:05 AVD, 0% Shorts transfer despite 418v on fpc_Z3RkN_U, 100% of search views off-topic). Watched 3x40s clips (0:00-0:40, 0:40-1:20, 10:06-10:46) from verified master e5a886df: caught 0:44 delayed answer, boxed starfield frames + 1:03 mid-shot shrink glitch, 8-10s holds, 19.5s dead-VO outro (10:27-10:46.9), and 3-way Triton-spoken vs Private-Uranus end-screen/desc mismatch. Read-only on YT, T044 untouched, £0.)
+- J5212 done: First-day check at 48 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) ("Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) · Orbit With Ben · long · went live Sun 6 Dec 18:00 London
+At 48 h: views 5 · impressions 60 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 5 views at 48 h; the last 6 checked at the same age had 6 (median).
+  - By the next morning it had 3 views; the 10 before it had 2 (median).
+
+Do now
+  - Nothing to fix.
+Step 1: no faults (Public; restrictions none, no claims, audience self-rated not made for kids, age restriction none; SD+HD processing DONE; live description identical to Descriptions/pluto_frozen_heart_long_description_v01.txt, 22/22 lines; a long has no Related field in its package). Studio Since published: views 5, impressions 60, CTR 0.0%, avg view duration 0:05 (0%), likes 0. --rank/--typical left out: the dashboard rank card now shows the newer Space Documentary and the overview gives no 'more/less than usual' line. Record commit d60c689326.)
+- J5211 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check vs J5198 (11:48Z): 0 live fixes, no PR. Data API 17:49Z: 87 videos, 52 public, 5 scheduled, 0 metadata diffs; MFK/paid false, cat 27, 0 /go/ or OWB links, 45 YT links to active HOS longs, 9 external URLs 200; 10/10 longs chapters PASS. Studio CDP 9460 22/22: 0 diffs. No Studio changes, £0. Raw ~/_desk/J5211. Refill re-added key 3x today: suggest cooldown until uAomPaOBrM8 airs 10 Dec.)
+- J5210 done: First-day check at 6 h: "What Were Franklin's Bells?" (zNcWUK-9SzU) ("What Were Franklin's Bells?" (zNcWUK-9SzU) · History of Science · Short · went live Tue 8 Dec 11:30 London
+At 6 h: views 31 · Studio rank 5 of 10 · shown in feed about 135 (from 28 feed views) · stayed to watch 20.8% · average viewed 128.8%
+Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
+
+Verdict: USUAL
+  - 31 views at 6 h; the last 10 checked at the same age had 33 (median).
+  - Studio ranks it 5 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - The title starts with "What", like 6 earlier Shorts: they had 36 views by the next morning (median), against 72 for all Shorts.
+  - It is a second upload of the same video (it replaced G0IcPkqhDCg).
+
+Do now
+  - Nothing to fix.)
+- J5209 done: Retention autopsy (7d): "St Nazaire Raid: Disguised as a German Warship" (aW1cF9DPcY8) (done)
+- J5208 done: HOS 013 Darwin (J4861): independent Chief RUNNER_PASS review of _mint_flow_v01_retake8.py (£0) (done)
+- J5207 done: HOS 013 Darwin (J4861): build & unit-test guarded post-5-Dec runner _mint_flow_v01_retake8.py (£0, zero Create) (done)
+- J5206 done: HOS 013 Darwin (J4861): independent Chief review & PASS on RETAKE_BOARD_v08_j4861, then queue guarded runner (£0) (done)

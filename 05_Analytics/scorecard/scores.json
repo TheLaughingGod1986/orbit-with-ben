@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:51:08Z",
+  "updatedAt": "2026-12-08T16:59:11Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -141,7 +141,7 @@
       "film": "006",
       "title": "De Havilland Mosquito: Why It Was Made of Wood",
       "phrase": "de havilland mosquito",
-      "air": "",
+      "air": "2026-12-12",
       "videoId": "9YeKm3e2xto",
       "score": {
         "at": "2026-12-07",
@@ -152,7 +152,7 @@
         "topMarkets": "none",
         "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'de havilland mosquito' 14,972 searches a month, competition 45, top markets none. Busy from the latest lane check."
       },
-      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private.",
+      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again (search 14,972, competition 45, busy 0.29 green); scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
       "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
@@ -161,7 +161,18 @@
         "busyPerDay": 4.1,
         "bigChannel": false,
         "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."
-      }
+      },
+      "laneChecks": [
+        {
+          "at": "2026-12-07",
+          "daysBefore": 5,
+          "busyPerDay": 2.57,
+          "busyRealPerDay": 0.29,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "FOH weekly check (Chief, 7 Dec 18:30Z): vidIQ 'de havilland mosquito' medium (10) + long (8), 30 Nov-7 Dec. Dedicated English Mosquito longs from 1k+ channels: WWII Soldier Untold 2.2k (Tsetse cannon, 4 Dec) and WW2 Prison Camps 2.9k (night fighters, 7 Dec) = 0.29/day. Excluded: model-kit builds (Maple Models 2.2k, Japanese kit), museum visits, Spanish/Swedish films, the Manston crash film (420 subs), sub-1k channels incl. 'Why the Mosquito Was Built from Wood' (1 sub). No 100k+ channel. Hook: 'made of / built from wood' in 3-4 titles this week: check again at 2 days."
+        }
+      ]
     },
     {
       "id": "WW2:015",
@@ -302,7 +313,7 @@
       "film": "011",
       "title": "P-51 Mustang: Why It Needed a British Engine",
       "phrase": "p-51 mustang",
-      "air": "2026-12-12",
+      "air": "2026-12-19",
       "score": {
         "at": "2026-12-07",
         "searchMonthly": 103661,
@@ -346,7 +357,7 @@
       "film": "012",
       "title": "Liberty Ships: How America Built One in 4 Days",
       "phrase": "liberty ships",
-      "air": "2026-12-26",
+      "air": null,
       "score": {
         "at": "2026-12-07",
         "searchMonthly": 25094,
@@ -365,7 +376,7 @@
           "basis": "vidIQ 'liberty ships', last 7 days: 4 English longs from 1k+ channels; no 100k+ channel."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only.",
+      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only. 8 Dec (Chief, claude): taken off Sat 26 Dec: fails the English-audience check (IN 30%, VN 20%, LK 10% on top, so the US is under ~2,500 a month, below the 3,000 pass). Held, no date.",
       "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": 24561,
@@ -1167,7 +1178,7 @@
         "usMonthly": 3975
       },
       "air": "2026-12-15",
-      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Sat 19 Dec 17:00 if finished in time (an unready film skips its slot).",
+      "note": "Chief ruling (gemini, J5094, 7 Dec): kept YR4Hbvg5-iw on Sat 12 Dec 17:00 London (Rule 6 first ready, first out: 6/6, green lane 0.14/day, Ben OK J5077, uploaded/Studio-finished by J5086/J5088; duplicate J5094 cancelled). 48h lane & hook check due Thu 10 Dec (launch-morning check Sat 12 Dec).",
       "score_previous": {
         "at": "2026-12-01",
         "searchMonthly": 40984,
@@ -1179,12 +1190,21 @@
       "laneChecks": [
         {
           "at": "2026-12-07",
-          "daysBefore": 8,
+          "daysBefore": 5,
           "busyPerDay": 5.86,
           "busyRealPerDay": 0.14,
           "bigChannel": false,
           "lane": "green",
           "basis": "Fresh check for scheduling (Chief, 7 Dec ~16:30Z, rule 6): vidIQ 'ju 87 stuka' medium (26) + long (15), 30 Nov-7 Dec. Dedicated English Stuka longs from 1k+ channels: Duke Dad 1.9k 'Inside the Ju 87 Stuka Dive Bomber: The Plane That Pulled Itself Out' (5 Dec, ~40k views, outlier 50x) = 0.14/day. Excluded: multi-topic lists (Statewide USA 44k, Blitzkrieg 7.8k), Portuguese/German/Polish/Arabic/Vietnamese films, Rudel audiobook readings (10 subs), games. No 100k+ channel. Hook: 'pulled itself out / blacked out / safety system' in 5+ titles this week (Duke Dad + 3 Steel Cutaway uploads + WW2 Real Memories): demand proven, angle crowded; formal hook check at 2 days."
+        },
+        {
+          "at": "2026-12-08",
+          "daysBefore": 7,
+          "busyPerDay": 3.3,
+          "busyRealPerDay": 0.0,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "7-day check (Chief sweep 8 Dec 14:41): vidIQ 'ju 87 stuka', all lengths, newest first, saturated at 50 in 2.7 days (5 Dec 21:32Z to 8 Dec 14:27Z), 9 over 4 min. No English long from a 1k+ channel (Experto en aviación 1.8k is Spanish; English ones all under 300 subs). No 100k+. Hook check at 2 days: two small channels and the Spanish film use the auto pull-out angle. ww2-channel 05_Analytics/LANE_CHECK_2026-12-08.md."
         }
       ]
     },
@@ -1314,6 +1334,15 @@
           "bigChannel": false,
           "lane": "green",
           "basis": "2-day check (Chief sweep 14:41): same searched name as the sleep film, read 5 Dec 14:45Z (24 h): 2.25 English longs a day from 1k+ channels, no 100k+. Hook check: 'calm journey' is the sleep genre's standard label (3 titles in 1.8 days); our hook 'From Venus to a Dying Star' is used by none. Title kept."
+        },
+        {
+          "at": "2026-12-08",
+          "daysBefore": 0,
+          "busyPerDay": 42.9,
+          "busyRealPerDay": 5.14,
+          "bigChannel": false,
+          "lane": "amber",
+          "basis": "Launch-morning check (Chief sweep 8 Dec 09:41): vidIQ 'space documentary for sleep', long, newest first, saturated at 50 in 28 h (6 Dec 23:00Z to 8 Dec 03:00Z). English longs from 1k+ channels: The Loop Horizon x2 (1.0k), About Earth & Time (1.3k), Dark Beyond (3.5k), Relaxe With Scince (3.5k), Legends Unveiled (2.0k) = 6 = 5.1/day; German and Italian films (9.7k, 8.0k) not counted; no 100k+ channel. Amber, allowed with an angle: 'journey' is the genre's generic label (5 titles in 28 h), but none uses 600 light-years from Earth or Venus to a dying star. Keeps Tue 8 Dec 18:00."
         }
       ],
       "score_previous": {
@@ -1582,7 +1611,8 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'history of anesthesia' under 750 searches a month, competition 42, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'history of anesthesia' under 750 searches a month, competition 42, top markets none. Busy from the latest lane check.",
+        "belowFloor": true
       },
       "laneChecks": [
         {
@@ -1593,7 +1623,7 @@
           "basis": "vidIQ 'history of anesthesia surgery', last 7 days: 2 English longs from 1k+ channels; no 100k+ channel."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date.",
+      "note": "7 Dec score decision (Chief, claude, 8 Dec 2026): 4/6 (search <750 = 0, competition 42 = 2, busy 0.29/day green from the 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 4/6 bar kept in the 7 Dec AUDIT_LOG.md for an already-in-production HOS film; keeps its 2026-12-17 date. The 7-day lane check runs at the 10 Dec 14:41 sweep.",
       "score_previous": {
         "at": "2026-12-03",
         "searchMonthly": null,
@@ -1612,6 +1642,7 @@
       "score": {
         "at": "2026-12-07",
         "searchMonthly": null,
+        "belowFloor": true,
         "competition": 38,
         "busyPerDay": null,
         "bigChannel": false,
@@ -1627,7 +1658,7 @@
           "basis": "vidIQ 'darwin and wallace evolution', last 7 days: no English long from a 1k+ channel (Rai 6.69M and a 155k channel posted in Italian and Spanish: not counted)."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 4/6 (search under 750). Keeps its date.",
+      "note": "7 Dec score decision (Chief, gemini, 8 Dec 2026; restores belowFloor omitted in 272c9db6a1): 4/6 (search <750 = 0, competition 38 = 2, busy 0.0/day green from 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 2 Dec 4/6 bar kept in 7 Dec AUDIT_LOG.md for an already-in-production film; keeps 2026-12-31 date.",
       "score_previous": {
         "at": "2026-12-03",
         "searchMonthly": null,
