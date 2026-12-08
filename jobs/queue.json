@@ -483920,22 +483920,28 @@
           "at": "2026-12-08T15:24Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T15:25Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: YouTube Data API v3 read complete (15:25:10Z): same 10 public videos as J5182, 0 diffs on title/privacy/madeForKids/duration/description SHA-256; all 53 non-publisher-botblocked URLs returned HTTP 200 (same 5 A&A/Science DOIs returned 403)."
         }
       ],
-      "remaining_action": "Read latest 10 public OWB uploads via YouTube Data API v3 and check all source URLs",
+      "remaining_action": "Read Studio CDP 9223 (read-only) for Shorts Related pills and longs end screens",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T15:24Z",
+        "at": "2026-12-08T15:25Z",
         "by": "gemini",
         "plan": [
           "Read YouTube Data API and check source URLs",
           "Read Studio CDP 9223 for Related and end screens",
           "Write audit report and evidence in worktree",
           "Verify checks, merge, report and close J5203"
-        ]
+        ],
+        "note": "YouTube Data API v3 read complete (15:25:10Z): same 10 public videos as J5182, 0 diffs on title/privacy/madeForKids/dura"
       }
     }
   ],
