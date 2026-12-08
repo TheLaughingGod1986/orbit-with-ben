@@ -1,5 +1,5 @@
 {
-  "next_id": 5145,
+  "next_id": 5146,
   "jobs": [
     {
       "id": "J0001",
@@ -478694,6 +478694,35 @@
       "remaining_action": "Write _mint_flow_v01_retake4.py and tests for RETAKE_BOARD_v04_row63 and open HOS PR",
       "kind": "assembly",
       "plain": "Build and unit-test the row 63 take-5 Flow runner (_mint_flow_v01_retake4.py) with no style ref and Option B1 guards (zero Create, £0)."
+    },
+    {
+      "id": "J5145",
+      "title": "HOS 013 row 63: independent Chief review of take-5 runner _mint_flow_v01_retake4.py (RUNNER_PASS, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer Chief code review of the row-63 take-5 runner PR built by `J5144` (`_mint_flow_v01_retake4.py` + `test_mint_flow_v01_retake4.py`) against Chief-approved `RETAKE_BOARD_v04_row63.json` (`715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0`, PR #968 merged `00002c4f`, Chief Board PASS `J5143`).\n\n**Strict independence & zero-spend scope:** Reviewer must be the elected Chief and MUST NOT be the author/producer of `J5144`. £0 cash, 0 Flow credits, 0 Create clicks. Board PASS `J5143` alone authorises NO still mint.\n\n## Required Checks\n1. Inspect the full `J5144` HOS PR diff and all pinned dependencies (`_mint_flow_v01_pass1.py`, `orbit_flow_veo_ui.py`, `orbit_gemini_veo.py`, `_mint_covers_live_v02_stills_cdp.py`, `_flow_still_v01.py`). Confirm `_mint_flow_v01_retake3.py`, `RETAKE_BOARD_v01/v02/v03/v04_row63`, `REVIEW_STATE.json`, and all prior media/receipts remain untouched.\n2. Verify all take-5 pins: board `715fc3b33e2719a9f1e11f0aeabc7810a0381416a76c2f4b1688979087ebefc0`, still prompt `a0b1ed052bc798119d4efe9ecfee2fbbf55562d1e9b89d957db3a8c53af57209`, video prompt `52e6c049b2b69c74279a74d83f13b2b31dfdae0b256e1bb792ad866589f38e01`, `_t5` / `archive_v01_retake4/` / `HOS013_ROW63_T5` / `HOS013_ROW63_T5_VIDEO`.\n3. Verify Stage 1 enforces **no attached image style ref** (Chief `J5143` ruling) and refuses if any ref is attached, and refuses any take-4 still, take-4 receipt, take-4 board, or abandoned take-4 reservation (`HOS013_ROW63_T4`).\n4. Verify all Option B1 guards (post-cutoff clock, `Omni 1.2 Flash`, 720p, 8 s, x1, 16:9, Frames start-only + empty End, `allow_omni_1_2=True`, 24-cr hard cap, exact live price 0/24, floor 3,000, audio strip + ffprobe, uncertain-submit recovery, retired/Lite refusal) and non-maker `STILL_PASS.json` pinning.\n5. Run `test_mint_flow_v01_retake4.py`, zero-Create dry-run verification, and `check_all.sh`.\n6. **Decision:**\n   - If **FIX**: do NOT merge, post exact defects on HOS desk #694, keep production locked, and queue a fix job.\n   - If **PASS**: merge the clean green `J5144` PR, commit `jobs/reviews/<this_job>/RUNNER_PASS.json` + `REVIEW.md` pinning the exact merged commit on HOS `origin/main`, update `013` `status.json`, and ONLY THEN queue Stage 1 (0-cr take-5 still mint) + non-maker still review with explicit Chief execution authority.\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5144",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5144",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T04:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T04:39Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review J5144 runner PR, run tests/dry-run, and decide RUNNER_PASS or FIX",
+      "kind": "chief",
+      "plain": "Independent Chief code review of the take-5 runner PR (J5144), merge if clean, commit RUNNER_PASS, then decide Stage 1 still mint (£0)."
     }
   ],
   "focus": [
