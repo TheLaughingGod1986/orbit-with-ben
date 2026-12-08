@@ -483691,15 +483691,20 @@
           "at": "2026-12-08T13:18Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified all hashes (t8.mp4 15dfde2c, raw 27900b3a, receipt be11d99d, charge 44d719d7, board v07 4d699bfc, t7.png 0d59003c), maker=claudecode (non-maker OK), ffprobe 1280x720 24fps 8.000s 192f 0-audio, keep=false, t7.png read_file OK"
+        },
+        {
+          "at": "2026-12-08T13:19Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Extracted 6fps full-clip sheets (49 tiles, 0.00-7.96s), 12fps USE + 6fps TAIL zoomed crops (book/letter/spectacles), 192-frame telemetry, and Option B1 style UAT sheets vs t7.png and 4 Part 06 KEEP plates to NAS"
         }
       ],
-      "remaining_action": "Extract 6/12/24 fps sheets, zoomed prop crops, and 192-frame motion/light telemetry to NAS",
+      "remaining_action": "Inspect every zoomed crop sheet and telemetry curve via read_file, extract 24fps crops on any transition/suspect frame, and score items 1-10",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-08T13:18Z",
+        "at": "2026-12-08T13:19Z",
         "by": "gemini",
         "plan": [
           "Verify provenance, hashes, ffprobe and board v07",
@@ -483709,7 +483714,7 @@
           "Commit review artifacts in clean HOS worktree and run check_all",
           "Open HOS PR, post desk #694 report and queue Chief decision"
         ],
-        "note": "Verified all hashes (t8.mp4 15dfde2c, raw 27900b3a, receipt be11d99d, charge 44d719d7, board v07 4d699bfc, t7.png 0d5900"
+        "note": "Extracted 6fps full-clip sheets (49 tiles, 0.00-7.96s), 12fps USE + 6fps TAIL zoomed crops (book/letter/spectacles), 192"
       },
       "taskKeys": [
         "HOS:013"
