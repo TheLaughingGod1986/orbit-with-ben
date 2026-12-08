@@ -478940,9 +478940,14 @@
           "at": "2026-12-08T05:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T05:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect P06_06a_origin_fifth_edition_t5.png (100%/200%/300%/390px) as independent non-maker and record REVIEW.md + STILL_PASS.json or STILL_FAIL.json",
+      "remaining_action": "Verifying take-5 receipt and still hash",
       "kind": "qa",
       "plain": "Review the take-5 start still for HOS 013 row 63 against all 8 board v04 acceptance gates",
       "rerouted_from": {
@@ -478955,12 +478960,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T05:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify receipt + still",
+          "Inspect 8 items",
+          "Write review PR",
+          "Desk post + Chief job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
