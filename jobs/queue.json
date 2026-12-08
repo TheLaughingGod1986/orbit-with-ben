@@ -478346,9 +478346,14 @@
           "at": "2026-12-08T04:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T04:15Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Starting condition verification for J4517 (HOS 013 row 63 take-4 still review gate)"
         }
       ],
-      "remaining_action": "Verify readiness: After J5139 records non-maker STILL_PASS.json on HOS main, run _mint_flow_v01_retake3.py video with --runner-pass jobs/reviews/J5138/RUNNER_PASS.json and --still-",
+      "remaining_action": "Verifying J5139 status, HOS main/PRs, and J4517 Stage 1 receipt/still evidence",
       "kind": "review",
       "recheck_of": "J4517",
       "due": "2026-12-08T05:12:27+00:00",
@@ -478364,11 +478369,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-08T04:13Z",
+        "at": "2026-12-08T04:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J4517 evidence, J5139 status, and HOS main/PRs",
+          "Update J4517 wait or reopen based on verified evidence",
+          "Post verification reports and close J5140"
+        ],
+        "note": "Starting condition verification for J4517 (HOS 013 row 63 take-4 still review gate)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
