@@ -1,5 +1,5 @@
 {
-  "next_id": 5173,
+  "next_id": 5175,
   "jobs": [
     {
       "id": "J0001",
@@ -443284,6 +443284,11 @@
           "at": "2026-12-05T08:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-05T14:10:00Z"
+        },
+        {
+          "at": "2026-12-08T08:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5173"
         }
       ],
       "remaining_action": "After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
@@ -443309,10 +443314,11 @@
       "hold": {
         "type": "input",
         "condition": "Ben re-verifies Google on the Orbit Studio browser on the Mac Mini (CDP 9223 showed 'Verify that it's you' on save at 14:43Z, 4 Dec). His own login. Rechecked 08:05Z 5 Dec by claudecode: Studio signed in on UC_esArsDKd3GJvOkeO0DUog with no dialog open, but no record or message that Ben re-verified, and being signed in does not clear the sensitive-action prompt. Then set Related video G5uMANXHtNU on 5qw8oW5Pwpc; description link already done (PR #1712).",
-        "check_at": "2026-12-05T14:10:00Z",
+        "check_at": "2026-12-08T09:06:41+00:00",
         "last_recheck": "J4825",
         "checked_at": "2026-12-05T08:04:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5173"
       },
       "escalated_at": "2026-12-04T15:46Z"
     },
@@ -471025,6 +471031,11 @@
           "at": "2026-12-07T22:02Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T08:00:00Z"
+        },
+        {
+          "at": "2026-12-08T08:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5174"
         }
       ],
       "remaining_action": "Await non-producer Chief (Claude after 2026-12-08T07:50Z) to independently review merged ww2 PR #351 (b6febf7) and record Pilot 1 Short 001-S1 ruling",
@@ -471041,10 +471052,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked 2026-12-07T22:02Z (J5124): ww2 PR #351 (head 2a2de84) merged by channel_pr_sweep 09:44Z as b6febf7 (checks SUCCESS, local ~/_desk/J3648/capture_20261207 SHA256SUMS 13/13 OK), but still 0 reviews/0 comments on PR #351 and no ww2 commit or studio-thread message (read to #7497481978) recording an independent non-producer Chief review of J3648 or Pilot 1 Short 001-S1 (NoQQqrW2meM) ruling (close with J4740, link into J4101 10 Dec, 0 new Shorts per film). Needs non-producer Chief: Claude out until 2026-12-08T07:50:00Z, Codex out to 10 Dec 07:38, Cursor out to 10 Dec; acting Chief gemini authored PR #351; claudecode is a worker and cannot rule.",
-        "check_at": "2026-12-08T08:00:00Z",
+        "check_at": "2026-12-08T09:06:41+00:00",
         "last_recheck": "J5124",
         "checked_at": "2026-12-07T22:02:55+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5174"
       }
     },
     {
@@ -480934,6 +480946,68 @@
       "remaining_action": "HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0)",
       "kind": "chief",
       "plain": "Independent non-producer Chief code review of the video-only take-8 runner PR before Stage 2 can unlock (£0)"
+    },
+    {
+      "id": "J5173",
+      "title": "Verify condition for J4746",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4746: Ben re-verifies Google on the Orbit Studio browser on the Mac Mini (CDP 9223 showed 'Verify that it's you' on save at 14:43Z, 4 Dec). His own login. Rechecked 08:05Z 5 Dec by claudecode: Studio signed in on UC_esArsDKd3GJvOkeO0DUog with no dialog open, but no record or message that Ben re-verified, and being signed in does not clear the sensitive-action prompt. Then set Related video G5uMANXHtNU on 5qw8oW5Pwpc; description link already done (PR #1712).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4746 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T08:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T08:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After Studio sign-in verification, connect the magnetic-field Short to its full film, verify the saved link and recheck the NASA source page",
+      "kind": "review",
+      "recheck_of": "J4746",
+      "due": "2026-12-08T09:06:41+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5174",
+      "title": "Verify condition for J5049",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5049: Rechecked 2026-12-07T22:02Z (J5124): ww2 PR #351 (head 2a2de84) merged by channel_pr_sweep 09:44Z as b6febf7 (checks SUCCESS, local ~/_desk/J3648/capture_20261207 SHA256SUMS 13/13 OK), but still 0 reviews/0 comments on PR #351 and no ww2 commit or studio-thread message (read to #7497481978) recording an independent non-producer Chief review of J3648 or Pilot 1 Short 001-S1 (NoQQqrW2meM) ruling (close with J4740, link into J4101 10 Dec, 0 new Shorts per film). Needs non-producer Chief: Claude out until 2026-12-08T07:50:00Z, Codex out to 10 Dec 07:38, Cursor out to 10 Dec; acting Chief gemini authored PR #351; claudecode is a worker and cannot rule.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5049 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T08:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T08:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await non-producer Chief (Claude after 2026-12-08T07:50Z) to independently review merged ww2 PR #351 (b6febf7) and record Pilot 1 Short 001-S1 ruling",
+      "kind": "review",
+      "recheck_of": "J5049",
+      "due": "2026-12-08T09:06:41+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
