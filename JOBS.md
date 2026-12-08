@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5151 | mini | claimed | claudecode | 2026-12-08T07:45Z | HOS:013 picture · assembly · HOS 013 row 63: build & test take-6 runner _mint_flow_v01_retake5.py (no Create, £0) | J5150 |
 | J5152 | mini | open (after J5151) | – | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-6 runner _mint_flow_v01_retake5.py (RUNNER_PASS, £0) | J5151 |
 
 Recently finished:
 
+- J5151 done: HOS 013 row 63: build & test take-6 runner _mint_flow_v01_retake5.py (no Create, £0) (done)
 - J5150 done: HOS 013 row 63: Chief board review of take-6 board v05 (PR #974, £0) (Independent non-author Chief BOARD PASS (gemini, acting Chief) for HOS 013 row 63 take-6 board v05 (PR #974 merged df2a4b72; board sha d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72; still prompt 7aa78cba3f3badf23067b160d41d978aada65b52fe1cbaf103a5c2f58dfe6a55; video prompt 2d02fb0d8913dfe9e539d358ebcb39a2677bc104437523561c8b87b0ae154381). Merged green PR #975 at 354bb981 (jobs/reviews/J5150/BOARD_PASS.json, REVIEW.md, status.json); _build_retake_board_v05.py --check, v04 --check, status_board.py --check, and check_all.sh ALL PASS on main. Posted HOS desk #694 #7507354773. Unlocks J5151 (build & test _mint_flow_v01_retake5.py) -> J5152 (independent Chief RUNNER_PASS). £0, 0 Flow credits, 0 Create clicks; generation stays locked.)
 - J5149 done: HOS 013 row 63: design take-6 open-flat book board and prompts (RETAKE_BOARD_v05_row63, £0) (done)
 - J5148 done: HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972) (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5144 done: HOS 013 row 63: build & test take-5 runner _mint_flow_v01_retake4.py (no Create, £0) (done)
 - J5143 done: HOS 013 row 63: Chief board review of take-5 RETAKE_BOARD_v04_row63 (PR #968, £0) (done)
 - J5142 done: HOS 013 row 63: design take-5 open-flat book board and prompts (RETAKE_BOARD_v04_row63, £0) (Take-5 board RETAKE_BOARD_v04_row63 (json 715fc3b3, md 509b2a61; still prompt a0b1ed05, video prompt 52e6c049) in HOS PR #968, check_all ALL PASS, £0/0 cr. Fixes J5139 items 2/3/4/7, keeps 5/6 and Option B1 24 cr. Style ref: none (10_mint_jar warm R-B 46.3 + damask). Chief board review J5143 queued. Desk #694 7506032742, OWB thread 7506035964.)
-- J5141 done: HOS 013 row 63: Chief decision after take-4 still FAIL (J5139, PR #966) (Chief decision complete (gemini): merged J5139 FAIL PR #966 (ac528161) and J5141 decision/ABANDON PR #967 (1d961f3d); abandoned unspent 24-cr reservation HOS013_ROW63_T4 via _mint_flow_v01_retake3.py abandon (decision_sha256 d9f28d0d, remaining_reservations 0, resubmit_allowed false, £0/0 cr); cancelled take-4 J4517; queued £0 take-5 board design J5142 (no automatic remint). Desk #694 7505907657, OWB thread 7505907890.)
