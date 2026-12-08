@@ -147,7 +147,7 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 43 h (early) | 2 | 100.0% | too few to judge | 63.9% | too few to judge |
+| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 44 h (early) | 2 | 100.0% | too few to judge | 63.9% | too few to judge |
 | [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 2 d | 206 | 36.5% | MISS | 51.4% | WATCH |
 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 6 d | 78 | 10.2% | too few to judge | 57.8% | too few to judge |
 | [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 8 d | 101 | 28.1% | MISS | 85.1% | PASS |

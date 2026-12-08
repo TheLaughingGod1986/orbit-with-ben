@@ -234,8 +234,8 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
 | [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 2 d | 1272 | 34.8% | MISS | 176.6% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 3 d | 496 | 47.0% | WATCH | 75.1% | PASS |
-| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 4 d | 280 | 29.8% | MISS | 117.2% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 3 d | 496 | 47.0% | WATCH | 74.9% | PASS |
+| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 4 d | 280 | 29.8% | MISS | 116.4% | LOOP |
 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 5 d | 638 | 11.9% | MISS | 47.2% | MISS |
 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 7 d | 353 | 32.4% | MISS | 60.0% | WATCH |
 | [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 9 d | 534 | 30.3% | MISS | 76.4% | PASS |
