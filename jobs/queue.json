@@ -477674,15 +477674,20 @@
           "at": "2026-12-08T02:45Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T02:54Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Runner + tests done (54 pass); live DOM read on 9222 with zero Create: Omni 1.2 Flash 720p radio, Length slider 8 sec, 24 credits; probe fixed for slider; PR #962 open"
         }
       ],
-      "remaining_action": "Reading the Chief ruling and the retake3 runner",
+      "remaining_action": "Waiting on local check_all rerun and HOS PR #962 CI",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-08T02:45Z",
+        "at": "2026-12-08T02:54Z",
         "by": "claudecode",
         "plan": [
           "Read ruling + runner",
@@ -477690,7 +477695,8 @@
           "Unit tests",
           "DOM check on 9222 (zero Create)",
           "check_all + PR + CI"
-        ]
+        ],
+        "note": "Runner + tests done (54 pass); live DOM read on 9222 with zero Create: Omni 1.2 Flash 720p radio, Length slider 8 sec, 2"
       },
       "taskKeys": [
         "HOS:013"
