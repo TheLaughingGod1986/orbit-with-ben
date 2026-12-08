@@ -484925,15 +484925,20 @@
           "at": "2026-12-08T18:08Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T18:08Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 5/5 SHA-256 + sizes match the brief; thumb_preview --score PASS 189.9/27%, 159.5/24%, 181.3/23% (exit 0)"
         }
       ],
-      "remaining_action": "Recompute v02 hashes and thumb_preview scores",
+      "remaining_action": "View v02 JPEGs and sheets directly",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently inspect NAS v02 thumbnails (T053-T055), hashes, and PR #1745 audit evidence for J5195",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-08T18:08Z",
         "by": "claudecode",
@@ -484942,7 +484947,8 @@
           "View JPEGs + sheets",
           "Check PR #1745 audit",
           "Review PR + report"
-        ]
+        ],
+        "note": "5/5 SHA-256 + sizes match the brief; thumb_preview --score PASS 189.9/27%, 159.5/24%, 181.3/23% (exit 0)"
       },
       "taskKeys": [
         "OWB:004",
