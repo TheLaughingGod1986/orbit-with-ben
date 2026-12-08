@@ -1,5 +1,5 @@
 {
-  "next_id": 5128,
+  "next_id": 5129,
   "jobs": [
     {
       "id": "J0001",
@@ -435288,6 +435288,11 @@
           "at": "2026-12-07T16:14Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-07T22:00:00Z"
+        },
+        {
+          "at": "2026-12-08T00:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J5128"
         }
       ],
       "remaining_action": "Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
@@ -435312,10 +435317,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 2026-12-07T16:15Z (J5097): (1) HOS PR 947 (J4959 P1:01a prompt fix) still OPEN at 3a4d846c (unmerged on HOS main c0875536); (2) J4960 (Chief review + merged kind=references approval of START_REFERENCES_J4950_v02 sha256 4bdf2882... for P1:01a/P1:01b/P1:02b/P2:03a) still blocked (recheck J5090 at 15:39Z -> next check 2026-12-07T21:30Z) because 7 Dec Chief sweep 272c9db6a1 left HOS:011 ?/6 unscored (missing belowFloor, busyPerDay null) with no 7 Dec Chief score decision; (3) no merged kind=references approval in HOS 011 07_Edit-Project and all four rows remain PENDING_REVIEW; (4) J4679 runner approval re-pin still open and J4659 accounting apply still blocked (recheck J5058 -> 2026-12-09T08:00Z). No pilot release, no generation, no spend.",
-        "check_at": "2026-12-07T22:00:00Z",
+        "check_at": "2026-12-08T01:17:36+00:00",
         "last_recheck": "J5097",
         "checked_at": "2026-12-07T16:14:58+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5128"
       }
     },
     {
@@ -477158,6 +477164,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5128",
+      "title": "Verify condition for J4654",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4654: UNMET at 2026-12-07T16:15Z (J5097): (1) HOS PR 947 (J4959 P1:01a prompt fix) still OPEN at 3a4d846c (unmerged on HOS main c0875536); (2) J4960 (Chief review + merged kind=references approval of START_REFERENCES_J4950_v02 sha256 4bdf2882... for P1:01a/P1:01b/P1:02b/P2:03a) still blocked (recheck J5090 at 15:39Z -> next check 2026-12-07T21:30Z) because 7 Dec Chief sweep 272c9db6a1 left HOS:011 ?/6 unscored (missing belowFloor, busyPerDay null) with no 7 Dec Chief score decision; (3) no merged kind=references approval in HOS 011 07_Edit-Project and all four rows remain PENDING_REVIEW; (4) J4679 runner approval re-pin still open and J4659 accounting apply still blocked (recheck J5058 -> 2026-12-09T08:00Z). No pilot release, no generation, no spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4654 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T00:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T00:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
+      "kind": "review",
+      "recheck_of": "J4654",
+      "due": "2026-12-05T08:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
