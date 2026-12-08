@@ -1,5 +1,5 @@
 {
-  "next_id": 5194,
+  "next_id": 5195,
   "jobs": [
     {
       "id": "J0001",
@@ -482782,6 +482782,38 @@
       "kind": "video",
       "plain": "Mint HOS 013 row 63 take-8 silent video clip on Flow Omni 1.2 Flash (720p, 8 s, 24-credit cap) from approved take-7 still",
       "mini_only": true
+    },
+    {
+      "id": "J5194",
+      "title": "HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5193, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **NON-MAKER moving-video + first-use Option B1 style UAT review** of HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take 8 (`P06_06a_origin_fifth_edition_t8.mp4`), minted by `J5193` on Flow `Omni 1.2 Flash` (720p, 8 s, silent) against Chief-approved `RETAKE_BOARD_v07_row63.json` (`4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`, Board PASS `J5169`, Runner PASS `J5184` / HOS PR #995 `8178219b`, Still PASS `J5177`, Stage 2 Auth `J5184` superseding `J5180`/`J5179`).\n\n**Strict Capability & Non-Maker Independence Rules:**\n1. **Demonstrated moving-video input REQUIRED (`moving_video_input`):** Must watch the delivered MP4 at native 24 fps, normal speed, whole clip (0.00–8.00 s), then again slowed. Frame sheets, players, and ffmpeg readings only support the watch — they NEVER replace it. If this session lacks demonstrated `moving_video_input`, DO NOT review from frames/measurements; park immediately with a typed capability hold (`jobs.py wait <THIS_JOB_ID> --agent <id> --type capability --requires moving_video_input ...`) and leave `keep: false`.\n2. **Strict non-maker rule:** Read `~/_desk/state/flow/hos013-row63-t8/video_t8.receipt.json` (`maker`) first. Reviewer MUST satisfy `family(reviewer) != family(maker)`. If you are from the same family as the `J5193` video maker, do NOT review — release/park for a non-maker reviewer.\n3. **Strict zero-spend / read-only media scope:** £0 cash, 0 Flow credits, 0 Create clicks. Never mint, modify, move, or delete any clip/receipt. Leave `keep: false` (only the Chief marks KEEP). Do NOT merge your own PR.\n\n## Inputs to Verify Independently\n- Delivered silent video: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/P06_06a_origin_fifth_edition_t8.mp4`\n- Untouched raw download: `.../archive_v01_retake7/P06_06a_origin_fifth_edition_t8_download.mp4`\n- Receipt & charge audit: `~/_desk/state/flow/hos013-row63-t8/video_t8.receipt.json` + `video_t8.charge_audit.json` (and archive copies)\n- Board v07: `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json` (`4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`)\n- Part 06 KEEP plates (for first-use Option B1 style UAT): `P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, `P06_07_key_in_lock_t1`.\n\n## Board v07 Video Acceptance Items (Score ALL 1–10 PASS or FAIL)\n1. **Moving-video watch & non-maker provenance:** Demonstrated `moving_video_input` at native 24 fps, normal speed, whole 0.00–8.00 s clip, then again slowed; `family(reviewer) != family(maker)`.\n2. **Use window vs tail:** Current plan `PICTURE_PLAN_v03f.json` uses source **0.00–5.16 s** (film 485.56–490.72 s); review 0.00–5.16 s as the use window and 5.16–8.00 s as the tail. Any fault in 0.00–5.16 s is **RETAKE**; any fault in 5.16–8.00 s must be reported explicitly to the Chief, never hidden.\n3. **Book:** The same single closed, flat, solid green cloth-bound book in every frame 0.00–8.00 s. Never opens, lifts, tilts, bends, slides, hinges, splits, humps, or morphs; cover stays flat and blank (no text, foil, or embossing grows); cream page block stays solid and no page appears.\n4. **Letter and spectacles:** Same place on the desk, same shape, whole, separate, and visible in every frame (spectacle arms included) through the end of the push-in. Change on screen comes ONLY from the camera. No new object appears. Spectacles keep their exact resting pose from `t7.png`: their arms do NOT fold, unfold, tip, or collapse.\n5. **Ink marks hold:** Loose wavy ink squiggles on the folded letter do not fade, crawl, rewrite, or turn into readable text.\n6. **Light:** Cool grey overcast window light and steady throughout. Zero warm, yellow, or gold light/glow on book, page block, letter, or desk in any frame.\n7. **Camera:** One gentle, continuous native push-in, visible in the clip and not a frozen frame, with no jump, reversal, stall, or warp. Zero digital zoom / Ken Burns.\n8. **First-use Option B1 style UAT (`Omni 1.2 Flash` is new on this film):** Compare the moving clip directly beside the Part 06 KEEP plates (`P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, `P06_07_key_in_lock_t1`) for look, light, and motion continuity; a style, light, or motion fail ends the route and goes to the Chief.\n9. **Technical & start-frame match:** No hand, person, or new object. Opens cleanly on the PASSed `t7.png` still (`0d59003c…54fb`). Exact specs via ffprobe: 16:9, `1280x720`, `24 fps`, `8 s`, **0 audio streams** in delivered file (raw download preserved untouched).\n10. **Keep boundary:** Any miss inside 0.00–5.16 s is **RETAKE**. Even on full PASS, `keep` remains `false` until Chief explicitly rules.\n\n## Required Deliverables (clean HOS worktree PR; NO media in git)\n- Commit `jobs/reviews/<THIS_JOB_ID>/REVIEW.md` + `VIDEO_PASS.json` (or `VIDEO_FAIL.json`) pinning exact `video_sha256`, `raw_download_sha256`, `receipt_sha256`, `board_sha256`, `still_sha256`, `maker`, `reviewer`, capability evidence, and item 1–10 verdicts (including explicit 0.00–5.16 s vs 5.16–8.00 s notes and Part 06 KEEP style UAT).\n- Run `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` (must PASS).\n- Open HOS PR (do NOT self-merge), post on HOS desk #694, and queue a `kind=chief` decision job to merge the PR and rule KEEP or RETAKE/route stop.\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5184",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5193",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T10:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T10:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Watch take-8 silent clip with demonstrated moving_video_input (non-maker), score board v07 items 1-10 + Option B1 style UAT, open PR",
+      "kind": "qa",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "plain": "Watch HOS 013 row 63 take-8 Omni 1.2 Flash clip at 24 fps and score board v07 motion + first-use style UAT (non-maker, £0)"
     }
   ],
   "focus": [
