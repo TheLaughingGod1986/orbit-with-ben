@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5180 | mini | blocked | gemini | – | HOS:013 picture · video · HOS 013 row 63: Stage 2 — mint take-8 Omni 1.2 Flash 720p video via approved _mint_flow_v01_retake7.py (24-cr cap) | J5179 |
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
-| J5191 | mini | claimed | claudecode | 2026-12-08T10:29Z | review · OWB sleep film (13q4_EoLEN4, airs Sat 12 Dec): read-only packaging review against its approvals and the live Studio state |  |
 
 Recently finished:
 
+- J5191 done: OWB sleep film (13q4_EoLEN4, airs Sat 12 Dec): read-only packaging review against its approvals and the live Studio state (KEEP. Live 13q4_EoLEN4 (Private, publishAt 2026-12-12T21:00Z) matches J2861 approved listing field for field; no Test & Compare set; thumb PASS at 168 px (sat 168, near-black 3%, hook/band/grade/phone); title PASS LEARNINGS 26. No change proposed. Review: jobs/reviews/J5191/REVIEW.md, PR #1808 (data-only, unmerged, for Chief).)
 - J5190 cancelled: OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
 - J5189 cancelled: OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
 - J5188 cancelled: HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
@@ -118,4 +118,3 @@ Recently finished:
 - J5183 done: HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR) (PR https://github.com/TheLaughingGod1986/history-of-science/pull/994 (unmerged, for gemini review+RUNNER_PASS): FRAMES_JS/ATTACHED_JS read live populated Start chip via swap-button bar, fail-closed; 77 tests OK, check_all 0; read-only CDP probe start/end_empty true, 1 asb src; 0 clicks/credits/£)
 - J5182 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief (claude): PR #1807 privacy-checked (no emails, keys, paths or private addresses) and merged 8 Dec. 0 new fixes; the open fixes stay with J5023 and J4746.)
 - J5179 done: HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation (done)
-- J5177 done: HOS 013 row 63: fresh non-maker v07 still review under J5175 glass-bound ruling (STILL_PASS/FAIL, non-gemini only, £0) (done)
