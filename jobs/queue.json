@@ -257471,6 +257471,11 @@
           "at": "2026-12-08T18:30Z",
           "by": "relay",
           "what": "condition verification queued: J5215"
+        },
+        {
+          "at": "2026-12-08T18:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T00:40:00Z"
         }
       ],
       "remaining_action": "Post and pin the j01 comment on ileYnHpLLCU once it is public",
@@ -257507,9 +257512,11 @@
       },
       "hold": {
         "type": "public",
-        "condition": "ileYnHpLLCU is public (scheduled Tue 8 Dec 2026 18:00Z). Then post the comment with 07_Content-Ops update-pinned-comment.ts --create --video ileYnHpLLCU --question (from Pinned-Comments/j01_pinned_v01.txt) and pin it in Studio. The API returned 403 forbidden on the Private video on 18 Nov. Thumb test T040 and end screen are already done. DO NOT UPLOAD AGAIN.",
-        "check_at": "2026-12-08T19:30:10+00:00",
-        "recheck_task": "J5215"
+        "condition": "MET (J5215, 2026-12-08T18:40Z): ileYnHpLLCU is public. Data API privacyStatus=public, channel UC_esArsDKd3GJvOkeO0DUog, title 'Space Documentary: A Calm 600-Light-Year Journey From Earth'; signed-out oEmbed 200, watch page isPrivate=false isUnlisted=false, publishDate 2026-12-08T18:00:18Z. Ben's v03 + thumbs approval (14 Nov, 6882810716) unchanged; T040 and end screen done; no j01 commentId in PINNED_COMMENTS.json yet. Chief to run: jobs.py reopen J2857 --agent <chief> --note 'J5215: ileYnHpLLCU public' --git, then the Mini posts Pinned-Comments/j01_pinned_v01.txt with update-pinned-comment.ts --create --video ileYnHpLLCU --question and pins it in Studio. DO NOT UPLOAD AGAIN.",
+        "check_at": "2026-12-09T00:40:00Z",
+        "last_recheck": "J5215",
+        "checked_at": "2026-12-08T18:34:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
