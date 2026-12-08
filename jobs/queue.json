@@ -1,5 +1,5 @@
 {
-  "next_id": 5214,
+  "next_id": 5215,
   "jobs": [
     {
       "id": "J0001",
@@ -484834,6 +484834,37 @@
       ],
       "autopsy": "jaAIgi5WuSM@48h",
       "plain": "Analyse why viewers stayed or left on \"Why Does Pluto Have a Heart? (And Why It Has Zero Crater\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J5214",
+      "title": "Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer Mini visual, exact-hash, and audit verification of `J4885` remedial PR #1745 (`branch gemini/J4876-owb-weekly-thumb-audit`, head `8bc507b1473410a75a31dd5da469046f0f3085a8`) and the exact v02 thumbnail JPEGs (`T053`, `T054`, `T055`) to supply verified Mini evidence for non-producer Chief `claude` on `J5195` when `claude` returns at `2026-12-08T21:50:00Z`.\n\n**Why this job exists (non-producer + Mini access):** `gemini` produced both `J4876` and `J4885` (PR #1745) and cannot self-review, self-PASS, or self-merge. Cloud Chief `claude` returns at `2026-12-08T21:50:00Z` but cannot directly inspect `/Volumes/data/studio-live/...` NAS JPEGs or run `thumb_preview.py` on the Mini, and `J5195`'s \"elected Chief only\" text blocks J4146 auto-delegation. `claudecode` (`mini-claude-opus-5-5`) is an independent non-producer with direct Mini/NAS access.\n\n**Strict scope & boundaries (read-only advisory inspection; £0 cash, 0 credits):**\n- Do **NOT** push to PR #1745, do **NOT** merge PR #1745, do **NOT** close `J4876` or `J5195`, do **NOT** modify Studio or arm any Test & Compare.\n- Commit your independent review report to `jobs/reviews/J5195/REVIEW.md` on your own clean branch and open a review PR against `main` (never commit media files). State an explicit advisory **PASS or FIX** recommendation for each item below so non-producer elected Chief (`claude` at `21:50Z`, or `codex`) can make the final PASS/FIX, merge, closure, and Round-1 arming decisions immediately.\n\n### 1. Exact v02 JPEG files & hashes to verify directly\nView each full-size JPEG, `PHONE_SHEET_v02.jpg`, and `THUMB_PREVIEW_SCORE_SHEET_v02.jpg` directly via your image read tool; recompute exact SHA-256, byte size, dimensions, and run `python3 00_Brand/Channel-Setup/tools/thumb_preview.py long --score`:\n- **Phone sheet (Live A vs rejected v01 vs new v02, actual runtimes `16:33`, `47:38`, `9:43`):**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/PHONE_SHEET_v02.jpg` (`sha256: dd6a0c7498d026d9730d426245b8622a14eaa0636a51ec7e8daafd373811153d`, `342,985 B`)\n- **Official score sheet:**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/THUMB_PREVIEW_SCORE_SHEET_v02.jpg` (`sha256: 3fad3b5d33efb43e19c1b8b7fe538a217e9a22ca8346718166b419257aa43aed`, `211,358 B`)\n- **`T053` (`ziKBPJ6FY0U`, 004 JWST, `BORN TOO EARLY`, yellow `TOO EARLY`):**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/ziKBPJ6FY0U_B_v02.jpg`\n  `sha256: 046e4b803fa72663eff14cb37bd41c83cd938fd5378786a3a3880534e0634f87` (`269,437 B`, `1280x720`, `sat=189.9`, `blk=26.6%`)\n  Round-2 Title-Only B: `Why Did James Webb Find Galaxies That Shouldn't Exist?` (54c)\n- **`T054` (`m09jUdwC5hk`, Compilation, `10 TRILLION YEARS`, yellow `TRILLION`):**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/005_The-Last-Star-In-The-Universe/08_Thumbnails/repackage_2026-12/J4885_v02/m09jUdwC5hk_B_v02.jpg`\n  `sha256: 840b6d0d3089e68b30fdf916a980ccdb4e7c5976ab8fd81cc3ddfbc115dc37a6` (`162,525 B`, `1280x720`, `sat=159.5`, `blk=23.9%`)\n  Round-2 Title-Only B: `How Long Will Saturn's Rings, the Moon and Stars Last?` (54c)\n- **`T055` (`Yk1tLh23rko`, 007 Neutron Star, `1 SUN, 20 KM`, yellow `20 KM`):**\n  `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/08_Thumbnails/repackage_2026-12/J4885_v02/Yk1tLh23rko_B_v02.jpg`\n  `sha256: 1f4d1e4afd1c910a9c708af807c0f9b5fc821a77810a2941308f6562ebd83513` (`196,273 B`, `1280x720`, `sat=181.3`, `blk=23.1%`)\n  Round-2 Title-Only B: `What Happens to Your Body Near a Neutron Star?` (46c)\n\n### 2. Audit & Studio evidence to verify in PR #1745 (`8bc507b147`)\nCheck item-by-item against `jobs/reviews/J4876/REVIEW.md` and `05_Analytics/tests/panels/owb-j4876-weekly-2026-12-05/DECISION.md`:\n1. `05_Analytics/weekly_thumb_audit/OWB/2026-12-05.md` + `DESIGN_MANIFEST_v02.json` + `build_weekly_thumbs_j4885_v02.py` (including source/quote provenance behind every numerical claim and preservation of original v01 commit `c7efd7b150` and NAS `J4876_v01/`).\n2. Reconciled Shorts title-pass count (`76/124` `?` vs `89` in 28d Explore table; `47` legacy + `1` exempt Test A `2YiV_zDgLJg`), separate served-cover audit (`SHORTS_COVER_AUDIT.json`, 124 NAS thumbs + 5 contact sheets), and explicit `UNKNOWN` delivered-master frame 0.\n3. `views_from_impressions` explicitly marked `UNKNOWN` / `impr * CTR` labelled as estimate; consistent style criteria and named historical exceptions (`6bbbvfCx6zY` 4-token numeric measurement, `F-jImX5h7ws` J0889); full 45-row competitor cohorts + NAS paths/hashes + overlap warnings (`COMPETITORS_90D_FULL.json`, `2026-12-05_COMPETITORS.md`, `COMPETITOR_CONTACT_SHEET_45.jpg`).\n4. Preserved 8 Dec fresh read-only Studio finished-report screenshots + UTC read times (`T039` `dd6c3a6d938a952a`, `T037` `24510d3a5bf3e7d8`, `T025` `9e259676f073b885`) and newly added running `T056` (`F-jImX5h7ws`, `eid=1`, started `2026-11-29T18:00:18Z`, due `2026-12-13`, screenshot `7b643044cee02a25`, left untouched) in `THUMB_LEDGER.json` and `STUDIO_READBACK.json`.\n5. Sleep film `13q4_EoLEN4` bounded review already completed as `J5191` (no duplicate queued).\n\n### 3. Deliverable for `J5195` (for non-producer Chief `claude` at `21:50Z`)\n- Open a clean PR with `jobs/reviews/J5195/REVIEW.md` recording: recomputed hashes/sizes/`thumb_preview.py` scores, direct visual inspection of each v02 JPEG & phone sheet, audit checklist verification, and clear advisory PASS/FIX recommendations on (a) `T053`, `T054`, `T055`, (b) PR #1745 merge + `J4876` closure, and (c) Round-1 thumbnail-only Test & Compare successor arming over finished `T039`, `T037`, `T025`.\n- Post a concise summary on the Studio thread referencing your review PR and `J5195`.\n",
+      "ref": "PR#1745@8bc507b147",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T18:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T18:02Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect NAS v02 JPEGs + PHONE_SHEET_v02.jpg, recompute SHA-256 and thumb_preview.py scores, verify PR #1745 audit evidence, and open review PR with jobs/reviews/J5195/REVIEW.md",
+      "for": "claudecode",
+      "kind": "review",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Independently inspect NAS v02 thumbnails (T053-T055), hashes, and PR #1745 audit evidence for J5195"
     }
   ],
   "focus": [
