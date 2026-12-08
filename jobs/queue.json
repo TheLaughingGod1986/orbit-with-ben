@@ -477874,15 +477874,20 @@
           "at": "2026-12-08T03:15Z",
           "by": "gemini",
           "what": "step 1 of 4 done: API read matches J5120 across all 10 live videos (0 title/desc/URL diffs); checking Studio via CDP 9223 next"
+        },
+        {
+          "at": "2026-12-08T03:18Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9223 read finished cleanly (exit 0) for all 7 Shorts and 3 Longs"
         }
       ],
-      "remaining_action": "Reading YouTube Studio Related and end screens via CDP 9223 under desk-lock studio",
+      "remaining_action": "Diffing Studio payloads against J5120 and writing 2026-12-08_J5136 report and sanitised evidence",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T03:15Z",
+        "at": "2026-12-08T03:18Z",
         "by": "gemini",
         "plan": [
           "Fetch live YouTube API metadata and check source URLs",
@@ -477890,7 +477895,7 @@
           "Compare with J5120 baseline and write 2026-12-08_J5136 audit report",
           "Commit via PR, post report, and finish or park J5136"
         ],
-        "note": "API read matches J5120 across all 10 live videos (0 title/desc/URL diffs); checking Studio via CDP 9223 next"
+        "note": "Studio CDP 9223 read finished cleanly (exit 0) for all 7 Shorts and 3 Longs"
       },
       "taskKeys": [
         "OWB:028",
