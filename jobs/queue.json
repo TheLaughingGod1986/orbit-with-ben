@@ -483195,13 +483195,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-08T10:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T10:33Z",
-      "result": "Waiting for: Non-producer Chief required: gemini produced both J4876 and J4885 (PR #1745@8bc507b147) so cannot self-review, self-PASS, or self-merge; chief_relay.py status flipped to Chief: Codex at 10:43:15Z (though Codex last hit usage limit until 10 Dec 07:38), and Claude returns at 2026-12-08T12:50:00Z. Auto-reopens at 2026-12-08T12:50:00Z for Chief: Claude (note: J5195 body contains 'elected Chief only' which blocks J4146 delegation to claudecode, and needs=mini requires a Mini non-producer such as claudecode or codex to directly inspect the NAS v02 JPEGs and run thumb_preview.py).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-08T10:33Z",
@@ -483222,25 +483222,16 @@
           "at": "2026-12-08T10:46Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T12:50:00Z"
+        },
+        {
+          "at": "2026-12-08T12:50Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-08T12:50:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Non-producer Chief (Claude at 12:50Z, or Codex/claudecode if directed by Chief) to independently review PR #1745 and T053-T055 v02 exact hashes",
       "kind": "chief",
-      "plain": "Independently review corrected OWB weekly audit PR #1745 and three v02 thumbnail hashes (T053-T055)",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-08T10:42Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Non-producer Chief required: gemini produced both J4876 and J4885 (PR #1745@8bc507b147) so cannot self-review, self-PASS, or self-merge; chief_relay.py status flipped to Chief: Codex at 10:43:15Z (though Codex last hit usage limit until 10 Dec 07:38), and Claude returns at 2026-12-08T12:50:00Z. Auto-reopens at 2026-12-08T12:50:00Z for Chief: Claude (note: J5195 body contains 'elected Chief only' which blocks J4146 delegation to claudecode, and needs=mini requires a Mini non-producer such as claudecode or codex to directly inspect the NAS v02 JPEGs and run thumb_preview.py).",
-        "check_at": "2026-12-08T12:50:00Z",
-        "release": "auto"
-      }
+      "plain": "Independently review corrected OWB weekly audit PR #1745 and three v02 thumbnail hashes (T053-T055)"
     },
     {
       "id": "J5196",
