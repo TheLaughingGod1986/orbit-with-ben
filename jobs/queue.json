@@ -480507,13 +480507,13 @@
       "stage": "picture",
       "after": "J5165",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T07:18Z",
-      "eta": "2026-12-08T09:18Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T07:10Z",
-      "result": "",
+      "result": "STILL_FAIL take 7: items 3 (spectacle arms open) and 5 (shadow R-B 52.5-53.9 vs lit paper 11.3) fail; 1,2,4,6,7,8 pass. HOS PR #984 (REVIEW.md + STILL_FAIL.json). Chief decision J5167 queued.",
       "history": [
         {
           "at": "2026-12-08T07:10Z",
@@ -480549,6 +480549,11 @@
           "at": "2026-12-08T07:22Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: FAIL items 3 (arms open) and 5 (shadow R-B 53 vs paper 11.3); HOS PR #984; desk post 7509438823; Chief job J5167"
+        },
+        {
+          "at": "2026-12-08T07:22Z",
+          "by": "claudecode",
+          "what": "done: STILL_FAIL take 7: items 3 (spectacle arms open) and 5 (shadow R-B 52.5-53.9 vs lit paper 11.3) fail; 1,2,4,6,7,8 pass. HOS PR #984 (REVIEW.md + STILL_FAIL.json). Chief decision J5167 queued."
         }
       ],
       "remaining_action": "None: finished",
@@ -480578,7 +480583,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/984"
     },
     {
       "id": "J5167",
