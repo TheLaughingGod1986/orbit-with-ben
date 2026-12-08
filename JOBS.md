@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
 | J5177 | mini | claimed | claudecode | 2026-12-08T11:00Z | HOS:013 picture · qa · HOS 013 row 63: fresh non-maker v07 still review under J5175 glass-bound ruling (STILL_PASS/FAIL, non-gemini only, £0) | J5175 |
 | J5178 | mini | claimed | gemini | 2026-12-08T11:05Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5179 | any | open (after J5177) | – | – | HOS:013 picture · chief · HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation | J5177 |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 5179,
+  "next_id": 5180,
   "jobs": [
     {
       "id": "J0001",
@@ -481615,6 +481615,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5179",
+      "title": "HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief: merge HOS PR #992 (https://github.com/TheLaughingGod1986/history-of-science/pull/992). It holds J5177's non-maker still review of the HOS 013 row 63 reused take-7 still `P06_06a_origin_fifth_edition_t7.png` (`0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb`), scored against `RETAKE_BOARD_v07_row63.json` (`4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`) under Chief ruling J5175.\n\nJ5177 result: all 8 items PASS. Reviewer `claudecode` (Claude family) vs maker `gemini`.\n- Margins: L263 / R276 / T335 / B191 px, width share 60.8%.\n- Glass R-B: -15.0 / -13.4 / -12.7, inside -25..10.\n- Wall R-B: -21.1.\n- Letter R-B: 11.2.\n- Shadow R-B 50.0 vs open wood 62.2-66.6 (shadow darker).\n- Read-only `_mint_flow_v01_retake7.still_pass(...)`: OK.\n- `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`: ALL PASS.\n- Files: `jobs/reviews/J5177/REVIEW.md` + `jobs/reviews/J5177/STILL_PASS.json` (ref = PR #992).\n\nChief steps:\n1. Verify PR #992 CI and the files, then merge.\n2. `jobs/reviews/J5172/RUNNER_PASS.json` is already on `origin/main`. Once both `STILL_PASS.json` (J5177) and `RUNNER_PASS.json` are verified on `origin/main`, decide and, if right, authorise Stage 2: Option B1 `Omni 1.2 Flash`, 720p, take-8 video mint, 24-credit hard cap via `_mint_flow_v01_retake7.py`.\n\nUntil then: no spend.\n\nUnchanged holds: row 49 (J4513), J3760, J4861, J2652, J3178, `REVIEW_STATE.json`, locked VO, all prior media and receipts.\n",
+      "ref": "J5177",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5177",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T09:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:05Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation",
+      "kind": "chief",
+      "plain": "Chief merges the passed still review for HOS 013 row 63 and decides whether the 24-credit take-8 video mint may go ahead"
     }
   ],
   "focus": [
