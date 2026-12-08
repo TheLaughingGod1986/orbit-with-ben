@@ -455494,9 +455494,14 @@
           "at": "2026-12-07T22:34Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-08T08:30:00Z"
+        },
+        {
+          "at": "2026-12-08T10:34Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T10:35:00Z"
         }
       ],
-      "remaining_action": "Complete J4883 panel synthesis (Claude cloud), J4885 v02/audit revisions, and non-producer review of PR #1745",
+      "remaining_action": "Await independent non-producer review J5195 of PR #1745 and v02 hashes",
       "kind": "thumb",
       "backlog": "owb-weekly-thumb-audit",
       "progress": {
@@ -455519,12 +455524,9 @@
         "OWB:007"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Unmet at 22:34Z 7 Dec: J4883 panel synthesis (pinned cloud_only to Claude cloud by Chief 20:03Z 6 Dec) still open/unclaimed; relay reports Claude cloud out of usage until 2026-12-08T07:50:00Z. origin/main panel dir 05_Analytics/tests/panels/owb-j4876-weekly-2026-12-05/ holds only cursor.md + gemini.md (no DECISION.md in main, open/recent PRs, or remote branches). J4885 (v02 T053-T055 rebuild + REVIEW.md corrections, after J4883) still open/unclaimed with history only 'added'. PR #1745 still OPEN/unmerged (commit c7efd7b150, last updated 19:46Z 6 Dec, 0 reviews), no v02 files, no non-producer acceptance. v01 files stay denied exact-file PASS (jobs/reviews/J4876/REVIEW.md); no successor tests authorized.",
-        "check_at": "2026-12-08T08:30:00Z",
-        "last_recheck": "J5126",
-        "checked_at": "2026-12-07T22:34:02+00:00",
-        "checked_by": "macbook-2"
+        "type": "dependency",
+        "condition": "Held pending independent non-producer review J5195 acceptance of J4885 remedial PR #1745 (head 8bc507b147) and exact v02 JPEG hashes (T053 046e4b80, T054 840b6d0d, T055 1f4d1e4a); no merge or Studio arming before J5195 acceptance.",
+        "check_at": "2026-12-09T10:35:00Z"
       },
       "escalated_at": "2026-12-05T17:52Z"
     },
