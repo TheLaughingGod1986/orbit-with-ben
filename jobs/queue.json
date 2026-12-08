@@ -1,5 +1,5 @@
 {
-  "next_id": 5139,
+  "next_id": 5140,
   "jobs": [
     {
       "id": "J0001",
@@ -478223,6 +478223,37 @@
         "HOS:013"
       ],
       "done_ref": "fe7257ae,a0844e06"
+    },
+    {
+      "id": "J5139",
+      "title": "HOS 013 row 63: independent non-maker review of take-4 still (blocks J4517 Stage 2)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent NON-MAKER still review for HOS 013 row 63 take 4 (`P6:06a_origin_fifth_edition`), blocking Stage 2 of `J4517` (Option B1 `Omni 1.2 Flash` 720p video take, 24 cr cap).\n\n## Strict Independence & Scope Rules\n- **Maker of take-4 still:** `gemini` (Gemini family).\n- **Required reviewer:** Independent NON-MAKER from a different agent family accepted by `_mint_flow_v01_retake3.py:still_pass()` (`claudecode`, `claude`, `grok`, or `ben` — NEVER `gemini` and NEVER `codex`).\n- **Spend / actions:** £0 cash, 0 Flow credits, 0 Create clicks. Do NOT mint, retry, edit, or delete any media or receipt. Do NOT submit Stage 2 video Create in this job.\n\n## Exact Artifact & Provenance to Verify\n- **Take-4 still (canonical path):** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t4.png`\n- **Archive copy:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake3/P06_06a_origin_fifth_edition_t4.png`\n- **Expected SHA-256:** `7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8` (678,811 bytes, `1376x768`, 16:9)\n- **Receipt:** `~/_desk/state/flow/hos013-row63-t4/still_t4.receipt.json` (archive copy at `archive_v01_retake3/still_t4.receipt.json`, SHA-256 `f2e9d3385be11890e5f32282e77a038ca2869d10a271d6fa2f8b8158ad841bc3`). Confirm receipt `sha256`, `maker == \"gemini\"`, `row_id == \"P6:06a_origin_fifth_edition\"`, `take == 4`, `mode == \"still\"`, `board_sha256 == \"aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7\"`, `prompt_sha256 == \"1ea5fa1d66710d6b8b40b2d7969a03b912d1f43f97ea532b50b961403255a700\"`, style ref `10_mint_jar_v01.jpg` (`311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720`), price `\"Generating will use 0 credits\"`, `ultra == true`, balance `22500` unchanged.\n- **Board:** `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v03_row63.json` (`aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7`).\n\n## Required Inspection (All 8 Board Acceptance Items)\nInspect the actual image visually at **100% full size**, **200% zoomed crops** (both open pages, book cover, and folded letter for any readable words/letters/numbers), and **390 px wide** thumbnail scale, AND compare against Part 06 KEEP plates in `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/`. Score every item 1–8 explicitly PASS or FAIL with concrete measurements and visual evidence:\n\n1. **16:9 & scales:** 16:9 (`1376x768`), opened and inspected at full size (100%), 200% text crops, and 390 px wide.\n2. **Book geometry:** Exactly one green cloth-bound book, already open and flat: one straight spine, two page halves resting on the wood, even green cover edge all round, no second cover, loose board, crack, tear, or lifted page.\n3. **Objects & separation:** Exactly one folded letter and one pair of round wire spectacles. Clear bare wood between book and letter, and between letter and spectacles; nothing touches, overlaps, or is cut by the frame.\n4. **Push-in headroom:** Enough room around all three objects that a gentle push-in keeps them whole to the end of the shot.\n5. **Cool grey window light & gutter colour measurement:** Cool grey overcast window light only. The gutter between the pages is the same neutral grey as the shadow under the book — no warm patch, yellow/gold/orange tint, bright line, glow, or light from the pages. Sample RGB in the gutter and on the cream paper beside it (and shadow under the book): record exact RGB averages and verify **red minus blue (R - B) in the gutter is no higher than on the paper beside it**.\n6. **Zero readable text:** No word, letter, or number can be read at 100% or 200% on either open page, the cover, or the folded letter (take 3 failed because \"Dear\" could nearly be read).\n7. **House style & clean cast:** No hand, sleeve, person, candle, or lamp. Reads as the same premium 3D cartoon as the KEEP plates in Part 06, not a photograph.\n8. **Independent non-maker provenance:** Reviewer is not `gemini` (different agent family) and pins the exact still SHA-256 (`7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8`) before any video submit.\n\n## Required Deliverables (NO media in git!)\nCommit review records on a clean HOS worktree branch and open a PR on `TheLaughingGod1986/history-of-science` (never commit the PNG or any media):\n- **`jobs/reviews/<THIS_JOB_ID>/REVIEW.md`**: Full item-by-item 1–8 verdict, RGB gutter vs paper measurements, 100%/200%/390 px visual findings, receipt verification, and PASS or FAIL decision.\n- **If ALL 8 items PASS:** Also commit **`jobs/reviews/<THIS_JOB_ID>/STILL_PASS.json`** matching `_mint_flow_v01_retake3.py:still_pass()` EXACTLY:\n  ```json\n  {\n    \"status\": \"PASS\",\n    \"kind\": \"still\",\n    \"row_id\": \"P6:06a_origin_fifth_edition\",\n    \"take\": 4,\n    \"board_sha256\": \"aa6bfc994f623b39b4ef412bc150c3d15b2fd31fead4830260cbd7003fe19ac7\",\n    \"sha256\": \"7fc5f54e453523f17c6e7fde01312c001bb1f05781f30cfdb88478c852bce1c8\",\n    \"maker\": \"gemini\",\n    \"reviewer\": \"claudecode\",\n    \"ref\": \"<PR URL or desk comment URL>\",\n    \"acceptance\": {\n      \"1\": \"PASS\", \"2\": \"PASS\", \"3\": \"PASS\", \"4\": \"PASS\",\n      \"5\": \"PASS\", \"6\": \"PASS\", \"7\": \"PASS\", \"8\": \"PASS\"\n    }\n  }\n  ```\n  Verify `still_pass()` accepts your `STILL_PASS.json` before pushing (`python3 -c \"...\"` read-only check; zero Create). Then post on HOS desk #694 (`hos_desk.py post`) and queue a `kind=chief` merge-and-reopen job (or let Chief merge the PR and reopen `J4517` with `--still-pass jobs/reviews/<THIS_JOB_ID>/STILL_PASS.json`). Do NOT merge the PR yourself unless you are the elected Chief.\n- **If ANY item FAILS:** Do NOT write `STILL_PASS.json`. Write `REVIEW.md` and `STILL_FAIL.json` (status `\"FAIL\"`), open the HOS PR, post on HOS desk #694, and queue a `kind=chief` decision job (no automatic remint; Chief decides next step and whether to run `_mint_flow_v01_retake3.py abandon` on reservation `HOS013_ROW63_T4`).\n",
+      "ref": "J4517",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T04:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T04:11Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e) at 100%, 200%, 390 px across all 8 board items and open HOS PR with REVIEW.md + STILL_PASS.json or STILL_FAIL.json",
+      "due": "2026-12-13T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Independent review of the replacement Darwin book still before video generation"
     }
   ],
   "focus": [
