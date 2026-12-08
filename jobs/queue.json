@@ -474094,13 +474094,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-07T14:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-07T14:21Z",
-      "result": "Waiting for: Wait for day 7 of aW1cF9DPcY8 launch 3-way Thumbnail Test & Compare (Public since 2026-12-01T17:00:01Z; day 7 completes 2026-12-08T17:00:01Z) per Rule 8 before checking/deploying approved challenger E v02 '4 TONS'",
+      "result": "",
       "history": [
         {
           "at": "2026-12-07T14:21Z",
@@ -474121,26 +474121,17 @@
           "at": "2026-12-07T14:21Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T17:10:00Z"
+        },
+        {
+          "at": "2026-12-08T17:12Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-08T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 2026-12-08T17:10Z (day 7 of aW1cF9DPcY8 launch 3-way T&C), then check live Studio state and deploy approved E v02 '4 TONS'",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
-      "plain": "Deploy approved challenger E v02 '4 TONS' on FOH 005 after its 8 Dec day-7 launch test completes",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-07T14:21Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Wait for day 7 of aW1cF9DPcY8 launch 3-way Thumbnail Test & Compare (Public since 2026-12-01T17:00:01Z; day 7 completes 2026-12-08T17:00:01Z) per Rule 8 before checking/deploying approved challenger E v02 '4 TONS'",
-        "check_at": "2026-12-08T17:10:00Z",
-        "release": "auto"
-      }
+      "plain": "Deploy approved challenger E v02 '4 TONS' on FOH 005 after its 8 Dec day-7 launch test completes"
     },
     {
       "id": "J5083",
@@ -476725,29 +476716,28 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T18:04Z",
-      "result": "Waiting for: day 7 of the St Nazaire test (8 Dec 17:05Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-07T18:04Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T17:12Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-08T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A",
       "due": "2026-12-09T18:00:00Z",
-      "kind": "studio",
-      "hold": {
-        "type": "date",
-        "condition": "St Nazaire test reaches 7 completed days at 2026-12-08T17:00:03Z",
-        "check_at": "2026-12-08T17:05:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J5115",
