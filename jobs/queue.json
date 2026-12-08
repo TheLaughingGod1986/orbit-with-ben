@@ -478859,23 +478859,29 @@
           "at": "2026-12-08T05:04Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T05:05Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Pre-flight verified: dry-run clean, shared_pending=false, NAS mounted, CDP 9222 live, t5 destination absent"
         }
       ],
-      "remaining_action": "Verify pinned inputs, runner dry-run, shared accounting and Flow CDP 9222",
+      "remaining_action": "Run approved _mint_flow_v01_retake4.py still mode (0 cr, no ref, maker=gemini)",
       "kind": "image",
       "plain": "Mint one 0-credit take-5 start still for HOS 013 row 63 with no image style reference",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T05:04Z",
+        "at": "2026-12-08T05:05Z",
         "by": "gemini",
         "plan": [
           "Pre-flight dry-run and CDP check",
           "Mint take-5 still on Flow",
           "Verify still, archive, receipt and balance",
           "Post HOS desk handoff and finish"
-        ]
+        ],
+        "note": "Pre-flight verified: dry-run clean, shared_pending=false, NAS mounted, CDP 9222 live, t5 destination absent"
       },
       "taskKeys": [
         "HOS:013"
