@@ -484415,9 +484415,14 @@
           "at": "2026-12-08T17:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T17:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on aW1cF9DPcY8, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/aW1cF9DPcY8_7d.md",
+      "remaining_action": "Inspecting prior 48h/7d autopsies, 005 status, and live Studio Analytics for aW1cF9DPcY8",
       "due": "2026-12-09T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -484429,12 +484434,20 @@
       "plain": "Analyse why viewers stayed or left on \"St Nazaire Raid: Disguised as a German Warship\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T17:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio Reach, Engagement and Test status",
+          "Verify RSI metrics, funnel and peer snapshots",
+          "Cut and watch three 40s video+audio clips",
+          "Write 7d autopsy and LEARNINGS in clean worktree",
+          "Verify, commit and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
