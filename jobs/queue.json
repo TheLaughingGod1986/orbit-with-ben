@@ -474136,16 +474136,21 @@
           "at": "2026-12-08T17:22Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T17:23Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read WW2 rules, thread, board, status.json; verified exact challenger SHA-256 01e524aadfb4124fafb59af822de0b28a5bb52012b00858380c0afc05214ebde"
         }
       ],
-      "remaining_action": "Reading WW2 rules, thread, and verifying approved challenger SHA-256",
+      "remaining_action": "Inspecting FOH 005 Studio state, analytics, and launch 3-way T&C under desk-lock studio",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Deploy approved challenger E v02 '4 TONS' on FOH 005 after its 8 Dec day-7 launch test completes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-08T17:22Z",
+        "at": "2026-12-08T17:23Z",
         "by": "gemini",
         "plan": [
           "Read rules and verify challenger file",
@@ -474153,7 +474158,8 @@
           "Deploy challenger thumbnail per Rule 2/8",
           "Hard-reload and Data API verify",
           "Record receipt, open PR and report"
-        ]
+        ],
+        "note": "Read WW2 rules, thread, board, status.json; verified exact challenger SHA-256 01e524aadfb4124fafb59af822de0b28a5bb52012b"
       },
       "taskKeys": [
         "WW2:005"
