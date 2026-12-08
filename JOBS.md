@@ -105,11 +105,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5159 | mini | open (after J5158) | – | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-7 runner _mint_flow_v01_retake6.py (RUNNER_PASS, £0) | J5158 |
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
-| J5163 | mini | claimed | claudecode | 2026-12-08T09:00Z | review · Verify condition for J4893 |  |
 | J5164 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J5163 done: Verify condition for J4893 (Condition MET: WW2 detail.json through 2026-12-06 (84608b1188) with FY9D-R2ORPo 48h window 5-6 Dec; recorded on J4893 via wait --recheck; Chief to reopen J4893.)
 - J5162 done: Field Order History channel totals read 2026-12-08 (done)
 - J5160 done: Field Order History analytics read 54sAav3iMQw 7d (done)
 - J5158 done: HOS 013 row 63: build & test take-7 runner _mint_flow_v01_retake6.py (no Create, £0) (Take-7 runner _mint_flow_v01_retake6.py + test_mint_flow_v01_retake6.py in HOS PR #982 (head 4e96cdf8, unmerged, for J5159 independent runner review). 82 tests OK; retake3/4/5 tests unchanged/OK; board v06 --check PASS; check_all 013 ALL PASS. Take-6 artefacts + T6 reservation refused; style ref none; B1 guards intact. £0, 0 credits, 0 Create. Desk #694 comment 7508544257.)
@@ -119,4 +119,3 @@ Recently finished:
 - J5154 done: HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) (done)
 - J5153 done: HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) (done)
 - J5152 done: HOS 013 row 63: independent Chief review of take-6 runner _mint_flow_v01_retake5.py (RUNNER_PASS, £0) (done)
-- J5151 done: HOS 013 row 63: build & test take-6 runner _mint_flow_v01_retake5.py (no Create, £0) (done)
