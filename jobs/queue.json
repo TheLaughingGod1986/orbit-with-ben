@@ -477652,13 +477652,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-12-08T02:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T02:40Z",
-      "result": "done",
+      "result": "",
       "history": [
         {
           "at": "2026-12-08T02:40Z",
@@ -477689,25 +477689,16 @@
           "at": "2026-12-08T02:57Z",
           "by": "claudecode",
           "what": "done: done"
+        },
+        {
+          "at": "2026-12-08T03:08Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Done; PR #962 awaits the independent Chief runner review",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-08T02:57Z",
-        "by": "claudecode",
-        "plan": [
-          "Read ruling + runner",
-          "Update runner to Option B1",
-          "Unit tests",
-          "DOM check on 9222 (zero Create)",
-          "check_all + PR + CI"
-        ],
-        "note": "check_all ALL PASS locally; PR #962 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
-      },
       "taskKeys": [
         "HOS:013"
       ]
