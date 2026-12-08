@@ -477652,13 +477652,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T03:10Z",
-      "eta": "2026-12-08T05:10Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T02:40Z",
-      "result": "",
+      "result": "Fixed all 3 J5134 FIX defects on HOS PR #962 (head 071f1920): two-step Account-then-Settings video entitlement, attach-time Frames bridge (no frames settings warn), disabled/hidden control rejection. Live Omni 1.2 Flash+Frames read-only probe: 0 backdrops, 24 cr, popover clear of Create (MINI_FRAMES_PROBE.json). 64 tests pass, check_all ALL PASS, CI green. Not merged; awaits J5135. £0, 0 credits, 0 Create.",
       "history": [
         {
           "at": "2026-12-08T02:40Z",
@@ -477714,6 +477714,11 @@
           "at": "2026-12-08T03:18Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR #962 head 071f1920 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
+        },
+        {
+          "at": "2026-12-08T03:18Z",
+          "by": "claudecode",
+          "what": "done: Fixed all 3 J5134 FIX defects on HOS PR #962 (head 071f1920): two-step Account-then-Settings video entitlement, attach-time Frames bridge (no frames settings warn), disabled/hidden control rejection. Live Omni 1.2 Flash+Frames read-only probe: 0 backdrops, 24 cr, popover clear of Create (MINI_FRAMES_PROBE.json). 64 tests pass, check_all ALL PASS, CI green. Not merged; awaits J5135. £0, 0 credits, 0 Create."
         }
       ],
       "remaining_action": "Done; PR #962 awaits J5135 re-review",
@@ -477734,7 +477739,8 @@
           "Live Frames probe, check_all, push PR #962"
         ],
         "note": "PR #962 head 071f1920 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
-      }
+      },
+      "done_ref": "071f1920"
     },
     {
       "id": "J5134",
