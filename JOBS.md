@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5185.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5182 | any | claimed | claudecode | 2026-12-08T10:21Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5183 | mini | open | – | – | HOS:013 picture · for claudecode · assembly · HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR) | J5180 |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
+| J5185 | mini | open | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito) |  |
 
 Recently finished:
 
