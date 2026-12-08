@@ -1,5 +1,5 @@
 {
-  "next_id": 5200,
+  "next_id": 5201,
   "jobs": [
     {
       "id": "J0001",
@@ -483144,6 +483144,11 @@
           "at": "2026-12-08T10:40Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T13:00:00Z"
+        },
+        {
+          "at": "2026-12-08T13:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5200"
         }
       ],
       "remaining_action": "Perform independent non-maker native 24-fps moving-video + Option B1 style UAT review of HOS 013 row 63 take 8 (or obtain explicit Chief capability ruling authorizing dense 6/12 fps review as in J3178/J3756)",
@@ -483178,10 +483183,11 @@
       "hold": {
         "type": "capability",
         "condition": "Native 24-fps moving_video_input unavailable in gemini session (direct read_file probe on NAS P06_06a_origin_fifth_edition_t8.mp4 [sha256 15dfde2c...49f8, 1280x720, 24 fps, 192 frames, 8.000 s, 0 audio] returned 8 discrete 1-fps static frames 00:00..00:07 only, not continuous 24-fps normal-speed + slowed playback; relay capability_probe.py 2 s colour-block test false-positives from 1-fps stills). Read-only provenance verified (maker=claudecode, non-maker family ok, raw download 27900b3a...db66 & receipt be11d99d...11f9 match, keep=false untouched). Per J5194 Rule 1 and RETAKE_BOARD_v07_row63.json item 1, no motion review performed from frames/measurements; awaiting 24-fps-capable non-maker reviewer or explicit Chief capability ruling after claude returns (12:50Z). HOS desk #694 comment 7514309625; OWB #1775 comment 7514309909. £0 / 0 credits.",
-        "check_at": "2026-12-08T13:00:00Z",
+        "check_at": "2026-12-08T14:02:02+00:00",
         "requires": [
           "moving_video_input"
-        ]
+        ],
+        "recheck_task": "J5200"
       }
     },
     {
@@ -483542,6 +483548,40 @@
       "taskKeys": [
         "WW2:016"
       ]
+    },
+    {
+      "id": "J5200",
+      "title": "Verify condition for J5194",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5194: Native 24-fps moving_video_input unavailable in gemini session (direct read_file probe on NAS P06_06a_origin_fifth_edition_t8.mp4 [sha256 15dfde2c...49f8, 1280x720, 24 fps, 192 frames, 8.000 s, 0 audio] returned 8 discrete 1-fps static frames 00:00..00:07 only, not continuous 24-fps normal-speed + slowed playback; relay capability_probe.py 2 s colour-block test false-positives from 1-fps stills). Read-only provenance verified (maker=claudecode, non-maker family ok, raw download 27900b3a...db66 & receipt be11d99d...11f9 match, keep=false untouched). Per J5194 Rule 1 and RETAKE_BOARD_v07_row63.json item 1, no motion review performed from frames/measurements; awaiting 24-fps-capable non-maker reviewer or explicit Chief capability ruling after claude returns (12:50Z). HOS desk #694 comment 7514309625; OWB #1775 comment 7514309909. £0 / 0 credits.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5194 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T13:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T13:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Perform independent non-maker native 24-fps moving-video + Option B1 style UAT review of HOS 013 row 63 take 8 (or obtain explicit Chief capability ruling authori",
+      "kind": "review",
+      "recheck_of": "J5194",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "due": "2026-12-08T14:02:02+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
