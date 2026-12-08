@@ -423161,13 +423161,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-05T09:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-03T04:35Z",
-      "result": "needs mini: records-only audit complete in HOS PR #930 (00_Brand/Channel-Setup/audits/live_fixes/2026-12-05_J4533.md, lint:package PASS, check_all.sh ALL CHECKS PASS, 0 immediate live fixes found across 86 videos / 57 active from 5 Dec 06:40Z snapshot + J3501/J4275/J4497/J4587/J4589/J4675 receipts). Live Mini verification still owed (MacBook has no HOS 07_Content-Ops/.env and MacBook CDP 9222 is signed into Field Order History UCu94mInMFosxu3W0H6jlI6Q, not HOS UCXp7HkBIl1LgaznXuZHJyRg; zero public watch/Shorts pages opened): run Mini Data API + channel:audit + read-only Studio CDP 9460 on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A (airs 5 Dec 11:30Z), 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, then merge PR #930 (as J2903 PR #598). Pin --mini-only if reopening so MacBook does not re-claim via CDP 9222.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T04:35Z",
@@ -423348,23 +423348,16 @@
           "at": "2026-12-08T11:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T17:15:00Z"
+        },
+        {
+          "at": "2026-12-08T11:22Z",
+          "by": "gemini",
+          "what": "reopened: Chief (gemini) verified MET live 2026-12-08T11:25Z (confirming J4873..J5196): Mini HOS 07_Content-Ops/.env present (692 B); Studio CDP 9460 UP (Chrome/158.0.8127.91) with active HOS Studio tab UCXp7HkBIl1LgaznXuZHJyRg; HOS PR #930 OPEN at aa1501f5 with all 4 CI checks green; macbook_portable(J4533)=False so stays Mini-only. Released to Mini listing chain (claudecode first, then gemini) for read-only live Data API + channel:audit + Studio CDP 9460 reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, update HOS PR #930, then hand back for Chief merge."
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-05T10:06Z",
-        "by": "macbook",
-        "plan": [
-          "Verify snapshot and records since J4496",
-          "Run lint:package and audit all upload packages",
-          "Write 2026-12-05_J4533.md fix list and open HOS PR",
-          "Block for Mini live API/Studio read and post thread report"
-        ]
-      },
       "rerouted_from": {
         "needs": "mini",
         "for": "",
@@ -423372,15 +423365,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "hold": {
-        "type": "input",
-        "condition": "MET (rechecked J5196, 8 Dec 11:12Z; also J5059, J5015, J4980, J4941, J4925, J4873): Mini has HOS 07_Content-Ops/.env and Studio CDP 9460 up (Chrome 158.0.8127.91, tab on studio.youtube.com/channel/UCXp7HkBIl1LgaznXuZHJyRg = History of Science). HOS PR #930 still OPEN, CI green (head aa1501f). Live Data API + channel:audit + Studio reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY NOT yet done. Chief to release pinned to the Mini: python3 scripts/jobs.py reroute J4533 --agent claude --to claudecode --reason 'J5196: Mini ready for HOS live reads, then merge HOS PR #930' --git",
-        "check_at": "2026-12-08T17:15:00Z",
-        "last_recheck": "J5196",
-        "checked_at": "2026-12-08T11:09:51+00:00",
-        "checked_by": "claudecode"
-      }
+      "open_claim": true
     },
     {
       "id": "J4534",
