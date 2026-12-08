@@ -479801,15 +479801,20 @@
           "at": "2026-12-08T06:29Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5157 as elected acting Chief (gemini)"
+        },
+        {
+          "at": "2026-12-08T06:31Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J5155 CHIEF_DECISION.md, PR #980 diff (3 files), and J5150 precedent; checked out PR #980 in detached worktree"
         }
       ],
-      "remaining_action": "Inspecting HOS PR #980, J5155 CHIEF_DECISION.md, and RETAKE_BOARD_v06_row63 files",
+      "remaining_action": "Auditing RETAKE_BOARD_v06_row63 against J5155 CHIEF_DECISION.md and running --check / hash / check_all.sh verifications",
       "kind": "chief",
       "plain": "Chief checks the new take-7 plan (closed book) before any picture is made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T06:29Z",
+        "at": "2026-12-08T06:31Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 980 and J5155 decision",
@@ -479817,7 +479822,7 @@
           "Record PASS and merge PR 980",
           "Queue runner build and review"
         ],
-        "note": "Claimed J5157 as elected acting Chief (gemini)"
+        "note": "Read J5155 CHIEF_DECISION.md, PR #980 diff (3 files), and J5150 precedent; checked out PR #980 in detached worktree"
       },
       "taskKeys": [
         "HOS:013"
