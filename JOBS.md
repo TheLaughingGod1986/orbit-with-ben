@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
-| J5201 | mini | open | – | – | 013 picture · for gemini · qa · HOS 013 row 63: non-maker 6/12/24 fps dense-frame + Option B1 style UAT review of take 8 (J5193, J5200 Chief ruling, £0) | J5200 |
+| J5201 | mini | claimed | gemini | 2026-12-08T15:16Z | 013 picture · for gemini · qa · HOS 013 row 63: non-maker 6/12/24 fps dense-frame + Option B1 style UAT review of take 8 (J5193, J5200 Chief ruling, £0) | J5200 |
 
 Recently finished:
 
