@@ -478458,13 +478458,18 @@
           "at": "2026-12-08T04:21Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected PR #966 (all 3 checks green, clean FAIL on items 2 & 7), take-4 PNG vs Part 06 KEEP plates, and Flow ledger (24 cr unspent reservation HOS013_ROW63_T4)."
+        },
+        {
+          "at": "2026-12-08T04:21Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified Chief: Gemini; decided to merge PR #966, abandon unspent 24-cr reservation HOS013_ROW63_T4, cancel take-4 J4517, and queue £0 take-5 board design (no automatic remint)."
         }
       ],
-      "remaining_action": "Check Chief authority and prepare HOS PR #966 merge + Chief decision/abandon PR",
+      "remaining_action": "Commit Chief decision + ABANDON record PR, run abandon, cancel J4517, queue £0 take-5 board job",
       "kind": "chief",
       "plain": "Chief decides what happens to row 63 after the take-4 still failed review",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-08T04:21Z",
         "by": "gemini",
@@ -478474,7 +478479,7 @@
           "Execute approved Chief actions",
           "Report and close J5141"
         ],
-        "note": "Inspected PR #966 (all 3 checks green, clean FAIL on items 2 & 7), take-4 PNG vs Part 06 KEEP plates, and Flow ledger (2"
+        "note": "Verified Chief: Gemini; decided to merge PR #966, abandon unspent 24-cr reservation HOS013_ROW63_T4, cancel take-4 J4517"
       },
       "taskKeys": [
         "HOS:013"
