@@ -476412,9 +476412,14 @@
           "at": "2026-12-08T01:02Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Wrote SCRIPT.md v02 and NARRATION_v02.txt (3,003w / 19,457 chars, 76/76 parity, sha256 d4b8490a...af3122; promise <=42.7s @128wpm, Rule-4 end line 13.6s naming WW2:004, 0 holds >12s, 0 <60s repeats, 63.5% archive across 65 official IDs)"
+        },
+        {
+          "at": "2026-12-08T01:03Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: 76/76 parity, 65/65 provenance cross-check (100% >=1,200px, 0 missing/unused), 0 holds >12s, 0 <60s repeats, and pr_checks.py clean (6 files, privacy scan clean)"
         }
       ],
-      "remaining_action": "Updating SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, and status.json for v02",
+      "remaining_action": "Opening ww2 PR, removing temp worktree, and posting thread report",
       "due": "2026-12-10T18:00:00Z",
       "kind": "script",
       "plain": "Revise Yamato script to v02 fixing stranger-read, picture-plan, end-line, and claims-check notes before re-read and lock",
@@ -476427,9 +476432,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-08T01:02Z",
+        "at": "2026-12-08T01:03Z",
         "by": "gemini",
         "plan": [
           "Read rules, reviews and v01 script",
@@ -476439,7 +476444,7 @@
           "Run WW2 checks and verify parity",
           "Open PR and post report"
         ],
-        "note": "Wrote SCRIPT.md v02 and NARRATION_v02.txt (3,003w / 19,457 chars, 76/76 parity, sha256 d4b8490a...af3122; promise <=42.7"
+        "note": "76/76 parity, 65/65 provenance cross-check (100% >=1,200px, 0 missing/unused), 0 holds >12s, 0 <60s repeats, and pr_chec"
       },
       "taskKeys": [
         "WW2:022"
