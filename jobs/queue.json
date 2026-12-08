@@ -483059,13 +483059,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T11:09Z",
-      "eta": "2026-12-08T13:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-08T11:06Z",
-      "result": "",
+      "result": "J4533 hold re-verified MET (seventh check): HOS .env present; CDP 9460 Chrome 158 on HOS Studio (channel UCXp7HkBIl1LgaznXuZHJyRg); HOS PR #930 OPEN, CI green aa1501f; live reads not yet done. wait --recheck J5196 recorded (a5a74bd277), check_at 17:15Z. Chief reroute command in condition.",
       "history": [
         {
           "at": "2026-12-08T11:06Z",
@@ -483086,6 +483086,11 @@
           "at": "2026-12-08T11:09Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-08T11:10Z",
+          "by": "claudecode",
+          "what": "done: J4533 hold re-verified MET (seventh check): HOS .env present; CDP 9460 Chrome 158 on HOS Studio (channel UCXp7HkBIl1LgaznXuZHJyRg); HOS PR #930 OPEN, CI green aa1501f; live reads not yet done. wait --recheck J5196 recorded (a5a74bd277), check_at 17:15Z. Chief reroute command in condition."
         }
       ],
       "remaining_action": "Re-verify Mini HOS .env, CDP 9460 and HOS PR #930",
@@ -483111,7 +483116,8 @@
           "Record wait --recheck on J4533",
           "Finish and report on #99"
         ]
-      }
+      },
+      "done_ref": "a5a74bd277"
     }
   ],
   "focus": [
