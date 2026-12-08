@@ -478283,17 +478283,22 @@
           "at": "2026-12-08T04:13Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T04:15Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: SHA/receipt/board all match; inspected 100/200/390 + KEEP frames; gutter R-B 2.0 vs paper 10.1-11.3; leaning FAIL on items 2 (spine-foot buckle, gutter slab) and 7 (photoreal vs KEEP cartoon)"
         }
       ],
-      "remaining_action": "Verifying still SHA and receipt",
+      "remaining_action": "Writing REVIEW + STILL_FAIL, opening HOS PR",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independent review of the replacement Darwin book still before video generation",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T04:13Z",
+        "at": "2026-12-08T04:15Z",
         "by": "claudecode",
         "plan": [
           "Verify still SHA + receipt",
@@ -478301,7 +478306,8 @@
           "Measure gutter RGB",
           "Write REVIEW + verdict JSON, open HOS PR",
           "Post desk + queue Chief job"
-        ]
+        ],
+        "note": "SHA/receipt/board all match; inspected 100/200/390 + KEEP frames; gutter R-B 2.0 vs paper 10.1-11.3; leaning FAIL on ite"
       },
       "taskKeys": [
         "HOS:013"
