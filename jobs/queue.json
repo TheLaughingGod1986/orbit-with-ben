@@ -485395,18 +485395,28 @@
           "at": "2026-12-08T21:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T21:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Reading the latest 10 public uploads via the Data API",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T21:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read API + descriptions",
+          "Check new long's chapters vs cut",
+          "Studio end screens + Related",
+          "Source URLs",
+          "Write fix list + PR"
+        ]
       }
     }
   ],
