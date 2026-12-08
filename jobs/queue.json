@@ -482034,21 +482034,34 @@
           "at": "2026-12-08T09:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito)",
+      "remaining_action": "Reading live YouTube state for YR4Hbvg5-iw and checking WW2 records",
       "due": "2026-12-09T12:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T09:26Z",
+        "of": 5,
+        "at": "2026-12-08T09:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live YouTube state",
+          "Update publishAt to Tue 15 Dec 17:00Z",
+          "Read back API and Studio",
+          "Update WW2 records, receipt and Buffer",
+          "Post Lesson 6 thread note"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
