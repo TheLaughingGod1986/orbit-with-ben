@@ -480994,7 +480994,7 @@
     {
       "id": "J5174",
       "title": "Verify condition for J5049",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J5049: Rechecked 2026-12-07T22:02Z (J5124): ww2 PR #351 (head 2a2de84) merged by channel_pr_sweep 09:44Z as b6febf7 (checks SUCCESS, local ~/_desk/J3648/capture_20261207 SHA256SUMS 13/13 OK), but still 0 reviews/0 comments on PR #351 and no ww2 commit or studio-thread message (read to #7497481978) recording an independent non-producer Chief review of J3648 or Pilot 1 Short 001-S1 (NoQQqrW2meM) ruling (close with J4740, link into J4101 10 Dec, 0 new Shorts per film). Needs non-producer Chief: Claude out until 2026-12-08T07:50:00Z, Codex out to 10 Dec 07:38, Cursor out to 10 Dec; acting Chief gemini authored PR #351; claudecode is a worker and cannot rule.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5049 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -481014,13 +481014,26 @@
           "at": "2026-12-08T08:06Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T08:06Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-08T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Await non-producer Chief (Claude after 2026-12-08T07:50Z) to independently review merged ww2 PR #351 (b6febf7) and record Pilot 1 Short 001-S1 ruling",
       "kind": "review",
       "recheck_of": "J5049",
       "due": "2026-12-08T09:06:41+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
