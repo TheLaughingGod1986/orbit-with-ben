@@ -456906,13 +456906,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-07T17:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:35Z",
-      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows empty, so field-order-studio-import.ts rejects the strict 2026-12-05..2026-12-06 Pacific 48h import until the 2026-12-08 06:40Z daily analytics-snapshot lands through 2026-12-06 (Studio 5-6 Dec returning viewers also shows processing lag '—' on both days).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-05T17:35Z",
@@ -456983,6 +456983,11 @@
           "at": "2026-12-08T07:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T13:10:00Z"
+        },
+        {
+          "at": "2026-12-08T12:07Z",
+          "by": "gemini",
+          "what": "reopened: J5163 MET re-verified live on origin/main 7cf6755042 at 2026-12-08T12:08Z: channels/ww2/05_Analytics/detail.json takenAt 2026-12-08T06:40:33.686Z, through 2026-12-06, failures [], detail.videos.FY9D-R2ORPo.windows.48h present (startDate 2026-12-05, endDate 2026-12-06, API 3 views, 3 YT_SEARCH); channels/ww2/05_Analytics/READS.md has no FY9D-R2ORPo 48h row yet. Overdue deadline 2026-12-07T17:05:00Z; unblocks J4894 and J5100."
         }
       ],
       "remaining_action": "Chief to reopen; then import the strict 5-6 Dec PT read (suppressed retention/returning = null with reason)",
@@ -456991,29 +456996,7 @@
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
       "taskKeys": [
         "WW2:015"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 5,
-        "at": "2026-12-07T17:26Z",
-        "by": "gemini",
-        "plan": [
-          "Read rules and prior analytics",
-          "Collect Studio 48h metrics via CDP 9222",
-          "Import dated read and check Rule 8",
-          "Commit analytics from clean worktree",
-          "Report on studio thread and close job"
-        ],
-        "note": "Read-only CDP 9222 check (UCu94mInMFosxu3W0H6jlI6Q, tab reused): single ONE RAMP thumb intact (v=6b11d07e, no T&C); prov"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (verified by J5163 at 2026-12-08 07:0xZ): channels/ww2/05_Analytics/detail.json at origin/main 84608b1188 has takenAt 2026-12-08T06:40:33Z, through 2026-12-06, failures []; detail.videos.FY9D-R2ORPo.windows.48h exists, startDate 2026-12-05, endDate 2026-12-06 (API 3 views, 0 min, 3 YT_SEARCH). Strict 5-6 Dec Pacific import can run now. Chief: python3 scripts/jobs.py reopen J4893 --agent <chief> --reason 'J5163: 48h window landed in 84608b1188' --git",
-        "check_at": "2026-12-08T13:10:00Z",
-        "last_recheck": "J5163",
-        "checked_at": "2026-12-08T07:01:10+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4894",
