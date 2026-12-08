@@ -482691,9 +482691,14 @@
           "at": "2026-12-08T10:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T10:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Run the 7d rules review once J5160's numbers are in READS.md",
+      "remaining_action": "Checking J5160 7d import",
       "kind": "review",
       "recheck_of": "J5161",
       "due": "2026-12-08T05:00:28+00:00",
@@ -482711,8 +482716,11 @@
         "of": 3,
         "at": "2026-12-08T10:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5160 result and READS.md",
+          "Check J5161 gates",
+          "Reopen or rewait J5161"
+        ]
       }
     }
   ],
