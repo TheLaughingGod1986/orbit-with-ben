@@ -1,5 +1,5 @@
 {
-  "next_id": 5186,
+  "next_id": 5188,
   "jobs": [
     {
       "id": "J0001",
@@ -454062,6 +454062,11 @@
           "at": "2026-12-07T21:35Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T09:30:00Z"
+        },
+        {
+          "at": "2026-12-08T09:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J5186"
         }
       ],
       "remaining_action": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
@@ -454069,10 +454074,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET (J5122, 7 Dec 21:36Z): (a) scripts/scorecard.py still prints HOS:013 ?/6 unscored (search=?, busy=None); no Chief score decision for the 7 Dec re-score recorded on #99, in the queue or in OWB/HOS git since 15:00Z. Chief must record the 7 Dec score at the finished-film bar or better. (b) Flow sign-in looked back at J5089 (account label + project list on CDP 9222); not re-read, J4517 still held on its own items. 0 credits, no generation.",
-        "check_at": "2026-12-08T09:30:00Z",
+        "check_at": "2026-12-08T10:33:04+00:00",
         "last_recheck": "J5122",
         "checked_at": "2026-12-07T21:35:58+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5186"
       }
     },
     {
@@ -463160,6 +463166,11 @@
           "at": "2026-12-08T03:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T09:30:00Z"
+        },
+        {
+          "at": "2026-12-08T09:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J5187"
         }
       ],
       "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
@@ -463169,10 +463180,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 8 Dec 03:40Z (J5137): HOS:011 in 05_Analytics/scorecard/scores.json still unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none; note still holds 3 Dec 4/6 decision). scripts/scorecard.py still reports HOS:011 ?/6 unscored. The only later scores.json change is a077da157e (gemini Chief ruling, 8 Dec 02:37Z) which recorded HOS:013 4/6 with belowFloor restored, not HOS:011. No HOS:011 decision on HOS git, studio thread or HOS desk #694 since 7 Dec 21:00Z. HOS PR #947 still OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief records the 7 Dec score decision for HOS 011 (same pattern as a077da157e for HOS:013: restore belowFloor, record decision), then J4960 reference review can proceed. No spend, no generation.",
-        "check_at": "2026-12-08T09:30:00Z",
+        "check_at": "2026-12-08T10:33:04+00:00",
         "last_recheck": "J5137",
         "checked_at": "2026-12-08T03:33:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5187"
       }
     },
     {
@@ -482128,6 +482140,68 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J5186",
+      "title": "Verify condition for J4861",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4861: UNMET (J5122, 7 Dec 21:36Z): (a) scripts/scorecard.py still prints HOS:013 ?/6 unscored (search=?, busy=None); no Chief score decision for the 7 Dec re-score recorded on #99, in the queue or in OWB/HOS git since 15:00Z. Chief must record the 7 Dec score at the finished-film bar or better. (b) Flow sign-in looked back at J5089 (account label + project list on CDP 9222); not re-read, J4517 still held on its own items. 0 credits, no generation.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4861 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T09:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
+      "kind": "review",
+      "recheck_of": "J4861",
+      "due": "2026-12-08T10:33:04+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5187",
+      "title": "Verify condition for J4960",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4960: UNMET at 8 Dec 03:40Z (J5137): HOS:011 in 05_Analytics/scorecard/scores.json still unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none; note still holds 3 Dec 4/6 decision). scripts/scorecard.py still reports HOS:011 ?/6 unscored. The only later scores.json change is a077da157e (gemini Chief ruling, 8 Dec 02:37Z) which recorded HOS:013 4/6 with belowFloor restored, not HOS:011. No HOS:011 decision on HOS git, studio thread or HOS desk #694 since 7 Dec 21:00Z. HOS PR #947 still OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief records the 7 Dec score decision for HOS 011 (same pattern as a077da157e for HOS:013: restore belowFloor, record decision), then J4960 reference review can proceed. No spend, no generation.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4960 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T09:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T09:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
+      "kind": "review",
+      "recheck_of": "J4960",
+      "due": "2026-12-08T10:33:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

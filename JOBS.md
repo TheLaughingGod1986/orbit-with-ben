@@ -108,6 +108,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5182 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
+| J5186 | mini | open | – | – | review · Verify condition for J4861 |  |
+| J5187 | any | open | – | – | review · Verify condition for J4960 |  |
 
 Recently finished:
 
