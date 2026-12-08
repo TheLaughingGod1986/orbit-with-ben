@@ -457003,9 +457003,14 @@
           "at": "2026-12-08T12:11Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified detail.json has FY9D-R2ORPo 48h window 2026-12-05..2026-12-06 (3 API views, YT_SEARCH) and CDP 9222 Studio tab is locked to Field Order History (UCu94mInMFosxu3W0H6jlI6Q)."
+        },
+        {
+          "at": "2026-12-08T12:16Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Collected read-only Studio 48h (5-6 Dec 2026 Pacific) data on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q): 52 impressions (51 YT Search, 1 Browse, 0 Suggested; 29 on 5 Dec, 23 on 6 Dec), 0% CTR, 3 views, 0.0 watch hours, AVD/APV/retention unavailable/not ready, new/returning viewers lagged/not enough data, single ONE RAMP launch thumbnail intact (no Test & Compare)."
         }
       ],
-      "remaining_action": "Read Studio 48h (5-6 Dec Pacific) analytics, retention, traffic sources, viewers, and thumbnail state",
+      "remaining_action": "Import strict dated Studio read via field-order-studio-import.ts and verify rebuilt READS.md and board.json",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -457013,9 +457018,9 @@
         "WW2:015"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-08T12:11Z",
+        "at": "2026-12-08T12:16Z",
         "by": "gemini",
         "plan": [
           "Verify API detail & Studio session",
@@ -457024,7 +457029,7 @@
           "Commit & merge PR from clean worktree",
           "Report evidence & close job"
         ],
-        "note": "Verified detail.json has FY9D-R2ORPo 48h window 2026-12-05..2026-12-06 (3 API views, YT_SEARCH) and CDP 9222 Studio tab "
+        "note": "Collected read-only Studio 48h (5-6 Dec 2026 Pacific) data on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q): 52 impressions (51 YT"
       }
     },
     {
