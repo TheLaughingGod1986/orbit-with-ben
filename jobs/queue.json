@@ -479881,22 +479881,28 @@
           "at": "2026-12-08T06:38Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T06:40Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: retake6 runner + take-7 tests written (t7 pins, take-6 added to REFUSED, review jobs J5154/J5155 refused)"
         }
       ],
-      "remaining_action": "Building _mint_flow_v01_retake6.py from retake5",
+      "remaining_action": "Running tests, board check and check_all",
       "kind": "assembly",
       "plain": "Build and test the take-7 row-63 runner script before independent review (£0)",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T06:38Z",
+        "at": "2026-12-08T06:40Z",
         "by": "claudecode",
         "plan": [
           "Copy retake5 runner to retake6 with t7 pins",
           "Extend tests for take-4/5/6 refusals",
           "Run tests, board check, check_all",
           "Open HOS PR and post desk"
-        ]
+        ],
+        "note": "retake6 runner + take-7 tests written (t7 pins, take-6 added to REFUSED, review jobs J5154/J5155 refused)"
       },
       "taskKeys": [
         "HOS:013"
