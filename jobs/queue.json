@@ -1,5 +1,5 @@
 {
-  "next_id": 5192,
+  "next_id": 5193,
   "jobs": [
     {
       "id": "J0001",
@@ -480357,6 +480357,11 @@
           "at": "2026-12-08T06:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T10:00:00Z"
+        },
+        {
+          "at": "2026-12-08T10:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5192"
         }
       ],
       "remaining_action": "Run the 7d rules review once J5160's numbers are in READS.md",
@@ -480389,7 +480394,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5",
-        "check_at": "2026-12-08T10:00:00Z"
+        "check_at": "2026-12-08T11:01:01+00:00",
+        "recheck_task": "J5192"
       }
     },
     {
@@ -482646,6 +482652,37 @@
         "note": "REVIEW.md: KEEP; live listing = approved (J2861), no test set, thumb PASS 168 px, title PASS rule 26; PR #1808 for Chief"
       },
       "done_ref": "PR#1808"
+    },
+    {
+      "id": "J5192",
+      "title": "Verify condition for J5161",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5161: J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5161 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T10:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T10:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run the 7d rules review once J5160's numbers are in READS.md",
+      "kind": "review",
+      "recheck_of": "J5161",
+      "due": "2026-12-08T05:00:28+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
