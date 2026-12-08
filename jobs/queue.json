@@ -478468,15 +478468,20 @@
           "at": "2026-12-08T04:21Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified Chief: Gemini; decided to merge PR #966, abandon unspent 24-cr reservation HOS013_ROW63_T4, cancel take-4 J4517, and queue £0 take-5 board design (no automatic remint)."
+        },
+        {
+          "at": "2026-12-08T04:26Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Merged PR #966 (ac528161) and PR #967 (1d961f3d); abandoned HOS013_ROW63_T4 (d9f28d0d, remaining_reservations 0); cancelled J4517; queued £0 take-5 board job J5142."
         }
       ],
-      "remaining_action": "Commit Chief decision + ABANDON record PR, run abandon, cancel J4517, queue £0 take-5 board job",
+      "remaining_action": "Post HOS desk #694 and OWB thread reports, then close J5141",
       "kind": "chief",
       "plain": "Chief decides what happens to row 63 after the take-4 still failed review",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T04:21Z",
+        "at": "2026-12-08T04:26Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #966 and row 63 records",
@@ -478484,7 +478489,7 @@
           "Execute approved Chief actions",
           "Report and close J5141"
         ],
-        "note": "Verified Chief: Gemini; decided to merge PR #966, abandon unspent 24-cr reservation HOS013_ROW63_T4, cancel take-4 J4517"
+        "note": "Merged PR #966 (ac528161) and PR #967 (1d961f3d); abandoned HOS013_ROW63_T4 (d9f28d0d, remaining_reservations 0); cancel"
       },
       "taskKeys": [
         "HOS:013"
