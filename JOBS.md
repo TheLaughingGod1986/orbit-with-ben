@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5118 | mini | open (after J5115) | – | – | 022 script · script · WW2 022 Yamato: script v02 fixing Rule-6 stranger read (J5117) and claims check (J5115) | J5117 |
-| J5129 | mini | open | – | – | 022 script · for claudecode · script · WW2 022 Yamato: script v02 with the five claims-check fixes and Rule 4's spoken end line |  |
+| J5129 | mini | claimed | claudecode | 2026-12-08T01:47Z | 022 script · for claudecode · script · WW2 022 Yamato: script v02 with the five claims-check fixes and Rule 4's spoken end line |  |
 | J5130 | mini | open (after J5129) | – | – | 022 script · for gemini · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 
 Recently finished:
