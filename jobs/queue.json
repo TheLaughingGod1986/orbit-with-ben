@@ -479707,9 +479707,14 @@
           "at": "2026-12-08T06:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: design take-7 closed-flat book board and prompts (RETAKE_BOARD_v06_row63, £0)",
+      "remaining_action": "Reading take-6 review and v05 board",
       "kind": "review",
       "plain": "Write the £0 take-7 closed-flat book board for HOS 013 row 63 to eliminate the spine-foot fault",
       "rerouted_from": {
@@ -479722,12 +479727,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T06:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read take-6 review + v05 board",
+          "Build v06 board script + JSON/MD",
+          "Run checks",
+          "Open HOS PR + desk post",
+          "Queue Chief board review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
