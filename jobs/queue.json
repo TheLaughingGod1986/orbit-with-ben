@@ -1,5 +1,5 @@
 {
-  "next_id": 5216,
+  "next_id": 5217,
   "jobs": [
     {
       "id": "J0001",
@@ -485141,6 +485141,37 @@
         ],
         "note": "MET recorded on J2857 (wait --recheck J5215); Chief to reopen"
       }
+    },
+    {
+      "id": "J5216",
+      "title": "J5195 FIX: repair PR #1745 THUMB_LEDGER.json conflicts and hand-typed T053-T056 rows",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief `gemini` FIX ruling on PR #1745 (`8bc507b147`, branch `gemini/J4876-owb-weekly-thumb-audit`), implementing Chief Claude's 8 Dec 19:44Z instruction and `claudecode`'s merged independent non-producer review `jobs/reviews/J5195/REVIEW.md` (PR #1817, merged at `8fecbefb55`).\n\n**Scope (ledger & durability cleanup only; £0, zero Studio edits, zero image rebuilds):**\n`claudecode` independently verified and marked **KEEP** on all three v02 JPEGs (`ziKBPJ6FY0U_B_v02.jpg` `046e4b80…`, `m09jUdwC5hk_B_v02.jpg` `840b6d0d…`, `Yk1tLh23rko_B_v02.jpg` `1f4d1e4a…`) and confirmed audit items 1–5 OK. Do **NOT** modify the three v02 JPEG files or overwrite v01 (`J4876_v01/`, commit `c7efd7b150`).\n\n### Exact fixes required on PR #1745 (`gemini/J4876-owb-weekly-thumb-audit`)\n1. **Merge `origin/main` cleanly** onto branch `gemini/J4876-owb-weekly-thumb-audit` (keeping commit history `c7efd7b150` and `8bc507b147` intact).\n2. **Restore `05_Analytics/tests/THUMB_LEDGER.json` from `origin/main` verbatim first** — delete or rewrite NO existing row:\n   - Keep `T033.title` (`oASsmqZfWU4`) as `\"Uranus Facts: Why This Planet Has 21-Year Winters\"` (do NOT revert to stale `\"Uranus Facts: Why This Planet Spins on Its Side\"`).\n   - Keep `T050` (`ek9F61FVYqY`, `ww2`, `done`), `T051` (`YqCWYlv_LCY`, `hos`, `running`), and `T053` (`ek9F61FVYqY`, `ww2`, `running`, PR #1793) intact exactly as on `origin/main`.\n3. **Add NO `proposed` or hand-typed ledger rows for the three v02 files** (`ziKBPJ6FY0U`, `m09jUdwC5hk`, `Yk1tLh23rko`). Each v02 test receives its next free ID from `scripts/thumb_ledger.py` only when actually armed in Studio. Update references in `05_Analytics/weekly_thumb_audit/OWB/2026-12-05.md`, `05_Analytics/weekly_thumb_audit/OWB/2026-12-05_evidence/DESIGN_MANIFEST_v02.json`, and `05_Analytics/weekly_thumb_audit/OWB/2026-12-05_evidence/STUDIO_READBACK.json` to label the three v02 challengers by video ID and exact SHA-256 (not `T053`–`T055`).\n4. **Re-apply ONLY verified finished-test results onto existing rows** (adding fields only; never deleting history or existing fields):\n   - `T025` (`Yk1tLh23rko`, already `done`): append the 8 Dec `10:27:33Z` Studio recheck note and finished-report screenshot reference (`9e259676f073b885`) only.\n   - `T027` (`c5AdqQsnnys`): record 5 Dec Studio CDP readback `FINISHED` / `NOT_ENOUGH_DATA` draw (`2026-11-15T18:00:40Z` to `2026-11-29T18:39:44Z`, Option A live) via `scripts/thumb_ledger.py result` (preserving existing fields).\n   - `T037` (`m09jUdwC5hk`): record 8 Dec `10:27:22Z` Studio CDP readback `FINISHED` / `NOT_ENOUGH_DATA` + screenshot `24510d3a5bf3e7d8` via `scripts/thumb_ledger.py result`.\n   - `T039` (`ziKBPJ6FY0U`): record 8 Dec `10:27:13Z` Studio CDP readback `FINISHED` / `NOT_ENOUGH_DATA` + screenshot `dd6c3a6d938a952a` via `scripts/thumb_ledger.py result`.\n5. **Record the running Gliese 667 Cc test (`F-jImX5h7ws`, `eid=1`, started `2026-11-29T18:00:18Z`, screenshot `7b643044cee02a25`) via `scripts/thumb_ledger.py`** at the next free auto-assigned ID (never hand-typed `T056`), leaving it completely untouched in Studio, and match that assigned ID in `2026-12-05.md` and `STUDIO_READBACK.json`.\n6. **Copy the three scratch source inputs onto NAS for durability** (minor item from `jobs/reviews/J5195/REVIEW.md`): copy all three source files currently in `/Volumes/MiniWork/scratch/j4885/inputs/` (named in `jobs/reviews/J5195/REVIEW.md` and `DESIGN_MANIFEST_v02.json`) into the NAS `J4885_v02/inputs/` folder next to `PHONE_SHEET_v02.jpg`, verify their SHA-256 matches `DESIGN_MANIFEST_v02.json`, and update their paths in `DESIGN_MANIFEST_v02.json` to the NAS paths.\n7. **Verify & push:** confirm `git merge-tree origin/main HEAD` has zero conflicts, verify exact diff of `05_Analytics/tests/THUMB_LEDGER.json` deletes/overwrites zero existing rows, push to `gemini/J4876-owb-weekly-thumb-audit` (PR #1745), confirm CI (`Rules check`) is green, and mark this job done.\n\n**Strict boundaries:** Do **NOT** self-merge PR #1745, do **NOT** close `J4876`, do **NOT** touch Studio or arm any test. Non-producer Chief `claude` reviews the repaired PR #1745 and issues final PASS/merge/closure/arming authorization in the linked Chief sign-off job.\n",
+      "ref": "PR#1745",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T20:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T20:01Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Merge origin/main into PR #1745, restore main THUMB_LEDGER rows, drop hand-typed T053-T055, register Gliese test via thumb_ledger.py, copy 3 scratch inputs to NAS, push green PR",
+      "for": "gemini",
+      "kind": "thumb",
+      "plain": "Fix THUMB_LEDGER.json conflicts and hand-typed T053-T056 rows on PR #1745 per J5195 independent review",
+      "mini_only": true
     }
   ],
   "focus": [
