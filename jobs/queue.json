@@ -1,5 +1,5 @@
 {
-  "next_id": 5137,
+  "next_id": 5138,
   "jobs": [
     {
       "id": "J0001",
@@ -463054,6 +463054,11 @@
           "at": "2026-12-07T21:40Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T03:30:00Z"
+        },
+        {
+          "at": "2026-12-08T03:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J5137"
         }
       ],
       "remaining_action": "Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
@@ -463063,10 +463068,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 7 Dec 21:41Z (J5123): HOS:011 in 05_Analytics/scorecard/scores.json is unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none, laneChecks 3 Dec busyRealPerDay 0.29). scripts/scorecard.py still reports HOS:011 ?/6 unscored, and no 7 Dec Chief score decision is recorded in scores.json, OWB/HOS git, studio thread, or HOS desk #694 (note still holds 3 Dec 4/6 decision). HOS PR #947 (claudecode/J4959-watch-prompt) remains OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief completes/confirms the 7 Dec score decision for HOS 011 (e.g. restore belowFloor and record 7 Dec decision), then J4960 reference review can proceed. No spend, no generation.",
-        "check_at": "2026-12-08T03:30:00Z",
+        "check_at": "2026-12-08T04:30:08+00:00",
         "last_recheck": "J5123",
         "checked_at": "2026-12-07T21:40:27+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5137"
       }
     },
     {
@@ -477967,6 +477973,37 @@
         "OWB:032",
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5137",
+      "title": "Verify condition for J4960",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4960: UNMET at 7 Dec 21:41Z (J5123): HOS:011 in 05_Analytics/scorecard/scores.json is unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none, laneChecks 3 Dec busyRealPerDay 0.29). scripts/scorecard.py still reports HOS:011 ?/6 unscored, and no 7 Dec Chief score decision is recorded in scores.json, OWB/HOS git, studio thread, or HOS desk #694 (note still holds 3 Dec 4/6 decision). HOS PR #947 (claudecode/J4959-watch-prompt) remains OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief completes/confirms the 7 Dec score decision for HOS 011 (e.g. restore belowFloor and record 7 Dec decision), then J4960 reference review can proceed. No spend, no generation.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4960 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T03:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T03:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
+      "kind": "review",
+      "recheck_of": "J4960",
+      "due": "2026-12-08T04:30:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
