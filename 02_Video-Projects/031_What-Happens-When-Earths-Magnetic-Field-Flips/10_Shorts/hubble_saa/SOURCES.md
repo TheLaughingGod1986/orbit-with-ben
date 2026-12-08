@@ -1,0 +1,9 @@
+# Hubble SAA Short sources
+
+J4903 carries forward Gemini’s J4432/CLAIMS_CHECK.md in full by reference; that report contains the exact quotes and line guards. v03 changes only the full geographic wording, region to anomaly, and formatting; no new facts.
+
+- STScI Cycle 34 operational primer, SAA section: https://hst-docs.stsci.edu/hsp/the-hubble-space-telescope-primer-for-cycle-34/hst-primer-orbital-constraints . Quotes: “above South America and the South Atlantic Ocean”; “seven to nine orbits in a row”. Supports geography, qualified observation interruption and daily affected-orbit count. Freshly checked 5 December 2026. Rare WFC3 exceptions remain; count means affected passages, not full-orbit observing blackouts.
+- NASA Goddard surface/particle explanation: https://www.nasa.gov/missions/icon/nasa-researchers-track-slowly-splitting-dent-in-earths-magnetic-field/ . J4432 source D exact quote supports currently no visible effects on daily life. Preserve visible-effects qualifier, not zero surface radiation. Trapped particles and high-background detector paraphrase remain governed by J4432.
+- SOURCE CONFLICT: NASA public Hubble-vs-Webb page https://science.nasa.gov/mission/hubble/observatory/hubble-vs-webb/ gives ten consecutive orbits (J4432 source E, checked 2 December); active STScI Cycle 34 operational scheduling manual gives seven to nine. Use STScI, do not describe this as source consensus. Independent findings remain unedited in J4432.
+
+Picture/description must name South Atlantic Anomaly, include South America and the ocean, and never depict spacecraft shutdown, halted orbit, sparks or guaranteed hardware damage. Flood is an editorial paraphrase of particle background, not an exact source quote. Here must visibly and vocally mean Hubble’s orbit after the unchanged ground sentence.

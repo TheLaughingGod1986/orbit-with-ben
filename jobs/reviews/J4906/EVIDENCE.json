@@ -1,0 +1,229 @@
+{
+  "job_id": "J4906",
+  "ref_job": "J4903",
+  "ref_commit": "8be5cc3a35e1cf5a4e843d682d5362c58670426f",
+  "reviewer": "gemini",
+  "role": "non-producer specialist worker",
+  "date_utc": "2026-12-05",
+  "recommendation": "REJECT_V03_AND_ORDER_BOUNDED_V04_AFTER_3_PART_CHIEF_RULING",
+  "audio_input_demonstrated": true,
+  "audio_input_evidence": "Direct audio/wav ingestion via read_file on exact NAS WAV (sha256 79caca13d0d57edba9da2ac6862cdbfc5a62ab745fc9b6a0437faa536006caf2, 21.040 s), exact unmodified two-cycle loop WAV (sha256 6a8c343cf02b4caadf79ff3231242e870ffaa5c856ee03c7b130fca82c0b64b7, 42.080 s), and 5 zoomed scratch clips (0.00-2.30s, 4.00-7.50s, 9.50-12.00s, 14.50-21.04s, loop 19.50-23.00s). Registered via chief_relay.py capabilities --agent gemini --available audio_input.",
+  "verified_artifacts": {
+    "source_wav": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v03_t01.wav",
+      "sha256": "79caca13d0d57edba9da2ac6862cdbfc5a62ab745fc9b6a0437faa536006caf2",
+      "size_bytes": 4039758,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bytes": 2,
+      "frames": 1009920,
+      "duration_s": 21.04,
+      "rms_dbfs": -23.29,
+      "peak_dbfs": -3.719,
+      "lufs_integrated": -20.3,
+      "lra_lu": 4.0,
+      "modified": false
+    },
+    "loop2_wav": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v03_t01_loop2_review.wav",
+      "sha256": "6a8c343cf02b4caadf79ff3231242e870ffaa5c856ee03c7b130fca82c0b64b7",
+      "size_bytes": 8079404,
+      "frames": 2019840,
+      "duration_s": 42.08,
+      "exact_2x_pcm_concat": true,
+      "modified": false
+    },
+    "source_mp3": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v03_t01.mp3",
+      "sha256": "7c1bbc6e545c4d442f54034c15f1b2ecae58021da07863aa0af7199f92212868",
+      "size_bytes": 337580,
+      "modified": false
+    },
+    "take_json": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/hubble_saa_short_vo_v03_t01_TAKE.json",
+      "sha256": "0fee74267bc6b51ae9a3180ff8a73e7e8200f3271a75d7ef9016170e0675b248",
+      "size_bytes": 1974,
+      "modified": false
+    },
+    "stt_raw_json": {
+      "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/hubble_saa/02_Voiceover/stt/hubble_saa_short_vo_v03_t01/stt_raw.json",
+      "sha256": "aee6d40daa5d0c71b0e3023189a059198c8caeef5ba9a99046528cd02417fb9c",
+      "size_bytes": 14315,
+      "word_tokens": 51,
+      "matches_j4903_evidence": true,
+      "modified": false
+    },
+    "submitted_text": {
+      "ref": "8be5cc3a35:jobs/reviews/J4903/HUBBLE_SHORT_VO_v03.txt",
+      "sha256": "53f6e2f758c9d122a8f657fdb61ef38d1a33e18b189ac614cc0a5b668a646308",
+      "words": 50,
+      "syllables_approx": 88,
+      "chars_submitted": 322,
+      "single_paragraph": true,
+      "em_dash_removed": true
+    }
+  },
+  "lexical_check": {
+    "locked_words": 50,
+    "scribe_words": 51,
+    "exact_spoken_match": true,
+    "whys_vs_why_is_ruling": "PASS_ASR_TOKENIZATION_ARTIFACT",
+    "whys_evidence": "Directly heard contracted British monosyllable 'Why's' (/waɪz/), not separated 'Why is'. Continuous voiced energy 0.090-0.330 s (-13.9 to -19.6 dBFS; continuously voiced at -16.7 to -17.5 dBFS across Scribe's 0.260-0.300 s split boundary with 0.000 s <= -45 dBFS) flowing into /z/ sibilant 0.340-0.400 s (-34.4 to -38.6 dBFS).",
+    "remaining_49_words": "49/49 exact match across HUBBLE_SHORT_VO_v03.txt, stt_raw.json, and direct listening."
+  },
+  "timing_measurements": {
+    "denominator_s": 21.04,
+    "denominator_note": "Untrimmed source WAV duration (1009920 / 48000). Fails 22.000-24.000 s floor by 0.960 s.",
+    "duration_22_24_pass": false,
+    "duration_shortfall_s": 0.96,
+    "first_word_start_scribe_s": 0.12,
+    "first_word_onset_neg40dbfs_s": 0.09,
+    "first_word_onset_neg45dbfs_s": 0.09,
+    "first_word_pass": true,
+    "pausing_end_scribe_s": 1.46,
+    "pausing_end_neg45dbfs_s": 1.47,
+    "pausing_complete_pass": true,
+    "l1_internal_gaps_s": {
+      "whys_to_hubble_scribe": 0.04,
+      "whys_to_hubble_quiet_neg45dbfs": 0.0,
+      "hubble_to_pausing_scribe": 0.14,
+      "hubble_to_pausing_quiet_neg45dbfs": 0.05,
+      "hubble_to_pausing_note": "0.740-0.790 s natural bilabial /p/ stop closure before 0.790 s release burst",
+      "pass": true
+    },
+    "here_start_scribe_s": 16.219,
+    "here_onset_neg40dbfs_s": 16.21,
+    "here_pct_of_untrimmed": 77.0865,
+    "seventy_pct_threshold_s": 14.728,
+    "here_outside_9_14_banner": true,
+    "here_pass_on_untrimmed": true,
+    "l3_seven_to_nine_window_s": [7.8, 8.52],
+    "l3_sentence_end_s": 10.18,
+    "detectors_to_so_scribe_gap_s": 0.12,
+    "detectors_to_so_quiet_neg45dbfs_s": 0.03,
+    "last_word_end_scribe_s": 21.0,
+    "tail_scribe_s": 0.04,
+    "tail_acoustic_s": 0.0,
+    "eof_rms_21030_21035_dbfs": -21.4,
+    "eof_peak_21030_21035_dbfs": -16.0,
+    "eof_rms_21035_21040_dbfs": -30.6,
+    "eof_final_mono_sample": 0.0217,
+    "loop_seam_so_to_whys_scribe_s": 0.16,
+    "loop_seam_acoustic_gap_s": 0.09,
+    "loop_seam_pass": false,
+    "stall_4_to_8s_pass": false,
+    "all_joins_under_025s_pass": false,
+    "sum_failed_gaps_scribe_s": 3.059,
+    "failed_gaps_ge_025s": [
+      {
+        "after": "pausing?",
+        "before": "Its",
+        "scribe_start_s": 1.46,
+        "scribe_end_s": 2.1,
+        "scribe_gap_s": 0.64,
+        "acoustic_quiet_neg45dbfs_s": 0.6,
+        "acoustic_quiet_window_s": [1.47, 2.07],
+        "min_dbfs": -81.9,
+        "median_dbfs": -73.7,
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "Atlantic.",
+        "before": "It",
+        "scribe_start_s": 5.86,
+        "scribe_end_s": 6.42,
+        "scribe_gap_s": 0.56,
+        "acoustic_quiet_neg45dbfs_s": 0.56,
+        "acoustic_quiet_window_s": [5.84, 6.4],
+        "min_dbfs": -84.8,
+        "median_dbfs": -67.8,
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": true
+      },
+      {
+        "after": "daily.",
+        "before": "On",
+        "scribe_start_s": 10.18,
+        "scribe_end_s": 11.0,
+        "scribe_gap_s": 0.82,
+        "acoustic_quiet_neg45dbfs_s": 0.75,
+        "acoustic_quiet_window_s": [10.21, 10.96],
+        "min_dbfs": -86.9,
+        "median_dbfs": -76.5,
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "lives.",
+        "before": "Here,",
+        "scribe_start_s": 15.54,
+        "scribe_end_s": 16.219,
+        "scribe_gap_s": 0.679,
+        "acoustic_quiet_neg45dbfs_s": 0.67,
+        "acoustic_quiet_window_s": [15.54, 16.21],
+        "min_dbfs": -86.5,
+        "median_dbfs": -67.6,
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      },
+      {
+        "after": "Here,",
+        "before": "trapped",
+        "scribe_start_s": 16.52,
+        "scribe_end_s": 16.88,
+        "scribe_gap_s": 0.36,
+        "acoustic_quiet_neg45dbfs_s": 0.28,
+        "acoustic_quiet_window_s": [16.57, 16.85],
+        "min_dbfs": -79.9,
+        "median_dbfs": -57.9,
+        "heard_dead_air": true,
+        "in_4_8s_stall_band": false
+      }
+    ]
+  },
+  "qualitative_listening": {
+    "voice_timbre_and_clarity": "PASS",
+    "short_pacing": "FAIL",
+    "pausing_observation_meaning": "CONDITIONAL_PASS_WEAKENED_BY_0640S_GAP",
+    "here_ground_to_orbit_contrast": "PASS",
+    "flood_background_not_damage": "PASS",
+    "so_to_whys_loop_cadence": "FAIL_MID_VOWEL_EOF_TRUNCATION"
+  },
+  "speaking_rate_comparison": {
+    "v02_blank_lines": {
+      "words": 47,
+      "syllables": 80,
+      "active_speech_s": 18.32,
+      "words_per_s": 2.57,
+      "syllables_per_s": 4.37,
+      "s4_identical_14w_active_s": 5.26
+    },
+    "v03_single_paragraph": {
+      "words": 50,
+      "syllables": 88,
+      "active_speech_s": 17.821,
+      "words_per_s": 2.81,
+      "syllables_per_s": 4.94,
+      "s4_identical_14w_active_s": 4.54
+    },
+    "projected_v03_if_5_gaps_trimmed_to_020s_keep_so_s": 18.981,
+    "projected_v03_if_5_gaps_trimmed_to_020s_drop_so_at_20660_s": 18.601,
+    "projected_v03_drop_so_here_start_s": 14.32,
+    "projected_v03_drop_so_here_pct": 76.99
+  },
+  "recommended_remedy": {
+    "summary": "Reject v03; keep J4423 held; authorise one final bounded v04 retake ONLY after a single Chief ruling resolves all three structural constraints.",
+    "part_1_word_cap": "Raise Hubble Short word cap from <=50 to 58-60 words (~102-108 syllables, within STUDIO_PLAYBOOK.md 55-65 word Short band) using only verified J4432 STScI facts (e.g., South Atlantic Anomaly + 20-25 min crossing halt), projecting 22.05-23.80 s post-trim at house speed 1.04.",
+    "part_2_loop_ending": "Remove hanging trailing ', so' and end cleanly on a complete sentence ('...flood its detectors.') so eleven_v3 finishes with natural decay (~0.25-0.40 s) rather than mid-vowel EOF truncation.",
+    "part_3_silence_trim": "Explicitly authorise pure dead-air (<= -45 dBFS) inter-sentence silence trimming to 0.18-0.22 s (<0.25 s) on a separately named/hashed assembly VO derivative (raw NAS WAV preserved untouched; zero speech cut, zero stretch/padding), matching STUDIO_PLAYBOOK.md line 114."
+  },
+  "actions_not_taken": {
+    "retake_or_spend": false,
+    "audio_edit_or_padding": false,
+    "picture_render": false,
+    "live_youtube_or_buffer_change": false,
+    "j4423_released": false,
+    "chief_approval_claimed": false
+  }
+}

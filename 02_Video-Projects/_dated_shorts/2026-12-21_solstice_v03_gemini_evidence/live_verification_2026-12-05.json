@@ -1,0 +1,654 @@
+{
+  "checked_utc": "2026-12-05T16:51:10Z",
+  "job": "J4878",
+  "checker": "gemini via agy (Mac mini)",
+  "draft_checked": {
+    "pr": 1744,
+    "commit": "89521463c0f944a2d5b5891030bb22c021d43b6a",
+    "path": "02_Video-Projects/_dated_shorts/2026-12-21_solstice-closest-to-sun_v03.md"
+  },
+  "queries": {
+    "usno_2026": {
+      "url": "https://aa.usno.navy.mil/api/seasons?year=2026",
+      "final_url": "https://aa.usno.navy.mil/api/seasons?year=2026",
+      "status": 200,
+      "utc": "2026-12-05T16:43:09Z",
+      "payload": {
+        "apiversion": "4.0.1",
+        "data": [
+          {
+            "day": 3,
+            "month": 1,
+            "phenom": "Perihelion",
+            "time": "17:15",
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 3,
+            "phenom": "Equinox",
+            "time": "14:46",
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 6,
+            "phenom": "Solstice",
+            "time": "08:24",
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 7,
+            "phenom": "Aphelion",
+            "time": "17:30",
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 9,
+            "phenom": "Equinox",
+            "time": "00:05",
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 12,
+            "phenom": "Solstice",
+            "time": "20:50",
+            "year": 2026
+          }
+        ],
+        "dst": false,
+        "tz": 0,
+        "year": 2026
+      }
+    },
+    "usno_2027": {
+      "url": "https://aa.usno.navy.mil/api/seasons?year=2027",
+      "final_url": "https://aa.usno.navy.mil/api/seasons?year=2027",
+      "status": 200,
+      "utc": "2026-12-05T16:43:10Z",
+      "payload": {
+        "apiversion": "4.0.1",
+        "data": [
+          {
+            "day": 3,
+            "month": 1,
+            "phenom": "Perihelion",
+            "time": "02:33",
+            "year": 2027
+          },
+          {
+            "day": 20,
+            "month": 3,
+            "phenom": "Equinox",
+            "time": "20:25",
+            "year": 2027
+          },
+          {
+            "day": 21,
+            "month": 6,
+            "phenom": "Solstice",
+            "time": "14:11",
+            "year": 2027
+          },
+          {
+            "day": 5,
+            "month": 7,
+            "phenom": "Aphelion",
+            "time": "05:06",
+            "year": 2027
+          },
+          {
+            "day": 23,
+            "month": 9,
+            "phenom": "Equinox",
+            "time": "06:02",
+            "year": 2027
+          },
+          {
+            "day": 22,
+            "month": 12,
+            "phenom": "Solstice",
+            "time": "02:42",
+            "year": 2027
+          }
+        ],
+        "dst": false,
+        "tz": 0,
+        "year": 2027
+      }
+    },
+    "usno_seasons_orbit": {
+      "url": "https://aa.usno.navy.mil/faq/seasons_orbit",
+      "status": 200,
+      "utc": "2026-12-05T16:43:11Z",
+      "quotes": {
+        "obliquity_intro": "We have all been taught that the seasons are caused by the 23.4&deg; angular offset ( obliquity ) between the Earth's axis of rotation and a perpendicular to the Earth's orbital plane with the Sun (see obliquity below). The Earth's rotational axis stays nearly",
+        "obliquity_definition": "41,000-year variation in obliquity , the tilt of the Earth's axis of rotation with respect to the perpendicular to its orbital plane. This variation is different from precession &mdash; the two motions are at right angle",
+        "orbit_3pct": "distance to the Sun at perihelion is only about 3% less than its distance at aphelion. That is, whether perihelion occurs in January or July"
+      }
+    },
+    "usno_rst_defs": {
+      "url": "https://aa.usno.navy.mil/faq/RST_defs",
+      "status": 200,
+      "utc": "2026-12-05T16:43:12Z",
+      "refraction_quote": "s) to the average amount of atmospheric refraction at the horizon (34 arcminutes). Moonrise and moonset. Moonrise and moonset are defined similarly, but the situation is computationally more complex because of the nearness of the Moon and the eccentricity of i"
+    },
+    "nasa_earth_facts": {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "status": 200,
+      "utc": "2026-12-05T16:43:13Z",
+      "quote": "Earth's axis of rotation is tilted 23.4 degrees with respect to the plane of Earth's orbit around the Sun. This tilt causes our yearly cycle of seasons. During part of the year, the northern hemisphere is tilted toward the Sun, and the southern hemisphere is tilted away. With the Sun higher in the sky, solar heating is greater in the north producing summer there. Less direct solar heating produces winter in the south. Six months later, the situation is reversed. When spring a"
+    },
+    "horizons_vectors_ut": {
+      "aphelion_2026": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-07-06+17%3A30%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "utc": "2026-12-05T16:43:13Z",
+        "soe_block": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 UTC\n X = 3.755850771025952E+07 Y =-1.473772354404465E+08 Z = 8.406698528856039E+03\n VX= 2.838369520929617E+01 VY= 7.233469248156929E+00 VZ=-1.525389762557783E-03\n LT= 5.073102083235663E+02 RG= 1.520877743218140E+08 RR= 3.432910129215913E-06",
+        "rg_km": 152087774.321814,
+        "rr_km_s": 3.432910129215913e-06,
+        "epoch_line": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 UTC"
+      },
+      "solstice_2026": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-12-21+20%3A50%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "utc": "2026-12-05T16:43:13Z",
+        "soe_block": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 UTC\n X = 9.602902352022887E+05 Y = 1.471609813036512E+08 Z =-9.605650485165417E+03\n VX=-3.026096966850536E+01 VY= 7.568172799105405E-02 VZ= 3.542359329166932E-04\n LT= 4.908866477962184E+02 RG= 1.471641147422086E+08 RR=-1.217818607244008E-01",
+        "rg_km": 147164114.7422086,
+        "rr_km_s": -0.1217818607244008,
+        "epoch_line": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 UTC"
+      },
+      "perihelion_2027": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272027-01-03+02%3A33%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "utc": "2026-12-05T16:43:14Z",
+        "soe_block": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 UTC\n X =-3.081828011617360E+07 Y = 1.438401704071636E+08 Z =-8.402674101233482E+03\n VX=-2.962091978725325E+01 VY=-6.346388375154966E+00 VZ= 6.069475291532456E-04\n LT= 4.906881023790694E+02 RG= 1.471045923235769E+08 RR= 1.446929435400176E-06",
+        "rg_km": 147104592.3235769,
+        "rr_km_s": 1.446929435400176e-06,
+        "epoch_line": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 UTC"
+      }
+    },
+    "horizons_sun_observer": {
+      "solstice_2026_12_21_20_50_utc": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40399%27&EPHEM_TYPE=%27OBSERVER%27&TLIST=%272026-12-21+20%3A50%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&QUANTITIES=%272%2C20%2C31%27&ANG_FORMAT=%27DEG%27",
+        "status": 200,
+        "utc": "2026-12-05T16:43:14Z",
+        "soe_block": "2026-Dec-21 20:50:00.000     269.99980 -23.43742  0.98373136489741  -0.1217828  269.9998199   0.0002314"
+      },
+      "cira_2025_12_08_23_35_utc": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40399%27&EPHEM_TYPE=%27OBSERVER%27&TLIST=%272025-12-08+23%3A35%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&QUANTITIES=%272%2C20%2C31%27&ANG_FORMAT=%27DEG%27",
+        "status": 200,
+        "utc": "2026-12-05T16:43:15Z",
+        "soe_block": "2025-Dec-08 23:35:00.000     256.02319 -22.81613  0.98498102168865  -0.2107225  257.1364156   0.0001260"
+      },
+      "cira_actual_2025_12_07_22_30_utc": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40399%27&EPHEM_TYPE=%27OBSERVER%27&TLIST=%272025-12-07+22%3A30%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&QUANTITIES=%272%2C20%2C31%27&ANG_FORMAT=%27DEG%27",
+        "status": 200,
+        "utc": "2026-12-05T16:51:10Z",
+        "soe_block": "2025-Dec-07 22:30:00.000     254.87812 -22.71005  0.98511121164601  -0.2207220  256.0752250   0.0001552"
+      }
+    },
+    "epic_2025_12_21": {
+      "url": "https://epic.gsfc.nasa.gov/api/natural/date/2025-12-21",
+      "status": 200,
+      "utc": "2026-12-05T16:43:33Z",
+      "count": 13,
+      "frames": [
+        {
+          "index": 1,
+          "image": "epic_1b_20251221010436",
+          "date": "2025-12-21 00:59:48",
+          "centroid_lat": -28.688965,
+          "centroid_lon": 160.715332
+        },
+        {
+          "index": 2,
+          "image": "epic_1b_20251221025238",
+          "date": "2025-12-21 02:47:50",
+          "centroid_lat": -28.688965,
+          "centroid_lon": 133.73291
+        },
+        {
+          "index": 3,
+          "image": "epic_1b_20251221044040",
+          "date": "2025-12-21 04:35:52",
+          "centroid_lat": -28.718262,
+          "centroid_lon": 106.765137
+        },
+        {
+          "index": 4,
+          "image": "epic_1b_20251221062843",
+          "date": "2025-12-21 06:23:54",
+          "centroid_lat": -28.73291,
+          "centroid_lon": 79.885254
+        },
+        {
+          "index": 5,
+          "image": "epic_1b_20251221081645",
+          "date": "2025-12-21 08:11:56",
+          "centroid_lat": -28.696289,
+          "centroid_lon": 52.866211
+        },
+        {
+          "index": 6,
+          "image": "epic_1b_20251221100447",
+          "date": "2025-12-21 09:59:58",
+          "centroid_lat": -28.718262,
+          "centroid_lon": 25.927734
+        },
+        {
+          "index": 7,
+          "image": "epic_1b_20251221115249",
+          "date": "2025-12-21 11:48:00",
+          "centroid_lat": -28.73291,
+          "centroid_lon": -1.003418
+        },
+        {
+          "index": 8,
+          "image": "epic_1b_20251221134051",
+          "date": "2025-12-21 13:36:02",
+          "centroid_lat": -28.762207,
+          "centroid_lon": -27.993164
+        },
+        {
+          "index": 9,
+          "image": "epic_1b_20251221152854",
+          "date": "2025-12-21 15:24:05",
+          "centroid_lat": -28.806152,
+          "centroid_lon": -54.975586
+        },
+        {
+          "index": 10,
+          "image": "epic_1b_20251221171656",
+          "date": "2025-12-21 17:12:07",
+          "centroid_lat": -28.806152,
+          "centroid_lon": -81.870117
+        },
+        {
+          "index": 11,
+          "image": "epic_1b_20251221190458",
+          "date": "2025-12-21 19:00:09",
+          "centroid_lat": -28.828125,
+          "centroid_lon": -108.852539
+        },
+        {
+          "index": 12,
+          "image": "epic_1b_20251221205300",
+          "date": "2025-12-21 20:48:11",
+          "centroid_lat": -28.806152,
+          "centroid_lon": -135.791016
+        },
+        {
+          "index": 13,
+          "image": "epic_1b_20251221224102",
+          "date": "2025-12-21 22:36:13",
+          "centroid_lat": -28.87207,
+          "centroid_lon": -162.773438
+        }
+      ]
+    },
+    "epic_2025_12_22": {
+      "url": "https://epic.gsfc.nasa.gov/api/natural/date/2025-12-22",
+      "status": 200,
+      "utc": "2026-12-05T16:43:34Z",
+      "count": 7,
+      "frames": [
+        {
+          "index": 1,
+          "image": "epic_1b_20251222005515",
+          "date": "2025-12-22 00:50:27",
+          "centroid_lat": -28.87207,
+          "centroid_lon": 163.78418
+        },
+        {
+          "index": 2,
+          "image": "epic_1b_20251222024318",
+          "date": "2025-12-22 02:38:29",
+          "centroid_lat": -28.894043,
+          "centroid_lon": 136.801758
+        },
+        {
+          "index": 3,
+          "image": "epic_1b_20251222043120",
+          "date": "2025-12-22 04:26:31",
+          "centroid_lat": -28.879395,
+          "centroid_lon": 109.855957
+        },
+        {
+          "index": 4,
+          "image": "epic_1b_20251222061922",
+          "date": "2025-12-22 06:14:33",
+          "centroid_lat": -28.894043,
+          "centroid_lon": 82.880859
+        },
+        {
+          "index": 5,
+          "image": "epic_1b_20251222080724",
+          "date": "2025-12-22 08:02:35",
+          "centroid_lat": -28.92334,
+          "centroid_lon": 55.905762
+        },
+        {
+          "index": 6,
+          "image": "epic_1b_20251222095526",
+          "date": "2025-12-22 09:50:37",
+          "centroid_lat": -28.952637,
+          "centroid_lon": 28.967285
+        },
+        {
+          "index": 7,
+          "image": "epic_1b_20251222114328",
+          "date": "2025-12-22 11:38:39",
+          "centroid_lat": -28.967285,
+          "centroid_lon": 1.970215
+        }
+      ]
+    },
+    "epic_frame1_jpg_sha1": {
+      "url": "https://epic.gsfc.nasa.gov/archive/natural/2025/12/21/jpg/epic_1b_20251221010436.jpg",
+      "status": 200,
+      "utc": "2026-12-05T16:51:09Z",
+      "bytes": 247367,
+      "sha1": "fc45657314b46934662fa790834748bf86060ac5"
+    },
+    "epic_about": {
+      "url": "https://epic.gsfc.nasa.gov/about",
+      "status": 200,
+      "utc": "2026-12-05T16:43:34Z",
+      "image_use_policy_quote": "Image Use Policy Materials published by the NASA EPIC Team, including imagery, are freely available for re-production or re-use, including commercial purposes. We ask that the NASA EPIC Team be given credit for the original materials. For further information on the NASA media usage guidelines, please visit https://www."
+    },
+    "nasa_images_blue_marble": {
+      "url": "https://images-api.nasa.gov/search?nasa_id=GSFC_20171208_Archive_e002130",
+      "status": 200,
+      "utc": "2026-12-05T16:43:35Z",
+      "nasa_id": "GSFC_20171208_Archive_e002130",
+      "title": "NASA Blue Marble 2007 East",
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "description_excerpt": "<b>RELEASE DATE: OCTOBER 9, 2007</b>  <b>Credit: NASA/Goddard Space Flight Center/Reto St\u00f6ckli</b>  A day\u2019s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of human presence across the globe. This amazingly beautiful view of Earth from space is a fusion of science and art, a showcase for the remote-sensing technology that makes such views possible, and a testament to the passion and creativity of the scientists who devote their careers to understanding how land, ocean, and atmosphere\u2014even life itself\u2014interact to generate Earth\u2019s unique (as far as we know!) life-sustaining environment.  Drawing on data from multiple satellite missions (not all collected at the same time), a team of NASA scientists and graphic artists created layers of global data for everything from the land surface, to polar sea ice, to the light reflected by the chlorophyll in the bi",
+      "credit_and_reuse_lines": "Credit: NASA/Goddard Space Flight Center/Reto St\u00f6ckli</b>  A day\u2019s clouds. The shape and texture of the land. The living | encourage readers to re-use and re-publish the images freely.  NASA images by Reto St\u00f6ckli, based on data from NASA and NOAA.  To learn the history of the Blue Marble go here:  <a href=\"http://earthobservatory.nasa.gov/Features/BlueMarble/BlueMarble_history.ph"
+    },
+    "commons_fireplace_webm": {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AFireplace+1+2021-02-14.webm&prop=imageinfo%7Crevisions&iiprop=url%7Csize%7Csha1%7Cmime%7Cextmetadata%7Ctimestamp%7Cuser%7Cmetadata&rvprop=content%7Ctimestamp&rvslots=main",
+      "status": 200,
+      "utc": "2026-12-05T16:43:37Z",
+      "title": "File:Fireplace 1 2021-02-14.webm",
+      "width": 3840,
+      "height": 2160,
+      "duration": 15.584,
+      "size_bytes": 163852114,
+      "sha1": "d9364a111f54b0729071b85021f91ee16dafe6bf",
+      "mime": "video/webm",
+      "uploader": "Fastily",
+      "upload_timestamp": "2021-02-14T10:25:16Z",
+      "extmetadata": {
+        "DateTime": "2021-02-14 10:25:16",
+        "ObjectName": "Fireplace 1 2021-02-14",
+        "CommonsMetadataExtension": 1.2,
+        "Categories": "Fireplaces|Self-published work|Files by Fastily",
+        "Assessments": "",
+        "ImageDescription": "Fireplace",
+        "DateTimeOriginal": "2021-02-13 21:27:57",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User_talk:Fastily\" title=\"User talk:Fastily\"><span style=\"font-family:'Trebuchet MS';color:Indigo;font-weight:bold;\"><span style=\"font-size:120%;\">F</span><span style=\"font-size:90%;\">ASTILY</span></span></a>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "AttributionRequired": "true",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Copyrighted": "True",
+        "Restrictions": "",
+        "License": "cc-by-sa-4.0"
+      },
+      "wikitext": "=={{int:filedesc}}==\n{{Information\n|description=Fireplace\n|date=2021-02-13 21:27:57\n|source={{Own}}\n|author=[[User talk:Fastily|<span style=\"font-family:'Trebuchet MS';color:Indigo;font-weight:bold;\"><span style=\"font-size:120%;\">F</span><span style=\"font-size:90%;\">ASTILY</span></span>]]\n}}\n\n=={{int:license-header}}==\n{{Self|Cc-by-sa-4.0}}\n\n[[Category:Fireplaces]]\n[[Category:Files by Fastily]]"
+    },
+    "commons_alaska_cira_webm": {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Alaska+Range+Casts+Long+Shadows+in+Winter+Light+%28CIRA+2025-12-08+-+nolabels+portrait%29.webm&prop=imageinfo%7Crevisions&iiprop=url%7Csize%7Csha1%7Cmime%7Cextmetadata%7Ctimestamp%7Cuser%7Cmetadata&rvprop=content%7Ctimestamp&rvslots=main",
+      "status": 200,
+      "utc": "2026-12-05T16:43:41Z",
+      "title": "File:The Alaska Range Casts Long Shadows in Winter Light (CIRA 2025-12-08 - nolabels portrait).webm",
+      "width": 1080,
+      "height": 1920,
+      "duration": 2.5020000000000002,
+      "size_bytes": 1374663,
+      "sha1": "db5cc64226306cdca062c1c0aa56ef7b704dbd00",
+      "mime": "video/webm",
+      "uploader": "OptimusPrimeBot",
+      "upload_timestamp": "2025-12-11T09:47:35Z",
+      "extmetadata": {
+        "DateTime": "2025-12-11 09:47:35",
+        "ObjectName": "The Alaska Range Casts Long Shadows in Winter Light (CIRA 2025-12-08 - nolabels portrait)",
+        "CommonsMetadataExtension": 1.2,
+        "Categories": "PD US NOAA|Video display resolution 1080 x 1920|Uploaded with video2commons|Animations of satellite pictures|Photos by VIIRS (NOAA-21)|Photos by VIIRS (Suomi NPP)|Photos by VIIRS (NOAA-20)|CIRA files uploaded by OptimusPrimeBot|2025 satellite pictures from CIRA|Videos taken on 2025-12-08",
+        "Assessments": "",
+        "ImageDescription": "The mountains of the Alaska Range cast their long shadows to the north under the low winter sun.",
+        "DateTimeOriginal": "Taken on\u00a08 December 2025, 23:35:00",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://satlib.cira.colostate.edu/weather_media/the-alaska-range-casts-long-shadows-in-winter-light\">The Alaska Range Casts Long Shadows in Winter Light</a>",
+        "Artist": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Copyrighted": "False",
+        "Restrictions": "",
+        "License": "pd"
+      },
+      "wikitext": "== {{int:filedesc}} ==\n{{Information\n| description = {{en|1=The mountains of the Alaska Range cast their long shadows to the north under the low winter sun.}}\n| date = {{Taken on|2025-12-08T23:35:00Z|location=}}\n| source = [https://satlib.cira.colostate.edu/weather_media/the-alaska-range-casts-long-shadows-in-winter-light The Alaska Range Casts Long Shadows in Winter Light]\n| author = JPSS imagery: CSU/CIRA & NOAA/NESDIS\n| other versions = <gallery>\nThe Alaska Range Casts Long Shadows in Winter Light (CIRA 2025-12-08 - labels).webm|WEBM version\nThe_Alaska_Range_Casts_Long_Shadows_in_Winter_Light_(CIRA_2025-12-08_-_labels).gif|GIF version\nThe Alaska Range Casts Long Shadows in Winter Light (CIRA 2025-12-08 - nolabels).webm|WEBM version\nThe_Alaska_Range_Casts_Long_Shadows_in_Winter_Light_(CIRA_2025-12-08_-_nolabels).gif|GIF version\nThe_Alaska_Range_Casts_Long_Shadows_in_Winter_Light_(CIRA_2025-12-08).png|PNG version\n</gallery>\n| other fields = {{information field|name=Phenomena|value=Shadows}}{{information field|name=Products|value=Day/Night Band}}{{information field|name=Satellites|value=NOAA-20, NOAA-21, S-NPP}}{{information field|name=Instrument|value=VIIRS}}\n}}\n=={{int:license-header}}==\n{{PD-USGov-NOAA}}\n[[Category:2025 satellite pictures from CIRA]]\n[[Category:Animations of satellite pictures]]\n[[Category:CIRA files uploaded by OptimusPrimeBot]]\n[[Category:Photos by VIIRS (NOAA-20)]]\n[[Category:Photos by VIIRS (NOAA-21)]]\n[[Category:Photos by VIIRS (Suomi NPP)]]\n[[Category:Video display resolution 1080 x 1920]]\n\n[[Category:Uploaded with video2commons]]"
+    },
+    "commons_template_pd_usgov_noaa_en": {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=Template:PD-USGov-NOAA/en&prop=revisions&rvprop=content&rvslots=main",
+      "status": 200,
+      "utc": "2026-12-05T16:46:09Z",
+      "wikitext": "{{PD-USGov-NOAA/layout\n|text=This image is in the '''''{{W|public domain}}''''' because it contains materials that originally came from the U.S. ''{{W|National Oceanic and Atmospheric Administration}}'', taken or made as part of an employee's official duties.\n|lang=en\n}}<noinclude>\n{{translated tag|license}}\n</noinclude>"
+    },
+    "cira_source_page": {
+      "url": "https://satlib.cira.colostate.edu/weather_media/the-alaska-range-casts-long-shadows-in-winter-light",
+      "final_url": "https://satlib.cira.colostate.edu/weather_media/the-alaska-range-casts-long-shadows-in-winter-light/",
+      "status": 200,
+      "utc": "2026-12-05T16:43:35Z",
+      "media_details_text": "The Alaska Range Casts Long Shadows in Winter Light | CIRA Satellite Library Skip to the content Info Twitter Instagram Bluesky LinkedIn Facebook YouTube TikTok Meet the Team Contact Us Request Media How to Credit Imagery Join Our Mailing List Feedback Survey Accessibility Tools Pause Animations * Will cause page reload Events Search for: Recent Events Early December Storms Late Fall West Coast Storms Super Typhoon In-fa All Events Fires Tropical Cyclones Atlantic Western Pacific Eastern Pacific Indian Ocean Severe Storms Volcanoes Winter All Events Menu Home Events Archive Daily Info CIRA Satellite Library The Alaska Range Casts Long Shadows in Winter Light Satellite imagery of this event: Hover over the boxes to play. Click the images to view enlarged How to credit this imagery | Contributions by: CIRA Staff Show me something cool! Back to Archive Seekbar 0.25 0.5 0.75 1.0 1.25 1.5 1.7",
+      "download_urls": [
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_labels.gif",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_labels.mp4",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels.gif",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels.mp4",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels0.png",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels_lowres.gif",
+        "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels_portrait.mp4"
+      ],
+      "footer_notice": "Disclaimer | Equal Opportunity | Privacy Policy | Colorado State University | CIRA \u00a9 2026 CIRA Satellite Library"
+    },
+    "cira_wp_json_47504": {
+      "url": "https://satlib.cira.colostate.edu/wp-json/wp/v2/weather_media/47504",
+      "status": 200,
+      "utc": "2026-12-05T16:45:57Z",
+      "id": 47504,
+      "date": "2025-12-08T13:18:25",
+      "date_gmt": "2025-12-08T20:18:25",
+      "modified_gmt": "2026-07-21T12:42:39",
+      "title": "The Alaska Range Casts Long Shadows in Winter Light",
+      "link": "https://satlib.cira.colostate.edu/weather_media/the-alaska-range-casts-long-shadows-in-winter-light/"
+    },
+    "cira_portrait_mp4_head": {
+      "url": "https://satlib.cira.colostate.edu/wp-content/uploads/sites/23/2025/12/202512072127-202512072335_n21-n20-npp_viirs_dnb_Alaska-Mountains-under-winter-light_nolabels_portrait.mp4",
+      "method": "HEAD",
+      "status": 200,
+      "utc": "2026-12-05T16:51:10Z",
+      "content_length": "3662336",
+      "last_modified": "Mon, 08 Dec 2025 20:14:44 GMT",
+      "content_type": "video/mp4"
+    },
+    "cira_credit_media_page": {
+      "url": "https://satlib.cira.colostate.edu/credit-media/",
+      "status": 200,
+      "utc": "2026-12-05T16:44:30Z",
+      "jpss_credit_quote": "JPSS imagery: Imagery from any JPSS satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University and the National Oceanic and Atmospheric Administration (CSU/CIRA &amp; NOAA/NESDIS) . Experimental Products Disclaimer If you have any questions please contact us. Disclaimer | Equal Opportunity | Privacy Poli",
+      "full_credit_section": "How to credit media: | CIRA Satellite Library Skip to the content Info Twitter Instagram Bluesky LinkedIn Facebook YouTube TikTok Meet the Team Contact Us Request Media How to Credit Imagery Join Our Mailing List Feedback Survey Accessibility Tools Pause Animations * Will cause page reload Events Search for: Recent Events Early December Storms Late Fall West Coast Storms Super Typhoon In-fa All Events Fires Tropical Cyclones Atlantic Western Pacific Eastern Pacific Indian Ocean Severe Storms Volcanoes Winter All Events Menu Home Events Archive Daily Info CIRA Satellite Library How to credit media: GOES imagery: Imagery from any GOES satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University and the National Oceanic and Atmospheric Administration (CSU/CIRA &amp; NOAA) . Himawari imagery: Imagery from any Himawari satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University, the Japan Meteorological Agency, and the Japan Aerospace Exploration Agency (CSU/CIRA &amp; JMA/JAXA) . Meteosat imagery: Imagery from any Meteosat satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University and the European Organisation for the Exploitation of Meteorological Satellites.&nbsp; (CSU/CIRA &amp; EUMETSAT) GEO-KOMPSAT imagery: Imagery from any GEO-KOMPSAT satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University, the Ko"
+    },
+    "cira_info_page": {
+      "url": "https://satlib.cira.colostate.edu/info/",
+      "status": 200,
+      "utc": "2026-12-05T16:44:32Z",
+      "excerpt": "JPSS imagery: Imagery from any JPSS satellite, credit the Cooperative Institute for Research in the Atmosphere at Colorado State University and the National Oceanic and Atmospheric Administration (CSU/CIRA &amp; NOAA/NESDIS) . Experimental Products Disclaimer Contact Us or Request Media: Contact Form Demo (#5) Newsletter First Name Last Name Email Subject Your Message Contact Us Tell us how you use the site Feedback Survey Notify Affiliation Government Media Private Sector Academia Other How will you use this imagery? To share in an online or TV news publication To share on social media In a talk, presentation, or educational setting Personal Use What type of imagery are you interested in? Geostationary Polar-orbiting Severe Storms Tropical Winter Storm Fires Volcanic Eruptions Submit Form Disclaimer | Equal Opportunity | Privacy Policy | Colorado State University | CIRA &copy; 2026 CIRA"
+    },
+    "rammb_experimental_products_disclaimer": {
+      "url": "https://rammb2.cira.colostate.edu/resources/experimental_products_disclaimer/",
+      "status": 200,
+      "utc": "2026-12-05T16:45:21Z",
+      "disclaimer_quote": "All CSU CIRA products are considered experimental products. Colorado State University &#8220;University&#8221; Experimental Products are provided strictly &#8220;as-is&#8221; without any other warranty or guaranty of any kind. All other warranties, express and implied, are hereby expressly disclaimed INCLUDING WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE . University shall not be liable for any indirect, special, incidental, consequential or punitive loss or damage of any kind, including but not limited to lost profits (regardless of whether or not University knows or should know of the possibility of such loss or damages). Any users of this product shall hold harmless and indemnify Colorado State University, the Cooperative Institute for Research in the Atmosphere, and its officers, agents and employees against any and all loss, damage, injury, liability and claims for injury or death of any person. Contact Us Regional and Mesoscale Meteorology Branch Cooperative Institute for Research in the Atmosphere 3925A West Laporte Ave. Fort Collins, CO 80523-1375 Phone:"
+    },
+    "csu_disclaimer": {
+      "url": "https://www.colostate.edu/disclaimer",
+      "final_url": "https://www.colostate.edu/disclaimer/",
+      "status": 200,
+      "utc": "2026-12-05T16:44:34Z",
+      "excerpt": "--> --> Consumer Information and Disclosures | Colorado State University Skip to content Apply Now Menu Search Admissions Academics Life At CSU Get Info Inclusive Excellence Research Engagement &amp; Extension Athletics Alumni Give SOURCE (News) Events Popular Links Resources Visit Give Calendar Cost & Financial Aid Colleges Popular Links Resources Visit Give Calendar Cost & Financial Aid Colleges --> Colorado State University --> --> Consumer Information and Disclosures --> Consumer Information"
+    },
+    "cc_by_sa_4_deed": {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": 200,
+      "utc": "2026-12-05T16:43:37Z",
+      "summary_quote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms. Under the following terms: Attribution \u2014 You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ShareAlike \u2014 If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. No additional restrictions \u2014 You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits. Notices: You do not have to comply with the license "
+    },
+    "cc_by_sa_4_legalcode": {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "status": 200,
+      "utc": "2026-12-05T16:44:36Z",
+      "section_3_conditions": "Section 3(a)(1)(A)(i) . Other rights . Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. Patent and trademark rights are not licensed under this Public License. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 \u2013 License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. Attribution . If You Share the Licensed Material (including in modified form), You must: retain the following if it is supplied by the Licensor with the Licensed Material: identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); a copyright notice; a notice that refers to this Public License; a notice that refers to the disclaimer of warranties; a URI or hyperlink to the Licensed Material to the extent reasonably practicable; indicate if You modified the Licensed Material and retain an indication of any previous modifications; and indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. ShareAlike . In addition to the conditions in Section 3(a) , if You Share Adapted Material You produce, the following conditions also apply. The Adapter\u2019s License You apply must be a Creative Commons license with the same License Elements, this version or later, or a BY-SA Compatible License. You must include the text of, or the URI or hyperlink to, the Adapter's License You apply. You may satisfy this condition in any reasonable manner based on the medium, means, and context in which You Share Adapted Material. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, Adapted Material that restrict exercise of the rights granted under the Adapter's License You apply. "
+    },
+    "us_code_17_105_cornell": {
+      "url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "status": 200,
+      "utc": "2026-12-05T16:47:21Z",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government , but the United States Government is not precluded from receiving and holding copyrights transferred to it by assignment, bequest, or otherwise. (b) Copyright Protection of Certain Works.\u2014 Subject to subsection (c), the covered author of a covered work owns the copyright to that covered work. (c) Use by Federal Government.\u2014 (1) Secretary of defense authority.\u2014 With respect to a covered author who produces a covered work in the course of employment a"
+    },
+    "wikipedia_alaska_coordinates": {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&titles=Lake_Clark_(Alaska)|Mount_Hayes|Mount_Spurr|Denali|Alaska_Range|Utqiagvik,_Alaska&prop=coordinates|extracts&exintro=1&explaintext=1&redirects=1",
+      "status": 200,
+      "utc": "2026-12-05T16:47:25Z",
+      "pages": {
+        "Alaska Range": {
+          "coordinates": [
+            {
+              "lat": 63.0695,
+              "lon": -151.0074,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "The Alaska Range is a relatively narrow, 600-mile-long (970-kilometer) mountain range in the southcentral region of the U.S. state of Alaska, from Lake Clark at its southwest end to the White River in Canada's Yukon Territory in the southeast. Denali, the highest mountain in North America, is in the Alaska Range. The range is part of the American Cordillera.\nThe Alaska Range is one of the highest "
+        },
+        "Denali": {
+          "coordinates": [
+            {
+              "lat": 63.06916667,
+              "lon": -151.00638889,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "Denali ( d\u0259-NAH-lee; Koyukon: Deenaalee), federally designated as Mount McKinley, is the highest mountain peak in North America, with a summit elevation of 20,310 feet (6,190 m) above sea level. Its vertical relief above the surrounding plateaus is one of the greatest on Earth, measuring about 18,000 feet (5,500 meters). With a topographic prominence of 20,156 feet (6,144 m) and a topographic isol"
+        },
+        "Lake Clark (Alaska)": {
+          "coordinates": [
+            {
+              "lat": 60.24416667,
+              "lon": -154.28527778,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "Lake Clark (Dena\u02bcina: Qizhjeh Vena) is a lake in southwest Alaska. It drains through Six Mile Lake and the Newhalen River into Iliamna Lake. The lake is about 64 km (40 mi) long and about 8 km (5.0 mi) wide.\nLake Clark was named for John W. Clark, chief of the Nushagak trading post and the first American non-Native to see the lake, when an expedition financed by a weekly magazine reached it in Feb"
+        },
+        "Mount Hayes": {
+          "coordinates": [
+            {
+              "lat": 63.62083333,
+              "lon": -146.71527778,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "Mount Hayes is the highest mountain in the eastern Alaska Range, in the U.S. state of Alaska. Despite not being a fourteener, it is one of the largest peaks in the United States in terms of rise above local terrain. For example, the Northeast Face rises 8,000 feet (2,440 m) in approximately 2 miles (3.2 km). This large vertical relief contributes to Mount Hayes being the 51st most topographically "
+        },
+        "Mount Spurr": {
+          "coordinates": [
+            {
+              "lat": 61.29972222,
+              "lon": -152.25138889,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "Mount Spurr (Dena'ina: K'idazq'eni) is a stratovolcano in the Aleutian Arc of Alaska, named after United States Geological Survey geologist and explorer Josiah Edward Spurr, who led an expedition to the area in 1898. The Alaska Volcano Observatory (AVO) rates Mount Spurr as Level of Concern Color Code Yellow. The mountain is known aboriginally by the Dena'ina Athabascan name K'idazq'eni, literally"
+        },
+        "Utqiagvik, Alaska": {
+          "coordinates": [
+            {
+              "lat": 71.29055556,
+              "lon": -156.78861111,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "extract_first_400": "Utqia\u0121vik, known as Barrow from 1825 to 2016, is the borough seat and largest city of the North Slope Borough in the U.S. state of Alaska. Located north of the Arctic Circle, it is one of the northernmost cities and towns in the world and the northernmost in the United States, with nearby Point Barrow as the country's northernmost point.\nUtqia\u0121vik's population was 4,927 at the 2020 census, an incr"
+        }
+      }
+    }
+  },
+  "computed_checks": {
+    "spoken_words_split": 46,
+    "spoken_words_per_line": [
+      19,
+      10,
+      4,
+      13
+    ],
+    "title_chars": 57,
+    "caption_tokens_split": 6,
+    "cover_tokens_split_with_slash": 5,
+    "cover_tokens_without_slash": 4,
+    "caption_title_overlap": [],
+    "cover_title_overlap": [],
+    "solstice_to_perihelion_elapsed": "12 days, 5 hours, 43 minutes (12.2382 days)",
+    "aphelion_minus_solstice_km": 4923659.5796,
+    "pct_nearer_than_july_aphelion": 3.23738,
+    "solstice_minus_perihelion_km": 59522.4186,
+    "solstice_to_perihelion_pct_of_annual_swing": 1.1945,
+    "solstice_to_perihelion_pct_of_solstice_distance": 0.04045,
+    "one_metre_analogy_cm": 3.2374,
+    "s01_end_to_s04_start_gap_s": 7.24,
+    "s05_cira_native_dur_s": 2.502,
+    "s05_retime_0_70x_dur_s": 3.574,
+    "alaska_range_solstice_noon_alt_deg": {
+      "dec_deg": -23.43742,
+      "lake_clark_60_24N": {
+        "geom": 6.32,
+        "app_center": 6.45,
+        "upper_limb": 6.72
+      },
+      "denali_63_07N": {
+        "geom": 3.49,
+        "app_center": 3.7,
+        "upper_limb": 3.97
+      },
+      "mount_hayes_63_62N": {
+        "geom": 2.94,
+        "app_center": 3.17,
+        "upper_limb": 3.44
+      },
+      "northern_edge_64_00N": {
+        "geom": 2.56,
+        "app_center": 2.81,
+        "upper_limb": 3.08
+      },
+      "utqiagvik_arctic_ak_71_29N": {
+        "geom": -4.73,
+        "app_center": -4.73,
+        "upper_limb": -4.46
+      }
+    },
+    "utc_20_50_local_date_22_dec_cutoff": "UTC+3:30 (Iran 00:20 IRST) exact civil zone; UTC+4 (00:50 GST) first whole-hour zone"
+  }
+}

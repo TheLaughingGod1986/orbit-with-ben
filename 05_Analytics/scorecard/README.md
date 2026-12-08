@@ -9,7 +9,9 @@ over time."*
 - **`scripts/scorecard.py`** grades each item: 2 points each for search (≥10k a month; 5k–10k scores 1),
   competition (≤50; 51–55 scores 1) and busy (≤3 English long videos a day; up to 6 scores 1; a 100k+ subscriber
   channel's long film in the last 7 days scores 0). **Needs 6/6**; 5 only with an angle few others used; 4 or
-  less is not made. The latest lane check's busy number replaces the score's. It then adds each aired video's
+  less is not made. **Audience:** a topic fails whatever its points unless the US, UK, Canada, Australia, Ireland or
+  New Zealand is in vidIQ's top three markets, or the US alone searches it 3,000+ times a month (`usMonthly`, vidIQ
+  country volume; Ben, 7 Dec: English-speaking viewers pay best). The latest lane check's busy number replaces the score's. It then adds each aired video's
   48-hour impressions from the channel's Studio read (or `outcome` in the ledger) and says whether the score
   called it. Run `python3 scripts/scorecard.py` for a terminal table.
 - **28-day views (Ben, 2 Dec: "justify that higher score does mean higher views").** Each aired film also gets its
@@ -19,6 +21,7 @@ over time."*
   with 48-hour impressions and with 28-day views, each with its film count; under 5 films it stays blank.
 - **Search-intent check (Chief, 3 Dec, after J4621):** before counting a phrase's searches, look at its top YouTube results. If most are about a different subject (e.g. 'siege of malta' is mostly the 1565 siege), those searches are not demand for our film: use the narrower name's numbers instead.
 - **Busy covers every length (Chief, 4 Dec):** a vidIQ search filtered to medium (4-20 min) misses the 20-60 minute documentaries that big channels post (4 Dec: Drachinifel's 42-minute Iowa-class film on 2 Dec would have been missed). Each busy check runs the search twice, medium and long (>20 min), and counts both; the 100k+ rule applies to either.
+- **A big channel's long counts only in the 7 days before launch (Chief, 6 Dec):** when a lane check finds a 100k+ channel's on-topic long, record `bigChannelUntil` = that long's date + 7 days. A film launching after that date is not marked crowded by it (Mustang, moved to 12 Dec, showed 'fail' for a 2 Dec film; PR #1777).
 - **The board's Score tab** shows it, through `board_publish.add_scorecard`.
 
 **Impression estimate (Ben, 30 Nov: "worth estimating the impressions we will get"):** once 3 launches with the

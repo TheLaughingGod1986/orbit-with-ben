@@ -26,7 +26,8 @@ LEDGER = "05_Analytics/scorecard/scores.json"
 TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
-         "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300}
+         "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300,
+         "usMonthlyPass": 3000}   # Ben, 7 Dec: grow the English-speaking, best-paying audience; the US alone counts
 ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
 
@@ -137,10 +138,16 @@ def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
     return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
 
 
-def audience(top_markets) -> tuple[str, list[str]]:
-    """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand; 'other' when
-    it lists markets and none of them is; 'unknown' when it lists none (Ben, 30 Nov 2026: yes to the audience check)."""
+def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]) -> tuple[str, list[str]]:
+    """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand, or when the US
+    alone searches the topic `us_pass`+ times a month (vidIQ country volume); 'other' when it lists markets, none is
+    English and the US figure is lower or unknown; 'unknown' when it lists none (Ben, 30 Nov 2026: yes to the audience
+    check; Ben, 7 Dec: English-speaking viewers pay best, so a big topic led by other countries still passes on real US
+    demand: 'ju 87 stuka' is 51,680 a month with Germany, the Philippines and Poland on top but 3,975 from the US)."""
     codes = re.findall(r"\b([A-Z]{2})\b", str(top_markets or ""))
+    us = _num(us_monthly)
+    if us is not None and us >= us_pass:
+        return "english", codes
     if not codes:
         return "unknown", []
     return ("english" if any(c in ENGLISH_MARKETS for c in codes) else "other"), codes
@@ -183,9 +190,15 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         item = {**item, "air": airs[item["id"]] or ""}
     checks = [c for c in (item.get("laneChecks") or []) if isinstance(c, dict)]
     last = checks[-1] if checks else None
+    # A 100k+ channel's long counts against a film only inside the 7 days before its launch (scorecard README, busy).
+    # A read taken early can record when that long leaves the window (`bigChannelUntil`); a launch after that date
+    # is not crowded by it (6 Dec 2026: Mustang, moved to 12 Dec, showed 'fail' for a 2 Dec film gone by 9 Dec).
+    air_day = str(item.get("air") or "")[:10]
+    if last and last.get("bigChannel") and last.get("bigChannelUntil") and air_day and air_day > str(last["bigChannelUntil"])[:10]:
+        last = {**last, "bigChannel": False}
     pts = gates(score, rules, last)
     total, v = verdict(pts, rules)
-    aud, markets = audience(score.get("topMarkets"))
+    aud, markets = audience(score.get("topMarkets"), score.get("usMonthly"), rules.get("usMonthlyPass", RULES["usMonthlyPass"]))
     if aud == "other" and v in ("pass", "amber"):
         v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
     air = item.get("air") or ""

@@ -414,13 +414,26 @@ def delivery_jobs_for(video: dict, alljobs: list[dict]) -> list[dict]:
     return out
 
 
+def cancelled_ok_card(video: dict, alljobs: list[dict]) -> bool:
+    """A synthetic :OK:<job> card (or cancelled approval card) whose delivery job the Chief cancelled must never respawn."""
+    approved = video.get("approved") or {}
+    if approved.get("state") == "cancelled" or approved.get("jobStatus") == "cancelled":
+        return True
+    key = str(video.get("key") or "")
+    job_id = str(approved.get("job") or "")
+    if ":OK:" in key and job_id:
+        return any(j.get("id") == job_id and j.get("status") == "cancelled" for j in alljobs)
+    return False
+
+
 def waiting_approvals(videos: list[dict], alljobs: list[dict], *, now: dt.datetime) -> list[dict]:
     """Every Passed card without live delivery work, including its age (unknown stays unknown)."""
     out = []
     for v in passed_candidates(videos):
         # A finished delivery job counts as delivered: YouTube's read-back can lag the card (Muons, 24 Nov 2026).
-        if already_delivered(v, videos) or any(j.get("status") in ("open", "claimed", "blocked", "done")
-                                               for j in delivery_jobs_for(v, alljobs)):
+        if cancelled_ok_card(v, alljobs) or already_delivered(v, videos) or any(
+                j.get("status") in ("open", "claimed", "blocked", "done")
+                for j in delivery_jobs_for(v, alljobs)):
             continue
         stamp = (v.get("check") or {}).get("at") or (v.get("approved") or {}).get("okAt")
         when = vt._parse_iso(stamp)
@@ -483,6 +496,10 @@ def plan_actions(videos: list[dict], alljobs: list[dict], *, now: dt.datetime | 
         return taken_by[key]
 
     for v in passed_candidates(videos):
+        if cancelled_ok_card(v, alljobs):
+            actions.append({"op": "skip", "key": v.get("key"),
+                            "reason": "Chief cancelled this approval card's job"})
+            continue
         slug = slug_of(str(v.get("channel") or default_label()))
         if slug and channels.get(slug).get("launch_state") == "prelaunch":
             actions.append({"op": "wait", "key": v.get("key"),

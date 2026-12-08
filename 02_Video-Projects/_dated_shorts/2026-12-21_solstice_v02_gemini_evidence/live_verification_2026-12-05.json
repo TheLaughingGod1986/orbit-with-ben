@@ -1,0 +1,294 @@
+{
+  "checked_utc": "2026-12-05T15:59:32Z",
+  "job": "J4869",
+  "draft_checked": {
+    "pr": 1738,
+    "branch": "claudecode/J4868-solstice-v02",
+    "head": "44c6866e99188e2092c24df0c66fececfb95ef9f",
+    "path": "02_Video-Projects/_dated_shorts/2026-12-21_solstice-closest-to-sun_v02.md"
+  },
+  "usno": {
+    "2026": {
+      "url": "https://aa.usno.navy.mil/api/seasons?year=2026",
+      "status": 200,
+      "payload": {
+        "apiversion": "4.0.1",
+        "data": [
+          {
+            "day": 3,
+            "month": 1,
+            "phenom": "Perihelion",
+            "time": "17:15",
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 3,
+            "phenom": "Equinox",
+            "time": "14:46",
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 6,
+            "phenom": "Solstice",
+            "time": "08:24",
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 7,
+            "phenom": "Aphelion",
+            "time": "17:30",
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 9,
+            "phenom": "Equinox",
+            "time": "00:05",
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 12,
+            "phenom": "Solstice",
+            "time": "20:50",
+            "year": 2026
+          }
+        ],
+        "dst": false,
+        "tz": 0,
+        "year": 2026
+      }
+    },
+    "2027": {
+      "url": "https://aa.usno.navy.mil/api/seasons?year=2027",
+      "status": 200,
+      "payload": {
+        "apiversion": "4.0.1",
+        "data": [
+          {
+            "day": 3,
+            "month": 1,
+            "phenom": "Perihelion",
+            "time": "02:33",
+            "year": 2027
+          },
+          {
+            "day": 20,
+            "month": 3,
+            "phenom": "Equinox",
+            "time": "20:25",
+            "year": 2027
+          },
+          {
+            "day": 21,
+            "month": 6,
+            "phenom": "Solstice",
+            "time": "14:11",
+            "year": 2027
+          },
+          {
+            "day": 5,
+            "month": 7,
+            "phenom": "Aphelion",
+            "time": "05:06",
+            "year": 2027
+          },
+          {
+            "day": 23,
+            "month": 9,
+            "phenom": "Equinox",
+            "time": "06:02",
+            "year": 2027
+          },
+          {
+            "day": 22,
+            "month": 12,
+            "phenom": "Solstice",
+            "time": "02:42",
+            "year": 2027
+          }
+        ],
+        "dst": false,
+        "tz": 0,
+        "year": 2027
+      }
+    }
+  },
+  "horizons_vectors": {
+    "aphelion_2026": {
+      "UT": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-07-06+17%3A30%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 UTC",
+        "rg_km": 152087774.321814,
+        "rr_km_s": 3.432910129215913e-06,
+        "soe_block": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 UTC\n X = 3.755850771025952E+07 Y =-1.473772354404465E+08 Z = 8.406698528856039E+03\n VX= 2.838369520929617E+01 VY= 7.233469248156929E+00 VZ=-1.525389762557783E-03\n LT= 5.073102083235663E+02 RG= 1.520877743218140E+08 RR= 3.432910129215913E-06"
+      },
+      "TDB": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-07-06+17%3A30%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27TDB%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 TDB",
+        "rg_km": 152087774.3213644,
+        "rr_km_s": 9.564194541121251e-06,
+        "soe_block": "2461228.229166667 = A.D. 2026-Jul-06 17:30:00.0000 TDB\n X = 3.755654401045778E+07 Y =-1.473777358672010E+08 Z = 8.406804064244032E+03\n VX= 2.838379093356332E+01 VY= 7.233084561152001E+00 VZ=-1.525473112117037E-03\n LT= 5.073102083220666E+02 RG= 1.520877743213644E+08 RR= 9.564194541121251E-06"
+      }
+    },
+    "solstice_2026": {
+      "UT": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-12-21+20%3A50%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 UTC",
+        "rg_km": 147164114.7422086,
+        "rr_km_s": -0.1217818607244008,
+        "soe_block": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 UTC\n X = 9.602902352022887E+05 Y = 1.471609813036512E+08 Z =-9.605650485165417E+03\n VX=-3.026096966850536E+01 VY= 7.568172799105405E-02 VZ= 3.542359329166932E-04\n LT= 4.908866477962184E+02 RG= 1.471641147422086E+08 RR=-1.217818607244008E-01"
+      },
+      "TDB": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272026-12-21+20%3A50%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27TDB%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 TDB",
+        "rg_km": 147164123.1678224,
+        "rr_km_s": -0.121790601566441,
+        "soe_block": "2461396.368055556 = A.D. 2026-Dec-21 20:50:00.0000 TDB\n X = 9.623837989498407E+05 Y = 1.471609760531254E+08 Z =-9.605674983642995E+03\n VX=-3.026096823192721E+01 VY= 7.610347646452013E-02 VZ= 3.539802452503932E-04\n LT= 4.908866759010410E+02 RG= 1.471641231678224E+08 RR=-1.217906015664410E-01"
+      }
+    },
+    "perihelion_2027": {
+      "UT": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272027-01-03+02%3A33%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 UTC",
+        "rg_km": 147104592.3235769,
+        "rr_km_s": 1.446929435400176e-06,
+        "soe_block": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 UTC\n X =-3.081828011617360E+07 Y = 1.438401704071636E+08 Z =-8.402674101233482E+03\n VX=-2.962091978725325E+01 VY=-6.346388375154966E+00 VZ= 6.069475291532456E-04\n LT= 4.906881023790694E+02 RG= 1.471045923235769E+08 RR= 1.446929435400176E-06"
+      },
+      "TDB": {
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272027-01-03+02%3A33%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27TDB%27&VEC_TABLE=%273%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&CSV_FORMAT=%27NO%27",
+        "status": 200,
+        "epoch_line": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 TDB",
+        "rg_km": 147104592.3236839,
+        "rr_km_s": -4.541130471625724e-06,
+        "soe_block": "2461408.606250000 = A.D. 2027-Jan-03 02:33:00.0000 TDB\n X =-3.081623082008734E+07 Y = 1.438406094611487E+08 Z =-8.402716098025441E+03\n VX=-2.962100732174606E+01 VY=-6.345971871849687E+00 VZ= 6.071137512022595E-04\n LT= 4.906881023794264E+02 RG= 1.471045923236839E+08 RR=-4.541130471625724E-06"
+      }
+    }
+  },
+  "horizons_sun_observer": {
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40399%27&EPHEM_TYPE=%27OBSERVER%27&TLIST=%272026-12-21+20%3A50%27&TLIST_TYPE=%27CAL%27&TIME_TYPE=%27UT%27&QUANTITIES=%272%2C20%2C31%27&ANG_FORMAT=%27DEG%27",
+    "status": 200,
+    "soe_block": "2026-Dec-21 20:50:00.000     269.99980 -23.43742  0.98373136489741  -0.1217828  269.9998199   0.0002314"
+  },
+  "epic_2025_12_21": {
+    "url": "https://epic.gsfc.nasa.gov/api/natural/date/2025-12-21",
+    "status": 200,
+    "count": 13,
+    "frames": [
+      {
+        "index": 1,
+        "image": "epic_1b_20251221010436",
+        "date": "2025-12-21 00:59:48",
+        "centroid_lat": -28.688965,
+        "centroid_lon": 160.715332
+      },
+      {
+        "index": 2,
+        "image": "epic_1b_20251221025238",
+        "date": "2025-12-21 02:47:50",
+        "centroid_lat": -28.688965,
+        "centroid_lon": 133.73291
+      },
+      {
+        "index": 3,
+        "image": "epic_1b_20251221044040",
+        "date": "2025-12-21 04:35:52",
+        "centroid_lat": -28.718262,
+        "centroid_lon": 106.765137
+      },
+      {
+        "index": 4,
+        "image": "epic_1b_20251221062843",
+        "date": "2025-12-21 06:23:54",
+        "centroid_lat": -28.73291,
+        "centroid_lon": 79.885254
+      },
+      {
+        "index": 5,
+        "image": "epic_1b_20251221081645",
+        "date": "2025-12-21 08:11:56",
+        "centroid_lat": -28.696289,
+        "centroid_lon": 52.866211
+      },
+      {
+        "index": 6,
+        "image": "epic_1b_20251221100447",
+        "date": "2025-12-21 09:59:58",
+        "centroid_lat": -28.718262,
+        "centroid_lon": 25.927734
+      },
+      {
+        "index": 7,
+        "image": "epic_1b_20251221115249",
+        "date": "2025-12-21 11:48:00",
+        "centroid_lat": -28.73291,
+        "centroid_lon": -1.003418
+      },
+      {
+        "index": 8,
+        "image": "epic_1b_20251221134051",
+        "date": "2025-12-21 13:36:02",
+        "centroid_lat": -28.762207,
+        "centroid_lon": -27.993164
+      },
+      {
+        "index": 9,
+        "image": "epic_1b_20251221152854",
+        "date": "2025-12-21 15:24:05",
+        "centroid_lat": -28.806152,
+        "centroid_lon": -54.975586
+      },
+      {
+        "index": 10,
+        "image": "epic_1b_20251221171656",
+        "date": "2025-12-21 17:12:07",
+        "centroid_lat": -28.806152,
+        "centroid_lon": -81.870117
+      },
+      {
+        "index": 11,
+        "image": "epic_1b_20251221190458",
+        "date": "2025-12-21 19:00:09",
+        "centroid_lat": -28.828125,
+        "centroid_lon": -108.852539
+      },
+      {
+        "index": 12,
+        "image": "epic_1b_20251221205300",
+        "date": "2025-12-21 20:48:11",
+        "centroid_lat": -28.806152,
+        "centroid_lon": -135.791016
+      },
+      {
+        "index": 13,
+        "image": "epic_1b_20251221224102",
+        "date": "2025-12-21 22:36:13",
+        "centroid_lat": -28.87207,
+        "centroid_lon": -162.773438
+      }
+    ]
+  },
+  "arithmetic": {
+    "aphelion_minus_solstice_km": 4923659.5796,
+    "pct_closer_than_aphelion": 3.23738,
+    "pct_of_solstice": 3.345693,
+    "aphelion_minus_perihelion_km": 4983181.9982,
+    "solstice_minus_perihelion_km": 59522.4186,
+    "solstice_to_perihelion_pct_of_annual_swing": 1.1945,
+    "one_metre_analogy_cm": 3.2374,
+    "inverse_square_irradiance_gain_pct_exact": 6.8033,
+    "inverse_square_irradiance_gain_pct_3cm_rounded": 6.2812,
+    "solstice_to_perihelion_elapsed_days": 12.2382,
+    "solstice_to_perihelion_elapsed_str": "12 days, 5:43:00",
+    "solstice_weekday_utc": "Monday",
+    "perihelion_weekday_utc": "Sunday"
+  }
+}

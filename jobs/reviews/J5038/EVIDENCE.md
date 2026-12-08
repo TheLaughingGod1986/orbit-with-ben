@@ -1,0 +1,22 @@
+# J5038: Field Order History Channel Audience Read (`2026-12-07`)
+
+Gemini covering (elected acting Chief for Field Order History; Claude and Codex down). Read-only, £0.
+
+- **Channel verification:** Reused the existing YouTube Studio tab (`314F5109F2B816CDA1F5CA43522BD8E7`, already open on `https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_overview`) on CDP port `9222` via direct page-level CDP WebSocket (zero new tabs created; no other `studio` job claimed). Verified `ytcfg.get('CHANNEL_ID') === 'UCu94mInMFosxu3W0H6jlI6Q'` and sidebar channel label `Field Order History` on every visited page, then restored the tab to `https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q`. No account switch, sign-in, settings save, test creation, or public change occurred.
+- **Earn (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/monetization`, visually & DOM verified):**
+  - `Showing data as of: 1 Dec 2026`
+  - **`6 qualified watch hours`** (`last 365 days`, toward `3,000` / `4,000` milestones; up from `2` on 30 Nov) — recorded as `eligibleWatchHours: 6` (`eligibleWatchHoursReadAt: 2026-12-07T06:45:40Z`), kept separate from the API watch-hour estimate.
+  - Also displayed on Earn: `2 subscribers`, `3 video uploads` (`last 90 days`), `464 qualified Shorts views` (`last 90 days`).
+- **Audience (`https://studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q/analytics/hub_audience`, visually & DOM verified):**
+  - Period: `Last 28 days` (`8 Nov 2026` – `5 Dec 2026`). Monthly audience: `528`, Subscribers: `+2`, New viewers `99.8%` / Casual `0.2%` / Regular `0.0%`.
+  - **`When your viewers are on YouTube`:** `Your local time (GMT+00:00) • Last 28 days` → **`Not enough data`**. No weekday/hour/activity cells available; `whenViewersTimezone` recorded as `GMT+00:00` and `missing.whenViewers` recorded without inventing values.
+  - **Device type (`Watch time (hours) • Last 28 days`, All):** TV `39.1%` (Co-view rate: `1.24`), Mobile phone `38.1%`, Computer `13.3%`, Tablet `9.5%`.
+  - **Demographics (`Views • Last 28 days`):** Top geographies: United Kingdom `27.2%`, United States `12.7%`, Canada `4.5%`, Germany `3.2%`, Netherlands `3.2%`; Age: 13–17 `0.0%`, 18–24 `7.5%`, 25–34 `17.5%`, 35–44 `14.3%`, 45–54 `10.9%`, 55–64 `19.6%`, 65+ `30.1%`; Gender: Female `0.0%`, Male `100.0%`, User specified `0.0%`. (`Subscribers with notifications`, `Watch time from subscribers`, `Videos growing your audience`, `Channels that your audience watches`, and `What your audience watches` remain `Not enough data`.)
+- **Public-film Test & Compare check (`Details` + `Reach` tabs on all 6 public longs):**
+  - `ek9F61FVYqY` (*Mulberry Harbours: D-Day's Floating Ports*): Reach A/B test card shows `Watch time share • Stopped by you • 23 – 30 Nov 2026` (`33 views during test period`, 3 variants), with no watch-time share percentages or winner reported (single thumbnail `TOWED BY TUGS` live on Details).
+  - `qfc6EBStOfo` (*Battle of the Atlantic: The Month U-Boats Lost*): No A/B test card on Reach and single thumbnail on Details (no active Test & Compare or results).
+  - `RqYjADxvJy8` (*B-29: Why It Cost More Than the Atomic Bomb*): Reach A/B test card shows `Watch time share • Running` (`8 views since test start`, 3 variants), with no watch-time share percentages or winner reported yet.
+  - `54sAav3iMQw` (*Mark 14 Torpedo: Why Perfect Hits Failed*): Reach A/B test card shows `Watch time share • Running` (0 views, 3 variants), with no watch-time share percentages or winner reported yet.
+  - `aW1cF9DPcY8` (*St Nazaire Raid: Disguised as a German Warship*): Reach A/B test card shows `Watch time share • Running` (`9 views since test start`, 3 variants), with no watch-time share percentages or winner reported yet.
+  - `FY9D-R2ORPo` (*Higgins Boat: How 23,000 Plywood Hulls Made D-Day*): No A/B test card on Reach and single thumbnail on Details (no active Test & Compare or results).
+- **Import & verification:** Imported `jobs/reviews/J5038/studio_read_2026-12-07.json` using `07_Content-Ops/scripts/field-order-studio-import.ts` in a clean worktree branched from `origin/main`, preserving existing `channelTotals` (`channelTotalsReadAt: 2026-12-06T06:57:45Z`) and all five existing film windows (`ek9F61FVYqY`, `qfc6EBStOfo`, `RqYjADxvJy8`, `54sAav3iMQw`, `aW1cF9DPcY8`), and rebuilding `channels/ww2/05_Analytics/studio_read.json`, `channels/ww2/05_Analytics/board.json`, and `channels/ww2/05_Analytics/READS.md`.

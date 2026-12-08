@@ -50,3 +50,29 @@ never moved silently. The next audit re-checks the change on the newer films and
 - **Change:** none. Fewer than 3 new Orbit/HOS films read since the 2 Dec change, and the tested inputs made the score worse.
 - **Next:** the 2 Dec 4/6 bar on HOS Newton (6/6, aired 3 Dec) and the renamed Betelgeuse (5/6, 6 Dec) and Uranus (5/6, 9 Dec);
   breakout rate (vidIQ outliers) as the next input.
+
+## 7 Dec 2026: two new reads, both against the score; video length tested; no change
+
+- **New reads.** Magnetic Field Flips (OWB 031, 2/6, aired 2 Dec): 29 impressions at 48 h, 3.4% click rate (J4502). Newton (HOS 009,
+  6/6, aired 3 Dec): 5 impressions (J4896; read at 43 h, 0 views). Higgins (FOH 015) reaches 48 h at 17:00 today and Pluto (OWB 034)
+  tomorrow; both go in Wednesday's audit.
+- **Benchmark (27 Orbit + HOS longs).** Score vs 48-hour impressions **+0.33** (shuffle p 0.05), down from +0.52 on the same 25 plus
+  these two (the old 25 still give +0.52). Parts: competition +0.29, busy +0.16, search -0.02. Median impressions by step: 2/6 7,
+  3/6 14.5, 4/6 16, 5/6 19.5, 6/6 21. The 4/6 bar keeps 7 of the top 8 (29+ impressions) and lets through 11 flops (under 20) of 19.
+  Pooled with FOH's 5: +0.42 (n 32). FOH alone unchanged, +0.79 (n 5). 28-day views: -0.10 (n 12), still no link.
+- **By channel.** Orbit +0.69 (n 19): the score works there. HOS **-0.54** (n 8; -0.47 to -0.49 leaving out any one film except
+  Circulation, -0.90 without it): every HOS long scored 4-6, so the score barely separates them, and its two hits, Atom (211) and
+  Periodic Table (82), both scored 4/6, while Newton (6/6) got 5. Hint, not a rule: HOS's hits are broad "what is / how did we find"
+  science questions, its flops single-discovery stories. Judge HOS apart from Orbit until it has 10+ reads, and weigh this before
+  more paid HOS work (Monday 14:41 re-score of HOS 011/013).
+- **Input tested: video length** (average view seconds / average % viewed, 25 films). Length vs impressions -0.19 (p 0.38, two-sided).
+  Adding it to the score at any weight lifts +0.52 to +0.53 at best (or lowers it). Mixed up with era: the four 16-22 minute films
+  are Orbit's first four. Not kept.
+- **Method fixes since 4 Dec (not weight changes).** Estimates now leave out the FOH pilots' new-channel trial launches (PR #1722).
+  A 100k+ channel's long counts only while launch is within 7 days of it (`bigChannelUntil`, PR #1777).
+- **Last change re-checked.** The 2 Dec 4/6 bar: the two new films go against the score as a whole (a 6/6 flop, a 2/6 above median),
+  not against the bar itself; going back to 6/6 would have kept Newton and dropped nothing that worked. Bar kept.
+- **Change:** none. Two new films since the 2 Dec change (3 needed), and length did not add.
+- **Next (Wednesday 9 Dec):** breakout rate (vidIQ outliers: how often small channels beat their own average on the film's searched
+  name) on the 27 Orbit/HOS films plus Higgins and Pluto. At 5 credits a call that is about 145 credits, so Wednesday's audit runs it
+  as a one-off above the 40-credit cap (1,083 credits left on 7 Dec, renews 30 Dec); if it falls short, stop.

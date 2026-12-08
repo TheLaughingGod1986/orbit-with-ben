@@ -295,6 +295,31 @@ class BoardOK(unittest.TestCase):
                     self.assertTrue(run.call_args.kwargs['git'])
                     self.assertEqual(run.call_args.kwargs['videos'][0]['key'], card()['key'])
 
+    def test_cancelled_ok_card_never_respawns_duplicate(self):
+        # 7 Dec 2026 (J5064): cancelling a relay-spawned approved_from duplicate must not cause approved_deliver to
+        # respawn a nested duplicate from its synthetic :OK:<job> card (neither before nor after board.json rebuilds).
+        at = (NOW - dt.timedelta(hours=2)).isoformat()
+        cancelled_job = {
+            'id': 'J5064', 'status': 'cancelled', 'kind': 'studio', 'repo': 'hos',
+            'title': "Package and upload HOS 008 Short s05 short v04 (What Were Franklin's Bells? (v04 correction)) Private, 2026-12-18T11:30Z",
+            'approved_from': {'card': 'HOS:ASK:J4978.1', 'job': 'J4978', 'version': 'v04', 'channel': 'HOS',
+                              'type': 'short', 'number': '008 Short s05', 'airs': '2026-12-18T11:30Z', 'okAt': at},
+            'history': [{'at': NOW.isoformat(), 'by': 'gemini', 'what': 'cancelled: duplicate of J5062'}],
+        }
+        stale_card = card(
+            key='HOS:OK:J5064', checkId='HOS-J5064', channel='HOS', number='008 Short s05', type='short',
+            title=cancelled_job['title'], version='v04', check=None,
+            approved={'job': 'J5064', 'askJob': 'J4978', 'state': 'blocked', 'version': 'v04', 'okAt': at},
+        )
+        rebuilt_card = {**stale_card, 'approved': {**stale_card['approved'], 'state': 'cancelled'}}
+        with tempfile.TemporaryDirectory() as d:
+            for ok_card in (stale_card, rebuilt_card):
+                self.assertEqual(ad.waiting_approvals([ok_card], [cancelled_job], now=NOW), [])
+                self.assertEqual(ad.approval_alerts([ok_card], [cancelled_job], now=NOW), [])
+                actions = ad.plan_actions([ok_card], [cancelled_job], now=NOW, root=Path(d))
+                self.assertEqual(len(actions), 1)
+                self.assertEqual(actions[0]['op'], 'skip')
+
 
 if __name__ == '__main__':
     unittest.main()
