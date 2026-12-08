@@ -479971,20 +479971,33 @@
           "at": "2026-12-08T06:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read how WW2 Submarine Torpedoes: Why Perfect Hits Failed performed in its first seven days",
+      "remaining_action": "Inspecting API detail.json, studio_read.json, and Studio browser configuration for WW2:004 (54sAav3iMQw) 7d read",
       "due": "2026-12-07T17:00:28Z",
       "kind": "studio",
       "plain": "Read how WW2 Submarine Torpedoes: Why Perfect Hits Failed performed in its first seven days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T06:42Z",
+        "of": 5,
+        "at": "2026-12-08T06:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect API detail and prior Studio read",
+          "Read 54sAav3iMQw 7d analytics in FOH Studio browser",
+          "Import dated Studio read via field-order-studio-import.ts",
+          "Commit generated analytics from clean worktree",
+          "Report evidence and close J5160"
+        ]
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J5161",
