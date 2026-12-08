@@ -483696,15 +483696,20 @@
           "at": "2026-12-08T13:19Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Extracted 6fps full-clip sheets (49 tiles, 0.00-7.96s), 12fps USE + 6fps TAIL zoomed crops (book/letter/spectacles), 192-frame telemetry, and Option B1 style UAT sheets vs t7.png and 4 Part 06 KEEP plates to NAS"
+        },
+        {
+          "at": "2026-12-08T13:22Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Inspected all 6fps full-clip sheets (49f), 12fps USE + 6fps TAIL prop crops, 24fps start/boundary/tail sheets, 192f telemetry (+14.4% 3D parallax, steady cool light), and Option B1 style UAT vs t7.png and 4 Part 06 KEEP plates via read_file: ALL 10/10 items PASS (transparent tail ease-out note 7.25-7.96s >2s past 5.16s cut)"
         }
       ],
-      "remaining_action": "Inspect every zoomed crop sheet and telemetry curve via read_file, extract 24fps crops on any transition/suspect frame, and score items 1-10",
+      "remaining_action": "Write jobs/reviews/J5201/REVIEW.md and VIDEO_PASS.json in clean HOS worktree and run check_all.sh",
       "for": "gemini",
       "kind": "qa",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-08T13:19Z",
+        "at": "2026-12-08T13:22Z",
         "by": "gemini",
         "plan": [
           "Verify provenance, hashes, ffprobe and board v07",
@@ -483714,7 +483719,7 @@
           "Commit review artifacts in clean HOS worktree and run check_all",
           "Open HOS PR, post desk #694 report and queue Chief decision"
         ],
-        "note": "Extracted 6fps full-clip sheets (49 tiles, 0.00-7.96s), 12fps USE + 6fps TAIL zoomed crops (book/letter/spectacles), 192"
+        "note": "Inspected all 6fps full-clip sheets (49f), 12fps USE + 6fps TAIL prop crops, 24fps start/boundary/tail sheets, 192f tele"
       },
       "taskKeys": [
         "HOS:013"
