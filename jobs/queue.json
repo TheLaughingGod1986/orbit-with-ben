@@ -483592,9 +483592,14 @@
           "at": "2026-12-08T13:09Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Probed read_file directly on NAS t8.mp4 (15dfde2c...49f8): still returns 8 discrete 1-fps static frames only (not 24-fps playback); recorded honest capability (image_input); verified all 4 J5193 media/receipt hashes & maker=claudecode & keep=false; nas_offload dry-run confirms nothing in /private/tmp old enough to move (11.5 GB free)."
+        },
+        {
+          "at": "2026-12-08T13:11Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified Chief: Gemini, confirmed J3178/J3756/J4513 standing HOS 013 capability precedent (claude 5 Dec), verified no downstream jobs depend on J5194, and confirmed show() omits history so a clean superseding job is required."
         }
       ],
-      "remaining_action": "Verify Acting-Chief authority, J5194/J5169/J3178/J3756 rules, and jobs.py reopen/metadata mechanics",
+      "remaining_action": "Issue Acting-Chief capability ruling, queue 6/12/24 fps non-maker take-8 review job, cancel superseded J5194, and post reports",
       "kind": "review",
       "recheck_of": "J5194",
       "required_capabilities": [
@@ -483611,9 +483616,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T13:09Z",
+        "at": "2026-12-08T13:11Z",
         "by": "gemini",
         "plan": [
           "Inspect J5194, capability status and precedents",
@@ -483621,7 +483626,7 @@
           "Evaluate acting-Chief vs verification scope and re-verify condition",
           "Update J5194 wait/status, finish J5200 and post reports"
         ],
-        "note": "Probed read_file directly on NAS t8.mp4 (15dfde2c...49f8): still returns 8 discrete 1-fps static frames only (not 24-fps"
+        "note": "Verified Chief: Gemini, confirmed J3178/J3756/J4513 standing HOS 013 capability precedent (claude 5 Dec), verified no do"
       },
       "taskKeys": [
         "HOS:013"
