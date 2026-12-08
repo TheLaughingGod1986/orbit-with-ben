@@ -1,0 +1,135 @@
+{
+  "job": "J4746",
+  "sourceAudit": "J4744",
+  "approvedBy": "Acting Chief (codex), PR #1711 reviewed at db3d583e349f14409a9a84418a0cbc6d5b0a3b02 and merged; reopened by Chief (claude, 8 Dec) after J5173 confirmed Studio reauth cleared",
+  "worker": "gemini",
+  "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+  "videoId": "5qw8oW5Pwpc",
+  "title": "What Happens When Earth's Magnetic Field Flips?",
+  "parentVideoId": "G5uMANXHtNU",
+  "parentTitle": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
+  "parentPrivacyStatus": "public",
+  "descriptionAppliedAt": "2026-12-04T14:43:21.684Z",
+  "relatedAppliedAt": "2026-12-08T14:57:47Z",
+  "verifiedStudioReloadAt": "2026-12-08T14:58:48Z",
+  "verifiedDataApiAt": "2026-12-08T14:58:48.929Z",
+  "spendGbp": 0,
+  "status": "complete_and_verified",
+  "precondition": {
+    "expectedBeforeSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+    "observedBeforeSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+    "beforeLength": 1876,
+    "beforeRelated": null,
+    "parentPublic": true,
+    "parentTitleMatchesLinkText": true,
+    "match": true,
+    "handEditDetected": false,
+    "idempotentNoop": false
+  },
+  "fixes": {
+    "description_watch_next_link": {
+      "status": "already_applied_and_reverified",
+      "appliedOn": "2026-12-04T14:43:21.684Z (PR #1712)",
+      "expectedAfterSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+      "observedAfterSha256": "d927001fa1a31f2ae9fc6a2fbdb87c3ac0eb385acee3aab7969a72f2c2deea43",
+      "afterLength": 1876,
+      "exactApprovedMatch": true,
+      "insertedParagraph": "Watch the full magnetic field film next: What Happens When Earth's Magnetic Field Flips? (183 Times So Far) (https://www.youtube.com/watch?v=G5uMANXHtNU)",
+      "studioDomMatchesCreatorApi": true,
+      "studioMatchesDataApi": true,
+      "saveDisabledAfterReload": true
+    },
+    "studio_related_video": {
+      "status": "applied_and_verified",
+      "method": "Orbit Studio CDP 9223 (desk-lock studio, cdp_tabs.reuse_page, Related video picker -> G5uMANXHtNU -> #save -> metadata_update HTTP 200)",
+      "savedAt": "2026-12-08T14:57:47Z",
+      "targetVideoId": "G5uMANXHtNU",
+      "targetTitle": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
+      "observedAfterReload": {
+        "links": [
+          {
+            "targetExternalVideoId": "G5uMANXHtNU"
+          }
+        ]
+      },
+      "observedDomLabelAfterReload": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
+      "relatedStatusInUploadsJson": "set",
+      "reauthPromptSeen": false,
+      "saveDisabledAfterReload": true,
+      "metadataUpdateResponses": [
+        {
+          "url": "https://studio.youtube.com/youtubei/v1/creator/get_creator_videos",
+          "status": 200,
+          "ts": "2026-12-08T14:57:44Z"
+        },
+        {
+          "url": "https://studio.youtube.com/youtubei/v1/video_manager/metadata_update",
+          "status": 200,
+          "ts": "2026-12-08T14:57:45Z"
+        },
+        {
+          "url": "https://studio.youtube.com/youtubei/v1/creator/list_creator_playlists",
+          "status": 200,
+          "ts": "2026-12-08T14:57:45Z"
+        }
+      ]
+    }
+  },
+  "svs5587Recheck": {
+    "videoId": "GbELka8Yu9U",
+    "url": "https://svs.gsfc.nasa.gov/5587/",
+    "checkedAt": "2026-12-08T14:55:22Z",
+    "status": "reachable_http_200",
+    "urlModified": false,
+    "probes": {
+      "default": {
+        "returncode": 0,
+        "stdout": "http_code=200 remote_ip=2001:4d0:2418:143::10 time_total=0.754047 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": ""
+      },
+      "ipv4": {
+        "returncode": 0,
+        "stdout": "http_code=200 remote_ip=169.154.143.10 time_total=0.775004 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": ""
+      },
+      "ipv6": {
+        "returncode": 0,
+        "stdout": "http_code=200 remote_ip=2001:4d0:2418:143::10 time_total=0.783889 num_redirects=0 url_effective=https://svs.gsfc.nasa.gov/5587/",
+        "stderr": ""
+      }
+    }
+  },
+  "protectedFieldsUnchanged": {
+    "title": true,
+    "description": true,
+    "tagsCount": 7,
+    "allDataApiFieldsByteIdenticalBeforeVsAfter": true,
+    "captions": true,
+    "thumbnailVersions": true,
+    "videoCreatorExperiment": {},
+    "privacyStatus": "public",
+    "uploadStatus": "processed",
+    "publishedAt": "2026-12-04T11:30:33Z",
+    "madeForKids": false,
+    "alteredContentDisclosure": "VIDEO_HAS_ALTERED_CONTENT_YES",
+    "bufferUntouched": true,
+    "uploadedFileManifestsAndMediaHashesUntouched": true
+  },
+  "localRecordDiscrepancyNote": "Local UPLOADS.json and 031/status.json matched live state except relatedStatus='pending_studio' from the 4 Dec Studio reauth hold; updated to relatedStatus='set' after fresh hard-reload verification.",
+  "recordsUpdated": [
+    "05_Analytics/live_fixes/2026-12-08_J4746_5qw8oW5Pwpc_BEFORE.json",
+    "05_Analytics/live_fixes/2026-12-08_J4746_5qw8oW5Pwpc_AFTER.json",
+    "05_Analytics/live_fixes/2026-12-08_J4746_5qw8oW5Pwpc_RESULT.json",
+    "05_Analytics/live_fixes/2026-12-08_J4746_5qw8oW5Pwpc_links_receipt.md",
+    "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/testA_opening_flip/07_Upload-Package/LIVE_LISTING_2026-12-08_J4746.json",
+    "00_Brand/Channel-Setup/social/UPLOADS.json",
+    "02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/status.json",
+    "STATUS.md"
+  ],
+  "preservedImmutableFiles": {
+    "PACKAGE_MANIFEST.json": "6452293e57e4c2b52cdb1a6b29e42571639bd06edc2d81cf761ca5cef3c784f9",
+    "PACKAGE_UPLOAD_RESULT_2026-11-15T13-21-12-088Z.json": "a76be31eb055d707184f7bb8ea15b0a122792ad763e2ce69c9532f47d1a3a302",
+    "LIVE_LISTING_2026-12-04_J4746.json": "f19574b3823da378e78116e2b135849b118e81363b94fe0557558d4b5af84236",
+    "videoMediaSha256": "6cce94c4499aff1c9994b433629fbb379acfd264e637d6236e36c2ea96ea13d0"
+  }
+}
