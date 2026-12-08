@@ -483393,13 +483393,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-08T19:49Z",
-      "eta": "2026-12-08T21:49Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T10:33Z",
-      "result": "",
+      "result": "parked for Chief: review done in PR #1817 (jobs/reviews/J5195/REVIEW.md @fb9baf6f60). KEEP ziKBPJ6FY0U/m09jUdwC5hk/Yk1tLh23rko v02 (hashes match, thumb_preview PASS, all meet DECISION.md at full size and 168 px). FIX PR #1745 ledger: it deletes T051, overwrites T053 (FOH), reverts T050 to running, hand-types T054-T056; no v02 rows until armed via thumb_ledger.py, no deletion or rewrite of existing rows. Chief: merge #1817, send FIX to gemini, then rule on J4876 and arming.",
       "history": [
         {
           "at": "2026-12-08T10:33Z",
@@ -483510,6 +483510,11 @@
           "at": "2026-12-08T19:52Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: REVIEW.md updated on PR #1817 (fb9baf6f60): KEEP all 3 v02 files; FIX PR #1745 ledger only"
+        },
+        {
+          "at": "2026-12-08T19:52Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review done in PR #1817 (jobs/reviews/J5195/REVIEW.md @fb9baf6f60). KEEP ziKBPJ6FY0U/m09jUdwC5hk/Yk1tLh23rko v02 (hashes match, thumb_preview PASS, all meet DECISION.md at full size and 168 px). FIX PR #1745 ledger: it deletes T051, overwrites T053 (FOH), reverts T050 to running, hand-types T054-T056; no v02 rows until armed via thumb_ledger.py, no deletion or rewrite of existing rows. Chief: merge #1817, send FIX to gemini, then rule on J4876 and arming."
         }
       ],
       "remaining_action": "Chief: merge review PR #1817, rule on PR #1745",
