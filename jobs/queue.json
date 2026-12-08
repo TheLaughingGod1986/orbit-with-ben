@@ -481348,19 +481348,31 @@
           "at": "2026-12-08T08:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T08:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: Chief decision on J5171 t7 still FAIL (item 5 glass |R-B|), PR #989",
+      "remaining_action": "Inspecting HOS PR #989, board v07, retake7 runner, and take-7 still image",
       "kind": "chief",
       "plain": "Chief rules on the window-glass colour bound for the row 63 still",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T08:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #989, board v07, runner and t7 still",
+          "Make Chief ruling and handle PR #989 / board PR",
+          "Queue follow-up review job if needed",
+          "Report on desk and thread and close J5175"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5176",
