@@ -1,83 +1,77 @@
-# Competitor thumbnail and title study — 5 December 2026 (J4876)
+# Competitor thumbnail and title study — 5 December 2026 (J4876, completed in J4885 on 8 Dec 2026)
 
-90-day rolling window (`2026-09-06` to `2026-12-05`) across the five named channels (`Astrum`, `History of the Universe`, `SEA`, `Kurzgesagt`, `melodysheep`) plus YouTube search neighbours for our three weakest untested OWB titles. Public YouTube pages and thumbnails only; £0 spent. Hypotheses only — public competitor views/day are not causal CTR proof and do not alter channel rules.
+90-day rolling window (`2026-09-06` to `2026-12-05`) across all five named channels (`Astrum`, `History of the Universe`, `SEA`, `Kurzgesagt`, `melodysheep`) plus YouTube search neighbours for our three weakest untested OWB titles. Public metadata and thumbnail images only — **zero competitor video playback**, £0 spent. Hypotheses only: public competitor views/day are not causal CTR proof and do not alter channel rules.
 
-## New uploads since 28 November 2026 (7-day delta, 6 uploads)
+- **Full machine-readable cohort dataset, NAS thumbnail paths, and SHA-256 hashes:** [`2026-12-05_evidence/COMPETITORS_90D_FULL.json`](2026-12-05_evidence/COMPETITORS_90D_FULL.json)
+- **Visually inspected 45-thumbnail contact sheet:** `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/competitor_thumbs/COMPETITOR_CONTACT_SHEET_45.jpg` (`sha256: d0f11c37c9dd1dc01dd6999f5cd876ec8be4d3108995dd821652a8efc5d849e3`)
+- **Prior unchanged coding link:** [`2026-11-28_COMPETITORS.md`](2026-11-28_COMPETITORS.md) (all 39 carried rows re-verified against the 45-thumb contact sheet; live thumbnail change on `MS8eLbSvb3c` corrected from `THEY'RE MISSING` to `FINALLY FOUND`).
 
-| Channel / format | Video & Title | Published | Views | Views/day | Sat / Black | Title shape / len / hook | Thumb text & visual coding (visually inspected) |
-|---|---|---|---:|---:|---|---|---|
-| `kurzgesagt / videos` | [`_Jm620Z6wyo` — This AI Company Is Ripping Us Off](https://www.youtube.com/watch?v=_Jm620Z6wyo) | 2026-12-03 | 5,437,714 | **2,718,857** | 207.0 / 50.8% | Statement / 33c / `Company` | 100% AI / 2025 / 2026 (2w top + badges, white sans top band + red arrow); Side-by-side bird comparison on deep purple-black; Sharp visual before/after contrast |
-| `kurzgesagt / videos` | [`or7HNFrK3Lg` — Something Is Very Wrong Inside Neptune](https://www.youtube.com/watch?v=or7HNFrK3Lg) | 2026-12-01 | 6,162,010 | **1,540,502** | 183.3 / 62.6% | Statement / 38c / `Something` | WHAT NASA FOUND (3w, huge white sans full top band, off subject); Giant Neptune hemisphere with glowing red rift + tiny dangling astronaut at bottom for scale; Human scale + official NASA discovery curiosity gap |
-| `astrum / videos` | [`FareRA_7MRE` — The Universe's Biggest Mystery Just Got Closer to Home](https://www.youtube.com/watch?v=FareRA_7MRE) | 2026-12-01 | 583,571 | **145,893** | 203.9 / 28.0% | Statement / 54c / `Universe's` | DARK ENERGY / BREAKTHROUGH (3w, clean white sans top band, off subject); Blue Marble Earth wrapped in dark tendrils on burnt-orange space; Familiar Earth + named mystery + discovery hook |
-| `astrum / videos` | [`O7_YUh7aiOk` — This Quantum Theory Sounded Impossible. We Just Proved It.](https://www.youtube.com/watch?v=O7_YUh7aiOk) | 2026-12-02 | 431,811 | **143,937** | 156.8 / 29.3% | Statement / 58c / `Quantum` | WE WERE RIGHT (3w, clean white sans top band, off subject); Two glowing orange entangled spheres linked by light beam; Bold vindication statement + clean physics visual |
-| `astrum / shorts` | [`WBFBGBg5Myk` — The Moon Is Shrinking](https://www.youtube.com/watch?v=WBFBGBg5Myk) | 2026-12-04 | 23,155 | **23,155** | 45.3 / 22.3% | Statement / 21c / `Moon` | THE MOON HAS SHRUNK (4w, bold white sans centred); Cratered lunar horizon with bright blue Earth rising behind; Concrete physical shock on familiar Moon |
-| `kurzgesagt / shorts` | [`Lz9FwIaCNIE` — There Is a Secret World Beneath Your Feet!](https://www.youtube.com/watch?v=Lz9FwIaCNIE) | 2026-12-05 | 18,481 | **18,481** | 231.4 / 22.5% | Statement / 42c / `Secret` | Ammonia / Phosphorus / help unlock (illustrated diagram labels); Vibrant split-panel Kurzgesagt microbe illustration; Hidden-world reveal |
+## Cohort sizes & small-sample overlap limitations (`2026-09-06` to `2026-12-05`)
 
-## 90-day within-channel cohort summary — fastest vs slowest by views/day (`2026-09-06` to `2026-12-05`)
+Every channel/format cohort in this 90-day window has `n < 20`, so selecting 10 fastest and 10 slowest overlaps and **cannot be treated as two independent groups**. Below, every overlap is flagged explicitly and descriptive contrasts use strictly disjoint top-half vs bottom-half splits only where `n >= 4` (no cross-channel pooling; recency bias noted for uploads < 7 days old).
 
-*(Up to 10 fastest and 10 slowest per channel and format; no cross-channel pooling. Small samples < 4 flagged explicitly; recency bias noted for uploads < 7 days old.)*
+| Channel / format | 90d count | Top-10 / Bottom-10 overlap | Disjoint split | Fastest (views/day) | Slowest (views/day) | Limitation / descriptive observation |
+|---|---:|---:|---|---|---|---|
+| `astrum/videos` | 16 | 4 | Top 8 vs Bottom 8 | `NiVGpee8M7s` (193,146/d) | `tlmj5ThgWbY` (13,005/d) | n=16 < 20: top-10 fast and bottom-10 slow overlap on 4 video(s) and are NOT independent groups; use disjoint top-8 vs bottom-8 split for descriptive hypotheses only. |
+| `astrum/shorts` | 5 | 5 | Top 2 vs Bottom 2 | `fsYQ3cubV6o` (57,266/d) | `08n0VB4V5SA` (764/d) | n=5 < 20: top-10 fast and bottom-10 slow overlap on 5 video(s) and are NOT independent groups; use disjoint top-2 vs bottom-2 split for descriptive hypotheses only. |
+| `kurzgesagt/videos` | 9 | 9 | Top 4 vs Bottom 4 | `_Jm620Z6wyo` (2,718,857/d) | `PXbVn-f_wuM` (128,883/d) | n=9 < 20: top-10 fast and bottom-10 slow overlap on 9 video(s) and are NOT independent groups; use disjoint top-4 vs bottom-4 split for descriptive hypotheses only. |
+| `kurzgesagt/shorts` | 11 | 9 | Top 5 vs Bottom 5 | `3X0UcSRQOY4` (31,671/d) | `RQprZZJIb6Y` (7,934/d) | n=11 < 20: top-10 fast and bottom-10 slow overlap on 9 video(s) and are NOT independent groups; use disjoint top-5 vs bottom-5 split for descriptive hypotheses only. |
+| `hotu/videos` | 2 | 2 | Insufficient (`n < 4`) | `Wp8cvXLdKyw` (55,913/d) | `cqGhCCDC_Sw` (10,999/d) | n=2 < 4: insufficient sample for within-channel fast-vs-slow comparison. |
+| `sea/videos` | 0 | 0 | Insufficient (`n < 4`) | — | — | Zero 90-day uploads. |
+| `melodysheep/videos` | 1 | 1 | Insufficient (`n < 4`) | `XfXdF53wtBE` (23,580/d) | `XfXdF53wtBE` (23,580/d) | n=1 < 4: insufficient sample for within-channel fast-vs-slow comparison. |
+| `melodysheep/shorts` | 1 | 1 | Insufficient (`n < 4`) | `9kReABqC9c4` (2,459/d) | `9kReABqC9c4` (2,459/d) | n=1 < 4: insufficient sample for within-channel fast-vs-slow comparison. |
 
-| Channel | Format | Uploads in 90d | Fastest (views/day) | Slowest (views/day) | Within-channel fast vs slow observation |
-|---|---|---:|---|---|---|
-| `astrum` | videos | 16 | `NiVGpee8M7s` What Voyager 1 Found Beyond the Edge of  (193,146/d) | `tlmj5ThgWbY` We Just Saw the Birth of One of the Stra (13,005/d) | Fast top-half median sat 139 vs slow 154; top uploads pair a clean top-band named-subject or breakthrough stamp (`VOYAGER UPDATE`, `VENUS UPDATE`, `THIS IS A SUPERNOVA`, `DARK ENERGY BREAKTHROUGH`) over one dominant world/object, while slower uploads rely on vague teasers (`THEY'RE MISSING`). |
-| `astrum` | shorts | 5 | `fsYQ3cubV6o` The Most Detailed Image Ever Taken of th (57,267/d) | `08n0VB4V5SA` How Do Planets Really Form? (765/d) | Fast top-half median sat 139 vs slow 116; concrete everyday or familiar-object hooks outperform abstract explainers. |
-| `hotu` | videos | 2 | `Wp8cvXLdKyw` Have Scientists Finally Found The Rest O (55,913/d) | `cqGhCCDC_Sw` Is The Entire Universe Quantumly Entangl (11,000/d) | Sample < 4 (insufficient for within-channel contrast) |
-| `sea` | videos | 0 | — (no public uploads in rolling 90d window) | — | Insufficient 90d sample |
-| `kurzgesagt` | videos | 9 | `_Jm620Z6wyo` This AI Company Is Ripping Us Off (2,718,857/d) | `PXbVn-f_wuM` You Will Only Like Half of This Video (128,883/d) | Fast top-half median sat 183 vs slow 168; top space upload `or7HNFrK3Lg` (Neptune, 1.54M/d) uses a clean full-width top band (`WHAT NASA FOUND`) off the planet plus a tiny astronaut for immediate human scale. |
-| `kurzgesagt` | shorts | 11 | `3X0UcSRQOY4` Something in Your Kitchen Could Save Mil (31,671/d) | `RQprZZJIb6Y` Your Skeleton Is Electric (7,935/d) | Fast top-half median sat 188 vs slow 185; concrete everyday or familiar-object hooks outperform abstract explainers. |
-| `melodysheep` | videos | 1 | `XfXdF53wtBE` THE FIRST SECOND: Official Trailer (23,580/d) | `XfXdF53wtBE` THE FIRST SECOND: Official Trailer (23,580/d) | Sample < 4 (insufficient for within-channel contrast) |
-| `melodysheep` | shorts | 1 | `9kReABqC9c4` Let's hope this never happens. (2,459/d) | `9kReABqC9c4` Let's hope this never happens. (2,459/d) | Sample < 4 (insufficient for within-channel contrast) |
+## Complete 90-day visual & title coding (all 45 uploads, ranked within cohort)
 
-### Astrum longs (n=16) — ranked fastest to slowest
+Every thumbnail below was visually inspected on `COMPETITOR_CONTACT_SHEET_45.jpg`; full NAS paths and SHA-256 hashes are preserved in `COMPETITORS_90D_FULL.json`.
 
-| Rank | Video ID | Published | Views/day | Sat / Black | Shape / Len | Title |
-|---:|---|---|---:|---|---|---|
-| 1 | `NiVGpee8M7s` | 2026-11-18 | 193,146 | 174.1 / 24.5% | Number / 56c | What Voyager 1 Found Beyond the Edge of Our Solar System |
-| 2 | `oe7ot4_DI1I` | 2026-11-26 | 181,606 | 92.5 / 28.8% | Statement / 54c | Scientists Just Announced There Could Be Life on Venus |
-| 3 | `FareRA_7MRE` | 2026-12-01 | 145,893 | 203.9 / 28.0% | Statement / 54c | The Universe's Biggest Mystery Just Got Closer to Home |
-| 4 | `O7_YUh7aiOk` | 2026-12-02 | 143,937 | 156.8 / 29.3% | Statement / 58c | This Quantum Theory Sounded Impossible. We Just Proved It. |
-| 5 | `pZh5BWCNmmE` | 2026-10-27 | 114,488 | 153.8 / 23.0% | Statement / 47c | Uranus: The Weirdest Planet in the Solar System |
-| 6 | `cldstYb9RaA` | 2026-11-24 | 97,783 | 124.9 / 67.7% | Statement / 68c | We Finally Saw a Supernova Exploding... And It Solved a Huge Mystery |
-| 7 | `aCZosHTmyPY` | 2026-11-04 | 54,698 | 91.3 / 38.9% | Statement / 52c | We Found a Chemical on Titan We've Never Seen Before |
-| 8 | `UPWQimElMhQ` | 2026-09-16 | 29,639 | 99.1 / 37.8% | Statement / 60c | The Surprising Danger of Building a Human Colony on the Moon |
-| 9 | `c8dfuXDGbB4` | 2026-10-14 | 29,129 | 140.2 / 32.3% | Statement / 66c | This New Theory of Everything Will Change How You See the Universe |
-| 10 | `PxJSOWyYWkc` | 2026-10-01 | 24,224 | 224.2 / 13.9% | Question / 54c | What Is It Like on the Surface of a Black Hole Planet? |
-| 11 | `MS8eLbSvb3c` | 2026-11-11 | 22,005 | 116.8 / 4.3% | Number / 75c | 1000s of Our Galaxy's Pulsars Are Missing. Scientists Just Figured Out Why. |
-| 12 | `TOJAKmAk3NY` | 2026-10-29 | 20,424 | 193.6 / 35.3% | Statement / 51c | The Impossible Reality Inside a Spinning Black Hole |
-| 13 | `MGQcrX7DMYw` | 2026-10-07 | 19,200 | 139.9 / 17.6% | Statement / 50c | There's Something Odd About Neptune's Largest Moon |
-| 14 | `B3c6IFY94Cw` | 2026-09-29 | 17,489 | 223.8 / 52.9% | Statement / 59c | We Found Something Unexpected at the Heart of the Milky Way |
-| 15 | `T9HLYPn59S4` | 2026-10-21 | 13,884 | 167.7 / 13.6% | Question / 39c | What Is Hiding in the Milky Way's Core? |
-| 16 | `tlmj5ThgWbY` | 2026-09-23 | 13,005 | 121.9 / 3.9% | Statement / 69c | We Just Saw the Birth of One of the Strangest Objects in the Universe |
-
-### Kurzgesagt longs (n=9) — ranked fastest to slowest
-
-| Rank | Video ID | Published | Views/day | Sat / Black | Shape / Len | Title |
-|---:|---|---|---:|---|---|---|
-| 1 | `_Jm620Z6wyo` | 2026-12-03 | 2,718,857 | 207.0 / 50.8% | Statement / 33c | This AI Company Is Ripping Us Off |
-| 2 | `or7HNFrK3Lg` | 2026-12-01 | 1,540,502 | 183.3 / 62.6% | Statement / 38c | Something Is Very Wrong Inside Neptune |
-| 3 | `ujkD4SxPKOI` | 2026-10-05 | 404,667 | 98.8 / 12.9% | Question / 47c | AI Just Crossed the Terrifying Line - Now What? |
-| 4 | `fEjvSbI_PT4` | 2026-11-10 | 280,907 | 182.4 / 60.8% | Statement / 20c | Dying Is Complicated |
-| 5 | `0NY2gAftzJE` | 2026-09-15 | 265,878 | 189.3 / 19.4% | Statement / 49c | This Woman Cured Her Cancer with an Insane Method |
-| 6 | `5_Fayfx2NUM` | 2026-10-27 | 232,644 | 146.2 / 28.0% | Statement / 46c | How I Survived Late-Stage Cancer (A Fun Story) |
-| 7 | `_y9JuojAIg0` | 2026-10-08 | 225,477 | 86.5 / 52.3% | Statement / 56c | We Finally Know More About Humanity’s First Civilization |
-| 8 | `QW_jlUn4gA8` | 2026-09-22 | 134,696 | 190.3 / 53.2% | Statement / 51c | This Is What a Godlike Civilization Would Look Like |
-| 9 | `PXbVn-f_wuM` | 2026-10-20 | 128,883 | 234.4 / 33.6% | Statement / 37c | You Will Only Like Half of This Video |
-
-### Kurzgesagt Shorts (n=11) — ranked fastest to slowest
-
-| Rank | Video ID | Published | Views/day | Sat / Black | Shape / Len | Title |
-|---:|---|---|---:|---|---|---|
-| 1 | `3X0UcSRQOY4` | 2026-11-26 | 31,671 | 223.4 / 2.9% | Statement / 55c | Something in Your Kitchen Could Save Millions of Lives! |
-| 2 | `hCkyIuXEGGk` | 2026-11-24 | 31,433 | 151.7 / 0.3% | What happens if / 48c | What Happens If We Spin the Earth Twice as Fast? |
-| 3 | `KBfIo9sZbC4` | 2026-10-29 | 28,206 | 187.7 / 35.8% | Question / 23c | How Does Ketamine Work? |
-| 4 | `39Hc0MZtE4w` | 2026-11-19 | 28,099 | 147.0 / 5.4% | Question / 43c | How Many People Can You Feed with a Dollar? |
-| 5 | `35No369rmq0` | 2026-10-24 | 26,042 | 224.8 / 72.1% | What happens if / 29c | What If We Cool Down the Sun? |
-| 6 | `Y1vEGsnNYek` | 2026-11-12 | 24,508 | 193.2 / 10.1% | Question / 27c | What Is Food Fortification? |
-| 7 | `oNTaHYXQ4MM` | 2026-09-26 | 23,427 | 184.7 / 23.2% | Statement / 26c | Humans Can Regrow an Organ |
-| 8 | `NKeZ_HRk_O8` | 2026-11-14 | 22,102 | 162.4 / 14.2% | Question / 37c | Cool Down Your Room... With a FRIDGE? |
-| 9 | `b1EMX3wyqCY` | 2026-09-28 | 21,651 | 130.5 / 0.5% | Statement / 29c | Your Brain on Magic Mushrooms |
-| 10 | `Lz9FwIaCNIE` | 2026-12-05 | 18,481 | 231.4 / 22.5% | Statement / 42c | There Is a Secret World Beneath Your Feet! |
-| 11 | `RQprZZJIb6Y` | 2026-09-24 | 7,935 | 208.4 / 68.3% | Statement / 25c | Your Skeleton Is Electric |
+| Cohort | Rank | Video ID | Published | Views/day | Sat / Black | Shape / Len | Thumb SHA-256 (12) | Visual coding (text · subject · curiosity gap) |
+|---|---:|---|---|---:|---|---|---|---|
+| `astrum/videos` | 1 | `NiVGpee8M7s` | 2026-11-18 | 193,146 | 174.1 / 24.5% | Number / 56c | `4326162fb6ec` | VOYAGER UPDATE (2w, white sans top band) · Golden Voyager spacecraft over deep-blue Milky Way starfield · Named mission + update |
+| `astrum/videos` | 2 | `oe7ot4_DI1I` | 2026-11-26 | 181,605 | 92.5 / 28.8% | Statement / 54c | `29237f19366c` | VENUS UPDATE (2w, white sans centred over limb) · Giant false-colour green-gold Venus filling >75% frame on black · Named planet + news stamp |
+| `astrum/videos` | 3 | `FareRA_7MRE` | 2026-12-01 | 145,892 | 203.9 / 28.0% | Statement / 54c | `47dc5d1a0471` | DARK ENERGY BREAKTHROUGH (3w, white sans top band) · Blue Marble Earth wrapped in dark tendrils on burnt-orange space · Familiar Earth + named mystery |
+| `astrum/videos` | 4 | `O7_YUh7aiOk` | 2026-12-02 | 143,937 | 156.8 / 29.3% | Statement / 58c | `84153a125b07` | WE WERE RIGHT (3w, white sans top band) · Two glowing orange entangled spheres linked by light beam · Bold vindication statement |
+| `astrum/videos` | 5 | `pZh5BWCNmmE` | 2026-10-27 | 114,487 | 153.8 / 23.0% | Statement / 47c | `7dc1ca9831b4` | THIS IS URANUS (3w, white sans top band) · Glowing blue-white ringed Uranus band filling lower 70% · Named planet direct reveal |
+| `astrum/videos` | 6 | `cldstYb9RaA` | 2026-11-24 | 97,782 | 124.9 / 67.7% | Statement / 68c | `dbe10b9d0e2d` | THIS IS A SUPERNOVA (4w, white sans top band) · Glowing magenta-orange supernova shell on black · Named real-event proof |
+| `astrum/videos` | 7 | `aCZosHTmyPY` | 2026-11-04 | 54,697 | 91.3 / 38.9% | Statement / 52c | `e73411787f74` | TITAN UPDATE (2w, white sans centred on globe) · Giant teal-green Titan globe on black space · Named moon + news stamp |
+| `astrum/videos` | 8 | `UPWQimElMhQ` | 2026-09-16 | 29,639 | 99.1 / 37.8% | Statement / 60c | `aed96e3b316f` | MOON BASE (2w, white sans top band) · Bright white lunar surface base under deep indigo sky · Named concrete location |
+| `astrum/videos` | 9 | `c8dfuXDGbB4` | 2026-10-14 | 29,128 | 140.2 / 32.3% | Statement / 66c | `5df07a2a3933` | NEW THEORY (2w, white sans centred) · Geometric glowing teal/gold sphere wireframe on dark background · Abstract physics claim |
+| `astrum/videos` | 10 | `PxJSOWyYWkc` | 2026-10-01 | 24,224 | 224.2 / 13.9% | Question / 54c | `6cce72a36d46` | DON'T GO HERE (3w, white sans top band) · Fiery golden black hole horizon glowing over alien landscape · Direct viewer dare |
+| `astrum/videos` | 11 | `MS8eLbSvb3c` | 2026-11-11 | 22,004 | 116.8 / 4.3% | Number / 75c | `7f8ef9f25c03` | FINALLY FOUND (2w, black sans on white top bar + black arrow) · Glowing crimson nebula knot on icy cyan-white background (updated live vs 28 Nov THEY'RE MISSING note) · Discovery pointer without naming pulsars |
+| `astrum/videos` | 12 | `TOJAKmAk3NY` | 2026-10-29 | 20,424 | 193.6 / 35.3% | Statement / 51c | `c313bd8ecd66` | THIS WILL BLOW YOUR MIND (5w, white sans top band) · Black hole accretion disc with neon purple-yellow streaks · Generic hype teaser |
+| `astrum/videos` | 13 | `MGQcrX7DMYw` | 2026-10-07 | 19,199 | 139.9 / 17.6% | Statement / 50c | `7eeae454cdb6` | IS TRITON HABITABLE? (3w, white sans top band) · Icy Triton foreground with huge cyan Neptune rising behind · Named-moon question |
+| `astrum/videos` | 14 | `B3c6IFY94Cw` | 2026-09-29 | 17,489 | 223.8 / 52.9% | Statement / 59c | `7ee2aec0f37e` | FINALLY SEEN (2w, white sans top band) · Horizontal glowing orange-blue galactic core band on dark blue · Vague discovery without naming subject |
+| `astrum/videos` | 15 | `T9HLYPn59S4` | 2026-10-21 | 13,884 | 167.7 / 13.6% | Question / 39c | `b48dc78c48ae` | WHAT WE FOUND (3w, white sans centred) · Bright golden dust cloud with dark rift at centre · Vague teaser without naming subject |
+| `astrum/videos` | 16 | `tlmj5ThgWbY` | 2026-09-23 | 13,005 | 121.9 / 3.9% | Statement / 69c | `8f0630827eea` | MONSTER STAR (2w, black sans centred on blinding glare) · White-blue exploding star glare with cyan rim · Abstract scale label, low figure-ground contrast |
+| `astrum/shorts` | 1 | `fsYQ3cubV6o` | 2026-09-28 | 57,266 | 232.8 / 5.7% | Statement / 45c | `3e08ee3a7a9b` | THIS IS THE SUN (4w, centred over solar surface) · Vertical 9:16 blazing orange solar surface frame · Named object direct reveal |
+| `astrum/shorts` | 2 | `WBFBGBg5Myk` | 2026-12-04 | 23,155 | 45.3 / 22.3% | Statement / 21c | `eded6c070fc6` | THE MOON HAS SHRUNK (4w, white sans centred) · Cratered grey lunar horizon with bright blue Earth rising · Concrete physical shock on Moon |
+| `astrum/shorts` | 3 | `saIcAVS-DR0` | 2026-11-25 | 3,163 | 148.6 / 67.9% | Statement / 42c | `2c2f9e83ede2` | HELIX NEBULA (2w, white sans centred) · Glowing orange-blue JWST/Hubble Helix Nebula on dark space · Named astronomical object |
+| `astrum/shorts` | 4 | `NJnneBgxWJg` | 2026-09-17 | 916 | 73.9 / 6.2% | Question / 27c | `a5a89524979d` | EXPLAINED IN TWO / GENERAL RELATIVITY (centred) · Spacetime grid curvature illustration · Textbook explainer label |
+| `astrum/shorts` | 5 | `08n0VB4V5SA` | 2026-10-09 | 764 | 158.6 / 46.5% | Question / 27c | `30318c6141ee` | EXPLAINED IN TWO / HOW PLANETS FORM (centred) · Glowing orange protoplanet disc · Textbook explainer label |
+| `kurzgesagt/videos` | 1 | `_Jm620Z6wyo` | 2026-12-03 | 2,718,857 | 207.0 / 50.8% | Statement / 33c | `ddf51ab91bc9` | 100% AI / 2025 / 2026 (2w top + year badges, white sans + red arrow) · Two Kurzgesagt birds side-by-side on deep purple-black · Before/after contrast |
+| `kurzgesagt/videos` | 2 | `or7HNFrK3Lg` | 2026-12-01 | 1,540,502 | 183.3 / 62.6% | Statement / 38c | `43fe350e2185` | WHAT NASA FOUND (3w, white sans full top band, off subject) · Giant cyan-blue Neptune with red rift + tiny dangling astronaut at bottom · Human scale + NASA mystery |
+| `kurzgesagt/videos` | 3 | `ujkD4SxPKOI` | 2026-10-05 | 404,667 | 98.8 / 12.9% | Question / 47c | `84870c217e3c` | WE LOST CONTROL (3w, white sans top band) · Red-eyed AI bird face filling frame with glowing core · Blunt alarm statement |
+| `kurzgesagt/videos` | 4 | `fEjvSbI_PT4` | 2026-11-10 | 280,907 | 182.4 / 60.8% | Statement / 20c | `4e07b2d494aa` | THIS IS DEATH (3w, white sans top band + red arrow) · Illustrated neon figure on dark purple-black · Blunt 3-word reveal |
+| `kurzgesagt/videos` | 5 | `0NY2gAftzJE` | 2026-09-15 | 265,877 | 189.3 / 19.4% | Statement / 49c | `64e3c1f9d845` | 100% VIRUS (2w, white sans top band + arrow) · Syringe injecting bright green virus into pink cell · Extreme percentage claim |
+| `kurzgesagt/videos` | 6 | `5_Fayfx2NUM` | 2026-10-27 | 232,643 | 146.2 / 28.0% | Statement / 46c | `b71ad0793e86` | 95% DEATH RATE (3w, white sans top band) · Glowing green cells sweeping across dark arm · Shocking survival odds |
+| `kurzgesagt/videos` | 7 | `_y9JuojAIg0` | 2026-10-08 | 225,477 | 86.5 / 52.3% | Statement / 56c | `c97343cee275` | LOST FOREVER (2w, white sans top band) · Ancient carved stone faces emerging from dark violet haze · Mystery / lost history |
+| `kurzgesagt/videos` | 8 | `QW_jlUn4gA8` | 2026-09-22 | 134,696 | 190.3 / 53.2% | Statement / 51c | `2f9d68798798` | OMEGA ALIENS (2w, white sans top band + EARTH label) · Tiny Earth beside giant glowing alien megastructure ring · Extreme scale contrast |
+| `kurzgesagt/videos` | 9 | `PXbVn-f_wuM` | 2026-10-20 | 128,883 | 234.4 / 33.6% | Statement / 37c | `a954ff41764b` | HEY! (1w, speech bubble) · Pink bird greeting angry red screen on purple desk · Meta curiosity hook |
+| `kurzgesagt/shorts` | 1 | `3X0UcSRQOY4` | 2026-11-26 | 31,671 | 223.4 / 2.9% | Statement / 55c | `9a43a016923c` | SOMETHING IN YOUR KITCHEN COULD SAVE MILLIONS (yellow highlight) · Illustrated yellow salt/kitchen pack on bright teal · Everyday object -> high stakes |
+| `kurzgesagt/shorts` | 2 | `hCkyIuXEGGk` | 2026-11-24 | 31,433 | 151.7 / 0.3% | What happens if / 48c | `9054728b108f` | Everything else (tiny frame-0 subtitle) · Bright illustrated tree/landscape on teal · Extreme physics thought experiment |
+| `kurzgesagt/shorts` | 3 | `KBfIo9sZbC4` | 2026-10-29 | 28,205 | 187.7 / 35.8% | Question / 23c | `d7429912abad` | tiny bottom caption · Psychedelic purple Kurzgesagt brain/molecules illustration · Medicine mechanism Short |
+| `kurzgesagt/shorts` | 4 | `39Hc0MZtE4w` | 2026-11-19 | 28,099 | 147.0 / 5.4% | Question / 43c | `5e2eb180a0fc` | REALLY CHEAP / FLOUR POWER / IODIZED SALT labels · Illustrated bird shopping grocery shelves · Concrete $1 scale question |
+| `kurzgesagt/shorts` | 5 | `35No369rmq0` | 2026-10-24 | 26,042 | 224.8 / 72.1% | What happens if / 29c | `533d225ce1d0` | 4,000°F / lose their power (small labels) · Cartoon orange Sun character over dark indigo · Extreme physics question |
+| `kurzgesagt/shorts` | 6 | `Y1vEGsnNYek` | 2026-11-12 | 24,508 | 193.2 / 10.1% | Question / 27c | `af927a248729` | no big cover text (scene frame) · Illustrated character holding glowing food bowl · Direct explainer Short |
+| `kurzgesagt/shorts` | 7 | `oNTaHYXQ4MM` | 2026-09-26 | 23,427 | 184.7 / 23.2% | Statement / 26c | `a02e1d9e9bcf` | This Organ Regrows Every Month! (pink bubble) · Illustrated human torso outline on yellow-purple · Surprising biology claim |
+| `kurzgesagt/shorts` | 8 | `NKeZ_HRk_O8` | 2026-11-14 | 22,101 | 162.4 / 14.2% | Question / 37c | `3095421124cb` | Can You Cool Down Your Room With a Fridge? (blue bubble) · Penguin opening glowing fridge in dark room · Paradoxical appliance physics |
+| `kurzgesagt/shorts` | 9 | `b1EMX3wyqCY` | 2026-09-28 | 21,650 | 130.5 / 0.5% | Statement / 29c | `e89ee1a4a5d8` | tiny bottom label · Bright swirling pink/green hypnotic eye illustration · Psychedelic biology Short |
+| `kurzgesagt/shorts` | 10 | `Lz9FwIaCNIE` | 2026-12-05 | 18,481 | 231.4 / 22.5% | Statement / 42c | `12d3e22fe2d6` | Ammonia / Phosphorus / help unlock (diagram labels) · Split-panel illustrated green/purple microbe diagram · Hidden-world reveal |
+| `kurzgesagt/shorts` | 11 | `RQprZZJIb6Y` | 2026-09-24 | 7,934 | 208.4 / 68.3% | Statement / 25c | `a5ef7bca96cc` | Your Bones Produce Real Electricity! (purple bubble) · Cartoon skeleton lifting barbell on dark purple · Surprising body fact |
+| `hotu/videos` | 1 | `Wp8cvXLdKyw` | 2026-11-27 | 55,913 | 163.1 / 61.3% | Question / 55c | `16bd0efefe76` | 93% IS SOMEWHERE ELSE (4w, white sans bottom band) · Two galaxies flanking bright green cosmic web glow on black · Missing-universe number hook |
+| `hotu/videos` | 2 | `cqGhCCDC_Sw` | 2026-10-08 | 10,999 | 136.5 / 29.7% | Question / 43c | `fca6cd7111b0` | EINSTEIN HATED THIS IDEA. (4w, white sans centred dark bar) · Einstein portrait flanked by glowing neon entangled orbs · Famous scientist conflict |
+| `melodysheep/videos` | 1 | `XfXdF53wtBE` | 2026-11-04 | 23,580 | 124.4 / 55.0% | Statement / 34c | `b64be0261ebf` | THE FIRST SECOND / OFFICIAL TRAILER (centred serif) · Cinematic warm golden cosmic explosion cloud · Trailer title card |
+| `melodysheep/shorts` | 1 | `9kReABqC9c4` | 2026-10-15 | 2,459 | 171.6 / 71.7% | Statement / 30c | `cad3ab0b11b5` | THIS COULD ACTUALLY HAPPEN (tiny top white caption) · Glowing blue icy world emerging from dark shadow · Doom/stakes teaser |
 
 ## YouTube search neighbours on our three weakest untested titles
 
@@ -102,8 +96,8 @@
 - `jAgBiFWd-yA` (20,578,292 views, The Action Lab): Warning: DO NOT TRY—Seeing How Close I Can Get To a Drop of Neutrons
 - `X8i2La5F9mU` (133,323 views, What If): What If You Fell Into a Black Neutron Star?
 
-## Key competitor hypotheses applied to J4876 B designs
+## Descriptive hypotheses applied to J4885 v02 challengers (hypotheses only, not rules)
 
-1. **Clean top-band 2–3 word claim completely off the subject (Astrum `DARK ENERGY BREAKTHROUGH`, `WE WERE RIGHT`; Kurzgesagt `WHAT NASA FOUND`):** Every top new space upload from 1–3 Dec keeps a bold, high-contrast top band completely clear of the central world/object. All three J4876 Bs (`300M YEARS EARLY`, `10 TRILLION YEARS`, `CITY-SIZED GIANT`) place heavy Arial Black in the top band off the subject.
-2. **Instant scale or character anchor beside the cosmic subject (Kurzgesagt `or7HNFrK3Lg` Neptune + tiny astronaut, 1.54M/d; Astrum `FareRA_7MRE` Blue Marble Earth, 146k/d):** Pairing an abstract cosmic subject with a familiar scale anchor (Earth or the Webb telescope) makes the frame legible in under a second at `168×94`. All three J4876 Bs include a verified NASA scale/spacecraft anchor (`webb_1.png` on T053, Apollo 17 Blue Marble Earth on T054 and T055 — with T055 explicitly keeping the neutron star compact beside a larger Earth so the scale matches `CITY-SIZED GIANT`).
-3. **Concrete number or physical contradiction in Round-2 Title Bs:** High-view search neighbours (`PBS Space Time` 1.6M *We Found Galaxies Too Old for the Universe*; `Science Channel` 2.07M *Here's What Happens If You Get Too Close To A Neutron Star*; `Kurzgesagt` 23.8M *Neutron Stars – The Most Extreme Things*) lead with a concrete extreme or impossibility. Separate single-variable Round-2 Title Bs are drafted for all three targets (never run simultaneously with Round-1 thumbnail tests).
+1. **One dominant, unmistakable lit hero subject off the text (`oe7ot4_DI1I` Venus, `cldstYb9RaA` Supernova, `pZh5BWCNmmE` Uranus, `or7HNFrK3Lg` Neptune):** Every v02 challenger (`T053` magnified JADES-GS-z14-0 galaxy loupe, `T054` solitary dim crimson red dwarf, `T055` blazing blue-white light-bending neutron star) removes secondary clutter/insets and dedicates the right canvas to one unmistakable hero subject.
+2. **Clean clear-edge 2–3 word hook completely off the subject, distinct from Live A:** Moving from Live A's full-width top bar to a bold left clear-edge stack (`BORN TOO EARLY`, `10 TRILLION YEARS`, `1 SUN, 20 KM`) maximizes phone-size legibility while giving YouTube's A/B test a genuinely distinct composition from Live A.
+3. **Non-colliding, search-honest Round-2 Title-Only Bs (reserved strictly for separate Round 2):** Following `DECISION.md`, each Round-2 title B drops verbatim overlap with its thumbnail hook and stays factually exact (`Why Did James Webb Find Galaxies That Shouldn't Exist?`, `How Long Will Saturn's Rings, the Moon and Stars Last?`, `What Happens to Your Body Near a Neutron Star?`).
