@@ -475487,9 +475487,14 @@
           "at": "2026-12-08T12:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T12:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5100; ran retention_autopsy.py inspect for WW2:015 (FY9D-R2ORPo)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on FY9D-R2ORPo, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/FY9D-R2ORPo_48h.md",
+      "remaining_action": "Inspecting FY9D-R2ORPo 48h metrics, Studio readback, and prior WW2 autopsies",
       "due": "2026-12-08T05:02:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -475501,12 +475506,21 @@
       "plain": "Analyse why viewers stayed or left on \"Higgins Boat: How 23,000 Plywood Hulls Made D-Day\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T12:21Z",
+        "of": 5,
+        "at": "2026-12-08T12:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics and 48h Studio data",
+          "Locate master and cut watch clips",
+          "Watch and listen to all three clips",
+          "Write autopsy and learnings in worktree",
+          "Land changes and post report"
+        ],
+        "note": "Claimed J5100; ran retention_autopsy.py inspect for WW2:015 (FY9D-R2ORPo)"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5101",
