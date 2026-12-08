@@ -477176,10 +477176,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-08T00:18Z",
+      "eta": "2026-12-08T02:18Z",
       "created_by": "relay",
       "created_at": "2026-12-08T00:17Z",
       "result": "",
@@ -477193,6 +477193,11 @@
           "at": "2026-12-08T00:17Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-08T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-08T00:18Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
@@ -477207,7 +477212,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T00:18Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
