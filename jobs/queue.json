@@ -479510,9 +479510,14 @@
           "at": "2026-12-08T06:06Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; maker=gemini, reviewer=claudecode (different family)"
+        },
+        {
+          "at": "2026-12-08T06:08Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Item 2 FAIL: 300% spine-foot crop shows a rounded green lobe/lip and dark hollow under the crease; items 1,3-8 pass (margins L310 R~250 T~303 B242, crease RGB 76/80/82 vs paper ~207-220)"
         }
       ],
-      "remaining_action": "Verifying still sha256, board and receipt",
+      "remaining_action": "Writing REVIEW.md and STILL_FAIL.json, then PR, desk post and Chief job",
       "kind": "qa",
       "plain": "Review the HOS 013 row 63 take-6 still against all 8 board v05 items",
       "rerouted_from": {
@@ -479524,9 +479529,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T06:06Z",
+        "at": "2026-12-08T06:08Z",
         "by": "claudecode",
         "plan": [
           "Verify inputs and receipt",
@@ -479535,7 +479540,7 @@
           "Write review and verdict files",
           "Open PR, post desk, queue Chief job"
         ],
-        "note": "Claimed; maker=gemini, reviewer=claudecode (different family)"
+        "note": "Item 2 FAIL: 300% spine-foot crop shows a rounded green lobe/lip and dark hollow under the crease; items 1,3-8 pass (mar"
       },
       "taskKeys": [
         "HOS:013"
