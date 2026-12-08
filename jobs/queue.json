@@ -423161,10 +423161,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-08T11:27Z",
+      "eta": "2026-12-08T12:27Z",
       "created_by": "refill",
       "created_at": "2026-12-03T04:35Z",
       "result": "",
@@ -423353,6 +423353,11 @@
           "at": "2026-12-08T11:22Z",
           "by": "gemini",
           "what": "reopened: Chief (gemini) verified MET live 2026-12-08T11:25Z (confirming J4873..J5196): Mini HOS 07_Content-Ops/.env present (692 B); Studio CDP 9460 UP (Chrome/158.0.8127.91) with active HOS Studio tab UCXp7HkBIl1LgaznXuZHJyRg; HOS PR #930 OPEN at aa1501f5 with all 4 CI checks green; macbook_portable(J4533)=False so stays Mini-only. Released to Mini listing chain (claudecode first, then gemini) for read-only live Data API + channel:audit + Studio CDP 9460 reads on wiyfRnsTfTY, OhdDVA9kWBk, 9ETHUOUH5-A, 3QEIJ2I8q9s, FZTj5Pt8ae4, TRkMMfqGez4, WRbU25M0joY, update HOS PR #930, then hand back for Chief merge."
+        },
+        {
+          "at": "2026-12-08T11:27Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Block J4533 for Mini live API/Studio read (HOS PR #930 open) and post studio thread report",
@@ -423365,7 +423370,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T11:27Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4534",
