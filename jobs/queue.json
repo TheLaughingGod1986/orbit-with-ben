@@ -482188,7 +482188,7 @@
     {
       "id": "J5187",
       "title": "Verify condition for J4960",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J4960: UNMET at 8 Dec 03:40Z (J5137): HOS:011 in 05_Analytics/scorecard/scores.json still unchanged since 7 Dec 14:41Z Chief sweep (OWB 272c9db6a1: searchMonthly null, no belowFloor, competition 42, topMarkets none; note still holds 3 Dec 4/6 decision). scripts/scorecard.py still reports HOS:011 ?/6 unscored. The only later scores.json change is a077da157e (gemini Chief ruling, 8 Dec 02:37Z) which recorded HOS:013 4/6 with belowFloor restored, not HOS:011. No HOS:011 decision on HOS git, studio thread or HOS desk #694 since 7 Dec 21:00Z. HOS PR #947 still OPEN at exact head 3a4d846c12727f6adbd911736351ee99d602fe48. Needed: Chief records the 7 Dec score decision for HOS 011 (same pattern as a077da157e for HOS:013: restore belowFloor, record decision), then J4960 reference review can proceed. No spend, no generation.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4960 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -482208,13 +482208,26 @@
           "at": "2026-12-08T09:33Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T09:33Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-08T12:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",
       "kind": "review",
       "recheck_of": "J4960",
       "due": "2026-12-08T10:33:04+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
