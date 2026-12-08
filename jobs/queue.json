@@ -484093,9 +484093,14 @@
           "at": "2026-12-08T16:23Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T16:24Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Sources read: row ids from PASS1/J3178 are 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden (brief labels 58 jenkin / 61 mendel_garden were wrong); all 5 locked prompt hashes match PASS1"
         }
       ],
-      "remaining_action": "Reading locked sources and fault timestamps for rows 10, 58, 61, 64, 65",
+      "remaining_action": "Live read-only Flow balance/price check on CDP 9222, then write the v08 board",
       "due": "2026-12-10T18:00:00Z",
       "kind": "review",
       "plain": "Write the post-5-Dec retake board for HOS 013 Darwin rows 10, 58, 61, 64 and 65 (0 credits)",
@@ -484108,9 +484113,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-08T16:23Z",
+        "at": "2026-12-08T16:24Z",
         "by": "claudecode",
         "plan": [
           "Read sources & faults",
@@ -484118,7 +484123,8 @@
           "Write builder + board",
           "check_all + PR",
           "Report"
-        ]
+        ],
+        "note": "Sources read: row ids from PASS1/J3178 are 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden (brief labels 58 j"
       },
       "taskKeys": [
         "HOS:013"
