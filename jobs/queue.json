@@ -465436,20 +465436,24 @@
           "at": "2026-12-08T06:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T06:12Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 06:14Z: overnight run moved [5/37] slot2 (fixed ._ filter worked, SHA match) and [16/37]-[23/37] with full SHA match; [15/37] already moved; [24/37] J4653-review copying since 05:45Z, script stops after it"
         }
       ],
-      "remaining_action": "Sweep tmux J4983-sweep moving the remaining 24 folders until 06:00Z",
+      "remaining_action": "Wait for sweep tmux J4983-sweep to finish [24/37] J4653-review and stop (window ended 06:00Z), then hold for the 9 Dec 01:00Z window",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-08T06:11Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-12-08T06:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "note": "06:14Z: overnight run moved [5/37] slot2 (fixed ._ filter worked, SHA match) and [16/37]-[23/37] with full SHA match; [1"
       }
     },
     {
