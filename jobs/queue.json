@@ -465332,20 +465332,32 @@
           "at": "2026-12-08T01:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T01:04Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 01:04Z: NAS mounted, no tmux alive; old .done (2) and log kept as *.20261207, state copied to sweep_state.20261207.json; restarted run_sweep.py in tmux J4983-sweep; it resumed, phases A-E already done, retrying [5/37] slot2 (precheck PASS) with the fixed ._ filter"
         }
       ],
-      "remaining_action": "In the 8 Dec 01:00-06:00 UTC window, restart the sweep for the 24 folders still to move (including the slot2 retry), then rerun the inventory and close",
+      "remaining_action": "Sweep tmux J4983-sweep moving the remaining 24 folders until 06:00Z",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-08T01:03Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-12-08T01:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Claim and read history",
+          "Restart sweep in tmux",
+          "Sweep moves folders (01-06Z)",
+          "Check stop and state",
+          "Stdin inventory rerun",
+          "Report and close"
+        ],
+        "note": "01:04Z: NAS mounted, no tmux alive; old .done (2) and log kept as *.20261207, state copied to sweep_state.20261207.json;"
       }
     },
     {
