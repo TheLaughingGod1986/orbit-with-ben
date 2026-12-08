@@ -479301,22 +479301,28 @@
           "at": "2026-12-08T05:46Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T05:48Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Runner retake5 and take-6 tests written (take-4+take-5 refusals generalised via REFUSED map)"
         }
       ],
-      "remaining_action": "Copy retake4 runner to retake5 with take-6 pins and take-4/5 refusals",
+      "remaining_action": "Run test suites, board --check and check_all",
       "kind": "assembly",
       "plain": "Build and unit-test the HOS 013 row 63 take-6 Flow runner from Chief-approved board v05 (no Flow Create, £0)",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T05:46Z",
+        "at": "2026-12-08T05:48Z",
         "by": "claudecode",
         "plan": [
           "Build runner retake5",
           "Extend tests",
           "Run checks",
           "PR + desk post"
-        ]
+        ],
+        "note": "Runner retake5 and take-6 tests written (take-4+take-5 refusals generalised via REFUSED map)"
       },
       "taskKeys": [
         "HOS:013"
