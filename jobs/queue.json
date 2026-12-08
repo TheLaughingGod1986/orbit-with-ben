@@ -482179,13 +482179,13 @@
       "stage": "picture",
       "after": "J5183",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-08T10:00Z",
-      "eta": "2026-12-08T12:00Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T09:23Z",
-      "result": "",
+      "result": "Independent Chief RUNNER_PASS complete (gemini, £0, 0 Flow cr, 0 Create clicks): HOS PR #994 merged (921895b6) and HOS PR #995 merged (8178219b) on origin/main; verified runner_pass(J5184/RUNNER_PASS.json) + still_pass(J5177/STILL_PASS.json) + dry-run PASS. Re-dispatched Stage 2 as J5193 (--for claudecode, 24-cr cap, pointing at J5184 RUNNER_PASS.json so gemini remains strict non-maker with moving_video_input) -> J5194 (non-maker moving-video + Option B1 style UAT review); cancelled superseded J5181 and J5180.",
       "history": [
         {
           "at": "2026-12-08T09:23Z",
@@ -482246,6 +482246,11 @@
           "at": "2026-12-08T10:06Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Merged HOS PR #995 (8178219b), verified runner_pass + still_pass on origin/main, queued J5193 (Stage 2, --for claudecode) -> J5194 (non-maker QA), cancelled superseded J5181/J5180."
+        },
+        {
+          "at": "2026-12-08T10:06Z",
+          "by": "gemini",
+          "what": "done: Independent Chief RUNNER_PASS complete (gemini, £0, 0 Flow cr, 0 Create clicks): HOS PR #994 merged (921895b6) and HOS PR #995 merged (8178219b) on origin/main; verified runner_pass(J5184/RUNNER_PASS.json) + still_pass(J5177/STILL_PASS.json) + dry-run PASS. Re-dispatched Stage 2 as J5193 (--for claudecode, 24-cr cap, pointing at J5184 RUNNER_PASS.json so gemini remains strict non-maker with moving_video_input) -> J5194 (non-maker moving-video + Option B1 style UAT review); cancelled superseded J5181 and J5180."
         }
       ],
       "remaining_action": "Close J5184 after PR #995 merge and J5193 -> J5194 re-dispatch",
@@ -482267,7 +482272,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "8178219b4e20bf0fbf966054feacbf4adca997c1"
     },
     {
       "id": "J5185",
