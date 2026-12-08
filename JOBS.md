@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | blocked | gemini | – | 022 script · for gemini · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5142 | mini | claimed | claudecode | 2026-12-08T06:28Z | 013 picture · review · HOS 013 row 63: design take-5 open-flat book board and prompts (RETAKE_BOARD_v04_row63, £0) | J5141 |
+| J5143 | any | open (after J5142) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief board review of take-5 RETAKE_BOARD_v04_row63 (PR #968, £0) | J5142 |
 
 Recently finished:
 
