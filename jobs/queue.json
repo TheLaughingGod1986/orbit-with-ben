@@ -443377,15 +443377,20 @@
           "at": "2026-12-08T14:57Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Preflight PASS: UC_esArsDKd3GJvOkeO0DUog verified; 5qw8oW5Pwpc desc matches approved 1876 chars / d927001fa1a3... with Related=None; parent G5uMANXHtNU Public with matching title; SVS 5587 returned HTTP 200 (default/IPv4/IPv6)"
+        },
+        {
+          "at": "2026-12-08T14:58Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Selected Related video G5uMANXHtNU and clicked Save on CDP 9223; metadata_update HTTP 200 at 14:57:45Z, no reauth prompt, Save returned to disabled"
         }
       ],
-      "remaining_action": "Set Related video to G5uMANXHtNU on 5qw8oW5Pwpc in Orbit Studio CDP 9223 and save",
+      "remaining_action": "Hard-reload 5qw8oW5Pwpc in Studio CDP 9223 and Data API v3 to verify Related video G5uMANXHtNU and unchanged fields",
       "kind": "studio",
       "plain": "Connect the magnetic-field Short to its full film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-08T14:57Z",
+        "at": "2026-12-08T14:58Z",
         "by": "gemini",
         "plan": [
           "Preflight reload Studio and API plus SVS 5587",
@@ -443394,7 +443399,7 @@
           "Update local records and evidence",
           "Commit push receipt and report"
         ],
-        "note": "Preflight PASS: UC_esArsDKd3GJvOkeO0DUog verified; 5qw8oW5Pwpc desc matches approved 1876 chars / d927001fa1a3... with R"
+        "note": "Selected Related video G5uMANXHtNU and clicked Save on CDP 9223; metadata_update HTTP 200 at 14:57:45Z, no reauth prompt"
       },
       "taskKeys": [
         "OWB:031"
