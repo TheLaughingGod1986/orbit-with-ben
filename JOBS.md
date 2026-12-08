@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5213 | mini | claimed | gemini | 2026-12-08T18:32Z | review · `gemini-argon` · Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
-| J5214 | mini | open | – | – | for claudecode · review · `mini-claude-opus-5-5` · Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) | PR#1745@8bc507b147 |
+| J5214 | mini | claimed | claudecode | 2026-12-08T20:07Z | for claudecode · review · `mini-claude-opus-5-5` · Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) | PR#1745@8bc507b147 |
 
 Recently finished:
 
