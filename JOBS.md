@@ -95,11 +95,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
-| J5213 | mini | claimed | gemini | 2026-12-08T18:32Z | review · `gemini-argon` · Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 
 Recently finished:
 
 - J5214 done: Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) (Review PR #1817 (jobs/reviews/J5195/REVIEW.md): v02 JPEG hashes + scores verified, advisory PASS on images; PR #1745 audit items 1-5 verified, advisory FIX before merge (THUMB_LEDGER conflict, T053 taken by FOH ek9F61FVYqY, hand-typed T053-T056 ids); Round-1 arming preconditions met, advisory PASS after #1745 merges. For Chief on J5195.)
+- J5213 done: Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (48h retention autopsy complete for OWB 034 jaAIgi5WuSM. PR #1818 (994015c300, not self-merged): 05_Analytics/owb/autopsy/jaAIgi5WuSM_48h.md + LEARNINGS.md Rule 38 (21/21 test_retention_autopsy.py PASS). RSI: Showings 73↑↑/0↓↓ · CTR 0↓↓/0↓↓ · Views 50→/0↓↓ · Avg% 0↓↓/0↓↓ · 0:30 —/— · Subs/1k —/—. Primary bottleneck: Step 1 Showings (60 impr, 0.0% CTR, 5 views / 2 unique, 0:05 AVD, 0% Shorts transfer despite 418v on fpc_Z3RkN_U, 100% of search views off-topic). Watched 3x40s clips (0:00-0:40, 0:40-1:20, 10:06-10:46) from verified master e5a886df: caught 0:44 delayed answer, boxed starfield frames + 1:03 mid-shot shrink glitch, 8-10s holds, 19.5s dead-VO outro (10:27-10:46.9), and 3-way Triton-spoken vs Private-Uranus end-screen/desc mismatch. Read-only on YT, T044 untouched, £0.)
 - J5212 done: First-day check at 48 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) ("Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) · Orbit With Ben · long · went live Sun 6 Dec 18:00 London
 At 48 h: views 5 · impressions 60 · click rate 0.0% · average viewed 0.0%
 Usual for this channel: click rate 2.2%, average viewed 15.7%
@@ -131,4 +131,3 @@ Do now
 - J5207 done: HOS 013 Darwin (J4861): build & unit-test guarded post-5-Dec runner _mint_flow_v01_retake8.py (£0, zero Create) (done)
 - J5206 done: HOS 013 Darwin (J4861): independent Chief review & PASS on RETAKE_BOARD_v08_j4861, then queue guarded runner (£0) (done)
 - J5205 done: HOS 013 Darwin (J4861): write post-5-Dec retake board v08 for rows 10, 58, 61, 64 & 65 (£0) (Board v08 in HOS PR #998 (RETAKE_BOARD_v08_j4861.json sha256 9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd), not merged. Omni 1.2 Flash on all 5 rows, 120 cr total (cap 120, floor 3,000), reuses 5 clean t1 start stills. Live read 16:25Z: Ultra, 22,476 cr, 24-cr price line, 0 Create. Row ids fixed: 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden. Chief to rule on row 65 wording change (key already seated in frame 0). check_all ALL PASS. Next: J5206 independent Chief review.)
-- J5204 done: Verify condition for J4861 (done)
