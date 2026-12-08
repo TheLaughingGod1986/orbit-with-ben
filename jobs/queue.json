@@ -477739,9 +477739,14 @@
           "at": "2026-12-08T03:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T03:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Done; PR #962 awaits J5135 re-review",
+      "remaining_action": "fix Start/End accessible-label match in FRAMES_JS/ATTACHED_JS",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
       "taskKeys": [
@@ -477750,11 +477755,15 @@
       "done_ref": "071f1920",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T03:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix FRAMES_JS/ATTACHED_JS + import",
+          "Node JS regression tests",
+          "Live CDP 9222 zero-Create probe",
+          "Checks, push PR #962, CI"
+        ]
       }
     },
     {
