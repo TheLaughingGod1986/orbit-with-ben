@@ -1,5 +1,5 @@
 {
-  "next_id": 5206,
+  "next_id": 5207,
   "jobs": [
     {
       "id": "J0001",
@@ -484082,6 +484082,35 @@
       "due": "2026-12-10T18:00:00Z",
       "kind": "review",
       "plain": "Write the post-5-Dec retake board for HOS 013 Darwin rows 10, 58, 61, 64 and 65 (0 credits)"
+    },
+    {
+      "id": "J5206",
+      "title": "HOS 013 Darwin (J4861): independent Chief review & PASS on RETAKE_BOARD_v08_j4861, then queue guarded runner (£0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-author Chief review and PASS of the J5205 HOS PR (`RETAKE_BOARD_v08_j4861.json` + `.md` + `_build_retake_board_v08.py`) for HOS 013 Darwin rows **10, 58, 61, 64, and 65** (J4861).\n\n### Requirements (GBP 0 cash, 0 Flow credits, 0 Create clicks)\n1. **Strict non-author independence:** The Chief claiming this job must NOT be the author of the J5205 PR (never self-merge). Verify `chief_relay.py status` before any merge or ruling.\n2. **Audit J5205 PR in a clean worktree:**\n   - Verify all 5 rows (`10`, `58`, `61`, `64`, `65`) carry exact locked prompts/references from `PASS1_MINT_PLAN_J2499.json` / `RETAKE_BOARD_v01.json` plus targeted fix notes matching every timestamped defect in `OWB jobs/reviews/J3178/REVIEW.md` and `HOS jobs/reviews/J3756/REVIEW.md`.\n   - Verify post-5-Dec `studio/RULES.md` model selection per row (`Veo 3.1 - Lite` vs Flow `Omni 1.2 Flash` 720p `--allow-omni`, checking whether `J5202` has ruled on Option B1 first-use style UAT), live CDP 9222 price table, hard cap <= 120 Flow credits total, >= 3,000 balance floor, GBP 0 cash, Stage-1 start-frame plan, and 6/12/24 fps non-maker acceptance criteria.\n   - Verify zero changes to prior boards (`v01..v07`), prior runners (`retake1..7`), row 49 (`J4513`), row 63 (`J5201`/`J5202`), `J2652`, `J3760`, locked VO, or raw receipts (`keep: false`).\n   - Verify CI green (`check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` PASS).\n3. **If PASS:**\n   - Merge the J5205 PR onto HOS `main` and commit `BOARD_PASS` pinning the exact merged SHA-256 of `RETAKE_BOARD_v08_j4861.json`.\n   - Confirm and record the explicit `J3178` 10-row marks (`KEEP` 56, 57, 59, 60, 62, 66; `RETAKE` 58, 61, 64, 65) and `J3756` take-2 marks (`KEEP` 3, 24, 28, 47, 54; `RETAKE` 10) in `OWB jobs/reviews/J2529/REVIEW_STATE.json` (keeping raw runner receipts `keep: false`).\n   - Queue the guarded post-5-Dec runner build + unit-test job (`kind=assembly`, `repo=hos`, `needs=mini`, zero Create) followed by its independent Chief `RUNNER_PASS` job (`kind=chief`), keeping `J4861` gated until `RUNNER_PASS` lands.\n4. **Board PASS alone authorises no Flow spend or Create click.**\n",
+      "ref": "J5205",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5205",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T16:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T16:19Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independent Chief review & PASS of J5205 RETAKE_BOARD_v08_j4861 PR, record J3178/J3756 marks, queue guarded runner (£0)",
+      "kind": "chief",
+      "plain": "Review and pass the post-5-Dec retake board for HOS 013 rows 10, 58, 61, 64 and 65, then queue the guarded runner"
     }
   ],
   "focus": [
