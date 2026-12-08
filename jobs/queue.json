@@ -478139,13 +478139,18 @@
           "at": "2026-12-08T03:48Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-08T03:48Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Read J5135/J5134 reviews, ruling, retake board; PR #962 head b5241c80 is CLEAN/MERGEABLE"
         }
       ],
-      "remaining_action": "Reading prior review artifacts and inspecting HOS PR #962 diff",
+      "remaining_action": "Inspecting FRAMES_JS/ATTACHED_JS fix commit b5241c80 and Node regression tests on PR #962",
       "kind": "chief",
       "plain": "Re-review HOS PR #962 after J5133 fixes live Start/End slot detection; merge and issue RUNNER_PASS.json if PASS",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
         "at": "2026-12-08T03:48Z",
         "by": "gemini",
@@ -478156,7 +478161,8 @@
           "Verify 6 pinned deps, dry-run, and full test suite",
           "Merge PR #962 and create/merge fresh RUNNER_PASS.json",
           "Update J4517 brief/reopen and post reports"
-        ]
+        ],
+        "note": "Read J5135/J5134 reviews, ruling, retake board; PR #962 head b5241c80 is CLEAN/MERGEABLE"
       },
       "taskKeys": [
         "HOS:013"
