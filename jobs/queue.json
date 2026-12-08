@@ -257491,9 +257491,14 @@
           "at": "2026-12-08T23:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T23:13Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J2857 final pass on public ileYnHpLLCU (upload, T040 3-way thumb test, and end screen already done; DO NOT upload again)"
         }
       ],
-      "remaining_action": "Post and pin the j01 comment on ileYnHpLLCU once it is public",
+      "remaining_action": "Verify ileYnHpLLCU live state, T040, end screen, and existing comments before posting",
       "kind": "studio",
       "plain": "Uploading Journey Film 01 as Private on YouTube and starting its 3-thumbnail test",
       "mini_only": true,
@@ -257511,11 +257516,16 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T23:12Z",
+        "of": 4,
+        "at": "2026-12-08T23:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check live video and Studio state",
+          "Post J01 comment via API",
+          "Pin comment in Orbit Studio",
+          "Update records and close J2857"
+        ],
+        "note": "Starting J2857 final pass on public ileYnHpLLCU (upload, T040 3-way thumb test, and end screen already done; DO NOT uplo"
       }
     },
     {
