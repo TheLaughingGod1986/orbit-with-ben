@@ -479169,10 +479169,10 @@
       "stage": "picture",
       "after": "J5149",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-08T05:27Z",
-      "eta": "2026-12-08T07:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-08T05:25Z",
       "result": "",
@@ -479206,6 +479206,11 @@
           "at": "2026-12-08T05:33Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Merged PR #974 (df2a4b72), queued J5151 (take-6 runner) -> J5152 (Chief RUNNER_PASS), opened PR #975 with BOARD_PASS.json, REVIEW.md, and status.json (all local checks PASS)"
+        },
+        {
+          "at": "2026-12-08T05:36Z",
+          "by": "gemini",
+          "what": "released: While Chief: Gemini was elected, verified RETAKE_BOARD_v05_row63 (d1bd2a42; prompts 7aa78cba / 2d02fb0d; all checks PASS), merged HOS PR #974 at df2a4b72, queued J5151 (take-6 runner) -> J5152 (Chief RUNNER_PASS), and opened HOS PR #975 (37c635ca: BOARD_PASS.json, REVIEW.md, status.json; all 5 CI checks green). Remaining: elected Chief verifies & merges green PR #975 and closes J5150 (unblocking J5151)."
         }
       ],
       "remaining_action": "Waiting for PR #975 CI checks, merging Chief BOARD_PASS PR, and posting desk/thread reports",
