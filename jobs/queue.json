@@ -483587,9 +483587,14 @@
           "at": "2026-12-08T13:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5200 as acting Chief (gemini); inspecting J5194 hold, board v07, capability precedents, and disk scratch."
+        },
+        {
+          "at": "2026-12-08T13:09Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Probed read_file directly on NAS t8.mp4 (15dfde2c...49f8): still returns 8 discrete 1-fps static frames only (not 24-fps playback); recorded honest capability (image_input); verified all 4 J5193 media/receipt hashes & maker=claudecode & keep=false; nas_offload dry-run confirms nothing in /private/tmp old enough to move (11.5 GB free)."
         }
       ],
-      "remaining_action": "Inspect J5194 history, RETAKE_BOARD_v07_row63.json, J3178/J3756 precedents and session capability",
+      "remaining_action": "Verify Acting-Chief authority, J5194/J5169/J3178/J3756 rules, and jobs.py reopen/metadata mechanics",
       "kind": "review",
       "recheck_of": "J5194",
       "required_capabilities": [
@@ -483606,9 +483611,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-08T13:06Z",
+        "at": "2026-12-08T13:09Z",
         "by": "gemini",
         "plan": [
           "Inspect J5194, capability status and precedents",
@@ -483616,7 +483621,7 @@
           "Evaluate acting-Chief vs verification scope and re-verify condition",
           "Update J5194 wait/status, finish J5200 and post reports"
         ],
-        "note": "Claimed J5200 as acting Chief (gemini); inspecting J5194 hold, board v07, capability precedents, and disk scratch."
+        "note": "Probed read_file directly on NAS t8.mp4 (15dfde2c...49f8): still returns 8 discrete 1-fps static frames only (not 24-fps"
       },
       "taskKeys": [
         "HOS:013"
