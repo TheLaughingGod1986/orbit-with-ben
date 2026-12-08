@@ -483505,16 +483505,21 @@
           "at": "2026-12-08T19:51Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Hashes and scores match (exit 0); all 3 v02s meet DECISION.md at full size and 168 px; ledger: PR deletes T051, overwrites T053, reverts T050 to running"
+        },
+        {
+          "at": "2026-12-08T19:52Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: REVIEW.md updated on PR #1817 (fb9baf6f60): KEEP all 3 v02 files; FIX PR #1745 ledger only"
         }
       ],
-      "remaining_action": "Update REVIEW.md on PR #1817 and park J5195 for the Chief",
+      "remaining_action": "Chief: merge review PR #1817, rule on PR #1745",
       "kind": "review",
       "plain": "Independently review corrected OWB weekly audit PR #1745 and three v02 thumbnail hashes (T053-T055)",
       "escalated_at": "2026-12-08T14:01Z",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-08T19:51Z",
+        "at": "2026-12-08T19:52Z",
         "by": "claudecode",
         "plan": [
           "Recheck hashes and score",
@@ -483522,7 +483527,7 @@
           "Check ledger diff",
           "Update REVIEW.md PR and park"
         ],
-        "note": "Hashes and scores match (exit 0); all 3 v02s meet DECISION.md at full size and 168 px; ledger: PR deletes T051, overwrit"
+        "note": "REVIEW.md updated on PR #1817 (fb9baf6f60): KEEP all 3 v02 files; FIX PR #1745 ledger only"
       },
       "for_agent": "claudecode",
       "rerouted_from": {
@@ -483532,7 +483537,12 @@
         "status": "open",
         "by": "gemini"
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "OWB:004",
+        "OWB:005",
+        "OWB:007"
+      ]
     },
     {
       "id": "J5196",
