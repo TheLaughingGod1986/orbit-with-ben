@@ -485196,17 +485196,22 @@
           "at": "2026-12-08T20:08Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Cleanly merged origin/main into detached J5216 worktree (commit de1fc6bd56) with c7efd7b150 and 8bc507b147 preserved and THUMB_LEDGER.json restored verbatim from origin/main."
+        },
+        {
+          "at": "2026-12-08T20:10Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Repaired THUMB_LEDGER.json via thumb_ledger.py: restored origin/main verbatim (T033/T050/T051/T053 intact), recorded T025 recheck + T027/T037/T039 FINISHED draws, auto-assigned T054 to running F-jImX5h7ws, added zero proposed v02 rows."
         }
       ],
-      "remaining_action": "Repairing THUMB_LEDGER.json via scripts/thumb_ledger.py on top of verbatim origin/main",
+      "remaining_action": "Updating report, manifest, Studio readback labels and copying scratch inputs to NAS",
       "for": "gemini",
       "kind": "thumb",
       "plain": "Fix THUMB_LEDGER.json conflicts and hand-typed T053-T056 rows on PR #1745 per J5195 independent review",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-08T20:08Z",
+        "at": "2026-12-08T20:10Z",
         "by": "gemini",
         "plan": [
           "Set up clean worktree and merge origin/main",
@@ -485215,7 +485220,7 @@
           "Copy scratch inputs to NAS and verify hashes",
           "Verify diffs, push PR #1745 and confirm CI"
         ],
-        "note": "Cleanly merged origin/main into detached J5216 worktree (commit de1fc6bd56) with c7efd7b150 and 8bc507b147 preserved and"
+        "note": "Repaired THUMB_LEDGER.json via thumb_ledger.py: restored origin/main verbatim (T033/T050/T051/T053 intact), recorded T02"
       }
     },
     {
