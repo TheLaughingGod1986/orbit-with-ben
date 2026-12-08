@@ -482532,9 +482532,14 @@
           "at": "2026-12-08T09:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T09:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB sleep film (13q4_EoLEN4, airs Sat 12 Dec): read-only packaging review against its approvals and the live Studio state",
+      "remaining_action": "Fresh read of the live Studio listing for 13q4_EoLEN4",
       "due": "2026-12-10T18:00:00Z",
       "kind": "review",
       "rerouted_from": {
@@ -482547,11 +482552,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T09:49Z",
+        "of": 4,
+        "at": "2026-12-08T09:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live listing",
+          "Compare with approved",
+          "Score thumb and title",
+          "Write review"
+        ]
       }
     }
   ],
