@@ -1,5 +1,5 @@
 {
-  "next_id": 5220,
+  "next_id": 5221,
   "jobs": [
     {
       "id": "J0001",
@@ -485467,6 +485467,35 @@
       "remaining_action": "Reload ileYnHpLLCU in Studio, replace stale 026 line and remove private 029 line in one edit, verify and reconcile records",
       "kind": "studio",
       "plain": "Fixing the stale Nearest Star title and removing the private Betelgeuse link in the Journey Film 01 description"
+    },
+    {
+      "id": "J5220",
+      "title": "OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini elected acting-Chief ruling, 8 December 2026, J5218 (Option A, Step 2). APPROVE ONLY re-adding the verified public OWB 029 Betelgeuse line to OWB J01 long ileYnHpLLCU (\"Space Documentary: A Calm 600-Light-Year Journey From Earth\") once Step 1 is complete AND OWB 029 long vP1BbqZ_dnM is verified Public. Audit PR #1820 merged as e0468823797edd93969c06ce4e9f8b1fa6bf8e16. This brief authorises that single bounded description edit and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Condition (calendar date alone never releases this hold): authenticated YouTube Data API v3 must confirm BOTH ileYnHpLLCU (J01) and vP1BbqZ_dnM (029 Betelgeuse) read privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), verify vP1BbqZ_dnM is the intended 029 Betelgeuse long against UPLOADS.json, and confirm vP1BbqZ_dnM's exact live title is \"Betelgeuse Supernova: How Long Does It Have Left?\". If vP1BbqZ_dnM is still private, retain the typed public hold with concrete evidence and next check; never change publication state to satisfy it. If vP1BbqZ_dnM's live title differs, stop and return both versions to Chief rather than writing a mismatch.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Reload ileYnHpLLCU's Studio edit page. Never open or play any public watch page or Short. Read the live description and all protected fields (title, chapters, tags, thumbnails and 3-way Test & Compare T040, end screen Subscribe + VBaYRPp85Sw, captions en-GB, language, audience madeForKids=false, altered-content disclosure, privacy public, playlist PLdoEpeiktw_Y).\n\n3. Exact approved edit:\n   - Expected live description before (after Step 1): 4,483 chars / 4,561 bytes, SHA-256 e62b9754bcebea9fcde4f811701159314570fbad4b68c234a7b0a9808d575012.\n   - Insert ONLY the single line immediately after \"• What Happens If You Travel Near Light Speed? — https://youtu.be/rVqgtkBV3jc\":\n       • Betelgeuse Supernova: How Long Does It Have Left? — https://youtu.be/vP1BbqZ_dnM\n   - Expected live description after: 4,566 chars / 4,648 bytes, SHA-256 79defa3c60bef2cd074226ba0264409417746e47ec8b9915569d20a3175e2514.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve title, chapters, tags, thumbnails and 3-way Test & Compare T040 (NEVER alter or delete T040), end screen (Subscribe + VBaYRPp85Sw), captions, language, audience, disclosure, privacy, playlist, sources/credits, pinned comment, and Buffer. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except this one line (J4864/J5023 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records: write 02_Video-Projects/J01_Journey-To-Every-World/11_Upload-Package/Descriptions/j01_description_v04.txt (leave uploaded j01_description_v02.txt, PACKAGE_MANIFEST.json, and PACKAGE_UPLOAD_RESULT_*.json untouched per Never list) and update 02_Video-Projects/J01_Journey-To-Every-World/status.json. Report on the studio thread and open a worker PR for Chief merge. Leave J4155, J0923, J5023, and J2857 untouched (coordinate to avoid duplicate edits).\n",
+      "ref": "J5218",
+      "film": "",
+      "stage": "",
+      "after": "J5219",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T21:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T21:38Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for J5219 and authenticated Public check on vP1BbqZ_dnM (13 Dec 18:05Z), then re-add the verified Betelgeuse link to ileYnHpLLCU",
+      "kind": "studio",
+      "plain": "Re-adding the Betelgeuse link to the Journey Film 01 description once Betelgeuse is public"
     }
   ],
   "focus": [
