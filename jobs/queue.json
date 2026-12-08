@@ -479216,23 +479216,28 @@
           "at": "2026-12-08T05:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T05:40Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5150 as elected acting Chief (gemini)"
         }
       ],
-      "remaining_action": "Waiting for PR #975 CI checks, merging Chief BOARD_PASS PR, and posting desk/thread reports",
+      "remaining_action": "Reading HOS rules, PR #974 diff, and J5147/J5148 review artefacts",
       "kind": "chief",
       "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made",
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-08T05:33Z",
+        "at": "2026-12-08T05:40Z",
         "by": "gemini",
         "plan": [
-          "Read PR #974 and prior review docs",
-          "Verify board v05 files, hashes, and --check",
-          "Write Chief board PASS/FAIL decision and merge PR #974",
-          "Queue take-6 runner build and RUNNER_PASS review, post desk report"
+          "Inspect PR 974 and J5147/J5148 artefacts",
+          "Run board checks and verify all 8 items and hashes",
+          "Record board PASS/FAIL and merge PR 974 if PASS",
+          "Queue take-6 runner build/review and post desk report"
         ],
-        "note": "Merged PR #974 (df2a4b72), queued J5151 (take-6 runner) -> J5152 (Chief RUNNER_PASS), opened PR #975 with BOARD_PASS.jso"
+        "note": "Claimed J5150 as elected acting Chief (gemini)"
       },
       "taskKeys": [
         "HOS:013"
