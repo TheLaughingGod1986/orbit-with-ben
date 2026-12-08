@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5169 | any | claimed | gemini | 2026-12-08T09:41Z | HOS:013 picture · chief · HOS 013 row 63: Chief board review of RETAKE_BOARD_v07_row63 (PR #986) | J5168 |
 | J5170 | mini | open (after J5169) | – | – | HOS:013 picture · assembly · HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0) | J5169 |
 | J5171 | mini | open (after J5169) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0) | J5169 |
+| J5172 | mini | open (after J5170) | – | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0) | J5170 |
 
 Recently finished:
 
