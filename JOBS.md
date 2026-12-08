@@ -95,12 +95,22 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
-| J5212 | mini | claimed | claudecode | 2026-12-08T18:20Z | studio · First-day check at 48 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 | J5213 | mini | open (after J5212) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 | J5214 | mini | open | – | – | for claudecode · review · `mini-claude-opus-5-5` · Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) | PR#1745@8bc507b147 |
 
 Recently finished:
 
+- J5212 done: First-day check at 48 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) ("Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) · Orbit With Ben · long · went live Sun 6 Dec 18:00 London
+At 48 h: views 5 · impressions 60 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 5 views at 48 h; the last 6 checked at the same age had 6 (median).
+  - By the next morning it had 3 views; the 10 before it had 2 (median).
+
+Do now
+  - Nothing to fix.
+Step 1: no faults (Public; restrictions none, no claims, audience self-rated not made for kids, age restriction none; SD+HD processing DONE; live description identical to Descriptions/pluto_frozen_heart_long_description_v01.txt, 22/22 lines; a long has no Related field in its package). Studio Since published: views 5, impressions 60, CTR 0.0%, avg view duration 0:05 (0%), likes 0. --rank/--typical left out: the dashboard rank card now shows the newer Space Documentary and the overview gives no 'more/less than usual' line. Record commit d60c689326.)
 - J5211 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check vs J5198 (11:48Z): 0 live fixes, no PR. Data API 17:49Z: 87 videos, 52 public, 5 scheduled, 0 metadata diffs; MFK/paid false, cat 27, 0 /go/ or OWB links, 45 YT links to active HOS longs, 9 external URLs 200; 10/10 longs chapters PASS. Studio CDP 9460 22/22: 0 diffs. No Studio changes, £0. Raw ~/_desk/J5211. Refill re-added key 3x today: suggest cooldown until uAomPaOBrM8 airs 10 Dec.)
 - J5210 done: First-day check at 6 h: "What Were Franklin's Bells?" (zNcWUK-9SzU) ("What Were Franklin's Bells?" (zNcWUK-9SzU) · History of Science · Short · went live Tue 8 Dec 11:30 London
 At 6 h: views 31 · Studio rank 5 of 10 · shown in feed about 135 (from 28 feed views) · stayed to watch 20.8% · average viewed 128.8%
@@ -123,4 +133,3 @@ Do now
 - J5205 done: HOS 013 Darwin (J4861): write post-5-Dec retake board v08 for rows 10, 58, 61, 64 & 65 (£0) (Board v08 in HOS PR #998 (RETAKE_BOARD_v08_j4861.json sha256 9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd), not merged. Omni 1.2 Flash on all 5 rows, 120 cr total (cap 120, floor 3,000), reuses 5 clean t1 start stills. Live read 16:25Z: Ultra, 22,476 cr, 24-cr price line, 0 Create. Row ids fixed: 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden. Chief to rule on row 65 wording change (key already seated in frame 0). check_all ALL PASS. Next: J5206 independent Chief review.)
 - J5204 done: Verify condition for J4861 (done)
 - J5203 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
-- J5201 done: HOS 013 row 63: non-maker 6/12/24 fps dense-frame + Option B1 style UAT review of take 8 (J5193, J5200 Chief ruling, £0) (done)
