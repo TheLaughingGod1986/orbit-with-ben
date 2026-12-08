@@ -423368,9 +423368,14 @@
           "at": "2026-12-08T11:35Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Data API read 11:27Z: 87 videos, 51 public, 6 scheduled; Studio 9460 read of 22 active videos done, all on the HOS channel"
+        },
+        {
+          "at": "2026-12-08T11:37Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Live reads PASS, 0 live fixes: channel:audit 87 videos 0 errors (52 public = videoCount); Studio 9460 22/22 reads on HOS channel, Altered=YES all, Related and end screens correct; committed 9f3d2aa3 to HOS PR #930; check_all ALL CHECKS PASS"
         }
       ],
-      "remaining_action": "Compare the live reads with the 2 Dec baseline and update HOS PR #930",
+      "remaining_action": "Chief merges HOS PR #930 and closes J4533",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -423382,9 +423387,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T11:35Z",
+        "at": "2026-12-08T11:37Z",
         "by": "claudecode",
         "plan": [
           "Live Data API read",
@@ -423392,7 +423397,7 @@
           "Compare and update PR #930",
           "Hand back for Chief"
         ],
-        "note": "Data API read 11:27Z: 87 videos, 51 public, 6 scheduled; Studio 9460 read of 22 active videos done, all on the HOS chann"
+        "note": "Live reads PASS, 0 live fixes: channel:audit 87 videos 0 errors (52 public = videoCount); Studio 9460 22/22 reads on HOS"
       }
     },
     {
