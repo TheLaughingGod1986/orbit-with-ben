@@ -484255,19 +484255,31 @@
           "at": "2026-12-08T16:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T16:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 013 Darwin (J4861): build & unit-test guarded post-5-Dec runner _mint_flow_v01_retake8.py (£0, zero Create)",
+      "remaining_action": "Read retake7 runner and v08 board",
       "kind": "assembly",
       "plain": "Build and unit-test the guarded post-5-Dec Flow runner for HOS 013 rows 10, 58, 61, 64 and 65 (no Create clicks)",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-08T16:42Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read retake7 runner + board",
+          "Write retake8 runner",
+          "Write + run tests and check_all",
+          "Open HOS PR + desk post"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5208",
