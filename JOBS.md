@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5185.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5182 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
-| J5185 | mini | claimed | gemini | 2026-12-08T09:46Z | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito) |  |
 
 Recently finished:
 
+- J5185 done: FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito) (Moved FOH 018 Stuka (YR4Hbvg5-iw, UCu94mInMFosxu3W0H6jlI6Q) Private publishAt 2026-12-12T17:00:00Z -> 2026-12-15T17:00:00Z (Tue 15 Dec 17:00 London, normal publish, no Premiere) under Chief ruling (claude, 8 Dec) resolving the Sat 12 Dec double booking with Mosquito (9YeKm3e2xto). Pre-move Data API live check (09:28:07Z) verified Private 2026-12-12T17:00:00Z (0 Ben hand edits), 9YeKm3e2xto at Sat 12 Dec, and Tue 15 Dec empty on YouTube (Rule 6). Data API PUT videos?part=status (09:28:33Z, desk-lock youtube-buffer) preserved every status field incl. containsSyntheticMedia=true. Fresh Data API read-back (09:29:01Z) and FOH Studio CDP 9222 hard reload (09:29:57Z-09:30:07Z, desk-lock studio, reused tab) verified Private + Scheduled 15 Dec 2026 17:00, Premiere unchecked, Altered content Yes, title/description/tags/thumb/captions/playlist unchanged; Mosquito remains at 2026-12-12T17:00:00Z. Records merged in ww2-channel PR #375 (bacf2e4, PR checks green, merged as acting Chief gemini): 018/status.json (air 2026-12-15 + slot_note J5185), UPLOADS.json, and 11_Upload-Package/J5185_RESCHEDULE_READBACK.json. No Buffer post exists for YR4Hbvg5-iw. Follow-ups J5091 (15 Dec 17:05Z), J5092 (17 Dec 17:05Z), J5093 (18 Dec 05:05Z) already at new dates. Lesson 6 note posted to studio thread #1775 (#7512578740). £0.)
 - J5183 done: HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR) (PR https://github.com/TheLaughingGod1986/history-of-science/pull/994 (unmerged, for gemini review+RUNNER_PASS): FRAMES_JS/ATTACHED_JS read live populated Start chip via swap-button bar, fail-closed; 77 tests OK, check_all 0; read-only CDP probe start/end_empty true, 1 asb src; 0 clicks/credits/£)
 - J5179 done: HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation (done)
 - J5177 done: HOS 013 row 63: fresh non-maker v07 still review under J5175 glass-bound ruling (STILL_PASS/FAIL, non-gemini only, £0) (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J5173 done: Verify condition for J4746 (Condition MET: Studio saves on CDP 9223 succeed without reauth (J4864 5 Dec 15:13Z, J5095 7 Dec 16:09Z); recorded on J4746 with wait --recheck; Chief to reopen J4746)
 - J5172 done: HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0) (done)
 - J5171 done: HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0) (FAIL (item 5 check 1: window glass R-B -11.8..-15.5 vs |R-B|<=10, cool side); all else PASS. REVIEW.md + STILL_FAIL.json in HOS PR #989; Chief decision queued J5175; desk 7511129615)
-- J5170 done: HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0) (Take-8 video-only runner _mint_flow_v01_retake7.py + tests in HOS PR #988 (eee28dc, not merged). Tests 73 pass/1 opt-in skip; retake3-6 unchanged+passing; v07+v06 board --check PASS; check_all 013 ALL PASS; dry-run 0 clicks/0 credits. Desk #694 posted for Chief runner review J5172. £0, 0 Create.)
