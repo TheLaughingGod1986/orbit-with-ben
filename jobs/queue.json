@@ -477662,13 +477662,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-12-08T03:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T02:40Z",
-      "result": "Fixed all 3 J5134 FIX defects on HOS PR #962 (head 071f1920): two-step Account-then-Settings video entitlement, attach-time Frames bridge (no frames settings warn), disabled/hidden control rejection. Live Omni 1.2 Flash+Frames read-only probe: 0 backdrops, 24 cr, popover clear of Create (MINI_FRAMES_PROBE.json). 64 tests pass, check_all ALL PASS, CI green. Not merged; awaits J5135. £0, 0 credits, 0 Create.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-08T02:40Z",
@@ -477729,6 +477729,11 @@
           "at": "2026-12-08T03:18Z",
           "by": "claudecode",
           "what": "done: Fixed all 3 J5134 FIX defects on HOS PR #962 (head 071f1920): two-step Account-then-Settings video entitlement, attach-time Frames bridge (no frames settings warn), disabled/hidden control rejection. Live Omni 1.2 Flash+Frames read-only probe: 0 backdrops, 24 cr, popover clear of Create (MINI_FRAMES_PROBE.json). 64 tests pass, check_all ALL PASS, CI green. Not merged; awaits J5135. £0, 0 credits, 0 Create."
+        },
+        {
+          "at": "2026-12-08T03:36Z",
+          "by": "gemini",
+          "what": "reopened: J5135 Chief FIX (HOS PR #964 merge d6f7f5f5, jobs/reviews/J5135/REVIEW.md; PR #962 comment 7504852981): all 3 J5134 defects PASS, 1 live-proven blocking defect caught in FRAMES_JS/ATTACHED_JS — live Flow renders Start/End as <button class='empty-chip'>Start</button> / <button class='empty-chip'>End</button> with aria-label=null, so FRAMES_JS reads end_empty=false and guarantees a live GuardError on every video run. Fix FRAMES_JS and ATTACHED_JS to match accessible label (aria-label || innerText) with composer-only gone(e) exclusion + full visibility/display/enabled checks, add real Node.js JS tests, prove FRAMES_JS returns end_empty=true on live CDP 9222 (0 Create), remove duplicate import time, push to PR #962 (do not merge)."
         }
       ],
       "remaining_action": "Done; PR #962 awaits J5135 re-review",
@@ -477737,19 +477742,6 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-08T03:18Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix video_evidence two-step entitlement",
-          "Bridge attach-time Frames reconfig",
-          "Reject disabled/hidden controls + tests",
-          "Live Frames probe, check_all, push PR #962"
-        ],
-        "note": "PR #962 head 071f1920 CI green (tests, check, atempo, no-media, no-desk-close); not merged"
-      },
       "done_ref": "071f1920"
     },
     {
