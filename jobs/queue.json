@@ -1,5 +1,5 @@
 {
-  "next_id": 5159,
+  "next_id": 5160,
   "jobs": [
     {
       "id": "J0001",
@@ -479861,6 +479861,35 @@
       "remaining_action": "Build _mint_flow_v01_retake6.py and test_mint_flow_v01_retake6.py matching RETAKE_BOARD_v06_row63.json (no Create, £0)",
       "kind": "assembly",
       "plain": "Build and test the take-7 row-63 runner script before independent review (£0)"
+    },
+    {
+      "id": "J5159",
+      "title": "HOS 013 row 63: independent Chief review of take-7 runner _mint_flow_v01_retake6.py (RUNNER_PASS, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer Chief code review of the row-63 take-7 runner PR built by `J5158` (`_mint_flow_v01_retake6.py` + `test_mint_flow_v01_retake6.py`) against Chief-approved `RETAKE_BOARD_v06_row63.json` (`59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7`, PR #980 merged `c57fe038eeef3f43c7de81ed53e18b4dd4a0b655`, Chief Board PASS `J5157`).\n\n**Strict independence & zero-spend scope:** Reviewer must be the elected Chief and MUST NOT be the author/producer of `J5158`. £0 cash, 0 Flow credits, 0 Create clicks. Board PASS `J5157` alone authorises NO still mint.\n\n## Required Checks\n1. Inspect the full `J5158` HOS PR diff and all pinned dependencies (`_mint_flow_v01_pass1.py`, `orbit_flow_veo_ui.py`, `orbit_gemini_veo.py`, `_mint_covers_live_v02_stills_cdp.py`, `_flow_still_v01.py`). Confirm `_mint_flow_v01_retake3.py`, `_mint_flow_v01_retake4.py`, `_mint_flow_v01_retake5.py`, `test_mint_flow_v01_retake3.py`, `test_mint_flow_v01_retake4.py`, `test_mint_flow_v01_retake5.py`, `RETAKE_BOARD_v01/v02/v03_row63/v04_row63/v05_row63/v06_row63`, `REVIEW_STATE.json`, and all prior media/receipts remain untouched.\n2. Verify all take-7 pins: board `59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7`, still prompt `956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386`, video prompt `aa852c74ec7ca88cd1b90fea11862bf98dc8ee87df8d9bbbbbff551143670bcf`, `_t7` / `archive_v01_retake6/` / `~/_desk/state/flow/hos013-row63-t7/` / `HOS013_ROW63_T7` / `HOS013_ROW63_T7_VIDEO`.\n3. Verify Stage 1 enforces **no attached image style ref** and refuses if any ref is attached, and refuses EVERY take-4, take-5, AND take-6 artefact (`refused_artefacts`: take-4 still `7fc5f54e…`, receipt `f2e9d338…`, board `aa6bfc99…`, abandoned reservation `HOS013_ROW63_T4`; take-5 still `91959820…`, receipt `e2fedc0c…`, board `715fc3b3…`, abandoned reservation `HOS013_ROW63_T5`; take-6 still `06a3fe80…`, receipt `32f77178…`, board `d1bd2a42…`, abandoned reservation `HOS013_ROW63_T6`).\n4. Verify all Option B1 guards (post-cutoff clock, `Omni 1.2 Flash`, 720p, 8 s, x1, 16:9, Frames start-only + empty End, `allow_omni_1_2=True`, 24-cr hard cap, exact live price 0/24, floor 3,000, audio strip + ffprobe, uncertain-submit recovery, abandon path, retired/Lite refusal) and non-maker `STILL_PASS.json` pinning.\n5. Run `test_mint_flow_v01_retake6.py`, zero-Create dry-run verification, `_build_retake_board_v06.py --check`, and `check_all.sh`.\n6. **Decision:**\n   - If **FIX**: do NOT merge, post exact defects on HOS desk #694, keep production locked, and queue a fix job.\n   - If **PASS**: merge the clean green `J5158` PR, commit `jobs/reviews/<this_job>/RUNNER_PASS.json` + `REVIEW.md` pinning the exact merged commit on HOS `origin/main`, update `013` `status.json`, and ONLY THEN queue Stage 1 (0-cr take-7 still mint) + non-maker still review with explicit Chief execution authority.\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5158",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5158",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T06:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T06:33Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J5158 take-7 runner PR against RETAKE_BOARD_v06_row63.json, run tests & dry-run, merge and record RUNNER_PASS.json if clean",
+      "kind": "chief",
+      "plain": "Independent non-producer Chief code review of the take-7 runner PR before authorising Stage 1 still mint (£0)"
     }
   ],
   "focus": [
