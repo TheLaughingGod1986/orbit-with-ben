@@ -485303,10 +485303,10 @@
       "stage": "",
       "after": "J5216",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T21:54Z",
+      "eta": "2026-12-08T23:54Z",
       "created_by": "gemini",
       "created_at": "2026-12-08T20:02Z",
       "result": "",
@@ -485340,6 +485340,11 @@
           "at": "2026-12-08T21:53Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-08T21:50:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-08T21:54Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Non-producer Chief claude to verify/merge PR #1745 (8bc8120240), close stale draft PR #1809, PASS v02 hashes, close J4876, and rule on Round-1 arming",
@@ -485351,7 +485356,15 @@
         "OWB:004",
         "OWB:005",
         "OWB:007"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T21:54Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5218",
