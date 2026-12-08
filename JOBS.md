@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5159 | mini | claimed | gemini | 2026-12-08T09:01Z | HOS:013 picture · chief · HOS 013 row 63: independent Chief review of take-7 runner _mint_flow_v01_retake6.py (RUNNER_PASS, £0) | J5158 |
 | J5161 | mini | blocked | claudecode | – | review · Field Order History rules review 54sAav3iMQw 7d |  |
-| J5164 | mini | claimed | claudecode | 2026-12-08T07:48Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J5164 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (22 OWB + 9 HOS longs, 143 Shorts (Studio lifetime to 6 Dec PT). CTR hits vs 4%: OWB 5/22 (6bbbvfCx6zY 5.3, h8HGfyShEHI 5.2, -jmMROGoZCM 4.8, Js6EQJ8qDi8 4.7, G5uMANXHtNU 4.1); HOS 4/9 (wwcjcFfC-5M 13.0, VbPubYd6Fbs 6.2, _C92tIJCk8A 6.0, ETynHpIYLeY 5.2). Left out: fpc_Z3RkN_U (published 7 Dec, after Studio range), HOS OhdDVA9kWBk (0 views).)
 - J5163 done: Verify condition for J4893 (Condition MET: WW2 detail.json through 2026-12-06 (84608b1188) with FY9D-R2ORPo 48h window 5-6 Dec; recorded on J4893 via wait --recheck; Chief to reopen J4893.)
 - J5162 done: Field Order History channel totals read 2026-12-08 (done)
 - J5160 done: Field Order History analytics read 54sAav3iMQw 7d (done)
@@ -118,4 +118,3 @@ Recently finished:
 - J5155 done: HOS 013 row 63: Chief decision on take-6 still FAIL (spine foot), PR #978 (Chief decision complete (gemini): merged J5154 take-6 still FAIL PR #978 (3274c23b) and J5155 decision/ABANDON PR #979 (18106687); abandoned unspent 24-cr reservation HOS013_ROW63_T6 via _mint_flow_v01_retake5.py abandon (decision_sha256 551c14b7, resubmit_allowed false, £0/0 cr); queued £0 take-7 closed-flat book board J5156 (no automatic remint). Desk #694 7508104905, OWB thread #1775 7508105141.)
 - J5154 done: HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) (done)
 - J5153 done: HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) (done)
-- J5152 done: HOS 013 row 63: independent Chief review of take-6 runner _mint_flow_v01_retake5.py (RUNNER_PASS, £0) (done)
