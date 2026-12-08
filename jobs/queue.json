@@ -485201,17 +485201,22 @@
           "at": "2026-12-08T20:10Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Repaired THUMB_LEDGER.json via thumb_ledger.py: restored origin/main verbatim (T033/T050/T051/T053 intact), recorded T025 recheck + T027/T037/T039 FINISHED draws, auto-assigned T054 to running F-jImX5h7ws, added zero proposed v02 rows."
+        },
+        {
+          "at": "2026-12-08T20:12Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated 2026-12-05.md, DESIGN_MANIFEST_v02.json, STUDIO_READBACK.json, 2026-12-05_COMPETITORS.md, and PATTERNS.md to remove hand-typed T053-T055 labels and align F-jImX5h7ws to auto-assigned T054; verified all 3 source inputs in NAS J4885_v02/inputs/ with exact SHA-256 matches and updated manifest paths."
         }
       ],
-      "remaining_action": "Updating report, manifest, Studio readback labels and copying scratch inputs to NAS",
+      "remaining_action": "Verifying diffs, running local CI rules checks, committing, and pushing repaired PR #1745",
       "for": "gemini",
       "kind": "thumb",
       "plain": "Fix THUMB_LEDGER.json conflicts and hand-typed T053-T056 rows on PR #1745 per J5195 independent review",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-08T20:10Z",
+        "at": "2026-12-08T20:12Z",
         "by": "gemini",
         "plan": [
           "Set up clean worktree and merge origin/main",
@@ -485220,7 +485225,7 @@
           "Copy scratch inputs to NAS and verify hashes",
           "Verify diffs, push PR #1745 and confirm CI"
         ],
-        "note": "Repaired THUMB_LEDGER.json via thumb_ledger.py: restored origin/main verbatim (T033/T050/T051/T053 intact), recorded T02"
+        "note": "Updated 2026-12-05.md, DESIGN_MANIFEST_v02.json, STUDIO_READBACK.json, 2026-12-05_COMPETITORS.md, and PATTERNS.md to rem"
       }
     },
     {
