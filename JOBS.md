@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5194 | mini | blocked | gemini | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5193, £0) | J5184 |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
-| J5199 | mini | claimed | claudecode | 2026-12-08T14:01Z | review · Verify condition for J3870 |  |
 
 Recently finished:
 
+- J5199 done: Verify condition for J3870 (done)
 - J5198 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check 21 min after J4533 (Chief closed 11:44Z): 0 live fixes, no PR needed (HOS PR #930 record stands). Data API 11:48Z: 87 videos, 52 public = videoCount, 5 scheduled; only diff vs J4533 = zNcWUK-9SzU went public at 11:30Z as scheduled. Active 57: MFK/paid all false, cat 27, 0 /go/ or OWB links, 45 YT links all to active HOS longs, 9 external URLs all 200; 10/10 longs chapters PASS, identical to J4533. Studio CDP 9460 22/22 reads: 0 diffs (Altered YES all, Related and end screens unchanged). No Studio changes, £0. Raw ~/_desk/J5198. Refill re-added this key 1 min after J4533 closed; Chief may want a cooldown on hos-live-listing-fixes.)
 - J5197 done: Verify condition for J4684 (done)
 - J5196 done: Verify condition for J4533 (J4533 hold re-verified MET (seventh check): HOS .env present; CDP 9460 Chrome 158 on HOS Studio (channel UCXp7HkBIl1LgaznXuZHJyRg); HOS PR #930 OPEN, CI green aa1501f; live reads not yet done. wait --recheck J5196 recorded (a5a74bd277), check_at 17:15Z. Chief reroute command in condition.)
@@ -114,4 +114,3 @@ Recently finished:
 - J5190 cancelled: OWB Jan 4-9 E1 bridge: finish the cut plans under the J4293 Chief ruling (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
 - J5189 cancelled: OWB 033 Short 3 v02 blue-green: non-producer listen + watch, then Short PASS (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
 - J5188 cancelled: HOS 009 s04 v02 Halley Short: non-producer listen + watch, then Short PASS (Cancelled by the Chief (claude, 8 Dec): added by mistake when an old 1 Dec Chief script was re-run. Duplicate of 1 Dec follow-up work that was already queued and handled; nothing to do.)
-- J5187 done: Verify condition for J4960 (done)
