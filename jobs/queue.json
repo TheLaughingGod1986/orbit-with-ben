@@ -1,5 +1,5 @@
 {
-  "next_id": 5138,
+  "next_id": 5139,
   "jobs": [
     {
       "id": "J0001",
@@ -478041,6 +478041,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5138",
+      "title": "HOS 013 row 63: independent Chief re-review of J5133 Option B1 PR #962 (round 2)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief FIX re-review after J5133 fixes the single remaining live-proven defect on HOS PR #962 (following J5135 FIX ruling, HOS PR #964 merge d6f7f5f5, jobs/reviews/J5135/REVIEW.md).\n\nRead jobs/reviews/J5135/REVIEW.md, jobs/reviews/J5134/REVIEW.md, 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/J4517_POST_CUTOFF_CHIEF_RULING.md, and RETAKE_BOARD_v03_row63.json on HOS main first.\n\nScope (independent NON-PRODUCER Chief re-review, merge, and fresh RUNNER_PASS.json; 0 credits, £0, NO Create clicks, NO generation):\n1. Strict non-producer rule: reviewer MUST NOT be from the same agent family that authored HOS PR #962 (J5133, claudecode) or J4806 (_mint_flow_v01_pass1.py, claudecode). Re-check chief_relay.py status before protected calls.\n2. Verify the single remaining J5135 blocking defect is fixed on HOS PR #962 (all 3 J5134 defects already passed J5135 unless regressed):\n   - FRAMES_JS and ATTACHED_JS match live Flow's Start/End frame-slot buttons by exact accessible label ((aria-label || innerText).trim().replace(/\\s+/g, ' ') === name), exclude gallery/dialog/overlay impostors (gone(e)), and enforce full getComputedStyle visibility/display and enabled checks.\n   - Real Node.js JS regression tests cover live Flow's <button class=\"empty-chip\"> End </button> (no aria-label), filled Start, disabled/hidden/overlay impostors, and missing/duplicate End.\n   - Zero-Create live CDP 9222 probe (Omni 1.2 Flash + Frames) confirms FRAMES_JS reads {\"frames\": true, \"resolution\": [\"720p\"], \"start\": false, \"end_empty\": true} and restores tab state (backdrops: 0, settings: 0).\n3. Verify all 6 runner_pass pinned dependencies on the merged commit (including J4806 _mint_flow_v01_pass1.py + _flow_still_v01.py), zero-Create dry-run, and full unit test suite PASS.\n4. If PASS on an owner-authored same-repo PR with green CI: merge PR #962 cleanly, then commit and merge a fresh RUNNER_PASS.json pinning the exact merged commit on HOS origin/main and proving runner_pass() passes against HOS origin/main with zero Create/spend.\n5. Before reopening J4517 (ONLY if PASS): update J4517's brief/hold/due to reflect merged Option B1 authority (Omni 1.2 Flash 720p, 24-credit hard cap, first-use style UAT, fresh RUNNER_PASS.json path) and confirm no retired Quality/100-credit wording remains.\n6. If still FIX: reopen J5133, keep J4517 blocked, record exact defects. No media KEEP or film-stage PASS granted.\n",
+      "ref": "J4517",
+      "film": "013",
+      "stage": "picture",
+      "after": "J5133",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T03:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T03:36Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Waiting on J5133 FRAMES_JS/ATTACHED_JS fix on HOS PR #962 before independent Chief re-review and merge",
+      "kind": "chief",
+      "plain": "Re-review HOS PR #962 after J5133 fixes live Start/End slot detection; merge and issue RUNNER_PASS.json if PASS"
     }
   ],
   "focus": [
