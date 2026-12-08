@@ -477994,13 +477994,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T03:32Z",
-      "eta": "2026-12-08T05:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-08T03:30Z",
-      "result": "",
+      "result": "Condition still UNMET at 8 Dec 03:40Z: HOS:011 still ?/6 unscored in scores.json (only later change a077da157e scored HOS:013, not 011); no 011 decision on HOS git/thread/desk; HOS PR 947 still OPEN at 3a4d846c. J4960 held (wait --recheck J5137), next check 2026-12-08T09:30Z.",
       "history": [
         {
           "at": "2026-12-08T03:30Z",
@@ -478016,6 +478016,11 @@
           "at": "2026-12-08T03:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T03:33Z",
+          "by": "claudecode",
+          "what": "done: Condition still UNMET at 8 Dec 03:40Z: HOS:011 still ?/6 unscored in scores.json (only later change a077da157e scored HOS:013, not 011); no 011 decision on HOS git/thread/desk; HOS PR 947 still OPEN at 3a4d846c. J4960 held (wait --recheck J5137), next check 2026-12-08T09:30Z."
         }
       ],
       "remaining_action": "Verify readiness: Chief to complete/confirm 7 Dec score for HOS 011, then review corrected watch prompt (PR 947) and exact start references",

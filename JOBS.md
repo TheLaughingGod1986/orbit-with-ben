@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | blocked | gemini | – | 022 script · for gemini · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5135 | mini | claimed | gemini | 2026-12-08T05:22Z | 013 picture · chief · HOS 013 row 63: independent Chief re-review of J5133 Option B1 PR #962 | J4517 |
-| J5137 | mini | claimed | claudecode | 2026-12-08T05:32Z | review · Verify condition for J4960 |  |
 
 Recently finished:
 
+- J5137 done: Verify condition for J4960 (Condition still UNMET at 8 Dec 03:40Z: HOS:011 still ?/6 unscored in scores.json (only later change a077da157e scored HOS:013, not 011); no 011 decision on HOS git/thread/desk; HOS PR 947 still OPEN at 3a4d846c. J4960 held (wait --recheck J5137), next check 2026-12-08T09:30Z.)
 - J5136 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
 - J5134 done: HOS 013 row 63: independent Chief runner review of J5133 Option B1 update + J4806 pass1 change (Chief FIX on HOS PR #962 (6a67fad6): merged jobs/reviews/J5134/REVIEW.md via HOS PR #963 (39d09aef), commented on PR #962 (7504318096), reopened J5133 with 3 blocking defects (live ultra=false deadlock in video_evidence, exact_adapter_scope breaking attach_image_to_prompt reconfiguration, missing disabled/hidden control checks), queued J5135 for re-review, kept J4517 blocked. J4806 pass1 + other 5 pinned deps PASS. £0 / 0 credits / 0 Create.)
 - J5133 done: HOS 013 row 63: update retake3 runner for post-cutoff Option B1 (Omni 1.2 Flash 720p, 24 cr cap) (Fixed all 3 J5134 FIX defects on HOS PR #962 (head 071f1920): two-step Account-then-Settings video entitlement, attach-time Frames bridge (no frames settings warn), disabled/hidden control rejection. Live Omni 1.2 Flash+Frames read-only probe: 0 backdrops, 24 cr, popover clear of Create (MINI_FRAMES_PROBE.json). 64 tests pass, check_all ALL PASS, CI green. Not merged; awaits J5135. £0, 0 credits, 0 Create.)
@@ -118,4 +118,3 @@ Recently finished:
 - J5128 done: Verify condition for J4654 (done)
 - J5127 done: Verify condition for J4639 (done)
 - J5126 done: Verify condition for J4876 (J4876 condition still unmet at 22:34Z 7 Dec: J4883 still open/unclaimed (cloud_only; relay reports Claude cloud out of usage until 2026-12-08T07:50:00Z), origin/main panel dir owb-j4876-weekly-2026-12-05 holds only cursor.md + gemini.md (no DECISION.md in main, open/recent PRs, or remote branches), J4885 untouched (history only 'added'), PR #1745 open/unmerged at c7efd7b150 (0 reviews) with no v02 files or non-producer acceptance. J4876 kept blocked; wait updated with --type input --recheck J5126, next check 2026-12-08T08:30:00Z. Reported on #1775#issuecomment-7498282827.)
-- J5125 done: Verify condition for J5115 (Condition for J5115 NOT met: ww2 PR #370 (7cfe258) open, 0 reviews, unmerged at 22:01Z; non-producer Chief Claude out until 2026-12-08T07:50Z; gemini (acting Chief) is the author. J5115 stays blocked; wait re-recorded with --recheck J5125, next check 2026-12-08T08:00Z.)
