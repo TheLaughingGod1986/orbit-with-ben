@@ -484858,9 +484858,14 @@
           "at": "2026-12-08T18:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T18:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on jaAIgi5WuSM, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/jaAIgi5WuSM_48h.md",
+      "remaining_action": "Inspecting RSI, live Studio 48h analytics, and listing state for jaAIgi5WuSM",
       "due": "2026-12-09T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -484872,12 +484877,20 @@
       "plain": "Analyse why viewers stayed or left on \"Why Does Pluto Have a Heart? (And Why It Has Zero Crater\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T18:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & live Studio metrics",
+          "Locate master MP4 & cut 3 watch clips",
+          "Watch & listen to all 3 clips directly",
+          "Write 48h autopsy report & LEARNINGS",
+          "Open/merge PR & finish job"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5214",
