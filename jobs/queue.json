@@ -480529,9 +480529,14 @@
           "at": "2026-12-08T07:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 013 row 63: independent non-maker review of take-7 still (STILL_PASS/FAIL, £0)",
+      "remaining_action": "Verify the take-7 still and receipt",
       "kind": "qa",
       "plain": "Review the HOS 013 row 63 take-7 still against all 8 board v06 items",
       "rerouted_from": {
@@ -480544,12 +480549,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T07:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify still + receipt",
+          "Visual inspection at all scales",
+          "Margins + RGB measurements",
+          "Write review + open PR",
+          "Desk post + Chief job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
