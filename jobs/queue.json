@@ -423363,9 +423363,14 @@
           "at": "2026-12-08T11:27Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T11:35Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Data API read 11:27Z: 87 videos, 51 public, 6 scheduled; Studio 9460 read of 22 active videos done, all on the HOS channel"
         }
       ],
-      "remaining_action": "Read the 7 named HOS videos live through the Data API and Studio, then update HOS PR #930",
+      "remaining_action": "Compare the live reads with the 2 Dec baseline and update HOS PR #930",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -423377,16 +423382,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T11:27Z",
+        "at": "2026-12-08T11:35Z",
         "by": "claudecode",
         "plan": [
           "Live Data API read",
           "Studio 9460 read",
           "Compare and update PR #930",
           "Hand back for Chief"
-        ]
+        ],
+        "note": "Data API read 11:27Z: 87 videos, 51 public, 6 scheduled; Studio 9460 read of 22 active videos done, all on the HOS chann"
       }
     },
     {
