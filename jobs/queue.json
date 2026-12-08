@@ -481967,16 +481967,21 @@
           "at": "2026-12-08T09:27Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-08T09:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Read runner/tests + J5180 DOM evidence: populated Start is button.chip-container[aria-label=Image ingredient] in ingredient-bar-container[0]"
         }
       ],
-      "remaining_action": "reading the runner and its tests",
+      "remaining_action": "rewriting FRAMES_JS/ATTACHED_JS around the swap-button bar",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the populated Start-slot selector in HOS 013 row 63 take-8 runner so Stage 2 can mint",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-08T09:27Z",
+        "at": "2026-12-08T09:28Z",
         "by": "claudecode",
         "plan": [
           "Read runner + tests",
@@ -481984,7 +481989,8 @@
           "Add unit tests + run checks",
           "Read-only CDP probe",
           "Open PR, post desk, close"
-        ]
+        ],
+        "note": "Read runner/tests + J5180 DOM evidence: populated Start is button.chip-container[aria-label=Image ingredient] in ingredi"
       },
       "taskKeys": [
         "HOS:013"
