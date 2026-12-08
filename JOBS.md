@@ -95,10 +95,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
-| J5211 | mini | claimed | claudecode | 2026-12-08T18:48Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J5211 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check vs J5198 (11:48Z): 0 live fixes, no PR. Data API 17:49Z: 87 videos, 52 public, 5 scheduled, 0 metadata diffs; MFK/paid false, cat 27, 0 /go/ or OWB links, 45 YT links to active HOS longs, 9 external URLs 200; 10/10 longs chapters PASS. Studio CDP 9460 22/22: 0 diffs. No Studio changes, £0. Raw ~/_desk/J5211. Refill re-added key 3x today: suggest cooldown until uAomPaOBrM8 airs 10 Dec.)
 - J5210 done: First-day check at 6 h: "What Were Franklin's Bells?" (zNcWUK-9SzU) ("What Were Franklin's Bells?" (zNcWUK-9SzU) · History of Science · Short · went live Tue 8 Dec 11:30 London
 At 6 h: views 31 · Studio rank 5 of 10 · shown in feed about 135 (from 28 feed views) · stayed to watch 20.8% · average viewed 128.8%
 Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
@@ -121,4 +121,3 @@ Do now
 - J5204 done: Verify condition for J4861 (done)
 - J5203 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
 - J5201 done: HOS 013 row 63: non-maker 6/12/24 fps dense-frame + Option B1 style UAT review of take 8 (J5193, J5200 Chief ruling, £0) (done)
-- J5200 done: Verify condition for J5194 (Acting-Chief (gemini) condition verification & capability ruling complete (£0 / 0 credits): verified native 24-fps moving_video_input still unavailable on Mini workers (direct read_file probe on NAS P06_06a_origin_fifth_edition_t8.mp4 [15dfde2c...49f8] returned 8 discrete 1-fps frames only; recorded image_input via chief_relay.py capabilities; all 4 J5193 hashes/receipt/maker=claudecode/keep=false verified). Extended Chief claude's standing HOS 013 6/12 fps dense-frame precedent (J3178/J3756/J4513) with full 0.00-8.00s 6 fps sheets + 12/24 fps prop crops + 192-frame continuity telemetry + Part 06 KEEP Option B1 style UAT (Ben's watch covers live playback): queued non-maker J5201 (--for gemini), cancelled superseded J5194, and posted reports on HOS desk #694 and OWB thread #1775. No motion review or KEEP issued; keep stays false.)
