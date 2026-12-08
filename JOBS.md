@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5100 | mini | open (after J4893) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5114 | mini | blocked | – | – | 005 thumbs · studio · FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A |  |
 | J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
-| J5156 | mini | claimed | claudecode | 2026-12-08T08:22Z | HOS:013 picture · review · HOS 013 row 63: design take-7 closed-flat book board and prompts (RETAKE_BOARD_v06_row63, £0) | J5155 |
 | J5157 | any | open (after J5156) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief board review of take-7 board v06 (PR #980, £0) | J5156 |
 
 Recently finished:
 
+- J5156 done: HOS 013 row 63: design take-7 closed-flat book board and prompts (RETAKE_BOARD_v06_row63, £0) (Take-7 board v06 (closed-flat book) in HOS PR #980: RETAKE_BOARD_v06_row63.json sha 59f81132…7fc7, still prompt 956f96e1…, video prompt aa852c74…; v06/v05 --check, status_board, check_all PASS; £0/0 cr. Chief board review queued J5157. Desk #694 7508230910, thread #1775 7508231198.)
 - J5155 done: HOS 013 row 63: Chief decision on take-6 still FAIL (spine foot), PR #978 (Chief decision complete (gemini): merged J5154 take-6 still FAIL PR #978 (3274c23b) and J5155 decision/ABANDON PR #979 (18106687); abandoned unspent 24-cr reservation HOS013_ROW63_T6 via _mint_flow_v01_retake5.py abandon (decision_sha256 551c14b7, resubmit_allowed false, £0/0 cr); queued £0 take-7 closed-flat book board J5156 (no automatic remint). Desk #694 7508104905, OWB thread #1775 7508105141.)
 - J5154 done: HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0) (done)
 - J5153 done: HOS 013 row 63: Stage 1 — mint 0-cr take-6 still via approved _mint_flow_v01_retake5.py (no ref, no video) (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5149 done: HOS 013 row 63: design take-6 open-flat book board and prompts (RETAKE_BOARD_v05_row63, £0) (done)
 - J5148 done: HOS 013 row 63: Chief decision on take-5 still FAIL (J5147, PR 972) (done)
 - J5147 done: HOS 013 row 63: independent non-maker review of take-5 still (STILL_PASS/FAIL, £0) (done)
-- J5146 done: HOS 013 row 63: Stage 1 — mint 0-cr take-5 still via approved _mint_flow_v01_retake4.py (no ref, no video) (done)
