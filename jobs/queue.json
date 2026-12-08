@@ -479226,13 +479226,18 @@
           "at": "2026-12-08T05:42Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed PR #974 merged at df2a4b72, PR #975 open/green from prior Gemini handback, J5151/J5152 queued; verifying board v05 and PR #975 independently"
+        },
+        {
+          "at": "2026-12-08T05:42Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Independently verified _build_retake_board_v05.py --check PASS, v04 --check PASS, all 5 board/prompt hashes, all 4 refused take-4/take-5 disk hashes, t6 paths absent, PR #975 diff accurate & green, and J5151->J5152 queued"
         }
       ],
-      "remaining_action": "Running --check, verifying hashes, board v05 items 1-8, PR #975 diff, and J5151/J5152 queue links",
+      "remaining_action": "Re-checking Chief authority and merging green HOS PR #975 (BOARD_PASS.json, REVIEW.md, status.json)",
       "kind": "chief",
       "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-08T05:42Z",
         "by": "gemini",
@@ -479242,7 +479247,7 @@
           "Record board PASS/FAIL and merge PR 974 if PASS",
           "Queue take-6 runner build/review and post desk report"
         ],
-        "note": "Confirmed PR #974 merged at df2a4b72, PR #975 open/green from prior Gemini handback, J5151/J5152 queued; verifying board"
+        "note": "Independently verified _build_retake_board_v05.py --check PASS, v04 --check PASS, all 5 board/prompt hashes, all 4 refus"
       },
       "taskKeys": [
         "HOS:013"
