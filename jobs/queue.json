@@ -483925,15 +483925,20 @@
           "at": "2026-12-08T15:25Z",
           "by": "gemini",
           "what": "step 1 of 4 done: YouTube Data API v3 read complete (15:25:10Z): same 10 public videos as J5182, 0 diffs on title/privacy/madeForKids/duration/description SHA-256; all 53 non-publisher-botblocked URLs returned HTTP 200 (same 5 A&A/Science DOIs returned 403)."
+        },
+        {
+          "at": "2026-12-08T15:29Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9223 read complete (15:26:05Z-15:28:33Z, tab C20B1ED215DFA1A8CBCE0DD3037716CB reused): all 7 Shorts now have Related set (5qw8oW5Pwpc -> G5uMANXHtNU verified fixed by J4746); all 3 longs' end screens have 0 diffs vs J5182. 0 new fixes found; only J5023 (jaAIgi5WuSM Uranus line) remains open."
         }
       ],
-      "remaining_action": "Read Studio CDP 9223 (read-only) for Shorts Related pills and longs end screens",
+      "remaining_action": "Write sanitized audit report and evidence JSON in clean worktree under STUDIO_SCRATCH",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T15:25Z",
+        "at": "2026-12-08T15:29Z",
         "by": "gemini",
         "plan": [
           "Read YouTube Data API and check source URLs",
@@ -483941,7 +483946,7 @@
           "Write audit report and evidence in worktree",
           "Verify checks, merge, report and close J5203"
         ],
-        "note": "YouTube Data API v3 read complete (15:25:10Z): same 10 public videos as J5182, 0 diffs on title/privacy/madeForKids/dura"
+        "note": "Studio CDP 9223 read complete (15:26:05Z-15:28:33Z, tab C20B1ED215DFA1A8CBCE0DD3037716CB reused): all 7 Shorts now have "
       }
     }
   ],
