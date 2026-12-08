@@ -476738,19 +476738,31 @@
           "at": "2026-12-08T17:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T17:13Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "FOH 005 St Nazaire (aW1cF9DPcY8): after day 7 (8 Dec 17:05Z), stop the 3-way thumbnail test and keep the default arm A",
+      "remaining_action": "Inspecting B-29 precedent and reading St Nazaire test in Studio",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T17:12Z",
+        "of": 4,
+        "at": "2026-12-08T17:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read St Nazaire thumbnail test (before)",
+          "Stop test keeping arm A or declared winner",
+          "Reload and read back (after)",
+          "Write receipt in 005 12_Analytics and open ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J5115",
