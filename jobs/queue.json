@@ -485186,20 +485186,31 @@
           "at": "2026-12-08T20:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T20:06Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J5216 repair of PR #1745 THUMB_LEDGER.json conflicts, hand-typed T053-T056 rows, and scratch input durability on NAS."
         }
       ],
-      "remaining_action": "Merge origin/main into PR #1745, restore main THUMB_LEDGER rows, drop hand-typed T053-T055, register Gliese test via thumb_ledger.py, copy 3 scratch inputs to NAS, push green PR",
+      "remaining_action": "Creating clean worktree from origin/gemini/J4876-owb-weekly-thumb-audit and inspecting PR #1745 diff",
       "for": "gemini",
       "kind": "thumb",
       "plain": "Fix THUMB_LEDGER.json conflicts and hand-typed T053-T056 rows on PR #1745 per J5195 independent review",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T20:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Set up clean worktree and merge origin/main",
+          "Repair THUMB_LEDGER.json via thumb_ledger.py",
+          "Update report, manifest and Studio readback labels",
+          "Copy scratch inputs to NAS and verify hashes",
+          "Verify diffs, push PR #1745 and confirm CI"
+        ],
+        "note": "Starting J5216 repair of PR #1745 THUMB_LEDGER.json conflicts, hand-typed T053-T056 rows, and scratch input durability o"
       }
     },
     {
