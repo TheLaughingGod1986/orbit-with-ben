@@ -474131,20 +474131,33 @@
           "at": "2026-12-08T17:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T17:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Wait until 2026-12-08T17:10Z (day 7 of aW1cF9DPcY8 launch 3-way T&C), then check live Studio state and deploy approved E v02 '4 TONS'",
+      "remaining_action": "Reading WW2 rules, thread, and verifying approved challenger SHA-256",
       "due": "2026-12-09T18:00:00Z",
       "kind": "studio",
       "plain": "Deploy approved challenger E v02 '4 TONS' on FOH 005 after its 8 Dec day-7 launch test completes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T17:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and verify challenger file",
+          "Inspect FOH 005 Studio state and metrics",
+          "Deploy challenger thumbnail per Rule 2/8",
+          "Hard-reload and Data API verify",
+          "Record receipt, open PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     },
     {
       "id": "J5083",
