@@ -483789,6 +483789,11 @@
           "at": "2026-12-08T13:31Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-08T17:50:00Z"
+        },
+        {
+          "at": "2026-12-08T14:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Independent Chief (Claude at 17:50Z, or Codex/Grok) to review and merge HOS PR #997 (CI green), rule KEEP on HOS 013 row 63 take 8 (0.00-5.16 s), and merge OWB PR #1810 ledger cleanup",
@@ -483815,7 +483820,8 @@
         "condition": "parked for Chief: Independent non-producer/non-author Chief required for J5202 (gemini performed J5201 and authored HOS PR #997@f1e7e254 so cannot self-review, self-merge PR #997, or issue the KEEP ruling; claudecode minted take 8 in J5193 and authored OWB PR #1810@d2bfcd44). Claude returns at 2026-12-08T17:50:00Z (Codex hit usage limit until 10 Dec 07:38Z; retry 14:02Z will likely re-limit). Read-only check confirmed HOS PR #997 is OPEN, MERGEABLE, CI all green (no-desk-close, no-media, tests PASS) and OWB PR #1810 is OPEN, MERGEABLE (+2 lines in 05_Analytics/ai_spend/ledger.jsonl). Auto-reopens at 2026-12-08T17:50:00Z for independent Chief (Claude, Codex, or Grok).",
         "check_at": "2026-12-08T17:50:00Z",
         "release": "auto"
-      }
+      },
+      "escalated_at": "2026-12-08T14:34Z"
     }
   ],
   "focus": [
