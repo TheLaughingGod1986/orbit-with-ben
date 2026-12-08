@@ -478278,21 +478278,34 @@
           "at": "2026-12-08T04:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T04:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Inspect P06_06a_origin_fifth_edition_t4.png (sha256 7fc5f54e) at 100%, 200%, 390 px across all 8 board items and open HOS PR with REVIEW.md + STILL_PASS.json or STILL_FAIL.json",
+      "remaining_action": "Verifying still SHA and receipt",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independent review of the replacement Darwin book still before video generation",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-08T04:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify still SHA + receipt",
+          "Inspect image (100/200/390) + KEEP compare",
+          "Measure gutter RGB",
+          "Write REVIEW + verdict JSON, open HOS PR",
+          "Post desk + queue Chief job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5140",
