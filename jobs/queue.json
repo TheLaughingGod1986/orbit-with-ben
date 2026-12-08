@@ -478762,10 +478762,10 @@
       "stage": "picture",
       "after": "J5144",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T04:53Z",
+      "eta": "2026-12-08T06:53Z",
       "created_by": "gemini",
       "created_at": "2026-12-08T04:39Z",
       "result": "",
@@ -478774,11 +478774,24 @@
           "at": "2026-12-08T04:39Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T04:53Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Independently review J5144 runner PR, run tests/dry-run, and decide RUNNER_PASS or FIX",
       "kind": "chief",
-      "plain": "Independent Chief code review of the take-5 runner PR (J5144), merge if clean, commit RUNNER_PASS, then decide Stage 1 still mint (£0)."
+      "plain": "Independent Chief code review of the take-5 runner PR (J5144), merge if clean, commit RUNNER_PASS, then decide Stage 1 still mint (£0).",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T04:53Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
