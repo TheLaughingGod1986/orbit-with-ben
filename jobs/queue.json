@@ -479446,15 +479446,20 @@
           "at": "2026-12-08T06:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Preflight verified: board sha256 d1bd2a42..., still prompt sha256 7aa78cba..., dry-run clean, CDP 9222 up, no prior t6 state/outputs"
+        },
+        {
+          "at": "2026-12-08T06:04Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Minted 0-cr take-6 still P06_06a_origin_fifth_edition_t6.png (1376x768, sha256 06a3fe80...); pre=post balance 22500, 0 style refs"
         }
       ],
-      "remaining_action": "Minting take-6 0-cr still via _mint_flow_v01_retake5.py still (no ref, no video)",
+      "remaining_action": "Verifying still outputs, SHA-256 hashes, dimensions, receipts, and Flow reservation state",
       "kind": "image",
       "plain": "Mint one 0-credit take-6 start still for HOS 013 row 63 with no image style ref",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T06:02Z",
+        "at": "2026-12-08T06:04Z",
         "by": "gemini",
         "plan": [
           "Verify pinned inputs and dry-run runner",
@@ -479462,7 +479467,7 @@
           "Verify still outputs, hashes and reservation",
           "Post handoff report on HOS desk and finish job"
         ],
-        "note": "Preflight verified: board sha256 d1bd2a42..., still prompt sha256 7aa78cba..., dry-run clean, CDP 9222 up, no prior t6 s"
+        "note": "Minted 0-cr take-6 still P06_06a_origin_fifth_edition_t6.png (1376x768, sha256 06a3fe80...); pre=post balance 22500, 0 s"
       },
       "taskKeys": [
         "HOS:013"
