@@ -482920,9 +482920,14 @@
           "at": "2026-12-08T10:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T10:39Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5194; verified maker=claudecode (non-maker family ok) and all J5193 media/receipt hashes."
         }
       ],
-      "remaining_action": "Watch take-8 silent clip with demonstrated moving_video_input (non-maker), score board v07 items 1-10 + Option B1 style UAT, open PR",
+      "remaining_action": "Verify J5193 provenance, disk scratch, and session moving_video_input capability",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -482939,11 +482944,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-08T10:36Z",
+        "at": "2026-12-08T10:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J5193 provenance and disk scratch",
+          "Probe native 24-fps moving_video_input capability",
+          "Park J5194 on typed capability hold and report"
+        ],
+        "note": "Claimed J5194; verified maker=claudecode (non-maker family ok) and all J5193 media/receipt hashes."
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J5195",
