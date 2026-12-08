@@ -482241,15 +482241,20 @@
           "at": "2026-12-08T10:03Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Merged HOS PR #995 onto origin/main as 8178219b; verified runner_pass(J5184/RUNNER_PASS.json) and still_pass(J5177/STILL_PASS.json) PASS on origin/main."
+        },
+        {
+          "at": "2026-12-08T10:06Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Merged HOS PR #995 (8178219b), verified runner_pass + still_pass on origin/main, queued J5193 (Stage 2, --for claudecode) -> J5194 (non-maker QA), cancelled superseded J5181/J5180."
         }
       ],
-      "remaining_action": "Queue updated Stage-2 take-8 video mint + non-maker moving-video QA review, cancel superseded J5180/J5181, and post reports",
+      "remaining_action": "Close J5184 after PR #995 merge and J5193 -> J5194 re-dispatch",
       "kind": "chief",
       "plain": "Chief review of HOS 013 row 63 take-8 runner fix so Stage 2 can mint",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-08T10:03Z",
+        "at": "2026-12-08T10:06Z",
         "by": "gemini",
         "plan": [
           "Audit J5183 PR diff and DOM guards",
@@ -482258,7 +482263,7 @@
           "Commit and merge J5184 RUNNER_PASS PR",
           "Re-dispatch Stage-2 mint job and report"
         ],
-        "note": "Merged HOS PR #995 onto origin/main as 8178219b; verified runner_pass(J5184/RUNNER_PASS.json) and still_pass(J5177/STILL"
+        "note": "Merged HOS PR #995 (8178219b), verified runner_pass + still_pass on origin/main, queued J5193 (Stage 2, --for claudecode"
       },
       "taskKeys": [
         "HOS:013"
