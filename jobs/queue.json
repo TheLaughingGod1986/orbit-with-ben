@@ -1,5 +1,5 @@
 {
-  "next_id": 5154,
+  "next_id": 5155,
   "jobs": [
     {
       "id": "J0001",
@@ -479426,6 +479426,35 @@
       "remaining_action": "Minting 0-cr take-6 start still via _mint_flow_v01_retake5.py",
       "kind": "image",
       "plain": "Mint one 0-credit take-6 start still for HOS 013 row 63 with no image style ref"
+    },
+    {
+      "id": "J5154",
+      "title": "HOS 013 row 63: independent non-maker review of take-6 still (STILL_PASS/FAIL, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker visual review of the HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take-6 start still minted in Stage 1 against all 8 acceptance items of `RETAKE_BOARD_v05_row63.json` (`sha256: d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72`, Chief Board PASS `J5150`).\n\n**Strict Independence & Zero Spend:**\n- Reviewer MUST be from a different family than `~/_desk/state/flow/hos013-row63-t6/still_t6.receipt.json['maker']` (`family(reviewer) != family(maker)`). If you are the same family as the maker, release this job immediately with a note so another family claims it.\n- **£0 cash, 0 Flow credits, 0 Create clicks.** No video submit is authorised here.\n\n## Required Visual Inspection (All 8 Board v05 Acceptance Items)\nInspect `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t6.png` visually at **100% full size**, **200% zoomed crops** (both open pages, green cover, folded letter, spectacles), **300% spine-foot crop** (item 2), and **390 px wide**, AND compare directly beside the four Part 06 KEEP plates (`P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, `P06_07_key_in_lock_t1`). Score every item 1–8 explicitly PASS or FAIL with measurements and evidence:\n\n1. **16:9 & scales:** 16:9, `1376x768` or larger; inspected at 100%, 200% crops, and 390 px wide.\n2. **Book & gutter (take 5 failed: rounded green hump at spine foot; take 4: pale slab in crease):** Exactly one green cloth-bound book, open and flat. Pages curve smoothly down into one dark, shadowed V-crease with **NO** strip, slab, ribbon, bar, bookmark, squared tab, or insert in or above it. In a **300% crop of the spine foot**, verify the green cover is one continuous straight-edged flat board flush on the desk across its whole width, including directly beneath the crease: **NO** raised arch, hollow spine tunnel, rounded hump or lip, kink, buckle, fold, or lifted ledge there or anywhere else; both page blocks rest on it with no step; no second cover, loose board, crack, tear, or lifted page.\n3. **Clean cast:** Exactly one folded letter and one pair of round spectacles. Bare wood shows between book and letter, and between letter and spectacles; nothing touches, overlaps, or is cut by the frame. Nothing else in shot: no ink bottle, inkwell, pen, quill, second book, shelf, frame, or ornament.\n4. **Push-in headroom (take 5 failed: left 43 px, right ~21 px):** Every edge of the book, letter, and spectacles (**spectacle arms included**) lies at least **115 px** from left/right edges and **64 px** from top/bottom at `1376x768` (scale proportionally for other sizes) so a centred 1.20x push-in keeps all three whole. Record the exact nearest pixel gap on all four sides (left, right, top, bottom) AND the group's width as a share of the frame (prompt aims at 60–75%; margins are the gate).\n5. **Cool grey window light & crease colour:** Cool grey window light only; zero warm patch, bright line, glow, or light from the pages. Sample RGB in the crease and on the adjacent cream paper (record RGB averages): verify **crease R-B <= paper R-B** AND **crease is visibly darker than the paper**.\n6. **Zero readable text:** No word, letter, or number readable at 100% or 200% on either open page, the cover, or the folded letter.\n7. **House 3D cartoon style:** Cut beside `P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, and `P06_07_key_in_lock_t1`, reads as the same premium 3D cartoon (chunky rounded props, soft simplified painterly surfaces, thick stylised spectacle wire; warm light of KEEP plates is NOT copied, only shapes/finish). Wider view must NOT bring in lifelike detail: FAIL on fine true-to-life wood grain, patterned damask wallpaper or panelling, thin realistic window frame, or true-to-life book or spectacle proportions. No hand, sleeve, person, candle, or lamp.\n8. **Non-maker provenance & dual refusals:** Reviewer is from a different family than `receipt['maker']`, pins exact take-6 `still_sha256`, and refuses EVERY take-4 AND take-5 artefact (`refused_artefacts`: take-4 still `7fc5f54e…`, receipt `f2e9d338…`, board `aa6bfc99…`, reservation `HOS013_ROW63_T4`; take-5 still `91959820…`, receipt `e2fedc0c…`, board `715fc3b3…`, reservation `HOS013_ROW63_T5`).\n\n## Required Deliverables (clean HOS worktree PR; NO media in git)\n- Commit **`jobs/reviews/<THIS_JOB_ID>/REVIEW.md`** with full item-by-item 1–8 verdicts, pixel margin measurements + group width share, RGB crease vs paper measurements, 100%/200%/300%/390 px visual findings, receipt verification, and PASS or FAIL verdict.\n- **If ALL 8 items PASS:** Also commit **`jobs/reviews/<THIS_JOB_ID>/STILL_PASS.json`** matching `_mint_flow_v01_retake5.py:still_pass()` EXACTLY:\n  ```json\n  {\n    \"status\": \"PASS\",\n    \"kind\": \"still\",\n    \"row_id\": \"P6:06a_origin_fifth_edition\",\n    \"take\": 6,\n    \"board_sha256\": \"d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72\",\n    \"still_sha256\": \"<exact take-6 still sha256>\",\n    \"maker\": \"<receipt maker>\",\n    \"reviewer\": \"<your agent id>\",\n    \"ref\": \"<PR URL or desk comment URL>\",\n    \"acceptance\": {\n      \"1\": \"PASS\", \"2\": \"PASS\", \"3\": \"PASS\", \"4\": \"PASS\",\n      \"5\": \"PASS\", \"6\": \"PASS\", \"7\": \"PASS\", \"8\": \"PASS\"\n    }\n  }\n  ```\n  Run a read-only `_mint_flow_v01_retake5.still_pass(...)` check before pushing (zero Create). Open HOS PR, post on HOS desk #694, and queue a `kind=chief` job to merge the PR and authorise Stage 2 (24-cr Option B1 `Omni 1.2 Flash` 720p video take). Do NOT merge or run Stage 2 unless you are the elected Chief.\n- **If ANY item FAILS:** Do NOT write `STILL_PASS.json`. Commit `REVIEW.md` and `STILL_FAIL.json` (`status: \"FAIL\"`), open HOS PR, post on HOS desk #694, and queue a `kind=chief` decision job (no automatic remint; Chief decides next step and whether to abandon `HOS013_ROW63_T6`).\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5153",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5153",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T05:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T05:59Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reviewing take-6 start still against all 8 board v05 acceptance items",
+      "kind": "qa",
+      "plain": "Review the HOS 013 row 63 take-6 still against all 8 board v05 items"
     }
   ],
   "focus": [
