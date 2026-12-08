@@ -480454,15 +480454,20 @@
           "at": "2026-12-08T07:14Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Preflight PASS: dry-run clean, CDP 9222 up, NAS mounted, no prior t7 state/outputs"
+        },
+        {
+          "at": "2026-12-08T07:15Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Stage 1 still minted at 0 cr (balance 22500->22500), sha256 0d59003c5677...; verifying outputs & reservations"
         }
       ],
-      "remaining_action": "Run approved _mint_flow_v01_retake6.py still (0-cr, no ref, --maker gemini)",
+      "remaining_action": "Verify output files, hashes, dimensions, and Flow reservations",
       "kind": "image",
       "plain": "Mint one 0-credit take-7 start still for HOS 013 row 63 with no image style ref",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T07:14Z",
+        "at": "2026-12-08T07:15Z",
         "by": "gemini",
         "plan": [
           "Preflight checks & dry-run",
@@ -480470,7 +480475,7 @@
           "Verify outputs, hashes & reservations",
           "Post HOS desk report & finish"
         ],
-        "note": "Preflight PASS: dry-run clean, CDP 9222 up, NAS mounted, no prior t7 state/outputs"
+        "note": "Stage 1 still minted at 0 cr (balance 22500->22500), sha256 0d59003c5677...; verifying outputs & reservations"
       },
       "taskKeys": [
         "HOS:013"
