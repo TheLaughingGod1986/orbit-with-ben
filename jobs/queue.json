@@ -1,5 +1,5 @@
 {
-  "next_id": 5219,
+  "next_id": 5220,
   "jobs": [
     {
       "id": "J0001",
@@ -485438,6 +485438,35 @@
         "OWB:028",
         "OWB:029"
       ]
+    },
+    {
+      "id": "J5219",
+      "title": "OWB J01 (ileYnHpLLCU): update stale 026 title + remove private 029 link in description (J5218 Option A step 1)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini elected acting-Chief ruling, 8 December 2026, J5218 (Option A, Step 1). APPROVE ONLY this single bounded live description edit on OWB J01 long ileYnHpLLCU (\"Space Documentary: A Calm 600-Light-Year Journey From Earth\"). Audit PR #1820 reviewed at cef300da4034b02019aec0922ca46b7845f847f3 and squash-merged as e0468823797edd93969c06ce4e9f8b1fa6bf8e16. This brief authorises that single bounded description repair and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Pre-check: authenticated YouTube Data API v3 must confirm ileYnHpLLCU reads privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), c5AdqQsnnys (026 Nearest Star) is public with live title \"How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)\", and vP1BbqZ_dnM (029 Betelgeuse) is still private. If vP1BbqZ_dnM is ALREADY verified public on UC_esArsDKd3GJvOkeO0DUog before this job runs, stop and park for Chief so Steps 1 and 2 can be collapsed into one edit.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Reload ileYnHpLLCU's Studio edit page. Never open or play any public watch page or Short. Read the live description and all protected fields (title, chapters, tags, thumbnails and 3-way Test & Compare T040, end screen Subscribe + VBaYRPp85Sw, captions en-GB, language, audience madeForKids=false, altered-content disclosure, privacy public, playlist PLdoEpeiktw_Y).\n\n3. Exact approved edit (both lines in one save):\n   - Expected live description before: 4,568 chars / 4,650 bytes, SHA-256 f092a1c2ee245bb8c032ee2be25895bb1d2c8383587bf9b9ba67d775f4a10f7d.\n   - Change 1 (replace stale 026 title in \"Watch the individual films\" list):\n       Old: • Why Reaching the Nearest Star Takes 75,000 Years — https://youtu.be/c5AdqQsnnys\n       New: • How Far Is the Nearest Star? — https://youtu.be/c5AdqQsnnys\n   - Change 2 (delete private 029 link line, including its trailing newline; re-added in Step 2 once vP1BbqZ_dnM is verified Public):\n       Delete: • Is Betelgeuse About to Explode? — https://youtu.be/vP1BbqZ_dnM\n   - Expected live description after: 4,483 chars / 4,561 bytes, SHA-256 e62b9754bcebea9fcde4f811701159314570fbad4b68c234a7b0a9808d575012.\n   - Preserved prefix before 026 line: 1,893 chars / 1,926 bytes, SHA-256 f8fd12a8c02f1b625419f9ff4c03d38eca647ccc42f760eb1ec3c0822bb33924.\n   - Preserved line between 026 and 029: \"• What Happens If You Travel Near Light Speed? — https://youtu.be/rVqgtkBV3jc\\n\".\n   - Preserved suffix after 029 line: 2,450 chars / 2,487 bytes, SHA-256 4fae5a400627e7474b3896bce3564f8d019089d3b8fe5816c75a6fecc85e9784.\n   - Leave chapter 49:28 (\"Part 7: The Dying Giant That Made Us — Is Betelgeuse About to Explode? (600 Light-Years)\") untouched.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve title, chapters, tags, thumbnails and 3-way Test & Compare T040 (NEVER alter or delete T040), end screen (Subscribe + VBaYRPp85Sw), captions, language, audience, disclosure, privacy, playlist, sources/credits, pinned comment/J2857, and Buffer. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except these exact lines (J4864/J5023 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records: write 02_Video-Projects/J01_Journey-To-Every-World/11_Upload-Package/Descriptions/j01_description_v03.txt (leave uploaded j01_description_v02.txt, PACKAGE_MANIFEST.json, and PACKAGE_UPLOAD_RESULT_*.json untouched per Never list), update 02_Video-Projects/J01_Journey-To-Every-World/status.json and 00_Brand/Channel-Setup/social/UPLOADS.json (recording observed scheduled transition to Public for ileYnHpLLCU if still marked private, explicitly noting it was an observed scheduled transition and not an agent privacy change). Report on the studio thread and open a worker PR for Chief merge. Leave J2857, J5023, J4155, and J0923 untouched.\n",
+      "ref": "J5218",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T21:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T21:38Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload ileYnHpLLCU in Studio, replace stale 026 line and remove private 029 line in one edit, verify and reconcile records",
+      "kind": "studio",
+      "plain": "Fixing the stale Nearest Star title and removing the private Betelgeuse link in the Journey Film 01 description"
     }
   ],
   "focus": [
