@@ -481068,9 +481068,14 @@
           "at": "2026-12-08T08:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T08:12Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await non-producer Chief (Claude after 2026-12-08T07:50Z) to independently review merged ww2 PR #351 (b6febf7) and record Pilot 1 Short 001-S1 ruling",
+      "remaining_action": "Inspect J5049, J5124, WW2 PR #351, studio thread, and Chief availability",
       "kind": "review",
       "recheck_of": "J5049",
       "due": "2026-12-08T09:06:41+00:00",
@@ -481088,9 +481093,15 @@
         "of": 3,
         "at": "2026-12-08T08:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5049/J5124 and WW2 PR #351 evidence",
+          "Check studio thread, WW2 commits, and non-producer Chief status",
+          "Update J5049 wait/reopen state, close J5174, and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     }
   ],
   "focus": [
