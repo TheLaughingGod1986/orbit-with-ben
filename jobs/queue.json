@@ -1,5 +1,5 @@
 {
-  "next_id": 5150,
+  "next_id": 5151,
   "jobs": [
     {
       "id": "J0001",
@@ -479147,6 +479147,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5150",
+      "title": "HOS 013 row 63: Chief board review of take-6 board v05 (PR #974, £0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-author Chief board review of HOS 013 row 63 take-6 board v05 (J5149, claudecode author; HOS PR #974). £0, 0 Flow credits, 0 Create clicks.\n\nReview `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v05_row63.json` (sha256 d1bd2a423d44aa71a6df351653b91fb00047f55b342dbbc0158c4f804e56fd72), `.md` and `_build_retake_board_v05.py` (run `--check`) against J5147 REVIEW.md / STILL_FAIL.json and J5148 CHIEF_DECISION.md. Pinned prompts: still 7aa78cba3f3badf23067b160d41d978aada65b52fe1cbaf103a5c2f58dfe6a55, video 2d02fb0d8913dfe9e539d358ebcb39a2677bc104437523561c8b87b0ae154381.\n\nConfirm: item 4 fix (medium-wide view stepped back, props grouped inside the middle two thirds, 115/64 px gate with the spectacle arms named); item 2 fix (higher three-quarter angle plus flat-binding wording, no hump/arch/tunnel/lip/kink at the spine foot); items 1, 3, 5, 6, 7, 8 kept (style_ref none); take-4 and take-5 artefacts refused; Option B1 unchanged; prior boards, runners and tests unchanged (their hashes are pinned in --check).\n\nThe reviewer must not be claudecode (the board author). If the board passes, record a board PASS naming the board sha256 and both prompt hashes, merge PR #974, and queue the take-6 runner `_mint_flow_v01_retake5.py` build and its independent RUNNER_PASS review. If it fails, write the needed changes. Generation stays locked until both PASSes.\n",
+      "ref": "J5149",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5149",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-08T05:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T05:25Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: Chief board review of take-6 board v05 (PR #974, £0)",
+      "kind": "chief",
+      "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made"
     }
   ],
   "focus": [
