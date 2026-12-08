@@ -480240,9 +480240,14 @@
           "at": "2026-12-08T07:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T07:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for 8 Dec 06:40Z snapshot (detail.json through 2026-12-06), then collect and import strict 5-6 Dec PT Studio read",
+      "remaining_action": "Read J4893 history and check the WW2 analytics snapshot",
       "kind": "review",
       "recheck_of": "J4893",
       "due": "2026-12-07T17:05:00+00:00",
@@ -480260,9 +480265,15 @@
         "of": 3,
         "at": "2026-12-08T07:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4893 history",
+          "Check WW2 analytics snapshot",
+          "Update J4893 and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
