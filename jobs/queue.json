@@ -481877,15 +481877,20 @@
           "at": "2026-12-08T09:22Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: API read 09:24Z: same 10 public videos as J5136; titles, privacy, madeForKids, durations and description SHA-256s all match (0 diffs). URLs: 49 pairs, 44x200 + 5x403, same as J5136 (J-STAGE DOI now 200)."
+        },
+        {
+          "at": "2026-12-08T09:24Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Studio CDP 9223 09:22-09:24Z (reused tab, exit 0, channel id in every body): Related on 7 Shorts 0 diffs (5qw8oW5Pwpc still unset, J4746); end-screen body 0 0 diffs on 3 longs."
         }
       ],
-      "remaining_action": "Studio read of Related and end screens running; URL check done",
+      "remaining_action": "Write the fix list, open the PR and park the merge for Chief",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T09:22Z",
+        "at": "2026-12-08T09:24Z",
         "by": "claudecode",
         "plan": [
           "API read vs J5136",
@@ -481893,7 +481898,7 @@
           "URL check",
           "write fix list + PR"
         ],
-        "note": "API read 09:24Z: same 10 public videos as J5136; titles, privacy, madeForKids, durations and description SHA-256s all ma"
+        "note": "Studio CDP 9223 09:22-09:24Z (reused tab, exit 0, channel id in every body): Related on 7 Shorts 0 diffs (5qw8oW5Pwpc st"
       },
       "taskKeys": [
         "OWB:033"
