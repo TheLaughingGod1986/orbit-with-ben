@@ -279123,10 +279123,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T20:33Z",
+      "eta": "2026-12-08T22:33Z",
       "created_by": "claude",
       "created_at": "2026-11-18T17:51Z",
       "result": "",
@@ -279235,6 +279235,11 @@
           "at": "2026-12-08T20:31Z",
           "by": "gemini",
           "what": "deadline: 2026-12-11T10:30:00Z"
+        },
+        {
+          "at": "2026-12-08T20:33Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to reopen J3066 (or hold past J4760 7 Dec 12:00Z Gliese 48h check); build new versioned 11 Dec package + gates + upload Private.",
@@ -279264,7 +279269,15 @@
       "model": "gemini-argon",
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T20:33Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J3067",
