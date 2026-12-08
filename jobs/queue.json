@@ -457063,13 +457063,13 @@
       "stage": "upload",
       "after": "J4893",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T12:24Z",
-      "eta": "2026-12-08T14:24Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-05T17:36Z",
-      "result": "",
+      "result": "015 48h rules review: #31 held (51 Search impr), #29 failed (004/005/015 = 5/28/52 impr, all <100, goes to J4101), #26/#33/#36 not yet testable; no RULES.md change (Row #38). ww2-channel PR #376 awaits Chief merge; no 015 7d read job found in the queue.",
       "history": [
         {
           "at": "2026-12-05T17:36Z",
@@ -457105,6 +457105,11 @@
           "at": "2026-12-08T12:25Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: 015 48h (J4893): 52 impr (51 Search, 1 Browse, 0 Suggested), 0% CTR, 3 views, 0 min, no curve; single ONE RAMP thumb, no T&C"
+        },
+        {
+          "at": "2026-12-08T12:26Z",
+          "by": "claudecode",
+          "what": "done: 015 48h rules review: #31 held (51 Search impr), #29 failed (004/005/015 = 5/28/52 impr, all <100, goes to J4101), #26/#33/#36 not yet testable; no RULES.md change (Row #38). ww2-channel PR #376 awaits Chief merge; no 015 7d read job found in the queue."
         }
       ],
       "remaining_action": "Write prediction results and the no-change line in a WW2 PR",
@@ -457134,7 +457139,8 @@
       },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "done_ref": "ww2-channel#376"
     },
     {
       "id": "J4895",
