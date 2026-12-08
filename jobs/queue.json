@@ -477829,10 +477829,10 @@
       "stage": "picture",
       "after": "J5133",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T03:22Z",
+      "eta": "2026-12-08T05:22Z",
       "created_by": "gemini",
       "created_at": "2026-12-08T03:09Z",
       "result": "",
@@ -477841,11 +477841,24 @@
           "at": "2026-12-08T03:09Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T03:22Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for J5133 fixes on HOS PR #962, then perform independent non-producer Chief re-review",
       "kind": "chief",
-      "plain": "Re-review HOS PR #962 after J5133 fixes J5134 defects; merge and issue RUNNER_PASS.json if PASS"
+      "plain": "Re-review HOS PR #962 after J5133 fixes J5134 defects; merge and issue RUNNER_PASS.json if PASS",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T03:22Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5136",
