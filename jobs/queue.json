@@ -478945,9 +478945,14 @@
           "at": "2026-12-08T05:08Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-08T05:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Receipt+SHA verified; still FAILS item 4 (book 43 px from left, spectacles ~21 px from right, need 115) and item 2 (raised green hump at spine foot)"
         }
       ],
-      "remaining_action": "Verifying take-5 receipt and still hash",
+      "remaining_action": "Writing review PR (FAIL on items 2 and 4)",
       "kind": "qa",
       "plain": "Review the take-5 start still for HOS 013 row 63 against all 8 board v04 acceptance gates",
       "rerouted_from": {
@@ -478959,16 +478964,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-08T05:08Z",
+        "at": "2026-12-08T05:09Z",
         "by": "claudecode",
         "plan": [
           "Verify receipt + still",
           "Inspect 8 items",
           "Write review PR",
           "Desk post + Chief job"
-        ]
+        ],
+        "note": "Receipt+SHA verified; still FAILS item 4 (book 43 px from left, spectacles ~21 px from right, need 115) and item 2 (rais"
       },
       "taskKeys": [
         "HOS:013"
