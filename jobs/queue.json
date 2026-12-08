@@ -480362,9 +480362,14 @@
           "at": "2026-12-08T10:01Z",
           "by": "relay",
           "what": "condition verification queued: J5192"
+        },
+        {
+          "at": "2026-12-08T10:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T16:10:00Z"
         }
       ],
-      "remaining_action": "Run the 7d rules review once J5160's numbers are in READS.md",
+      "remaining_action": "Chief to reopen J5161; then run the 7d rules review",
       "due": "2026-12-08T05:00:28Z",
       "kind": "review",
       "plain": "Update the channel's rules from what WW2 Submarine Torpedoes: Why Perfect Hits Failed's first seven days taught us",
@@ -480392,10 +480397,12 @@
         "WW2:004"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5",
-        "check_at": "2026-12-08T11:01:01+00:00",
-        "recheck_task": "J5192"
+        "type": "input",
+        "condition": "MET (verified by J5192 at 10:08Z): J5160 done; PR #1805 merged 2026-12-08T06:51Z (157d3bbddf); channels/ww2/05_Analytics/READS.md on main has the 54sAav3iMQw 7d row (30 Nov-6 Dec Pacific: 14 impressions, 0% CTR, 0 views, T&C 3-arm running, no shares). Gates unchanged: read-only, GBP 0, no Ben approval needed. Worker reopen refused; Chief to run: python3 scripts/jobs.py reopen J5161 --agent <chief> --reason 'J5192: 7d row in READS.md (PR #1805)' --git",
+        "check_at": "2026-12-08T16:10:00Z",
+        "last_recheck": "J5192",
+        "checked_at": "2026-12-08T10:03:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
