@@ -1,5 +1,5 @@
 {
-  "next_id": 5171,
+  "next_id": 5172,
   "jobs": [
     {
       "id": "J0001",
@@ -480843,6 +480843,35 @@
       "remaining_action": "HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0)",
       "kind": "assembly",
       "plain": "Build and unit-test the video-only take-8 runner for HOS 013 row 63 reusing the pinned take-7 still (£0)"
+    },
+    {
+      "id": "J5171",
+      "title": "HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent NON-MAKER v07 still review of reused take-7 still `P06_06a_origin_fifth_edition_t7.png` (`0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb`) against Chief-approved `RETAKE_BOARD_v07_row63.json` (`4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`, HOS PR #986 merged `eeaa16c17c048c5c1a803c1b23f9beb856c12df0`, Chief Board PASS `J5169`).\n\n**STRICT NON-MAKER INDEPENDENCE RULE:** The still maker (`still_t7.receipt.json`) is **`gemini`**. Therefore `family(reviewer) != family('gemini')`: allowed reviewer families are **`claude`, `claudecode`, `codex`, `grok`, or `ben` — NEVER `gemini`**. If `gemini` is dispatched here, DO NOT review or issue `STILL_PASS.json`; release/park immediately for a non-gemini reviewer.\n\n**Strict zero-spend / zero-Create scope:** £0 cash, 0 Flow credits, 0 Create clicks. No still mint and no video generation here. Do NOT merge your own PR.\n\n## Inputs to Verify Independently\n1. **Board v07:** `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/RETAKE_BOARD_v07_row63.json` (`sha256: 4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`) and `jobs/reviews/J5169/BOARD_PASS.json`.\n2. **Reused take-7 still:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png`\n   - Verify exact `sha256 == 0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb`, 16:9, `>= 1376x768`.\n3. **Origin take-7 receipt:** `~/_desk/state/flow/hos013-row63-t7/still_t7.receipt.json`\n   - Verify exact receipt file `sha256 == 5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9`.\n   - Verify `receipt['sha256'] == 0d59003c…54fb`, `receipt['maker'] == 'gemini'`, `receipt['record']['board_sha256'] == 59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7` (v06), `receipt['record']['prompt_sha256'] == 956f96e1237b50940b1ef82373f82ff7e3d4a7dae43f3481eb30eff0cd855386`, `style_ref == 'none'` (`attached == 0`), `take == 7`.\n4. **Compare visually** at 100%, 200% book/letter/spectacles crops, 300% spine-and-bottom-edge contact crop, 390 px wide, and beside the four Part 06 KEEP plates (`P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, `P06_07_key_in_lock_t1`).\n\n## Score All 8 Items of `RETAKE_BOARD_v07_row63.json`\n1. **Item 1:** 16:9, `>= 1376x768`, opened at 100%, 200%/300% crops, and 390 px wide.\n2. **Item 2:** Closed thick green cloth-bound book lying completely flat and flush on the desk (200% book + 300% spine/bottom contact crops); solid cream page block; smooth blank green cloth; NO open pages, gutter, text, foil, embossing, ribbon, bookmark, clasp, metal corner, crack, warp, lifted board, arch, lobe, hump, or dark gap under cover or along spine foot.\n3. **Item 3 (revised in v07):** Clean cast — closed green book, folded letter with loose wavy unreadable squiggles, chunky round spectacles resting cleanly on the desk (**arms open or folded**, provided item 4 margins pass with arms included); bare mahogany wood separation; zero overlap/clipping; zero extra clutter.\n4. **Item 4:** Push-in headroom — every edge of book, letter, and spectacles (arms included) `>= 115 px` L/R and `>= 64 px` T/B at `1376x768` (scaled for other sizes). Record exact nearest pixel gaps on all 4 sides and group width share.\n5. **Item 5 (revised in v07):** Cool grey overcast window light from upper left; zero warm/yellow/gold patch, bright line, or glow anywhere. Record RGB means (region + values) and verify ALL FOUR checks:\n   - (1) window glass neutral-cool, `|R-B| <= 10`, overcast grey/white, no sun/gold;\n   - (2) muted plaster wall neutral-cool, `R-B <= 10`;\n   - (3) lit cream folded letter paper cool cream, `R-B <= 15`;\n   - (4) same surface — mahogany cast shadow vs open lit mahogany wood: shadow visibly darker than open lit wood AND `shadow R-B <= open-wood R-B`.\n6. **Item 6:** Zero readable word, letter, or number at 100% or 200% on cover, spine, or letter; no legible embossing; loose wavy squiggles only.\n7. **Item 7:** House 3D cartoon style compared beside the 4 Part 06 KEEP plates (shapes/finish only, not warm light); no hand, sleeve, person, candle, or lamp.\n8. **Item 8 (revised in v07):** Strict non-maker provenance (`family(reviewer) != family('gemini')`, issued AFTER v07 Chief board PASS `J5169`), pinning v07 `board_sha256`, `still_sha256`, `still_receipt_sha256`, `maker == 'gemini'`, refusing every take-4/5/6 artefact, abandoned `HOS013_ROW63_T7` / `_VIDEO`, `J5166/STILL_FAIL.json`, and all prior review jobs `J5139..J5167`.\n\n## Required Deliverables (clean HOS worktree PR; NO media in git)\n- Commit **`jobs/reviews/<THIS_JOB_ID>/REVIEW.md`** with full item-by-item 1–8 verdicts, exact pixel margins + group width share, all 4 Item-5 RGB region means, 100%/200%/300%/390 px visual findings, receipt verification, and PASS or FAIL verdict.\n- **If ALL 8 items PASS:** Also commit **`jobs/reviews/<THIS_JOB_ID>/STILL_PASS.json`** matching `_mint_flow_v01_retake7.py:still_pass()` EXACTLY:\n  ```json\n  {\n    \"status\": \"PASS\",\n    \"kind\": \"still\",\n    \"row_id\": \"P6:06a_origin_fifth_edition\",\n    \"take\": 8,\n    \"still_take\": 7,\n    \"board_sha256\": \"4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c\",\n    \"still_sha256\": \"0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb\",\n    \"still_receipt_sha256\": \"5692eb5d41460d8834540c3a70547b2793a53ad0cd6b44d1d90837ff73e625e9\",\n    \"maker\": \"gemini\",\n    \"reviewer\": \"<your non-gemini agent id>\",\n    \"ref\": \"<PR URL or desk comment URL>\",\n    \"acceptance\": {\n      \"1\": \"PASS\", \"2\": \"PASS\", \"3\": \"PASS\", \"4\": \"PASS\",\n      \"5\": \"PASS\", \"6\": \"PASS\", \"7\": \"PASS\", \"8\": \"PASS\"\n    }\n  }\n  ```\n  If `_mint_flow_v01_retake7.py` is already on `origin/main`, run a read-only `_mint_flow_v01_retake7.still_pass(...)` check before pushing (zero Create). Open HOS PR, post on HOS desk #694, and queue a `kind=chief` job to merge this PR (and authorise Stage 2 24-cr `Omni 1.2 Flash` video ONLY once both `RUNNER_PASS.json` and this `STILL_PASS.json` are merged on `origin/main`).\n- **If ANY item FAILS:** Do NOT write `STILL_PASS.json`. Commit `REVIEW.md` and `STILL_FAIL.json` (`status: \"FAIL\"`), open HOS PR, post on HOS desk #694, and queue a `kind=chief` decision job.\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5169",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5169",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T07:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T07:46Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0)",
+      "kind": "qa",
+      "plain": "Independent non-maker (never gemini) review of reused take-7 still against all 8 board v07 items (£0)"
     }
   ],
   "focus": [
