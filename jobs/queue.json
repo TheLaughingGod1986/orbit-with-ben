@@ -1,5 +1,5 @@
 {
-  "next_id": 5204,
+  "next_id": 5205,
   "jobs": [
     {
       "id": "J0001",
@@ -454173,6 +454173,11 @@
           "at": "2026-12-08T09:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T16:00:00Z"
+        },
+        {
+          "at": "2026-12-08T16:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5204"
         }
       ],
       "remaining_action": "HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
@@ -454180,10 +454185,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J5186, 8 Dec 09:55Z), Chief to reopen: (a) elected Chief (gemini) recorded the 7 Dec HOS:013 score 4/6 in 05_Analytics/scorecard/scores.json (OWB a077da157e, 02:37Z), meets the 4/6 bar for an in-production film, air stays 31 Dec; scorecard.py now prints HOS:013 4/6. (b) Flow sign-in back: live CDP 9222 read of the flow.google.com project tab shows the Google Account label, no Sign in button, project open; J5180 preflight 09:19Z read live balance 22,500 on that tab. J4517 is cancelled (repurposed to row 63). No credits spent on J4861 yet. Original gates stay: one retake each for rows 10/58/61/64/65, same prompt+reference+fix note, non-producer contact-sheet review after, Flow spend rules (live price/balance, shared writer lock + ledger; J5180 row 63 mint shares the account). Chief run: python3 scripts/jobs.py reopen J4861 --agent <chief> --reason 'J5186 MET' --git",
-        "check_at": "2026-12-08T16:00:00Z",
+        "check_at": "2026-12-08T17:00:22+00:00",
         "last_recheck": "J5186",
         "checked_at": "2026-12-08T09:48:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5204"
       }
     },
     {
@@ -483963,6 +483969,37 @@
         ],
         "note": "Merged PR #1814 (bbd588bdd9) to main: 0 new fixes; 5qw8oW5Pwpc Related -> G5uMANXHtNU verified fixed (J4746); only J5023"
       }
+    },
+    {
+      "id": "J5204",
+      "title": "Verify condition for J4861",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4861: MET (J5186, 8 Dec 09:55Z), Chief to reopen: (a) elected Chief (gemini) recorded the 7 Dec HOS:013 score 4/6 in 05_Analytics/scorecard/scores.json (OWB a077da157e, 02:37Z), meets the 4/6 bar for an in-production film, air stays 31 Dec; scorecard.py now prints HOS:013 4/6. (b) Flow sign-in back: live CDP 9222 read of the flow.google.com project tab shows the Google Account label, no Sign in button, project open; J5180 preflight 09:19Z read live balance 22,500 on that tab. J4517 is cancelled (repurposed to row 63). No credits spent on J4861 yet. Original gates stay: one retake each for rows 10/58/61/64/65, same prompt+reference+fix note, non-producer contact-sheet review after, Flow spend rules (live price/balance, shared writer lock + ledger; J5180 row 63 mint shares the account). Chief run: python3 scripts/jobs.py reopen J4861 --agent <chief> --reason 'J5186 MET' --git. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4861 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-08T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T16:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: HOS 013 Darwin: retake rows 58, 61, 64 and 65 (motion faults from the frame review)",
+      "kind": "review",
+      "recheck_of": "J4861",
+      "due": "2026-12-08T17:00:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
