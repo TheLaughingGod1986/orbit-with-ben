@@ -456793,9 +456793,14 @@
           "at": "2026-12-08T06:59Z",
           "by": "relay",
           "what": "condition verification queued: J5163"
+        },
+        {
+          "at": "2026-12-08T07:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T13:10:00Z"
         }
       ],
-      "remaining_action": "Wait for 8 Dec 06:40Z snapshot (detail.json through 2026-12-06), then collect and import strict 5-6 Dec PT Studio read",
+      "remaining_action": "Chief to reopen; then import the strict 5-6 Dec PT read (suppressed retention/returning = null with reason)",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -456818,9 +456823,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "channels/ww2/05_Analytics/detail.json is through 2026-12-05 (takenAt 2026-12-07T06:40:26Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows empty, so field-order-studio-import.ts rejects the strict 2026-12-05..2026-12-06 Pacific 48h import until the 2026-12-08 06:40Z daily analytics-snapshot lands through 2026-12-06 (Studio 5-6 Dec returning viewers also shows processing lag '—' on both days).",
-        "check_at": "2026-12-08T07:59:31+00:00",
-        "recheck_task": "J5163"
+        "condition": "MET (verified by J5163 at 2026-12-08 07:0xZ): channels/ww2/05_Analytics/detail.json at origin/main 84608b1188 has takenAt 2026-12-08T06:40:33Z, through 2026-12-06, failures []; detail.videos.FY9D-R2ORPo.windows.48h exists, startDate 2026-12-05, endDate 2026-12-06 (API 3 views, 0 min, 3 YT_SEARCH). Strict 5-6 Dec Pacific import can run now. Chief: python3 scripts/jobs.py reopen J4893 --agent <chief> --reason 'J5163: 48h window landed in 84608b1188' --git",
+        "check_at": "2026-12-08T13:10:00Z",
+        "last_recheck": "J5163",
+        "checked_at": "2026-12-08T07:01:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
