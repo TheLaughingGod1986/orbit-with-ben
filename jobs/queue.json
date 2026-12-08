@@ -485924,9 +485924,14 @@
           "at": "2026-12-08T23:54Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Step 2 done: read-only Studio CDP 9460 audit completed across all 22 target videos (10 longs + 12 recent/scheduled Shorts) reusing existing Studio tab"
+        },
+        {
+          "at": "2026-12-08T23:54Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step 3 done: 0 live fixes found; 0/22 Studio diffs vs J4533, only 2 expected API diffs (zNcWUK-9SzU scheduled->public at 11:30Z), 9/9 external URLs HTTP 200, 45/45 YT links valid, post-Studio channel:audit PASS"
         }
       ],
-      "remaining_action": "Comparing live listings against HOS records and running post-Studio channel:audit",
+      "remaining_action": "Writing HOS audit report in clean worktree, running check_all.sh, and opening PR",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -485938,7 +485943,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2026-12-08T23:54Z",
         "by": "gemini",
@@ -485949,7 +485954,7 @@
           "Commit audit report in HOS worktree and run checks",
           "Post report and close or park J5223"
         ],
-        "note": "Step 2 done: read-only Studio CDP 9460 audit completed across all 22 target videos (10 longs + 12 recent/scheduled Short"
+        "note": "Step 3 done: 0 live fixes found; 0/22 Studio diffs vs J4533, only 2 expected API diffs (zNcWUK-9SzU scheduled->public at"
       }
     }
   ],
