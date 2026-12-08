@@ -484066,13 +484066,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T16:23Z",
-      "eta": "2026-12-08T18:23Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T16:19Z",
-      "result": "",
+      "result": "Board v08 in HOS PR #998 (RETAKE_BOARD_v08_j4861.json sha256 9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd), not merged. Omni 1.2 Flash on all 5 rows, 120 cr total (cap 120, floor 3,000), reuses 5 clean t1 start stills. Live read 16:25Z: Ultra, 22,476 cr, 24-cr price line, 0 Create. Row ids fixed: 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden. Chief to rule on row 65 wording change (key already seated in frame 0). check_all ALL PASS. Next: J5206 independent Chief review.",
       "history": [
         {
           "at": "2026-12-08T16:19Z",
@@ -484108,6 +484108,11 @@
           "at": "2026-12-08T16:29Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: check_all ALL PASS; HOS PR #998 open (board sha 9089e17f…b1dd), not merged"
+        },
+        {
+          "at": "2026-12-08T16:29Z",
+          "by": "claudecode",
+          "what": "done: Board v08 in HOS PR #998 (RETAKE_BOARD_v08_j4861.json sha256 9089e17f4ea794d30711e52ec1f9cebef509a8be43be320825927fc22d59b1dd), not merged. Omni 1.2 Flash on all 5 rows, 120 cr total (cap 120, floor 3,000), reuses 5 clean t1 start stills. Live read 16:25Z: Ultra, 22,476 cr, 24-cr price line, 0 Create. Row ids fixed: 58=P5:10_darwin_worried_shelf, 61=P6:04a_mendel_pea_garden. Chief to rule on row 65 wording change (key already seated in frame 0). check_all ALL PASS. Next: J5206 independent Chief review."
         }
       ],
       "remaining_action": "Report on the HOS desk",
@@ -484138,7 +484143,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_ref": "hos PR#998"
     },
     {
       "id": "J5206",
