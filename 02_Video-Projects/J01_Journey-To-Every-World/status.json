@@ -49,7 +49,7 @@
       "ruling": "PASS (J2826 Chief PASS on 11_Upload-Package, 988-cue en-GB SRT, 51s vertical trailer f3565f50e2, and youtube:package --dry-run; Private YouTube upload waits on Ben UAT watch J2222 awaits_ben)",
       "package_manifest": "11_Upload-Package/PACKAGE_MANIFEST.json",
       "trailer_sha256": "f3565f50e25061a28bc84e5e40a2a4a03748f024b91f6897e9e80a365aab749e",
-      "note": "ileYnHpLLCU Private, publishAt 2026-12-08T18:00:00Z (Tue 8 Dec 18:00 London), premiere off. Master sha256 bb93ea1343. Playlist PLdoEpeiktw_Y. processingStatus succeeded (J2885). 3-way thumbnail-only Test & Compare A/B/C set in Studio 18 Nov (J2857; ledger T040; shows Ineligible until public). Pinned comment: API 403 on the Private video, so post + pin after it is public. End screen saved 18 Nov (J2857): Subscribe + video VBaYRPp85Sw, 58:02-58:22. Do not upload again.",
+      "note": "ileYnHpLLCU observed Public since 2026-12-08T18:00:18Z (scheduled publish transition, not an agent privacy change; originally scheduled 2026-12-08T18:00:00Z, premiere off). Master sha256 bb93ea1343. Playlist PLdoEpeiktw_Y (pos 9). T040 3-way thumbnail-only Test & Compare A/B/C running (CREATOR_EXPERIMENT_STATE_STARTED, experimentId 1; set 18 Nov, J2857). End screen Subscribe + VBaYRPp85Sw (58:02-58:22, 20 s) verified unchanged. J5219 (8 Dec 21:47:58Z, J5218 Option A Step 1) updated live description in Studio: 026 line updated to 'How Far Is the Nearest Star?' and private 029 (vP1BbqZ_dnM) link line removed (j01_description_v03.txt, sha256 e62b9754...5012; Step 2 re-adds 029 link once vP1BbqZ_dnM is verified Public). Pinned comment still owned by J2857. Do not upload again.",
       "videoId": "ileYnHpLLCU",
       "publishAt": "2026-12-08T18:00:00Z",
       "abTest": {
@@ -72,5 +72,5 @@
     }
   },
   "claims": [],
-  "next": "ileYnHpLLCU is Private for Tue 8 Dec 2026 18:00 London. T040 3-way thumb test and end screen (Subscribe + VBaYRPp85Sw) are already saved (18 Nov, J2857); J2857 waits until 8 Dec 18:30Z to post + pin the comment once public. Do not upload again."
+  "next": "Public ileYnHpLLCU since Tue 8 Dec 2026 18:00:18Z (observed scheduled transition; T040 3-way thumb test running, end screen Subscribe + VBaYRPp85Sw verified). J5219 (J5218 Option A Step 1) updated stale 026 title and removed private 029 link in description (j01_description_v03.txt, sha256 e62b9754); Step 2 re-adds 029 link once vP1BbqZ_dnM is verified Public (scheduled 13 Dec 18:00Z). J2857 handles posting + pinning the comment. Do not upload again."
 }
