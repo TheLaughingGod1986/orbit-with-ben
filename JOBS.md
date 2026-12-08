@@ -93,10 +93,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5217 | cloud | blocked | gemini | – | for claude · chief · Non-producer Chief sign-off: merge repaired PR #1745, PASS v02 hashes, close J4876, decide Round-1 arming | PR#1745 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5223 | mini | claimed | gemini | 2026-12-09T00:48Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J5223 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J5222 done: Chief: resolve J01 upload orphan-review (PASS (87dcdd5e0a, PR #1823, jobs/reviews/J5222/REVIEW.md, thread #7534755675): Resolved J01 upload orphan-review (17851e2a685f594ad5ef). Verified live ileYnHpLLCU via YouTube Data API v3 (2026-12-08T23:30:37Z: public since 18:00:18Z observed scheduled transition, description sha256 e62b9754 matches j01_description_v03.txt, comment Ugy86p09tbIYwtQbYXF4AaABAg live, captions en serving, playlist PLdoEpeiktw_Y pos 9), cleanly consolidated conflicting PR #1821 (J5219) + PR #1822 (J2857) into PR #1823 (Rules check PASS, squash-merged as 87dcdd5e0a), closed #1821 and #1822, set J01 upload=done with claims=[] and regenerated STATUS.md (STATUS.md OK, workflow_handoffs count=0). Preserved J5220, T040, J5023, J4155, J0923, J5217 untouched. £0 spend.)
 - J5221 done: Verify condition for J4876 (done)
 - J5219 done: OWB J01 (ileYnHpLLCU): update stale 026 title + remove private 029 link in description (J5218 Option A step 1) (done)
@@ -116,4 +116,3 @@ Verdict: USUAL
 Do now
   - Nothing to fix.
 Step 1: no faults (Public; restrictions none, no claims, audience self-rated not made for kids, age restriction none; SD+HD processing DONE; live description identical to Descriptions/pluto_frozen_heart_long_description_v01.txt, 22/22 lines; a long has no Related field in its package). Studio Since published: views 5, impressions 60, CTR 0.0%, avg view duration 0:05 (0%), likes 0. --rank/--typical left out: the dashboard rank card now shows the newer Space Documentary and the overview gives no 'more/less than usual' line. Record commit d60c689326.)
-- J5211 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check vs J5198 (11:48Z): 0 live fixes, no PR. Data API 17:49Z: 87 videos, 52 public, 5 scheduled, 0 metadata diffs; MFK/paid false, cat 27, 0 /go/ or OWB links, 45 YT links to active HOS longs, 9 external URLs 200; 10/10 longs chapters PASS. Studio CDP 9460 22/22: 0 diffs. No Studio changes, £0. Raw ~/_desk/J5211. Refill re-added key 3x today: suggest cooldown until uAomPaOBrM8 airs 10 Dec.)
