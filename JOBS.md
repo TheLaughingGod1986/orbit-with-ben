@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5178 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5194 | mini | blocked | gemini | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5193, £0) | J5184 |
 | J5195 | mini | blocked | gemini | – | chief · Non-producer review: J4885 remedial PR #1745 and v02 exact hashes (T053-T055) + J4876 release | PR#1745@8bc507b147 |
-| J5196 | mini | open | – | – | review · Verify condition for J4533 |  |
+| J5196 | mini | claimed | claudecode | 2026-12-08T13:09Z | review · Verify condition for J4533 |  |
 
 Recently finished:
 
