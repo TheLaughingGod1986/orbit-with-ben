@@ -480847,13 +480847,18 @@
           "at": "2026-12-08T08:20Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Found PR #986 already merged (eeaa16c1), J5170-J5172 already queued, and green HOS PR #987 (BOARD_PASS.json, REVIEW.md, status.json) awaiting elected Chief merge after 07:50Z handback"
+        },
+        {
+          "at": "2026-12-08T08:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Independently verified RETAKE_BOARD_v07_row63 hashes (4d699bfc, video 46d099cf), t7.png (0d59003c) and receipt (5692eb5d) on disk, PR #987 contents, and J5170-J5172 queue metadata"
         }
       ],
-      "remaining_action": "Independently verifying PR #987 contents, board v07 hashes, and queued follow-up briefs J5170-J5172",
+      "remaining_action": "Re-checking validation outputs and Chief status before merging PR #987",
       "kind": "chief",
       "plain": "Chief checks the revised row-63 board that reuses the take-7 still, then passes or fails it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-08T08:20Z",
         "by": "gemini",
@@ -480864,7 +480869,7 @@
           "Merge PR #986 and record board PASS",
           "Queue retake7 runner, RUNNER_PASS, and STILL_PASS jobs and report"
         ],
-        "note": "Found PR #986 already merged (eeaa16c1), J5170-J5172 already queued, and green HOS PR #987 (BOARD_PASS.json, REVIEW.md, "
+        "note": "Independently verified RETAKE_BOARD_v07_row63 hashes (4d699bfc, video 46d099cf), t7.png (0d59003c) and receipt (5692eb5d"
       },
       "taskKeys": [
         "HOS:013"
