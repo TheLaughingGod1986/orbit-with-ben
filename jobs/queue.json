@@ -482226,15 +482226,20 @@
           "at": "2026-12-08T10:01Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Re-claimed J5184 as elected Chief: Gemini (Codex hit usage limit until 10 Dec). HOS PR #995 CI is all green; verifying RUNNER_PASS and J5180/J5181 dependencies before merge."
+        },
+        {
+          "at": "2026-12-08T10:03Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Merged HOS PR #995 onto origin/main as 8178219b; verified runner_pass(J5184/RUNNER_PASS.json) and still_pass(J5177/STILL_PASS.json) PASS on origin/main."
         }
       ],
-      "remaining_action": "Verify PR #995 CI + runner_pass(), merge PR #995, and re-dispatch Stage-2 take-8 video mint",
+      "remaining_action": "Queue updated Stage-2 take-8 video mint + non-maker moving-video QA review, cancel superseded J5180/J5181, and post reports",
       "kind": "chief",
       "plain": "Chief review of HOS 013 row 63 take-8 runner fix so Stage 2 can mint",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-08T10:01Z",
+        "at": "2026-12-08T10:03Z",
         "by": "gemini",
         "plan": [
           "Audit J5183 PR diff and DOM guards",
@@ -482243,7 +482248,7 @@
           "Commit and merge J5184 RUNNER_PASS PR",
           "Re-dispatch Stage-2 mint job and report"
         ],
-        "note": "Re-claimed J5184 as elected Chief: Gemini (Codex hit usage limit until 10 Dec). HOS PR #995 CI is all green; verifying R"
+        "note": "Merged HOS PR #995 onto origin/main as 8178219b; verified runner_pass(J5184/RUNNER_PASS.json) and still_pass(J5177/STILL"
       },
       "taskKeys": [
         "HOS:013"
