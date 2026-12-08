@@ -480010,13 +480010,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-08T06:43Z",
-      "eta": "2026-12-08T08:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-08T06:40Z",
-      "result": "",
+      "result": "Waiting for: J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5",
       "history": [
         {
           "at": "2026-12-08T06:40Z",
@@ -480047,9 +480047,19 @@
           "at": "2026-12-08T06:44Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: READS.md (through 2026-12-05) has only the 48h row for Mark 14; J5160 7d read claimed by gemini 06:42Z, not done. Brief says wait, not guess."
+        },
+        {
+          "at": "2026-12-08T06:44Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5"
+        },
+        {
+          "at": "2026-12-08T06:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-08T10:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for J5160 to import the 7d numbers for 54sAav3iMQw",
+      "remaining_action": "Run the 7d rules review once J5160's numbers are in READS.md",
       "due": "2026-12-08T05:00:28Z",
       "kind": "review",
       "plain": "Update the channel's rules from what WW2 Submarine Torpedoes: Why Perfect Hits Failed's first seven days taught us",
@@ -480075,7 +480085,12 @@
       },
       "taskKeys": [
         "WW2:004"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5160 (Field Order History analytics read 54sAav3iMQw 7d) must finish and import the 7d row into channels/ww2/05_Analytics/READS.md; at 06:45Z READS.md has only the 48h row and J5160 is claimed by gemini at step 0/5",
+        "check_at": "2026-12-08T10:00:00Z"
+      }
     },
     {
       "id": "J5162",
