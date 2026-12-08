@@ -12,6 +12,10 @@ import json
 from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import channels  # noqa: E402
 
 LONDON = ZoneInfo('Europe/London')
 FIRST_REVIEW = dt.date(2027, 1, 4)
@@ -168,8 +172,13 @@ def section(root, now=None, videos=None):
     policy_available = any(p.get('id') == 'studio-portfolio-2026-12' for p in plans)
     tracker = read(root / '05_Analytics/dashboard/data.json')
     rows = []
-    for slug, name in [('owb', 'Orbit With Ben'), ('hos', 'History of Science'), ('ww2', 'Field Order History')]:
-        base = root / ('channels/ww2/05_Analytics' if slug == 'ww2' else f'05_Analytics/{slug}')
+    for slug in channels.slugs():
+        name = channels.name(slug)
+        where = channels.analytics_dir(slug)
+        try:
+            base = root / where.relative_to(channels.ROOT)
+        except ValueError:
+            base = where
         snapshots = [s for p in sorted((base/'snapshots').glob('*.json')) if (s := read(p))]
         channel = next((c for c in tracker.get('channels', []) if c.get('channel') == slug), {})
         daily = channel.get('daily', [])
