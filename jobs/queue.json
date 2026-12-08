@@ -482004,10 +482004,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T09:26Z",
+      "eta": "2026-12-08T09:46Z",
       "created_by": "claude",
       "created_at": "2026-12-08T09:24Z",
       "result": "",
@@ -482016,13 +482016,26 @@
           "at": "2026-12-08T09:24Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-08T09:26Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito)",
       "due": "2026-12-09T12:00:00Z",
       "kind": "studio",
       "mini_only": true,
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T09:26Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
