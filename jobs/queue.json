@@ -477759,9 +477759,14 @@
           "at": "2026-12-08T03:44Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: live CDP 9222 probe: FRAMES_JS {frames:true,resolution:[720p],start:false,end_empty:true}, 0 Create, tab restored; pushed b5241c80 to PR #962; check_all PASS"
+        },
+        {
+          "at": "2026-12-08T03:46Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: HOS PR #962 head b5241c80 CI green; PR comment 7505117625; desk 7505118145"
         }
       ],
-      "remaining_action": "wait for green CI on HOS PR #962, then finish",
+      "remaining_action": "done; J5138 Chief re-review next",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)",
       "taskKeys": [
@@ -477769,9 +477774,9 @@
       ],
       "done_ref": "071f1920",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-08T03:44Z",
+        "at": "2026-12-08T03:46Z",
         "by": "claudecode",
         "plan": [
           "Fix FRAMES_JS/ATTACHED_JS + import",
@@ -477779,7 +477784,7 @@
           "Live CDP 9222 zero-Create probe",
           "Checks, push PR #962, CI"
         ],
-        "note": "live CDP 9222 probe: FRAMES_JS {frames:true,resolution:[720p],start:false,end_empty:true}, 0 Create, tab restored; pushe"
+        "note": "HOS PR #962 head b5241c80 CI green; PR comment 7505117625; desk 7505118145"
       }
     },
     {
