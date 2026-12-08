@@ -485378,10 +485378,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-08T21:40Z",
+      "eta": "2026-12-08T22:40Z",
       "created_by": "refill",
       "created_at": "2026-12-08T21:22Z",
       "result": "",
@@ -485425,6 +485425,11 @@
           "at": "2026-12-08T21:40Z",
           "by": "gemini",
           "what": "rerouted to gemini on gemini-argon: Elected acting-Chief review completed; assign queue closeout only to gemini."
+        },
+        {
+          "at": "2026-12-08T21:40Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief: live-fix ruling + PR #1820 merge",
@@ -485442,7 +485447,15 @@
         "by": ""
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-08T21:40Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5219",
