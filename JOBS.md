@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5180 | mini | blocked | gemini | – | HOS:013 picture · video · HOS 013 row 63: Stage 2 — mint take-8 Omni 1.2 Flash 720p video via approved _mint_flow_v01_retake7.py (24-cr cap) | J5179 |
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5182 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
-| J5183 | mini | claimed | claudecode | 2026-12-08T11:27Z | HOS:013 picture · for claudecode · assembly · HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR) | J5180 |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
 | J5185 | mini | claimed | gemini | 2026-12-08T09:46Z | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): move the scheduled publish from Sat 12 Dec to Tue 15 Dec 17:00 London (double booking with Mosquito) |  |
 
 Recently finished:
 
+- J5183 done: HOS 013 row 63: fix _mint_flow_v01_retake7.py FRAMES_JS/ATTACHED_JS for live populated Start slot (0-cr code PR) (PR https://github.com/TheLaughingGod1986/history-of-science/pull/994 (unmerged, for gemini review+RUNNER_PASS): FRAMES_JS/ATTACHED_JS read live populated Start chip via swap-button bar, fail-closed; 77 tests OK, check_all 0; read-only CDP probe start/end_empty true, 1 asb src; 0 clicks/credits/£)
 - J5179 done: HOS 013 row 63: merge J5177 still PASS (PR #992) + decide Stage 2 take-8 video mint authorisation (done)
 - J5177 done: HOS 013 row 63: fresh non-maker v07 still review under J5175 glass-bound ruling (STILL_PASS/FAIL, non-gemini only, £0) (done)
 - J5176 done: Verify condition for J4834 (J4834 condition still unmet: no Chief ruling on the v04 'overlap' defect (no WW2:012 job, ww2 commit/PR, thread post or Codex reopen since 7 Dec 08:40Z). J4834 kept blocked; next check 8 Dec 14:45Z. J4834 due 8 Dec 18:00Z.)
@@ -122,4 +122,3 @@ Recently finished:
 - J5172 done: HOS 013 row 63: independent Chief review of take-8 video-only runner _mint_flow_v01_retake7.py (RUNNER_PASS, £0) (done)
 - J5171 done: HOS 013 row 63: independent non-maker v07 review of reused t7 still (STILL_PASS/FAIL, non-gemini only, £0) (FAIL (item 5 check 1: window glass R-B -11.8..-15.5 vs |R-B|<=10, cool side); all else PASS. REVIEW.md + STILL_FAIL.json in HOS PR #989; Chief decision queued J5175; desk 7511129615)
 - J5170 done: HOS 013 row 63: build & test take-8 video-only runner _mint_flow_v01_retake7.py (no Create, £0) (Take-8 video-only runner _mint_flow_v01_retake7.py + tests in HOS PR #988 (eee28dc, not merged). Tests 73 pass/1 opt-in skip; retake3-6 unchanged+passing; v07+v06 board --check PASS; check_all 013 ALL PASS; dry-run 0 clicks/0 credits. Desk #694 posted for Chief runner review J5172. £0, 0 Create.)
-- J5169 done: HOS 013 row 63: Chief board review of RETAKE_BOARD_v07_row63 (PR #986) (done)
