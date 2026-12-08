@@ -478794,15 +478794,20 @@
           "at": "2026-12-08T04:57Z",
           "by": "gemini",
           "what": "step 3 of 4 done: All tests and checks PASS (retake4: 78 passed/93 subtests; retake3: 68 passed; Flow guard suites: 69 passed; board v04 check PASS; dry-run PASS; check_all.sh ALL CHECKS PASS). Chief verdict: PASS"
+        },
+        {
+          "at": "2026-12-08T05:02Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Merged PR #970 (d3848dfb) and PR #971 (71d61fc9: RUNNER_PASS.json + REVIEW.md + status.json), verified runner_pass() on origin/main, queued Stage 1 J5146 -> non-maker still review J5147, posted on HOS desk #694 and OWB thread #99"
         }
       ],
-      "remaining_action": "Merging PR #970, issuing RUNNER_PASS.json + REVIEW.md + status.json, and queueing Stage 1 still mint + non-maker still review",
+      "remaining_action": "Complete",
       "kind": "chief",
       "plain": "Independent Chief code review of the take-5 runner PR (J5144), merge if clean, commit RUNNER_PASS, then decide Stage 1 still mint (£0).",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-08T04:57Z",
+        "at": "2026-12-08T05:02Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #970 diff and pinned dependencies",
@@ -478810,7 +478815,7 @@
           "Run unit tests, dry-run, and check_all.sh",
           "Record Chief verdict, merge if PASS, and queue next stage"
         ],
-        "note": "All tests and checks PASS (retake4: 78 passed/93 subtests; retake3: 68 passed; Flow guard suites: 69 passed; board v04 c"
+        "note": "Merged PR #970 (d3848dfb) and PR #971 (71d61fc9: RUNNER_PASS.json + REVIEW.md + status.json), verified runner_pass() on "
       },
       "taskKeys": [
         "HOS:013"
