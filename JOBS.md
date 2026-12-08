@@ -93,10 +93,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5217 | cloud | blocked | gemini | – | for claude · chief · Non-producer Chief sign-off: merge repaired PR #1745, PASS v02 hashes, close J4876, decide Round-1 arming | PR#1745 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5222 | mini | claimed | gemini | 2026-12-09T01:28Z | chief · Chief: resolve J01 upload orphan-review |  |
 
 Recently finished:
 
+- J5222 done: Chief: resolve J01 upload orphan-review (PASS (87dcdd5e0a, PR #1823, jobs/reviews/J5222/REVIEW.md, thread #7534755675): Resolved J01 upload orphan-review (17851e2a685f594ad5ef). Verified live ileYnHpLLCU via YouTube Data API v3 (2026-12-08T23:30:37Z: public since 18:00:18Z observed scheduled transition, description sha256 e62b9754 matches j01_description_v03.txt, comment Ugy86p09tbIYwtQbYXF4AaABAg live, captions en serving, playlist PLdoEpeiktw_Y pos 9), cleanly consolidated conflicting PR #1821 (J5219) + PR #1822 (J2857) into PR #1823 (Rules check PASS, squash-merged as 87dcdd5e0a), closed #1821 and #1822, set J01 upload=done with claims=[] and regenerated STATUS.md (STATUS.md OK, workflow_handoffs count=0). Preserved J5220, T040, J5023, J4155, J0923, J5217 untouched. £0 spend.)
 - J5221 done: Verify condition for J4876 (done)
 - J5219 done: OWB J01 (ileYnHpLLCU): update stale 026 title + remove private 029 link in description (J5218 Option A step 1) (done)
 - J5218 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ruling ACCEPT (gemini acting Chief): audit PR #1820 merged as e0468823797edd93969c06ce4e9f8b1fa6bf8e16 at reviewed head cef300da40. Independently verified raw API/links dumps (~/_desk/J5218/), J01 local files (j01_description_v02.txt, PACKAGE_MANIFEST.json, status.json, UPLOADS.json), 9/9 J5203 carry-overs, ileYnHpLLCU chapters vs v03 cuts.json (within 0.37 s), 6/6 Shorts Related, 4/4 end screens, 50x200 + 5x403 publisher-blocked DOIs, and 13 privacy tests PASS (test_email_ratchet + test_no_private_network). Audit is API/Studio/reachability only; no audiovisual, claim, or film-stage PASS. Approved Option A (2-step bounded description repair on ileYnHpLLCU): queued J5219 (immediate Studio fix: replace stale 026 title + delete private 029 link in one save) and J5220 (--after J5219; conditional post-13 Dec Studio fix to re-add verified live 029 Betelgeuse link only after authenticated Data API v3 confirms vP1BbqZ_dnM is Public at/after 2026-12-13T18:05:00Z; worker places typed public hold if checked before 13 Dec). Existing holds J5023, J4155, J0923, J2857 left untouched. £0 spend; nothing for Ben.)
@@ -116,17 +116,3 @@ Do now
   - Nothing to fix.
 Step 1: no faults (Public; restrictions none, no claims, audience self-rated not made for kids, age restriction none; SD+HD processing DONE; live description identical to Descriptions/pluto_frozen_heart_long_description_v01.txt, 22/22 lines; a long has no Related field in its package). Studio Since published: views 5, impressions 60, CTR 0.0%, avg view duration 0:05 (0%), likes 0. --rank/--typical left out: the dashboard rank card now shows the newer Space Documentary and the overview gives no 'more/less than usual' line. Record commit d60c689326.)
 - J5211 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Read-only delta re-check vs J5198 (11:48Z): 0 live fixes, no PR. Data API 17:49Z: 87 videos, 52 public, 5 scheduled, 0 metadata diffs; MFK/paid false, cat 27, 0 /go/ or OWB links, 45 YT links to active HOS longs, 9 external URLs 200; 10/10 longs chapters PASS. Studio CDP 9460 22/22: 0 diffs. No Studio changes, £0. Raw ~/_desk/J5211. Refill re-added key 3x today: suggest cooldown until uAomPaOBrM8 airs 10 Dec.)
-- J5210 done: First-day check at 6 h: "What Were Franklin's Bells?" (zNcWUK-9SzU) ("What Were Franklin's Bells?" (zNcWUK-9SzU) · History of Science · Short · went live Tue 8 Dec 11:30 London
-At 6 h: views 31 · Studio rank 5 of 10 · shown in feed about 135 (from 28 feed views) · stayed to watch 20.8% · average viewed 128.8%
-Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
-
-Verdict: USUAL
-  - 31 views at 6 h; the last 10 checked at the same age had 33 (median).
-  - Studio ranks it 5 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - The title starts with "What", like 6 earlier Shorts: they had 36 views by the next morning (median), against 72 for all Shorts.
-  - It is a second upload of the same video (it replaced G0IcPkqhDCg).
-
-Do now
-  - Nothing to fix.)

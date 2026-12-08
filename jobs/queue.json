@@ -485804,13 +485804,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-08T23:28Z",
-      "eta": "2026-12-09T01:28Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-08T23:25Z",
-      "result": "",
+      "result": "PASS (87dcdd5e0a, PR #1823, jobs/reviews/J5222/REVIEW.md, thread #7534755675): Resolved J01 upload orphan-review (17851e2a685f594ad5ef). Verified live ileYnHpLLCU via YouTube Data API v3 (2026-12-08T23:30:37Z: public since 18:00:18Z observed scheduled transition, description sha256 e62b9754 matches j01_description_v03.txt, comment Ugy86p09tbIYwtQbYXF4AaABAg live, captions en serving, playlist PLdoEpeiktw_Y pos 9), cleanly consolidated conflicting PR #1821 (J5219) + PR #1822 (J2857) into PR #1823 (Rules check PASS, squash-merged as 87dcdd5e0a), closed #1821 and #1822, set J01 upload=done with claims=[] and regenerated STATUS.md (STATUS.md OK, workflow_handoffs count=0). Preserved J5220, T040, J5023, J4155, J0923, J5217 untouched. £0 spend.",
       "history": [
         {
           "at": "2026-12-08T23:25Z",
@@ -485846,6 +485846,11 @@
           "at": "2026-12-08T23:34Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Squash-merged PR #1823 (87dcdd5e0a, Rules check PASS), closed superseded PR #1821 and PR #1822, verified STATUS.md OK and workflow_handoffs count=0 on main, posted Chief report #7534755675"
+        },
+        {
+          "at": "2026-12-08T23:34Z",
+          "by": "gemini",
+          "what": "done: PASS (87dcdd5e0a, PR #1823, jobs/reviews/J5222/REVIEW.md, thread #7534755675): Resolved J01 upload orphan-review (17851e2a685f594ad5ef). Verified live ileYnHpLLCU via YouTube Data API v3 (2026-12-08T23:30:37Z: public since 18:00:18Z observed scheduled transition, description sha256 e62b9754 matches j01_description_v03.txt, comment Ugy86p09tbIYwtQbYXF4AaABAg live, captions en serving, playlist PLdoEpeiktw_Y pos 9), cleanly consolidated conflicting PR #1821 (J5219) + PR #1822 (J2857) into PR #1823 (Rules check PASS, squash-merged as 87dcdd5e0a), closed #1821 and #1822, set J01 upload=done with claims=[] and regenerated STATUS.md (STATUS.md OK, workflow_handoffs count=0). Preserved J5220, T040, J5023, J4155, J0923, J5217 untouched. £0 spend."
         }
       ],
       "remaining_action": "Done — closing J5222",
@@ -485868,7 +485873,8 @@
           "Verify checks, post report, and close J5222"
         ],
         "note": "Squash-merged PR #1823 (87dcdd5e0a, Rules check PASS), closed superseded PR #1821 and PR #1822, verified STATUS.md OK an"
-      }
+      },
+      "done_ref": "7534755675"
     }
   ],
   "focus": [
