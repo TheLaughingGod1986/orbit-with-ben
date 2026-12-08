@@ -485042,9 +485042,14 @@
           "at": "2026-12-08T18:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T18:34Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: ileYnHpLLCU public: oEmbed 200, isPrivate=false, isUnlisted=false, playability OK, published 2026-12-08T18:00:18Z"
         }
       ],
-      "remaining_action": "Verify readiness: Post and pin the j01 comment on ileYnHpLLCU once it is public",
+      "remaining_action": "Reopen J2857 for the pinned comment",
       "kind": "review",
       "recheck_of": "J2857",
       "mini_only": true,
@@ -485059,12 +485064,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-08T18:33Z",
+        "at": "2026-12-08T18:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check public status",
+          "Record evidence",
+          "Reopen J2857 and finish"
+        ],
+        "note": "ileYnHpLLCU public: oEmbed 200, isPrivate=false, isUnlisted=false, playability OK, published 2026-12-08T18:00:18Z"
       }
     }
   ],
