@@ -1,5 +1,5 @@
 {
-  "next_id": 5202,
+  "next_id": 5203,
   "jobs": [
     {
       "id": "J0001",
@@ -483729,6 +483729,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5202",
+      "title": "HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer Chief decision on **HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take 8** (`P06_06a_origin_fifth_edition_t8.mp4`), following **J5201** (`HOS PR #997`, https://github.com/TheLaughingGod1986/history-of-science/pull/997, branch `gemini/J5201-row63-t8-video-pass`, head `f1e7e254`).\n\n**Strict Non-Producer / Non-Author Independence:**\n- `claudecode` minted the take-8 video (`J5193`).\n- `gemini` performed the `J5201` review and authored HOS PR #997.\n- This Chief decision job MUST be claimed by an independent Chief who is **neither `gemini` (PR #997 author) nor `claudecode` (`J5193` maker)** (`codex`, `grok`, or `claude` once available per studio rules; if `gemini` is still elected Chief, do NOT self-merge PR #997).\n\n## J5201 Review Summary (`VIDEO_PASS.json` + `REVIEW.md` in HOS PR #997)\n- **Verdict:** **PASS (10/10 Board v07 acceptance items PASS; first-use Option B1 `Omni 1.2 Flash` style UAT PASS)**. `keep` remains `false` everywhere.\n- **Capability Ruling:** Conducted under Acting-Chief capability ruling `J5200` (`J3178`/`J3756`/`J4513`/`J4598` precedent; `image_input` via `read_file`, never claiming live 24-fps playback; Ben's phone watch of the finished cut covers continuous 24-fps playback).\n- **Pinned Hashes (independently re-hashed):**\n  - Delivered silent video: `15dfde2ce61ad647dcfff644e30fddf54050c5a56dfc07550b57ae8616ae49f8` (`1,067,142` B, `1280x720`, `24 fps`, `8.000 s`, `192` frames, `0` audio streams)\n  - Raw untouched download: `27900b3a73e29e120c1a9fa57c36e067cac7b5676da99d7a026b5b9ee9b2db66` (`2,199,614` B, `2` streams)\n  - Video receipt: `be11d99da8bc03cfcdfff66e592fa154d606922a3fbfa56c17414122089a11f9` (`maker: claudecode`, `keep: false`)\n  - Charge audit: `44d719d724979bc3fe81e0b07b866f30c6afef7a0c17ba7eb7a2a34804fd9d64` (`HOS013_ROW63_T8`, `24 cr`, `CHARGED`)\n  - Board v07: `4d699bfc84c500312f2a009bebb837db4809b9be22c1c78e53932e0a09579d9c`\n  - Reused PASSed start still (`t7.png`): `0d59003c56776bce1d8fcc1894eedff6a23cba914205e21d3c21f18923e954fb`\n- **NAS Sheet Archive (all inspected via `read_file`):** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/archive_v01_retake7/sheets/J5201_6fps/` (6 fps full-clip 49 tiles, 12 fps USE + 6 fps TAIL zoomed book/letter/spectacles crops, 24 fps start/boundary/peak/tail sheets, Option B1 style UAT sheets vs `t7.png` and 4 Part 06 KEEP plates, 192-frame telemetry + 3D parallax proof `+11.9%` at 5.17 s / `+14.4%` at 7.96 s).\n- **Use Window (`0.00–5.16 s`) vs Tail (`5.16–8.00 s`):** Zero faults in `0.00–5.16 s`; zero prop/book/letter/ink/spectacle/light/clutter faults in `5.16–8.00 s`. Transparent tail note reported for Chief: push-in gently eases out to a near-settle in unused tail `7.25–7.96 s` (`>2 s` past the `5.16 s` plan cut).\n- **Checks:** `check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` → **ALL CHECKS PASS**. Zero media in git. £0 / 0 credits.\n\n## Chief Steps\n1. Verify HOS PR #997 CI is green and independently review `jobs/reviews/J5201/REVIEW.md`, `jobs/reviews/J5201/VIDEO_PASS.json`, and the NAS sheet archive (`archive_v01_retake7/sheets/J5201_6fps/`).\n2. Merge HOS PR #997 onto HOS `main`.\n3. Issue formal Chief ruling (`KEEP` on row 63 take 8 `P06_06a_origin_fifth_edition_t8.mp4` for source window `0.00–5.16 s`, confirming Option B1 route status, or `RETAKE`/route stop if Chief disagrees).\n4. Complete any remaining `HOS013_ROW63_T8` reservation / OWB PR #1810 (`ai_spend: J5193 HOS 013 row 63 take-8 Flow spend (24 cr)`) ledger review/merge cleanup if still open.\n5. Keep all unchanged holds untouched: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media/receipts.\n",
+      "ref": "J5201",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5201",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T13:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T13:26Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify HOS PR #997 CI & NAS sheets, merge PR #997 (not gemini/claudecode), rule KEEP on row 63 take 8, and handle OWB PR #1810 / HOS013_ROW63_T8 ledger cleanup",
+      "kind": "chief",
+      "plain": "Independent Chief merges J5201 take-8 video PASS PR #997, rules KEEP on HOS 013 row 63, and closes OWB PR #1810 ledger cleanup"
     }
   ],
   "focus": [
