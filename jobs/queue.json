@@ -1,5 +1,5 @@
 {
-  "next_id": 5134,
+  "next_id": 5135,
   "jobs": [
     {
       "id": "J0001",
@@ -477667,6 +477667,35 @@
       "remaining_action": "Update _mint_flow_v01_retake3.py and tests for Option B1 (Omni 1.2 Flash 720p, 24 cr cap) and open HOS PR (0 credits, no Create)",
       "kind": "assembly",
       "plain": "Update HOS 013 row 63 runner for Omni 1.2 Flash (24-credit cap) and J4806 pass1 compatibility (no generation)"
+    },
+    {
+      "id": "J5134",
+      "title": "HOS 013 row 63: independent Chief runner review of J5133 Option B1 update + J4806 pass1 change",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief post-cutoff ruling (gemini, elected acting Chief, 8 Dec 2026; HOS PR #961 merge d694432a, OWB PR #1803 merge dc0448ea31).\n\nRead 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/J4517_POST_CUTOFF_CHIEF_RULING.md and RETAKE_BOARD_v03_row63.json on HOS main first.\n\nScope (independent NON-PRODUCER Chief code review, merge, and fresh RUNNER_PASS.json; 0 credits, £0, NO Create clicks, NO generation):\n1. Strict non-producer rule: the reviewer MUST NOT be from the same agent family that authored the predecessor Option B1 runner update PR OR J4806 (_mint_flow_v01_pass1.py, claudecode). Check chief_relay.py status before protected calls.\n2. Review the complete diff of the predecessor Option B1 runner PR for _mint_flow_v01_retake3.py AND review the merged J4806 change to _mint_flow_v01_pass1.py (b8020d37 / PR #928 merge 34f1b62f) plus all other runner_pass pinned dependencies (orbit_flow_veo_ui.py, orbit_gemini_veo.py, _mint_covers_live_v02_stills_cdp.py, _flow_still_v01.py).\n3. Verify every Option B1 guard: exact board/prompt/style hashes, Nano Banana 2.1 0-credit still + separate non-maker still PASS gate, Flow Omni 1.2 Flash 720p 8 s x1 16:9 Frames allow_omni_1_2=True, hard cap 24 Flow credits, floor 3,000, live account/balance/settings/price checks, audio-strip verification, no retired model or automatic Lite fallback, uncertain-submit recovery-only, and zero-Create dry-run + unit test suite PASS.\n4. If PASS on an owner-authored same-repo PR with green CI: merge the PR cleanly, then commit and merge a fresh RUNNER_PASS.json (e.g. under jobs/reviews/<this_job>/RUNNER_PASS.json and/or updating the path expected by J4517) pinning the exact merged commit on HOS origin/main and proving runner_pass() passes against HOS origin/main with zero Create/spend.\n5. Also verify J4517's brief/hold reflects the merged Option B1 authority (24-credit cap, Omni 1.2 Flash 720p, first-use style UAT) before reopening J4517 (do not reopen J4517 if FIX).\n6. If FIX: reopen predecessor, keep J4517 blocked, record exact defects. No media KEEP or film-stage PASS granted.\n",
+      "ref": "J4517",
+      "film": "013",
+      "stage": "picture",
+      "after": "J5133",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T02:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T02:40Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J5133 Option B1 runner PR + J4806 pass1 change as non-producer Chief, merge green PR, and pin fresh RUNNER_PASS.json (0 credits)",
+      "kind": "chief",
+      "plain": "Independent Chief code review of HOS 013 Option B1 runner + J4806 pass1 change, merge, and pin fresh RUNNER_PASS.json"
     }
   ],
   "focus": [
