@@ -479717,9 +479717,14 @@
           "at": "2026-12-08T06:23Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Read J5154/J5155 and v05 board; confirmed spine-foot lobe in spine300.png"
+        },
+        {
+          "at": "2026-12-08T06:25Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v06 builder + JSON/MD written (board sha 59f81132…); v06 and v05 --check PASS"
         }
       ],
-      "remaining_action": "Writing v06 board builder for closed-flat book",
+      "remaining_action": "Running status_board and check_all",
       "kind": "review",
       "plain": "Write the £0 take-7 closed-flat book board for HOS 013 row 63 to eliminate the spine-foot fault",
       "rerouted_from": {
@@ -479731,9 +479736,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-08T06:23Z",
+        "at": "2026-12-08T06:25Z",
         "by": "claudecode",
         "plan": [
           "Read take-6 review + v05 board",
@@ -479742,7 +479747,7 @@
           "Open HOS PR + desk post",
           "Queue Chief board review"
         ],
-        "note": "Read J5154/J5155 and v05 board; confirmed spine-foot lobe in spine300.png"
+        "note": "v06 builder + JSON/MD written (board sha 59f81132…); v06 and v05 --check PASS"
       },
       "taskKeys": [
         "HOS:013"
