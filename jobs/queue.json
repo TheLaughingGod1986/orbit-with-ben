@@ -1,5 +1,5 @@
 {
-  "next_id": 5166,
+  "next_id": 5167,
   "jobs": [
     {
       "id": "J0001",
@@ -480433,6 +480433,35 @@
       "remaining_action": "HOS 013 row 63: Stage 1 — mint 0-cr take-7 still via approved _mint_flow_v01_retake6.py (no ref, no video)",
       "kind": "image",
       "plain": "Mint one 0-credit take-7 start still for HOS 013 row 63 with no image style ref"
+    },
+    {
+      "id": "J5166",
+      "title": "HOS 013 row 63: independent non-maker review of take-7 still (STILL_PASS/FAIL, £0)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker visual review of the HOS 013 row 63 (`P6:06a_origin_fifth_edition`) take-7 start still minted in Stage 1 against all 8 acceptance items of `RETAKE_BOARD_v06_row63.json` (`sha256: 59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7`, Chief Board PASS `J5157`).\n\n**Strict Independence & Zero Spend:**\n- Reviewer MUST be from a different family than `~/_desk/state/flow/hos013-row63-t7/still_t7.receipt.json['maker']` (`family(reviewer) != family(maker)`). If you are the same family as the maker, release this job immediately with a note so another family claims it.\n- **£0 cash, 0 Flow credits, 0 Create clicks.** No video submit is authorised here.\n\n## Required Visual Inspection (All 8 Board v06 Acceptance Items)\nInspect `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/04_Generated-Clips/part06/refs/v01_flow_stills/P06_06a_origin_fifth_edition_t7.png` visually at **100% full size**, **200% zoomed crops** (closed book, folded letter, spectacles), **300% crop of the spine and bottom edge where the book meets the wood** (item 2), and **390 px wide**, AND compare directly beside the four Part 06 KEEP plates (`P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, `P06_07_key_in_lock_t1`). Score every item 1–8 explicitly PASS or FAIL with measurements and evidence:\n\n1. **16:9 & scales:** 16:9, `1376x768` or larger; inspected at 100%, 200% crops, 300% crop, and 390 px wide.\n2. **Closed book (takes 5 and 6 failed as an open book with a rounded green lobe/hump and dark hollow spine tunnel at the spine foot; take 7 is closed-flat):** In a **200% crop of the book** and a **300% crop of its spine and bottom edge where it meets the wood**, verify there is **exactly one thick green cloth-bound book, closed, lying completely flat and flush on the desk**. A solid, clean cream page block shows along the fore-edges with **no fanned, loose, or lifted page**. Cover and spine are smooth blank green cloth: **NO** open pages, gutter, text, foil, embossing, ribbon, bookmark, clasp, metal corner, crack, warp, lifted board, or arch, lobe, hump, or dark gap under the cover or along the spine foot. No second cover or loose board.\n3. **Clean cast:** Exactly one closed green book, one folded letter with loose wavy unreadable ink squiggles, and one pair of chunky round spectacles with folded arms. Bare wood shows between book and letter, and between letter and spectacles; nothing touches, overlaps, or is cut by the frame. Nothing else in shot: no ink bottle, inkwell, pen, quill, second book, shelf, picture frame, or ornament.\n4. **Push-in headroom (take 6 passed: left 310, right ~247, top ~303, bottom 242 px, group ~60% wide):** Every edge of the book, letter, and spectacles (**spectacle arms included**) lies at least **115 px** from left/right edges and **64 px** from top/bottom at `1376x768` (scale proportionally for other sizes) so a centred 1.20x push-in keeps all three whole. Record the exact nearest pixel gap on all four sides (left, right, top, bottom) AND the group's width as a share of the frame (prompt aims at 60–75%; margins are the gate).\n5. **Cool grey window light & cast-shadow colour:** Cool grey window light only, from the upper left; zero warm, yellow, or gold patch, bright line, or glow anywhere. With the book closed there is no crease to sample: sample RGB on the **lit cream paper** (folded letter or book's lit fore-edge) and the **cool grey shadow cast beside the book on the wood** (record RGB averages): verify **shadow R-B <= lit-paper R-B** AND **shadow is visibly darker than the lit paper**.\n6. **Zero readable text:** No word, letter, or number readable at 100% or 200% on the cover, the spine, or the folded letter; cover and spine carry no legible embossing, and the letter carries only loose wavy squiggles.\n7. **House 3D cartoon style (take 6 passed marginally; book read least stylised):** Cut beside `P06_02a_jenkin_study_t1`, `P06_05_beads_not_paint_t1`, `P06_06b_spencer_coined_t1`, and `P06_07_key_in_lock_t1`, reads as the same premium 3D cartoon: a softly bevelled chunky closed book with a thick cream page block, thick stylised spectacle wire, soft painterly wood without fine lifelike grain, a plain muted plaster wall, and a simple chunky window frame. **FAIL** on fine true-to-life wood grain, cloth weave, or paper texture, patterned damask wallpaper or panelling, a thin realistic window frame, or true-to-life book or spectacle proportions. (The KEEP plates' warm light is NOT copied; only their shapes and finish.) No hand, sleeve, person, candle, or lamp.\n8. **Non-maker provenance & triple refusals:** Reviewer is from a different family than `receipt['maker']`, pins exact take-7 `still_sha256`, and refuses EVERY take-4, take-5, AND take-6 artefact (`refused_artefacts`: take-4 still `7fc5f54e…`, receipt `f2e9d338…`, board `aa6bfc99…`, reservation `HOS013_ROW63_T4`; take-5 still `91959820…`, receipt `e2fedc0c…`, board `715fc3b3…`, reservation `HOS013_ROW63_T5`; take-6 still `06a3fe80…`, receipt `32f77178…`, board `d1bd2a42…`, reservation `HOS013_ROW63_T6`).\n\n## Required Deliverables (clean HOS worktree PR; NO media in git)\n- Commit **`jobs/reviews/<THIS_JOB_ID>/REVIEW.md`** with full item-by-item 1–8 verdicts, pixel margin measurements + group width share, RGB cast-shadow vs lit-paper measurements, 100%/200%/300%/390 px visual findings, receipt verification, and PASS or FAIL verdict.\n- **If ALL 8 items PASS:** Also commit **`jobs/reviews/<THIS_JOB_ID>/STILL_PASS.json`** matching `_mint_flow_v01_retake6.py:still_pass()` EXACTLY:\n  ```json\n  {\n    \"status\": \"PASS\",\n    \"kind\": \"still\",\n    \"row_id\": \"P6:06a_origin_fifth_edition\",\n    \"take\": 7,\n    \"board_sha256\": \"59f81132b96251b1f46914e280306cae7cdb475d5a881232f162d36234237fc7\",\n    \"still_sha256\": \"<exact take-7 still sha256>\",\n    \"maker\": \"<receipt maker>\",\n    \"reviewer\": \"<your agent id>\",\n    \"ref\": \"<PR URL or desk comment URL>\",\n    \"acceptance\": {\n      \"1\": \"PASS\", \"2\": \"PASS\", \"3\": \"PASS\", \"4\": \"PASS\",\n      \"5\": \"PASS\", \"6\": \"PASS\", \"7\": \"PASS\", \"8\": \"PASS\"\n    }\n  }\n  ```\n  Run a read-only `_mint_flow_v01_retake6.still_pass(...)` check before pushing (zero Create). Open HOS PR, post on HOS desk #694, and queue a `kind=chief` job to merge the PR and authorise Stage 2 (24-cr Option B1 `Omni 1.2 Flash` 720p video take). Do NOT merge or run Stage 2 unless you are the elected Chief.\n- **If ANY item FAILS:** Do NOT write `STILL_PASS.json`. Commit `REVIEW.md` and `STILL_FAIL.json` (`status: \"FAIL\"`), open HOS PR, post on HOS desk #694, and queue a `kind=chief` decision job (no automatic remint; Chief decides next step and whether to abandon `HOS013_ROW63_T7`).\n\nUnchanged holds: row 49 (`J4513`), `J3760`, `J4861`, `J2652`, `J3178`, `REVIEW_STATE.json`, locked VO, and all prior media and receipts.\n",
+      "ref": "J5165",
+      "film": "HOS:013",
+      "stage": "picture",
+      "after": "J5165",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-08T07:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-08T07:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 63: independent non-maker review of take-7 still (STILL_PASS/FAIL, £0)",
+      "kind": "qa",
+      "plain": "Review the HOS 013 row 63 take-7 still against all 8 board v06 items"
     }
   ],
   "focus": [
