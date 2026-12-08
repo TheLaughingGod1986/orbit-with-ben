@@ -81,7 +81,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4876 | mini | blocked | gemini | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J4883 | cloud | open (after J4882) | – | – | review · Packaging panel decision: J4876 OWB weekly audit B challengers v01: T053 ziKBPJ6FY0U (004 JWST: 300M YEARS EARLY), T054 m09jUdwC5hk (Space Lasts: 10 TRILLION YEARS), T055 Yk1tLh23rko (007 Neutron Star: CITY-SIZED GIANT) + separate Round-2 Title-Only Bs |  |
 | J4885 | mini | open (after J4883) | – | – | thumb · J4876 FIX: revise three thumbnail challengers and finish audit evidence |  |
 | J4893 | mini | blocked | gemini | – | 015 upload · studio · Field Order History analytics read FY9D-R2ORPo 48h |  |
 | J4894 | mini | open (after J4893) | – | – | 015 upload · review · Field Order History rules review FY9D-R2ORPo 48h |  |
@@ -107,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5181 | mini | open (after J5180) | – | – | HOS:013 picture · qa · HOS 013 row 63: independent non-maker moving-video + Option B1 style UAT review of take 8 (J5180, £0) | J5179 |
 | J5184 | mini | open (after J5183) | – | – | HOS:013 picture · chief · HOS 013 row 63: Chief independent review & RUNNER_PASS for J5183 retake7 Start-slot fix + re-dispatch Stage 2 (0 cr) | J5183 |
 | J5186 | mini | open | – | – | review · Verify condition for J4861 |  |
+| J5191 | mini | open | – | – | review · OWB sleep film (13q4_EoLEN4, airs Sat 12 Dec): read-only packaging review against its approvals and the live Studio state |  |
 
 Recently finished:
 
