@@ -485909,9 +485909,14 @@
           "at": "2026-12-08T23:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T23:49Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5223; starting read-only HOS live and scheduled listing audit"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Running read-only YouTube Data API and channel:audit checks for HOS",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -485924,11 +485929,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T23:48Z",
+        "of": 5,
+        "at": "2026-12-08T23:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run channel:audit and YouTube Data API read",
+          "Read-only Studio check for end screens, Related, Altered",
+          "Compare live listings against HOS records and contract",
+          "Commit audit report in HOS worktree and run checks",
+          "Post report and close or park J5223"
+        ],
+        "note": "Claimed J5223; starting read-only HOS live and scheduled listing audit"
       }
     }
   ],
