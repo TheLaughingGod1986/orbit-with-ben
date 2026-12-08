@@ -477662,13 +477662,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-08T03:38Z",
-      "eta": "2026-12-08T05:38Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T02:40Z",
-      "result": "",
+      "result": "J5135 FIX defect fixed on HOS PR #962 (b5241c80, CI green, not merged): FRAMES_JS/ATTACHED_JS match live unlabelled Start/End empty-chips by aria-label||innerText, visible+enabled+composer-only; duplicate import time removed; 4 real-Node regression tests (fail on 071f1920); live CDP 9222 Omni 1.2 Flash+Frames FRAMES_JS = {frames:true,resolution:[720p],start:false,end_empty:true}, tab restored, 0 Create; retake3 68 passed, J4682 38 passed, check_all PASS. Evidence jobs/reviews/J5133/MINI_FRAMES_PROBE_R3.json + README. £0 / 0 credits. Next: J5138 Chief re-review.",
       "history": [
         {
           "at": "2026-12-08T02:40Z",
@@ -477764,6 +477764,11 @@
           "at": "2026-12-08T03:46Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: HOS PR #962 head b5241c80 CI green; PR comment 7505117625; desk 7505118145"
+        },
+        {
+          "at": "2026-12-08T03:46Z",
+          "by": "claudecode",
+          "what": "done: J5135 FIX defect fixed on HOS PR #962 (b5241c80, CI green, not merged): FRAMES_JS/ATTACHED_JS match live unlabelled Start/End empty-chips by aria-label||innerText, visible+enabled+composer-only; duplicate import time removed; 4 real-Node regression tests (fail on 071f1920); live CDP 9222 Omni 1.2 Flash+Frames FRAMES_JS = {frames:true,resolution:[720p],start:false,end_empty:true}, tab restored, 0 Create; retake3 68 passed, J4682 38 passed, check_all PASS. Evidence jobs/reviews/J5133/MINI_FRAMES_PROBE_R3.json + README. £0 / 0 credits. Next: J5138 Chief re-review."
         }
       ],
       "remaining_action": "done; J5138 Chief re-review next",
@@ -477772,7 +477777,7 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "done_ref": "071f1920",
+      "done_ref": "b5241c80",
       "progress": {
         "step": 4,
         "of": 4,
