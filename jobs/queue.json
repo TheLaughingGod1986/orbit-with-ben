@@ -457008,9 +457008,14 @@
           "at": "2026-12-08T12:16Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Collected read-only Studio 48h (5-6 Dec 2026 Pacific) data on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q): 52 impressions (51 YT Search, 1 Browse, 0 Suggested; 29 on 5 Dec, 23 on 6 Dec), 0% CTR, 3 views, 0.0 watch hours, AVD/APV/retention unavailable/not ready, new/returning viewers lagged/not enough data, single ONE RAMP launch thumbnail intact (no Test & Compare)."
+        },
+        {
+          "at": "2026-12-08T12:18Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Imported strict dated 48h read via field-order-studio-import.ts; verified studio_read.json, board.json, and READS.md rebuilt cleanly with all prior windows and API data preserved."
         }
       ],
-      "remaining_action": "Import strict dated Studio read via field-order-studio-import.ts and verify rebuilt READS.md and board.json",
+      "remaining_action": "Open PR from clean worktree, verify CI green, and merge as acting Chief",
       "due": "2026-12-07T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first two days",
@@ -457018,9 +457023,9 @@
         "WW2:015"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-08T12:16Z",
+        "at": "2026-12-08T12:18Z",
         "by": "gemini",
         "plan": [
           "Verify API detail & Studio session",
@@ -457029,7 +457034,7 @@
           "Commit & merge PR from clean worktree",
           "Report evidence & close job"
         ],
-        "note": "Collected read-only Studio 48h (5-6 Dec 2026 Pacific) data on CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q): 52 impressions (51 YT"
+        "note": "Imported strict dated 48h read via field-order-studio-import.ts; verified studio_read.json, board.json, and READS.md reb"
       }
     },
     {
