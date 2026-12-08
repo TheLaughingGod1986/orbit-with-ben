@@ -479201,15 +479201,20 @@
           "at": "2026-12-08T05:30Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified RETAKE_BOARD_v05_row63.json (d1bd2a42), .md (75222e35), _build_retake_board_v05.py (6207ed93), both prompt hashes (7aa78cba / 2d02fb0d), all 11 prior hashes, refused take-4/take-5 hashes on disk, v05/v04 --check, status_board --check, and check_all.sh ALL PASS"
+        },
+        {
+          "at": "2026-12-08T05:33Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Merged PR #974 (df2a4b72), queued J5151 (take-6 runner) -> J5152 (Chief RUNNER_PASS), opened PR #975 with BOARD_PASS.json, REVIEW.md, and status.json (all local checks PASS)"
         }
       ],
-      "remaining_action": "Merging PR #974, queuing take-6 runner + review jobs, and recording Chief BOARD_PASS",
+      "remaining_action": "Waiting for PR #975 CI checks, merging Chief BOARD_PASS PR, and posting desk/thread reports",
       "kind": "chief",
       "plain": "Chief checks the new take-6 plan for the open-book shot before any picture is made",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-08T05:30Z",
+        "at": "2026-12-08T05:33Z",
         "by": "gemini",
         "plan": [
           "Read PR #974 and prior review docs",
@@ -479217,7 +479222,7 @@
           "Write Chief board PASS/FAIL decision and merge PR #974",
           "Queue take-6 runner build and RUNNER_PASS review, post desk report"
         ],
-        "note": "Verified RETAKE_BOARD_v05_row63.json (d1bd2a42), .md (75222e35), _build_retake_board_v05.py (6207ed93), both prompt hash"
+        "note": "Merged PR #974 (df2a4b72), queued J5151 (take-6 runner) -> J5152 (Chief RUNNER_PASS), opened PR #975 with BOARD_PASS.jso"
       },
       "taskKeys": [
         "HOS:013"
