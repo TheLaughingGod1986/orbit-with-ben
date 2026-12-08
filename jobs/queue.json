@@ -421619,9 +421619,14 @@
           "at": "2026-12-08T04:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-08T04:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J4517; read ruling, retake board, J5138 runner PASS, and retake3 runner; dry-run and recover clean (0 pending, liability 100)"
         }
       ],
-      "remaining_action": "Run approved Option B1 retake3 runner (jobs/reviews/J5138/RUNNER_PASS.json) for row 63 take-4 still, independent still PASS, then one Omni 1.2 Flash 720p take (24 cr cap)",
+      "remaining_action": "Verify runner pass, board hashes, and Flow CDP state before Stage 1 still",
       "due": "2026-12-13T18:00:00Z",
       "kind": "video",
       "plain": "Making the replacement Darwin book shot after its safety checks",
@@ -421630,11 +421635,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-08T04:01Z",
+        "of": 4,
+        "at": "2026-12-08T04:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check runner guards and Flow state",
+          "Mint 0-credit take-4 still",
+          "Queue non-maker still review and wait",
+          "Mint Option B1 Omni 1.2 Flash video after still PASS"
+        ],
+        "note": "Claimed J4517; read ruling, retake board, J5138 runner PASS, and retake3 runner; dry-run and recover clean (0 pending, l"
       }
     },
     {
