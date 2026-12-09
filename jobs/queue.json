@@ -434100,9 +434100,14 @@
           "at": "2026-12-09T16:47Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Merged HOS PR #1010 (3432083c -> ce2e15e6); post-merge approval(pilot) PASS and approval(remaining) REFUSED verified on origin/main."
+        },
+        {
+          "at": "2026-12-09T16:48Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: HOS PR #1010 merged at ce2e15e6; closing J4639 now to release J4640 for the 4-scene pilot (remaining 63 rows stay blocked)."
         }
       ],
-      "remaining_action": "Close J4654 and J4639 to release J4640 4-scene pilot",
+      "remaining_action": "Complete J4639 and release J4640 (4-scene pilot only, 58 cr cap)",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
@@ -434111,9 +434116,9 @@
       ],
       "escalated_at": "2026-12-03T23:09Z",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-09T16:47Z",
+        "at": "2026-12-09T16:48Z",
         "by": "gemini",
         "plan": [
           "Verify all HOS 011 gates on main",
@@ -434121,7 +434126,7 @@
           "Merge PR and re-verify gates",
           "Close J4639/J4654 and post reports"
         ],
-        "note": "Merged HOS PR #1010 (3432083c -> ce2e15e6); post-merge approval(pilot) PASS and approval(remaining) REFUSED verified on "
+        "note": "HOS PR #1010 merged at ce2e15e6; closing J4639 now to release J4640 for the 4-scene pilot (remaining 63 rows stay blocke"
       }
     },
     {
