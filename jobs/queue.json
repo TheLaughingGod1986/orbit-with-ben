@@ -487970,13 +487970,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-09T15:25Z",
-      "eta": "2026-12-09T17:25Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T15:22Z",
-      "result": "",
+      "result": "Waiting for: Wait for J5251 (claudecode minimal HOS PR repointing hybrid_runner_v02.py & prepare_hybrid_v01.py to HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json + live post-5-Dec Flow DOM fixes) to open with green CI; then gemini resumes J5250 as independent non-producer",
       "history": [
         {
           "at": "2026-12-09T15:22Z",
@@ -488007,9 +488007,19 @@
           "at": "2026-12-09T15:31Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Pre-audited 013 pass1 diff (2cb6b720..41f7100f: PR #908 + PR #928 clean), verified real shared ledger OPEN (account.jsonl b50ed1ea..., pending=False, liability=0, unposted=0), ran 51/51 hybrid + 62/62 flow tests PASS, and queued J5251 (--for claudecode) to preserve non-producer independence"
+        },
+        {
+          "at": "2026-12-09T15:31Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait for J5251 (claudecode minimal HOS PR repointing hybrid_runner_v02.py & prepare_hybrid_v01.py to HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json + live post-5-Dec Flow DOM fixes) to open with green CI; then gemini resumes J5250 as independent non-producer"
+        },
+        {
+          "at": "2026-12-09T15:31Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T16:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for J5251 (claudecode) repoint + post-5-Dec Flow DOM PR before final audit and pilot runner approval merge",
+      "remaining_action": "Independently review & merge J5251 PR, re-run hybrid tests/dry-run on HOS main, and merge new pilot-only runner approval",
       "due": "2026-12-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -488029,7 +488039,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Wait for J5251 (claudecode minimal HOS PR repointing hybrid_runner_v02.py & prepare_hybrid_v01.py to HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json + live post-5-Dec Flow DOM fixes) to open with green CI; then gemini resumes J5250 as independent non-producer",
+        "check_at": "2026-12-09T16:15:00Z"
+      }
     },
     {
       "id": "J5251",

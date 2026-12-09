@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5247 | mini | open (after J5246) | – | – | 019 sources · for gemini · facts · WW2 019 P-38 Lightning: recheck of the rows changed in script v04b |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5250 | mini | claimed | gemini | 2026-12-09T17:25Z | 011 picture · for gemini · review · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 (replaces J4679 without J4659 wait) | J4639 |
+| J5250 | mini | blocked | gemini | – | 011 picture · for gemini · review · HOS 011 / J4639: Re-pin pilot runner approval after PR 908 (replaces J4679 without J4659 wait) | J4639 |
 | J5251 | mini | open | – | – | 011 picture · for claudecode · assembly · HOS 011 / J5250: Repoint hybrid_runner_v02 & prepare_hybrid_v01 to J4959 v02/v05 + post-5-Dec Flow DOM fixes | J5250 |
 
 Recently finished:
