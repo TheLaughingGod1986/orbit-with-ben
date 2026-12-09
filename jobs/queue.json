@@ -1,5 +1,5 @@
 {
-  "next_id": 5265,
+  "next_id": 5266,
   "jobs": [
     {
       "id": "J0001",
@@ -470004,6 +470004,11 @@
           "at": "2026-12-09T18:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T18:05:00Z"
+        },
+        {
+          "at": "2026-12-09T19:48Z",
+          "by": "claude",
+          "what": "Uranus now airs Sun 20 Dec 18:00 London (moved 9 Dec, red lane). J5265 sets Pluto's end screen to Best for viewer meanwhile; this job puts Uranus back once it is public."
         }
       ],
       "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-09T18:00:00Z), then update jaAIgi5WuSM series line",
@@ -489435,6 +489440,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5265",
+      "title": "OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 9 Dec 20:10Z). OWB 034 Pluto (jaAIgi5WuSM, public since 6 Dec) has its end-screen video element set to OWB 033 Uranus (oASsmqZfWU4). Uranus was due 9 Dec but the Chief moved it to Sun 20 Dec 18:00 London (red lane), so until then Pluto's end screen points at a private video and shows nothing (found by the J5213 autopsy, 05_Analytics/owb/autopsy/jaAIgi5WuSM_48h.md).\n\nIn YouTube Studio for jaAIgi5WuSM, reload the page first and read the live end screen (AGENTS.md lesson 8; Ben's own edits win). If it still points at oASsmqZfWU4, change only that video element to \"Best for viewer\" (keep the Subscribe element, timing and layout). Save, reload and read it back. Record the before and after on this job.\n\nAllowed listing fix on a live video (AGENTS.md first-day rules: end screen). Do not change the title, thumbnail, description, the running T044 thumbnail test, privacy or schedule. Do not play the public video. J5023 puts Uranus back on the end screen once it is public on 20 Dec.",
+      "ref": "",
+      "film": "034",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T19:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T19:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change Pluto's end-screen video from the private Uranus film to Best for viewer",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "studio",
+      "plain": "Fixing the Pluto film's end screen, which points to a video that isn't out yet"
     }
   ],
   "focus": [
