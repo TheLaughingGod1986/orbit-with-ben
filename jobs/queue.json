@@ -488425,9 +488425,14 @@
           "at": "2026-12-09T17:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T17:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Audit and merge J5252 PR, issue v04 pilot-only runner approval, and reopen J4640 for P1:01a and P1:01b",
+      "remaining_action": "Audit HOS PR #1012",
       "due": "2026-12-10T14:00:00Z",
       "kind": "review",
       "plain": "Independently review and merge the Veo 3.1 Lite fix and re-pin HOS 011 pilot runner approval so P1:01a and P1:01b can run",
@@ -488441,12 +488446,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T17:23Z",
+        "of": 5,
+        "at": "2026-12-09T17:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit PR #1012 diff + DOM evidence",
+          "Merge + run tests/plan/check_all",
+          "Write v04 pilot approval + REVIEW, verify gates",
+          "Merge approval PR",
+          "Reopen J4640 for P1:01a/P1:01b"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5254",
