@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5225 | mini | blocked | – | – | 015 upload · studio · FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific) |  |
 | J5226 | mini | blocked | – | – | 006 upload · studio · FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source |  |
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
-| J5228 | mini | open | – | – | studio · OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko |  |
+| J5228 | mini | claimed | gemini | 2026-12-09T01:29Z | studio · OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko |  |
 
 Recently finished:
 
