@@ -491046,10 +491046,10 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2026-12-09T22:43Z",
-      "eta": "2026-12-10T00:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T22:39Z",
       "result": "",
@@ -491063,6 +491063,11 @@
           "at": "2026-12-09T22:43Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:45Z",
+          "by": "macbook",
+          "what": "released: Wrong model lane: J5283 is for claudecode and explicitly states \"Not gemini (the writer).\" (023 Seabees script v01 was written by gemini in J4731). MacBook claimed J5283 while claude and codex are paused on MacBook (until ~00:17Z), so pick_agent() fell back to gemini (agy). Releasing untouched (zero edits, GBP 0) for Mini claudecode or a non-gemini worker."
         }
       ],
       "remaining_action": "Check every fact in the Seabees script v01 against its source",
