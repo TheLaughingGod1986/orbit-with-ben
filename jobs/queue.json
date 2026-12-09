@@ -1,5 +1,5 @@
 {
-  "next_id": 5229,
+  "next_id": 5230,
   "jobs": [
     {
       "id": "J0001",
@@ -486239,6 +486239,36 @@
         "OWB:005",
         "OWB:007"
       ]
+    },
+    {
+      "id": "J5229",
+      "title": "Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day Studio readback for Round-1 thumbnail-only Test & Compare rows T055, T056 and T057 armed by J5228 on 2026-12-09 (00:51Z-00:53Z) under J5217 Chief authorization (jobs/reviews/J5217/CHIEF_DECISION.md):\n\n1. T055 — OWB:004 `ziKBPJ6FY0U` (\"JWST Found Galaxies That Shouldn't Exist Yet\"), experimentId 3, started 2026-12-09T00:51:11Z.\n   - Arm 1 (A, house): unchanged live thumbnail `TOO EARLY?` (sha256 `a25ab9578e3d583bb826597ee52e631bb902ed3c5e2a82f3d307d72751e24adc`).\n   - Arm 2 (B, house): exact J5217-PASSed `ziKBPJ6FY0U_B_v02.jpg` (`BORN TOO EARLY`, sha256 `046e4b803fa72663eff14cb37bd41c83cd938fd5378786a3a3880534e0634f87`).\n2. T056 — OWB compilation `m09jUdwC5hk` (\"How Long Will Anything in Space Last?\"), experimentId 3, started 2026-12-09T00:52:06Z.\n   - Arm 1 (A, house): unchanged live thumbnail `THE LAST LIGHT` (sha256 `d86457f3a6d6b96dc448a7ac72840d4e341b6e5e95eb52d91b00cf5741a6bcef`).\n   - Arm 2 (B, house): exact J5217-PASSed `m09jUdwC5hk_B_v02.jpg` (`10 TRILLION YEARS`, sha256 `840b6d0d3089e68b30fdf916a980ccdb4e7c5976ab8fd81cc3ddfbc115dc37a6`).\n3. T057 — OWB:007 `Yk1tLh23rko` (\"What Happens If You Get Near a Neutron Star or Pulsar?\"), experimentId 3, started 2026-12-09T00:52:58Z.\n   - Arm 1 (A, house): unchanged live thumbnail `CRUSHED FLAT` (sha256 `557d2e882ffaf1d7423ff80309957ecc99ce7a55843a4ac902dc02b7ef2510aa`).\n   - Arm 2 (B, house): exact J5217-PASSed `Yk1tLh23rko_B_v02.jpg` (`1 SUN, 20 KM`, sha256 `1f4d1e4afd1c910a9c708af807c0f9b5fc821a77810a2941308f6562ebd83513`).\n\nInstructions:\n- Check Studio read-only on Orbit With Ben (`UC_esArsDKd3GJvOkeO0DUog`, CDP 9223 via `cdp_tabs.reuse_page`).\n- If any experiment 3 is still running, do NOT stop or replace it; re-wait until finished.\n- Once FINISHED, preserve the exact report modal text, `videoCreatorExperiment` API JSON, and screenshot on NAS; record exact watch-time shares (or null if `NOT_ENOUGH_DATA`), winner/selected arm, and experiment timestamps in `05_Analytics/tests/THUMB_LEDGER.json` via `scripts/thumb_ledger.py result`; run `scripts/thumb_ledger.py verdict`; open records PR and post to studio thread from a file.\n- **Chief watch point (`jobs/reviews/J5217/CHIEF_DECISION.md` §4):** each of these three videos had two prior tests end `NOT_ENOUGH_DATA`. If Round 1 also ends `NOT_ENOUGH_DATA`, park for the next Chief to decide on a direct single-thumbnail swap (FOH rule 2 row 26 precedent) instead of a fourth test, and keep Round 2 (title-only DECISION.md titles) parked for Chief ruling.\n- Never touch `F-jImX5h7ws` (T054) or any other running test. Zero spend; no YouTube writes.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T00:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T00:54Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day)",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "studio",
+      "plain": "Read back 14-day Studio thumbnail tests T055, T056 and T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko"
     }
   ],
   "focus": [
