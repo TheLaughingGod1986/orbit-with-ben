@@ -490586,10 +490586,10 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-09T22:23Z",
+      "eta": "2026-12-09T22:43Z",
       "created_by": "claude",
       "created_at": "2026-12-09T22:12Z",
       "result": "",
@@ -490608,6 +490608,11 @@
           "at": "2026-12-09T22:14Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on codex ended (exit 1) with the job still open; picked up again next run; codex paused on the MacBook until 2026-12-10T00:14:55Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-09T22:23Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Repair MacBook slot 1's detached worker clone without losing work",
