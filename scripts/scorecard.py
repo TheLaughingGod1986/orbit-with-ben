@@ -200,6 +200,33 @@ def reach(item: dict, reads: dict) -> dict:
     return out
 
 
+# YouTube Analytics traffic sources in plain words (insightTrafficSourceType).
+ROUTE_NAMES = {"RELATED_VIDEO": "Suggested", "SUBSCRIBER": "Browse", "YT_SEARCH": "Search", "EXT_URL": "External",
+               "NO_LINK_OTHER": "Direct", "PLAYLIST": "Playlists", "YT_CHANNEL": "Channel page", "END_SCREEN": "End screens",
+               "SHORTS": "Shorts", "NOTIFICATION": "Notifications", "YT_OTHER_PAGE": "Other YouTube"}
+
+
+def view_routes(films: list[dict]) -> dict | None:
+    """Where a film's views came from, from its widest API read (Ben, 9 Dec 2026: "Where are these views coming from
+    then"). Counts views by route, so a viewer who came from search shows even when Studio counted no click on a search
+    impression (Higgins Boat: 3 search views, 0 of 51 counted search impressions clicked)."""
+    best = None
+    for f in films:
+        if f.get("window") in ("7d", "48h") and (best is None or (f["window"] == "7d" and best["window"] != "7d")):
+            best = f
+    if not best:
+        return None
+    routes: dict = {}
+    for s in best.get("sources") or []:
+        n = _num(s.get("views"))
+        if n:
+            name = ROUTE_NAMES.get(s.get("insightTrafficSourceType", ""), "Other")
+            routes[name] = routes.get(name, 0) + n
+    if not routes:
+        return None
+    return {"window": best["window"], "routes": dict(sorted(routes.items(), key=lambda kv: -kv[1]))}
+
+
 def launch(impr, rules: dict) -> str | None:
     if impr is None:
         return None
@@ -435,6 +462,14 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
     rules = {**RULES, **(ledger.get("rules") or {})}
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
     items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    film_reads: dict = {}
+    for slug, rel in FILM_READS.items():
+        for f in (_read(root / rel) or {}).get("films") or []:
+            film_reads.setdefault((slug, f.get("id")), []).append(f)
+    for it in items:
+        routes = view_routes(film_reads.get((it["channel"], it.get("videoId")), []))
+        if routes:
+            it["reach"]["views"] = routes
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
     add_estimates(items)
     pub = published(root)

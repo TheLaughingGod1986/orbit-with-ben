@@ -395,6 +395,18 @@ class Reach(unittest.TestCase):
         self.assertEqual(r["picked"], "yes")
         self.assertEqual(r["note"], "old read")
 
+    def test_views_by_route_prefer_the_week_and_name_routes_plainly(self):
+        films = [{"window": "48h", "sources": [{"insightTrafficSourceType": "YT_SEARCH", "views": 3}]},
+                 {"window": "7d", "sources": [{"insightTrafficSourceType": "RELATED_VIDEO", "views": 29},
+                                              {"insightTrafficSourceType": "SUBSCRIBER", "views": 22},
+                                              {"insightTrafficSourceType": "NO_LINK_OTHER", "views": 0},
+                                              {"insightTrafficSourceType": "SOMETHING_NEW", "views": 1}]}]
+        r = scorecard.view_routes(films)
+        self.assertEqual(r["window"], "7d")
+        self.assertEqual(list(r["routes"].items()), [("Suggested", 29), ("Browse", 22), ("Other", 1)])
+        self.assertEqual(scorecard.view_routes([films[0]])["routes"], {"Search": 3})
+        self.assertIsNone(scorecard.view_routes([]))
+
     def test_ledger_only_and_thresholds(self):
         item = {"channel": "ww2", "videoId": "", "outcome": {"reach": {"search": {"window": "7d", "impressions": 17, "ctr": 0}, "picks7d": 32}}}
         r = scorecard.reach(item, {})

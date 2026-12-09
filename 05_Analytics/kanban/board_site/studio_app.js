@@ -2672,7 +2672,7 @@
     const reachBits = [];
     if (it.aired && rc.search) {
       const ctr = rc.search.ctr != null ? `${rc.search.ctr}% clicked` : "click rate not read";
-      reachBits.push(`<span>Search, first ${rc.search.window === "7d" ? "7 days" : "48 h"}: <b>${esc(fmtCompact(rc.search.impressions))}</b> shown, <b>${esc(ctr)}</b></span>`);
+      reachBits.push(`<span>Search impressions Studio counted, first ${rc.search.window === "7d" ? "7 days" : "48 h"}: <b>${esc(fmtCompact(rc.search.impressions))}</b>, <b>${esc(ctr)}</b></span>`);
     }
     if (it.aired && rc.picks7d != null) {
       const pc = rc.picked === "yes" ? "green" : rc.picked === "a little" ? "amber" : "red";
@@ -2680,6 +2680,10 @@
     } else if (it.aired && it.air) {
       const day7 = new Date(new Date(it.air.slice(0, 10) + "T12:00:00Z").getTime() + 7 * 864e5);
       if (day7 > now) reachBits.push(`<span>Suggested + Browse: read on day 7 (${esc(scoreDate(day7.toISOString().slice(0, 10)))})</span>`);
+    }
+    if (it.aired && rc.views && rc.views.routes) {
+      const parts = Object.entries(rc.views.routes).map(([k, n]) => `${k} ${fmtCompact(n)}`).join(" · ");
+      reachBits.push(`<span>Views by route, first ${rc.views.window === "7d" ? "7 days" : "48 h"}: <b>${esc(parts)}</b></span>`);
     }
     const reachLine = reachBits.length ? `<div class="mkt-stats score-reach">${reachBits.join("")}</div>` : "";
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
