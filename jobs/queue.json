@@ -486728,16 +486728,21 @@
           "at": "2026-12-09T06:49Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Avoiding port 9222 Studio tab collision while J5231 reads aW1cF9DPcY8"
+        },
+        {
+          "at": "2026-12-09T06:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Playwright connect_over_cdp timed out on port 9222; switching to direct page-level CDP WebSocket per J5162 precedent"
         }
       ],
-      "remaining_action": "Waiting for concurrent J5231 (claudecode) to finish reading aW1cF9DPcY8 on port 9222 Studio tab, then reading Lifetime totals",
+      "remaining_action": "Reading Field Order History Lifetime subscribers and watch hours via direct page-level CDP WebSocket on port 9222",
       "due": "2026-12-09T06:40:51Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-09T06:49Z",
+        "at": "2026-12-09T06:54Z",
         "by": "gemini",
         "plan": [
           "Read rules and importer",
@@ -486745,7 +486750,7 @@
           "Import and verify analytics",
           "Commit and report"
         ],
-        "note": "Avoiding port 9222 Studio tab collision while J5231 reads aW1cF9DPcY8"
+        "note": "Playwright connect_over_cdp timed out on port 9222; switching to direct page-level CDP WebSocket per J5162 precedent"
       }
     }
   ],
