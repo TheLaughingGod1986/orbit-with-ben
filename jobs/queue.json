@@ -433898,13 +433898,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-03T23:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "Waiting for: Runner code PASS & pilot-only approval merged (PR #912 merge d36ce128, PR #913 merge 067e2f96, desk 7395761940). Remaining holds before closing J4639 and unblocking J4640: (1) J4653 must settle final unposted shared Flow charge HOS:008:P05:13_rods_spread:J2241:t1 (100 credits); (2) J4654 (after 2026-12-05T00:00Z) must generate four free pilot start frames (P1:01a, P1:01b, P1:02b, P2:03a) and hand manifest + images to J4639 for independent review and a separate merged kind=references approval.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -434070,35 +434070,21 @@
           "at": "2026-12-09T15:23Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T06:00:00Z"
+        },
+        {
+          "at": "2026-12-09T16:44Z",
+          "by": "gemini",
+          "what": "reopened: All three J4639 gates verified on HOS main e37d5697: (1) J5249 shared Flow ledger b50ed1ea OPEN (unposted=0, pending=0, liability=0); (2) J4960 references approval J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882) PASS + all 4 NAS start frames verified; (3) J5250 independent runner approval J5250_RUNNER_APPROVAL_v03_PILOT.json (5aea2b7e, phases=['pilot'], pinning PR #1008 merge 2a03158a and cdp_tabs 5baf88ea) merged at e37d5697 and programmatically verified (pilot PASS, remaining REFUSED)."
         }
       ],
       "remaining_action": "Await J5250 HOS 011 pilot runner re-pin/repoint approval before closing J4639 and releasing J4640",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-03T23:36Z",
-        "by": "gemini",
-        "plan": [
-          "Read J4636 ruling & PR #912",
-          "Audit code, scope & accounting",
-          "Run tests & zero-spend dry-run",
-          "Verify CI & author/Chief authority",
-          "Record ruling & merge or FIX"
-        ],
-        "note": "PR #912 (2cb6b720) merged via d36ce128; PR #904 closed; PR #913 (067e2f96) merged pilot-only runner approval (phases=[pi"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-03T23:09Z",
-      "hold": {
-        "type": "input",
-        "condition": "PARTLY MET at 2026-12-09T15:22Z (J5249 Chief ruling): (1) MET accounting gate: Flow ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 cr) posted under WriterLock (account.jsonl b8edeb51 -> b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; spend unchanged 90264edd; HOS PR #1007 merged 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Independent read-back: unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN (J4659 stays open separately for any later reviewed reversal of a posted charge). (2) MET references: HOS PR #947 merged (877f4f7f) and J4960 merged kind=references approval J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882). ONLY REMAINING CONDITION before closing J4639 and releasing J4640: J5250 (replaces J4679 without stale after:J4659) independent non-producer pilot runner re-pin after PR #908 (013/_mint_flow_v01_pass1.py aa1a5116) and v02/v05 scope alignment check. J4640 stays held; no generation, no spend.",
-        "check_at": "2026-12-10T06:00:00Z"
-      }
+      "escalated_at": "2026-12-03T23:09Z"
     },
     {
       "id": "J4640",
