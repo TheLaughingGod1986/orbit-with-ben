@@ -435373,13 +435373,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-06T06:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-03T21:15Z",
-      "result": "Chief J4971 ruling: publication already completed by J4949; HOS PR 941 merged exact f6ac54ab0424db69b8d27ae31c26c688752b1642 at 3495565d482fc435dc76e9f761c09ddc02adbfb6 on 2026-12-06T06:23:35Z. No duplicate publication required. J4959 delivered corrected prompt in open HOS PR 947; J4960 retains reference-approval hold for Monday re-score at 2026-12-07T15:30:00Z. J4654 remains blocked; all existing accounting, reference and J4679 gates preserved. No generation release.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T21:15Z",
@@ -435675,6 +435675,11 @@
           "at": "2026-12-09T15:23Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T06:00:00Z"
+        },
+        {
+          "at": "2026-12-09T16:48Z",
+          "by": "gemini",
+          "what": "reopened: All J4654 conditions met: 4 free pilot start frames generated/archived on NAS, hashed in START_REFERENCES_J4950_v02.json (4bdf2882), approved in J4960_REFERENCES_APPROVAL_v02_PILOT.json, accounting OPEN (J5249), and J5250 pilot-only runner approval merged (PR #1008/#1009, J4639 PR #1010 ce2e15e6)."
         }
       ],
       "remaining_action": "Await J5250 HOS 011 pilot runner re-pin/repoint approval (J4659 accounting hold cleared by J5249)",
@@ -435683,24 +435688,7 @@
       "plain": "Make free start frames for the anesthesia test scenes",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-06T06:15Z",
-        "by": "codex",
-        "plan": [
-          "Check free Flow route and references",
-          "Make and archive four start frames",
-          "Record hashes and hand off for review"
-        ],
-        "note": "Four zero-credit stills and evidence committed as HOS f6ac54ab; all checks pass. Independent J4639 review still required"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J4659 ACCOUNTING CONDITION REMOVED (J5249 Chief ruling, 2026-12-09T15:22Z): Flow ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 cr) posted under WriterLock (account.jsonl b8edeb51 -> b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; spend ledger unchanged 90264edd; HOS PR #1007 merged at 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Independent read-back: unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN. Previously MET: (1) HOS PR #947 merged at 877f4f7f; (2) J4960 done; (3) J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882) merged covering all four pilot start frames. ONLY REMAINING CONDITION: J5250 (replaces J4679 without stale after:J4659) independent non-producer pilot runner re-pin / v02-v05 scope alignment check. No release, no generation, no spend.",
-        "check_at": "2026-12-10T06:00:00Z"
-      }
+      ]
     },
     {
       "id": "J4655",
