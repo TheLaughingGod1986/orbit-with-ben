@@ -487863,17 +487863,22 @@
           "at": "2026-12-09T15:40Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Wrote 01_Script/CLAIMS_CHECK_v04b.md in clean ww2 worktree with exact verbatim quotes, live URLs, and totals (13/13 changed FLAGs PASS, 0 FLAGs, 2 non-blocking UNVERIFIABLEs; combined 112 PASS / 0 FLAG / 2 UNVERIFIABLE / 1 NONFACTUAL)"
+        },
+        {
+          "at": "2026-12-09T15:41Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened ww2-channel PR #387 (head 9e0cff28, pr_checks clean), not self-merged"
         }
       ],
-      "remaining_action": "Verify hashes and pr_checks, push branch, and open ww2 PR for CLAIMS_CHECK_v04b.md",
+      "remaining_action": "Wait for PR #387 CI, close J5247, clean up worktree, and post report to studio thread",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the corrected facts in the P-38 script",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-09T15:40Z",
+        "at": "2026-12-09T15:41Z",
         "by": "gemini",
         "plan": [
           "Read PR #386 diff and v04 claims check",
@@ -487882,7 +487887,7 @@
           "Open ww2 PR from clean worktree",
           "Close J5247, park for Chief, and post thread report"
         ],
-        "note": "Wrote 01_Script/CLAIMS_CHECK_v04b.md in clean ww2 worktree with exact verbatim quotes, live URLs, and totals (13/13 chan"
+        "note": "Opened ww2-channel PR #387 (head 9e0cff28, pr_checks clean), not self-merged"
       },
       "taskKeys": [
         "WW2:019"
