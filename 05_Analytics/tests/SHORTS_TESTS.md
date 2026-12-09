@@ -52,6 +52,39 @@ It starts with 025, after the Familiar Danger four-week test (12 Oct – 6 Nov) 
    - **Design & listing note for 9 Dec:** All three `025` Shorts aired inside the **same** `Mon 9 – Sun 15 Nov` calendar week, so a Mon–Sun weekly total cannot separate sibling Shorts when >0. Also, `Related video = Js6EQJ8qDi8` was set two days late on `iyvWYFP_ETA` (`Tue 10 Nov 14:03Z`, `J2504`, after its day-1 feed burst), whereas `B1z2dv7m7Vk` and `RT-ec4_GcOk` carried `Related video = Js6EQJ8qDi8` from go-public (`Js6EQJ8qDi8`'s `RELATED_VIDEO` ["Suggested"] count rose from `1` through `13 Nov` to `5` on `14 Nov` and `6` on `15 Nov`, distinct from `SHORTS` / `SHORTS_CONTENT_LINKS`).
 3. **Extra same-week Mars Short confounder:** A fourth `025` Short — the one-off `55 s` length test `uhZSRcvngvE` (*How Did Martian Wind Keep a 90-Day Rover Alive for 14 Years?*, `Thu 12 Nov 11:30:13Z`) — also ran in `9–15 Nov` (`57` views, `42.6%` day-1 feed share [`23 / 54`], `52.35%` YTA APV; `SHORT_LENGTH_TEST_2026-11/TEST_LOG.md`, Learning 33).
 
+### Second readout — Wed 9 Dec 2026 (025 at 28 days; 026; HOS 007 · Claude)
+
+**Source:** `05_Analytics/owb/snapshots/2026-12-09.json` and `05_Analytics/hos/snapshots/2026-12-09.json` (06:40Z, YouTube Analytics through 7 Dec); baseline Shorts from the snapshot nearest each one's 28th day; HOS long impressions from `05_Analytics/hos/studio_ctr.json` (Studio read 9 Dec 07:13Z).
+
+**Test A, 025 Mars at 28 days: the opening Short missed again.**
+
+| Role | Short | Views | Day-1 Shorts-feed share | Average % viewed | Share of views from YouTube search (28 d) |
+|---|---|---:|---:|---:|---:|
+| Sibling (Mon 9 Nov) | `iyvWYFP_ETA` | 1,079 | 95.7% | 67.6% | 1% |
+| **Opening Short (Wed 11 Nov)** | `B1z2dv7m7Vk` | **110** | **53.3%** | 72.7% | **48%** |
+| Sibling (Sat 14 Nov, 25 days) | `RT-ec4_GcOk` | 1,270 | 97.8% | 100.8% | 2% |
+
+- Long `Js6EQJ8qDi8` views from the `SHORTS` source: **0** in the last 28 days (8 search, 6 Suggested, 7 other). No 025 Short, opening or not, sent viewers to the long.
+- The opening Short was barely fed; nearly half its small audience came from search.
+
+**026: no opening Short aired.** All three 026 Shorts were written Shorts planned on 9 Oct, before Test A reached the film (`SHORTS_PLAN_v01.md`). Mon 16 Nov `aEfdxex__Bo` 481 views; Wed 18 Nov `dH_yCRmzkMo` 29; the Friday 'cherry' scale Short `aAUgIGEuPwQ` aired Fri 27 Nov with 278. Test A has one film read out of four. The next films must actually carry an opening Short, or the test closes on the evidence it has.
+
+**Test B, HOS 007's two search-titled Shorts at about 28 days: not passed.**
+
+| | Views | Search share | Average % viewed |
+|---|---:|---:|---:|
+| `cLKDiYP55J8` *What Was the Edward Jenner Experiment?* (26 d) | 48 | 94% | 68% |
+| `xgx2lYHhYZM` *Why Is It Called a Vaccine?* (22 d) | 7 | 86% | 37% |
+| J0087 baseline, Sep Shorts with a 28-day read (n=9), median | 28 | 82% | 53% |
+| HOS Shorts aired 13 Oct–3 Nov (n=14), median, for context | 139 | 28% | 76% |
+
+- The search share can't double: the baseline Shorts already drew most of their few views from search. A high search share on a Short means it wasn't fed. The fed Shorts (gold 1,226 views, Curie 274, cholera 231) drew only 9–15% from search.
+- 28-day views per Short: 48 and 7 against a median of 28: not higher.
+- 007 long `ETynHpIYLeY`: 79 impressions and 5.1% click rate lifetime (13 at 48 h); 11 views, 6 of them (55%) from search.
+
+**What we've learned:** Shorts get their views from the Shorts feed, not search. Neither an opening clip nor a search-style title got a Short fed, and no Short has yet sent measurable viewers to its long. The Chief's next step: close Test B as not passed (search titles stay allowed, but they don't stand in for a fed Short), and for Test A, check that 027 and 028 really carry opening Shorts before the January readout.
+
+
 ## E1. `OWB-2026-12-E1`: native moving footage at frame 0, surprise by 1.20 s (Orbit With Ben)
 
 Approved by Acting Chief `gemini` in `J4274` (1 Dec 2026, from the November monthly improvement review `J4269`); registered in `J4286`. `05_Analytics/LEARNINGS.md` rule 44. It adds to Test A, `OWB-2026-11-E1` and the locked December tests and changes none of them.
