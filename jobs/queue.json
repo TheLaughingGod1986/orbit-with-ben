@@ -487888,13 +487888,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T15:23Z",
-      "eta": "2026-12-09T16:08Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T15:08Z",
-      "result": "",
+      "result": "Chief review PASS (gemini acting Chief, 2026-12-09T15:23Z). Independently verified live account.jsonl (423 lines; lines[:-1] b8edeb51 -> full b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; single append-only posted event for HOS:008:P05:13_rods_spread:J2241:t1 with J4659 variance note), spend ledger unchanged (90264edd, 0 lines added), and WriterLock read-back (unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN). Merged non-producer receipt PR HOS #1007 (head deb58061 -> merge 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Updated J4654 hold (removed J4659 condition, recorded read-back) and J4639 hold (recorded read-back). Superseded stale J4679 (which carried after:J4659) with J5250 (open, for gemini, kind review, no J4659 dependency) so HOS 011 runner re-pin can proceed immediately. J4659 stays blocked on its 2026-12-10T04:00Z hold (note: generation_failed refuses a posted charge, so any later reversal needs a reviewed path). No generation, no spend, no YouTube change.",
       "history": [
         {
           "at": "2026-12-09T15:08Z",
@@ -487935,6 +487935,11 @@
           "at": "2026-12-09T15:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:23Z",
+          "by": "gemini",
+          "what": "done: Chief review PASS (gemini acting Chief, 2026-12-09T15:23Z). Independently verified live account.jsonl (423 lines; lines[:-1] b8edeb51 -> full b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; single append-only posted event for HOS:008:P05:13_rods_spread:J2241:t1 with J4659 variance note), spend ledger unchanged (90264edd, 0 lines added), and WriterLock read-back (unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN). Merged non-producer receipt PR HOS #1007 (head deb58061 -> merge 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Updated J4654 hold (removed J4659 condition, recorded read-back) and J4639 hold (recorded read-back). Superseded stale J4679 (which carried after:J4659) with J5250 (open, for gemini, kind review, no J4659 dependency) so HOS 011 runner re-pin can proceed immediately. J4659 stays blocked on its 2026-12-10T04:00Z hold (note: generation_failed refuses a posted charge, so any later reversal needs a reviewed path). No generation, no spend, no YouTube change."
         }
       ],
       "remaining_action": "Chief to update the picture jobs' holds: drop the accounting condition from J4654, note the read-back on J4639",
@@ -487951,7 +487956,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "41f7100fcd2549e87f17d14d4bb1fa7d8b23de78"
     },
     {
       "id": "J5250",
