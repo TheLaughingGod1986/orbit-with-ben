@@ -434202,6 +434202,11 @@
           "at": "2026-12-09T17:11Z",
           "by": "relay",
           "what": "condition verification queued: J5254"
+        },
+        {
+          "at": "2026-12-09T17:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T23:15:00Z"
         }
       ],
       "remaining_action": "Run P1:01a and P1:01b (10 cr) with v04 pilot approval, archive 4-row manifest and 0.5s sheets for J4641",
@@ -434227,10 +434232,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for J5252 (non-producer Veo 3.1 - Lite post-5-Dec DOM fix PR) and J5253 (independent merge + J5253_RUNNER_APPROVAL_v04_PILOT.json) before running remaining 2 pilot rows P1:01a and P1:01b (10 cr)",
-        "check_at": "2026-12-09T18:11:29+00:00",
-        "recheck_task": "J5254"
+        "type": "input",
+        "condition": "NOT MET (J5254 check 17:15Z 9 Dec): J5252 (Veo 3.1 Lite DOM fix PR) still open/unclaimed with no PR; J5253 (independent audit + J5253_RUNNER_APPROVAL_v04_PILOT.json) still open, no approval file in HOS. Keep P1:01a and P1:01b (10 cr) held until both are done; delivered rows P1:02b/P2:03a are not to be rerun.",
+        "check_at": "2026-12-09T23:15:00Z",
+        "last_recheck": "J5254",
+        "checked_at": "2026-12-09T17:12:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
