@@ -491095,21 +491095,33 @@
           "at": "2026-12-09T22:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check every fact in the Seabees script v01 against its source",
+      "remaining_action": "Reading script v01 and sources",
       "due": "2026-12-12T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double checking the facts in the Seabees script",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T22:43Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 4,
+        "at": "2026-12-09T22:54Z",
+        "by": "claudecode",
+        "plan": [
+          "Read script + sources",
+          "Verify claims vs primary sources",
+          "Check visual archive IDs",
+          "Write CLAIMS_CHECK_v01 + PR, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5284",
