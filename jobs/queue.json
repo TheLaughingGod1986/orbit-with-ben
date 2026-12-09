@@ -491589,9 +491589,14 @@
           "at": "2026-12-09T23:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T23:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build and deploy the board page to Cloudflare Pages, then check it",
+      "remaining_action": "Build the board site from clean main",
       "due": "2026-12-10T09:00:00Z",
       "kind": "assembly",
       "plain": "Putting the board's fix for old private copies live",
@@ -491600,8 +491605,11 @@
         "of": 3,
         "at": "2026-12-09T23:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build from clean main",
+          "Deploy to Cloudflare Pages",
+          "Check live routes and record"
+        ]
       }
     },
     {
