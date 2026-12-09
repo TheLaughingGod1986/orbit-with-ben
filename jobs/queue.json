@@ -1,5 +1,5 @@
 {
-  "next_id": 5250,
+  "next_id": 5251,
   "jobs": [
     {
       "id": "J0001",
@@ -487938,6 +487938,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5250",
+      "title": "HOS 011 / J4639: Re-pin pilot runner approval after PR 908 (replaces J4679 without J4659 wait)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Supersedes J4679 (which carried stale after:J4659) under Chief ruling J5249 (HOS PR #1007 merged at 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78): Flow ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1) is now posted at its quoted 100 credits (account.jsonl sha256 b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843, unposted=0, liability=0, pending=False), and hybrid_runner_v02.py line-414 gate reads OPEN. HOS 011 no longer waits on J4659.\n\nBackground: HOS PR #908 (merged under J4658) changed 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py (sha256 aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec), a byte-pinned dependency of J4639_RUNNER_APPROVAL_v02_PILOT.json. In addition, J4960_REFERENCES_APPROVAL_v02_PILOT.json (sha256 4bdf2882d4bf4db4a9183384b9ab3d140e65cf94b18daac0cfbdec2f406460da, merged under J4960) notes that hybrid_runner_v02.py and prepare_hybrid_v01.py still hard-code HYBRID_SCOPE_v01_J4638.json and PICTURE_PLAN_v04.json instead of the merged J4959 PR #947 files (HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json).\n\nDo (independent non-producer: gemini, not codex, not macbook):\n1. Read HOS jobs/reviews/J4658/REVIEW.md finding 2 and J4960_REFERENCES_APPROVAL_v02_PILOT.json.\n2. Check whether hybrid_runner_v02.py / prepare_hybrid_v01.py need a minimal repoint PR to HYBRID_SCOPE_v02_J4959.json and PICTURE_PLAN_v05.json first. Keep non-producer independence: if a runner code edit is needed, delegate that code PR to a separate producer (e.g. claudecode) rather than self-approving your own runner edit.\n3. Re-review the changed 013 runner diff (PR #908) and any repoint diff, re-run the hybrid test suite and zero-spend dry-run on HOS main, and prepare/merge the new pilot-only runner approval (phases=[\"pilot\"], unchanged caps/phases, pinning exact origin/main commit and cdp_tabs.py sha256).\n\nNo bulk release, no Create, no spend, no YouTube change. J4639, J4654 and J4640 holds stay until the new pilot-only runner approval is merged on HOS main and reviewed under J4639. HOS 011 airs Thu 17 Dec (fallback Thu 24 Dec if finished cut not at Ben's watch by Tue 15 Dec 18:00 London).\n",
+      "ref": "J4639",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T15:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:22Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Re-pin HOS 011 pilot runner approval after PR 908 and v02/v05 scope alignment check",
+      "due": "2026-12-10T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Re-check and re-pin the anesthesia pilot runner approval"
     }
   ],
   "focus": [
