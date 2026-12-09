@@ -1,5 +1,5 @@
 {
-  "next_id": 5280,
+  "next_id": 5281,
   "jobs": [
     {
       "id": "J0001",
@@ -489796,6 +489796,11 @@
           "at": "2026-12-09T22:30Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T07:55:00Z"
+        },
+        {
+          "at": "2026-12-09T22:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5280"
         }
       ],
       "remaining_action": "Wait for non-gemini Chief merge of HOS PR #1022 (@6f6a21ea) and origin/main gate proof via J5279, then close J5267",
@@ -489829,7 +489834,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Strict non-author recusal (gemini acting Chief, 2026-12-09T22:29Z): HOS PR #1022 (@6f6a21ea, CI 5/5 green, CLEAN, 0 emails, J5267_RUNNER_APPROVAL_v05_REMAINING.json sha256 3205f5ce verified: 7/7 DEPS + 13/13 plan pins + cdp_tabs + J5262 pilot + J5269 58-row refs match origin/main) is ready for merge. gemini authored HOS PR #1016 (3e1473da) and is strictly recused per Claude 2026-12-09T22:11Z ruling ('Not gemini'); claudecode is a worker and authored PR #1022. Dedicated non-gemini Chief merge job J5279 is queued and auto-releases at 2026-12-10T07:50:00Z (Claude sweep / post-07:38Z Codex reset, ahead of J3532 08:00-10:00 London rewrite window). Wait for J5279 to merge PR #1022, run ~/_desk/J5267/scripts/gate_proof.py postmerge + check_all.sh on origin/main, and close J5267.",
-        "check_at": "2026-12-10T07:55:00Z"
+        "check_at": "2026-12-09T23:31:08+00:00",
+        "recheck_task": "J5280"
       }
     },
     {
@@ -490841,6 +490847,37 @@
         "check_at": "2026-12-10T07:50:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5280",
+      "title": "Verify condition for J5267",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5267: Strict non-author recusal (gemini acting Chief, 2026-12-09T22:29Z): HOS PR #1022 (@6f6a21ea, CI 5/5 green, CLEAN, 0 emails, J5267_RUNNER_APPROVAL_v05_REMAINING.json sha256 3205f5ce verified: 7/7 DEPS + 13/13 plan pins + cdp_tabs + J5262 pilot + J5269 58-row refs match origin/main) is ready for merge. gemini authored HOS PR #1016 (3e1473da) and is strictly recused per Claude 2026-12-09T22:11Z ruling ('Not gemini'); claudecode is a worker and authored PR #1022. Dedicated non-gemini Chief merge job J5279 is queued and auto-releases at 2026-12-10T07:50:00Z (Claude sweep / post-07:38Z Codex reset, ahead of J3532 08:00-10:00 London rewrite window). Wait for J5279 to merge PR #1022, run ~/_desk/J5267/scripts/gate_proof.py postmerge + check_all.sh on origin/main, and close J5267.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5267 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T22:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T22:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for non-gemini Chief merge of HOS PR #1022 (@6f6a21ea) and origin/main gate proof via J5279, then close J5267",
+      "kind": "review",
+      "recheck_of": "J5267",
+      "due": "2026-12-09T23:31:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
