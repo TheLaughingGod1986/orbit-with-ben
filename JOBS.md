@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5240.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -94,10 +94,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5240 | mini | claimed | gemini | 2026-12-09T10:17Z | 033 upload · studio · OWB 033 Uranus (oASsmqZfWU4): move the Private schedule from today 18:00 to Sun 20 Dec 18:00 London (red lane on launch morning) |  |
 
 Recently finished:
 
+- J5240 done: OWB 033 Uranus (oASsmqZfWU4): move the Private schedule from today 18:00 to Sun 20 Dec 18:00 London (red lane on launch morning) (done)
 - J5238 done: Verify condition for J3962 (done)
 - J5237 done: Verify condition for J3012 (J3012 condition NOT MET: studio_split streak 0 (9 Dec 07:55Z run failed test_channel_scorecard.py in split layout; passes 9/9 in normal checkout). wait --recheck recorded, next check 2026-12-16T08:45Z. Chief: a split-layout fix job for test_channel_scorecard is needed or the streak stays 0.)
 - J5236 done: Verify condition for J4654 (done)
@@ -107,16 +107,3 @@ Recently finished:
 - J5231 done: Field Order History analytics read aW1cF9DPcY8 7d (Chief PASS (gemini acting Chief): verified PR #1830 diff, EVIDENCE.md, studio_read JSON and all 3 cropped Studio screenshots (1-7 Dec 2026 PT: 86 impr [43 search 0%, 22 browse 0%, 21 suggested 4.8%], 1.2% CTR, 10 Studio / 9 API views, returning 1 provisional, new null, T&C complete/shareless post-J5114, searchTerms missing with reason; read-only, £0). Resolved trivial conflict with PR #1831 (J5233 channelTotals 15 h / readAt 06:55:46Z preserved), rebuilt board.json/READS.md, ran vitest 351/351 + Rules check SUCCESS, squash-merged PR #1830 at fbe2bb1169. Follow-up: J5232 (7d rules review) already done with ww2-channel PR #383 awaiting separate Chief review; clean post-J5082 swap read due after completed 9-15 Dec PT days.)
 - J5230 done: HOS 013 row 49: record the Chief KEEP on take 3 in the film's records (no media change) (Chief PASS & merged HOS PR #1005 (head fbf6bb58 -> main c5264bf0): recorded J4513 Chief KEEP (claude, PR #1004, jobs/reviews/J4513/CHIEF_DECISION.md) on HOS 013 row 49 take 3 (0.00-5.36 s, raw+archive sha256 b0b6c361...1962 verified untouched) in jobs/reviews/J3760/RETAKE2_RECEIPT.json (row keep=true, status=KEEP; top-level keep stays false for row 63 RETAKE) and 013 status.json; post-merge check_all.sh 013 ALL CHECKS PASS + status_board.py --check 37 status files in order. No new follow-up job needed (J3760 closed; row 63 J5202 and J4861/J2652/J3178 holds untouched). £0.)
 - J5228 done: OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (Armed Round-1 thumbnail-only Test & Compare on ziKBPJ6FY0U (T055, exp 3, 00:51:11Z), m09jUdwC5hk (T056, exp 3, 00:52:06Z), and Yk1tLh23rko (T057, exp 3, 00:52:58Z) on Orbit Studio CDP 9223; all 3 reload-verified Test running (13d 23h left), titles/descriptions/Public/Not-MFK unchanged; F-jImX5h7ws T054 untouched; records PR #1827 open for non-author Chief merge; 14-day readback queued as J5229 (2026-12-23). £0.)
-- J5224 done: First-day check at 6 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
-At 6 h: views 1 · Studio rank 3 of 10 · impressions 6 · click rate 0.0% · average viewed 0.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 1 views at 6 h; the last 5 checked at the same age had 1 (median).
-  - Studio ranks it 3 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is 3503 s long; the last 10 longs were 447 to 2858 s.
-
-Do now
-  - Nothing to fix.)
