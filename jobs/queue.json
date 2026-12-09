@@ -489581,10 +489581,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-09T20:09Z",
+      "eta": "2026-12-09T20:54Z",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:05Z",
       "result": "",
@@ -489593,12 +489593,25 @@
           "at": "2026-12-09T20:05Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T20:09Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Open HOS PR with minimal hybrid_runner_v02 capability-waiver update, unit tests, and J5262_PILOT_APPROVAL_v01.json",
       "due": "2026-12-10T06:00:00Z",
       "kind": "assembly",
-      "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval"
+      "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-09T20:09Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5267",
