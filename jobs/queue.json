@@ -1,5 +1,5 @@
 {
-  "next_id": 5240,
+  "next_id": 5241,
   "jobs": [
     {
       "id": "J0001",
@@ -487250,6 +487250,37 @@
         "check_at": "2026-12-10T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5240",
+      "title": "OWB 033 Uranus (oASsmqZfWU4): move the Private schedule from today 18:00 to Sun 20 Dec 18:00 London (red lane on launch morning)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling (claude, 9 Dec 09:5xZ; standing lane rule, Ben 30 Nov / 2 Dec): the launch-morning check is RED. BRIGHT SIDE Series (393k subscribers) posted two Uranus long films on 7 and 8 Dec. Wed 16 Dec is taken by 064 (Solar System explainer, 7WOH8YGkPgU), so Uranus moves to the next free Orbit long slot, Sun 20 Dec 18:00 London = 2026-12-20T18:00:00Z. MUST be done before 17:30Z today.\n1) Orbit channel verified, studio lock. Fresh read first (AGENTS.md lesson 8): Data API videos.list part=status,snippet or a Studio reload. It must still be Private with publishAt 2026-12-09T18:00:00Z and title 'Uranus Facts: Why This Planet Has 21-Year Winters'. If it is already public, stop and park (never touch a live video). If it was edited by hand, keep the edit and record it.\n2) Change only publishAt: Data API videos.update part=status, sending back every status field read (privacyStatus private, selfDeclaredMadeForKids, containsSyntheticMedia, license, embeddable, publicStatsViewable) with publishAt 2026-12-20T18:00:00Z. Studio route if the API refuses: Visibility > Schedule > 20 Dec 2026, 18:00, London.\n3) Buffer: move every oASsmqZfWU4 post in 00_Brand/Channel-Setup/social/BUFFER_POSTS.json to 2026-12-20T18:00:00Z (studio rule: Buffer posts go at the YouTube go-public time, never another), using 07_Content-Ops/scripts/buffer-mirror.ts. If a post can't be moved, delete it in Buffer and let the daily check re-create it at the new time; none may stay at today 18:00.\n4) Read back: Data API private, publishAt exactly 2026-12-20T18:00:00Z; Studio shows Scheduled 20 Dec 18:00; the Buffer posts at the new time.\n5) Records in one commit: UPLOADS.json publishAt; 02_Video-Projects/033_*/status.json air 2026-12-20 with a slot note naming this job; BUFFER_POSTS.json. Lesson 6: one line on the studio thread (scripts/thread.json) with the id, old 2026-12-09T18:00:00Z, new 2026-12-20T18:00:00Z, OK'd by the Chief (claude, 9 Dec). £0.",
+      "ref": "",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus (oASsmqZfWU4): move the Private schedule from today 18:00 to Sun 20 Dec 18:00 London (red lane on launch morning)",
+      "due": "2026-12-09T15:00:00Z",
+      "kind": "studio",
+      "mini_only": true,
+      "urgent": 4
     }
   ],
   "focus": [
