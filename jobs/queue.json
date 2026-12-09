@@ -466006,20 +466006,32 @@
           "at": "2026-12-09T01:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T01:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: 01:03Z 9 Dec: NAS mounted, no sweep running, 8 Dec .done=2 (window end) kept as *.20261208. Relaunched run_sweep.py in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, exit code J4983-sweep.done); resumed at [25/37] J4675-hos. State backed up as sweep_state.pre20261209.json"
         }
       ],
-      "remaining_action": "Relaunch sweep in the 9 Dec 01:00Z window for the 13 folders left ([25/37] J4675-hos onward), then likely 10 Dec, then stdin inventory rerun and close",
+      "remaining_action": "Move the 13 remaining stale reader folders to the NAS in the 9 and 10 Dec night windows, then run the read-only inventory and close",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-09T01:02Z",
+        "step": 3,
+        "of": 6,
+        "at": "2026-12-09T01:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Phases A-E",
+          "7 Dec folder moves",
+          "8 Dec folder moves",
+          "9 Dec folder moves",
+          "10 Dec folder moves",
+          "Inventory rerun and close"
+        ],
+        "note": "01:03Z 9 Dec: NAS mounted, no sweep running, 8 Dec .done=2 (window end) kept as *.20261208. Relaunched run_sweep.py in t"
       }
     },
     {
