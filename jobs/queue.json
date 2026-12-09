@@ -487722,13 +487722,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-09T15:05Z",
-      "eta": "2026-12-09T17:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T15:02Z",
-      "result": "",
+      "result": "parked for Chief: ww2 PR #386 (019 P-38 script v04b) fixes all 13 FLAG rows from CLAIMS_CHECK_v04; the 2 UNVERIFIABLE rows have no spoken claim to cut. One spoken change (P58 35->20 mph). Parity 73/73, 18,372 chars, no hold >12 s, no ID repeat <60 s, pr_checks clean. Needs Chief merge, then the queued Gemini recheck of changed rows, then lock.",
       "history": [
         {
           "at": "2026-12-09T15:02Z",
@@ -487754,6 +487754,11 @@
           "at": "2026-12-09T15:10Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: ww2 PR #386 open: all 13 FLAG fixed, 2 UNVERIFIABLE need no cut; parity 73/73, 18,372 chars, holds/repeat check clean, pr_checks clean"
+        },
+        {
+          "at": "2026-12-09T15:10Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: ww2 PR #386 (019 P-38 script v04b) fixes all 13 FLAG rows from CLAIMS_CHECK_v04; the 2 UNVERIFIABLE rows have no spoken claim to cut. One spoken change (P58 35->20 mph). Parity 73/73, 18,372 chars, no hold >12 s, no ID repeat <60 s, pr_checks clean. Needs Chief merge, then the queued Gemini recheck of changed rows, then lock."
         }
       ],
       "remaining_action": "Parked for Chief: review ww2 PR #386, then Gemini rechecks the changed rows",
