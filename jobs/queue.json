@@ -486430,13 +486430,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T05:01Z",
-      "eta": "2026-12-09T05:21Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T04:47Z",
-      "result": "",
+      "result": "Chief PASS & merged HOS PR #1005 (head fbf6bb58 -> main c5264bf0): recorded J4513 Chief KEEP (claude, PR #1004, jobs/reviews/J4513/CHIEF_DECISION.md) on HOS 013 row 49 take 3 (0.00-5.36 s, raw+archive sha256 b0b6c361...1962 verified untouched) in jobs/reviews/J3760/RETAKE2_RECEIPT.json (row keep=true, status=KEEP; top-level keep stays false for row 63 RETAKE) and 013 status.json; post-merge check_all.sh 013 ALL CHECKS PASS + status_board.py --check 37 status files in order. No new follow-up job needed (J3760 closed; row 63 J5202 and J4861/J2652/J3178 holds untouched). £0.",
       "history": [
         {
           "at": "2026-12-09T04:47Z",
@@ -486497,6 +486497,11 @@
           "at": "2026-12-09T05:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T05:02Z",
+          "by": "gemini",
+          "what": "done: Chief PASS & merged HOS PR #1005 (head fbf6bb58 -> main c5264bf0): recorded J4513 Chief KEEP (claude, PR #1004, jobs/reviews/J4513/CHIEF_DECISION.md) on HOS 013 row 49 take 3 (0.00-5.36 s, raw+archive sha256 b0b6c361...1962 verified untouched) in jobs/reviews/J3760/RETAKE2_RECEIPT.json (row keep=true, status=KEEP; top-level keep stays false for row 63 RETAKE) and 013 status.json; post-merge check_all.sh 013 ALL CHECKS PASS + status_board.py --check 37 status files in order. No new follow-up job needed (J3760 closed; row 63 J5202 and J4861/J2652/J3178 holds untouched). £0."
         }
       ],
       "remaining_action": "Chief or records route merges HOS PR #1005",
@@ -486511,7 +486516,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "c5264bf0"
     }
   ],
   "focus": [
