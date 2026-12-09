@@ -490613,19 +490613,28 @@
           "at": "2026-12-09T22:23Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:28Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Repair MacBook slot 1's detached worker clone without losing work",
+      "remaining_action": "Inspecting slot 1 git state and worktrees",
       "due": "2026-12-10T08:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the MacBook's first worker so it starts taking jobs again",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-09T22:14Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-09T22:28Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect slot 1 clone",
+          "Rescue any unmerged work",
+          "Restore main branch",
+          "Verify heartbeat and report"
+        ]
       }
     },
     {
