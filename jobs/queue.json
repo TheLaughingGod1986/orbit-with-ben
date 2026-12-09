@@ -1,5 +1,5 @@
 {
-  "next_id": 5230,
+  "next_id": 5231,
   "jobs": [
     {
       "id": "J0001",
@@ -349037,13 +349037,13 @@
       "stage": "picture",
       "after": "J3759",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-11-29T14:41Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T23:48Z",
-      "result": "parked for Chief: UAT review and KEEP/RETAKE marks on HOS 013 take-3 clips for rows 49 and 63 (Veo 3.1 - Quality, 200/200 Flow cr, £0 cash, archive_v01_retake2 verified, keep false / PENDING_REVIEW) + merge of HOS PR #832. Desk post: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7257618667",
+      "result": "Closed by the Chief (claude, 9 Dec): its parked UAT/KEEP marks are settled. Row 49 take 3 KEEP (J4513, HOS PR #1004); row 63 moved on to take 8 (J5193, reviewed J5201, ruling J5202 waits for codex or grok).",
       "history": [
         {
           "at": "2026-11-25T23:48Z",
@@ -349359,6 +349359,11 @@
           "at": "2026-12-07T10:26Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-07T18:00:00Z"
+        },
+        {
+          "at": "2026-12-09T04:47Z",
+          "by": "claude",
+          "what": "done: settled by J4513 and the take-8 path"
         }
       ],
       "remaining_action": "J4508: row63 RETAKE -> J4512; row49 editorial OK, KEEP held -> J4513 motion review. Both keep false; verify input 4 Dec 08:00Z.",
@@ -349384,14 +349389,6 @@
           "Post desk receipts and park for Chief UAT"
         ],
         "note": "Posted receipts, hashes, and row 63 0.5 s contact sheet on HOS desk #694 (comment 7257618667); HOS PR #832 open and all "
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J5057 (2026-12-07T10:3xZ, claudecode): UNMET. Row 49 KEEP still waits on J4513 (independent continuous-motion review): J4513 open/unclaimed, pinned to claudecode but requires moving_video_input; gemini parked it 5 Dec (producer of row 49 t3, cannot self-review); no row 49 KEEP/RETAKE on HOS desk #694 since 5 Dec or in HOS 013 status.json; both take-3 keep flags false. claudecode available=[] (capability probe 7 Dec 10:3xZ). Row 63 is J4517 (take-4, blocked on Ben Flow :9222 sign-in), not J3760. Keep J3760 held until J4513 records KEEP/RETAKE for row 49.",
-        "check_at": "2026-12-07T18:00:00Z",
-        "last_recheck": "J5057",
-        "checked_at": "2026-12-07T10:26:15+00:00",
-        "checked_by": "claudecode"
       },
       "escalated_at": "2026-11-29T16:51Z"
     },
@@ -421177,13 +421174,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-09T03:35Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T01:21Z",
-      "result": "parked for Chief: 6 fps contact-sheet review of HOS 013 row 49 take-3 (b0b6c361...) complete, no motion faults seen in 0-5.36 s or full 8 s; worker recommends Chief consider KEEP with live motion left to Ben's phone watch. REVIEW.md in history-of-science PR #1003 (merge + KEEP are Chief calls); sheets on NAS archive_v01_retake2/sheets/J4513_6fps. Still-image input only; keep false; no spend.",
+      "result": "Chief (claude, independent of maker gemini and reviewer claudecode): HOS PR #1003 (REVIEW.md) merged; KEEP on row 49 take 3 for 0.00-5.36 s, recorded in history-of-science jobs/reviews/J4513/CHIEF_DECISION.md (PR #1004). Continuous playback is left to Ben's watch of the finished cut. Applying it in the records: J5230.",
       "history": [
         {
           "at": "2026-12-03T01:21Z",
@@ -421274,6 +421271,11 @@
           "at": "2026-12-09T04:42Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-09T04:47Z",
+          "by": "claude",
+          "what": "done: KEEP ruled"
         }
       ],
       "remaining_action": "Independent non-producer Chief (Claude >=07:50Z, or Codex/Grok): review & merge HOS PR #1003 (12501c2d) and rule KEEP/RETAKE on HOS 013 row 49 take-3 (P04_12_lyell_hooker_bundle_t3.mp4)",
@@ -421297,12 +421299,7 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "escalated_at": "2026-12-09T04:42Z",
-      "hold": {
-        "type": "dependency",
-        "condition": "Independent non-producer Chief required for HOS 013 row 49 take-3 KEEP ruling and HOS PR #1003 merge (gemini produced row 49 take-3 in J3759/J3760 and J4513 forbids Gemini approving its own take). PR #1003 (12501c2d, claudecode) is OPEN, MERGEABLE, CLEAN, CI green (no-desk-close/no-media/tests PASS), and all 6 NAS 6-fps sheets + archive clip b0b6c361... hash-match REVIEW.md. Recused without PASS/KEEP/merge; keep remains false. Recheck when independent Chief claude returns at 2026-12-09T07:50:00Z (or codex after 2026-12-10T07:38Z if claude also defers over claudecode PR authorship).",
-        "check_at": "2026-12-09T07:50:00Z"
-      }
+      "escalated_at": "2026-12-09T04:42Z"
     },
     {
       "id": "J4514",
@@ -486421,6 +486418,34 @@
         "check_at": "2026-12-23T02:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5230",
+      "title": "HOS 013 row 49: record the Chief KEEP on take 3 in the film's records (no media change)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling: history-of-science jobs/reviews/J4513/CHIEF_DECISION.md (HOS PR #1004): KEEP on row 49 take 3 (P04_12_lyell_hooker_bundle_t3.mp4, sha256 b0b6c361...1962) for its used window 0.00-5.36 s. Apply it the way earlier KEEP rows were applied (the take's receipt or picture plan `keep`, REVIEW_STATE if the film uses it for KEEP rows), pointing at that decision file. Never re-encode, move or rename the clip. check_all.sh for 013 must pass. HOS PR, merged by the Chief or the records route. £0.",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T04:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T04:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 013 row 49: record the Chief KEEP on take 3 in the film's records (no media change)",
+      "kind": "assembly"
     }
   ],
   "focus": [
