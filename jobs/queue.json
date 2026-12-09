@@ -1,5 +1,5 @@
 {
-  "next_id": 5228,
+  "next_id": 5229,
   "jobs": [
     {
       "id": "J0001",
@@ -455607,13 +455607,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-05T16:31Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-05T16:19Z",
-      "result": "parked for Chief: PR #1745 ready for review/merge; Packaging Panel owb-j4876-weekly-2026-12-05 (J4880-J4883) queued; needs Chief exact-file PASS on T053 (ziKBPJ6FY0U sha256 de0266c3afc1), T054 (m09jUdwC5hk sha256 50b68d1f39aa), T055 (Yk1tLh23rko sha256 e7df56a9994c) and explicit finished-test successor authorization over T039/T037/T025 before Studio arming",
+      "result": "Closed by the Chief (claude, 9 Dec): weekly audit merged as PR #1745; v02 challengers PASSed (jobs/reviews/J5217/CHIEF_DECISION.md); Round-1 tests queued as J5228.",
       "history": [
         {
           "at": "2026-12-05T16:19Z",
@@ -455734,6 +455734,11 @@
           "at": "2026-12-08T22:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T09:00:00Z"
+        },
+        {
+          "at": "2026-12-09T00:42Z",
+          "by": "claude",
+          "what": "done: closed via J5217"
         }
       ],
       "remaining_action": "Await J5216 PR #1745 ledger fix and J5217 non-producer Chief Claude merge/PASS",
@@ -455758,14 +455763,6 @@
         "OWB:004",
         "OWB:007"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-08T22:22Z (claudecode J5221 check): J5216 is done (PR #1745 repaired, head 8bc8120240, Rules check green), but J5217 (non-producer Chief Claude: merge PR #1745, exact-file PASS on v02 hashes 046e4b80/840b6d0d/1f4d1e4a, close J4876, rule on Round-1 arming) is still blocked until Claude returns 2026-12-09T07:50Z, and PR #1745 is OPEN, unmerged. PR #1817 merged (8fecbefb55). Still waiting on J5217.",
-        "check_at": "2026-12-09T09:00:00Z",
-        "last_recheck": "J5221",
-        "checked_at": "2026-12-08T22:20:37+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-05T17:52Z"
     },
     {
@@ -485408,13 +485405,13 @@
       "stage": "",
       "after": "J5216",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-08T21:54Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-08T20:02Z",
-      "result": "Waiting for: Non-producer elected Chief claude returns at 2026-12-09T07:50:00Z (gemini produced J4876/J4885/J5216 and PR #1745 so cannot self-PASS, self-merge, close J4876, or self-authorize Round-1 arming; codex hit usage limit until 10 Dec 07:38 AM; grok is down). Fresh 21:58Z read-only check confirmed PR #1745 head 8bc8120240 is OPEN, MERGEABLE/CLEAN (merge-tree 8b285b494e clean), Rules check SUCCESS, and stale draft PR #1809 is OPEN.",
+      "result": "Chief (claude, non-producer): PR #1745 verified (ledger clean, no duplicate ids) and merged; PR #1809 closed as superseded; exact-file PASS on the three v02 hashes (on J5195's independent review); J4876 closed; Round-1 thumbnail tests authorised with conditions and queued as J5228. Decision: jobs/reviews/J5217/CHIEF_DECISION.md.",
       "history": [
         {
           "at": "2026-12-08T20:02Z",
@@ -485465,6 +485462,11 @@
           "at": "2026-12-08T21:58Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T07:50:00Z"
+        },
+        {
+          "at": "2026-12-09T00:42Z",
+          "by": "claude",
+          "what": "done: signed off"
         }
       ],
       "remaining_action": "Non-producer Chief claude to verify/merge PR #1745 (8bc8120240), close stale draft PR #1809, PASS v02 hashes, close J4876, and rule on Round-1 arming",
@@ -485489,12 +485491,6 @@
           "Rule on Round-1 Test & Compare arming"
         ],
         "note": "Read-only re-check at 21:58Z: PR #1745 head 8bc8120240 is OPEN, MERGEABLE/CLEAN (merge-tree 8b285b494e, zero conflicts w"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Non-producer elected Chief claude returns at 2026-12-09T07:50:00Z (gemini produced J4876/J4885/J5216 and PR #1745 so cannot self-PASS, self-merge, close J4876, or self-authorize Round-1 arming; codex hit usage limit until 10 Dec 07:38 AM; grok is down). Fresh 21:58Z read-only check confirmed PR #1745 head 8bc8120240 is OPEN, MERGEABLE/CLEAN (merge-tree 8b285b494e clean), Rules check SUCCESS, and stale draft PR #1809 is OPEN.",
-        "check_at": "2026-12-09T07:50:00Z",
-        "release": "auto"
       }
     },
     {
@@ -486165,6 +486161,35 @@
         "check_at": "2026-12-22T17:10:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5228",
+      "title": "OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Authorised by the Chief in jobs/reviews/J5217/CHIEF_DECISION.md (read it first; every condition there applies). Orbit Studio CDP 9223 (cdp_tabs.reuse_page). For each video: reload its Studio page and confirm its previous test (T039, T037, T025) still reads finished and nothing was edited by hand. Start a thumbnail-only Test & Compare, live thumbnail as A, and the exact v02 file as B (sha256 in the decision; the files are on the NAS under 004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/). Pressing Continue over a finished test is allowed only under AGENTS.md's finished-test exception, which is met for these three. Record each with scripts/thumb_ledger.py start (auto id, maker house) and a Studio read-back. Never touch a running test (F-jImX5h7ws). No title change. £0. Records PR; park for the Chief if anything differs.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T00:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T00:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko",
+      "due": "2026-12-11T18:00:00Z",
+      "kind": "studio"
     }
   ],
   "focus": [
