@@ -487530,20 +487530,30 @@
           "at": "2026-12-09T10:53Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T10:56Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Write P-38 script v04: fix the three stranger-read items, put the search phrase up front, open a ww2 PR",
+      "remaining_action": "Reading v03 review, script, sources, provenance and packaging",
       "due": "2026-12-10T14:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Rewriting the P-38 film's script to fix the three problems the last read found",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-09T10:53Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-09T10:56Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v03 review, script, sources & provenance",
+          "Write NARRATION_v04.txt & SCRIPT.md with search-first & <=12s visuals",
+          "Update SOURCES.md, PACKAGING.md & status.json",
+          "Verify constraints, counts, visuals & repo checks",
+          "Push branch, open PR, finish job & post thread report"
+        ]
       }
     },
     {
