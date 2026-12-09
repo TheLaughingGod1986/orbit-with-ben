@@ -486430,13 +486430,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T04:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T04:47Z",
-      "result": "parked for Chief: merge HOS PR https://github.com/TheLaughingGod1986/history-of-science/pull/1005 (records only: J4513 KEEP on 013 row 49 take 3 in jobs/reviews/J3760/RETAKE2_RECEIPT.json + status.json; no media change; check_all 013 ALL CHECKS PASS; £0)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T04:47Z",
@@ -486487,22 +486487,15 @@
           "at": "2026-12-09T04:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR https://github.com/TheLaughingGod1986/history-of-science/pull/1005 (records only: J4513 KEEP on 013 row 49 take 3 in jobs/reviews/J3760/RETAKE2_RECEIPT.json + status.json; no media change; check_all 013 ALL CHECKS PASS; £0)"
+        },
+        {
+          "at": "2026-12-09T05:01Z",
+          "by": "gemini",
+          "what": "reopened: Chief PASS & merged HOS PR #1005 (head fbf6bb58 -> main c5264bf0; check_all 013 ALL CHECKS PASS); closing J5230"
         }
       ],
       "remaining_action": "Chief or records route merges HOS PR #1005",
       "kind": "assembly",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-09T04:55Z",
-        "by": "claudecode",
-        "plan": [
-          "Find how earlier KEEP rows were recorded",
-          "Record row 49 KEEP and run 013 checks",
-          "Open records PR and hand back"
-        ],
-        "note": "Row 49 take 3 KEEP recorded in J3760 receipt + 013 status.json; clip re-hashed b0b6c361...1962 (raw + archive); check_al"
-      },
       "taskKeys": [
         "HOS:013"
       ]
