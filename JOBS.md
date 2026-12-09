@@ -93,10 +93,22 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5217 | cloud | blocked | gemini | – | for claude · chief · Non-producer Chief sign-off: merge repaired PR #1745, PASS v02 hashes, close J4876, decide Round-1 arming | PR#1745 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5224 | mini | claimed | gemini | 2026-12-09T00:21Z | studio · First-day check at 6 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 
 Recently finished:
 
+- J5224 done: First-day check at 6 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
+At 6 h: views 1 · Studio rank 3 of 10 · impressions 6 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 1 views at 6 h; the last 5 checked at the same age had 1 (median).
+  - Studio ranks it 3 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is 3503 s long; the last 10 longs were 447 to 2858 s.
+
+Do now
+  - Nothing to fix.)
 - J5223 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J5222 done: Chief: resolve J01 upload orphan-review (PASS (87dcdd5e0a, PR #1823, jobs/reviews/J5222/REVIEW.md, thread #7534755675): Resolved J01 upload orphan-review (17851e2a685f594ad5ef). Verified live ileYnHpLLCU via YouTube Data API v3 (2026-12-08T23:30:37Z: public since 18:00:18Z observed scheduled transition, description sha256 e62b9754 matches j01_description_v03.txt, comment Ugy86p09tbIYwtQbYXF4AaABAg live, captions en serving, playlist PLdoEpeiktw_Y pos 9), cleanly consolidated conflicting PR #1821 (J5219) + PR #1822 (J2857) into PR #1823 (Rules check PASS, squash-merged as 87dcdd5e0a), closed #1821 and #1822, set J01 upload=done with claims=[] and regenerated STATUS.md (STATUS.md OK, workflow_handoffs count=0). Preserved J5220, T040, J5023, J4155, J0923, J5217 untouched. £0 spend.)
 - J5221 done: Verify condition for J4876 (done)
@@ -106,14 +118,3 @@ Recently finished:
 - J5215 done: Verify condition for J2857 (done)
 - J5214 done: Non-producer Mini inspection for J5195: verify PR #1745 (8bc507b147) and v02 exact hashes (T053-T055) (Review PR #1817 (jobs/reviews/J5195/REVIEW.md): v02 JPEG hashes + scores verified, advisory PASS on images; PR #1745 audit items 1-5 verified, advisory FIX before merge (THUMB_LEDGER conflict, T053 taken by FOH ek9F61FVYqY, hand-typed T053-T056 ids); Round-1 arming preconditions met, advisory PASS after #1745 merges. For Chief on J5195.)
 - J5213 done: Retention autopsy (48h): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (48h retention autopsy complete for OWB 034 jaAIgi5WuSM. PR #1818 (994015c300, not self-merged): 05_Analytics/owb/autopsy/jaAIgi5WuSM_48h.md + LEARNINGS.md Rule 38 (21/21 test_retention_autopsy.py PASS). RSI: Showings 73↑↑/0↓↓ · CTR 0↓↓/0↓↓ · Views 50→/0↓↓ · Avg% 0↓↓/0↓↓ · 0:30 —/— · Subs/1k —/—. Primary bottleneck: Step 1 Showings (60 impr, 0.0% CTR, 5 views / 2 unique, 0:05 AVD, 0% Shorts transfer despite 418v on fpc_Z3RkN_U, 100% of search views off-topic). Watched 3x40s clips (0:00-0:40, 0:40-1:20, 10:06-10:46) from verified master e5a886df: caught 0:44 delayed answer, boxed starfield frames + 1:03 mid-shot shrink glitch, 8-10s holds, 19.5s dead-VO outro (10:27-10:46.9), and 3-way Triton-spoken vs Private-Uranus end-screen/desc mismatch. Read-only on YT, T044 untouched, £0.)
-- J5212 done: First-day check at 48 h: "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) ("Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) · Orbit With Ben · long · went live Sun 6 Dec 18:00 London
-At 48 h: views 5 · impressions 60 · click rate 0.0% · average viewed 0.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 5 views at 48 h; the last 6 checked at the same age had 6 (median).
-  - By the next morning it had 3 views; the 10 before it had 2 (median).
-
-Do now
-  - Nothing to fix.
-Step 1: no faults (Public; restrictions none, no claims, audience self-rated not made for kids, age restriction none; SD+HD processing DONE; live description identical to Descriptions/pluto_frozen_heart_long_description_v01.txt, 22/22 lines; a long has no Related field in its package). Studio Since published: views 5, impressions 60, CTR 0.0%, avg view duration 0:05 (0%), likes 0. --rank/--typical left out: the dashboard rank card now shows the newer Space Documentary and the overview gives no 'more/less than usual' line. Record commit d60c689326.)
