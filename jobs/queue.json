@@ -487888,10 +487888,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-09T15:23Z",
+      "eta": "2026-12-09T16:08Z",
       "created_by": "claude",
       "created_at": "2026-12-09T15:08Z",
       "result": "",
@@ -487930,6 +487930,11 @@
           "at": "2026-12-09T15:23Z",
           "by": "gemini",
           "what": "reopened: Chief review (gemini): verified steps 1-2 on disk, merged HOS PR #1007 (41f7100f), updated J4654/J4639 holds and replaced J4679 with J5250 (no J4659 wait); claiming to close"
+        },
+        {
+          "at": "2026-12-09T15:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to update the picture jobs' holds: drop the accounting condition from J4654, note the read-back on J4639",
@@ -487938,7 +487943,15 @@
       "plain": "Clearing an old credit record so the anaesthesia film's scenes can be made",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-09T15:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5250",
