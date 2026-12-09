@@ -489721,10 +489721,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-09T20:08Z",
+      "eta": "2026-12-09T22:08Z",
       "created_by": "relay",
       "created_at": "2026-12-09T20:07Z",
       "result": "",
@@ -489738,6 +489738,11 @@
           "at": "2026-12-09T20:07Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-09T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-09T20:08Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J464",
@@ -489752,7 +489757,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-09T20:08Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [

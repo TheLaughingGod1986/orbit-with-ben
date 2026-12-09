@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5267 | mini | open (after J5266) | – | – | 011 picture · review · HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval | J4642 |
 | J5268 | mini | open | – | – | 011 picture · image · HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached) | J4642 |
 | J5269 | mini | open (after J5268) | – | – | 011 picture · review · HOS 011 / J4642: Independent review of 63 remaining start frames (J5268) and kind=references approval | J4642 |
-| J5270 | mini | open | – | – | review · Verify condition for J4642 |  |
+| J5270 | mini | claimed | claudecode | 2026-12-09T22:08Z | review · Verify condition for J4642 |  |
 
 Recently finished:
 
