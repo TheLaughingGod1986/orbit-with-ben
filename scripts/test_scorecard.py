@@ -380,5 +380,29 @@ class Correlation(unittest.TestCase):
         self.assertEqual(scorecard.score_against(rows, "views28d"), {"r": 1.0, "n": 5})
 
 
+class Reach(unittest.TestCase):
+    """Ben, 9 Dec 2026: search first, then does YouTube pick the film up by itself within a week."""
+
+    def test_studio_read_comes_first_then_the_ledger_fills_gaps(self):
+        reads = {"ww2": {"videos": {"vid00000001": {"windows": {
+            "48h": {"reachBySource": {"search": {"impressions": 51, "ctr": 0}}},
+            "7d": {"reachBySource": {"suggested": {"impressions": 120, "ctr": 1.1}, "browse": {"impressions": 14, "ctr": 14.3}}}}}}}}
+        item = {"channel": "ww2", "videoId": "vid00000001",
+                "outcome": {"reach": {"search": {"window": "7d", "impressions": 9, "ctr": 5}, "picks7d": 3, "note": "old read"}}}
+        r = scorecard.reach(item, reads)
+        self.assertEqual(r["search"], {"window": "48h", "impressions": 51, "ctr": 0})
+        self.assertEqual(r["picks7d"], 134)
+        self.assertEqual(r["picked"], "yes")
+        self.assertEqual(r["note"], "old read")
+
+    def test_ledger_only_and_thresholds(self):
+        item = {"channel": "ww2", "videoId": "", "outcome": {"reach": {"search": {"window": "7d", "impressions": 17, "ctr": 0}, "picks7d": 32}}}
+        r = scorecard.reach(item, {})
+        self.assertEqual(r["search"]["window"], "7d")
+        self.assertEqual(r["picked"], "a little")
+        self.assertEqual(scorecard.reach({"outcome": {"reach": {"picks7d": 0}}}, {})["picked"], "no")
+        self.assertEqual(scorecard.reach({}, {}), {})
+
+
 if __name__ == "__main__":
     unittest.main()

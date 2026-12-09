@@ -8,7 +8,7 @@ export const rows = (t: Table) => (t.rows ?? []).map(row => Object.fromEntries((
 const n = (v: unknown): number | null => typeof v === 'number' && Number.isFinite(v) ? v : null;
 export type StudioRead = {
   readAt: string; channelId: string;
-  videos: Record<string, { chapters?: number[]; windows?: Record<string, { startDate: string; endDate: string; impressions: number|null; ctr: number|null; newViewers?: number|null; returningViewers?: number|null; missing?: Record<string,string>; testCompare?: unknown }> }>;
+  videos: Record<string, { chapters?: number[]; windows?: Record<string, { startDate: string; endDate: string; impressions: number|null; ctr: number|null; newViewers?: number|null; returningViewers?: number|null; missing?: Record<string,string>; testCompare?: unknown; reachBySource?: Partial<Record<'search'|'suggested'|'browse'|'external'|'other', { impressions: number|null; ctr: number|null }>> }> }>;
   eligibleWatchHours?: number; eligibleWatchHoursReadAt?:string; whenViewers?: unknown; whenViewersTimezone?:string; missing?:Record<string,string>;
   /** Studio's own channel totals (subscribers, lifetime watch hours): fresher than the API's lagged days. */
   channelTotals?: { subscribers: number|null; watchHours: number|null }; channelTotalsReadAt?: string;

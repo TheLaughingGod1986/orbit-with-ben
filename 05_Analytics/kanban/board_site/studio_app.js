@@ -2666,6 +2666,22 @@
     // audience, so top markets are added only when the basis does not already name them, and never as "none".
     const markets = it.topMarkets && !/^none$/i.test(it.topMarkets) && !/top markets/i.test(it.basis || "") ? `Top markets: ${it.topMarkets}` : "";
     const extra = [markets, it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    // Ben, 9 Dec: "search first, then the view quality we get from search determines if it'll be suggested". Two
+    // checks per launched film: did searchers click, and did YouTube start showing it by itself within a week?
+    const rc = it.reach || {};
+    const reachBits = [];
+    if (it.aired && rc.search) {
+      const ctr = rc.search.ctr != null ? `${rc.search.ctr}% clicked` : "click rate not read";
+      reachBits.push(`<span>Search, first ${rc.search.window === "7d" ? "7 days" : "48 h"}: <b>${esc(fmtCompact(rc.search.impressions))}</b> shown, <b>${esc(ctr)}</b></span>`);
+    }
+    if (it.aired && rc.picks7d != null) {
+      const pc = rc.picked === "yes" ? "green" : rc.picked === "a little" ? "amber" : "red";
+      reachBits.push(`<span>Suggested + Browse by day 7: <b>${esc(fmtCompact(rc.picks7d))}</b> shown <span class="tag ${pc}">${esc(rc.picked === "yes" ? "Picked up" : rc.picked === "a little" ? "A little" : "Not picked up")}</span></span>`);
+    } else if (it.aired && it.air) {
+      const day7 = new Date(new Date(it.air.slice(0, 10) + "T12:00:00Z").getTime() + 7 * 864e5);
+      if (day7 > now) reachBits.push(`<span>Suggested + Browse: read on day 7 (${esc(scoreDate(day7.toISOString().slice(0, 10)))})</span>`);
+    }
+    const reachLine = reachBits.length ? `<div class="mkt-stats score-reach">${reachBits.join("")}</div>` : "";
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
       ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";
@@ -2687,6 +2703,7 @@
       ${scoreFresh(it, now)}
       ${scoreFix(it)}
       ${result}
+      ${reachLine}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
     </article>`;
   }

@@ -167,6 +167,39 @@ def outcome(item: dict, reads: dict) -> dict:
     return out
 
 
+PICKS_ON = 100   # Suggested + Browse impressions by day 7 at which YouTube has clearly started showing a film itself
+
+
+def reach(item: dict, reads: dict) -> dict:
+    """Where a launched film's impressions came from (Ben, 9 Dec 2026: "search first, then the view quality we get from
+    search determines if it'll be suggested in future"). `search`: impressions from YouTube search and their click rate,
+    first 48 hours where read, else the first 7 days. `picks7d`: impressions YouTube chose to show by itself (Suggested +
+    Browse) in the first 7 days. The Studio read's `reachBySource` comes first; the ledger's `outcome.reach` fills gaps
+    for films read before Studio reads kept impressions by source."""
+    manual = (item.get("outcome") or {}).get("reach") or {}
+    v = ((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {}
+    wins = v.get("windows") or {}
+    out: dict = {}
+    for label in ("48h", "7d"):
+        s = ((wins.get(label) or {}).get("reachBySource") or {}).get("search") or {}
+        if "search" not in out and _num(s.get("impressions")) is not None:
+            out["search"] = {"window": label, "impressions": _num(s["impressions"]), "ctr": _num(s.get("ctr"))}
+    week = (wins.get("7d") or {}).get("reachBySource") or {}
+    picks = [_num((week.get(k) or {}).get("impressions")) for k in ("suggested", "browse")]
+    if any(x is not None for x in picks):
+        out["picks7d"] = sum(x or 0 for x in picks)
+    m = manual.get("search") or {}
+    if "search" not in out and _num(m.get("impressions")) is not None:
+        out["search"] = {"window": m.get("window", "48h"), "impressions": _num(m["impressions"]), "ctr": _num(m.get("ctr"))}
+    if "picks7d" not in out and _num(manual.get("picks7d")) is not None:
+        out["picks7d"] = _num(manual["picks7d"])
+    if "picks7d" in out:
+        out["picked"] = "yes" if out["picks7d"] >= PICKS_ON else "a little" if out["picks7d"] > 0 else "no"
+    if manual.get("note"):
+        out["note"] = manual["note"]
+    return out
+
+
 def launch(impr, rules: dict) -> str | None:
     if impr is None:
         return None
@@ -224,7 +257,7 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
         "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
-        "outcome": res, "result": result, "prediction": prediction(v, result),
+        "outcome": res, "result": result, "prediction": prediction(v, result), "reach": reach(item, reads),
         "laneChecks": checks,
         **freshness(item, score, last, air, aired, today),
     }
