@@ -92,10 +92,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5258 | mini | claimed | claudecode | 2026-12-09T20:17Z | review · Verify condition for J2896 |  |
-| J5261 | any | open | – | – | 011 picture · for claude · chief · HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) | J4641 |
 
 Recently finished:
 
+- J5261 cancelled: HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) ()
 - J5260 done: Verify condition for J5023 (done)
 - J5259 done: Verify condition for J4000 (done)
 - J5257 done: Verify condition for J2895 (done)
@@ -121,4 +121,3 @@ Carry forward
 - J5253 done: HOS 011 / J4640: Audit J5252 Veo Lite DOM PR and issue v04 pilot runner approval (Chief ruling PASS: accepted claudecode non-producer audit of J5252 (HOS PR #1012 merged 3c7fe6ac, CI 5/5 green) and v04 pilot-only runner approval (HOS PR #1013 merged d25da666, CI 5/5 green; approval(runner) PASS, pilot PASS, remaining REFUSED, plan exit 0, SharedFlowAccounting clean). Reopened J4640 for ONLY --rows P1:01a P1:01b --runner-pass 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5253_RUNNER_APPROVAL_v04_PILOT.json (10 cr remaining of 58 cr cap; P1:02b/P2:03a already delivered, do not rerun; remaining 63 rows held). Zero Create clicks, 0 cr, GBP 0 cash.)
 - J5252 done: HOS 011 / J4640: Fix post-5-Dec Veo 3.1 - Lite DOM handling in orbit_flow_veo_ui & hybrid_runner_v02 (done)
 - J5251 done: HOS 011 / J5250: Repoint hybrid_runner_v02 & prepare_hybrid_v01 to J4959 v02/v05 + post-5-Dec Flow DOM fixes (done)
-- J5250 done: HOS 011 / J4639: Re-pin pilot runner approval after PR 908 (replaces J4679 without J4659 wait) (PASS: merged HOS PR #1008 (J5251, 2a03158a) and HOS PR #1009 (e37d5697) adding J5250_RUNNER_APPROVAL_v03_PILOT.json (sha256 5aea2b7e, phases=['pilot'], pinning 2a03158a & cdp_tabs 5baf88ea) and jobs/reviews/J5250/REVIEW.md. Programmatic approval() PASS on origin/main (pilot allowed, remaining refused); 69 hybrid + 62 flow/J4682 tests + plan dry-run + check_all PASS. £0 / 0 cr / 0 Create clicks. J4639, J4654 and J4640 holds unchanged pending J4639 review.)
