@@ -434314,9 +434314,14 @@
           "at": "2026-12-09T18:00Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-09T18:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Scope read: rows, VO windows, prompts (part-01 v05, part-02 v04), refs J4960. All 4 mp4 + sheet SHA-256 match the J4640 manifest."
         }
       ],
-      "remaining_action": "Read the Chief scope, then review the four HOS 011 pilot clips",
+      "remaining_action": "Inspect the four pilot clips and sheets, then measure motion",
       "due": "2026-12-06T12:00:00Z",
       "kind": "qa",
       "plain": "Check the four anesthesia test scenes",
@@ -434329,9 +434334,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-09T18:00Z",
+        "at": "2026-12-09T18:01Z",
         "by": "claudecode",
         "plan": [
           "Read Chief scope",
@@ -434339,7 +434344,8 @@
           "Run measurable checks",
           "Write review verdicts",
           "Publish review and finish"
-        ]
+        ],
+        "note": "Scope read: rows, VO windows, prompts (part-01 v05, part-02 v04), refs J4960. All 4 mp4 + sheet SHA-256 match the J4640 "
       },
       "taskKeys": [
         "HOS:011"
