@@ -469899,6 +469899,11 @@
           "at": "2026-12-09T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J5260"
+        },
+        {
+          "at": "2026-12-09T18:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T18:05:00Z"
         }
       ],
       "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-09T18:00:00Z), then update jaAIgi5WuSM series line",
@@ -469923,9 +469928,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Has 21-Year Winters' before updating jaAIgi5WuSM's series line. Evidence 2026-12-06T21:05Z (J5022 api.json): oASsmqZfWU4 is private, publishAt 2026-12-09T18:00:00Z; calendar date alone never releases this hold.",
-        "check_at": "2026-12-09T19:05:35+00:00",
-        "recheck_task": "J5260"
+        "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Has 21-Year Winters' before updating jaAIgi5WuSM's series line. Evidence 2026-12-09T18:16Z (J5260 Data API read): jaAIgi5WuSM public; oASsmqZfWU4 private, publishAt moved to 2026-12-20T18:00:00Z (J5240 reschedule), live title matches. NOT MET. Calendar date alone never releases this hold.",
+        "check_at": "2026-12-20T18:05:00Z",
+        "last_recheck": "J5260",
+        "checked_at": "2026-12-09T18:14:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
