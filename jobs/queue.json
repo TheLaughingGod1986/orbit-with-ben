@@ -491138,21 +491138,34 @@
           "at": "2026-12-09T22:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check every fact in the Bletchley Park script v01 against its source",
+      "remaining_action": "Reading script v01 and SOURCES.md",
       "due": "2026-12-13T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double checking the facts in the Bletchley Park script",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T22:44Z",
+        "of": 5,
+        "at": "2026-12-09T22:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script + sources",
+          "Search angle vs Veritasium",
+          "Check spoken claims",
+          "Check visual archive IDs",
+          "Write CLAIMS_CHECK + PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5286",
