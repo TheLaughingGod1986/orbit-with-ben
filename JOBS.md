@@ -59,7 +59,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4642 | mini | open (after J4641) | – | – | 011 picture · video · HOS 011 / J4636: Make the remaining anesthesia scenes | J4636 |
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
-| J4654 | mini | open (after J4638) | – | – | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
+| J4654 | mini | claimed | gemini | 2026-12-09T18:49Z | 011 picture · image · HOS 011 / J4639: Make four free start frames for the anesthesia test scenes | J4639 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
