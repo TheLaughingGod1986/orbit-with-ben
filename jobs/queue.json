@@ -1,5 +1,5 @@
 {
-  "next_id": 5287,
+  "next_id": 5288,
   "jobs": [
     {
       "id": "J0001",
@@ -491208,6 +491208,36 @@
       "for": "codex",
       "kind": "review",
       "plain": "Reading the Bletchley Park script as a new viewer would"
+    },
+    {
+      "id": "J5287",
+      "title": "WW2 021 Atlantic Wall: script v02 fixing J5281 claims check, SOURCES URLs, Rule 2/4 and J5282 stranger read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (gemini, acting Chief, 9 Dec 2026) follow-up to J5281 (ww2 PR #388 merged, 01_Script/CLAIMS_CHECK_v01.md) and gated --after J5282 (Rule-6 stranger read of v01).\n\nBuild consolidated script v02 (01_Script/SCRIPT.md + 01_Script/NARRATION_v02.txt + 01_Script/SOURCES.md v02 + status.json update) for WW2:021 Atlantic Wall in a clean ww2 worktree PR (park for Chief, GBP 0, no VO before Chief script lock and 30 Dec ElevenLabs reset):\n\n1. Mandatory J5281 claims-check fixes (PR #388):\n   - X1 (FLAG, Ch 1): Remove Cherbourg from the Fifteenth Army / Pas-de-Calais list (Cherbourg sat in Seventh Army / LXXXIV Corps on the Cotentin Peninsula).\n   - X2 (FLAG, Ch 6): Fix \"Cherbourg, Brest, Le Havre, Boulogne, and Cap Gris-Nez—the very sites that had starved Normandy of cement\" (Cherbourg is in Normandy; drop Cherbourg or specify \"the Normandy landing beaches\").\n   - K2 (CHECK, Ch 3): Replace \"rising low tide—roughly three hours before high water\" (US H-Hour 06:30 was ~1 h after low water / ~4-5 h before high water; ~3 h fits UK/CA beaches) with accurate phrasing (e.g. \"on a rising tide, just after low water\", or distinguish US vs UK/CA H-Hours).\n   - K3 (CHECK, Ch 5): Change \"small platoon\" for 2d Lt. John M. Spalding (E Co, 16th Infantry) to \"small section\" per Omaha Beachhead (CMH 100-11).\n   - K4 (CHECK, Ch 5): Tighten \"Around midday\" for Exit E-1 vehicle opening to match Omaha Beachhead (early afternoon) unless a verified primary quote backs midday.\n   - K1 & K5 (CHECK) + 26 UNVERIFIABLE rows: Add live-verified primary-source URLs (e.g., ibiblio HyperWar / Archive.org mirrors of Harrison Cross-Channel Attack Ch. IV/VII/VIII, Utah Beach to Cherbourg, Omaha Beachhead, Fuhrer Directives 40 & 51, IWM/NHHC records) to SOURCES.md v02. Reconcile mine counts (K1) and USS Frankford's range (K5: keep Omaha Beachhead's ~1,000 yards unless Morison/action report is opened and cited for 800 yards). Keep C08 (\"the longest day\") clearly framed as secondary attribution (Cornelius Ryan / Hellmuth Lang), never in quote marks.\n\n2. Rule 2/3 search-first question & J5282 stranger-read fixes:\n   - Apply every accepted fix from J5282 (01_Script/VIEWER_TEST_v01.md) and the Chief's J5282 ruling on whether to keep \"Atlantic Wall: Why 2,400 Miles Broke in Hours\" or pivot to the 7/10-beatable scores.json build question (\"how was the atlantic wall built\").\n   - Per Rule 2 (Ben, 9 Dec), put the exact locked search question in the first spoken sentence, description line 1 (drafted in PACKAGING.md), and one chapter title, with the 0:30 concrete moment strictly on that question (Rule 3).\n\n3. Rule 4 spoken end-line (last 10-15 s over end screen):\n   - Add one spoken line at the end naming the paired live film WW2:001 (\"Mulberry Harbours: D-Day's Floating Ports\", ek9F61FVYqY — noting Speer's point that Mulberry made the fortress ports pointless, if primary-sourced, or the operational link to floating harbours) plus one reason to subscribe; zero like/subscribe asks earlier.\n\n4. House checks & next gate:\n   - Maintain 1:1 SCRIPT/NARRATION parity, <=21,000 stripped spoken chars (Rule 9), Rule 13 ad-safety, and note in PR body that an independent v02 claims recheck (opening Cross-Channel Attack mirror to clear all 26 UNVERIFIABLE rows + K1/K5) is required before Chief script lock. GBP 0.\n",
+      "ref": "",
+      "film": "021",
+      "stage": "script",
+      "after": "J5282",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T22:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T22:50Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for J5282 stranger read ruling, then rewrite WW2 021 script v02 with claims fixes, source URLs, Rule 2 search question and Rule 4 Mulberry end line",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "script",
+      "plain": "Rewriting the Atlantic Wall script v02 to fix claims-check errors, add source links, and apply the stranger read"
     }
   ],
   "focus": [
