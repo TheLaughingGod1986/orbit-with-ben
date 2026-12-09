@@ -488002,17 +488002,22 @@
           "at": "2026-12-09T15:28Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Confirmed repoint PR is required (v01/v04 -> v02/v05 per J4952/J4959/J4960) plus 3 live post-5-Dec Flow DOM fixes from J4806/J5133/J5183; must delegate to separate producer (claudecode) for non-producer independence"
+        },
+        {
+          "at": "2026-12-09T15:31Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Pre-audited 013 pass1 diff (2cb6b720..41f7100f: PR #908 + PR #928 clean), verified real shared ledger OPEN (account.jsonl b50ed1ea..., pending=False, liability=0, unposted=0), ran 51/51 hybrid + 62/62 flow tests PASS, and queued J5251 (--for claudecode) to preserve non-producer independence"
         }
       ],
-      "remaining_action": "Pre-auditing 013 pass1 diff, real shared Flow ledger state, and jobs.py wait/add options before delegating repoint PR",
+      "remaining_action": "Waiting for J5251 (claudecode) repoint + post-5-Dec Flow DOM PR before final audit and pilot runner approval merge",
       "due": "2026-12-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Re-check and re-pin the anesthesia pilot runner approval",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-09T15:28Z",
+        "at": "2026-12-09T15:31Z",
         "by": "gemini",
         "plan": [
           "Read J4658/J4960 & 011 runner",
@@ -488020,7 +488025,7 @@
           "Audit PR 908 & run tests/dry-run",
           "Delegate repoint or merge pilot approval & report"
         ],
-        "note": "Confirmed repoint PR is required (v01/v04 -> v02/v05 per J4952/J4959/J4960) plus 3 live post-5-Dec Flow DOM fixes from J"
+        "note": "Pre-audited 013 pass1 diff (2cb6b720..41f7100f: PR #908 + PR #928 clean), verified real shared ledger OPEN (account.json"
       },
       "taskKeys": [
         "HOS:011"
