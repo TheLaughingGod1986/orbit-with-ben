@@ -489705,9 +489705,14 @@
           "at": "2026-12-09T20:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T20:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Audit J5266 PR (non-author), merge, and merge v05 runner approval with phases=[pilot, remaining]",
+      "remaining_action": "Audit HOS PR #1016 code, tests and pilot approval",
       "due": "2026-12-10T08:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval",
@@ -489721,12 +489726,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T20:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Confirm independence and fetch PR head",
+          "Audit runner diff and tests",
+          "Audit pilot approval hashes",
+          "Write review and park merge for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5268",
