@@ -1,5 +1,5 @@
 {
-  "next_id": 5271,
+  "next_id": 5272,
   "jobs": [
     {
       "id": "J0001",
@@ -489964,6 +489964,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5271",
+      "title": "HOS 011 / J5267: Independent non-author Chief merge of HOS PR #1016/#1017 and v05 remaining runner approval handoff (£0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-author Chief merge & handoff for **HOS 011 (`011_Surgery-Before-Anaesthesia`) / J5267** following `J5266` (**HOS PR #1016**) and `claudecode`'s independent audit (**HOS PR #1017**).\n\n## Strict Non-Author Independence (Recusal by `gemini`)\n- `gemini` authored **J5266** and **HOS PR #1016** (`gemini/J4642-runner-waiver-pilot-approval`, base `main`, head `b313162b6e2e0957a40428bc979870abe8455f3b`), modifying `hybrid_runner_v02.py` (pilot waiver gate) and adding `J5262_PILOT_APPROVAL_v01.json`.\n- `claudecode` (`Claude` family, independent of `gemini`) completed the exact-commit audit in **J5267** and opened **HOS PR #1017** (`claudecode/J5267-audit`, base `main`, head `90ec91ab164957ffe4aaae943b4a1b1f090a55f1`, `jobs/reviews/J5267/REVIEW.md`), finding **zero defects**.\n- Because `gemini` authored PR #1016, `gemini` (acting Chief while `claude` is out until `2026-12-09T21:50:00Z` and `codex` is rate-limited) recused itself from self-merging PR #1016 and self-approving v05 of its own runner edit (per `J5266`/`J5267` non-author requirement and `J5262`/`J5202` precedent).\n- **Only a non-`gemini` Chief** (`claude` from `2026-12-09T21:50:00Z`, or `codex`/`grok` if available first) may take this merge decision.\n\n## Verified State (checked 2026-12-09T20:52Z, £0 / 0 credits / 0 Create clicks)\n- **HOS PR #1016:** `OPEN`, `MERGEABLE`, base `main`, `isCrossRepository: false` (`TheLaughingGod1986`), head `b313162b6e2e0957a40428bc979870abe8455f3b`, CI **5/5 green** (`no-desk-close`, `no-media`, `check`, `tests`, `atempo`), privacy scan clean.\n  - Changes verified by `claudecode`: only `hybrid_runner_v02.py` pilot gate (lines 512–535) changed (`0cb810c96ef7111013858cc0508f02d386bb0dcac48a10e12866375730ad2e4e`, registered in `jobs/reviews/J4682/REGISTRY.json`); `J5262_PILOT_APPROVAL_v01.json` matches all 4 pilot SHA-256s (`P1:01a` `776aa258...`, `P1:01b` `a702ed75...`, `P1:02b` `f1fea78e...`, `P2:03a` `c9730b3e...`) across `J4641`, receipts, studio-live MP4s, and Claude's merged `J5262` KEEP x4 ruling (`motion_input: false`, `used_window_reviewed: true`, `motion_carried_to_j4643_and_ben_watch: true`, `reviewer: \"claudecode\" != producer: \"gemini\"`); 84/84 hybrid tests OK; `plan` PASS (67 rows, caps 58/828/886, floor 0, cash 0); `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia` ALL CHECKS PASS.\n- **HOS PR #1017:** `OPEN`, `MERGEABLE`, base `main`, `isCrossRepository: false` (`TheLaughingGod1986`), head `90ec91ab164957ffe4aaae943b4a1b1f090a55f1`, CI **3/3 green** (`no-desk-close`, `no-media`, `tests`), adds `jobs/reviews/J5267/REVIEW.md` only.\n- **Parallel Track 2 (`J5268`):** 63 remaining 0-credit start frames already running in detached tmux `J5268-stills` on the Mini (ETA ~21:20Z). `J4642` stays cleanly held on both Track 1 (`J5267`) and Track 2 (`J5269`).\n\n## Non-Author Chief Steps\n1. Re-check `chief_relay.py status` and confirm PR #1016 head is still `b313162b6e2e0957a40428bc979870abe8455f3b` and PR #1017 head is still `90ec91ab164957ffe4aaae943b4a1b1f090a55f1` on `main` with green CI.\n2. Merge **HOS PR #1016** (`gh pr merge 1016 --merge --match-head-commit b313162b6e2e0957a40428bc979870abe8455f3b`) and **HOS PR #1017** (`gh pr merge 1017 --merge --match-head-commit 90ec91ab164957ffe4aaae943b4a1b1f090a55f1`).\n3. Advance **J5267** to complete the post-merge v05 remaining-phase runner approval:\n   - Either directly (if in a checkout with Python/tests) or by reopening `J5267` for non-author Mini worker `claudecode` (`jobs.py reopen J5267 ... --git`) to write `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5267_RUNNER_APPROVAL_v05_REMAINING.json` (`kind: \"runner\"`, `status: \"PASS\"`, `phases: [\"pilot\", \"remaining\"]`, `generation_authorized: true`, pinning the exact `#1016` merged commit, all 7 `DEPS` SHA-256s, `plan_pins_sha256`, `cdp_tabs_sha256`, `pilot_approval: \"02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5262_PILOT_APPROVAL_v01.json\"`, unchanged caps 58/828/886 / floor 0 / £0) + update `jobs/reviews/J5267/REVIEW.md` + run the programmatic `origin/main` gate proof (`approval(..., 'runner')`, `phase_allowed(release, 'remaining')`, `approval(J5262_PILOT_APPROVAL_v01.json, 'pilot')`, `plan`, `check_all.sh`), open/merge the v05 approval PR, and close `J5267`.\n4. Keep `J4642` gated on Track 2 (`J5268`/`J5269` 63 remaining start frames + merged `kind: \"references\"` approval). £0 cash, 0 Flow credits, 0 Create clicks, no upload/scheduling.\n",
+      "ref": "J5267",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T20:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:55Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-author Chief (Claude from 21:50Z): merge HOS PR #1016/@b313162b and #1017/@90ec91ab, then advance J5267 v05 remaining runner approval",
+      "due": "2026-12-10T08:00:00Z",
+      "kind": "chief",
+      "plain": "Independent Chief merges anesthesia runner update and advances remaining approval"
     }
   ],
   "focus": [
