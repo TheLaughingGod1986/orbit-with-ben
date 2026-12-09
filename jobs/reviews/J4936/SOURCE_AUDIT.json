@@ -1,0 +1,503 @@
+{
+  "job": "J4936",
+  "parent_job": "J4931",
+  "date_utc": "2026-12-06",
+  "agent": "gemini",
+  "role": "worker (source selection + VO stem + pre-render specification; NOT Chief PASS or UAT)",
+  "audio_perception_claimed": false,
+  "moving_video_perception_claimed": false,
+  "carried_forward_rejections": [
+    "J4113 / J4117 / J4423 / J4425: OWB 031 all 16 recorded questions audited and ruled SOURCE FIX (no compliant existing-VO opener).",
+    "J4389: OWB 028 Scholz no-v04 ruling stands.",
+    "J4396: OWB 064 Uranus S56 (0.18s gap, 60.7% payoff), Neptune S65 (no why answer, 0.16s gap), Venus S09 (duplicates 064 Venus-vs-Uranus and 023 Venus Shorts).",
+    "J4931: OWB 034 Charon opener S17 (Pluto 4.36s > 2.5s, 19,000 1.70s > 1.5s, 0.46s and 0.20s internal gaps). Confirmed S17 is the sole question in S16-S26 and no grammatical sub-clause can supply a compliant Charon opener."
+  ],
+  "j01_check": "J01_Journey-To-Every-World has 8 new VO bridge/intro/closing files with 0 punctuated questions.",
+  "films_audited": {
+    "034": {
+      "stt_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/02_Voiceover/stt/pluto_frozen_heart_vo_v03/stt_raw.json",
+      "stt_sha256": "af85f3b6fbcb4c0f549f19f0c526fed18f9454bdb9cfa27958ff5a2770d75df7",
+      "built_shorts_prior": [
+        "short01_testA_opening",
+        "short02_water_ice_mountains",
+        "short03_frozen_fossil (fpc_Z3RkN_U)",
+        "short04_double_world v01 (J4931 FIX rejected)"
+      ],
+      "verdict": "SELECTED S27[:5]+S30[3:] (short05_pluto_reclassify v01); Charon angle S17 & S16-S26 REJECTED",
+      "questions": [
+        {
+          "sentence_id": "S01",
+          "raw_start_s": 0.1,
+          "raw_end_s": 8.7,
+          "duration_s": 8.6,
+          "max_internal_gap_s": 0.68,
+          "verbatim_text": "Across Pluto's horizon, in distant orbit around our sun, what would you see on the bright western half of its icy heart?"
+        },
+        {
+          "sentence_id": "S05",
+          "raw_start_s": 54.52,
+          "raw_end_s": 60.22,
+          "duration_s": 5.7,
+          "max_internal_gap_s": 0.4,
+          "verbatim_text": "How can a world one-fifth the width of Earth keep a giant nitrogen heart churning?"
+        },
+        {
+          "sentence_id": "S06",
+          "raw_start_s": 60.88,
+          "raw_end_s": 65.16,
+          "duration_s": 4.28,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "And what secret did our only spacecraft to visit Pluto discover there?"
+        },
+        {
+          "sentence_id": "S12",
+          "raw_start_s": 106.56,
+          "raw_end_s": 108.8,
+          "duration_s": 2.24,
+          "max_internal_gap_s": 0.2,
+          "verbatim_text": "How small was this unknown world?"
+        },
+        {
+          "sentence_id": "S17",
+          "raw_start_s": 152.46,
+          "raw_end_s": 158.62,
+          "duration_s": 6.16,
+          "max_internal_gap_s": 0.46,
+          "verbatim_text": "Why did a secret 19,000 kilometers away turn Pluto into a double world?"
+        },
+        {
+          "sentence_id": "S27",
+          "raw_start_s": 249.62,
+          "raw_end_s": 254.88,
+          "duration_s": 5.26,
+          "max_internal_gap_s": 0.38,
+          "verbatim_text": "Why did astronomers reclassify Pluto in the year a spacecraft launched to explore it?"
+        },
+        {
+          "sentence_id": "S36",
+          "raw_start_s": 363.28,
+          "raw_end_s": 364.04,
+          "duration_s": 0.76,
+          "max_internal_gap_s": 0.08,
+          "verbatim_text": "Case closed?"
+        },
+        {
+          "sentence_id": "S37",
+          "raw_start_s": 364.8,
+          "raw_end_s": 367.62,
+          "duration_s": 2.82,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "Was Pluto a frozen fossil where nothing changes?"
+        },
+        {
+          "sentence_id": "S46",
+          "raw_start_s": 441.76,
+          "raw_end_s": 451.06,
+          "duration_s": 9.3,
+          "max_internal_gap_s": 0.4,
+          "verbatim_text": "Why can towering mountains stand beside a flowing glacier between -226 and -240 degrees Celsius?"
+        },
+        {
+          "sentence_id": "S54",
+          "raw_start_s": 528.18,
+          "raw_end_s": 530.3,
+          "duration_s": 2.12,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "What if New Horizons looked back?"
+        },
+        {
+          "sentence_id": "S55",
+          "raw_start_s": 530.92,
+          "raw_end_s": 533.66,
+          "duration_s": 2.74,
+          "max_internal_gap_s": 0.34,
+          "verbatim_text": "And where does Pluto have a captured twin?"
+        }
+      ]
+    },
+    "033": {
+      "stt_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/02_Voiceover/stt/uranus_vo_v01/stt_raw.json",
+      "stt_sha256": "618328774ae7731c7fb6bd7fdc4de81951e2005faacd22d5a12a3d422cc7faac",
+      "built_shorts_prior": [
+        "033_short01_testA_opening",
+        "033_short02_ice_giant_surface",
+        "033_short03_blue_green (69v9sLTwkMI)"
+      ],
+      "verdict": "EXHAUSTED (0 compliant unused questions; all 12 fail gaps>0.15s, anaphora/pronoun, late surprise, or already built)",
+      "questions": [
+        {
+          "sentence_id": "S01",
+          "raw_start_s": 0.1,
+          "raw_end_s": 7.78,
+          "duration_s": 7.68,
+          "max_internal_gap_s": 0.581,
+          "verbatim_text": "At the North Pole of Uranus, the seventh planet in orbit around our sun, what would you see when the sun sinks below the horizon?"
+        },
+        {
+          "sentence_id": "S05",
+          "raw_start_s": 49.32,
+          "raw_end_s": 53.5,
+          "duration_s": 4.18,
+          "max_internal_gap_s": 0.34,
+          "verbatim_text": "How did an entire giant planet get knocked onto its side?"
+        },
+        {
+          "sentence_id": "S06",
+          "raw_start_s": 53.98,
+          "raw_end_s": 57.32,
+          "duration_s": 3.34,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "And what did our only spacecraft to visit Uranus find there?"
+        },
+        {
+          "sentence_id": "S17",
+          "raw_start_s": 148.42,
+          "raw_end_s": 154.36,
+          "duration_s": 5.94,
+          "max_internal_gap_s": 0.34,
+          "verbatim_text": "Why did it take an airplane flying at night to reveal that Uranus was tipped onto its side?"
+        },
+        {
+          "sentence_id": "S24",
+          "raw_start_s": 218.56,
+          "raw_end_s": 232.86,
+          "duration_s": 14.3,
+          "max_internal_gap_s": 0.6,
+          "verbatim_text": "Why does Uranus spin at a ninety-seven point seven seven-degree tilt, rotating backwards like Venus, with one day taking about 17 hours, seven hours shorter than Earth's 24-hour day?"
+        },
+        {
+          "sentence_id": "S27",
+          "raw_start_s": 252.92,
+          "raw_end_s": 258.48,
+          "duration_s": 5.56,
+          "max_internal_gap_s": 0.4,
+          "verbatim_text": "What did our only spacecraft to visit Uranus find when it flew into that world?"
+        },
+        {
+          "sentence_id": "S31",
+          "raw_start_s": 294.28,
+          "raw_end_s": 296.38,
+          "duration_s": 2.1,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "What gives Uranus its blue-green color?"
+        },
+        {
+          "sentence_id": "S35",
+          "raw_start_s": 326.04,
+          "raw_end_s": 327.08,
+          "duration_s": 1.04,
+          "max_internal_gap_s": 0.06,
+          "verbatim_text": "Why is that a shock?"
+        },
+        {
+          "sentence_id": "S38",
+          "raw_start_s": 349.62,
+          "raw_end_s": 350.54,
+          "duration_s": 0.92,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "Case closed?"
+        },
+        {
+          "sentence_id": "S39",
+          "raw_start_s": 351.28,
+          "raw_end_s": 355.82,
+          "duration_s": 4.54,
+          "max_internal_gap_s": 0.32,
+          "verbatim_text": "Is Uranus just a sleepy, frozen world where nothing ever changes?"
+        },
+        {
+          "sentence_id": "S48",
+          "raw_start_s": 438.584,
+          "raw_end_s": 443.944,
+          "duration_s": 5.36,
+          "max_internal_gap_s": 0.32,
+          "verbatim_text": "What happens if a spacecraft dives beneath those clouds to land on the ice below?"
+        },
+        {
+          "sentence_id": "S56",
+          "raw_start_s": 505.824,
+          "raw_end_s": 513.864,
+          "duration_s": 8.04,
+          "max_internal_gap_s": 0.54,
+          "verbatim_text": "If you cannot land on Uranus, where in this sideways system could you stand on solid ice and look up at those vertical rings?"
+        }
+      ]
+    },
+    "064": {
+      "stt_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/02_Voiceover/stt/every_planet_explained_vo_v01/stt_raw.json",
+      "stt_sha256": "dca394c34569c8a63cc4085a148f4d5cb39747c9044a814d618f382135b7211f",
+      "built_shorts_prior": [
+        "short01_testA_opening (LE2AFNPMdGQ)",
+        "short02_venus_vs_uranus (EGSkSBCdQX8)",
+        "short03_why_mars_froze (NTVD6GWjVrU)",
+        "short04_uranus_sideways (hf4CslHYX_M / v08 FIX)"
+      ],
+      "verdict": "EXHAUSTED (carries forward J4396 rejections for Venus S09, Uranus S56, Neptune S65; Earth S18 gap 0.16s; Saturn S48 duplicates 021's 6 Saturn Shorts, off-week Saturn rule, and S53 omits causal why / reveals at ~30%)",
+      "questions": [
+        {
+          "sentence_id": "S01",
+          "raw_start_s": 0.16,
+          "raw_end_s": 6.52,
+          "duration_s": 6.36,
+          "max_internal_gap_s": 0.66,
+          "verbatim_text": "On Mercury, the sun's closest planet, why does water ice survive four hundred and thirty-degree heat?"
+        },
+        {
+          "sentence_id": "S09",
+          "raw_start_s": 80.06,
+          "raw_end_s": 81.3,
+          "duration_s": 1.24,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "Why is Venus hotter?"
+        },
+        {
+          "sentence_id": "S11",
+          "raw_start_s": 89.5,
+          "raw_end_s": 93.18,
+          "duration_s": 3.68,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "What would you see dropping beneath its sulfuric acid clouds?"
+        },
+        {
+          "sentence_id": "S18",
+          "raw_start_s": 155.7,
+          "raw_end_s": 157.76,
+          "duration_s": 2.06,
+          "max_internal_gap_s": 0.16,
+          "verbatim_text": "Why did Earth keep its oceans?"
+        },
+        {
+          "sentence_id": "S20",
+          "raw_start_s": 167.82,
+          "raw_end_s": 170.1,
+          "duration_s": 2.28,
+          "max_internal_gap_s": 0.16,
+          "verbatim_text": "What secret shields our oceans?"
+        },
+        {
+          "sentence_id": "S27",
+          "raw_start_s": 242.62,
+          "raw_end_s": 244.22,
+          "duration_s": 1.6,
+          "max_internal_gap_s": 0.14,
+          "verbatim_text": "Why did Mars freeze?"
+        },
+        {
+          "sentence_id": "S31",
+          "raw_start_s": 261.98,
+          "raw_end_s": 265.06,
+          "duration_s": 3.08,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "Why did its river valleys freeze into a robot desert?"
+        },
+        {
+          "sentence_id": "S36",
+          "raw_start_s": 322.22,
+          "raw_end_s": 324.2,
+          "duration_s": 1.98,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "What looms beyond the asteroid belt?"
+        },
+        {
+          "sentence_id": "S42",
+          "raw_start_s": 381.7,
+          "raw_end_s": 383.08,
+          "duration_s": 1.38,
+          "max_internal_gap_s": 0.08,
+          "verbatim_text": "What if you tried landing there?"
+        },
+        {
+          "sentence_id": "S43",
+          "raw_start_s": 383.76,
+          "raw_end_s": 384.46,
+          "duration_s": 0.7,
+          "max_internal_gap_s": 0.06,
+          "verbatim_text": "Case closed?"
+        },
+        {
+          "sentence_id": "S48",
+          "raw_start_s": 405.02,
+          "raw_end_s": 406.84,
+          "duration_s": 1.82,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "Why are Saturn's rings vanishing?"
+        },
+        {
+          "sentence_id": "S52",
+          "raw_start_s": 439.64,
+          "raw_end_s": 440.62,
+          "duration_s": 0.98,
+          "max_internal_gap_s": 0.04,
+          "verbatim_text": "Why are they vanishing?"
+        },
+        {
+          "sentence_id": "S56",
+          "raw_start_s": 494.28,
+          "raw_end_s": 496.42,
+          "duration_s": 2.14,
+          "max_internal_gap_s": 0.18,
+          "verbatim_text": "Why does Uranus roll sideways?"
+        },
+        {
+          "sentence_id": "S59",
+          "raw_start_s": 522.62,
+          "raw_end_s": 524.38,
+          "duration_s": 1.76,
+          "max_internal_gap_s": 0.06,
+          "verbatim_text": "Why are its seasons so extreme?"
+        },
+        {
+          "sentence_id": "S65",
+          "raw_start_s": 582.34,
+          "raw_end_s": 584.4,
+          "duration_s": 2.06,
+          "max_internal_gap_s": 0.16,
+          "verbatim_text": "Why are Neptune's winds faster?"
+        }
+      ]
+    },
+    "032": {
+      "stt_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/02_Voiceover/stt/titan_landing_vo_v02b/stt_raw.json",
+      "stt_sha256": "dfdc6b91186ade0a92b8389b6755241ff07dab147b8050d8b2937d8463b12a8a",
+      "built_shorts_prior": [
+        "fri27_opening_testA (BLCuJ4EKic4)",
+        "strike_match_fire (McBNig_XScA)",
+        "dry_desert_two_oceans (yDwDH-MV2wc)",
+        "flying_28x (fZRMJoSjkhs)"
+      ],
+      "verdict": "EXHAUSTED (0 compliant unused questions; S17 methane has 0.16s gap after Titan, all others fail gaps/anaphora/no Titan/already built)",
+      "questions": [
+        {
+          "sentence_id": "S01",
+          "raw_start_s": 0.16,
+          "raw_end_s": 5.24,
+          "duration_s": 5.08,
+          "max_internal_gap_s": 0.52,
+          "verbatim_text": "If you stepped out of a lander onto Saturn's largest moon, Titan, would you survive?"
+        },
+        {
+          "sentence_id": "S06",
+          "raw_start_s": 32.759,
+          "raw_end_s": 35.9,
+          "duration_s": 3.141,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "So why are the pebbles under your boots made of frozen water?"
+        },
+        {
+          "sentence_id": "S07",
+          "raw_start_s": 36.6,
+          "raw_end_s": 38.9,
+          "duration_s": 2.3,
+          "max_internal_gap_s": 0.16,
+          "verbatim_text": "Why does its rain fall in slow motion?"
+        },
+        {
+          "sentence_id": "S08",
+          "raw_start_s": 39.44,
+          "raw_end_s": 44.56,
+          "duration_s": 5.12,
+          "max_internal_gap_s": 0.32,
+          "verbatim_text": "And why is this mysterious world so good for flying that NASA is sending a drone there?"
+        },
+        {
+          "sentence_id": "S09",
+          "raw_start_s": 45.62,
+          "raw_end_s": 50.44,
+          "duration_s": 4.82,
+          "max_internal_gap_s": 0.18,
+          "verbatim_text": "Why did it take so long to discover that a moon could hold onto a sky of its own?"
+        },
+        {
+          "sentence_id": "S17",
+          "raw_start_s": 126.02,
+          "raw_end_s": 133.6,
+          "duration_s": 7.58,
+          "max_internal_gap_s": 0.44,
+          "verbatim_text": "Why does Titan still have methane in its sky when sunlight keeps breaking it apart and should have used it up long ago?"
+        },
+        {
+          "sentence_id": "S18",
+          "raw_start_s": 134.4,
+          "raw_end_s": 136.68,
+          "duration_s": 2.28,
+          "max_internal_gap_s": 0.06,
+          "verbatim_text": "And what was hiding beneath the clouds?"
+        },
+        {
+          "sentence_id": "S27",
+          "raw_start_s": 202.52,
+          "raw_end_s": 205.82,
+          "duration_s": 3.3,
+          "max_internal_gap_s": 0.34,
+          "verbatim_text": "So why were the pebbles rounded as if by running liquid?"
+        },
+        {
+          "sentence_id": "S31",
+          "raw_start_s": 233.96,
+          "raw_end_s": 239.5,
+          "duration_s": 5.54,
+          "max_internal_gap_s": 0.56,
+          "verbatim_text": "Yet if you stepped out beside it in a heated suit, what would you feel when the rain began to fall?"
+        },
+        {
+          "sentence_id": "S39",
+          "raw_start_s": 288.12,
+          "raw_end_s": 290.4,
+          "duration_s": 2.28,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "What would you see if a storm rolled overhead?"
+        },
+        {
+          "sentence_id": "S44",
+          "raw_start_s": 321.18,
+          "raw_end_s": 322.0,
+          "duration_s": 0.82,
+          "max_internal_gap_s": 0.1,
+          "verbatim_text": "Case closed?"
+        },
+        {
+          "sentence_id": "S45",
+          "raw_start_s": 322.66,
+          "raw_end_s": 324.44,
+          "duration_s": 1.78,
+          "max_internal_gap_s": 0.12,
+          "verbatim_text": "Is Titan just a dry desert?"
+        },
+        {
+          "sentence_id": "S55",
+          "raw_start_s": 389.764,
+          "raw_end_s": 396.764,
+          "duration_s": 7.0,
+          "max_internal_gap_s": 0.34,
+          "verbatim_text": "What if a spacecraft landed near those seas of liquid natural gas and fired its hot thrusters or struck a spark?"
+        },
+        {
+          "sentence_id": "S57",
+          "raw_start_s": 402.024,
+          "raw_end_s": 411.644,
+          "duration_s": 9.62,
+          "max_internal_gap_s": 0.46,
+          "verbatim_text": "With hundreds of times more liquid hydrocarbons than all the known oil and natural gas reserves on Earth, wouldn't a single spark blow the lander apart?"
+        },
+        {
+          "sentence_id": "S68",
+          "raw_start_s": 464.444,
+          "raw_end_s": 474.104,
+          "duration_s": 9.66,
+          "max_internal_gap_s": 0.68,
+          "verbatim_text": "So if Titan will not explode, and its thick nitrogen blanket cushions anything moving through it, how will humanity explore this strange world next?"
+        }
+      ]
+    }
+  },
+  "selected_candidate": {
+    "film": "OWB:034",
+    "short_folder": "10_Shorts/short05_pluto_reclassify",
+    "stem": "034_short05_pluto_reclassify_v01",
+    "title": "Why Did Astronomers Reclassify Pluto?",
+    "exact_long_title_records": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
+    "exact_long_video_id": "jaAIgi5WuSM",
+    "live_studio_note": "Exact long title verified from 034 PACKAGE_MANIFEST.json, status.json, UPLOADS.json, and 2026-12-05 snapshot; live Studio must be read before any eventual listing change.",
+    "words_json": "jobs/reviews/J4936/034_short05_pluto_reclassify_v01_words.json"
+  }
+}
