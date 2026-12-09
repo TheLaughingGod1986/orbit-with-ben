@@ -1,5 +1,5 @@
 {
-  "next_id": 5253,
+  "next_id": 5254,
   "jobs": [
     {
       "id": "J0001",
@@ -488307,6 +488307,36 @@
       "due": "2026-12-10T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix two live Flow UI mismatches for Veo 3.1 Lite so HOS 011 pilot scenes P1:01a and P1:01b can run"
+    },
+    {
+      "id": "J5253",
+      "title": "HOS 011 / J4640: Audit J5252 Veo Lite DOM PR and issue v04 pilot runner approval",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer audit of the `J5252` HOS PR (post-5-Dec `Veo 3.1 - Lite` DOM fixes in `orbit_flow_veo_ui.py` and `hybrid_runner_v02.py`), merge to HOS `main`, and pilot-only runner approval v04 (`J5253_RUNNER_APPROVAL_v04_PILOT.json`) so `J4640` can complete the remaining two pilot scenes (`P1:01a`, `P1:01b`; 10 cr remaining of the 58 cr cap).\n\n### Requirements (non-producer of J5252 only)\n1. Confirm `chief_relay.py status` before any merge or PASS. Verify reviewer did NOT author `J5252`.\n2. Audit `J5252`'s HOS PR diff, CI checks, and live DOM alignment against `jobs/reviews/J4640/MINI_DOM_VEO_LITE.json`:\n   - `orbit_flow_veo_ui.py` tries prompt-bar `Settings trigger` popover before legacy Agent settings without weakening model/Omni/Lite safety guards.\n   - `hybrid_runner_v02.py` keeps `Omni 1.2 Flash` strictly requiring checked overlay `resolution == ['720p']`, allows `Veo 3.1 - Lite` via explicit `Settings trigger` `720p` when no resolution radio exists in Lite's overlay, and refuses `360p`/missing/ambiguous resolution.\n   - All caps and gates intact (`58/828/886`, 1 take/row, <=5 rows/batch, floor 0, £0 cash, `phases=[\"pilot\"]`, `SharedFlowAccounting`, `FRAME_SLOTS_JS`, `attached_reference`, `model_scope`, 1280x720 `technical_report`).\n   - `jobs/reviews/J4682/REGISTRY.json` updated to match `hybrid_runner_v02.py` SHA-256.\n3. Merge `J5252`'s PR to HOS `main`, pull, run `unittest` (`test_hos011_hybrid*.py`, `test_flow_generation_failed.py`, `test_flow_still_controls.py`, `test_j4682_flow_compatibility.py`), `hybrid_runner_v02.py plan`, and `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia`.\n4. Commit and merge `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5253_RUNNER_APPROVAL_v04_PILOT.json` (`phases=[\"pilot\"]`, pinning exact `J5252` merge commit on `origin/main` and `cdp_tabs.py` SHA-256) plus `jobs/reviews/J5253/REVIEW.md`. Verify `hybrid_runner_v02.approval(..., 'runner')` PASSes, `phase_allowed(..., 'pilot')` PASSes, and `phase_allowed(..., 'remaining')` REFUSES.\n5. Reopen `J4640` with exact `--rows P1:01a P1:01b --runner-pass .../J5253_RUNNER_APPROVAL_v04_PILOT.json` instructions (preserving already-delivered `P1:02b` and `P2:03a`, zero duplicates, 10 cr remaining).\n\nZero Create clicks, 0 credits spent, £0 cash, no bulk release of remaining 63 rows, no YouTube/Studio changes.\n",
+      "ref": "J4640",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5252",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T17:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T17:09Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Audit and merge J5252 PR, issue v04 pilot-only runner approval, and reopen J4640 for P1:01a and P1:01b",
+      "due": "2026-12-10T14:00:00Z",
+      "kind": "review",
+      "plain": "Independently review and merge the Veo 3.1 Lite fix and re-pin HOS 011 pilot runner approval so P1:01a and P1:01b can run"
     }
   ],
   "focus": [
