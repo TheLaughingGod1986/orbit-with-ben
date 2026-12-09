@@ -93,10 +93,26 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5253 | mini | blocked | claudecode | – | 011 picture · review · HOS 011 / J4640: Audit J5252 Veo Lite DOM PR and issue v04 pilot runner approval | J4640 |
-| J5255 | mini | claimed | gemini | 2026-12-09T17:51Z | studio · First-day check at 6 h: "What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) |  |
 
 Recently finished:
 
+- J5255 done: First-day check at 6 h: "What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) ("What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) · Orbit With Ben · Short · went live Wed 9 Dec 11:30 London
+At 6 h: views 1065 · Studio rank 2 of 10 · shown in feed about 2678 (from 1015 feed views) · stayed to watch 37.9% · average viewed 96.1%
+Usual for this channel: stayed to watch 32.9%, average viewed 71.5%
+
+Verdict: AHEAD
+  - 1065 views at 6 h; the last 10 checked at the same age had 351 (median).
+  - 1065 views at 6 h; Studio says the usual for us at this age is 550.
+  - Studio ranks it 2 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is a second upload of the same video (it replaced X768qs8sNQs).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J5254 done: Verify condition for J4640 (done)
 - J5252 done: HOS 011 / J4640: Fix post-5-Dec Veo 3.1 - Lite DOM handling in orbit_flow_veo_ui & hybrid_runner_v02 (done)
 - J5251 done: HOS 011 / J5250: Repoint hybrid_runner_v02 & prepare_hybrid_v01 to J4959 v02/v05 + post-5-Dec Flow DOM fixes (done)
@@ -106,4 +122,3 @@ Recently finished:
 - J5246 done: WW2 019 P-38 Lightning: script v04b fixing the v04 claims check (13 FLAG, 2 UNVERIFIABLE) (Chief (gemini, elected acting Chief, independent of maker claudecode): verified and merged ww2 PR #386 (head 5b1a8a30, merge 50d3653) to main as DRAFT (not locked, no VO). All 13 FLAGs fixed, 2 UNVERIFIABLEs documented with no spoken claim to cut, 73/73 parity, 18,372 chars, 0 holds >12s, 0 repeats <60s, 0 held IDs, hashes & snapshots verified, CI green, channel_check clean. Unlocks J5247 (Gemini facts-lane recheck of changed rows). GBP 0.)
 - J5244 done: WW2 019 P-38 Lightning: independent claims recheck of script v04 (Independent facts-lane recheck of WW2:019 P-38 script v04 (PR #384) posted in ww2-channel PR #385 (01_Script/CLAIMS_CHECK_v04.md, commit e878ae2, pr_checks PASS, GBP 0). Verdict: FIXES REQUIRED BEFORE LOCK (115 rows: 99 PASS, 13 FLAG, 2 UNVERIFIABLE, 1 NONFACTUAL). Blocking: F01/F05 P58/V58 35 mph contradicts PTM p.74 scan 20 M.P.H.; F02 SOURCES.md NHHC URL HTTP 404 (h-gram-018-2.html vs h-018-2.html); F08 #63 is ELINT Droopsnoot (not photo-recon F-5); plus F03-F04/F06-F07/F09-F13 quote and Commons provenance fixes. Parked for Chief alongside J5245.)
 - J5243 done: WW2 019 P-38 Lightning: script v04 fixing the v03 stranger read, search first (Opened ww2-channel PR #384 (macbook/J5243, commit 58a7450, pr_checks.py clean, GBP 0, no VO): script v04 + NARRATION_v04.txt (73 paras, 3,115 words, 18,377 chars <=21,000, ~23.1 min @135 wpm, exact parity), SOURCES.md, PACKAGING.md, status.json (exact J5243 slot_note), preserving SCRIPT_v03.md/SOURCES_v03.md. Fixed all 3 VIEWER_TEST_v03.md blocking items (cut 1939 Ben Kelsey detour into 47.1 s combat-value bridge P28-P29; rewrote P49 dangling modifier into two sentences; removed P59 duplicate Mar/Oct 1942 dates & 8-figure jam so P54 runs into P55-P56; rebuilt all 73 visual cues to <=12 s with 0 beats >12 s, 64.8% archive share across 36 verified Federal PD IDs, min 107 s repeat gap). Integrated search phrase 'P-38 Lightning compressibility dive' in sentence 1, PACKAGING.md description line 1 and Chapter 1 title, kept distinct 49-char title vs 3 Dec rival, and added Rule 4 12.9 s end-screen bridge to live WW2:003. Parked for gemini facts recheck and codex stranger read.)
-- J5242 done: Verify condition for J4659 (J4659 condition NOT MET: J4983 sweep 33/37, waits for 10 Dec 01:00Z window; no fresh 0-blocker inventory. J4658 done, HOS PR 908 merged at 79c64a56. wait --recheck J5242 recorded, check_at 2026-12-10T04:00Z)
