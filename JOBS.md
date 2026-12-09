@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5265 | mini | open | – | – | 034 upload · studio · OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec |  |
+| J5265 | mini | claimed | gemini | 2026-12-09T20:10Z | 034 upload · studio · OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec |  |
 
 Recently finished:
 
