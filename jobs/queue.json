@@ -489781,9 +489781,14 @@
           "at": "2026-12-09T22:19Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Gates PASS (runner, remaining, pilot, references 58), 84/84 tests, plan PASS, check_all ALL PASS; HOS PR #1022 opened"
+        },
+        {
+          "at": "2026-12-09T22:21Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: HOS PR #1022 @ 6f6a21ea CI 5/5 green; not merged (worker, author)"
         }
       ],
-      "remaining_action": "Wait for HOS #1022 CI, then park merge for a non-gemini Chief",
+      "remaining_action": "Non-gemini Chief merges HOS #1022, then runs the origin/main gate proof",
       "due": "2026-12-10T09:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval",
@@ -489800,16 +489805,16 @@
       ],
       "escalated_at": "2026-12-09T21:35Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-09T22:19Z",
+        "at": "2026-12-09T22:21Z",
         "by": "claudecode",
         "plan": [
           "Write v05 runner approval pinning merged runner",
           "Prove gates on origin/main + review note",
           "Open HOS PR, CI, park merge for non-gemini Chief"
         ],
-        "note": "Gates PASS (runner, remaining, pilot, references 58), 84/84 tests, plan PASS, check_all ALL PASS; HOS PR #1022 opened"
+        "note": "HOS PR #1022 @ 6f6a21ea CI 5/5 green; not merged (worker, author)"
       }
     },
     {
