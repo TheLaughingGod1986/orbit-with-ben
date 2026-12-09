@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5266 | mini | open | – | – | 011 picture · assembly · HOS 011 / J4642: Update hybrid_runner_v02 pilot waiver gate and write J5262_PILOT_APPROVAL_v01.json | J4642 |
 | J5267 | mini | open (after J5266) | – | – | 011 picture · review · HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval | J4642 |
+| J5268 | mini | open | – | – | 011 picture · image · HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached) | J4642 |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 5268,
+  "next_id": 5269,
   "jobs": [
     {
       "id": "J0001",
@@ -489606,6 +489606,37 @@
       "due": "2026-12-10T08:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval"
+    },
+    {
+      "id": "J5268",
+      "title": "HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (gemini, elected acting Chief, 9 Dec 2026, J4642 review; £0 cash, 0 Flow credits).\n\n## Goal\nGenerate the **63 remaining free start frames** (all `phase == \"remaining\"` rows in `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/HYBRID_SCOPE_v02_J4959.json`; NEVER touch or regenerate the 4 already-approved pilot rows `P1:01a`, `P1:01b`, `P1:02b`, `P2:03a`) using the already-proven guarded zero-credit Flow **Nano Banana 2.1 High 16:9 x1** still route (`02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_pass1.py` `guarded_still_create` / `live_still_maker`, matching `J4654` and `J4951`).\n\n## Mandatory Safeguards\n1. **Zero credits & £0 cash strictly enforced on every row:**\n   - Use shared `WriterLock` + `SharedFlowAccounting` (refuse if any pending or unposted charged entry exists).\n   - Verify studio account + Ultra entitlement, `Nano Banana 2.1`, High, `16:9`, `x1`, and live `\"Generating will use 0 credits\"` immediately before every trusted Create click.\n   - Verify `balance_before == balance_after` after every single Create. STOP IMMEDIATELY if any row shows a non-zero price or balance drop!\n   - **Zero video Create clicks** (`Veo`/`Omni` untouched). One still per row; no automatic retakes (any defective still is flagged as a producer observation for independent review, as in `J4654`).\n2. **Exact pinned references & prompts:**\n   - Source prompts from `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/PICTURE_PLAN_v05.json` (`phase == \"remaining\"`, 63 rows: 36 Lite + 27 Omni). Follow `J4654` prompt framing (`STYLE LOCK from the attached stills... LANDSCAPE 16:9 wide single still frame... HARD REJECT... No blood, injury, wounds or modern equipment. No readable text, letters or numbers. Single scene, not a reference sheet.`).\n   - Attach BOTH scope-pinned house style references to every row:\n     - `04_Generated-Clips/_style_refs/04_sunny_window_v01.jpg` (`cdb8b421...`)\n     - `04_Generated-Clips/_style_refs/10_mint_jar_v01.jpg` (`311fe7b8...`)\n   - Attach the Explorer identity reference ONLY to **`P3:07a`** (the sole Explorer row among the remaining 63):\n     - `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg` (`24659dc1...`)\n3. **Detached resumable execution (exceeds 25-min turn limit):**\n   - Run the 63-still generator in a **detached resumable tmux session** (e.g. `tmux new -d -s <job>-stills \"... > ~/_desk/logs/<job>-stills.log 2>&1; echo $? > ~/_desk/logs/<job>-stills.done\"`), skipping any row whose verified PNG + receipt already exists on studio-live so it safely resumes across turns without duplicate Creates!\n   - Release the job with the tmux session name, log path, `.done` path, and progress count if still running after ~18–20 min; the next run checks `.done` and finishes packaging once all 63 are complete.\n   - Use `scripts/cdp_tabs.py` (`reuse_page` on CDP 9222; never spam new tabs or close Chrome).\n4. **Archive, contact sheets & PR (all `PENDING_REVIEW`, zero media in git):**\n   - Archive all 63 PNGs (`<tag>_t1.png`, verified 16:9 via `_probe_image_16x9_or_valid`), per-row scrubbed Create evidence JSONs, and delivery receipts under `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_remaining_v01/`.\n   - Build clear labeled contact sheets (e.g. one sheet per Part 01–05, max 12–16 tiles per sheet at readable resolution) under `_start_frames_remaining_v01/sheets/` for fast independent review.\n   - Commit records only (no PNGs/JPGs in git!) in a PR on `history-of-science` (do NOT self-approve or self-merge):\n     - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/START_REFERENCES_REMAINING_v01.json` (runner-compatible `{row_id: {path, sha256}}` for all 63 remaining rows)\n     - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/<job>_PRODUCTION_RECEIPT_v01.json`\n     - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/<job>_DELIVERY.md` (with `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia` PASS output and honest producer observations on any text/numeral/artifact defects).\n   - Keep `status: PENDING_REVIEW` on every row.\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T20:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:06Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run detached resumable guarded 0-credit Flow Nano Banana 2.1 start-frame batch for all 63 remaining rows and open records PR",
+      "due": "2026-12-10T10:00:00Z",
+      "kind": "image",
+      "plain": "Generate 63 free start frames for remaining HOS 011 anesthesia scenes",
+      "mini_only": true
     }
   ],
   "focus": [
