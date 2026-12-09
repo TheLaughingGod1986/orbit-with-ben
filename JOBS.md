@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5267 | mini | open (after J5266) | – | – | 011 picture · review · HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval | J4642 |
 | J5275 | mini | blocked | claudecode | – | 011 picture · review · HOS 011 / J4642: Independent review of 5 replacement start frames (J5273) and kind=references approval | J4642 |
-| J5276 | macbook | claimed | macbook-2 | 2026-12-09T22:34Z | assembly · MacBook slot 1: put its stuck worker copy back on main so it takes jobs again |  |
+| J5276 | macbook | open | – | – | assembly · MacBook slot 1: put its stuck worker copy back on main so it takes jobs again |  |
 | J5277 | any | open | – | – | 011 picture · chief · HOS 011 / J4642: Non-author Chief merge of HOS PR #1020 then #1021 (J5275 references approval, 5/5 fix01 rows) | J4642 |
 
 Recently finished:
