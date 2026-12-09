@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5266 | mini | claimed | gemini | 2026-12-09T20:54Z | 011 picture · assembly · HOS 011 / J4642: Update hybrid_runner_v02 pilot waiver gate and write J5262_PILOT_APPROVAL_v01.json | J4642 |
 | J5267 | mini | open (after J5266) | – | – | 011 picture · review · HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval | J4642 |
 | J5268 | mini | open | – | – | 011 picture · image · HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached) | J4642 |
 | J5269 | mini | open (after J5268) | – | – | 011 picture · review · HOS 011 / J4642: Independent review of 63 remaining start frames (J5268) and kind=references approval | J4642 |
@@ -98,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J5270 done: Verify condition for J4642 (done)
+- J5266 done: HOS 011 / J4642: Update hybrid_runner_v02 pilot waiver gate and write J5262_PILOT_APPROVAL_v01.json (done)
 - J5265 done: OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec (Switched ONLY the end-screen video element on OWB 034 Pluto (jaAIgi5WuSM) in Studio CDP 9223 from VIDEO_TYPE_FIXED (Uranus Facts: Why This Planet Has 21-Year Winters / oASsmqZfWU4, showing private warning) to VIDEO_TYPE_BEST_FOR_VIEWER (Best for viewer), saved, reloaded Studio, and verified persisted state (Subscribe: Orbit With Ben 10:25:28-10:46:28 + Video: Best for viewer 10:26:28-10:46:28; layout, title, 4601-char description, Public visibility, and running T044 A/B test all unchanged). Receipt + 034 status.json merged in OWB PR #1839 (0e453368ab); screenshots archived at ~/_desk/J5265/. J5023 restores Uranus once public on 20 Dec.)
 - J5264 done: Verify condition for J2986 (done)
 - J5263 done: Verify condition for J4641 (done)
@@ -106,4 +106,3 @@ Recently finished:
 - J5260 done: Verify condition for J5023 (done)
 - J5259 done: Verify condition for J4000 (done)
 - J5258 done: Verify condition for J2896 (done)
-- J5257 done: Verify condition for J2895 (done)
