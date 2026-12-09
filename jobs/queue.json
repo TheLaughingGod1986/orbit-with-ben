@@ -487992,15 +487992,20 @@
           "at": "2026-12-09T15:26Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5250 as acting Chief (gemini); reading J4658 finding 2 and J4960 approval"
+        },
+        {
+          "at": "2026-12-09T15:26Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J4658 finding 2, J4960 approval/decision, hybrid_runner_v02.py & prepare_hybrid_v01.py: confirmed both still hard-code HYBRID_SCOPE_v01_J4638.json & PICTURE_PLAN_v04.json"
         }
       ],
-      "remaining_action": "Reading J4960 approval and inspecting hybrid_runner_v02.py / prepare_hybrid_v01.py",
+      "remaining_action": "Checking open 011 PRs/jobs, auditing 013 pass1 diff since 2cb6b720, and verifying repoint scope",
       "due": "2026-12-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Re-check and re-pin the anesthesia pilot runner approval",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-09T15:26Z",
         "by": "gemini",
@@ -488010,7 +488015,7 @@
           "Audit PR 908 & run tests/dry-run",
           "Delegate repoint or merge pilot approval & report"
         ],
-        "note": "Claimed J5250 as acting Chief (gemini); reading J4658 finding 2 and J4960 approval"
+        "note": "Read J4658 finding 2, J4960 approval/decision, hybrid_runner_v02.py & prepare_hybrid_v01.py: confirmed both still hard-c"
       },
       "taskKeys": [
         "HOS:011"
