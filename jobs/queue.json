@@ -1,5 +1,5 @@
 {
-  "next_id": 5251,
+  "next_id": 5252,
   "jobs": [
     {
       "id": "J0001",
@@ -488025,6 +488025,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5251",
+      "title": "HOS 011 / J5250: Repoint hybrid_runner_v02 & prepare_hybrid_v01 to J4959 v02/v05 + post-5-Dec Flow DOM fixes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Produce a minimal, zero-spend HOS PR updating HOS 011's hybrid runner (`hybrid_runner_v02.py` + `prepare_hybrid_v01.py` + `tests/test_hos011_hybrid*.py`) so `gemini` can independently review and merge it under `J5250` (preserving strict non-producer independence: `claudecode` writes this code PR; `gemini` never edits the runner and independently reviews/approves it).\n\n### Why this PR is required (verified in `J5250`)\n1. **Mandatory repoint to merged J4959 PR #947 (`J4952` / `J4960`):** `hybrid_runner_v02.py` (lines 32, 391) and `prepare_hybrid_v01.py` (lines 123-149) still hard-code `HYBRID_SCOPE_v01_J4638.json`, `PICTURE_PLAN_v04.json`, and `parts/part-01_plates_v04.json`. Running pilot `P1:01a` without repointing would send the stale contradictory v04 prompt (\"snaps open a polished brass pocket watch\") against the approved already-open start frame (`P1_01a_t1.png` in `START_REFERENCES_J4950_v02.json`).\n2. **Live post-5-Dec Flow DOM compatibility (proven on live Flow 5-8 Dec in merged `J4806` PR #928 and `J5133`/`J5134`/`J5135`/`J5183` PR #994):** without these surgical updates, `hybrid_runner_v02.py` will fail closed on every pilot row during `J4640`.\n\n### Exact edits required (clean git worktree off `origin/main`; keep all originals untouched)\n1. **Repoint to v02/v05 (`HYBRID_SCOPE_v02_J4959.json` & `PICTURE_PLAN_v05.json`):**\n   - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py`:\n     - Point `SCOPE` to `HERE / 'HYBRID_SCOPE_v02_J4959.json'`.\n     - Point `prompts` (line 391) to `HERE / 'PICTURE_PLAN_v05.json'`.\n   - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/prepare_hybrid_v01.py`:\n     - Update `build()` to read `PICTURE_PLAN_v05.json`, `parts/part-01_plates_v05.json` (with `parts/part-02..05_plates_v04.json`), and `PROMPT_CORRECTION_v05_J4959.json`, reproducing `HYBRID_SCOPE_v02_J4959.json`'s exact `rows` and `pins` (so `hybrid_runner_v02.py`'s `rebuilt = build(); scope['rows'] == rebuilt['rows'] and scope['pins'] == rebuilt['pins']` passes cleanly).\n     - Keep full provenance checks: `PICTURE_PLAN_v04.json` still matches `PASS1_SCOPE_J3736.json['plan_sha256']`; all 66 non-`P1:01a` prompts still match `PASS1_SCOPE_J3736.json`; `P1:01a` matches `PROMPT_CORRECTION_v05_J4959.json['prompt_sha256_after']` (`9c81ee95462df8c0f5c72601bfe19229c756bd2f429dbbfdcfc07f3e7dce9bed`) and differs from v04 by ONLY the prescribed J4959 action phrase; all 93 boundaries, 26 free rows, 67 moving rows (38 Lite + 29 Omni), and 58/828/886 caps stay unchanged.\n   - Leave `HYBRID_SCOPE_v01_J4638.json`, `PICTURE_PLAN_v04.json`, `parts/part-01_plates_v04.json`, `PICTURE_PLAN_v03.json`, `J4636_*`, `J2659_*`, `status.json`, and `production-status.md` byte-untouched.\n\n2. **Live post-5-Dec Flow DOM compatibility in `hybrid_runner_v02.py` (no guard weakening):**\n   - **Two-step Account -> Settings entitlement read (`J4806` / `J5134` defect 1):** update `read_configured_ui(page, row)` to use `base._read_still_entitlement(page)` -> `base._open_settings_trigger_if_needed(page)` -> `base._overlay_state(page) == {'backdrops': 0, 'settings': 1}`, passing `entitlement` into `validate_ui(raw, row, balance=..., entitlement=...)` (checking `ultra=True`, matching `account_sha256` & `balance`, and `<= 30 s` freshness; keeping legacy single-snapshot `entitlement=None` requiring `raw['ultra'] is True`).\n   - **Populated Start / empty End slot detection (`J5135` / `J5183` PR #994):** update `ATTACHMENT_JS` to use the live-verified `FRAME_SLOTS_JS` logic from `02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py` (supporting `div.ingredient-bar-container` `[startSlot (aria-label=\"Image ingredient\" .chip-container), Swap first and last frames, endSlot (End .empty-chip)]` and explicit labelled Start/End, excluding gallery/overlay/dialog elements, and checking enabled `[aria-selected=\"true\"],[aria-pressed=\"true\"],[aria-checked=\"true\"]` for `Frames`).\n   - **Omni 1.2 Flash slider + `attach_image_to_prompt` model scoping + read-only `Veo 3.1 - Lite` DOM check:**\n     - Match `retake7.py` / `jobs/reviews/J5133/MINI_DOM_CONTROLS.json` for Omni 1.2 Flash (`input[type=\"range\"][aria-label=\"Length\"]`, `min==='0'`, `max==='12'`, `value==='5'`, visible `\"Length 8 sec\"` label agreeing with `value + 3`, refusing disabled slider and disabled checked controls).\n     - Scope `ORBIT_FLOW_VEO_MODEL` / `configure_veo_settings` around `flow.generate_clip` (as in `retake7.py`'s `exact_adapter_scope`) so `orbit_flow_veo_ui.attach_image_to_prompt()` (line 1610) never switches the model away from `row['model']` (`Veo 3.1 - Lite` or `Omni 1.2 Flash`) or drops `allow_omni`.\n     - If Flow `:9222` is signed in, perform ONE 0-credit, 0-Create read-only DOM inspection of `Veo 3.1 - Lite` controls (just like `jobs/reviews/J5133/MINI_DOM_CONTROLS.json`, closing the overlay after reading and saving evidence under `jobs/reviews/<this_job>/MINI_DOM_VEO_LITE.json`) to verify whether `Veo 3.1 - Lite` shows a `720p` radio inside the open Settings overlay or only on `Settings trigger`, and whether `8s` is a radio or fixed pill; align `Veo 3.1 - Lite` validation strictly to the observed live DOM without weakening 720p/8s/5-credit verification. (If `:9222` is not signed in, do not ask Ben to sign in; keep `Veo 3.1 - Lite` strict as-is and note it.)\n\n3. **Tests & zero-spend verification:**\n   - Update `tests/test_hos011_hybrid*.py` (including `test_hos011_hybrid_batch.py` line 23 to `PICTURE_PLAN_v05.json`) and add targeted unit/Node tests covering: (a) `P1:01a` submits the corrected v05 already-open prompt and refuses v04 `\"snaps open\"`, (b) `prepare_hybrid_v01.build()` matches `HYBRID_SCOPE_v02_J4959.json`, (c) two-step Account->Settings entitlement read + backdrop/stale/wrong-account refusals, (d) `ATTACHMENT_JS` against the exact live `J5180` populated-Start-slot DOM + gallery/overlay/dialog/populated-End refusals, (e) `attach_image_to_prompt` model preservation for both Lite and Omni, (f) Omni 1.2 Flash and Veo 3.1 - Lite UI validation.\n   - Run `/opt/homebrew/bin/python3 -m unittest discover -s tests -p 'test_hos011_hybrid*.py' -v`, `tests/test_flow_generation_failed.py`, `tests/test_flow_still_controls.py`, `tests/test_j4682_flow_compatibility.py`, `hybrid_runner_v02.py plan`, and `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia`.\n\n### Hard constraints\n- **No Create clicks, 0 credits spent, £0 cash, no YouTube/Studio changes.**\n- **No guard weakening** (keep 58/828/886 caps, 1 take/row, <=5 rows/batch, zero floor, SharedFlowAccounting lock & unposted refusal, `phases=[\"pilot\"]`, separate `kind=\"references\"` gate, immutable no-click/recovery receipts).\n- **Do NOT write any `J4639_RUNNER_APPROVAL*` file and do NOT merge the PR.** Push branch, open the HOS PR, verify CI is green, and report the PR URL + exact head commit SHA so `gemini` can independently audit, merge, and pin the new pilot-only runner approval under `J5250`.\n",
+      "ref": "J5250",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T15:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:30Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Open minimal HOS PR repointing hybrid_runner_v02.py/prepare_hybrid_v01.py to v02/v05 with post-5-Dec Flow DOM fixes and green CI",
+      "due": "2026-12-10T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Repoint HOS 011 hybrid runner to J4959 v02/v05 scope/plan and live post-5-Dec Flow DOM probes (PR only, no merge/spend)"
     }
   ],
   "focus": [
