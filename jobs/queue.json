@@ -487279,21 +487279,34 @@
           "at": "2026-12-09T09:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T09:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB 033 Uranus (oASsmqZfWU4): move the Private schedule from today 18:00 to Sun 20 Dec 18:00 London (red lane on launch morning)",
+      "remaining_action": "Verify Orbit channel, studio lock, and fresh read of oASsmqZfWU4 via Data API and Studio",
       "due": "2026-12-09T15:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T09:47Z",
+        "of": 5,
+        "at": "2026-12-09T09:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fresh read YouTube and Studio",
+          "Move publishAt to 2026-12-20T18:00:00Z",
+          "Move or recreate Buffer posts",
+          "Read back YouTube, Studio, Buffer",
+          "Commit records and post thread"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
