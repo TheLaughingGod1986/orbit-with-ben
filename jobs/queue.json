@@ -487033,13 +487033,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-09T08:46Z",
-      "eta": "2026-12-09T10:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-09T08:45Z",
-      "result": "",
+      "result": "J3012 condition NOT MET: studio_split streak 0 (9 Dec 07:55Z run failed test_channel_scorecard.py in split layout; passes 9/9 in normal checkout). wait --recheck recorded, next check 2026-12-16T08:45Z. Chief: a split-layout fix job for test_channel_scorecard is needed or the streak stays 0.",
       "history": [
         {
           "at": "2026-12-09T08:45Z",
@@ -487060,6 +487060,11 @@
           "at": "2026-12-09T08:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T08:47Z",
+          "by": "claudecode",
+          "what": "done: J3012 condition NOT MET: studio_split streak 0 (9 Dec 07:55Z run failed test_channel_scorecard.py in split layout; passes 9/9 in normal checkout). wait --recheck recorded, next check 2026-12-16T08:45Z. Chief: a split-layout fix job for test_channel_scorecard is needed or the streak stays 0."
         }
       ],
       "remaining_action": "Verify readiness: Complete the live move through J3962 after seven clean daily checks",
