@@ -487109,9 +487109,14 @@
           "at": "2026-12-09T08:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T08:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated m",
+      "remaining_action": "Reading studio_split streak",
       "kind": "review",
       "recheck_of": "J3962",
       "mini_only": true,
@@ -487122,8 +487127,11 @@
         "of": 3,
         "at": "2026-12-09T08:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read streak + latest",
+          "Record hold recheck",
+          "Report"
+        ]
       }
     }
   ],
