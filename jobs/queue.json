@@ -1,5 +1,5 @@
 {
-  "next_id": 5252,
+  "next_id": 5253,
   "jobs": [
     {
       "id": "J0001",
@@ -488277,6 +488277,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5252",
+      "title": "HOS 011 / J4640: Fix post-5-Dec Veo 3.1 - Lite DOM handling in orbit_flow_veo_ui & hybrid_runner_v02",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Produce a minimal, zero-spend HOS PR fixing the two live post-5-Dec Flow `Veo 3.1 - Lite` DOM defects proven during `J4640` on 9 Dec 2026 (`jobs/reviews/J4640/MINI_DOM_VEO_LITE.json`, HOS PR #1011) so `P1:01a` and `P1:01b` (10 cr remaining of the 58 cr pilot cap) can run cleanly after independent non-producer audit and v04 pilot re-pin.\n\n### Background (already done in J4640 — do NOT touch or re-mint)\n- `P1:02b` and `P2:03a` (`Omni 1.2 Flash` 720p, 48/58 cr, bal 22500 -> 22452) already succeeded via unmodified `hybrid_runner_v02.py` and are archived `PENDING_REVIEW` with receipts and 0.5 s contact sheets (`J4640_PILOT_PARTIAL_v01.json`).\n- `P1:01a` (`Veo 3.1 - Lite`) failed closed pre-Create (0 cr, 0 clicks, 0 intents) on two exact live post-5-Dec UI mismatches documented in `jobs/reviews/J4640/MINI_DOM_VEO_LITE.json`.\n\n### Exact surgical edits required (clean git worktree off `origin/main`)\n1. **`04_Audio/tools/orbit_flow_veo_ui.py` (`configure_veo_settings`, lines 1061-1106):**\n   - Defect 1: For `Veo 3.1 - Lite` (`aspect == \"16:9\"`, `duration_s == 8`, `not is_omni_model(model)`), `configure_veo_settings` currently calls `_lock_veo_in_agent_settings` FIRST. That clicks top-right `button[aria-label=\"Settings\"]` (`settings_2`), which now opens Flow's workspace view-settings popover (`Grid/Batch/S/M/L/Sound on hover/Return silent videos`), not an Agent settings drawer. `Escape` does not close it, so its backdrop intercepts `_open_prompt_settings_pill`'s click on `Settings trigger`, leaving `Select model family` unopened (`RuntimeError: Flow video model dropdown not found`).\n   - Fix: Try the prompt-bar `Settings trigger` popover path (`_open_prompt_settings_pill` -> `_select_video_tab` -> `_select_veo_from_dropdown` -> `_set_video_aspect_and_outputs`) FIRST whenever `Settings trigger` / prompt-bar settings pill is present, before any legacy Agent settings / tune fallback. Ensure `_open_prompt_settings_pill` prefers `button[aria-label=\"Settings trigger\"]` and verifies the settings popover actually opened. Keep all existing model/Omni/Lite safety guards intact.\n2. **`02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py` (`EVIDENCE_JS` & `validate_ui`, lines 41-66, 157-176):**\n   - Defect 2: On live post-5-Dec Flow, `Veo 3.1 - Lite`'s open Settings overlay exposes NO `360p`/`720p` radio control (`resolution == []`), whereas `Omni 1.2 Flash` exposes `360p` and `720p` radios (`resolution == ['720p']`). Meanwhile `button[aria-label=\"Settings trigger\"]` explicitly displays `'Video · 720p · 8s\\ncrop_16_9\\nx1'`.\n   - Fix: In `EVIDENCE_JS`, also capture visible `button[aria-label=\"Settings trigger\"]` resolution tokens (e.g. `trigger_resolution` parsed from `\\b(\\d+p)\\b` on the single visible `Settings trigger` button) and any visible resolution radio controls inside the settings overlay.\n   - In `validate_ui`:\n     - Keep `Omni 1.2 Flash` strictly requiring `raw['resolution'] == ['720p']` (checked radio inside overlay).\n     - For `Veo 3.1 - Lite`, accept either `raw['resolution'] == ['720p']` OR (`raw['resolution'] == []` AND `raw['trigger_resolution'] == ['720p']` with no non-720p resolution control present). Refuse `360p`, `1080p`, missing, or ambiguous trigger resolution!\n   - Keep every other guard unchanged (58/828/886 caps, 1 take/row, <=5 rows/batch, zero floor, SharedFlowAccounting lock & unposted refusal, `phases=['pilot']`, `FRAME_SLOTS_JS`, `attached_reference`, `model_scope`, post-download `technical_report` 1280x720 check).\n3. **`jobs/reviews/J4682/REGISTRY.json`:** Update the SHA-256 entry for `hybrid_runner_v02.py` to match the new bytes so `test_j4682_flow_compatibility.py` passes.\n4. **Tests & verification:**\n   - Add targeted unit tests in `tests/test_hos011_hybrid_v05.py` (or a new test file) covering: (a) `configure_veo_settings` prompt-pill-first order for `Veo 3.1 - Lite` without clicking top-right `Settings`, (b) `validate_ui` accepting live `Veo 3.1 - Lite` (`resolution=[]`, `trigger_resolution=['720p']`, `durations=['8s']`, `prices=['Generating will use 5 credits']`) while refusing `360p`/empty/ambiguous trigger resolution, and (c) `Omni 1.2 Flash` still strictly requiring overlay `resolution=['720p']` even if `trigger_resolution=['720p']`.\n   - Run `python3 -m unittest discover -s tests -p 'test_hos011_hybrid*.py' -v`, `tests/test_flow_generation_failed.py`, `tests/test_flow_still_controls.py`, `tests/test_j4682_flow_compatibility.py`, `hybrid_runner_v02.py plan`, and `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia`.\n\n### Hard constraints\n- **Zero Create clicks, 0 credits spent, £0 cash, no YouTube/Studio changes.**\n- **Do NOT write any `*_RUNNER_APPROVAL*` file and do NOT merge the PR.** Push branch, open HOS PR, verify CI green, and report PR URL + exact head commit SHA for independent non-producer review and v04 pilot re-pin.\n",
+      "ref": "J4640",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T17:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T17:09Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Open zero-spend HOS PR fixing Veo 3.1 - Lite prompt-pill settings order and Settings-trigger 720p read with unit tests",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix two live Flow UI mismatches for Veo 3.1 Lite so HOS 011 pilot scenes P1:01a and P1:01b can run"
     }
   ],
   "focus": [
