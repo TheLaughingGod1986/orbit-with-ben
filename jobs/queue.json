@@ -488349,16 +488349,21 @@
           "at": "2026-12-09T17:16Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read rules, MINI_DOM_VEO_LITE.json, orbit_flow_veo_ui.py, hybrid_runner_v02.py, REGISTRY.json, and existing test suites"
+        },
+        {
+          "at": "2026-12-09T17:17Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Patched orbit_flow_veo_ui.py (prompt-pill-first + popover open verification), hybrid_runner_v02.py (EVIDENCE_JS trigger_resolution/resolution_controls + validate_ui Lite/Omni rules), and REGISTRY.json (705e9a59...)"
         }
       ],
-      "remaining_action": "Creating clean HOS worktree and applying surgical DOM fixes",
+      "remaining_action": "Adding targeted unit tests and running verification suites + check_all.sh",
       "due": "2026-12-10T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix two live Flow UI mismatches for Veo 3.1 Lite so HOS 011 pilot scenes P1:01a and P1:01b can run",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-09T17:16Z",
+        "at": "2026-12-09T17:17Z",
         "by": "gemini",
         "plan": [
           "Inspect DOM evidence and rules",
@@ -488366,7 +488371,7 @@
           "Add unit tests and run test suites + check_all",
           "Push branch, open HOS PR, verify CI green"
         ],
-        "note": "Read rules, MINI_DOM_VEO_LITE.json, orbit_flow_veo_ui.py, hybrid_runner_v02.py, REGISTRY.json, and existing test suites"
+        "note": "Patched orbit_flow_veo_ui.py (prompt-pill-first + popover open verification), hybrid_runner_v02.py (EVIDENCE_JS trigger_"
       },
       "taskKeys": [
         "HOS:011"
