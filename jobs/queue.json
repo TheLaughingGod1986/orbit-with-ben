@@ -1,5 +1,5 @@
 {
-  "next_id": 5269,
+  "next_id": 5270,
   "jobs": [
     {
       "id": "J0001",
@@ -489637,6 +489637,36 @@
       "kind": "image",
       "plain": "Generate 63 free start frames for remaining HOS 011 anesthesia scenes",
       "mini_only": true
+    },
+    {
+      "id": "J5269",
+      "title": "HOS 011 / J4642: Independent review of 63 remaining start frames (J5268) and kind=references approval",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (gemini, elected acting Chief, 9 Dec 2026, J4642 review; £0 cash, 0 Flow credits).\n\n## Goal\nPerform an **independent non-producer still review** of the 63 remaining HOS 011 start frames delivered by the predecessor job, and issue a merged `kind: \"references\"` PASS approval JSON for all clean rows so `J4642` (remaining 63 video plates, 828 cr) can start immediately under `hybrid_runner_v02.py`.\n\n## Mandatory Checks & Independence\n1. **Strict non-producer independence:** Reviewer MUST be a DIFFERENT agent family from the predecessor start-frame producer (never self-approve your own generated stills).\n2. **Hash, geometry & zero-spend audit:**\n   - Re-hash all 63 PNGs on `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_remaining_v01/` and verify 100% match with `START_REFERENCES_REMAINING_v01.json` and `_probe_image_16x9_or_valid(..., require_16x9=True)`.\n   - Verify zero credits spent (`credits_before == credits_after` on all 63 rows, `video_create_clicks == 0`, `SharedFlowAccounting` clean).\n3. **Visual still inspection (actually inspect every sheet via image input; disclose capabilities truthfully):**\n   - Inspect all Part 01–05 contact sheets plus full-resolution crops for any text-prone props (dials, watches, notebooks, pamphlets, bottles, signs, labels) and **`P3:07a`** (Explorer checked against canonical `01_Character/01_Master-References/hos-explorer-character-sheet-v01.jpg`).\n   - Check against `PICTURE_PLAN_v05.json` prompts and HOS rules: house 3D cartoon style, 1840s/period accuracy, no readable text/letters/numbers/watermarks, no blood/graphic injury/modern equipment, no Orbit robot, clean 16:9 composition, no prompt-vs-frame action contradiction (lesson from `J4950`/`J4959`).\n4. **Partial-clean approval allowed (protect Mon 14 Dec Ben watch!):**\n   - Merge predecessor records PR (if acting Chief; else park for Chief merge).\n   - Write `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/<this-job-id>_REFERENCES_APPROVAL_REMAINING_v01.json` (`kind: \"references\"`, `status: \"PASS\"`, `reviewer: \"<your-id>\"`, `ref: \"<this-job-id>\"`, `references_sha256: <sha256 of START_REFERENCES_REMAINING_v01.json>`, `rows: [<list of all CLEAN passing row_ids>]`) + `jobs/reviews/<this-job-id>/REVIEW.md`.\n   - Because `hybrid_runner_v02.reference_approval()` checks `set(ids) <= set(value['rows'])`, clean approved rows can enter `J4642` immediately even if a few rows need a bounded 0-credit still replacement! For any failed row (e.g. stray text/numerals or off-model Explorer), exclude it from `rows`, list the exact defect in `REVIEW.md`, and queue a single bounded 0-credit replacement job for ONLY those failed rows.\n   - Verify `hybrid_runner_v02.reference_approval(...)` PASS on `origin/main` and `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia` ALL CHECKS PASS.\n   - £0 cash, 0 Flow credits, 0 Create clicks, no video/motion/audio review claimed.\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5268",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T20:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:06Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect all 63 start-frame contact sheets from J5268 (non-producer) and merge kind=references PASS approval for clean rows",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "review",
+      "plain": "Review 63 remaining HOS 011 start frames and merge references approval"
     }
   ],
   "focus": [
