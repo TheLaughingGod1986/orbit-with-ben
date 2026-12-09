@@ -489741,6 +489741,11 @@
           "at": "2026-12-09T20:56Z",
           "by": "relay",
           "what": "condition verification queued: J5272"
+        },
+        {
+          "at": "2026-12-09T20:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-09T22:30:00Z"
         }
       ],
       "remaining_action": "Wait for J5271 non-author Chief merge of HOS PR #1016/#1017, then finish v05 remaining runner approval and origin/main proof",
@@ -489772,10 +489777,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting on J5271: non-author Chief (Claude after 2026-12-09T21:50:00Z reset; gemini authored HOS PR #1016 so recused from self-merge) to merge HOS PR #1016 (@ b313162b) and PR #1017 (@ 90ec91ab), then reopen J5267 for v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pinning the merged commit plus origin/main gate proof.",
-        "check_at": "2026-12-09T21:56:27+00:00",
-        "recheck_task": "J5272"
+        "type": "input",
+        "condition": "NOT MET (J5272, 2026-12-09T20:58Z): HOS PR #1016 OPEN, head b313162b, unmerged; HOS PR #1017 OPEN, head 90ec91ab, unmerged. J5271 (non-author Chief merge) is date-held until 2026-12-09T21:55Z, auto-release. Still waiting on: a non-author Chief (Claude after the 21:50Z reset; not gemini, who wrote #1016) merges #1016 and #1017, then reopens J5267 for the v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pin of the merged commit plus origin/main gate proof. The audit is already PASS (HOS PR #1017 REVIEW.md); do not redo it.",
+        "check_at": "2026-12-09T22:30:00Z",
+        "last_recheck": "J5272",
+        "checked_at": "2026-12-09T20:57:29+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
