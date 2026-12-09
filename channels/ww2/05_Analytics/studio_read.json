@@ -1,6 +1,6 @@
 {
   "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
-  "readAt": "2026-12-08T12:14:36Z",
+  "readAt": "2026-12-09T06:46:53Z",
   "eligibleWatchHours": 6,
   "eligibleWatchHoursReadAt": "2026-12-07T06:45:40Z",
   "missing": {
@@ -175,6 +175,38 @@
           "testCompare": {
             "status": "running",
             "variants": []
+          }
+        },
+        "7d": {
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-07",
+          "impressions": 86,
+          "ctr": 1.2,
+          "newViewers": null,
+          "returningViewers": 1,
+          "missing": {
+            "newViewers": "Studio Advanced mode (1-7 Dec 2026 Custom) shows '—' for New viewers on Total and every day.",
+            "returningViewers": "Provisional: Studio shows Returning viewers 1 total (0 on 1 Dec, 1 on 2 Dec, 1 on 3 Dec) and '—' processing lag for 4-7 Dec.",
+            "testCompare": "3-arm thumbnail test stopped 8 Dec 17:19Z by J5114 with NOT_ENOUGH_DATA, arm 1 kept; Studio never gave watch-time shares. Reach tab has no A/B card now.",
+            "searchTerms": "Studio search-terms card is Since published only (st nazaire raid 50.0%); no dated 1-7 Dec search-terms table was reachable read-only."
+          },
+          "testCompare": {
+            "status": "complete",
+            "variants": []
+          },
+          "reachBySource": {
+            "search": {
+              "impressions": 43,
+              "ctr": 0
+            },
+            "browse": {
+              "impressions": 22,
+              "ctr": 0
+            },
+            "suggested": {
+              "impressions": 21,
+              "ctr": 4.8
+            }
           }
         }
       }
