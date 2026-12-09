@@ -486262,13 +486262,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-09T00:58Z",
-      "eta": "2026-12-09T02:58Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T00:54Z",
-      "result": "",
+      "result": "Waiting for: 14-day Round-1 thumbnail tests T055 (ziKBPJ6FY0U), T056 (m09jUdwC5hk), and T057 (Yk1tLh23rko) armed 2026-12-09 00:51-00:53Z (expId=3) complete around 2026-12-23T00:53Z",
       "history": [
         {
           "at": "2026-12-09T00:54Z",
@@ -486279,9 +486279,19 @@
           "at": "2026-12-09T00:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T00:58Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: 14-day Round-1 thumbnail tests T055 (ziKBPJ6FY0U), T056 (m09jUdwC5hk), and T057 (Yk1tLh23rko) armed 2026-12-09 00:51-00:53Z (expId=3) complete around 2026-12-23T00:53Z"
+        },
+        {
+          "at": "2026-12-09T00:58Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T02:00:00Z"
         }
       ],
-      "remaining_action": "Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day)",
+      "remaining_action": "Read back finished Studio reports for T055, T056 and T057, update THUMB_LEDGER.json, and report to studio thread",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T055, T056 and T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko",
@@ -486292,6 +486302,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "14-day Round-1 thumbnail tests T055 (ziKBPJ6FY0U), T056 (m09jUdwC5hk), and T057 (Yk1tLh23rko) armed 2026-12-09 00:51-00:53Z (expId=3) complete around 2026-12-23T00:53Z",
+        "check_at": "2026-12-23T02:00:00Z",
+        "release": "auto"
       }
     }
   ],
