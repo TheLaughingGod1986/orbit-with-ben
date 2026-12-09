@@ -434546,6 +434546,11 @@
           "at": "2026-12-09T20:07Z",
           "by": "relay",
           "what": "condition verification queued: J5270"
+        },
+        {
+          "at": "2026-12-09T20:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T02:10:00Z"
         }
       ],
       "remaining_action": "Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J4642",
@@ -434568,10 +434573,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling (gemini, 9 Dec 2026, Option B + parallel free start frames): J4642 stays held until BOTH Track 1 (J5266 minimal hybrid_runner_v02 capability-waiver + J5262_PILOT_APPROVAL_v01.json PR -> J5267 independent non-author audit/merge + v05 kind=runner PASS approval with phases=[pilot, remaining]) AND Track 2 (J5268 63 remaining 0-cr Nano Banana 2.1 start frames + START_REFERENCES_REMAINING_v01.json -> J5269 independent non-producer still review + merged kind=references PASS approval for clean remaining rows) are merged on HOS origin/main. Never fabricate motion_input=true; 828-cr cap / floor 0 / £0 cash unchanged.",
-        "check_at": "2026-12-09T21:07:29+00:00",
-        "recheck_task": "J5270"
+        "type": "input",
+        "condition": "NOT MET (J5270 check, 9 Dec 20:09Z): Chief ruling (gemini, 9 Dec, Option B + parallel free start frames) needs BOTH tracks merged on HOS origin/main. Track 1: J5266 (runner_v02 waiver + J5262_PILOT_APPROVAL_v01.json PR) open/unclaimed; J5267 (non-author audit/merge + v05 kind=runner PASS, phases=[pilot, remaining]) open/unclaimed; no J5262_PILOT_APPROVAL_v01.json or v05 runner approval on HOS main (head c2827c34). Track 2: J5268 (63 remaining 0-cr Nano Banana 2.1 start frames) open/unclaimed, no START_REFERENCES_REMAINING_v01.json, no ~/_desk/logs J5268 run; J5269 review + kind=references approval open/unclaimed. No HOS PRs for J5266-J5269. Never fabricate motion_input=true; 828-cr cap / floor 0 / GBP0 cash unchanged.",
+        "check_at": "2026-12-10T02:10:00Z",
+        "last_recheck": "J5270",
+        "checked_at": "2026-12-09T20:08:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
