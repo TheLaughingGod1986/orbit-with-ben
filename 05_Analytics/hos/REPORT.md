@@ -146,10 +146,11 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 2 d | 2 | 100.0% | too few to judge | 63.9% | too few to judge |
-| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 3 d | 206 | 36.5% | MISS | 51.4% | WATCH |
+| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 20 h (early) | 33 | 19.2% | too few to judge | 128.8% | too few to judge |
+| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 2 d | 3 | 100.0% | too few to judge | 63.9% | too few to judge |
+| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 3 d | 211 | 36.8% | MISS | 50.8% | WATCH |
 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 7 d | 78 | 10.2% | too few to judge | 57.8% | too few to judge |
 | [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 9 d | 101 | 28.1% | MISS | 85.1% | PASS |
-| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 11 d | 12 | 25.0% | too few to judge | 107.3% | too few to judge |
+| [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | 11 d | 13 | 25.0% | too few to judge | 107.3% | too few to judge |
 
 Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 1 of 2 at 70%+.
