@@ -404862,9 +404862,14 @@
           "at": "2026-12-09T18:34Z",
           "by": "gemini",
           "what": "blocked: Waiting for: oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) to read privacyStatus=public in authenticated YouTube Data API v3 before setting Related video on 69v9sLTwkMI in Orbit Studio (CDP 9223). Live Data API v3 read at 2026-12-09T18:33:41Z: oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (moved from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Zero YouTube/Studio edits made."
+        },
+        {
+          "at": "2026-12-09T18:34Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-20T18:35:00Z"
         }
       ],
-      "remaining_action": "Park J4340 on typed public hold until oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z",
+      "remaining_action": "Set Related video on 69v9sLTwkMI to oASsmqZfWU4 in Orbit Studio (CDP 9223) once oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z, and read it back; keep 69v9sLTwkMI Private until its 6 Jan 2027 11:30Z slot",
       "for": "gemini",
       "kind": "studio",
       "progress": {
@@ -404883,9 +404888,9 @@
         "OWB:033"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Waiting for: oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) to read privacyStatus=public in authenticated YouTube Data API v3 before setting Related video on 69v9sLTwkMI in Orbit Studio (CDP 9223). Live Data API v3 read at 2026-12-09T18:33:41Z: oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (moved from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Zero YouTube/Studio edits made.",
-        "check_at": "2026-12-10T00:34:30+00:00"
+        "type": "public",
+        "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) privacyStatus=public before setting Related video on 69v9sLTwkMI (OWB 033 Short 3, 'What Gives Uranus Its Blue-Green Color?') in Orbit Studio (CDP 9223) and reading it back. NOT MET at 2026-12-09T18:33:41Z (live Data API v3): oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (rescheduled from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Calendar date alone never releases this hold.",
+        "check_at": "2026-12-20T18:35:00Z"
       }
     },
     {
