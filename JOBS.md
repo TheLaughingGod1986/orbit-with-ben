@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5252 | mini | open | – | – | 011 picture · assembly · HOS 011 / J4640: Fix post-5-Dec Veo 3.1 - Lite DOM handling in orbit_flow_veo_ui & hybrid_runner_v02 | J4640 |
 | J5253 | mini | open (after J5252) | – | – | 011 picture · review · HOS 011 / J4640: Audit J5252 Veo Lite DOM PR and issue v04 pilot runner approval | J4640 |
-| J5254 | mini | open | – | – | review · Verify condition for J4640 |  |
+| J5254 | mini | claimed | claudecode | 2026-12-09T19:12Z | review · Verify condition for J4640 |  |
 
 Recently finished:
 
