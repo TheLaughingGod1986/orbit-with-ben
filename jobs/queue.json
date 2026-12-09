@@ -487826,13 +487826,13 @@
       "stage": "sources",
       "after": "J5246",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T15:34Z",
-      "eta": "2026-12-09T16:34Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T15:02Z",
-      "result": "",
+      "result": "Independent facts-lane recheck of WW2:019 P-38 script v04b (PR #386 / 50d3653) posted in ww2-channel PR #387 (01_Script/CLAIMS_CHECK_v04b.md, commit 9e0cff28, PR checks PASS, GBP 0). Verdict: PASS (changed-rows scope 15 rows: 13 PASS, 0 FLAG, 2 non-blocking UNVERIFIABLE gates; combined full-script 115 rows: 112 PASS, 0 FLAG, 2 UNVERIFIABLE, 1 NONFACTUAL). All F01-F13 verified live (PTM p.74 & p.78 visual scans, NHHC h-018-2.html HTTP 200, SP4305/TR767 PDFs, 15 Commons records + IWM 42-68004); 73/73 parity, 18,372 chars, max hold 11s, min repeat gap 68s (>=60s), 0 held IDs active. Parked for Chief alongside J5245; not self-merged; no VO before lock.",
       "history": [
         {
           "at": "2026-12-09T15:02Z",
@@ -487873,6 +487873,11 @@
           "at": "2026-12-09T15:41Z",
           "by": "gemini",
           "what": "step 5 of 5 done: PR #387 CI green (head 9e0cff28), worktree cleaned, parked for Chief"
+        },
+        {
+          "at": "2026-12-09T15:42Z",
+          "by": "gemini",
+          "what": "done: Independent facts-lane recheck of WW2:019 P-38 script v04b (PR #386 / 50d3653) posted in ww2-channel PR #387 (01_Script/CLAIMS_CHECK_v04b.md, commit 9e0cff28, PR checks PASS, GBP 0). Verdict: PASS (changed-rows scope 15 rows: 13 PASS, 0 FLAG, 2 non-blocking UNVERIFIABLE gates; combined full-script 115 rows: 112 PASS, 0 FLAG, 2 UNVERIFIABLE, 1 NONFACTUAL). All F01-F13 verified live (PTM p.74 & p.78 visual scans, NHHC h-018-2.html HTTP 200, SP4305/TR767 PDFs, 15 Commons records + IWM 42-68004); 73/73 parity, 18,372 chars, max hold 11s, min repeat gap 68s (>=60s), 0 held IDs active. Parked for Chief alongside J5245; not self-merged; no VO before lock."
         }
       ],
       "remaining_action": "Completed",
