@@ -1,5 +1,5 @@
 {
-  "next_id": 5257,
+  "next_id": 5261,
   "jobs": [
     {
       "id": "J0001",
@@ -261072,6 +261072,11 @@
           "at": "2026-12-04T19:45Z",
           "by": "claude",
           "what": "J4755 slot ruling applied from PR #1713 (merged)"
+        },
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5257"
         }
       ],
       "remaining_action": "PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 Jan.",
@@ -261112,7 +261117,8 @@
       "hold": {
         "type": "public",
         "condition": "033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief)",
-        "check_at": "2026-12-09T18:05:00Z"
+        "check_at": "2026-12-09T19:05:35+00:00",
+        "recheck_task": "J5257"
       }
     },
     {
@@ -261208,6 +261214,11 @@
           "at": "2026-12-04T19:45Z",
           "by": "claude",
           "what": "J4755 slot ruling applied from PR #1713 (merged)"
+        },
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5258"
         }
       ],
       "remaining_action": "CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
@@ -261247,7 +261258,8 @@
       "hold": {
         "type": "public",
         "condition": "033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief)",
-        "check_at": "2026-12-09T18:05:00Z"
+        "check_at": "2026-12-09T19:05:35+00:00",
+        "recheck_task": "J5258"
       }
     },
     {
@@ -373605,6 +373617,11 @@
           "at": "2026-11-29T19:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T18:05:00Z"
+        },
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5259"
         }
       ],
       "remaining_action": "After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
@@ -373634,7 +373651,8 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-11-29T19:01:59Z: oASsmqZfWU4 is private scheduled 2026-12-09T18:00:00Z. Gliese phase on 6bbbvfCx6zY is already complete and verified (PR #1467, thread #7260991802); J2986 untouched.",
-        "check_at": "2026-12-09T18:05:00Z"
+        "check_at": "2026-12-09T19:05:35+00:00",
+        "recheck_task": "J5259"
       }
     },
     {
@@ -469862,6 +469880,11 @@
           "at": "2026-12-07T15:54Z",
           "by": "claude",
           "what": "Uranus title changes to Uranus Facts: Why This Planet Has 21-Year Winters"
+        },
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5260"
         }
       ],
       "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-09T18:00:00Z), then update jaAIgi5WuSM series line",
@@ -469887,7 +469910,8 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Has 21-Year Winters' before updating jaAIgi5WuSM's series line. Evidence 2026-12-06T21:05Z (J5022 api.json): oASsmqZfWU4 is private, publishAt 2026-12-09T18:00:00Z; calendar date alone never releases this hold.",
-        "check_at": "2026-12-09T18:05:00Z"
+        "check_at": "2026-12-09T19:05:35+00:00",
+        "recheck_task": "J5260"
       }
     },
     {
@@ -488791,6 +488815,130 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J5257",
+      "title": "Verify condition for J2895",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2895: 033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2895 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 ",
+      "kind": "review",
+      "recheck_of": "J2895",
+      "due": "2026-12-09T19:05:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5258",
+      "title": "Verify condition for J2896",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2896: 033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2896 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
+      "kind": "review",
+      "recheck_of": "J2896",
+      "due": "2026-12-09T19:05:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5259",
+      "title": "Verify condition for J4000",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4000: Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-11-29T19:01:59Z: oASsmqZfWU4 is private scheduled 2026-12-09T18:00:00Z. Gliese phase on 6bbbvfCx6zY is already complete and verified (PR #1467, thread #7260991802); J2986 untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4000 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
+      "kind": "review",
+      "recheck_of": "J4000",
+      "due": "2026-12-09T19:05:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5260",
+      "title": "Verify condition for J5023",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5023: Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Has 21-Year Winters' before updating jaAIgi5WuSM's series line. Evidence 2026-12-06T21:05Z (J5022 api.json): oASsmqZfWU4 is private, publishAt 2026-12-09T18:00:00Z; calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5023 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-09T18:00:00Z), then update jaAIgi5WuSM series line",
+      "kind": "review",
+      "recheck_of": "J5023",
+      "due": "2026-12-09T19:05:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
