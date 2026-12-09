@@ -1,5 +1,5 @@
 {
-  "next_id": 5237,
+  "next_id": 5239,
   "jobs": [
     {
       "id": "J0001",
@@ -274399,6 +274399,11 @@
           "at": "2026-12-05T08:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T08:45:00Z"
+        },
+        {
+          "at": "2026-12-09T08:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J5237"
         }
       ],
       "remaining_action": "Complete the live move through J3962 after seven clean daily checks",
@@ -274435,10 +274440,11 @@
       "hold": {
         "type": "input",
         "condition": "Official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it read 3 on 5 Dec 08:47Z. The 29 Nov restart broke again: 30 Nov and 2 Dec each recorded left=1 (one failing test in the new layout; 2 Dec: test_board_ok_handoff.py). Clean since 3 Dec; earliest seventh clean day is 9 Dec if every daily 07:56Z run passes. J3962 still owns the live move and proof; parent stays 3/4; production remains Orbit, no activation. Move authorization and token probe remain valid; the dated day-before notice must be set for the new window (no earlier than 8 Dec for a 9 Dec move).",
-        "check_at": "2026-12-09T08:45:00Z",
+        "check_at": "2026-12-09T09:45:13+00:00",
         "last_recheck": "J4829",
         "checked_at": "2026-12-05T08:47:31+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5237"
       }
     },
     {
@@ -369807,6 +369813,11 @@
           "at": "2026-12-05T08:51Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T08:45:00Z"
+        },
+        {
+          "at": "2026-12-09T08:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J5238"
         }
       ],
       "remaining_action": "Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated move",
@@ -369829,10 +369840,11 @@
       "hold": {
         "type": "input",
         "condition": "Official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) is 3 on 5 Dec 2026 (need 7 consecutive clean days): after the 29 Nov J4068 reset, 30 Nov (left=1, test_scorecard.py) and 2 Dec (left=1, test_board_ok_handoff.py) broke the streak; 3-5 Dec are clean (latest 2026-12-05T07:56Z, commit 73651ab7c1). Earliest seventh clean day is 9 Dec 2026 if every daily check passes. Keep production running on Orbit; no coordinator pause or activation until the seven-day clean streak and a fresh dated preceding-day notice (no earlier than 8 Dec for a 9 Dec window) are satisfied. Note: J4077/PR #1448 already completed the sanitized publication of the 29 Nov readiness record; Ben move authorization, token probe, and J3012 3/4 progress remain valid.",
-        "check_at": "2026-12-09T08:45:00Z",
+        "check_at": "2026-12-09T09:45:13+00:00",
         "last_recheck": "J4830",
         "checked_at": "2026-12-05T08:51:42+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5238"
       }
     },
     {
@@ -487005,6 +487017,69 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5237",
+      "title": "Verify condition for J3012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3012: Official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it read 3 on 5 Dec 08:47Z. The 29 Nov restart broke again: 30 Nov and 2 Dec each recorded left=1 (one failing test in the new layout; 2 Dec: test_board_ok_handoff.py). Clean since 3 Dec; earliest seventh clean day is 9 Dec if every daily 07:56Z run passes. J3962 still owns the live move and proof; parent stays 3/4; production remains Orbit, no activation. Move authorization and token probe remain valid; the dated day-before notice must be set for the new window (no earlier than 8 Dec for a 9 Dec move).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T08:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete the live move through J3962 after seven clean daily checks",
+      "kind": "review",
+      "recheck_of": "J3012",
+      "due": "2026-11-27T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5238",
+      "title": "Verify condition for J3962",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3962: Official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) is 3 on 5 Dec 2026 (need 7 consecutive clean days): after the 29 Nov J4068 reset, 30 Nov (left=1, test_scorecard.py) and 2 Dec (left=1, test_board_ok_handoff.py) broke the streak; 3-5 Dec are clean (latest 2026-12-05T07:56Z, commit 73651ab7c1). Earliest seventh clean day is 9 Dec 2026 if every daily check passes. Keep production running on Orbit; no coordinator pause or activation until the seven-day clean streak and a fresh dated preceding-day notice (no earlier than 8 Dec for a 9 Dec window) are satisfied. Note: J4077/PR #1448 already completed the sanitized publication of the 29 Nov readiness record; Ben move authorization, token probe, and J3012 3/4 progress remain valid.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3962 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T08:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated m",
+      "kind": "review",
+      "recheck_of": "J3962",
+      "mini_only": true,
+      "due": "2026-12-09T09:45:13+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
