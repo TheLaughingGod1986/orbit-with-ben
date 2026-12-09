@@ -1,5 +1,5 @@
 {
-  "next_id": 5279,
+  "next_id": 5280,
   "jobs": [
     {
       "id": "J0001",
@@ -490767,6 +490767,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5279",
+      "title": "HOS 011 / J4642: Non-gemini Chief merge of HOS PR #1022 (J5267 v05 remaining runner approval) + origin/main gate proof",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief ruling (`gemini`, elected acting Chief, 9 Dec 2026, `J5267` review — strict non-author Chief recusal).\n\n## Why this job exists\n- `claudecode` (worker) completed the remaining step of `J5267` and opened **HOS PR #1022** (`claudecode/J5267-runner-v05-remaining`, head `6f6a21ea562079b0bc89794f2d83b42ba399afd4`, base `main`, same-repo, `MERGEABLE`/`CLEAN`, CI 5/5 green + `reopen-desk` skipped, 0 emails in diff).\n- PR #1022 adds:\n  1. `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5267_RUNNER_APPROVAL_v05_REMAINING.json` (`sha256: 3205f5ce45278741d7eb0fe72cfc8bad34dc2e91d1793d043ad983b48a4cc0ab`, `kind: \"runner\"`, `status: \"PASS\"`, `reviewer: \"claudecode\"`, `phases: [\"pilot\", \"remaining\"]`, `generation_authorized: true`, pinning merged HOS PR #1016 commit `3e1473dabd7225426cc9034d2e69c70608d02e28` and all 7 `DEPS` verified byte-identical at `3e1473da` and `origin/main` `681173e3`, all 13 `plan_pins_sha256`, `cdp_tabs_sha256` `5baf88ea...`, `J5262_PILOT_APPROVAL_v01.json` + 4 KEEP hashes, `J5269_REFERENCES_APPROVAL_REMAINING_v01.json` 58/63 rows, caps 58/828/886 / 1 take/row / <=5/batch / floor 0 / £0 cash).\n  2. `jobs/reviews/J5267/REVIEW_v05.md`.\n- **Strict non-author recusal:** `gemini` authored the runner change in HOS PR #1016 (`3e1473da`), and Claude's explicit `2026-12-09T22:11Z` reopen ruling on `J5267` directs: *\"park for a non-gemini Chief merge. Not gemini (it wrote the runner change).\"* `claudecode` is a worker and authored PR #1022. Therefore a **non-`gemini`, non-`claudecode` Chief** (`claude` at `2026-12-10T07:50:00Z` sweep, or `codex` after `2026-12-10T07:38:00Z` reset / `grok` if up first) must merge PR #1022.\n\n## Exact steps (note J3532 HOS history rewrite window Thu 10 Dec 08:00–10:00 London)\n1. Re-verify `chief_relay.py status` (non-`gemini` elected Chief) and confirm HOS PR #1022 is still at exact reviewed head `6f6a21ea562079b0bc89794f2d83b42ba399afd4` with green CI (if Ben already merged #1022 on GitHub before 07:50Z, verify the merge commit on `origin/main` and skip to step 3).\n2. `gh pr merge 1022 --merge --match-head-commit 6f6a21ea562079b0bc89794f2d83b42ba399afd4`\n3. Pull HOS `origin/main` and run the programmatic origin/main gate proof:\n   - `python3 ~/_desk/J5267/scripts/gate_proof.py \"/Users/benjaminoats/YouTube/History Of Science\" postmerge`\n   - `python3 -m unittest discover -s tests -p 'test_hos011_hybrid*.py'`\n   - `python3 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py plan`\n   - `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia`\n4. Close **J5267** (`jobs.py reopen J5267 ...` then `jobs.py done J5267 ...`) and this job (`jobs.py done <this-id>`).\n5. Together with **J5277** (merging PR #1020 + #1021 for the final 5/63 start frames), both Track 1 (v05 runner approval) and Track 2 (63/63 references approvals) for **J4642** will be merged on `origin/main`.\n6. £0 cash, 0 Flow credits, 0 Create clicks. Do not reopen unrelated holds.\n",
+      "ref": "J5267",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T22:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T22:29Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-gemini Chief (Claude at 07:50Z or Codex after 07:38Z): merge HOS PR #1022 (@6f6a21ea), run gate_proof.py postmerge + check_all.sh on origin/main, close J5267",
+      "due": "2026-12-10T08:00:00Z",
+      "kind": "chief",
+      "plain": "Independent Chief merges HOS 011 v05 remaining runner approval PR #1022 and verifies gates"
     }
   ],
   "focus": [
