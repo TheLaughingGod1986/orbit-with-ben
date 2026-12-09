@@ -489638,16 +489638,21 @@
           "at": "2026-12-09T20:23Z",
           "by": "gemini",
           "what": "step 4 of 5 done: All 516 Python tests, hybrid_runner_v02.py plan, and check_all.sh PASS locally after registering updated hashes in J4682 REGISTRY.json"
+        },
+        {
+          "at": "2026-12-09T20:26Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: HOS PR #1016 (gemini/J4642-runner-waiver-pilot-approval @ b313162b6e2e0957a40428bc979870abe8455f3b) CI 5/5 green; NOT self-merged"
         }
       ],
-      "remaining_action": "Waiting for all GitHub CI checks on HOS PR #1016 to turn green",
+      "remaining_action": "Done — HOS PR #1016 open and CI 5/5 green for J5267 independent audit",
       "due": "2026-12-10T06:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-09T20:23Z",
+        "at": "2026-12-09T20:26Z",
         "by": "gemini",
         "plan": [
           "Inspect runner, tests, and pilot receipts",
@@ -489656,7 +489661,7 @@
           "Run unit tests, plan check, and check_all.sh",
           "Open HOS PR and verify CI checks"
         ],
-        "note": "All 516 Python tests, hybrid_runner_v02.py plan, and check_all.sh PASS locally after registering updated hashes in J4682"
+        "note": "HOS PR #1016 (gemini/J4642-runner-waiver-pilot-approval @ b313162b6e2e0957a40428bc979870abe8455f3b) CI 5/5 green; NOT se"
       },
       "taskKeys": [
         "HOS:011"
