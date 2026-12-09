@@ -465535,13 +465535,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T01:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "Waiting for: 9 Dec window sweep is running in tmux J4983-sweep (started 01:03Z, resumed at [25/37] J4675-hos; log ~/_desk/logs/J4983-sweep.log, exit code ~/_desk/logs/J4983-sweep.done). The script stops itself after the folder it is copying at 06:00Z. At 06:20Z: if .done is missing the last folder is still copying, leave it and check again later; if present, read the exit code (2 = window end, 0 = all 37 done) and the log, move the .done/log aside as *.20261209, record the folders moved. If not all done, hold for the 10 Dec 01:00Z window and relaunch the same way. After the last folder: stdin read-only inventory rerun, report, close",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -466062,34 +466062,18 @@
           "at": "2026-12-09T01:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T06:20:00Z"
+        },
+        {
+          "at": "2026-12-09T06:20Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-09T06:20:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the 9 Dec sweep result after 06:00Z",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 6,
-        "at": "2026-12-09T01:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Phases A-E",
-          "7 Dec folder moves",
-          "8 Dec folder moves",
-          "9 Dec folder moves",
-          "10 Dec folder moves",
-          "Inventory rerun and close"
-        ],
-        "note": "01:03Z 9 Dec: NAS mounted, no sweep running, 8 Dec .done=2 (window end) kept as *.20261208. Relaunched run_sweep.py in t"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "9 Dec window sweep is running in tmux J4983-sweep (started 01:03Z, resumed at [25/37] J4675-hos; log ~/_desk/logs/J4983-sweep.log, exit code ~/_desk/logs/J4983-sweep.done). The script stops itself after the folder it is copying at 06:00Z. At 06:20Z: if .done is missing the last folder is still copying, leave it and check again later; if present, read the exit code (2 = window end, 0 = all 37 done) and the log, move the .done/log aside as *.20261209, record the folders moved. If not all done, hold for the 10 Dec 01:00Z window and relaunch the same way. After the last folder: stdin read-only inventory rerun, report, close",
-        "check_at": "2026-12-09T06:20:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4984",
