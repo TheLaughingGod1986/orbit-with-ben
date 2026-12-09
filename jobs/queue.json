@@ -274404,6 +274404,11 @@
           "at": "2026-12-09T08:45Z",
           "by": "relay",
           "what": "condition verification queued: J5237"
+        },
+        {
+          "at": "2026-12-09T08:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T08:45:00Z"
         }
       ],
       "remaining_action": "Complete the live move through J3962 after seven clean daily checks",
@@ -274439,12 +274444,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it read 3 on 5 Dec 08:47Z. The 29 Nov restart broke again: 30 Nov and 2 Dec each recorded left=1 (one failing test in the new layout; 2 Dec: test_board_ok_handoff.py). Clean since 3 Dec; earliest seventh clean day is 9 Dec if every daily 07:56Z run passes. J3962 still owns the live move and proof; parent stays 3/4; production remains Orbit, no activation. Move authorization and token probe remain valid; the dated day-before notice must be set for the new window (no earlier than 8 Dec for a 9 Dec move).",
-        "check_at": "2026-12-09T09:45:13+00:00",
-        "last_recheck": "J4829",
-        "checked_at": "2026-12-05T08:47:31+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5237"
+        "condition": "NOT MET (J5237, 9 Dec 08:5xZ): official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it reads 0. The 9 Dec 07:55Z daily run (commit 76d1a81f6c) recorded left=1: tests group \"test_channel_scorecard.py: 1 test\" fails in the split layout (the same file passes 9/9 in the normal checkout, so the failure is split-layout only; 19d1fb434c on 8 Dec 09:49Z did not cure it). 3-8 Dec were clean (6 days), so the streak broke one day short. Earliest seventh clean day is now 16 Dec if 10-16 Dec all pass AND test_channel_scorecard is fixed for the split layout first (Chief: needs a fix job, or the streak stays 0). J3962 still owns the live move and proof; parent stays 3/4; production remains Orbit, no activation. Move authorization and token probe remain valid; the dated day-before notice must be re-set for the new window (no earlier than 15 Dec for a 16 Dec move).",
+        "check_at": "2026-12-16T08:45:00Z",
+        "last_recheck": "J5237",
+        "checked_at": "2026-12-09T08:47:05+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
