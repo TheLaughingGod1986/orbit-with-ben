@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5258 | mini | open | – | – | review · Verify condition for J2896 |  |
-| J5260 | mini | open | – | – | review · Verify condition for J5023 |  |
+| J5260 | mini | claimed | claudecode | 2026-12-09T20:14Z | review · Verify condition for J5023 |  |
 
 Recently finished:
 
