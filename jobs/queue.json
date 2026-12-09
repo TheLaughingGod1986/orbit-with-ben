@@ -434383,9 +434383,14 @@
           "at": "2026-12-09T18:18Z",
           "by": "relay",
           "what": "condition verification queued: J5263"
+        },
+        {
+          "at": "2026-12-09T18:19Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T22:00:00Z"
         }
       ],
-      "remaining_action": "Await J5261 non-producer Chief ruling by Claude (21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner pilot_pass/motion_input gate, close J4641",
+      "remaining_action": "Await J5262 non-producer Chief ruling by Claude (21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner pilot_pass/motion_input gate, close J4641",
       "due": "2026-12-06T12:00:00Z",
       "kind": "qa",
       "plain": "Check the four anesthesia test scenes",
@@ -434416,9 +434421,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Blocked on non-producer Chief ruling J5261 (for claude, returns 2026-12-09T21:50:00Z): gemini produced J4640 / authored HOS PR #1014 so recused from self-merging PR #1014/#1015 and self-ruling KEEP; additionally J4641_PILOT_REVIEW_v01.json fails hybrid_runner_v02 pilot schema (kind/status/ref/rows/used_window_reviewed/motion_input), motion_input=true cannot be fabricated (Mini lacks native 24-fps playback), and 63 remaining free start frames + remaining-phase runner approval do not exist yet. J4642 stays held.",
-        "check_at": "2026-12-09T19:18:58+00:00",
-        "recheck_task": "J5263"
+        "condition": "Blocked on non-producer Chief ruling J5262 (auto-reopens 2026-12-09T21:50:00Z when Claude returns): gemini produced J4640 / authored HOS PR #1014 so recused from self-merging PR #1014/#1015 and self-ruling KEEP; additionally J4641_PILOT_REVIEW_v01.json fails hybrid_runner_v02 pilot schema (kind/status/ref/rows/used_window_reviewed/motion_input), motion_input=true cannot be fabricated (Mini lacks native 24-fps playback), and 63 remaining free start frames + remaining-phase runner approval do not exist yet. J4642 stays held.",
+        "check_at": "2026-12-09T22:00:00Z"
       }
     },
     {
