@@ -488440,9 +488440,14 @@
           "at": "2026-12-09T17:28Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Tests: 136 pass, 2 ProcessGuard fail identically on pre-PR base (self-match of unittest parent), pass alone; plan exit 0; check_all PASS. v04 approval + REVIEW in HOS PR #1013"
+        },
+        {
+          "at": "2026-12-09T17:30Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: HOS #1013 merged d25da666; approval(runner) PASS, phase pilot PASS, remaining REFUSED"
         }
       ],
-      "remaining_action": "Merge approval PR #1013 when CI green; reopen J4640",
+      "remaining_action": "Chief to reopen J4640 for P1:01a/P1:01b (worker reopen refused)",
       "due": "2026-12-10T14:00:00Z",
       "kind": "review",
       "plain": "Independently review and merge the Veo 3.1 Lite fix and re-pin HOS 011 pilot runner approval so P1:01a and P1:01b can run",
@@ -488455,9 +488460,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-09T17:28Z",
+        "at": "2026-12-09T17:30Z",
         "by": "claudecode",
         "plan": [
           "Audit PR #1012 diff + DOM evidence",
@@ -488466,7 +488471,7 @@
           "Merge approval PR",
           "Reopen J4640 for P1:01a/P1:01b"
         ],
-        "note": "Tests: 136 pass, 2 ProcessGuard fail identically on pre-PR base (self-match of unittest parent), pass alone; plan exit 0"
+        "note": "HOS #1013 merged d25da666; approval(runner) PASS, phase pilot PASS, remaining REFUSED"
       },
       "taskKeys": [
         "HOS:011"
