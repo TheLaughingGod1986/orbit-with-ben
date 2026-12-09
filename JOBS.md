@@ -92,10 +92,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5258 | mini | open | – | – | review · Verify condition for J2896 |  |
-| J5260 | mini | claimed | claudecode | 2026-12-09T20:14Z | review · Verify condition for J5023 |  |
 
 Recently finished:
 
+- J5260 done: Verify condition for J5023 (done)
 - J5259 done: Verify condition for J4000 (done)
 - J5257 done: Verify condition for J2895 (done)
 - J5256 done: Retention autopsy (7d): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) (done)
@@ -121,4 +121,3 @@ Carry forward
 - J5252 done: HOS 011 / J4640: Fix post-5-Dec Veo 3.1 - Lite DOM handling in orbit_flow_veo_ui & hybrid_runner_v02 (done)
 - J5251 done: HOS 011 / J5250: Repoint hybrid_runner_v02 & prepare_hybrid_v01 to J4959 v02/v05 + post-5-Dec Flow DOM fixes (done)
 - J5250 done: HOS 011 / J4639: Re-pin pilot runner approval after PR 908 (replaces J4679 without J4659 wait) (PASS: merged HOS PR #1008 (J5251, 2a03158a) and HOS PR #1009 (e37d5697) adding J5250_RUNNER_APPROVAL_v03_PILOT.json (sha256 5aea2b7e, phases=['pilot'], pinning 2a03158a & cdp_tabs 5baf88ea) and jobs/reviews/J5250/REVIEW.md. Programmatic approval() PASS on origin/main (pilot allowed, remaining refused); 69 hybrid + 62 flow/J4682 tests + plan dry-run + check_all PASS. £0 / 0 cr / 0 Create clicks. J4639, J4654 and J4640 holds unchanged pending J4639 review.)
-- J5249 done: HOS 011 Anaesthesia: post Flow ledger entry 8 at its quoted charge so picture generation can start (Chief ruling) (Chief review PASS (gemini acting Chief, 2026-12-09T15:23Z). Independently verified live account.jsonl (423 lines; lines[:-1] b8edeb51 -> full b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; single append-only posted event for HOS:008:P05:13_rods_spread:J2241:t1 with J4659 variance note), spend ledger unchanged (90264edd, 0 lines added), and WriterLock read-back (unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN). Merged non-producer receipt PR HOS #1007 (head deb58061 -> merge 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Updated J4654 hold (removed J4659 condition, recorded read-back) and J4639 hold (recorded read-back). Superseded stale J4679 (which carried after:J4659) with J5250 (open, for gemini, kind review, no J4659 dependency) so HOS 011 runner re-pin can proceed immediately. J4659 stays blocked on its 2026-12-10T04:00Z hold (note: generation_failed refuses a posted charge, so any later reversal needs a reviewed path). No generation, no spend, no YouTube change.)
