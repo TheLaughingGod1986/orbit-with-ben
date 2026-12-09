@@ -489767,10 +489767,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-09T20:31Z",
-      "eta": "2026-12-09T22:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:06Z",
       "result": "",
@@ -489814,6 +489814,11 @@
           "at": "2026-12-09T20:47Z",
           "by": "gemini",
           "what": "step 2 of 4 done: 15/63 verified (P1:02a..P2:04b, 1376x768, bal 22442->22442, 0 cr); releasing ahead of 25-min turn limit while tmux J5268-stills completes remaining 48 rows"
+        },
+        {
+          "at": "2026-12-09T20:47Z",
+          "by": "gemini",
+          "what": "released: Detached tmux session: J5268-stills | log: /Users/benjaminoats/_desk/logs/J5268-stills.log | done: /Users/benjaminoats/_desk/logs/J5268-stills.done | progress: 15/63 verified (P1:02a..P2:04b, all 1376x768, bal 22442->22442, 0 cr, ~41s/row, ETA ~21:20Z). Do NOT start a second copy while J5268-stills is running and .done is missing. Once .done==0, run /opt/homebrew/bin/python3 /Users/benjaminoats/_desk/scratch/j5268_package_sheets.py to verify 63/63, build 6 labeled sheets under _start_frames_remaining_v01/sheets/, inspect sheets for honest producer observations, run check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia, and open the records-only PR (PENDING_REVIEW, zero media in git)."
         }
       ],
       "remaining_action": "Detached tmux J5268-stills running (15/63 verified, 0 cr spent, ETA ~21:20Z); next run checks .done then packages sheets & PR",
