@@ -487843,21 +487843,35 @@
           "at": "2026-12-09T15:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:35Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5247 and located merged WW2 PR #386 (50d3653)"
         }
       ],
-      "remaining_action": "Recheck the fixed facts in P-38 script v04b against their sources",
+      "remaining_action": "Inspect J5246 result, PR #386 diff, script v04b, and CLAIMS_CHECK_v04.md",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the corrected facts in the P-38 script",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T15:34Z",
+        "of": 5,
+        "at": "2026-12-09T15:35Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR #386 diff and v04 claims check",
+          "Independently verify every changed row via live URLs and exact quotes",
+          "Write 01_Script/CLAIMS_CHECK_v04b.md with totals",
+          "Open ww2 PR from clean worktree",
+          "Close J5247, park for Chief, and post thread report"
+        ],
+        "note": "Claimed J5247 and located merged WW2 PR #386 (50d3653)"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5248",
