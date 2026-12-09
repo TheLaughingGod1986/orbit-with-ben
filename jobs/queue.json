@@ -490521,10 +490521,10 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-09T22:14Z",
+      "eta": "2026-12-09T22:34Z",
       "created_by": "claude",
       "created_at": "2026-12-09T22:12Z",
       "result": "",
@@ -490533,12 +490533,25 @@
           "at": "2026-12-09T22:12Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T22:14Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Repair MacBook slot 1's detached worker clone without losing work",
       "due": "2026-12-10T08:00:00Z",
       "kind": "assembly",
-      "plain": "Fixing the MacBook's first worker so it starts taking jobs again"
+      "plain": "Fixing the MacBook's first worker so it starts taking jobs again",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-09T22:14Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
