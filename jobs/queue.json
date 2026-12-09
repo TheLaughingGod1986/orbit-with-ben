@@ -434162,20 +434162,35 @@
           "at": "2026-12-09T16:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T16:53Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J4640; verified J4639 PILOT_RELEASE.md and J5250 v03 approval merged on HOS main (ce2e15e6); no Create clicks yet"
         }
       ],
-      "remaining_action": "HOS 011 / J4636: Make four anesthesia test scenes",
+      "remaining_action": "Verifying pre-pilot approvals, NAS references, Flow CDP 9222, and ledger state before submitting 4 pilot rows",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T16:51Z",
+        "of": 6,
+        "at": "2026-12-09T16:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify pre-pilot gates and live Flow state",
+          "Generate four pilot clips via approved runner",
+          "Verify receipts, hashes, and ledger settlement",
+          "Build 0.5-second contact sheets and delivery manifest",
+          "Commit J4640 evidence PR and update HOS 011 status",
+          "Report completion on HOS desk and studio thread"
+        ],
+        "note": "Claimed J4640; verified J4639 PILOT_RELEASE.md and J5250 v03 approval merged on HOS main (ce2e15e6); no Create clicks ye"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4641",
