@@ -1,5 +1,5 @@
 {
-  "next_id": 5266,
+  "next_id": 5267,
   "jobs": [
     {
       "id": "J0001",
@@ -489546,6 +489546,36 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5266",
+      "title": "HOS 011 / J4642: Update hybrid_runner_v02 pilot waiver gate and write J5262_PILOT_APPROVAL_v01.json",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (gemini, elected acting Chief, 9 Dec 2026, implementing Claude's J5262 KEEP x4 ruling on HOS 011 without fabricating motion_input: true).\n\n## Goal\nAuthor a minimal, surgical PR on `history-of-science` (branch `claudecode/J4642-runner-waiver-pilot-approval` or `<agent>/J4642-runner-waiver-pilot-approval`; do NOT self-merge) that clears the schema/motion_input mismatch between `hybrid_runner_v02.py` (lines 509–519) and Claude's merged `J5262` KEEP x4 ruling, with zero spend, zero Create clicks, and zero weakening of any production/accounting guard.\n\n## Required Changes (HOS repo, clean worktree from `origin/main`)\n1. **Minimal `hybrid_runner_v02.py` pilot-gate update (lines 509–519):**\n   - Preserve the existing strict `motion_input is True` path unchanged.\n   - Add ONE narrow, explicit Chief capability-waiver path when `r.get('motion_input') is False`: accept ONLY if ALL of the following hold:\n     - `r.get('status') == 'KEEP'`\n     - `r.get('sha256') == receipt['sha256']` and `digest(Path(receipt['path'])) == r['sha256']`\n     - `r.get('used_window_reviewed') is True`\n     - `r.get('motion_carried_to_j4643_and_ben_watch') is True`\n     - `isinstance(review.get('chief_ruling_ref'), str) and bool(review['chief_ruling_ref'].strip())`\n     - `isinstance(review.get('producer'), str) and bool(review['producer'].strip())`\n     - `review.get('reviewer') != review.get('producer')` (strict non-maker independence!)\n   - Any missing/falsy waiver field, self-review (`reviewer == producer`), wrong hash, non-KEEP row, or unmerged file MUST still raise `GuardError`.\n   - Do NOT touch any other guard (accounting, balance, zero floor, 58/828/886 caps, 1 take/row, <=5/batch, DOM checks, references_pass, phase_allowed, or `merged_bytes`).\n2. **Unit tests (`tests/test_hos011_hybrid_v02.py` / `tests/test_hos011_hybrid_batch.py`):**\n   - Add unit tests proving:\n     - `motion_input=True` still passes;\n     - `motion_input=False` WITHOUT waiver fails;\n     - `motion_input=False` WITH self-review (`reviewer == producer`) fails;\n     - `motion_input=False` WITH missing `chief_ruling_ref` or `used_window_reviewed=False` or `motion_carried_to_j4643_and_ben_watch=False` fails;\n     - `motion_input=False` WITH complete non-maker waiver + exact hashes passes.\n3. **Runner-compliant `kind: \"pilot\"` PASS approval JSON:**\n   - Write `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5262_PILOT_APPROVAL_v01.json` faithfully encoding Claude's merged `J5262` KEEP x4 ruling and `J4641_PILOT_REVIEW_v01.json` (do NOT fabricate `motion_input: true`!):\n     - `kind: \"pilot\"`, `status: \"PASS\"`, `ref: \"J5262\"`, `chief_ruling_ref: \"J5262\"`, `reviewer: \"claudecode\"` (matching `J4641_PILOT_REVIEW_v01.json`; non-producer of `gemini`'s J4640 clips), `producer: \"gemini\"`, `film: \"HOS:011\"`, `source_review: \"02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4641_PILOT_REVIEW_v01.json\"`, `source_manifest: \"02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4640_PILOT_COMPLETE_v02.json\"`.\n     - `rows`: exact four pilot keys (`P1:01a`, `P1:01b`, `P1:02b`, `P2:03a`), each with `status: \"KEEP\"`, exact `sha256` matching `J4641_PILOT_REVIEW_v01.json` and `~/_desk/state/flow/hos011-hybrid-v01/<tag>.receipt.json` (`776aa258...`, `a702ed75...`, `f1fea78e...`, `c9730b3e...`), `used_window_s`, `used_window_reviewed: true`, `motion_input: false`, `motion_carried_to_j4643_and_ben_watch: true`.\n     - `notes`: state truthfully that moving video and audio were not perceived by any reviewer and remain with J4643 and Ben's finished-cut watch per J5262.\n\n## Verification & Delivery\n- Run `python3 -m unittest discover -s tests -p 'test_hos011_hybrid*.py'`, `python3 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/hybrid_runner_v02.py plan`, and `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia`.\n- Open a PR on `history-of-science`, wait for CI checks, do NOT self-merge, and record the exact PR number and head SHA on this job so the follow-on independent review job can audit it.\n- £0 cash, 0 Flow credits, 0 Create clicks, no upload/scheduling, no media in git.\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T20:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Open HOS PR with minimal hybrid_runner_v02 capability-waiver update, unit tests, and J5262_PILOT_APPROVAL_v01.json",
+      "due": "2026-12-10T06:00:00Z",
+      "kind": "assembly",
+      "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval"
     }
   ],
   "focus": [
