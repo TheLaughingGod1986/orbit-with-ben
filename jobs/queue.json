@@ -434065,9 +434065,14 @@
           "at": "2026-12-07T22:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-08T04:00:00Z"
+        },
+        {
+          "at": "2026-12-09T15:23Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T06:00:00Z"
         }
       ],
-      "remaining_action": "Await replacement review, merged reference approval, accounting settlement and runner re-pin",
+      "remaining_action": "Await J5250 HOS 011 pilot runner re-pin/repoint approval before closing J4639 and releasing J4640",
       "due": "2026-12-05T10:00:00Z",
       "kind": "chief",
       "plain": "Review the safeguards for anesthesia picture generation",
@@ -434091,11 +434096,8 @@
       "escalated_at": "2026-12-03T23:09Z",
       "hold": {
         "type": "input",
-        "condition": "Unmet at 22:50Z 7 Dec (J5127): HOS PR 947 (J4959 prompt fix) still OPEN/unmerged at head 3a4d846c; HOS main tip c0875536 has no merged kind=references approval pinning the new manifest + four row IDs; J4960 references approval still blocked on the HOS 011 Monday re-score (no 7 Dec Chief score decision; its next check 8 Dec 03:30Z); J4659 accounting apply still blocked (J4983 NAS sweep unfinished, inventory 206 blockers; next check 9 Dec 08:00Z); J4679 runner re-pin (v05 plan/v02 scope) still open, unclaimed. J4640 stays held.",
-        "check_at": "2026-12-08T04:00:00Z",
-        "last_recheck": "J5127",
-        "checked_at": "2026-12-07T22:46:34+00:00",
-        "checked_by": "claudecode"
+        "condition": "PARTLY MET at 2026-12-09T15:22Z (J5249 Chief ruling): (1) MET accounting gate: Flow ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 cr) posted under WriterLock (account.jsonl b8edeb51 -> b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; spend unchanged 90264edd; HOS PR #1007 merged 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Independent read-back: unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN (J4659 stays open separately for any later reviewed reversal of a posted charge). (2) MET references: HOS PR #947 merged (877f4f7f) and J4960 merged kind=references approval J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882). ONLY REMAINING CONDITION before closing J4639 and releasing J4640: J5250 (replaces J4679 without stale after:J4659) independent non-producer pilot runner re-pin after PR #908 (013/_mint_flow_v01_pass1.py aa1a5116) and v02/v05 scope alignment check. J4640 stays held; no generation, no spend.",
+        "check_at": "2026-12-10T06:00:00Z"
       }
     },
     {
