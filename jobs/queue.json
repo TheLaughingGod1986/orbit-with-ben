@@ -488385,13 +488385,13 @@
       "stage": "picture",
       "after": "J5252",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T17:45Z",
-      "eta": "2026-12-09T19:45Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T17:09Z",
-      "result": "",
+      "result": "Chief ruling PASS: accepted claudecode non-producer audit of J5252 (HOS PR #1012 merged 3c7fe6ac, CI 5/5 green) and v04 pilot-only runner approval (HOS PR #1013 merged d25da666, CI 5/5 green; approval(runner) PASS, pilot PASS, remaining REFUSED, plan exit 0, SharedFlowAccounting clean). Reopened J4640 for ONLY --rows P1:01a P1:01b --runner-pass 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5253_RUNNER_APPROVAL_v04_PILOT.json (10 cr remaining of 58 cr cap; P1:02b/P2:03a already delivered, do not rerun; remaining 63 rows held). Zero Create clicks, 0 cr, GBP 0 cash.",
       "history": [
         {
           "at": "2026-12-09T17:09Z",
@@ -488442,6 +488442,11 @@
           "at": "2026-12-09T17:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T17:46Z",
+          "by": "gemini",
+          "what": "done: Chief ruling PASS: accepted claudecode non-producer audit of J5252 (HOS PR #1012 merged 3c7fe6ac, CI 5/5 green) and v04 pilot-only runner approval (HOS PR #1013 merged d25da666, CI 5/5 green; approval(runner) PASS, pilot PASS, remaining REFUSED, plan exit 0, SharedFlowAccounting clean). Reopened J4640 for ONLY --rows P1:01a P1:01b --runner-pass 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5253_RUNNER_APPROVAL_v04_PILOT.json (10 cr remaining of 58 cr cap; P1:02b/P2:03a already delivered, do not rerun; remaining 63 rows held). Zero Create clicks, 0 cr, GBP 0 cash."
         }
       ],
       "remaining_action": "Chief to reopen J4640 for P1:01a/P1:01b (worker reopen refused)",
@@ -488466,7 +488471,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "d25da666"
     },
     {
       "id": "J5254",
