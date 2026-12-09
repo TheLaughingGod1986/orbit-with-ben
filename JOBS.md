@@ -94,10 +94,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
-| J5238 | mini | claimed | claudecode | 2026-12-09T10:50Z | review · Verify condition for J3962 |  |
 
 Recently finished:
 
+- J5238 done: Verify condition for J3962 (done)
 - J5237 done: Verify condition for J3012 (J3012 condition NOT MET: studio_split streak 0 (9 Dec 07:55Z run failed test_channel_scorecard.py in split layout; passes 9/9 in normal checkout). wait --recheck recorded, next check 2026-12-16T08:45Z. Chief: a split-layout fix job for test_channel_scorecard is needed or the streak stays 0.)
 - J5236 done: Verify condition for J4654 (done)
 - J5234 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (23 OWB + 9 HOS longs and 145 Shorts (103 OWB + 42 HOS; HOS OhdDVA9kWBk 0 views omitted); CTR hits vs 4%: 4/23 OWB (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 5.0%, -jmMROGoZCM 4.8%, Js6EQJ8qDi8 4.7%) + 5/9 HOS (wwcjcFfC-5M 13.0%, VbPubYd6Fbs 7.5%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%). Commit 19fc905919; board published; £0, read-only.)
@@ -119,4 +119,3 @@ What is different about this one
 
 Do now
   - Nothing to fix.)
-- J5223 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
