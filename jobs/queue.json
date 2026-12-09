@@ -489949,13 +489949,13 @@
       "stage": "picture",
       "after": "J5268",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-09T21:35Z",
-      "eta": "2026-12-09T23:05Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:06Z",
-      "result": "",
+      "result": "Independent non-producer review (claudecode vs producer gemini) of 63 J5268 start frames: audit 63/63 rehash + 16:9 references_for PASS, 22442->22442 0 cr, 0 video Creates. Visual (image input, 6 sheets + full-res crops of 28 rows): 58 PASS, 5 FAIL (P3:03a readable 'Certificate of Diploma' + spanner not forceps; P3:07a Explorer watch Roman numerals; P4:02a + P5:13a lettered bottle labels; P5:04b spiral notebooks in 1847). HOS PR #1019 (stacked on #1018): J5269_REFERENCES_APPROVAL_REMAINING_v01.json (58 rows, sha 3066d59c) + jobs/reviews/J5269/REVIEW.md, check_all ALL CHECKS PASS, reference_approval simulated PASS. Not merged (worker): Chief merge queued J5274; 5-row 0-cr replacement queued J5273.",
       "history": [
         {
           "at": "2026-12-09T20:06Z",
@@ -489991,6 +489991,11 @@
           "at": "2026-12-09T21:42Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: PR #1019 opened (58-row approval + REVIEW.md, check_all ALL PASS, reference_approval simulated PASS / failed rows refused). Queued J5273 (5-row 0-cr replacement) and a Chief merge job for #1018 then #1019"
+        },
+        {
+          "at": "2026-12-09T21:43Z",
+          "by": "claudecode",
+          "what": "done: Independent non-producer review (claudecode vs producer gemini) of 63 J5268 start frames: audit 63/63 rehash + 16:9 references_for PASS, 22442->22442 0 cr, 0 video Creates. Visual (image input, 6 sheets + full-res crops of 28 rows): 58 PASS, 5 FAIL (P3:03a readable 'Certificate of Diploma' + spanner not forceps; P3:07a Explorer watch Roman numerals; P4:02a + P5:13a lettered bottle labels; P5:04b spiral notebooks in 1847). HOS PR #1019 (stacked on #1018): J5269_REFERENCES_APPROVAL_REMAINING_v01.json (58 rows, sha 3066d59c) + jobs/reviews/J5269/REVIEW.md, check_all ALL CHECKS PASS, reference_approval simulated PASS. Not merged (worker): Chief merge queued J5274; 5-row 0-cr replacement queued J5273."
         }
       ],
       "remaining_action": "Report and close",
@@ -490021,7 +490026,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "hos#1019"
     },
     {
       "id": "J5270",
