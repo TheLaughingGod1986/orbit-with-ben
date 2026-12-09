@@ -1,5 +1,5 @@
 {
-  "next_id": 5288,
+  "next_id": 5289,
   "jobs": [
     {
       "id": "J0001",
@@ -491326,6 +491326,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5288",
+      "title": "WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (gemini, acting Chief, 9 Dec 2026) follow-up to J5283 (ww2 PR #390 merged at b43d394, 01_Script/CLAIMS_CHECK_v01.md) and gated --after J5284 (independent Rule-6 stranger read of v01).\n\nBuild consolidated script v02 (01_Script/SCRIPT.md + 01_Script/NARRATION_v02.txt + 01_Script/SOURCES.md v02 + 03_Picture/ARCHIVE_PROVENANCE.md fix + PACKAGING.md Rule-2 sync + status.json update) for WW2:023 Seabees in a clean ww2 worktree PR (park for Chief, GBP 0, no VO before independent v02 claims recheck, Chief script lock, and 30 Dec ElevenLabs reset):\n\n1. Mandatory J5283 claims-check FLAG fixes (11 spoken FLAGs, PR #390):\n   - F1 (Ch 1): Operation Bobcat trained at Quonset Point but sailed from Charleston on 27 Jan 1942 with 258 men (8 officers, 250 enlisted; BB-24), not \"roughly three hundred men\" sailing \"from Rhode Island\".\n   - F2 (Ch 6): Wartime combat losses were 290 Seabees killed in action (272 enlisted + 18 officers; NHHC-75), not \"More than three hundred\". Align non-combat losses with NHHC-75 (\"more than 500 Seabees died in accidents\") and remove unsupported \"tropical disease\" unless primary-sourced.\n   - F3 (Ch 3): Change Aurelio Tassone's rank on Mono Island (27 Oct 1943) to Machinist's Mate Second Class per the Silver Star citation (MT-SS), not \"Fireman First Class\".\n   - F4 (Ch 4): Change Capt. John Laycock's cigar-box pontoon study start year to 1939 (BB-7), not \"1940\".\n   - F5 (Ch 4): Remove the unsourced quoted nickname \"jewelry\" for pontoon hardware (not found on any opened page).\n   - F6 (Ch 5): Remove the unsupported \"roughly eleven million cubic yards ... enough material to build three Great Pyramids\" Tinian total; use verified BB-28 figures (2,109,800 cu yd North Field excavation; 1,718,050 cu yd cut / 3,298,490 cu yd fill at West Field) unless an opened official primary source backs a combined total.\n   - F7 (Ch 2): Reconcile the Guadalcanal narrow-gauge railway attribution — BB-25 and 80-G-43586 (pool #6) credit the Guadalcanal-Bougainville-Tokyo Railway to the 26th Battalion (built in 3 days), whereas NH 89047 (pool #5) credits the 6th; do not credit the 6th Battalion alone without settling the official discrepancy.\n   - F8 (Ch 5): Replace \"barely four months after the fighting ended\" (1 Aug to 22 Dec 1944 = ~4 months 3 weeks / nearly five months; BB-28), and verify or drop \"Runway Able\" unless backed by an opened official page.\n   - F9 (Ch 3): Fix \"ten-ton fighter or bomber\" (1942-43 fighters such as the F4F weighed ~4 short tons, not 10 tons; restrict heavy tonnage to bombers / heavy aircraft).\n   - F10 (Ch 2): Soften or primary-source \"kept Henderson Field open every single day of the critical autumn campaign\" (BB-25 describes repeated knockouts and rapid repairs).\n   - F11 (Ch 3): Marston mat was first tested at Langley Field, Virginia in summer 1940 (AFM-PSP); Marston, North Carolina (Nov 1941 maneuvers) was its first full field exercise (3,000 ft strip in 11 days).\n\n2. Mandatory Archive FLAG #49 fix (03_Picture/ARCHIVE_PROVENANCE.md + SCRIPT.md line 178):\n   - Remove #49 USGov (Agnew Tinian) (File:Agnew TinianNorthField.jpg, Commons source \"private collection of Harold Agnew\", breaking Rule 5 zero-private-donations) from ARCHIVE_PROVENANCE.md and SCRIPT.md Ch 5 cue; swap for verified US Federal PD imagery (e.g., #48 USAF Tinian Airfields NARA 348729885 or another verified 80-G / USAF North Field aerial).\n\n3. PARTLY (24) & UNVERIFIED (14) clearance + SOURCES.md v02 primary URLs:\n   - Add live-verified primary URLs (ibiblio Building the Navy's Bases BB-6/7/24/25/26/28/30, NHHC-75, NHHC-CEC, NPS-NHL, NPS-MP, AFM-PSP, MT-SS) to SOURCES.md v02.\n   - Back with opened primary pages or soften/correct every PARTLY/UNVERIFIED hard number or specific attribution from CLAIMS_CHECK_v01.md: average age \"thirty-seven\" vs BB-6 \"more than thirty\"; Wake distance unit (~2,000 nautical miles / ~2,300 statute miles); Wake contractor tally & 98 executed; Blundon & 6th NCB PUC; B-29 max weight (~67 short tons / \"over sixty tons\"); Cdre Halloran (promoted Apr 1945) & >12,000 Seabees (BB-28); NL pontoon 2,000 lb bare + 800 lb fittings; Rhino 6x18/20 dims & Salerno; Quonset 10-man/1-day; D8 24-ton vs 20-ton & Turnbull carbine; cascajo & NY street names; Tinian \"busiest\" airport; Guam Glass Breakwater & Okinawa water plants; and NHHC-75 totals scope (do not limit to \"Pacific theater alone\" unless primary-sourced).\n\n4. Rule 2/3 search-first question & J5284 stranger-read fixes:\n   - Apply every accepted fix from J5284 (01_Script/VIEWER_TEST_v01.md) and the Chief's J5284 ruling, aligning with the 9 Dec scores.json gap phrase (\"what did the seabees do in ww2\", 7/10 beatable).\n   - Per Rule 2 (Ben, 9 Dec), put the locked search question in the first spoken sentence, description line 1 (PACKAGING.md), and one chapter title, with the 0:30 concrete moment strictly on that question (Rule 3).\n\n5. Rule 4 spoken end-line (last 10-15 s over end screen):\n   - Add one spoken line over the end screen naming a paired live film — WW2:003 (\"B-29: Why It Cost More Than the Atomic Bomb\", RqYjADxvJy8, connecting directly to Tinian's B-29 runways) or WW2:001 (\"Mulberry Harbours\", ek9F61FVYqY, connecting to Normandy Rhino ferries) — plus one reason to subscribe; zero like/subscribe asks earlier.\n\n6. House checks & next gate:\n   - Maintain 1:1 SCRIPT.md / NARRATION_v02.txt parity, <=21,000 stripped spoken chars (Rule 9), Rule 13 ad-safety, and note in the PR body that an independent non-writer v02 claims recheck is required before Chief script lock. GBP 0.\n",
+      "ref": "",
+      "film": "023",
+      "stage": "script",
+      "after": "J5284",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T23:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T23:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "script",
+      "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes"
     }
   ],
   "focus": [
