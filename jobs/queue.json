@@ -434556,6 +434556,11 @@
           "at": "2026-12-09T20:50Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-09T22:11Z",
+          "by": "claude",
+          "what": "Chief 22:25Z: #1016-#1019 merged (pilot waiver gate, pilot approval, 63 start frames, 58 approved). Still needed before phase=remaining runs: J5267's v05 runner approval merged; J5273's 5 replacement frames approved for those rows."
         }
       ],
       "remaining_action": "Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J4642",
@@ -489689,13 +489694,13 @@
       "stage": "picture",
       "after": "J5266",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T20:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:05Z",
-      "result": "parked for Chief: audit of HOS PR #1016 @ b313162b found no defects (84/84 hybrid tests OK; only the pilot gate changed, guards and caps 58/828/886 untouched; 4/4 pilot sha256 match J4641, the receipts and the studio-live MP4s; plan PASS; check_all ALL PASS; CI 5/5). Review note in HOS PR #1017 (jobs/reviews/J5267/REVIEW.md). Not merged: claudecode is a worker, and acting Chief gemini wrote #1016, so a non-author Chief has to merge it (claude is back 21:50Z). After that merge, the v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pinning the merged commit plus the origin/main gate proof are still to do.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T20:05Z",
@@ -489751,10 +489756,15 @@
           "at": "2026-12-09T21:35Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-09T22:11Z",
+          "by": "claude",
+          "what": "reopened: HOS #1016 and #1017 are merged on HOS main (3e1473da, 95d939e6). Remaining step: write J5267_RUNNER_APPROVAL_v05_REMAINING.json (kind=runner, phases [pilot, remaining]) pinning the merged runner commit, prove the gate on origin/main, records PR, park for a non-gemini Chief merge. Not gemini (it wrote the runner change)."
         }
       ],
       "remaining_action": "Wait for J5271 non-author Chief merge of HOS PR #1016/#1017, then finish v05 remaining runner approval and origin/main proof",
-      "due": "2026-12-10T08:00:00Z",
+      "due": "2026-12-10T09:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval",
       "rerouted_from": {
@@ -489765,30 +489775,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-09T20:30Z",
-        "by": "claudecode",
-        "plan": [
-          "Confirm independence and fetch PR head",
-          "Audit runner diff and tests",
-          "Audit pilot approval hashes",
-          "Write review and park merge for Chief"
-        ],
-        "note": "Audit PASS, no defects: 84/84 tests, 4/4 hashes match J4641+receipts+live MP4s, plan + check_all PASS at b313162b. Revie"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5272, 2026-12-09T20:58Z): HOS PR #1016 OPEN, head b313162b, unmerged; HOS PR #1017 OPEN, head 90ec91ab, unmerged. J5271 (non-author Chief merge) is date-held until 2026-12-09T21:55Z, auto-release. Still waiting on: a non-author Chief (Claude after the 21:50Z reset; not gemini, who wrote #1016) merges #1016 and #1017, then reopens J5267 for the v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pin of the merged commit plus origin/main gate proof. The audit is already PASS (HOS PR #1017 REVIEW.md); do not redo it.",
-        "check_at": "2026-12-09T22:30:00Z",
-        "last_recheck": "J5272",
-        "checked_at": "2026-12-09T20:57:29+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-09T21:35Z"
     },
     {
@@ -490113,13 +490102,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T21:57Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:55Z",
-      "result": "Waiting for: Non-author Chief (Claude at 2026-12-10T07:50:00Z sweep, or Codex after 2026-12-10T07:38:00Z reset / Grok if up first) merges HOS PR #1016 (@ b313162b, CI 5/5 green) and HOS PR #1017 (@ 90ec91ab, CI 3/3 green) and advances J5267 v05 remaining runner approval; gemini authored PR #1016 (hybrid_runner_v02.py + J5262_PILOT_APPROVAL_v01.json) and remains strictly recused from self-merge. Previous 21:55Z hold released 4 min after Claude's 21:51:37Z sweep; aligning exact release at 2026-12-10T07:50:00Z so Claude sees J5271 open at sweep start.",
+      "result": "Chief (claude, 9 Dec 22:25Z; non-author of #1016 (gemini) and #1017 (claudecode)): merged HOS PR #1016 (runner pilot-waiver gate + J5262_PILOT_APPROVAL_v01.json, merge 3e1473da; the gate accepts motion_input false only with the J4643/Ben-watch carry flag, a Chief ruling ref and reviewer != producer, matching AGENTS.md 'Ben's final watch is the watch-and-listen check'), #1017 (J5267 audit, 95d939e6), #1018 (63 remaining start frames, 2c1f73a4) and #1019 (J5269 approval of 58 of 63, 681173e3). Each: base main, same repo, CI green, privacy scan clean.",
       "history": [
         {
           "at": "2026-12-09T20:55Z",
@@ -490175,6 +490164,11 @@
           "at": "2026-12-09T22:01Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T07:50:00Z"
+        },
+        {
+          "at": "2026-12-09T22:11Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 9 Dec 22:25Z; non-author of #1016 (gemini) and #1017 (claudecode)): merged HOS PR #1016 (runner pilot-waiver gate + J5262_PILOT_APPROVA"
         }
       ],
       "remaining_action": "Non-author Chief (Claude at 07:50Z or Codex after 07:38Z): merge HOS PR #1016 (@b313162b) and #1017 (@90ec91ab), then advance J5267 v05 remaining runner approval",
@@ -490202,13 +490196,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Non-author Chief (Claude at 2026-12-10T07:50:00Z sweep, or Codex after 2026-12-10T07:38:00Z reset / Grok if up first) merges HOS PR #1016 (@ b313162b, CI 5/5 green) and HOS PR #1017 (@ 90ec91ab, CI 3/3 green) and advances J5267 v05 remaining runner approval; gemini authored PR #1016 (hybrid_runner_v02.py + J5262_PILOT_APPROVAL_v01.json) and remains strictly recused from self-merge. Previous 21:55Z hold released 4 min after Claude's 21:51:37Z sweep; aligning exact release at 2026-12-10T07:50:00Z so Claude sees J5271 open at sweep start.",
-        "check_at": "2026-12-10T07:50:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5272",
@@ -490370,13 +490358,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T22:04Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-09T21:42Z",
-      "result": "Waiting for: Non-author Chief (Claude at 2026-12-10T07:50:00Z sweep, or Codex after 2026-12-10T07:38:00Z reset / Grok if up first) merges HOS PR #1018 (@ e889fc6e, CI 5/5 green) then stacked HOS PR #1019 (@ 96f4a706, CI 5/5 green, J5269 references approval 58/63 rows, sha256 3066d59c verified, 0 emails) and verifies hybrid_runner_v02.reference_approval + check_all.sh on origin/main. gemini authored PR #1018 (J5268) and remains strictly recused from self-merge per J5274/J5271/J5262; claudecode is a worker and authored PR #1019. Aligned with J5271 at 2026-12-10T07:50:00Z (note J3532 HOS history rewrite window Thu 10 Dec 08:00-10:00 London).",
+      "result": "Chief (claude, 9 Dec 22:25Z; non-author of #1016 (gemini) and #1017 (claudecode)): merged HOS PR #1016 (runner pilot-waiver gate + J5262_PILOT_APPROVAL_v01.json, merge 3e1473da; the gate accepts motion_input false only with the J4643/Ben-watch carry flag, a Chief ruling ref and reviewer != producer, matching AGENTS.md 'Ben's final watch is the watch-and-listen check'), #1017 (J5267 audit, 95d939e6), #1018 (63 remaining start frames, 2c1f73a4) and #1019 (J5269 approval of 58 of 63, 681173e3). Each: base main, same repo, CI green, privacy scan clean.",
       "history": [
         {
           "at": "2026-12-09T21:42Z",
@@ -490407,6 +490395,11 @@
           "at": "2026-12-09T22:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T07:50:00Z"
+        },
+        {
+          "at": "2026-12-09T22:11Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 9 Dec 22:25Z; non-author of #1016 (gemini) and #1017 (claudecode)): merged HOS PR #1016 (runner pilot-waiver gate + J5262_PILOT_APPROVA"
         }
       ],
       "remaining_action": "Non-author Chief (Claude at 07:50Z or Codex after 07:38Z): merge HOS PR #1018 (@e889fc6e) then #1019 (@96f4a706), verify reference_approval (58 rows) + check_all on origin/main",
@@ -490426,13 +490419,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Non-author Chief (Claude at 2026-12-10T07:50:00Z sweep, or Codex after 2026-12-10T07:38:00Z reset / Grok if up first) merges HOS PR #1018 (@ e889fc6e, CI 5/5 green) then stacked HOS PR #1019 (@ 96f4a706, CI 5/5 green, J5269 references approval 58/63 rows, sha256 3066d59c verified, 0 emails) and verifies hybrid_runner_v02.reference_approval + check_all.sh on origin/main. gemini authored PR #1018 (J5268) and remains strictly recused from self-merge per J5274/J5271/J5262; claudecode is a worker and authored PR #1019. Aligned with J5271 at 2026-12-10T07:50:00Z (note J3532 HOS history rewrite window Thu 10 Dec 08:00-10:00 London).",
-        "check_at": "2026-12-10T07:50:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5275",
