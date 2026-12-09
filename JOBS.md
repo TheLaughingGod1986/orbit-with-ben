@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5246 | mini | blocked | claudecode | – | 019 script · for claudecode · script · WW2 019 P-38 Lightning: script v04b fixing the v04 claims check (13 FLAG, 2 UNVERIFIABLE) |  |
 | J5247 | mini | open (after J5246) | – | – | 019 sources · for gemini · facts · WW2 019 P-38 Lightning: recheck of the rows changed in script v04b |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5249 | mini | claimed | claudecode | 2026-12-09T15:56Z | 011 picture · assembly · HOS 011 Anaesthesia: post Flow ledger entry 8 at its quoted charge so picture generation can start (Chief ruling) |  |
+| J5249 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011 Anaesthesia: post Flow ledger entry 8 at its quoted charge so picture generation can start (Chief ruling) |  |
 
 Recently finished:
 
