@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5277 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4642: Non-author Chief merge of HOS PR #1020 then #1021 (J5275 references approval, 5/5 fix01 rows) | J4642 |
 | J5279 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4642: Non-gemini Chief merge of HOS PR #1022 (J5267 v05 remaining runner approval) + origin/main gate proof | J5267 |
 | J5282 | mini | open | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
-| J5283 | mini | claimed | claudecode | 2026-12-10T00:54Z | 023 sources · for claudecode · facts · WW2 023 Seabees: independent claims check of script v01 |  |
+| J5283 | mini | blocked | claudecode | – | 023 sources · for claudecode · facts · WW2 023 Seabees: independent claims check of script v01 |  |
 | J5284 | mini | open | – | – | 023 script · for codex · review · WW2 023 Seabees: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5285 | mini | blocked | macbook | – | 020 sources · for claudecode · facts · WW2 020 Bletchley Park: independent claims check of script v01 |  |
 | J5286 | mini | open | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
