@@ -489613,16 +489613,21 @@
           "at": "2026-12-09T20:12Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Updated hybrid_runner_v02.py pilot gate (lines 509-535) with narrow Chief capability-waiver path and wrote J5262_PILOT_APPROVAL_v01.json in worktree J5266-hos"
+        },
+        {
+          "at": "2026-12-09T20:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: 84/84 unittest PASS, hybrid_runner_v02.py plan PASS (67 rows, 58/828/886 caps, armed=false, 0 credits), check_all.sh 011 ALL CHECKS PASS, live 4/4 receipt+media sha256 check PASS"
         }
       ],
-      "remaining_action": "Adding pilot waiver unit tests and running unittest, plan, and check_all.sh",
+      "remaining_action": "Pushing branch, opening PR on history-of-science, and awaiting CI checks (no self-merge)",
       "due": "2026-12-10T06:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-09T20:12Z",
+        "at": "2026-12-09T20:13Z",
         "by": "gemini",
         "plan": [
           "Inspect runner and pilot files",
@@ -489630,7 +489635,7 @@
           "Add unit tests and verify",
           "Open PR and await CI"
         ],
-        "note": "Updated hybrid_runner_v02.py pilot gate (lines 509-535) with narrow Chief capability-waiver path and wrote J5262_PILOT_A"
+        "note": "84/84 unittest PASS, hybrid_runner_v02.py plan PASS (67 rows, 58/828/886 caps, armed=false, 0 credits), check_all.sh 011"
       },
       "taskKeys": [
         "HOS:011"
