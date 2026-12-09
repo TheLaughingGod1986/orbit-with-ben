@@ -490251,20 +490251,33 @@
           "at": "2026-12-09T21:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T21:44Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 011 / J4642: Replace 5 start frames failed in J5269 review (0 cr Nano Banana 2.1)",
+      "remaining_action": "Reading J5269 review, J5268 records, and checking Flow tab/accounting",
       "due": "2026-12-10T12:00:00Z",
       "kind": "image",
       "plain": "Remake 5 HOS 011 start pictures that failed review (stray text, numerals, wrong period notebooks), free route",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-09T21:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5269 review and J5268 records",
+          "Mint 5 replacement start frames (0 cr)",
+          "Visually inspect frames and build contact sheet",
+          "Open HOS PR with records and check_all PASS",
+          "Queue independent review and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5274",
