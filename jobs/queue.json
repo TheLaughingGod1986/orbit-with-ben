@@ -489853,9 +489853,14 @@
           "at": "2026-12-09T20:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T21:00Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Checked J5268-stills.done=1: 29/63 rows (P1:02a..P3:06b) verified 1376x768 bal 22442->22442 (0 cr); stopped pre-Create (0 Creates clicked) on row 30/63 P3:07a because 3rd ref hos-explorer-reference-v01.jpg did not attach as chip 3. Inspecting Flow Ingredients library and fixing ref attach."
         }
       ],
-      "remaining_action": "Detached tmux J5268-stills running (15/63 verified, 0 cr spent, ETA ~21:20Z); next run checks .done then packages sheets & PR",
+      "remaining_action": "Diagnose pre-Create Explorer ref attach stop on P3:07a (29/63 verified, 0 cr) and resume detached batch for remaining 34 rows",
       "due": "2026-12-10T10:00:00Z",
       "kind": "image",
       "plain": "Generate 63 free start frames for remaining HOS 011 anesthesia scenes",
@@ -489863,7 +489868,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-09T20:47Z",
+        "at": "2026-12-09T21:00Z",
         "by": "gemini",
         "plan": [
           "Inspect refs & Flow readiness",
@@ -489871,7 +489876,7 @@
           "Run & verify detached batch",
           "Package sheets & PR records"
         ],
-        "note": "15/63 verified (P1:02a..P2:04b, 1376x768, bal 22442->22442, 0 cr); releasing ahead of 25-min turn limit while tmux J5268"
+        "note": "Checked J5268-stills.done=1: 29/63 rows (P1:02a..P3:06b) verified 1376x768 bal 22442->22442 (0 cr); stopped pre-Create ("
       },
       "taskKeys": [
         "HOS:011"
