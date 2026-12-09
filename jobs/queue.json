@@ -487997,17 +487997,22 @@
           "at": "2026-12-09T15:26Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J4658 finding 2, J4960 approval/decision, hybrid_runner_v02.py & prepare_hybrid_v01.py: confirmed both still hard-code HYBRID_SCOPE_v01_J4638.json & PICTURE_PLAN_v04.json"
+        },
+        {
+          "at": "2026-12-09T15:28Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Confirmed repoint PR is required (v01/v04 -> v02/v05 per J4952/J4959/J4960) plus 3 live post-5-Dec Flow DOM fixes from J4806/J5133/J5183; must delegate to separate producer (claudecode) for non-producer independence"
         }
       ],
-      "remaining_action": "Checking open 011 PRs/jobs, auditing 013 pass1 diff since 2cb6b720, and verifying repoint scope",
+      "remaining_action": "Pre-auditing 013 pass1 diff, real shared Flow ledger state, and jobs.py wait/add options before delegating repoint PR",
       "due": "2026-12-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Re-check and re-pin the anesthesia pilot runner approval",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-09T15:26Z",
+        "at": "2026-12-09T15:28Z",
         "by": "gemini",
         "plan": [
           "Read J4658/J4960 & 011 runner",
@@ -488015,7 +488020,7 @@
           "Audit PR 908 & run tests/dry-run",
           "Delegate repoint or merge pilot approval & report"
         ],
-        "note": "Read J4658 finding 2, J4960 approval/decision, hybrid_runner_v02.py & prepare_hybrid_v01.py: confirmed both still hard-c"
+        "note": "Confirmed repoint PR is required (v01/v04 -> v02/v05 per J4952/J4959/J4960) plus 3 live post-5-Dec Flow DOM fixes from J"
       },
       "taskKeys": [
         "HOS:011"
