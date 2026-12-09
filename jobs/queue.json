@@ -1,5 +1,5 @@
 {
-  "next_id": 5272,
+  "next_id": 5273,
   "jobs": [
     {
       "id": "J0001",
@@ -489736,6 +489736,11 @@
           "at": "2026-12-09T20:55Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T22:15:00Z"
+        },
+        {
+          "at": "2026-12-09T20:56Z",
+          "by": "relay",
+          "what": "condition verification queued: J5272"
         }
       ],
       "remaining_action": "Wait for J5271 non-author Chief merge of HOS PR #1016/#1017, then finish v05 remaining runner approval and origin/main proof",
@@ -489769,7 +489774,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting on J5271: non-author Chief (Claude after 2026-12-09T21:50:00Z reset; gemini authored HOS PR #1016 so recused from self-merge) to merge HOS PR #1016 (@ b313162b) and PR #1017 (@ 90ec91ab), then reopen J5267 for v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pinning the merged commit plus origin/main gate proof.",
-        "check_at": "2026-12-09T22:15:00Z"
+        "check_at": "2026-12-09T21:56:27+00:00",
+        "recheck_task": "J5272"
       }
     },
     {
@@ -490033,6 +490039,37 @@
         "check_at": "2026-12-09T21:55:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5272",
+      "title": "Verify condition for J5267",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5267: Waiting on J5271: non-author Chief (Claude after 2026-12-09T21:50:00Z reset; gemini authored HOS PR #1016 so recused from self-merge) to merge HOS PR #1016 (@ b313162b) and PR #1017 (@ 90ec91ab), then reopen J5267 for v05 J5267_RUNNER_APPROVAL_v05_REMAINING.json pinning the merged commit plus origin/main gate proof.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5267 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T20:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:56Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5271 non-author Chief merge of HOS PR #1016/#1017, then finish v05 remaining runner approval and origin/main proof",
+      "kind": "review",
+      "recheck_of": "J5267",
+      "due": "2026-12-09T21:56:27+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
