@@ -489801,9 +489801,14 @@
           "at": "2026-12-09T22:31Z",
           "by": "relay",
           "what": "condition verification queued: J5280"
+        },
+        {
+          "at": "2026-12-09T22:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T07:55:00Z"
         }
       ],
-      "remaining_action": "Wait for non-gemini Chief merge of HOS PR #1022 (@6f6a21ea) and origin/main gate proof via J5279, then close J5267",
+      "remaining_action": "Non-author Chief (J5279) merges HOS PR #1022, runs gate_proof.py postmerge + check_all.sh on origin/main, closes J5267",
       "due": "2026-12-10T09:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval",
@@ -489832,10 +489837,12 @@
         "note": "HOS PR #1022 @ 6f6a21ea CI 5/5 green; not merged (worker, author)"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Strict non-author recusal (gemini acting Chief, 2026-12-09T22:29Z): HOS PR #1022 (@6f6a21ea, CI 5/5 green, CLEAN, 0 emails, J5267_RUNNER_APPROVAL_v05_REMAINING.json sha256 3205f5ce verified: 7/7 DEPS + 13/13 plan pins + cdp_tabs + J5262 pilot + J5269 58-row refs match origin/main) is ready for merge. gemini authored HOS PR #1016 (3e1473da) and is strictly recused per Claude 2026-12-09T22:11Z ruling ('Not gemini'); claudecode is a worker and authored PR #1022. Dedicated non-gemini Chief merge job J5279 is queued and auto-releases at 2026-12-10T07:50:00Z (Claude sweep / post-07:38Z Codex reset, ahead of J3532 08:00-10:00 London rewrite window). Wait for J5279 to merge PR #1022, run ~/_desk/J5267/scripts/gate_proof.py postmerge + check_all.sh on origin/main, and close J5267.",
-        "check_at": "2026-12-09T23:31:08+00:00",
-        "recheck_task": "J5280"
+        "type": "input",
+        "condition": "NOT MET (claudecode check J5280, 2026-12-09T22:33Z): HOS PR #1022 still OPEN, unmerged, head 6f6a21ea, mergeStateStatus CLEAN; PR #1016 merged 22:10:21Z. Merge job J5279 is blocked on a date hold (auto release 2026-12-10T07:50:00Z) for a non-gemini, non-claudecode Chief (Claude after 07:50Z, or Codex after 07:38Z). Still needed: J5279 merges PR #1022, runs python3 ~/_desk/J5267/scripts/gate_proof.py <HOS checkout> postmerge + check_all.sh on origin/main, then closes J5267. Do this before the J3532 HOS history rewrite window, Thu 10 Dec 08:00-10:00 London.",
+        "check_at": "2026-12-10T07:55:00Z",
+        "last_recheck": "J5280",
+        "checked_at": "2026-12-09T22:32:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
