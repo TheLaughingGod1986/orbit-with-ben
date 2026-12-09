@@ -489743,9 +489743,14 @@
           "at": "2026-12-09T20:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T20:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J464",
+      "remaining_action": "Checking HOS origin/main for J5267 and J5269 merges",
       "kind": "review",
       "recheck_of": "J4642",
       "due": "2026-12-09T18:00:00+00:00",
@@ -489763,9 +489768,15 @@
         "of": 3,
         "at": "2026-12-09T20:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4642 history",
+          "Check HOS main for Track 1+2",
+          "Wait/recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
